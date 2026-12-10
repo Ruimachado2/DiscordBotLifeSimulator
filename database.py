@@ -28,6 +28,7 @@ def initialize():
             CREATE TABLE IF NOT EXISTS history (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 day INTEGER,
+                event_id TEXT,
                 event_title TEXT,
                 chosen_option TEXT,
                 votes INTEGER,
@@ -35,6 +36,14 @@ def initialize():
                 outcome TEXT
             )
         """)
+
+        # Older databases were created before event_id existed.
+        columns = [
+            row[1] for row in db.execute("PRAGMA table_info(history)")
+        ]
+
+        if "event_id" not in columns:
+            db.execute("ALTER TABLE history ADD COLUMN event_id TEXT")
 
         db.execute("""
             CREATE TABLE IF NOT EXISTS votes (
@@ -101,13 +110,22 @@ def advance_day():
         """)
 
 
-def save_history(day, title, option, votes, dice, outcome):
+def save_history(day, event_id, title, option, votes, dice, outcome):
     with connect() as db:
         db.execute("""
             INSERT INTO history
-            (day, event_title, chosen_option, votes, dice, outcome)
-            VALUES (?, ?, ?, ?, ?, ?)
-        """, (day, title, option, votes, dice, outcome))
+            (day, event_id, event_title, chosen_option, votes, dice, outcome)
+            VALUES (?, ?, ?, ?, ?, ?, ?)
+        """, (day, event_id, title, option, votes, dice, outcome))
+
+
+def get_past_events():
+    """Every (event_id, event_title) that has happened so far."""
+
+    with connect() as db:
+        return db.execute("""
+            SELECT DISTINCT event_id, event_title FROM history
+        """).fetchall()
 
 
 def get_history():

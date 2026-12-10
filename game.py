@@ -93,9 +93,25 @@ def format_modifier(amount):
     return f"+{amount}" if amount >= 0 else str(amount)
 
 
+def past_event_ids():
+    """Ids of every event that has already happened."""
+
+    ids = set()
+
+    for event_id, title in database.get_past_events():
+        if event_id:
+            ids.add(event_id)
+        else:
+            # Saved before ids were recorded: match by title.
+            ids.update(e["id"] for e in EVENTS if e["title"] == title)
+
+    return ids
+
+
 def choose_event():
     character = database.get_character()
     history = database.get_history()
+    happened = past_event_ids()
 
     recent_titles = {
         item["event_title"] for item in history[:5]
@@ -106,6 +122,8 @@ def choose_event():
             event["min_age"] <= character["age"] <= event["max_age"]
             and meets_conditions(event.get("conditions"), character)
             and len(available_options(event, character)) >= 2
+            and all(r in happened for r in event.get("requires", []))
+            and not (event.get("once") and event["id"] in happened)
         )
 
     eligible = [
@@ -117,11 +135,13 @@ def choose_event():
         eligible = [event for event in EVENTS if possible(event)]
 
     if not eligible:
-        # Nothing fits the age range: fall back to any event that
-        # doesn't require a particular state.
+        # Nothing fits the age range: fall back to any ordinary event
+        # (no state conditions, story requirements or one-time rule).
         eligible = [
             event for event in EVENTS
             if not event.get("conditions")
+            and not event.get("requires")
+            and not event.get("once")
         ]
 
     weights = [event.get("weight", 1) for event in eligible]
@@ -382,6 +402,7 @@ async def finish_day(bot):
     # Save the event.
     database.save_history(
         day,
+        event["id"],
         event["title"],
         option["label"],
         highest_votes,
