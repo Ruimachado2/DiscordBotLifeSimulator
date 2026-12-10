@@ -1,0 +1,358 @@
+import os
+import discord
+
+from discord.ext import commands
+from discord import app_commands
+from dotenv import load_dotenv
+from apscheduler.schedulers.asyncio import AsyncIOScheduler
+from datetime import datetime, timezone
+
+import database
+import game
+from events import EVENTS
+
+
+load_dotenv()
+
+TOKEN = os.getenv("DISCORD_TOKEN")
+
+# Daily question is posted at 09:00 local computer time.
+POST_HOUR = 9
+
+intents = discord.Intents.default()
+
+bot = commands.Bot(
+    command_prefix="!",
+    intents=intents
+)
+
+scheduler = AsyncIOScheduler()
+restored = False
+
+
+async def daily_post():
+    state = database.get_game_state()
+
+    if state["active"] or not state["channel_id"]:
+        return
+
+    try:
+        channel = await bot.fetch_channel(state["channel_id"])
+        await game.start_day(bot, channel)
+
+    except discord.HTTPException as error:
+        print(f"Could not post daily event: {error}")
+
+
+async def restore_active_poll():
+    """Restore voting buttons and the deadline after a restart."""
+
+    state = database.get_game_state()
+
+    if not state["active"]:
+        return
+
+    event = next(
+        (e for e in EVENTS if e["id"] == state["current_event"]),
+        None
+    )
+
+    if event is None:
+        return
+
+    character = database.get_character()
+    day = character["day"]
+
+    try:
+        channel = await bot.fetch_channel(state["channel_id"])
+
+        await channel.fetch_message(state["message_id"])
+
+        # Re-register persistent buttons.
+        bot.add_view(
+            game.VotingView(event, day, character),
+            message_id=state["message_id"]
+        )
+
+        end_time = datetime.fromisoformat(state["ends_at"])
+
+        if end_time <= datetime.now(timezone.utc):
+            await game.finish_day(bot)
+        else:
+            scheduler.add_job(
+                game.finish_day,
+                "date",
+                run_date=end_time,
+                args=[bot],
+                id="finish_poll",
+                replace_existing=True
+            )
+
+        print("Active poll restored.")
+
+    except (discord.HTTPException, TypeError) as error:
+        print(f"Could not restore poll: {error}")
+
+
+@bot.event
+async def on_ready():
+    global restored
+
+    print(f"Logged in as {bot.user}")
+
+    if not restored:
+        await bot.tree.sync()
+
+        await restore_active_poll()
+
+        restored = True
+
+    if not scheduler.running:
+        scheduler.add_job(
+            daily_post,
+            "cron",
+            hour=POST_HOUR,
+            minute=0,
+            id="daily_event",
+            replace_existing=True
+        )
+
+        scheduler.start()
+
+        print("Daily scheduler started.")
+
+
+# -----------------------------------
+# START GAME
+# -----------------------------------
+
+@bot.tree.command(
+    name="start",
+    description="Start the shared life simulator."
+)
+@app_commands.checks.has_permissions(administrator=True)
+async def start(interaction: discord.Interaction):
+
+    state = database.get_game_state()
+
+    if state["active"]:
+        await interaction.response.send_message(
+            "A voting session is already active!",
+            ephemeral=True
+        )
+        return
+
+    await interaction.response.send_message(
+        "Starting a new day in the life simulator!"
+    )
+
+    success = await game.start_day(
+        bot,
+        interaction.channel
+    )
+
+    if not success:
+        return
+
+
+# -----------------------------------
+# CHARACTER STATUS
+# -----------------------------------
+
+@bot.tree.command(
+    name="status",
+    description="Check the character's current statistics."
+)
+async def status(interaction: discord.Interaction):
+
+    character = database.get_character()
+
+    embed = discord.Embed(
+        title="📊 Character Status",
+        color=discord.Color.blue()
+    )
+
+    embed.description = (
+        f"**Age:** {character['age']} years old\n"
+        f"**Day:** {character['day']}"
+    )
+
+    embed.add_field(
+        name="Statistics",
+        value=(
+            f"😊 Happiness: {character['happiness']}/100\n"
+            f"❤️ Health: {character['health']}/100\n"
+            f"🧠 Intelligence: {character['intelligence']}/100\n"
+            f"👥 Social: {character['social']}/100\n"
+            f"💰 Money: {character['money']}/100\n"
+            f"😰 Stress: {character['stress']}/100"
+        ),
+        inline=False
+    )
+
+    await interaction.response.send_message(embed=embed)
+
+
+# -----------------------------------
+# STORY HISTORY
+# -----------------------------------
+
+@bot.tree.command(
+    name="story",
+    description="Read the character's previous life events."
+)
+async def story(interaction: discord.Interaction):
+
+    history = database.get_history()
+
+    if not history:
+        await interaction.response.send_message(
+            "The story hasn't started yet!"
+        )
+        return
+
+    embed = discord.Embed(
+        title="📖 Life Story",
+        color=discord.Color.purple()
+    )
+
+    for item in history:
+        embed.add_field(
+            name=f"Day {item['day']}: {item['event_title']}",
+            value=(
+                f"Decision: {item['chosen_option']}\n"
+                f"Dice: {item['dice']}/20 — {item['outcome']}"
+            ),
+            inline=False
+        )
+
+    await interaction.response.send_message(embed=embed)
+
+
+# -----------------------------------
+# MANUAL DAY PROGRESSION
+# -----------------------------------
+
+@bot.tree.command(
+    name="nextday",
+    description="Force the current voting session to end."
+)
+@app_commands.checks.has_permissions(administrator=True)
+async def nextday(interaction: discord.Interaction):
+
+    state = database.get_game_state()
+
+    if not state["active"]:
+        await interaction.response.send_message(
+            "There is no active voting session.",
+            ephemeral=True
+        )
+        return
+
+    await interaction.response.send_message(
+        "Closing the poll and calculating the results!"
+    )
+
+    # Remove the scheduled finish to avoid a second execution.
+    if scheduler.get_job("finish_poll"):
+        scheduler.remove_job("finish_poll")
+
+    await game.finish_day(bot)
+
+
+# -----------------------------------
+# RESET GAME
+# -----------------------------------
+
+@bot.tree.command(
+    name="reset",
+    description="Reset the entire shared life."
+)
+@app_commands.checks.has_permissions(administrator=True)
+async def reset(interaction: discord.Interaction):
+
+    await interaction.response.send_message(
+        "Resetting the game..."
+    )
+
+    with database.connect() as db:
+        db.execute("DELETE FROM history")
+        db.execute("DELETE FROM votes")
+
+        db.execute("""
+            UPDATE character
+            SET age=16,
+                day=1,
+                happiness=50,
+                health=100,
+                intelligence=50,
+                social=50,
+                money=50,
+                stress=20
+            WHERE id=1
+        """)
+
+        db.execute("""
+            UPDATE game_state
+            SET active=0,
+                current_event=NULL,
+                message_id=NULL,
+                ends_at=NULL
+            WHERE id=1
+        """)
+
+    if scheduler.get_job("finish_poll"):
+        scheduler.remove_job("finish_poll")
+
+    await interaction.followup.send(
+        "The character has been reset. Use `/start` to begin again!"
+    )
+
+
+# -----------------------------------
+# ERROR HANDLING
+# -----------------------------------
+
+@start.error
+@nextday.error
+@reset.error
+async def admin_error(interaction, error):
+
+    if isinstance(error, app_commands.MissingPermissions):
+        message = "You need administrator permissions to do that."
+    else:
+        message = "Something went wrong."
+
+    if interaction.response.is_done():
+        await interaction.followup.send(
+            message,
+            ephemeral=True
+        )
+    else:
+        await interaction.response.send_message(
+            message,
+            ephemeral=True
+        )
+
+
+# -----------------------------------
+# RUN
+# -----------------------------------
+
+async def main():
+
+    if not TOKEN:
+        raise RuntimeError(
+            "DISCORD_TOKEN is missing from your .env file!"
+        )
+
+    database.initialize()
+
+    async with bot:
+        await bot.start(TOKEN)
+
+
+import asyncio
+
+if __name__ == "__main__":
+    asyncio.run(main())

@@ -1,0 +1,165 @@
+import sqlite3
+import os
+
+os.makedirs("data", exist_ok=True)
+
+DB_PATH = "data/life.db"
+
+def connect():
+    return sqlite3.connect(DB_PATH)
+
+def initialize():
+    with connect() as db:
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS character (
+                id INTEGER PRIMARY KEY,
+                age INTEGER DEFAULT 16,
+                day INTEGER DEFAULT 1,
+                happiness INTEGER DEFAULT 50,
+                health INTEGER DEFAULT 100,
+                intelligence INTEGER DEFAULT 50,
+                social INTEGER DEFAULT 50,
+                money INTEGER DEFAULT 50,
+                stress INTEGER DEFAULT 20
+            )
+        """)
+
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS history (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                day INTEGER,
+                event_title TEXT,
+                chosen_option TEXT,
+                votes INTEGER,
+                dice INTEGER,
+                outcome TEXT
+            )
+        """)
+
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS votes (
+                day INTEGER,
+                user_id INTEGER,
+                option INTEGER,
+                PRIMARY KEY (day, user_id)
+            )
+        """)
+
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS game_state (
+                id INTEGER PRIMARY KEY,
+                active INTEGER DEFAULT 0,
+                current_event TEXT,
+                channel_id INTEGER,
+                message_id INTEGER,
+                ends_at TEXT
+            )
+        """)
+
+        db.execute("""
+            INSERT OR IGNORE INTO character (id) VALUES (1)
+        """)
+
+        db.execute("""
+            INSERT OR IGNORE INTO game_state (id) VALUES (1)
+        """)
+
+
+def get_character():
+    with connect() as db:
+        db.row_factory = sqlite3.Row
+        result = db.execute(
+            "SELECT * FROM character WHERE id = 1"
+        ).fetchone()
+        return dict(result)
+
+
+def update_character(effects):
+    with connect() as db:
+        for stat, amount in effects.items():
+            if stat in (
+                "happiness", "health", "intelligence",
+                "social", "money", "stress"
+            ):
+                db.execute(
+                    f"""
+                    UPDATE character
+                    SET {stat} = MAX(0, MIN(100, {stat} + ?))
+                    WHERE id = 1
+                    """,
+                    (amount,)
+                )
+
+
+def advance_day():
+    with connect() as db:
+        db.execute("""
+            UPDATE character
+            SET day = day + 1,
+                age = 16 + ((day) / 30)
+            WHERE id = 1
+        """)
+
+
+def save_history(day, title, option, votes, dice, outcome):
+    with connect() as db:
+        db.execute("""
+            INSERT INTO history
+            (day, event_title, chosen_option, votes, dice, outcome)
+            VALUES (?, ?, ?, ?, ?, ?)
+        """, (day, title, option, votes, dice, outcome))
+
+
+def get_history():
+    with connect() as db:
+        db.row_factory = sqlite3.Row
+        rows = db.execute("""
+            SELECT * FROM history ORDER BY id DESC LIMIT 10
+        """).fetchall()
+        return [dict(row) for row in rows]
+
+
+def save_vote(day, user_id, option):
+    with connect() as db:
+        db.execute("""
+            INSERT INTO votes (day, user_id, option)
+            VALUES (?, ?, ?)
+            ON CONFLICT(day, user_id)
+            DO UPDATE SET option = excluded.option
+        """, (day, user_id, option))
+
+
+def get_votes(day):
+    with connect() as db:
+        rows = db.execute("""
+            SELECT option, COUNT(*)
+            FROM votes
+            WHERE day = ?
+            GROUP BY option
+        """, (day,)).fetchall()
+
+        return dict(rows)
+
+
+def get_game_state():
+    with connect() as db:
+        db.row_factory = sqlite3.Row
+        result = db.execute(
+            "SELECT * FROM game_state WHERE id = 1"
+        ).fetchone()
+        return dict(result)
+
+
+def update_game_state(**kwargs):
+    allowed = {
+        "active", "current_event", "channel_id",
+        "message_id", "ends_at"
+    }
+
+    with connect() as db:
+        for key, value in kwargs.items():
+            if key in allowed:
+                db.execute(
+                    f"UPDATE game_state SET {key} = ? WHERE id = 1",
+                    (value,)
+                )
