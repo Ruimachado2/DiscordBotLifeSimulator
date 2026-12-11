@@ -8,8 +8,11 @@ the pieces it is made of.
 """
 
 import random
+from collections import Counter
+from datetime import datetime
 
 import database
+from achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from events import EVENTS, get_event
 from traits import TRAITS
 
@@ -90,6 +93,53 @@ DIFFICULTY = {
     "normal": ("Normal", 0, 1),
     "hard": ("Hard", -3, 1.5),
 }
+
+# Voting. A decision every voter agrees on (with at least this many
+# voters) gets a bonus; a close split (the runner-up has at least
+# TORN_RATIO of the winner's votes, or a tie) gets a penalty.
+UNANIMOUS_MIN_VOTERS = 3
+UNANIMOUS_BONUS = 1
+TORN_RATIO = 0.8
+TORN_PENALTY = -1
+
+# Turnout streak: days in a row with at least STREAK_MIN_VOTERS voters.
+# From STREAK_DAYS in a row, every roll gets STREAK_BONUS.
+STREAK_MIN_VOTERS = 3
+STREAK_DAYS = 3
+STREAK_BONUS = 1
+
+# Some polls get an extra option: let fate pick one of the others at
+# random, with a bonus to the roll.
+FATE_CHANCE = 0.25
+FATE_BONUS = 2
+FATE_OPTION = {
+    "fate": True,
+    "label": "Let fate decide",
+    "description": "A random option from above, with fate's blessing "
+                   f"(+{FATE_BONUS} to the roll).",
+    "success": "",
+    "failure": "",
+    "effects": {},
+}
+
+# The life score: points per day lived, per achievement, and per this
+# much money left at the end.
+SCORE_PER_DAY = 1
+SCORE_PER_ACHIEVEMENT = 25
+SCORE_MONEY_PER_POINT = 20
+
+# What the next character inherits: an heirloom (a trait from traits.py),
+# picked by the stat the last character ended with the most of, and a
+# share of their money (up to a limit).
+HEIRLOOMS = {
+    "intelligence": "heirloom_encyclopaedia",
+    "social": "heirloom_address_book",
+    "health": "heirloom_running_shoes",
+    "happiness": "heirloom_photo_album",
+}
+INHERITANCE_SHARE = 0.25
+INHERITANCE_MAX = 250
+STARTING_MONEY = 50
 
 # A follow-up that can't happen on its day (wrong stage, conditions not
 # met) keeps waiting this many days, then is forgotten.
@@ -330,18 +380,44 @@ def option_blockers(option, character):
     return reasons
 
 
-def available_options(event, character):
-    """
-    The options offered for this event given the character's state.
-
-    The character doesn't change while a poll is open, so this returns
-    the same list (and the same vote indexes) for the whole poll.
-    """
+def real_options(event, character):
+    """The event's own options the character can pick right now."""
 
     return [
         option for option in event["options"]
         if not option_blockers(option, character)
     ]
+
+
+def fate_offered(event, character):
+    """
+    Does today's poll get a "Let fate decide" option? Decided from the
+    life's fate seed, the day and the event, so it's the same every time
+    it's asked during a poll (and in a replay).
+    """
+
+    draw = random.Random(
+        f"{character.get('fate_seed', 0)}:{character['day']}:{event['id']}"
+    ).random()
+
+    return draw < FATE_CHANCE
+
+
+def available_options(event, character):
+    """
+    The options offered in the poll: the event's own options the
+    character can pick, plus sometimes "Let fate decide" at the end.
+
+    The character doesn't change while a poll is open, so this returns
+    the same list (and the same vote indexes) for the whole poll.
+    """
+
+    options = real_options(event, character)
+
+    if len(options) >= 2 and fate_offered(event, character):
+        options.append(FATE_OPTION)
+
+    return options
 
 
 # -----------------------------------
@@ -480,7 +556,7 @@ def event_blockers(event, character, happened):
 
     reasons += unmet_conditions(event.get("conditions"), character)
 
-    options = len(available_options(event, character))
+    options = len(real_options(event, character))
 
     if options < 2:
         reasons.append(f"only {options} option(s) available")
@@ -498,7 +574,7 @@ def can_happen(event, character, happened):
         fits_age(event, character["age"])
         and not (event.get("once") and event["id"] in happened)
         and meets_conditions(event.get("conditions"), character)
-        and len(available_options(event, character)) >= 2
+        and len(real_options(event, character)) >= 2
     )
 
 
@@ -550,7 +626,7 @@ def eligible_events(character, happened, recent_titles, scheduled=()):
         if not event.get("conditions")
         and not event.get("followup_only")
         and not event.get("once")
-        and len(available_options(event, character)) >= 2
+        and len(real_options(event, character)) >= 2
     ]
 
     return fallback, "fallback"
@@ -573,6 +649,28 @@ def choose_event(character=None):
 # -----------------------------------
 # VOTES, DICE AND EFFECTS
 # -----------------------------------
+
+def vote_modifiers(votes, winner, streak):
+    """
+    Roll modifiers from how the community voted, as (reason, amount):
+    agreement, a close split, and the turnout streak.
+    """
+
+    modifiers = []
+    voters = sum(votes.values())
+    counts = sorted(votes.values(), reverse=True)
+
+    if voters >= UNANIMOUS_MIN_VOTERS and votes.get(winner) == voters:
+        modifiers.append(("The community agrees", UNANIMOUS_BONUS))
+    elif len(counts) >= 2 and voters >= 2 and \
+            counts[1] >= counts[0] * TORN_RATIO:
+        modifiers.append(("The community is torn", TORN_PENALTY))
+
+    if streak >= STREAK_DAYS:
+        modifiers.append((f"Turnout streak ({streak} days)", STREAK_BONUS))
+
+    return modifiers
+
 
 def pick_winner(votes):
     """
@@ -613,10 +711,11 @@ def calculate_outcome(roll, total):
     return "Success", SUCCESS
 
 
-def resolve_option(option, character, roll=None):
+def resolve_option(option, character, roll=None, extra_modifiers=()):
     """
     Roll the dice for an option and work out what happens, without
-    changing anything. Pass roll to force a dice result.
+    changing anything. Pass roll to force a dice result, and
+    extra_modifiers for bonuses from outside the option (votes, fate).
 
     An option's effects are split in two:
     - costs (bad for you: money spent, stress, injuries) always happen;
@@ -624,7 +723,7 @@ def resolve_option(option, character, roll=None):
       a failure takes them away, or applies "failure_effects" instead.
     """
 
-    modifiers = roll_modifiers(option, character)
+    modifiers = roll_modifiers(option, character) + list(extra_modifiers)
     state_modifier = total_modifier(modifiers)
     difficulty, difficulty_bonus, reward_scale = difficulty_of(option)
     modifier = state_modifier + difficulty_bonus
@@ -774,12 +873,162 @@ def kill(cause):
     database.set_character(alive=0, cause_of_death=cause, health=0)
 
 
+# -----------------------------------
+# ACHIEVEMENTS, SCORE AND PAST LIVES
+# -----------------------------------
+
+def life_summary(character, died):
+    """What achievements are checked against (see achievements.py)."""
+
+    history = database.get_life_history()
+    categories = Counter()
+    young_categories = Counter()
+    unanimous_run = run = 0
+
+    for row in history:
+        event = get_event(row["event_id"])
+
+        if event:
+            categories[event["category"]] += 1
+
+            if row["age"] is not None and row["age"] < 25:
+                young_categories[event["category"]] += 1
+
+        agreed = ((row["voters"] or 0) >= UNANIMOUS_MIN_VOTERS
+                  and row["votes"] == row["voters"])
+        run = run + 1 if agreed else 0
+        unanimous_run = max(unanimous_run, run)
+
+    dice = [row["dice"] for row in history]
+
+    def most_in_five(number):
+        return max(
+            (dice[i:i + 5].count(number) for i in range(len(dice))),
+            default=0
+        )
+
+    return {
+        "character": character,
+        "died": died,
+        "days": character["day"],
+        "natural_20s": sum(row["dice"] == 20 for row in history),
+        "natural_1s": sum(row["dice"] == 1 for row in history),
+        "unanimous": sum(
+            1 for row in history
+            if (row["voters"] or 0) >= UNANIMOUS_MIN_VOTERS
+            and row["votes"] == row["voters"]
+        ),
+        "fate": sum(1 for row in history if row["fate"]),
+        "categories": categories,
+        "young_categories": young_categories,
+        "all_categories": len({event["category"] for event in EVENTS}),
+        "hot_streak": most_in_five(20),
+        "cold_streak": most_in_five(1),
+        "unanimous_run": unanimous_run,
+    }
+
+
+def check_achievements(character, died):
+    """Unlock and return the achievements newly earned today."""
+
+    unlocked = set(database.get_unlocked())
+    life = life_summary(character, died)
+    new = []
+
+    for achievement in ACHIEVEMENTS:
+        if achievement["id"] not in unlocked and achievement["check"](life):
+            database.unlock(achievement["id"], character["day"])
+            new.append(achievement)
+
+    return new
+
+
+def life_score(character, achievements):
+    return (
+        character["day"] * SCORE_PER_DAY
+        + len(achievements) * SCORE_PER_ACHIEVEMENT
+        + max(0, character["money"]) // SCORE_MONEY_PER_POINT
+    )
+
+
+def heirloom_for(character):
+    """The heirloom flag the next character gets from this one."""
+
+    best = max(HEIRLOOMS, key=lambda stat: character[stat])
+    return HEIRLOOMS[best]
+
+
+def inheritance_for(character):
+    return min(INHERITANCE_MAX,
+               int(max(0, character["money"]) * INHERITANCE_SHARE))
+
+
+def record_life(character):
+    """Add the life that just ended to the hall of past lives."""
+
+    achievements = database.get_unlocked()
+    life = {
+        "life": character["life"],
+        "age": character["age"],
+        "days": character["day"],
+        "cause": character["cause_of_death"],
+        "score": life_score(character, achievements),
+        "achievements": achievements,
+        "heirloom": heirloom_for(character),
+        "inheritance": inheritance_for(character),
+        "ended": datetime.now().strftime("%Y-%m-%d"),
+    }
+
+    database.record_life(**life)
+
+    return life
+
+
+def new_life(inherit=True):
+    """
+    Start a new character. If the previous character died (and their
+    life was recorded), the new one inherits their heirloom and a share
+    of their money, unless inherit is False (simulations use that so
+    every life is independent and can be replayed on its own).
+
+    Returns the legacy received as {"from_life", "heirloom",
+    "inheritance"}, or None.
+    """
+
+    previous = database.get_character()
+    last = next(iter(database.get_lives(order="newest", limit=1)), None)
+
+    database.reset_game()
+    database.set_character(
+        life=(last["id"] + 1) if last else 1,
+        fate_seed=random.randrange(1_000_000_000),
+    )
+
+    if not (inherit and last and not previous["alive"]
+            and previous["life"] == last["id"]):
+        return None
+
+    database.set_character(
+        flags=[last["heirloom"]],
+        money=STARTING_MONEY + last["inheritance"],
+    )
+
+    return {
+        "from_life": last["id"],
+        "heirloom": last["heirloom"],
+        "inheritance": last["inheritance"],
+    }
+
+
 def play_day(event, option_index=None, votes=None, roll=None):
     """
     Play out one whole day and save everything: the chosen option's
     roll and effects, daily upkeep, death checks and the new day.
 
     option_index is the winning option (None when nobody voted).
+    votes is {option_index: count} from the poll; leave it out when there
+    was no real poll (offline picks), and the voting rules (agreement,
+    split, turnout streak) don't apply.
     Returns a report of everything that happened, for display.
     """
 
@@ -795,12 +1044,40 @@ def play_day(event, option_index=None, votes=None, roll=None):
         "birthday": False,
         "flag_changes": [],
         "scheduled": [],
+        "chosen": None,
+        "fate": False,
+        "voters": None,
+        "streak": before["vote_streak"],
+        "achievements": [],
+        "life": None,
     }
+
+    # The turnout streak counts days with enough voters.
+    extra = []
+
+    if votes is not None:
+        voters = sum(votes.values())
+        streak = before["vote_streak"] + 1 if voters >= STREAK_MIN_VOTERS else 0
+        database.set_character(vote_streak=streak)
+        report["voters"] = voters
+        report["streak"] = streak
+
+        if option_index is not None:
+            extra += vote_modifiers(votes, option_index, streak)
 
     # 1. The community's decision.
     if option_index is not None:
-        option = available_options(event, before)[option_index]
-        result = resolve_option(option, before, roll=roll)
+        chosen = available_options(event, before)[option_index]
+        option = chosen
+
+        if chosen.get("fate"):
+            option = random.choice(real_options(event, before))
+            extra.append(("Fate's blessing", FATE_BONUS))
+            report["fate"] = True
+
+        report["chosen"] = chosen
+        result = resolve_option(option, before, roll=roll,
+                                extra_modifiers=extra)
 
         database.update_character(result["effects"])
 
@@ -831,9 +1108,11 @@ def play_day(event, option_index=None, votes=None, roll=None):
         database.unschedule(event["id"], before["day"])
 
         database.save_history(
-            before["day"], event["id"], event["title"], option["label"],
+            before["day"], event["id"], event["title"],
+            option["label"] + (" (fate)" if report["fate"] else ""),
             (votes or {}).get(option_index, 1),
-            result["roll"], result["outcome"]
+            result["roll"], result["outcome"],
+            voters=report["voters"], fate=report["fate"], age=before["age"]
         )
 
         report["option"] = option
@@ -882,6 +1161,12 @@ def play_day(event, option_index=None, votes=None, roll=None):
         report["cause"] = character["cause_of_death"]
 
     report["after"] = after
+
+    # 4. Achievements, and the hall of past lives when a life ends.
+    report["achievements"] = check_achievements(after, report["died"])
+
+    if report["died"]:
+        report["life"] = record_life(after)
 
     return report
 

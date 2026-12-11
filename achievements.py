@@ -1,0 +1,144 @@
+"""
+Achievements: milestones a life can unlock, each worth points in the
+life's final score.
+
+Each one has an id (don't rename it once used), a name and description
+for players, and a check: a function given the day's "life" summary
+(see engine.life_summary) that returns True once it's earned. Checks run
+at the end of every day, including the day the character dies.
+
+The summary has:
+    character       the character after the day (stats, age, flags...)
+    died            True if the character died today
+    days            days lived so far
+    natural_20s, natural_1s   how often the dice landed on 20 or 1
+    hot_streak      most natural 20s in any 5 decisions in a row
+    cold_streak     most natural 1s in any 5 decisions in a row
+    unanimous       decisions where every voter agreed (3+ voters)
+    unanimous_run   most unanimous decisions in a row
+    fate            times the community let fate decide
+    categories      how many events of each category happened
+    young_categories  the same, counting only events before age 25
+    all_categories  how many event categories exist
+"""
+
+ACHIEVEMENTS = [
+    {
+        "id": "born_lucky",
+        "name": "Born Lucky",
+        "description": "Roll three natural 20s in five days",
+        "check": lambda life: life["hot_streak"] >= 3,
+    },
+    {
+        "id": "walking_disaster",
+        "name": "Walking Disaster",
+        "description": "Roll three natural 1s in five days",
+        "check": lambda life: life["cold_streak"] >= 3,
+    },
+    {
+        "id": "money_bags",
+        "name": "Money Bags",
+        "description": "Have 1000 money",
+        "check": lambda life: life["character"]["money"] >= 1000,
+    },
+    {
+        "id": "rock_bottom",
+        "name": "Rock Bottom",
+        "description": "Sink to 50 money in debt",
+        "check": lambda life: life["character"]["money"] <= -50,
+    },
+    {
+        "id": "zen_master",
+        "name": "Zen Master",
+        "description": "Get stress down to 4 or less",
+        "check": lambda life: life["character"]["stress"] <= 4,
+    },
+    {
+        "id": "social_butterfly",
+        "name": "Social Butterfly",
+        "description": "Reach 90 social",
+        "check": lambda life: life["character"]["social"] >= 90,
+    },
+    {
+        "id": "big_brain",
+        "name": "Big Brain",
+        "description": "Reach 90 intelligence",
+        "check": lambda life: life["character"]["intelligence"] >= 90,
+    },
+    {
+        "id": "living_the_dream",
+        "name": "Living the Dream",
+        "description": "Reach 90 happiness",
+        "check": lambda life: life["character"]["happiness"] >= 90,
+    },
+    {
+        "id": "nine_lives",
+        "name": "Nine Lives",
+        "description": "End a day alive with 5 health or less",
+        "check": lambda life: not life["died"]
+        and life["character"]["health"] <= 5,
+    },
+    {
+        "id": "own_front_door",
+        "name": "Own Front Door",
+        "description": "Get a place of your own",
+        "check": lambda life: life["character"]["living"] == "own_place",
+    },
+    {
+        "id": "corner_office",
+        "name": "Corner Office",
+        "description": "Earn 25 a day",
+        "check": lambda life: life["character"]["income"] >= 25,
+    },
+    {
+        "id": "with_great_power",
+        "name": "With Great Power",
+        "description": "Gain spider powers before turning 25",
+        "check": lambda life: "spider_powers" in life["character"]["flags"]
+        and life["character"]["age"] < 25,
+    },
+    {
+        "id": "frequent_flyer",
+        "name": "Frequent Flyer",
+        "description": "Meet the aliens three times before turning 25",
+        "check": lambda life: life["young_categories"]["alien_abduction"] >= 3,
+    },
+    {
+        "id": "hopeless_romantic",
+        "name": "Hopeless Romantic",
+        "description": "Go on four disastrous dates before turning 25",
+        "check": lambda life: life["young_categories"]["dating_disasters"] >= 4,
+    },
+    {
+        "id": "seen_it_all",
+        "name": "Seen It All",
+        "description": "Live through an event from every category",
+        "check": lambda life: len(life["categories"]) >= life["all_categories"],
+    },
+    {
+        "id": "hive_mind",
+        "name": "Hive Mind",
+        "description": "Five unanimous decisions in a row (3+ voters)",
+        "check": lambda life: life["unanimous_run"] >= 5,
+    },
+    {
+        "id": "fates_plaything",
+        "name": "Fate's Plaything",
+        "description": "Let fate decide ten times",
+        "check": lambda life: life["fate"] >= 10,
+    },
+    {
+        "id": "living_legend",
+        "name": "Living Legend",
+        "description": "Reach the age of 80",
+        "check": lambda life: life["character"]["age"] >= 80,
+    },
+    {
+        "id": "gone_too_soon",
+        "name": "Gone Too Soon",
+        "description": "Die before turning 25",
+        "check": lambda life: life["died"] and life["character"]["age"] < 25,
+    },
+]
+
+ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}

@@ -86,6 +86,15 @@ def make_embed(event, day, character):
 
     for index, option in enumerate(available_options(event, character)):
         letter = chr(65 + index)
+
+        if option.get("fate"):
+            embed.add_field(
+                name=f"{letter}. 🎲 {option['label']}",
+                value=option["description"],
+                inline=False
+            )
+            continue
+
         modifier = engine.option_modifier(option, character)
         difficulty = engine.difficulty_of(option)[0]
 
@@ -109,9 +118,20 @@ def make_embed(event, day, character):
             inline=False
         )
 
-    embed.set_footer(
-        text=f"Day {day} • Voting closes in {POLL_DURATION} hours"
+    streak = character["vote_streak"]
+    footer = f"Day {day} • Voting closes in {POLL_DURATION} hours"
+
+    if streak:
+        footer += f" • Turnout streak: {streak} day(s)"
+
+    footer += (
+        f"\nAll agree ({engine.UNANIMOUS_MIN_VOTERS}+ voters): "
+        f"+{engine.UNANIMOUS_BONUS} • Close split: {engine.TORN_PENALTY} • "
+        f"{engine.STREAK_DAYS}+ days with {engine.STREAK_MIN_VOTERS}+ "
+        f"voters: +{engine.STREAK_BONUS}"
     )
+
+    embed.set_footer(text=footer)
 
     return embed
 
@@ -219,10 +239,15 @@ def results_embed(report, votes):
         f"{format_modifier(result['modifier'])} = **{result['total']}**/20"
     )
 
+    decision = option["label"]
+
+    if report["fate"]:
+        decision = f"🎲 Let fate decide... fate chose **{option['label']}**"
+
     embed = discord.Embed(
         title="🎲 The Results Are In!",
         description=(
-            f"**Community decision:** {option['label']}\n\n"
+            f"**Community decision:** {decision}\n\n"
             f"**Votes:** {votes.get(report['option_index'], 0)}\n\n"
             f"{roll_line}\n\n"
             f"**Outcome:** {result['outcome']}\n\n"
@@ -263,6 +288,13 @@ def results_embed(report, votes):
     if traits:
         embed.add_field(name="✨ Traits", value=traits, inline=False)
 
+    if report["achievements"]:
+        embed.add_field(
+            name="🏆 Achievement unlocked!",
+            value=achievements_text(report["achievements"]),
+            inline=False
+        )
+
     # Show voting statistics.
     options = available_options(report["event"], report["before"])
 
@@ -274,6 +306,27 @@ def results_embed(report, votes):
     embed.add_field(name="🗳️ Voting results", value=vote_text, inline=False)
 
     return embed
+
+
+def achievements_text(achievements):
+    return "\n".join(
+        f"**{a['name']}**: {a['description']}" for a in achievements
+    )
+
+
+def legacy_text(legacy):
+    """What a new character inherited, for the /start message."""
+
+    trait = engine.TRAITS[legacy["heirloom"]]
+    text = (
+        f"They inherit the **{trait['name']}** from life "
+        f"#{legacy['from_life']}"
+    )
+
+    if legacy["inheritance"]:
+        text += f" and **{legacy['inheritance']}** money"
+
+    return text + "."
 
 
 def upkeep_text(report):
@@ -302,9 +355,36 @@ def death_embed(report):
         color=discord.Color.dark_grey()
     )
 
+    life = report["life"]
+
     embed.add_field(name="Final moments", value=highlights, inline=False)
     embed.add_field(
         name="Final stats", value=status_text(character), inline=False
+    )
+
+    unlocked = [
+        engine.ACHIEVEMENTS_BY_ID[a] for a in life["achievements"]
+        if a in engine.ACHIEVEMENTS_BY_ID
+    ]
+    embed.add_field(
+        name=f"🏆 Life score: {life['score']}",
+        value=(
+            f"{life['days']} days lived, {len(unlocked)} achievement(s)"
+            + (": " + ", ".join(a["name"] for a in unlocked) if unlocked else "")
+        ),
+        inline=False
+    )
+
+    heirloom = engine.TRAITS[life["heirloom"]]
+    embed.add_field(
+        name="🎁 Passed on",
+        value=(
+            f"The next character inherits the **{heirloom['name']}**"
+            + (f" and {life['inheritance']} money" if life["inheritance"]
+               else "")
+            + "."
+        ),
+        inline=False
     )
     embed.set_footer(text="An admin can use /start to begin a new life.")
 
@@ -348,6 +428,10 @@ async def finish_day(bot):
 
     if report["result"]:
         await channel.send(embed=results_embed(report, votes))
+    elif report["achievements"]:
+        await channel.send(
+            "🏆 " + achievements_text(report["achievements"])
+        )
     else:
         await channel.send(
             "Nobody voted today! The day passes without a decision."

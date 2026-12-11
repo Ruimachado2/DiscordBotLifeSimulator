@@ -30,4 +30,27 @@ TRAITS = {
         "description": "Thousands hang on your every post",
         "checks": {"social": 1},
     },
+
+    # Heirlooms: when a life ends, the next character inherits one, picked
+    # by the stat the last character was best at (see engine.HEIRLOOMS).
+    "heirloom_encyclopaedia": {
+        "name": "Dusty encyclopaedia",
+        "description": "Inherited from a clever ancestor",
+        "checks": {"intelligence": 1},
+    },
+    "heirloom_address_book": {
+        "name": "Grandparent's address book",
+        "description": "Inherited, full of useful friends",
+        "checks": {"social": 1},
+    },
+    "heirloom_running_shoes": {
+        "name": "Lucky running shoes",
+        "description": "Inherited from a sporty ancestor",
+        "checks": {"health": 1},
+    },
+    "heirloom_photo_album": {
+        "name": "Family photo album",
+        "description": "Inherited memories of a happy life",
+        "checks": {"happiness": 1},
+    },
 }

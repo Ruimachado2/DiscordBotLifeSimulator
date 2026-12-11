@@ -109,6 +109,15 @@ class RunLog:
         options = engine.available_options(event, before)
 
         for index, option in enumerate(options):
+            if option.get("fate"):
+                line = f"{chr(65 + index)}. 🎲 {option['label']}"
+                if report["chosen"] is option:
+                    line = f"**{line}  ← chosen**"
+                    if votes:
+                        line += f" with {votes.get(index, 0)} votes"
+                self.write(f"- {line}")
+                continue
+
             modifier = engine.option_modifier(option, before)
             tags = [f"roll {signed(modifier)}"]
             difficulty = option.get("difficulty", "normal")
@@ -125,7 +134,7 @@ class RunLog:
 
             line = f"{chr(65 + index)}. {option['label']} ({', '.join(tags)})"
 
-            if report["option"] is option:
+            if report["chosen"] is option:
                 line = f"**{line}  ← chosen**"
                 if votes:
                     line += f" with {votes.get(index, 0)} votes"
@@ -151,6 +160,9 @@ class RunLog:
 
             if result["modifier_capped"]:
                 mods += f", capped at ±{engine.MAX_MODIFIER}"
+
+            if report["fate"]:
+                self.write(f"Fate picked **{report['option']['label']}**.\n")
 
             self.write(f"🎲 **{result['roll']} {signed(result['modifier'])} "
                        f"= {result['total']}** → **{result['outcome']}** "
@@ -190,9 +202,17 @@ class RunLog:
                 stage = f" A new stage of life: {engine.stage_name(after['age'])}."
             self.write(f"\n🎂 *Birthday! Now {after['age']}.{stage}*")
 
+        for achievement in report["achievements"]:
+            self.write(f"\n🏆 **{achievement['name']}**: "
+                       f"{achievement['description']}")
+
         if report["died"]:
+            life = report["life"]
             self.write(f"\n# 🪦 {report['cause']}")
-            self.write(f"Died at age {after['age']} on day {after['day']}.")
+            self.write(f"Died at age {after['age']} on day {after['day']}. "
+                       f"**Life score {life['score']}.** Passes on: "
+                       f"{engine.TRAITS[life['heirloom']]['name']} and "
+                       f"{life['inheritance']} money.")
 
         self.write("")
 
@@ -208,6 +228,10 @@ class RunLog:
             self.write(f"- **Still alive** at age {end['age']}, "
                        f"day {end['day']}")
         self.write(f"- **Days logged:** {self.days}")
+        unlocked = [engine.ACHIEVEMENTS_BY_ID[a]["name"]
+                    for a in database.get_unlocked()
+                    if a in engine.ACHIEVEMENTS_BY_ID]
+        self.write(f"- **Achievements:** {', '.join(unlocked) or 'none'}")
         self.write(f"- **Final:** {stats_line(end, end)} · {living_text(end)}")
         self.write("- **Outcomes:** " + ", ".join(
             f"{k} {v}" for k, v in self.outcomes.most_common()

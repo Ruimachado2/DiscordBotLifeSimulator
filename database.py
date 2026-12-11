@@ -42,7 +42,10 @@ def initialize():
                 alive INTEGER DEFAULT 1,
                 cause_of_death TEXT,
                 flags TEXT DEFAULT '',
-                year_day INTEGER DEFAULT 0
+                year_day INTEGER DEFAULT 0,
+                vote_streak INTEGER DEFAULT 0,
+                life INTEGER DEFAULT 1,
+                fate_seed INTEGER DEFAULT 0
             )
         """)
 
@@ -55,12 +58,20 @@ def initialize():
                 chosen_option TEXT,
                 votes INTEGER,
                 dice INTEGER,
-                outcome TEXT
+                outcome TEXT,
+                voters INTEGER,
+                fate INTEGER DEFAULT 0,
+                age INTEGER
             )
         """)
 
         # Older databases were created before these columns existed.
-        add_missing_columns(db, "history", {"event_id": "TEXT"})
+        add_missing_columns(db, "history", {
+            "event_id": "TEXT",
+            "voters": "INTEGER",
+            "fate": "INTEGER DEFAULT 0",
+            "age": "INTEGER",
+        })
         add_missing_columns(db, "character", {
             "income": "INTEGER DEFAULT 0",
             "living": "TEXT DEFAULT 'parents'",
@@ -68,7 +79,33 @@ def initialize():
             "cause_of_death": "TEXT",
             "flags": "TEXT DEFAULT ''",
             "year_day": "INTEGER DEFAULT 0",
+            "vote_streak": "INTEGER DEFAULT 0",
+            "life": "INTEGER DEFAULT 1",
+            "fate_seed": "INTEGER DEFAULT 0",
         })
+
+        # Achievements unlocked in the current life.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS unlocked (
+                achievement TEXT PRIMARY KEY,
+                day INTEGER
+            )
+        """)
+
+        # The hall of past lives: one row per life that ended.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS lives (
+                id INTEGER PRIMARY KEY,
+                age INTEGER,
+                days INTEGER,
+                cause TEXT,
+                score INTEGER,
+                achievements TEXT,
+                heirloom TEXT,
+                inheritance INTEGER,
+                ended TEXT
+            )
+        """)
 
         # Follow-up events waiting to happen on (or after) a given day.
         db.execute("""
@@ -190,13 +227,73 @@ def drop_expired(before_day):
         db.execute("DELETE FROM scheduled WHERE day < ?", (before_day,))
 
 
-def save_history(day, event_id, title, option, votes, dice, outcome):
+def save_history(day, event_id, title, option, votes, dice, outcome,
+                 voters=None, fate=False, age=None):
     with connect() as db:
         db.execute("""
             INSERT INTO history
-            (day, event_id, event_title, chosen_option, votes, dice, outcome)
-            VALUES (?, ?, ?, ?, ?, ?, ?)
-        """, (day, event_id, title, option, votes, dice, outcome))
+            (day, event_id, event_title, chosen_option, votes, dice, outcome,
+             voters, fate, age)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        """, (day, event_id, title, option, votes, dice, outcome,
+              voters, int(fate), age))
+
+
+def get_life_history():
+    """Every decision of the current life, oldest first."""
+
+    with connect() as db:
+        db.row_factory = sqlite3.Row
+        rows = db.execute("SELECT * FROM history ORDER BY id").fetchall()
+        return [dict(row) for row in rows]
+
+
+def unlock(achievement, day):
+    with connect() as db:
+        db.execute(
+            "INSERT OR IGNORE INTO unlocked (achievement, day) VALUES (?, ?)",
+            (achievement, day)
+        )
+
+
+def get_unlocked():
+    """Achievement ids unlocked in this life, in the order they came."""
+
+    with connect() as db:
+        return [row[0] for row in db.execute(
+            "SELECT achievement FROM unlocked ORDER BY day, rowid"
+        )]
+
+
+def record_life(life, age, days, cause, score, achievements, heirloom,
+                inheritance, ended):
+    with connect() as db:
+        db.execute("""
+            INSERT OR REPLACE INTO lives
+            (id, age, days, cause, score, achievements, heirloom,
+             inheritance, ended)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+        """, (life, age, days, cause, score, ",".join(achievements),
+              heirloom, inheritance, ended))
+
+
+def get_lives(order="score", limit=10):
+    """Past lives, best score first (order="score") or newest first."""
+
+    column = "score DESC, id DESC" if order == "score" else "id DESC"
+
+    with connect() as db:
+        db.row_factory = sqlite3.Row
+        rows = db.execute(
+            f"SELECT * FROM lives ORDER BY {column} LIMIT ?", (limit,)
+        ).fetchall()
+
+    lives = [dict(row) for row in rows]
+
+    for life in lives:
+        life["achievements"] = [a for a in life["achievements"].split(",") if a]
+
+    return lives
 
 
 def get_past_events():
@@ -270,6 +367,7 @@ def reset_game():
         db.execute("DELETE FROM history")
         db.execute("DELETE FROM votes")
         db.execute("DELETE FROM scheduled")
+        db.execute("DELETE FROM unlocked")
 
         db.execute("""
             UPDATE character
@@ -286,7 +384,8 @@ def reset_game():
                 alive=1,
                 cause_of_death=NULL,
                 flags='',
-                year_day=0
+                year_day=0,
+                vote_streak=0
             WHERE id=1
         """)
 
@@ -306,7 +405,8 @@ def set_character(**values):
     allowed = {
         "age", "day", "happiness", "health", "intelligence",
         "social", "money", "stress", "income", "living",
-        "alive", "cause_of_death", "flags", "year_day"
+        "alive", "cause_of_death", "flags", "year_day",
+        "vote_streak", "life", "fate_seed"
     }
 
     if "flags" in values:

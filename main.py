@@ -145,12 +145,16 @@ async def start(interaction: discord.Interaction):
 
     if not database.get_character()["alive"]:
         # The last life has ended: begin a new one.
-        database.reset_game()
-
-        await interaction.response.send_message(
+        legacy = engine.new_life()
+        message = (
             "👶 A new life begins! The community has a fresh 16-year-old "
             "to look after."
         )
+
+        if legacy:
+            message += " " + game.legacy_text(legacy)
+
+        await interaction.response.send_message(message)
     else:
         await interaction.response.send_message(
             "Starting a new day in the life simulator!"
@@ -199,6 +203,64 @@ async def status(interaction: discord.Interaction):
         value=game.status_text(character),
         inline=False
     )
+
+    unlocked = [
+        engine.ACHIEVEMENTS_BY_ID[a] for a in database.get_unlocked()
+        if a in engine.ACHIEVEMENTS_BY_ID
+    ]
+
+    embed.add_field(
+        name=f"🏆 Achievements ({len(unlocked)} of "
+             f"{len(engine.ACHIEVEMENTS)})",
+        value=", ".join(a["name"] for a in unlocked) or "None yet",
+        inline=False
+    )
+
+    if character["vote_streak"]:
+        embed.set_footer(
+            text=f"Turnout streak: {character['vote_streak']} day(s)"
+        )
+
+    await interaction.response.send_message(embed=embed)
+
+
+# -----------------------------------
+# HALL OF PAST LIVES
+# -----------------------------------
+
+@bot.tree.command(
+    name="hall",
+    description="The hall of past lives: the best scores so far."
+)
+async def hall(interaction: discord.Interaction):
+
+    lives = database.get_lives(order="score", limit=10)
+
+    if not lives:
+        await interaction.response.send_message(
+            "No life has ended yet. The hall is empty!"
+        )
+        return
+
+    embed = discord.Embed(
+        title="🏛️ Hall of Past Lives",
+        color=discord.Color.gold()
+    )
+
+    for rank, life in enumerate(lives, start=1):
+        names = ", ".join(
+            engine.ACHIEVEMENTS_BY_ID[a]["name"]
+            for a in life["achievements"] if a in engine.ACHIEVEMENTS_BY_ID
+        )
+        embed.add_field(
+            name=f"{rank}. Life #{life['id']}: {life['score']} points",
+            value=(
+                f"Lived to {life['age']} ({life['days']} days). "
+                f"{life['cause']}.\n"
+                + (f"🏆 {names}" if names else "No achievements")
+            ),
+            inline=False
+        )
 
     await interaction.response.send_message(embed=embed)
 
@@ -285,7 +347,7 @@ async def reset(interaction: discord.Interaction):
         "Resetting the game..."
     )
 
-    database.reset_game()
+    engine.new_life(inherit=False)
 
     if scheduler.get_job("finish_poll"):
         scheduler.remove_job("finish_poll")

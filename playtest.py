@@ -55,6 +55,7 @@ Commands
                   "set income 8", "set living own_place",
                   "set flags spider_powers,abducted" ("set flags -" clears)
   stats           show the character
+  hall            show the hall of past lives
   history         show past events
   new             start a fresh character
   help            show this list
@@ -187,6 +188,13 @@ def show_stats(character):
             for f in character["flags"]
         ]
         print(f"  {'flags':<13}{', '.join(names)}")
+    unlocked = database.get_unlocked()
+    print(f"  {'achievements':<13}{len(unlocked)} of {len(engine.ACHIEVEMENTS)}"
+          + (": " + ", ".join(engine.ACHIEVEMENTS_BY_ID[a]["name"]
+                              for a in unlocked if a in engine.ACHIEVEMENTS_BY_ID)
+             if unlocked else ""))
+    print(f"  {'vote streak':<13}{character['vote_streak']} day(s)"
+          f" (+{engine.STREAK_BONUS} to rolls from {engine.STREAK_DAYS})")
     scheduled = database.get_scheduled()
     if scheduled:
         print(f"  {'follow-ups':<13}" + ", ".join(
@@ -271,6 +279,11 @@ def show_event(event, character):
     options = engine.available_options(event, character)
     print()
     for index, option in enumerate(options):
+        if option.get("fate"):
+            print(bold(f"  {chr(65 + index)}. {option['label']}") +
+                  cyan(f"   a random option above, "
+                       f"+{engine.FATE_BONUS} to the roll"))
+            continue
         mods = engine.roll_modifiers(option, character)
         total = engine.option_modifier(option, character)
         name, bonus, reward_scale = engine.difficulty_of(option)
@@ -342,7 +355,11 @@ def show_report(report, votes_text=None):
     if result:
         option = report["option"]
         heading("Result")
-        print(f"  Chosen: {bold(option['label'])}")
+        if report["fate"]:
+            print(f"  Chosen: {bold('Let fate decide')} -> fate picked "
+                  f"{bold(option['label'])}")
+        else:
+            print(f"  Chosen: {bold(option['label'])}")
         if votes_text:
             print(f"  Votes:  {votes_text}")
 
@@ -414,11 +431,40 @@ def show_report(report, votes_text=None):
         if engine.stage_of(after["age"]) != engine.stage_of(before["age"]):
             print(green(f"  New life stage: {engine.stage_name(after['age'])}"))
 
+    if report["voters"] is not None:
+        print(dim(f"\n  Voters: {report['voters']}   "
+                  f"turnout streak: {report['streak']} day(s)"))
+
+    for achievement in report["achievements"]:
+        print(green(f"\n  Achievement unlocked: {achievement['name']} "
+                    f"({achievement['description']})"))
+
     if report["died"]:
+        life = report["life"]
+        heirloom = engine.TRAITS[life["heirloom"]]["name"]
         heading("GAME OVER")
         print(red(bold(f"  {report['cause']}.")))
         print(f"  Died at age {after['age']} on day {after['day']}.")
+        print(f"  Life score: {bold(life['score'])}   "
+              f"achievements: {len(life['achievements'])}")
+        print(f"  Next character inherits: {heirloom} and "
+              f"{life['inheritance']} money")
         print(dim("  Type 'new' to start a new life."))
+
+
+def show_hall():
+    heading("Hall of past lives (best first)")
+    lives = database.get_lives(order="score", limit=10)
+    if not lives:
+        print(dim("  No life has ended yet."))
+    for life in lives:
+        names = ", ".join(engine.ACHIEVEMENTS_BY_ID[a]["name"]
+                          for a in life["achievements"]
+                          if a in engine.ACHIEVEMENTS_BY_ID)
+        print(f"  #{life['id']:<3} {life['score']:>5} pts  age {life['age']:<3}"
+              f" {life['cause']}")
+        if names:
+            print(dim(f"        {names}"))
 
 
 def show_history():
@@ -569,9 +615,19 @@ def interactive_loop():
                     show_history()
 
                 elif command == "new":
-                    database.reset_game()
+                    legacy = engine.new_life()
                     log_note("Started a new life")
                     print(green("  Fresh character created."))
+                    if legacy:
+                        trait = engine.TRAITS[legacy["heirloom"]]
+                        text = (f"Inherited {trait['name']} and "
+                                f"{legacy['inheritance']} money from life "
+                                f"#{legacy['from_life']}")
+                        log_note(text)
+                        print(green(f"  {text}."))
+
+                elif command == "hall":
+                    show_hall()
                     event = None
                     break
 
@@ -671,10 +727,36 @@ def pick_for_policy(options, policy):
     choices = list(range(len(options)))
 
     if policy == "careful":
-        safe = [i for i in choices if not options[i].get("deadly")]
+        # Careful voters avoid deadly options, and fate (it might pick one).
+        safe = [i for i in choices
+                if not options[i].get("deadly") and not options[i].get("fate")]
         choices = safe or choices
 
     return random.choice(choices)
+
+
+# How many voters simulated runs pretend to have (0 = no poll, just a
+# pick, so the voting rules don't apply). Set by --voters.
+VOTERS = 0
+
+# Chance that a simulated voter backs the crowd's favourite instead of
+# making their own pick.
+FOLLOW_THE_CROWD = 0.6
+
+
+def simulated_votes(options, policy):
+    """A pretend community poll: {option_index: votes}."""
+
+    favourite = pick_for_policy(options, policy)
+    votes = collections.Counter()
+
+    for _ in range(VOTERS):
+        if random.random() < FOLLOW_THE_CROWD:
+            votes[favourite] += 1
+        else:
+            votes[pick_for_policy(options, policy)] += 1
+
+    return dict(votes)
 
 
 def simulated_day(policy, before_play=None):
@@ -691,12 +773,17 @@ def simulated_day(policy, before_play=None):
     if before_play:
         before_play(character, event)
 
+    if VOTERS:
+        votes = simulated_votes(options, policy)
+        winner, _ = engine.pick_winner(votes)
+        return engine.play_day(event, winner, votes=votes)
+
     return engine.play_day(event, pick_for_policy(options, policy))
 
 
 def replay_command(seed, policy, days):
     return (f"python playtest.py --new --seed {seed} --auto {days} "
-            f"--policy {policy}")
+            f"--policy {policy}" + (f" --voters {VOTERS}" if VOTERS else ""))
 
 
 def autopilot(days, verbose, policy, seed, log_path):
@@ -743,7 +830,7 @@ def autopilot(days, verbose, policy, seed, log_path):
             show_report(report)
         else:
             index = engine.available_options(event, before).index(
-                report["option"]
+                report["chosen"]
             )
             changes = " ".join(
                 f"{stat[:3]}{signed(after[stat] - before[stat])}"
@@ -789,12 +876,14 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
     in_debt_days = 0
     total_days = 0
     life_rows = []
+    scores = []
+    achievement_counts = collections.Counter()
 
     for number in range(1, lives + 1):
         # Each life gets its own seed so it can be replayed on its own.
         life_seed = seed + number - 1
         random.seed(life_seed)
-        database.reset_game()
+        engine.new_life(inherit=False)
 
         log = None
         if log_dir:
@@ -826,6 +915,9 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
                 break
 
         end = log.close() if log else database.get_character()
+        if report["life"]:
+            scores.append(report["life"]["score"])
+        achievement_counts.update(database.get_unlocked())
         ages.append(end["age"])
         days_lived.append(end["day"])
         cause = end["cause_of_death"] or "still alive at the end"
@@ -860,13 +952,28 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
     debt = in_debt_days / total_days * 100
     print(f"\n  Days spent in debt: {debt:.1f}%")
 
+    heading("Score and achievements")
+    if scores:
+        print(f"  Life score:   median {statistics.median(scores)}, "
+              f"min {min(scores)}, max {max(scores)}")
+    for achievement in engine.ACHIEVEMENTS:
+        count = achievement_counts[achievement["id"]]
+        print(f"  {count / lives * 100:5.0f}%  {achievement['name']:<20}"
+              f"{dim(achievement['description'])}")
+
     if log_dir:
         with open(log_dir / "summary.md", "w", encoding="utf-8") as f:
             f.write(f"# Simulation of {lives} lives\n\n")
             f.write(f"- **Date:** {datetime.now():%Y-%m-%d %H:%M}\n")
             f.write(f"- **Seeds:** {seed} to {seed + lives - 1} "
                     f"(one per life)\n")
-            f.write(f"- **Policy:** {policy}\n")
+            f.write(f"- **Policy:** {policy}"
+                    + (f", {VOTERS} simulated voters" if VOTERS else "")
+                    + "\n")
+            if scores:
+                f.write(f"- **Life score:** median "
+                        f"{statistics.median(scores)}, min {min(scores)}, "
+                        f"max {max(scores)}\n")
             f.write(f"- **Ageing:** {engine.ageing_text()}\n")
             f.write(f"- **Age at end:** median {statistics.median(ages)}, "
                     f"min {min(ages)}, max {max(ages)}\n")
@@ -881,6 +988,12 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
             f.write("\n## How lives ended\n\n")
             for cause, count in causes.most_common():
                 f.write(f"- {count} × {cause}\n")
+
+            f.write("\n## Achievements (share of lives)\n\n")
+            for achievement in engine.ACHIEVEMENTS:
+                count = achievement_counts[achievement["id"]]
+                f.write(f"- {count / lives * 100:.0f}% {achievement['name']}"
+                        f" ({achievement['description']})\n")
 
             f.write("\n## Stats across every day played\n\n"
                     "| Stat | p10 | Median | p90 |\n|---|---|---|---|\n")
@@ -911,6 +1024,9 @@ def main():
                         default="careful",
                         help="with --auto/--lives: how the simulated players "
                              "vote (careful avoids deadly options)")
+    parser.add_argument("--voters", type=int, default=0, metavar="N",
+                        help="with --auto/--lives: simulate a poll with N "
+                             "voters, so the voting rules apply")
     parser.add_argument("--no-log", action="store_true",
                         help="don't write a log file in logs/")
     parser.add_argument("--db", default=str(DEFAULT_DB),
@@ -949,8 +1065,11 @@ def main():
 
     database.initialize()
 
+    global VOTERS
+    VOTERS = args.voters
+
     if args.new:
-        database.reset_game()
+        engine.new_life(inherit=False)
 
     stamp = runlog.timestamp()
     log_dir = runlog.LOG_DIR
