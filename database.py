@@ -52,7 +52,9 @@ def initialize():
                 form TEXT DEFAULT 'human',
                 form_day INTEGER DEFAULT 1,
                 life_name TEXT,
-                life_image TEXT
+                life_image TEXT,
+                tokens INTEGER DEFAULT 0,
+                names TEXT DEFAULT '{}'
             )
         """)
 
@@ -96,6 +98,8 @@ def initialize():
             "form_day": "INTEGER DEFAULT 1",
             "life_name": "TEXT",
             "life_image": "TEXT",
+            "tokens": "INTEGER DEFAULT 0",
+            "names": "TEXT DEFAULT '{}'",
         })
 
         # Achievements unlocked in the current life.
@@ -122,7 +126,9 @@ def initialize():
                 image TEXT
             )
         """)
-        add_missing_columns(db, "lives", {"name": "TEXT", "image": "TEXT"})
+        add_missing_columns(db, "lives", {
+            "name": "TEXT", "image": "TEXT", "epitaph": "TEXT"
+        })
 
         # Follow-up events waiting to happen on (or after) a given day.
         db.execute("""
@@ -141,6 +147,47 @@ def initialize():
             )
         """)
 
+        # Everyone who has voted, by their permanent Discord user id. The
+        # name is their username, refreshed every time they vote.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS voters (
+                user_id INTEGER PRIMARY KEY,
+                name TEXT
+            )
+        """)
+
+        # What each voter did in the current life, for the voter awards.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS voter_stats (
+                user_id INTEGER PRIMARY KEY,
+                days INTEGER DEFAULT 0,
+                backed_winner INTEGER DEFAULT 0,
+                deadly INTEGER DEFAULT 0,
+                lucky INTEGER DEFAULT 0,
+                jinxed INTEGER DEFAULT 0,
+                fate INTEGER DEFAULT 0
+            )
+        """)
+
+        # Who pressed the lucky token button in today's poll.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS lucky_votes (
+                day INTEGER,
+                user_id INTEGER,
+                PRIMARY KEY (day, user_id)
+            )
+        """)
+
+        # Votes on a finished life's epitaph.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS epitaph_votes (
+                life INTEGER,
+                user_id INTEGER,
+                option INTEGER,
+                PRIMARY KEY (life, user_id)
+            )
+        """)
+
         db.execute("""
             CREATE TABLE IF NOT EXISTS game_state (
                 id INTEGER PRIMARY KEY,
@@ -148,9 +195,21 @@ def initialize():
                 current_event TEXT,
                 channel_id INTEGER,
                 message_id INTEGER,
-                ends_at TEXT
+                ends_at TEXT,
+                omen TEXT,
+                pace INTEGER DEFAULT 1,
+                vetoed TEXT DEFAULT '',
+                epitaph TEXT,
+                epitaph_message INTEGER
             )
         """)
+        add_missing_columns(db, "game_state", {
+            "omen": "TEXT",
+            "pace": "INTEGER DEFAULT 1",
+            "vetoed": "TEXT DEFAULT ''",
+            "epitaph": "TEXT",
+            "epitaph_message": "INTEGER",
+        })
 
         db.execute("""
             INSERT OR IGNORE INTO character (id) VALUES (1)
@@ -282,6 +341,28 @@ def get_unlocked():
         )]
 
 
+def set_epitaph(life, text):
+    with connect() as db:
+        db.execute("UPDATE lives SET epitaph = ? WHERE id = ?", (text, life))
+
+
+def save_epitaph_vote(life, user_id, option, name=None):
+    with connect() as db:
+        db.execute("""
+            INSERT INTO epitaph_votes (life, user_id, option) VALUES (?, ?, ?)
+            ON CONFLICT(life, user_id) DO UPDATE SET option = excluded.option
+        """, (life, user_id, option))
+        _remember_voter(db, user_id, name)
+
+
+def get_epitaph_votes(life):
+    with connect() as db:
+        return dict(db.execute("""
+            SELECT option, COUNT(*) FROM epitaph_votes
+            WHERE life = ? GROUP BY option
+        """, (life,)).fetchall())
+
+
 def record_life(life, age, days, cause, score, achievements, heirloom,
                 inheritance, ended, name=None, image=None):
     with connect() as db:
@@ -331,7 +412,20 @@ def get_history():
         return [dict(row) for row in rows]
 
 
-def save_vote(day, user_id, option):
+def _remember_voter(db, user_id, name):
+    if name:
+        db.execute("""
+            INSERT INTO voters (user_id, name) VALUES (?, ?)
+            ON CONFLICT(user_id) DO UPDATE SET name = excluded.name
+        """, (user_id, name))
+
+
+def save_vote(day, user_id, option, name=None):
+    """
+    Record a vote. Voters are kept by their Discord user id, which never
+    changes; name (their username) is just refreshed for display.
+    """
+
     with connect() as db:
         db.execute("""
             INSERT INTO votes (day, user_id, option)
@@ -339,6 +433,77 @@ def save_vote(day, user_id, option):
             ON CONFLICT(day, user_id)
             DO UPDATE SET option = excluded.option
         """, (day, user_id, option))
+        _remember_voter(db, user_id, name)
+
+
+def get_user_votes(day):
+    """{user_id: option_index} for a day's poll."""
+
+    with connect() as db:
+        return dict(db.execute(
+            "SELECT user_id, option FROM votes WHERE day = ?", (day,)
+        ).fetchall())
+
+
+def clear_votes(day):
+    """Forget a day's poll (after a veto, a new poll starts that day)."""
+
+    with connect() as db:
+        db.execute("DELETE FROM votes WHERE day = ?", (day,))
+        db.execute("DELETE FROM lucky_votes WHERE day = ?", (day,))
+
+
+def toggle_lucky(day, user_id, name=None):
+    """Press or un-press the lucky token button. Returns True if now on."""
+
+    with connect() as db:
+        _remember_voter(db, user_id, name)
+        removed = db.execute(
+            "DELETE FROM lucky_votes WHERE day = ? AND user_id = ?",
+            (day, user_id)
+        ).rowcount
+
+        if removed:
+            return False
+
+        db.execute("INSERT INTO lucky_votes (day, user_id) VALUES (?, ?)",
+                   (day, user_id))
+        return True
+
+
+def get_lucky_votes(day):
+    with connect() as db:
+        return db.execute(
+            "SELECT COUNT(*) FROM lucky_votes WHERE day = ?", (day,)
+        ).fetchone()[0]
+
+
+def add_voter_credit(credits):
+    """Add {user_id: {stat: amount}} to the voters' stats for this life."""
+
+    with connect() as db:
+        for user_id, stats in credits.items():
+            db.execute("INSERT OR IGNORE INTO voter_stats (user_id) VALUES (?)",
+                       (user_id,))
+
+            for stat, amount in stats.items():
+                db.execute(
+                    f"UPDATE voter_stats SET {stat} = {stat} + ? "
+                    "WHERE user_id = ?", (amount, user_id)
+                )
+
+
+def get_voter_stats():
+    """Every voter's stats in this life, with their latest username."""
+
+    with connect() as db:
+        db.row_factory = sqlite3.Row
+        rows = db.execute("""
+            SELECT voter_stats.*, voters.name
+            FROM voter_stats LEFT JOIN voters USING (user_id)
+        """).fetchall()
+
+    return [dict(row) for row in rows]
 
 
 def get_votes(day):
@@ -365,7 +530,8 @@ def get_game_state():
 def update_game_state(**kwargs):
     allowed = {
         "active", "current_event", "channel_id",
-        "message_id", "ends_at"
+        "message_id", "ends_at", "omen", "pace", "vetoed",
+        "epitaph", "epitaph_message"
     }
 
     with connect() as db:
@@ -385,6 +551,8 @@ def reset_game():
         db.execute("DELETE FROM votes")
         db.execute("DELETE FROM scheduled")
         db.execute("DELETE FROM unlocked")
+        db.execute("DELETE FROM voter_stats")
+        db.execute("DELETE FROM lucky_votes")
 
         db.execute("""
             UPDATE character
@@ -409,7 +577,9 @@ def reset_game():
                 form='human',
                 form_day=1,
                 life_name=NULL,
-                life_image=NULL
+                life_image=NULL,
+                tokens=0,
+                names='{}'
             WHERE id=1
         """)
 
@@ -418,7 +588,9 @@ def reset_game():
             SET active=0,
                 current_event=NULL,
                 message_id=NULL,
-                ends_at=NULL
+                ends_at=NULL,
+                omen=NULL,
+                vetoed=''
             WHERE id=1
         """)
 
@@ -431,7 +603,7 @@ def set_character(**values):
         "social", "money", "stress", "income", "living",
         "alive", "cause_of_death", "flags", "year_day",
         "vote_streak", "life", "fate_seed", "partner", "children", "pets", "form", "form_day",
-        "life_name", "life_image"
+        "life_name", "life_image", "tokens", "names"
     }
 
     if "flags" in values:

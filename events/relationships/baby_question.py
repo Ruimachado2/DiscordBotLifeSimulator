@@ -7,8 +7,8 @@ EVENT = {
     "conditions": {"partner": "married", "children": {"max": 1}},
     "title": "The Baby Question",
     "description": (
-        "Your partner is holding a friend's baby at a barbecue. The baby "
-        "grabs their nose and laughs. Your partner looks at you.\n\n"
+        "{partner} is holding a friend's baby at a barbecue. The baby "
+        "grabs their nose and laughs. {partner} looks at you.\n\n"
         "You know exactly what that look means. So does everyone at the "
         "barbecue. Someone's uncle gives you a thumbs up."
     ),
@@ -47,8 +47,8 @@ EVENT = {
         {
             "label": "Not right now",
             "description": "Maybe one day.",
-            "success": "You have an honest chat and agree to wait. Your partner seems relieved too, honestly.",
-            "failure": "Your partner is disappointed. The barbecue uncle gives you a thumbs down.",
+            "success": "You have an honest chat and agree to wait. {partner} seems relieved too, honestly.",
+            "failure": "{partner} is disappointed. The barbecue uncle gives you a thumbs down.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S", "social": "-XS"}

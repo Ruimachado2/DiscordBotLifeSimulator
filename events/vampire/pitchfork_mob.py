@@ -5,6 +5,7 @@ EVENT = {
     "forms": ["vampire"],
     "weight": 1.5,
     "weight_grows": 0.5,
+    "no_tokens": True,
     "title": "The Mob with Pitchforks",
     "description": (
         "A crowd of villagers is marching up your road with flaming "

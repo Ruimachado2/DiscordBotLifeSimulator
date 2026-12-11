@@ -7,8 +7,8 @@ EVENT = {
     "weight": 2,
     "title": "Meet the Parents",
     "description": (
-        "It's time to meet your partner's parents. On the drive over, "
-        "your partner mentions that their parents are 'quite into' "
+        "It's time to meet {partner}'s parents. On the drive over, "
+        "{partner} mentions that their parents are 'quite into' "
         "competitive ballroom dancing.\n\n"
         "When you arrive, there is a dance floor where the living room "
         "should be. Both parents are in sequins. They are already "
@@ -37,7 +37,7 @@ EVENT = {
         {
             "label": "Talk about anything but dancing",
             "description": "Surely they have other interests.",
-            "success": "Turns out their dad also loves model trains. You spend the whole evening in the loft. Your partner is thrilled.",
+            "success": "Turns out their dad also loves model trains. You spend the whole evening in the loft. {partner} is thrilled.",
             "failure": "Every topic leads back to dancing. Weather? Dancing. Politics? Dancing. You leave knowing the history of the cha-cha.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "intelligence": "+S"}
@@ -46,7 +46,7 @@ EVENT = {
             "label": "Fake a sprained ankle",
             "description": "Can't dance if you're injured.",
             "success": "They fuss over you all evening with ice packs and cake. Honestly, it's lovely.",
-            "failure": "Their mum is a physiotherapist. She knows. She tells your partner. The drive home is very quiet.",
+            "failure": "Their mum is a physiotherapist. She knows. She tells {partner}. The drive home is very quiet.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-M", "happiness": "-S"},

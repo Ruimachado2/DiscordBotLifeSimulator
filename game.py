@@ -1,3 +1,6 @@
+import json
+import math
+
 import discord
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -14,7 +17,35 @@ from engine import (
 )
 
 
-POLL_DURATION = 24
+# The first poll of the day is posted at this hour (the computer's local
+# time). With a faster pace (/pace), the others are spread evenly
+# through the day from there.
+POST_HOUR = 9
+PACES = (1, 2, 3, 4)
+
+
+def poll_hours(pace):
+    """The hours of the day polls change over at, for this many a day."""
+
+    return sorted((POST_HOUR + k * 24 // pace) % 24 for k in range(pace))
+
+
+def next_tick(pace, now=None):
+    """When the next poll change-over is (an aware local datetime)."""
+
+    now = now or datetime.now().astimezone()
+    hours = poll_hours(pace)
+
+    for days in range(2):
+        for hour in hours:
+            when = (now + timedelta(days=days)).replace(
+                hour=hour, minute=0, second=0, microsecond=0
+            )
+
+            if when > now:
+                return when
+
+    return now + timedelta(days=1)
 
 # Pictures the admin uploads for a life are kept here (Discord's own
 # attachment links expire after a day or so).
@@ -177,6 +208,9 @@ def status_text(character):
     if family:
         lines.append(f"👪 {family}")
 
+    if character.get("tokens"):
+        lines.append(f"🎟️ Community tokens: {character['tokens']}")
+
     for _, trait in engine.traits_of(character):
         lines.append(f"✨ {trait['name']}: {trait['description']}")
 
@@ -200,10 +234,20 @@ def trait_changes_text(report):
     return "\n".join(lines)
 
 
-def make_embed(event, day, character):
+def make_embed(event, day, character, omen=None, ends_at=None):
+    description = event["description"]
+
+    if ends_at:
+        stamp = int(ends_at.timestamp())
+        description += (
+            f"\n\n⏰ Find out what happens <t:{stamp}:R>"
+            if event.get("no_vote")
+            else f"\n\n⏰ Voting closes <t:{stamp}:R>"
+        )
+
     embed = discord.Embed(
         title=f"📖 {event['title']}",
-        description=event["description"],
+        description=description,
         color=(
             discord.Color.red()
             if event.get("conditions")
@@ -211,8 +255,24 @@ def make_embed(event, day, character):
         )
     )
 
+    if omen:
+        embed.add_field(
+            name=f"{omen['emoji']} Omen: {omen['name']}",
+            value=f"{omen['text']} Every roll today: "
+                  f"**{format_modifier(omen['modifier'])}**",
+            inline=False
+        )
+
     for index, option in enumerate(available_options(event, character)):
         letter = chr(65 + index)
+
+        if option.get("veto"):
+            embed.add_field(
+                name=f"{letter}. 🎟️ {option['label']}",
+                value=option["description"],
+                inline=False
+            )
+            continue
 
         if option.get("fate"):
             embed.add_field(
@@ -222,13 +282,18 @@ def make_embed(event, day, character):
             )
             continue
 
-        modifier = engine.option_modifier(option, character)
+        modifier = engine.option_modifier(
+            option, character, engine.omen_modifiers(omen)
+        )
         difficulty = engine.difficulty_of(option)[0]
+        chance = engine.success_chance(modifier)
 
         lines = [
             option["description"],
-            f"🎲 Roll modifier: **{format_modifier(modifier)}**"
-            + (f" ({difficulty.lower()})" if difficulty != "Normal" else ""),
+            f"🎲 **{chance}%** chance it works "
+            f"(roll {format_modifier(modifier)}"
+            + (f", {difficulty.lower()}" if difficulty != "Normal" else "")
+            + ")",
         ]
 
         cost = engine.money_cost(option, character)
@@ -253,8 +318,26 @@ def make_embed(event, day, character):
             inline=False
         )
 
+    if event.get("no_tokens") and character["tokens"]:
+        embed.add_field(
+            name="🎟️ Tokens don't work here",
+            value="No vetoes and no lucky rerolls for this one.",
+            inline=False
+        )
+    elif character["tokens"] and not event.get("no_vote"):
+        embed.add_field(
+            name=f"🎟️ Community tokens: {character['tokens']}",
+            value="Vote to veto this event, or press 🍀 to spend a token "
+                  "rerolling a failure (needs half of the voters).",
+            inline=False
+        )
+
     streak = character["vote_streak"]
-    footer = f"Day {day} • Voting closes in {POLL_DURATION} hours"
+    footer = f"Day {day}"
+    season = engine.current_season()
+
+    if season:
+        footer += f" • {season['emoji']} {season['name']}"
 
     if streak:
         footer += f" • Turnout streak: {streak} day(s)"
@@ -263,7 +346,9 @@ def make_embed(event, day, character):
         f"\nAll agree ({engine.UNANIMOUS_MIN_VOTERS}+ voters): "
         f"+{engine.UNANIMOUS_BONUS} • Close split: {engine.TORN_PENALTY} • "
         f"{engine.STREAK_DAYS}+ days with {engine.STREAK_MIN_VOTERS}+ "
-        f"voters: +{engine.STREAK_BONUS}"
+        f"voters: +{engine.STREAK_BONUS} • every "
+        f"{engine.TOKEN_EVERY} streak days: a token\n"
+        "Chances are before these voting bonuses."
     )
 
     embed.set_footer(text=footer)
@@ -275,8 +360,9 @@ class VoteButton(discord.ui.Button):
 
     def __init__(self, day, index, option):
         super().__init__(
-            label=f"{chr(65 + index)}. {option['label']}",
-            style=discord.ButtonStyle.primary,
+            label=f"{chr(65 + index)}. {option['label']}"[:80],
+            style=(discord.ButtonStyle.danger if option.get("veto")
+                   else discord.ButtonStyle.primary),
             custom_id=f"life_vote_{day}_{index}"
         )
 
@@ -302,15 +388,53 @@ class VoteButton(discord.ui.Button):
             )
             return
 
+        # Voters are kept by their user id, which never changes; the
+        # username is saved alongside for display.
         database.save_vote(
             self.day,
             interaction.user.id,
-            self.index
+            self.index,
+            interaction.user.name
         )
 
         await interaction.response.send_message(
             "Your vote has been recorded! You can change your vote "
             "until the poll closes.",
+            ephemeral=True
+        )
+
+
+class LuckyButton(discord.ui.Button):
+    """Press to spend a token rerolling a failed roll (press again: undo)."""
+
+    def __init__(self, day):
+        super().__init__(
+            label="Lucky token",
+            emoji="🍀",
+            style=discord.ButtonStyle.success,
+            custom_id=f"life_lucky_{day}"
+        )
+
+        self.day = day
+
+    async def callback(self, interaction: discord.Interaction):
+        state = database.get_game_state()
+
+        if not state["active"] or database.get_character()["day"] != self.day:
+            await interaction.response.send_message(
+                "This poll has already ended!", ephemeral=True
+            )
+            return
+
+        on = database.toggle_lucky(
+            self.day, interaction.user.id, interaction.user.name
+        )
+        count = database.get_lucky_votes(self.day)
+
+        await interaction.response.send_message(
+            (f"🍀 You want to use a lucky token if the roll fails. "
+             if on else "You no longer want to use a lucky token. ")
+            + f"{count} so far; it needs half of the day's voters.",
             ephemeral=True
         )
 
@@ -325,6 +449,163 @@ class VotingView(discord.ui.View):
                 VoteButton(day, index, option)
             )
 
+        if character["tokens"] and not event.get("no_tokens"):
+            self.add_item(LuckyButton(day))
+
+
+def lucky_armed(day, votes):
+    """Did at least half of the voters (and at least one) press 🍀?"""
+
+    lucky = database.get_lucky_votes(day)
+    return lucky >= max(1, math.ceil(sum(votes.values()) / 2))
+
+
+# -----------------------------------
+# EPITAPH VOTE
+# -----------------------------------
+
+class EpitaphButton(discord.ui.Button):
+
+    def __init__(self, life, index, text):
+        super().__init__(
+            label=f"{chr(65 + index)}. {text}"[:80],
+            style=discord.ButtonStyle.secondary,
+            custom_id=f"life_epitaph_{life}_{index}"
+        )
+
+        self.life = life
+        self.index = index
+
+    async def callback(self, interaction: discord.Interaction):
+        pending = pending_epitaph()
+
+        if not pending or pending["life"] != self.life:
+            await interaction.response.send_message(
+                "This vote has already ended!", ephemeral=True
+            )
+            return
+
+        database.save_epitaph_vote(
+            self.life, interaction.user.id, self.index, interaction.user.name
+        )
+
+        await interaction.response.send_message(
+            "Your epitaph vote has been recorded!", ephemeral=True
+        )
+
+
+class EpitaphView(discord.ui.View):
+
+    def __init__(self, life, options):
+        super().__init__(timeout=None)
+
+        for index, text in enumerate(options):
+            self.add_item(EpitaphButton(life, index, text))
+
+
+def pending_epitaph():
+    """{"life", "name", "options"} while an epitaph vote is open, or None."""
+
+    state = database.get_game_state()
+    return json.loads(state["epitaph"]) if state["epitaph"] else None
+
+
+async def start_epitaph_vote(channel, report):
+    life = report["life"]
+    options = report["epitaphs"]
+    name = engine.life_name(report["after"])
+
+    database.update_game_state(epitaph=json.dumps({
+        "life": life["life"], "name": name, "options": options
+    }))
+
+    embed = discord.Embed(
+        title=f"🪦 Choose an epitaph for {name}",
+        description="\n".join(
+            f"**{chr(65 + i)}.** {text}" for i, text in enumerate(options)
+        ) + "\n\nThe vote closes when the next life begins, or at the "
+            "next poll time.",
+        color=discord.Color.dark_grey()
+    )
+
+    message = await channel.send(
+        embed=embed, view=EpitaphView(life["life"], options)
+    )
+    database.update_game_state(epitaph_message=message.id)
+
+
+async def settle_epitaph(bot):
+    """Close the epitaph vote, save the winner and announce it."""
+
+    pending = pending_epitaph()
+
+    if not pending:
+        return None
+
+    votes = database.get_epitaph_votes(pending["life"])
+    winner = pick_winner(votes)[0] if votes else 0
+    text = pending["options"][winner]
+    database.set_epitaph(pending["life"], text)
+
+    state = database.get_game_state()
+    database.update_game_state(epitaph=None, epitaph_message=None)
+
+    channel = await find_channel(bot, state["channel_id"])
+
+    if channel:
+        await channel.send(
+            f"🪦 **Here lies {pending['name']}.** *“{text}”*"
+        )
+
+        if state["epitaph_message"]:
+            try:
+                message = await channel.fetch_message(state["epitaph_message"])
+                await message.edit(view=None)
+            except discord.HTTPException:
+                pass
+
+    return text
+
+
+async def find_channel(bot, channel_id):
+    if not channel_id:
+        return None
+
+    channel = bot.get_channel(channel_id)
+
+    if channel is None:
+        try:
+            channel = await bot.fetch_channel(channel_id)
+        except discord.HTTPException:
+            return None
+
+    return channel
+
+
+# -----------------------------------
+# THE POLL CYCLE
+# -----------------------------------
+
+async def tick(bot):
+    """
+    A poll change-over (at the times /pace sets): close the open poll,
+    close an epitaph vote, and post the next poll.
+    """
+
+    state = database.get_game_state()
+
+    if state["active"]:
+        await finish_day(bot)
+
+    if pending_epitaph():
+        await settle_epitaph(bot)
+
+    state = database.get_game_state()
+    channel = await find_channel(bot, state["channel_id"])
+
+    if channel and not state["active"]:
+        await start_day(bot, channel)
+
 
 async def start_day(bot, channel):
     state = database.get_game_state()
@@ -337,25 +618,29 @@ async def start_day(bot, channel):
     if not character["alive"]:
         return False
 
-    event = choose_event(character)
+    vetoed = [e for e in (state["vetoed"] or "").split(",") if e]
+    event = choose_event(character, exclude=vetoed)
+    shown = engine.personalise(event, character)
     day = character["day"]
+    omen = engine.omen_for(character)
 
-    end_time = datetime.now(timezone.utc) + timedelta(hours=POLL_DURATION)
+    end_time = next_tick(state["pace"] or 1)
 
     database.update_game_state(
         active=1,
         current_event=event["id"],
         channel_id=channel.id,
-        ends_at=end_time.isoformat()
+        ends_at=end_time.astimezone(timezone.utc).isoformat(),
+        omen=omen["id"] if omen else None
     )
 
-    embed = make_embed(event, day, character)
+    embed = make_embed(shown, day, character, omen, end_time)
 
     send = dress_embed(embed, character)
 
     if not event.get("no_vote"):
         # Nobody gets a say on a no-vote night: no buttons then.
-        send["view"] = VotingView(event, day, character)
+        send["view"] = VotingView(shown, day, character)
 
     message = await channel.send(**send)
 
@@ -387,6 +672,11 @@ def results_embed(report, votes):
         "" if report["no_vote"]
         else f"**Votes:** {votes.get(report['option_index'], 0)}\n\n"
     )
+
+    if report["lucky"]:
+        first, second = report["lucky"]
+        roll_line = (f"🍀 **Lucky token used:** rolled {first}, rerolled "
+                     f"{second} (the better one counts)\n") + roll_line
 
     embed = discord.Embed(
         title="🎲 The Results Are In!",
@@ -442,6 +732,14 @@ def results_embed(report, votes):
 
     if traits:
         embed.add_field(name="✨ Traits", value=traits, inline=False)
+
+    if report["token_earned"]:
+        embed.add_field(
+            name="🎟️ Token earned!",
+            value=f"{report['streak']} days of great turnout. The community "
+                  f"now has {report['after']['tokens']} token(s).",
+            inline=False
+        )
 
     if report["achievements"]:
         embed.add_field(
@@ -544,7 +842,18 @@ def death_embed(report):
         ),
         inline=False
     )
-    embed.set_footer(text="An admin can use /start to begin a new life.")
+    awards = engine.voter_awards(database.get_voter_stats())
+
+    if awards:
+        embed.add_field(
+            name="🏅 Voter awards",
+            value="\n".join(f"{title}: **{name}** ({text})"
+                            for title, name, text in awards),
+            inline=False
+        )
+
+    embed.set_footer(text="Vote on an epitaph below. An admin can use "
+                          "/start to begin a new life.")
 
     return embed
 
@@ -555,13 +864,10 @@ async def finish_day(bot):
     if not state["active"]:
         return
 
-    channel = bot.get_channel(state["channel_id"])
+    channel = await find_channel(bot, state["channel_id"])
 
     if channel is None:
-        try:
-            channel = await bot.fetch_channel(state["channel_id"])
-        except discord.HTTPException:
-            return
+        return
 
     character = database.get_character()
     day = character["day"]
@@ -574,10 +880,14 @@ async def finish_day(bot):
     if event is None:
         return
 
+    event = engine.personalise(event, character)
+    options = available_options(event, character)
+    omen = engine.omen_by_id(state["omen"])
+
     if event.get("no_vote"):
         votes = {}
         winning_option = engine.no_vote_choice(event, character)
-        report = engine.play_day(event, winning_option)
+        report = engine.play_day(event, winning_option, omen=omen)
     else:
         votes = database.get_votes(day)
 
@@ -586,8 +896,23 @@ async def finish_day(bot):
         else:
             winning_option = None
 
-        report = engine.play_day(event, winning_option, votes=votes)
+        report = engine.play_day(
+            event, winning_option, votes=votes, omen=omen,
+            lucky=lucky_armed(day, votes)
+        )
+
+        if not report["vetoed"]:
+            database.add_voter_credit(engine.credit_voters(
+                database.get_user_votes(day), options, winning_option,
+                report["result"]
+            ))
+
     report["option_index"] = winning_option
+
+    if report["vetoed"]:
+        await veto(channel, state, event, day)
+        await start_day(bot, channel)
+        return
 
     if report["result"]:
         await channel.send(**dress_embed(
@@ -606,6 +931,7 @@ async def finish_day(bot):
         await channel.send(**dress_embed(
             death_embed(report), report["after"], large=True
         ))
+        await start_epitaph_vote(channel, report)
     else:
         embed = discord.Embed(
             title=f"🌙 End of day {day}",
@@ -638,7 +964,13 @@ async def finish_day(bot):
 
         await channel.send(**dress_embed(embed, report["after"]))
 
-    # Close the poll.
+    await close_poll(channel, state)
+    database.update_game_state(vetoed="")
+
+
+async def close_poll(channel, state):
+    """Take the buttons off the poll and mark it closed."""
+
     if state["message_id"]:
         try:
             poll_message = await channel.fetch_message(
@@ -654,5 +986,23 @@ async def finish_day(bot):
         active=0,
         current_event=None,
         message_id=None,
-        ends_at=None
+        ends_at=None,
+        omen=None
     )
+
+
+async def veto(channel, state, event, day):
+    """The community spent a token to throw today's event away."""
+
+    tokens = database.get_character()["tokens"]
+
+    await channel.send(
+        f"🎟️ **Vetoed!** The community spent a token to skip "
+        f"*{event['title']}*. Here's something else instead. "
+        f"({tokens} token(s) left)"
+    )
+
+    await close_poll(channel, state)
+    database.clear_votes(day)
+    vetoed = [e for e in (state["vetoed"] or "").split(",") if e]
+    database.update_game_state(vetoed=",".join(vetoed + [event["id"]]))

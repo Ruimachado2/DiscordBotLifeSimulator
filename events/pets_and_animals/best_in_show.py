@@ -15,8 +15,8 @@ EVENT = {
         {
             "label": "Train hard for weeks",
             "description": "Agility course in the back garden.",
-            "success": "Your pet clears every jump and bows at the end. Duchess's owner faints. You win.",
-            "failure": "Your pet does the course perfectly, then does it again, in reverse, eating the judges' sandwiches.",
+            "success": "{pet} clears every jump and bows at the end. Duchess's owner faints. You win.",
+            "failure": "{pet} does the course perfectly, then does it again, in reverse, eating the judges' sandwiches.",
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "+S", "stress": "+S"}
@@ -24,8 +24,8 @@ EVENT = {
         {
             "label": "Fancy costume",
             "description": "A tiny tuxedo. A tiny top hat.",
-            "success": "Your pet wins 'Best Dressed' and the hearts of everyone in the village. The photo is on the parish newsletter.",
-            "failure": "Your pet eats the top hat. It squeaks again.",
+            "success": "{pet} wins 'Best Dressed' and the hearts of everyone in the village. The photo is on the parish newsletter.",
+            "failure": "{pet} eats the top hat. It squeaks again.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"money": "-XS", "happiness": "+M", "social": "+M"}
         },
@@ -41,7 +41,7 @@ EVENT = {
         {
             "label": "Just enjoy the day",
             "description": "It's about the taking part.",
-            "success": "You don't win, but your pet makes a dozen friends and you eat a lot of cake. A lovely day.",
+            "success": "You don't win, but {pet} makes a dozen friends and you eat a lot of cake. A lovely day.",
             "failure": "Duchess wins again. Her owner's speech lasts forty minutes.",
             "checks": {"stress": -1},
             "difficulty": "easy",

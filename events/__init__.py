@@ -13,6 +13,14 @@ id           Unique name, used to save the game state. Don't rename it once
 title, description
 options      The choices players vote on (see below).
 
+Any text (title, description, labels, outcomes) can use these names,
+which the engine fills in (flavour.py has the name lists):
+  {name}     the life's name (or a first name it was given)
+  {partner}  the partner's name     {child}  the eldest child's name
+  {pet}      the first pet's name   {friend} the best friend's name
+If nobody fits, they read "your partner", "your pet"... so a card that
+says {partner} should check the character has one (conditions).
+
 stages       (optional, default: every stage) Life stages the event can
              happen in: "teen" (16-17), "young_adult" (18-24), "adult"
              (25-64), "senior" (65+). The ages and how fast each stage
@@ -31,6 +39,9 @@ conditions   (optional) Character state needed for the event to appear:
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis events use a higher weight,
              rare events (aliens!) a lower one.
+no_tokens    (optional, default False) Community tokens can't be used:
+             no veto option and no lucky reroll. The vampire hunts use
+             it, so hunters still end a vampire's life.
 weight_grows (optional) Extra weight for every 10 days the character has
              been in their current form. Vampire hunters use it, so the
              longer a vampire lives, the more often they're hunted.
@@ -53,6 +64,9 @@ followup_only (optional, default False) The event is never drawn at
 Option fields
 -------------
 label, description, success, failure
+critical_success, critical_failure (optional) Special text for a natural
+             20 or a natural 1. Without it the normal text is shown with
+             "Legendary!" or "Catastrophic!" in front.
 effects      Stat changes, written as sizes: "+M" happiness, "-S" money.
              Sizes are XS, S, M, L, XL, XXL; engine.EFFECT_SIZES and
              engine.MONEY_SIZES say what they are worth (money also grows

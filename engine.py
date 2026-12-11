@@ -7,11 +7,14 @@ players get. The whole day is played by play_day(); everything else is
 the pieces it is made of.
 """
 
+import json
 import random
+import re
 from collections import Counter
-from datetime import datetime
+from datetime import date, datetime
 
 import database
+import flavour
 from achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from events import EVENTS, get_event
 from forms import FORMS
@@ -167,6 +170,31 @@ FATE_OPTION = {
     "failure": "",
     "effects": {},
 }
+
+# Community tokens: one for every TOKEN_EVERY days of turnout streak, up
+# to TOKENS_MAX. A token can veto an event, or reroll a failed roll.
+TOKEN_EVERY = 5
+TOKENS_MAX = 3
+VETO_OPTION = {
+    "veto": True,
+    "label": "Veto this event",
+    "description": "Spend a community token to throw this event away. "
+                   "A new one is drawn straight away.",
+    "success": "",
+    "failure": "",
+    "effects": {},
+}
+
+# Added in front of a critical's text when the card has no special text
+# for it ("critical_success" / "critical_failure").
+CRITICAL_PREFIX = {
+    CRITICAL_SUCCESS: "🌟 **Legendary!** ",
+    CRITICAL_FAILURE: "💀 **Catastrophic!** ",
+}
+
+# The real date, for seasons and date omens. The offline tester sets it
+# so a run can be replayed on another day; None means today.
+TODAY = None
 
 # The life score: points per day lived, per achievement, and per this
 # much money left at the end.
@@ -486,6 +514,11 @@ def available_options(event, character):
             and fate_offered(event, character)):
         options.append(FATE_OPTION)
 
+    # With a community token, the event can be vetoed.
+    if (character.get("tokens") and not event.get("no_vote")
+            and not event.get("no_tokens")):
+        options.append(VETO_OPTION)
+
     return options
 
 
@@ -581,15 +614,27 @@ def total_modifier(modifiers):
     return max(-MAX_MODIFIER, min(MAX_MODIFIER, total))
 
 
-def option_modifier(option, character):
+def option_modifier(option, character, extra=()):
     """
     Everything added to the D20 for this option: the character's state
-    (capped at MAX_MODIFIER) plus the option's difficulty.
+    and any extra modifiers such as an omen (capped at MAX_MODIFIER),
+    plus the option's difficulty.
     """
 
-    state = total_modifier(roll_modifiers(option, character))
+    state = total_modifier(roll_modifiers(option, character) + list(extra))
 
     return state + difficulty_of(option)[1]
+
+
+def success_chance(modifier):
+    """
+    The chance (in %) that a roll with this modifier is at least a mixed
+    success: a natural 20 always is, a natural 1 never, and otherwise the
+    roll plus the modifier must reach 10.
+    """
+
+    wins = 1 + sum(1 for roll in range(2, 20) if roll + modifier >= 10)
+    return wins * 5
 
 
 # -----------------------------------
@@ -733,10 +778,17 @@ def event_weight(event, character):
     if "weight_grows" in event:
         weight += event["weight_grows"] * days_in_form(character) / 10
 
+    season = current_season()
+
+    if season:
+        weight *= season["categories"].get(event.get("category"), 1)
+
     return weight
 
 
-def choose_event(character=None):
+def choose_event(character=None, exclude=()):
+    """Draw today's event. exclude: ids not to draw (vetoed today)."""
+
     if character is None:
         character = database.get_character()
 
@@ -744,6 +796,7 @@ def choose_event(character=None):
         character, past_event_ids(), recent_event_titles(),
         database.get_scheduled()
     )
+    eligible = [e for e in eligible if e["id"] not in exclude] or eligible
 
     weights = [event_weight(event, character) for event in eligible]
 
@@ -895,12 +948,273 @@ def resolve_option(option, character, roll=None, extra_modifiers=()):
         "flag_changes": flag_changes,
         "followup": followup,
         "deadly": deadly,
-        "narrative": (
-            option["success"] if succeeded
-            else f"☠️ {deadly}." if deadly
-            else option["failure"]
-        ),
+        "narrative": narrative(option, level, deadly),
     }
+
+
+def narrative(option, level, deadly=None):
+    """What happened: the card's text for the outcome."""
+
+    if deadly:
+        return f"☠️ {deadly}."
+
+    if level == CRITICAL_SUCCESS:
+        return (option.get("critical_success")
+                or CRITICAL_PREFIX[level] + option["success"])
+
+    if level == CRITICAL_FAILURE:
+        return (option.get("critical_failure")
+                or CRITICAL_PREFIX[level] + option["failure"])
+
+    return option["success"] if level >= MIXED_SUCCESS else option["failure"]
+
+
+# -----------------------------------
+# DATES: SEASONS AND OMENS
+# -----------------------------------
+
+def today():
+    return TODAY or date.today()
+
+
+def current_season(day=None):
+    """The season of the real-world date (see flavour.py), or None."""
+
+    day = day or today()
+    return next((s for s in flavour.SEASONS if s["when"](day)), None)
+
+
+def omen_for(character, day=None):
+    """
+    Today's omen, or None. Special dates always have theirs; otherwise
+    it's drawn from the life's fate seed and the day, so it's the same
+    every time it's asked (and in a replay).
+    """
+
+    day = day or today()
+
+    for (month, date_day, weekday), omen in flavour.DATE_OMENS:
+        if ((month is None or day.month == month)
+                and (date_day is None or day.day == date_day)
+                and (weekday is None or day.weekday() == weekday)):
+            return omen
+
+    draw = random.Random(f"{character.get('fate_seed', 0)}:omen:"
+                         f"{character['day']}")
+
+    if draw.random() < flavour.OMEN_CHANCE:
+        return draw.choice(flavour.OMENS)
+
+    return None
+
+
+def omen_by_id(omen_id):
+    every = flavour.OMENS + [omen for _, omen in flavour.DATE_OMENS]
+    return next((omen for omen in every if omen["id"] == omen_id), None)
+
+
+def omen_modifiers(omen):
+    if not omen:
+        return []
+    return [(f"{omen['emoji']} {omen['name']}", omen["modifier"])]
+
+
+# -----------------------------------
+# NAMES IN CARD TEXT
+# -----------------------------------
+
+TEXT_FIELDS = ("label", "description", "success", "failure",
+               "critical_success", "critical_failure", "deadly")
+PLACEHOLDER = re.compile(r"\{(\w+)\}")
+
+
+def names_of(character):
+    return json.loads(character.get("names") or "{}")
+
+
+def _new_name(pool, taken):
+    free = [name for name in pool if name not in taken] or pool
+    return random.choice(free)
+
+
+def sync_names(character=None):
+    """
+    Give names to people and pets who just joined the character's life,
+    and forget those who left. Saves and returns the names.
+    """
+
+    if character is None:
+        character = database.get_character()
+
+    names = names_of(character)
+    old = json.dumps(names, sort_keys=True)
+    taken = {names.get("self"), names.get("partner"), names.get("friend"),
+             *names.get("children", [])}
+
+    if not names.get("self"):
+        names["self"] = _new_name(flavour.PEOPLE_NAMES, taken)
+
+    if character["partner"] == "single":
+        names.pop("partner", None)
+    elif not names.get("partner"):
+        names["partner"] = _new_name(flavour.PEOPLE_NAMES, taken)
+
+    if "best_friend" in character["flags"]:
+        if not names.get("friend"):
+            names["friend"] = _new_name(flavour.PEOPLE_NAMES, taken)
+    else:
+        names.pop("friend", None)
+
+    for key, count, pool in (("children", character["children"],
+                              flavour.PEOPLE_NAMES),
+                             ("pets", character["pets"], flavour.PET_NAMES)):
+        group = names.get(key, [])[:max(0, count)]
+
+        while len(group) < count:
+            group.append(_new_name(pool, taken | set(group)))
+            taken.add(group[-1])
+
+        names[key] = group
+
+    if json.dumps(names, sort_keys=True) != old:
+        database.set_character(names=json.dumps(names))
+
+    return names
+
+
+def name_values(character):
+    """What each placeholder becomes for this character right now."""
+
+    names = names_of(character)
+    values = {
+        "name": character.get("life_name") or names.get("self"),
+        "partner": names.get("partner")
+        if character["partner"] != "single" else None,
+        "child": (names.get("children") or [None])[0],
+        "pet": (names.get("pets") or [None])[0],
+        "friend": names.get("friend")
+        if "best_friend" in character["flags"] else None,
+    }
+
+    return {key: value or flavour.NAME_FALLBACKS[key]
+            for key, value in values.items()}
+
+
+def fill_text(text, values):
+    return PLACEHOLDER.sub(
+        lambda m: str(values.get(m.group(1), m.group(0))), text
+    )
+
+
+def personalise(event, character):
+    """
+    A copy of the event with {partner}, {pet}... filled in with this
+    character's names. Safe to call more than once.
+    """
+
+    values = name_values(character)
+    copy = dict(event)
+    copy["title"] = fill_text(event["title"], values)
+    copy["description"] = fill_text(event["description"], values)
+    copy["options"] = []
+
+    for option in event["options"]:
+        option = dict(option)
+
+        for field in TEXT_FIELDS:
+            if isinstance(option.get(field), str):
+                option[field] = fill_text(option[field], values)
+
+        copy["options"].append(option)
+
+    return copy
+
+
+# -----------------------------------
+# EPITAPHS AND VOTER AWARDS
+# -----------------------------------
+
+def epitaph_options(character, life):
+    """
+    The epitaphs the community chooses between when a life ends: up to
+    two that fit this life, the rest from the ones that fit anyone.
+    """
+
+    draw = random.Random(f"{character.get('fate_seed', 0)}:epitaph")
+    fitting = [text for test, text in flavour.EPITAPHS
+               if test(character, life)]
+    draw.shuffle(fitting)
+    generic = list(flavour.GENERIC_EPITAPHS)
+    draw.shuffle(generic)
+
+    picked = fitting[:flavour.EPITAPH_CHOICES - 1]
+    picked += [t for t in generic if t not in picked][
+        :flavour.EPITAPH_CHOICES - len(picked)]
+
+    values = name_values(character)
+    values.update(age=character["age"], children=character["children"],
+                  pets=character["pets"])
+
+    return [fill_text(text, values) for text in picked]
+
+
+def credit_voters(user_votes, options, winner, result):
+    """
+    What each voter gets credited with for a day's poll, as
+    {user_id: {stat: amount}}: voting at all, backing the winner,
+    voting for a deadly option or fate, and being behind a natural 20
+    (lucky) or a natural 1 (jinxed).
+    """
+
+    credits = {}
+
+    for user_id, index in user_votes.items():
+        if index >= len(options):
+            continue
+
+        option = options[index]
+        won = index == winner
+        roll = result["roll"] if (won and result) else None
+        credits[user_id] = {
+            "days": 1,
+            "backed_winner": int(won),
+            "deadly": int(bool(option.get("deadly"))),
+            "fate": int(bool(option.get("fate"))),
+            "lucky": int(roll == 20),
+            "jinxed": int(roll == 1),
+        }
+
+    return credits
+
+
+# (stat, emoji and title, how it's described, needs at least)
+VOTER_AWARDS = [
+    ("backed_winner", "🎯 Most influential", "backed the winning option {n} times", 1),
+    ("days", "🗳️ Most dedicated", "voted on {n} days", 1),
+    ("deadly", "😈 Agent of chaos", "voted for {n} deadly options", 1),
+    ("lucky", "🍀 Lucky charm", "was behind {n} natural 20s", 1),
+    ("jinxed", "💀 Jinx", "was behind {n} natural 1s", 1),
+    ("fate", "🎲 Fate's favourite", "let fate decide {n} times", 2),
+]
+
+
+def voter_awards(stats):
+    """
+    The end-of-life awards from each voter's stats in this life, as
+    [(title, name, description)]. A tie goes to whoever voted on more days.
+    """
+
+    awards = []
+
+    for stat, title, text, minimum in VOTER_AWARDS:
+        best = max(stats, key=lambda row: (row[stat], row["days"]),
+                   default=None)
+
+        if best and best[stat] >= minimum:
+            awards.append((title, best["name"] or "Someone",
+                           text.format(n=best[stat])))
+
+    return awards
 
 
 # -----------------------------------
@@ -958,19 +1272,27 @@ def family_upkeep(character):
 
 
 def family_text(character):
-    """e.g. "Married, 2 children, 1 pet" (empty for a single, no kids)."""
+    """
+    e.g. "Married (Sam), 2 children (Remy, Lou), 1 pet (Toast)"
+    (empty for a single with no kids or pets).
+    """
 
+    names = names_of(character)
     parts = []
 
     if character["partner"] != "single":
-        parts.append(PARTNER[character["partner"]][0])
+        partner = PARTNER[character["partner"]][0]
+        parts.append(partner + (f" ({names['partner']})"
+                                if names.get("partner") else ""))
 
     for field, word in (("children", "child"), ("pets", "pet")):
         count = character[field]
 
         if count:
             plural = ("children" if word == "child" else "pets")
-            parts.append(f"{count} {word if count == 1 else plural}")
+            text = f"{count} {word if count == 1 else plural}"
+            who = names.get(field, [])[:count]
+            parts.append(text + (f" ({', '.join(who)})" if who else ""))
 
     return ", ".join(parts)
 
@@ -1226,6 +1548,7 @@ def new_life(inherit=True):
         life=(last["id"] + 1) if last else 1,
         fate_seed=random.randrange(1_000_000_000),
     )
+    sync_names()
 
     if not (inherit and last and not previous["alive"]
             and previous["life"] == last["id"]):
@@ -1243,7 +1566,8 @@ def new_life(inherit=True):
     }
 
 
-def play_day(event, option_index=None, votes=None, roll=None):
+def play_day(event, option_index=None, votes=None, roll=None,
+             omen="auto", lucky=False):
     """
     Play out one whole day and save everything: the chosen option's
     roll and effects, daily upkeep, death checks and the new day.
@@ -1252,10 +1576,20 @@ def play_day(event, option_index=None, votes=None, roll=None):
     votes is {option_index: count} from the poll; leave it out when there
     was no real poll (offline picks), and the voting rules (agreement,
     split, turnout streak) don't apply.
+    omen is today's omen ("auto" works it out; None for no omen).
+    lucky: the community armed a token to reroll a failed roll.
+
+    If the community vetoed the event, nothing else happens: a token is
+    spent and report["vetoed"] is True, and the day doesn't move on.
     Returns a report of everything that happened, for display.
     """
 
     before = database.get_character()
+    event = personalise(event, before)
+
+    if omen == "auto":
+        omen = omen_for(before)
+
     report = {
         "event": event,
         "before": before,
@@ -1275,10 +1609,24 @@ def play_day(event, option_index=None, votes=None, roll=None):
         "life": None,
         "form_change": None,
         "no_vote": bool(event.get("no_vote")),
+        "omen": omen,
+        "vetoed": False,
+        "token_earned": False,
+        "lucky": None,
+        "epitaphs": None,
     }
 
-    # The turnout streak counts days with enough voters.
-    extra = []
+    # A veto throws the event away: nothing else happens today.
+    if (option_index is not None
+            and available_options(event, before)[option_index].get("veto")):
+        database.set_character(tokens=before["tokens"] - 1)
+        report["vetoed"] = True
+        report["after_event"] = report["after"] = database.get_character()
+        return report
+
+    # The turnout streak counts days with enough voters, and every
+    # TOKEN_EVERY days of it earn the community a token.
+    extra = omen_modifiers(omen)
 
     if votes is not None:
         voters = sum(votes.values())
@@ -1286,6 +1634,11 @@ def play_day(event, option_index=None, votes=None, roll=None):
         database.set_character(vote_streak=streak)
         report["voters"] = voters
         report["streak"] = streak
+
+        if (streak and streak % TOKEN_EVERY == 0
+                and before["tokens"] < TOKENS_MAX):
+            database.set_character(tokens=before["tokens"] + 1)
+            report["token_earned"] = True
 
         if option_index is not None:
             extra += vote_modifiers(votes, option_index, streak)
@@ -1303,6 +1656,19 @@ def play_day(event, option_index=None, votes=None, roll=None):
         report["chosen"] = chosen
         result = resolve_option(option, before, roll=roll,
                                 extra_modifiers=extra)
+
+        # A lucky token rerolls a failure (the better roll counts). Only
+        # tokens the community had when the poll opened can be used.
+        tokens = database.get_character()["tokens"]
+
+        if (lucky and before["tokens"] and not event.get("no_tokens")
+                and result["level"] < MIXED_SUCCESS):
+            second = resolve_option(option, before, extra_modifiers=extra)
+            database.set_character(tokens=tokens - 1)
+            report["lucky"] = (result["roll"], second["roll"])
+
+            if second["level"] > result["level"]:
+                result = second
 
         database.update_character(result["effects"])
 
@@ -1389,6 +1755,7 @@ def play_day(event, option_index=None, votes=None, roll=None):
             kill("Died peacefully of old age")
 
     # 3. A new day (only for the living).
+    sync_names()
     character = database.get_character()
 
     if character["alive"]:
@@ -1407,6 +1774,7 @@ def play_day(event, option_index=None, votes=None, roll=None):
 
     if report["died"]:
         report["life"] = record_life(after)
+        report["epitaphs"] = epitaph_options(after, report["life"])
 
     return report
 
@@ -1473,6 +1841,20 @@ def card_problems(event):
 
     if "requires" in event:
         problems.append("'requires' was replaced by flags (see events/__init__.py)")
+
+    texts = [("title", event.get("title", "")),
+             ("description", event.get("description", ""))]
+    texts += [(f"option '{option.get('label')}' {field}", option[field])
+              for option in event["options"] for field in TEXT_FIELDS
+              if isinstance(option.get(field), str)]
+
+    for where, text in texts:
+        for name in PLACEHOLDER.findall(text):
+            if name not in flavour.NAME_FALLBACKS:
+                problems.append(f"{where}: unknown name {{{name}}} (use "
+                                + ", ".join("{" + n + "}"
+                                            for n in flavour.NAME_FALLBACKS)
+                                + ")")
 
     for form in event.get("forms", []):
         if form not in FORMS:

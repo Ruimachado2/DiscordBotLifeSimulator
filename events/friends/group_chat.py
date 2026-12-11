@@ -5,9 +5,9 @@ EVENT = {
     "conditions": {"flags": ["best_friend"]},
     "title": "The Group Chat Incident",
     "description": (
-        "You meant to send a message about your best friend's terrible "
+        "You meant to send a message about {friend}'s terrible "
         "new haircut to your sibling. You sent it to the group chat. The "
-        "group chat your best friend is in.\n\n"
+        "group chat {friend} is in.\n\n"
         "The message has been read. By everyone. The three little dots "
         "are appearing and disappearing."
     ),

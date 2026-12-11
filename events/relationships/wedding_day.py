@@ -7,7 +7,7 @@ EVENT = {
     "title": "The Wedding Day",
     "description": (
         "It's the big day! The venue is booked, the guests are arriving, "
-        "and your partner looks wonderful.\n\n"
+        "and {partner} looks wonderful.\n\n"
         "Then the best man reports that a goat has got into the marquee. "
         "Nobody knows whose goat it is. It is eating the cake."
     ),
@@ -30,7 +30,7 @@ EVENT = {
         },
         {
             "label": "Elope right now",
-            "description": "Grab your partner. Leave out the back.",
+            "description": "Grab {partner}. Leave out the back.",
             "success": "You run off and get married on a beach by a man selling ice cream. It's perfect. The guests eat the rest of the goat's leftovers.",
             "failure": "Your grandmother catches you at the car park. You are marched back inside by the ear.",
             "checks": {"health": 1, "stress": -1},

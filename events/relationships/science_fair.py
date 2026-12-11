@@ -7,7 +7,7 @@ EVENT = {
     "conditions": {"children": {"min": 1}},
     "title": "The Science Fair",
     "description": (
-        "Your kid's science fair project is due tomorrow. You find this "
+        "{child}'s science fair project is due tomorrow. You find this "
         "out at 9pm.\n\n"
         "Their plan is 'a volcano'. They have a cardboard box, half a "
         "bottle of vinegar and boundless confidence. You have twelve hours."
@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Build the best volcano ever",
             "description": "Papier-mache. Lights. A fog machine.",
-            "success": "The volcano erupts on cue to gasps from the judges. First prize. Your kid thinks you're a genius.",
+            "success": "The volcano erupts on cue to gasps from the judges. First prize. {child} thinks you're a genius.",
             "failure": "The volcano erupts in the car. The car now smells of vinegar forever.",
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
@@ -36,7 +36,7 @@ EVENT = {
             "label": "Suggest a different project",
             "description": "Volcanoes are done. What about robots?",
             "success": "Together you build a robot that can (mostly) make toast. It wins a prize and a local news slot.",
-            "failure": "The robot chases the headteacher around the hall. The fair is cancelled. Your kid is a legend.",
+            "failure": "The robot chases the headteacher around the hall. The fair is cancelled. {child} is a legend.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+S", "social": "-S"}

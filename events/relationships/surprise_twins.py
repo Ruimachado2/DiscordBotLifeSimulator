@@ -9,7 +9,7 @@ EVENT = {
     "sets": {"children": "+2"},
     "title": "Surprise!",
     "description": (
-        "Your partner sits you down. They have news. They have a scan. "
+        "{partner} sits you down. They have news. They have a scan. "
         "The scan has two little blobs on it.\n\n"
         "Twins. You're having twins. Whether you planned it or not, two "
         "tiny people are on their way."

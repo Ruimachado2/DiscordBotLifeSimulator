@@ -17,11 +17,12 @@ effects, daily life (wages, rent...) and the stats afterwards.
 Each log ends with a summary and **Life in numbers**: averages and
 extremes for every stat, where the money went, how often each kind of
 daily life happened, outcome rates, how easy and hard options worked out,
-and voting numbers. A `--lives` summary has the same numbers across all
+voting numbers, omens and community tokens. A `--lives` summary has the same numbers across all
 lives. They're there to read when something feels off, not targets.
 
 Every log records its seed and a **Replay** command, which plays exactly the
-same run again in the terminal.
+same run again in the terminal. The replay includes `--date`, because the
+real date changes which events are likely (seasons) and adds some omens.
 
 Big simulations make big folders: delete old logs you no longer need before
 committing.

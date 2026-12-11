@@ -6,8 +6,8 @@ EVENT = {
     "weight": 1.5,
     "title": "The Great Thermostat War",
     "description": (
-        "It started small. You turned the heating down a degree. Your "
-        "partner turned it up two. Now it's been three weeks.\n\n"
+        "It started small. You turned the heating down a degree. "
+        "{partner} turned it up two. Now it's been three weeks.\n\n"
         "The thermostat has a padlock on it. There are notes. One of you "
         "is wearing a ski suit indoors. The other one is wearing shorts "
         "out of spite."
@@ -17,7 +17,7 @@ EVENT = {
             "label": "Couples counselling",
             "description": "A professional. And a neutral room temperature.",
             "success": "The counsellor helps you see it was never about the thermostat. You leave holding hands, at 20 degrees exactly.",
-            "failure": "The counsellor takes your partner's side. And then your side. You end up fighting about the counsellor.",
+            "failure": "The counsellor takes {partner}'s side. And then your side. You end up fighting about the counsellor.",
             "checks": {"social": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"money": "-S", "stress": "-M", "happiness": "+S"}

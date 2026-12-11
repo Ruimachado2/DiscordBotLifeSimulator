@@ -26,7 +26,7 @@ import sys
 import textwrap
 from pathlib import Path
 
-from datetime import datetime
+from datetime import date, datetime
 
 import database
 import engine
@@ -45,6 +45,7 @@ Commands
   r               pick a random option
   vote 3 1 4 0    simulate vote counts per option (ties settled randomly)
   skip            nobody votes: the day passes with no decision
+  lucky           arm a community token: a failed roll is rerolled once
 
   reroll          draw a different event for today
   event <id>      force a specific event (even if it isn't eligible)
@@ -55,7 +56,7 @@ Commands
                   "set income 8", "set living own_place",
                   "set partner married", "set children 2", "set pets 1",
                   "set form vampire" (human, werewolf, vampire, frog, zombie),
-                  "set name Brenda" (the life's name)
+                  "set name Brenda" (the life's name), "set tokens 2"
                   "set flags spider_powers,abducted" ("set flags -" clears)
   stats           show the character
   hall            show the hall of past lives
@@ -182,6 +183,15 @@ def show_stats(character):
     print(f"  {'money':<13}{character['money']:>4}{money_note}")
     print(f"  {'living':<13}{living} ({character['living']})")
     print(f"  {'family':<13}{engine.family_text(character) or 'single'}")
+    if character["tokens"]:
+        print(f"  {'tokens':<13}{character['tokens']} (veto an event or "
+              f"reroll a failure)")
+    season = engine.current_season()
+    omen = engine.omen_for(character)
+    print(dim(f"  date {engine.today()}"
+              + (f"   season: {season['name']}" if season else "")
+              + (f"   omen today: {omen['name']} "
+                 f"({signed(omen['modifier'])} to every roll)" if omen else "")))
     print(f"  {'income':<13}{character['income']}/day   rent {rent}/day"
           f"   net {coloured_signed(net, 'money')}/day")
     form = engine.form_of(character)
@@ -264,6 +274,8 @@ def show_event_list(character):
 
 
 def show_event(event, character):
+    event = engine.personalise(event, character)
+    omen = engine.omen_for(character)
     heading(f"{event['title']}")
     meta = [
         f"id={event['id']}",
@@ -285,17 +297,26 @@ def show_event(event, character):
     print(dim("  " + "  |  ".join(meta)))
     print()
     wrap(event["description"])
+    if omen:
+        print(yellow(f"\n  Omen: {omen['name']} ({omen['text']}) "
+                     f"{signed(omen['modifier'])} to every roll today"))
 
     options = engine.available_options(event, character)
     print()
     for index, option in enumerate(options):
+        if option.get("veto"):
+            print(bold(f"  {chr(65 + index)}. {option['label']}") +
+                  cyan(f"   spends a token ({character['tokens']} left), "
+                       f"draws a new event"))
+            continue
         if option.get("fate"):
             print(bold(f"  {chr(65 + index)}. {option['label']}") +
                   cyan(f"   a random option above, "
                        f"+{engine.FATE_BONUS} to the roll"))
             continue
         mods = engine.roll_modifiers(option, character)
-        total = engine.option_modifier(option, character)
+        total = engine.option_modifier(option, character,
+                                       engine.omen_modifiers(omen))
         name, bonus, reward_scale = engine.difficulty_of(option)
         letter = chr(65 + index)
 
@@ -310,7 +331,8 @@ def show_event(event, character):
             extras += red("   DEADLY on a natural 1")
 
         print(bold(f"  {letter}. {option['label']}") +
-              f"   roll modifier {coloured_signed(total)}{extras}")
+              f"   {engine.success_chance(total)}% "
+              f"(modifier {coloured_signed(total)}){extras}")
         print(dim(f"     {option['description']}"))
 
         effects = engine.resolve_effects(option["effects"], character)
@@ -362,6 +384,12 @@ def show_report(report, votes_text=None):
     after = report["after"]
     result = report["result"]
 
+    if report["vetoed"]:
+        heading("Vetoed")
+        print(cyan(f"  The community spent a token to skip "
+                   f"{report['event']['title']}. ({after['tokens']} left)"))
+        return
+
     if result:
         option = report["option"]
         heading("Result")
@@ -393,6 +421,9 @@ def show_report(report, votes_text=None):
         if roll not in (1, 20) and used != result["total"]:
             clamp_note = dim(f"  (counts as {used})")
 
+        if report["lucky"]:
+            print(cyan(f"  Lucky token: rolled {report['lucky'][0]}, "
+                       f"rerolled {report['lucky'][1]} (better one counts)"))
         print(f"  Dice:   {bold(roll)} {signed(result['modifier'])} = "
               f"{bold(result['total'])}{clamp_note}{natural}")
 
@@ -445,6 +476,8 @@ def show_report(report, votes_text=None):
     if report["voters"] is not None:
         print(dim(f"\n  Voters: {report['voters']}   "
                   f"turnout streak: {report['streak']} day(s)"))
+    if report["token_earned"]:
+        print(green(f"  Token earned! Now {after['tokens']}."))
 
     for achievement in report["achievements"]:
         print(green(f"\n  Achievement unlocked: {achievement['name']} "
@@ -460,6 +493,8 @@ def show_report(report, votes_text=None):
               f"achievements: {len(life['achievements'])}")
         print(f"  Next character inherits: {heirloom} and "
               f"{life['inheritance']} money")
+        print("  Epitaph choices: " + " / ".join(
+            f'"{text}"' for text in report["epitaphs"]))
         print(dim("  Type 'new' to start a new life."))
 
 
@@ -501,7 +536,15 @@ def log_note(text):
         SESSION_LOG.note(text)
 
 
+# Events vetoed today (not drawn again until the day moves on), and
+# whether a lucky token is armed for the next roll.
+VETOED = []
+LUCKY = False
+
+
 def play(event, options, index, roll=None, votes=None):
+    global LUCKY
+
     if event.get("no_vote") and index is not None:
         index = engine.no_vote_choice(event, database.get_character())
         votes = None
@@ -509,7 +552,14 @@ def play(event, options, index, roll=None, votes=None):
                      f"{chr(65 + index)}."))
         log_note("No-vote event: the option was picked at random")
 
-    report = engine.play_day(event, index, votes=votes, roll=roll)
+    report = engine.play_day(event, index, votes=votes, roll=roll,
+                             lucky=LUCKY)
+    LUCKY = False
+
+    if report["vetoed"]:
+        VETOED.append(event["id"])
+    else:
+        VETOED.clear()
 
     if SESSION_LOG:
         if roll is not None:
@@ -564,12 +614,15 @@ def set_field(field, value):
         database.set_character(living=value)
         return
 
-    if field not in engine.STATS + ("age", "day", "income", "children", "pets"):
+    if field not in engine.STATS + ("age", "day", "income", "children",
+                                    "pets", "tokens"):
         raise ValueError(f"unknown field '{field}'")
 
     value = int(value)
     if field in engine.BOUNDED_STATS:
         value = max(0, min(100, value))
+    if field == "tokens":
+        value = max(0, min(engine.TOKENS_MAX, value))
     database.set_character(**{field: value})
     if field == "age":
         database.set_character(year_day=0)
@@ -604,6 +657,7 @@ def interactive(seed, log_path):
 
 
 def interactive_loop():
+    global LUCKY
     event = None
 
     while True:
@@ -620,7 +674,7 @@ def interactive_loop():
             if event is None:
                 show_stats(character)
                 show_draw(character)
-                event = engine.choose_event(character)
+                event = engine.choose_event(character, exclude=VETOED)
             options = show_event(event, character)
 
         while True:
@@ -704,10 +758,18 @@ def interactive_loop():
                         raise ValueError("usage: set <field> <value>")
                     value = " ".join(args[1:])
                     set_field(args[0].lower(), value)
+                    engine.sync_names()
                     log_note(f"Set {args[0].lower()} to {value}")
                     print(green(f"  {args[0]} set."))
                     # Options and modifiers depend on stats: redraw them.
                     break
+
+                elif command == "lucky":
+                    if not database.get_character()["tokens"]:
+                        raise ValueError("no tokens (try 'set tokens 1')")
+                    LUCKY = True
+                    log_note("Armed a lucky token")
+                    print(green("  Lucky token armed for the next roll."))
 
                 elif command == "skip":
                     play(event, options, None)
@@ -760,7 +822,8 @@ def pick_for_policy(options, policy):
     careful - any option except ones marked deadly (if possible)
     """
 
-    choices = list(range(len(options)))
+    # Simulated voters never veto (they use tokens as lucky rerolls).
+    choices = [i for i in range(len(options)) if not options[i].get("veto")]
 
     if policy == "careful":
         # Careful voters avoid deadly options, and fate (it might pick one).
@@ -815,14 +878,15 @@ def simulated_day(policy, before_play=None):
     if VOTERS:
         votes = simulated_votes(options, policy)
         winner, _ = engine.pick_winner(votes)
-        return engine.play_day(event, winner, votes=votes)
+        return engine.play_day(event, winner, votes=votes, lucky=True)
 
     return engine.play_day(event, pick_for_policy(options, policy))
 
 
 def replay_command(seed, policy, days):
     return (f"python playtest.py --new --seed {seed} --auto {days} "
-            f"--policy {policy}" + (f" --voters {VOTERS}" if VOTERS else ""))
+            f"--policy {policy}" + (f" --voters {VOTERS}" if VOTERS else "")
+            + f" --date {engine.today()}")
 
 
 def autopilot(days, verbose, policy, seed, log_path):
@@ -1071,6 +1135,10 @@ def main():
     parser.add_argument("--voters", type=int, default=0, metavar="N",
                         help="with --auto/--lives: simulate a poll with N "
                              "voters, so the voting rules apply")
+    parser.add_argument("--date", type=date.fromisoformat,
+                        metavar="YYYY-MM-DD",
+                        help="pretend it's this date (seasons and date "
+                             "omens); default today")
     parser.add_argument("--no-log", action="store_true",
                         help="don't write a log file in logs/")
     parser.add_argument("--db", default=str(DEFAULT_DB),
@@ -1111,6 +1179,7 @@ def main():
 
     global VOTERS
     VOTERS = args.voters
+    engine.TODAY = args.date or date.today()
 
     if args.new:
         engine.new_life(inherit=False)

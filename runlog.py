@@ -90,6 +90,10 @@ class LifeStats:
         self.difficulty = collections.defaultdict(lambda: [0, 0])
         self.deadly_picked = 0
         self.fate = 0
+        self.omens = collections.Counter()
+        self.tokens_earned = 0
+        self.lucky_used = 0
+        self.lucky_saved = 0
         self.nobody_voted = 0
         self.voters = []
         self.agreed = 0
@@ -128,6 +132,16 @@ class LifeStats:
         if report["voters"] is not None:
             self.voters.append(report["voters"])
             self.best_streak = max(self.best_streak, report["streak"])
+
+        if report["omen"]:
+            self.omens[report["omen"]["name"]] += 1
+
+        self.tokens_earned += report["token_earned"]
+
+        if report["lucky"]:
+            self.lucky_used += 1
+            self.lucky_saved += bool(result and result["level"]
+                                     >= engine.MIXED_SUCCESS)
 
         if not result:
             self.nobody_voted += 1
@@ -202,6 +216,17 @@ class LifeStats:
         elif self.nobody_voted:
             out.append(f"**Nobody voted:** {self.nobody_voted} days.  ")
 
+        if self.omens or self.tokens_earned:
+            out.append(
+                f"**Omens:** {sum(self.omens.values())} days"
+                + (" (" + ", ".join(f"{name} {count}" for name, count
+                                    in self.omens.most_common(3)) + ")"
+                   if self.omens else "")
+                + f". **Tokens:** {self.tokens_earned} earned, "
+                f"{self.lucky_used} lucky rerolls ({self.lucky_saved} "
+                f"turned a failure around).  "
+            )
+
         out.append(
             f"**Events:** {len(self.events)} different, follow-ups "
             f"{self.followups}. Most common categories: "
@@ -251,11 +276,18 @@ class RunLog:
     def day(self, report, votes=None):
         """Log one day from engine.play_day's report."""
 
-        self.days += 1
-        self.stats.add(report)
         event = report["event"]
         before, after = report["before"], report["after"]
         result = report["result"]
+
+        if report["vetoed"]:
+            self.write(f"## Day {before['day']} · Vetoed: {event['title']}")
+            self.write(f"🎟️ *The community spent a token to skip "
+                       f"`{event['id']}`. {after['tokens']} left.*\n")
+            return
+
+        self.days += 1
+        self.stats.add(report)
 
         self.write(f"## Day {before['day']} · Age {before['age']} · "
                    f"{event['title']}")
@@ -263,10 +295,20 @@ class RunLog:
         self.write(f"`{event['id']}` · {event['category']}{source} · "
                    f"{living_text(before)}\n")
 
+        if report["omen"]:
+            omen = report["omen"]
+            self.write(f"{omen['emoji']} *Omen: {omen['name']} "
+                       f"({signed(omen['modifier'])} to every roll)*\n")
+
         # The options, as they appeared in the poll.
         options = engine.available_options(event, before)
+        omen_mods = engine.omen_modifiers(report["omen"])
 
         for index, option in enumerate(options):
+            if option.get("veto"):
+                self.write(f"- {chr(65 + index)}. 🎟️ {option['label']}")
+                continue
+
             if option.get("fate"):
                 line = f"{chr(65 + index)}. 🎲 {option['label']}"
                 if report["chosen"] is option:
@@ -276,8 +318,9 @@ class RunLog:
                 self.write(f"- {line}")
                 continue
 
-            modifier = engine.option_modifier(option, before)
-            tags = [f"roll {signed(modifier)}"]
+            modifier = engine.option_modifier(option, before, omen_mods)
+            tags = [f"{engine.success_chance(modifier)}%",
+                    f"roll {signed(modifier)}"]
             difficulty = option.get("difficulty", "normal")
 
             if difficulty != "normal":
@@ -324,6 +367,10 @@ class RunLog:
             if report["fate"]:
                 self.write(f"Fate picked **{report['option']['label']}**.\n")
 
+            if report["lucky"]:
+                self.write(f"🍀 Lucky token: rolled {report['lucky'][0]}, "
+                           f"rerolled {report['lucky'][1]}.\n")
+
             self.write(f"🎲 **{result['roll']} {signed(result['modifier'])} "
                        f"= {result['total']}** → **{result['outcome']}** "
                        f"({mods})\n")
@@ -363,6 +410,9 @@ class RunLog:
                 stage = f" A new stage of life: {engine.stage_name(after['age'])}."
             self.write(f"\n🎂 *Birthday! Now {after['age']}.{stage}*")
 
+        if report["token_earned"]:
+            self.write(f"\n🎟️ *Token earned ({after['tokens']} now).*")
+
         for achievement in report["achievements"]:
             self.write(f"\n🏆 **{achievement['name']}**: "
                        f"{achievement['description']}")
@@ -374,6 +424,8 @@ class RunLog:
                        f"**Life score {life['score']}.** Passes on: "
                        f"{engine.TRAITS[life['heirloom']]['name']} and "
                        f"{life['inheritance']} money.")
+            self.write("Epitaph choices: " + " / ".join(
+                f"*“{text}”*" for text in report["epitaphs"]))
 
         self.write("")
 

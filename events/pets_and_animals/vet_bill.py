@@ -5,7 +5,7 @@ EVENT = {
     "conditions": {"pets": {"min": 1}},
     "title": "The Vet Bill",
     "description": (
-        "Your pet has eaten something it shouldn't have. Specifically, "
+        "{pet} has eaten something it shouldn't have. Specifically, "
         "your car keys, a sock and what appears to be a small rubber duck.\n\n"
         "It seems perfectly happy about this. It is squeaking slightly "
         "when it walks."
@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Rush to the emergency vet",
             "description": "Whatever it costs.",
-            "success": "The vet retrieves everything and hands you the duck in a little bag. Your pet is fine and completely unrepentant.",
+            "success": "The vet retrieves everything and hands you the duck in a little bag. {pet} is fine and completely unrepentant.",
             "failure": "The bill is enormous. The vet keeps the duck 'for the wall of fame'.",
             "checks": {"social": 1},
             "difficulty": "easy",
@@ -24,7 +24,7 @@ EVENT = {
             "label": "Wait and see",
             "description": "Nature will take its course.",
             "success": "Nature takes its course in the garden two days later. You get your keys back. You buy new keys.",
-            "failure": "Your pet, offended by your lack of concern, moves in with the neighbours. It waves at you through their window.",
+            "failure": "{pet}, offended by your lack of concern, moves in with the neighbours. It waves at you through their window.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"happiness": "-L", "stress": "+S"},

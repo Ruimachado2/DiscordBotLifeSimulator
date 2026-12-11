@@ -5,6 +5,7 @@ EVENT = {
     "forms": ["vampire"],
     "weight": 1.5,
     "weight_grows": 0.5,
+    "no_tokens": True,
     "title": "Hunters at the Door",
     "description": (
         "Three people in long leather coats are standing on your doorstep. "

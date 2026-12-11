@@ -5,6 +5,7 @@ EVENT = {
     "forms": ["vampire"],
     "weight": 1.5,
     "weight_grows": 0.5,
+    "no_tokens": True,
     "title": "The Garlic Festival",
     "description": (
         "The town has announced its first ever Garlic Festival. Suspiciously, "

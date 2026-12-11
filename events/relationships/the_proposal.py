@@ -8,7 +8,7 @@ EVENT = {
     "title": "The Proposal",
     "description": (
         "You've been together a while now. You catch yourself looking at "
-        "rings in shop windows. Your partner catches you too, and pretends "
+        "rings in shop windows. {partner} catches you too, and pretends "
         "not to.\n\n"
         "Is it time to pop the question? And if so, how do you top every "
         "proposal video on the internet?"
@@ -18,7 +18,7 @@ EVENT = {
             "label": "Hot-air balloon at sunrise",
             "description": "Romantic. Expensive. Windy.",
             "success": "The sun rises, you kneel, they say yes, and a flock of geese flies past in a heart shape. Probably a coincidence.",
-            "failure": "The balloon drifts into the next county. You propose in a field to a confused farmer. Your partner says 'maybe later'.",
+            "failure": "The balloon drifts into the next county. You propose in a field to a confused farmer. {partner} says 'maybe later'.",
             "checks": {"happiness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"money": "-M", "happiness": "+L", "stress": "-S"},

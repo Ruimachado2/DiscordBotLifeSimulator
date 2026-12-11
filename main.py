@@ -17,9 +17,6 @@ load_dotenv()
 
 TOKEN = os.getenv("DISCORD_TOKEN")
 
-# Daily question is posted at 09:00 local computer time.
-POST_HOUR = 9
-
 intents = discord.Intents.default()
 
 bot = commands.Bot(
@@ -31,24 +28,42 @@ scheduler = AsyncIOScheduler()
 restored = False
 
 
-async def daily_post():
-    state = database.get_game_state()
-
-    if state["active"] or not state["channel_id"]:
-        return
+async def poll_tick():
+    """Close the open poll and post the next one (see game.tick)."""
 
     try:
-        channel = await bot.fetch_channel(state["channel_id"])
-        await game.start_day(bot, channel)
+        await game.tick(bot)
 
     except discord.HTTPException as error:
-        print(f"Could not post daily event: {error}")
+        print(f"Could not run the poll change-over: {error}")
+
+
+def schedule_ticks():
+    """(Re)schedule the poll change-overs for the current pace."""
+
+    pace = database.get_game_state()["pace"] or 1
+
+    scheduler.add_job(
+        poll_tick,
+        "cron",
+        hour=",".join(str(h) for h in game.poll_hours(pace)),
+        minute=0,
+        id="poll_tick",
+        replace_existing=True
+    )
 
 
 async def restore_active_poll():
-    """Restore voting buttons and the deadline after a restart."""
+    """Restore voting buttons after a restart, and catch up if late."""
 
     state = database.get_game_state()
+    pending = game.pending_epitaph()
+
+    if pending and state["epitaph_message"]:
+        bot.add_view(
+            game.EpitaphView(pending["life"], pending["options"]),
+            message_id=state["epitaph_message"]
+        )
 
     if not state["active"]:
         return
@@ -72,23 +87,17 @@ async def restore_active_poll():
         # Re-register persistent buttons (no-vote events have none).
         if not event.get("no_vote"):
             bot.add_view(
-                game.VotingView(event, day, character),
+                game.VotingView(
+                    engine.personalise(event, character), day, character
+                ),
                 message_id=state["message_id"]
             )
 
+        # The bot was off when the poll should have closed: catch up.
         end_time = datetime.fromisoformat(state["ends_at"])
 
         if end_time <= datetime.now(timezone.utc):
-            await game.finish_day(bot)
-        else:
-            scheduler.add_job(
-                game.finish_day,
-                "date",
-                run_date=end_time,
-                args=[bot],
-                id="finish_poll",
-                replace_existing=True
-            )
+            await game.tick(bot)
 
         print("Active poll restored.")
 
@@ -110,18 +119,10 @@ async def on_ready():
         restored = True
 
     if not scheduler.running:
-        scheduler.add_job(
-            daily_post,
-            "cron",
-            hour=POST_HOUR,
-            minute=0,
-            id="daily_event",
-            replace_existing=True
-        )
-
+        schedule_ticks()
         scheduler.start()
 
-        print("Daily scheduler started.")
+        print("Poll scheduler started.")
 
 
 # -----------------------------------
@@ -155,10 +156,15 @@ async def start(
         return
 
     new = not database.get_character()["alive"]
-    legacy = engine.new_life() if new else None
 
     # Saving an uploaded picture can take a moment.
     await interaction.response.defer()
+
+    if new and game.pending_epitaph():
+        await game.settle_epitaph(bot)
+
+    legacy = engine.new_life() if new else None
+
     error = await game.set_life_identity(name, image, image_url)
 
     if error:
@@ -240,13 +246,91 @@ async def status(interaction: discord.Interaction):
         inline=False
     )
 
+    footer = []
+
     if character["vote_streak"]:
-        embed.set_footer(
-            text=f"Turnout streak: {character['vote_streak']} day(s)"
-        )
+        footer.append(f"Turnout streak: {character['vote_streak']} day(s)")
+
+    pace = database.get_game_state()["pace"] or 1
+    footer.append(f"{pace} poll(s) a day")
+    embed.set_footer(text=" • ".join(footer))
 
     await interaction.response.send_message(
         **game.dress_embed(embed, character)
+    )
+
+
+# -----------------------------------
+# VOTERS
+# -----------------------------------
+
+@bot.tree.command(
+    name="voters",
+    description="Who has been shaping this life: the voter leaderboard."
+)
+async def voters(interaction: discord.Interaction):
+
+    stats = sorted(database.get_voter_stats(),
+                   key=lambda row: (-row["backed_winner"], -row["days"]))
+
+    if not stats:
+        await interaction.response.send_message(
+            "Nobody has voted in this life yet!"
+        )
+        return
+
+    character = database.get_character()
+    embed = discord.Embed(
+        title=f"🗳️ Voters in the life of {engine.life_name(character)}",
+        description="\n".join(
+            f"**{row['name'] or 'Someone'}**: {row['days']} days voted, "
+            f"{row['backed_winner']} winning picks"
+            + (f", {row['deadly']} deadly" if row["deadly"] else "")
+            + (f", {row['lucky']} 🍀" if row["lucky"] else "")
+            + (f", {row['jinxed']} 💀" if row["jinxed"] else "")
+            for row in stats[:15]
+        ),
+        color=discord.Color.blue()
+    )
+
+    awards = engine.voter_awards(stats)
+
+    if awards:
+        embed.add_field(
+            name="🏅 Awards so far",
+            value="\n".join(f"{title}: **{name}**"
+                            for title, name, _ in awards),
+            inline=False
+        )
+
+    await interaction.response.send_message(embed=embed)
+
+
+# -----------------------------------
+# PACE
+# -----------------------------------
+
+@bot.tree.command(
+    name="pace",
+    description="How many polls a day (each poll is one day of the life)."
+)
+@app_commands.describe(polls_per_day="1 to 4 polls a day")
+@app_commands.choices(polls_per_day=[
+    app_commands.Choice(name=f"{n} a day", value=n) for n in game.PACES
+])
+@app_commands.checks.has_permissions(administrator=True)
+async def pace(interaction: discord.Interaction,
+               polls_per_day: app_commands.Choice[int]):
+
+    database.update_game_state(pace=polls_per_day.value)
+    schedule_ticks()
+
+    hours = ", ".join(f"{h:02d}:00" for h in game.poll_hours(
+        polls_per_day.value))
+
+    await interaction.response.send_message(
+        f"⏱️ Now **{polls_per_day.value} poll(s) a day**, changing over at "
+        f"{hours}. The open poll keeps its closing time."
     )
 
 
@@ -328,7 +412,8 @@ async def hall(interaction: discord.Interaction):
         embed.add_field(
             name=f"{rank}. {title}: {life['score']} points",
             value=(
-                f"Lived to {life['age']} ({life['days']} days). "
+                (f"*“{life['epitaph']}”*\n" if life.get("epitaph") else "")
+                + f"Lived to {life['age']} ({life['days']} days). "
                 f"{life['cause']}.\n"
                 + (f"🏆 {names}" if names else "No achievements")
             ),
@@ -408,10 +493,6 @@ async def nextday(interaction: discord.Interaction):
         "Closing the poll and calculating the results!"
     )
 
-    # Remove the scheduled finish to avoid a second execution.
-    if scheduler.get_job("finish_poll"):
-        scheduler.remove_job("finish_poll")
-
     await game.finish_day(bot)
 
 
@@ -430,10 +511,8 @@ async def reset(interaction: discord.Interaction):
         "Resetting the game..."
     )
 
+    database.update_game_state(epitaph=None, epitaph_message=None)
     engine.new_life(inherit=False)
-
-    if scheduler.get_job("finish_poll"):
-        scheduler.remove_job("finish_poll")
 
     await interaction.followup.send(
         "The character has been reset. Use `/start` to begin again!"
@@ -447,6 +526,8 @@ async def reset(interaction: discord.Interaction):
 @start.error
 @nextday.error
 @reset.error
+@name.error
+@pace.error
 async def admin_error(interaction, error):
 
     if isinstance(error, app_commands.MissingPermissions):
