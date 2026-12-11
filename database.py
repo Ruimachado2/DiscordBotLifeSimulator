@@ -5,6 +5,11 @@ os.makedirs("data", exist_ok=True)
 
 DB_PATH = "data/life.db"
 
+# How fast the character ages: one year older every this many days
+# (one day = one poll). 7 means a year per week, so a full life to
+# about 75 takes roughly 14 months of daily polls.
+DAYS_PER_YEAR = 7
+
 # Set to True when DB_PATH is a "file:...?mode=memory" URI (used by the
 # offline tester to simulate many lives quickly).
 DB_IS_URI = False
@@ -125,13 +130,13 @@ def update_character(effects):
 
 def advance_day():
     with connect() as db:
+        # One year older every DAYS_PER_YEAR days (uses the old day value).
         db.execute("""
             UPDATE character
             SET day = day + 1,
-                -- One year older every 30 days (uses the old day value).
-                age = age + (CASE WHEN day % 30 = 0 THEN 1 ELSE 0 END)
+                age = age + (CASE WHEN day % ? = 0 THEN 1 ELSE 0 END)
             WHERE id = 1
-        """)
+        """, (DAYS_PER_YEAR,))
 
 
 def save_history(day, event_id, title, option, votes, dice, outcome):

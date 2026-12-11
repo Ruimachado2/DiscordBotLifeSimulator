@@ -552,10 +552,18 @@ def daily_upkeep(character):
 
 
 def old_age_death_chance(age):
+    """
+    Daily chance of dying of old age. It's set per year of age (9% at
+    75, 18% at 76, ...) and spread over that year's days, so it doesn't
+    depend on how fast the character ages.
+    """
+
     if age < OLD_AGE_FROM:
         return 0
 
-    return min(0.5, 0.003 * (age - OLD_AGE_FROM + 1))
+    per_year = min(0.95, 0.09 * (age - OLD_AGE_FROM + 1))
+
+    return 1 - (1 - per_year) ** (1 / database.DAYS_PER_YEAR)
 
 
 def kill(cause):
