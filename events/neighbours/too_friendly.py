@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "neighbour_too_friendly",
-    "min_age": 16,
-    "max_age": 100,
     "title": "The Very Nice Neighbour",
     "description": (
         "A new neighbour called Barnaby moves in next door. He brings you a "
@@ -20,7 +18,7 @@ EVENT = {
             "success": "There is a long pause. Then the coat whispers \"three\". You agree to keep their secret in exchange for unlimited casseroles.",
             "failure": "Barnaby is just a very tall, very nice man. He is deeply hurt. The casseroles stop. You miss them terribly.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"happiness": 8, "health": 6}
+            "effects": {"happiness": "+M", "health": "+M"}
         },
         {
             "label": "Out-nice him",
@@ -28,7 +26,7 @@ EVENT = {
             "success": "You start a friendly kindness war. Soon the whole street is swapping cakes and compliments. It's the nicest road in the country.",
             "failure": "Barnaby responds to your muffins with a hand-knitted jumper with your face on it. Then a portrait. Then a statue. You cannot keep up.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": 12, "happiness": 6}
+            "effects": {"social": "+L", "happiness": "+M"}
         },
         {
             "label": "Investigate at night",
@@ -36,7 +34,7 @@ EVENT = {
             "success": "You catch Barnaby at 2 a.m. splitting into three children who immediately start a pillow fight. Mystery solved. You sleep like a baby.",
             "failure": "You fall into Barnaby's pond. Barnaby, all three of him, fishes you out, wraps you in a towel and gives you a casserole.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"intelligence": 6, "stress": -8}
+            "effects": {"intelligence": "+M", "stress": "-M"}
         },
         {
             "label": "Just enjoy the casseroles",
@@ -44,7 +42,7 @@ EVENT = {
             "success": "You stop asking questions and eat like royalty. Your fridge has never been fuller and your heart never warmer.",
             "failure": "The casseroles keep coming. Eleven a day. You have run out of fridge, freezer and cupboard space. You are now storing them in the bath.",
             "checks": {"stress": -1},
-            "effects": {"health": 6, "happiness": 6, "stress": -4}
+            "effects": {"health": "+M", "happiness": "+M", "stress": "-S"}
         }
     ]
 }

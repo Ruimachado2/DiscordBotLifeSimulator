@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "burnout",
-    "min_age": 16,
-    "max_age": 100,
     "conditions": {"stress": {"min": 80}},
     "weight": 4,
     "title": "Running on Empty",
@@ -20,7 +18,7 @@ EVENT = {
             "success": "You rest properly for the first time in ages and come back recharged.",
             "failure": "You can't stop worrying about everything you're missing.",
             "checks": {"money": 1, "happiness": 1},
-            "effects": {"stress": -20, "happiness": 6, "money": -5}
+            "effects": {"stress": "-XXL", "happiness": "+M", "money": "-XS"}
         },
         {
             "label": "Exercise it out",
@@ -28,7 +26,7 @@ EVENT = {
             "success": "Moving your body clears your head. You sleep better.",
             "failure": "You push too hard and end up sore and injured.",
             "checks": {"health": 1},
-            "effects": {"stress": -12, "health": 8}
+            "effects": {"stress": "-L", "health": "+M"}
         },
         {
             "label": "Spend time with friends",
@@ -37,7 +35,7 @@ EVENT = {
             "failure": "You're too drained to enjoy it and leave early.",
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
-            "effects": {"stress": -12, "happiness": 8, "social": 4}
+            "effects": {"stress": "-L", "happiness": "+M", "social": "+S"}
         },
         {
             "label": "Power through",
@@ -45,8 +43,9 @@ EVENT = {
             "success": "Somehow, you make it through the crunch.",
             "failure": "You collapse from exhaustion and end up seeing a doctor.",
             "checks": {"health": 1, "intelligence": 1},
-            "effects": {"money": 8, "intelligence": 3, "health": -8, "stress": 5},
-            "failure_effects": {"health": -15},
+            "difficulty": "hard",
+            "effects": {"money": "+S", "intelligence": "+XS", "health": "-M", "stress": "+S"},
+            "failure_effects": {"health": "-XL"},
             "deadly": "Worked themselves to death. Their boss sent a fruit basket"
         }
     ]

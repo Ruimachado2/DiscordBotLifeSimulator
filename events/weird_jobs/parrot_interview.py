@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "job_parrot_interview",
-    "min_age": 16,
-    "max_age": 100,
     "title": "The Parrot Will See You Now",
     "description": (
         "You arrive for a job interview at Featherstone & Partners. The "
@@ -28,7 +26,7 @@ EVENT = {
                 "and agrees with the parrot."
             ),
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"money": 10, "intelligence": 4, "happiness": 5}
+            "effects": {"money": "+S", "intelligence": "+S", "happiness": "+S"}
         },
         {
             "label": "Squawk back at him",
@@ -44,7 +42,7 @@ EVENT = {
                 "another, much bigger parrot."
             ),
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"money": 12, "social": 6, "happiness": 6}
+            "effects": {"money": "+S", "social": "+M", "happiness": "+M"}
         },
         {
             "label": "Bribe him with a cracker",
@@ -60,7 +58,7 @@ EVENT = {
                 "surrounding park."
             ),
             "checks": {"money": 1},
-            "effects": {"money": 8, "stress": -5}
+            "effects": {"money": "+S", "stress": "-S"}
         },
         {
             "label": "Ask who's interviewing who",
@@ -76,7 +74,7 @@ EVENT = {
                 "deeply inadequate next to a bird."
             ),
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"intelligence": 6, "happiness": 7, "money": 5}
+            "effects": {"intelligence": "+M", "happiness": "+M", "money": "+XS"}
         }
     ]
 }

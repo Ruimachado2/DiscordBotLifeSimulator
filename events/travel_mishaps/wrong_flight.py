@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "travel_wrong_flight",
-    "min_age": 16,
-    "max_age": 100,
     "title": "The Wrong Flight",
     "description": (
         "You nod off at the gate and wake up on a plane landing in "
@@ -19,7 +17,7 @@ EVENT = {
             "success": "You confidently order 'the usual' at a café and receive a crown. Apparently that's the usual. You are now Minor Duke of a cabbage field.",
             "failure": "You confidently order 'the usual' and receive a goat. The goat follows you home. Customs charges you for the goat. Twice.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"social": 10, "happiness": 8}
+            "effects": {"social": "+L", "happiness": "+M"}
         },
         {
             "label": "Learn Flumpanian on the spot",
@@ -27,7 +25,7 @@ EVENT = {
             "success": "You master all three words. Each one means 'soup' depending on your eyebrows. You give a moving speech and are given free soup for life.",
             "failure": "You raise the wrong eyebrow and accidentally declare war on the neighbouring village. They accept. The war is fought entirely with soup.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 10, "social": 5}
+            "effects": {"intelligence": "+L", "social": "+S"}
         },
         {
             "label": "Demand a flight home",
@@ -35,7 +33,7 @@ EVENT = {
             "success": "The desk clerk is very apologetic and puts you on the next flight home with a complimentary turnip.",
             "failure": "The next flight home leaves in 2031. Until then you are given a job at the airport, folding paper planes for the departures board.",
             "checks": {"stress": -1, "money": 1},
-            "effects": {"stress": -10, "happiness": 3, "money": -25}
+            "effects": {"stress": "-L", "happiness": "+XS", "money": "-L"}
         },
         {
             "label": "Run for Grand Duke",
@@ -43,7 +41,7 @@ EVENT = {
             "success": "You win by a landslide of 4 votes to 1. The 1 was the current Grand Duke, who is a swan. He takes it graciously.",
             "failure": "You lose to the swan. The swan's first act is to deport you by being extremely aggressive at the airport.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": 12, "social": 8, "money": 6, "stress": 5}
+            "effects": {"happiness": "+L", "social": "+M", "money": "+XS", "stress": "+S"}
         }
     ]
 }

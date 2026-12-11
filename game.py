@@ -10,8 +10,6 @@ from engine import (
     choose_event,
     format_modifier,
     pick_winner,
-    roll_modifiers,
-    total_modifier,
 )
 
 
@@ -52,6 +50,26 @@ def status_text(character):
         f" • 🧾 Rent {rent}/day"
     )
 
+    for _, trait in engine.traits_of(character):
+        lines.append(f"✨ {trait['name']}: {trait['description']}")
+
+    return "\n".join(lines)
+
+
+def trait_changes_text(report):
+    """Traits gained or lost today (other flags stay hidden)."""
+
+    lines = []
+
+    for change in report["flag_changes"]:
+        trait = engine.TRAITS.get(change.lstrip("-"))
+
+        if trait:
+            verb = "Lost" if change.startswith("-") else "New trait"
+            lines.append(
+                f"{verb}: **{trait['name']}** ({trait['description']})"
+            )
+
     return "\n".join(lines)
 
 
@@ -68,14 +86,16 @@ def make_embed(event, day, character):
 
     for index, option in enumerate(available_options(event, character)):
         letter = chr(65 + index)
-        modifier = total_modifier(roll_modifiers(option, character))
+        modifier = engine.option_modifier(option, character)
+        difficulty = engine.difficulty_of(option)[0]
 
         lines = [
             option["description"],
-            f"🎲 Roll modifier: **{format_modifier(modifier)}**",
+            f"🎲 Roll modifier: **{format_modifier(modifier)}**"
+            + (f" ({difficulty.lower()})" if difficulty != "Normal" else ""),
         ]
 
-        cost = engine.money_cost(option)
+        cost = engine.money_cost(option, character)
 
         if cost:
             lines.append(f"💸 Costs **{cost}** money")
@@ -238,6 +258,11 @@ def results_embed(report, votes):
             inline=False
         )
 
+    traits = trait_changes_text(report)
+
+    if traits:
+        embed.add_field(name="✨ Traits", value=traits, inline=False)
+
     # Show voting statistics.
     options = available_options(report["event"], report["before"])
 
@@ -344,10 +369,14 @@ async def finish_day(bot):
             )
 
         if report["birthday"]:
+            age = report["after"]["age"]
+            text = f"The character is now {age}."
+
+            if engine.stage_of(age) != engine.stage_of(age - 1):
+                text += f" A new chapter begins: **{engine.stage_name(age)}**."
+
             embed.add_field(
-                name="🎂 Happy birthday!",
-                value=f"The character is now {report['after']['age']}.",
-                inline=False
+                name="🎂 Happy birthday!", value=text, inline=False
             )
 
         embed.add_field(

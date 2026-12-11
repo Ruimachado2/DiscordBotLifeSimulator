@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "travel_pensioner_cruise",
-    "min_age": 16,
-    "max_age": 100,
     "title": "Mutiny on the Golden Years",
     "description": (
         "Your bargain cruise is going well until a gang of pensioners, "
@@ -19,7 +17,7 @@ EVENT = {
             "success": "Big Margaret names you First Mate. You run the bingo with an iron fist and win a tin of shortbread and the crew's eternal respect.",
             "failure": "You fail the initiation: completing a crossword in pen in under four minutes. You are sentenced to deck quoits until sunset.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"social": 10, "happiness": 8}
+            "effects": {"social": "+L", "happiness": "+M"}
         },
         {
             "label": "Lead a counter-mutiny",
@@ -27,8 +25,9 @@ EVENT = {
             "success": "You retake the bridge with a daring conga line. The captain emerges from the sauna, pink and grateful, and gives you a medal.",
             "failure": "The pensioners see you coming from a mile away. They have been doing this since before you were born. You are tied up with a very nice scarf.",
             "checks": {"health": 1, "social": 1},
-            "effects": {"happiness": 10, "money": 8, "stress": 4},
-            "failure_effects": {"health": -10, "happiness": -4}
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "money": "+S", "stress": "+S"},
+            "failure_effects": {"health": "-L", "happiness": "-S"}
         },
         {
             "label": "Negotiate peace",
@@ -36,7 +35,7 @@ EVENT = {
             "success": "You broker the Treaty of the Lido Deck: unlimited custard creams in exchange for steering rights. Peace reigns.",
             "failure": "You offer digestives. A gasp ripples through the crowd. You have insulted them deeply and are made to walk the (very short, very safe) plank into the pool.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": 6, "stress": -8, "social": 4}
+            "effects": {"intelligence": "+M", "stress": "-M", "social": "+S"}
         },
         {
             "label": "Hide in the sauna",
@@ -44,7 +43,7 @@ EVENT = {
             "success": "You and the captain bond over sweaty small talk. By the time the ship docks you are best friends and extremely well moisturised.",
             "failure": "The pensioners turn the sauna up 'to keep the hostages docile'. You emerge three days later the texture of a raisin.",
             "checks": {"health": 1},
-            "effects": {"stress": -10, "health": 4}
+            "effects": {"stress": "-L", "health": "+S"}
         }
     ]
 }

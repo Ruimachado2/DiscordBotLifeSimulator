@@ -3,8 +3,7 @@
 
 EVENT = {
     "id": "spider_bite",
-    "min_age": 16,
-    "max_age": 100,
+    "sets": {"flags": ["spider_bitten"]},
     "weight": 0.3,
     "once": True,
     "title": "A Strange Little Spider",
@@ -21,7 +20,7 @@ EVENT = {
             "success": "The doctors find nothing wrong. Your blood samples, however, keep glowing.",
             "failure": "You wait six hours in A&E and they send you home with a plaster.",
             "checks": {"money": 1},
-            "effects": {"health": 8, "stress": -3, "money": -5}
+            "effects": {"health": "+M", "stress": "-XS", "money": "-XS"}
         },
         {
             "label": "Ignore it",
@@ -29,7 +28,7 @@ EVENT = {
             "success": "The swelling goes down by evening. You feel oddly energetic.",
             "failure": "You spend the night with a burning fever and strange dreams of webs.",
             "checks": {"health": 1},
-            "effects": {"health": 3, "stress": -3}
+            "effects": {"health": "+XS", "stress": "-XS"}
         },
         {
             "label": "Catch the spider",
@@ -37,7 +36,7 @@ EVENT = {
             "success": "You trap it in a cup and the lab staff are very interested in your story.",
             "failure": "It bites you again. Twice.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 6, "stress": 4}
+            "effects": {"intelligence": "+M", "stress": "+S"}
         },
         {
             "label": "Post about it online",
@@ -45,7 +44,7 @@ EVENT = {
             "success": "Your post blows up. Everyone wants to know what happens next.",
             "failure": "The lab asks you to delete the post. Their lawyers ask more firmly.",
             "checks": {"social": 1},
-            "effects": {"social": 6, "happiness": 4}
+            "effects": {"social": "+M", "happiness": "+S"}
         }
     ]
 }

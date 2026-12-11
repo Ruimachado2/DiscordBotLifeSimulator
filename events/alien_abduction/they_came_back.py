@@ -3,9 +3,7 @@
 
 EVENT = {
     "id": "alien_return",
-    "min_age": 16,
-    "max_age": 100,
-    "requires": ["alien_implant"],
+    "conditions": {"flags": ["alien_implant"]},
     "weight": 2,
     "once": True,
     "title": "They Came Back",
@@ -22,7 +20,7 @@ EVENT = {
             "success": "You see the Earth from orbit and come home a week later, changed forever.",
             "failure": "They drop you off in the wrong country. With no passport.",
             "checks": {"happiness": 1, "health": 1},
-            "effects": {"happiness": 15, "intelligence": 10, "social": -8}
+            "effects": {"happiness": "+XL", "intelligence": "+L", "social": "-M"}
         },
         {
             "label": "Fight them off",
@@ -30,8 +28,9 @@ EVENT = {
             "success": "You land a lucky hit and the visitor flees. They won't be back.",
             "failure": "The lamp passes straight through it. You wake up with a headache.",
             "checks": {"health": 1},
-            "effects": {"happiness": 8, "stress": -5, "health": -5},
-            "failure_effects": {"health": -20},
+            "difficulty": "hard",
+            "effects": {"happiness": "+M", "stress": "-S", "health": "-S"},
+            "failure_effects": {"health": "-XXL"},
             "deadly": "Challenged a spaceship to a fistfight"
         },
         {
@@ -40,7 +39,7 @@ EVENT = {
             "success": "They agree to help with one problem. Your local bus now runs on time.",
             "failure": "They listen, then shake their heads. Humanity is on its own.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"intelligence": 8, "happiness": 10}
+            "effects": {"intelligence": "+M", "happiness": "+L"}
         },
         {
             "label": "Hide under the duvet",
@@ -48,7 +47,8 @@ EVENT = {
             "success": "After a long silence, the light fades. You think it's finally over.",
             "failure": "You feel a gentle tap on the duvet. They're very patient.",
             "checks": {"stress": -1},
-            "effects": {"stress": -6, "social": -3}
+            "difficulty": "easy",
+            "effects": {"stress": "-M", "social": "-XS"}
         }
     ]
 }

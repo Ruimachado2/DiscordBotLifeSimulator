@@ -3,8 +3,7 @@
 
 EVENT = {
     "id": "home_parents_patience",
-    "min_age": 21,
-    "max_age": 60,
+    "stages": ["young_adult", "adult"],
     "conditions": {"living": "parents"},
     "weight": 3,
     "title": "The Eviction of Love",
@@ -21,7 +20,7 @@ EVENT = {
             "success": "The band plays you out of the front door. Your parents cry with joy. Your new flatmates seem normal-ish.",
             "failure": "You move into the only room you can afford: a converted lift that still goes up and down.",
             "checks": {"social": 1, "money": 1},
-            "effects": {"happiness": 6, "social": 6, "money": -15},
+            "effects": {"happiness": "+M", "social": "+M", "money": "-M"},
             "sets": {"living": "shared"},
             "failure_sets": {"living": "shared"}
         },
@@ -31,7 +30,7 @@ EVENT = {
             "success": "Your parents accept. The band is dismissed, and your mum stops calling you the lodger. Mostly.",
             "failure": "Your parents take the money, then put the rent up. Then they charge for Wi-Fi.",
             "checks": {"money": 1},
-            "effects": {"money": -20, "stress": -6, "happiness": 3}
+            "effects": {"money": "-L", "stress": "-M", "happiness": "+XS"}
         },
         {
             "label": "Out-sing the mariachi band",
@@ -39,8 +38,9 @@ EVENT = {
             "success": "Your counter-serenade is so beautiful the band joins your side. Your parents give up and join in.",
             "failure": "You lose the sing-off badly. The band writes a new song about it. It's a hit.",
             "checks": {"happiness": 1, "social": 1},
-            "effects": {"happiness": 10, "social": 6},
-            "failure_effects": {"happiness": -6, "social": -6},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "social": "+M"},
+            "failure_effects": {"happiness": "-M", "social": "-M"},
             "failure_sets": {"living": "shared"}
         },
         {
@@ -49,8 +49,8 @@ EVENT = {
             "success": "Nobody suspects a thing. You live like a ghost, eating leftovers at 3 a.m.",
             "failure": "Your dad finds you in the loft with a camping stove. He doesn't even say anything. He just points.",
             "checks": {"stress": -1, "intelligence": 1},
-            "effects": {"stress": -4, "money": 6},
-            "failure_effects": {"happiness": -6, "social": -4},
+            "effects": {"stress": "-S", "money": "+XS"},
+            "failure_effects": {"happiness": "-M", "social": "-S"},
             "failure_sets": {"living": "shared"}
         }
     ]

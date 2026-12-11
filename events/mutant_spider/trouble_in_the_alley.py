@@ -3,9 +3,7 @@
 
 EVENT = {
     "id": "spider_hero",
-    "min_age": 16,
-    "max_age": 100,
-    "requires": ["spider_powers"],
+    "conditions": {"flags": ["spider_powers"]},
     "weight": 2,
     "once": True,
     "title": "Trouble in the Alley",
@@ -22,7 +20,7 @@ EVENT = {
             "success": "The muggers run off terrified. The woman calls you her guardian angel.",
             "failure": "You hold back too much and one of them gets a punch in.",
             "checks": {"health": 1},
-            "effects": {"happiness": 10, "social": 6, "health": -4, "stress": 4}
+            "effects": {"happiness": "+L", "social": "+M", "health": "-S", "stress": "+S"}
         },
         {
             "label": "Call the police",
@@ -30,7 +28,7 @@ EVENT = {
             "success": "The police arrive in minutes and catch both muggers.",
             "failure": "By the time the police arrive, the muggers are long gone.",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": 4, "stress": -3}
+            "effects": {"happiness": "+S", "stress": "-XS"}
         },
         {
             "label": "Become a masked vigilante",
@@ -39,8 +37,9 @@ EVENT = {
             "failure": "You trip over your homemade cape. The muggers laugh as they run.",
             "conditions": {"health": {"min": 50}},
             "checks": {"health": 1, "social": 1},
-            "effects": {"happiness": 15, "social": 8, "stress": 8, "health": -6},
-            "failure_effects": {"health": -20, "happiness": -5},
+            "difficulty": "hard",
+            "effects": {"happiness": "+XL", "social": "+M", "stress": "+M", "health": "-M"},
+            "failure_effects": {"health": "-XXL", "happiness": "-S"},
             "deadly": "Tripped over their own cape mid-rescue. A hero to the end"
         },
         {
@@ -49,7 +48,8 @@ EVENT = {
             "success": "Someone else steps in. You tell yourself it worked out fine.",
             "failure": "You see the woman on the news the next day. The guilt is crushing.",
             "checks": {"stress": -1},
-            "effects": {"stress": -3, "happiness": 2}
+            "difficulty": "easy",
+            "effects": {"stress": "-XS", "happiness": "+XS"}
         }
     ]
 }

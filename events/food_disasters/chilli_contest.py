@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "food_chilli_contest",
-    "min_age": 16,
-    "max_age": 100,
     "title": "The Volcano Wing Challenge",
     "description": (
         "The local pub is holding its annual Volcano Wing Challenge. The "
@@ -18,8 +16,9 @@ EVENT = {
             "success": "You finish all twelve without blinking. The pub falls silent. Your photo goes on the wall next to a fire extinguisher. Legend.",
             "failure": "After wing three you briefly leave your body and meet a talking chilli pepper who calls you weak. You wake up in the beer garden wrapped in a tablecloth.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"social": 12, "happiness": 10, "health": -4},
-            "failure_effects": {"health": -18, "social": -4},
+            "difficulty": "hard",
+            "effects": {"social": "+L", "happiness": "+L", "health": "-S"},
+            "failure_effects": {"health": "-XL", "social": "-S"},
             "deadly": "Ate the hottest chilli wing in the world. The chilli won"
         },
         {
@@ -28,7 +27,7 @@ EVENT = {
             "success": "You sip discreetly between wings and finish a respectable second place. Nobody suspects a thing.",
             "failure": "The milk carton bursts mid-challenge, live on the pub's video stream. You are disqualified and now known locally as 'the Milk Bandit'.",
             "checks": {"intelligence": 1},
-            "effects": {"social": 6, "happiness": 6}
+            "effects": {"social": "+M", "happiness": "+M"}
         },
         {
             "label": "Bribe the chef",
@@ -37,7 +36,7 @@ EVENT = {
             "failure": "The chef pockets your money and gives you a double dose. You set off the smoke alarm just by breathing out.",
             "conditions": {"money": {"min": 25}},
             "checks": {"money": 1, "social": 1},
-            "effects": {"social": 6, "stress": -6, "money": -10}
+            "effects": {"social": "+M", "stress": "-M", "money": "-S"}
         },
         {
             "label": "Become the commentator",
@@ -45,7 +44,7 @@ EVENT = {
             "success": "Your dramatic commentary is the highlight of the night. The pub hires you for next year.",
             "failure": "You get so excited you lick your fingers after touching the sauce bowl. You commentate the rest of the night in a high-pitched whisper.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": 8, "happiness": 6, "stress": -3}
+            "effects": {"social": "+M", "happiness": "+M", "stress": "-XS"}
         }
     ]
 }

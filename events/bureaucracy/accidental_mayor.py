@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "admin_accidental_mayor",
-    "min_age": 18,
-    "max_age": 100,
+    "stages": ["young_adult", "adult", "senior"],
     "once": True,
     "weight": 0.5,
     "title": "Mayor by Mistake",
@@ -30,7 +29,7 @@ EVENT = {
                 "live entirely on jam."
             ),
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": 10, "happiness": 10}
+            "effects": {"social": "+L", "happiness": "+L"}
         },
         {
             "label": "Fix the village finances",
@@ -46,7 +45,7 @@ EVENT = {
                 "in the square and the villagers call it 'Your Mistake'."
             ),
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 7, "money": 8, "stress": 5}
+            "effects": {"intelligence": "+M", "money": "+S", "stress": "+S"}
         },
         {
             "label": "Make peace with Bramble",
@@ -62,7 +61,7 @@ EVENT = {
                 "and banished to the next village."
             ),
             "checks": {"social": 1, "stress": -1},
-            "effects": {"social": 8, "stress": -6, "happiness": 5}
+            "effects": {"social": "+M", "stress": "-M", "happiness": "+S"}
         },
         {
             "label": "Resign immediately",
@@ -77,7 +76,7 @@ EVENT = {
                 "are still mayor and now also have a bruise."
             ),
             "checks": {"stress": -1},
-            "effects": {"stress": -10, "happiness": 4}
+            "effects": {"stress": "-L", "happiness": "+S"}
         }
     ]
 }

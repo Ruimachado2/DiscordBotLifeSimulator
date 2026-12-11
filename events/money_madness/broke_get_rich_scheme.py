@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "money_get_rich_scheme",
-    "min_age": 16,
-    "max_age": 100,
     "conditions": {"money": {"max": 25}},
     "title": "The Get-Rich-Quick Scheme",
     "description": (
@@ -27,7 +25,7 @@ EVENT = {
                 "stock of air."
             ),
             "checks": {"social": 1},
-            "effects": {"money": 12, "happiness": 5}
+            "effects": {"money": "+S", "happiness": "+S"}
         },
         {
             "label": "Rent out your shadow",
@@ -43,7 +41,7 @@ EVENT = {
                 "hours before realising you don't have one."
             ),
             "checks": {"health": 1},
-            "effects": {"money": 10, "health": 4, "stress": -4}
+            "effects": {"money": "+S", "health": "+S", "stress": "-S"}
         },
         {
             "label": "Train pigeons as couriers",
@@ -59,8 +57,9 @@ EVENT = {
                 "You are now being sued by a man called Clive."
             ),
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"money": 25, "intelligence": 4, "stress": 4},
-            "failure_effects": {"money": -10, "stress": 4}
+            "difficulty": "hard",
+            "effects": {"money": "+L", "intelligence": "+S", "stress": "+S"},
+            "failure_effects": {"money": "-S", "stress": "+S"}
         },
         {
             "label": "Write a book on getting rich",
@@ -76,7 +75,7 @@ EVENT = {
             ),
             "conditions": {"intelligence": {"min": 40}},
             "checks": {"intelligence": 1},
-            "effects": {"money": 12, "intelligence": 5, "happiness": 4}
+            "effects": {"money": "+S", "intelligence": "+S", "happiness": "+S"}
         }
     ]
 }

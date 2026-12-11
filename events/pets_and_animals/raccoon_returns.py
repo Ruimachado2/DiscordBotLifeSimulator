@@ -3,10 +3,7 @@
 
 EVENT = {
     "id": "pet_raccoon_returns",
-    "min_age": 17,
-    "max_age": 100,
-    "requires": ["pet_raccoon_car"],
-    "weight": 2,
+    "followup_only": True,
     "once": True,
     "title": "The Raccoon Returns",
     "description": (
@@ -23,7 +20,7 @@ EVENT = {
             "success": "You agree to one bin night a week of 'unrestricted access'. The raccoons sign the treaty with muddy paw prints. Peace in our time.",
             "failure": "You accidentally agree to clause 7, which hands over your kitchen on bank holidays. They have already started redecorating.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"stress": -10, "social": 6}
+            "effects": {"stress": "-L", "social": "+M"}
         },
         {
             "label": "Join the protest",
@@ -31,7 +28,7 @@ EVENT = {
             "success": "You grab a placard and march with them. The local paper runs a heart-warming photo. You are elected honorary raccoon.",
             "failure": "The police arrive and, after a quick look, decide you are the ringleader. The raccoons all deny knowing you.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": 10, "happiness": 8}
+            "effects": {"social": "+L", "happiness": "+M"}
         },
         {
             "label": "Out-raccoon them",
@@ -39,7 +36,7 @@ EVENT = {
             "success": "You eat a cold chip out of the bin while maintaining eye contact. The raccoons, horrified and impressed, leave at once.",
             "failure": "You get stuck in the bin. The raccoons put the lid on and roll you down the street to the sound of the marching band.",
             "checks": {"health": 1},
-            "effects": {"happiness": 6, "health": 5, "stress": -6}
+            "effects": {"happiness": "+M", "health": "+S", "stress": "-M"}
         },
         {
             "label": "Start a raccoon business",
@@ -48,7 +45,7 @@ EVENT = {
             "failure": "The band goes on strike before their first gig, demanding better snacks. You end up paying for a buffet nobody else eats.",
             "conditions": {"money": {"min": 30}},
             "checks": {"money": 1, "social": 1},
-            "effects": {"money": 14, "happiness": 5}
+            "effects": {"money": "+M", "happiness": "+S"}
         }
     ]
 }

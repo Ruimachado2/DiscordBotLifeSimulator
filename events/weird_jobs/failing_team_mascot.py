@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "job_failing_mascot",
-    "min_age": 16,
-    "max_age": 100,
     "title": "The Mascot of Defeat",
     "description": (
         "The Grimsby-on-Mud Damp Turnips have lost 47 matches in a row. "
@@ -29,7 +27,7 @@ EVENT = {
                 "penalised. Somehow it's 49 losses now."
             ),
             "checks": {"health": 1, "happiness": 1},
-            "effects": {"happiness": 10, "social": 8}
+            "effects": {"happiness": "+L", "social": "+M"}
         },
         {
             "label": "Start a fight with their mascot",
@@ -45,7 +43,7 @@ EVENT = {
                 "while the crowd chants 'BIN TURNIP'. It catches on."
             ),
             "checks": {"health": 1},
-            "effects": {"social": 10, "happiness": 6, "stress": -4}
+            "effects": {"social": "+L", "happiness": "+M", "stress": "-S"}
         },
         {
             "label": "Secretly coach the team",
@@ -61,7 +59,7 @@ EVENT = {
                 "knitting circle."
             ),
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 6, "social": 5, "money": 4}
+            "effects": {"intelligence": "+M", "social": "+S", "money": "+XS"}
         },
         {
             "label": "Hide inside the costume",
@@ -77,7 +75,7 @@ EVENT = {
                 "are on a timer that just went off."
             ),
             "checks": {"stress": -1},
-            "effects": {"stress": -8, "money": 5}
+            "effects": {"stress": "-M", "money": "+XS"}
         }
     ]
 }

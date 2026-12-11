@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "pet_goose_vendetta",
-    "min_age": 16,
-    "max_age": 100,
     "title": "The Goose Remembers",
     "description": (
         "Last week you accidentally stepped on a bread roll at the park. "
@@ -19,7 +17,7 @@ EVENT = {
             "success": "The goose accepts the loaf, drops your keys and gives a single respectful honk. The feud is over. You are now on its Christmas card list.",
             "failure": "The goose takes the loaf AND the keys and waddles into the pond. You watch your car keys sink while it eats your bread in front of you.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": 8, "stress": -6}
+            "effects": {"happiness": "+M", "stress": "-M"}
         },
         {
             "label": "Challenge it to a duel",
@@ -27,8 +25,9 @@ EVENT = {
             "success": "You stand your ground and flap your arms majestically. The goose, deeply impressed, bows out. Passers-by applaud.",
             "failure": "The goose's second turns out to be fourteen more geese. You are chased across three postcodes and onto the local news.",
             "checks": {"health": 1},
-            "effects": {"social": 8, "happiness": 6, "stress": 4},
-            "failure_effects": {"health": -15, "happiness": -4},
+            "difficulty": "hard",
+            "effects": {"social": "+M", "happiness": "+M", "stress": "+S"},
+            "failure_effects": {"health": "-XL", "happiness": "-S"},
             "deadly": "Lost a duel at dawn to a goose"
         },
         {
@@ -37,7 +36,7 @@ EVENT = {
             "success": "Your lawyer, a very serious swan named Reginald, negotiates a settlement: you get your keys, the goose gets weekend visitation rights to your garden.",
             "failure": "Reginald switches sides mid-hearing. You now owe the goose damages, paid in crumpets, monthly, for life.",
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"stress": -8, "intelligence": 4, "money": -10}
+            "effects": {"stress": "-M", "intelligence": "+S", "money": "-S"}
         },
         {
             "label": "Move to another town",
@@ -45,7 +44,7 @@ EVENT = {
             "success": "You start a quiet life two towns over. The air is peaceful. Not a feather in sight.",
             "failure": "You open the door of your new flat. The goose is already inside, sitting on your sofa, eating your welcome basket.",
             "checks": {"stress": -1},
-            "effects": {"stress": -10, "happiness": 4}
+            "effects": {"stress": "-L", "happiness": "+S"}
         }
     ]
 }

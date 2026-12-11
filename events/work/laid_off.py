@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "work_laid_off",
-    "min_age": 19,
-    "max_age": 66,
+    "stages": ["young_adult", "adult"],
     "conditions": {"income": {"min": 1}},
     "weight": 0.4,
     "title": "Replaced by a Goat",
@@ -20,8 +19,8 @@ EVENT = {
             "success": "You narrowly beat the goat. Bartleby is reassigned to the canteen, where he thrives.",
             "failure": "The goat wins. It also eats your contract.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"happiness": 8, "stress": 6},
-            "failure_effects": {"happiness": -6},
+            "effects": {"happiness": "+M", "stress": "+M"},
+            "failure_effects": {"happiness": "-M"},
             "failure_sets": {"income": 0}
         },
         {
@@ -30,7 +29,7 @@ EVENT = {
             "success": "The redundancy package is surprisingly generous. You buy a hammock.",
             "failure": "The \"package\" is a voucher for the canteen. Bartleby works there now.",
             "checks": {"social": 1},
-            "effects": {"money": 40, "stress": -4},
+            "effects": {"money": "+XL", "stress": "-S"},
             "sets": {"income": 0},
             "failure_sets": {"income": 0}
         },
@@ -40,8 +39,8 @@ EVENT = {
             "success": "You become the goat's personal assistant. Bartleby insists you get a raise.",
             "failure": "The goat doesn't need friends. It headbutts you out of the building.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": 6, "happiness": 6},
-            "failure_effects": {"health": -5},
+            "effects": {"social": "+M", "happiness": "+M"},
+            "failure_effects": {"health": "-S"},
             "sets": {"income": "+2"},
             "failure_sets": {"income": 0}
         },
@@ -51,8 +50,9 @@ EVENT = {
             "success": "Your goat agency is a hit. Every company in town wants one. You're the boss now.",
             "failure": "Your goats unionise on day one and demand better hay.",
             "checks": {"intelligence": 1, "money": 1},
-            "effects": {"money": 15, "stress": 8},
-            "failure_effects": {"money": -30},
+            "difficulty": "hard",
+            "effects": {"money": "+M", "stress": "+M"},
+            "failure_effects": {"money": "-L"},
             "sets": {"income": 15},
             "failure_sets": {"income": 0}
         }

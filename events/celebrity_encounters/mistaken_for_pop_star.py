@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "celeb_mistaken_pop_star",
-    "min_age": 16,
-    "max_age": 100,
     "title": "You Are Not Kaz Moonbeam",
     "description": (
         "You walk out of the supermarket wearing sunglasses and a "
@@ -19,7 +17,7 @@ EVENT = {
             "success": "You belt out a song you're inventing on the spot called 'Baked Beans of Love'. The crowd goes wild. It tops the charts by Tuesday.",
             "failure": "You forget there's a trapdoor in the stage. You vanish mid-chorus and reappear forty minutes later in the catering tent, holding a sausage roll.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": 12, "social": 10, "money": 6, "stress": 6}
+            "effects": {"happiness": "+L", "social": "+L", "money": "+XS", "stress": "+M"}
         },
         {
             "label": "Mime and let backup do it",
@@ -27,7 +25,8 @@ EVENT = {
             "success": "You flail rhythmically for two hours. Critics call it 'a bold new direction'. You're paid in a cheque with too many zeroes.",
             "failure": "The backing track skips to a recording of someone reading bus timetables. You keep miming anyway. 'The 47 to Little Puddington' becomes the summer's anthem.",
             "checks": {"stress": -1},
-            "effects": {"money": 10, "stress": -4}
+            "difficulty": "easy",
+            "effects": {"money": "+S", "stress": "-S"}
         },
         {
             "label": "Tell the truth",
@@ -35,7 +34,7 @@ EVENT = {
             "success": "The manager panics, then laughs, then gives you VIP tickets and a lift home. The real Kaz signs your milk.",
             "failure": "Nobody believes you. The crowd thinks it's a bit. You are carried to the stage on their shoulders, still holding your milk.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"happiness": 8, "social": 5}
+            "effects": {"happiness": "+M", "social": "+S"}
         },
         {
             "label": "Swap places with the real Kaz",
@@ -44,7 +43,7 @@ EVENT = {
             "failure": "Kaz loves your normal life so much she won't swap back. She now lives in your flat and your mum likes her more than you.",
             "conditions": {"social": {"min": 55}},
             "checks": {"social": 1},
-            "effects": {"money": 12, "happiness": 10, "social": 8, "stress": 5}
+            "effects": {"money": "+S", "happiness": "+L", "social": "+M", "stress": "+S"}
         }
     ]
 }

@@ -101,20 +101,25 @@ class RunLog:
 
         self.write(f"## Day {before['day']} · Age {before['age']} · "
                    f"{event['title']}")
-        self.write(f"`{event['id']}` · {event['category']} · "
+        source = " · follow-up" if event.get("followup_only") else ""
+        self.write(f"`{event['id']}` · {event['category']}{source} · "
                    f"{living_text(before)}\n")
 
         # The options, as they appeared in the poll.
         options = engine.available_options(event, before)
 
         for index, option in enumerate(options):
-            modifier = engine.total_modifier(
-                engine.roll_modifiers(option, before)
-            )
+            modifier = engine.option_modifier(option, before)
             tags = [f"roll {signed(modifier)}"]
+            difficulty = option.get("difficulty", "normal")
 
-            if engine.money_cost(option):
-                tags.append(f"costs {engine.money_cost(option)}")
+            if difficulty != "normal":
+                tags.append(difficulty)
+
+            cost = engine.money_cost(option, before)
+
+            if cost:
+                tags.append(f"costs {cost}")
             if option.get("deadly"):
                 tags.append("☠️ deadly")
 
@@ -157,6 +162,10 @@ class RunLog:
                 effects += " · sets " + ", ".join(
                     f"{k} = {v}" for k, v in result["sets"].items()
                 )
+            if report["flag_changes"]:
+                effects += " · flags " + ", ".join(report["flag_changes"])
+            for event_id, day in report["scheduled"]:
+                effects += f" · follow-up `{event_id}` on day {day}"
             self.write(f"**Effects:** {effects}  ")
         else:
             self.outcomes["Nobody voted"] += 1
@@ -176,7 +185,10 @@ class RunLog:
             self.write(f"**Life change:** {living_text(after)}")
 
         if report["birthday"]:
-            self.write(f"\n🎂 *Birthday! Now {after['age']}.*")
+            stage = ""
+            if engine.stage_of(after["age"]) != engine.stage_of(before["age"]):
+                stage = f" A new stage of life: {engine.stage_name(after['age'])}."
+            self.write(f"\n🎂 *Birthday! Now {after['age']}.{stage}*")
 
         if report["died"]:
             self.write(f"\n# 🪦 {report['cause']}")

@@ -3,8 +3,7 @@
 
 EVENT = {
     "id": "net_post_cult",
-    "min_age": 16,
-    "max_age": 100,
+    "sets": {"flags": ["cult_following"]},
     "weight": 0.5,
     "once": True,
     "title": "The Prophecy of the Soggy Sandwich",
@@ -23,7 +22,7 @@ EVENT = {
             "success": "You announce 'the crust is the beginning and the end'. They weep with joy and send you a lifetime supply of artisan sourdough.",
             "failure": "You trip over the bread shrine during your first sermon. A splinter faction declares the shrine itself the true prophet.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": 12, "happiness": 8, "money": 5, "stress": 5}
+            "effects": {"social": "+L", "happiness": "+M", "money": "+XS", "stress": "+S"}
         },
         {
             "label": "Explain it meant nothing",
@@ -31,7 +30,7 @@ EVENT = {
             "success": "They accept it gracefully and disband. One of them leaves you a nice thank-you sandwich.",
             "failure": "'Meant nothing' is decoded as an anagram. The cult doubles in size and now has a choir.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": -10, "happiness": 4}
+            "effects": {"stress": "-L", "happiness": "+S"}
         },
         {
             "label": "Reveal what the sandwich did",
@@ -39,7 +38,7 @@ EVENT = {
             "success": "You spin an epic tale of a tuna sandwich that betrayed a king. It becomes a bestselling book. Chapter 12 is just mayonnaise.",
             "failure": "You blurt out 'it was rude to a pigeon'. A pigeon rights group and the Sandwichites go to war on your lawn.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"money": 12, "intelligence": 4, "happiness": 6}
+            "effects": {"money": "+S", "intelligence": "+S", "happiness": "+M"}
         },
         {
             "label": "Eat the shrine",
@@ -47,7 +46,7 @@ EVENT = {
             "success": "The Sandwichites see this as the ultimate holy act. You are fed, worshipped, and full.",
             "failure": "Some of those rolls were three weeks old. You spend the weekend regretting your theology.",
             "checks": {"health": 1},
-            "effects": {"health": 6, "happiness": 7, "stress": -4}
+            "effects": {"health": "+M", "happiness": "+M", "stress": "-S"}
         }
     ]
 }

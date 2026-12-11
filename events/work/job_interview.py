@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "job_interview",
-    "min_age": 19,
-    "max_age": 60,
+    "stages": ["young_adult", "adult"],
     "conditions": {"income": {"max": 9}},
     "title": "The Big Interview",
     "description": (
@@ -19,8 +18,8 @@ EVENT = {
             "success": "You answer every question perfectly and get the job!",
             "failure": "They ask nothing you prepared for and you stumble through it.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": 3, "stress": 4},
-            "failure_effects": {"happiness": -5},
+            "effects": {"intelligence": "+XS", "stress": "+S"},
+            "failure_effects": {"happiness": "-S"},
             "sets": {"income": 10}
         },
         {
@@ -29,8 +28,8 @@ EVENT = {
             "success": "You have the panel laughing within minutes. The job is yours.",
             "failure": "Your jokes fall flat and they look at you like you're lost.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": 4, "stress": 2},
-            "failure_effects": {"happiness": -5, "social": -3},
+            "effects": {"happiness": "+S", "stress": "+XS"},
+            "failure_effects": {"happiness": "-S", "social": "-XS"},
             "sets": {"income": 9}
         },
         {
@@ -39,8 +38,8 @@ EVENT = {
             "success": "Nobody checks. You get the job, and a bigger title than you expected.",
             "failure": "They ask you to demonstrate a skill you made up. Silence.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"happiness": 3, "stress": 6},
-            "failure_effects": {"social": -6},
+            "effects": {"happiness": "+XS", "stress": "+M"},
+            "failure_effects": {"social": "-M"},
             "sets": {"income": 12}
         },
         {
@@ -50,8 +49,8 @@ EVENT = {
             "failure": "They think you're arrogant and offer the job to someone else.",
             "conditions": {"intelligence": {"min": 55}},
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"happiness": 5, "stress": 5},
-            "failure_effects": {"happiness": -6},
+            "effects": {"happiness": "+S", "stress": "+S"},
+            "failure_effects": {"happiness": "-M"},
             "sets": {"income": 14}
         }
     ]

@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "travel_accidental_parade",
-    "min_age": 16,
-    "max_age": 100,
     "title": "The Accidental Parade",
     "description": (
         "Lost in a foreign city, you turn a corner and walk straight "
@@ -19,7 +17,7 @@ EVENT = {
             "success": "The crowd adores you. By the end of the route you have been crowned Marrow Monarch and given the key to the city. It's a big wooden marrow.",
             "failure": "You wave so enthusiastically that you knock the head off the papier-mâché marrow. A silence falls. Old women weep.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": 12, "happiness": 8}
+            "effects": {"social": "+L", "happiness": "+M"}
         },
         {
             "label": "Do a dance routine",
@@ -27,7 +25,7 @@ EVENT = {
             "success": "Your interpretive 'dance of the hungry gardener' goes viral. The festival makes it the official dance. Children learn it in schools.",
             "failure": "You pull a muscle in the first ten seconds and finish the parade being carried on the float, propped up next to the marrow like a second, sadder vegetable.",
             "checks": {"health": 1},
-            "effects": {"happiness": 10, "health": 5, "social": 5, "stress": 3}
+            "effects": {"happiness": "+L", "health": "+S", "social": "+S", "stress": "+XS"}
         },
         {
             "label": "Quietly slip away",
@@ -35,7 +33,7 @@ EVENT = {
             "success": "You slip away unnoticed and find your hotel. Also a really nice ice cream shop.",
             "failure": "The crowd thinks you are part of the act and follows you. The parade now goes through a launderette, a car park and your hotel lobby.",
             "checks": {"stress": -1, "intelligence": 1},
-            "effects": {"stress": -8, "happiness": 4}
+            "effects": {"stress": "-M", "happiness": "+S"}
         },
         {
             "label": "Sell the sash online",
@@ -43,7 +41,7 @@ EVENT = {
             "success": "The sash turns out to be a 300-year-old ceremonial relic. A collector pays a fortune for it, then gives it back to the festival with a nice note.",
             "failure": "The sash is from a pound shop. The festival committee finds your listing and bans you from all future vegetable-based celebrations.",
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"money": 12, "happiness": 4}
+            "effects": {"money": "+S", "happiness": "+S"}
         }
     ]
 }

@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "rebel_phase",
-    "min_age": 16,
-    "max_age": 18,
+    "stages": ["teen"],
     "title": "The Rebel Phase",
     "description": (
         "Your parents just set a 10 p.m. curfew. Everyone else gets to "
@@ -18,7 +17,7 @@ EVENT = {
             "success": "Best concert of your life, and you're back in bed before anyone notices.",
             "failure": "Your mum is waiting in the kitchen when you climb back in. Grounded.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"social": 8, "happiness": 6, "stress": 5}
+            "effects": {"social": "+M", "happiness": "+M", "stress": "+S"}
         },
         {
             "label": "Argue for more freedom",
@@ -26,7 +25,7 @@ EVENT = {
             "success": "Your parents are impressed and agree to a later curfew.",
             "failure": "The argument turns into a shouting match. Curfew is now 9 p.m.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"happiness": 6, "stress": -4}
+            "effects": {"happiness": "+M", "stress": "-S"}
         },
         {
             "label": "Dye your hair blue",
@@ -34,7 +33,7 @@ EVENT = {
             "success": "It looks amazing. Everyone at school wants to know who did it.",
             "failure": "It turns out green. Very, very green.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": 8, "social": 3}
+            "effects": {"happiness": "+M", "social": "+XS"}
         },
         {
             "label": "Follow the rules",
@@ -42,7 +41,8 @@ EVENT = {
             "success": "Your parents notice and start trusting you more.",
             "failure": "You spend the night scrolling through everyone's concert videos.",
             "checks": {"stress": -1},
-            "effects": {"stress": -3, "intelligence": 2}
+            "difficulty": "easy",
+            "effects": {"stress": "-XS", "intelligence": "+XS"}
         }
     ]
 }

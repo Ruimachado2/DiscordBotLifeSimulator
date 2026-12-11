@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "depression",
-    "min_age": 16,
-    "max_age": 100,
     "conditions": {"happiness": {"max": 20}},
     "weight": 4,
     "title": "The Grey Days",
@@ -21,7 +19,7 @@ EVENT = {
             "failure": "The first sessions are hard and you're not sure it's working yet.",
             "conditions": {"money": {"min": 15}},
             "checks": {"money": 1},
-            "effects": {"happiness": 15, "stress": -10, "money": -8}
+            "effects": {"happiness": "+XL", "stress": "-L", "money": "-S"}
         },
         {
             "label": "Open up to a friend",
@@ -30,7 +28,7 @@ EVENT = {
             "failure": "The conversation is awkward and you feel misunderstood.",
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
-            "effects": {"happiness": 12, "social": 5, "stress": -5}
+            "effects": {"happiness": "+L", "social": "+S", "stress": "-S"}
         },
         {
             "label": "Start a daily routine",
@@ -38,7 +36,7 @@ EVENT = {
             "success": "Small wins add up. You start to feel like yourself again.",
             "failure": "You manage a few days, then the routine falls apart.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"happiness": 8, "health": 6, "stress": -5}
+            "effects": {"happiness": "+M", "health": "+M", "stress": "-S"}
         },
         {
             "label": "Push through alone",
@@ -46,7 +44,8 @@ EVENT = {
             "success": "It takes time, but the worst of it eventually passes.",
             "failure": "Bottling it up only makes everything feel worse.",
             "checks": {"stress": -1, "health": 1},
-            "effects": {"happiness": 5, "social": -5, "stress": 5}
+            "difficulty": "hard",
+            "effects": {"happiness": "+S", "social": "-S", "stress": "+S"}
         }
     ]
 }

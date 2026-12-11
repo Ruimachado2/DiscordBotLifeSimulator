@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "admin_parking_ticket_incident",
-    "min_age": 17,
-    "max_age": 100,
     "title": "The Parking Ticket Incident",
     "description": (
         "You got a parking ticket for leaving your car 30 seconds too long "
@@ -28,7 +26,7 @@ EVENT = {
                 "owe £30, plus one small country."
             ),
             "checks": {"stress": -1},
-            "effects": {"stress": -10, "happiness": 5, "money": -20}
+            "effects": {"stress": "-L", "happiness": "+S", "money": "-L"}
         },
         {
             "label": "Take it to the United Councils",
@@ -44,7 +42,7 @@ EVENT = {
                 "diplomats. Your car is now officially a 'disputed territory'."
             ),
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"social": 12, "intelligence": 6, "happiness": 6}
+            "effects": {"social": "+L", "intelligence": "+M", "happiness": "+M"}
         },
         {
             "label": "Declare your car independent",
@@ -60,7 +58,7 @@ EVENT = {
                 "and your national anthem (a car horn)."
             ),
             "checks": {"happiness": 1, "social": 1},
-            "effects": {"happiness": 12, "social": 6, "money": 4}
+            "effects": {"happiness": "+L", "social": "+M", "money": "+XS"}
         },
         {
             "label": "Hide in the bakery",
@@ -76,7 +74,7 @@ EVENT = {
                 "world leaders argue about your hatchback."
             ),
             "checks": {"stress": -1, "health": 1},
-            "effects": {"stress": -8, "health": 5, "happiness": 4}
+            "effects": {"stress": "-M", "health": "+S", "happiness": "+S"}
         }
     ]
 }

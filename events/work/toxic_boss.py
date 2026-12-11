@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "toxic_boss",
-    "min_age": 19,
-    "max_age": 70,
+    "stages": ["young_adult", "adult"],
     "conditions": {"income": {"min": 1}},
     "title": "The Boss From Hell",
     "description": (
@@ -19,7 +18,7 @@ EVENT = {
             "success": "Your boss backs down and your colleagues quietly cheer.",
             "failure": "Your boss takes it personally and gives you the worst projects for months.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": 8, "stress": -6, "social": 3}
+            "effects": {"happiness": "+M", "stress": "-M", "social": "+XS"}
         },
         {
             "label": "Keep your head down",
@@ -27,7 +26,8 @@ EVENT = {
             "success": "You get a bonus for being reliable. The boss leaves you alone.",
             "failure": "The resentment builds up and you dread every Monday.",
             "checks": {"stress": -1},
-            "effects": {"money": 6, "stress": -3}
+            "difficulty": "easy",
+            "effects": {"money": "+XS", "stress": "-XS"}
         },
         {
             "label": "Report it to HR",
@@ -35,7 +35,7 @@ EVENT = {
             "success": "HR investigates and your boss is moved to another department.",
             "failure": "HR sides with management. Now everyone knows you complained.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": -8, "happiness": 4}
+            "effects": {"stress": "-M", "happiness": "+S"}
         },
         {
             "label": "Quit on the spot",
@@ -44,7 +44,8 @@ EVENT = {
             "failure": "The job market is tough. Your savings drain faster than expected.",
             "conditions": {"money": {"min": 40}},
             "checks": {"money": 1, "social": 1},
-            "effects": {"stress": -15, "happiness": 8, "money": -12},
+            "difficulty": "hard",
+            "effects": {"stress": "-XL", "happiness": "+M", "money": "-S"},
             "sets": {"income": 0},
             "failure_sets": {"income": 0}
         }

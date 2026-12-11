@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "work_promotion",
-    "min_age": 19,
-    "max_age": 66,
+    "stages": ["young_adult", "adult"],
     "conditions": {"income": {"min": 1}},
     "title": "The Big Promotion",
     "description": (
@@ -19,8 +18,8 @@ EVENT = {
             "success": "Your presentation is so good the board gives you a standing ovation and a raise.",
             "failure": "The laser pointer is actually a cat toy. The office cat attacks the projector.",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": 6, "stress": 6},
-            "failure_effects": {"happiness": -6},
+            "effects": {"happiness": "+M", "stress": "+M"},
+            "failure_effects": {"happiness": "-M"},
             "sets": {"income": "+5"}
         },
         {
@@ -29,8 +28,8 @@ EVENT = {
             "success": "Everyone loves you. Derek is promoted sideways into a broom cupboard.",
             "failure": "Derek is even better at golf than you. And schmoozing. And cake.",
             "checks": {"social": 1},
-            "effects": {"social": 6, "stress": 4},
-            "failure_effects": {"social": -5, "happiness": -4},
+            "effects": {"social": "+M", "stress": "+S"},
+            "failure_effects": {"social": "-S", "happiness": "-S"},
             "sets": {"income": "+4"}
         },
         {
@@ -39,7 +38,7 @@ EVENT = {
             "success": "Derek is so grateful he gives you the briefcase cake. Life is calm and delicious.",
             "failure": "Derek becomes your boss. His first act is banning cake.",
             "checks": {"stress": -1},
-            "effects": {"stress": -8, "happiness": 4}
+            "effects": {"stress": "-M", "happiness": "+S"}
         },
         {
             "label": "Threaten to quit",
@@ -47,8 +46,8 @@ EVENT = {
             "success": "They panic and double your raise. You're now the most expensive person on your floor.",
             "failure": "They call your bluff. Your desk is cleared before you finish your coffee.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"happiness": 8, "stress": 6},
-            "failure_effects": {"happiness": -8},
+            "effects": {"happiness": "+M", "stress": "+M"},
+            "failure_effects": {"happiness": "-M"},
             "sets": {"income": "+8"},
             "failure_sets": {"income": 0}
         }

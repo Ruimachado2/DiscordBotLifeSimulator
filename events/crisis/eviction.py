@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "eviction",
-    "min_age": 16,
-    "max_age": 100,
     "conditions": {"money": {"max": 10}, "living": ["shared", "own_place"]},
     "weight": 5,
     "title": "Eviction Notice",
@@ -20,7 +18,7 @@ EVENT = {
             "failure": "They help a little, but it isn't enough and things get tense.",
             "conditions": {"social": {"min": 25}},
             "checks": {"social": 1},
-            "effects": {"money": 15, "happiness": -3, "stress": -8}
+            "effects": {"money": "+M", "happiness": "-XS", "stress": "-M"}
         },
         {
             "label": "Move in with a friend",
@@ -29,7 +27,7 @@ EVENT = {
             "failure": "Living together strains the friendship.",
             "conditions": {"social": {"min": 40}},
             "checks": {"social": 1, "stress": -1},
-            "effects": {"money": 8, "social": 3, "happiness": -2, "stress": -5},
+            "effects": {"money": "+S", "social": "+XS", "happiness": "-XS", "stress": "-S"},
             "sets": {"living": "shared"},
             "failure_sets": {"living": "shared"}
         },
@@ -39,7 +37,7 @@ EVENT = {
             "success": "You land extra shifts and scrape together the rent just in time.",
             "failure": "You work yourself to exhaustion and still come up short.",
             "checks": {"health": 1, "intelligence": 1},
-            "effects": {"money": 15, "health": -5, "stress": 10},
+            "effects": {"money": "+M", "health": "-S", "stress": "+L"},
             "sets": {"income": 5},
             "failure_sets": {"income": 5}
         },
@@ -49,7 +47,7 @@ EVENT = {
             "success": "You raise enough to stay. It hurts, but it's just stuff.",
             "failure": "You get far less than you hoped and lose things you loved.",
             "checks": {"intelligence": 1},
-            "effects": {"money": 10, "happiness": -8}
+            "effects": {"money": "+S", "happiness": "-M"}
         },
         {
             "label": "Ignore it and hope for the best",
@@ -57,7 +55,7 @@ EVENT = {
             "success": "The landlord, distracted by other problems, gives you more time.",
             "failure": "You come home to find the locks changed and your things on the street.",
             "checks": {"social": 1},
-            "effects": {"money": 3, "stress": -3, "happiness": 2}
+            "effects": {"money": "+XS", "stress": "-XS", "happiness": "+XS"}
         }
     ]
 }

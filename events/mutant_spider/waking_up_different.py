@@ -3,9 +3,8 @@
 
 EVENT = {
     "id": "spider_powers",
-    "min_age": 16,
-    "max_age": 100,
-    "requires": ["spider_bite"],
+    "sets": {"flags": ["spider_powers"]},
+    "conditions": {"flags": ["spider_bitten"]},
     "weight": 2,
     "once": True,
     "title": "Waking Up Different",
@@ -22,7 +21,7 @@ EVENT = {
             "success": "You leap between buildings like it's nothing. This is the best day ever!",
             "failure": "You misjudge a jump and land in a skip full of rubbish.",
             "checks": {"health": 1, "happiness": 1},
-            "effects": {"health": 8, "happiness": 12, "stress": 4}
+            "effects": {"health": "+M", "happiness": "+L", "stress": "+S"}
         },
         {
             "label": "Keep it a secret",
@@ -30,7 +29,8 @@ EVENT = {
             "success": "You keep your powers under control and nobody suspects a thing.",
             "failure": "You accidentally rip a door off its hinges in front of your neighbour.",
             "checks": {"stress": -1, "intelligence": 1},
-            "effects": {"stress": -4, "intelligence": 4}
+            "difficulty": "easy",
+            "effects": {"stress": "-S", "intelligence": "+S"}
         },
         {
             "label": "Tell your best friend",
@@ -39,7 +39,7 @@ EVENT = {
             "failure": "Your friend thinks you're having a breakdown and calls your parents.",
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
-            "effects": {"social": 8, "happiness": 6, "stress": -4}
+            "effects": {"social": "+M", "happiness": "+M", "stress": "-S"}
         },
         {
             "label": "Win money at arm wrestling",
@@ -47,7 +47,7 @@ EVENT = {
             "success": "You beat the champion without breaking a sweat and walk out with the prize.",
             "failure": "You win too easily. Someone accuses you of cheating and a fight breaks out.",
             "checks": {"health": 1, "social": 1},
-            "effects": {"money": 15, "social": 4, "stress": 3}
+            "effects": {"money": "+M", "social": "+S", "stress": "+XS"}
         }
     ]
 }

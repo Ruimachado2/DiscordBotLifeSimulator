@@ -8,6 +8,7 @@ from apscheduler.schedulers.asyncio import AsyncIOScheduler
 from datetime import datetime, timezone
 
 import database
+import engine
 import game
 from events import EVENTS
 
@@ -182,7 +183,8 @@ async def status(interaction: discord.Interaction):
     )
 
     embed.description = (
-        f"**Age:** {character['age']} years old\n"
+        f"**Age:** {character['age']} years old "
+        f"({engine.stage_name(character['age'])})\n"
         f"**Day:** {character['day']}"
     )
 

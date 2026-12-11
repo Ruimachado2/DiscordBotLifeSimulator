@@ -3,9 +3,7 @@
 
 EVENT = {
     "id": "net_sandwich_convention",
-    "min_age": 16,
-    "max_age": 100,
-    "requires": ["net_post_cult"],
+    "conditions": {"flags": ["cult_following"]},
     "weight": 2,
     "once": True,
     "title": "SandwichCon",
@@ -23,7 +21,7 @@ EVENT = {
             "success": "Your speech, 'Lettuce Begin', gets a ten-minute standing ovation. Someone tattoos your quote on their arm, spelled correctly.",
             "failure": "You accidentally reveal you prefer wraps. Gasps. A man faints. The baguette statue is quietly turned to face the wall.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"social": 12, "happiness": 10, "stress": 5}
+            "effects": {"social": "+L", "happiness": "+L", "stress": "+S"}
         },
         {
             "label": "Run the merch stand",
@@ -31,7 +29,7 @@ EVENT = {
             "success": "You sell 4,000 'The Sandwich Knows' tote bags and sign crusts for a queue that loops the building twice.",
             "failure": "You price everything in pence by mistake. You sell out in eight minutes and make £11.",
             "checks": {"intelligence": 1, "money": 1},
-            "effects": {"money": 15, "social": 4}
+            "effects": {"money": "+M", "social": "+S"}
         },
         {
             "label": "Hide inside the statue",
@@ -39,7 +37,7 @@ EVENT = {
             "success": "You watch the whole convention through the baguette's eyes, eat the walls when peckish, and have a lovely day.",
             "failure": "A seagull gets in through the nostril. You burst out mid-ceremony, covered in feathers. They call it The Second Coming.",
             "checks": {"health": 1},
-            "effects": {"stress": -8, "happiness": 6}
+            "effects": {"stress": "-M", "happiness": "+M"}
         },
         {
             "label": "Announce a new prophecy",
@@ -48,7 +46,7 @@ EVENT = {
             "failure": "A rival prophet in the crowd declares 'the soup is NOT coming'. The schism lasts nine hours and involves a food fight.",
             "conditions": {"social": {"min": 50}},
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"money": 12, "happiness": 8, "social": 6}
+            "effects": {"money": "+S", "happiness": "+M", "social": "+M"}
         }
     ]
 }

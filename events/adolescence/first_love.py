@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "first_love",
-    "min_age": 16,
-    "max_age": 19,
+    "stages": ["teen", "young_adult"],
     "title": "First Love",
     "description": (
         "You've been texting someone for weeks. Late-night messages, "
@@ -18,7 +17,7 @@ EVENT = {
             "success": "The date is perfect. You can't stop smiling for days.",
             "failure": "The date is awkward and the texting slowly fizzles out.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": 12, "social": 5, "stress": 3}
+            "effects": {"happiness": "+L", "social": "+S", "stress": "+XS"}
         },
         {
             "label": "Play it cool",
@@ -26,7 +25,7 @@ EVENT = {
             "success": "Your cool reply works. They seem even more interested.",
             "failure": "They take your reply as a lack of interest and ask someone else.",
             "checks": {"social": 1},
-            "effects": {"social": 6, "happiness": 6}
+            "effects": {"social": "+M", "happiness": "+M"}
         },
         {
             "label": "Ask your friends for advice",
@@ -35,7 +34,7 @@ EVENT = {
             "failure": "Your friends tease you so much that you get cold feet.",
             "conditions": {"social": {"min": 40}},
             "checks": {"social": 1},
-            "effects": {"social": 4, "happiness": 6, "stress": -3}
+            "effects": {"social": "+S", "happiness": "+M", "stress": "-XS"}
         },
         {
             "label": "Say no",
@@ -43,7 +42,7 @@ EVENT = {
             "success": "They understand, and you stay good friends.",
             "failure": "Things get weird between you and you lose a friend.",
             "checks": {"stress": -1},
-            "effects": {"stress": -5, "intelligence": 3}
+            "effects": {"stress": "-S", "intelligence": "+XS"}
         }
     ]
 }

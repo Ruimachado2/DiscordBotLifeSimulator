@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "job_mattress_tester",
-    "min_age": 18,
-    "max_age": 100,
+    "stages": ["young_adult", "adult", "senior"],
     "title": "Professional Mattress Tester",
     "description": (
         "Snoozeworth Beds Ltd. has hired you as their new Senior Mattress "
@@ -27,7 +26,7 @@ EVENT = {
                 "damage' to your performance review."
             ),
             "checks": {"health": 1, "stress": -1},
-            "effects": {"money": 8, "happiness": 8, "stress": -6}
+            "effects": {"money": "+S", "happiness": "+M", "stress": "-M"}
         },
         {
             "label": "Write brutally honest reviews",
@@ -43,7 +42,7 @@ EVENT = {
                 "collapse. Nigel weeps into his clipboard."
             ),
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 5, "money": 7}
+            "effects": {"intelligence": "+S", "money": "+XS"}
         },
         {
             "label": "Bounce on every bed",
@@ -58,7 +57,7 @@ EVENT = {
                 "and land in the bargain bin. You are now on sale for 40% off."
             ),
             "checks": {"health": 1, "happiness": 1},
-            "effects": {"happiness": 10, "health": 5, "social": 4}
+            "effects": {"happiness": "+L", "health": "+S", "social": "+S"}
         },
         {
             "label": "Unionise the display beds",
@@ -74,7 +73,7 @@ EVENT = {
             ),
             "conditions": {"social": {"min": 50}},
             "checks": {"social": 1},
-            "effects": {"social": 8, "stress": -5, "money": 4}
+            "effects": {"social": "+M", "stress": "-S", "money": "+XS"}
         }
     ]
 }

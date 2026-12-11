@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "answer_key",
-    "min_age": 16,
-    "max_age": 18,
+    "stages": ["teen"],
     "title": "The Answer Key",
     "description": (
         "A classmate pulls you aside in the corridor. They have a copy "
@@ -18,7 +17,7 @@ EVENT = {
             "success": "You earn your grade fair and square, and it feels great.",
             "failure": "You study hard but still get a worse grade than the cheaters.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": 8, "stress": 5}
+            "effects": {"intelligence": "+M", "stress": "+S"}
         },
         {
             "label": "Use the answer key",
@@ -26,7 +25,7 @@ EVENT = {
             "success": "You ace the final without opening a book.",
             "failure": "The teacher spots identical answers. You're called to the principal's office.",
             "checks": {"stress": -1},
-            "effects": {"happiness": 6, "stress": -8}
+            "effects": {"happiness": "+M", "stress": "-M"}
         },
         {
             "label": "Report it to a teacher",
@@ -34,7 +33,7 @@ EVENT = {
             "success": "The exam is rewritten and the teacher quietly thanks you.",
             "failure": "Word gets out that you snitched. People stop talking to you.",
             "checks": {"social": 1},
-            "effects": {"intelligence": 3, "happiness": 4, "social": 2}
+            "effects": {"intelligence": "+XS", "happiness": "+S", "social": "+XS"}
         },
         {
             "label": "Start a study group instead",
@@ -43,7 +42,7 @@ EVENT = {
             "failure": "The study group turns into a gossip session.",
             "conditions": {"social": {"min": 35}},
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"intelligence": 6, "social": 6}
+            "effects": {"intelligence": "+M", "social": "+M"}
         }
     ]
 }

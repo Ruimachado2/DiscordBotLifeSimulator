@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "job_fortune_cookie_writer",
-    "min_age": 16,
-    "max_age": 100,
     "title": "Your Future Is Now (Your Job)",
     "description": (
         "You've been hired by Lucky Crunch Cookie Co. to write fortune "
@@ -27,7 +25,7 @@ EVENT = {
                 "existential crisis over their spring rolls."
             ),
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 7, "happiness": 6, "money": 4}
+            "effects": {"intelligence": "+M", "happiness": "+M", "money": "+XS"}
         },
         {
             "label": "Make the fortunes oddly specific",
@@ -43,7 +41,7 @@ EVENT = {
                 "drivers' association sends you a strongly worded letter."
             ),
             "checks": {"happiness": 1},
-            "effects": {"happiness": 10, "money": 6, "social": 4}
+            "effects": {"happiness": "+L", "money": "+XS", "social": "+S"}
         },
         {
             "label": "Copy-paste 'Help, I'm trapped'",
@@ -59,7 +57,7 @@ EVENT = {
                 "beanbag. It's very awkward for everyone."
             ),
             "checks": {"stress": -1},
-            "effects": {"stress": -8, "money": 5}
+            "effects": {"stress": "-M", "money": "+XS"}
         },
         {
             "label": "Hide a treasure map in them",
@@ -75,7 +73,7 @@ EVENT = {
                 "neighbour's lost tortoise, so at least that's good."
             ),
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"social": 10, "happiness": 8}
+            "effects": {"social": "+L", "happiness": "+M"}
         }
     ]
 }

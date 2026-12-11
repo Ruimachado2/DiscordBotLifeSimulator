@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "money_lifetime_supply",
-    "min_age": 16,
-    "max_age": 100,
     "weight": 0.5,
     "title": "A Lifetime Supply of Spoons",
     "description": (
@@ -29,7 +27,7 @@ EVENT = {
                 "The lawn is now mostly spoon."
             ),
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"money": 12, "happiness": 5}
+            "effects": {"money": "+S", "happiness": "+S"}
         },
         {
             "label": "Build a spoon fortress",
@@ -45,7 +43,7 @@ EVENT = {
                 "has not spoken to you since. Except to say 'spoons'."
             ),
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"happiness": 10, "money": 6, "social": 4}
+            "effects": {"happiness": "+L", "money": "+XS", "social": "+S"}
         },
         {
             "label": "Become a spoon musician",
@@ -61,7 +59,7 @@ EVENT = {
                 "objectively, terrible."
             ),
             "checks": {"happiness": 1, "social": 1},
-            "effects": {"social": 10, "happiness": 8}
+            "effects": {"social": "+L", "happiness": "+M"}
         },
         {
             "label": "Demand they take them back",
@@ -76,7 +74,7 @@ EVENT = {
                 "arrive with 80,000 more."
             ),
             "checks": {"social": 1, "stress": -1},
-            "effects": {"money": 6, "stress": -8}
+            "effects": {"money": "+XS", "stress": "-M"}
         }
     ]
 }

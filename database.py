@@ -5,11 +5,6 @@ os.makedirs("data", exist_ok=True)
 
 DB_PATH = "data/life.db"
 
-# How fast the character ages: one year older every this many days
-# (one day = one poll). 7 means a year per week, so a full life to
-# about 75 takes roughly 14 months of daily polls.
-DAYS_PER_YEAR = 7
-
 # Set to True when DB_PATH is a "file:...?mode=memory" URI (used by the
 # offline tester to simulate many lives quickly).
 DB_IS_URI = False
@@ -45,7 +40,9 @@ def initialize():
                 income INTEGER DEFAULT 0,
                 living TEXT DEFAULT 'parents',
                 alive INTEGER DEFAULT 1,
-                cause_of_death TEXT
+                cause_of_death TEXT,
+                flags TEXT DEFAULT '',
+                year_day INTEGER DEFAULT 0
             )
         """)
 
@@ -69,7 +66,17 @@ def initialize():
             "living": "TEXT DEFAULT 'parents'",
             "alive": "INTEGER DEFAULT 1",
             "cause_of_death": "TEXT",
+            "flags": "TEXT DEFAULT ''",
+            "year_day": "INTEGER DEFAULT 0",
         })
+
+        # Follow-up events waiting to happen on (or after) a given day.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS scheduled (
+                event_id TEXT,
+                day INTEGER
+            )
+        """)
 
         db.execute("""
             CREATE TABLE IF NOT EXISTS votes (
@@ -103,10 +110,13 @@ def initialize():
 def get_character():
     with connect() as db:
         db.row_factory = sqlite3.Row
-        result = db.execute(
+        result = dict(db.execute(
             "SELECT * FROM character WHERE id = 1"
-        ).fetchone()
-        return dict(result)
+        ).fetchone())
+
+    # Flags are stored as "a,b,c" and handed out as a sorted list.
+    result["flags"] = sorted(f for f in (result["flags"] or "").split(",") if f)
+    return result
 
 
 def update_character(effects):
@@ -128,15 +138,56 @@ def update_character(effects):
                 )
 
 
-def advance_day():
+def advance_day(days_per_year):
+    """
+    Move to the next day. The character turns a year older once
+    days_per_year days have passed at their current age (year_day
+    counts them), so each life stage can age at its own speed.
+    """
+
     with connect() as db:
-        # One year older every DAYS_PER_YEAR days (uses the old day value).
         db.execute("""
             UPDATE character
             SET day = day + 1,
-                age = age + (CASE WHEN day % ? = 0 THEN 1 ELSE 0 END)
+                age = age + (CASE WHEN year_day + 1 >= ? THEN 1 ELSE 0 END),
+                year_day = (CASE WHEN year_day + 1 >= ? THEN 0
+                            ELSE year_day + 1 END)
             WHERE id = 1
-        """, (DAYS_PER_YEAR,))
+        """, (days_per_year, days_per_year))
+
+
+def schedule_event(event_id, day):
+    with connect() as db:
+        db.execute(
+            "INSERT INTO scheduled (event_id, day) VALUES (?, ?)",
+            (event_id, day)
+        )
+
+
+def get_scheduled():
+    """Every waiting follow-up as (event_id, day), soonest first."""
+
+    with connect() as db:
+        return db.execute(
+            "SELECT event_id, day FROM scheduled ORDER BY day, rowid"
+        ).fetchall()
+
+
+def unschedule(event_id, up_to_day):
+    """Remove an event's follow-ups that were due by up_to_day."""
+
+    with connect() as db:
+        db.execute(
+            "DELETE FROM scheduled WHERE event_id = ? AND day <= ?",
+            (event_id, up_to_day)
+        )
+
+
+def drop_expired(before_day):
+    """Forget follow-ups that were due before before_day."""
+
+    with connect() as db:
+        db.execute("DELETE FROM scheduled WHERE day < ?", (before_day,))
 
 
 def save_history(day, event_id, title, option, votes, dice, outcome):
@@ -218,6 +269,7 @@ def reset_game():
     with connect() as db:
         db.execute("DELETE FROM history")
         db.execute("DELETE FROM votes")
+        db.execute("DELETE FROM scheduled")
 
         db.execute("""
             UPDATE character
@@ -232,7 +284,9 @@ def reset_game():
                 income=0,
                 living='parents',
                 alive=1,
-                cause_of_death=NULL
+                cause_of_death=NULL,
+                flags='',
+                year_day=0
             WHERE id=1
         """)
 
@@ -247,13 +301,16 @@ def reset_game():
 
 
 def set_character(**values):
-    """Set character fields directly."""
+    """Set character fields directly (flags as a list of names)."""
 
     allowed = {
         "age", "day", "happiness", "health", "intelligence",
         "social", "money", "stress", "income", "living",
-        "alive", "cause_of_death"
+        "alive", "cause_of_death", "flags", "year_day"
     }
+
+    if "flags" in values:
+        values["flags"] = ",".join(sorted(set(values["flags"])))
 
     with connect() as db:
         for key, value in values.items():

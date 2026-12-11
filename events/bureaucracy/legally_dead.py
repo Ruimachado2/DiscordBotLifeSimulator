@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "admin_legally_dead",
-    "min_age": 16,
-    "max_age": 100,
     "title": "Officially Deceased",
     "description": (
         "A letter arrives from the Department of Records offering its "
@@ -28,7 +26,7 @@ EVENT = {
                 "also being investigated for forgery."
             ),
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": 5, "stress": -8, "money": -5}
+            "effects": {"intelligence": "+S", "stress": "-M", "money": "-XS"}
         },
         {
             "label": "Attend your own funeral",
@@ -44,7 +42,7 @@ EVENT = {
                 "alphabetically. It takes 40 minutes."
             ),
             "checks": {"social": 1},
-            "effects": {"social": 10, "happiness": 8}
+            "effects": {"social": "+L", "happiness": "+M"}
         },
         {
             "label": "Haunt the clerk",
@@ -60,7 +58,7 @@ EVENT = {
                 "stops outside your house every evening."
             ),
             "checks": {"happiness": 1, "health": 1},
-            "effects": {"happiness": 10, "stress": -5}
+            "effects": {"happiness": "+L", "stress": "-S"}
         },
         {
             "label": "Enjoy being dead",
@@ -75,7 +73,7 @@ EVENT = {
                 "afterlife has paperwork too."
             ),
             "checks": {"stress": -1},
-            "effects": {"stress": -10, "happiness": 6, "money": 4}
+            "effects": {"stress": "-L", "happiness": "+M", "money": "+XS"}
         }
     ]
 }

@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "ghost_bad_haunter",
-    "min_age": 16,
-    "max_age": 100,
     "title": "The Worst Ghost in Britain",
     "description": (
         "Your home is haunted. You know this because a translucent man "
@@ -20,7 +18,7 @@ EVENT = {
             "success": "After a week of training, Gerald rattles chains so well the neighbours move out. He thanks you with a spectral fruit basket that tastes faintly of 1874.",
             "failure": "Gerald's big moment arrives. He floats through the wall, trips on nothing, and moans \"wooo\" so politely that the Ghost Council demotes him to a mildly cold patch. He now lives in your sock drawer.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"happiness": 8, "social": 6, "stress": -4}
+            "effects": {"happiness": "+M", "social": "+M", "stress": "-S"}
         },
         {
             "label": "Pretend to be terrified",
@@ -28,7 +26,7 @@ EVENT = {
             "success": "You shriek, faint onto the sofa and award yourself an imaginary acting prize. Gerald is promoted to Senior Poltergeist and finally stops visiting at 3am.",
             "failure": "You overact so badly that Gerald realises you're faking. He sulks for a month, which mostly means sighing loudly inside the walls and dimming the lights during your favourite programmes.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": 6, "stress": -8}
+            "effects": {"happiness": "+M", "stress": "-M"}
         },
         {
             "label": "Charge tourists to see him",
@@ -36,7 +34,7 @@ EVENT = {
             "success": "\"Gerald's Gentle Haunting Experience\" becomes a hit with families. He signs autographs in fog on the bathroom mirror and you rake it in.",
             "failure": "The first coach party arrives and Gerald gets stage fright, hiding in the airing cupboard all evening. Forty tourists demand refunds and one leaves a review simply reading \"just a cupboard\".",
             "checks": {"social": 1, "money": 1},
-            "effects": {"money": 12, "social": 5}
+            "effects": {"money": "+S", "social": "+S"}
         },
         {
             "label": "Introduce him to a dating app",
@@ -44,7 +42,7 @@ EVENT = {
             "success": "Gerald matches with a sophisticated Victorian lady ghost from the library. They haunt the park together every Sunday and he's never been happier. Neither have your teaspoons.",
             "failure": "Gerald's profile photo is just a blur, and his first date turns out to be a smoke alarm. He's heartbroken, and now he moans at 3am for emotional reasons.",
             "checks": {"social": 1},
-            "effects": {"happiness": 10, "stress": -5}
+            "effects": {"happiness": "+L", "stress": "-S"}
         }
     ]
 }

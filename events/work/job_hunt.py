@@ -3,8 +3,7 @@
 
 EVENT = {
     "id": "work_job_hunt",
-    "min_age": 18,
-    "max_age": 66,
+    "stages": ["young_adult", "adult"],
     "conditions": {"income": {"max": 0}},
     "weight": 3,
     "title": "The Job Centre",
@@ -21,7 +20,7 @@ EVENT = {
             "success": "You're hired! Your desk has a plant, a stapler and a view of a slightly nicer wall.",
             "failure": "You're hired, but only as the person who refills the stapler. The pay is terrible.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 3, "stress": 6},
+            "effects": {"intelligence": "+XS", "stress": "+M"},
             "sets": {"income": 10},
             "failure_sets": {"income": 5}
         },
@@ -31,7 +30,7 @@ EVENT = {
             "success": "You're the fastest dishwasher Burger Baron has ever seen. Promotion to fryer is mentioned.",
             "failure": "You get the job, but the chips have it in for you.",
             "checks": {"health": 1},
-            "effects": {"social": 4, "stress": 4, "health": -2},
+            "effects": {"social": "+S", "stress": "+S", "health": "-XS"},
             "sets": {"income": 7},
             "failure_sets": {"income": 5}
         },
@@ -41,7 +40,7 @@ EVENT = {
             "success": "You have a gift for standing. Celebrities book you weeks in advance.",
             "failure": "You queue for six hours for a man who wanted a different shop.",
             "checks": {"stress": -1},
-            "effects": {"stress": -2, "happiness": 3},
+            "effects": {"stress": "-XS", "happiness": "+XS"},
             "sets": {"income": 6},
             "failure_sets": {"income": 3}
         },
@@ -51,8 +50,9 @@ EVENT = {
             "success": "The inventor is brilliant and pays in gold coins. Your eyebrows are mostly back.",
             "failure": "Your first task is testing the anti-gravity boots. You spend a week on the ceiling.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"intelligence": 6, "stress": 4},
-            "failure_effects": {"health": -10},
+            "difficulty": "hard",
+            "effects": {"intelligence": "+M", "stress": "+S"},
+            "failure_effects": {"health": "-L"},
             "sets": {"income": 13}
         }
     ]

@@ -3,8 +3,7 @@
 
 EVENT = {
     "id": "alien_abduction",
-    "min_age": 16,
-    "max_age": 100,
+    "sets": {"flags": ["abducted"]},
     "weight": 0.3,
     "once": True,
     "title": "Lights in the Sky",
@@ -22,7 +21,8 @@ EVENT = {
             "success": "You dive into the woods and the beam sweeps past. You don't sleep for days.",
             "failure": "The light catches you mid-stride. Everything goes white. You wake up in a field, three hours later.",
             "checks": {"health": 1},
-            "effects": {"health": 3, "stress": 6}
+            "difficulty": "easy",
+            "effects": {"health": "+XS", "stress": "+M"}
         },
         {
             "label": "Try to communicate",
@@ -30,7 +30,8 @@ EVENT = {
             "success": "The lights hum back. You wake up in your bed knowing things you shouldn't.",
             "failure": "Whatever they say, it isn't friendly. Your ears ring for a week.",
             "checks": {"intelligence": 1, "happiness": 1},
-            "effects": {"intelligence": 10, "happiness": 6, "stress": 5}
+            "difficulty": "hard",
+            "effects": {"intelligence": "+L", "happiness": "+M", "stress": "+S"}
         },
         {
             "label": "Film everything",
@@ -38,7 +39,7 @@ EVENT = {
             "success": "Your shaky video goes viral. You're on the evening news!",
             "failure": "The footage is just a blurry white blob. People think you faked it.",
             "checks": {"social": 1},
-            "effects": {"social": 8, "happiness": 5, "stress": 4}
+            "effects": {"social": "+M", "happiness": "+S", "stress": "+S"}
         },
         {
             "label": "Pretend it isn't happening",
@@ -46,7 +47,7 @@ EVENT = {
             "success": "When you open your eyes, the lights are gone. Was it a dream?",
             "failure": "You open your eyes on a metal table, surrounded by grey faces.",
             "checks": {"stress": -1},
-            "effects": {"stress": -5, "happiness": 2}
+            "effects": {"stress": "-S", "happiness": "+XS"}
         }
     ]
 }

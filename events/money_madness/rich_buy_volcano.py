@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "money_buy_volcano",
-    "min_age": 18,
-    "max_age": 100,
+    "stages": ["young_adult", "adult", "senior"],
     "conditions": {"money": {"min": 250}},
     "title": "Too Rich to Function",
     "description": (
@@ -28,8 +27,9 @@ EVENT = {
                 "deckchairs and, more importantly, your dignity."
             ),
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"happiness": 15, "social": 8, "money": -200},
-            "failure_effects": {"health": -15},
+            "difficulty": "hard",
+            "effects": {"happiness": "+XL", "social": "+M", "money": -200},
+            "failure_effects": {"health": "-XL"},
             "deadly": "Fell into their own volcano at the housewarming"
         },
         {
@@ -46,7 +46,7 @@ EVENT = {
                 "council sends you an invoice and a very confused hamster."
             ),
             "checks": {"happiness": 1},
-            "effects": {"happiness": 10, "health": 6, "money": -120}
+            "effects": {"happiness": "+L", "health": "+M", "money": -120}
         },
         {
             "label": "The face-shaped island",
@@ -61,7 +61,7 @@ EVENT = {
                 "everywhere learn your disappointed expression."
             ),
             "checks": {"money": 1, "social": 1},
-            "effects": {"happiness": 12, "social": 6, "money": -250}
+            "effects": {"happiness": "+L", "social": "+M", "money": -250}
         },
         {
             "label": "Give it all to a pigeon charity",
@@ -76,7 +76,7 @@ EVENT = {
                 "taking questions."
             ),
             "checks": {"social": 1, "stress": -1},
-            "effects": {"happiness": 8, "stress": -10, "social": 6, "money": -100}
+            "effects": {"happiness": "+M", "stress": "-L", "social": "+M", "money": -100}
         }
     ]
 }

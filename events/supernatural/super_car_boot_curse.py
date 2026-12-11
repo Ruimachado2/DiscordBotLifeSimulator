@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "super_car_boot_curse",
-    "min_age": 16,
-    "max_age": 100,
     "title": "The Cursed Car Boot Bargain",
     "description": (
         "At a car boot sale you buy a porcelain clown for 50p. The seller, "
@@ -19,7 +17,7 @@ EVENT = {
             "success": "A man buys it for £2, making you a 300% profit. You feel a little guilty, but mostly you feel like a business genius.",
             "failure": "You sell it, drive home, and find it already sitting in your passenger seat with its seatbelt on. It has also acquired a tiny receipt for your £2.",
             "checks": {"social": 1, "money": 1},
-            "effects": {"money": 6, "stress": -8}
+            "effects": {"money": "+XS", "stress": "-M"}
         },
         {
             "label": "Hire an exorcist",
@@ -27,7 +25,7 @@ EVENT = {
             "success": "The exorcist waves a feather duster, chants for an hour and the clown cracks clean in half. The hats stop appearing. You are free.",
             "failure": "The exorcist takes one look at the clown, screams, and leaves through your window without opening it. You still have to pay his call-out fee. And the window fee.",
             "checks": {"money": 1, "stress": -1},
-            "effects": {"stress": -10, "health": 5, "money": -15}
+            "effects": {"stress": "-L", "health": "+S", "money": "-M"}
         },
         {
             "label": "Befriend the clown",
@@ -35,7 +33,7 @@ EVENT = {
             "success": "You name it Mr Biscuits and start leaving it a cup of tea. In return it scares off burglars and occasionally finds your lost keys. Best 50p you ever spent.",
             "failure": "Mr Biscuits does not want friendship. Mr Biscuits wants the good armchair. You now sit on the floor in your own home while the clown watches the telly.",
             "checks": {"happiness": 1, "social": 1},
-            "effects": {"happiness": 10, "social": 4}
+            "effects": {"happiness": "+L", "social": "+S"}
         },
         {
             "label": "Read the small print",
@@ -43,7 +41,7 @@ EVENT = {
             "success": "The label reads \"Curse void if owner says please\". You say please. The clown politely evaporates, leaving behind a voucher for a free cream tea.",
             "failure": "The label is written in an ancient language. You try reading it aloud and accidentally summon three more clowns. They're all wearing your hats.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 6, "stress": -6, "happiness": 4}
+            "effects": {"intelligence": "+M", "stress": "-M", "happiness": "+S"}
         }
     ]
 }

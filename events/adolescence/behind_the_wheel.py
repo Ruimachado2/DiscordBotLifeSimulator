@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "behind_the_wheel",
-    "min_age": 17,
-    "max_age": 19,
+    "stages": ["teen", "young_adult"],
     "title": "Behind the Wheel",
     "description": (
         "You're finally old enough to learn to drive. Freedom is "
@@ -19,7 +18,8 @@ EVENT = {
             "failure": "You fail the test for rolling through a stop sign.",
             "conditions": {"money": {"min": 15}},
             "checks": {"intelligence": 1, "money": 1},
-            "effects": {"happiness": 8, "intelligence": 4, "money": -8}
+            "difficulty": "easy",
+            "effects": {"happiness": "+M", "intelligence": "+S", "money": "-S"}
         },
         {
             "label": "Let a parent teach you",
@@ -27,7 +27,7 @@ EVENT = {
             "success": "After a few shouting matches, you get the hang of it.",
             "failure": "You scrape the family car against a pillar. Nobody speaks at dinner.",
             "checks": {"stress": -1, "social": 1},
-            "effects": {"happiness": 5, "social": 3, "stress": 4}
+            "effects": {"happiness": "+S", "social": "+XS", "stress": "+S"}
         },
         {
             "label": "Teach yourself in a car park",
@@ -35,7 +35,7 @@ EVENT = {
             "success": "You become a surprisingly confident driver.",
             "failure": "You stall forty times and give up for the year.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"happiness": 5, "intelligence": 2, "stress": -2}
+            "effects": {"happiness": "+S", "intelligence": "+XS", "stress": "-XS"}
         },
         {
             "label": "Don't bother",
@@ -43,7 +43,8 @@ EVENT = {
             "success": "You save a small fortune on petrol and insurance.",
             "failure": "Every weekend you're stuck waiting for someone to give you a lift.",
             "checks": {"social": 1},
-            "effects": {"money": 5, "stress": -2}
+            "difficulty": "easy",
+            "effects": {"money": "+XS", "stress": "-XS"}
         }
     ]
 }

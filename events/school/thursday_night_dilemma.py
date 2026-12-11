@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "first_party",
-    "min_age": 16,
-    "max_age": 18,
+    "stages": ["teen"],
     "title": "The Thursday Night Dilemma",
     "description": (
         "It's Monday morning. Your friend Alex tells you there's "
@@ -18,11 +17,7 @@ EVENT = {
             "success": "You study hard and ace the mathematics exam!",
             "failure": "You study all week, but the exam is much harder than expected.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {
-                "intelligence": 8,
-                "happiness": -5,
-                "stress": 5
-            }
+            "effects": {"intelligence": "+M", "happiness": "-S", "stress": "+S"}
         },
         {
             "label": "Go to the party",
@@ -30,12 +25,8 @@ EVENT = {
             "success": "You have an amazing night and get closer to your crush!",
             "failure": "The party is disappointing. You barely speak to your crush and regret not studying.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {
-                "social": 8,
-                "happiness": 8,
-                "intelligence": -5,
-                "stress": 5
-            }
+            "difficulty": "hard",
+            "effects": {"social": "+M", "happiness": "+M", "intelligence": "-S", "stress": "+S"}
         },
         {
             "label": "Study and go to the party",
@@ -43,11 +34,7 @@ EVENT = {
             "success": "You manage to study and have an amazing time at the party!",
             "failure": "You don't study enough and arrive at the party exhausted.",
             "checks": {"intelligence": 1, "social": 1, "stress": -1},
-            "effects": {
-                "intelligence": 4,
-                "social": 4,
-                "happiness": 3
-            }
+            "effects": {"intelligence": "+S", "social": "+S", "happiness": "+XS"}
         },
         {
             "label": "Stay home playing games",
@@ -55,11 +42,7 @@ EVENT = {
             "success": "You have a relaxing evening and discover a new favorite game.",
             "failure": "You spend the entire week gaming and feel guilty about ignoring your responsibilities.",
             "checks": {"stress": -1},
-            "effects": {
-                "happiness": 5,
-                "intelligence": -4,
-                "stress": -5
-            }
+            "effects": {"happiness": "+S", "intelligence": "-S", "stress": "-S"}
         }
     ]
 }

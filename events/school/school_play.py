@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "school_play",
-    "min_age": 16,
-    "max_age": 18,
+    "stages": ["teen"],
     "title": "The School Play",
     "description": (
         "The drama teacher pins a poster to the noticeboard: auditions "
@@ -18,7 +17,7 @@ EVENT = {
             "success": "You land the lead and get a standing ovation on opening night!",
             "failure": "You freeze in the audition and forget your lines in front of everyone.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": 10, "happiness": 8, "stress": 6}
+            "effects": {"social": "+L", "happiness": "+M", "stress": "+M"}
         },
         {
             "label": "Join the stage crew",
@@ -26,7 +25,7 @@ EVENT = {
             "success": "You build an amazing set and become part of a tight-knit crew.",
             "failure": "A piece of scenery collapses mid-show. Everyone knows it was yours.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"social": 5, "happiness": 4, "intelligence": 2}
+            "effects": {"social": "+S", "happiness": "+S", "intelligence": "+XS"}
         },
         {
             "label": "Rewrite the script",
@@ -35,7 +34,7 @@ EVENT = {
             "failure": "The teacher hates your changes and the cast has to relearn everything.",
             "conditions": {"intelligence": {"min": 60}},
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 6, "happiness": 6, "social": 3}
+            "effects": {"intelligence": "+M", "happiness": "+M", "social": "+XS"}
         },
         {
             "label": "Skip it",
@@ -43,7 +42,8 @@ EVENT = {
             "success": "You use the free afternoons to get ahead on homework.",
             "failure": "Everyone talks about the play for weeks and you feel left out.",
             "checks": {"stress": -1},
-            "effects": {"stress": -5, "intelligence": 2}
+            "difficulty": "easy",
+            "effects": {"stress": "-S", "intelligence": "+XS"}
         }
     ]
 }

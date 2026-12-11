@@ -52,7 +52,8 @@ Commands
   draw            show today's event draw again (odds of each event)
 
   set <field> <v> change a field, e.g. "set money 5", "set age 40",
-                  "set income 8", "set living own_place"
+                  "set income 8", "set living own_place",
+                  "set flags spider_powers,abducted" ("set flags -" clears)
   stats           show the character
   history         show past events
   new             start a fresh character
@@ -116,7 +117,9 @@ def bar(value):
 def describe_conditions(conditions):
     parts = []
     for field, rule in (conditions or {}).items():
-        if isinstance(rule, dict):
+        if field == "flags":
+            parts.append("flags " + ",".join(rule))
+        elif isinstance(rule, dict):
             if "min" in rule:
                 parts.append(f"{field}>={rule['min']}")
             if "max" in rule:
@@ -145,7 +148,10 @@ def describe_changes(changes):
 # -----------------------------------
 
 def show_stats(character):
-    status = f"Day {character['day']}  |  Age {character['age']}"
+    status = (f"Day {character['day']}  |  Age {character['age']} "
+              f"({engine.stage_name(character['age'])}, "
+              f"day {character['year_day'] + 1} of "
+              f"{engine.days_per_year(character['age'])} this year)")
     if not character["alive"]:
         status += "  |  DECEASED"
     heading(status)
@@ -175,12 +181,23 @@ def show_stats(character):
     print(dim(f"  max health at this age: {engine.max_health(character['age'])}"
               f"   old-age death chance: "
               f"{engine.old_age_death_chance(character['age']) * 100:.1f}%/day"))
+    if character["flags"]:
+        names = [
+            engine.TRAITS[f]["name"] + " (trait)" if f in engine.TRAITS else f
+            for f in character["flags"]
+        ]
+        print(f"  {'flags':<13}{', '.join(names)}")
+    scheduled = database.get_scheduled()
+    if scheduled:
+        print(f"  {'follow-ups':<13}" + ", ".join(
+            f"{event_id} on day {day}" for event_id, day in scheduled))
 
 
 def show_draw(character):
     happened = engine.past_event_ids()
     recent = engine.recent_event_titles()
-    eligible, rule = engine.eligible_events(character, happened, recent)
+    eligible, rule = engine.eligible_events(
+        character, happened, recent, database.get_scheduled())
     total_weight = sum(e.get("weight", 1) for e in eligible)
 
     heading("Event draw")
@@ -200,8 +217,6 @@ def show_draw(character):
         tags = []
         if event.get("conditions"):
             tags.append("state:" + describe_conditions(event["conditions"]))
-        if event.get("requires"):
-            tags.append("after:" + ",".join(event["requires"]))
         if event.get("once"):
             tags.append("once")
         print(f"  {chance:5.1f}%  w={weight:<4g} {event['id']:<32}"
@@ -235,15 +250,20 @@ def show_event(event, character):
     meta = [
         f"id={event['id']}",
         f"category={event['category']}",
-        f"age {event['min_age']}-{event['max_age']}",
+        "stages " + "/".join(event.get("stages") or ["all"]),
         f"weight={event.get('weight', 1):g}",
     ]
     if event.get("conditions"):
         meta.append("conditions: " + describe_conditions(event["conditions"]))
-    if event.get("requires"):
-        meta.append("requires: " + ", ".join(event["requires"]))
     if event.get("once"):
         meta.append("once")
+    if event.get("sets"):
+        meta.append(f"always sets: {event['sets']}")
+    if event.get("followup"):
+        meta.append(f"followup: {event['followup']['event']} in "
+                    f"{event['followup']['in_days']} days")
+    if event.get("followup_only"):
+        meta.append("follow-up only")
     print(dim("  " + "  |  ".join(meta)))
     print()
     wrap(event["description"])
@@ -252,12 +272,17 @@ def show_event(event, character):
     print()
     for index, option in enumerate(options):
         mods = engine.roll_modifiers(option, character)
-        total = engine.total_modifier(mods)
+        total = engine.option_modifier(option, character)
+        name, bonus, reward_scale = engine.difficulty_of(option)
         letter = chr(65 + index)
 
         extras = ""
-        if engine.money_cost(option):
-            extras += yellow(f"   costs {engine.money_cost(option)}")
+        if bonus:
+            extras += cyan(f"   {name.lower()} ({signed(bonus)}, "
+                           f"rewards x{reward_scale:g})")
+        cost = engine.money_cost(option, character)
+        if cost:
+            extras += yellow(f"   costs {cost}")
         if option.get("deadly"):
             extras += red("   DEADLY on a natural 1")
 
@@ -265,16 +290,16 @@ def show_event(event, character):
               f"   roll modifier {coloured_signed(total)}{extras}")
         print(dim(f"     {option['description']}"))
 
-        rewards = {s: v for s, v in option["effects"].items()
-                   if engine.is_good(s, v)}
-        costs = {s: v for s, v in option["effects"].items()
-                 if not engine.is_good(s, v)}
+        effects = engine.resolve_effects(option["effects"], character)
+        rewards = {s: v for s, v in effects.items() if engine.is_good(s, v)}
+        costs = {s: v for s, v in effects.items() if not engine.is_good(s, v)}
         detail = [f"rewards: {describe_changes(rewards)}"]
         if costs:
             detail.append(f"always: {describe_changes(costs)}")
         if option.get("failure_effects"):
             detail.append(
-                f"on failure: {describe_changes(option['failure_effects'])}"
+                "on failure: " + describe_changes(engine.resolve_effects(
+                    option["failure_effects"], character))
             )
         print("     " + "  |  ".join(detail))
 
@@ -289,9 +314,14 @@ def show_event(event, character):
             detail.append(f"success sets: {option['sets']}")
         if option.get("failure_sets"):
             detail.append(f"failure sets: {option['failure_sets']}")
+        for key in ("followup", "failure_followup"):
+            if option.get(key):
+                detail.append(f"{key}: {option[key]['event']} in "
+                              f"{option[key]['in_days']} days")
         if mods:
             parts = ", ".join(f"{r} {signed(a)}" for r, a in mods)
-            capped = " (capped)" if total != sum(a for _, a in mods) else ""
+            capped = (" (capped)" if total - bonus != sum(a for _, a in mods)
+                      else "")
             detail.append(f"modifier from: {parts}{capped}")
         if detail:
             print(dim("     " + "  |  ".join(detail)))
@@ -354,6 +384,10 @@ def show_report(report, votes_text=None):
         print(f"  From the roll:  {describe_changes(result['roll_changes'])}")
         if result["sets"]:
             print(f"  Sets:           {result['sets']}")
+        if report["flag_changes"]:
+            print(f"  Flags:          {', '.join(report['flag_changes'])}")
+        for event_id, day in report["scheduled"]:
+            print(cyan(f"  Follow-up:      {event_id} scheduled for day {day}"))
         if result["deadly"]:
             print(red(f"  DEADLY: {result['deadly']}"))
     else:
@@ -377,6 +411,8 @@ def show_report(report, votes_text=None):
 
     if report["birthday"]:
         print(green(f"\n  Birthday! The character is now {after['age']}."))
+        if engine.stage_of(after["age"]) != engine.stage_of(before["age"]):
+            print(green(f"  New life stage: {engine.stage_name(after['age'])}"))
 
     if report["died"]:
         heading("GAME OVER")
@@ -436,6 +472,11 @@ def parse_votes(args, options):
 
 
 def set_field(field, value):
+    if field == "flags":
+        flags = [] if value == "-" else value.split(",")
+        database.set_character(flags=flags)
+        return
+
     if field == "living":
         if value not in engine.LIVING:
             raise ValueError(f"living must be one of {', '.join(engine.LIVING)}")
@@ -449,6 +490,8 @@ def set_field(field, value):
     if field in engine.BOUNDED_STATS:
         value = max(0, min(100, value))
     database.set_character(**{field: value})
+    if field == "age":
+        database.set_character(year_day=0)
 
 
 # -----------------------------------
@@ -467,7 +510,7 @@ def interactive(seed, log_path):
             "Date": datetime.now().strftime("%Y-%m-%d %H:%M"),
             "Seed": seed,
             "Database": database.DB_PATH,
-            "Ageing": f"1 year every {database.DAYS_PER_YEAR} days",
+            "Ageing": engine.ageing_text(),
         })
         print(dim(f"  Logging to {log_path}"))
 
@@ -675,7 +718,7 @@ def autopilot(days, verbose, policy, seed, log_path):
             "Seed": seed,
             "Policy": policy,
             "Days requested": days,
-            "Ageing": f"1 year every {database.DAYS_PER_YEAR} days",
+            "Ageing": engine.ageing_text(),
             "Replay": f"`{replay_command(seed, policy, days)}`",
         })
 
@@ -761,7 +804,7 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
                 {
                     "Seed": life_seed,
                     "Policy": policy,
-                    "Ageing": f"1 year every {database.DAYS_PER_YEAR} days",
+                    "Ageing": engine.ageing_text(),
                     "Replay": f"`{replay_command(life_seed, policy, max_days)}`",
                 },
             )
@@ -824,8 +867,7 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
             f.write(f"- **Seeds:** {seed} to {seed + lives - 1} "
                     f"(one per life)\n")
             f.write(f"- **Policy:** {policy}\n")
-            f.write(f"- **Ageing:** 1 year every "
-                    f"{database.DAYS_PER_YEAR} days\n")
+            f.write(f"- **Ageing:** {engine.ageing_text()}\n")
             f.write(f"- **Age at end:** median {statistics.median(ages)}, "
                     f"min {min(ages)}, max {max(ages)}\n")
             f.write(f"- **Days in debt:** {debt:.1f}%\n\n")

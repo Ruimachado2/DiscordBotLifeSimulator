@@ -3,9 +3,8 @@
 
 EVENT = {
     "id": "alien_implant",
-    "min_age": 16,
-    "max_age": 100,
-    "requires": ["alien_abduction"],
+    "sets": {"flags": ["alien_implant"]},
+    "conditions": {"flags": ["abducted"]},
     "weight": 2,
     "once": True,
     "title": "Something Under the Skin",
@@ -23,7 +22,7 @@ EVENT = {
             "success": "The doctor removes it. It dissolves into silver dust in the dish.",
             "failure": "The X-ray machine explodes. The bill does not.",
             "checks": {"money": 1},
-            "effects": {"health": 8, "stress": -5, "money": -6}
+            "effects": {"health": "+M", "stress": "-S", "money": "-XS"}
         },
         {
             "label": "Leave it alone",
@@ -31,7 +30,7 @@ EVENT = {
             "success": "You can suddenly do complex maths in your head. Thanks, aliens!",
             "failure": "You start speaking in a language nobody recognises. Including you.",
             "checks": {"happiness": 1, "intelligence": 1},
-            "effects": {"intelligence": 10, "stress": 5}
+            "effects": {"intelligence": "+L", "stress": "+S"}
         },
         {
             "label": "Sell it online",
@@ -39,7 +38,7 @@ EVENT = {
             "success": "A collector pays a ridiculous amount. No questions asked.",
             "failure": "Your buyer turns out to be a government agent with a lot of questions.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"money": 20, "stress": 4}
+            "effects": {"money": "+L", "stress": "+S"}
         },
         {
             "label": "Wrap your head in tin foil",
@@ -47,7 +46,8 @@ EVENT = {
             "success": "The beeping stops. You've never felt so free.",
             "failure": "The signal gets louder. Also, people are staring.",
             "checks": {"stress": -1},
-            "effects": {"stress": -6, "social": -3}
+            "difficulty": "easy",
+            "effects": {"stress": "-M", "social": "-XS"}
         }
     ]
 }

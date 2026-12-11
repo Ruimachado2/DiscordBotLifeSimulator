@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "roommate",
-    "min_age": 18,
-    "max_age": 24,
+    "stages": ["young_adult"],
     "title": "The Roommate From Hell",
     "description": (
         "Your new roommate throws parties every night, eats your food "
@@ -18,7 +17,7 @@ EVENT = {
             "success": "Your roommate apologises. You even become friends.",
             "failure": "They nod along and change absolutely nothing.",
             "checks": {"social": 1},
-            "effects": {"social": 4, "stress": -8}
+            "effects": {"social": "+S", "stress": "-M"}
         },
         {
             "label": "Complain to the housing office",
@@ -26,7 +25,7 @@ EVENT = {
             "success": "The housing office gives your roommate a final warning. Peace at last.",
             "failure": "The paperwork takes months, and your roommate finds out you complained.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": -6, "happiness": 3}
+            "effects": {"stress": "-M", "happiness": "+XS"}
         },
         {
             "label": "Join the parties",
@@ -34,7 +33,7 @@ EVENT = {
             "success": "You become the most popular person in the building.",
             "failure": "You fall behind on coursework and feel terrible every morning.",
             "checks": {"social": 1, "health": 1},
-            "effects": {"social": 10, "happiness": 6}
+            "effects": {"social": "+L", "happiness": "+M"}
         },
         {
             "label": "Move out",
@@ -43,7 +42,7 @@ EVENT = {
             "failure": "You lose your deposit and the new place has mould.",
             "conditions": {"money": {"min": 30}},
             "checks": {"money": 1},
-            "effects": {"stress": -10, "happiness": 5, "money": -10}
+            "effects": {"stress": "-L", "happiness": "+S", "money": "-S"}
         }
     ]
 }

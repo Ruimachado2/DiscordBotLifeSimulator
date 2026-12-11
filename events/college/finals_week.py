@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "finals_week",
-    "min_age": 18,
-    "max_age": 24,
+    "stages": ["young_adult"],
     "title": "Finals Week",
     "description": (
         "Three exams in two days. You've been to about half the "
@@ -18,7 +17,7 @@ EVENT = {
             "success": "Fuelled by energy drinks, you somehow ace all three.",
             "failure": "You fall asleep in the middle of your second exam.",
             "checks": {"health": 1, "intelligence": 1},
-            "effects": {"intelligence": 10, "health": -6, "stress": 8}
+            "effects": {"intelligence": "+L", "health": "-M", "stress": "+M"}
         },
         {
             "label": "Make a study schedule",
@@ -26,7 +25,7 @@ EVENT = {
             "success": "Your schedule works perfectly. You walk into each exam calm and ready.",
             "failure": "You spend so long colour-coding the schedule that there's no time left to study.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": 7, "stress": 2}
+            "effects": {"intelligence": "+M", "stress": "+XS"}
         },
         {
             "label": "Join a study group",
@@ -35,7 +34,7 @@ EVENT = {
             "failure": "Half the group didn't do their part. You're all equally lost.",
             "conditions": {"social": {"min": 35}},
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"intelligence": 6, "social": 5}
+            "effects": {"intelligence": "+M", "social": "+S"}
         },
         {
             "label": "Drop the hardest class",
@@ -43,7 +42,7 @@ EVENT = {
             "success": "With one exam gone, you do well in the other two.",
             "failure": "You lose your fees for the class and still struggle with the rest.",
             "checks": {"stress": -1},
-            "effects": {"stress": -10, "intelligence": -3, "money": -4}
+            "effects": {"stress": "-L", "intelligence": "-XS", "money": "-XS"}
         }
     ]
 }

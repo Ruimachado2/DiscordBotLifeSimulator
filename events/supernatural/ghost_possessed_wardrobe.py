@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "ghost_possessed_wardrobe",
-    "min_age": 16,
-    "max_age": 100,
     "title": "The Wardrobe With Opinions",
     "description": (
         "Your wardrobe is possessed by the spirit of a fashion critic who "
@@ -20,7 +18,7 @@ EVENT = {
             "success": "The ghost dresses you in a velvet suit and a cape. You look absolutely incredible. Strangers applaud in the street and someone asks for your tailor.",
             "failure": "The ghost has not updated its taste since 1963. You spend the day in a ruffled shirt, a top hat and spats, and a pigeon tries to nest in your hat.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": 10, "happiness": 6}
+            "effects": {"social": "+L", "happiness": "+M"}
         },
         {
             "label": "Go out in your pyjamas",
@@ -28,7 +26,7 @@ EVENT = {
             "success": "You stride out in dinosaur pyjamas with total confidence. By lunchtime, three people have asked where you got them. You've started a trend.",
             "failure": "It starts raining. Then it starts hailing. Your dinosaur pyjamas are soaked, soggy and somehow also shrinking. The wardrobe laughs for an hour.",
             "checks": {"stress": -1, "social": 1},
-            "effects": {"happiness": 8, "stress": -5}
+            "effects": {"happiness": "+M", "stress": "-S"}
         },
         {
             "label": "Argue with the wardrobe",
@@ -36,7 +34,7 @@ EVENT = {
             "success": "You make a passionate case for comfortable trainers. The ghost is moved to tears (which drip out of the keyhole) and agrees to a compromise.",
             "failure": "The ghost has fifty years of practice being rude about clothes. It devastates you with a single comment about your favourite jumper. You'll never wear it again.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 6, "happiness": 5, "stress": -4}
+            "effects": {"intelligence": "+M", "happiness": "+S", "stress": "-S"}
         },
         {
             "label": "Buy a new, unhaunted wardrobe",
@@ -44,7 +42,7 @@ EVENT = {
             "success": "You build a new wardrobe with only two leftover screws. The old ghost moves into the neighbour's chest of drawers, and you can hear it criticising them through the wall.",
             "failure": "You spend six hours building it and it collapses into a pile of boards. Then the boards start sighing \"oh, darling, no\". The ghost has followed you.",
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"stress": -10, "happiness": 4, "money": -20}
+            "effects": {"stress": "-L", "happiness": "+S", "money": "-L"}
         }
     ]
 }

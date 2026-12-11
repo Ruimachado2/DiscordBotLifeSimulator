@@ -2,8 +2,7 @@
 
 EVENT = {
     "id": "date_mascot_blind_date",
-    "min_age": 18,
-    "max_age": 100,
+    "stages": ["young_adult", "adult", "senior"],
     "title": "Blind Date with a Badger",
     "description": (
         "Your friend set you up on a blind date and said they were "
@@ -19,7 +18,7 @@ EVENT = {
             "success": "Kevin is hilarious, kind, and does a celebratory dance every time you laugh. You get free season tickets for life.",
             "failure": "Kevin tries the soup through the mouth hole. The costume absorbs all of it. The restaurant smells of tomato and wet badger for weeks.",
             "checks": {"happiness": 1, "social": 1},
-            "effects": {"happiness": 10, "social": 6, "money": 4}
+            "effects": {"happiness": "+L", "social": "+M", "money": "+XS"}
         },
         {
             "label": "Demand to see their face",
@@ -27,7 +26,7 @@ EVENT = {
             "success": "The head comes off to reveal a perfectly nice person who is very relieved to finally breathe. You laugh about it all night.",
             "failure": "Inside the badger head is a smaller badger head. And inside that, another. You leave before the fifth one.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"social": 8, "stress": -5}
+            "effects": {"social": "+M", "stress": "-S"}
         },
         {
             "label": "Show up as a mascot too",
@@ -35,7 +34,7 @@ EVENT = {
             "success": "Kevin falls in love on the spot. Your penguin-badger romance is broadcast on the stadium screen at half time. The whole crowd cheers.",
             "failure": "A rival club spots the penguin and assumes you're their mascot defecting. A very slow, very fluffy chase ensues across town.",
             "checks": {"social": 1, "health": 1},
-            "effects": {"happiness": 12, "social": 10}
+            "effects": {"happiness": "+L", "social": "+L"}
         },
         {
             "label": "Take Kevin to a fancy dinner",
@@ -44,7 +43,7 @@ EVENT = {
             "failure": "Kevin's tail knocks over a tower of profiteroles. The bill is enormous and nobody believes the badger's card is real.",
             "conditions": {"money": {"min": 50}},
             "checks": {"money": 1, "social": 1},
-            "effects": {"happiness": 10, "social": 8, "money": -15}
+            "effects": {"happiness": "+L", "social": "+M", "money": "-M"}
         }
     ]
 }

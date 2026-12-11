@@ -2,8 +2,6 @@
 
 EVENT = {
     "id": "celeb_chef_kitchen",
-    "min_age": 16,
-    "max_age": 100,
     "title": "Chef Florian Scorch Needs You",
     "description": (
         "You wander into the wrong door looking for a toilet and end up "
@@ -19,7 +17,7 @@ EVENT = {
             "success": "You make cheese on toast with a garnish of one leaf. The judges call it 'brave, honest, revolutionary'. Florian weeps and offers you a restaurant.",
             "failure": "The blowtorch sets off every sprinkler in the building. Florian, soaking wet, whispers 'that's it, that's the show' and names the episode after you.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"money": 12, "happiness": 8, "social": 6}
+            "effects": {"money": "+S", "happiness": "+M", "social": "+M"}
         },
         {
             "label": "Free the lobster",
@@ -27,7 +25,7 @@ EVENT = {
             "success": "You sprint Lionel to the river live on air. The nation cheers. Lionel becomes the show's new mascot and you its official lobster liaison.",
             "failure": "Lionel does not want to be freed. Lionel wants to fight. Lionel pinches your nose for the entire ad break.",
             "checks": {"health": 1},
-            "effects": {"happiness": 10, "social": 8}
+            "effects": {"happiness": "+L", "social": "+M"}
         },
         {
             "label": "Out-shout Florian",
@@ -35,7 +33,7 @@ EVENT = {
             "success": "You shout so loudly that Florian is stunned into a calm, polite man. He thanks you for curing him. Ratings triple.",
             "failure": "Florian shouts louder. You shout louder. You both lose your voices and finish the show using a whiteboard. It's somehow nominated for an award.",
             "checks": {"social": 1, "health": 1},
-            "effects": {"social": 10, "happiness": 6, "stress": -4}
+            "effects": {"social": "+L", "happiness": "+M", "stress": "-S"}
         },
         {
             "label": "Find the toilet",
@@ -43,7 +41,7 @@ EVENT = {
             "success": "You calmly walk off set and find the toilet. Relief. Peace. A viewer poll names you 'the most relatable person on TV'.",
             "failure": "The door you open is the walk-in freezer. You're found two hours later next to a frozen trifle, which you've named Steve.",
             "checks": {"stress": -1},
-            "effects": {"stress": -10, "health": 4}
+            "effects": {"stress": "-L", "health": "+S"}
         }
     ]
 }

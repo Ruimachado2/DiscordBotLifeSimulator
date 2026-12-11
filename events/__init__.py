@@ -11,40 +11,67 @@ Event fields
 id           Unique name, used to save the game state. Don't rename it once
              the event has been played.
 title, description
-min_age, max_age
 options      The choices players vote on (see below).
 
+stages       (optional, default: every stage) Life stages the event can
+             happen in: "teen" (16-17), "young_adult" (18-24), "adult"
+             (25-64), "senior" (65+). The ages and how fast each stage
+             passes are set in engine.STAGES.
+min_age, max_age (optional) Extra age limits, for the odd event that needs
+             them on top of stages.
 conditions   (optional) Character state needed for the event to appear:
              a range  {"happiness": {"max": 20}}, {"money": {"min": 60}}
              a value  {"living": "parents"}
              a choice {"living": ["shared", "own_place"]}
+             flags    {"flags": ["abducted", "-famous"]} (has abducted,
+                      doesn't have famous)
              Fields: happiness, health, intelligence, social, money,
-             stress, income, living, age.
+             stress, income, living, age, flags.
 weight       (optional, default 1) How likely the event is to be picked
-             among the eligible ones. Crisis and follow-up events use a
-             higher weight, rare events (aliens!) a lower one.
-requires     (optional) Ids of events that must have happened before,
-             e.g. ["alien_abduction"]. Used for story chains.
+             among the eligible ones. Crisis events use a higher weight,
+             rare events (aliens!) a lower one.
 once         (optional, default False) The event can only happen once.
+sets         (optional) Changes made whenever the event happens, whatever
+             the community picks. Usually flags, for story chains:
+             {"flags": ["abducted"]} here and {"flags": ["abducted"]} in
+             a later event's conditions.
+followup     (optional) An event that happens a number of days after this
+             one, whatever is picked: {"event": "pet_raccoon_returns",
+             "in_days": 10}.
+followup_only (optional, default False) The event is never drawn at
+             random; it only happens as someone's follow-up.
 
 Option fields
 -------------
 label, description, success, failure
-effects      Stat changes. Values that are BAD for the character (money
-             spent, stress added, health lost) are costs: they always
-             happen, whatever the roll. Values that are GOOD are the
-             reward: a success gives them (x1.5 on a critical, x0.5 on a
-             mixed success), a failure takes some away instead.
+effects      Stat changes, written as sizes: "+M" happiness, "-S" money.
+             Sizes are XS, S, M, L, XL, XXL; engine.EFFECT_SIZES and
+             engine.MONEY_SIZES say what they are worth (money also grows
+             with the life stage). A plain number is used exactly as
+             written, for special cases.
+             Values that are BAD for the character (money spent, stress
+             added, health lost) are costs: they always happen, whatever
+             the roll. Values that are GOOD are the reward: a success
+             gives them (x1.5 on a critical, x0.5 on a mixed success), a
+             failure takes some away instead.
              A money cost locks the option if the character can't pay.
+difficulty   (optional, default "normal") "easy", "normal" or "hard".
+             Changes the roll (easy +3, hard -3) and the size of the
+             rewards (easy x0.75, hard x1.5). See engine.DIFFICULTY.
 failure_effects (optional) What a failure does instead of losing the
-             rewards, e.g. {"health": -20} for a dangerous stunt
+             rewards, e.g. {"health": "-XL"} for a dangerous stunt
              (x0.5 partial failure, x1 failure, x1.5 critical failure).
 sets         (optional) Fields changed on a success:
              {"income": 10}       a new daily wage (0 = unemployed)
              {"income": "+5"}     a raise (or "-3" for a pay cut)
              {"living": "shared"} parents (free), shared or own_place
+             {"flags": ["famous", "-has_cat"]} gain famous, lose has_cat
+             Flags listed in traits.py are traits that help some rolls.
 failure_sets (optional) The same, on a failure. To make something happen
              either way (e.g. quitting a job), put it in both.
+followup     (optional) An event that happens some days after a success:
+             {"event": "lionel_returns", "in_days": 10}
+failure_followup (optional) The same, after a failure.
 deadly       (optional) Epitaph text. On a natural 1 the character dies
              with this as the cause of death. Players see a warning.
 conditions   (optional) Same format as above; the option is only offered
@@ -59,9 +86,7 @@ import importlib
 from pathlib import Path
 
 
-REQUIRED_KEYS = {
-    "id", "title", "description", "min_age", "max_age", "options"
-}
+REQUIRED_KEYS = {"id", "title", "description", "options"}
 
 
 def _load_events():
@@ -104,14 +129,6 @@ def _load_events():
             seen[event["id"]] = file
             event["category"] = folder.name
             events.append(event)
-
-    for event in events:
-        for required in event.get("requires", []):
-            if required not in seen:
-                raise ValueError(
-                    f"Event '{event['id']}' requires unknown "
-                    f"event '{required}'"
-                )
 
     return events
 

@@ -3,8 +3,7 @@
 
 EVENT = {
     "id": "time_microwave",
-    "min_age": 16,
-    "max_age": 100,
+    "sets": {"flags": ["time_traveller"]},
     "weight": 0.4,
     "once": True,
     "title": "The Time Machine Microwave",
@@ -22,7 +21,7 @@ EVENT = {
             "success": "You sneak back and stop yourself from waving at someone who was waving at the person behind you. History is improved. Your dignity is restored.",
             "failure": "You try to stop yourself waving, but you trip, and past-you sees future-you and screams. Now there are two of you in the memory, both waving at the wrong person.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"happiness": 10, "stress": -6}
+            "effects": {"happiness": "+L", "stress": "-M"}
         },
         {
             "label": "Check tomorrow's lottery numbers",
@@ -30,7 +29,7 @@ EVENT = {
             "success": "You jump ahead a day, memorise the numbers, come back and win a modest jackpot. You use some of the money to buy a much nicer curry.",
             "failure": "You jump ahead, memorise the numbers, then get back and realise the microwave also reheated your brain. You can only remember the number 7. You buy forty tickets with 7 on them.",
             "checks": {"intelligence": 1, "money": 1},
-            "effects": {"money": 14, "happiness": 5}
+            "effects": {"money": "+M", "happiness": "+S"}
         },
         {
             "label": "Have a chat with past-you",
@@ -38,7 +37,7 @@ EVENT = {
             "success": "You knock on your own door and give past-you some excellent advice. Past-you is surprisingly calm about it and even offers you some curry.",
             "failure": "Past-you thinks you're an intruder and chases you out with a spatula. You now have a bruise you remember both giving and receiving.",
             "checks": {"social": 1},
-            "effects": {"social": 5, "intelligence": 6, "happiness": 4}
+            "effects": {"social": "+S", "intelligence": "+M", "happiness": "+S"}
         },
         {
             "label": "Unplug it immediately",
@@ -46,7 +45,7 @@ EVENT = {
             "success": "You unplug it and pop back to the present with a small fizz. Your curry is perfectly reheated. You decide never to mention this to anyone.",
             "failure": "You pull the plug and the microwave keeps humming anyway. It's not plugged in. It was never plugged in. It flashes \"SEE YOU SOON\" on its little clock.",
             "checks": {"stress": -1},
-            "effects": {"stress": -8, "health": 3}
+            "effects": {"stress": "-M", "health": "+XS"}
         }
     ]
 }
