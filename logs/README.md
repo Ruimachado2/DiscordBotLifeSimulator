@@ -14,6 +14,12 @@ Each day in a log shows the event, the options (chosen one in bold, locked
 ones crossed out), the dice roll with its modifiers, what happened, the
 effects, daily life (wages, rent...) and the stats afterwards.
 
+Each log ends with a summary and **Life in numbers**: averages and
+extremes for every stat, where the money went, how often each kind of
+daily life happened, outcome rates, how easy and hard options worked out,
+and voting numbers. A `--lives` summary has the same numbers across all
+lives. They're there to read when something feels off, not targets.
+
 Every log records its seed and a **Replay** command, which plays exactly the
 same run again in the terminal.
 

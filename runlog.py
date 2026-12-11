@@ -63,6 +63,158 @@ def living_text(character):
             f"rent {rent}/day")
 
 
+def percent(part, whole):
+    return f"{part / whole * 100:.0f}%" if whole else "-"
+
+
+class LifeStats:
+    """
+    Numbers about a run, collected from play_day reports: how the stats
+    moved, where money went, how decisions turned out, how people voted.
+    Just for reading; nothing in the game uses them.
+    """
+
+    def __init__(self):
+        self.days = 0
+        self.stage_days = collections.Counter()
+        self.stat_values = collections.defaultdict(list)
+        self.debt_days = 0
+        self.money_flow = collections.Counter()
+        self.daily_life = collections.Counter()
+        self.outcomes = collections.Counter()
+        self.naturals = collections.Counter()
+        self.difficulty = collections.defaultdict(lambda: [0, 0])
+        self.deadly_picked = 0
+        self.fate = 0
+        self.nobody_voted = 0
+        self.voters = []
+        self.agreed = 0
+        self.torn = 0
+        self.best_streak = 0
+        self.categories = collections.Counter()
+        self.events = set()
+        self.followups = 0
+        self.flags = collections.Counter()
+
+    def add(self, report):
+        before, after = report["before"], report["after"]
+        result = report["result"]
+
+        self.days += 1
+        self.stage_days[engine.stage_name(before["age"])] += 1
+        self.categories[report["event"]["category"]] += 1
+        self.events.add(report["event"]["id"])
+        self.followups += bool(report["event"].get("followup_only"))
+        self.flags.update(f for f in report["flag_changes"]
+                          if not f.startswith("-"))
+
+        for stat in engine.STATS:
+            self.stat_values[stat].append(after[stat])
+
+        if after["money"] < 0:
+            self.debt_days += 1
+
+        for reason, changes in report["upkeep"]:
+            name = reason.split(" (")[0]
+            self.daily_life[name] += 1
+
+            if "money" in changes:
+                self.money_flow[name] += changes["money"]
+
+        if report["voters"] is not None:
+            self.voters.append(report["voters"])
+            self.best_streak = max(self.best_streak, report["streak"])
+
+        if not result:
+            self.nobody_voted += 1
+            return
+
+        if result["effects"].get("money"):
+            self.money_flow["Events"] += result["effects"]["money"]
+
+        self.outcomes[result["outcome"]] += 1
+        self.naturals[result["roll"]] += result["roll"] in (1, 20)
+        picked = self.difficulty[result["difficulty"]]
+        picked[0] += 1
+        picked[1] += result["level"] >= engine.MIXED_SUCCESS
+        self.deadly_picked += bool(report["option"].get("deadly"))
+        self.fate += report["fate"]
+
+        reasons = [reason for reason, _ in result["modifiers"]]
+        self.agreed += "The community agrees" in reasons
+        self.torn += "The community is torn" in reasons
+
+    def lines(self):
+        """The numbers as Markdown lines."""
+
+        if not self.days:
+            return ["No days played."]
+
+        out = []
+        decided = sum(self.outcomes.values())
+
+        out.append(f"**Days:** {self.days} ("
+                   + ", ".join(f"{name} {days}"
+                               for name, days in self.stage_days.items())
+                   + ")\n")
+
+        out.append("| Stat | Average | Lowest | Highest |")
+        out.append("|---|---|---|---|")
+        for stat in engine.BOUNDED_STATS + ("money",):
+            values = self.stat_values[stat]
+            out.append(f"| {SHORT[stat]} | {sum(values) / len(values):.0f} "
+                       f"| {min(values)} | {max(values)} |")
+        out.append("")
+
+        out.append(f"**Money:** {self.debt_days} days in debt "
+                   f"({percent(self.debt_days, self.days)}). Where it went: "
+                   + ", ".join(f"{name} {signed(amount)}" for name, amount
+                               in self.money_flow.most_common()) + "  ")
+
+        out.append("**Daily life (days it happened):** " + ", ".join(
+            f"{name} {count}" for name, count in self.daily_life.most_common()
+        ) + "  ")
+
+        if decided:
+            out.append("**Outcomes:** " + ", ".join(
+                f"{name} {count} ({percent(count, decided)})"
+                for name, count in self.outcomes.most_common()
+            ) + f". Natural 20s: {self.naturals[20]}, natural 1s: "
+                f"{self.naturals[1]}.  ")
+
+            out.append("**Options picked:** " + ", ".join(
+                f"{level} {count} (worked {percent(worked, count)})"
+                for level, (count, worked) in sorted(self.difficulty.items())
+            ) + f". Deadly options picked: {self.deadly_picked}. "
+                f"Fate decided: {self.fate}.  ")
+
+        if self.voters:
+            out.append(
+                f"**Voting:** average {sum(self.voters) / len(self.voters):.1f}"
+                f" voters, all agreed {self.agreed} times, torn "
+                f"{self.torn} times, best turnout streak {self.best_streak} "
+                f"days, nobody voted {self.nobody_voted} days.  "
+            )
+        elif self.nobody_voted:
+            out.append(f"**Nobody voted:** {self.nobody_voted} days.  ")
+
+        out.append(
+            f"**Events:** {len(self.events)} different, follow-ups "
+            f"{self.followups}. Most common categories: "
+            + ", ".join(f"{name} {count}"
+                        for name, count in self.categories.most_common(5))
+            + "  "
+        )
+
+        if self.flags:
+            out.append("**Flags gained:** " + ", ".join(
+                name if count == 1 else f"{name} ×{count}"
+                for name, count in self.flags.most_common()
+            ) + "  ")
+
+        return out
+
+
 class RunLog:
     """One Markdown log file for one life (or one interactive session)."""
 
@@ -70,6 +222,7 @@ class RunLog:
         self.path = Path(path)
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.outcomes = collections.Counter()
+        self.stats = LifeStats()
         self.days = 0
         self.file = open(self.path, "w", encoding="utf-8")
 
@@ -95,6 +248,7 @@ class RunLog:
         """Log one day from engine.play_day's report."""
 
         self.days += 1
+        self.stats.add(report)
         event = report["event"]
         before, after = report["before"], report["after"]
         result = report["result"]
@@ -238,6 +392,10 @@ class RunLog:
         ))
         for key, value in (extra or {}).items():
             self.write(f"- **{key}:** {value}")
+
+        self.write("\n## Life in numbers\n")
+        for line in self.stats.lines():
+            self.write(line)
 
         self.file.close()
         return end

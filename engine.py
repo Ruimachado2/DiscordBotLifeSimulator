@@ -57,13 +57,32 @@ LIFESTYLE_SPENDING = 0.02
 # Having a job is a little stressful every day.
 WORK_STRESS_PER_DAY = 1
 
-# Every day, these stats drift this fraction of the way back to normal.
+# Every day, these stats drift back towards normal: (normal, rate).
+# The pull is gentler close to normal (see drift_change): a stat a little
+# off normal barely moves, so the community's choices last, while one
+# far off drifts at the full rate, so nothing sticks at the extremes.
 DRIFT = {
     "happiness": (50, 0.15),
     "social": (50, 0.12),
     "intelligence": (50, 0.06),
     "stress": (30, 0.10),
 }
+
+# From this distance on, a stat drifts at its full rate; closer, slower.
+DRIFT_DISTANCE = 25
+
+# Intelligence at work: wages go up (or down) by this share for every
+# point of intelligence away from 50, once it's at least
+# SMART_WORK_THRESHOLD away. Intelligence 80 earns 30% more.
+SMART_WORK_PER_POINT = 0.01
+SMART_WORK_THRESHOLD = 15
+
+# Social: good friends soften bad days, and loneliness wears you down.
+FRIENDS_FROM = 70            # social at or above this...
+FRIENDS_HELP_WHEN = {"happiness": 35, "stress": 60}   # ...on a bad day
+FRIENDS_HELP = {"happiness": 2, "stress": -2}
+LONELY_BELOW = 25
+LONELY = {"happiness": -1}
 
 HEALTH_RECOVERY_PER_DAY = 2
 OLD_AGE_FROM = 75
@@ -794,6 +813,27 @@ def resolve_option(option, character, roll=None, extra_modifiers=()):
 # DAILY LIFE
 # -----------------------------------
 
+def drift_change(value, normal, rate):
+    """Today's pull back towards normal (rounded towards no change)."""
+
+    distance = normal - value
+
+    gentleness = min(1, abs(distance) / DRIFT_DISTANCE)
+
+    return int(distance * rate * gentleness)
+
+
+def smart_work_bonus(character):
+    """Extra (or lost) wages from intelligence; 0 without a job."""
+
+    away = character["intelligence"] - 50
+
+    if not character["income"] or abs(away) < SMART_WORK_THRESHOLD:
+        return 0
+
+    return round(character["income"] * away * SMART_WORK_PER_POINT)
+
+
 def daily_upkeep(character):
     """
     What happens at the end of every day, besides the event, as a list
@@ -805,13 +845,20 @@ def daily_upkeep(character):
     if character["income"]:
         lines.append(("Wages", {"money": character["income"]}))
 
+    work_bonus = smart_work_bonus(character)
+
+    if work_bonus > 0:
+        lines.append(("Clever at work", {"money": work_bonus}))
+    elif work_bonus < 0:
+        lines.append(("Struggling at work", {"money": work_bonus}))
+
     rent = living_cost(character)
 
     if rent:
         name = LIVING[character["living"]][0].lower()
         lines.append((f"Rent and bills ({name})", {"money": -rent}))
 
-    money_after = character["money"] + character["income"] - rent
+    money_after = character["money"] + character["income"] + work_bonus - rent
 
     if money_after > LIFESTYLE_FREE_MONEY:
         spending = int((money_after - LIFESTYLE_FREE_MONEY) * LIFESTYLE_SPENDING)
@@ -840,10 +887,18 @@ def daily_upkeep(character):
     if health > top:
         lines.append(("Getting older", {"health": -1}))
 
+    if character["social"] >= FRIENDS_FROM and (
+        character["happiness"] <= FRIENDS_HELP_WHEN["happiness"]
+        or character["stress"] >= FRIENDS_HELP_WHEN["stress"]
+    ):
+        lines.append(("Friends cheer you up", dict(FRIENDS_HELP)))
+    elif character["social"] < LONELY_BELOW:
+        lines.append(("Lonely", dict(LONELY)))
+
     drift = {}
 
     for stat, (normal, rate) in DRIFT.items():
-        change = int((normal - character[stat]) * rate)
+        change = drift_change(character[stat], normal, rate)
 
         if change:
             drift[stat] = change

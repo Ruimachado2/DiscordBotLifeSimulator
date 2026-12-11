@@ -878,6 +878,7 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
     life_rows = []
     scores = []
     achievement_counts = collections.Counter()
+    all_lives = runlog.LifeStats()   # numbers across every life
 
     for number in range(1, lives + 1):
         # Each life gets its own seed so it can be replayed on its own.
@@ -902,6 +903,7 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
             report = simulated_day(policy)
             after = report["after"]
             total_days += 1
+            all_lives.add(report)
 
             if log:
                 log.day(report)
@@ -988,6 +990,9 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
             f.write("\n## How lives ended\n\n")
             for cause, count in causes.most_common():
                 f.write(f"- {count} × {cause}\n")
+
+            f.write("\n## All lives in numbers\n\n")
+            f.write("\n".join(all_lives.lines()) + "\n")
 
             f.write("\n## Achievements (share of lives)\n\n")
             for achievement in engine.ACHIEVEMENTS:
