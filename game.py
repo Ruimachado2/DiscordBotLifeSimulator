@@ -1,152 +1,21 @@
-import random
 import discord
 from datetime import datetime, timedelta, timezone
 
 import database
 from events import EVENTS
+from engine import (
+    MAX_MODIFIER,
+    available_options,
+    choose_event,
+    format_modifier,
+    pick_winner,
+    resolve_option,
+    roll_modifiers,
+    total_modifier,
+)
 
 
 POLL_DURATION = 24
-
-
-# -----------------------------------
-# CHARACTER STATE RULES
-# -----------------------------------
-
-# Largest bonus or penalty the character's state can add to a roll.
-MAX_MODIFIER = 6
-
-
-def meets_conditions(conditions, character):
-    """True when every stat is within its {"min": x, "max": y} range."""
-
-    for stat, bounds in (conditions or {}).items():
-        value = character[stat]
-
-        if "min" in bounds and value < bounds["min"]:
-            return False
-
-        if "max" in bounds and value > bounds["max"]:
-            return False
-
-    return True
-
-
-def available_options(event, character):
-    """
-    The options offered for this event given the character's state.
-
-    The character doesn't change while a poll is open, so this returns
-    the same list (and the same vote indexes) for the whole poll.
-    """
-
-    return [
-        option for option in event["options"]
-        if meets_conditions(option.get("conditions"), character)
-    ]
-
-
-def roll_modifiers(option, character):
-    """
-    The bonuses and penalties added to the D20 for this option,
-    as a list of (reason, amount).
-    """
-
-    modifiers = []
-
-    # Stats relevant to this option: each 10 points away from 50
-    # is worth 1, averaged over the stats checked.
-    checks = option.get("checks", {})
-
-    if checks:
-        total = sum(
-            (character[stat] - 50) * direction
-            for stat, direction in checks.items()
-        )
-        skill = round(total / len(checks) / 10)
-
-        if skill:
-            names = ", ".join(stat.capitalize() for stat in checks)
-            modifiers.append((names, skill))
-
-    # General state that affects everything you do.
-    if character["stress"] >= 80:
-        modifiers.append(("Overwhelmed by stress", -2))
-
-    if character["health"] <= 25:
-        modifiers.append(("Poor health", -2))
-
-    if character["happiness"] <= 20:
-        modifiers.append(("Feeling low", -1))
-    elif character["happiness"] >= 80:
-        modifiers.append(("In high spirits", 1))
-
-    return modifiers
-
-
-def total_modifier(modifiers):
-    total = sum(amount for _, amount in modifiers)
-    return max(-MAX_MODIFIER, min(MAX_MODIFIER, total))
-
-
-def format_modifier(amount):
-    return f"+{amount}" if amount >= 0 else str(amount)
-
-
-def past_event_ids():
-    """Ids of every event that has already happened."""
-
-    ids = set()
-
-    for event_id, title in database.get_past_events():
-        if event_id:
-            ids.add(event_id)
-        else:
-            # Saved before ids were recorded: match by title.
-            ids.update(e["id"] for e in EVENTS if e["title"] == title)
-
-    return ids
-
-
-def choose_event():
-    character = database.get_character()
-    history = database.get_history()
-    happened = past_event_ids()
-
-    recent_titles = {
-        item["event_title"] for item in history[:5]
-    }
-
-    def possible(event):
-        return (
-            event["min_age"] <= character["age"] <= event["max_age"]
-            and meets_conditions(event.get("conditions"), character)
-            and len(available_options(event, character)) >= 2
-            and all(r in happened for r in event.get("requires", []))
-            and not (event.get("once") and event["id"] in happened)
-        )
-
-    eligible = [
-        event for event in EVENTS
-        if possible(event) and event["title"] not in recent_titles
-    ]
-
-    if not eligible:
-        eligible = [event for event in EVENTS if possible(event)]
-
-    if not eligible:
-        # Nothing fits the age range: fall back to any ordinary event
-        # (no state conditions, story requirements or one-time rule).
-        eligible = [
-            event for event in EVENTS
-            if not event.get("conditions")
-            and not event.get("requires")
-            and not event.get("once")
-        ]
-
-    weights = [event.get("weight", 1) for event in eligible]
-
-    return random.choices(eligible, weights=weights)[0]
 
 
 def make_embed(event, day, character):
@@ -235,64 +104,6 @@ class VotingView(discord.ui.View):
             )
 
 
-def calculate_outcome(roll, total):
-    """
-    A natural 1 or 20 is always a critical. Otherwise the roll plus the
-    character's modifier decides, kept between 2 and 19 so only the
-    natural roll can produce a critical.
-    """
-
-    if roll == 1:
-        return "Critical failure", 0
-
-    if roll == 20:
-        return "Critical success", 5
-
-    total = max(2, min(19, total))
-
-    if total <= 5:
-        return "Failure", 1
-
-    if total <= 9:
-        return "Partial failure", 2
-
-    if total <= 14:
-        return "Mixed success", 3
-
-    return "Success", 4
-
-
-def apply_effects(effects, outcome_level):
-    """
-    0 = Critical failure
-    1 = Failure
-    2 = Partial failure
-    3 = Mixed success
-    4 = Success
-    5 = Critical success
-    """
-
-    if outcome_level == 5:
-        multiplier = 1.5
-    elif outcome_level == 4:
-        multiplier = 1
-    elif outcome_level == 3:
-        multiplier = 0.5
-    elif outcome_level == 2:
-        multiplier = -0.25
-    elif outcome_level == 1:
-        multiplier = -0.5
-    else:
-        multiplier = -1
-
-    final_effects = {
-        stat: int(amount * multiplier)
-        for stat, amount in effects.items()
-    }
-
-    database.update_character(final_effects)
-
-
 async def start_day(bot, channel):
     state = database.get_game_state()
 
@@ -369,35 +180,24 @@ async def finish_day(bot):
         database.advance_day()
         return
 
-    highest_votes = max(votes.values())
-
-    winners = [
-        index for index, count in votes.items()
-        if count == highest_votes
-    ]
-
-    # A tie is settled randomly.
-    winning_option = random.choice(winners)
+    winning_option, _ = pick_winner(votes)
+    highest_votes = votes[winning_option]
 
     options = available_options(event, character)
     option = options[winning_option]
 
     # Roll the D20, adjusted by the character's state.
-    modifiers = roll_modifiers(option, character)
-    modifier = total_modifier(modifiers)
+    result = resolve_option(option, character)
 
-    roll = random.randint(1, 20)
-    total = roll + modifier
+    roll = result["roll"]
+    total = result["total"]
+    modifier = result["modifier"]
+    modifiers = result["modifiers"]
+    outcome = result["outcome"]
+    outcome_level = result["level"]
+    narrative = result["narrative"]
 
-    outcome, outcome_level = calculate_outcome(roll, total)
-
-    apply_effects(option["effects"], outcome_level)
-
-    # Select the narrative based on the roll.
-    if outcome_level >= 3:
-        narrative = option["success"]
-    else:
-        narrative = option["failure"]
+    database.update_character(result["effects"])
 
     # Save the event.
     database.save_history(

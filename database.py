@@ -181,3 +181,50 @@ def update_game_state(**kwargs):
                     f"UPDATE game_state SET {key} = ? WHERE id = 1",
                     (value,)
                 )
+
+
+def reset_game():
+    """Start a brand new life: default stats, no history or votes."""
+
+    with connect() as db:
+        db.execute("DELETE FROM history")
+        db.execute("DELETE FROM votes")
+
+        db.execute("""
+            UPDATE character
+            SET age=16,
+                day=1,
+                happiness=50,
+                health=100,
+                intelligence=50,
+                social=50,
+                money=50,
+                stress=20
+            WHERE id=1
+        """)
+
+        db.execute("""
+            UPDATE game_state
+            SET active=0,
+                current_event=NULL,
+                message_id=NULL,
+                ends_at=NULL
+            WHERE id=1
+        """)
+
+
+def set_character(**values):
+    """Set character fields directly (used by the offline tester)."""
+
+    allowed = {
+        "age", "day", "happiness", "health", "intelligence",
+        "social", "money", "stress"
+    }
+
+    with connect() as db:
+        for key, value in values.items():
+            if key in allowed:
+                db.execute(
+                    f"UPDATE character SET {key} = ? WHERE id = 1",
+                    (value,)
+                )

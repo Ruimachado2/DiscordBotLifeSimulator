@@ -275,31 +275,7 @@ async def reset(interaction: discord.Interaction):
         "Resetting the game..."
     )
 
-    with database.connect() as db:
-        db.execute("DELETE FROM history")
-        db.execute("DELETE FROM votes")
-
-        db.execute("""
-            UPDATE character
-            SET age=16,
-                day=1,
-                happiness=50,
-                health=100,
-                intelligence=50,
-                social=50,
-                money=50,
-                stress=20
-            WHERE id=1
-        """)
-
-        db.execute("""
-            UPDATE game_state
-            SET active=0,
-                current_event=NULL,
-                message_id=NULL,
-                ends_at=NULL
-            WHERE id=1
-        """)
+    database.reset_game()
 
     if scheduler.get_job("finish_poll"):
         scheduler.remove_job("finish_poll")
