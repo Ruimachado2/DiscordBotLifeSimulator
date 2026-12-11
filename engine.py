@@ -49,6 +49,32 @@ LIVING = {
     "own_place": ("Own place", 9),
 }
 
+# Relationships. Three character fields that cards change with "sets"
+# and check in "conditions", like "living":
+#   partner   "single", "dating" or "married"   {"partner": "dating"}
+#   children  how many                           {"children": "+1"}
+#   pets      how many                           {"pets": "-1"}
+# Partner status -> (description, daily effects).
+PARTNER = {
+    "single": ("Single", {}),
+    "dating": ("Dating", {"happiness": 1, "money": -1}),
+    "married": ("Married", {"happiness": 1}),
+}
+
+# Children cost money and stress (per child, stress at most
+# CHILD_STRESS_MAX a day) and bring joy, until the character reaches
+# CHILDREN_LEAVE_HOME_AT; after that the grown-up kids just visit.
+CHILD_MONEY_PER_DAY = -1
+CHILD_STRESS_PER_DAY = 1
+CHILD_STRESS_MAX = 2
+CHILDREN_JOY = {"happiness": 1}
+CHILDREN_LEAVE_HOME_AT = 55
+GROWN_UP_CHILDREN = {"happiness": 1}
+
+# Pets cost a little each and make every day nicer.
+PET_MONEY_PER_DAY = -1
+PETS_JOY = {"stress": -1}
+
 # Money above this is slowly spent on treats and lifestyle (a share of it
 # every day), so savings level off instead of growing forever.
 LIFESTYLE_FREE_MONEY = 100
@@ -834,6 +860,53 @@ def smart_work_bonus(character):
     return round(character["income"] * away * SMART_WORK_PER_POINT)
 
 
+def family_upkeep(character):
+    """The daily effects of a partner, children and pets."""
+
+    lines = []
+    effects = PARTNER.get(character["partner"], ("", {}))[1]
+
+    if effects:
+        lines.append(("Married life" if character["partner"] == "married"
+                      else "Dating", dict(effects)))
+
+    kids = character["children"]
+
+    if kids and character["age"] < CHILDREN_LEAVE_HOME_AT:
+        lines.append(("Raising the kids" if kids > 1 else "Raising your kid", merge(
+            {"money": CHILD_MONEY_PER_DAY * kids,
+             "stress": min(CHILD_STRESS_MAX, CHILD_STRESS_PER_DAY * kids)},
+            CHILDREN_JOY,
+        )))
+    elif kids:
+        lines.append(("The grown-up kids visit", dict(GROWN_UP_CHILDREN)))
+
+    if character["pets"]:
+        lines.append(("Pets", merge(
+            {"money": PET_MONEY_PER_DAY * character["pets"]}, PETS_JOY
+        )))
+
+    return lines
+
+
+def family_text(character):
+    """e.g. "Married, 2 children, 1 pet" (empty for a single, no kids)."""
+
+    parts = []
+
+    if character["partner"] != "single":
+        parts.append(PARTNER[character["partner"]][0])
+
+    for field, word in (("children", "child"), ("pets", "pet")):
+        count = character[field]
+
+        if count:
+            plural = ("children" if word == "child" else "pets")
+            parts.append(f"{count} {word if count == 1 else plural}")
+
+    return ", ".join(parts)
+
+
 def daily_upkeep(character):
     """
     What happens at the end of every day, besides the event, as a list
@@ -871,6 +944,8 @@ def daily_upkeep(character):
 
     if character["income"]:
         lines.append(("Work", {"stress": WORK_STRESS_PER_DAY}))
+
+    lines += family_upkeep(character)
 
     health = character["health"]
     top = max_health(character["age"])
@@ -1264,6 +1339,25 @@ def card_problems(event):
         ):
             problems.append(f"{where}: flags must be a list of names")
 
+    def check_sets(where, sets):
+        for field, value in (sets or {}).items():
+            if field == "flags":
+                check_flags(where, value)
+            elif field == "living" and value not in LIVING:
+                problems.append(f"{where}: living must be one of "
+                                f"{', '.join(LIVING)}")
+            elif field == "partner" and value not in PARTNER:
+                problems.append(f"{where}: partner must be one of "
+                                f"{', '.join(PARTNER)}")
+            elif field in ("income", "children", "pets"):
+                if not (isinstance(value, int) or (
+                        isinstance(value, str) and value[:1] in "+-"
+                        and value[1:].isdigit())):
+                    problems.append(f"{where}: {field} must be a number "
+                                    "or a change like \"+1\"")
+            elif field not in ("living", "partner"):
+                problems.append(f"{where}: can't set '{field}'")
+
     if "requires" in event:
         problems.append("'requires' was replaced by flags (see events/__init__.py)")
 
@@ -1273,8 +1367,7 @@ def card_problems(event):
 
     check_followup("followup", event.get("followup"))
 
-    if "flags" in event.get("sets", {}):
-        check_flags("sets", event["sets"]["flags"])
+    check_sets("sets", event.get("sets"))
 
     if "flags" in event.get("conditions", {}):
         check_flags("conditions", event["conditions"]["flags"])
@@ -1292,8 +1385,7 @@ def card_problems(event):
                             f"{', '.join(DIFFICULTY)}")
 
         for key in ("sets", "failure_sets"):
-            if "flags" in option.get(key, {}):
-                check_flags(f"{where} {key}", option[key]["flags"])
+            check_sets(f"{where} {key}", option.get(key))
 
         if "flags" in option.get("conditions", {}):
             check_flags(where + " conditions", option["conditions"]["flags"])

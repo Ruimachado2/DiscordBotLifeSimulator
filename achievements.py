@@ -106,8 +106,8 @@ ACHIEVEMENTS = [
     {
         "id": "hopeless_romantic",
         "name": "Hopeless Romantic",
-        "description": "Go on four disastrous dates before turning 25",
-        "check": lambda life: life["young_categories"]["dating_disasters"] >= 4,
+        "description": "Go on three disastrous dates",
+        "check": lambda life: life["categories"]["dating_disasters"] >= 3,
     },
     {
         "id": "seen_it_all",
@@ -126,6 +126,32 @@ ACHIEVEMENTS = [
         "name": "Fate's Plaything",
         "description": "Let fate decide ten times",
         "check": lambda life: life["fate"] >= 10,
+    },
+    {
+        "id": "happily_ever_after",
+        "name": "Happily Ever After",
+        "description": "Still married at 80",
+        "check": lambda life: life["character"]["partner"] == "married"
+        and life["character"]["age"] >= 80,
+    },
+    {
+        "id": "full_house",
+        "name": "Full House",
+        "description": "Have four children",
+        "check": lambda life: life["character"]["children"] >= 4,
+    },
+    {
+        "id": "zookeeper",
+        "name": "Zookeeper",
+        "description": "Have three pets at once",
+        "check": lambda life: life["character"]["pets"] >= 3,
+    },
+    {
+        "id": "friends_forever",
+        "name": "Friends Forever",
+        "description": "Still have your best friend at 75",
+        "check": lambda life: "best_friend" in life["character"]["flags"]
+        and life["character"]["age"] >= 75,
     },
     {
         "id": "living_legend",

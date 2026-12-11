@@ -31,6 +31,11 @@ TRAITS = {
         "checks": {"social": 1},
     },
 
+    "best_friend": {
+        "name": "Best friend",
+        "description": "Someone who always has your back",
+        "checks": {"social": 1, "stress": 1},
+    },
     # Heirlooms: when a life ends, the next character inherits one, picked
     # by the stat the last character was best at (see engine.HEIRLOOMS).
     "heirloom_encyclopaedia": {

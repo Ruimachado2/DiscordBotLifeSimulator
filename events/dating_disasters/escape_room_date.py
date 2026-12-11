@@ -3,6 +3,7 @@
 EVENT = {
     "id": "date_escape_room",
     "stages": ["young_adult", "adult", "senior"],
+    "conditions": {"partner": "single"},
     "title": "Locked In with a Stranger",
     "description": (
         "For a first date, you suggested an escape room. Your date, "
@@ -19,7 +20,8 @@ EVENT = {
             "success": "You crack the final code with three seconds to spare and burst out in a flood of rubber ducks. Persimmon declares you their 'mission partner for life'.",
             "failure": "You solve every puzzle, but they all just open more puzzles. You emerge six hours later, older and wiser, both of you named in the owner's will.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"intelligence": "+M", "happiness": "+L", "social": "+M"}
+            "effects": {"intelligence": "+M", "happiness": "+L", "social": "+M"},
+            "sets": {"partner": "dating"}
         },
         {
             "label": "Break down the door",
@@ -35,7 +37,8 @@ EVENT = {
             "success": "You arrange the ducks into a heart and share the snacks from Persimmon's vest. It's the most charming evening either of you has ever had.",
             "failure": "The ducks keep coming. Your picnic is buried. Persimmon has to dig you out using the laminated plan as a shovel.",
             "checks": {"happiness": 1, "stress": -1},
-            "effects": {"happiness": "+L", "stress": "-M"}
+            "effects": {"happiness": "+L", "stress": "-M"},
+            "sets": {"partner": "dating"}
         },
         {
             "label": "Let Persimmon lead",

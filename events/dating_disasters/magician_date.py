@@ -3,6 +3,7 @@
 EVENT = {
     "id": "date_magician",
     "stages": ["young_adult", "adult", "senior"],
+    "conditions": {"partner": "single"},
     "title": "The Magician Who Won't Stop",
     "description": (
         "Your date seemed lovely on Swoonly. In person, they are "
@@ -18,7 +19,8 @@ EVENT = {
             "success": "You pull a coin from behind Marvello's ear. They gasp, fall madly in love, and you start a double act that tours the country.",
             "failure": "You try the tablecloth trick. Every plate in the restaurant goes with it. Marvello applauds. The manager does not.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"happiness": "+L", "social": "+M", "money": "+XS"}
+            "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},
+            "sets": {"partner": "dating"}
         },
         {
             "label": "Volunteer for everything",
@@ -42,7 +44,8 @@ EVENT = {
             "success": "Marvello takes off the cape, reveals they're an accountant called Dave, and you have a genuinely lovely evening.",
             "failure": "'What do I do?' they whisper, and pull 40 metres of scarves from their mouth. The answer, it turns out, is more magic.",
             "checks": {"social": 1},
-            "effects": {"social": "+M", "happiness": "+M"}
+            "effects": {"social": "+M", "happiness": "+M"},
+            "sets": {"partner": "dating"}
         }
     ]
 }

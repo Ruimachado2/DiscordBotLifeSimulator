@@ -53,6 +53,7 @@ Commands
 
   set <field> <v> change a field, e.g. "set money 5", "set age 40",
                   "set income 8", "set living own_place",
+                  "set partner married", "set children 2", "set pets 1",
                   "set flags spider_powers,abducted" ("set flags -" clears)
   stats           show the character
   hall            show the hall of past lives
@@ -177,6 +178,7 @@ def show_stats(character):
     money_note = dim(f"  (roll score {signed(engine.money_score(character['money']))})")
     print(f"  {'money':<13}{character['money']:>4}{money_note}")
     print(f"  {'living':<13}{living} ({character['living']})")
+    print(f"  {'family':<13}{engine.family_text(character) or 'single'}")
     print(f"  {'income':<13}{character['income']}/day   rent {rent}/day"
           f"   net {coloured_signed(net, 'money')}/day")
     print(dim(f"  max health at this age: {engine.max_health(character['age'])}"
@@ -423,8 +425,9 @@ def show_report(report, votes_text=None):
         if after[stat] != before[stat]:
             print(f"    {stat:<13} {before[stat]:>4} -> {after[stat]:<4} "
                   f"({coloured_signed(after[stat] - before[stat], stat)})")
-    if after["living"] != before["living"]:
-        print(f"    {'living':<13} {before['living']} -> {after['living']}")
+    for field in ("living", "partner", "children", "pets"):
+        if after[field] != before[field]:
+            print(f"    {field:<13} {before[field]} -> {after[field]}")
 
     if report["birthday"]:
         print(green(f"\n  Birthday! The character is now {after['age']}."))
@@ -523,13 +526,19 @@ def set_field(field, value):
         database.set_character(flags=flags)
         return
 
+    if field == "partner":
+        if value not in engine.PARTNER:
+            raise ValueError(f"partner must be one of {', '.join(engine.PARTNER)}")
+        database.set_character(partner=value)
+        return
+
     if field == "living":
         if value not in engine.LIVING:
             raise ValueError(f"living must be one of {', '.join(engine.LIVING)}")
         database.set_character(living=value)
         return
 
-    if field not in engine.STATS + ("age", "day", "income"):
+    if field not in engine.STATS + ("age", "day", "income", "children", "pets"):
         raise ValueError(f"unknown field '{field}'")
 
     value = int(value)

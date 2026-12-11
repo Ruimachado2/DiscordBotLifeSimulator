@@ -3,6 +3,7 @@
 EVENT = {
     "id": "date_mascot_blind_date",
     "stages": ["young_adult", "adult", "senior"],
+    "conditions": {"partner": "single"},
     "title": "Blind Date with a Badger",
     "description": (
         "Your friend set you up on a blind date and said they were "
@@ -18,7 +19,8 @@ EVENT = {
             "success": "Kevin is hilarious, kind, and does a celebratory dance every time you laugh. You get free season tickets for life.",
             "failure": "Kevin tries the soup through the mouth hole. The costume absorbs all of it. The restaurant smells of tomato and wet badger for weeks.",
             "checks": {"happiness": 1, "social": 1},
-            "effects": {"happiness": "+L", "social": "+M", "money": "+XS"}
+            "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},
+            "sets": {"partner": "dating"}
         },
         {
             "label": "Demand to see their face",
@@ -34,7 +36,8 @@ EVENT = {
             "success": "Kevin falls in love on the spot. Your penguin-badger romance is broadcast on the stadium screen at half time. The whole crowd cheers.",
             "failure": "A rival club spots the penguin and assumes you're their mascot defecting. A very slow, very fluffy chase ensues across town.",
             "checks": {"social": 1, "health": 1},
-            "effects": {"happiness": "+L", "social": "+L"}
+            "effects": {"happiness": "+L", "social": "+L"},
+            "sets": {"partner": "dating"}
         },
         {
             "label": "Take Kevin to a fancy dinner",

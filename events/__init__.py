@@ -26,7 +26,7 @@ conditions   (optional) Character state needed for the event to appear:
              flags    {"flags": ["abducted", "-famous"]} (has abducted,
                       doesn't have famous)
              Fields: happiness, health, intelligence, social, money,
-             stress, income, living, age, flags.
+             stress, income, living, partner, children, pets, age, flags.
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis events use a higher weight,
              rare events (aliens!) a lower one.
@@ -65,6 +65,9 @@ sets         (optional) Fields changed on a success:
              {"income": 10}       a new daily wage (0 = unemployed)
              {"income": "+5"}     a raise (or "-3" for a pay cut)
              {"living": "shared"} parents (free), shared or own_place
+             {"partner": "dating"} single, dating or married
+             {"children": "+1"}   a new baby ("+2" for twins)
+             {"pets": "+1"}       a new pet ("-1" when one leaves)
              {"flags": ["famous", "-has_cat"]} gain famous, lose has_cat
              Flags listed in traits.py are traits that help some rolls.
 failure_sets (optional) The same, on a failure. To make something happen

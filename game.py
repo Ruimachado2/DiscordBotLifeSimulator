@@ -50,6 +50,11 @@ def status_text(character):
         f" • 🧾 Rent {rent}/day"
     )
 
+    family = engine.family_text(character)
+
+    if family:
+        lines.append(f"👪 {family}")
+
     for _, trait in engine.traits_of(character):
         lines.append(f"✨ {trait['name']}: {trait['description']}")
 

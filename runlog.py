@@ -59,8 +59,9 @@ def stats_line(before, after):
 
 def living_text(character):
     living, rent = engine.LIVING.get(character["living"], ("?", 0))
+    family = engine.family_text(character)
     return (f"{living}, income {character['income']}/day, "
-            f"rent {rent}/day")
+            f"rent {rent}/day" + (f", {family}" if family else ""))
 
 
 def percent(part, whole):
@@ -346,8 +347,8 @@ class RunLog:
 
         self.write(f"**Now:** {stats_line(before, after)}")
 
-        if after["living"] != before["living"] or \
-                after["income"] != before["income"]:
+        if any(after[f] != before[f] for f in
+               ("living", "income", "partner", "children", "pets")):
             self.write(f"**Life change:** {living_text(after)}")
 
         if report["birthday"]:

@@ -45,7 +45,10 @@ def initialize():
                 year_day INTEGER DEFAULT 0,
                 vote_streak INTEGER DEFAULT 0,
                 life INTEGER DEFAULT 1,
-                fate_seed INTEGER DEFAULT 0
+                fate_seed INTEGER DEFAULT 0,
+                partner TEXT DEFAULT 'single',
+                children INTEGER DEFAULT 0,
+                pets INTEGER DEFAULT 0
             )
         """)
 
@@ -82,6 +85,9 @@ def initialize():
             "vote_streak": "INTEGER DEFAULT 0",
             "life": "INTEGER DEFAULT 1",
             "fate_seed": "INTEGER DEFAULT 0",
+            "partner": "TEXT DEFAULT 'single'",
+            "children": "INTEGER DEFAULT 0",
+            "pets": "INTEGER DEFAULT 0",
         })
 
         # Achievements unlocked in the current life.
@@ -385,7 +391,10 @@ def reset_game():
                 cause_of_death=NULL,
                 flags='',
                 year_day=0,
-                vote_streak=0
+                vote_streak=0,
+                partner='single',
+                children=0,
+                pets=0
             WHERE id=1
         """)
 
@@ -406,7 +415,7 @@ def set_character(**values):
         "age", "day", "happiness", "health", "intelligence",
         "social", "money", "stress", "income", "living",
         "alive", "cause_of_death", "flags", "year_day",
-        "vote_streak", "life", "fate_seed"
+        "vote_streak", "life", "fate_seed", "partner", "children", "pets"
     }
 
     if "flags" in values:
