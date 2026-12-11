@@ -1192,11 +1192,19 @@ def record_life(character):
         "heirloom": heirloom_for(character),
         "inheritance": inheritance_for(character),
         "ended": datetime.now().strftime("%Y-%m-%d"),
+        "name": character["life_name"],
+        "image": character["life_image"],
     }
 
     database.record_life(**life)
 
     return life
+
+
+def life_name(character):
+    """The name the admin gave this life, or "Life #3"."""
+
+    return character.get("life_name") or f"Life #{character['life']}"
 
 
 def new_life(inherit=True):

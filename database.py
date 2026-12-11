@@ -50,7 +50,9 @@ def initialize():
                 children INTEGER DEFAULT 0,
                 pets INTEGER DEFAULT 0,
                 form TEXT DEFAULT 'human',
-                form_day INTEGER DEFAULT 1
+                form_day INTEGER DEFAULT 1,
+                life_name TEXT,
+                life_image TEXT
             )
         """)
 
@@ -92,6 +94,8 @@ def initialize():
             "pets": "INTEGER DEFAULT 0",
             "form": "TEXT DEFAULT 'human'",
             "form_day": "INTEGER DEFAULT 1",
+            "life_name": "TEXT",
+            "life_image": "TEXT",
         })
 
         # Achievements unlocked in the current life.
@@ -113,9 +117,12 @@ def initialize():
                 achievements TEXT,
                 heirloom TEXT,
                 inheritance INTEGER,
-                ended TEXT
+                ended TEXT,
+                name TEXT,
+                image TEXT
             )
         """)
+        add_missing_columns(db, "lives", {"name": "TEXT", "image": "TEXT"})
 
         # Follow-up events waiting to happen on (or after) a given day.
         db.execute("""
@@ -276,15 +283,15 @@ def get_unlocked():
 
 
 def record_life(life, age, days, cause, score, achievements, heirloom,
-                inheritance, ended):
+                inheritance, ended, name=None, image=None):
     with connect() as db:
         db.execute("""
             INSERT OR REPLACE INTO lives
             (id, age, days, cause, score, achievements, heirloom,
-             inheritance, ended)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+             inheritance, ended, name, image)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """, (life, age, days, cause, score, ",".join(achievements),
-              heirloom, inheritance, ended))
+              heirloom, inheritance, ended, name, image))
 
 
 def get_lives(order="score", limit=10):
@@ -400,7 +407,9 @@ def reset_game():
                 children=0,
                 pets=0,
                 form='human',
-                form_day=1
+                form_day=1,
+                life_name=NULL,
+                life_image=NULL
             WHERE id=1
         """)
 
@@ -421,7 +430,8 @@ def set_character(**values):
         "age", "day", "happiness", "health", "intelligence",
         "social", "money", "stress", "income", "living",
         "alive", "cause_of_death", "flags", "year_day",
-        "vote_streak", "life", "fate_seed", "partner", "children", "pets", "form", "form_day"
+        "vote_streak", "life", "fate_seed", "partner", "children", "pets", "form", "form_day",
+        "life_name", "life_image"
     }
 
     if "flags" in values:

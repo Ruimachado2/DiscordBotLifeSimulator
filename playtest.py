@@ -54,7 +54,8 @@ Commands
   set <field> <v> change a field, e.g. "set money 5", "set age 40",
                   "set income 8", "set living own_place",
                   "set partner married", "set children 2", "set pets 1",
-                  "set form vampire" (human, werewolf, vampire, frog, zombie)
+                  "set form vampire" (human, werewolf, vampire, frog, zombie),
+                  "set name Brenda" (the life's name)
                   "set flags spider_powers,abducted" ("set flags -" clears)
   stats           show the character
   hall            show the hall of past lives
@@ -151,7 +152,8 @@ def describe_changes(changes):
 # -----------------------------------
 
 def show_stats(character):
-    status = (f"Day {character['day']}  |  Age {character['age']} "
+    status = (f"{engine.life_name(character)}  |  "
+              f"Day {character['day']}  |  Age {character['age']} "
               f"({engine.stage_name(character['age'])}, "
               f"day {character['year_day'] + 1} of "
               f"{engine.days_per_year(character['age'])} this year)")
@@ -539,6 +541,10 @@ def set_field(field, value):
         database.set_character(flags=flags)
         return
 
+    if field == "name":
+        database.set_character(life_name=value)
+        return
+
     if field == "form":
         if value not in engine.FORMS:
             raise ValueError(f"form must be one of {', '.join(engine.FORMS)}")
@@ -694,10 +700,11 @@ def interactive_loop():
                     break
 
                 elif command == "set":
-                    if len(args) != 2:
+                    if len(args) < 2:
                         raise ValueError("usage: set <field> <value>")
-                    set_field(args[0].lower(), args[1])
-                    log_note(f"Set {args[0].lower()} to {args[1]}")
+                    value = " ".join(args[1:])
+                    set_field(args[0].lower(), value)
+                    log_note(f"Set {args[0].lower()} to {value}")
                     print(green(f"  {args[0]} set."))
                     # Options and modifiers depend on stats: redraw them.
                     break

@@ -132,8 +132,18 @@ async def on_ready():
     name="start",
     description="Start the shared life simulator."
 )
+@app_commands.describe(
+    name="Optional: a name for this life",
+    image="Optional: a picture or GIF for this life",
+    image_url="Optional: a link to a picture or GIF instead",
+)
 @app_commands.checks.has_permissions(administrator=True)
-async def start(interaction: discord.Interaction):
+async def start(
+    interaction: discord.Interaction,
+    name: str = None,
+    image: discord.Attachment = None,
+    image_url: str = None,
+):
 
     state = database.get_game_state()
 
@@ -144,22 +154,35 @@ async def start(interaction: discord.Interaction):
         )
         return
 
-    if not database.get_character()["alive"]:
-        # The last life has ended: begin a new one.
-        legacy = engine.new_life()
+    new = not database.get_character()["alive"]
+    legacy = engine.new_life() if new else None
+
+    # Saving an uploaded picture can take a moment.
+    await interaction.response.defer()
+    error = await game.set_life_identity(name, image, image_url)
+
+    if error:
+        await interaction.followup.send(f"⚠️ {error}", ephemeral=True)
+
+    character = database.get_character()
+    life = engine.life_name(character)
+
+    if new:
         message = (
-            "👶 A new life begins! The community has a fresh 16-year-old "
-            "to look after."
+            f"👶 A new life begins: **{life}**! The community has a fresh "
+            "16-year-old to look after."
         )
 
         if legacy:
             message += " " + game.legacy_text(legacy)
 
-        await interaction.response.send_message(message)
+        if not character["life_name"]:
+            message += ("\nAn admin can give this life a name and picture "
+                        "with `/name`.")
     else:
-        await interaction.response.send_message(
-            "Starting a new day in the life simulator!"
-        )
+        message = f"Starting a new day in the life of **{life}**!"
+
+    await interaction.followup.send(message)
 
     success = await game.start_day(
         bot,
@@ -222,7 +245,55 @@ async def status(interaction: discord.Interaction):
             text=f"Turnout streak: {character['vote_streak']} day(s)"
         )
 
-    await interaction.response.send_message(embed=embed)
+    await interaction.response.send_message(
+        **game.dress_embed(embed, character)
+    )
+
+
+# -----------------------------------
+# NAME AND PICTURE
+# -----------------------------------
+
+@bot.tree.command(
+    name="name",
+    description="Give the current life a name and a picture or GIF."
+)
+@app_commands.describe(
+    name="A name for this life",
+    image="A picture or GIF for this life",
+    image_url="A link to a picture or GIF instead of uploading one",
+)
+@app_commands.checks.has_permissions(administrator=True)
+async def name(
+    interaction: discord.Interaction,
+    name: str = None,
+    image: discord.Attachment = None,
+    image_url: str = None,
+):
+
+    if name is None and image is None and not image_url:
+        await interaction.response.send_message(
+            "Give a name, a picture, or both.", ephemeral=True
+        )
+        return
+
+    await interaction.response.defer()
+    error = await game.set_life_identity(name, image, image_url)
+
+    if error:
+        await interaction.followup.send(f"⚠️ {error}", ephemeral=True)
+        return
+
+    character = database.get_character()
+    embed = discord.Embed(
+        title=f"✨ Meet {engine.life_name(character)}",
+        description="This life has a new name and look.",
+        color=discord.Color.teal()
+    )
+
+    await interaction.followup.send(
+        **game.dress_embed(embed, character, large=True)
+    )
 
 
 # -----------------------------------
@@ -253,8 +324,9 @@ async def hall(interaction: discord.Interaction):
             engine.ACHIEVEMENTS_BY_ID[a]["name"]
             for a in life["achievements"] if a in engine.ACHIEVEMENTS_BY_ID
         )
+        title = life["name"] or f"Life #{life['id']}"
         embed.add_field(
-            name=f"{rank}. Life #{life['id']}: {life['score']} points",
+            name=f"{rank}. {title}: {life['score']} points",
             value=(
                 f"Lived to {life['age']} ({life['days']} days). "
                 f"{life['cause']}.\n"
@@ -263,7 +335,17 @@ async def hall(interaction: discord.Interaction):
             inline=False
         )
 
-    await interaction.response.send_message(embed=embed)
+    # The best life's picture, if it had one.
+    url, file = game.image_attachment(lives[0]["image"])
+    send = {"embed": embed}
+
+    if url:
+        embed.set_thumbnail(url=url)
+
+    if file:
+        send["file"] = file
+
+    await interaction.response.send_message(**send)
 
 
 # -----------------------------------
