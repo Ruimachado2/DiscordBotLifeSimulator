@@ -27,7 +27,7 @@ EVENT = {
             "success": "Your interpretive 'dance of the hungry gardener' goes viral. The festival makes it the official dance. Children learn it in schools.",
             "failure": "You pull a muscle in the first ten seconds and finish the parade being carried on the float, propped up next to the marrow like a second, sadder vegetable.",
             "checks": {"health": 1},
-            "effects": {"happiness": 10, "health": 5, "social": 5}
+            "effects": {"happiness": 10, "health": 5, "social": 5, "stress": 3}
         },
         {
             "label": "Quietly slip away",

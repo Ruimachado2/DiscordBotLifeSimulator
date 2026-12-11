@@ -18,7 +18,9 @@ EVENT = {
             "success": "You finish all twelve without blinking. The pub falls silent. Your photo goes on the wall next to a fire extinguisher. Legend.",
             "failure": "After wing three you briefly leave your body and meet a talking chilli pepper who calls you weak. You wake up in the beer garden wrapped in a tablecloth.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"social": 12, "happiness": 10, "money": 5}
+            "effects": {"social": 12, "happiness": 10, "health": -4},
+            "failure_effects": {"health": -18, "social": -4},
+            "deadly": "Ate the hottest chilli wing in the world. The chilli won"
         },
         {
             "label": "Smuggle in a pint of milk",
@@ -35,7 +37,7 @@ EVENT = {
             "failure": "The chef pockets your money and gives you a double dose. You set off the smoke alarm just by breathing out.",
             "conditions": {"money": {"min": 25}},
             "checks": {"money": 1, "social": 1},
-            "effects": {"money": 8, "social": 6, "stress": -4}
+            "effects": {"social": 6, "stress": -6, "money": -10}
         },
         {
             "label": "Become the commentator",

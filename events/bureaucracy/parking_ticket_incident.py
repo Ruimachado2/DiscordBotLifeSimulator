@@ -28,7 +28,7 @@ EVENT = {
                 "owe £30, plus one small country."
             ),
             "checks": {"stress": -1},
-            "effects": {"stress": -10, "happiness": 5}
+            "effects": {"stress": -10, "happiness": 5, "money": -20}
         },
         {
             "label": "Take it to the United Councils",

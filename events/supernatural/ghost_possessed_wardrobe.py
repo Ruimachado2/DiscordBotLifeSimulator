@@ -44,7 +44,7 @@ EVENT = {
             "success": "You build a new wardrobe with only two leftover screws. The old ghost moves into the neighbour's chest of drawers, and you can hear it criticising them through the wall.",
             "failure": "You spend six hours building it and it collapses into a pile of boards. Then the boards start sighing \"oh, darling, no\". The ghost has followed you.",
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"stress": -10, "happiness": 4}
+            "effects": {"stress": -10, "happiness": 4, "money": -20}
         }
     ]
 }

@@ -30,7 +30,9 @@ EVENT = {
             "success": "You land a lucky hit and the visitor flees. They won't be back.",
             "failure": "The lamp passes straight through it. You wake up with a headache.",
             "checks": {"health": 1},
-            "effects": {"happiness": 8, "stress": -5, "health": -5}
+            "effects": {"happiness": 8, "stress": -5, "health": -5},
+            "failure_effects": {"health": -20},
+            "deadly": "Challenged a spaceship to a fistfight"
         },
         {
             "label": "Ask them to fix the world",

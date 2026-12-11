@@ -28,7 +28,7 @@ EVENT = {
                 "also being investigated for forgery."
             ),
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": 5, "stress": -8, "happiness": 5}
+            "effects": {"intelligence": 5, "stress": -8, "money": -5}
         },
         {
             "label": "Attend your own funeral",

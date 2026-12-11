@@ -4,7 +4,7 @@ EVENT = {
     "id": "money_buy_volcano",
     "min_age": 18,
     "max_age": 100,
-    "conditions": {"money": {"min": 75}},
+    "conditions": {"money": {"min": 250}},
     "title": "Too Rich to Function",
     "description": (
         "You have so much money that ordinary purchases no longer bring "
@@ -28,7 +28,9 @@ EVENT = {
                 "deckchairs and, more importantly, your dignity."
             ),
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"happiness": 12, "social": 8}
+            "effects": {"happiness": 15, "social": 8, "money": -200},
+            "failure_effects": {"health": -15},
+            "deadly": "Fell into their own volcano at the housewarming"
         },
         {
             "label": "Solid-gold hamster wheel",
@@ -44,7 +46,7 @@ EVENT = {
                 "council sends you an invoice and a very confused hamster."
             ),
             "checks": {"happiness": 1},
-            "effects": {"happiness": 10, "money": 5}
+            "effects": {"happiness": 10, "health": 6, "money": -120}
         },
         {
             "label": "The face-shaped island",
@@ -59,7 +61,7 @@ EVENT = {
                 "everywhere learn your disappointed expression."
             ),
             "checks": {"money": 1, "social": 1},
-            "effects": {"money": 10, "happiness": 8, "social": 5}
+            "effects": {"happiness": 12, "social": 6, "money": -250}
         },
         {
             "label": "Give it all to a pigeon charity",
@@ -74,7 +76,7 @@ EVENT = {
                 "taking questions."
             ),
             "checks": {"social": 1, "stress": -1},
-            "effects": {"happiness": 8, "stress": -8, "social": 4}
+            "effects": {"happiness": 8, "stress": -10, "social": 6, "money": -100}
         }
     ]
 }

@@ -39,7 +39,9 @@ EVENT = {
             "failure": "You trip over your homemade cape. The muggers laugh as they run.",
             "conditions": {"health": {"min": 50}},
             "checks": {"health": 1, "social": 1},
-            "effects": {"happiness": 15, "social": 8, "stress": 8, "health": -6}
+            "effects": {"happiness": 15, "social": 8, "stress": 8, "health": -6},
+            "failure_effects": {"health": -20, "happiness": -5},
+            "deadly": "Tripped over their own cape mid-rescue. A hero to the end"
         },
         {
             "label": "Walk away",

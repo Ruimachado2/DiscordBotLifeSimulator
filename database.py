@@ -5,8 +5,24 @@ os.makedirs("data", exist_ok=True)
 
 DB_PATH = "data/life.db"
 
+# Set to True when DB_PATH is a "file:...?mode=memory" URI (used by the
+# offline tester to simulate many lives quickly).
+DB_IS_URI = False
+
 def connect():
-    return sqlite3.connect(DB_PATH)
+    return sqlite3.connect(DB_PATH, uri=DB_IS_URI)
+
+# Stats kept between 0 and 100. Money has no limit (and can go into debt).
+BOUNDED_STATS = ("happiness", "health", "intelligence", "social", "stress")
+
+
+def add_missing_columns(db, table, columns):
+    existing = {row[1] for row in db.execute(f"PRAGMA table_info({table})")}
+
+    for name, definition in columns.items():
+        if name not in existing:
+            db.execute(f"ALTER TABLE {table} ADD COLUMN {name} {definition}")
+
 
 def initialize():
     with connect() as db:
@@ -20,7 +36,11 @@ def initialize():
                 intelligence INTEGER DEFAULT 50,
                 social INTEGER DEFAULT 50,
                 money INTEGER DEFAULT 50,
-                stress INTEGER DEFAULT 20
+                stress INTEGER DEFAULT 20,
+                income INTEGER DEFAULT 0,
+                living TEXT DEFAULT 'parents',
+                alive INTEGER DEFAULT 1,
+                cause_of_death TEXT
             )
         """)
 
@@ -37,13 +57,14 @@ def initialize():
             )
         """)
 
-        # Older databases were created before event_id existed.
-        columns = [
-            row[1] for row in db.execute("PRAGMA table_info(history)")
-        ]
-
-        if "event_id" not in columns:
-            db.execute("ALTER TABLE history ADD COLUMN event_id TEXT")
+        # Older databases were created before these columns existed.
+        add_missing_columns(db, "history", {"event_id": "TEXT"})
+        add_missing_columns(db, "character", {
+            "income": "INTEGER DEFAULT 0",
+            "living": "TEXT DEFAULT 'parents'",
+            "alive": "INTEGER DEFAULT 1",
+            "cause_of_death": "TEXT",
+        })
 
         db.execute("""
             CREATE TABLE IF NOT EXISTS votes (
@@ -86,16 +107,18 @@ def get_character():
 def update_character(effects):
     with connect() as db:
         for stat, amount in effects.items():
-            if stat in (
-                "happiness", "health", "intelligence",
-                "social", "money", "stress"
-            ):
+            if stat in BOUNDED_STATS:
                 db.execute(
                     f"""
                     UPDATE character
                     SET {stat} = MAX(0, MIN(100, {stat} + ?))
                     WHERE id = 1
                     """,
+                    (amount,)
+                )
+            elif stat == "money":
+                db.execute(
+                    "UPDATE character SET money = money + ? WHERE id = 1",
                     (amount,)
                 )
 
@@ -105,7 +128,8 @@ def advance_day():
         db.execute("""
             UPDATE character
             SET day = day + 1,
-                age = 16 + ((day) / 30)
+                -- One year older every 30 days (uses the old day value).
+                age = age + (CASE WHEN day % 30 = 0 THEN 1 ELSE 0 END)
             WHERE id = 1
         """)
 
@@ -199,7 +223,11 @@ def reset_game():
                 intelligence=50,
                 social=50,
                 money=50,
-                stress=20
+                stress=20,
+                income=0,
+                living='parents',
+                alive=1,
+                cause_of_death=NULL
             WHERE id=1
         """)
 
@@ -214,11 +242,12 @@ def reset_game():
 
 
 def set_character(**values):
-    """Set character fields directly (used by the offline tester)."""
+    """Set character fields directly."""
 
     allowed = {
         "age", "day", "happiness", "health", "intelligence",
-        "social", "money", "stress"
+        "social", "money", "stress", "income", "living",
+        "alive", "cause_of_death"
     }
 
     with connect() as db:

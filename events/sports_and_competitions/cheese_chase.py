@@ -19,7 +19,9 @@ EVENT = {
             "success": "You fly down the hill like a majestic gazelle, catch the cheese and are carried through the village on a sea of shoulders. You eat cheese for a year.",
             "failure": "You tumble the entire way down, overtake the cheese, and are then run over by the cheese. The local paper's headline is just 'CHEESED'.",
             "checks": {"health": 1},
-            "effects": {"happiness": 12, "health": 6, "social": 6}
+            "effects": {"happiness": 12, "social": 6, "stress": 3},
+            "failure_effects": {"health": -20, "happiness": -4},
+            "deadly": "Flattened by a runaway wheel of cheese"
         },
         {
             "label": "Roll down like a log",

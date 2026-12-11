@@ -46,7 +46,7 @@ EVENT = {
                 "in the square and the villagers call it 'Your Mistake'."
             ),
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 7, "money": 8}
+            "effects": {"intelligence": 7, "money": 8, "stress": 5}
         },
         {
             "label": "Make peace with Bramble",

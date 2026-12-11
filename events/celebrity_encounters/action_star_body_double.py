@@ -17,9 +17,11 @@ EVENT = {
             "label": "Do the helicopter stunt",
             "description": "Jump from a helicopter onto a moving lorry.",
             "success": "You land perfectly on the lorry, roll, and stand up dramatically in slow motion. The director cries. Rex takes all the credit, but you get a huge bonus.",
-            "failure": "You land in a lorry full of custard. The shot is so good they keep it in the film. Rex is now known for 'the custard scene'.",
+            "failure": "You land in a lorry full of custard. The shot is so good they keep it in the film. Rex is now known for 'the custard scene'. You spend a month in hospital.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"money": 15, "happiness": 8, "health": 4}
+            "effects": {"money": 20, "happiness": 8, "stress": 5},
+            "failure_effects": {"health": -25, "happiness": -4},
+            "deadly": "Missed the lorry full of custard during a helicopter stunt"
         },
         {
             "label": "Do his chat show interview",

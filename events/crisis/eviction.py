@@ -4,7 +4,7 @@ EVENT = {
     "id": "eviction",
     "min_age": 16,
     "max_age": 100,
-    "conditions": {"money": {"max": 10}},
+    "conditions": {"money": {"max": 10}, "living": ["shared", "own_place"]},
     "weight": 5,
     "title": "Eviction Notice",
     "description": (
@@ -29,7 +29,9 @@ EVENT = {
             "failure": "Living together strains the friendship.",
             "conditions": {"social": {"min": 40}},
             "checks": {"social": 1, "stress": -1},
-            "effects": {"money": 8, "social": 3, "happiness": -2, "stress": -5}
+            "effects": {"money": 8, "social": 3, "happiness": -2, "stress": -5},
+            "sets": {"living": "shared"},
+            "failure_sets": {"living": "shared"}
         },
         {
             "label": "Take any job you can find",
@@ -37,7 +39,9 @@ EVENT = {
             "success": "You land extra shifts and scrape together the rent just in time.",
             "failure": "You work yourself to exhaustion and still come up short.",
             "checks": {"health": 1, "intelligence": 1},
-            "effects": {"money": 15, "health": -5, "stress": 10}
+            "effects": {"money": 15, "health": -5, "stress": 10},
+            "sets": {"income": 5},
+            "failure_sets": {"income": 5}
         },
         {
             "label": "Sell your belongings",

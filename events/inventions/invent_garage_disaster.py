@@ -19,7 +19,9 @@ EVENT = {
             "success": "In ten seconds the machine washes the dishes, mows the lawn, folds the laundry and alphabetises your spice rack. Your neighbours come round just to watch it work.",
             "failure": "The machine roars into life, hoovers up the cat (who is fine, but furious), shoots the laundry over the fence and launches the garage roof into the next postcode. The council would like a word.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"happiness": 12, "stress": -8, "intelligence": 4}
+            "effects": {"happiness": 12, "intelligence": 4, "stress": 4},
+            "failure_effects": {"health": -15, "happiness": -4},
+            "deadly": "Taken out by the Automatic Everything Machine"
         },
         {
             "label": "Test it on one small chore",

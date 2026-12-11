@@ -24,7 +24,9 @@ EVENT = {
             "success": "You find a great job with opportunities for growth.",
             "failure": "You struggle to find a job you actually enjoy.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"money": 12, "intelligence": -2}
+            "effects": {"money": 12, "intelligence": -2},
+            "sets": {"income": 7},
+            "failure_sets": {"income": 4}
         },
         {
             "label": "Travel for a year",

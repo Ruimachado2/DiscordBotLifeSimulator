@@ -19,7 +19,7 @@ EVENT = {
             "success": "You sculpt your side into a majestic Clive falling into a pond. Tourists start visiting. The council gives you both an award.",
             "failure": "You slip with the shears and turn your half into what can only be described as a hedge potato. Clive laughs so hard he falls off his chair.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"happiness": 10, "social": 6}
+            "effects": {"happiness": 10, "social": 6, "stress": 3}
         },
         {
             "label": "Invite Clive round for tea",

@@ -27,7 +27,8 @@ EVENT = {
             "success": "You retake the bridge with a daring conga line. The captain emerges from the sauna, pink and grateful, and gives you a medal.",
             "failure": "The pensioners see you coming from a mile away. They have been doing this since before you were born. You are tied up with a very nice scarf.",
             "checks": {"health": 1, "social": 1},
-            "effects": {"happiness": 10, "health": 6, "money": 5}
+            "effects": {"happiness": 10, "money": 8, "stress": 4},
+            "failure_effects": {"health": -10, "happiness": -4}
         },
         {
             "label": "Negotiate peace",

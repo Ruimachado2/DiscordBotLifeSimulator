@@ -59,7 +59,8 @@ EVENT = {
                 "You are now being sued by a man called Clive."
             ),
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"money": 14, "intelligence": 4}
+            "effects": {"money": 25, "intelligence": 4, "stress": 4},
+            "failure_effects": {"money": -10, "stress": 4}
         },
         {
             "label": "Write a book on getting rich",

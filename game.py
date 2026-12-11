@@ -2,6 +2,7 @@ import discord
 from datetime import datetime, timedelta, timezone
 
 import database
+import engine
 from events import EVENTS
 from engine import (
     MAX_MODIFIER,
@@ -9,13 +10,49 @@ from engine import (
     choose_event,
     format_modifier,
     pick_winner,
-    resolve_option,
     roll_modifiers,
     total_modifier,
 )
 
 
 POLL_DURATION = 24
+
+STAT_LABELS = {
+    "happiness": "😊 Happiness",
+    "health": "❤️ Health",
+    "intelligence": "🧠 Intelligence",
+    "social": "👥 Social",
+    "money": "💰 Money",
+    "stress": "😰 Stress",
+}
+
+
+def describe_changes(changes):
+    return ", ".join(
+        f"{STAT_LABELS[stat].split(' ', 1)[1]} {format_modifier(amount)}"
+        for stat, amount in changes.items()
+    )
+
+
+def status_text(character):
+    """The character sheet, shared by the results and /status."""
+
+    living, rent = engine.LIVING.get(
+        character["living"], (character["living"], 0)
+    )
+
+    lines = [
+        f"{STAT_LABELS[stat]}: {character[stat]}/100"
+        for stat in engine.BOUNDED_STATS
+    ]
+
+    lines.append(f"{STAT_LABELS['money']}: {character['money']}")
+    lines.append(
+        f"🏠 {living} • 💼 Income {character['income']}/day"
+        f" • 🧾 Rent {rent}/day"
+    )
+
+    return "\n".join(lines)
 
 
 def make_embed(event, day, character):
@@ -33,12 +70,22 @@ def make_embed(event, day, character):
         letter = chr(65 + index)
         modifier = total_modifier(roll_modifiers(option, character))
 
+        lines = [
+            option["description"],
+            f"🎲 Roll modifier: **{format_modifier(modifier)}**",
+        ]
+
+        cost = engine.money_cost(option)
+
+        if cost:
+            lines.append(f"💸 Costs **{cost}** money")
+
+        if option.get("deadly"):
+            lines.append("☠️ **Deadly:** a natural 1 means death")
+
         embed.add_field(
             name=f"{letter}. {option['label']}",
-            value=(
-                f"{option['description']}\n"
-                f"🎲 Roll modifier: **{format_modifier(modifier)}**"
-            ),
+            value="\n".join(lines),
             inline=False
         )
 
@@ -110,8 +157,12 @@ async def start_day(bot, channel):
     if state["active"]:
         return False
 
-    event = choose_event()
     character = database.get_character()
+
+    if not character["alive"]:
+        return False
+
+    event = choose_event(character)
     day = character["day"]
 
     end_time = datetime.now(timezone.utc) + timedelta(hours=POLL_DURATION)
@@ -136,6 +187,103 @@ async def start_day(bot, channel):
     )
 
     return True
+
+
+def results_embed(report, votes):
+    option = report["option"]
+    result = report["result"]
+    level = result["level"]
+
+    roll_line = (
+        f"**Dice roll:** {result['roll']} "
+        f"{format_modifier(result['modifier'])} = **{result['total']}**/20"
+    )
+
+    embed = discord.Embed(
+        title="🎲 The Results Are In!",
+        description=(
+            f"**Community decision:** {option['label']}\n\n"
+            f"**Votes:** {votes.get(report['option_index'], 0)}\n\n"
+            f"{roll_line}\n\n"
+            f"**Outcome:** {result['outcome']}\n\n"
+            f"**What happened:**\n{result['narrative']}"
+        ),
+        color=(
+            discord.Color.green()
+            if level >= engine.SUCCESS
+            else discord.Color.orange()
+        )
+    )
+
+    # Explain where the modifier came from.
+    if result["modifiers"]:
+        modifier_text = "\n".join(
+            f"{reason}: {format_modifier(amount)}"
+            for reason, amount in result["modifiers"]
+        )
+
+        if result["modifier_capped"]:
+            modifier_text += f"\n(capped at ±{MAX_MODIFIER})"
+
+        embed.add_field(
+            name="🎯 Roll modifiers",
+            value=modifier_text,
+            inline=False
+        )
+
+    if result["effects"]:
+        embed.add_field(
+            name="📊 Effects",
+            value=describe_changes(result["effects"]),
+            inline=False
+        )
+
+    # Show voting statistics.
+    options = available_options(report["event"], report["before"])
+
+    vote_text = "\n".join(
+        f"{chr(65 + index)}. {choice['label']}: **{votes.get(index, 0)} votes**"
+        for index, choice in enumerate(options)
+    )
+
+    embed.add_field(name="🗳️ Voting results", value=vote_text, inline=False)
+
+    return embed
+
+
+def upkeep_text(report):
+    return "\n".join(
+        f"{reason}: {describe_changes(changes)}"
+        for reason, changes in report["upkeep"]
+    )
+
+
+def death_embed(report):
+    character = report["after"]
+    history = database.get_history()
+
+    highlights = "\n".join(
+        f"Day {row['day']}: {row['event_title']} ({row['outcome']})"
+        for row in history[:5]
+    ) or "Nothing much happened."
+
+    embed = discord.Embed(
+        title="🪦 Rest in Peace",
+        description=(
+            f"**{report['cause']}.**\n\n"
+            f"They lived to the age of **{character['age']}**, "
+            f"surviving {character['day']} days of community decisions."
+        ),
+        color=discord.Color.dark_grey()
+    )
+
+    embed.add_field(name="Final moments", value=highlights, inline=False)
+    embed.add_field(
+        name="Final stats", value=status_text(character), inline=False
+    )
+    embed.set_footer(text="An admin can use /start to begin a new life.")
+
+    return embed
 
 
 async def finish_day(bot):
@@ -165,118 +313,50 @@ async def finish_day(bot):
 
     votes = database.get_votes(day)
 
-    if not votes:
+    if votes:
+        winning_option, _ = pick_winner(votes)
+    else:
+        winning_option = None
+
+    report = engine.play_day(event, winning_option, votes=votes)
+    report["option_index"] = winning_option
+
+    if report["result"]:
+        await channel.send(embed=results_embed(report, votes))
+    else:
         await channel.send(
             "Nobody voted today! The day passes without a decision."
         )
 
-        database.update_game_state(
-            active=0,
-            current_event=None,
-            message_id=None,
-            ends_at=None
+    if report["died"]:
+        await channel.send(embed=death_embed(report))
+    else:
+        embed = discord.Embed(
+            title=f"🌙 End of day {day}",
+            color=discord.Color.blurple()
         )
 
-        database.advance_day()
-        return
+        if report["upkeep"]:
+            embed.add_field(
+                name="🧾 Daily life",
+                value=upkeep_text(report),
+                inline=False
+            )
 
-    winning_option, _ = pick_winner(votes)
-    highest_votes = votes[winning_option]
-
-    options = available_options(event, character)
-    option = options[winning_option]
-
-    # Roll the D20, adjusted by the character's state.
-    result = resolve_option(option, character)
-
-    roll = result["roll"]
-    total = result["total"]
-    modifier = result["modifier"]
-    modifiers = result["modifiers"]
-    outcome = result["outcome"]
-    outcome_level = result["level"]
-    narrative = result["narrative"]
-
-    database.update_character(result["effects"])
-
-    # Save the event.
-    database.save_history(
-        day,
-        event["id"],
-        event["title"],
-        option["label"],
-        highest_votes,
-        roll,
-        outcome
-    )
-
-    # Build the results message.
-    embed = discord.Embed(
-        title="🎲 The Results Are In!",
-        description=(
-            f"**Community decision:** {option['label']}\n\n"
-            f"**Votes:** {highest_votes}\n\n"
-            f"**Dice roll:** {roll} {format_modifier(modifier)} "
-            f"= **{total}**/20\n\n"
-            f"**Outcome:** {outcome}\n\n"
-            f"**What happened:**\n{narrative}"
-        ),
-        color=(
-            discord.Color.green()
-            if outcome_level >= 4
-            else discord.Color.orange()
-        )
-    )
-
-    # Explain where the modifier came from.
-    if modifiers:
-        modifier_text = "\n".join(
-            f"{reason}: {format_modifier(amount)}"
-            for reason, amount in modifiers
-        )
-
-        if total_modifier(modifiers) != sum(a for _, a in modifiers):
-            modifier_text += f"\n(capped at ±{MAX_MODIFIER})"
+        if report["birthday"]:
+            embed.add_field(
+                name="🎂 Happy birthday!",
+                value=f"The character is now {report['after']['age']}.",
+                inline=False
+            )
 
         embed.add_field(
-            name="🎯 Roll modifiers",
-            value=modifier_text,
+            name="📈 Character status",
+            value=status_text(report["after"]),
             inline=False
         )
 
-    # Show voting statistics.
-    vote_text = ""
-
-    for index, choice in enumerate(options):
-        count = votes.get(index, 0)
-        vote_text += (
-            f"{chr(65 + index)}. {choice['label']}: "
-            f"**{count} votes**\n"
-        )
-
-    embed.add_field(
-        name="📊 Voting results",
-        value=vote_text,
-        inline=False
-    )
-
-    # Show updated character statistics.
-    updated = database.get_character()
-
-    embed.add_field(
-        name="📈 Character status",
-        value=(
-            f"😊 Happiness: {updated['happiness']}/100\n"
-            f"❤️ Health: {updated['health']}/100\n"
-            f"🧠 Intelligence: {updated['intelligence']}/100\n"
-            f"👥 Social: {updated['social']}/100\n"
-            f"💰 Money: {updated['money']}/100\n"
-            f"😰 Stress: {updated['stress']}/100"
-        ),
-        inline=False
-    )
-
-    await channel.send(embed=embed)
+        await channel.send(embed=embed)
 
     # Close the poll.
     if state["message_id"]:
@@ -296,5 +376,3 @@ async def finish_day(bot):
         message_id=None,
         ends_at=None
     )
-
-    database.advance_day()

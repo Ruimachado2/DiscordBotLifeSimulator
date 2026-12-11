@@ -23,7 +23,7 @@ EVENT = {
             "success": "You announce 'the crust is the beginning and the end'. They weep with joy and send you a lifetime supply of artisan sourdough.",
             "failure": "You trip over the bread shrine during your first sermon. A splinter faction declares the shrine itself the true prophet.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": 12, "happiness": 8, "money": 5}
+            "effects": {"social": 12, "happiness": 8, "money": 5, "stress": 5}
         },
         {
             "label": "Explain it meant nothing",

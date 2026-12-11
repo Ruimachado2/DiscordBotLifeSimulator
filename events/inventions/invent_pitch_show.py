@@ -20,7 +20,8 @@ EVENT = {
             "success": "You put on the hat and switch on the fan. It works perfectly. Baroness Prudence Moneybags actually cries and invests her entire yacht in your company.",
             "failure": "You switch on the fan, which spins so fast that the hat lifts off your head and flies around the studio, firing ham at the investors. Baroness Prudence is hit square in the face with a pickle.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"money": 15, "social": 8, "happiness": 5}
+            "effects": {"money": 25, "social": 8, "stress": 4},
+            "failure_effects": {"money": -15, "happiness": -5}
         },
         {
             "label": "Show them the numbers",

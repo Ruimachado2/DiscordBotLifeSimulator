@@ -27,7 +27,9 @@ EVENT = {
             "success": "You stand your ground and flap your arms majestically. The goose, deeply impressed, bows out. Passers-by applaud.",
             "failure": "The goose's second turns out to be fourteen more geese. You are chased across three postcodes and onto the local news.",
             "checks": {"health": 1},
-            "effects": {"health": 6, "social": 8, "happiness": 5}
+            "effects": {"social": 8, "happiness": 6, "stress": 4},
+            "failure_effects": {"health": -15, "happiness": -4},
+            "deadly": "Lost a duel at dawn to a goose"
         },
         {
             "label": "Hire a goose lawyer",
@@ -35,7 +37,7 @@ EVENT = {
             "success": "Your lawyer, a very serious swan named Reginald, negotiates a settlement: you get your keys, the goose gets weekend visitation rights to your garden.",
             "failure": "Reginald switches sides mid-hearing. You now owe the goose damages, paid in crumpets, monthly, for life.",
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"money": 5, "stress": -8, "intelligence": 4}
+            "effects": {"stress": -8, "intelligence": 4, "money": -10}
         },
         {
             "label": "Move to another town",

@@ -23,7 +23,7 @@ EVENT = {
             "success": "Your speech, 'Lettuce Begin', gets a ten-minute standing ovation. Someone tattoos your quote on their arm, spelled correctly.",
             "failure": "You accidentally reveal you prefer wraps. Gasps. A man faints. The baguette statue is quietly turned to face the wall.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"social": 12, "happiness": 10, "stress": -3}
+            "effects": {"social": 12, "happiness": 10, "stress": 5}
         },
         {
             "label": "Run the merch stand",

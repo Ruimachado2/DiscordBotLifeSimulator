@@ -4,6 +4,7 @@ EVENT = {
     "id": "toxic_boss",
     "min_age": 19,
     "max_age": 70,
+    "conditions": {"income": {"min": 1}},
     "title": "The Boss From Hell",
     "description": (
         "Your boss takes credit for your work, emails you at midnight "
@@ -43,7 +44,9 @@ EVENT = {
             "failure": "The job market is tough. Your savings drain faster than expected.",
             "conditions": {"money": {"min": 40}},
             "checks": {"money": 1, "social": 1},
-            "effects": {"stress": -15, "happiness": 8, "money": -12}
+            "effects": {"stress": -15, "happiness": 8, "money": -12},
+            "sets": {"income": 0},
+            "failure_sets": {"income": 0}
         }
     ]
 }

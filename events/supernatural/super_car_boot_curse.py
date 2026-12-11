@@ -27,7 +27,7 @@ EVENT = {
             "success": "The exorcist waves a feather duster, chants for an hour and the clown cracks clean in half. The hats stop appearing. You are free.",
             "failure": "The exorcist takes one look at the clown, screams, and leaves through your window without opening it. You still have to pay his call-out fee. And the window fee.",
             "checks": {"money": 1, "stress": -1},
-            "effects": {"stress": -10, "health": 5}
+            "effects": {"stress": -10, "health": 5, "money": -15}
         },
         {
             "label": "Befriend the clown",

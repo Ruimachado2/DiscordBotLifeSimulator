@@ -19,7 +19,7 @@ EVENT = {
             "success": "You belt out a song you're inventing on the spot called 'Baked Beans of Love'. The crowd goes wild. It tops the charts by Tuesday.",
             "failure": "You forget there's a trapdoor in the stage. You vanish mid-chorus and reappear forty minutes later in the catering tent, holding a sausage roll.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": 12, "social": 10, "money": 6}
+            "effects": {"happiness": 12, "social": 10, "money": 6, "stress": 6}
         },
         {
             "label": "Mime and let backup do it",
@@ -44,7 +44,7 @@ EVENT = {
             "failure": "Kaz loves your normal life so much she won't swap back. She now lives in your flat and your mum likes her more than you.",
             "conditions": {"social": {"min": 55}},
             "checks": {"social": 1},
-            "effects": {"money": 12, "happiness": 10, "social": 8}
+            "effects": {"money": 12, "happiness": 10, "social": 8, "stress": 5}
         }
     ]
 }

@@ -19,7 +19,8 @@ EVENT = {
             "success": "You score with your face in the 89th minute. The real Big Steve, watching from the toilets, weeps with pride. You are offered a contract.",
             "failure": "You score a magnificent goal. In your own net. Twice. The fans write a song about you. It is not a nice song.",
             "checks": {"health": 1, "happiness": 1},
-            "effects": {"happiness": 12, "social": 8, "health": 5}
+            "effects": {"happiness": 12, "social": 8, "stress": 4},
+            "failure_effects": {"health": -12, "happiness": -4}
         },
         {
             "label": "Become the goalkeeper",

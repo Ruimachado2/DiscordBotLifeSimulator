@@ -142,9 +142,18 @@ async def start(interaction: discord.Interaction):
         )
         return
 
-    await interaction.response.send_message(
-        "Starting a new day in the life simulator!"
-    )
+    if not database.get_character()["alive"]:
+        # The last life has ended: begin a new one.
+        database.reset_game()
+
+        await interaction.response.send_message(
+            "👶 A new life begins! The community has a fresh 16-year-old "
+            "to look after."
+        )
+    else:
+        await interaction.response.send_message(
+            "Starting a new day in the life simulator!"
+        )
 
     success = await game.start_day(
         bot,
@@ -177,16 +186,15 @@ async def status(interaction: discord.Interaction):
         f"**Day:** {character['day']}"
     )
 
+    if not character["alive"]:
+        embed.description += (
+            f"\n\n🪦 **Deceased:** {character['cause_of_death']}. "
+            "An admin can use /start to begin a new life."
+        )
+
     embed.add_field(
         name="Statistics",
-        value=(
-            f"😊 Happiness: {character['happiness']}/100\n"
-            f"❤️ Health: {character['health']}/100\n"
-            f"🧠 Intelligence: {character['intelligence']}/100\n"
-            f"👥 Social: {character['social']}/100\n"
-            f"💰 Money: {character['money']}/100\n"
-            f"😰 Stress: {character['stress']}/100"
-        ),
+        value=game.status_text(character),
         inline=False
     )
 

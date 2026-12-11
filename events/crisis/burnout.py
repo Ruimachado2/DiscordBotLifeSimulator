@@ -45,7 +45,9 @@ EVENT = {
             "success": "Somehow, you make it through the crunch.",
             "failure": "You collapse from exhaustion and end up seeing a doctor.",
             "checks": {"health": 1, "intelligence": 1},
-            "effects": {"money": 8, "intelligence": 3, "health": -8, "stress": 5}
+            "effects": {"money": 8, "intelligence": 3, "health": -8, "stress": 5},
+            "failure_effects": {"health": -15},
+            "deadly": "Worked themselves to death. Their boss sent a fruit basket"
         }
     ]
 }

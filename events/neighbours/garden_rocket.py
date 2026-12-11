@@ -20,7 +20,9 @@ EVENT = {
             "success": "The rocket actually works. You orbit the town twice, wave at your old school and land gently in the park. Dolores lets you keep the helmet.",
             "failure": "The rocket gets about two metres up, spins like a washing machine on full cycle and drops you both into Dolores's greenhouse. Everyone is fine. The tomatoes are not.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"happiness": 15, "social": 8, "health": 5}
+            "effects": {"happiness": 15, "social": 8, "stress": 6},
+            "failure_effects": {"health": -30},
+            "deadly": "Launched into orbit in a rocket made of bin lids. Technically still up there"
         },
         {
             "label": "Run mission control",

@@ -33,7 +33,8 @@ EVENT = {
             "failure": "You lose some of your savings trying to make it work.",
             "conditions": {"money": {"min": 20}},
             "checks": {"intelligence": 1, "money": 1},
-            "effects": {"money": 20, "intelligence": 5, "stress": 8}
+            "effects": {"money": 20, "intelligence": 5, "stress": 8},
+            "failure_effects": {"money": -15, "stress": 4}
         },
         {
             "label": "Enjoy your summer",

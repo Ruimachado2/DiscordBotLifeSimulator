@@ -44,7 +44,7 @@ EVENT = {
             "failure": "Kevin's tail knocks over a tower of profiteroles. The bill is enormous and nobody believes the badger's card is real.",
             "conditions": {"money": {"min": 50}},
             "checks": {"money": 1, "social": 1},
-            "effects": {"happiness": 10, "social": 8, "stress": -3}
+            "effects": {"happiness": 10, "social": 8, "money": -15}
         }
     ]
 }

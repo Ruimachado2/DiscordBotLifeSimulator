@@ -43,7 +43,7 @@ EVENT = {
             "success": "The judges declare it 'suspiciously consistent' but give you first place anyway. You will take this secret to the grave.",
             "failure": "The delivery driver shouts 'BURGER BARON ORDER FOR YOU!' across the garden mid-judging. Grandad turns off the blowtorch in disgust.",
             "checks": {"money": 1, "stress": -1},
-            "effects": {"stress": -8, "happiness": 6}
+            "effects": {"stress": -8, "happiness": 6, "money": -8}
         }
     ]
 }

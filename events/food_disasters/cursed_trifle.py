@@ -42,7 +42,7 @@ EVENT = {
             "success": "Everyone compliments your 'family recipe'. You accept with a modest smile. Your secret is safe.",
             "failure": "Grandad finds the price sticker stuck to the bottom of the bowl and reads it out loud. Slowly. To everyone.",
             "checks": {"social": 1, "money": 1},
-            "effects": {"social": 6, "stress": -5}
+            "effects": {"social": 6, "stress": -5, "money": -6}
         }
     ]
 }

@@ -40,7 +40,9 @@ EVENT = {
             "success": "\"Paradox Park\" is an instant hit. Kids ride the dinosaur, the knight gives jousting lessons, and young nan runs the sweet stall. You become extremely rich and only slightly worried.",
             "failure": "The dinosaur eats the ticket booth on the first day, the knight challenges a bus to a duel, and young nan sells all the sweets to herself. The park closes after one hour.",
             "checks": {"social": 1, "money": 1},
-            "effects": {"money": 15, "happiness": 8}
+            "effects": {"money": 15, "happiness": 8, "stress": 6},
+            "failure_effects": {"health": -12},
+            "deadly": "Erased from the timeline. Nobody remembers them, which is sad, but also how it works"
         },
         {
             "label": "Hide under the duvet",

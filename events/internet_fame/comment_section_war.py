@@ -19,7 +19,7 @@ EVENT = {
             "success": "Your essay 'On the Correct Holding of Spoons' is so convincing that a university adds it to the syllabus. SoupLord apologises in rhyme.",
             "failure": "SoupLord replies with a 41-page rebuttal. Page 41 is just a photo of you eating soup badly. It is devastating.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": 10, "happiness": 6, "social": 4}
+            "effects": {"intelligence": 10, "happiness": 6, "stress": 5}
         },
         {
             "label": "Challenge them to a soup-off",

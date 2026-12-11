@@ -35,7 +35,7 @@ EVENT = {
             "success": "The desk clerk is very apologetic and puts you on the next flight home with a complimentary turnip.",
             "failure": "The next flight home leaves in 2031. Until then you are given a job at the airport, folding paper planes for the departures board.",
             "checks": {"stress": -1, "money": 1},
-            "effects": {"stress": -8, "money": 5}
+            "effects": {"stress": -10, "happiness": 3, "money": -25}
         },
         {
             "label": "Run for Grand Duke",
@@ -43,7 +43,7 @@ EVENT = {
             "success": "You win by a landslide of 4 votes to 1. The 1 was the current Grand Duke, who is a swan. He takes it graciously.",
             "failure": "You lose to the swan. The swan's first act is to deport you by being extremely aggressive at the airport.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": 12, "social": 8, "money": 6}
+            "effects": {"happiness": 12, "social": 8, "money": 6, "stress": 5}
         }
     ]
 }

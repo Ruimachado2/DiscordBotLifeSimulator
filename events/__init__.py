@@ -14,8 +14,12 @@ title, description
 min_age, max_age
 options      The choices players vote on (see below).
 
-conditions   (optional) Character state needed for the event to appear,
-             e.g. {"happiness": {"max": 20}} or {"money": {"min": 60}}.
+conditions   (optional) Character state needed for the event to appear:
+             a range  {"happiness": {"max": 20}}, {"money": {"min": 60}}
+             a value  {"living": "parents"}
+             a choice {"living": ["shared", "own_place"]}
+             Fields: happiness, health, intelligence, social, money,
+             stress, income, living, age.
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis and follow-up events use a
              higher weight, rare events (aliens!) a lower one.
@@ -26,11 +30,26 @@ once         (optional, default False) The event can only happen once.
 Option fields
 -------------
 label, description, success, failure
-effects      Stat changes on a success. A failed roll reduces or reverses
-             them.
+effects      Stat changes. Values that are BAD for the character (money
+             spent, stress added, health lost) are costs: they always
+             happen, whatever the roll. Values that are GOOD are the
+             reward: a success gives them (x1.5 on a critical, x0.5 on a
+             mixed success), a failure takes some away instead.
+             A money cost locks the option if the character can't pay.
+failure_effects (optional) What a failure does instead of losing the
+             rewards, e.g. {"health": -20} for a dangerous stunt
+             (x0.5 partial failure, x1 failure, x1.5 critical failure).
+sets         (optional) Fields changed on a success:
+             {"income": 10}       a new daily wage (0 = unemployed)
+             {"income": "+5"}     a raise (or "-3" for a pay cut)
+             {"living": "shared"} parents (free), shared or own_place
+failure_sets (optional) The same, on a failure. To make something happen
+             either way (e.g. quitting a job), put it in both.
+deadly       (optional) Epitaph text. On a natural 1 the character dies
+             with this as the cause of death. Players see a warning.
 conditions   (optional) Same format as above; the option is only offered
              when the character meets it. Every event keeps at least two
-             options without conditions.
+             options without conditions or money costs.
 checks       (optional) Stats that help or hurt the dice roll. 1 means a
              higher stat helps, -1 means a lower stat helps.
              e.g. {"intelligence": 1, "stress": -1}

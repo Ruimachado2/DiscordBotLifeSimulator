@@ -19,7 +19,7 @@ EVENT = {
             "success": "You carry absolutely nothing, but Nana carries you both to victory. You lift the trophy together while she does a backflip off the stage.",
             "failure": "You accidentally use the 'surrender' button 4 seconds in. Nana unfollows you on every platform and changes the Wi-Fi password.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"happiness": 12, "social": 8, "money": 6}
+            "effects": {"happiness": 12, "social": 8, "money": 6, "stress": 4}
         },
         {
             "label": "Be her hype person",
