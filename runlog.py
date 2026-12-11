@@ -60,7 +60,10 @@ def stats_line(before, after):
 def living_text(character):
     living, rent = engine.LIVING.get(character["living"], ("?", 0))
     family = engine.family_text(character)
-    return (f"{living}, income {character['income']}/day, "
+    form = engine.form_of(character)
+    creature = (f"{form['emoji']} {form['name']}, "
+                if character["form"] != "human" else "")
+    return (f"{creature}{living}, income {character['income']}/day, "
             f"rent {rent}/day" + (f", {family}" if family else ""))
 
 
@@ -291,7 +294,9 @@ class RunLog:
 
             if report["chosen"] is option:
                 line = f"**{line}  ← chosen**"
-                if votes:
+                if report["no_vote"]:
+                    line += " by the full moon (no vote)"
+                elif votes:
                     line += f" with {votes.get(index, 0)} votes"
 
             self.write(f"- {line}")
@@ -348,7 +353,8 @@ class RunLog:
         self.write(f"**Now:** {stats_line(before, after)}")
 
         if any(after[f] != before[f] for f in
-               ("living", "income", "partner", "children", "pets")):
+               ("living", "income", "partner", "children", "pets",
+                "form")):
             self.write(f"**Life change:** {living_text(after)}")
 
         if report["birthday"]:

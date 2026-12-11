@@ -26,11 +26,20 @@ conditions   (optional) Character state needed for the event to appear:
              flags    {"flags": ["abducted", "-famous"]} (has abducted,
                       doesn't have famous)
              Fields: happiness, health, intelligence, social, money,
-             stress, income, living, partner, children, pets, age, flags.
+             stress, income, living, partner, children, pets, form, age,
+             flags.
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis events use a higher weight,
              rare events (aliens!) a lower one.
+weight_grows (optional) Extra weight for every 10 days the character has
+             been in their current form. Vampire hunters use it, so the
+             longer a vampire lives, the more often they're hunted.
 once         (optional, default False) The event can only happen once.
+forms        (optional) The forms the event happens in, e.g. ["vampire"].
+             Without it, the event happens for humans and every creature
+             except the frog (see forms.py).
+no_vote      (optional, default False) Nobody votes: the option is picked
+             at random (a werewolf's full moon). The poll has no buttons.
 sets         (optional) Changes made whenever the event happens, whatever
              the community picks. Usually flags, for story chains:
              {"flags": ["abducted"]} here and {"flags": ["abducted"]} in
@@ -68,6 +77,9 @@ sets         (optional) Fields changed on a success:
              {"partner": "dating"} single, dating or married
              {"children": "+1"}   a new baby ("+2" for twins)
              {"pets": "+1"}       a new pet ("-1" when one leaves)
+             {"form": "werewolf"} human, werewolf, vampire, frog, zombie
+                                  (forms.py; the old form is remembered
+                                  as a flag, e.g. was_werewolf)
              {"flags": ["famous", "-has_cat"]} gain famous, lose has_cat
              Flags listed in traits.py are traits that help some rolls.
 failure_sets (optional) The same, on a failure. To make something happen

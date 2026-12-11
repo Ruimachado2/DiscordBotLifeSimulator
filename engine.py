@@ -14,6 +14,7 @@ from datetime import datetime
 import database
 from achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from events import EVENTS, get_event
+from forms import FORMS
 from traits import TRAITS
 
 
@@ -255,6 +256,25 @@ def ageing_text():
     )
 
 
+def form_of(character):
+    return FORMS.get(character.get("form", "human"), FORMS["human"])
+
+
+def fits_form(event, character):
+    """
+    Can the event happen in the character's current form? Events that
+    list "forms" happen only in those. Others happen in any form except
+    one marked own_events_only (the frog).
+    """
+
+    form = character.get("form", "human")
+
+    if "forms" in event:
+        return form in event["forms"]
+
+    return not FORMS[form].get("own_events_only")
+
+
 def fits_age(event, age):
     """Is the character in one of the event's stages (and age limits)?"""
 
@@ -355,8 +375,11 @@ def living_cost(character):
     return LIVING.get(character["living"], ("", 0))[1]
 
 
-def max_health(age):
-    """Health slowly stops recovering fully after 50."""
+def max_health(age, form="human"):
+    """Health slowly stops recovering fully after 50 (not if ageless)."""
+
+    if FORMS[form].get("ageless"):
+        return 100
 
     return max(30, min(100, 100 - int((age - 50) * 1.5)))
 
@@ -459,7 +482,8 @@ def available_options(event, character):
 
     options = real_options(event, character)
 
-    if len(options) >= 2 and fate_offered(event, character):
+    if (len(options) >= 2 and not event.get("no_vote")
+            and fate_offered(event, character)):
         options.append(FATE_OPTION)
 
     return options
@@ -516,6 +540,16 @@ def roll_modifiers(option, character):
         if skill:
             names = ", ".join(stat.capitalize() for stat in checks)
             modifiers.append((names, skill))
+
+    # The character's form (werewolves are strong, vampires charming...).
+    form = form_of(character)
+    form_bonus = sum(
+        amount for stat, amount in form.get("checks", {}).items()
+        if stat in checks
+    )
+
+    if form_bonus:
+        modifiers.append((form["name"], form_bonus))
 
     # Traits that help with the stats being checked.
     for _, trait in traits_of(character):
@@ -599,6 +633,9 @@ def event_blockers(event, character, happened):
                if "min_age" in event or "max_age" in event else "")
         )
 
+    if not fits_form(event, character):
+        reasons.append(f"not for a {character['form']}")
+
     reasons += unmet_conditions(event.get("conditions"), character)
 
     options = len(real_options(event, character))
@@ -617,6 +654,7 @@ def can_happen(event, character, happened):
 
     return (
         fits_age(event, character["age"])
+        and fits_form(event, character)
         and not (event.get("once") and event["id"] in happened)
         and meets_conditions(event.get("conditions"), character)
         and len(real_options(event, character)) >= 2
@@ -669,12 +707,33 @@ def eligible_events(character, happened, recent_titles, scheduled=()):
     fallback = [
         event for event in EVENTS
         if not event.get("conditions")
+        and fits_form(event, character)
         and not event.get("followup_only")
         and not event.get("once")
         and len(real_options(event, character)) >= 2
     ]
 
     return fallback, "fallback"
+
+
+def days_in_form(character):
+    """How many days the character has been in their current form."""
+
+    return character["day"] - character.get("form_day", 1)
+
+
+def event_weight(event, character):
+    """
+    How likely an event is to be drawn. "weight_grows" adds weight for
+    every 10 days in the current form: vampire hunters close in.
+    """
+
+    weight = event.get("weight", 1)
+
+    if "weight_grows" in event:
+        weight += event["weight_grows"] * days_in_form(character) / 10
+
+    return weight
 
 
 def choose_event(character=None):
@@ -686,7 +745,7 @@ def choose_event(character=None):
         database.get_scheduled()
     )
 
-    weights = [event.get("weight", 1) for event in eligible]
+    weights = [event_weight(event, character) for event in eligible]
 
     return random.choices(eligible, weights=weights)[0]
 
@@ -715,6 +774,15 @@ def vote_modifiers(votes, winner, streak):
         modifiers.append((f"Turnout streak ({streak} days)", STREAK_BONUS))
 
     return modifiers
+
+
+def no_vote_choice(event, character):
+    """
+    For a "no_vote" event (a werewolf's full moon): nobody votes, the
+    option is picked at random. Returns its index.
+    """
+
+    return random.randrange(len(available_options(event, character)))
 
 
 def pick_winner(votes):
@@ -914,6 +982,14 @@ def daily_upkeep(character):
     """
 
     lines = []
+    form = form_of(character)
+
+    if form.get("daily"):
+        lines.append((f"Life as a {form['name'].lower()}", dict(form["daily"])))
+
+    if form.get("no_money"):
+        # No job, no rent, no shopping: skip straight to health.
+        return lines + family_upkeep(character) + health_upkeep(character)
 
     if character["income"]:
         lines.append(("Wages", {"money": character["income"]}))
@@ -946,17 +1022,26 @@ def daily_upkeep(character):
         lines.append(("Work", {"stress": WORK_STRESS_PER_DAY}))
 
     lines += family_upkeep(character)
+    lines += health_upkeep(character)
+    return lines
 
+
+def health_upkeep(character):
+    """Health and the stats settling back, at the end of each day."""
+
+    lines = []
     health = character["health"]
-    top = max_health(character["age"])
+    top = max_health(character["age"], character["form"])
+    healing = not form_of(character).get("no_healing")
 
     if character["stress"] >= 80:
         lines.append(("Stress is taking its toll", {"health": -3}))
     elif character["happiness"] <= 10:
         lines.append(("Not looking after yourself", {"health": -2}))
-    elif health < top:
+    elif health < top and healing:
+        recovery = form_of(character).get("healing", HEALTH_RECOVERY_PER_DAY)
         lines.append(("Rest and recovery", {
-            "health": min(HEALTH_RECOVERY_PER_DAY, top - health)
+            "health": min(recovery, top - health)
         }))
 
     if health > top:
@@ -984,14 +1069,14 @@ def daily_upkeep(character):
     return lines
 
 
-def old_age_death_chance(age):
+def old_age_death_chance(age, form="human"):
     """
     Daily chance of dying of old age. It's set per year of age (9% at
     75, 18% at 76, ...) and spread over that year's days, so it doesn't
     depend on how fast the character ages.
     """
 
-    if age < OLD_AGE_FROM:
+    if age < OLD_AGE_FROM or FORMS[form].get("ageless"):
         return 0
 
     per_year = min(0.95, 0.09 * (age - OLD_AGE_FROM + 1))
@@ -1180,6 +1265,8 @@ def play_day(event, option_index=None, votes=None, roll=None):
         "streak": before["vote_streak"],
         "achievements": [],
         "life": None,
+        "form_change": None,
+        "no_vote": bool(event.get("no_vote")),
     }
 
     # The turnout streak counts days with enough voters.
@@ -1226,6 +1313,18 @@ def play_day(event, option_index=None, votes=None, roll=None):
                 database.get_character()["flags"], flag_changes
             ))
 
+        now = database.get_character()
+
+        if now["form"] != before["form"]:
+            report["form_change"] = (before["form"], now["form"])
+            database.set_character(form_day=before["day"])
+
+            if now["form"] != "human":
+                flag_changes.append(f"was_{now['form']}")
+                database.set_character(flags=apply_flag_changes(
+                    now["flags"], [f"was_{now['form']}"]
+                ))
+
         report["flag_changes"] = flag_changes
 
         # Follow-ups: the event's own, then the option's.
@@ -1270,12 +1369,15 @@ def play_day(event, option_index=None, votes=None, roll=None):
         character = database.get_character()
 
         if character["health"] <= 0:
-            if character["stress"] >= 80:
+            if form_of(character).get("worn_out"):
+                kill(form_of(character)["worn_out"])
+            elif character["stress"] >= 80:
                 kill("Worn out by stress")
             else:
                 kill("Their health finally gave out")
 
-        elif random.random() < old_age_death_chance(character["age"]):
+        elif random.random() < old_age_death_chance(
+                character["age"], character["form"]):
             kill("Died peacefully of old age")
 
     # 3. A new day (only for the living).
@@ -1346,6 +1448,9 @@ def card_problems(event):
             elif field == "living" and value not in LIVING:
                 problems.append(f"{where}: living must be one of "
                                 f"{', '.join(LIVING)}")
+            elif field == "form" and value not in FORMS:
+                problems.append(f"{where}: form must be one of "
+                                f"{', '.join(FORMS)}")
             elif field == "partner" and value not in PARTNER:
                 problems.append(f"{where}: partner must be one of "
                                 f"{', '.join(PARTNER)}")
@@ -1355,11 +1460,15 @@ def card_problems(event):
                         and value[1:].isdigit())):
                     problems.append(f"{where}: {field} must be a number "
                                     "or a change like \"+1\"")
-            elif field not in ("living", "partner"):
+            elif field not in ("living", "partner", "form"):
                 problems.append(f"{where}: can't set '{field}'")
 
     if "requires" in event:
         problems.append("'requires' was replaced by flags (see events/__init__.py)")
+
+    for form in event.get("forms", []):
+        if form not in FORMS:
+            problems.append(f"unknown form '{form}'")
 
     for stage in event.get("stages", []):
         if stage not in STAGE_IDS:

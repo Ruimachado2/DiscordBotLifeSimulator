@@ -1,0 +1,59 @@
+"""
+Forms: what the character currently is. Everyone starts human; events
+can turn them into something else with "sets": {"form": "vampire"} (and
+back with {"form": "human"}). Events and options check the form in
+conditions: {"form": "werewolf"}, {"form": ["vampire", "zombie"]}.
+
+Each form can have:
+    name, emoji, description   shown to players
+    daily        stat changes every day, e.g. {"stress": 1}
+    checks       roll bonus when an option checks these stats
+    ageless      True: never dies of old age, health doesn't fade with age
+    no_healing   True: health doesn't recover by itself
+    healing      health recovered per day, if not the usual
+    no_money     True: no wages, rent or spending (e.g. living in a pond)
+    own_events_only  True: only events that list this form in "forms"
+                 can happen (the frog's life is very limited)
+    worn_out     cause of death when health runs out in daily life
+"""
+
+FORMS = {
+    "human": {
+        "name": "Human",
+        "emoji": "🧑",
+        "description": "Perfectly ordinary",
+    },
+    "werewolf": {
+        "name": "Werewolf",
+        "emoji": "🐺",
+        "description": "Strong and hairy; nobody votes on full moon nights",
+        "daily": {"stress": 1},
+        "checks": {"health": 2},
+    },
+    "vampire": {
+        "name": "Vampire",
+        "emoji": "🧛",
+        "description": "Never ages, very charming, always being hunted",
+        "daily": {"happiness": -1},
+        "checks": {"social": 2},
+        "ageless": True,
+        "healing": 1,
+    },
+    "frog": {
+        "name": "Frog",
+        "emoji": "🐸",
+        "description": "Small, green, lives in a pond, needs a kiss",
+        "daily": {"social": -1, "stress": -1},
+        "no_money": True,
+        "own_events_only": True,
+    },
+    "zombie": {
+        "name": "Zombie",
+        "emoji": "🧟",
+        "description": "Never stressed, never heals, slowly falling apart",
+        "daily": {"health": -1, "intelligence": -1, "stress": -3},
+        "checks": {"health": 1},
+        "no_healing": True,
+        "worn_out": "Fell apart completely, one bit at a time",
+    },
+}

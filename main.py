@@ -69,11 +69,12 @@ async def restore_active_poll():
 
         await channel.fetch_message(state["message_id"])
 
-        # Re-register persistent buttons.
-        bot.add_view(
-            game.VotingView(event, day, character),
-            message_id=state["message_id"]
-        )
+        # Re-register persistent buttons (no-vote events have none).
+        if not event.get("no_vote"):
+            bot.add_view(
+                game.VotingView(event, day, character),
+                message_id=state["message_id"]
+            )
 
         end_time = datetime.fromisoformat(state["ends_at"])
 

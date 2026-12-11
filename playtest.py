@@ -54,6 +54,7 @@ Commands
   set <field> <v> change a field, e.g. "set money 5", "set age 40",
                   "set income 8", "set living own_place",
                   "set partner married", "set children 2", "set pets 1",
+                  "set form vampire" (human, werewolf, vampire, frog, zombie)
                   "set flags spider_powers,abducted" ("set flags -" clears)
   stats           show the character
   hall            show the hall of past lives
@@ -181,9 +182,14 @@ def show_stats(character):
     print(f"  {'family':<13}{engine.family_text(character) or 'single'}")
     print(f"  {'income':<13}{character['income']}/day   rent {rent}/day"
           f"   net {coloured_signed(net, 'money')}/day")
-    print(dim(f"  max health at this age: {engine.max_health(character['age'])}"
+    form = engine.form_of(character)
+    print(f"  {'form':<13}{form['emoji']} {form['name']}"
+          + (f"  ({form['description']}, for {engine.days_in_form(character)} days)"
+             if character["form"] != "human" else ""))
+    print(dim(f"  max health at this age: "
+              f"{engine.max_health(character['age'], character['form'])}"
               f"   old-age death chance: "
-              f"{engine.old_age_death_chance(character['age']) * 100:.1f}%/day"))
+              f"{engine.old_age_death_chance(character['age'], character['form']) * 100:.1f}%/day"))
     if character["flags"]:
         names = [
             engine.TRAITS[f]["name"] + " (trait)" if f in engine.TRAITS else f
@@ -208,7 +214,7 @@ def show_draw(character):
     recent = engine.recent_event_titles()
     eligible, rule = engine.eligible_events(
         character, happened, recent, database.get_scheduled())
-    total_weight = sum(e.get("weight", 1) for e in eligible)
+    total_weight = sum(engine.event_weight(e, character) for e in eligible)
 
     heading("Event draw")
     print(f"  Rule used: {bold(rule)}   "
@@ -220,9 +226,9 @@ def show_draw(character):
         print(dim(f"  Events already happened: {', '.join(sorted(happened))}"))
     print()
 
-    ordered = sorted(eligible, key=lambda e: -e.get("weight", 1))
+    ordered = sorted(eligible, key=lambda e: -engine.event_weight(e, character))
     for event in ordered:
-        weight = event.get("weight", 1)
+        weight = engine.event_weight(event, character)
         chance = weight / total_weight * 100
         tags = []
         if event.get("conditions"):
@@ -425,7 +431,7 @@ def show_report(report, votes_text=None):
         if after[stat] != before[stat]:
             print(f"    {stat:<13} {before[stat]:>4} -> {after[stat]:<4} "
                   f"({coloured_signed(after[stat] - before[stat], stat)})")
-    for field in ("living", "partner", "children", "pets"):
+    for field in ("living", "partner", "children", "pets", "form"):
         if after[field] != before[field]:
             print(f"    {field:<13} {before[field]} -> {after[field]}")
 
@@ -494,6 +500,13 @@ def log_note(text):
 
 
 def play(event, options, index, roll=None, votes=None):
+    if event.get("no_vote") and index is not None:
+        index = engine.no_vote_choice(event, database.get_character())
+        votes = None
+        print(yellow(f"  No vote tonight: the moon picks "
+                     f"{chr(65 + index)}."))
+        log_note("No-vote event: the option was picked at random")
+
     report = engine.play_day(event, index, votes=votes, roll=roll)
 
     if SESSION_LOG:
@@ -524,6 +537,13 @@ def set_field(field, value):
     if field == "flags":
         flags = [] if value == "-" else value.split(",")
         database.set_character(flags=flags)
+        return
+
+    if field == "form":
+        if value not in engine.FORMS:
+            raise ValueError(f"form must be one of {', '.join(engine.FORMS)}")
+        database.set_character(form=value,
+                               form_day=database.get_character()["day"])
         return
 
     if field == "partner":
@@ -781,6 +801,9 @@ def simulated_day(policy, before_play=None):
 
     if before_play:
         before_play(character, event)
+
+    if event.get("no_vote"):
+        return engine.play_day(event, engine.no_vote_choice(event, character))
 
     if VOTERS:
         votes = simulated_votes(options, policy)

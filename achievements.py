@@ -19,7 +19,8 @@ The summary has:
     fate            times the community let fate decide
     categories      how many events of each category happened
     young_categories  the same, counting only events before age 25
-    all_categories  how many event categories exist
+    all_categories  how many event categories exist (creature folders
+                    included, so "every category" is near impossible)
 """
 
 ACHIEVEMENTS = [
@@ -112,8 +113,8 @@ ACHIEVEMENTS = [
     {
         "id": "seen_it_all",
         "name": "Seen It All",
-        "description": "Live through an event from every category",
-        "check": lambda life: len(life["categories"]) >= life["all_categories"],
+        "description": "Live through events from 26 different categories",
+        "check": lambda life: len(life["categories"]) >= 26,
     },
     {
         "id": "hive_mind",
@@ -152,6 +153,28 @@ ACHIEVEMENTS = [
         "description": "Still have your best friend at 75",
         "check": lambda life: "best_friend" in life["character"]["flags"]
         and life["character"]["age"] >= 75,
+    },
+    {
+        "id": "creature_of_the_night",
+        "name": "Creature of the Night",
+        "description": "Reach 100 as a vampire",
+        "check": lambda life: life["character"]["form"] == "vampire"
+        and life["character"]["age"] >= 100,
+    },
+    {
+        "id": "frog_prince",
+        "name": "Kiss and Make Up",
+        "description": "Turn back into a human after being a frog",
+        "check": lambda life: life["character"]["form"] == "human"
+        and "was_frog" in life["character"]["flags"],
+    },
+    {
+        "id": "shapeshifter",
+        "name": "Shapeshifter",
+        "description": "Be two different creatures in one life",
+        "check": lambda life: sum(
+            flag.startswith("was_") for flag in life["character"]["flags"]
+        ) >= 2,
     },
     {
         "id": "living_legend",

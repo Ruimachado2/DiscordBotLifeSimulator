@@ -44,6 +44,12 @@ def status_text(character):
         for stat in engine.BOUNDED_STATS
     ]
 
+    form = engine.form_of(character)
+
+    if character["form"] != "human":
+        lines.insert(0, f"{form['emoji']} **{form['name']}**: "
+                        f"{form['description']}")
+
     lines.append(f"{STAT_LABELS['money']}: {character['money']}")
     lines.append(
         f"🏠 {living} • 💼 Income {character['income']}/day"
@@ -120,6 +126,14 @@ def make_embed(event, day, character):
         embed.add_field(
             name=f"{letter}. {option['label']}",
             value="\n".join(lines),
+            inline=False
+        )
+
+    if event.get("no_vote"):
+        embed.add_field(
+            name="🌕 No vote tonight",
+            value="The full moon is up. Nobody gets a say in what happens "
+                  "next. Find out tomorrow.",
             inline=False
         )
 
@@ -220,12 +234,15 @@ async def start_day(bot, channel):
     )
 
     embed = make_embed(event, day, character)
-    view = VotingView(event, day, character)
 
-    message = await channel.send(
-        embed=embed,
-        view=view
-    )
+    if event.get("no_vote"):
+        # Nobody gets a say tonight: no buttons.
+        message = await channel.send(embed=embed)
+    else:
+        message = await channel.send(
+            embed=embed,
+            view=VotingView(event, day, character)
+        )
 
     database.update_game_state(
         message_id=message.id
@@ -248,12 +265,19 @@ def results_embed(report, votes):
 
     if report["fate"]:
         decision = f"🎲 Let fate decide... fate chose **{option['label']}**"
+    elif report["no_vote"]:
+        decision = f"🌕 Nobody had a say. **{option['label']}**"
+
+    vote_line = (
+        "" if report["no_vote"]
+        else f"**Votes:** {votes.get(report['option_index'], 0)}\n\n"
+    )
 
     embed = discord.Embed(
         title="🎲 The Results Are In!",
         description=(
             f"**Community decision:** {decision}\n\n"
-            f"**Votes:** {votes.get(report['option_index'], 0)}\n\n"
+            f"{vote_line}"
             f"{roll_line}\n\n"
             f"**Outcome:** {result['outcome']}\n\n"
             f"**What happened:**\n{result['narrative']}"
@@ -288,6 +312,17 @@ def results_embed(report, votes):
             inline=False
         )
 
+    if report["form_change"]:
+        new = engine.FORMS[report["form_change"][1]]
+        embed.add_field(
+            name=f"{new['emoji']} Transformation!",
+            value=(f"The character is now a **{new['name'].lower()}**: "
+                   f"{new['description'].lower()}."
+                   if report["form_change"][1] != "human"
+                   else "The character is human again!"),
+            inline=False
+        )
+
     traits = trait_changes_text(report)
 
     if traits:
@@ -308,7 +343,10 @@ def results_embed(report, votes):
         for index, choice in enumerate(options)
     )
 
-    embed.add_field(name="🗳️ Voting results", value=vote_text, inline=False)
+    if not report["no_vote"]:
+        embed.add_field(
+            name="🗳️ Voting results", value=vote_text, inline=False
+        )
 
     return embed
 
@@ -421,14 +459,19 @@ async def finish_day(bot):
     if event is None:
         return
 
-    votes = database.get_votes(day)
-
-    if votes:
-        winning_option, _ = pick_winner(votes)
+    if event.get("no_vote"):
+        votes = {}
+        winning_option = engine.no_vote_choice(event, character)
+        report = engine.play_day(event, winning_option)
     else:
-        winning_option = None
+        votes = database.get_votes(day)
 
-    report = engine.play_day(event, winning_option, votes=votes)
+        if votes:
+            winning_option, _ = pick_winner(votes)
+        else:
+            winning_option = None
+
+        report = engine.play_day(event, winning_option, votes=votes)
     report["option_index"] = winning_option
 
     if report["result"]:
