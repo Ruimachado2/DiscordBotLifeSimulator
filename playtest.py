@@ -11,6 +11,9 @@ It uses the real game rules (engine.py) and a separate database
     python playtest.py --auto 30 -v    ...showing every detail
     python playtest.py --lives 200     simulate 200 whole lives (balance check)
 
+Every run writes a readable log in logs/ (see logs/README.md), with the
+seed needed to replay it. Pass --no-log to skip it.
+
 Type "help" at the prompt for the list of commands.
 """
 
@@ -23,8 +26,11 @@ import sys
 import textwrap
 from pathlib import Path
 
+from datetime import datetime
+
 import database
 import engine
+import runlog
 from events import EVENTS, get_event
 
 
@@ -393,8 +399,22 @@ def show_history():
 # GAME ACTIONS
 # -----------------------------------
 
+# The log of the current interactive session (None when not logging).
+SESSION_LOG = None
+
+
+def log_note(text):
+    if SESSION_LOG:
+        SESSION_LOG.note(text)
+
+
 def play(event, options, index, roll=None, votes=None):
     report = engine.play_day(event, index, votes=votes, roll=roll)
+
+    if SESSION_LOG:
+        if roll is not None:
+            SESSION_LOG.note(f"Dice forced to {roll}")
+        SESSION_LOG.day(report, votes)
 
     votes_text = None
     if votes:
@@ -435,10 +455,31 @@ def set_field(field, value):
 # MODES
 # -----------------------------------
 
-def interactive():
-    print(bold("Life Simulator playtest") +
-          dim(f"   database: {database.DB_PATH}   type 'help' for commands"))
+def interactive(seed, log_path):
+    global SESSION_LOG
 
+    print(bold("Life Simulator playtest") +
+          dim(f"   seed {seed}   database: {database.DB_PATH}"
+              "   type 'help' for commands"))
+
+    if log_path:
+        SESSION_LOG = runlog.RunLog(log_path, f"Interactive session (seed {seed})", {
+            "Date": datetime.now().strftime("%Y-%m-%d %H:%M"),
+            "Seed": seed,
+            "Database": database.DB_PATH,
+            "Ageing": f"1 year every {database.DAYS_PER_YEAR} days",
+        })
+        print(dim(f"  Logging to {log_path}"))
+
+    try:
+        interactive_loop()
+    finally:
+        if SESSION_LOG:
+            SESSION_LOG.close()
+            print(dim(f"  Log saved: {log_path}"))
+
+
+def interactive_loop():
     event = None
 
     while True:
@@ -486,6 +527,7 @@ def interactive():
 
                 elif command == "new":
                     database.reset_game()
+                    log_note("Started a new life")
                     print(green("  Fresh character created."))
                     event = None
                     break
@@ -500,6 +542,7 @@ def interactive():
                     show_draw(database.get_character())
 
                 elif command == "reroll":
+                    log_note(f"Rerolled away from {event['id']}")
                     event = engine.choose_event(database.get_character())
                     break
 
@@ -518,6 +561,7 @@ def interactive():
                                      "happen now: " + "; ".join(blockers)))
                     if not engine.available_options(forced, character):
                         raise ValueError("no options available for it now")
+                    log_note(f"Forced event {forced['id']}")
                     event = forced
                     break
 
@@ -525,6 +569,7 @@ def interactive():
                     if len(args) != 2:
                         raise ValueError("usage: set <field> <value>")
                     set_field(args[0].lower(), args[1])
+                    log_note(f"Set {args[0].lower()} to {args[1]}")
                     print(green(f"  {args[0]} set."))
                     # Options and modifiers depend on stats: redraw them.
                     break
@@ -546,6 +591,8 @@ def interactive():
                         letters = ", ".join(chr(65 + i) for i in tied)
                         print(yellow(f"  Tie between {letters}: "
                                      f"randomly picked {chr(65 + winner)}"))
+                        log_note(f"Tie between {letters}: randomly "
+                                 f"picked {chr(65 + winner)}")
                     play(event, options, winner, votes=votes)
                     event = None
                     break
@@ -587,17 +634,30 @@ def pick_for_policy(options, policy):
     return random.choice(choices)
 
 
-def random_day(policy="random"):
-    """Play one day with a simulated choice. Returns the report."""
+def simulated_day(policy, before_play=None):
+    """
+    Play one day with a simulated choice and return the report.
+    Autopilot and --lives both use this, in the same order of random
+    draws, so a life from --lives can be replayed exactly with --auto.
+    """
 
     character = database.get_character()
     event = engine.choose_event(character)
     options = engine.available_options(event, character)
+
+    if before_play:
+        before_play(character, event)
+
     return engine.play_day(event, pick_for_policy(options, policy))
 
 
-def autopilot(days, verbose):
-    print(bold(f"Autopilot: {days} days, random choices") +
+def replay_command(seed, policy, days):
+    return (f"python playtest.py --new --seed {seed} --auto {days} "
+            f"--policy {policy}")
+
+
+def autopilot(days, verbose, policy, seed, log_path):
+    print(bold(f"Autopilot: {days} days, {policy} choices, seed {seed}") +
           dim(f"   database: {database.DB_PATH}"))
 
     outcomes = collections.Counter()
@@ -608,19 +668,30 @@ def autopilot(days, verbose):
         print(red("  The character is dead. Use --new."))
         return
 
-    for _ in range(days):
-        character = database.get_character()
-        event = engine.choose_event(character)
-        options = engine.available_options(event, character)
-        index = random.randrange(len(options))
+    log = None
+    if log_path:
+        log = runlog.RunLog(log_path, f"Autopilot run (seed {seed})", {
+            "Date": datetime.now().strftime("%Y-%m-%d %H:%M"),
+            "Seed": seed,
+            "Policy": policy,
+            "Days requested": days,
+            "Ageing": f"1 year every {database.DAYS_PER_YEAR} days",
+            "Replay": f"`{replay_command(seed, policy, days)}`",
+        })
 
+    def show_before(character, event):
         if verbose:
             show_stats(character)
             show_event(event, character)
 
-        report = engine.play_day(event, index)
+    for _ in range(days):
+        report = simulated_day(policy, show_before)
         result = report["result"]
+        event = report["event"]
         before, after = report["before"], report["after"]
+
+        if log:
+            log.day(report)
 
         outcomes[result["outcome"]] += 1
         categories[event["category"]] += 1
@@ -628,6 +699,9 @@ def autopilot(days, verbose):
         if verbose:
             show_report(report)
         else:
+            index = engine.available_options(event, before).index(
+                report["option"]
+            )
             changes = " ".join(
                 f"{stat[:3]}{signed(after[stat] - before[stat])}"
                 for stat in engine.STATS
@@ -655,26 +729,50 @@ def autopilot(days, verbose):
     print("  Categories " + ", ".join(
         f"{k}: {v}" for k, v in categories.most_common()))
 
+    if log:
+        log.close()
+        print(f"\n  Log: {log_path}")
 
-def simulate_lives(lives, max_days, policy):
+
+def simulate_lives(lives, max_days, policy, seed, log_dir):
     """Play many whole lives with simulated choices and summarise them."""
 
     print(bold(f"Simulating {lives} lives ({policy} choices, "
-               f"up to {max_days} days each)"))
+               f"up to {max_days} days each, seed {seed})"))
 
     ages, days_lived = [], []
     causes = collections.Counter()
     samples = collections.defaultdict(list)   # stat -> values sampled daily
     in_debt_days = 0
     total_days = 0
+    life_rows = []
 
-    for _ in range(lives):
+    for number in range(1, lives + 1):
+        # Each life gets its own seed so it can be replayed on its own.
+        life_seed = seed + number - 1
+        random.seed(life_seed)
         database.reset_game()
 
+        log = None
+        if log_dir:
+            log = runlog.RunLog(
+                log_dir / f"life_{number:03d}.md",
+                f"Life {number} of {lives} (seed {life_seed})",
+                {
+                    "Seed": life_seed,
+                    "Policy": policy,
+                    "Ageing": f"1 year every {database.DAYS_PER_YEAR} days",
+                    "Replay": f"`{replay_command(life_seed, policy, max_days)}`",
+                },
+            )
+
         for _ in range(max_days):
-            report = random_day(policy)
+            report = simulated_day(policy)
             after = report["after"]
             total_days += 1
+
+            if log:
+                log.day(report)
 
             for stat in engine.STATS:
                 samples[stat].append(after[stat])
@@ -684,10 +782,12 @@ def simulate_lives(lives, max_days, policy):
             if report["died"]:
                 break
 
-        end = database.get_character()
+        end = log.close() if log else database.get_character()
         ages.append(end["age"])
         days_lived.append(end["day"])
-        causes[end["cause_of_death"] or "still alive at the end"] += 1
+        cause = end["cause_of_death"] or "still alive at the end"
+        causes[cause] += 1
+        life_rows.append((number, life_seed, end["age"], end["day"], cause))
 
     heading("Lifespan")
     print(f"  Age at end:   median {statistics.median(ages)}, "
@@ -700,18 +800,52 @@ def simulate_lives(lives, max_days, policy):
         print(f"  {count:>4}  {cause}")
 
     heading("Stats across every day played")
+    stat_rows = []
     print(f"  {'stat':<13}{'p10':>6}{'median':>8}{'p90':>6}"
           f"{'% at 0':>8}{'% at 100':>10}")
     for stat in engine.STATS:
         values = sorted(samples[stat])
         p10 = values[len(values) // 10]
         p90 = values[len(values) * 9 // 10]
+        median = statistics.median(values)
         at0 = sum(v <= 0 for v in values) / len(values) * 100
         at100 = sum(v >= 100 for v in values) / len(values) * 100
         top = "" if stat == "money" else f"{at100:>9.1f}%"
-        print(f"  {stat:<13}{p10:>6}{statistics.median(values):>8}{p90:>6}"
+        print(f"  {stat:<13}{p10:>6}{median:>8}{p90:>6}"
               f"{at0:>7.1f}%{top}")
-    print(f"\n  Days spent in debt: {in_debt_days / total_days * 100:.1f}%")
+        stat_rows.append((stat, p10, median, p90))
+    debt = in_debt_days / total_days * 100
+    print(f"\n  Days spent in debt: {debt:.1f}%")
+
+    if log_dir:
+        with open(log_dir / "summary.md", "w", encoding="utf-8") as f:
+            f.write(f"# Simulation of {lives} lives\n\n")
+            f.write(f"- **Date:** {datetime.now():%Y-%m-%d %H:%M}\n")
+            f.write(f"- **Seeds:** {seed} to {seed + lives - 1} "
+                    f"(one per life)\n")
+            f.write(f"- **Policy:** {policy}\n")
+            f.write(f"- **Ageing:** 1 year every "
+                    f"{database.DAYS_PER_YEAR} days\n")
+            f.write(f"- **Age at end:** median {statistics.median(ages)}, "
+                    f"min {min(ages)}, max {max(ages)}\n")
+            f.write(f"- **Days in debt:** {debt:.1f}%\n\n")
+
+            f.write("## Lives\n\n| Life | Seed | Age | Days | How it ended |\n"
+                    "|---|---|---|---|---|\n")
+            for number, life_seed, age, days, cause in life_rows:
+                f.write(f"| [Life {number}](life_{number:03d}.md) | "
+                        f"{life_seed} | {age} | {days} | {cause} |\n")
+
+            f.write("\n## How lives ended\n\n")
+            for cause, count in causes.most_common():
+                f.write(f"- {count} × {cause}\n")
+
+            f.write("\n## Stats across every day played\n\n"
+                    "| Stat | p10 | Median | p90 |\n|---|---|---|---|\n")
+            for stat, p10, median, p90 in stat_rows:
+                f.write(f"| {stat} | {p10} | {median} | {p90} |\n")
+
+        print(f"\n  Logs: {log_dir}")
 
 
 def main():
@@ -721,9 +855,10 @@ def main():
     parser.add_argument("--new", action="store_true",
                         help="start a fresh test character")
     parser.add_argument("--seed", type=int,
-                        help="fix the random seed (repeatable runs)")
+                        help="fix the random seed (repeatable runs); "
+                             "a random one is picked and logged otherwise")
     parser.add_argument("--auto", type=int, metavar="DAYS",
-                        help="play this many days with random choices")
+                        help="play this many days with simulated choices")
     parser.add_argument("-v", "--verbose", action="store_true",
                         help="with --auto, show every detail")
     parser.add_argument("--lives", type=int, metavar="N",
@@ -732,8 +867,10 @@ def main():
                         help="with --lives, stop a life after this many days")
     parser.add_argument("--policy", choices=("random", "careful"),
                         default="careful",
-                        help="with --lives: how the simulated players vote "
-                             "(careful avoids deadly options)")
+                        help="with --auto/--lives: how the simulated players "
+                             "vote (careful avoids deadly options)")
+    parser.add_argument("--no-log", action="store_true",
+                        help="don't write a log file in logs/")
     parser.add_argument("--db", default=str(DEFAULT_DB),
                         help="database file (default: data/playtest.db)")
     parser.add_argument("--no-colour", action="store_true",
@@ -752,8 +889,11 @@ def main():
     elif os.name == "nt":
         os.system("")  # turns on colour codes in Windows terminals
 
-    if args.seed is not None:
-        random.seed(args.seed)
+    # Every run has a seed, so any run in the logs can be replayed.
+    seed = args.seed
+    if seed is None:
+        seed = random.SystemRandom().randrange(1, 1_000_000)
+    random.seed(seed)
 
     if args.lives:
         # Simulations use a throwaway in-memory database: much faster,
@@ -770,12 +910,26 @@ def main():
     if args.new:
         database.reset_game()
 
+    stamp = runlog.timestamp()
+    log_dir = runlog.LOG_DIR
+
     if args.lives:
-        simulate_lives(args.lives, args.max_days, args.policy)
+        simulate_lives(
+            args.lives, args.max_days, args.policy, seed,
+            None if args.no_log
+            else log_dir / f"{stamp}_lives{args.lives}_seed{seed}"
+        )
     elif args.auto:
-        autopilot(args.auto, args.verbose)
+        autopilot(
+            args.auto, args.verbose, args.policy, seed,
+            None if args.no_log else log_dir / f"{stamp}_auto_seed{seed}.md"
+        )
     else:
-        interactive()
+        interactive(
+            seed,
+            None if args.no_log
+            else log_dir / f"{stamp}_interactive_seed{seed}.md"
+        )
 
 
 if __name__ == "__main__":
