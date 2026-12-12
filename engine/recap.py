@@ -75,8 +75,13 @@ def recap(after_day):
 
     stats = {}
 
-    for stat in ("happiness", "health", "intelligence", "social", "stress", "money"):
-        series = [day[stat] for day in days]
+    for stat in ("happiness", "health", "fitness", "intelligence", "social", "stress", "money"):
+        # Days saved before a stat existed have no value for it.
+        series = [day[stat] for day in days if day.get(stat) is not None]
+
+        if not series:
+            continue
+
         bounds = (None, None) if stat == "money" else (0, 100)
         stats[stat] = (series[0], series[-1], sparkline(series, *bounds))
 

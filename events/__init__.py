@@ -35,9 +35,9 @@ conditions   (optional) Character state needed for the event to appear:
                       doesn't have famous)
              personality {"personality": {"daring": {"min": 1}}} (scores
                       go from -2 to 2; engine/data/personality.py)
-             Fields: happiness, health, intelligence, social, money,
-             stress, income, living, partner, children, pets, form, age,
-             flags.
+             Fields: happiness, health, fitness, intelligence, social,
+             money, stress, income, living, partner, children, pets,
+             form, age, flags.
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis events use a higher weight,
              rare events (aliens!) a lower one.
@@ -62,15 +62,19 @@ followup     (optional) An event that happens a number of days after this
              "in_days": 10}.
 followup_only (optional, default False) The event is never drawn at
              random; it only happens as someone's follow-up.
-shop         (optional, default False) A shop shelf: never drawn as the
-             day's event. Each option is an item sold through the shop
-             (/shop on Discord, "shop" in the playtester). An item needs a
-             money cost, can't be deadly or cost health, and should set an
-             "item_" flag in both sets and failure_sets (you get it
-             whatever the roll), with a "-item_..." flag condition so it
-             can't be bought twice. Give the flag a trait in
-             engine/data/traits.py. No "two free options" rule here: the
-             shop adds "Buy nothing" itself.
+shop, activity (optional, default False) The card is part of a menu
+             players open themselves instead of an event: "shop": True
+             for /shop (items to buy), "activity": True for /activity
+             (the gym, a job hunt...). It's never drawn as the day's
+             event; each option is a choice in that menu's vote, which
+             adds "Buy nothing" or "Do nothing" itself (so the "two free
+             options" rule doesn't apply). Choices can't be deadly or
+             cost health: put risks in events they lead to (a flag the
+             event's conditions need, or a followup). Shop items also
+             need a money cost and should set an "item_" flag in both
+             sets and failure_sets (you get it whatever the roll), with
+             a "-item_..." flag condition so it can't be bought twice.
+             Give the flag a trait in engine/data/traits.py.
 season       (optional) Only drawn during this season of the real-world
              date: winter, valentines, spring, summer, back_to_school,
              spooky or festive (SEASONS in engine/data/flavour.py).
@@ -139,8 +143,8 @@ failure_followup (optional) The same, after a failure.
 deadly       (optional) Epitaph text. On a natural 1 the character dies
              with this as the cause of death. Players see a warning.
 conditions   (optional) Same format as above; the option is only offered
-             when the character meets it. Every event (except shop
-             shelves) keeps at least two options without conditions or
+             when the character meets it. Every event (except shop and
+             activity cards) keeps at least two options without conditions or
              money costs.
 checks       (optional) Stats that help or hurt the dice roll. 1 means a
              higher stat helps, -1 means a lower stat helps.

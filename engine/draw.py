@@ -11,6 +11,7 @@ from events import EVENTS, get_event
 from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS
 from .dates import current_season
 from .effects import traits_of
+from .menus import menu_of
 from .options import meets_conditions, real_options, unmet_conditions
 from .personality import personality_weight
 from .stages import fits_age, fits_form, stage_of
@@ -44,8 +45,8 @@ def event_blockers(event, character, happened):
 
     reasons = []
 
-    if event.get("shop"):
-        reasons.append("a shop shelf: its items are sold through the shop")
+    if menu_of(event):
+        reasons.append(f"part of the {menu_of(event)} menu: players pick it themselves")
 
     if not fits_age(event, character["age"]):
         allowed = "/".join(event.get("stages") or STAGE_IDS)
@@ -92,7 +93,7 @@ def can_happen(event, character, happened):
     """Same rules as event_blockers, but stops at the first one that fails."""
 
     return (
-        not event.get("shop")
+        not menu_of(event)
         and fits_age(event, character["age"])
         and fits_form(event, character)
         and fits_season(event)
@@ -151,7 +152,7 @@ def eligible_events(character, happened, recent_titles, scheduled=()):
         if not event.get("conditions")
         and fits_form(event, character)
         and not event.get("followup_only")
-        and not event.get("shop")
+        and not menu_of(event)
         and not event.get("once")
         and len(real_options(event, character)) >= 2
     ]

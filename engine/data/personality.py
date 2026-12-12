@@ -151,6 +151,7 @@ STAT_LEANINGS = {
     "happiness": ("cheerful", 90, 25),
     "intelligence": ("curious", 85, 30),
     "health": ("active", None, 30),
+    "fitness": ("active", 80, 20),
     "stress": ("driven", 75, None),
 }
 STAT_LEANING = 0.05

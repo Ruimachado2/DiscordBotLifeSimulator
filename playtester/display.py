@@ -48,6 +48,10 @@ def show_stats(character):
             note = red("  feeling low: -1 to rolls")
         elif stat == "happiness" and value >= 80:
             note = green("  high spirits: +1 to rolls")
+        elif stat == "fitness" and value >= engine.FIT_FROM:
+            note = green("  in great shape: +1 to health rolls, heals faster")
+        elif stat == "fitness" and value <= engine.UNFIT_BELOW:
+            note = red("  out of shape: -1 to health rolls")
         print(f"  {stat:<13}{value:>4}  {bar(value)}{note}")
 
     living, rent = engine.LIVING.get(character["living"], ("?", 0))

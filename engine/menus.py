@@ -1,0 +1,166 @@
+"""
+Menus: votes the players start themselves instead of waiting for an
+event. There are two kinds (MENUS in data/constants.py):
+
+    shop      /shop: buy an item (a trait whose flag starts "item_")
+    activity  /activity: go to the gym, look for a job, take a course...
+
+Cards marked "shop": True or "activity": True hold a menu's choices:
+they're never drawn as the day's event, and each of their options is a
+choice. The vote also offers MENUS[kind]["leave"] ("Buy nothing", "Do
+nothing"), and a choice only happens if more than half of the votes
+picked it. It rolls the dice like any option, but doesn't use up a day.
+"""
+
+import database
+from events import EVENTS
+
+from .data.constants import MENU_MAJORITY, MENUS
+from .effects import apply_flag_changes
+from .names import personalise
+from .options import option_blockers, unmet_conditions
+from .rolls import resolve_option, vote_modifiers
+from .stages import fits_age, fits_form
+
+
+def menu_of(event):
+    """The menu a card belongs to ("shop", "activity"), or None."""
+
+    return next((kind for kind in MENUS if event.get(kind)), None)
+
+
+def menu_cards(kind):
+    """The cards whose options make up this menu."""
+
+    return [event for event in EVENTS if event.get(kind)]
+
+
+def menu_entries(kind, character):
+    """
+    Every choice this character's menu could show, available or not,
+    with a "choice_key" ("<card id>:<option number>") that finds it again.
+    """
+
+    entries = []
+
+    for card in menu_cards(kind):
+        if (
+            not fits_age(card, character["age"])
+            or not fits_form(card, character)
+            or unmet_conditions(card.get("conditions"), character)
+        ):
+            continue
+
+        shown = personalise(card, character)
+
+        for index, option in enumerate(shown["options"]):
+            entries.append({**option, "choice_key": f"{card['id']}:{index}"})
+
+    return entries
+
+
+def menu_choices(kind, character):
+    """The choices the character can pick right now (conditions met, affordable)."""
+
+    return [
+        entry for entry in menu_entries(kind, character) if not option_blockers(entry, character)
+    ]
+
+
+def menu_options(kind, character, keys=None):
+    """
+    The menu vote's options: the choices, then "Buy nothing" or "Do nothing".
+
+    keys are the choice_keys saved when a vote opened: the vote then
+    keeps exactly those choices, in that order, so the vote letters
+    don't move if the character changes while it's open.
+    """
+
+    if keys is None:
+        choices = menu_choices(kind, character)
+    else:
+        by_key = {entry["choice_key"]: entry for entry in menu_entries(kind, character)}
+        choices = [by_key[key] for key in keys if key in by_key]
+
+    return [*choices, MENUS[kind]["leave"]]
+
+
+def menu_winner(votes):
+    """
+    The option more than MENU_MAJORITY of the votes picked, or None when
+    nothing has a majority (or nobody voted).
+    """
+
+    total = sum(votes.values())
+
+    for index, count in votes.items():
+        if total and count > total * MENU_MAJORITY:
+            return index
+
+    return None
+
+
+def take_choice(kind, choice, votes=None, winner=None, roll=None):
+    """
+    Do what the community picked from a menu and save it: costs, the
+    roll's effects, flags and follow-ups. The day doesn't move on.
+
+    votes is {option index: count} from the vote and winner the picked
+    index (leave both out for an offline pick). report["blocked"] lists
+    why it couldn't happen any more (too dear, already owned...);
+    nothing changes then.
+    """
+
+    before = database.get_character()
+
+    report = {
+        "kind": kind,
+        "choice": choice,
+        "before": before,
+        "blocked": option_blockers(choice, before),
+        "result": None,
+        "flag_changes": [],
+        "scheduled": [],
+        "votes": votes,
+        "voters": sum(votes.values()) if votes else None,
+    }
+
+    if report["blocked"]:
+        report["after"] = before
+        return report
+
+    extra = vote_modifiers(votes, winner, before["vote_streak"]) if votes else []
+    result = resolve_option(choice, before, roll=roll, extra_modifiers=extra)
+
+    database.update_character(result["effects"])
+
+    if result["sets"]:
+        database.set_character(**result["sets"])
+
+    if result["flag_changes"]:
+        database.set_character(
+            flags=apply_flag_changes(database.get_character()["flags"], result["flag_changes"])
+        )
+
+    if result["followup"]:
+        day = before["day"] + result["followup"]["in_days"]
+        database.schedule_event(result["followup"]["event"], day)
+        report["scheduled"].append((result["followup"]["event"], day))
+
+    database.save_history(
+        before["day"],
+        choice["event_id"],
+        MENUS[kind]["title"],
+        choice["label"],
+        (votes or {}).get(winner, 1),
+        result["roll"],
+        result["outcome"],
+        voters=report["voters"],
+        age=before["age"],
+    )
+
+    report["result"] = result
+    report["flag_changes"] = result["flag_changes"]
+    report["after"] = database.get_character()
+
+    return report

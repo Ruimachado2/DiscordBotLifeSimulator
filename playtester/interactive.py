@@ -21,8 +21,8 @@ from .display import (
     show_stats,
 )
 from .event_view import show_event
+from .menus import menu_command
 from .output import bold, dim, green, red, yellow
-from .shop import shop_command
 
 HELP = """
 Commands
@@ -36,6 +36,8 @@ Commands
   shop            open the shop: what's on sale and the odds (any time)
   shop b          buy B (as if it won the shop vote); "shop b 17" forces the dice
   shop vote 3 1 0 shop vote counts per choice: bought only with a majority
+  do              activities (gym, job, course, night out), like the shop:
+                  "do a", "do a 17", "do vote 2 0 1"
 
   reroll          draw a different event for today
   event <id>      force a specific event (even if it isn't eligible)
@@ -160,8 +162,8 @@ def interactive_loop():
                 elif dead:
                     print(red("  The character is dead. Type 'new'."))
 
-                elif command == "shop":
-                    if shop_command(args):
+                elif command in ("shop", "do"):
+                    if menu_command("shop" if command == "shop" else "activity", args):
                         # The money and flags changed: show the day again.
                         break
 

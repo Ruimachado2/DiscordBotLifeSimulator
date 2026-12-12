@@ -64,8 +64,8 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
             if log:
                 log.day(report)
 
-                if report["shop"]:
-                    log.shop(report["shop"])
+                for done in report["menus"]:
+                    log.menu(done)
 
             for stat in engine.STATS:
                 samples[stat].append(after[stat])
@@ -130,6 +130,7 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
             f.write(f"# Simulation of {lives} lives\n\n")
             f.write(f"- **Date:** {datetime.now():%Y-%m-%d %H:%M}\n")
             f.write(f"- **Seeds:** {seed} to {seed + lives - 1} (one per life)\n")
+            f.write(f"- **Code:** {runlog.code_version()}\n")
             f.write(
                 f"- **Policy:** {policy}"
                 + (f", {session.VOTERS} simulated voters" if session.VOTERS else "")

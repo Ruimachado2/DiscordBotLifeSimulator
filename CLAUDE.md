@@ -34,7 +34,7 @@ rename a file.
 | `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
 | `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, flavour (names, seasons, omens) |
 | `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
-| `game/` | The Discord side: poll cycle, embeds, buttons, shop poll, epitaph vote, weekly recap; `game/commands/` holds the slash commands |
+| `game/` | The Discord side: poll cycle, embeds, buttons, menu votes (shop, activities), epitaph vote, weekly recap; `game/commands/` holds the slash commands |
 | `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file |
 | `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot |
 | `logs/` | Markdown logs written by the playtester (tracked in git) |
@@ -54,7 +54,8 @@ rename a file.
 - Seasons, omens and crazy days: `dates.py`. Change the date with `engine.dates.TODAY`, never a copy of it
 - Poll times: `game/schedule.py` (`PACE_HOURS`: 1, 2 or 3 a day, default 2; crazy days add a poll every 2 hours, 09:00–01:00). The scheduler wakes every hour: an open poll closes at its saved `ends_at`, otherwise a poll is posted on a change-over hour, so `/pace` can change at any time without rescheduling. Crazy dates and their chance are in `engine/data/flavour.py`
 - Achievements, score, epitaphs, new lives: `lives.py`; voter credit: `voters.py`
-- The shop: `engine/shop.py` (items, majority vote, buying; no day passes) and `game/shop.py` (the `/shop` poll, run alongside the day's poll for `SHOP_MINUTES`). Anyone can open it; `/shoplimit` sets visits a day (0–3, default 1, counted per local date). Shelves are cards with `"shop": True` in `events/shopping/`; items are `item_` traits. The playtester's `shop` command has no limit, and the autopilot shops on 10% of days
+- Menus (votes players start themselves; no day passes): `engine/menus.py` (choices, majority vote, doing it) and `game/menus.py` (the vote, run alongside the day's poll for `MENU_MINUTES`). `/shop` buys items (`item_` traits); `/activity` picks the gym, a job hunt, a course or a night out. Anyone can start one; `/shoplimit` and `/activitylimit` set uses a day (0–3, default 1, per local date). Their cards have `"shop": True` (`events/shopping/`) or `"activity": True` (`events/activities/`); activities lead to events through flags (`gym_regular` → `events/fitness/`) and follow-ups (course → `course_exam`). Playtester: `shop` and `do`, no limit; the autopilot uses them on 10% and 30% of days
+- Fitness: a 0–100 stat (starts at 50, fades without training). 70+ gives +1 on rolls that check health and faster healing; 25 or less gives −1. Numbers in `constants.py` (`FIT_FROM`, `FITNESS_FADE_EVERY`...)
 
 ## Adding an event card
 
@@ -90,6 +91,9 @@ suite. Checks are the card checker plus seeded playtester runs.
 
 - `--seed` makes runs repeatable. For refactors, compare the output
   before and after with the same seed: it should match exactly.
+- A seed only replays on the same code. Each log header has its
+  `Replay` command and `Code` commit: check out that commit to replay
+  an old log.
 - `--lives 20` takes about 1.5 minutes. Run long simulations in the
   background.
 - Pass `--db <scratch path>` or `--no-log` so test runs don't touch

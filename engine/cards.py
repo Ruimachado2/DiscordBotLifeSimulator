@@ -10,6 +10,7 @@ from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
     LIVING,
+    MENUS,
     MONEY_SIZES,
     OUTCOME_TEXTS,
     PARTNER,
@@ -96,6 +97,12 @@ def card_problems(event):
             elif field not in ("living", "partner", "form", "personality"):
                 problems.append(f"{where}: can't set '{field}'")
 
+    menus = [kind for kind in MENUS if event.get(kind)]
+    menu = menus[0] if menus else None
+
+    if len(menus) > 1:
+        problems.append(f"a card can only be in one menu, not {' and '.join(menus)}")
+
     if "requires" in event:
         problems.append("'requires' was replaced by flags (see events/__init__.py)")
 
@@ -168,26 +175,27 @@ def card_problems(event):
         if "flags" in option.get("conditions", {}):
             check_flags(where + " conditions", option["conditions"]["flags"])
 
-        if event.get("shop"):
-            problems += check_shop_item(where, option)
+        if menu:
+            problems += check_menu_choice(menu, where, option)
 
     return problems
 
 
-def check_shop_item(where, option):
+def check_menu_choice(menu, where, option):
     """
-    A shop shelf's options are items: they need a price, and buying
-    something can't hurt or kill (the shop doesn't check for deaths).
+    A menu card's options (shop items, activities) can't hurt or kill:
+    menus don't check for deaths, so risks belong in events they lead to.
+    Shop items also need a price.
     """
 
     problems = []
     money = option.get("effects", {}).get("money")
 
-    if not (isinstance(money, str) and money.startswith("-")):
+    if menu == "shop" and not (isinstance(money, str) and money.startswith("-")):
         problems.append(f'{where}: a shop item needs a price ("money": "-M")')
 
     if option.get("deadly"):
-        problems.append(f"{where}: a shop item can't be deadly")
+        problems.append(f"{where}: a {menu} choice can't be deadly")
 
     for key in ("effects", "failure_effects", "critical_failure_effects"):
         health = option.get(key, {}).get("health", 0)
@@ -195,7 +203,7 @@ def check_shop_item(where, option):
         if (isinstance(health, str) and health.startswith(("-", "="))) or (
             isinstance(health, int) and health < 0
         ):
-            problems.append(f"{where}: a shop item can't cost health ({key})")
+            problems.append(f"{where}: a {menu} choice can't cost health ({key})")
 
     return problems
 

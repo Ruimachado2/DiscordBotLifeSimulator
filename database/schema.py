@@ -104,6 +104,7 @@ def initialize():
                 "momentum": "INTEGER DEFAULT 0",
                 "leanings": "TEXT DEFAULT '{}'",
                 "partner_personality": "TEXT DEFAULT '{}'",
+                "fitness": "INTEGER DEFAULT 50",
             },
         )
 
@@ -234,18 +235,28 @@ def initialize():
                 "shop_items": "TEXT",
                 "shop_message": "INTEGER",
                 "shop_ends_at": "TEXT",
+                # The same for activities (/activity, /activitylimit).
+                "activity_limit": "INTEGER DEFAULT 1",
+                "activity_date": "TEXT",
+                "activity_uses": "INTEGER DEFAULT 0",
+                "activity_visit": "INTEGER DEFAULT 0",
+                "activity_items": "TEXT",
+                "activity_message": "INTEGER",
+                "activity_ends_at": "TEXT",
             },
         )
 
-        # Votes in the shop poll, by visit number (game_state.shop_visit).
-        db.execute("""
-            CREATE TABLE IF NOT EXISTS shop_votes (
-                visit INTEGER,
-                user_id INTEGER,
-                option INTEGER,
-                PRIMARY KEY (visit, user_id)
-            )
-        """)
+        # Votes in the shop and activity votes, by visit number
+        # (game_state.shop_visit, activity_visit).
+        for table in ("shop_votes", "activity_votes"):
+            db.execute(f"""
+                CREATE TABLE IF NOT EXISTS {table} (
+                    visit INTEGER,
+                    user_id INTEGER,
+                    option INTEGER,
+                    PRIMARY KEY (visit, user_id)
+                )
+            """)
 
         # The character's stats at the end of each day of the current
         # life, for the weekly recap.
@@ -260,6 +271,7 @@ def initialize():
                 stress INTEGER
             )
         """)
+        add_missing_columns(db, "daily_stats", {"fitness": "INTEGER"})
 
         db.execute("""
             INSERT OR IGNORE INTO character (id) VALUES (1)

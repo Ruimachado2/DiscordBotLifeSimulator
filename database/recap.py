@@ -7,7 +7,7 @@ import sqlite3
 
 from .connection import connect
 
-STAT_COLUMNS = ("happiness", "health", "intelligence", "social", "money", "stress")
+STAT_COLUMNS = ("happiness", "health", "fitness", "intelligence", "social", "money", "stress")
 
 
 def save_daily_stats(character, day):
