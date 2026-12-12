@@ -1,0 +1,63 @@
+# Checks that run on every commit, so nobody has to remember them.
+# Set up once per clone: .venv/Scripts/pre-commit.exe install
+# Run by hand on everything: .venv/Scripts/pre-commit.exe run --all-files
+#
+# The tool versions match requirements-dev.txt: change both together.
+
+exclude: ^(data|logs)/
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: check-added-large-files
+      - id: detect-private-key
+
+  - repo: local
+    hooks:
+      # Fixes what it safely can (imports, old syntax), then formats.
+      - id: ruff-check
+        name: ruff check (fix)
+        language: python
+        additional_dependencies: [ruff==0.17.7]
+        entry: ruff check --fix --exit-non-zero-on-fix
+        types_or: [python, pyi]
+        require_serial: true
+
+      - id: ruff-format
+        name: ruff format
+        language: python
+        additional_dependencies: [ruff==0.17.7]
+        entry: ruff format
+        types_or: [python, pyi]
+        require_serial: true
+
+      # Loads every event card: engine/cards.py fails loudly on mistakes.
+      # The engine uses only the standard library, so no packages needed.
+      - id: card-checker
+        name: event cards load and pass the checker
+        language: python
+        entry: python -c "import engine"
+        pass_filenames: false
+        files: ^(engine|events)/
+
+      # The playtester relies on engine/ never touching Discord or game/.
+      - id: engine-no-discord
+        name: engine/ does not import Discord or game/
+        language: pygrep
+        entry: '^\s*(import|from)\s+(discord|game)\b|^\s*from\s+\.\.+game\b'
+        files: ^engine/
+
+      - id: mypy
+        name: mypy (type check)
+        language: python
+        additional_dependencies: [mypy==2.4.1]
+        entry: mypy
+        pass_filenames: false
+        types_or: [python, pyi]
+        require_serial: true

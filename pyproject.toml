@@ -1,0 +1,41 @@
+# Settings for the code tools (Ruff and mypy). The bot itself has no
+# build step: this file only tells the tools how to check the code.
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["data", "logs"]
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "F",    # pyflakes: unused names, undefined names
+    "I",    # import order
+    "UP",   # use newer Python syntax (the "Rector" part)
+    "B",    # likely bugs
+    "SIM",  # simpler code
+    "C4",   # cleaner comprehensions
+    "RUF",  # Ruff's own checks
+]
+ignore = [
+    "E501",    # long lines: the formatter wraps code, and card text stays on one line
+    "RUF001",  # "ambiguous" characters: × and – in game text are on purpose
+    "RUF002",
+    "RUF003",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# The package maps re-export everything with star imports on purpose.
+"*/__init__.py" = ["F401", "F403", "F405"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["engine", "database", "game", "playtester", "main.py", "playtest.py"]
+exclude = ["^data/", "^logs/"]
+ignore_missing_imports = true
+# Lenient to start with: most of the code has no type hints yet. Tighten
+# these (check_untyped_defs, disallow_untyped_defs) as hints are added.
+check_untyped_defs = false
+warn_unused_ignores = true
+warn_redundant_casts = true

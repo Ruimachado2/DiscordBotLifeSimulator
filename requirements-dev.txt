@@ -1,0 +1,7 @@
+# Tools for working on the bot, not for running it.
+# Install with: .venv/Scripts/python.exe -m pip install -r requirements-dev.txt
+# then once per clone: .venv/Scripts/pre-commit.exe install
+-r requirements.txt
+ruff==0.17.7
+mypy==2.4.1
+pre-commit==4.7.0
