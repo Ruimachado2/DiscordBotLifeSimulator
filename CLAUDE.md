@@ -91,6 +91,9 @@ suite. Checks are the card checker plus seeded playtester runs.
 
 - `--seed` makes runs repeatable. For refactors, compare the output
   before and after with the same seed: it should match exactly.
+- A seed only replays on the same code. Each log header has its
+  `Replay` command and `Code` commit: check out that commit to replay
+  an old log.
 - `--lives 20` takes about 1.5 minutes. Run long simulations in the
   background.
 - Pass `--db <scratch path>` or `--no-log` so test runs don't touch

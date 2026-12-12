@@ -7,6 +7,8 @@ any editor, or in a Markdown preview for nicer formatting.
 """
 
 import collections
+import functools
+import subprocess
 from datetime import datetime
 from pathlib import Path
 
@@ -25,6 +27,31 @@ def timestamp():
     return datetime.now().strftime("%Y-%m-%d_%H%M%S")
 
 
+def _git(*args):
+    result = subprocess.run(
+        ["git", *args], cwd=PROJECT_ROOT, capture_output=True, text=True, check=True
+    )
+    return result.stdout.strip()
+
+
+@functools.cache
+def code_version():
+    """
+    The git commit the run used, for the log header. A seed only replays
+    a run on the same code, so check out this commit to replay an old log.
+    Edits to tracked files that aren't committed yet are flagged, since
+    the commit alone won't bring those back.
+    """
+
+    try:
+        commit = _git("rev-parse", "--short", "HEAD")
+        edited = _git("status", "--porcelain", "--untracked-files=no")
+    except (OSError, subprocess.CalledProcessError):
+        return "unknown (not a git checkout)"
+
+    return f"`{commit}`" + (" plus uncommitted changes" if edited else "")
+
+
 class RunLog:
     """One Markdown log file for one life (or one interactive session)."""
 
@@ -39,6 +66,7 @@ class RunLog:
         self.write(f"# {title}\n")
         for key, value in details.items():
             self.write(f"- **{key}:** {value}")
+        self.write(f"- **Code:** {code_version()}")
         self.write("")
 
         start = database.get_character()
