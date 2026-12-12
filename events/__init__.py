@@ -14,7 +14,7 @@ title, description
 options      The choices players vote on (see below).
 
 Any text (title, description, labels, outcomes) can use these names,
-which the engine fills in (flavour.py has the name lists):
+which the engine fills in (engine/data/flavour.py has the name lists):
   {name}     the life's name (or a first name it was given)
   {partner}  the partner's name     {child}  the eldest child's name
   {pet}      the first pet's name   {friend} the best friend's name
@@ -24,7 +24,7 @@ says {partner} should check the character has one (conditions).
 stages       (optional, default: every stage) Life stages the event can
              happen in: "teen" (16-17), "young_adult" (18-24), "adult"
              (25-64), "senior" (65+). The ages and how fast each stage
-             passes are set in engine.STAGES.
+             passes are set in STAGES (engine/data/constants.py).
 min_age, max_age (optional) Extra age limits, for the odd event that needs
              them on top of stages.
 conditions   (optional) Character state needed for the event to appear:
@@ -48,7 +48,7 @@ weight_grows (optional) Extra weight for every 10 days the character has
 once         (optional, default False) The event can only happen once.
 forms        (optional) The forms the event happens in, e.g. ["vampire"].
              Without it, the event happens for humans and every creature
-             except the frog (see forms.py).
+             except the frog (see engine/data/forms.py).
 no_vote      (optional, default False) Nobody votes: the option is picked
              at random (a werewolf's full moon). The poll has no buttons.
 sets         (optional) Changes made whenever the event happens, whatever
@@ -78,8 +78,8 @@ Outcome texts, one for each result of the roll (total = D20 + modifier):
              the text has to agree with them: if a failure ends the
              relationship, the mild failure does too.
 effects      Stat changes, written as sizes: "+M" happiness, "-S" money.
-             Sizes are XS, S, M, L, XL, XXL; engine.EFFECT_SIZES and
-             engine.MONEY_SIZES say what they are worth (money also grows
+             Sizes are XS, S, M, L, XL, XXL; EFFECT_SIZES and MONEY_SIZES
+             in engine/data/constants.py say what they are worth (money also grows
              with the life stage). A plain number is used exactly as
              written, for special cases.
              Values that are BAD for the character (money spent, stress
@@ -90,7 +90,7 @@ effects      Stat changes, written as sizes: "+M" happiness, "-S" money.
              A money cost locks the option if the character can't pay.
 difficulty   (optional, default "normal") "easy", "normal" or "hard".
              Changes the roll (easy +3, hard -3) and the size of the
-             rewards (easy x0.75, hard x1.5). See engine.DIFFICULTY.
+             rewards (easy x0.75, hard x1.5). See DIFFICULTY in engine/data/constants.py.
 failure_effects (optional) What a failure does instead of losing the
              rewards, e.g. {"health": "-XL"} for a dangerous stunt
              (x0.5 mild failure, x1 high failure, x1.5 extreme failure).
@@ -102,10 +102,11 @@ sets         (optional) Fields changed on a success:
              {"children": "+1"}   a new baby ("+2" for twins)
              {"pets": "+1"}       a new pet ("-1" when one leaves)
              {"form": "werewolf"} human, werewolf, vampire, frog, zombie
-                                  (forms.py; the old form is remembered
-                                  as a flag, e.g. was_werewolf)
+                                  (engine/data/forms.py; the old form is
+                                  remembered as a flag, e.g. was_werewolf)
              {"flags": ["famous", "-has_cat"]} gain famous, lose has_cat
-             Flags listed in traits.py are traits that help some rolls.
+             Flags listed in engine/data/traits.py are traits that help
+             some rolls.
 failure_sets (optional) The same, on a failure. To make something happen
              either way (e.g. quitting a job), put it in both.
 followup     (optional) An event that happens some days after a success:

@@ -1,0 +1,83 @@
+"""
+The character: reading it, changing its stats and fields, and ageing it.
+"""
+
+import sqlite3
+
+from .connection import connect
+
+
+# Stats kept between 0 and 100. Money has no limit (and can go into debt).
+BOUNDED_STATS = ("happiness", "health", "intelligence", "social", "stress")
+
+
+def get_character():
+    with connect() as db:
+        db.row_factory = sqlite3.Row
+        result = dict(db.execute(
+            "SELECT * FROM character WHERE id = 1"
+        ).fetchone())
+
+    # Flags are stored as "a,b,c" and handed out as a sorted list.
+    result["flags"] = sorted(f for f in (result["flags"] or "").split(",") if f)
+    return result
+
+
+def update_character(effects):
+    with connect() as db:
+        for stat, amount in effects.items():
+            if stat in BOUNDED_STATS:
+                db.execute(
+                    f"""
+                    UPDATE character
+                    SET {stat} = MAX(0, MIN(100, {stat} + ?))
+                    WHERE id = 1
+                    """,
+                    (amount,)
+                )
+            elif stat == "money":
+                db.execute(
+                    "UPDATE character SET money = money + ? WHERE id = 1",
+                    (amount,)
+                )
+
+
+def advance_day(days_per_year):
+    """
+    Move to the next day. The character turns a year older once
+    days_per_year days have passed at their current age (year_day
+    counts them), so each life stage can age at its own speed.
+    """
+
+    with connect() as db:
+        db.execute("""
+            UPDATE character
+            SET day = day + 1,
+                age = age + (CASE WHEN year_day + 1 >= ? THEN 1 ELSE 0 END),
+                year_day = (CASE WHEN year_day + 1 >= ? THEN 0
+                            ELSE year_day + 1 END)
+            WHERE id = 1
+        """, (days_per_year, days_per_year))
+
+
+def set_character(**values):
+    """Set character fields directly (flags as a list of names)."""
+
+    allowed = {
+        "age", "day", "happiness", "health", "intelligence",
+        "social", "money", "stress", "income", "living",
+        "alive", "cause_of_death", "flags", "year_day",
+        "vote_streak", "life", "fate_seed", "partner", "children", "pets", "form", "form_day",
+        "life_name", "life_image", "tokens", "names"
+    }
+
+    if "flags" in values:
+        values["flags"] = ",".join(sorted(set(values["flags"])))
+
+    with connect() as db:
+        for key, value in values.items():
+            if key in allowed:
+                db.execute(
+                    f"UPDATE character SET {key} = ? WHERE id = 1",
+                    (value,)
+                )

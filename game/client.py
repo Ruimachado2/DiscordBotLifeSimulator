@@ -1,0 +1,130 @@
+"""
+The Discord client: the bot object, the poll scheduler, and what
+happens when it connects (restoring an open poll after a restart).
+"""
+
+from datetime import datetime, timezone
+
+import discord
+from discord.ext import commands
+from apscheduler.schedulers.asyncio import AsyncIOScheduler
+
+import database
+import engine
+from events import EVENTS
+from .cycle import tick
+from .epitaph import EpitaphView, pending_epitaph
+from .schedule import poll_hours
+from .views import VotingView
+
+
+intents = discord.Intents.default()
+
+
+bot = commands.Bot(
+    command_prefix="!",
+    intents=intents
+)
+
+
+scheduler = AsyncIOScheduler()
+
+
+restored = False
+
+
+async def poll_tick():
+    """Close the open poll and post the next one (see tick)."""
+
+    try:
+        await tick(bot)
+
+    except discord.HTTPException as error:
+        print(f"Could not run the poll change-over: {error}")
+
+
+def schedule_ticks():
+    """(Re)schedule the poll change-overs for the current pace."""
+
+    pace = database.get_game_state()["pace"] or 1
+
+    scheduler.add_job(
+        poll_tick,
+        "cron",
+        hour=",".join(str(h) for h in poll_hours(pace)),
+        minute=0,
+        id="poll_tick",
+        replace_existing=True
+    )
+
+
+async def restore_active_poll():
+    """Restore voting buttons after a restart, and catch up if late."""
+
+    state = database.get_game_state()
+    pending = pending_epitaph()
+
+    if pending and state["epitaph_message"]:
+        bot.add_view(
+            EpitaphView(pending["life"], pending["options"]),
+            message_id=state["epitaph_message"]
+        )
+
+    if not state["active"]:
+        return
+
+    event = next(
+        (e for e in EVENTS if e["id"] == state["current_event"]),
+        None
+    )
+
+    if event is None:
+        return
+
+    character = database.get_character()
+    day = character["day"]
+
+    try:
+        channel = await bot.fetch_channel(state["channel_id"])
+
+        await channel.fetch_message(state["message_id"])
+
+        # Re-register persistent buttons (no-vote events have none).
+        if not event.get("no_vote"):
+            bot.add_view(
+                VotingView(
+                    engine.personalise(event, character), day, character
+                ),
+                message_id=state["message_id"]
+            )
+
+        # The bot was off when the poll should have closed: catch up.
+        end_time = datetime.fromisoformat(state["ends_at"])
+
+        if end_time <= datetime.now(timezone.utc):
+            await tick(bot)
+
+        print("Active poll restored.")
+
+    except (discord.HTTPException, TypeError) as error:
+        print(f"Could not restore poll: {error}")
+
+
+@bot.event
+async def on_ready():
+    global restored
+
+    print(f"Logged in as {bot.user}")
+
+    if not restored:
+        await bot.tree.sync()
+
+        await restore_active_poll()
+
+        restored = True
+
+    if not scheduler.running:
+        schedule_ticks()
+        scheduler.start()
+
+        print("Poll scheduler started.")

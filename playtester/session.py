@@ -1,0 +1,16 @@
+"""
+State shared by the tester's modules during one run. Read and change it
+as session.LUCKY, session.VETOED...
+"""
+
+# The log of the current interactive session (None when not logging).
+SESSION_LOG = None
+
+# Events vetoed today (not drawn again until the day moves on), and
+# whether a lucky token is armed for the next roll.
+VETOED = []
+LUCKY = False
+
+# How many voters simulated runs pretend to have (0 = no poll, just a
+# pick, so the voting rules don't apply). Set by --voters.
+VOTERS = 0

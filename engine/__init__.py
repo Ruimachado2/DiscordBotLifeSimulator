@@ -1,0 +1,53 @@
+"""
+The game rules, with no Discord code.
+
+Both the Discord bot (bot/) and the offline tester (playtester/) use the
+engine, so testing offline exercises exactly the same logic the players
+get. Use it as one module: engine.play_day(), engine.STATS... Every
+public name from the files below is available as engine.<name>.
+
+Where things are:
+
+    data/          numbers and lists to edit (see data/__init__.py)
+
+    day.py         play_day(): one whole day, using everything below
+    draw.py        choosing the day's event
+    options.py     conditions, and the options a poll offers
+    modifiers.py   roll modifiers and success chances
+    rolls.py       votes, the dice, outcome levels and their texts
+    effects.py     card effects, "sets", flags and traits
+    daily.py       daily costs, stat drift, health, old age, death
+    stages.py      life stages and forms
+    names.py       names of the people and pets in card text
+    dates.py       seasons and omens (engine.dates.TODAY sets the date)
+    voters.py      voter credit and awards
+    lives.py       achievements, score, epitaphs, new lives
+    cards.py       checks every event card when the engine loads
+    helpers.py     small helpers
+"""
+
+from .data.constants import *
+from .data import flavour
+from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
+from .data.forms import FORMS
+from .data.traits import TRAITS
+
+from .helpers import *
+from .stages import *
+from .effects import *
+from .options import *
+from .modifiers import *
+from .draw import *
+from .rolls import *
+from .dates import *
+from .names import *
+from .voters import *
+from .daily import *
+from .lives import *
+from .day import *
+from .cards import *
+from . import dates
+
+# The date is changed with engine.dates.TODAY: a copy here would do
+# nothing, so don't offer one.
+del TODAY

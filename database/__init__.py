@@ -1,0 +1,24 @@
+"""
+Everything the game saves, in SQLite. Use it as one module:
+database.get_character(), database.save_vote()... Every public name from
+the files below is available as database.<name>.
+
+    connection.py  opening the database; use() picks another file
+    schema.py      the tables, created when the bot starts
+    character.py   the character's stats and fields
+    state.py       the open poll, pace, tokens; resetting the game
+    votes.py       poll votes, lucky presses, voter credit
+    history.py     what happened each day
+    followups.py   follow-up events waiting for their day
+    lives.py       finished lives, achievements, epitaph votes
+"""
+
+from .connection import connect, use
+from . import connection
+from .schema import *
+from .character import *
+from .state import *
+from .votes import *
+from .history import *
+from .followups import *
+from .lives import *

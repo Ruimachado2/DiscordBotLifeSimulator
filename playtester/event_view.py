@@ -1,0 +1,246 @@
+"""
+An event card with its options and odds, and the report of how the
+day went.
+"""
+
+import engine
+from .output import (
+    bold,
+    coloured_signed,
+    cyan,
+    describe_changes,
+    describe_checks,
+    describe_conditions,
+    dim,
+    green,
+    heading,
+    red,
+    signed,
+    wrap,
+    yellow,
+)
+
+
+def show_event(event, character):
+    event = engine.personalise(event, character)
+    omen = engine.omen_for(character)
+    heading(f"{event['title']}")
+    meta = [
+        f"id={event['id']}",
+        f"category={event['category']}",
+        "stages " + "/".join(event.get("stages") or ["all"]),
+        f"weight={event.get('weight', 1):g}",
+    ]
+    if event.get("conditions"):
+        meta.append("conditions: " + describe_conditions(event["conditions"]))
+    if event.get("once"):
+        meta.append("once")
+    if event.get("sets"):
+        meta.append(f"always sets: {event['sets']}")
+    if event.get("followup"):
+        meta.append(f"followup: {event['followup']['event']} in "
+                    f"{event['followup']['in_days']} days")
+    if event.get("followup_only"):
+        meta.append("follow-up only")
+    print(dim("  " + "  |  ".join(meta)))
+    print()
+    wrap(event["description"])
+    if omen:
+        print(yellow(f"\n  Omen: {omen['name']} ({omen['text']}) "
+                     f"{signed(omen['modifier'])} to every roll today"))
+
+    options = engine.available_options(event, character)
+    print()
+    for index, option in enumerate(options):
+        if option.get("veto"):
+            print(bold(f"  {chr(65 + index)}. {option['label']}") +
+                  cyan(f"   spends a token ({character['tokens']} left), "
+                       f"draws a new event"))
+            continue
+        if option.get("fate"):
+            print(bold(f"  {chr(65 + index)}. {option['label']}") +
+                  cyan(f"   a random option above, "
+                       f"+{engine.FATE_BONUS} to the roll"))
+            continue
+        mods = engine.roll_modifiers(option, character)
+        total = engine.option_modifier(option, character,
+                                       engine.omen_modifiers(omen))
+        name, bonus, reward_scale = engine.difficulty_of(option)
+        letter = chr(65 + index)
+
+        extras = ""
+        if bonus:
+            extras += cyan(f"   {name.lower()} ({signed(bonus)}, "
+                           f"rewards x{reward_scale:g})")
+        cost = engine.money_cost(option, character)
+        if cost:
+            extras += yellow(f"   costs {cost}")
+        if option.get("deadly"):
+            extras += red("   DEADLY on a natural 1")
+
+        print(bold(f"  {letter}. {option['label']}") +
+              f"   {engine.success_chance(total)}% "
+              f"(modifier {coloured_signed(total)}){extras}")
+        print(dim(f"     {option['description']}"))
+
+        effects = engine.resolve_effects(option["effects"], character)
+        rewards = {s: v for s, v in effects.items() if engine.is_good(s, v)}
+        costs = {s: v for s, v in effects.items() if not engine.is_good(s, v)}
+        detail = [f"rewards: {describe_changes(rewards)}"]
+        if costs:
+            detail.append(f"always: {describe_changes(costs)}")
+        if option.get("failure_effects"):
+            detail.append(
+                "on failure: " + describe_changes(engine.resolve_effects(
+                    option["failure_effects"], character))
+            )
+        print("     " + "  |  ".join(detail))
+
+        detail = []
+        if option.get("checks"):
+            detail.append(f"checks: {describe_checks(option['checks'])}")
+        if option.get("conditions"):
+            detail.append(
+                f"needs: {describe_conditions(option['conditions'])}"
+            )
+        if option.get("sets"):
+            detail.append(f"success sets: {option['sets']}")
+        if option.get("failure_sets"):
+            detail.append(f"failure sets: {option['failure_sets']}")
+        for key in ("followup", "failure_followup"):
+            if option.get(key):
+                detail.append(f"{key}: {option[key]['event']} in "
+                              f"{option[key]['in_days']} days")
+        if mods:
+            parts = ", ".join(f"{r} {signed(a)}" for r, a in mods)
+            capped = (" (capped)" if total - bonus != sum(a for _, a in mods)
+                      else "")
+            detail.append(f"modifier from: {parts}{capped}")
+        if detail:
+            print(dim("     " + "  |  ".join(detail)))
+
+    locked = [o for o in event["options"] if o not in options]
+    for option in locked:
+        reasons = engine.option_blockers(option, character)
+        print(red(f"  [locked] {option['label']}: {', '.join(reasons)}"))
+
+    return options
+
+
+def show_report(report, votes_text=None):
+    before = report["before"]
+    after = report["after"]
+    result = report["result"]
+
+    if report["vetoed"]:
+        heading("Vetoed")
+        print(cyan(f"  The community spent a token to skip "
+                   f"{report['event']['title']}. ({after['tokens']} left)"))
+        return
+
+    if result:
+        option = report["option"]
+        heading("Result")
+        if report["fate"]:
+            print(f"  Chosen: {bold('Let fate decide')} -> fate picked "
+                  f"{bold(option['label'])}")
+        else:
+            print(f"  Chosen: {bold(option['label'])}")
+        if votes_text:
+            print(f"  Votes:  {votes_text}")
+
+        print()
+        for reason, amount in result["modifiers"]:
+            print(f"    {reason:<28}{coloured_signed(amount)}")
+        if not result["modifiers"]:
+            print(dim("    no modifiers"))
+        if result["modifier_capped"]:
+            print(yellow(f"    capped at +/-{engine.MAX_MODIFIER}"))
+
+        roll = result["roll"]
+        natural = ""
+        if roll == 1:
+            natural = red("  natural 1!")
+        elif roll == 20:
+            natural = green("  natural 20!")
+
+        used = max(2, min(19, result["total"]))
+        clamp_note = ""
+        if roll not in (1, 20) and used != result["total"]:
+            clamp_note = dim(f"  (counts as {used})")
+
+        if report["lucky"]:
+            print(cyan(f"  Lucky token: rolled {report['lucky'][0]}, "
+                       f"rerolled {report['lucky'][1]} (better one counts)"))
+        print(f"  Dice:   {bold(roll)} {signed(result['modifier'])} = "
+              f"{bold(result['total'])}{clamp_note}{natural}")
+
+        colour = green if result["level"] >= engine.SUCCESS else (
+            yellow if result["level"] == engine.MIXED_SUCCESS else red)
+        source = ("failure_effects" if result["uses_failure_effects"]
+                  else "rewards")
+        print(f"  Outcome: {colour(bold(result['outcome']))} "
+              f"(level {result['level']}, {source} x{result['multiplier']:g})")
+
+        print()
+        wrap(result["narrative"])
+
+        print()
+        print(f"  Always applied: {describe_changes(result['costs'])}")
+        print(f"  From the roll:  {describe_changes(result['roll_changes'])}")
+        if result["sets"]:
+            print(f"  Sets:           {result['sets']}")
+        if report["flag_changes"]:
+            print(f"  Flags:          {', '.join(report['flag_changes'])}")
+        for event_id, day in report["scheduled"]:
+            print(cyan(f"  Follow-up:      {event_id} scheduled for day {day}"))
+        if result["deadly"]:
+            print(red(f"  DEADLY: {result['deadly']}"))
+    else:
+        heading("Result")
+        print(yellow("  Nobody voted. No decision was made."))
+
+    if report["upkeep"]:
+        print()
+        print("  Daily upkeep")
+        for reason, changes in report["upkeep"]:
+            print(f"    {reason:<36} {describe_changes(changes)}")
+
+    print()
+    print("  Day summary")
+    for stat in engine.STATS + ("income",):
+        if after[stat] != before[stat]:
+            print(f"    {stat:<13} {before[stat]:>4} -> {after[stat]:<4} "
+                  f"({coloured_signed(after[stat] - before[stat], stat)})")
+    for field in ("living", "partner", "children", "pets", "form"):
+        if after[field] != before[field]:
+            print(f"    {field:<13} {before[field]} -> {after[field]}")
+
+    if report["birthday"]:
+        print(green(f"\n  Birthday! The character is now {after['age']}."))
+        if engine.stage_of(after["age"]) != engine.stage_of(before["age"]):
+            print(green(f"  New life stage: {engine.stage_name(after['age'])}"))
+
+    if report["voters"] is not None:
+        print(dim(f"\n  Voters: {report['voters']}   "
+                  f"turnout streak: {report['streak']} day(s)"))
+    if report["token_earned"]:
+        print(green(f"  Token earned! Now {after['tokens']}."))
+
+    for achievement in report["achievements"]:
+        print(green(f"\n  Achievement unlocked: {achievement['name']} "
+                    f"({achievement['description']})"))
+
+    if report["died"]:
+        life = report["life"]
+        heirloom = engine.TRAITS[life["heirloom"]]["name"]
+        heading("GAME OVER")
+        print(red(bold(f"  {report['cause']}.")))
+        print(f"  Died at age {after['age']} on day {after['day']}.")
+        print(f"  Life score: {bold(life['score'])}   "
+              f"achievements: {len(life['achievements'])}")
+        print(f"  Next character inherits: {heirloom} and "
+              f"{life['inheritance']} money")
+        print("  Epitaph choices: " + " / ".join(
+            f'"{text}"' for text in report["epitaphs"]))
+        print(dim("  Type 'new' to start a new life."))

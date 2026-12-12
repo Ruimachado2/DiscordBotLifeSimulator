@@ -1,0 +1,226 @@
+"""
+Daily life: the costs and joys of home, family and work, stats
+drifting back to normal, health, old age and death.
+"""
+
+import database
+from .data.forms import FORMS
+from .data.constants import (
+    CHILDREN_JOY,
+    CHILDREN_LEAVE_HOME_AT,
+    CHILD_MONEY_PER_DAY,
+    CHILD_STRESS_MAX,
+    CHILD_STRESS_PER_DAY,
+    DRIFT,
+    DRIFT_DISTANCE,
+    FRIENDS_FROM,
+    FRIENDS_HELP,
+    FRIENDS_HELP_WHEN,
+    GROWN_UP_CHILDREN,
+    HEALTH_RECOVERY_PER_DAY,
+    LIFESTYLE_FREE_MONEY,
+    LIFESTYLE_SPENDING,
+    LIVING,
+    LONELY,
+    LONELY_BELOW,
+    OLD_AGE_FROM,
+    PARTNER,
+    PETS_JOY,
+    PET_MONEY_PER_DAY,
+    SMART_WORK_PER_POINT,
+    SMART_WORK_THRESHOLD,
+    WORK_STRESS_PER_DAY,
+)
+from .effects import living_cost, max_health
+from .helpers import merge
+from .names import names_of
+from .stages import days_per_year, form_of
+
+
+def drift_change(value, normal, rate):
+    """Today's pull back towards normal (rounded towards no change)."""
+
+    distance = normal - value
+
+    gentleness = min(1, abs(distance) / DRIFT_DISTANCE)
+
+    return int(distance * rate * gentleness)
+
+
+def smart_work_bonus(character):
+    """Extra (or lost) wages from intelligence; 0 without a job."""
+
+    away = character["intelligence"] - 50
+
+    if not character["income"] or abs(away) < SMART_WORK_THRESHOLD:
+        return 0
+
+    return round(character["income"] * away * SMART_WORK_PER_POINT)
+
+
+def family_upkeep(character):
+    """The daily effects of a partner, children and pets."""
+
+    lines = []
+    effects = PARTNER.get(character["partner"], ("", {}))[1]
+
+    if effects:
+        lines.append(("Married life" if character["partner"] == "married"
+                      else "Dating", dict(effects)))
+
+    kids = character["children"]
+
+    if kids and character["age"] < CHILDREN_LEAVE_HOME_AT:
+        lines.append(("Raising the kids" if kids > 1 else "Raising your kid", merge(
+            {"money": CHILD_MONEY_PER_DAY * kids,
+             "stress": min(CHILD_STRESS_MAX, CHILD_STRESS_PER_DAY * kids)},
+            CHILDREN_JOY,
+        )))
+    elif kids:
+        lines.append(("The grown-up kids visit", dict(GROWN_UP_CHILDREN)))
+
+    if character["pets"]:
+        lines.append(("Pets", merge(
+            {"money": PET_MONEY_PER_DAY * character["pets"]}, PETS_JOY
+        )))
+
+    return lines
+
+
+def family_text(character):
+    """
+    e.g. "Married (Sam), 2 children (Remy, Lou), 1 pet (Toast)"
+    (empty for a single with no kids or pets).
+    """
+
+    names = names_of(character)
+    parts = []
+
+    if character["partner"] != "single":
+        partner = PARTNER[character["partner"]][0]
+        parts.append(partner + (f" ({names['partner']})"
+                                if names.get("partner") else ""))
+
+    for field, word in (("children", "child"), ("pets", "pet")):
+        count = character[field]
+
+        if count:
+            plural = ("children" if word == "child" else "pets")
+            text = f"{count} {word if count == 1 else plural}"
+            who = names.get(field, [])[:count]
+            parts.append(text + (f" ({', '.join(who)})" if who else ""))
+
+    return ", ".join(parts)
+
+
+def daily_upkeep(character):
+    """
+    What happens at the end of every day, besides the event, as a list
+    of (reason, {stat: change}).
+    """
+
+    lines = []
+    form = form_of(character)
+
+    if form.get("daily"):
+        lines.append((f"Life as a {form['name'].lower()}", dict(form["daily"])))
+
+    if form.get("no_money"):
+        # No job, no rent, no shopping: skip straight to health.
+        return lines + family_upkeep(character) + health_upkeep(character)
+
+    if character["income"]:
+        lines.append(("Wages", {"money": character["income"]}))
+
+    work_bonus = smart_work_bonus(character)
+
+    if work_bonus > 0:
+        lines.append(("Clever at work", {"money": work_bonus}))
+    elif work_bonus < 0:
+        lines.append(("Struggling at work", {"money": work_bonus}))
+
+    rent = living_cost(character)
+
+    if rent:
+        name = LIVING[character["living"]][0].lower()
+        lines.append((f"Rent and bills ({name})", {"money": -rent}))
+
+    money_after = character["money"] + character["income"] + work_bonus - rent
+
+    if money_after > LIFESTYLE_FREE_MONEY:
+        spending = int((money_after - LIFESTYLE_FREE_MONEY) * LIFESTYLE_SPENDING)
+
+        if spending:
+            lines.append(("Treats and lifestyle", {"money": -spending}))
+
+    if money_after < 0:
+        lines.append(("In debt", {"stress": 3, "happiness": -2}))
+
+    if character["income"]:
+        lines.append(("Work", {"stress": WORK_STRESS_PER_DAY}))
+
+    lines += family_upkeep(character)
+    lines += health_upkeep(character)
+    return lines
+
+
+def health_upkeep(character):
+    """Health and the stats settling back, at the end of each day."""
+
+    lines = []
+    health = character["health"]
+    top = max_health(character["age"], character["form"])
+    healing = not form_of(character).get("no_healing")
+
+    if character["stress"] >= 80:
+        lines.append(("Stress is taking its toll", {"health": -3}))
+    elif character["happiness"] <= 10:
+        lines.append(("Not looking after yourself", {"health": -2}))
+    elif health < top and healing:
+        recovery = form_of(character).get("healing", HEALTH_RECOVERY_PER_DAY)
+        lines.append(("Rest and recovery", {
+            "health": min(recovery, top - health)
+        }))
+
+    if health > top:
+        lines.append(("Getting older", {"health": -1}))
+
+    if character["social"] >= FRIENDS_FROM and (
+        character["happiness"] <= FRIENDS_HELP_WHEN["happiness"]
+        or character["stress"] >= FRIENDS_HELP_WHEN["stress"]
+    ):
+        lines.append(("Friends cheer you up", dict(FRIENDS_HELP)))
+    elif character["social"] < LONELY_BELOW:
+        lines.append(("Lonely", dict(LONELY)))
+
+    drift = {}
+
+    for stat, (normal, rate) in DRIFT.items():
+        change = drift_change(character[stat], normal, rate)
+
+        if change:
+            drift[stat] = change
+
+    if drift:
+        lines.append(("Everyday life (stats settle back)", drift))
+
+    return lines
+
+
+def old_age_death_chance(age, form="human"):
+    """
+    Daily chance of dying of old age. It's set per year of age (9% at
+    75, 18% at 76, ...) and spread over that year's days, so it doesn't
+    depend on how fast the character ages.
+    """
+
+    if age < OLD_AGE_FROM or FORMS[form].get("ageless"):
+        return 0
+
+    per_year = min(0.95, 0.09 * (age - OLD_AGE_FROM + 1))
+
+    return 1 - (1 - per_year) ** (1 / days_per_year(age))
+
+
+def kill(cause):
+    database.set_character(alive=0, cause_of_death=cause, health=0)

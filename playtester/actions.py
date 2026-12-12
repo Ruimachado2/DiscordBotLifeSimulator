@@ -1,0 +1,100 @@
+"""
+Playing a day from the tester, typing votes, and changing the
+character by hand (set).
+"""
+
+import database
+import engine
+from . import session
+from .event_view import show_report
+from .output import yellow
+
+
+def log_note(text):
+    if session.SESSION_LOG:
+        session.SESSION_LOG.note(text)
+
+
+def play(event, options, index, roll=None, votes=None):
+
+    if event.get("no_vote") and index is not None:
+        index = engine.no_vote_choice(event, database.get_character())
+        votes = None
+        print(yellow(f"  No vote tonight: the moon picks "
+                     f"{chr(65 + index)}."))
+        log_note("No-vote event: the option was picked at random")
+
+    report = engine.play_day(event, index, votes=votes, roll=roll,
+                             lucky=session.LUCKY)
+    session.LUCKY = False
+
+    if report["vetoed"]:
+        session.VETOED.append(event["id"])
+    else:
+        session.VETOED.clear()
+
+    if session.SESSION_LOG:
+        if roll is not None:
+            session.SESSION_LOG.note(f"Dice forced to {roll}")
+        session.SESSION_LOG.day(report, votes)
+
+    votes_text = None
+    if votes:
+        votes_text = "  ".join(
+            f"{chr(65 + i)}={votes.get(i, 0)}" for i in range(len(options))
+        )
+
+    show_report(report, votes_text)
+    return report
+
+
+def parse_votes(args, options):
+    if len(args) != len(options):
+        raise ValueError(f"give one number per option ({len(options)})")
+    counts = [int(a) for a in args]
+    if any(c < 0 for c in counts) or not any(counts):
+        raise ValueError("vote counts must be >= 0 with at least one vote")
+    return {i: c for i, c in enumerate(counts) if c > 0}
+
+
+def set_field(field, value):
+    if field == "flags":
+        flags = [] if value == "-" else value.split(",")
+        database.set_character(flags=flags)
+        return
+
+    if field == "name":
+        database.set_character(life_name=value)
+        return
+
+    if field == "form":
+        if value not in engine.FORMS:
+            raise ValueError(f"form must be one of {', '.join(engine.FORMS)}")
+        database.set_character(form=value,
+                               form_day=database.get_character()["day"])
+        return
+
+    if field == "partner":
+        if value not in engine.PARTNER:
+            raise ValueError(f"partner must be one of {', '.join(engine.PARTNER)}")
+        database.set_character(partner=value)
+        return
+
+    if field == "living":
+        if value not in engine.LIVING:
+            raise ValueError(f"living must be one of {', '.join(engine.LIVING)}")
+        database.set_character(living=value)
+        return
+
+    if field not in engine.STATS + ("age", "day", "income", "children",
+                                    "pets", "tokens"):
+        raise ValueError(f"unknown field '{field}'")
+
+    value = int(value)
+    if field in engine.BOUNDED_STATS:
+        value = max(0, min(100, value))
+    if field == "tokens":
+        value = max(0, min(engine.TOKENS_MAX, value))
+    database.set_character(**{field: value})
+    if field == "age":
+        database.set_character(year_day=0)

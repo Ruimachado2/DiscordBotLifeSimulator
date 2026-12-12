@@ -1,0 +1,191 @@
+"""
+Commands anyone can use: /status, /voters, /hall, /story.
+"""
+
+import discord
+
+import database
+import engine
+from ..client import bot
+from ..identity import dress_embed, image_attachment
+from ..text import status_text
+
+
+@bot.tree.command(
+    name="status",
+    description="Check the character's current statistics."
+)
+async def status(interaction: discord.Interaction):
+
+    character = database.get_character()
+
+    embed = discord.Embed(
+        title="📊 Character Status",
+        color=discord.Color.blue()
+    )
+
+    embed.description = (
+        f"**Age:** {character['age']} years old "
+        f"({engine.stage_name(character['age'])})\n"
+        f"**Day:** {character['day']}"
+    )
+
+    if not character["alive"]:
+        embed.description += (
+            f"\n\n🪦 **Deceased:** {character['cause_of_death']}. "
+            "An admin can use /start to begin a new life."
+        )
+
+    embed.add_field(
+        name="Statistics",
+        value=status_text(character),
+        inline=False
+    )
+
+    unlocked = [
+        engine.ACHIEVEMENTS_BY_ID[a] for a in database.get_unlocked()
+        if a in engine.ACHIEVEMENTS_BY_ID
+    ]
+
+    embed.add_field(
+        name=f"🏆 Achievements ({len(unlocked)} of "
+             f"{len(engine.ACHIEVEMENTS)})",
+        value=", ".join(a["name"] for a in unlocked) or "None yet",
+        inline=False
+    )
+
+    footer = []
+
+    if character["vote_streak"]:
+        footer.append(f"Turnout streak: {character['vote_streak']} day(s)")
+
+    pace = database.get_game_state()["pace"] or 1
+    footer.append(f"{pace} poll(s) a day")
+    embed.set_footer(text=" • ".join(footer))
+
+    await interaction.response.send_message(
+        **dress_embed(embed, character)
+    )
+
+
+@bot.tree.command(
+    name="voters",
+    description="Who has been shaping this life: the voter leaderboard."
+)
+async def voters(interaction: discord.Interaction):
+
+    stats = sorted(database.get_voter_stats(),
+                   key=lambda row: (-row["backed_winner"], -row["days"]))
+
+    if not stats:
+        await interaction.response.send_message(
+            "Nobody has voted in this life yet!"
+        )
+        return
+
+    character = database.get_character()
+    embed = discord.Embed(
+        title=f"🗳️ Voters in the life of {engine.life_name(character)}",
+        description="\n".join(
+            f"**{row['name'] or 'Someone'}**: {row['days']} days voted, "
+            f"{row['backed_winner']} winning picks"
+            + (f", {row['deadly']} deadly" if row["deadly"] else "")
+            + (f", {row['lucky']} 🍀" if row["lucky"] else "")
+            + (f", {row['jinxed']} 💀" if row["jinxed"] else "")
+            for row in stats[:15]
+        ),
+        color=discord.Color.blue()
+    )
+
+    awards = engine.voter_awards(stats)
+
+    if awards:
+        embed.add_field(
+            name="🏅 Awards so far",
+            value="\n".join(f"{title}: **{name}**"
+                            for title, name, _ in awards),
+            inline=False
+        )
+
+    await interaction.response.send_message(embed=embed)
+
+
+@bot.tree.command(
+    name="hall",
+    description="The hall of past lives: the best scores so far."
+)
+async def hall(interaction: discord.Interaction):
+
+    lives = database.get_lives(order="score", limit=10)
+
+    if not lives:
+        await interaction.response.send_message(
+            "No life has ended yet. The hall is empty!"
+        )
+        return
+
+    embed = discord.Embed(
+        title="🏛️ Hall of Past Lives",
+        color=discord.Color.gold()
+    )
+
+    for rank, life in enumerate(lives, start=1):
+        names = ", ".join(
+            engine.ACHIEVEMENTS_BY_ID[a]["name"]
+            for a in life["achievements"] if a in engine.ACHIEVEMENTS_BY_ID
+        )
+        title = life["name"] or f"Life #{life['id']}"
+        embed.add_field(
+            name=f"{rank}. {title}: {life['score']} points",
+            value=(
+                (f"*“{life['epitaph']}”*\n" if life.get("epitaph") else "")
+                + f"Lived to {life['age']} ({life['days']} days). "
+                f"{life['cause']}.\n"
+                + (f"🏆 {names}" if names else "No achievements")
+            ),
+            inline=False
+        )
+
+    # The best life's picture, if it had one.
+    url, file = image_attachment(lives[0]["image"])
+    send = {"embed": embed}
+
+    if url:
+        embed.set_thumbnail(url=url)
+
+    if file:
+        send["file"] = file
+
+    await interaction.response.send_message(**send)
+
+
+@bot.tree.command(
+    name="story",
+    description="Read the character's previous life events."
+)
+async def story(interaction: discord.Interaction):
+
+    history = database.get_history()
+
+    if not history:
+        await interaction.response.send_message(
+            "The story hasn't started yet!"
+        )
+        return
+
+    embed = discord.Embed(
+        title="📖 Life Story",
+        color=discord.Color.purple()
+    )
+
+    for item in history:
+        embed.add_field(
+            name=f"Day {item['day']}: {item['event_title']}",
+            value=(
+                f"Decision: {item['chosen_option']}\n"
+                f"Dice: {item['dice']}/20 — {item['outcome']}"
+            ),
+            inline=False
+        )
+
+    await interaction.response.send_message(embed=embed)

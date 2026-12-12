@@ -37,7 +37,7 @@ TRAITS = {
         "checks": {"social": 1, "stress": 1},
     },
     # Heirlooms: when a life ends, the next character inherits one, picked
-    # by the stat the last character was best at (see engine.HEIRLOOMS).
+    # by the stat the last character was best at (see HEIRLOOMS in constants.py).
     "heirloom_encyclopaedia": {
         "name": "Dusty encyclopaedia",
         "description": "Inherited from a clever ancestor",

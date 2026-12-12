@@ -1,0 +1,16 @@
+"""
+The offline tester's code. Run it with: python playtest.py
+
+    cli.py          the command line: options, then the right mode
+    interactive.py  you pick the options; the prompt's commands
+    autopilot.py    --auto: simulated voters play day after day
+    lives.py        --lives: many whole lives, summarised
+    actions.py      playing a day, typed votes, "set" changes
+    display.py      the character, the draw, the hall, the story
+    event_view.py   an event card with odds, and a day's report
+    output.py       colours and text helpers
+    runlog.py       the logs written to logs/
+    life_stats.py   numbers counted across lives, for the log summaries
+    log_text.py     text helpers for the logs
+    session.py      state shared during one run (lucky, vetoes...)
+"""

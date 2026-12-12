@@ -1,0 +1,115 @@
+"""
+Conditions and options: which events and options a character can
+take, and the extra options (fate, veto) added to a poll.
+"""
+
+import random
+
+from .data.constants import FATE_CHANCE, FATE_OPTION, VETO_OPTION
+from .effects import money_cost
+
+
+def unmet_conditions(conditions, character):
+    """
+    Readable reasons why conditions aren't met; empty if they are.
+
+    {"money": {"min": 10}}            a range (min and/or max)
+    {"living": "parents"}             an exact value
+    {"living": ["shared", "own_place"]}  one of several values
+    {"flags": ["abducted", "-famous"]}   has / hasn't these flags
+    """
+
+    reasons = []
+
+    for field, rule in (conditions or {}).items():
+        if field == "flags":
+            # {"flags": ["abducted", "-famous"]}: needs abducted, not famous.
+            have = set(character.get("flags", []))
+
+            for flag in rule:
+                if flag.startswith("-") and flag[1:] in have:
+                    reasons.append(f"has flag {flag[1:]}")
+                elif not flag.startswith("-") and flag not in have:
+                    reasons.append(f"needs flag {flag}")
+
+            continue
+
+        value = character[field]
+
+        if isinstance(rule, dict):
+            if "min" in rule and value < rule["min"]:
+                reasons.append(f"{field} {value} < {rule['min']}")
+
+            if "max" in rule and value > rule["max"]:
+                reasons.append(f"{field} {value} > {rule['max']}")
+
+        elif isinstance(rule, (list, tuple)):
+            if value not in rule:
+                reasons.append(f"{field} is {value}, needs {'/'.join(rule)}")
+
+        elif value != rule:
+            reasons.append(f"{field} is {value}, needs {rule}")
+
+    return reasons
+
+
+def meets_conditions(conditions, character):
+    return not unmet_conditions(conditions, character)
+
+
+def option_blockers(option, character):
+    """Why an option can't be picked right now; empty if it can."""
+
+    reasons = unmet_conditions(option.get("conditions"), character)
+    cost = money_cost(option, character)
+
+    if cost and character["money"] < cost:
+        reasons.append(f"costs {cost}, only {character['money']} money")
+
+    return reasons
+
+
+def real_options(event, character):
+    """The event's own options the character can pick right now."""
+
+    return [
+        option for option in event["options"]
+        if not option_blockers(option, character)
+    ]
+
+
+def fate_offered(event, character):
+    """
+    Does today's poll get a "Let fate decide" option? Decided from the
+    life's fate seed, the day and the event, so it's the same every time
+    it's asked during a poll (and in a replay).
+    """
+
+    draw = random.Random(
+        f"{character.get('fate_seed', 0)}:{character['day']}:{event['id']}"
+    ).random()
+
+    return draw < FATE_CHANCE
+
+
+def available_options(event, character):
+    """
+    The options offered in the poll: the event's own options the
+    character can pick, plus sometimes "Let fate decide" at the end.
+
+    The character doesn't change while a poll is open, so this returns
+    the same list (and the same vote indexes) for the whole poll.
+    """
+
+    options = real_options(event, character)
+
+    if (len(options) >= 2 and not event.get("no_vote")
+            and fate_offered(event, character)):
+        options.append(FATE_OPTION)
+
+    # With a community token, the event can be vetoed.
+    if (character.get("tokens") and not event.get("no_vote")
+            and not event.get("no_tokens")):
+        options.append(VETO_OPTION)
+
+    return options

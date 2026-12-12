@@ -1,0 +1,175 @@
+"""
+Choosing the day's event: what can happen, follow-ups that are due,
+and the weighted draw.
+"""
+
+import random
+
+import database
+from events import EVENTS, get_event
+from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS
+from .dates import current_season
+from .options import meets_conditions, real_options, unmet_conditions
+from .stages import fits_age, fits_form, stage_of
+
+
+def past_event_ids():
+    """Ids of every event that has already happened."""
+
+    ids = set()
+
+    for event_id, title in database.get_past_events():
+        if event_id:
+            ids.add(event_id)
+        else:
+            # Saved before ids were recorded: match by title.
+            ids.update(e["id"] for e in EVENTS if e["title"] == title)
+
+    return ids
+
+
+def recent_event_titles():
+    history = database.get_history()
+    return {item["event_title"] for item in history[:RECENT_EVENTS_BLOCKED]}
+
+
+def event_blockers(event, character, happened):
+    """
+    Readable reasons why an event can't happen right now (ignoring the
+    recent-repeat rule); empty if it can.
+    """
+
+    reasons = []
+
+    if not fits_age(event, character["age"]):
+        allowed = "/".join(event.get("stages") or STAGE_IDS)
+        reasons.append(
+            f"age {character['age']} ({stage_of(character['age'])[0]}) "
+            f"not in {allowed}"
+            + (f" ages {event.get('min_age', '')}-{event.get('max_age', '')}"
+               if "min_age" in event or "max_age" in event else "")
+        )
+
+    if not fits_form(event, character):
+        reasons.append(f"not for a {character['form']}")
+
+    reasons += unmet_conditions(event.get("conditions"), character)
+
+    options = len(real_options(event, character))
+
+    if options < 2:
+        reasons.append(f"only {options} option(s) available")
+
+    if event.get("once") and event["id"] in happened:
+        reasons.append("already happened (once)")
+
+    return reasons
+
+
+def can_happen(event, character, happened):
+    """Same rules as event_blockers, but stops at the first one that fails."""
+
+    return (
+        fits_age(event, character["age"])
+        and fits_form(event, character)
+        and not (event.get("once") and event["id"] in happened)
+        and meets_conditions(event.get("conditions"), character)
+        and len(real_options(event, character)) >= 2
+    )
+
+
+def due_followup(character, happened, scheduled):
+    """The first scheduled follow-up that is due and can happen, if any."""
+
+    for event_id, day in scheduled:
+        if day > character["day"]:
+            break
+
+        event = get_event(event_id)
+
+        if event and can_happen(event, character, happened):
+            return event
+
+    return None
+
+
+def eligible_events(character, happened, recent_titles, scheduled=()):
+    """
+    The events that could be picked today, and which rule produced the
+    list: "follow-up", "normal", "allowing repeats" or "fallback".
+    A follow-up that is due always comes first.
+    """
+
+    followup = due_followup(character, happened, scheduled)
+
+    if followup:
+        return [followup], "follow-up"
+
+    possible = [
+        event for event in EVENTS
+        if not event.get("followup_only")
+        and can_happen(event, character, happened)
+    ]
+
+    fresh = [e for e in possible if e["title"] not in recent_titles]
+
+    if fresh:
+        return fresh, "normal"
+
+    if possible:
+        return possible, "allowing repeats"
+
+    # Nothing fits: fall back to any ordinary event that still has
+    # at least two options the character can pick.
+    fallback = [
+        event for event in EVENTS
+        if not event.get("conditions")
+        and fits_form(event, character)
+        and not event.get("followup_only")
+        and not event.get("once")
+        and len(real_options(event, character)) >= 2
+    ]
+
+    return fallback, "fallback"
+
+
+def days_in_form(character):
+    """How many days the character has been in their current form."""
+
+    return character["day"] - character.get("form_day", 1)
+
+
+def event_weight(event, character):
+    """
+    How likely an event is to be drawn. "weight_grows" adds weight for
+    every 10 days in the current form: vampire hunters close in.
+    """
+
+    weight = event.get("weight", 1)
+
+    if "weight_grows" in event:
+        weight += event["weight_grows"] * days_in_form(character) / 10
+
+    season = current_season()
+
+    if season:
+        weight *= season["categories"].get(event.get("category"), 1)
+
+    return weight
+
+
+def choose_event(character=None, exclude=()):
+    """Draw today's event. exclude: ids not to draw (vetoed today)."""
+
+    if character is None:
+        character = database.get_character()
+
+    eligible, _ = eligible_events(
+        character, past_event_ids(), recent_event_titles(),
+        database.get_scheduled()
+    )
+    eligible = [e for e in eligible if e["id"] not in exclude] or eligible
+
+    weights = [event_weight(event, character) for event in eligible]
+
+    return random.choices(eligible, weights=weights)[0]

@@ -1,0 +1,119 @@
+"""
+The command line: parses the options and starts the right mode.
+"""
+
+import argparse
+import os
+import random
+import sys
+from pathlib import Path
+from datetime import date
+
+import database
+import engine
+from . import runlog
+from . import session
+from .autopilot import autopilot
+from .interactive import interactive
+from .lives import simulate_lives
+from .output import Colour
+
+
+HERE = Path(__file__).resolve().parent.parent
+
+
+DEFAULT_DB = HERE / "data" / "playtest.db"
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Play the life simulator in the terminal."
+    )
+    parser.add_argument("--new", action="store_true",
+                        help="start a fresh test character")
+    parser.add_argument("--seed", type=int,
+                        help="fix the random seed (repeatable runs); "
+                             "a random one is picked and logged otherwise")
+    parser.add_argument("--auto", type=int, metavar="DAYS",
+                        help="play this many days with simulated choices")
+    parser.add_argument("-v", "--verbose", action="store_true",
+                        help="with --auto, show every detail")
+    parser.add_argument("--lives", type=int, metavar="N",
+                        help="simulate N whole lives and summarise them")
+    parser.add_argument("--max-days", type=int, default=3000,
+                        help="with --lives, stop a life after this many days")
+    parser.add_argument("--policy", choices=("random", "careful"),
+                        default="careful",
+                        help="with --auto/--lives: how the simulated players "
+                             "vote (careful avoids deadly options)")
+    parser.add_argument("--voters", type=int, default=0, metavar="N",
+                        help="with --auto/--lives: simulate a poll with N "
+                             "voters, so the voting rules apply")
+    parser.add_argument("--date", type=date.fromisoformat,
+                        metavar="YYYY-MM-DD",
+                        help="pretend it's this date (seasons and date "
+                             "omens); default today")
+    parser.add_argument("--no-log", action="store_true",
+                        help="don't write a log file in logs/")
+    parser.add_argument("--db", default=str(DEFAULT_DB),
+                        help="database file (default: data/playtest.db)")
+    parser.add_argument("--no-colour", action="store_true",
+                        help="plain text output")
+    args = parser.parse_args()
+
+    # Never touch the real game's database by accident.
+    if Path(args.db).resolve() == (HERE / "data" / "life.db").resolve():
+        parser.error("refusing to use the Discord game's database")
+
+    # Characters like é shouldn't crash an old Windows console.
+    sys.stdout.reconfigure(errors="replace")
+
+    if args.no_colour or not sys.stdout.isatty():
+        Colour.on = False
+    elif os.name == "nt":
+        os.system("")  # turns on colour codes in Windows terminals
+
+    # Every run has a seed, so any run in the logs can be replayed.
+    seed = args.seed
+    if seed is None:
+        seed = random.SystemRandom().randrange(1, 1_000_000)
+    random.seed(seed)
+
+    if args.lives:
+        # Simulations use a throwaway in-memory database: much faster,
+        # and the test character in data/playtest.db is left alone.
+        database.use("file:lifesim?mode=memory&cache=shared", uri=True)
+        keep_alive = database.connect()  # the memory DB lives while open
+    else:
+        Path(args.db).parent.mkdir(parents=True, exist_ok=True)
+        database.use(args.db)
+
+    database.initialize()
+
+    session.VOTERS = args.voters
+    engine.dates.TODAY = args.date or date.today()
+
+    if args.new:
+        engine.new_life(inherit=False)
+
+    stamp = runlog.timestamp()
+    log_dir = runlog.LOG_DIR
+
+    if args.lives:
+        simulate_lives(
+            args.lives, args.max_days, args.policy, seed,
+            None if args.no_log
+            else log_dir / f"{stamp}_lives{args.lives}_seed{seed}"
+        )
+    elif args.auto:
+        autopilot(
+            args.auto, args.verbose, args.policy, seed,
+            None if args.no_log else log_dir / f"{stamp}_auto_seed{seed}.md"
+        )
+    else:
+        interactive(
+            seed,
+            None if args.no_log
+            else log_dir / f"{stamp}_interactive_seed{seed}.md"
+        )
+

@@ -1,0 +1,168 @@
+"""
+What the tester prints about the game: the character, the draw, the
+list of events, the hall and the story.
+"""
+
+import collections
+
+import database
+import engine
+from events import EVENTS
+from .output import (
+    bar,
+    bold,
+    coloured_signed,
+    describe_conditions,
+    dim,
+    green,
+    heading,
+    red,
+    signed,
+    yellow,
+)
+
+
+def show_stats(character):
+    status = (f"{engine.life_name(character)}  |  "
+              f"Day {character['day']}  |  Age {character['age']} "
+              f"({engine.stage_name(character['age'])}, "
+              f"day {character['year_day'] + 1} of "
+              f"{engine.days_per_year(character['age'])} this year)")
+    if not character["alive"]:
+        status += "  |  DECEASED"
+    heading(status)
+
+    for stat in engine.BOUNDED_STATS:
+        value = character[stat]
+        note = ""
+        if stat == "stress" and value >= 80:
+            note = red("  overwhelmed: -2 to rolls, -3 health a day")
+        elif stat == "health" and value <= 25:
+            note = red("  poor health: -2 to rolls")
+        elif stat == "happiness" and value <= 10:
+            note = red("  miserable: -1 to rolls, -2 health a day")
+        elif stat == "happiness" and value <= 20:
+            note = red("  feeling low: -1 to rolls")
+        elif stat == "happiness" and value >= 80:
+            note = green("  high spirits: +1 to rolls")
+        print(f"  {stat:<13}{value:>4}  {bar(value)}{note}")
+
+    living, rent = engine.LIVING.get(character["living"], ("?", 0))
+    net = character["income"] - rent
+    money_note = dim(f"  (roll score {signed(engine.money_score(character['money']))})")
+    print(f"  {'money':<13}{character['money']:>4}{money_note}")
+    print(f"  {'living':<13}{living} ({character['living']})")
+    print(f"  {'family':<13}{engine.family_text(character) or 'single'}")
+    if character["tokens"]:
+        print(f"  {'tokens':<13}{character['tokens']} (veto an event or "
+              f"reroll a failure)")
+    season = engine.current_season()
+    omen = engine.omen_for(character)
+    print(dim(f"  date {engine.today()}"
+              + (f"   season: {season['name']}" if season else "")
+              + (f"   omen today: {omen['name']} "
+                 f"({signed(omen['modifier'])} to every roll)" if omen else "")))
+    print(f"  {'income':<13}{character['income']}/day   rent {rent}/day"
+          f"   net {coloured_signed(net, 'money')}/day")
+    form = engine.form_of(character)
+    print(f"  {'form':<13}{form['emoji']} {form['name']}"
+          + (f"  ({form['description']}, for {engine.days_in_form(character)} days)"
+             if character["form"] != "human" else ""))
+    print(dim(f"  max health at this age: "
+              f"{engine.max_health(character['age'], character['form'])}"
+              f"   old-age death chance: "
+              f"{engine.old_age_death_chance(character['age'], character['form']) * 100:.1f}%/day"))
+    if character["flags"]:
+        names = [
+            engine.TRAITS[f]["name"] + " (trait)" if f in engine.TRAITS else f
+            for f in character["flags"]
+        ]
+        print(f"  {'flags':<13}{', '.join(names)}")
+    unlocked = database.get_unlocked()
+    print(f"  {'achievements':<13}{len(unlocked)} of {len(engine.ACHIEVEMENTS)}"
+          + (": " + ", ".join(engine.ACHIEVEMENTS_BY_ID[a]["name"]
+                              for a in unlocked if a in engine.ACHIEVEMENTS_BY_ID)
+             if unlocked else ""))
+    print(f"  {'vote streak':<13}{character['vote_streak']} day(s)"
+          f" (+{engine.STREAK_BONUS} to rolls from {engine.STREAK_DAYS})")
+    scheduled = database.get_scheduled()
+    if scheduled:
+        print(f"  {'follow-ups':<13}" + ", ".join(
+            f"{event_id} on day {day}" for event_id, day in scheduled))
+
+
+def show_draw(character):
+    happened = engine.past_event_ids()
+    recent = engine.recent_event_titles()
+    eligible, rule = engine.eligible_events(
+        character, happened, recent, database.get_scheduled())
+    total_weight = sum(engine.event_weight(e, character) for e in eligible)
+
+    heading("Event draw")
+    print(f"  Rule used: {bold(rule)}   "
+          f"Eligible: {len(eligible)} of {len(EVENTS)}   "
+          f"Total weight: {total_weight:g}")
+    if recent:
+        print(dim(f"  Blocked as recent: {', '.join(sorted(recent))}"))
+    if happened:
+        print(dim(f"  Events already happened: {', '.join(sorted(happened))}"))
+    print()
+
+    ordered = sorted(eligible, key=lambda e: -engine.event_weight(e, character))
+    for event in ordered:
+        weight = engine.event_weight(event, character)
+        chance = weight / total_weight * 100
+        tags = []
+        if event.get("conditions"):
+            tags.append("state:" + describe_conditions(event["conditions"]))
+        if event.get("once"):
+            tags.append("once")
+        print(f"  {chance:5.1f}%  w={weight:<4g} {event['id']:<32}"
+              f"{dim(event['category'])} {yellow(' '.join(tags))}")
+
+
+def show_event_list(character):
+    happened = engine.past_event_ids()
+    recent = engine.recent_event_titles()
+
+    heading("All events")
+    by_category = collections.defaultdict(list)
+    for event in EVENTS:
+        by_category[event["category"]].append(event)
+
+    for category in sorted(by_category):
+        print(bold(f"  {category}"))
+        for event in by_category[category]:
+            blockers = engine.event_blockers(event, character, happened)
+            if blockers:
+                status = red("blocked: " + "; ".join(blockers))
+            elif event["title"] in recent:
+                status = yellow("recent (only if nothing else fits)")
+            else:
+                status = green("can happen")
+            print(f"    {event['id']:<32} {status}")
+
+
+def show_hall():
+    heading("Hall of past lives (best first)")
+    lives = database.get_lives(order="score", limit=10)
+    if not lives:
+        print(dim("  No life has ended yet."))
+    for life in lives:
+        names = ", ".join(engine.ACHIEVEMENTS_BY_ID[a]["name"]
+                          for a in life["achievements"]
+                          if a in engine.ACHIEVEMENTS_BY_ID)
+        print(f"  #{life['id']:<3} {life['score']:>5} pts  age {life['age']:<3}"
+              f" {life['cause']}")
+        if names:
+            print(dim(f"        {names}"))
+
+
+def show_history():
+    heading("History (most recent first)")
+    rows = database.get_history()
+    if not rows:
+        print(dim("  Nothing yet."))
+    for row in rows:
+        print(f"  Day {row['day']:>3}  {row['event_title']:<34} "
+              f"{row['chosen_option']:<30} d{row['dice']:<3} {row['outcome']}")

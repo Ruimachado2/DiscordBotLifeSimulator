@@ -1,0 +1,119 @@
+"""
+Roll modifiers: how the character's stats, traits and the option's
+checks add to the D20, and the success chance shown on polls.
+"""
+
+from .data.constants import MAX_MODIFIER
+from .effects import difficulty_of, traits_of
+from .stages import form_of
+
+
+def money_score(money):
+    """Money's effect on a roll: being broke hurts, being rich helps."""
+
+    if money < 0:
+        return -3
+    if money < 20:
+        return -2
+    if money < 50:
+        return -1
+    if money < 150:
+        return 0
+    if money < 300:
+        return 1
+    if money < 600:
+        return 2
+    return 3
+
+
+def stat_score(stat, value):
+    if stat == "money":
+        return money_score(value)
+
+    # Every 15 points away from 50 is worth 1 (so -3 to +3).
+    return (value - 50) / 15
+
+
+def roll_modifiers(option, character):
+    """
+    The bonuses and penalties added to the D20 for this option,
+    as a list of (reason, amount).
+    """
+
+    modifiers = []
+
+    # Stats relevant to this option, averaged.
+    checks = option.get("checks", {})
+
+    if checks:
+        total = sum(
+            stat_score(stat, character[stat]) * direction
+            for stat, direction in checks.items()
+        )
+        skill = round(total / len(checks))
+
+        if skill:
+            names = ", ".join(stat.capitalize() for stat in checks)
+            modifiers.append((names, skill))
+
+    # The character's form (werewolves are strong, vampires charming...).
+    form = form_of(character)
+    form_bonus = sum(
+        amount for stat, amount in form.get("checks", {}).items()
+        if stat in checks
+    )
+
+    if form_bonus:
+        modifiers.append((form["name"], form_bonus))
+
+    # Traits that help with the stats being checked.
+    for _, trait in traits_of(character):
+        bonus = sum(
+            amount for stat, amount in trait.get("checks", {}).items()
+            if stat in checks
+        )
+
+        if bonus:
+            modifiers.append((trait["name"], bonus))
+
+    # General state that affects everything you do.
+    if character["stress"] >= 80:
+        modifiers.append(("Overwhelmed by stress", -2))
+
+    if character["health"] <= 25:
+        modifiers.append(("Poor health", -2))
+
+    if character["happiness"] <= 20:
+        modifiers.append(("Feeling low", -1))
+    elif character["happiness"] >= 80:
+        modifiers.append(("In high spirits", 1))
+
+    return modifiers
+
+
+def total_modifier(modifiers):
+    total = sum(amount for _, amount in modifiers)
+    return max(-MAX_MODIFIER, min(MAX_MODIFIER, total))
+
+
+def option_modifier(option, character, extra=()):
+    """
+    Everything added to the D20 for this option: the character's state
+    and any extra modifiers such as an omen (capped at MAX_MODIFIER),
+    plus the option's difficulty.
+    """
+
+    state = total_modifier(roll_modifiers(option, character) + list(extra))
+
+    return state + difficulty_of(option)[1]
+
+
+def success_chance(modifier):
+    """
+    The chance (in %) that a roll with this modifier is at least a mixed
+    success: a natural 20 always is, a natural 1 never, and otherwise the
+    roll plus the modifier must reach 10.
+    """
+
+    wins = 1 + sum(1 for roll in range(2, 20) if roll + modifier >= 10)
+    return wins * 5

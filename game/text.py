@@ -1,0 +1,107 @@
+"""
+Text pieces shared by the embeds: stat changes, the status block,
+achievements, the legacy and daily upkeep.
+"""
+
+import engine
+from engine import format_modifier
+
+
+STAT_LABELS = {
+    "happiness": "😊 Happiness",
+    "health": "❤️ Health",
+    "intelligence": "🧠 Intelligence",
+    "social": "👥 Social",
+    "money": "💰 Money",
+    "stress": "😰 Stress",
+}
+
+
+def describe_changes(changes):
+    return ", ".join(
+        f"{STAT_LABELS[stat].split(' ', 1)[1]} {format_modifier(amount)}"
+        for stat, amount in changes.items()
+    )
+
+
+def status_text(character):
+    """The character sheet, shared by the results and /status."""
+
+    living, rent = engine.LIVING.get(
+        character["living"], (character["living"], 0)
+    )
+
+    lines = [
+        f"{STAT_LABELS[stat]}: {character[stat]}/100"
+        for stat in engine.BOUNDED_STATS
+    ]
+
+    form = engine.form_of(character)
+
+    if character["form"] != "human":
+        lines.insert(0, f"{form['emoji']} **{form['name']}**: "
+                        f"{form['description']}")
+
+    lines.append(f"{STAT_LABELS['money']}: {character['money']}")
+    lines.append(
+        f"🏠 {living} • 💼 Income {character['income']}/day"
+        f" • 🧾 Rent {rent}/day"
+    )
+
+    family = engine.family_text(character)
+
+    if family:
+        lines.append(f"👪 {family}")
+
+    if character.get("tokens"):
+        lines.append(f"🎟️ Community tokens: {character['tokens']}")
+
+    for _, trait in engine.traits_of(character):
+        lines.append(f"✨ {trait['name']}: {trait['description']}")
+
+    return "\n".join(lines)
+
+
+def trait_changes_text(report):
+    """Traits gained or lost today (other flags stay hidden)."""
+
+    lines = []
+
+    for change in report["flag_changes"]:
+        trait = engine.TRAITS.get(change.lstrip("-"))
+
+        if trait:
+            verb = "Lost" if change.startswith("-") else "New trait"
+            lines.append(
+                f"{verb}: **{trait['name']}** ({trait['description']})"
+            )
+
+    return "\n".join(lines)
+
+
+def achievements_text(achievements):
+    return "\n".join(
+        f"**{a['name']}**: {a['description']}" for a in achievements
+    )
+
+
+def legacy_text(legacy):
+    """What a new character inherited, for the /start message."""
+
+    trait = engine.TRAITS[legacy["heirloom"]]
+    text = (
+        f"They inherit the **{trait['name']}** from life "
+        f"#{legacy['from_life']}"
+    )
+
+    if legacy["inheritance"]:
+        text += f" and **{legacy['inheritance']}** money"
+
+    return text + "."
+
+
+def upkeep_text(report):
+    return "\n".join(
+        f"{reason}: {describe_changes(changes)}"
+        for reason, changes in report["upkeep"]
+    )

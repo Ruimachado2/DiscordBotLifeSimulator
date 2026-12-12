@@ -4,8 +4,9 @@ life's final score.
 
 Each one has an id (don't rename it once used), a name and description
 for players, and a check: a function given the day's "life" summary
-(see engine.life_summary) that returns True once it's earned. Checks run
-at the end of every day, including the day the character dies.
+(see life_summary in engine/lives.py) that returns True once it's
+earned. Checks run at the end of every day, including the day the
+character dies.
 
 The summary has:
     character       the character after the day (stats, age, flags...)

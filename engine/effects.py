@@ -1,0 +1,103 @@
+"""
+Card effects: turning sizes like "+M" into numbers, applying "sets"
+and flags, traits, costs and the character's maximum health.
+"""
+
+from .data.forms import FORMS
+from .data.traits import TRAITS
+from .data.constants import DIFFICULTY, EFFECT_SIZES, LIVING, MONEY_SIZES
+from .stages import stage_of
+
+
+def effect_amount(stat, value, character):
+    """One card effect ("+M", "-S", or a plain number) as a number."""
+
+    if not isinstance(value, str):
+        return int(value)
+
+    sign = -1 if value.startswith("-") else 1
+    size = value.lstrip("+-")
+
+    if stat == "money":
+        return sign * round(MONEY_SIZES[size] * stage_of(character["age"])[4])
+
+    return sign * EFFECT_SIZES[size]
+
+
+def resolve_effects(effects, character):
+    """A card's effects dict with every size turned into a number."""
+
+    return {
+        stat: effect_amount(stat, value, character)
+        for stat, value in (effects or {}).items()
+    }
+
+
+def apply_flag_changes(flags, changes):
+    """
+    The character's flags after changes like ["famous", "-has_cat"]
+    (a name adds the flag, "-name" removes it).
+    """
+
+    result = set(flags)
+
+    for change in changes:
+        if change.startswith("-"):
+            result.discard(change[1:])
+        else:
+            result.add(change)
+
+    return sorted(result)
+
+
+def resolve_sets(sets, character):
+    """
+    Turn an option's "sets" into final values. A string like "+5" or
+    "-3" changes the current value instead (e.g. a raise in income).
+    Flag changes are left as they are (see apply_flag_changes).
+    """
+
+    final = {}
+
+    for field, value in (sets or {}).items():
+        if field == "flags":
+            final[field] = list(value)
+            continue
+
+        if isinstance(value, str) and value[:1] in "+-":
+            value = max(0, character[field] + int(value))
+
+        final[field] = value
+
+    return final
+
+
+def traits_of(character):
+    """The character's traits as (flag, trait) pairs."""
+
+    return [(f, TRAITS[f]) for f in character.get("flags", []) if f in TRAITS]
+
+
+def difficulty_of(option):
+    return DIFFICULTY[option.get("difficulty", "normal")]
+
+
+def money_cost(option, character):
+    """The money an option costs up front (0 if it's free)."""
+
+    money = option["effects"].get("money", 0)
+
+    return max(0, -effect_amount("money", money, character))
+
+
+def living_cost(character):
+    return LIVING.get(character["living"], ("", 0))[1]
+
+
+def max_health(age, form="human"):
+    """Health slowly stops recovering fully after 50 (not if ageless)."""
+
+    if FORMS[form].get("ageless"):
+        return 100
+
+    return max(30, min(100, 100 - int((age - 50) * 1.5)))

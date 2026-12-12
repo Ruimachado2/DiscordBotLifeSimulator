@@ -1,0 +1,113 @@
+"""
+Names in card text: the names of the partner, children, pets and best
+friend, and filling in {partner}, {child}... placeholders.
+"""
+
+import json
+import random
+
+import database
+from .data import flavour
+from .data.constants import PLACEHOLDER, TEXT_FIELDS
+
+
+def names_of(character):
+    return json.loads(character.get("names") or "{}")
+
+
+def _new_name(pool, taken):
+    free = [name for name in pool if name not in taken] or pool
+    return random.choice(free)
+
+
+def sync_names(character=None):
+    """
+    Give names to people and pets who just joined the character's life,
+    and forget those who left. Saves and returns the names.
+    """
+
+    if character is None:
+        character = database.get_character()
+
+    names = names_of(character)
+    old = json.dumps(names, sort_keys=True)
+    taken = {names.get("self"), names.get("partner"), names.get("friend"),
+             *names.get("children", [])}
+
+    if not names.get("self"):
+        names["self"] = _new_name(flavour.PEOPLE_NAMES, taken)
+
+    if character["partner"] == "single":
+        names.pop("partner", None)
+    elif not names.get("partner"):
+        names["partner"] = _new_name(flavour.PEOPLE_NAMES, taken)
+
+    if "best_friend" in character["flags"]:
+        if not names.get("friend"):
+            names["friend"] = _new_name(flavour.PEOPLE_NAMES, taken)
+    else:
+        names.pop("friend", None)
+
+    for key, count, pool in (("children", character["children"],
+                              flavour.PEOPLE_NAMES),
+                             ("pets", character["pets"], flavour.PET_NAMES)):
+        group = names.get(key, [])[:max(0, count)]
+
+        while len(group) < count:
+            group.append(_new_name(pool, taken | set(group)))
+            taken.add(group[-1])
+
+        names[key] = group
+
+    if json.dumps(names, sort_keys=True) != old:
+        database.set_character(names=json.dumps(names))
+
+    return names
+
+
+def name_values(character):
+    """What each placeholder becomes for this character right now."""
+
+    names = names_of(character)
+    values = {
+        "name": character.get("life_name") or names.get("self"),
+        "partner": names.get("partner")
+        if character["partner"] != "single" else None,
+        "child": (names.get("children") or [None])[0],
+        "pet": (names.get("pets") or [None])[0],
+        "friend": names.get("friend")
+        if "best_friend" in character["flags"] else None,
+    }
+
+    return {key: value or flavour.NAME_FALLBACKS[key]
+            for key, value in values.items()}
+
+
+def fill_text(text, values):
+    return PLACEHOLDER.sub(
+        lambda m: str(values.get(m.group(1), m.group(0))), text
+    )
+
+
+def personalise(event, character):
+    """
+    A copy of the event with {partner}, {pet}... filled in with this
+    character's names. Safe to call more than once.
+    """
+
+    values = name_values(character)
+    copy = dict(event)
+    copy["title"] = fill_text(event["title"], values)
+    copy["description"] = fill_text(event["description"], values)
+    copy["options"] = []
+
+    for option in event["options"]:
+        option = dict(option)
+
+        for field in TEXT_FIELDS:
+            if isinstance(option.get(field), str):
+                option[field] = fill_text(option[field], values)
+
+        copy["options"].append(option)
+
+    return copy

@@ -1,0 +1,317 @@
+"""
+The three big messages: the daily poll, the results, and the death
+card.
+"""
+
+import discord
+
+import database
+import engine
+from engine import MAX_MODIFIER, available_options, format_modifier
+from .text import (
+    achievements_text,
+    describe_changes,
+    status_text,
+    trait_changes_text,
+)
+
+
+def make_embed(event, day, character, omen=None, ends_at=None):
+    description = event["description"]
+
+    if ends_at:
+        stamp = int(ends_at.timestamp())
+        description += (
+            f"\n\n⏰ Find out what happens <t:{stamp}:R>"
+            if event.get("no_vote")
+            else f"\n\n⏰ Voting closes <t:{stamp}:R>"
+        )
+
+    embed = discord.Embed(
+        title=f"📖 {event['title']}",
+        description=description,
+        color=(
+            discord.Color.red()
+            if event.get("conditions")
+            else discord.Color.blue()
+        )
+    )
+
+    if omen:
+        embed.add_field(
+            name=f"{omen['emoji']} Omen: {omen['name']}",
+            value=f"{omen['text']} Every roll today: "
+                  f"**{format_modifier(omen['modifier'])}**",
+            inline=False
+        )
+
+    for index, option in enumerate(available_options(event, character)):
+        letter = chr(65 + index)
+
+        if option.get("veto"):
+            embed.add_field(
+                name=f"{letter}. 🎟️ {option['label']}",
+                value=option["description"],
+                inline=False
+            )
+            continue
+
+        if option.get("fate"):
+            embed.add_field(
+                name=f"{letter}. 🎲 {option['label']}",
+                value=option["description"],
+                inline=False
+            )
+            continue
+
+        modifier = engine.option_modifier(
+            option, character, engine.omen_modifiers(omen)
+        )
+        difficulty = engine.difficulty_of(option)[0]
+        chance = engine.success_chance(modifier)
+
+        lines = [
+            option["description"],
+            f"🎲 **{chance}%** chance it works "
+            f"(roll {format_modifier(modifier)}"
+            + (f", {difficulty.lower()}" if difficulty != "Normal" else "")
+            + ")",
+        ]
+
+        cost = engine.money_cost(option, character)
+
+        if cost:
+            lines.append(f"💸 Costs **{cost}** money")
+
+        if option.get("deadly"):
+            lines.append("☠️ **Deadly:** a natural 1 means death")
+
+        embed.add_field(
+            name=f"{letter}. {option['label']}",
+            value="\n".join(lines),
+            inline=False
+        )
+
+    if event.get("no_vote"):
+        embed.add_field(
+            name="🌕 No vote tonight",
+            value="The full moon is up. Nobody gets a say in what happens "
+                  "next. Find out tomorrow.",
+            inline=False
+        )
+
+    if event.get("no_tokens") and character["tokens"]:
+        embed.add_field(
+            name="🎟️ Tokens don't work here",
+            value="No vetoes and no lucky rerolls for this one.",
+            inline=False
+        )
+    elif character["tokens"] and not event.get("no_vote"):
+        embed.add_field(
+            name=f"🎟️ Community tokens: {character['tokens']}",
+            value="Vote to veto this event, or press 🍀 to spend a token "
+                  "rerolling a failure (needs half of the voters).",
+            inline=False
+        )
+
+    streak = character["vote_streak"]
+    footer = f"Day {day}"
+    season = engine.current_season()
+
+    if season:
+        footer += f" • {season['emoji']} {season['name']}"
+
+    if streak:
+        footer += f" • Turnout streak: {streak} day(s)"
+
+    footer += (
+        f"\nAll agree ({engine.UNANIMOUS_MIN_VOTERS}+ voters): "
+        f"+{engine.UNANIMOUS_BONUS} • Close split: {engine.TORN_PENALTY} • "
+        f"{engine.STREAK_DAYS}+ days with {engine.STREAK_MIN_VOTERS}+ "
+        f"voters: +{engine.STREAK_BONUS} • every "
+        f"{engine.TOKEN_EVERY} streak days: a token\n"
+        "Chances are before these voting bonuses."
+    )
+
+    embed.set_footer(text=footer)
+
+    return embed
+
+
+def results_embed(report, votes):
+    option = report["option"]
+    result = report["result"]
+    level = result["level"]
+
+    roll_line = (
+        f"**Dice roll:** {result['roll']} "
+        f"{format_modifier(result['modifier'])} = **{result['total']}**/20"
+    )
+
+    decision = option["label"]
+
+    if report["fate"]:
+        decision = f"🎲 Let fate decide... fate chose **{option['label']}**"
+    elif report["no_vote"]:
+        decision = f"🌕 Nobody had a say. **{option['label']}**"
+
+    vote_line = (
+        "" if report["no_vote"]
+        else f"**Votes:** {votes.get(report['option_index'], 0)}\n\n"
+    )
+
+    if report["lucky"]:
+        first, second = report["lucky"]
+        roll_line = (f"🍀 **Lucky token used:** rolled {first}, rerolled "
+                     f"{second} (the better one counts)\n") + roll_line
+
+    embed = discord.Embed(
+        title="🎲 The Results Are In!",
+        description=(
+            f"**Community decision:** {decision}\n\n"
+            f"{vote_line}"
+            f"{roll_line}\n\n"
+            f"**Outcome:** {result['outcome']}\n\n"
+            f"**What happened:**\n{result['narrative']}"
+        ),
+        color=(
+            discord.Color.green()
+            if level >= engine.SUCCESS
+            else discord.Color.orange()
+        )
+    )
+
+    # Explain where the modifier came from.
+    if result["modifiers"]:
+        modifier_text = "\n".join(
+            f"{reason}: {format_modifier(amount)}"
+            for reason, amount in result["modifiers"]
+        )
+
+        if result["modifier_capped"]:
+            modifier_text += f"\n(capped at ±{MAX_MODIFIER})"
+
+        embed.add_field(
+            name="🎯 Roll modifiers",
+            value=modifier_text,
+            inline=False
+        )
+
+    if result["effects"]:
+        embed.add_field(
+            name="📊 Effects",
+            value=describe_changes(result["effects"]),
+            inline=False
+        )
+
+    if report["form_change"]:
+        new = engine.FORMS[report["form_change"][1]]
+        embed.add_field(
+            name=f"{new['emoji']} Transformation!",
+            value=(f"The character is now a **{new['name'].lower()}**: "
+                   f"{new['description'].lower()}."
+                   if report["form_change"][1] != "human"
+                   else "The character is human again!"),
+            inline=False
+        )
+
+    traits = trait_changes_text(report)
+
+    if traits:
+        embed.add_field(name="✨ Traits", value=traits, inline=False)
+
+    if report["token_earned"]:
+        embed.add_field(
+            name="🎟️ Token earned!",
+            value=f"{report['streak']} days of great turnout. The community "
+                  f"now has {report['after']['tokens']} token(s).",
+            inline=False
+        )
+
+    if report["achievements"]:
+        embed.add_field(
+            name="🏆 Achievement unlocked!",
+            value=achievements_text(report["achievements"]),
+            inline=False
+        )
+
+    # Show voting statistics.
+    options = available_options(report["event"], report["before"])
+
+    vote_text = "\n".join(
+        f"{chr(65 + index)}. {choice['label']}: **{votes.get(index, 0)} votes**"
+        for index, choice in enumerate(options)
+    )
+
+    if not report["no_vote"]:
+        embed.add_field(
+            name="🗳️ Voting results", value=vote_text, inline=False
+        )
+
+    return embed
+
+
+def death_embed(report):
+    character = report["after"]
+    history = database.get_history()
+
+    highlights = "\n".join(
+        f"Day {row['day']}: {row['event_title']} ({row['outcome']})"
+        for row in history[:5]
+    ) or "Nothing much happened."
+
+    embed = discord.Embed(
+        title="🪦 Rest in Peace",
+        description=(
+            f"**{report['cause']}.**\n\n"
+            f"They lived to the age of **{character['age']}**, "
+            f"surviving {character['day']} days of community decisions."
+        ),
+        color=discord.Color.dark_grey()
+    )
+
+    life = report["life"]
+
+    embed.add_field(name="Final moments", value=highlights, inline=False)
+    embed.add_field(
+        name="Final stats", value=status_text(character), inline=False
+    )
+
+    unlocked = [
+        engine.ACHIEVEMENTS_BY_ID[a] for a in life["achievements"]
+        if a in engine.ACHIEVEMENTS_BY_ID
+    ]
+    embed.add_field(
+        name=f"🏆 Life score: {life['score']}",
+        value=(
+            f"{life['days']} days lived, {len(unlocked)} achievement(s)"
+            + (": " + ", ".join(a["name"] for a in unlocked) if unlocked else "")
+        ),
+        inline=False
+    )
+
+    heirloom = engine.TRAITS[life["heirloom"]]
+    embed.add_field(
+        name="🎁 Passed on",
+        value=(
+            f"The next character inherits the **{heirloom['name']}**"
+            + (f" and {life['inheritance']} money" if life["inheritance"]
+               else "")
+            + "."
+        ),
+        inline=False
+    )
+    awards = engine.voter_awards(database.get_voter_stats())
+
+    if awards:
+        embed.add_field(
+            name="🏅 Voter awards",
+            value="\n".join(f"{title}: **{name}** ({text})"
+                            for title, name, text in awards),
+            inline=False
+        )
+
+    embed.set_footer(text="Vote on an epitaph below. An admin can use "
+                          "/start to begin a new life.")
+
+    return embed

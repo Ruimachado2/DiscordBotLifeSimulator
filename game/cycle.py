@@ -1,0 +1,235 @@
+"""
+The poll cycle: posting the day's poll, finishing it (votes, dice,
+results), vetoes, and the scheduled change-over (tick).
+"""
+
+from datetime import timezone
+
+import discord
+
+import database
+import engine
+from events import EVENTS
+from engine import available_options, choose_event, pick_winner
+from .channel import find_channel
+from .embeds import death_embed, make_embed, results_embed
+from .epitaph import pending_epitaph, settle_epitaph, start_epitaph_vote
+from .identity import dress_embed
+from .schedule import next_tick
+from .text import achievements_text, status_text, upkeep_text
+from .views import VotingView, lucky_armed
+
+
+async def tick(bot):
+    """
+    A poll change-over (at the times /pace sets): close the open poll,
+    close an epitaph vote, and post the next poll.
+    """
+
+    state = database.get_game_state()
+
+    if state["active"]:
+        await finish_day(bot)
+
+    if pending_epitaph():
+        await settle_epitaph(bot)
+
+    state = database.get_game_state()
+    channel = await find_channel(bot, state["channel_id"])
+
+    if channel and not state["active"]:
+        await start_day(bot, channel)
+
+
+async def start_day(bot, channel):
+    state = database.get_game_state()
+
+    if state["active"]:
+        return False
+
+    character = database.get_character()
+
+    if not character["alive"]:
+        return False
+
+    vetoed = [e for e in (state["vetoed"] or "").split(",") if e]
+    event = choose_event(character, exclude=vetoed)
+    shown = engine.personalise(event, character)
+    day = character["day"]
+    omen = engine.omen_for(character)
+
+    end_time = next_tick(state["pace"] or 1)
+
+    database.update_game_state(
+        active=1,
+        current_event=event["id"],
+        channel_id=channel.id,
+        ends_at=end_time.astimezone(timezone.utc).isoformat(),
+        omen=omen["id"] if omen else None
+    )
+
+    embed = make_embed(shown, day, character, omen, end_time)
+
+    send = dress_embed(embed, character)
+
+    if not event.get("no_vote"):
+        # Nobody gets a say on a no-vote night: no buttons then.
+        send["view"] = VotingView(shown, day, character)
+
+    message = await channel.send(**send)
+
+    database.update_game_state(
+        message_id=message.id
+    )
+
+    return True
+
+
+async def finish_day(bot):
+    state = database.get_game_state()
+
+    if not state["active"]:
+        return
+
+    channel = await find_channel(bot, state["channel_id"])
+
+    if channel is None:
+        return
+
+    character = database.get_character()
+    day = character["day"]
+
+    event = next(
+        (e for e in EVENTS if e["id"] == state["current_event"]),
+        None
+    )
+
+    if event is None:
+        return
+
+    event = engine.personalise(event, character)
+    options = available_options(event, character)
+    omen = engine.omen_by_id(state["omen"])
+
+    if event.get("no_vote"):
+        votes = {}
+        winning_option = engine.no_vote_choice(event, character)
+        report = engine.play_day(event, winning_option, omen=omen)
+    else:
+        votes = database.get_votes(day)
+
+        if votes:
+            winning_option, _ = pick_winner(votes)
+        else:
+            winning_option = None
+
+        report = engine.play_day(
+            event, winning_option, votes=votes, omen=omen,
+            lucky=lucky_armed(day, votes)
+        )
+
+        if not report["vetoed"]:
+            database.add_voter_credit(engine.credit_voters(
+                database.get_user_votes(day), options, winning_option,
+                report["result"]
+            ))
+
+    report["option_index"] = winning_option
+
+    if report["vetoed"]:
+        await veto(channel, state, event, day)
+        await start_day(bot, channel)
+        return
+
+    if report["result"]:
+        await channel.send(**dress_embed(
+            results_embed(report, votes), report["before"]
+        ))
+    elif report["achievements"]:
+        await channel.send(
+            "🏆 " + achievements_text(report["achievements"])
+        )
+    else:
+        await channel.send(
+            "Nobody voted today! The day passes without a decision."
+        )
+
+    if report["died"]:
+        await channel.send(**dress_embed(
+            death_embed(report), report["after"], large=True
+        ))
+        await start_epitaph_vote(channel, report)
+    else:
+        embed = discord.Embed(
+            title=f"🌙 End of day {day}",
+            color=discord.Color.blurple()
+        )
+
+        if report["upkeep"]:
+            embed.add_field(
+                name="🧾 Daily life",
+                value=upkeep_text(report),
+                inline=False
+            )
+
+        if report["birthday"]:
+            age = report["after"]["age"]
+            text = f"The character is now {age}."
+
+            if engine.stage_of(age) != engine.stage_of(age - 1):
+                text += f" A new chapter begins: **{engine.stage_name(age)}**."
+
+            embed.add_field(
+                name="🎂 Happy birthday!", value=text, inline=False
+            )
+
+        embed.add_field(
+            name="📈 Character status",
+            value=status_text(report["after"]),
+            inline=False
+        )
+
+        await channel.send(**dress_embed(embed, report["after"]))
+
+    await close_poll(channel, state)
+    database.update_game_state(vetoed="")
+
+
+async def close_poll(channel, state):
+    """Take the buttons off the poll and mark it closed."""
+
+    if state["message_id"]:
+        try:
+            poll_message = await channel.fetch_message(
+                state["message_id"]
+            )
+
+            await poll_message.edit(view=None)
+
+        except discord.HTTPException:
+            pass
+
+    database.update_game_state(
+        active=0,
+        current_event=None,
+        message_id=None,
+        ends_at=None,
+        omen=None
+    )
+
+
+async def veto(channel, state, event, day):
+    """The community spent a token to throw today's event away."""
+
+    tokens = database.get_character()["tokens"]
+
+    await channel.send(
+        f"🎟️ **Vetoed!** The community spent a token to skip "
+        f"*{event['title']}*. Here's something else instead. "
+        f"({tokens} token(s) left)"
+    )
+
+    await close_poll(channel, state)
+    database.clear_votes(day)
+    vetoed = [e for e in (state["vetoed"] or "").split(",") if e]
+    database.update_game_state(vetoed=",".join(vetoed + [event["id"]]))

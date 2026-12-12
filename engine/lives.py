@@ -1,0 +1,200 @@
+"""
+Whole lives: the summary of a life, achievements, score, epitaphs,
+what the next life inherits, and starting a new one.
+"""
+
+import random
+from collections import Counter
+from datetime import datetime
+
+import database
+from .data import flavour
+from .data.achievements import ACHIEVEMENTS
+from events import EVENTS, get_event
+from .data.constants import (
+    HEIRLOOMS,
+    INHERITANCE_MAX,
+    INHERITANCE_SHARE,
+    SCORE_MONEY_PER_POINT,
+    SCORE_PER_ACHIEVEMENT,
+    SCORE_PER_DAY,
+    STARTING_MONEY,
+    UNANIMOUS_MIN_VOTERS,
+)
+from .names import fill_text, name_values, sync_names
+
+
+def epitaph_options(character, life):
+    """
+    The epitaphs the community chooses between when a life ends: up to
+    two that fit this life, the rest from the ones that fit anyone.
+    """
+
+    draw = random.Random(f"{character.get('fate_seed', 0)}:epitaph")
+    fitting = [text for test, text in flavour.EPITAPHS
+               if test(character, life)]
+    draw.shuffle(fitting)
+    generic = list(flavour.GENERIC_EPITAPHS)
+    draw.shuffle(generic)
+
+    picked = fitting[:flavour.EPITAPH_CHOICES - 1]
+    picked += [t for t in generic if t not in picked][
+        :flavour.EPITAPH_CHOICES - len(picked)]
+
+    values = name_values(character)
+    values.update(age=character["age"], children=character["children"],
+                  pets=character["pets"])
+
+    return [fill_text(text, values) for text in picked]
+
+
+def life_summary(character, died):
+    """What achievements are checked against (see data/achievements.py)."""
+
+    history = database.get_life_history()
+    categories = Counter()
+    young_categories = Counter()
+    unanimous_run = run = 0
+
+    for row in history:
+        event = get_event(row["event_id"])
+
+        if event:
+            categories[event["category"]] += 1
+
+            if row["age"] is not None and row["age"] < 25:
+                young_categories[event["category"]] += 1
+
+        agreed = ((row["voters"] or 0) >= UNANIMOUS_MIN_VOTERS
+                  and row["votes"] == row["voters"])
+        run = run + 1 if agreed else 0
+        unanimous_run = max(unanimous_run, run)
+
+    dice = [row["dice"] for row in history]
+
+    def most_in_five(number):
+        return max(
+            (dice[i:i + 5].count(number) for i in range(len(dice))),
+            default=0
+        )
+
+    return {
+        "character": character,
+        "died": died,
+        "days": character["day"],
+        "natural_20s": sum(row["dice"] == 20 for row in history),
+        "natural_1s": sum(row["dice"] == 1 for row in history),
+        "unanimous": sum(
+            1 for row in history
+            if (row["voters"] or 0) >= UNANIMOUS_MIN_VOTERS
+            and row["votes"] == row["voters"]
+        ),
+        "fate": sum(1 for row in history if row["fate"]),
+        "categories": categories,
+        "young_categories": young_categories,
+        "all_categories": len({event["category"] for event in EVENTS}),
+        "hot_streak": most_in_five(20),
+        "cold_streak": most_in_five(1),
+        "unanimous_run": unanimous_run,
+    }
+
+
+def check_achievements(character, died):
+    """Unlock and return the achievements newly earned today."""
+
+    unlocked = set(database.get_unlocked())
+    life = life_summary(character, died)
+    new = []
+
+    for achievement in ACHIEVEMENTS:
+        if achievement["id"] not in unlocked and achievement["check"](life):
+            database.unlock(achievement["id"], character["day"])
+            new.append(achievement)
+
+    return new
+
+
+def life_score(character, achievements):
+    return (
+        character["day"] * SCORE_PER_DAY
+        + len(achievements) * SCORE_PER_ACHIEVEMENT
+        + max(0, character["money"]) // SCORE_MONEY_PER_POINT
+    )
+
+
+def heirloom_for(character):
+    """The heirloom flag the next character gets from this one."""
+
+    best = max(HEIRLOOMS, key=lambda stat: character[stat])
+    return HEIRLOOMS[best]
+
+
+def inheritance_for(character):
+    return min(INHERITANCE_MAX,
+               int(max(0, character["money"]) * INHERITANCE_SHARE))
+
+
+def record_life(character):
+    """Add the life that just ended to the hall of past lives."""
+
+    achievements = database.get_unlocked()
+    life = {
+        "life": character["life"],
+        "age": character["age"],
+        "days": character["day"],
+        "cause": character["cause_of_death"],
+        "score": life_score(character, achievements),
+        "achievements": achievements,
+        "heirloom": heirloom_for(character),
+        "inheritance": inheritance_for(character),
+        "ended": datetime.now().strftime("%Y-%m-%d"),
+        "name": character["life_name"],
+        "image": character["life_image"],
+    }
+
+    database.record_life(**life)
+
+    return life
+
+
+def life_name(character):
+    """The name the admin gave this life, or "Life #3"."""
+
+    return character.get("life_name") or f"Life #{character['life']}"
+
+
+def new_life(inherit=True):
+    """
+    Start a new character. If the previous character died (and their
+    life was recorded), the new one inherits their heirloom and a share
+    of their money, unless inherit is False (simulations use that so
+    every life is independent and can be replayed on its own).
+
+    Returns the legacy received as {"from_life", "heirloom",
+    "inheritance"}, or None.
+    """
+
+    previous = database.get_character()
+    last = next(iter(database.get_lives(order="newest", limit=1)), None)
+
+    database.reset_game()
+    database.set_character(
+        life=(last["id"] + 1) if last else 1,
+        fate_seed=random.randrange(1_000_000_000),
+    )
+    sync_names()
+
+    if not (inherit and last and not previous["alive"]
+            and previous["life"] == last["id"]):
+        return None
+
+    database.set_character(
+        flags=[last["heirloom"]],
+        money=STARTING_MONEY + last["inheritance"],
+    )
+
+    return {
+        "from_life": last["id"],
+        "heirloom": last["heirloom"],
+        "inheritance": last["inheritance"],
+    }
