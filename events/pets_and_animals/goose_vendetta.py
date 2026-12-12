@@ -14,16 +14,24 @@ EVENT = {
         {
             "label": "Offer a peace loaf",
             "description": "A full sourdough. Seeded. The good stuff.",
+            "critical_success": "The goose accepts the loaf, returns your keys polished, and now escorts you to work every morning, hissing at anyone who looks at you funny.",
             "success": "The goose accepts the loaf, drops your keys and gives a single respectful honk. The feud is over. You are now on its Christmas card list.",
+            "mild_success": "The goose takes the loaf and drops most of your keys, but keeps the car key as 'collateral'. Peace, of a sort.",
+            "mild_failure": "The goose eats the loaf, honks once and stays on the bonnet. You only get your keys back when it falls asleep three hours later.",
             "failure": "The goose takes the loaf AND the keys and waddles into the pond. You watch your car keys sink while it eats your bread in front of you.",
+            "critical_failure": "The goose takes the loaf as an insult, hisses for a full minute and summons the rest of the pond. They eat your windscreen wipers.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"}
         },
         {
             "label": "Challenge it to a duel",
             "description": "Dawn. The park. Bring a second.",
+            "critical_success": "You win so magnificently the goose bows, hands over its pond and offers lifelong loyalty. The park crowns you its ruler, with a crown made of reeds.",
             "success": "You stand your ground and flap your arms majestically. The goose, deeply impressed, bows out. Passers-by applaud.",
+            "mild_success": "You win, but the goose lands one last peck on your bottom as it leaves. The crowd cheers, winces, then cheers again.",
+            "mild_failure": "You hold your ground for ten glorious seconds before the goose gets you in the shin. You limp home, but at least it dropped your keys.",
             "failure": "The goose's second turns out to be fourteen more geese. You are chased across three postcodes and onto the local news.",
+            "critical_failure": "The goose flings you into the pond, stands on your back and honks for the cameras. You spend a week in a neck brace and a month avoiding bread.",
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"social": "+M", "happiness": "+M", "stress": "+S"},
@@ -33,16 +41,24 @@ EVENT = {
         {
             "label": "Hire a goose lawyer",
             "description": "Settle this the civilised way.",
+            "critical_success": "Reginald wins a landmark case. The goose must return your keys, apologise publicly and wear a tiny sign saying 'I was wrong'.",
             "success": "Your lawyer, a very serious swan named Reginald, negotiates a settlement: you get your keys, the goose gets weekend visitation rights to your garden.",
+            "mild_success": "Reginald gets your keys back, but the goose wins garden access on Sundays. And bank holidays. And whenever it fancies.",
+            "mild_failure": "The court rules a draw: you keep the car, the goose keeps the keys. Every morning you have to knock at the pond to borrow them.",
             "failure": "Reginald switches sides mid-hearing. You now owe the goose damages, paid in crumpets, monthly, for life.",
+            "critical_failure": "Reginald turns out to be married to the goose. The judge, also a goose, finds you guilty of bread-related crimes and confiscates your shoes.",
             "checks": {"money": 1, "intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S", "money": "-S"}
         },
         {
             "label": "Move to another town",
             "description": "Start fresh. New name. No geese.",
+            "critical_success": "Your new town is a goose-free paradise with an excellent bakery. Word reaches you that the goose has started a new feud with a postbox.",
             "success": "You start a quiet life two towns over. The air is peaceful. Not a feather in sight.",
+            "mild_success": "The new town is lovely, although now and then you hear a distant honk on the wind. Probably nothing. Probably.",
+            "mild_failure": "The goose doesn't follow you, but it sends a postcard. It just says 'soon'. You keep the curtains shut for a week.",
             "failure": "You open the door of your new flat. The goose is already inside, sitting on your sofa, eating your welcome basket.",
+            "critical_failure": "The goose not only finds you, it gets elected to your new town council and approves planning permission for a pond in your living room.",
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"}
         }

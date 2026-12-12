@@ -19,32 +19,48 @@ EVENT = {
         {
             "label": "See a doctor",
             "description": "Get it checked out properly.",
+            "critical_success": "The doctor removes it in seconds. The silver dust clears up your eczema on the way out. You leave feeling brand new.",
             "success": "The doctor removes it. It dissolves into silver dust in the dish.",
+            "mild_success": "The doctor removes it, but it keeps beeping in the bin. The receptionist now crosses the road when you walk by.",
+            "mild_failure": "The doctor can't find anything. The lump moves behind your other ear the moment you leave.",
             "failure": "The X-ray machine explodes. The bill does not.",
+            "critical_failure": "The implant crashes the whole hospital's computers. You're sent home with the lump, a bill and somebody else's crutches.",
             "checks": {"money": 1},
             "effects": {"health": "+M", "stress": "-S", "money": "-XS"}
         },
         {
             "label": "Leave it alone",
             "description": "Maybe it's doing something useful.",
+            "critical_success": "You can now do tax returns in your head and predict the weather to the minute. People start asking you for lottery numbers.",
             "success": "You can suddenly do complex maths in your head. Thanks, aliens!",
+            "mild_success": "You become a maths genius, but only between 2 and 3 a.m. You keep very odd hours.",
+            "mild_failure": "Your radio only plays static now, and you keep humming a tune nobody on Earth has heard before.",
             "failure": "You start speaking in a language nobody recognises. Including you.",
+            "critical_failure": "You start speaking backwards, glowing faintly at night and receiving all of your neighbour's post.",
             "checks": {"happiness": 1, "intelligence": 1},
             "effects": {"intelligence": "+L", "stress": "+S"}
         },
         {
             "label": "Sell it online",
             "description": "Someone will pay a fortune for this.",
+            "critical_success": "A bidding war between three collectors and a museum makes you rich. The museum names a wing after your ear.",
             "success": "A collector pays a ridiculous amount. No questions asked.",
+            "mild_success": "It sells, but the buyer insists on collecting it in person, which involves a long, awkward afternoon with tweezers.",
+            "mild_failure": "Your listing is removed for 'prohibited biological items'. Now every advert you see is for ear drops.",
             "failure": "Your buyer turns out to be a government agent with a lot of questions.",
+            "critical_failure": "Your buyer turns out to be the aliens. They leave one-star feedback and take the implant back. And your toaster.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+L", "stress": "+S"}
         },
         {
             "label": "Wrap your head in tin foil",
             "description": "Block the signal.",
+            "critical_success": "The beeping stops, your phone gets perfect signal, and foil hats become a surprise fashion trend in your town.",
             "success": "The beeping stops. You've never felt so free.",
+            "mild_success": "The beeping stops, but your hat now picks up the local taxi radio instead.",
+            "mild_failure": "The beeping only gets quieter when you stand on one leg. You spend a lot of time on one leg.",
             "failure": "The signal gets louder. Also, people are staring.",
+            "critical_failure": "The foil works as an antenna. You now receive the signal, three radio stations and a cricket match, all at once.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "social": "-XS"}

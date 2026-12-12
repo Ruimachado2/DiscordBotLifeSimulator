@@ -17,8 +17,12 @@ EVENT = {
         {
             "label": "Private clinic",
             "description": "Fluffy robes, real doctors, a terrifying bill.",
+            "critical_success": "The best doctors in the country fix you up and send you home with a fluffy robe of your own. The bill comes too, sadly.",
             "success": "Top doctors fix you up in a week. The robes were so fluffy you almost didn't want to leave.",
+            "mild_success": "The clinic fixes you, but the meals are so fancy that you're hungry every evening. Tiny portions, enormous bill.",
+            "mild_failure": "The clinic patches you up, then discharges you early to make room for a celebrity with a sprained thumb.",
             "failure": "The clinic patches you up, but the doctor spends most of the visit telling you about his yacht.",
+            "critical_failure": "The clinic treats you in the wrong wing and you leave feeling better, with a nose job you never asked for.",
             "checks": {"money": 1},
             "difficulty": "easy",
             "effects": {"health": 40, "stress": "-M", "money": "-XL"},
@@ -27,8 +31,12 @@ EVENT = {
         {
             "label": "Public hospital",
             "description": "Free, but bring a book. And a sandwich.",
+            "critical_success": "You're seen straight away by a nurse who sorts you out, makes you a cup of tea and remembers your name on the way out.",
             "success": "After a nine-hour wait, a brilliant nurse sorts you out in four minutes flat.",
+            "mild_success": "You're fixed up, but after a twelve-hour wait you've finished your book, your sandwich and someone else's crossword.",
+            "mild_failure": "You're seen after eleven hours, patched up and sent home with a leaflet about a condition you don't have.",
             "failure": "You wait so long that the man next to you grows a full beard. You're seen eventually.",
+            "critical_failure": "You wait so long that you're mistaken for staff and spend four hours pushing trolleys. You're seen, eventually.",
             "checks": {"stress": -1},
             "effects": {"health": "+XXL", "stress": "+M"},
             "failure_effects": {"health": "+M", "stress": "+S"}
@@ -36,8 +44,12 @@ EVENT = {
         {
             "label": "Grandma's healing soup",
             "description": "It's cured everything since 1952.",
+            "critical_success": "One spoonful and you could run a marathon. Grandma bottles the recipe, and the crow leaves in disgust.",
             "success": "One spoonful and colour floods back into your face. Grandma says she knew all along.",
+            "mild_success": "The soup works, slowly. You feel better, but Grandma makes you finish all six litres.",
+            "mild_failure": "The soup helps a little, but it's so salty you spend the next day drinking water by the bucket.",
             "failure": "The soup is mostly garlic. You feel slightly better, and nobody will come near you.",
+            "critical_failure": "It turns out to be the original 1952 batch. You feel a tiny bit better and can't taste anything for a month.",
             "checks": {"happiness": 1, "social": 1},
             "effects": {"health": "+XL", "happiness": "+S"},
             "failure_effects": {"health": "+S", "happiness": "-XS"}
@@ -45,8 +57,12 @@ EVENT = {
         {
             "label": "Walk it off",
             "description": "It's probably nothing. Probably.",
+            "critical_success": "You walk it off so thoroughly that you accidentally finish a half marathon. The crow gives up and flies away for good.",
             "success": "Somehow, against all medical advice, you walk it off. The crow looks disappointed.",
+            "mild_success": "You walk it off, slowly, with a lot of sitting on benches. The crow follows you the whole way.",
+            "mild_failure": "You make it to the end of the road and have to sit on a wall for an hour. You get home worse, but in one piece.",
             "failure": "You do not walk it off. You walk into a lamp post.",
+            "critical_failure": "You walk into a lamp post, a bin and a duck pond, in that order. A jogger fishes you out and you spend the week in bed.",
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"health": "+L"},

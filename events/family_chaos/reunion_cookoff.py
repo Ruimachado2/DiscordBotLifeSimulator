@@ -14,32 +14,48 @@ EVENT = {
         {
             "label": "Cook your signature dish",
             "description": "You've been perfecting this for years. Sort of.",
+            "critical_success": "The judges ask for the recipe, Grandad hands you the blowtorch as a mark of respect, and the potato salad feud is officially declared over.",
             "success": "Your dish is so good that Aunt Gwendolyn and Uncle Derek stop arguing and cry into the same tea towel. You lift the gravy boat trophy high.",
+            "mild_success": "Your dish comes a respectable second, just behind Uncle Derek's potato salad, which is still a bit wet. Derek will mention it at every reunion forever.",
+            "mild_failure": "Your dish is mostly cooked, apart from the middle, which is mostly frozen. The judges give you a polite 'participation' sticker.",
             "failure": "Your signature dish sets off every smoke alarm in a three-mile radius. The fire brigade arrive, taste it, and politely ask you to stop.",
+            "critical_failure": "Grandad offers to help with the blowtorch. Your dish, the barbecue and Aunt Gwendolyn's eyebrows are all gone in one bright second.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+L", "social": "+M"}
         },
         {
             "label": "Sabotage the competition",
             "description": "A little extra salt in the right places.",
+            "critical_success": "Your sabotage is so subtle that Aunt Gwendolyn and Uncle Derek each blame the other. You win the trophy, and both thank you for being the sensible one.",
             "success": "Nobody suspects a thing. You win by default and carry the shame quietly, but also the trophy, quite loudly.",
+            "mild_success": "You win, but you accidentally salted your own dish too. You lift the trophy with a very dry mouth and drink an entire jug of squash.",
+            "mild_failure": "You salt the wrong pan. Gran's trifle now tastes of the sea, nobody suspects a thing, and you have to eat three bowls to keep it that way.",
             "failure": "You are caught red-handed with a pepper grinder in Gran's trifle. You are banished to the kids' table for the next 15 reunions.",
+            "critical_failure": "Grandad catches you salting the dishes and chases you round the garden with the blowtorch. The family now frisk you for condiments at every gathering.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "money": "+XS", "stress": "-S"}
         },
         {
             "label": "Volunteer as judge",
             "description": "All the food, none of the cooking.",
+            "critical_success": "You judge with such wisdom that the family engraves your name on the gravy boat and appoints you judge for life. The feud ends in one enormous group hug.",
             "success": "You eat 37 dishes, give everyone a diplomatic 'joint first place' and are hailed as the family's wisest member. Nobody remembers who won.",
+            "mild_success": "You pick a fair winner, but you've eaten 37 dishes. You spend the rest of the reunion lying on a picnic blanket, being fanned by cousins.",
+            "mild_failure": "You give first place to Uncle Derek's potato salad. Aunt Gwendolyn calls it 'a fix' and sits pointedly on the far side of the garden all afternoon.",
             "failure": "You eat 37 dishes and declare the cat's food bowl the winner by mistake. Two branches of the family no longer speak to you.",
+            "critical_failure": "You eat so much you fall asleep mid-judging and are carried home like a sack. When you wake up, both sides of the family have declared you their enemy.",
             "checks": {"health": 1, "social": 1},
             "effects": {"social": "+L", "happiness": "+M", "health": "+XS"}
         },
         {
             "label": "Order a takeaway",
             "description": "Enter a Burger Baron meal and say you made it.",
+            "critical_success": "The judges call your 'homemade' burger the finest thing they've ever eaten. Burger Baron sees the trophy photo online and hangs it in every branch.",
             "success": "The judges declare it 'suspiciously consistent' but give you first place anyway. You will take this secret to the grave.",
+            "mild_success": "You come third, behind two relatives who actually cooked. Aunt Gwendolyn asks for the recipe and you have to invent one on the spot.",
+            "mild_failure": "Uncle Derek finds a Burger Baron napkin in your apron pocket. Nobody says anything, but the judges quietly mark you down to last.",
             "failure": "The delivery driver shouts 'BURGER BARON ORDER FOR YOU!' across the garden mid-judging. Grandad turns off the blowtorch in disgust.",
+            "critical_failure": "The Burger Baron mascot delivers your order in person, dancing, and asks Grandad to sign for it. You are disowned until pudding.",
             "checks": {"money": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+M", "money": "-S"}
         }

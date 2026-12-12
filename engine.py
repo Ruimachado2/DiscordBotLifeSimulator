@@ -185,11 +185,24 @@ VETO_OPTION = {
     "effects": {},
 }
 
-# Added in front of a critical's text when the card has no special text
-# for it ("critical_success" / "critical_failure").
-CRITICAL_PREFIX = {
-    CRITICAL_SUCCESS: "🌟 **Legendary!** ",
-    CRITICAL_FAILURE: "💀 **Catastrophic!** ",
+# Each outcome level's name and the option field holding its text.
+# "success" and "failure" are the high ones; a natural 20 or 1 is
+# extreme.
+OUTCOME_NAMES = {
+    CRITICAL_FAILURE: "Extreme failure",
+    FAILURE: "High failure",
+    PARTIAL_FAILURE: "Mild failure",
+    MIXED_SUCCESS: "Mild success",
+    SUCCESS: "High success",
+    CRITICAL_SUCCESS: "Extreme success",
+}
+OUTCOME_TEXTS = {
+    CRITICAL_FAILURE: "critical_failure",
+    FAILURE: "failure",
+    PARTIAL_FAILURE: "mild_failure",
+    MIXED_SUCCESS: "mild_success",
+    SUCCESS: "success",
+    CRITICAL_SUCCESS: "critical_success",
 }
 
 # The real date, for seasons and date omens. The offline tester sets it
@@ -858,23 +871,15 @@ def calculate_outcome(roll, total):
     """
 
     if roll == 1:
-        return "Critical failure", CRITICAL_FAILURE
+        level = CRITICAL_FAILURE
+    elif roll == 20:
+        level = CRITICAL_SUCCESS
+    else:
+        total = max(2, min(19, total))
+        level = (FAILURE if total <= 5 else PARTIAL_FAILURE if total <= 9
+                 else MIXED_SUCCESS if total <= 14 else SUCCESS)
 
-    if roll == 20:
-        return "Critical success", CRITICAL_SUCCESS
-
-    total = max(2, min(19, total))
-
-    if total <= 5:
-        return "Failure", FAILURE
-
-    if total <= 9:
-        return "Partial failure", PARTIAL_FAILURE
-
-    if total <= 14:
-        return "Mixed success", MIXED_SUCCESS
-
-    return "Success", SUCCESS
+    return OUTCOME_NAMES[level], level
 
 
 def resolve_option(option, character, roll=None, extra_modifiers=()):
@@ -958,15 +963,7 @@ def narrative(option, level, deadly=None):
     if deadly:
         return f"☠️ {deadly}."
 
-    if level == CRITICAL_SUCCESS:
-        return (option.get("critical_success")
-                or CRITICAL_PREFIX[level] + option["success"])
-
-    if level == CRITICAL_FAILURE:
-        return (option.get("critical_failure")
-                or CRITICAL_PREFIX[level] + option["failure"])
-
-    return option["success"] if level >= MIXED_SUCCESS else option["failure"]
+    return option[OUTCOME_TEXTS[level]]
 
 
 # -----------------------------------
@@ -1024,6 +1021,7 @@ def omen_modifiers(omen):
 # -----------------------------------
 
 TEXT_FIELDS = ("label", "description", "success", "failure",
+               "mild_success", "mild_failure",
                "critical_success", "critical_failure", "deadly")
 PLACEHOLDER = re.compile(r"\{(\w+)\}")
 
@@ -1878,6 +1876,12 @@ def card_problems(event):
         check_followup(where + " followup", option.get("followup"))
         check_followup(where + " failure_followup",
                        option.get("failure_followup"))
+
+        missing = [field for field in OUTCOME_TEXTS.values()
+                   if not str(option.get(field, "")).strip()]
+        if missing:
+            problems.append(f"{where}: needs a text for "
+                            f"{', '.join(missing)}")
 
         if option.get("difficulty", "normal") not in DIFFICULTY:
             problems.append(f"{where}: difficulty must be one of "

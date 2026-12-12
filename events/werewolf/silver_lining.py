@@ -13,8 +13,12 @@ EVENT = {
         {
             "label": "Book Madame Zelda's cure",
             "description": "Silver, sage and a dance at midnight.",
+            "critical_success": "The cure works perfectly. You never sprout fur again, and Zelda throws in a palm reading that promises a long, hairless life.",
             "success": "Zelda waves some sage, sings something in Latin and charges you a fortune. You never sprout fur again.",
+            "mild_success": "The cure works and you're human again, but the midnight dance leaves you with a sneezing fit every time anyone says 'moon'.",
+            "mild_failure": "The cure half works: your fur falls out, then grows back by the next full moon. Still a werewolf. Still out of pocket.",
             "failure": "Zelda's cure gives you a lovely glossy coat. You are still a werewolf, but a very shiny one.",
+            "critical_failure": "Zelda's cure makes you a werewolf in the daytime too. It wears off, eventually, by which point Zelda and your money have moved to Spain.",
             "checks": {"social": 1},
             "effects": {"money": "-L", "stress": "-M"},
             "sets": {"form": "human"}
@@ -22,8 +26,12 @@ EVENT = {
         {
             "label": "Find a scientific cure",
             "description": "Lab coats. Test tubes. Hope.",
+            "critical_success": "Your serum cures you and every werewolf in the country. You win a major science prize and a grateful fruit basket from the full moon community.",
             "success": "You develop a serum that cures you, and publish it. You win a minor science prize and lose a lot of hair.",
+            "mild_success": "The serum works and you're human again, but you're bald as an egg for six months and the paper comes out under your lab partner's name.",
+            "mild_failure": "The serum makes you itch for a week and changes nothing else. Still a werewolf. Your lab partner now refuses to share a bench.",
             "failure": "The serum turns you purple for a week. Still a werewolf. Now a purple one.",
+            "critical_failure": "The serum explodes. The lab is carpeted in fur, nobody can prove whose, and the university bans you from science for life.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "happiness": "+M"},
@@ -33,8 +41,12 @@ EVENT = {
         {
             "label": "Embrace the wolf",
             "description": "Fur is warm. Teeth are useful.",
+            "critical_success": "You become a proud werewolf influencer. Your moonlit yoga videos go viral and the online pack elects you leader.",
             "success": "You join an online community of werewolves. They meet monthly, obviously. You've never felt so accepted.",
+            "mild_success": "You join an online werewolf group. The meetings are great, but the group chat never stops howling.",
+            "mild_failure": "You try to embrace it, but every full moon still ruins your best trousers. Acceptance is a slow process.",
             "failure": "You bin the leaflet. Then, at the next full moon, you eat the bin.",
+            "critical_failure": "You embrace the wolf a little too much and chase the postie down the street. The post office stops delivering to you. You're on a list.",
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "social": "+S"}
@@ -42,8 +54,12 @@ EVENT = {
         {
             "label": "Ask your vet",
             "description": "They've seen worse.",
+            "critical_success": "The vet cures you with one jab, adds a lollipop and a sticker that says 'Brave'. You're human again and your teeth have never looked better.",
             "success": "The vet gives you a jab and a lollipop. The wolf never comes back. The bill is very reasonable.",
+            "mild_success": "The jab works and you're human again, but you have to wear a cone round your neck for a week, just in case.",
+            "mild_failure": "The vet takes your temperature the way vets do with dogs. It cures nothing. You leave a werewolf, with your dignity in tatters.",
             "failure": "The vet microchips you and sends a reminder for your booster every year.",
+            "critical_failure": "The vet gives you a flea treatment, a worming tablet and a new name, 'Rex'. You're still a werewolf, and now you have a kennel booking.",
             "checks": {"social": 1, "health": 1},
             "effects": {"money": "-S", "stress": "-S"},
             "sets": {"form": "human"}

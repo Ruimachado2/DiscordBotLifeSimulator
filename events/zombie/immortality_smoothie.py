@@ -17,8 +17,12 @@ EVENT = {
         {
             "label": "Drink the whole thing",
             "description": "Immortality and five-a-day.",
+            "critical_success": "It tastes, oddly, of strawberries. At midnight your heart stops, very peacefully. You're a zombie with excellent skin and free smoothies for life.",
             "success": "It tastes of mud and pennies. You feel nothing. Then, at midnight, you feel nothing at all. Your heart has stopped. You're a zombie.",
+            "mild_success": "It works, and you're a zombie now, but a bit of kale is stuck in your teeth and, since you can't feel a thing, it stays there for weeks.",
+            "mild_failure": "You keep it down for an hour, turn faintly grey, then sneeze the lot out. You're still human, if a bit green.",
             "failure": "You throw up immediately. Your body knows better than you do.",
+            "critical_failure": "You throw up so violently you knock the juice man's other ear off. You're banned for life, still human and very unwell.",
             "checks": {"health": 1},
             "effects": {"stress": "-L"},
             "failure_effects": {"health": "-S"},
@@ -27,8 +31,12 @@ EVENT = {
         {
             "label": "Just a small taste",
             "description": "One sip can't hurt.",
+            "critical_success": "One sip, and you decide it's disgusting. You leave with your heartbeat, a loyalty card and a voucher for free kale.",
             "success": "One sip. It's disgusting. You leave with a free loyalty card and your heartbeat.",
+            "mild_success": "One sip. You stay human, but your tongue goes grey for a week and everything tastes of mud.",
+            "mild_failure": "One sip, and by morning you have no pulse. You're a zombie now, but a fairly fresh one. All your toes are still on.",
             "failure": "One sip is plenty. Your skin goes grey by teatime. Your toe falls off on Thursday.",
+            "critical_failure": "You take one sip, slip and fall headfirst into the blender. You come out a zombie, covered in kale, holding someone else's ear.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+XS"},
             "failure_sets": {"form": "zombie"}
@@ -36,8 +44,12 @@ EVENT = {
         {
             "label": "Report the juice bar",
             "description": "That ingredient was definitely moving.",
+            "critical_success": "The inspectors close it down and the council gives you a 'Vigilant Citizen' badge. The juice man sends a grudging thank-you card, very slowly.",
             "success": "Health inspectors close it down within the hour. The juice man shuffles off down the high street, very slowly.",
+            "mild_success": "The inspectors come, but only manage to ban the secret ingredient. The bar stays open, selling just kale.",
+            "mild_failure": "The inspector is late and the bar has closed for 'lunch'. You've wasted an afternoon, and the juice man waves at you slowly from the window.",
             "failure": "The health inspector is also a zombie. He gives the place five stars.",
+            "critical_failure": "You report it, and the inspector nominates the bar for a national award. Your name is printed on the certificate as 'the customer who recommended us'.",
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"social": "+S", "stress": "-S"}
@@ -45,8 +57,12 @@ EVENT = {
         {
             "label": "Order a normal coffee",
             "description": "Do you have oat milk?",
+            "critical_success": "The flat white is perfect, the oat milk is really oats and the juice man gives you a loyalty card with nine stamps already on it.",
             "success": "He grunts and makes you a perfectly good flat white. It's the best coffee in town. You go back every week.",
+            "mild_success": "The coffee is fine, but the heart drawn in the foam is, frankly, still beating.",
+            "mild_failure": "The milk is not oat milk. You've gone grey by bedtime. You're a zombie now, but at least the coffee was hot.",
             "failure": "The oat milk is not oat milk. Nobody will tell you what it is.",
+            "critical_failure": "The milk is not oat milk, the coffee isn't coffee and the cup isn't a cup. You're a zombie by sunset, and you still had to pay.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "money": "-XS"},
             "failure_effects": {"health": "-S"},

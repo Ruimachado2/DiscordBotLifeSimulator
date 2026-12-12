@@ -15,32 +15,48 @@ EVENT = {
         {
             "label": "Accept the sandwich",
             "description": "Embrace destiny. And cucumber.",
+            "critical_success": "It's the best sandwich in Britain. Clive hires you as Chief Taster on the spot, with a company car shaped like a baguette.",
             "success": "You take a bite. It's the best sandwich you've ever eaten. Clive turns out to own a sandwich empire and offers you a job as Chief Taster.",
+            "mild_success": "The sandwich is lovely, and Clive offers you a part-time job paid mostly in sandwiches. A few coins and a lot of bread.",
+            "mild_failure": "The sandwich is damp but edible. Clive asks for feedback for twenty minutes. You give it three stars to make him leave.",
             "failure": "The sandwich is exactly as damp as prophesied. You spend the evening regretting it, and Clive follows you home asking for a review.",
+            "critical_failure": "The sandwich is damp, the cucumber is warm, and Clive takes your bite as a contract. You now work weekends in his sandwich van, unpaid.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+M", "money": "+S"}
         },
         {
             "label": "Refuse the sandwich",
             "description": "Defy fate. Defy Clive.",
+            "critical_success": "You refuse. Madame Zelda faints, Clive bows, and you feel fate politely let go of your collar. You walk home whistling.",
             "success": "You refuse. Somewhere, a destiny alarm goes off. Madame Zelda faints. You feel incredibly powerful and spend the week ignoring every horoscope out of spite.",
+            "mild_success": "You refuse and feel powerful, but Clive looks so sad that you buy him a coffee to make up for it.",
+            "mild_failure": "You refuse, and for a week every sandwich you buy is slightly damp. Not a curse, exactly. More of a theme.",
             "failure": "You refuse, and the universe does not like it. For the rest of the month, strangers keep appearing to offer you damp sandwiches. All of them are called Clive.",
+            "critical_failure": "You refuse, and the sandwich lands face down on your shoe. Seagulls follow you home and wait outside every morning.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M"}
         },
         {
             "label": "Ask Zelda for more details",
             "description": "Go back for the full forecast.",
+            "critical_success": "Zelda gives you raffle numbers, racing tips and the exact minute your bus will arrive. All of it comes true. You buy a bigger bus pass.",
             "success": "Zelda predicts next week's raffle numbers down to the last digit. You win a year's supply of pier doughnuts and a slightly used jet ski.",
+            "mild_success": "Zelda predicts you'll find money. You find a fiver in the sand, then lose your sunglasses looking for more.",
+            "mild_failure": "Zelda's next prediction is just 'avoid lettuce'. You avoid lettuce all week. Nothing happens. You suspect she made it up.",
             "failure": "Zelda's next prediction is that you will step in something at 4:32pm. You spend all afternoon frozen on a bench. At 4:32pm a seagull sorts it out from above.",
+            "critical_failure": "Zelda predicts doom at 4:45pm. You hide under the pier, the tide comes in, and a lifeguard has to rescue you, smirking.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"}
         },
         {
             "label": "Become a fortune teller too",
             "description": "How hard can it be?",
+            "critical_success": "Your first prediction comes spectacularly true and the queue stretches down the pier. Zelda offers you a partnership and a matching shawl.",
             "success": "You set up a booth next to Zelda's and announce vague but confident predictions. People love it. Zelda calls you her rival, which is the best compliment you've ever had.",
+            "mild_success": "Your predictions are vague enough to work. You make a little money, but Zelda keeps shouting your fortunes before you can.",
+            "mild_failure": "Your predictions are so vague that customers ask for refunds. Zelda takes pity and advises you to 'mention a tall stranger'.",
             "failure": "Your first prediction is that a customer will find love. He immediately falls into the sea. Your booth is shut down by the pier management within the hour.",
+            "critical_failure": "You predict the pier will stand forever. Within the hour a section falls into the sea with your booth on it. You float home on the sign.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "money": "+XS", "happiness": "+S"}
         }

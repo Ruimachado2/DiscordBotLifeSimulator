@@ -14,24 +14,36 @@ EVENT = {
         {
             "label": "Pull all-nighters",
             "description": "Sleep is for after the exams.",
+            "critical_success": "You ace all three, spot a mistake in one of the papers and get a thank-you letter from the department.",
             "success": "Fuelled by energy drinks, you somehow ace all three.",
+            "mild_success": "You pass all three, but you wrote your name as 'Energy Drink' on the last one and have to explain.",
+            "mild_failure": "You stay awake for two exams, then nod off in the third and wake up drooling on question four.",
             "failure": "You fall asleep in the middle of your second exam.",
+            "critical_failure": "You fall asleep in the first exam, sleepwalk through the second and answer the third in a language you made up.",
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"intelligence": "+L", "health": "-M", "stress": "+M"}
         },
         {
             "label": "Make a study schedule",
             "description": "Plan every hour and stick to it.",
+            "critical_success": "The schedule is flawless. You finish revising early, sleep eight hours a night and walk out of every exam smiling.",
             "success": "Your schedule works perfectly. You walk into each exam calm and ready.",
+            "mild_success": "The schedule works for two exams. For the third you're living in the 'emergency revision' column.",
+            "mild_failure": "The schedule falls apart on day one when you realise you've booked two exams at the same time.",
             "failure": "You spend so long colour-coding the schedule that there's no time left to study.",
+            "critical_failure": "You spend the whole week laminating the schedule and colour-coding the lamination. You revise for none of it.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "stress": "+XS"}
         },
         {
             "label": "Join a study group",
             "description": "Divide the material and teach each other.",
+            "critical_success": "Your group becomes legendary. You all top the class and the professor asks to borrow your notes.",
             "success": "Explaining topics to others makes everything click.",
+            "mild_success": "The group helps, though one member spends every session talking about their cat. You still learn most of it.",
+            "mild_failure": "The group covers half the topics, and you get the half that doesn't come up.",
             "failure": "Half the group didn't do their part. You're all equally lost.",
+            "critical_failure": "The group spends every session ordering pizza. You learn everyone's favourite topping and nothing else.",
             "conditions": {"social": {"min": 35}},
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"intelligence": "+M", "social": "+S"}
@@ -39,8 +51,12 @@ EVENT = {
         {
             "label": "Drop the hardest class",
             "description": "Cut your losses.",
+            "critical_success": "With the hardest class gone, you top the other two and finally sleep. Best decision you've made all term.",
             "success": "With one exam gone, you do well in the other two.",
+            "mild_success": "You do fine in the other two, but the dropped class turns out to be compulsory. That's next year's problem.",
+            "mild_failure": "You lose the fees, and the other two exams are harder than expected. You scrape through one of them.",
             "failure": "You lose your fees for the class and still struggle with the rest.",
+            "critical_failure": "You drop the wrong class by mistake. The hardest one is still on, and you've lost the fees for your easiest.",
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "intelligence": "-XS", "money": "-XS"}
         }

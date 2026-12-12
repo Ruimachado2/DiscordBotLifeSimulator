@@ -14,8 +14,12 @@ EVENT = {
         {
             "label": "Switch it on full power",
             "description": "Go big or go home.",
+            "critical_success": "The machine does every chore in your house, then your neighbours' chores, then fills the council's potholes. You get a medal and a lot of free tea.",
             "success": "In ten seconds the machine washes the dishes, mows the lawn, folds the laundry and alphabetises your spice rack. Your neighbours come round just to watch it work.",
+            "mild_success": "The machine does all the chores, but in the wrong order. The dishes are mown, the lawn is folded and the laundry has been alphabetised.",
+            "mild_failure": "The machine coughs, fires a sock into your forehead and powers down. You have a lump, a headache and still no clean dishes.",
             "failure": "The machine roars into life, hoovers up the cat (who is fine, but furious), shoots the laundry over the fence and launches the garage roof into the next postcode. The council would like a word.",
+            "critical_failure": "The machine launches you through the garage roof with the laundry. You land in next door's pond, singed, bruised and wrapped in a fitted sheet.",
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "intelligence": "+S", "stress": "+S"},
@@ -25,24 +29,36 @@ EVENT = {
         {
             "label": "Test it on one small chore",
             "description": "Start with a single sock.",
+            "critical_success": "The machine folds the sock into an origami swan, then a second sock into a second swan. They seem to be in love. You feel like a genius.",
             "success": "The machine folds the sock into a perfect little square. It's a small win, but you feel like a genius and the machine seems very proud of itself.",
+            "mild_success": "The machine folds the sock perfectly, but it's now the size of a postage stamp. It just doesn't fit anything any more.",
+            "mild_failure": "The machine eats the sock. Just the one. It refuses to give it back and burps every time you go near it.",
             "failure": "The machine takes one look at the sock and unravels it into a single thread four kilometres long. You are still finding bits of it in the hedge.",
+            "critical_failure": "The machine eats the sock, then every sock in the house, then your shoes. It is now wearing all of them on its six new legs.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"}
         },
         {
             "label": "Sell it to a neighbour",
             "description": "Let someone else find out what it does.",
+            "critical_success": "Derek pays handsomely, the machine works beautifully, and the whole street places orders. You get a cut of every sale and pie on Sundays.",
             "success": "Your neighbour Derek pays you a tidy sum. The machine works perfectly for him, and he brings you a homemade pie every week as a thank-you.",
+            "mild_success": "Derek pays you, but mostly in pie. Lots of pie. There's a small amount of actual money baked into the third one.",
+            "mild_failure": "Derek's machine only does one chore: it irons the cat. Derek asks for half the money back. The cat would like an apology.",
             "failure": "Derek turns it on and the machine knits him into a giant woolly cocoon. The fire brigade has to cut him out. He sends you the bill and a strongly worded knitted letter.",
+            "critical_failure": "The machine knits Derek's whole house into a giant tea cosy. Derek sues, the fire brigade sues, and the local knitting circle sues for copyright.",
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "+S", "social": "+S"}
         },
         {
             "label": "Run away from the garage",
             "description": "It's whistling louder. Leave.",
+            "critical_success": "You escape, and the machine powers down so politely that it leaves a note. You turn the parts into a birdhouse so grand the birds hold parties in it.",
             "success": "You sprint out just as the machine gives a cheerful toot and quietly powers down. You come back the next day and decide to use the parts to make a nice birdhouse instead.",
+            "mild_success": "You escape, but it takes you three laps of the garden to find the gate. You arrive at the pub out of breath and very sweaty.",
+            "mild_failure": "You run, it follows for one street, then gives up and goes home to iron the cat. You're safe, but you've twisted your ankle.",
             "failure": "The machine follows you. It's surprisingly fast. You spend the afternoon being chased around the village by a smoking, whistling pile of remote controls that keeps trying to iron your trousers while you're wearing them.",
+            "critical_failure": "The machine follows you to the shops, the bank and the doctor's surgery, where it tries to give you a check-up. You wake up fully ironed.",
             "checks": {"health": 1},
             "effects": {"health": "+M", "stress": "-M"}
         }

@@ -18,8 +18,12 @@ EVENT = {
         {
             "label": "Become the cool parent",
             "description": "Learn the slang. Get a skateboard.",
+            "critical_success": "Your kickflip goes viral, {child}'s friends ask for lessons, and {child} admits, quietly and only once, that you're 'not that bad'.",
             "success": "Against all odds, your skateboard trick goes viral at their school. You are briefly, impossibly cool.",
+            "mild_success": "You land one trick, then fall into a hedge. {child} films it. It's popular, and you're not sure in which way.",
+            "mild_failure": "You wobble off the skateboard in front of {child}'s friends. They're kind about it, which {child} finds even more embarrassing.",
             "failure": "You say 'yeet' at the dinner table. {child} leaves the room, the house, possibly the country.",
+            "critical_failure": "You attempt a trick on the school railings and land in the headteacher's flowerbed. {child} asks to change their surname.",
             "checks": {"social": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
@@ -28,8 +32,12 @@ EVENT = {
         {
             "label": "Give them space",
             "description": "They'll come back around.",
+            "critical_success": "A week later {child} sits at the kitchen table and tells you everything. The hair was 'a phase'. You're forgiven for breathing.",
             "success": "Two weeks later they ask for help with their homework. And then they stay to chat. It's a miracle.",
+            "mild_success": "They come back around, but only to borrow money. Still, they say thanks without sighing. Progress.",
+            "mild_failure": "You give them space, and they fill it with a drum kit. You hear more from them than ever, just not in words.",
             "failure": "You give them so much space they forget you live there.",
+            "critical_failure": "You give them so much space they rent your spare room to a friend. You find out at breakfast.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"}
@@ -37,8 +45,12 @@ EVENT = {
         {
             "label": "Embarrass them on purpose",
             "description": "If you're embarrassing anyway, commit.",
+            "critical_success": "You do the robot at the school disco in a highlighter wig and are voted best parent. {child} pretends not to know you, smiling.",
             "success": "You show up at the school gates in a matching highlighter wig. Their friends think it's hilarious. {child}, secretly, does too.",
+            "mild_success": "The wig gets a laugh from their friends, but {child} walks ten metres ahead of you for the rest of the week.",
+            "mild_failure": "{child} spots the wig from the bus and ducks. They text you 'never again' with six full stops. A sulk, not a war.",
             "failure": "They don't speak to you for a month. The wig is burned in a small ceremony.",
+            "critical_failure": "You wear the wig to parents' evening. The teacher mistakes you for a new pupil and gives you a detention. {child} watches you serve it.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"}
@@ -46,8 +58,12 @@ EVENT = {
         {
             "label": "Family camping trip",
             "description": "No phones. No signal. Just nature.",
+            "critical_success": "{child} catches a fish, lights the fire and laughs at your jokes. On the drive home they choose the music and let you sing along.",
             "success": "After two days of sulking they catch their first fish and can't stop grinning. Best holiday ever.",
+            "mild_success": "{child} has a nice time, but only admits it to their friends, who tell you. You'll take it.",
+            "mild_failure": "It drizzles all weekend and the tent leaks a little. {child} sulks, but you catch them toasting marshmallows with a grin.",
             "failure": "It rains for four days. The tent floats away. {child} says 'I told you so' 312 times.",
+            "critical_failure": "A goose steals the car keys. You're stranded two extra nights, and {child} spends them writing you a very detailed complaint.",
             "checks": {"health": 1, "social": 1},
             "effects": {"money": "-S", "happiness": "+M", "social": "+M"}
         }

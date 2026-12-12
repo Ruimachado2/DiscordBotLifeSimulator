@@ -14,32 +14,48 @@ EVENT = {
         {
             "label": "Wave like royalty",
             "description": "Commit fully to whatever this is.",
+            "critical_success": "You're crowned Marrow Monarch for life. Every year they carve your face into a marrow, and strangers leave you vegetables.",
             "success": "The crowd adores you. By the end of the route you have been crowned Marrow Monarch and given the key to the city. It's a big wooden marrow.",
+            "mild_success": "The crowd likes you, but you're made Deputy Marrow, which mostly means carrying the giant vegetable's watering can.",
+            "mild_failure": "You wave a bit too hard and hit a trombonist in the face. The parade carries on, slightly off-key.",
             "failure": "You wave so enthusiastically that you knock the head off the papier-mâché marrow. A silence falls. Old women weep.",
+            "critical_failure": "Your sash snags on the marrow float and drags you the length of the route. You're the main attraction, unwillingly.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M"}
         },
         {
             "label": "Do a dance routine",
             "description": "You know about four moves. Use them all.",
+            "critical_success": "Your four moves become the national dance. A statue of you mid-move goes up in the square and you're invited back every year.",
             "success": "Your interpretive 'dance of the hungry gardener' goes viral. The festival makes it the official dance. Children learn it in schools.",
+            "mild_success": "The crowd cheers your first three moves. The fourth goes wrong, but they assume it's the comedy bit.",
+            "mild_failure": "You run out of moves halfway down the street and start repeating them. The crowd begins calling out the steps, with a hint of pity.",
             "failure": "You pull a muscle in the first ten seconds and finish the parade being carried on the float, propped up next to the marrow like a second, sadder vegetable.",
+            "critical_failure": "You trip over the float, land on the marrow and burst it. Seeds rain down on the crowd. They call it a terrible omen. For you.",
             "checks": {"health": 1},
             "effects": {"happiness": "+L", "health": "+S", "social": "+S", "stress": "+XS"}
         },
         {
             "label": "Quietly slip away",
             "description": "Duck down a side street when no one's looking.",
+            "critical_success": "You vanish down a side street and find your hotel, a lovely café and a street sign that finally makes sense. Best afternoon of the trip.",
             "success": "You slip away unnoticed and find your hotel. Also a really nice ice cream shop.",
+            "mild_success": "You get away, but you're still wearing the sash. Everyone you pass bows. It's flattering, and very slow.",
+            "mild_failure": "You slip away, straight into a different parade going the other way. It's for a turnip.",
             "failure": "The crowd thinks you are part of the act and follows you. The parade now goes through a launderette, a car park and your hotel lobby.",
+            "critical_failure": "You slip into what turns out to be the marrow's dressing room. You're chased through town by twelve people in vegetable costumes.",
             "checks": {"stress": -1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"}
         },
         {
             "label": "Sell the sash online",
             "description": "It looks official. It must be worth something.",
+            "critical_success": "A museum buys the sash for a fortune and labels it with your name as 'Generous Donor'. The festival sends you a lifetime pass.",
             "success": "The sash turns out to be a 300-year-old ceremonial relic. A collector pays a fortune for it, then gives it back to the festival with a nice note.",
+            "mild_success": "The sash sells for a modest sum to a collector who thinks it's from a different festival. You don't correct them.",
+            "mild_failure": "The sash sells for 50p plus £4 postage, and the buyer leaves you one star for 'smelling of marrow'.",
             "failure": "The sash is from a pound shop. The festival committee finds your listing and bans you from all future vegetable-based celebrations.",
+            "critical_failure": "The committee buys the sash back from you for 10p and names you Traitor of the Marrow. Your face is on posters in every shop.",
             "checks": {"money": 1, "intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"}
         }

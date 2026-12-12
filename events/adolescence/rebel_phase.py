@@ -14,32 +14,48 @@ EVENT = {
         {
             "label": "Sneak out",
             "description": "What they don't know won't hurt them.",
+            "critical_success": "The band pulls you on stage for the encore, and you're back in bed before anyone notices. Nobody will ever know.",
             "success": "Best concert of your life, and you're back in bed before anyone notices.",
+            "mild_success": "The concert is great and you're not caught, but you rip your jeans climbing back in and have to hide them for a year.",
+            "mild_failure": "You get back unseen, but the wristband is still on your arm at breakfast. Your parents say nothing. Ominously.",
             "failure": "Your mum is waiting in the kitchen when you climb back in. Grounded.",
+            "critical_failure": "You get stuck halfway through your bedroom window. Your parents find you there at 7 a.m. and take photos before helping.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "happiness": "+M", "stress": "+S"}
         },
         {
             "label": "Argue for more freedom",
             "description": "Make your case like an adult.",
+            "critical_success": "Your argument is so well reasoned that your parents scrap the curfew and ask you to help with the household budget.",
             "success": "Your parents are impressed and agree to a later curfew.",
+            "mild_success": "Your parents agree to 11 p.m., on condition that you text them every hour. Every single hour.",
+            "mild_failure": "Your parents listen politely, then keep the curfew at 10 p.m. 'for now'. At least nobody shouted.",
             "failure": "The argument turns into a shouting match. Curfew is now 9 p.m.",
+            "critical_failure": "Halfway through your speech your voice cracks and you storm off. Curfew is now 8 p.m. and the wifi goes off at nine.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S"}
         },
         {
             "label": "Dye your hair blue",
             "description": "If you can't go out, at least make a statement.",
+            "critical_success": "It's the perfect electric blue. A local band asks you to be in their music video and three teachers ask who your stylist is.",
             "success": "It looks amazing. Everyone at school wants to know who did it.",
+            "mild_success": "It's blue, mostly, apart from a stubborn orange streak at the back that you decide is 'a feature'.",
+            "mild_failure": "It comes out a murky sort of teal. A few people say they like it, quite unconvincingly.",
             "failure": "It turns out green. Very, very green.",
+            "critical_failure": "Your hair comes out purple, your hands blue and the bath bright green. Scrubbing the grout is now one of your chores.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "social": "+XS"}
         },
         {
             "label": "Follow the rules",
             "description": "Pick your battles.",
+            "critical_success": "Your parents are so impressed that they extend your curfew and buy you tickets to the band's next show.",
             "success": "Your parents notice and start trusting you more.",
+            "mild_success": "Your parents notice, though their idea of a reward is letting you choose what's for dinner on Thursday.",
+            "mild_failure": "You get an early night, then hear about the concert at school for the whole of the next week.",
             "failure": "You spend the night scrolling through everyone's concert videos.",
+            "critical_failure": "You stay in, and the band announces it was their final concert ever. Someone famous turned up. Everyone was there except you.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-XS", "intelligence": "+XS"}

@@ -18,8 +18,12 @@ EVENT = {
         {
             "label": "Run for it",
             "description": "Into the trees, as fast as you can.",
+            "critical_success": "You vanish into the woods like a deer. The beam sweeps past, gives up, and you're home in time to put the kettle on.",
             "success": "You dive into the woods and the beam sweeps past. You don't sleep for days.",
+            "mild_success": "You escape the beam but leave a shoe in the road. In the morning it's gone, and the grass is flattened in a perfect circle.",
+            "mild_failure": "The beam catches you for a moment. You come round by the roadside with your jumper on inside out and a taste of copper.",
             "failure": "The light catches you mid-stride. Everything goes white. You wake up in a field, three hours later.",
+            "critical_failure": "The light catches you mid-leap. You wake up in a neighbour's garden two days later, in a stranger's dressing gown, humming.",
             "checks": {"health": 1},
             "difficulty": "easy",
             "effects": {"health": "+XS", "stress": "+M"}
@@ -27,8 +31,12 @@ EVENT = {
         {
             "label": "Try to communicate",
             "description": "Raise your hands and hum a friendly tune.",
+            "critical_success": "The lights hum back in harmony. You wake up fluent in advanced maths, and the next field has a thank-you crop circle.",
             "success": "The lights hum back. You wake up in your bed knowing things you shouldn't.",
+            "mild_success": "The lights hum back. You wake up knowing the exact weight of the Moon, but you've forgotten your own postcode.",
+            "mild_failure": "The lights hum back, but you seem to have said something rude. They leave in a huff and your ears buzz all night.",
             "failure": "Whatever they say, it isn't friendly. Your ears ring for a week.",
+            "critical_failure": "Your friendly tune turns out to be an alien declaration of war. Your fillings pick up their radio for a month.",
             "checks": {"intelligence": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "happiness": "+M", "stress": "+S"}
@@ -36,16 +44,24 @@ EVENT = {
         {
             "label": "Film everything",
             "description": "Nobody will believe you without proof.",
+            "critical_success": "Your footage is crystal clear. It's on every news channel in the world and a documentary crew moves into your spare room.",
             "success": "Your shaky video goes viral. You're on the evening news!",
+            "mild_success": "The video gets attention, though half the comments say it's a drone and the other half argue about your trainers.",
+            "mild_failure": "You get three seconds of footage, mostly of your own thumb. One conspiracy forum believes you. Nobody else does.",
             "failure": "The footage is just a blurry white blob. People think you faked it.",
+            "critical_failure": "Your phone films nothing but your own screaming face. It goes viral anyway, for all the wrong reasons.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S", "stress": "+S"}
         },
         {
             "label": "Pretend it isn't happening",
             "description": "Close your eyes and keep walking.",
+            "critical_success": "You open your eyes at your own front door. You sleep like a baby and wake up feeling oddly refreshed.",
             "success": "When you open your eyes, the lights are gone. Was it a dream?",
+            "mild_success": "The lights are gone, but so are twenty minutes. Also, your watch is now running backwards.",
+            "mild_failure": "You open your eyes in a field with a small bruise on your arm. You decide not to think about it. You think about it constantly.",
             "failure": "You open your eyes on a metal table, surrounded by grey faces.",
+            "critical_failure": "You open your eyes in a room full of grey faces taking notes. One of them is reading your diary.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"}
         }

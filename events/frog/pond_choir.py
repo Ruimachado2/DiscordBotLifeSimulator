@@ -14,8 +14,12 @@ EVENT = {
         {
             "label": "Sing your heart out",
             "description": "This is your moment.",
+            "critical_success": "The moon brightens, the stars lean closer and Maestro weeps openly. The choir carry you round the pond on a lily pad. You are a legend.",
             "success": "Your solo is so moving that the moon seems to glow brighter. Even the heron sheds a tear.",
+            "mild_success": "Your solo is beautiful until the final note, which comes out as a hiccup. The pond claps politely, and Maestro gives you a nod. A small one.",
+            "mild_failure": "Your voice cracks halfway through. The choir finish the song for you, very kindly and very loudly, to cover it up.",
             "failure": "You hit a note so high that every frog in the pond goes silent. Then they all hop away. Even Maestro.",
+            "critical_failure": "A fly flies straight into your open mouth. You choke, croak a note that cracks a garden gnome, and Maestro bans you from the choir for life.",
             "checks": {"happiness": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
@@ -24,8 +28,12 @@ EVENT = {
         {
             "label": "Sing a human song",
             "description": "Something they'll never have heard.",
+            "critical_success": "Your croaky pop song tops the pond charts for nine weeks. Frogs hop over from three ponds away to hear it, and even Maestro admits it's catchy.",
             "success": "Your croaky pop song is a huge hit. The whole pond is still singing it a month later.",
+            "mild_success": "The frogs love the chorus but not the verses. Every night they sing just the chorus, forty times, and you are slowly losing your mind.",
+            "mild_failure": "The frogs don't get the song, but they politely croak along. It sounds like a washing machine full of gravel.",
             "failure": "Frogs don't understand pop music. Maestro calls it 'croak and roll' and bans it.",
+            "critical_failure": "You pick a song with a key change. Frogs don't do key changes. Three of them faint, one falls in the water and Maestro calls it 'an act of war'.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"happiness": "-S"}
@@ -33,8 +41,12 @@ EVENT = {
         {
             "label": "Hum along at the back",
             "description": "Solos are overrated.",
+            "critical_success": "Your hum is so perfectly in tune that it holds the whole choir together. Maestro calls you 'the backbone of the pond'. You're very pleased, quietly.",
             "success": "You blend in perfectly. It's peaceful, being one small voice in a big green choir.",
+            "mild_success": "You blend in nicely, but the frog next to you hums a different song entirely. It's a lovely evening, just a bit confusing.",
+            "mild_failure": "Maestro asks you to hum louder, then softer, then not at all. You spend the rest of the evening miming.",
             "failure": "Maestro hears you humming and gives you the solo anyway. You panic and burp.",
+            "critical_failure": "Maestro hands you the solo. You panic, hum the theme from a quiz show and fall off your lily pad. The choir laughs until sunrise.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "social": "+S"}
@@ -42,8 +54,12 @@ EVENT = {
         {
             "label": "Ask Maestro how to become human",
             "description": "He's old. He might know.",
+            "critical_success": "'A kiss,' Maestro croaks, 'and I know just who.' You're given a name, an address and a map drawn in pond slime. Hope has never felt so damp.",
             "success": "'A kiss,' he says. 'Always a kiss. And a good attitude.' You feel hopeful for the first time in weeks.",
+            "mild_success": "'A kiss,' Maestro croaks, then falls asleep before saying whose. It's something, at least.",
+            "mild_failure": "Maestro tells you the secret in an ancient bullfrog dialect. All you catch is 'kiss' and 'cheese'. You're not sure about the cheese.",
             "failure": "'Why would you want to?' he asks, and you don't have a good answer.",
+            "critical_failure": "Maestro laughs so hard at the question that the whole choir joins in. You spend the night being serenaded with a song called 'The Frog Who Thought'.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"}
         }

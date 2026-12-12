@@ -12,16 +12,24 @@ EVENT = {
         {
             "label": "Work at a restaurant",
             "description": "A busy job, but decent money.",
+            "critical_success": "You're the best server the restaurant has ever had. The tips are huge and the chef names a pudding after you.",
             "success": "Your hard work impresses the manager. You earn good money!",
+            "mild_success": "You earn decent money, but the tips are mostly small coins and one very old mint.",
+            "mild_failure": "You drop a tray on day two and spend the rest of summer washing up. Your fingers are wrinkly until October.",
             "failure": "The job is exhausting and your manager is difficult.",
+            "critical_failure": "You serve soup to the wrong table, the table is a food critic, and the review is about you personally. One star. For the chair.",
             "checks": {"social": 1, "health": 1},
             "effects": {"money": "+M", "social": "+XS", "stress": "+S"}
         },
         {
             "label": "Work at a supermarket",
             "description": "A stable and predictable job.",
+            "critical_success": "You're Employee of the Month three months running. You save loads and know every barcode in the shop by heart.",
             "success": "You become a reliable employee and save some money.",
+            "mild_success": "You save a little, but spend most of it on the reduced doughnuts at the end of every shift.",
+            "mild_failure": "You spend the summer stacking tins of beans. It's quiet, the pay is low and you dream about beans every night.",
             "failure": "The long shifts leave you exhausted.",
+            "critical_failure": "You get locked in the freezer aisle for an afternoon on your first week. The rest of your summer is mostly spent thawing.",
             "checks": {"health": 1},
             "difficulty": "easy",
             "effects": {"money": "+S", "stress": "+XS"}
@@ -29,8 +37,12 @@ EVENT = {
         {
             "label": "Start a small business",
             "description": "Take a risk and try something yourself.",
+            "critical_success": "Your little stall becomes a summer empire. By August you have staff, a logo and a very confused accountant.",
             "success": "Your little business becomes surprisingly popular!",
+            "mild_success": "You make a profit, just about. Most of it comes from your neighbours, who buy out of pity.",
+            "mild_failure": "You almost break even, then rain ruins your stock. You lose a bit, but you learn a lot, mostly about rain.",
             "failure": "You lose some of your savings trying to make it work.",
+            "critical_failure": "The council shuts your stall down for 'unlicensed fun'. You lose your stock, your savings and your folding table.",
             "conditions": {"money": {"min": 20}},
             "checks": {"intelligence": 1, "money": 1},
             "difficulty": "hard",
@@ -40,8 +52,12 @@ EVENT = {
         {
             "label": "Enjoy your summer",
             "description": "Forget working. It's time to relax.",
+            "critical_success": "You have the best summer anyone has ever had: festivals, beaches, a sunset that makes you cry. You'll still talk about it at ninety.",
             "success": "You have the summer of your life!",
+            "mild_success": "You have a lovely summer, but rain cancels half your plans. You get very good at board games.",
+            "mild_failure": "You spend most of the summer deciding what to do. By the time you decide, it's September.",
             "failure": "Summer flies by and you regret not earning anything.",
+            "critical_failure": "You spend the whole summer on the sofa watching other people's holiday photos online. Then the sofa breaks.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "money": "-XS"}
         }

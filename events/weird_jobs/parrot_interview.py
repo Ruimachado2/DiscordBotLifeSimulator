@@ -15,64 +15,80 @@ EVENT = {
         {
             "label": "Answer every question seriously",
             "description": "Treat Mr Pickles with full respect.",
+            "critical_success": "Your answers are so good that Mr Pickles offers you the corner office, a raise and a share of the sunflower seed budget. HR stamps it immediately.",
             "success": (
                 "You deliver a flawless answer about time management. Mr "
                 "Pickles bobs his head approvingly and squawks 'HIRED! "
                 "HIRED!' The HR department confirms this is legally binding."
             ),
+            "mild_success": "Mr Pickles squawks 'HIRED', then 'MAYBE', then 'CRACKER'. HR decides you're hired on probation, which is still a job.",
+            "mild_failure": "Mr Pickles listens politely, then falls asleep on the perch. HR says that's not a no, just not a yes. They'll call you. They won't.",
             "failure": (
                 "Halfway through your answer, Mr Pickles says 'BORING' "
                 "eleven times, then eats your CV. HR reviews the footage "
                 "and agrees with the parrot."
             ),
+            "critical_failure": "Mr Pickles takes offence at your firm handshake and bites your finger, then your tie, then your CV, page by page, keeping eye contact throughout.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"money": "+S", "intelligence": "+S", "happiness": "+S"}
         },
         {
             "label": "Squawk back at him",
             "description": "Speak his language. Fluently.",
+            "critical_success": "Your squawk is so eloquent that Mr Pickles weeps. You're made Head of Bird Relations, with your own perch in the boardroom.",
             "success": (
                 "You let out a magnificent squawk. Mr Pickles is "
                 "astonished. You chat for an hour about seeds. You are "
                 "hired as Senior Bird Liaison on double the salary."
             ),
+            "mild_success": "Your squawk impresses Mr Pickles, who hires you on the spot, but only as a part-time translator, paid partly in seeds.",
+            "mild_failure": "Your squawk is fine, but your parrot accent is so regional that Mr Pickles laughs for ten minutes. You leave without the job, to more laughter.",
             "failure": (
                 "Your squawk is apparently a deeply rude word in parrot. "
                 "Mr Pickles gasps, calls security, and security is "
                 "another, much bigger parrot."
             ),
+            "critical_failure": "Your squawk accidentally declares war on all parrots. Flocks follow you home for a month. Someone leaves a single feather on your pillow.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"money": "+S", "social": "+M", "happiness": "+M"}
         },
         {
             "label": "Bribe him with a cracker",
             "description": "Every bird has a price.",
+            "critical_success": "Mr Pickles loves the cracker so much you're made Head of Snacks. The whole board eats out of your hand. Literally.",
             "success": (
                 "Mr Pickles accepts the cracker and stamps your application "
                 "with his foot. You start Monday. You suspect this is how "
                 "the CEO got hired too."
             ),
+            "mild_success": "Mr Pickles takes the cracker and hires you, but now expects one every morning, warmed, on a tiny plate.",
+            "mild_failure": "Mr Pickles takes the cracker, eats it slowly, then squawks 'NEXT CANDIDATE'. You've been played by a parrot.",
             "failure": (
                 "Mr Pickles reports you to the ethics committee, which is "
                 "three pigeons. You are banned from the building and the "
                 "surrounding park."
             ),
+            "critical_failure": "The cracker is the wrong brand. Mr Pickles throws it at you, then throws a tantrum, then has security carry you out in a large birdcage.",
             "checks": {"money": 1},
             "effects": {"money": "+S", "stress": "-S"}
         },
         {
             "label": "Ask who's interviewing who",
             "description": "Flip it. Grill the parrot.",
+            "critical_success": "Mr Pickles confesses everything, resigns and flies out of the window. The board makes you chief executive. The tiny tie is yours.",
             "success": (
                 "Mr Pickles crumbles under your questioning and admits he "
                 "doesn't know what the company does. Impressed, the board "
                 "makes you his manager."
             ),
+            "mild_success": "You win the argument, but Mr Pickles stays on as your line manager. Every meeting now ends with someone shouting 'CRACKER'.",
+            "mild_failure": "Mr Pickles answers every question with a question. You go round in circles for an hour and leave with a headache and no job.",
             "failure": (
                 "Mr Pickles answers every question perfectly, including "
                 "a detailed five-year business plan. You leave feeling "
                 "deeply inadequate next to a bird."
             ),
+            "critical_failure": "Mr Pickles asks where you see yourself in five years. You say 'not here'. The parrot nods slowly and has you removed from the building.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+M", "happiness": "+M", "money": "+XS"}
         }

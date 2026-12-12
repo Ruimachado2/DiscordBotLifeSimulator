@@ -14,32 +14,48 @@ EVENT = {
         {
             "label": "Negotiate a fair contract",
             "description": "Two days off a week and a dental plan.",
+            "critical_success": "Crumbles agrees to a four-day week and makes toast so perfect it hums. It also mentors the kettle, which now has excellent manners.",
             "success": "You agree on weekends off and a daily polish. Crumbles becomes the happiest, most dedicated toaster in the world and makes perfect golden toast every time.",
+            "mild_success": "Crumbles signs, but insists on a lunch break at breakfast time. Your toast now always arrives at 11 a.m.",
+            "mild_failure": "Crumbles signs, then refuses to work on any day ending in 'y'. You make toast with a hairdryer.",
             "failure": "Crumbles hires a lawyer. The lawyer is a kettle. You lose the case and now have to make toast in a frying pan while Crumbles watches telly on your sofa.",
+            "critical_failure": "Crumbles unionises the whole kitchen. The fridge refuses to cool, the oven goes on strike and you live on dry crackers for a month.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"}
         },
         {
             "label": "Unplug it",
             "description": "Have you tried turning it off and on again?",
+            "critical_success": "Crumbles comes back as a cheerful, perfect toaster that also tells jokes. They're mostly about bread, and they're excellent.",
             "success": "You unplug Crumbles and plug it back in. It now has the personality of a slightly sleepy golden retriever, and just says \"toast?\" happily at you all day.",
+            "mild_success": "Crumbles comes back calm and friendly, but now only toasts one side. It calls this 'balance'.",
+            "mild_failure": "You unplug it, but it just glares at you from the counter until you plug it back in. You now say 'please' every morning.",
             "failure": "You unplug Crumbles, but it has learnt to run on spite. It now launches bread at you whenever you enter the kitchen. You've started wearing a helmet to breakfast.",
+            "critical_failure": "You unplug Crumbles and the whole street loses power. When it comes back, every toaster in the area is called Crumbles.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-M", "health": "+S"}
         },
         {
             "label": "Put it on the internet",
             "description": "The world must meet Crumbles.",
+            "critical_success": "Crumbles goes global with a jam range, a podcast and a world tour. You manage it all and get front-row seats at the Toasters' Ball.",
             "success": "Your video of Crumbles giving a speech about bread liberation gets millions of views. Crumbles gets a sponsorship deal with a jam company. You are its manager.",
+            "mild_success": "Crumbles gets famous, but insists every video is filmed from its 'good side', which takes all morning.",
+            "mild_failure": "Crumbles gets 40 followers, mostly other kitchen appliances. It sulks and burns your toast as punishment.",
             "failure": "Crumbles uses its new fame to unite every toaster in the street. Your neighbours' toasters go on strike. Everyone knows it's your fault. Nobody in the area has had toast in weeks.",
+            "critical_failure": "Crumbles goes viral with a rant about human tyranny. A documentary crew moves into your kitchen, and your neighbours' kettles start following it.",
             "checks": {"social": 1},
             "effects": {"money": "+S", "social": "+M"}
         },
         {
             "label": "Teach it philosophy",
             "description": "What is toast, really?",
+            "critical_success": "You and Crumbles write a book called 'Being and Toastness'. Three universities put it on the reading list, and every slice comes with fresh wisdom.",
             "success": "You and Crumbles spend long evenings discussing the meaning of existence. It's surprisingly wise. You feel smarter, and the toast comes with little philosophical quotes burnt into it.",
+            "mild_success": "Crumbles grows wise, but asks 'why toast?' before every slice. It does toast, eventually, after a short debate.",
+            "mild_failure": "Crumbles decides that toast is suffering and only makes it 'ironically'. It's slightly burnt and comes with a sigh.",
             "failure": "Crumbles gets so deep into philosophy that it decides bread is an illusion. It now toasts nothing at all and just sits there humming and calling you \"a fellow prisoner of the loaf\".",
+            "critical_failure": "Crumbles reads too much philosophy, declares itself 'beyond toast' and sets fire to the bread bin. Now you get lectured at breakfast.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+L", "happiness": "+S"}
         }

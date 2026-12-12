@@ -18,8 +18,12 @@ EVENT = {
         {
             "label": "Accept the Count's offer of eternal life",
             "description": "Never age. Never get ill. Never see the sun.",
+            "critical_success": "The Count bites you with impeccable manners and throws in a cape, a castle wing and a coffin with memory foam. You are immortal and extremely well dressed.",
             "success": "The Count bites you, very politely. You wake in a coffin feeling fabulous and immortal. You'll never die of old age, but people will come looking for you.",
+            "mild_success": "The Count bites you, then nods off mid-sip. You are a vampire now, but only half-briefed, and you spend the first week learning the bat thing from a leaflet.",
+            "mild_failure": "The Count hesitates, checks your blood type against a list and declines. You go home human, with a plaster and a complimentary breadstick.",
             "failure": "The Count changes his mind halfway through and you just get a hickey. It doesn't fade for weeks.",
+            "critical_failure": "The Count lunges, trips over the cape and bites the coat stand instead. You are blamed for the coat stand. You are not invited back.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "health": "+L"},
             "failure_effects": {"social": "-S"},
@@ -28,8 +32,12 @@ EVENT = {
         {
             "label": "Go for the food, leave before dessert",
             "description": "Free dinner. Quick exit.",
+            "critical_success": "You eat four courses, pocket a spoon and slip out of the window as the dessert trolley arrives empty. The Count sends a note: 'Well played.'",
             "success": "The food is amazing and you slip away before 'dessert', which you suspect was going to be you.",
+            "mild_success": "You escape before dessert, but in the rush you leave a shoe behind. The Count keeps it in a glass case, which is unsettling.",
+            "mild_failure": "You almost reach the door, but the Count asks if you'd like 'just a nibble' and doesn't wait for an answer. You're a vampire now. At least you had the soup.",
             "failure": "Dessert arrives early. It is you. You wake up pale, thirsty and allergic to garlic bread.",
+            "critical_failure": "You fall asleep in the cheese course and wake up undead in a coffin, wearing a name badge that says 'Dessert (Former)'. Garlic bread now makes you scream.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "money": "+XS"},
             "failure_sets": {"form": "vampire"}
@@ -37,8 +45,12 @@ EVENT = {
         {
             "label": "Bring a garlic baguette as a gift",
             "description": "Polite and protective.",
+            "critical_success": "The Count flees shrieking through a stained-glass window. The other guests declare you the hero of the evening and eat the whole dinner without fear.",
             "success": "The Count hisses, retreats and spends the evening sulking in a turret. Everyone else has a lovely time.",
+            "mild_success": "The Count hisses and retreats to a turret, but so does the vegan guest, who is also very offended. Half the party thanks you.",
+            "mild_failure": "The Count accepts the baguette with a pained smile and puts it in a cupboard. Everyone saw. Nobody mentions it, loudly.",
             "failure": "The Count is not a vampire, just Italian and very offended by your baguette. Awkward.",
+            "critical_failure": "The Count is a celebrated baker and your baguette is shop-bought and stale. The guests applaud as a butler escorts you out, holding it at arm's length.",
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"social": "+S", "stress": "-S"},
@@ -47,8 +59,12 @@ EVENT = {
         {
             "label": "Decline politely",
             "description": "RSVP: no thank you, I have a thing.",
+            "critical_success": "The Count replies with a beautiful card, the wine and a standing promise never to invite you again. You sleep soundly for weeks.",
             "success": "The Count sends a gracious card back and a bottle of very old, very red wine. You don't drink it.",
+            "mild_success": "The Count accepts your regrets graciously, but adds you to a mailing list. Black envelopes arrive every Tuesday.",
+            "mild_failure": "The Count is a little hurt. A single bat hangs outside your bedroom window for a week, sighing.",
             "failure": "The Count is hurt. Bats circle your house every night for a month.",
+            "critical_failure": "The Count is devastated and holds the dinner party in your garden instead. It starts at midnight. You are not invited.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"}

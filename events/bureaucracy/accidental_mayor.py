@@ -18,15 +18,34 @@ EVENT = {
         {
             "label": "Declare a village holiday",
             "description": "Your first act: fun, mandatory.",
+            "critical_success": (
+                "Puddlecombe Day is so good it becomes a national holiday. "
+                "The cheese race is on television and the square gets a "
+                "statue of you, made of cheese."
+            ),
             "success": (
                 "'Puddlecombe Day' is a roaring success. There's a cheese "
                 "race, a tug of war and a parade of tractors. The villagers "
                 "carve your face into a giant marrow."
             ),
+            "mild_success": (
+                "The holiday is a hit, though the tractor parade takes nine "
+                "hours and blocks the only road. Everyone enjoys it, "
+                "eventually."
+            ),
+            "mild_failure": (
+                "Half the village forgets it's a holiday and the other half "
+                "forgets to go home. The cheese race is won by a dog."
+            ),
             "failure": (
                 "Everyone takes the day off, including the man who runs the "
                 "only bridge. The village is cut off for a week and has to "
                 "live entirely on jam."
+            ),
+            "critical_failure": (
+                "The cheese race starts a cheese avalanche that flattens the "
+                "village hall. The village now marks the day as 'the "
+                "Rolling'."
             ),
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+L"}
@@ -34,15 +53,33 @@ EVENT = {
         {
             "label": "Fix the village finances",
             "description": "The budget is a shoebox of buttons.",
+            "critical_success": (
+                "Under the buttons you also find a rare stamp and a gold coin "
+                "in the duck pond. Little Puddlecombe becomes the richest "
+                "village in the county."
+            ),
             "success": (
                 "You discover the village is secretly sitting on a fortune "
                 "in antique buttons. You sell them, fix the roads and "
                 "become a beloved financial genius."
             ),
+            "mild_success": (
+                "You balance the budget, but only by selling the village's "
+                "beloved weathervane. The villagers forgive you, slowly."
+            ),
+            "mild_failure": (
+                "You lose a few buttons down the back of the council sofa. "
+                "The budget is slightly short and people mutter in the post "
+                "office."
+            ),
             "failure": (
                 "You accidentally spend the entire annual budget on a "
                 "single very large bell. It is too heavy to hang. It sits "
                 "in the square and the villagers call it 'Your Mistake'."
+            ),
+            "critical_failure": (
+                "You put the whole budget into a scheme run by Bramble the "
+                "goat. Bramble eats the paperwork, then the buttons."
             ),
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "money": "+S", "stress": "+S"}
@@ -50,15 +87,33 @@ EVENT = {
         {
             "label": "Make peace with Bramble",
             "description": "Every great leader needs the goat vote.",
+            "critical_success": (
+                "Bramble becomes your most loyal adviser. Together you win "
+                "the next election by 38 votes to none, one of them a hoof "
+                "print."
+            ),
             "success": (
                 "You share an apple with Bramble and appoint him Deputy "
                 "Mayor. The village approves. Bramble turns out to be a "
                 "surprisingly effective negotiator."
             ),
+            "mild_success": (
+                "Bramble agrees to a truce, but insists on co-signing every "
+                "new law with a hoof print and eating the spare copies."
+            ),
+            "mild_failure": (
+                "Bramble accepts the apple, then headbutts you into the duck "
+                "pond. The villagers politely pretend not to have seen."
+            ),
             "failure": (
                 "Bramble eats your sash, your speech and the mayoral "
                 "chain, then stages a coup. You are overthrown by a goat "
                 "and banished to the next village."
+            ),
+            "critical_failure": (
+                "Bramble rallies the sheep, two ducks and the vicar against "
+                "you. You are overthrown and spend the night hiding in the "
+                "bell tower."
             ),
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "stress": "-M", "happiness": "+S"}
@@ -66,14 +121,33 @@ EVENT = {
         {
             "label": "Resign immediately",
             "description": "You only wanted directions.",
+            "critical_success": (
+                "Your resignation speech is so moving that the village names "
+                "a bench after you. You leave with cake, directions and a "
+                "lifetime supply of jam."
+            ),
             "success": (
                 "You hand back the keys and the village gives you a "
                 "farewell cake. They also, finally, give you directions."
+            ),
+            "mild_success": (
+                "They accept your resignation, but their directions lead you "
+                "back into Little Puddlecombe three times before you escape."
+            ),
+            "mild_failure": (
+                "Your resignation letter is lost in the post. The post office "
+                "is run by Bramble the goat. You're mayor until at least "
+                "Tuesday."
             ),
             "failure": (
                 "Village rules state a mayor may only resign by winning a "
                 "duel against the town crier. He is 92 and undefeated. You "
                 "are still mayor and now also have a bruise."
+            ),
+            "critical_failure": (
+                "The 92-year-old town crier beats you in the duel in under a "
+                "minute. You remain mayor for life, and your first official "
+                "act is a plaster."
             ),
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"}

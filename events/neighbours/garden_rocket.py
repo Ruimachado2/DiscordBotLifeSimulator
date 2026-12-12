@@ -15,8 +15,12 @@ EVENT = {
         {
             "label": "Become co-pilot",
             "description": "One small step for your street.",
+            "critical_success": "The rocket reaches the Moon. You plant a bin lid with your street's name on it, eat the snacks in zero gravity and are home in time for tea.",
             "success": "The rocket actually works. You orbit the town twice, wave at your old school and land gently in the park. Dolores lets you keep the helmet.",
+            "mild_success": "You make it into orbit, but the snacks float off and so does the steering wheel. You land in a farmer's field, bruised but thrilled.",
+            "mild_failure": "The rocket rises a few metres, belches smoke and settles in the next garden. You climb out with a twisted ankle, singed eyebrows and a story.",
             "failure": "The rocket gets about two metres up, spins like a washing machine on full cycle and drops you both into Dolores's greenhouse. Everyone is fine. The tomatoes are not.",
+            "critical_failure": "The rocket corkscrews into the sky, loops the church spire and drops into the river. A rowing club fishes you out, frozen and covered in bandages.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "stress": "+M"},
@@ -26,24 +30,36 @@ EVENT = {
         {
             "label": "Run mission control",
             "description": "Headset on. Lots of serious nodding.",
+            "critical_success": "Your countdown is so precise a space agency rings to ask for your notes. Dolores radios down from orbit to call you the best mission control on the street.",
             "success": "You count down perfectly from your kitchen table. The launch is flawless and you get to say \"We have liftoff\" into a hairbrush.",
+            "mild_success": "The launch goes well, but you lose radio contact for an hour and spend it shouting into a hairbrush. Dolores lands safely in a car park.",
+            "mild_failure": "You accidentally count down in French. The rocket launches late and Dolores has to land it while reading the manual.",
             "failure": "You say \"three, two, one\" too early and launch the rocket with Dolores still putting her shoes on. It is last seen heading for the coast.",
+            "critical_failure": "You press the wrong button and launch your own kitchen table. It lands in the town square. The rocket stays exactly where it was.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+M"}
         },
         {
             "label": "Sell tickets to the launch",
             "description": "Deckchairs, hot dogs, souvenir mugs.",
+            "critical_success": "The launch draws thousands and a TV crew. You sell every ticket, every hot dog and the film rights. Dolores buys a second rocket.",
             "success": "The whole town turns up. You sell out of hot dogs, deckchairs and mugs. Dolores is delighted with her share.",
+            "mild_success": "A decent crowd turns up, but half of them watch from the next street for free. You still sell enough hot dogs to make a little.",
+            "mild_failure": "Only nine people come, and six of them are Dolores's relatives expecting free entry. You eat most of the hot dogs yourself.",
             "failure": "The launch is delayed by four hours due to 'a squirrel in the engine'. You spend the evening issuing refunds to an angry crowd in the rain.",
+            "critical_failure": "The rocket launches early and the blast blows away your stall, your deckchairs and your cash box. The hot dogs land in the next county.",
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "+S", "social": "+M"}
         },
         {
             "label": "Report it to the council",
             "description": "There must be a form for this.",
+            "critical_success": "The council grants Dolores a launch licence and names you the town's official Space Safety Officer, with a hi-vis jacket and a small fee.",
             "success": "A council inspector arrives, examines the rocket and is so impressed he signs up as a passenger. You get a thank-you letter.",
+            "mild_success": "The council approves the launch on condition you stand next to it holding a fire extinguisher. You do. It's quite relaxing.",
+            "mild_failure": "The council sends a form. Then another form. You fill in forty pages, and by the time it's approved the rocket has already gone.",
             "failure": "The council fines YOU, because Dolores registered the rocket at your address. You are now legally the owner of a space programme.",
+            "critical_failure": "The council declares your house the official launch site and orders you to evacuate it. You watch the countdown from a camping chair in the rain.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "money": "+XS"}
         }

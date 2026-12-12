@@ -63,10 +63,20 @@ followup_only (optional, default False) The event is never drawn at
 
 Option fields
 -------------
-label, description, success, failure
-critical_success, critical_failure (optional) Special text for a natural
-             20 or a natural 1. Without it the normal text is shown with
-             "Legendary!" or "Catastrophic!" in front.
+label, description
+Outcome texts, one for each result of the roll (total = D20 + modifier):
+  critical_failure  extreme failure, a natural 1
+  failure           high failure, total 5 or less
+  mild_failure      mild failure, total 6-9
+  mild_success      mild success, total 10-14
+  success           high success, total 15 or more
+  critical_success  extreme success, a natural 20
+             Every option needs all six. Mild results only half happen
+             (see effects), so their text should be half a win or half a
+             disaster. But "sets" and "followup" happen on any success,
+             and "failure_sets" and "failure_followup" on any failure, so
+             the text has to agree with them: if a failure ends the
+             relationship, the mild failure does too.
 effects      Stat changes, written as sizes: "+M" happiness, "-S" money.
              Sizes are XS, S, M, L, XL, XXL; engine.EFFECT_SIZES and
              engine.MONEY_SIZES say what they are worth (money also grows
@@ -75,7 +85,7 @@ effects      Stat changes, written as sizes: "+M" happiness, "-S" money.
              Values that are BAD for the character (money spent, stress
              added, health lost) are costs: they always happen, whatever
              the roll. Values that are GOOD are the reward: a success
-             gives them (x1.5 on a critical, x0.5 on a mixed success), a
+             gives them (x1.5 on an extreme, x0.5 on a mild success), a
              failure takes some away instead.
              A money cost locks the option if the character can't pay.
 difficulty   (optional, default "normal") "easy", "normal" or "hard".
@@ -83,7 +93,7 @@ difficulty   (optional, default "normal") "easy", "normal" or "hard".
              rewards (easy x0.75, hard x1.5). See engine.DIFFICULTY.
 failure_effects (optional) What a failure does instead of losing the
              rewards, e.g. {"health": "-XL"} for a dangerous stunt
-             (x0.5 partial failure, x1 failure, x1.5 critical failure).
+             (x0.5 mild failure, x1 high failure, x1.5 extreme failure).
 sets         (optional) Fields changed on a success:
              {"income": 10}       a new daily wage (0 = unemployed)
              {"income": "+5"}     a raise (or "-3" for a pay cut)

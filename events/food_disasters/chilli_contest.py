@@ -13,8 +13,12 @@ EVENT = {
         {
             "label": "Eat all twelve wings",
             "description": "Glory or the hospital. No in-between.",
+            "critical_success": "You eat all twelve, then drink the sauce bowl. The chef bows. The pub renames the challenge after you, and your sweat briefly tastes of victory.",
             "success": "You finish all twelve without blinking. The pub falls silent. Your photo goes on the wall next to a fire extinguisher. Legend.",
+            "mild_success": "You finish all twelve, but your face goes the colour of a postbox and stays that way for three days. Your photo still goes on the wall, in red.",
+            "mild_failure": "You make it to wing seven before your ears start steaming. You spend the rest of the night lying on the pub floor with an ice pack on your soul.",
             "failure": "After wing three you briefly leave your body and meet a talking chilli pepper who calls you weak. You wake up in the beer garden wrapped in a tablecloth.",
+            "critical_failure": "One bite and you see the talking chilli, your ancestors and a short documentary about your mistakes. You wake up in A&E clutching a pint of milk.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L", "health": "-S"},
@@ -24,16 +28,24 @@ EVENT = {
         {
             "label": "Smuggle in a pint of milk",
             "description": "Hidden in your sleeve. Totally legal.",
+            "critical_success": "The milk trick works so well that you win outright. Nobody spots the carton, and you accept the champion's apron while discreetly wiping your top lip.",
             "success": "You sip discreetly between wings and finish a respectable second place. Nobody suspects a thing.",
+            "mild_success": "The milk works, but you finish a distant fifth with a faint white moustache. Several people ask if you're all right.",
+            "mild_failure": "You run out of milk on wing four and the heat catches up with you. You retire early, sweating, with the empty carton still up your sleeve.",
             "failure": "The milk carton bursts mid-challenge, live on the pub's video stream. You are disqualified and now known locally as 'the Milk Bandit'.",
+            "critical_failure": "The milk is off. You realise this on wing two, in front of everyone, and spend twenty minutes making noises the pub's video stream will never forget.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+M", "happiness": "+M"}
         },
         {
             "label": "Bribe the chef",
             "description": "A few notes for some mild wings.",
+            "critical_success": "The chef swaps your wings for jam doughnuts dyed red. You win, set a new pub record and get your photo on the wall for eating pudding.",
             "success": "The chef swaps your wings for barbecue ones. You win easily and feel only slightly guilty.",
+            "mild_success": "The chef gives you mild wings, but only six of them. You win on a technicality, and the board has an asterisk next to your name.",
+            "mild_failure": "The chef takes your money and gives you medium wings, which are still hotter than the sun. You come a sweaty, teary fourth.",
             "failure": "The chef pockets your money and gives you a double dose. You set off the smoke alarm just by breathing out.",
+            "critical_failure": "The chef takes the bribe, then announces it over the speakers. You are disqualified and made to eat a ghost pepper as 'community service'.",
             "conditions": {"money": {"min": 25}},
             "checks": {"money": 1, "social": 1},
             "effects": {"social": "+M", "stress": "-M", "money": "-S"}
@@ -41,8 +53,12 @@ EVENT = {
         {
             "label": "Become the commentator",
             "description": "Grab the mic. Narrate the suffering.",
+            "critical_success": "Your commentary is so gripping that local radio picks it up live. The pub gives you a lifetime pass and a microphone with your name on it.",
             "success": "Your dramatic commentary is the highlight of the night. The pub hires you for next year.",
+            "mild_success": "Your commentary goes down well, though you call the winner by the wrong name all night. They're too busy crying to correct you.",
+            "mild_failure": "You get carried away and start commentating the queue for the toilets. The landlord gently takes the mic and gives you a packet of crisps to hold.",
             "failure": "You get so excited you lick your fingers after touching the sauce bowl. You commentate the rest of the night in a high-pitched whisper.",
+            "critical_failure": "You rub your eye after touching the sauce bowl. You commentate the final half-blind, screaming 'IT BURNS', and everyone assumes you're just very passionate.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M", "stress": "-XS"}
         }

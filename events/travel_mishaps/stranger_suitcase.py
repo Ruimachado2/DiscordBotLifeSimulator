@@ -14,32 +14,48 @@ EVENT = {
         {
             "label": "Wear the waistcoats",
             "description": "All 40. At once. It's cold out.",
+            "critical_success": "Forty waistcoats, one glorious silhouette. A fashion house pays you to open its show, and you waddle down the catwalk to a standing ovation.",
             "success": "You waddle through the city like a magnificent tweed onion. A fashion scout signs you on the spot. Tweed layering is now a trend.",
+            "mild_success": "You look amazing but can't sit down. You stand all day, and a tourist drops a few coins at your feet, thinking you're a statue.",
+            "mild_failure": "You reach a café but can't fit in a chair. You eat your sandwich standing up while everyone watches.",
             "failure": "You cannot bend your arms or fit through doors. You spend the afternoon wedged in a revolving door while tourists take photos.",
+            "critical_failure": "You overheat in the waistcoats and faint on a bridge. The fire brigade rescues you with a ladder and a pair of shears.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M", "money": "+XS"}
         },
         {
             "label": "Follow 'THE PLAN'",
             "description": "Someone had a plan. Might as well finish it.",
+            "critical_success": "The plan leads to a secret bakery with a croissant so perfect you cry. The baker gives you a lifetime membership card.",
             "success": "The plan leads to a bakery where you whisper 'the chicken flies at noon' and receive the world's finest croissant. Worth it.",
+            "mild_success": "The plan leads to the bakery, but at 12:05. The croissants are gone. You get a slightly stale bun and a knowing wink.",
+            "mild_failure": "The plan leads to a car park. There's nothing there but a pigeon who seems to have been expecting you.",
             "failure": "The plan was a scavenger hunt for a hen party. You are now a bridesmaid for a woman named Doreen. The dress is tweed.",
+            "critical_failure": "The plan was for a bank heist. You're halfway through the vault door holding the rubber chicken before you realise. You run.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+L"}
         },
         {
             "label": "Investigate the purring",
             "description": "Carefully. Very carefully.",
+            "critical_success": "It's a tiny, polite badger who turns out to be a professional cleaner. Your flat sparkles. It accepts payment only in worms.",
             "success": "It's a very small, very polite badger. It moves in with you, pays rent in acorns and keeps the flat spotless.",
+            "mild_success": "It's a polite badger, and it does the washing-up, but it snores. Loudly. All night. You love it anyway.",
+            "mild_failure": "It's a grumpy badger. It doesn't attack you, but it follows you round the airport hissing at anyone who comes near.",
             "failure": "It's a very small, very rude badger. It eats your passport, your boarding pass, and your faith in airlines.",
+            "critical_failure": "It's a badger that eats your passport, your boarding pass and your shoes. You go through customs barefoot, carrying it.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+L", "stress": "-M"}
         },
         {
             "label": "Return it to lost property",
             "description": "Do the honest thing.",
+            "critical_success": "The owner, a retired magician, rewards you with cash, a wand, and your own lost suitcase, which they pull out of your ear.",
             "success": "The suitcase's owner, a retired magician, rewards you with a cash prize and a single unsettling card trick.",
+            "mild_success": "The owner rewards you with a little cash and the rubber chicken. It's very definitely the same rubber chicken.",
+            "mild_failure": "Lost property thanks you and gives you a voucher for 10% off airline sandwiches. Your own case is still missing.",
             "failure": "Lost property gives you a different suitcase. This one is full of sand and a single angry crab.",
+            "critical_failure": "Lost property accuses you of stealing the suitcase. You spend six hours answering questions about the rubber chicken.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"money": "+S", "stress": "-S"}
