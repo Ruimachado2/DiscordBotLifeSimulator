@@ -14,6 +14,7 @@ from ..client import bot
 from ..identity import dress_embed, image_attachment
 from ..recap import current_recap, recap_embed
 from ..schedule import crazy_on, current_pace
+from ..shop import shop_limit, visits_left
 from ..text import status_text
 
 
@@ -57,6 +58,9 @@ async def status(interaction: discord.Interaction):
 
     state = database.get_game_state()
     footer.append(f"{current_pace(state)} poll(s) a day")
+
+    if shop_limit(state):
+        footer.append(f"Shop visits left today: {visits_left(state)} of {shop_limit(state)}")
 
     crazy = crazy_on(datetime.now().astimezone().date(), state)
 

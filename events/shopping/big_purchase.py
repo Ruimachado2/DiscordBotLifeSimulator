@@ -2,8 +2,8 @@
 
 EVENT = {
     "id": "shop_big_purchase",
-    "conditions": {"money": {"min": 150}},
-    "weight": 0.6,
+    # A shop shelf: never the day's event, its options are sold by /shop.
+    "shop": True,
     "title": "Burning a Hole",
     "description": (
         "There is money in your account and it has started making noises. "
@@ -59,30 +59,6 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["item_gaming_pc"]},
             "failure_sets": {"flags": ["item_gaming_pc"]},
-        },
-        {
-            "label": "Save the money",
-            "description": "Future you sends their thanks.",
-            "critical_success": "You close every shopping tab and feel a deep, holy calm. Your savings account sends you a thank-you card.",
-            "success": "You walk past all three shops with your head held high. It feels oddly powerful.",
-            "mild_success": "You save the money, though you do look at the hot tub brochure every night. Just looking.",
-            "mild_failure": "You save the money but spend a week thinking about the car. You know its name. It doesn't know yours.",
-            "failure": "You save the money, then lie awake calculating how many hot tubs it would buy. The answer is not soothing.",
-            "critical_failure": "You save the money so hard you start reusing teabags. Four times. The fourth cup is just warm sadness.",
-            "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
-        },
-        {
-            "label": "Just window-shop",
-            "description": "Looking is free. Mostly.",
-            "critical_success": "You spend a glorious day test-driving, test-bathing and test-gaming. The shop staff treat you like royalty and you leave with free biscuits.",
-            "success": "You try everything on, sit in everything and press every button. You leave cheerful, empty-handed and unashamed.",
-            "mild_success": "Window-shopping is fun until a salesperson starts following you. You lose them behind a display of patio heaters.",
-            "mild_failure": "You sit in a showroom hot tub fully clothed. Nobody told you it was full. You squelch home.",
-            "failure": "A car salesperson talks at you for two hours. You learn everything about suspension and nothing about how to leave.",
-            "critical_failure": "You set off three shop alarms, get stuck in a display car and are photographed for the local paper. The headline says 'Browser'.",
-            "checks": {"social": 1},
-            "effects": {"happiness": "+S"},
         },
     ],
 }

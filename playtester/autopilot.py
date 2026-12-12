@@ -13,6 +13,7 @@ from . import runlog, session
 from .display import show_stats
 from .event_view import show_event, show_report
 from .output import bold, dim, heading, red, signed
+from .shop import show_purchase
 
 
 def pick_for_policy(options, policy):
@@ -68,14 +69,52 @@ def simulated_day(policy, before_play=None):
         before_play(character, event)
 
     if event.get("no_vote"):
-        return engine.play_day(event, engine.no_vote_choice(event, character))
+        report = engine.play_day(event, engine.no_vote_choice(event, character))
+    elif session.VOTERS:
+        votes = simulated_votes(options, policy)
+        winner, _ = engine.pick_winner(votes)
+        report = engine.play_day(event, winner, votes=votes, lucky=True)
+    else:
+        report = engine.play_day(event, pick_for_policy(options, policy))
+
+    # Now and then someone opens the shop: report["shop"] is what was
+    # bought (None when nothing was).
+    report["shop"] = None
+
+    if report["after"]["alive"] and random.random() < SHOP_CHANCE:
+        report["shop"] = simulated_shop(policy)
+
+    return report
+
+
+# The chance that the simulated community opens the shop after a day.
+SHOP_CHANCE = 0.1
+
+
+def simulated_shop(policy):
+    """
+    A pretend shop visit: the community votes (the majority rule applies
+    with --voters) and buys what won. Returns engine.buy_item's report,
+    or None when nothing was bought.
+    """
+
+    options = engine.shop_options(database.get_character())
+
+    if len(options) < 2:
+        return None
+
+    votes = None
 
     if session.VOTERS:
         votes = simulated_votes(options, policy)
-        winner, _ = engine.pick_winner(votes)
-        return engine.play_day(event, winner, votes=votes, lucky=True)
+        winner = engine.shop_winner(votes)
+    else:
+        winner = pick_for_policy(options, policy)
 
-    return engine.play_day(event, pick_for_policy(options, policy))
+    if winner is None or options[winner].get("leave"):
+        return None
+
+    return engine.buy_item(options[winner], votes, winner)
 
 
 def replay_command(seed, policy, days):
@@ -130,6 +169,9 @@ def autopilot(days, verbose, policy, seed, log_path):
         if log:
             log.day(report)
 
+            if report["shop"]:
+                log.shop(report["shop"])
+
         outcomes[result["outcome"]] += 1
         categories[event["category"]] += 1
 
@@ -150,6 +192,16 @@ def autopilot(days, verbose, policy, seed, log_path):
             )
             if report["died"]:
                 print(red(f"  DIED: {report['cause']}"))
+
+        if report["shop"]:
+            if verbose:
+                show_purchase(report["shop"])
+            else:
+                shop = report["shop"]
+                print(
+                    f"  {'':>16}shop: bought {shop['item']['label']} "
+                    f"(d{shop['result']['roll']} {shop['result']['outcome']})"
+                )
 
         if report["died"]:
             break

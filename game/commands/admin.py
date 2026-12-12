@@ -1,5 +1,5 @@
 """
-Admin commands: /start, /name, /pace, /nextday, /reset.
+Admin commands: /start, /name, /pace, /shoplimit, /nextday, /reset.
 """
 
 import discord
@@ -13,6 +13,7 @@ from ..cycle import finish_day, start_day
 from ..epitaph import pending_epitaph, settle_epitaph
 from ..identity import dress_embed, set_life_identity
 from ..schedule import PACES, crazy_hours_text, poll_hours
+from ..shop import SHOP_MINUTES, SHOP_VISITS, visits_left
 from ..text import legacy_text, personality_block
 
 
@@ -104,6 +105,32 @@ async def pace(interaction: discord.Interaction, polls_per_day: app_commands.Cho
     )
 
 
+@bot.tree.command(
+    name="shoplimit", description="How many times a day players can open the shop with /shop."
+)
+@app_commands.describe(visits_per_day="0 closes the shop")
+@app_commands.choices(
+    visits_per_day=[
+        app_commands.Choice(name="Closed" if n == 0 else f"{n} a day", value=n) for n in SHOP_VISITS
+    ]
+)
+@app_commands.checks.has_permissions(administrator=True)
+async def shoplimit(interaction: discord.Interaction, visits_per_day: app_commands.Choice[int]):
+
+    database.update_game_state(shop_limit=visits_per_day.value)
+
+    if not visits_per_day.value:
+        message = "🛒 The shop is now **closed**. An open shop poll still finishes."
+    else:
+        left = visits_left(database.get_game_state())
+        message = (
+            f"🛒 Players can now open the shop **{visits_per_day.value} time(s) a day** "
+            f"with `/shop` ({left} left today). Each shop vote lasts {SHOP_MINUTES} minutes."
+        )
+
+    await interaction.response.send_message(message)
+
+
 @bot.tree.command(name="name", description="Give the current life a name and a picture or GIF.")
 @app_commands.describe(
     name="A name for this life",
@@ -173,6 +200,7 @@ async def reset(interaction: discord.Interaction):
 @reset.error
 @name.error
 @pace.error
+@shoplimit.error
 async def admin_error(interaction, error):
 
     if isinstance(error, app_commands.MissingPermissions):

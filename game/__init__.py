@@ -5,13 +5,14 @@ database/. Every public name from the files below (except the commands)
 is available as game.<name>.
 
     client.py      the bot object, the poll scheduler, restoring an open
-                   poll after a restart
+                   poll or shop after a restart
     cycle.py       the poll cycle: post a poll, finish it, veto, tick
     schedule.py    poll hours for each pace and crazy days, the next
                    change-over
     embeds.py      the poll, results and death messages
     text.py        text pieces shared by the embeds
     views.py       poll buttons and the lucky-token button
+    shop.py        the shop poll (/shop): visits a day, buttons, buying
     epitaph.py     the epitaph vote after a death
     recap.py       the weekly recap post (and /recap)
     identity.py    a life's name and picture
@@ -26,5 +27,6 @@ from .epitaph import *
 from .identity import *
 from .recap import *
 from .schedule import *
+from .shop import *
 from .text import *
 from .views import *

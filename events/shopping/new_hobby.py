@@ -2,8 +2,8 @@
 
 EVENT = {
     "id": "shop_new_hobby",
-    "conditions": {"money": {"min": 150}},
-    "weight": 0.6,
+    # A shop shelf: never the day's event, its options are sold by /shop.
+    "shop": True,
     "title": "A New Hobby",
     "description": (
         "You have decided you need a hobby. Not a small one. A hobby with "
@@ -59,30 +59,6 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["item_kitchen"]},
             "failure_sets": {"flags": ["item_kitchen"]},
-        },
-        {
-            "label": "Save the money",
-            "description": "Your hobby is now saving.",
-            "critical_success": "You realise that not spending money is its own hobby, and you are a natural. Your bank manager sends a fruit basket.",
-            "success": "You keep the money and take up walking, which is free. You feel thrifty and serene.",
-            "mild_success": "You save the money but buy a hobby magazine to read about hobbies. It's a start.",
-            "mild_failure": "You save the money and spend your evenings wondering who you could have been. Possibly a baker.",
-            "failure": "You save the money and take up staring out of the window. You're not very good at it.",
-            "critical_failure": "You save the money so hard your new hobby becomes counting it. Twice a day. It's always the same amount.",
-            "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
-        },
-        {
-            "label": "Try free taster sessions",
-            "description": "Every hobby, none of the commitment.",
-            "critical_success": "You try yoga, pottery, salsa and fencing in one week, all for free. Everyone wants you back. You're a hobby celebrity.",
-            "success": "You spend a week at free taster sessions and make three new friends, a clay pot and one questionable dance move.",
-            "mild_success": "The taster sessions are fun, though you're now on twelve mailing lists. One is for llama trekking.",
-            "mild_failure": "Your free pottery taster ends with a bowl that looks like a sad hat. The instructor says it has 'character'.",
-            "failure": "At the free salsa taster, you step on everyone's feet in the room, including the instructor's, twice.",
-            "critical_failure": "You get banned from three free taster sessions in one week. The fencing club has your photo by the door.",
-            "checks": {"social": 1},
-            "effects": {"happiness": "+S", "social": "+S"},
         },
     ],
 }

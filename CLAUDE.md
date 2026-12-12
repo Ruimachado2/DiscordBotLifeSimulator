@@ -34,7 +34,7 @@ rename a file.
 | `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
 | `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, flavour (names, seasons, omens) |
 | `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
-| `game/` | The Discord side: poll cycle, embeds, buttons, epitaph vote, weekly recap; `game/commands/` holds the slash commands |
+| `game/` | The Discord side: poll cycle, embeds, buttons, shop poll, epitaph vote, weekly recap; `game/commands/` holds the slash commands |
 | `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file |
 | `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot |
 | `logs/` | Markdown logs written by the playtester (tracked in git) |
@@ -43,7 +43,7 @@ rename a file.
 ## Systems (where to look)
 
 - A day: `engine/day.py` `play_day()` runs everything below in order
-- Drawing the event: `draw.py` (weights, seasons, follow-ups, shop items, personality)
+- Drawing the event: `draw.py` (weights, seasons, follow-ups, item traits, personality)
 - Options and conditions: `options.py`; card validation: `cards.py`
 - Dice, outcome levels, votes: `rolls.py`; modifiers and odds: `modifiers.py`
 - Effects, sets, flags, traits: `effects.py`
@@ -54,6 +54,7 @@ rename a file.
 - Seasons, omens and crazy days: `dates.py`. Change the date with `engine.dates.TODAY`, never a copy of it
 - Poll times: `game/schedule.py` (`PACE_HOURS`: 1, 2 or 3 a day, default 2; crazy days add a poll every 2 hours, 09:00–01:00). The scheduler wakes every hour: an open poll closes at its saved `ends_at`, otherwise a poll is posted on a change-over hour, so `/pace` can change at any time without rescheduling. Crazy dates and their chance are in `engine/data/flavour.py`
 - Achievements, score, epitaphs, new lives: `lives.py`; voter credit: `voters.py`
+- The shop: `engine/shop.py` (items, majority vote, buying; no day passes) and `game/shop.py` (the `/shop` poll, run alongside the day's poll for `SHOP_MINUTES`). Anyone can open it; `/shoplimit` sets visits a day (0–3, default 1, counted per local date). Shelves are cards with `"shop": True` in `events/shopping/`; items are `item_` traits. The playtester's `shop` command has no limit, and the autopilot shops on 10% of days
 
 ## Adding an event card
 

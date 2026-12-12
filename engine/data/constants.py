@@ -252,6 +252,26 @@ VETO_OPTION = {
 }
 
 
+# The shop (/shop, or "shop" in the playtester): the community votes on
+# one thing to buy, and it's only bought if more than this share of the
+# votes picked it. Otherwise the shop closes with nothing bought.
+SHOP_MAJORITY = 0.5
+
+
+SHOP_TITLE = "The shop"
+
+
+# The shop poll's last choice, after the items on sale.
+SHOP_LEAVE = {
+    "leave": True,
+    "label": "Buy nothing",
+    "description": "Walk out with your money still in your pocket.",
+    "success": "",
+    "failure": "",
+    "effects": {},
+}
+
+
 # Each outcome level's name and the option field holding its text.
 # "success" and "failure" are the high ones; a natural 20 or 1 is
 # extreme.

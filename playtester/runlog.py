@@ -57,6 +57,32 @@ class RunLog:
 
         self.write(f"> 🛠️ *{text}*\n")
 
+    def shop(self, report):
+        """Log a shop visit from engine.buy_item's report."""
+
+        item = report["item"]
+
+        if report["blocked"]:
+            self.write(
+                f"🛒 *Shop: couldn't buy {item['label']} ({'; '.join(report['blocked'])}).*\n"
+            )
+            return
+
+        result = report["result"]
+        votes = report["votes"]
+        voted = f" with {max(votes.values())} of {report['voters']} votes" if votes else ""
+        effects = changes_text(result["effects"])
+
+        if report["flag_changes"]:
+            effects += " · flags " + ", ".join(report["flag_changes"])
+
+        self.write(
+            f"🛒 **Shop: bought {item['label']}**{voted} · 🎲 {result['roll']} "
+            f"{signed(result['modifier'])} = {result['total']} → {result['outcome']}  "
+        )
+        self.write(f"> {result['narrative']}\n")
+        self.write(f"**Effects:** {effects}\n")
+
     def day(self, report, votes=None):
         """Log one day from engine.play_day's report."""
 
