@@ -68,7 +68,7 @@ def set_character(**values):
         "social", "money", "stress", "income", "living",
         "alive", "cause_of_death", "flags", "year_day",
         "vote_streak", "life", "fate_seed", "partner", "children", "pets", "form", "form_day",
-        "life_name", "life_image", "tokens", "names"
+        "life_name", "life_image", "tokens", "names", "personality"
     }
 
     if "flags" in values:

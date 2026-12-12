@@ -69,7 +69,8 @@ def reset_game():
                 life_name=NULL,
                 life_image=NULL,
                 tokens=0,
-                names='{}'
+                names='{}',
+                personality='{}'
             WHERE id=1
         """)
 

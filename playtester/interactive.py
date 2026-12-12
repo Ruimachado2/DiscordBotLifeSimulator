@@ -43,6 +43,8 @@ Commands
                   "set form vampire" (human, werewolf, vampire, frog, zombie),
                   "set name Brenda" (the life's name), "set tokens 2"
                   "set flags spider_powers,abducted" ("set flags -" clears)
+                  "set personality daring 2" (-2 to 2), "set personality
+                  random" (a new roll) or "set personality -" (balanced)
   stats           show the character
   hall            show the hall of past lives
   history         show past events

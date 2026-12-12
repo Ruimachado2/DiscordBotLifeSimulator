@@ -67,6 +67,22 @@ def set_field(field, value):
         database.set_character(life_name=value)
         return
 
+    if field == "personality":
+        # "daring 2", "random" for a fresh roll, "-" for balanced.
+        if value == "random":
+            database.set_character(personality=engine.roll_personality())
+        elif value == "-":
+            database.set_character(personality="{}")
+        else:
+            scale, _, score = value.partition(" ")
+            if scale not in engine.PERSONALITY:
+                raise ValueError("personality must be one of "
+                                 + ", ".join(engine.PERSONALITY))
+            database.set_character(personality=engine.change_personality(
+                database.get_character(), {scale: int(score)}
+            ))
+        return
+
     if field == "form":
         if value not in engine.FORMS:
             raise ValueError(f"form must be one of {', '.join(engine.FORMS)}")

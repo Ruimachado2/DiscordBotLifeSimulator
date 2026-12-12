@@ -141,6 +141,8 @@ async def hall(interaction: discord.Interaction):
                 (f"*“{life['epitaph']}”*\n" if life.get("epitaph") else "")
                 + f"Lived to {life['age']} ({life['days']} days). "
                 f"{life['cause']}.\n"
+                + (f"🧬 {life['personality']}\n"
+                   if life.get("personality") else "")
                 + (f"🏆 {names}" if names else "No achievements")
             ),
             inline=False

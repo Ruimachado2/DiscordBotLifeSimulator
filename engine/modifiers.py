@@ -5,6 +5,7 @@ checks add to the D20, and the success chance shown on polls.
 
 from .data.constants import MAX_MODIFIER
 from .effects import difficulty_of, traits_of
+from .personality import personality_modifiers
 from .stages import form_of
 
 
@@ -75,6 +76,12 @@ def roll_modifiers(option, character):
 
         if bonus:
             modifiers.append((trait["name"], bonus))
+
+    # Personality: scales whose stats the option checks, and daring or
+    # caution on hard and easy options.
+    modifiers += personality_modifiers(
+        option, character, option.get("difficulty", "normal")
+    )
 
     # General state that affects everything you do.
     if character["stress"] >= 80:

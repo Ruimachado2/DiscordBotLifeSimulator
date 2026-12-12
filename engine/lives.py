@@ -22,6 +22,7 @@ from .data.constants import (
     UNANIMOUS_MIN_VOTERS,
 )
 from .names import fill_text, name_values, sync_names
+from .personality import personality_text, roll_personality
 
 
 def epitaph_options(character, life):
@@ -150,6 +151,7 @@ def record_life(character):
         "ended": datetime.now().strftime("%Y-%m-%d"),
         "name": character["life_name"],
         "image": character["life_image"],
+        "personality": personality_text(character),
     }
 
     database.record_life(**life)
@@ -181,6 +183,7 @@ def new_life(inherit=True):
     database.set_character(
         life=(last["id"] + 1) if last else 1,
         fate_seed=random.randrange(1_000_000_000),
+        personality=roll_personality(),
     )
     sync_names()
 

@@ -42,6 +42,7 @@ class RunLog:
         start = database.get_character()
         self.write(f"**Starting character:** age {start['age']} · "
                    f"{stats_line(start, start)} · {living_text(start)}\n")
+        self.write(f"**Personality:** {engine.personality_text(start)}\n")
         self.write("---\n")
 
     def write(self, line=""):

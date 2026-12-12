@@ -48,15 +48,15 @@ def get_epitaph_votes(life):
 
 
 def record_life(life, age, days, cause, score, achievements, heirloom,
-                inheritance, ended, name=None, image=None):
+                inheritance, ended, name=None, image=None, personality=None):
     with connect() as db:
         db.execute("""
             INSERT OR REPLACE INTO lives
             (id, age, days, cause, score, achievements, heirloom,
-             inheritance, ended, name, image)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+             inheritance, ended, name, image, personality)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """, (life, age, days, cause, score, ",".join(achievements),
-              heirloom, inheritance, ended, name, image))
+              heirloom, inheritance, ended, name, image, personality))
 
 
 def get_lives(order="score", limit=10):

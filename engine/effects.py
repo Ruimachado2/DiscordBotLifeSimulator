@@ -6,6 +6,7 @@ and flags, traits, costs and the character's maximum health.
 from .data.forms import FORMS
 from .data.traits import TRAITS
 from .data.constants import DIFFICULTY, EFFECT_SIZES, LIVING, MONEY_SIZES
+from .personality import change_personality
 from .stages import stage_of
 
 
@@ -62,6 +63,10 @@ def resolve_sets(sets, character):
     for field, value in (sets or {}).items():
         if field == "flags":
             final[field] = list(value)
+            continue
+
+        if field == "personality":
+            final[field] = change_personality(character, value)
             continue
 
         if isinstance(value, str) and value[:1] in "+-":

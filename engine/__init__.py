@@ -19,6 +19,7 @@ Where things are:
     daily.py       daily costs, stat drift, health, old age, death
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
+    personality.py a life's random personality and what it changes
     dates.py       seasons and omens (engine.dates.TODAY sets the date)
     voters.py      voter credit and awards
     lives.py       achievements, score, epitaphs, new lives
@@ -31,6 +32,7 @@ from .data import flavour
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from .data.forms import FORMS
 from .data.traits import TRAITS
+from .data.personality import PERSONALITY
 
 from .helpers import *
 from .stages import *
@@ -41,6 +43,7 @@ from .draw import *
 from .rolls import *
 from .dates import *
 from .names import *
+from .personality import *
 from .voters import *
 from .daily import *
 from .lives import *

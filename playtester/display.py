@@ -53,6 +53,7 @@ def show_stats(character):
     print(f"  {'money':<13}{character['money']:>4}{money_note}")
     print(f"  {'living':<13}{living} ({character['living']})")
     print(f"  {'family':<13}{engine.family_text(character) or 'single'}")
+    print(f"  {'personality':<13}{engine.personality_text(character)}")
     if character["tokens"]:
         print(f"  {'tokens':<13}{character['tokens']} (veto an event or "
               f"reroll a failure)")
@@ -154,6 +155,8 @@ def show_hall():
                           if a in engine.ACHIEVEMENTS_BY_ID)
         print(f"  #{life['id']:<3} {life['score']:>5} pts  age {life['age']:<3}"
               f" {life['cause']}")
+        if life.get("personality"):
+            print(dim(f"        {life['personality']}"))
         if names:
             print(dim(f"        {names}"))
 

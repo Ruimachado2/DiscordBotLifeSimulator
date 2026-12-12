@@ -6,6 +6,7 @@ so a broken card stops the bot instead of breaking a poll.
 from .data import flavour
 from events import EVENTS, get_event
 from .data.forms import FORMS
+from .data.personality import PERSONALITY
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
@@ -54,10 +55,21 @@ def card_problems(event):
         ):
             problems.append(f"{where}: flags must be a list of names")
 
+    def check_personality(where, scales):
+        if not isinstance(scales, dict):
+            problems.append(f"{where}: personality must be {{scale: ...}}")
+            return
+        for scale in scales:
+            if scale not in PERSONALITY:
+                problems.append(f"{where}: unknown personality '{scale}' "
+                                f"(use {', '.join(PERSONALITY)})")
+
     def check_sets(where, sets):
         for field, value in (sets or {}).items():
             if field == "flags":
                 check_flags(where, value)
+            elif field == "personality":
+                check_personality(where, value)
             elif field == "living" and value not in LIVING:
                 problems.append(f"{where}: living must be one of "
                                 f"{', '.join(LIVING)}")
@@ -73,7 +85,7 @@ def card_problems(event):
                         and value[1:].isdigit())):
                     problems.append(f"{where}: {field} must be a number "
                                     "or a change like \"+1\"")
-            elif field not in ("living", "partner", "form"):
+            elif field not in ("living", "partner", "form", "personality"):
                 problems.append(f"{where}: can't set '{field}'")
 
     if "requires" in event:
@@ -105,6 +117,9 @@ def card_problems(event):
 
     check_sets("sets", event.get("sets"))
 
+    if "personality" in event.get("conditions", {}):
+        check_personality("conditions", event["conditions"]["personality"])
+
     if "flags" in event.get("conditions", {}):
         check_flags("conditions", event["conditions"]["flags"])
 
@@ -128,6 +143,10 @@ def card_problems(event):
 
         for key in ("sets", "failure_sets"):
             check_sets(f"{where} {key}", option.get(key))
+
+        if "personality" in option.get("conditions", {}):
+            check_personality(where + " conditions",
+                              option["conditions"]["personality"])
 
         if "flags" in option.get("conditions", {}):
             check_flags(where + " conditions", option["conditions"]["flags"])

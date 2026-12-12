@@ -33,6 +33,8 @@ conditions   (optional) Character state needed for the event to appear:
              a choice {"living": ["shared", "own_place"]}
              flags    {"flags": ["abducted", "-famous"]} (has abducted,
                       doesn't have famous)
+             personality {"personality": {"daring": {"min": 1}}} (scores
+                      go from -2 to 2; engine/data/personality.py)
              Fields: happiness, health, intelligence, social, money,
              stress, income, living, partner, children, pets, form, age,
              flags.
@@ -105,6 +107,8 @@ sets         (optional) Fields changed on a success:
                                   (engine/data/forms.py; the old form is
                                   remembered as a flag, e.g. was_werewolf)
              {"flags": ["famous", "-has_cat"]} gain famous, lose has_cat
+             {"personality": {"daring": "+1"}} nudge a personality score
+                                  (or set it: {"daring": 2})
              Flags listed in engine/data/traits.py are traits that help
              some rolls.
 failure_sets (optional) The same, on a failure. To make something happen

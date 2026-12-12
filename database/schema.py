@@ -43,7 +43,8 @@ def initialize():
                 life_name TEXT,
                 life_image TEXT,
                 tokens INTEGER DEFAULT 0,
-                names TEXT DEFAULT '{}'
+                names TEXT DEFAULT '{}',
+                personality TEXT DEFAULT '{}'
             )
         """)
 
@@ -89,6 +90,7 @@ def initialize():
             "life_image": "TEXT",
             "tokens": "INTEGER DEFAULT 0",
             "names": "TEXT DEFAULT '{}'",
+            "personality": "TEXT DEFAULT '{}'",
         })
 
         # Achievements unlocked in the current life.
@@ -116,7 +118,8 @@ def initialize():
             )
         """)
         add_missing_columns(db, "lives", {
-            "name": "TEXT", "image": "TEXT", "epitaph": "TEXT"
+            "name": "TEXT", "image": "TEXT", "epitaph": "TEXT",
+            "personality": "TEXT",
         })
 
         # Follow-up events waiting to happen on (or after) a given day.

@@ -34,6 +34,7 @@ from .data.constants import (
 from .effects import living_cost, max_health
 from .helpers import merge
 from .names import names_of
+from .personality import personality_amount, personality_normals
 from .stages import days_per_year, form_of
 
 
@@ -56,6 +57,12 @@ def smart_work_bonus(character):
         return 0
 
     return round(character["income"] * away * SMART_WORK_PER_POINT)
+
+
+def drive_wages(character):
+    """Extra (or less) pay from being driven or laid-back; 0 without a job."""
+
+    return round(character["income"] * personality_amount(character, "wages"))
 
 
 def family_upkeep(character):
@@ -139,6 +146,15 @@ def daily_upkeep(character):
     elif work_bonus < 0:
         lines.append(("Struggling at work", {"money": work_bonus}))
 
+    drive_bonus = drive_wages(character)
+
+    if drive_bonus > 0:
+        lines.append(("Driven at work", {"money": drive_bonus}))
+    elif drive_bonus < 0:
+        lines.append(("Laid-back at work", {"money": drive_bonus}))
+
+    work_bonus += drive_bonus
+
     rent = living_cost(character)
 
     if rent:
@@ -148,10 +164,15 @@ def daily_upkeep(character):
     money_after = character["money"] + character["income"] + work_bonus - rent
 
     if money_after > LIFESTYLE_FREE_MONEY:
-        spending = int((money_after - LIFESTYLE_FREE_MONEY) * LIFESTYLE_SPENDING)
+        habit = max(0, 1 + personality_amount(character, "lifestyle"))
+        spending = int((money_after - LIFESTYLE_FREE_MONEY)
+                       * LIFESTYLE_SPENDING * habit)
+        joy = max(0, personality_amount(character, "treat_joy"))
 
         if spending:
-            lines.append(("Treats and lifestyle", {"money": -spending}))
+            lines.append(("Treats and lifestyle", merge(
+                {"money": -spending}, {"happiness": joy} if joy else {}
+            )))
 
     if money_after < 0:
         lines.append(("In debt", {"stress": 3, "happiness": -2}))
@@ -190,12 +211,15 @@ def health_upkeep(character):
         or character["stress"] >= FRIENDS_HELP_WHEN["stress"]
     ):
         lines.append(("Friends cheer you up", dict(FRIENDS_HELP)))
-    elif character["social"] < LONELY_BELOW:
+    elif character["social"] < LONELY_BELOW + personality_amount(
+            character, "lonely_below"):
         lines.append(("Lonely", dict(LONELY)))
 
     drift = {}
+    shifts = personality_normals(character)
 
     for stat, (normal, rate) in DRIFT.items():
+        normal = max(0, min(100, normal + shifts.get(stat, 0)))
         change = drift_change(character[stat], normal, rate)
 
         if change:

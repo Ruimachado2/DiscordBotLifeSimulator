@@ -43,6 +43,7 @@ def status_text(character):
                         f"{form['description']}")
 
     lines.append(f"{STAT_LABELS['money']}: {character['money']}")
+    lines.append(f"🧬 {engine.personality_text(character)}")
     lines.append(
         f"🏠 {living} • 💼 Income {character['income']}/day"
         f" • 🧾 Rent {rent}/day"
@@ -60,6 +61,18 @@ def status_text(character):
         lines.append(f"✨ {trait['name']}: {trait['description']}")
 
     return "\n".join(lines)
+
+
+def personality_block(character):
+    """The personality, one scale per line with what it means."""
+
+    traits = engine.personality_traits(character)
+
+    if not traits:
+        return "🧬 Perfectly balanced: no strong leanings either way."
+
+    return "\n".join(f"{emoji} **{label}**: {description}"
+                     for emoji, label, description in traits)
 
 
 def trait_changes_text(report):

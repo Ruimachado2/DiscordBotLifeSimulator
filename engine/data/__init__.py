@@ -7,6 +7,7 @@ with no rules in them.
     achievements.py  achievements and how they are earned
     forms.py         human, werewolf, vampire, frog, zombie
     traits.py        flags that give a lasting bonus to some rolls
+    personality.py   the personality scales each life rolls
     flavour.py       omens, seasons, names, epitaphs
 
 The event cards themselves are in the events/ folder.

@@ -7,6 +7,7 @@ import random
 
 from .data.constants import FATE_CHANCE, FATE_OPTION, VETO_OPTION
 from .effects import money_cost
+from .personality import personality_of
 
 
 def unmet_conditions(conditions, character):
@@ -17,6 +18,7 @@ def unmet_conditions(conditions, character):
     {"living": "parents"}             an exact value
     {"living": ["shared", "own_place"]}  one of several values
     {"flags": ["abducted", "-famous"]}   has / hasn't these flags
+    {"personality": {"daring": {"min": 1}}}  personality scores
     """
 
     reasons = []
@@ -31,6 +33,19 @@ def unmet_conditions(conditions, character):
                     reasons.append(f"has flag {flag[1:]}")
                 elif not flag.startswith("-") and flag not in have:
                     reasons.append(f"needs flag {flag}")
+
+            continue
+
+        if field == "personality":
+            scores = personality_of(character)
+
+            for scale, limits in rule.items():
+                score = scores.get(scale, 0)
+
+                if score < limits.get("min", -99):
+                    reasons.append(f"{scale} {score} < {limits['min']}")
+                if score > limits.get("max", 99):
+                    reasons.append(f"{scale} {score} > {limits['max']}")
 
             continue
 

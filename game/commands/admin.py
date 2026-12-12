@@ -12,7 +12,7 @@ from ..cycle import finish_day, start_day
 from ..epitaph import pending_epitaph, settle_epitaph
 from ..identity import dress_embed, set_life_identity
 from ..schedule import PACES, poll_hours
-from ..text import legacy_text
+from ..text import legacy_text, personality_block
 
 
 @bot.tree.command(
@@ -67,6 +67,9 @@ async def start(
 
         if legacy:
             message += " " + legacy_text(legacy)
+
+        message += ("\n\n**Personality** (it changes their odds and which "
+                    "events happen):\n" + personality_block(character))
 
         if not character["life_name"]:
             message += ("\nAn admin can give this life a name and picture "
