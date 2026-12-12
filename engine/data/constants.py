@@ -1,0 +1,328 @@
+"""
+Every number and table that tunes the game: stats, outcome levels,
+rewards, daily costs, life stages, voting bonuses, tokens, scores...
+Change the balance here; the rules that use them are in the other
+engine modules.
+"""
+
+import re
+
+import database
+
+
+STATS = ("happiness", "health", "intelligence", "social", "money", "stress")
+
+
+# Stats kept between 0 and 100. Money has no limit and can go negative.
+BOUNDED_STATS = database.BOUNDED_STATS
+
+
+# Largest bonus or penalty the character's state can add to a roll.
+MAX_MODIFIER = 5
+
+
+# How many recent events are kept out of the draw to avoid repeats.
+RECENT_EVENTS_BLOCKED = 5
+
+
+# Outcome levels.
+CRITICAL_FAILURE, FAILURE, PARTIAL_FAILURE = 0, 1, 2
+
+
+MIXED_SUCCESS, SUCCESS, CRITICAL_SUCCESS = 3, 4, 5
+
+
+# How much of an option's rewards (its positive effects) you get.
+REWARD_MULTIPLIERS = {5: 1.5, 4: 1, 3: 0.5}
+
+
+# On a failure without "failure_effects", the rewards are lost and
+# turned into a smaller penalty.
+DEFAULT_FAILURE_MULTIPLIERS = {2: -0.5, 1: -0.75, 0: -1}
+
+
+# How hard an option's "failure_effects" hit.
+FAILURE_EFFECT_MULTIPLIERS = {2: 0.5, 1: 1, 0: 1.5}
+
+
+# Where the character lives -> (description, rent and bills per day).
+LIVING = {
+    "parents": ("Living with parents", 0),
+    "shared": ("Sharing a flat", 5),
+    "own_place": ("Own place", 9),
+}
+
+
+# Relationships. Three character fields that cards change with "sets"
+# and check in "conditions", like "living":
+#   partner   "single", "dating" or "married"   {"partner": "dating"}
+#   children  how many                           {"children": "+1"}
+#   pets      how many                           {"pets": "-1"}
+# Partner status -> (description, daily effects).
+PARTNER = {
+    "single": ("Single", {}),
+    "dating": ("Dating", {"happiness": 1, "money": -1}),
+    "married": ("Married", {"happiness": 1}),
+}
+
+
+# Children cost money and stress (per child, stress at most
+# CHILD_STRESS_MAX a day) and bring joy, until the character reaches
+# CHILDREN_LEAVE_HOME_AT; after that the grown-up kids just visit.
+CHILD_MONEY_PER_DAY = -1
+
+
+CHILD_STRESS_PER_DAY = 1
+
+
+CHILD_STRESS_MAX = 2
+
+
+CHILDREN_JOY = {"happiness": 1}
+
+
+CHILDREN_LEAVE_HOME_AT = 55
+
+
+GROWN_UP_CHILDREN = {"happiness": 1}
+
+
+# Pets cost a little each and make every day nicer.
+PET_MONEY_PER_DAY = -1
+
+
+PETS_JOY = {"stress": -1}
+
+
+# Money above this is slowly spent on treats and lifestyle (a share of it
+# every day), so savings level off instead of growing forever.
+LIFESTYLE_FREE_MONEY = 100
+
+
+LIFESTYLE_SPENDING = 0.02
+
+
+# Having a job is a little stressful every day.
+WORK_STRESS_PER_DAY = 1
+
+
+# Every day, these stats drift back towards normal: (normal, rate).
+# The pull is gentler close to normal (see drift_change): a stat a little
+# off normal barely moves, so the community's choices last, while one
+# far off drifts at the full rate, so nothing sticks at the extremes.
+DRIFT = {
+    "happiness": (50, 0.15),
+    "social": (50, 0.12),
+    "intelligence": (50, 0.06),
+    "stress": (30, 0.10),
+}
+
+
+# From this distance on, a stat drifts at its full rate; closer, slower.
+DRIFT_DISTANCE = 25
+
+
+# Intelligence at work: wages go up (or down) by this share for every
+# point of intelligence away from 50, once it's at least
+# SMART_WORK_THRESHOLD away. Intelligence 80 earns 30% more.
+SMART_WORK_PER_POINT = 0.01
+
+
+SMART_WORK_THRESHOLD = 15
+
+
+# Social: good friends soften bad days, and loneliness wears you down.
+FRIENDS_FROM = 70            # social at or above this...
+
+
+FRIENDS_HELP_WHEN = {"happiness": 35, "stress": 60}   # ...on a bad day
+
+
+FRIENDS_HELP = {"happiness": 2, "stress": -2}
+
+
+LONELY_BELOW = 25
+
+
+LONELY = {"happiness": -1}
+
+
+HEALTH_RECOVERY_PER_DAY = 2
+
+
+OLD_AGE_FROM = 75
+
+
+# Life stages, in order: (id, name, first age, days per year of age,
+# money scale). Cards list the stages they happen in ("stages"), each
+# stage ages at its own speed (a whole life is about 430 days), and
+# money effects given as sizes are multiplied by the money scale.
+STAGES = [
+    ("teen", "Teen", 16, 14, 1.0),
+    ("young_adult", "Young adult", 18, 10, 1.0),
+    ("adult", "Adult", 25, 7, 1.5),
+    ("senior", "Senior", 65, 5, 1.5),
+]
+
+
+STAGE_IDS = [stage[0] for stage in STAGES]
+
+
+# What effect sizes on cards are worth. "+M" happiness is +7, "-S" money
+# is -10 (times the stage's money scale). A plain number on a card is
+# used exactly as written, for the odd special case.
+EFFECT_SIZES = {"XS": 3, "S": 5, "M": 7, "L": 10, "XL": 15, "XXL": 25}
+
+
+MONEY_SIZES = {"XS": 5, "S": 10, "M": 15, "L": 25, "XL": 50, "XXL": 100}
+
+
+# Option difficulty -> (name, roll bonus, reward multiplier). Hard options
+# are less likely to work but pay out more; easy ones are the reverse.
+DIFFICULTY = {
+    "easy": ("Easy", 3, 0.75),
+    "normal": ("Normal", 0, 1),
+    "hard": ("Hard", -3, 1.5),
+}
+
+
+# Voting. A decision every voter agrees on (with at least this many
+# voters) gets a bonus; a close split (the runner-up has at least
+# TORN_RATIO of the winner's votes, or a tie) gets a penalty.
+UNANIMOUS_MIN_VOTERS = 3
+
+
+UNANIMOUS_BONUS = 1
+
+
+TORN_RATIO = 0.8
+
+
+TORN_PENALTY = -1
+
+
+# Turnout streak: days in a row with at least STREAK_MIN_VOTERS voters.
+# From STREAK_DAYS in a row, every roll gets STREAK_BONUS.
+STREAK_MIN_VOTERS = 3
+
+
+STREAK_DAYS = 3
+
+
+STREAK_BONUS = 1
+
+
+# Some polls get an extra option: let fate pick one of the others at
+# random, with a bonus to the roll.
+FATE_CHANCE = 0.25
+
+
+FATE_BONUS = 2
+
+
+FATE_OPTION = {
+    "fate": True,
+    "label": "Let fate decide",
+    "description": "A random option from above, with fate's blessing "
+                   f"(+{FATE_BONUS} to the roll).",
+    "success": "",
+    "failure": "",
+    "effects": {},
+}
+
+
+# Community tokens: one for every TOKEN_EVERY days of turnout streak, up
+# to TOKENS_MAX. A token can veto an event, or reroll a failed roll.
+TOKEN_EVERY = 5
+
+
+TOKENS_MAX = 3
+
+
+VETO_OPTION = {
+    "veto": True,
+    "label": "Veto this event",
+    "description": "Spend a community token to throw this event away. "
+                   "A new one is drawn straight away.",
+    "success": "",
+    "failure": "",
+    "effects": {},
+}
+
+
+# Each outcome level's name and the option field holding its text.
+# "success" and "failure" are the high ones; a natural 20 or 1 is
+# extreme.
+OUTCOME_NAMES = {
+    CRITICAL_FAILURE: "Extreme failure",
+    FAILURE: "High failure",
+    PARTIAL_FAILURE: "Mild failure",
+    MIXED_SUCCESS: "Mild success",
+    SUCCESS: "High success",
+    CRITICAL_SUCCESS: "Extreme success",
+}
+
+
+OUTCOME_TEXTS = {
+    CRITICAL_FAILURE: "critical_failure",
+    FAILURE: "failure",
+    PARTIAL_FAILURE: "mild_failure",
+    MIXED_SUCCESS: "mild_success",
+    SUCCESS: "success",
+    CRITICAL_SUCCESS: "critical_success",
+}
+
+
+# The life score: points per day lived, per achievement, and per this
+# much money left at the end.
+SCORE_PER_DAY = 1
+
+
+SCORE_PER_ACHIEVEMENT = 25
+
+
+SCORE_MONEY_PER_POINT = 20
+
+
+# What the next character inherits: an heirloom (a trait from data/traits.py),
+# picked by the stat the last character ended with the most of, and a
+# share of their money (up to a limit).
+HEIRLOOMS = {
+    "intelligence": "heirloom_encyclopaedia",
+    "social": "heirloom_address_book",
+    "health": "heirloom_running_shoes",
+    "happiness": "heirloom_photo_album",
+}
+
+
+INHERITANCE_SHARE = 0.25
+
+
+INHERITANCE_MAX = 250
+
+
+STARTING_MONEY = 50
+
+
+# A follow-up that can't happen on its day (wrong stage, conditions not
+# met) keeps waiting this many days, then is forgotten.
+FOLLOWUP_GRACE_DAYS = 7
+
+
+TEXT_FIELDS = ("label", "description", "success", "failure",
+               "mild_success", "mild_failure",
+               "critical_success", "critical_failure", "deadly")
+
+
+PLACEHOLDER = re.compile(r"\{(\w+)\}")
+
+
+# (stat, emoji and title, how it's described, needs at least)
+VOTER_AWARDS = [
+    ("backed_winner", "🎯 Most influential", "backed the winning option {n} times", 1),
+    ("days", "🗳️ Most dedicated", "voted on {n} days", 1),
+    ("deadly", "😈 Agent of chaos", "voted for {n} deadly options", 1),
+    ("lucky", "🍀 Lucky charm", "was behind {n} natural 20s", 1),
+    ("jinxed", "💀 Jinx", "was behind {n} natural 1s", 1),
+    ("fate", "🎲 Fate's favourite", "let fate decide {n} times", 2),
+]

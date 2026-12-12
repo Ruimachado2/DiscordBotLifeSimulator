@@ -1,0 +1,13 @@
+"""
+The engine's data: numbers and lists you edit to change the game,
+with no rules in them.
+
+    constants.py     every tuning number (stats, rewards, costs, stages,
+                     voting, tokens, scores)
+    achievements.py  achievements and how they are earned
+    forms.py         human, werewolf, vampire, frog, zombie
+    traits.py        flags that give a lasting bonus to some rolls
+    flavour.py       omens, seasons, names, epitaphs
+
+The event cards themselves are in the events/ folder.
+"""
