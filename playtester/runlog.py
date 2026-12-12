@@ -17,7 +17,8 @@ from .event_view import life_change_lines
 from .life_stats import LifeStats
 from .log_text import changes_text, living_text, signed, stats_line
 
-LOG_DIR = Path(__file__).resolve().parent.parent / "logs"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+LOG_DIR = PROJECT_ROOT / "logs"
 
 
 def timestamp():

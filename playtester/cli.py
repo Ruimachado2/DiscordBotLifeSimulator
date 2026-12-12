@@ -18,10 +18,10 @@ from .interactive import interactive
 from .lives import simulate_lives
 from .output import Colour
 
-HERE = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 
-DEFAULT_DB = HERE / "data" / "playtest.db"
+DEFAULT_DB = PROJECT_ROOT / "data" / "playtest.db"
 
 
 def main():
@@ -71,7 +71,7 @@ def main():
     args = parser.parse_args()
 
     # Never touch the real game's database by accident.
-    if Path(args.db).resolve() == (HERE / "data" / "life.db").resolve():
+    if Path(args.db).resolve() == (PROJECT_ROOT / "data" / "life.db").resolve():
         parser.error("refusing to use the Discord game's database")
 
     # Characters like é shouldn't crash an old Windows console.
