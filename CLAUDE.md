@@ -1,0 +1,109 @@
+# CLAUDE.md
+
+A Discord bot that runs a group "game of life". Each day the channel votes
+on an event card, a D20 roll decides the outcome, and the character's stats,
+relationships and form change. When the character dies, a new life starts.
+Python 3, discord.py, APScheduler, SQLite.
+
+## Keeping this file current (do this every session)
+
+This file is the memory between sessions. **Before you end a task that
+changed the project, update CLAUDE.md** if any of these changed:
+
+- the layout: a new package, module, folder or entry point
+- a new system or mechanic (add a line under "Systems", or update one)
+- a card field, condition field, flag or convention that card authors need
+- how to run, test or check something
+- a decision or constraint a later session would otherwise get wrong
+
+Keep it short. Add a line or fix a line in place, and remove anything that
+is no longer true. Detailed docs belong in the package `__init__.py` maps
+and `events/__init__.py`; this file points at them and doesn't copy them.
+Don't add a changelog: git history does that. If nothing above changed,
+leave the file alone. Mention the CLAUDE.md change in your summary.
+
+## Layout
+
+Every package's `__init__.py` starts with a map of its files. Read the map
+before going into a package. Keep the maps current too when you add or
+rename a file.
+
+| Path | What it is |
+|---|---|
+| `main.py` | Starts the bot. The token is `DISCORD_TOKEN` in `.env` |
+| `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
+| `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, flavour (names, seasons, omens) |
+| `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
+| `game/` | The Discord side: poll cycle, embeds, buttons, epitaph vote, weekly recap; `game/commands/` holds the slash commands |
+| `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file |
+| `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot |
+| `logs/` | Markdown logs written by the playtester (tracked in git) |
+| `data/` | Runtime databases and pictures (git-ignored; only the **root** `data/` is ignored, not `engine/data/`) |
+
+## Systems (where to look)
+
+- A day: `engine/day.py` `play_day()` runs everything below in order
+- Drawing the event: `draw.py` (weights, seasons, follow-ups, shop items, personality)
+- Options and conditions: `options.py`; card validation: `cards.py`
+- Dice, outcome levels, votes: `rolls.py`; modifiers and odds: `modifiers.py`
+- Effects, sets, flags, traits: `effects.py`
+- Daily costs, drift, health, ageing, death: `daily.py`; stages and forms: `stages.py`
+- Personality: `personality.py` (rolled per life); growth and momentum: `growth.py`
+- Partner personality and compatibility: `partner.py`
+- Weekly recap: `engine/recap.py` (data) and `game/recap.py` (post)
+- Seasons and omens: `dates.py`. Change the date with `engine.dates.TODAY`, never a copy of it
+- Achievements, score, epitaphs, new lives: `lives.py`; voter credit: `voters.py`
+
+## Adding an event card
+
+1. Copy a similar card in the right `events/<category>/` folder. A new
+   category is a new folder with an empty `__init__.py`. Cards load
+   automatically: there's no registry to edit.
+2. Follow `events/__init__.py`. The rules people miss most:
+   - `id` is saved in game state: never rename it once played
+   - every option needs **all six** outcome texts (`critical_failure`,
+     `failure`, `mild_failure`, `mild_success`, `success`,
+     `critical_success`), and they must agree with `sets`,
+     `failure_sets`, costs and `deadly`
+   - effects use sizes (`"+M"`, `"-S"`), not raw numbers, unless it's a
+     deliberate wild card. Bad values are costs and always happen
+   - keep at least two options with no conditions and no money cost
+   - `{partner}`, `{child}`, `{pet}`, `{friend}` need conditions that make
+     sure that person exists
+3. Run `python -c "import engine"`. `engine/cards.py` checks every card on
+   load and fails loudly on mistakes.
+
+## Running and checking
+
+Use the venv: `.venv/Scripts/python.exe` (Windows). There's no unit test
+suite. Checks are the card checker plus seeded playtester runs.
+
+```
+.venv/Scripts/python.exe -c "import engine"                    # load + check all cards (<1s)
+.venv/Scripts/python.exe playtest.py --help
+.venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~20s)
+.venv/Scripts/python.exe playtest.py --auto 60 --seed 1 --no-log    # 60 simulated days
+.venv/Scripts/python.exe playtest.py --date 2026-10-31 ...          # test a season
+```
+
+- `--seed` makes runs repeatable. For refactors, compare the output
+  before and after with the same seed: it should match exactly.
+- `--lives 20` takes about 1.5 minutes. Run long simulations in the
+  background.
+- Pass `--db <scratch path>` or `--no-log` so test runs don't touch
+  `data/playtest.db` or add files to `logs/` unless a log is wanted.
+- The bot itself needs a Discord token. Don't start it unless asked.
+
+## Conventions
+
+- Plain, friendly British English everywhere (colour, neighbour,
+  flavour), in code comments, docstrings and card text alike. Docstrings
+  explain *what it's for* in simple words.
+- `engine/` must never import Discord or `game/`. The playtester relies on
+  that.
+- New public engine/database functions get re-exported through the
+  package's `__init__.py` star imports. Keep the file map in the
+  docstring current.
+- Balance numbers go in `engine/data/`, not inline in logic.
+- Commit messages: a short title, then a `-` bullet list of what changed
+  in player terms. **No `Co-Authored-By: Claude` line.**
