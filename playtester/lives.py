@@ -64,6 +64,9 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
             if log:
                 log.day(report)
 
+                if report["shop"]:
+                    log.shop(report["shop"])
+
             for stat in engine.STATS:
                 samples[stat].append(after[stat])
             if after["money"] < 0:

@@ -1,6 +1,7 @@
 """
-The Discord client: the bot object, the poll scheduler, and what
-happens when it connects (restoring an open poll after a restart).
+The Discord client: the bot object, the poll scheduler (and closing
+the shop on time), and what happens when it connects (restoring an open
+poll or shop after a restart).
 """
 
 from datetime import UTC, datetime, timedelta
@@ -17,6 +18,7 @@ from .cycle import tick
 from .epitaph import EpitaphView, pending_epitaph
 from .recap import post_weekly_recap
 from .schedule import RECAP_DAY, RECAP_HOUR, is_change_over
+from .shop import ShopView, close_shop, saved_options, shop_due, shop_open
 from .views import VotingView
 
 intents = discord.Intents.default()
@@ -41,6 +43,10 @@ async def poll_tick():
     now = datetime.now().astimezone()
     state = database.get_game_state()
 
+    if shop_due(state):
+        # In case the shop's own closing job was lost.
+        await run_close_shop()
+
     if state["active"] and state["ends_at"]:
         # A little slack: the job can run a moment before the hour.
         due = datetime.fromisoformat(state["ends_at"]) <= now + timedelta(minutes=1)
@@ -55,6 +61,20 @@ async def poll_tick():
 
     except discord.HTTPException as error:
         print(f"Could not run the poll change-over: {error}")
+
+
+async def run_close_shop():
+    try:
+        await close_shop(bot)
+
+    except discord.HTTPException as error:
+        print(f"Could not close the shop: {error}")
+
+
+def schedule_shop_close(when):
+    """Close the shop poll at its time (one job; a new shop replaces it)."""
+
+    scheduler.add_job(run_close_shop, "date", run_date=when, id="shop_close", replace_existing=True)
 
 
 async def weekly_recap():
@@ -87,6 +107,9 @@ async def restore_active_poll():
         bot.add_view(
             EpitaphView(pending["life"], pending["options"]), message_id=state["epitaph_message"]
         )
+
+    if shop_open(state):
+        await restore_shop(state)
 
     if not state["active"]:
         return
@@ -121,6 +144,21 @@ async def restore_active_poll():
 
     except (discord.HTTPException, TypeError) as error:
         print(f"Could not restore poll: {error}")
+
+
+async def restore_shop(state):
+    """Give an open shop poll its buttons back, and close it on time."""
+
+    if shop_due(state):
+        await run_close_shop()
+        return
+
+    if state["shop_message"]:
+        options = saved_options(state, database.get_character())
+        bot.add_view(ShopView(state["shop_visit"], options), message_id=state["shop_message"])
+
+    schedule_shop_close(datetime.fromisoformat(state["shop_ends_at"]))
+    print("Open shop restored.")
 
 
 @bot.event

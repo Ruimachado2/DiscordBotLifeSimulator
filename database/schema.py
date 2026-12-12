@@ -225,8 +225,27 @@ def initialize():
                 "vetoed": "TEXT DEFAULT ''",
                 "epitaph": "TEXT",
                 "epitaph_message": "INTEGER",
+                # The shop (/shop): visits allowed a day, today's visits,
+                # and the open shop poll (its items, message and end).
+                "shop_limit": "INTEGER DEFAULT 1",
+                "shop_date": "TEXT",
+                "shop_uses": "INTEGER DEFAULT 0",
+                "shop_visit": "INTEGER DEFAULT 0",
+                "shop_items": "TEXT",
+                "shop_message": "INTEGER",
+                "shop_ends_at": "TEXT",
             },
         )
+
+        # Votes in the shop poll, by visit number (game_state.shop_visit).
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS shop_votes (
+                visit INTEGER,
+                user_id INTEGER,
+                option INTEGER,
+                PRIMARY KEY (visit, user_id)
+            )
+        """)
 
         # The character's stats at the end of each day of the current
         # life, for the weekly recap.

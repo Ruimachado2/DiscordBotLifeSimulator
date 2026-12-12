@@ -22,6 +22,7 @@ Where things are:
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
     partner.py     the partner's personality and compatibility
+    shop.py        the shop: items on sale, the majority vote, buying
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
                    the date)
@@ -54,6 +55,7 @@ from .partner import *
 from .personality import *
 from .recap import *
 from .rolls import *
+from .shop import *
 from .stages import *
 from .voters import *
 

@@ -16,8 +16,8 @@ to the roll.
                                                # are 50% likelier
     }
 
-Items bought in the shop (events/shopping/) are traits whose flag starts
-with "item_".
+Items bought in the shop (/shop; the shelves are the "shop": True cards
+in events/shopping/) are traits whose flag starts with "item_".
 """
 
 TRAITS = {

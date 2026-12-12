@@ -3,6 +3,7 @@ The command line: parses the options and starts the right mode.
 """
 
 import argparse
+import io
 import os
 import random
 import sys
@@ -74,8 +75,11 @@ def main():
     if Path(args.db).resolve() == (PROJECT_ROOT / "data" / "life.db").resolve():
         parser.error("refusing to use the Discord game's database")
 
-    # Characters like é shouldn't crash an old Windows console.
-    sys.stdout.reconfigure(errors="replace")
+    # Characters an old Windows code page can't show (like → or ★) print
+    # as "?" instead of crashing. Skipped if stdout was swapped for a
+    # stream without reconfigure(), such as a test runner's capture.
+    if isinstance(sys.stdout, io.TextIOWrapper):
+        sys.stdout.reconfigure(errors="replace")
 
     if args.no_colour or not sys.stdout.isatty():
         Colour.on = False

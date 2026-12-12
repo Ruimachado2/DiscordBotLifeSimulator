@@ -44,6 +44,9 @@ def event_blockers(event, character, happened):
 
     reasons = []
 
+    if event.get("shop"):
+        reasons.append("a shop shelf: its items are sold through the shop")
+
     if not fits_age(event, character["age"]):
         allowed = "/".join(event.get("stages") or STAGE_IDS)
         reasons.append(
@@ -89,7 +92,8 @@ def can_happen(event, character, happened):
     """Same rules as event_blockers, but stops at the first one that fails."""
 
     return (
-        fits_age(event, character["age"])
+        not event.get("shop")
+        and fits_age(event, character["age"])
         and fits_form(event, character)
         and fits_season(event)
         and not (event.get("once") and event["id"] in happened)
@@ -147,6 +151,7 @@ def eligible_events(character, happened, recent_titles, scheduled=()):
         if not event.get("conditions")
         and fits_form(event, character)
         and not event.get("followup_only")
+        and not event.get("shop")
         and not event.get("once")
         and len(real_options(event, character)) >= 2
     ]

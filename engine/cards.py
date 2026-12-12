@@ -168,6 +168,35 @@ def card_problems(event):
         if "flags" in option.get("conditions", {}):
             check_flags(where + " conditions", option["conditions"]["flags"])
 
+        if event.get("shop"):
+            problems += check_shop_item(where, option)
+
+    return problems
+
+
+def check_shop_item(where, option):
+    """
+    A shop shelf's options are items: they need a price, and buying
+    something can't hurt or kill (the shop doesn't check for deaths).
+    """
+
+    problems = []
+    money = option.get("effects", {}).get("money")
+
+    if not (isinstance(money, str) and money.startswith("-")):
+        problems.append(f'{where}: a shop item needs a price ("money": "-M")')
+
+    if option.get("deadly"):
+        problems.append(f"{where}: a shop item can't be deadly")
+
+    for key in ("effects", "failure_effects", "critical_failure_effects"):
+        health = option.get(key, {}).get("health", 0)
+
+        if (isinstance(health, str) and health.startswith(("-", "="))) or (
+            isinstance(health, int) and health < 0
+        ):
+            problems.append(f"{where}: a shop item can't cost health ({key})")
+
     return problems
 
 
