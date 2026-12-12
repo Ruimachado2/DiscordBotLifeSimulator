@@ -12,9 +12,9 @@ import engine
 
 from ..client import bot
 from ..identity import dress_embed, image_attachment
+from ..menus import MENU_KINDS, MENU_TEXT, menu_limit, visits_left
 from ..recap import current_recap, recap_embed
 from ..schedule import crazy_on, current_pace
-from ..shop import shop_limit, visits_left
 from ..text import status_text
 
 
@@ -59,8 +59,12 @@ async def status(interaction: discord.Interaction):
     state = database.get_game_state()
     footer.append(f"{current_pace(state)} poll(s) a day")
 
-    if shop_limit(state):
-        footer.append(f"Shop visits left today: {visits_left(state)} of {shop_limit(state)}")
+    for kind in MENU_KINDS:
+        if menu_limit(state, kind):
+            footer.append(
+                f"{MENU_TEXT[kind]['command']} left today: "
+                f"{visits_left(state, kind)} of {menu_limit(state, kind)}"
+            )
 
     crazy = crazy_on(datetime.now().astimezone().date(), state)
 

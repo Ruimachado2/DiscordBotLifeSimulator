@@ -8,7 +8,7 @@ The offline tester's code. Run it with: python playtest.py
     actions.py      playing a day, typed votes, "set" changes
     display.py      the character, the draw, the hall, the story
     event_view.py   an event card with odds, and a day's report
-    shop.py         the shop: what's on sale, buying, typed shop votes
+    menus.py        the shop and activities: what's on offer, picks, votes
     output.py       colours and text helpers
     runlog.py       the logs written to logs/
     life_stats.py   numbers counted across lives, for the log summaries

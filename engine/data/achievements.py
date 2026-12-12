@@ -64,6 +64,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: life["character"]["social"] >= 90,
     },
     {
+        "id": "peak_fitness",
+        "name": "Peak Fitness",
+        "description": "Reach 90 fitness",
+        "check": lambda life: life["character"]["fitness"] >= 90,
+    },
+    {
         "id": "big_brain",
         "name": "Big Brain",
         "description": "Reach 90 intelligence",

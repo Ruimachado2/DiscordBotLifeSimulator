@@ -13,6 +13,9 @@ from .data.constants import (
     CHILDREN_LEAVE_HOME_AT,
     DRIFT,
     DRIFT_DISTANCE,
+    FIT_FROM,
+    FIT_RECOVERY,
+    FITNESS_FADE_EVERY,
     FRIENDS_FROM,
     FRIENDS_HELP,
     FRIENDS_HELP_WHEN,
@@ -221,6 +224,10 @@ def health_upkeep(character):
         lines.append(("Not looking after yourself", {"health": -2}))
     elif health < top and healing:
         recovery = form_of(character).get("healing", HEALTH_RECOVERY_PER_DAY)
+
+        if character["fitness"] >= FIT_FROM:
+            recovery += FIT_RECOVERY
+
         lines.append(("Rest and recovery", {"health": min(recovery, top - health)}))
 
     if health > top:
@@ -243,6 +250,16 @@ def health_upkeep(character):
 
         if change:
             drift[stat] = change
+
+    # Fitness fades a little even when it's only just above normal.
+    normal = DRIFT["fitness"][0] + shifts.get("fitness", 0)
+
+    if (
+        "fitness" not in drift
+        and character["fitness"] > normal
+        and character["day"] % FITNESS_FADE_EVERY == 0
+    ):
+        drift["fitness"] = -1
 
     if drift:
         lines.append(("Everyday life (stats settle back)", drift))

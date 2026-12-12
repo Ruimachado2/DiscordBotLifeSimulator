@@ -1,10 +1,10 @@
 """
 The slash commands. Importing this package registers them on the bot.
 
-    admin.py   /start, /name, /pace, /shoplimit, /nextday, /reset
-               (administrators)
+    admin.py   /start, /name, /pace, /shoplimit, /activitylimit,
+               /nextday, /reset (administrators)
     info.py    /status, /voters, /hall, /story, /recap (everyone)
-    shop.py    /shop (everyone)
+    menus.py   /shop, /activity (everyone)
 """
 
-from . import admin, info, shop
+from . import admin, info, menus

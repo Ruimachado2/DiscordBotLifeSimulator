@@ -1,7 +1,7 @@
 """
 The Discord client: the bot object, the poll scheduler (and closing
-the shop on time), and what happens when it connects (restoring an open
-poll or shop after a restart).
+menu votes on time), and what happens when it connects (restoring an open
+poll or menu vote after a restart).
 """
 
 from datetime import UTC, datetime, timedelta
@@ -16,9 +16,9 @@ from events import EVENTS
 
 from .cycle import tick
 from .epitaph import EpitaphView, pending_epitaph
+from .menus import MENU_KINDS, MenuView, close_menu, menu_due, menu_open, saved_options
 from .recap import post_weekly_recap
 from .schedule import RECAP_DAY, RECAP_HOUR, is_change_over
-from .shop import ShopView, close_shop, saved_options, shop_due, shop_open
 from .views import VotingView
 
 intents = discord.Intents.default()
@@ -43,9 +43,10 @@ async def poll_tick():
     now = datetime.now().astimezone()
     state = database.get_game_state()
 
-    if shop_due(state):
-        # In case the shop's own closing job was lost.
-        await run_close_shop()
+    for kind in MENU_KINDS:
+        if menu_due(state, kind):
+            # In case the menu vote's own closing job was lost.
+            await run_close_menu(kind)
 
     if state["active"] and state["ends_at"]:
         # A little slack: the job can run a moment before the hour.
@@ -63,18 +64,25 @@ async def poll_tick():
         print(f"Could not run the poll change-over: {error}")
 
 
-async def run_close_shop():
+async def run_close_menu(kind):
     try:
-        await close_shop(bot)
+        await close_menu(bot, kind)
 
     except discord.HTTPException as error:
-        print(f"Could not close the shop: {error}")
+        print(f"Could not close the {kind} vote: {error}")
 
 
-def schedule_shop_close(when):
-    """Close the shop poll at its time (one job; a new shop replaces it)."""
+def schedule_menu_close(kind, when):
+    """Close a menu vote at its time (one job per kind; a new vote replaces it)."""
 
-    scheduler.add_job(run_close_shop, "date", run_date=when, id="shop_close", replace_existing=True)
+    scheduler.add_job(
+        run_close_menu,
+        "date",
+        run_date=when,
+        args=[kind],
+        id=f"{kind}_close",
+        replace_existing=True,
+    )
 
 
 async def weekly_recap():
@@ -108,8 +116,9 @@ async def restore_active_poll():
             EpitaphView(pending["life"], pending["options"]), message_id=state["epitaph_message"]
         )
 
-    if shop_open(state):
-        await restore_shop(state)
+    for kind in MENU_KINDS:
+        if menu_open(state, kind):
+            await restore_menu(state, kind)
 
     if not state["active"]:
         return
@@ -146,19 +155,21 @@ async def restore_active_poll():
         print(f"Could not restore poll: {error}")
 
 
-async def restore_shop(state):
-    """Give an open shop poll its buttons back, and close it on time."""
+async def restore_menu(state, kind):
+    """Give an open menu vote its buttons back, and close it on time."""
 
-    if shop_due(state):
-        await run_close_shop()
+    if menu_due(state, kind):
+        await run_close_menu(kind)
         return
 
-    if state["shop_message"]:
-        options = saved_options(state, database.get_character())
-        bot.add_view(ShopView(state["shop_visit"], options), message_id=state["shop_message"])
+    if state[f"{kind}_message"]:
+        options = saved_options(state, kind, database.get_character())
+        bot.add_view(
+            MenuView(kind, state[f"{kind}_visit"], options), message_id=state[f"{kind}_message"]
+        )
 
-    schedule_shop_close(datetime.fromisoformat(state["shop_ends_at"]))
-    print("Open shop restored.")
+    schedule_menu_close(kind, datetime.fromisoformat(state[f"{kind}_ends_at"]))
+    print(f"Open {kind} vote restored.")
 
 
 @bot.event

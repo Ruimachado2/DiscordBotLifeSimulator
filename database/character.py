@@ -7,7 +7,7 @@ import sqlite3
 from .connection import connect
 
 # Stats kept between 0 and 100. Money has no limit (and can go into debt).
-BOUNDED_STATS = ("happiness", "health", "intelligence", "social", "stress")
+BOUNDED_STATS = ("happiness", "health", "fitness", "intelligence", "social", "stress")
 
 
 def get_character():
@@ -65,6 +65,7 @@ def set_character(**values):
         "day",
         "happiness",
         "health",
+        "fitness",
         "intelligence",
         "social",
         "money",

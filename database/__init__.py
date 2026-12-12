@@ -6,9 +6,10 @@ the files below is available as database.<name>.
     connection.py  opening the database; use() picks another file
     schema.py      the tables, created when the bot starts
     character.py   the character's stats and fields
-    state.py       the open poll, pace, the shop; resetting the game
+    state.py       the open poll, pace, shop and activities; resetting
+                   the game
     votes.py       poll votes, lucky presses, voter credit
-    shop.py        votes in the shop poll
+    menus.py       votes in the shop and activity votes
     history.py     what happened each day
     followups.py   follow-up events waiting for their day
     lives.py       finished lives, achievements, epitaph votes
@@ -21,8 +22,8 @@ from .connection import connect, use
 from .followups import *
 from .history import *
 from .lives import *
+from .menus import *
 from .recap import *
 from .schema import *
-from .shop import *
 from .state import *
 from .votes import *

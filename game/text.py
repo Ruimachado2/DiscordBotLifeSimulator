@@ -9,6 +9,7 @@ from engine import format_modifier
 STAT_LABELS = {
     "happiness": "😊 Happiness",
     "health": "❤️ Health",
+    "fitness": "💪 Fitness",
     "intelligence": "🧠 Intelligence",
     "social": "👥 Social",
     "money": "💰 Money",

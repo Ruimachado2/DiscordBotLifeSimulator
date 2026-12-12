@@ -9,7 +9,7 @@ import re
 
 import database
 
-STATS = ("happiness", "health", "intelligence", "social", "money", "stress")
+STATS = ("happiness", "health", "fitness", "intelligence", "social", "money", "stress")
 
 
 # Stats kept between 0 and 100. Money has no limit and can go negative.
@@ -118,6 +118,7 @@ DRIFT = {
     "social": (50, 0.12),
     "intelligence": (50, 0.06),
     "stress": (30, 0.10),
+    "fitness": (50, 0.05),
 }
 
 
@@ -151,6 +152,27 @@ LONELY = {"happiness": -1}
 
 
 HEALTH_RECOVERY_PER_DAY = 2
+
+
+# Fitness (0-100, starts at 50 and slips back there without training).
+# At FIT_FROM or more, rolls that check health get +FITNESS_ROLL_BONUS
+# and health recovers FIT_RECOVERY faster; at UNFIT_BELOW or less,
+# those rolls get -FITNESS_ROLL_BONUS.
+FIT_FROM = 70
+
+
+UNFIT_BELOW = 25
+
+
+FITNESS_ROLL_BONUS = 1
+
+
+FIT_RECOVERY = 1
+
+
+# Fitness fades without training: on top of the drift, fitness above its
+# normal loses 1 point every FITNESS_FADE_EVERY days.
+FITNESS_FADE_EVERY = 3
 
 
 OLD_AGE_FROM = 75
@@ -252,23 +274,39 @@ VETO_OPTION = {
 }
 
 
-# The shop (/shop, or "shop" in the playtester): the community votes on
-# one thing to buy, and it's only bought if more than this share of the
-# votes picked it. Otherwise the shop closes with nothing bought.
-SHOP_MAJORITY = 0.5
+# Votes the players start themselves instead of waiting for an event:
+# the shop (/shop, "shop" in the playtester) and activities (/activity,
+# "do" in the playtester). Cards marked "shop": True or "activity": True
+# hold their choices. A choice only happens if more than this share of
+# the votes picked it; otherwise nothing happens.
+MENU_MAJORITY = 0.5
 
 
-SHOP_TITLE = "The shop"
-
-
-# The shop poll's last choice, after the items on sale.
-SHOP_LEAVE = {
-    "leave": True,
-    "label": "Buy nothing",
-    "description": "Walk out with your money still in your pocket.",
-    "success": "",
-    "failure": "",
-    "effects": {},
+# Each kind of menu: its name in the story, and its last choice, after
+# the cards' own (picking it means nothing happens).
+MENUS = {
+    "shop": {
+        "title": "The shop",
+        "leave": {
+            "leave": True,
+            "label": "Buy nothing",
+            "description": "Walk out with your money still in your pocket.",
+            "success": "",
+            "failure": "",
+            "effects": {},
+        },
+    },
+    "activity": {
+        "title": "Activities",
+        "leave": {
+            "leave": True,
+            "label": "Do nothing",
+            "description": "Stay in and put your feet up.",
+            "success": "",
+            "failure": "",
+            "effects": {},
+        },
+    },
 }
 
 

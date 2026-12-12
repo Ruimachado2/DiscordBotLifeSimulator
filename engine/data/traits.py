@@ -16,8 +16,9 @@ to the roll.
                                                # are 50% likelier
     }
 
-Items bought in the shop (/shop; the shelves are the "shop": True cards
-in events/shopping/) are traits whose flag starts with "item_".
+Items bought in the shop (/shop; the "shop": True cards in
+events/shopping/) are traits whose flag starts with "item_". Activities
+(/activity) give some too, like "gym_regular".
 """
 
 TRAITS = {
@@ -62,6 +63,17 @@ TRAITS = {
         "name": "Family photo album",
         "description": "Inherited memories of a happy life",
         "checks": {"happiness": 1},
+    },
+    # From activities (/activity).
+    "gym_regular": {
+        "name": "Gym regular",
+        "description": "Knows every machine by name, and every injury by heart",
+        "categories": {"fitness": 1.0, "sports_and_competitions": 0.25},
+    },
+    "course_certificate": {
+        "name": "Course certificate",
+        "description": "A gold sticker, framed, on the wall",
+        "checks": {"intelligence": 1},
     },
     # Items from the shop.
     "item_car": {

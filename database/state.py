@@ -1,6 +1,6 @@
 """
-The game's state: the open poll, the pace, the shop, and resetting
-everything.
+The game's state: the open poll, the pace, the shop and activity
+votes, and resetting everything.
 """
 
 import sqlite3
@@ -35,6 +35,13 @@ def update_game_state(**kwargs):
         "shop_items",
         "shop_message",
         "shop_ends_at",
+        "activity_limit",
+        "activity_date",
+        "activity_uses",
+        "activity_visit",
+        "activity_items",
+        "activity_message",
+        "activity_ends_at",
     }
 
     with connect() as db:
@@ -55,6 +62,7 @@ def reset_game():
         db.execute("DELETE FROM lucky_votes")
         db.execute("DELETE FROM daily_stats")
         db.execute("DELETE FROM shop_votes")
+        db.execute("DELETE FROM activity_votes")
         db.execute("UPDATE game_state SET recap_day = 0 WHERE id = 1")
 
         db.execute("""
@@ -63,6 +71,7 @@ def reset_game():
                 day=1,
                 happiness=50,
                 health=100,
+                fitness=50,
                 intelligence=50,
                 social=50,
                 money=50,
@@ -100,6 +109,9 @@ def reset_game():
                 vetoed='',
                 shop_items=NULL,
                 shop_message=NULL,
-                shop_ends_at=NULL
+                shop_ends_at=NULL,
+                activity_items=NULL,
+                activity_message=NULL,
+                activity_ends_at=NULL
             WHERE id=1
         """)
