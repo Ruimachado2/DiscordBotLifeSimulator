@@ -40,9 +40,11 @@ def make_embed(event, day, character, omen=None, ends_at=None):
 
     if omen:
         embed.add_field(
-            name=f"{omen['emoji']} Omen: {omen['name']}",
+            name=(f"{engine.WILD} WILD OMEN: " if omen.get("wild") else
+                  f"{omen['emoji']} Omen: ") + omen["name"],
             value=f"{omen['text']} Every roll today: "
-                  f"**{format_modifier(omen['modifier'])}**",
+                  f"**{format_modifier(omen['modifier'])}**"
+                  + (" (ignores the usual limit)" if omen.get("wild") else ""),
             inline=False
         )
 

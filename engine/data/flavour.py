@@ -12,6 +12,10 @@ The engine uses these; edit the lists here to add more.
 # Some days start with an omen: a bonus or penalty to every roll that
 # day. OMEN_CHANCE is how often a normal day gets one. Each omen has an
 # id, an emoji, a name, a line of text and a modifier.
+#
+# Most omens are gentle (+-1 or 2). Wild ones ("wild": True) are huge and
+# ignore the usual +-5 cap on roll modifiers; "weight" makes an omen
+# rarer (default 1: a weight of 0.25 is drawn a quarter as often).
 
 OMEN_CHANCE = 0.2
 
@@ -36,6 +40,20 @@ OMENS = [
      "text": "It said 'Oh no.' and nothing else.", "modifier": -1},
     {"id": "great_hair", "emoji": "💇", "name": "A great hair day",
      "text": "Confidence is through the roof.", "modifier": 1},
+
+    # Wild omens.
+    {"id": "cursed_doll", "emoji": "🪆", "name": "A cursed doll on the doorstep",
+     "text": "It wasn't there yesterday. It is smiling. Everything will go wrong.",
+     "modifier": -5, "wild": True, "weight": 0.25},
+    {"id": "every_mirror", "emoji": "💥", "name": "Every mirror in town broke at once",
+     "text": "Scientists can't explain it. Bad luck experts are thrilled.",
+     "modifier": -4, "wild": True, "weight": 0.25},
+    {"id": "shooting_star", "emoji": "🌠", "name": "A shooting star granted a wish",
+     "text": "Nobody remembers making the wish. It came true anyway.",
+     "modifier": 5, "wild": True, "weight": 0.25},
+    {"id": "pigeon_bow", "emoji": "🕊️", "name": "The pigeons bowed",
+     "text": "Every pigeon in the square bowed at once. You are chosen.",
+     "modifier": 4, "wild": True, "weight": 0.25},
 ]
 
 # Dates that always have their own omen: (month, day or None, weekday or
@@ -58,6 +76,22 @@ DATE_OMENS = [
 # a test on the date and a weight multiplier per event category.
 
 SEASONS = [
+    {
+        "id": "winter",
+        "emoji": "❄️",
+        "name": "Deep winter",
+        "when": lambda d: d.month in (1, 2) and not (d.month == 2
+                                                    and 8 <= d.day <= 15),
+        "categories": {"home_life": 1.5, "crisis": 1.25},
+    },
+    {
+        "id": "spring",
+        "emoji": "🌷",
+        "name": "Spring fever",
+        "when": lambda d: d.month in (3, 4, 5),
+        "categories": {"dating_disasters": 1.5, "pets_and_animals": 1.5,
+                       "neighbours": 1.5},
+    },
     {
         "id": "spooky",
         "emoji": "🎃",

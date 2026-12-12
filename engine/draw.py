@@ -65,7 +65,20 @@ def event_blockers(event, character, happened):
     if event.get("once") and event["id"] in happened:
         reasons.append("already happened (once)")
 
+    if not fits_season(event):
+        reasons.append(f"only in season '{event['season']}'")
+
     return reasons
+
+
+def fits_season(event):
+    """A seasonal card ("season": "spooky") only happens in its season."""
+
+    if "season" not in event:
+        return True
+
+    season = current_season()
+    return bool(season) and season["id"] == event["season"]
 
 
 def can_happen(event, character, happened):
@@ -74,6 +87,7 @@ def can_happen(event, character, happened):
     return (
         fits_age(event, character["age"])
         and fits_form(event, character)
+        and fits_season(event)
         and not (event.get("once") and event["id"] in happened)
         and meets_conditions(event.get("conditions"), character)
         and len(real_options(event, character)) >= 2

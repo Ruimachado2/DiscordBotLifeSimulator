@@ -19,6 +19,10 @@ BOUNDED_STATS = database.BOUNDED_STATS
 # Largest bonus or penalty the character's state can add to a roll.
 MAX_MODIFIER = 5
 
+# Wild modifiers ignore that cap: they're added after it. A modifier is
+# wild when its reason starts with this mark (wild omens use it).
+WILD = "⚡"
+
 
 # How many recent events are kept out of the draw to avoid repeats.
 RECENT_EVENTS_BLOCKED = 5

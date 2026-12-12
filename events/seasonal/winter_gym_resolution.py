@@ -1,0 +1,72 @@
+# The Resolution
+
+EVENT = {
+    "id": "season_winter_gym_resolution",
+    "season": "winter",
+    "weight": 2,
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "The Resolution",
+    "description": (
+        "It's the dark, frosty end of winter and your New Year's "
+        "resolution is still technically alive, wheezing in a corner. "
+        "You promised yourself you'd get fit this year.\n\n"
+        "The gym is full of people in brand-new January leggings, all "
+        "staring at the one working treadmill."
+    ),
+    "options": [
+        {
+            "label": "Go all in",
+            "description": "Every machine. Every class. Today.",
+            "difficulty": "hard",
+            "critical_success": "You smash every class, befriend the terrifying spin instructor and discover you actually love it. The resolution survives winter, and so do you.",
+            "success": "You sweat through a full session and walk out glowing. Something deep inside you has decided it likes moving.",
+            "mild_success": "You manage the warm-up and half a class, then lie on a mat 'stretching' for forty minutes. Still, it's a start, and you'll be back.",
+            "mild_failure": "You do one squat, see yourself in the mirror and quietly go to the vending machine instead.",
+            "failure": "You try a machine you don't understand and it launches you gently onto the floor. Your pride and your hamstring both hurt.",
+            "critical_failure": "You fall off the treadmill, take out a stack of yoga balls and bounce, rather beautifully, into the pool. The gym bans you 'for the season'.",
+            "checks": {"health": 1, "stress": -1},
+            "effects": {"health": "+M", "happiness": "+S"},
+            "failure_effects": {"health": "-S"},
+            "sets": {"personality": {"active": "+1"}}
+        },
+        {
+            "label": "Cold-water swimming",
+            "description": "Everyone online says it changed their life.",
+            "critical_success": "You walk into the freezing lake, scream once and feel every cell in your body wake up and applaud. The other swimmers adopt you. You've never felt more alive.",
+            "success": "The water is brutal and then, suddenly, wonderful. You leave tingling, proud and a little bit smug.",
+            "mild_success": "You get in up to your knees and declare it a full swim. Your knees feel fantastic.",
+            "mild_failure": "You get in, get out and spend the afternoon unable to feel your toes. Your teeth chatter in Morse code.",
+            "failure": "A duck chases you out of the lake. You run home damp, shivering and sneezing.",
+            "critical_failure": "You jump in, freeze solid in a heroic pose and have to be thawed by a lifeguard with a hairdryer. Someone sells the photo as a postcard.",
+            "checks": {"health": 1},
+            "effects": {"health": "+S", "stress": "-M"},
+            "failure_effects": {"health": "-S"}
+        },
+        {
+            "label": "Walk to the shops instead",
+            "description": "It counts. It absolutely counts.",
+            "difficulty": "easy",
+            "critical_success": "Your little walk turns into a frosty adventure through the park, with a robin, a sunrise and a free sausage roll. Best exercise ever.",
+            "success": "A crisp winter walk, a bit of sunshine and a pastry as a reward. Balance.",
+            "mild_success": "You walk there, but the pastry on the way back undoes most of it. Still, the fresh air was nice.",
+            "mild_failure": "You slip on the ice outside the shop and do an unwilling split. The cashier gives you a sympathetic biscuit.",
+            "failure": "It sleets the whole way. You arrive home soaked and the shop was shut.",
+            "critical_failure": "You slide down the icy hill on your back like a penguin, straight into a bin. The bin wins.",
+            "checks": {"health": 1},
+            "effects": {"health": "+S", "happiness": "+XS"},
+            "failure_effects": {"happiness": "-S"}
+        },
+        {
+            "label": "Let the resolution go",
+            "description": "It had a good run. Three weeks is a good run.",
+            "critical_success": "You hold a tiny, dignified funeral for the resolution, eat cake in its honour and feel completely free. The relief is better than abs.",
+            "success": "You cancel the membership and feel a wonderful weight lift. Not literally. But wonderfully.",
+            "mild_success": "You give up, mostly, but keep the gym bag by the door to feel slightly better about yourself.",
+            "mild_failure": "You try to cancel the membership and are passed between six departments. You're now a member until 2031.",
+            "failure": "Every advert you see is now a gym advert. The resolution haunts you, doing sit-ups.",
+            "critical_failure": "The gym's cancellation office turns out to be inside the gym, up four flights of stairs. You arrive gasping, and they're closed.",
+            "checks": {"happiness": 1},
+            "effects": {"stress": "-S", "happiness": "+S"}
+        }
+    ]
+}

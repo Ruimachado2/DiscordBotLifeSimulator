@@ -7,6 +7,7 @@ import random
 from datetime import date
 
 from .data import flavour
+from .data.constants import WILD
 
 
 # The real date, for seasons and date omens. The offline tester sets it
@@ -44,7 +45,8 @@ def omen_for(character, day=None):
                          f"{character['day']}")
 
     if draw.random() < flavour.OMEN_CHANCE:
-        return draw.choice(flavour.OMENS)
+        weights = [omen.get("weight", 1) for omen in flavour.OMENS]
+        return draw.choices(flavour.OMENS, weights)[0]
 
     return None
 
@@ -57,4 +59,5 @@ def omen_by_id(omen_id):
 def omen_modifiers(omen):
     if not omen:
         return []
-    return [(f"{omen['emoji']} {omen['name']}", omen["modifier"])]
+    wild = f"{WILD} " if omen.get("wild") else ""
+    return [(f"{wild}{omen['emoji']} {omen['name']}", omen["modifier"])]

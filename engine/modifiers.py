@@ -3,7 +3,7 @@ Roll modifiers: how the character's stats, traits and the option's
 checks add to the D20, and the success chance shown on polls.
 """
 
-from .data.constants import MAX_MODIFIER
+from .data.constants import MAX_MODIFIER, WILD
 from .effects import difficulty_of, traits_of
 from .growth import momentum_modifiers
 from .partner import compatibility_modifiers
@@ -105,8 +105,16 @@ def roll_modifiers(option, character):
 
 
 def total_modifier(modifiers):
-    total = sum(amount for _, amount in modifiers)
-    return max(-MAX_MODIFIER, min(MAX_MODIFIER, total))
+    """
+    The modifiers added up and kept within MAX_MODIFIER, except wild ones
+    (their reason starts with WILD), which are added after the cap.
+    """
+
+    wild = sum(amount for reason, amount in modifiers
+               if reason.startswith(WILD))
+    total = sum(amount for _, amount in modifiers) - wild
+
+    return max(-MAX_MODIFIER, min(MAX_MODIFIER, total)) + wild
 
 
 def option_modifier(option, character, extra=()):

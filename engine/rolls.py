@@ -137,6 +137,23 @@ def resolve_option(option, character, roll=None, extra_modifiers=()):
         multiplier = DEFAULT_FAILURE_MULTIPLIERS[level] * reward_scale
         roll_changes = scale(rewards, multiplier)
 
+    # Wild extras on a natural 20 or 1, on top and never scaled: the
+    # lottery jackpot, the day everything goes wrong at once.
+    extreme = {CRITICAL_SUCCESS: "critical_success_effects",
+               CRITICAL_FAILURE: "critical_failure_effects"}.get(level)
+
+    if extreme and extreme in option:
+        roll_changes = merge(
+            roll_changes, resolve_effects(option[extreme], character)
+        )
+
+        # "=N" means the stat ends the day's roll at exactly N, whatever
+        # else the option did to it.
+        for stat, value in option[extreme].items():
+            if isinstance(value, str) and value.startswith("="):
+                roll_changes[stat] = (int(value[1:]) - character[stat]
+                                      - costs.get(stat, 0))
+
     sets = resolve_sets(
         option.get("sets" if succeeded else "failure_sets"), character
     )

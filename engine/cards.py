@@ -30,6 +30,11 @@ def card_problems(event):
         for stat, value in (effects or {}).items():
             if stat not in STATS:
                 problems.append(f"{where}: unknown stat '{stat}'")
+            elif isinstance(value, str) and value.startswith("="):
+                if not value[1:].lstrip("-").isdigit() or (
+                        stat != "money" and not 0 <= int(value[1:]) <= 100):
+                    problems.append(f"{where}: '{value}' should be = and a "
+                                    f"number (0-100 for {stat})")
             elif isinstance(value, str):
                 sizes = MONEY_SIZES if stat == "money" else EFFECT_SIZES
                 if value[:1] not in "+-" or value[1:] not in sizes:
@@ -109,6 +114,11 @@ def card_problems(event):
         if form not in FORMS:
             problems.append(f"unknown form '{form}'")
 
+    if "season" in event and event["season"] not in (
+            s["id"] for s in flavour.SEASONS):
+        problems.append(f"unknown season '{event['season']}' (use "
+                        + ", ".join(s["id"] for s in flavour.SEASONS) + ")")
+
     for stage in event.get("stages", []):
         if stage not in STAGE_IDS:
             problems.append(f"unknown stage '{stage}'")
@@ -127,6 +137,8 @@ def card_problems(event):
         where = f"option '{option.get('label')}'"
         check_effects(where, option.get("effects"))
         check_effects(where + " failure_effects", option.get("failure_effects"))
+        for key in ("critical_success_effects", "critical_failure_effects"):
+            check_effects(f"{where} {key}", option.get(key))
         check_followup(where + " followup", option.get("followup"))
         check_followup(where + " failure_followup",
                        option.get("failure_followup"))

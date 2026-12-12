@@ -62,6 +62,9 @@ followup     (optional) An event that happens a number of days after this
              "in_days": 10}.
 followup_only (optional, default False) The event is never drawn at
              random; it only happens as someone's follow-up.
+season       (optional) Only drawn during this season of the real-world
+             date: winter, valentines, spring, summer, back_to_school,
+             spooky or festive (SEASONS in engine/data/flavour.py).
 
 Option fields
 -------------
@@ -83,7 +86,10 @@ effects      Stat changes, written as sizes: "+M" happiness, "-S" money.
              Sizes are XS, S, M, L, XL, XXL; EFFECT_SIZES and MONEY_SIZES
              in engine/data/constants.py say what they are worth (money also grows
              with the life stage). A plain number is used exactly as
-             written, for special cases.
+             written, for special cases. "=N" sets the stat to exactly
+             N ("stress": "=100", "money": "=0").
+             Most cards should stay within the sizes so the game stays
+             balanced; going wild on a few cards keeps it chaotic.
              Values that are BAD for the character (money spent, stress
              added, health lost) are costs: they always happen, whatever
              the roll. Values that are GOOD are the reward: a success
@@ -96,6 +102,11 @@ difficulty   (optional, default "normal") "easy", "normal" or "hard".
 failure_effects (optional) What a failure does instead of losing the
              rewards, e.g. {"health": "-XL"} for a dangerous stunt
              (x0.5 mild failure, x1 high failure, x1.5 extreme failure).
+critical_success_effects (optional) Extra effects on a natural 20 only,
+             on top of the rest and never scaled: the lottery jackpot,
+             {"money": 5000}.
+critical_failure_effects (optional) The same on a natural 1:
+             {"stress": "=100"}.
 sets         (optional) Fields changed on a success:
              {"income": 10}       a new daily wage (0 = unemployed)
              {"income": "+5"}     a raise (or "-3" for a pay cut)

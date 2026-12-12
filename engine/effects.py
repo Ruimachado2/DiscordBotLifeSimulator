@@ -11,10 +11,16 @@ from .stages import stage_of
 
 
 def effect_amount(stat, value, character):
-    """One card effect ("+M", "-S", or a plain number) as a number."""
+    """
+    One card effect as a change: "+M" or "-S" (a size), a plain number
+    (exactly that much), or "=100" (whatever it takes to reach 100).
+    """
 
     if not isinstance(value, str):
         return int(value)
+
+    if value.startswith("="):
+        return int(value[1:]) - character[stat]
 
     sign = -1 if value.startswith("-") else 1
     size = value.lstrip("+-")

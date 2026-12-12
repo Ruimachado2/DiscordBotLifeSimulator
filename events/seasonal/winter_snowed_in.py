@@ -1,0 +1,66 @@
+# Snowed In
+
+EVENT = {
+    "id": "season_winter_snowed_in",
+    "season": "winter",
+    "weight": 2,
+    "title": "Snowed In",
+    "description": (
+        "You open the front door and find a wall of snow exactly the shape "
+        "of your front door. Overnight the winter has buried the street, "
+        "the cars and, possibly, the postman.\n\n"
+        "The radio says nobody is going anywhere today. The snow agrees."
+    ),
+    "options": [
+        {
+            "label": "Dig your way out",
+            "description": "One shovel against the whole of winter.",
+            "critical_success": "You tunnel out like a heroic mole and keep going, clearing the whole street. The neighbours carry you shoulder-high to the corner shop, which gives you free soup.",
+            "success": "You dig a proud, straight path to the road. Your arms are on fire, your cheeks are pink and you feel like a polar explorer.",
+            "mild_success": "You clear half a path before your back files a complaint. It's a path to nowhere, but it is a very tidy nowhere.",
+            "mild_failure": "Every time you clear a bit, a snowplough drives past and fills it in again. You and the plough are now enemies.",
+            "failure": "You dig with great energy straight into the neighbour's hedge. Your back clicks in a way that sounds expensive.",
+            "critical_failure": "You dig a magnificent tunnel, crawl in to admire it and the roof collapses. You are found two hours later by a dog, who is very pleased with themself.",
+            "checks": {"health": 1},
+            "effects": {"health": "+S", "happiness": "+S"},
+            "failure_effects": {"health": "-M"}
+        },
+        {
+            "label": "Hibernate properly",
+            "description": "Blanket. Soup. Do not open the door until March.",
+            "critical_success": "You build the ultimate blanket fort, find a forgotten tin of biscuits and sleep fourteen glorious hours. You emerge a new, very rested person.",
+            "success": "A day of soup, slippers and old films. The snow can do what it likes; you are a contented burrito.",
+            "mild_success": "You nap beautifully, but the heating keeps clicking off at the cosiest moment. Half bliss, half shivering.",
+            "mild_failure": "Cabin fever arrives by lunchtime. You have reorganised the spoons twice and started talking to the kettle.",
+            "failure": "The power cuts out at noon. You spend the day under every blanket you own, eating cold beans by candlelight.",
+            "critical_failure": "By evening you have read the back of every packet in the house, named the radiator and challenged your own reflection to chess. You lost.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-M", "happiness": "+S"}
+        },
+        {
+            "label": "Start a street snow war",
+            "description": "If nobody can leave, everyone can play.",
+            "critical_success": "Your snowball fight becomes a full street war with forts, flags and a peace treaty signed in hot chocolate. You are declared Snow General for life.",
+            "success": "The whole street joins in. You meet neighbours you've ignored for years, and they all have terrible throwing arms. Glorious.",
+            "mild_success": "A few neighbours join in, mostly kids who aim exclusively at your face. Still, you're laughing.",
+            "mild_failure": "Your first snowball hits a car with a very sensitive alarm. The owner is not a fan of snow wars.",
+            "failure": "The kids from number twelve form an alliance against you. You retreat indoors, soaked, outnumbered and slightly bruised.",
+            "critical_failure": "You lob a snowball onto a roof and trigger a small avalanche that buries you, your shoe and your dignity. The neighbours film it. It does numbers.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"happiness": "-S", "health": "-XS"}
+        },
+        {
+            "label": "Order a delivery anyway",
+            "description": "Somebody, somewhere, owns a snowmobile.",
+            "critical_success": "A courier arrives on skis, wearing goggles, with your pizza still hot. They refuse a tip, salute and vanish into the blizzard. A legend.",
+            "success": "Against all odds, your food arrives. The driver looks like they've crossed the Arctic. You tip extravagantly and eat like royalty.",
+            "mild_success": "Your food arrives three hours late and slightly frozen. You warm it on the radiator and call it a win.",
+            "mild_failure": "The app says your food was 'handed to resident'. You've paid, and somewhere a snowman is eating your noodles.",
+            "failure": "The driver gets stuck at the end of your road. You wade out to collect it and come back with half a pizza and one wet sock.",
+            "critical_failure": "Your delivery is left at the wrong house, which is now under three metres of snow. You'll see that curry again in spring.",
+            "checks": {"money": 1},
+            "effects": {"money": "-S", "happiness": "+M"}
+        }
+    ]
+}

@@ -40,8 +40,8 @@ ACHIEVEMENTS = [
     {
         "id": "money_bags",
         "name": "Money Bags",
-        "description": "Have 1000 money",
-        "check": lambda life: life["character"]["money"] >= 1000,
+        "description": "Have 2000 money",
+        "check": lambda life: life["character"]["money"] >= 2000,
     },
     {
         "id": "rock_bottom",
