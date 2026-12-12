@@ -23,7 +23,8 @@ EVENT = {
             "critical_failure": "You get the session time wrong three weeks running and spend each hour in the waiting room with a 2009 gardening magazine.",
             "conditions": {"money": {"min": 15}},
             "checks": {"money": 1},
-            "effects": {"happiness": "+XL", "stress": "-L", "money": "-S"}
+            "effects": {"happiness": "+XL", "stress": "-L", "money": "-S"},
+            "sets": {"personality": {"cheerful": "+1"}}
         },
         {
             "label": "Open up to a friend",

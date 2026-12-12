@@ -12,6 +12,7 @@ is available as game.<name>.
     text.py        text pieces shared by the embeds
     views.py       poll buttons and the lucky-token button
     epitaph.py     the epitaph vote after a death
+    recap.py       the weekly recap post (and /recap)
     identity.py    a life's name and picture
     channel.py     finding the game's channel
     commands/      the slash commands (main.py loads them)
@@ -25,3 +26,4 @@ from .embeds import *
 from .views import *
 from .epitaph import *
 from .cycle import *
+from .recap import *

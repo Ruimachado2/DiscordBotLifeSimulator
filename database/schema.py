@@ -44,7 +44,10 @@ def initialize():
                 life_image TEXT,
                 tokens INTEGER DEFAULT 0,
                 names TEXT DEFAULT '{}',
-                personality TEXT DEFAULT '{}'
+                personality TEXT DEFAULT '{}',
+                momentum INTEGER DEFAULT 0,
+                leanings TEXT DEFAULT '{}',
+                partner_personality TEXT DEFAULT '{}'
             )
         """)
 
@@ -91,6 +94,9 @@ def initialize():
             "tokens": "INTEGER DEFAULT 0",
             "names": "TEXT DEFAULT '{}'",
             "personality": "TEXT DEFAULT '{}'",
+            "momentum": "INTEGER DEFAULT 0",
+            "leanings": "TEXT DEFAULT '{}'",
+            "partner_personality": "TEXT DEFAULT '{}'",
         })
 
         # Achievements unlocked in the current life.
@@ -196,12 +202,27 @@ def initialize():
             )
         """)
         add_missing_columns(db, "game_state", {
+            "recap_day": "INTEGER DEFAULT 0",
             "omen": "TEXT",
             "pace": "INTEGER DEFAULT 1",
             "vetoed": "TEXT DEFAULT ''",
             "epitaph": "TEXT",
             "epitaph_message": "INTEGER",
         })
+
+        # The character's stats at the end of each day of the current
+        # life, for the weekly recap.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS daily_stats (
+                day INTEGER PRIMARY KEY,
+                happiness INTEGER,
+                health INTEGER,
+                intelligence INTEGER,
+                social INTEGER,
+                money INTEGER,
+                stress INTEGER
+            )
+        """)
 
         db.execute("""
             INSERT OR IGNORE INTO character (id) VALUES (1)

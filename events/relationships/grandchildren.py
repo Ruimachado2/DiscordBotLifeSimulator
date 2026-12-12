@@ -24,7 +24,8 @@ EVENT = {
             "failure": "They're sick on the rollercoaster. Both of them. On you. In matching patterns.",
             "critical_failure": "They're sick on the rollercoaster, then on the teacups, then on the lizard. The lizard has not forgiven anyone.",
             "checks": {"happiness": 1},
-            "effects": {"money": "-S", "happiness": "+L", "stress": "+S"}
+            "effects": {"money": "-S", "happiness": "+L", "stress": "+S"},
+            "sets": {"personality": {"spender": "+1"}}
         },
         {
             "label": "Teach them a skill",

@@ -22,7 +22,8 @@ EVENT = {
             "failure": "You can't stop worrying about everything you're missing.",
             "critical_failure": "Your relaxing retreat turns out to be a boot camp. You spend the week doing press-ups in the rain, worrying about work.",
             "checks": {"money": 1, "happiness": 1},
-            "effects": {"stress": "-XXL", "happiness": "+M", "money": "-XS"}
+            "effects": {"stress": "-XXL", "happiness": "+M", "money": "-XS"},
+            "sets": {"personality": {"driven": "-1"}}
         },
         {
             "label": "Exercise it out",

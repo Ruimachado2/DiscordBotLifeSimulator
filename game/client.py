@@ -14,7 +14,8 @@ import engine
 from events import EVENTS
 from .cycle import tick
 from .epitaph import EpitaphView, pending_epitaph
-from .schedule import poll_hours
+from .recap import post_weekly_recap
+from .schedule import RECAP_DAY, RECAP_HOUR, poll_hours
 from .views import VotingView
 
 
@@ -41,6 +42,16 @@ async def poll_tick():
 
     except discord.HTTPException as error:
         print(f"Could not run the poll change-over: {error}")
+
+
+async def weekly_recap():
+    """Post the week's recap (see game.recap)."""
+
+    try:
+        await post_weekly_recap(bot)
+
+    except discord.HTTPException as error:
+        print(f"Could not post the weekly recap: {error}")
 
 
 def schedule_ticks():
@@ -125,6 +136,15 @@ async def on_ready():
 
     if not scheduler.running:
         schedule_ticks()
+        scheduler.add_job(
+            weekly_recap,
+            "cron",
+            day_of_week=RECAP_DAY,
+            hour=RECAP_HOUR,
+            minute=0,
+            id="weekly_recap",
+            replace_existing=True
+        )
         scheduler.start()
 
         print("Poll scheduler started.")

@@ -172,6 +172,12 @@ def _load_events():
 
             seen[event["id"]] = file
             event["category"] = folder.name
+
+            # Options know their event and category too (some roll
+            # bonuses and personality changes use them).
+            for option in event["options"]:
+                option["category"] = folder.name
+                option["event_id"] = event["id"]
             events.append(event)
 
     return events

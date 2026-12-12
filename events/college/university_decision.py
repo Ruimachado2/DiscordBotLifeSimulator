@@ -47,7 +47,8 @@ EVENT = {
             "conditions": {"money": {"min": 30}},
             "checks": {"money": 1, "social": 1},
             "difficulty": "hard",
-            "effects": {"happiness": "+XL", "social": "+M", "money": "-M"}
+            "effects": {"happiness": "+XL", "social": "+M", "money": "-M"},
+            "sets": {"personality": {"curious": "+1"}}
         },
         {
             "label": "Take a year off",

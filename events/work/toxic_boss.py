@@ -35,7 +35,8 @@ EVENT = {
             "critical_failure": "You keep your head down so successfully that the boss takes credit for your whole year, and for the plant on your desk.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"money": "+XS", "stress": "-XS"}
+            "effects": {"money": "+XS", "stress": "-XS"},
+            "failure_sets": {"personality": {"cheerful": "-1"}}
         },
         {
             "label": "Report it to HR",

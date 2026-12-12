@@ -54,6 +54,14 @@ def show_stats(character):
     print(f"  {'living':<13}{living} ({character['living']})")
     print(f"  {'family':<13}{engine.family_text(character) or 'single'}")
     print(f"  {'personality':<13}{engine.personality_text(character)}")
+    if engine.partner_text(character):
+        print(f"  {'partner':<13}{engine.partner_text(character)}")
+    if engine.momentum_text(character):
+        print(f"  {'momentum':<13}{engine.momentum_text(character)}")
+    items = [t["name"] for f, t in engine.traits_of(character)
+             if f.startswith("item_")]
+    if items:
+        print(f"  {'items':<13}{', '.join(items)}")
     if character["tokens"]:
         print(f"  {'tokens':<13}{character['tokens']} (veto an event or "
               f"reroll a failure)")
@@ -169,3 +177,28 @@ def show_history():
     for row in rows:
         print(f"  Day {row['day']:>3}  {row['event_title']:<34} "
               f"{row['chosen_option']:<30} d{row['dice']:<3} {row['outcome']}")
+
+
+def show_recap():
+    """The recap of the whole life so far, as the weekly post shows it."""
+
+    data = engine.recap(0)
+    heading("Recap of this life so far")
+
+    if not data:
+        print(dim("  No day has been played yet."))
+        return
+
+    print(f"  Days {data['first_day']}-{data['last_day']}: "
+          f"{data['decisions']} decisions, {data['successes']} went well")
+
+    for stat, (first, last, spark) in data["stats"].items():
+        print(f"  {stat:<13}{first:>5} -> {last:<5} {spark}")
+
+    for label, row in (("best", data["best"]), ("worst", data["worst"])):
+        if row:
+            print(f"  {label:<13}Day {row['day']}: {row['event_title']}, "
+                  f"{row['outcome'].lower()} ({row['chosen_option']})")
+
+    if data["achievements"]:
+        print(f"  {'achievements':<13}{', '.join(data['achievements'])}")

@@ -1,5 +1,5 @@
 """
-Commands anyone can use: /status, /voters, /hall, /story.
+Commands anyone can use: /status, /voters, /hall, /story, /recap.
 """
 
 import discord
@@ -8,6 +8,7 @@ import database
 import engine
 from ..client import bot
 from ..identity import dress_embed, image_attachment
+from ..recap import current_recap, recap_embed
 from ..text import status_text
 
 
@@ -191,3 +192,23 @@ async def story(interaction: discord.Interaction):
         )
 
     await interaction.response.send_message(embed=embed)
+
+
+@bot.tree.command(
+    name="recap",
+    description="How the life has gone since the last weekly recap."
+)
+async def recap(interaction: discord.Interaction):
+
+    character = database.get_character()
+    data = current_recap()
+
+    if not data:
+        await interaction.response.send_message(
+            "Nothing has happened since the last recap yet.",
+            ephemeral=True
+        )
+        return
+
+    embed = recap_embed(data, character, title="📅 Recap so far")
+    await interaction.response.send_message(**dress_embed(embed, character))

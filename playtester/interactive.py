@@ -17,6 +17,7 @@ from .display import (
     show_event_list,
     show_hall,
     show_history,
+    show_recap,
     show_stats,
 )
 from .event_view import show_event
@@ -46,6 +47,7 @@ Commands
                   "set personality daring 2" (-2 to 2), "set personality
                   random" (a new roll) or "set personality -" (balanced)
   stats           show the character
+  recap           the weekly recap, for the whole life so far
   hall            show the hall of past lives
   history         show past events
   new             start a fresh character
@@ -134,6 +136,9 @@ def interactive_loop():
                                 f"#{legacy['from_life']}")
                         log_note(text)
                         print(green(f"  {text}."))
+
+                elif command == "recap":
+                    show_recap()
 
                 elif command == "hall":
                     show_hall()

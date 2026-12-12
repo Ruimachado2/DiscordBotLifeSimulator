@@ -5,6 +5,8 @@ checks add to the D20, and the success chance shown on polls.
 
 from .data.constants import MAX_MODIFIER
 from .effects import difficulty_of, traits_of
+from .growth import momentum_modifiers
+from .partner import compatibility_modifiers
 from .personality import personality_modifiers
 from .stages import form_of
 
@@ -82,6 +84,10 @@ def roll_modifiers(option, character):
     modifiers += personality_modifiers(
         option, character, option.get("difficulty", "normal")
     )
+
+    # Streaks, and how well the couple gets on (relationship events).
+    modifiers += momentum_modifiers(character)
+    modifiers += compatibility_modifiers(option, character)
 
     # General state that affects everything you do.
     if character["stress"] >= 80:

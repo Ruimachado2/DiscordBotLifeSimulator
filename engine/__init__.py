@@ -20,6 +20,9 @@ Where things are:
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
     personality.py a life's random personality and what it changes
+    growth.py      momentum, and the personality growing from choices
+    partner.py     the partner's personality and compatibility
+    recap.py       the weekly recap of how the life is going
     dates.py       seasons and omens (engine.dates.TODAY sets the date)
     voters.py      voter credit and awards
     lives.py       achievements, score, epitaphs, new lives
@@ -44,6 +47,9 @@ from .rolls import *
 from .dates import *
 from .names import *
 from .personality import *
+from .growth import *
+from .partner import *
+from .recap import *
 from .voters import *
 from .daily import *
 from .lives import *

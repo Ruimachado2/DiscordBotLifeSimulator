@@ -11,6 +11,7 @@ from engine import MAX_MODIFIER, available_options, format_modifier
 from .text import (
     achievements_text,
     describe_changes,
+    life_changes_text,
     status_text,
     trait_changes_text,
 )
@@ -219,6 +220,12 @@ def results_embed(report, votes):
 
     if traits:
         embed.add_field(name="✨ Traits", value=traits, inline=False)
+
+    changes = life_changes_text(report)
+
+    if changes:
+        embed.add_field(name="🌱 Life is changing", value=changes,
+                        inline=False)
 
     if report["token_earned"]:
         embed.add_field(

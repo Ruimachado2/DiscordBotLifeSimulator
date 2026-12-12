@@ -21,7 +21,8 @@ EVENT = {
             "failure": "You freeze in the audition and forget your lines in front of everyone.",
             "critical_failure": "You trip during the audition, bring the curtain down with you and get tangled in it. Someone films it. It's on every phone in school by lunch.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": "+L", "happiness": "+M", "stress": "+M"}
+            "effects": {"social": "+L", "happiness": "+M", "stress": "+M"},
+            "failure_sets": {"personality": {"outgoing": "-1"}}
         },
         {
             "label": "Join the stage crew",

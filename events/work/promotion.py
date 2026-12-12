@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "+M"},
             "failure_effects": {"happiness": "-M"},
-            "sets": {"income": "+5"}
+            "sets": {"income": "+5", "personality": {"driven": "+1"}}
         },
         {
             "label": "Out-schmooze Derek",

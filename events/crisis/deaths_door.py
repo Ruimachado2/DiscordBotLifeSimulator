@@ -67,6 +67,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"health": "+L"},
             "failure_effects": {"health": "-L"},
+            "failure_sets": {"personality": {"daring": "-1"}},
             "deadly": "Tried to walk it off. It did not walk off"
         }
     ]

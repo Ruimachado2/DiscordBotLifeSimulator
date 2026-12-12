@@ -22,7 +22,8 @@ EVENT = {
             "critical_failure": "You sneeze so hard on live TV that you fall off the stage into the orchestra pit. The tuba never recovers, and neither does your career.",
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "hard",
-            "effects": {"money": "+S", "social": "+L", "happiness": "+S"}
+            "effects": {"money": "+S", "social": "+L", "happiness": "+S"},
+            "sets": {"personality": {"outgoing": "+1"}}
         },
         {
             "label": "Sign with the cereal company",

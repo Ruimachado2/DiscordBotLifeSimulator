@@ -15,6 +15,11 @@ POST_HOUR = 9
 PACES = (1, 2, 3, 4)
 
 
+# The weekly recap is posted on this day at this hour (local time).
+RECAP_DAY = "sun"
+RECAP_HOUR = 18
+
+
 def poll_hours(pace):
     """The hours of the day polls change over at, for this many a day."""
 

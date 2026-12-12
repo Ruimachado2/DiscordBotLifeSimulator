@@ -63,7 +63,8 @@ EVENT = {
             "failure": "You get far less than you hoped and lose things you loved.",
             "critical_failure": "You accidentally sell the fridge that came with the flat. Now you owe the rent and a fridge.",
             "checks": {"intelligence": 1},
-            "effects": {"money": "+S", "happiness": "-M"}
+            "effects": {"money": "+S", "happiness": "-M"},
+            "sets": {"personality": {"spender": "-1"}}
         },
         {
             "label": "Ignore it and hope for the best",

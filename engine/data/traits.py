@@ -11,7 +11,13 @@ to the roll.
         "name": "Shown to players",
         "description": "What it does, in a few words",
         "checks": {"health": 2},   # +2 on rolls that check health
+        "daily": {"money": -2},    # (optional) every day, e.g. running costs
+        "categories": {"travel_mishaps": 0.5},  # (optional) these events
+                                               # are 50% likelier
     }
+
+Items bought in the shop (events/shopping/) are traits whose flag starts
+with "item_".
 """
 
 TRAITS = {
@@ -57,5 +63,46 @@ TRAITS = {
         "name": "Family photo album",
         "description": "Inherited memories of a happy life",
         "checks": {"happiness": 1},
+    },
+
+    # Items from the shop.
+    "item_car": {
+        "name": "Second-hand car",
+        "description": "Always has a lift to offer; petrol isn't free",
+        "checks": {"social": 1},
+        "daily": {"money": -2},
+        "categories": {"travel_mishaps": 0.5, "dating_disasters": 0.25},
+    },
+    "item_hot_tub": {
+        "name": "Garden hot tub",
+        "description": "Melts the stress away; the neighbours have opinions",
+        "daily": {"money": -1, "stress": -1},
+        "categories": {"neighbours": 0.5},
+    },
+    "item_gaming_pc": {
+        "name": "Gaming PC",
+        "description": "Sharpens the mind, swallows the evenings",
+        "checks": {"intelligence": 1},
+        "daily": {"social": -1},
+        "categories": {"internet_fame": 0.5},
+    },
+    "item_gym": {
+        "name": "Gym membership",
+        "description": "Stronger every week (when you actually go)",
+        "checks": {"health": 1},
+        "daily": {"money": -1},
+        "categories": {"sports_and_competitions": 0.25},
+    },
+    "item_season_ticket": {
+        "name": "Season ticket",
+        "description": "Every match day is a good day, mostly",
+        "daily": {"money": -1, "happiness": 1},
+        "categories": {"sports_and_competitions": 0.5},
+    },
+    "item_kitchen": {
+        "name": "Fancy kitchen",
+        "description": "Cooks like a pro, sets off the smoke alarm",
+        "checks": {"happiness": 1},
+        "categories": {"food_disasters": 0.5, "family_chaos": 0.25},
     },
 }

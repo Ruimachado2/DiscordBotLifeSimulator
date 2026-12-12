@@ -48,7 +48,8 @@ EVENT = {
             "failure": "The snowboard has no idea what to do on grass. You stop instantly while your body continues without you, cheese-first, into a tent of morris dancers.",
             "critical_failure": "The board finds grip at exactly the wrong moment and launches you over the crowd, a hedge and into the vicar's garden party. Into the trifle.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
+            "sets": {"personality": {"daring": "+1"}}
         },
         {
             "label": "Run the cheese betting stall",

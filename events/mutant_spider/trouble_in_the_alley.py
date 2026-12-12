@@ -24,7 +24,8 @@ EVENT = {
             "failure": "You hold back too much and one of them gets a punch in.",
             "critical_failure": "You leap in heroically, stick to a drainpipe by accident and dangle there while the muggers take your wallet too. The woman calls an ambulance. For you.",
             "checks": {"health": 1},
-            "effects": {"happiness": "+L", "social": "+M", "health": "-S", "stress": "+S"}
+            "effects": {"happiness": "+L", "social": "+M", "health": "-S", "stress": "+S"},
+            "sets": {"personality": {"daring": "+1"}}
         },
         {
             "label": "Call the police",

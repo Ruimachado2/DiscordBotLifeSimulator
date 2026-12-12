@@ -24,7 +24,8 @@ EVENT = {
             "failure": "They drop you off in the wrong country. With no passport.",
             "critical_failure": "They drop you off in the middle of the ocean, on a very confused fishing boat. It takes six weeks to get home.",
             "checks": {"happiness": 1, "health": 1},
-            "effects": {"happiness": "+XL", "intelligence": "+L", "social": "-M"}
+            "effects": {"happiness": "+XL", "intelligence": "+L", "social": "-M"},
+            "sets": {"personality": {"curious": "+1"}}
         },
         {
             "label": "Fight them off",

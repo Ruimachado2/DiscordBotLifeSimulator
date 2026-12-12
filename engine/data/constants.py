@@ -6,7 +6,6 @@ engine modules.
 """
 
 import re
-
 import database
 
 
@@ -326,3 +325,12 @@ VOTER_AWARDS = [
     ("jinxed", "💀 Jinx", "was behind {n} natural 1s", 1),
     ("fate", "🎲 Fate's favourite", "let fate decide {n} times", 2),
 ]
+
+
+# Momentum: after ROLL_AFTER high (or extreme) successes in a row the
+# character is on a roll (+MOMENTUM_BONUS to every roll); after SLUMP_AFTER
+# failures in a row, in a slump (-MOMENTUM_BONUS). A mild success doesn't
+# count and ends either streak. It lasts until the streak breaks.
+ROLL_AFTER = 4
+SLUMP_AFTER = 2
+MOMENTUM_BONUS = 1

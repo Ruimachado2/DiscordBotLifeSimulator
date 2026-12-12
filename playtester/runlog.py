@@ -12,6 +12,7 @@ from pathlib import Path
 
 import database
 import engine
+from .event_view import life_change_lines
 from .life_stats import LifeStats
 from .log_text import changes_text, living_text, signed, stats_line
 
@@ -192,6 +193,9 @@ class RunLog:
 
         if report["token_earned"]:
             self.write(f"\n🎟️ *Token earned ({after['tokens']} now).*")
+
+        for line in life_change_lines(report):
+            self.write(f"\n🌱 *{line}*")
 
         for achievement in report["achievements"]:
             self.write(f"\n🏆 **{achievement['name']}**: "

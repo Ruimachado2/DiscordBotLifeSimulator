@@ -227,6 +227,9 @@ def show_report(report, votes_text=None):
     if report["token_earned"]:
         print(green(f"  Token earned! Now {after['tokens']}."))
 
+    for line in life_change_lines(report):
+        print(cyan(f"  {line}"))
+
     for achievement in report["achievements"]:
         print(green(f"\n  Achievement unlocked: {achievement['name']} "
                     f"({achievement['description']})"))
@@ -244,3 +247,21 @@ def show_report(report, votes_text=None):
         print("  Epitaph choices: " + " / ".join(
             f'"{text}"' for text in report["epitaphs"]))
         print(dim("  Type 'new' to start a new life."))
+
+
+def life_change_lines(report):
+    """Momentum, personality and a new partner, as plain lines."""
+
+    lines = []
+    momentum = engine.momentum_change_text(report.get("momentum"))
+
+    if momentum:
+        lines.append(momentum)
+
+    for scale, old, new in report.get("personality_changes", []):
+        lines.append(f"Personality: {engine.growth_text(scale, old, new)}")
+
+    if report.get("new_partner"):
+        lines.append(f"Meet {report['new_partner']}")
+
+    return lines

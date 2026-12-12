@@ -31,9 +31,10 @@ from .data.constants import (
     SMART_WORK_THRESHOLD,
     WORK_STRESS_PER_DAY,
 )
-from .effects import living_cost, max_health
+from .effects import living_cost, max_health, traits_of
 from .helpers import merge
 from .names import names_of
+from .partner import compatibility_upkeep
 from .personality import personality_amount, personality_normals
 from .stages import days_per_year, form_of
 
@@ -85,6 +86,8 @@ def family_upkeep(character):
         )))
     elif kids:
         lines.append(("The grown-up kids visit", dict(GROWN_UP_CHILDREN)))
+
+    lines += compatibility_upkeep(character)
 
     if character["pets"]:
         lines.append(("Pets", merge(
@@ -181,8 +184,16 @@ def daily_upkeep(character):
         lines.append(("Work", {"stress": WORK_STRESS_PER_DAY}))
 
     lines += family_upkeep(character)
+    lines += item_upkeep(character)
     lines += health_upkeep(character)
     return lines
+
+
+def item_upkeep(character):
+    """What owned items do every day (running costs, small joys)."""
+
+    return [(trait["name"], dict(trait["daily"]))
+            for _, trait in traits_of(character) if trait.get("daily")]
 
 
 def health_upkeep(character):

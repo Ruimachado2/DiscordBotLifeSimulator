@@ -33,7 +33,8 @@ EVENT = {
             "failure": "The teacher spots identical answers. You're called to the principal's office.",
             "critical_failure": "You copy the key so faithfully you also copy the teacher's note at the bottom: 'hide this'. You're suspended and your parents are called in.",
             "checks": {"stress": -1},
-            "effects": {"happiness": "+M", "stress": "-M"}
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "sets": {"personality": {"curious": "-1"}}
         },
         {
             "label": "Report it to a teacher",

@@ -141,6 +141,17 @@ def resolve_option(option, character, roll=None, extra_modifiers=()):
         option.get("sets" if succeeded else "failure_sets"), character
     )
     flag_changes = sets.pop("flags", [])
+
+    # A card changes the personality only once per life, however often
+    # the event comes back (a "shaped_by_<event>" flag remembers it).
+    if "personality" in sets:
+        shaped = f"shaped_by_{option.get('event_id')}"
+
+        if shaped in character.get("flags", []):
+            del sets["personality"]
+        else:
+            flag_changes.append(shaped)
+
     followup = option.get("followup" if succeeded else "failure_followup")
     deadly = option.get("deadly") if level == CRITICAL_FAILURE else None
 

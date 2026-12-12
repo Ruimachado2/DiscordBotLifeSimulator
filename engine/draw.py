@@ -9,6 +9,7 @@ import database
 from events import EVENTS, get_event
 from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS
 from .dates import current_season
+from .effects import traits_of
 from .options import meets_conditions, real_options, unmet_conditions
 from .personality import personality_weight
 from .stages import fits_age, fits_form, stage_of
@@ -152,6 +153,9 @@ def event_weight(event, character):
         weight += event["weight_grows"] * days_in_form(character) / 10
 
     weight *= personality_weight(event, character)
+
+    for _, trait in traits_of(character):
+        weight *= 1 + trait.get("categories", {}).get(event.get("category"), 0)
 
     season = current_season()
 

@@ -23,7 +23,8 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
-            "failure_effects": {"health": "-L", "happiness": "-S"}
+            "failure_effects": {"health": "-L", "happiness": "-S"},
+            "sets": {"personality": {"active": "+1"}}
         },
         {
             "label": "Become the goalkeeper",

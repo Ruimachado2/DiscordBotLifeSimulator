@@ -21,7 +21,7 @@ def update_game_state(**kwargs):
     allowed = {
         "active", "current_event", "channel_id",
         "message_id", "ends_at", "omen", "pace", "vetoed",
-        "epitaph", "epitaph_message"
+        "epitaph", "epitaph_message", "recap_day"
     }
 
     with connect() as db:
@@ -43,6 +43,8 @@ def reset_game():
         db.execute("DELETE FROM unlocked")
         db.execute("DELETE FROM voter_stats")
         db.execute("DELETE FROM lucky_votes")
+        db.execute("DELETE FROM daily_stats")
+        db.execute("UPDATE game_state SET recap_day = 0 WHERE id = 1")
 
         db.execute("""
             UPDATE character
@@ -70,7 +72,10 @@ def reset_game():
                 life_image=NULL,
                 tokens=0,
                 names='{}',
-                personality='{}'
+                personality='{}',
+                momentum=0,
+                leanings='{}',
+                partner_personality='{}'
             WHERE id=1
         """)
 

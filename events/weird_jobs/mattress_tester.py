@@ -30,7 +30,8 @@ EVENT = {
             ),
             "critical_failure": "You sleep so deeply you miss closing time, the whole next day and half of Wednesday. Nigel wakes you with a megaphone and a written warning.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"money": "+S", "happiness": "+M", "stress": "-M"}
+            "effects": {"money": "+S", "happiness": "+M", "stress": "-M"},
+            "sets": {"personality": {"active": "-1"}}
         },
         {
             "label": "Write brutally honest reviews",

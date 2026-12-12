@@ -50,6 +50,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "money": -200},
             "failure_effects": {"health": "-XL"},
+            "sets": {"personality": {"spender": "+1"}},
             "deadly": "Fell into their own volcano at the housewarming"
         },
         {

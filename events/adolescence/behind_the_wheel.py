@@ -47,7 +47,8 @@ EVENT = {
             "failure": "You stall forty times and give up for the year.",
             "critical_failure": "You take out three trolleys, a bollard and the 'Drive Carefully' sign. You're banned from the supermarket for life.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"happiness": "+S", "intelligence": "+XS", "stress": "-XS"}
+            "effects": {"happiness": "+S", "intelligence": "+XS", "stress": "-XS"},
+            "failure_sets": {"personality": {"daring": "-1"}}
         },
         {
             "label": "Don't bother",

@@ -16,10 +16,18 @@ from .data.constants import (
 )
 from .dates import omen_for, omen_modifiers
 from .effects import apply_flag_changes, resolve_sets
+from .growth import (
+    choice_leanings,
+    grow_personality,
+    next_momentum,
+    personality_changes,
+    stat_leanings,
+)
 from .helpers import merge
 from .lives import check_achievements, epitaph_options, record_life
 from .names import personalise, sync_names
 from .options import available_options, real_options
+from .partner import partner_text, sync_partner
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
 
@@ -72,7 +80,11 @@ def play_day(event, option_index=None, votes=None, roll=None,
         "token_earned": False,
         "lucky": None,
         "epitaphs": None,
+        "momentum": None,
+        "personality_changes": [],
+        "new_partner": None,
     }
+    leanings = {}
 
     # A veto throws the event away: nothing else happens today.
     if (option_index is not None
@@ -127,6 +139,18 @@ def play_day(event, option_index=None, votes=None, roll=None,
 
             if second["level"] > result["level"]:
                 result = second
+
+        # Momentum: successes (or failures) in a row.
+        momentum = next_momentum(before["momentum"], result["level"])
+        database.set_character(momentum=momentum)
+        report["momentum"] = (before["momentum"], momentum)
+
+        # What the community's pick says about who the character is
+        # (not for random picks: fate or no-vote nights).
+        if not report["fate"] and not report["no_vote"]:
+            leanings = choice_leanings(
+                chosen, real_options(event, before), before
+            )
 
         database.update_character(result["effects"])
 
@@ -212,8 +236,18 @@ def play_day(event, option_index=None, votes=None, roll=None,
                 character["age"], character["form"]):
             kill("Died peacefully of old age")
 
+        # The personality slowly grows from choices and how life goes.
+        character = database.get_character()
+
+        if character["alive"]:
+            personality, leaning, _ = grow_personality(
+                character, leanings, stat_leanings(character)
+            )
+            database.set_character(personality=personality, leanings=leaning)
+
     # 3. A new day (only for the living).
     sync_names()
+    sync_partner()
     character = database.get_character()
 
     if character["alive"]:
@@ -226,6 +260,12 @@ def play_day(event, option_index=None, votes=None, roll=None,
         report["cause"] = character["cause_of_death"]
 
     report["after"] = after
+    report["personality_changes"] = personality_changes(before, after)
+
+    if before["partner"] == "single" and after["partner"] != "single":
+        report["new_partner"] = partner_text(after)
+
+    database.save_daily_stats(after, before["day"])
 
     # 4. Achievements, and the hall of past lives when a life ends.
     report["achievements"] = check_achievements(after, report["died"])

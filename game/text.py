@@ -44,6 +44,11 @@ def status_text(character):
 
     lines.append(f"{STAT_LABELS['money']}: {character['money']}")
     lines.append(f"🧬 {engine.personality_text(character)}")
+
+    momentum = engine.momentum_text(character)
+
+    if momentum:
+        lines.append(momentum)
     lines.append(
         f"🏠 {living} • 💼 Income {character['income']}/day"
         f" • 🧾 Rent {rent}/day"
@@ -53,6 +58,11 @@ def status_text(character):
 
     if family:
         lines.append(f"👪 {family}")
+
+    partner = engine.partner_text(character)
+
+    if partner:
+        lines.append(f"💞 {partner}")
 
     if character.get("tokens"):
         lines.append(f"🎟️ Community tokens: {character['tokens']}")
@@ -73,6 +83,24 @@ def personality_block(character):
 
     return "\n".join(f"{emoji} **{label}**: {description}"
                      for emoji, label, description in traits)
+
+
+def life_changes_text(report):
+    """Momentum, personality and a new partner, as lines (may be empty)."""
+
+    lines = []
+    momentum = engine.momentum_change_text(report.get("momentum"))
+
+    if momentum:
+        lines.append(momentum)
+
+    for scale, old, new in report.get("personality_changes", []):
+        lines.append(f"🧬 {engine.growth_text(scale, old, new)}")
+
+    if report.get("new_partner"):
+        lines.append(f"💞 Meet {report['new_partner']}")
+
+    return "\n".join(lines)
 
 
 def trait_changes_text(report):

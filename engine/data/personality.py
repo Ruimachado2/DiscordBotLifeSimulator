@@ -23,7 +23,7 @@ Some scales also have one special effect, used by name in the engine:
 
 Cards can test a personality in conditions,
 {"personality": {"outgoing": {"min": 1}}}, and change it with "sets",
-{"personality": {"daring": "+1"}}.
+{"personality": {"daring": "+1"}} (once per life for each card).
 """
 
 # How likely each score is when a life starts (they add up to 1).
@@ -109,3 +109,62 @@ PERSONALITY = {
         "treat_joy": 1,
     },
 }
+
+
+# -----------------------------------
+# GROWING INTO A PERSONALITY
+# -----------------------------------
+# The community's choices, and how the character lives, slowly change the
+# personality. Every day adds "leaning" points to some scales; once a
+# scale leans GROWTH_THRESHOLD points one way, its score moves one step
+# that way (within -2..2) and the leaning starts again from 0.
+GROWTH_THRESHOLD = 20
+
+# Choices: what the picked option is like, compared with the other options
+# on the poll (so picking at random leans nowhere on average).
+#   daring    a hard option +1, an easy one -1
+#   spender   an option that costs money +1, one that earns money -1
+#   driven    an option that gets a job or a raise +1, quitting -1
+#   and an option that checks social, intelligence, health or happiness
+#   leans towards outgoing, curious, sporty or cheerful.
+CHOICE_CHECKS = {
+    "social": "outgoing",
+    "intelligence": "curious",
+    "health": "active",
+    "happiness": "cheerful",
+}
+
+# How the character lives: a day at or above "high" leans the scale up by
+# STAT_LEANING, a day at or below "low" leans it down.
+STAT_LEANINGS = {
+    "social": ("outgoing", 85, 25),
+    "happiness": ("cheerful", 90, 25),
+    "intelligence": ("curious", 85, 30),
+    "health": ("active", None, 30),
+    "stress": ("driven", 75, None),
+}
+STAT_LEANING = 0.05
+
+
+# -----------------------------------
+# THE PARTNER'S PERSONALITY
+# -----------------------------------
+# A partner rolls a personality too. Each scale where both lean the same
+# way adds 1 to compatibility, each where they lean opposite ways takes 1
+# away (two daring people get on; daring and cautious clash).
+COMPATIBILITY_MAX = 3
+
+# Compatibility -> (label, daily effects of the relationship, roll bonus
+# on relationship and family events).
+COMPATIBILITY = {
+    3: ("Made for each other", {"happiness": 2}, 1),
+    2: ("Great match", {"happiness": 1}, 1),
+    1: ("Good match", {}, 0),
+    0: ("Getting along", {}, 0),
+    -1: ("Some friction", {}, 0),
+    -2: ("Bickering", {"stress": 1}, -1),
+    -3: ("Chalk and cheese", {"stress": 1, "happiness": -1}, -1),
+}
+
+# The event categories where compatibility helps or hurts rolls.
+COMPATIBILITY_CATEGORIES = ("relationships", "family_chaos")

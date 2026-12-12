@@ -11,6 +11,7 @@ the files below is available as database.<name>.
     history.py     what happened each day
     followups.py   follow-up events waiting for their day
     lives.py       finished lives, achievements, epitaph votes
+    recap.py       daily stats and what the weekly recap reads
 """
 
 from .connection import connect, use
@@ -22,3 +23,4 @@ from .votes import *
 from .history import *
 from .followups import *
 from .lives import *
+from .recap import *
