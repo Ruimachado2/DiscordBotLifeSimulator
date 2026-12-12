@@ -94,13 +94,37 @@ suite. Checks are the card checker plus seeded playtester runs.
   `data/playtest.db` or add files to `logs/` unless a log is wanted.
 - The bot itself needs a Discord token. Don't start it unless asked.
 
+### Code checks (pre-commit)
+
+Dev tools are in `requirements-dev.txt`; settings in `pyproject.toml`
+and `.pre-commit-config.yaml`. Each commit runs Ruff (lint with fixes,
+then format), the card checker, an "engine/ doesn't import Discord or
+game/" check and mypy.
+
+```
+.venv/Scripts/pre-commit.exe install              # once per clone
+.venv/Scripts/pre-commit.exe run --all-files      # everything, by hand
+.venv/Scripts/ruff.exe check --fix . ; .venv/Scripts/ruff.exe format .
+.venv/Scripts/mypy.exe                            # files come from pyproject.toml
+```
+
+- If a hook changes files, the commit stops: `git add` and commit again.
+  Never skip hooks with `--no-verify`.
+- Long lines (E501) and "ambiguous" characters (× –) are allowed on
+  purpose: card text stays on one line.
+- mypy is lenient for now (`check_untyped_defs = false`). Tighten it in
+  `pyproject.toml` as type hints are added.
+- Keep Ruff and mypy versions the same in `requirements-dev.txt` and
+  `.pre-commit-config.yaml`.
+- Add pure-reformat commits to `.git-blame-ignore-revs`.
+
 ## Conventions
 
 - Plain, friendly British English everywhere (colour, neighbour,
   flavour), in code comments, docstrings and card text alike. Docstrings
   explain *what it's for* in simple words.
 - `engine/` must never import Discord or `game/`. The playtester relies on
-  that.
+  that, and a pre-commit hook checks it.
 - New public engine/database functions get re-exported through the
   package's `__init__.py` star imports. Keep the file map in the
   docstring current.
