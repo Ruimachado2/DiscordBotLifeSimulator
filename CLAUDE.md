@@ -99,7 +99,9 @@ suite. Checks are the card checker plus seeded playtester runs.
 Dev tools are in `requirements-dev.txt`; settings in `pyproject.toml`
 and `.pre-commit-config.yaml`. Each commit runs Ruff (lint with fixes,
 then format), the card checker, an "engine/ doesn't import Discord or
-game/" check and mypy.
+game/" check and mypy. GitHub Actions (`.github/workflows/checks.yml`)
+runs the same hooks on every push and pull request, plus a seeded
+playtest, so it must stay green.
 
 ```
 .venv/Scripts/pre-commit.exe install              # once per clone
