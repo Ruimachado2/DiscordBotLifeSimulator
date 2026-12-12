@@ -99,7 +99,7 @@ async def pace(interaction: discord.Interaction, polls_per_day: app_commands.Cho
 
     await interaction.response.send_message(
         f"⏱️ Now **{polls_per_day.value} poll(s) a day**, changing over at "
-        f"{hours}. The open poll keeps its closing time. On a crazy day "
+        f"{hours}. The open poll still closes at its own time. On a crazy day "
         f"there's also a new poll {crazy_hours_text()}."
     )
 

@@ -3,7 +3,7 @@ The Discord client: the bot object, the poll scheduler, and what
 happens when it connects (restoring an open poll after a restart).
 """
 
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 
 import discord
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
@@ -33,11 +33,21 @@ restored = False
 
 async def poll_tick():
     """
-    Runs on every hour: on a change-over hour (the pace, plus the
-    crazy-day hours), close the open poll and post the next one.
+    Runs on every hour. An open poll closes at its own time (set when it
+    was posted, so a /pace change only affects the next poll); with no
+    poll open, the next one is posted on a change-over hour.
     """
 
-    if not is_change_over(datetime.now().astimezone(), database.get_game_state()):
+    now = datetime.now().astimezone()
+    state = database.get_game_state()
+
+    if state["active"] and state["ends_at"]:
+        # A little slack: the job can run a moment before the hour.
+        due = datetime.fromisoformat(state["ends_at"]) <= now + timedelta(minutes=1)
+    else:
+        due = is_change_over(now, state)
+
+    if not due:
         return
 
     try:
