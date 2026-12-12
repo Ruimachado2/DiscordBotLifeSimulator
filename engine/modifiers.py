@@ -3,7 +3,7 @@ Roll modifiers: how the character's stats, traits and the option's
 checks add to the D20, and the success chance shown on polls.
 """
 
-from .data.constants import MAX_MODIFIER, WILD
+from .data.constants import FIT_FROM, FITNESS_ROLL_BONUS, MAX_MODIFIER, UNFIT_BELOW, WILD
 from .effects import difficulty_of, traits_of
 from .growth import momentum_modifiers
 from .partner import compatibility_modifiers
@@ -79,6 +79,13 @@ def roll_modifiers(option, character):
     # Streaks, and how well the couple gets on (relationship events).
     modifiers += momentum_modifiers(character)
     modifiers += compatibility_modifiers(option, character)
+
+    # Fitness helps anything physical (options that check health).
+    if "health" in checks and "fitness" not in checks:
+        if character["fitness"] >= FIT_FROM:
+            modifiers.append(("In great shape", FITNESS_ROLL_BONUS))
+        elif character["fitness"] <= UNFIT_BELOW:
+            modifiers.append(("Out of shape", -FITNESS_ROLL_BONUS))
 
     # General state that affects everything you do.
     if character["stress"] >= 80:

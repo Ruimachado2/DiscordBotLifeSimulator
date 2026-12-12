@@ -8,6 +8,7 @@ import engine
 SHORT = {
     "happiness": "Happiness",
     "health": "Health",
+    "fitness": "Fitness",
     "intelligence": "Intelligence",
     "social": "Social",
     "stress": "Stress",

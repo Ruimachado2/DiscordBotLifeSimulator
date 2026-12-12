@@ -64,8 +64,8 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
             if log:
                 log.day(report)
 
-                if report["shop"]:
-                    log.shop(report["shop"])
+                for done in report["menus"]:
+                    log.menu(done)
 
             for stat in engine.STATS:
                 samples[stat].append(after[stat])

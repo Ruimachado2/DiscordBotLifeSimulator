@@ -1,0 +1,52 @@
+# The Charity Fun Run
+# For fit characters. Gym regulars get it more often.
+
+EVENT = {
+    "id": "fitness_fun_run",
+    "conditions": {"fitness": {"min": 55}},
+    "title": "The Charity Fun Run",
+    "description": (
+        "The local charity fun run is on Sunday: ten kilometres, a medal and "
+        "a free banana at the end.\n\n"
+        "Half the town is running it dressed as a vegetable."
+    ),
+    "options": [
+        {
+            "label": "Run the full 10K",
+            "description": "Proper running. Proper medal.",
+            "critical_success": "You fly round the course and finish in the top ten. The local paper prints your photo: mid-stride, heroic, slightly sweaty.",
+            "success": "You run the whole thing without stopping and cross the line to cheers. The medal is cheap. You will treasure it forever.",
+            "mild_success": "You finish, just behind a man dressed as a carrot. You'll never be sure he wasn't faster on purpose.",
+            "mild_failure": "You start too fast and spend the last three kilometres walking behind a giant pea. Still, you finish.",
+            "failure": "You twist your ankle on a speed bump at kilometre two and watch the rest from the first aid tent with a free banana.",
+            "critical_failure": "You follow the wrong arrows and run a completely different route through the industrial estate. Nobody can find you for an hour.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+S", "happiness": "+M", "social": "+S"},
+            "failure_effects": {"health": "-S", "happiness": "-S"},
+        },
+        {
+            "label": "Walk it in fancy dress",
+            "description": "A banana costume and no time pressure.",
+            "critical_success": "Your banana costume wins Best Outfit, raises the most money and gets a hug from the mayor. You are the town's favourite fruit.",
+            "success": "You stroll round in a banana costume, waving at children and collecting coins. A lovely morning.",
+            "mild_success": "Your costume is a hit, though walking ten kilometres in foam is harder than it looks. You finish very hot.",
+            "mild_failure": "Your costume blocks your view and you walk into three lamp posts. The children love it. You do not.",
+            "failure": "It rains and your banana costume soaks up a bath's worth of water. You finish four hours later, heavier than when you started.",
+            "critical_failure": "A dog mistakes your banana costume for a real banana and chases you off the course. Bananas do not run well.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+        },
+        {
+            "label": "Cheer from the side",
+            "description": "Sandwiches, a flask and loud encouragement.",
+            "critical_success": "Your cheering is so loud and so kind that runners thank you at the finish line. Someone says you got them round. You nearly cry.",
+            "success": "You spend a happy morning clapping strangers and eating sandwiches. Everyone's a winner, especially you.",
+            "mild_success": "A nice morning, though you clapped so much your hands went numb and you dropped your sandwich.",
+            "mild_failure": "You cheer for the wrong friend for an hour. It was a stranger in the same hat.",
+            "failure": "You stand in the wrong place and get run into by the entire vegetable section. You're fine. Mostly bruised by peas.",
+            "critical_failure": "You're mistaken for a marshal, point everyone the wrong way and accidentally make the race two kilometres longer.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+S", "stress": "-S"},
+        },
+    ],
+}

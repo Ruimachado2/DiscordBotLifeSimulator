@@ -57,14 +57,15 @@ class RunLog:
 
         self.write(f"> 🛠️ *{text}*\n")
 
-    def shop(self, report):
-        """Log a shop visit from engine.buy_item's report."""
+    def menu(self, report):
+        """Log a shop visit or activity from engine.take_choice's report."""
 
-        item = report["item"]
+        choice = report["choice"]
+        title = engine.MENUS[report["kind"]]["title"]
 
         if report["blocked"]:
             self.write(
-                f"🛒 *Shop: couldn't buy {item['label']} ({'; '.join(report['blocked'])}).*\n"
+                f"🛒 *{title}: couldn't do {choice['label']} ({'; '.join(report['blocked'])}).*\n"
             )
             return
 
@@ -73,11 +74,16 @@ class RunLog:
         voted = f" with {max(votes.values())} of {report['voters']} votes" if votes else ""
         effects = changes_text(result["effects"])
 
+        if result["sets"]:
+            effects += " · sets " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())
         if report["flag_changes"]:
             effects += " · flags " + ", ".join(report["flag_changes"])
+        for event_id, day in report["scheduled"]:
+            effects += f" · follow-up `{event_id}` on day {day}"
 
+        emoji = "🛒" if report["kind"] == "shop" else "🏃"
         self.write(
-            f"🛒 **Shop: bought {item['label']}**{voted} · 🎲 {result['roll']} "
+            f"{emoji} **{title}: {choice['label']}**{voted} · 🎲 {result['roll']} "
             f"{signed(result['modifier'])} = {result['total']} → {result['outcome']}  "
         )
         self.write(f"> {result['narrative']}\n")

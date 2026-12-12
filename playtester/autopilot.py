@@ -12,8 +12,8 @@ import engine
 from . import runlog, session
 from .display import show_stats
 from .event_view import show_event, show_report
+from .menus import show_choice
 from .output import bold, dim, heading, red, signed
-from .shop import show_purchase
 
 
 def pick_for_policy(options, policy):
@@ -77,28 +77,32 @@ def simulated_day(policy, before_play=None):
     else:
         report = engine.play_day(event, pick_for_policy(options, policy))
 
-    # Now and then someone opens the shop: report["shop"] is what was
-    # bought (None when nothing was).
-    report["shop"] = None
+    # Now and then someone opens the shop or picks an activity:
+    # report["menus"] lists what they did.
+    report["menus"] = []
 
-    if report["after"]["alive"] and random.random() < SHOP_CHANCE:
-        report["shop"] = simulated_shop(policy)
+    for kind, chance in MENU_CHANCES.items():
+        if database.get_character()["alive"] and random.random() < chance:
+            done = simulated_menu(kind, policy)
+
+            if done:
+                report["menus"].append(done)
 
     return report
 
 
-# The chance that the simulated community opens the shop after a day.
-SHOP_CHANCE = 0.1
+# The chance that the simulated community uses each menu after a day.
+MENU_CHANCES = {"shop": 0.1, "activity": 0.3}
 
 
-def simulated_shop(policy):
+def simulated_menu(kind, policy):
     """
-    A pretend shop visit: the community votes (the majority rule applies
-    with --voters) and buys what won. Returns engine.buy_item's report,
-    or None when nothing was bought.
+    A pretend menu vote: the community votes (the majority rule applies
+    with --voters) and does what won. Returns engine.take_choice's
+    report, or None when nothing happened.
     """
 
-    options = engine.shop_options(database.get_character())
+    options = engine.menu_options(kind, database.get_character())
 
     if len(options) < 2:
         return None
@@ -107,14 +111,14 @@ def simulated_shop(policy):
 
     if session.VOTERS:
         votes = simulated_votes(options, policy)
-        winner = engine.shop_winner(votes)
+        winner = engine.menu_winner(votes)
     else:
         winner = pick_for_policy(options, policy)
 
     if winner is None or options[winner].get("leave"):
         return None
 
-    return engine.buy_item(options[winner], votes, winner)
+    return engine.take_choice(kind, options[winner], votes, winner)
 
 
 def replay_command(seed, policy, days):
@@ -169,8 +173,8 @@ def autopilot(days, verbose, policy, seed, log_path):
         if log:
             log.day(report)
 
-            if report["shop"]:
-                log.shop(report["shop"])
+            for done in report["menus"]:
+                log.menu(done)
 
         outcomes[result["outcome"]] += 1
         categories[event["category"]] += 1
@@ -193,14 +197,13 @@ def autopilot(days, verbose, policy, seed, log_path):
             if report["died"]:
                 print(red(f"  DIED: {report['cause']}"))
 
-        if report["shop"]:
+        for done in report["menus"]:
             if verbose:
-                show_purchase(report["shop"])
+                show_choice(done)
             else:
-                shop = report["shop"]
                 print(
-                    f"  {'':>16}shop: bought {shop['item']['label']} "
-                    f"(d{shop['result']['roll']} {shop['result']['outcome']})"
+                    f"  {'':>16}{done['kind']}: {done['choice']['label']} "
+                    f"(d{done['result']['roll']} {done['result']['outcome']})"
                 )
 
         if report["died"]:

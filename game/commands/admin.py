@@ -1,5 +1,6 @@
 """
-Admin commands: /start, /name, /pace, /shoplimit, /nextday, /reset.
+Admin commands: /start, /name, /pace, /shoplimit, /activitylimit,
+/nextday, /reset.
 """
 
 import discord
@@ -12,8 +13,8 @@ from ..client import bot
 from ..cycle import finish_day, start_day
 from ..epitaph import pending_epitaph, settle_epitaph
 from ..identity import dress_embed, set_life_identity
+from ..menus import MENU_MINUTES, MENU_TEXT, MENU_VISITS, visits_left
 from ..schedule import PACES, crazy_hours_text, poll_hours
-from ..shop import SHOP_MINUTES, SHOP_VISITS, visits_left
 from ..text import legacy_text, personality_block
 
 
@@ -105,30 +106,48 @@ async def pace(interaction: discord.Interaction, polls_per_day: app_commands.Cho
     )
 
 
+def menu_limit_message(kind, visits):
+    text = MENU_TEXT[kind]
+
+    if not visits:
+        return (
+            f"{text['emoji']} {text['command']} is now **turned off**. An open vote still finishes."
+        )
+
+    left = visits_left(database.get_game_state(), kind)
+    return (
+        f"{text['emoji']} Players can now use {text['command']} **{visits} time(s) a day** "
+        f"({left} left today). Each vote lasts {MENU_MINUTES} minutes."
+    )
+
+
+VISIT_CHOICES = [
+    app_commands.Choice(name="Off" if n == 0 else f"{n} a day", value=n) for n in MENU_VISITS
+]
+
+
 @bot.tree.command(
     name="shoplimit", description="How many times a day players can open the shop with /shop."
 )
 @app_commands.describe(visits_per_day="0 closes the shop")
-@app_commands.choices(
-    visits_per_day=[
-        app_commands.Choice(name="Closed" if n == 0 else f"{n} a day", value=n) for n in SHOP_VISITS
-    ]
-)
+@app_commands.choices(visits_per_day=VISIT_CHOICES)
 @app_commands.checks.has_permissions(administrator=True)
 async def shoplimit(interaction: discord.Interaction, visits_per_day: app_commands.Choice[int]):
 
     database.update_game_state(shop_limit=visits_per_day.value)
+    await interaction.response.send_message(menu_limit_message("shop", visits_per_day.value))
 
-    if not visits_per_day.value:
-        message = "🛒 The shop is now **closed**. An open shop poll still finishes."
-    else:
-        left = visits_left(database.get_game_state())
-        message = (
-            f"🛒 Players can now open the shop **{visits_per_day.value} time(s) a day** "
-            f"with `/shop` ({left} left today). Each shop vote lasts {SHOP_MINUTES} minutes."
-        )
 
-    await interaction.response.send_message(message)
+@bot.tree.command(
+    name="activitylimit", description="How many times a day players can use /activity."
+)
+@app_commands.describe(visits_per_day="0 turns activities off")
+@app_commands.choices(visits_per_day=VISIT_CHOICES)
+@app_commands.checks.has_permissions(administrator=True)
+async def activitylimit(interaction: discord.Interaction, visits_per_day: app_commands.Choice[int]):
+
+    database.update_game_state(activity_limit=visits_per_day.value)
+    await interaction.response.send_message(menu_limit_message("activity", visits_per_day.value))
 
 
 @bot.tree.command(name="name", description="Give the current life a name and a picture or GIF.")
@@ -201,6 +220,7 @@ async def reset(interaction: discord.Interaction):
 @name.error
 @pace.error
 @shoplimit.error
+@activitylimit.error
 async def admin_error(interaction, error):
 
     if isinstance(error, app_commands.MissingPermissions):
