@@ -12,7 +12,7 @@ EVENT = {
         "You wake up to find someone in your kitchen eating your cereal. It "
         "is you. Specifically, it is you from three weeks in the future, "
         "who used the microwave again and forgot how to go back.\n\n"
-        "Future-you keeps saying \"don't eat the yoghurt\" in a haunted "
+        'Future-you keeps saying "don\'t eat the yoghurt" in a haunted '
         "voice but refuses to explain why."
     ),
     "options": [
@@ -26,7 +26,7 @@ EVENT = {
             "failure": "You both turn up to the same party wearing the same outfit. Everyone thinks it's a magic trick. Then you both reach for the last sausage roll and start a fight with yourself.",
             "critical_failure": "You both claim to be the original. A neighbour is asked to decide, chooses wrong, and you end up living in the shed.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"social": "+M", "stress": "-M", "happiness": "+S"}
+            "effects": {"social": "+M", "stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Ask about the yoghurt",
@@ -38,7 +38,7 @@ EVENT = {
             "failure": "Future-you is so cagey about it that you eat the yoghurt out of curiosity. This was the event future-you was trying to prevent. You both get a stomach ache, and you feel it twice.",
             "critical_failure": "You eat the yoghurt. Future-you eats one too, to be supportive. You spend three days in bed, both of you, feeling it four times.",
             "checks": {"intelligence": 1},
-            "effects": {"health": "+L", "intelligence": "+S"}
+            "effects": {"health": "+L", "intelligence": "+S"},
         },
         {
             "label": "Send future-you back",
@@ -50,11 +50,11 @@ EVENT = {
             "failure": "You set the timer wrong and send future-you back to 1987. Moments later, an old photo in your family album changes to show someone who looks a lot like you wearing a mullet.",
             "critical_failure": "You set the timer to DEFROST. Future-you comes out an hour later, slightly steaming, wearing a Victorian bonnet, and refuses to discuss it.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"stress": "-L", "happiness": "+S"}
+            "effects": {"stress": "-L", "happiness": "+S"},
         },
         {
             "label": "Start a magic act",
-            "description": "\"The Amazing Teleporting Twin\".",
+            "description": '"The Amazing Teleporting Twin".',
             "critical_success": "The Amazing Teleporting Twin sells out the pier for a month. A TV producer offers you a series, and you split the cheque with yourself.",
             "success": "You both perform on the pier, vanishing from one side of the stage and appearing at the other. Audiences go wild. The money is excellent, and you split it 50/50 with yourself.",
             "mild_success": "The act goes down well, but you're paid half in cash and half in sticks of rock. Split 50/50, obviously.",
@@ -62,7 +62,7 @@ EVENT = {
             "failure": "On opening night you both forget whose turn it is to disappear. You stand on stage staring at each other for ten minutes while a child in the front row explains the trick to everyone.",
             "critical_failure": "On opening night you both appear at once, and neither of you can disappear. A real magician in the audience calls you frauds. The child agrees.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"money": "+S", "social": "+M"}
-        }
-    ]
+            "effects": {"money": "+S", "social": "+M"},
+        },
+    ],
 }

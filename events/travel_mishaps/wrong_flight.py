@@ -21,7 +21,7 @@ EVENT = {
             "failure": "You confidently order 'the usual' and receive a goat. The goat follows you home. Customs charges you for the goat. Twice.",
             "critical_failure": "You order 'the usual' and are arrested. The usual, it turns out, is treason. You're released after singing the one-word national anthem.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
         },
         {
             "label": "Learn Flumpanian on the spot",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "You raise the wrong eyebrow and accidentally declare war on the neighbouring village. They accept. The war is fought entirely with soup.",
             "critical_failure": "You say the third word wrong and accidentally abolish soup. Riots break out, and you're chased to the border by a mob with empty bowls.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+L", "social": "+S"}
+            "effects": {"intelligence": "+L", "social": "+S"},
         },
         {
             "label": "Demand a flight home",
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "The next flight home leaves in 2031. Until then you are given a job at the airport, folding paper planes for the departures board.",
             "critical_failure": "You are so firm with the clerk that you're deported, but to a different made-up country. It has two words and no airport.",
             "checks": {"stress": -1, "money": 1},
-            "effects": {"stress": "-L", "happiness": "+XS", "money": "-L"}
+            "effects": {"stress": "-L", "happiness": "+XS", "money": "-L"},
         },
         {
             "label": "Run for Grand Duke",
@@ -57,7 +57,7 @@ EVENT = {
             "failure": "You lose to the swan. The swan's first act is to deport you by being extremely aggressive at the airport.",
             "critical_failure": "You lose to the swan, who chases you across the airport, onto the runway and into the cargo hold of a plane to Belgium.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": "+L", "social": "+M", "money": "+XS", "stress": "+S"}
-        }
-    ]
+            "effects": {"happiness": "+L", "social": "+M", "money": "+XS", "stress": "+S"},
+        },
+    ],
 }

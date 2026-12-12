@@ -4,6 +4,7 @@ day went.
 """
 
 import engine
+
 from .output import (
     bold,
     coloured_signed,
@@ -38,49 +39,55 @@ def show_event(event, character):
     if event.get("sets"):
         meta.append(f"always sets: {event['sets']}")
     if event.get("followup"):
-        meta.append(f"followup: {event['followup']['event']} in "
-                    f"{event['followup']['in_days']} days")
+        meta.append(
+            f"followup: {event['followup']['event']} in {event['followup']['in_days']} days"
+        )
     if event.get("followup_only"):
         meta.append("follow-up only")
     print(dim("  " + "  |  ".join(meta)))
     print()
     wrap(event["description"])
     if omen:
-        print(yellow(f"\n  Omen: {omen['name']} ({omen['text']}) "
-                     f"{signed(omen['modifier'])} to every roll today"))
+        print(
+            yellow(
+                f"\n  Omen: {omen['name']} ({omen['text']}) "
+                f"{signed(omen['modifier'])} to every roll today"
+            )
+        )
 
     options = engine.available_options(event, character)
     print()
     for index, option in enumerate(options):
         if option.get("veto"):
-            print(bold(f"  {chr(65 + index)}. {option['label']}") +
-                  cyan(f"   spends a token ({character['tokens']} left), "
-                       f"draws a new event"))
+            print(
+                bold(f"  {chr(65 + index)}. {option['label']}")
+                + cyan(f"   spends a token ({character['tokens']} left), draws a new event")
+            )
             continue
         if option.get("fate"):
-            print(bold(f"  {chr(65 + index)}. {option['label']}") +
-                  cyan(f"   a random option above, "
-                       f"+{engine.FATE_BONUS} to the roll"))
+            print(
+                bold(f"  {chr(65 + index)}. {option['label']}")
+                + cyan(f"   a random option above, +{engine.FATE_BONUS} to the roll")
+            )
             continue
         mods = engine.roll_modifiers(option, character)
-        total = engine.option_modifier(option, character,
-                                       engine.omen_modifiers(omen))
+        total = engine.option_modifier(option, character, engine.omen_modifiers(omen))
         name, bonus, reward_scale = engine.difficulty_of(option)
         letter = chr(65 + index)
 
         extras = ""
         if bonus:
-            extras += cyan(f"   {name.lower()} ({signed(bonus)}, "
-                           f"rewards x{reward_scale:g})")
+            extras += cyan(f"   {name.lower()} ({signed(bonus)}, rewards x{reward_scale:g})")
         cost = engine.money_cost(option, character)
         if cost:
             extras += yellow(f"   costs {cost}")
         if option.get("deadly"):
             extras += red("   DEADLY on a natural 1")
 
-        print(bold(f"  {letter}. {option['label']}") +
-              f"   {engine.success_chance(total)}% "
-              f"(modifier {coloured_signed(total)}){extras}")
+        print(
+            bold(f"  {letter}. {option['label']}") + f"   {engine.success_chance(total)}% "
+            f"(modifier {coloured_signed(total)}){extras}"
+        )
         print(dim(f"     {option['description']}"))
 
         effects = engine.resolve_effects(option["effects"], character)
@@ -91,8 +98,8 @@ def show_event(event, character):
             detail.append(f"always: {describe_changes(costs)}")
         if option.get("failure_effects"):
             detail.append(
-                "on failure: " + describe_changes(engine.resolve_effects(
-                    option["failure_effects"], character))
+                "on failure: "
+                + describe_changes(engine.resolve_effects(option["failure_effects"], character))
             )
         print("     " + "  |  ".join(detail))
 
@@ -100,21 +107,17 @@ def show_event(event, character):
         if option.get("checks"):
             detail.append(f"checks: {describe_checks(option['checks'])}")
         if option.get("conditions"):
-            detail.append(
-                f"needs: {describe_conditions(option['conditions'])}"
-            )
+            detail.append(f"needs: {describe_conditions(option['conditions'])}")
         if option.get("sets"):
             detail.append(f"success sets: {option['sets']}")
         if option.get("failure_sets"):
             detail.append(f"failure sets: {option['failure_sets']}")
         for key in ("followup", "failure_followup"):
             if option.get(key):
-                detail.append(f"{key}: {option[key]['event']} in "
-                              f"{option[key]['in_days']} days")
+                detail.append(f"{key}: {option[key]['event']} in {option[key]['in_days']} days")
         if mods:
             parts = ", ".join(f"{r} {signed(a)}" for r, a in mods)
-            capped = (" (capped)" if total - bonus != sum(a for _, a in mods)
-                      else "")
+            capped = " (capped)" if total - bonus != sum(a for _, a in mods) else ""
             detail.append(f"modifier from: {parts}{capped}")
         if detail:
             print(dim("     " + "  |  ".join(detail)))
@@ -134,16 +137,19 @@ def show_report(report, votes_text=None):
 
     if report["vetoed"]:
         heading("Vetoed")
-        print(cyan(f"  The community spent a token to skip "
-                   f"{report['event']['title']}. ({after['tokens']} left)"))
+        print(
+            cyan(
+                f"  The community spent a token to skip "
+                f"{report['event']['title']}. ({after['tokens']} left)"
+            )
+        )
         return
 
     if result:
         option = report["option"]
         heading("Result")
         if report["fate"]:
-            print(f"  Chosen: {bold('Let fate decide')} -> fate picked "
-                  f"{bold(option['label'])}")
+            print(f"  Chosen: {bold('Let fate decide')} -> fate picked {bold(option['label'])}")
         else:
             print(f"  Chosen: {bold(option['label'])}")
         if votes_text:
@@ -170,17 +176,27 @@ def show_report(report, votes_text=None):
             clamp_note = dim(f"  (counts as {used})")
 
         if report["lucky"]:
-            print(cyan(f"  Lucky token: rolled {report['lucky'][0]}, "
-                       f"rerolled {report['lucky'][1]} (better one counts)"))
-        print(f"  Dice:   {bold(roll)} {signed(result['modifier'])} = "
-              f"{bold(result['total'])}{clamp_note}{natural}")
+            print(
+                cyan(
+                    f"  Lucky token: rolled {report['lucky'][0]}, "
+                    f"rerolled {report['lucky'][1]} (better one counts)"
+                )
+            )
+        print(
+            f"  Dice:   {bold(roll)} {signed(result['modifier'])} = "
+            f"{bold(result['total'])}{clamp_note}{natural}"
+        )
 
-        colour = green if result["level"] >= engine.SUCCESS else (
-            yellow if result["level"] == engine.MIXED_SUCCESS else red)
-        source = ("failure_effects" if result["uses_failure_effects"]
-                  else "rewards")
-        print(f"  Outcome: {colour(bold(result['outcome']))} "
-              f"(level {result['level']}, {source} x{result['multiplier']:g})")
+        colour = (
+            green
+            if result["level"] >= engine.SUCCESS
+            else (yellow if result["level"] == engine.MIXED_SUCCESS else red)
+        )
+        source = "failure_effects" if result["uses_failure_effects"] else "rewards"
+        print(
+            f"  Outcome: {colour(bold(result['outcome']))} "
+            f"(level {result['level']}, {source} x{result['multiplier']:g})"
+        )
 
         print()
         wrap(result["narrative"])
@@ -208,10 +224,12 @@ def show_report(report, votes_text=None):
 
     print()
     print("  Day summary")
-    for stat in engine.STATS + ("income",):
+    for stat in (*engine.STATS, "income"):
         if after[stat] != before[stat]:
-            print(f"    {stat:<13} {before[stat]:>4} -> {after[stat]:<4} "
-                  f"({coloured_signed(after[stat] - before[stat], stat)})")
+            print(
+                f"    {stat:<13} {before[stat]:>4} -> {after[stat]:<4} "
+                f"({coloured_signed(after[stat] - before[stat], stat)})"
+            )
     for field in ("living", "partner", "children", "pets", "form"):
         if after[field] != before[field]:
             print(f"    {field:<13} {before[field]} -> {after[field]}")
@@ -222,8 +240,7 @@ def show_report(report, votes_text=None):
             print(green(f"  New life stage: {engine.stage_name(after['age'])}"))
 
     if report["voters"] is not None:
-        print(dim(f"\n  Voters: {report['voters']}   "
-                  f"turnout streak: {report['streak']} day(s)"))
+        print(dim(f"\n  Voters: {report['voters']}   turnout streak: {report['streak']} day(s)"))
     if report["token_earned"]:
         print(green(f"  Token earned! Now {after['tokens']}."))
 
@@ -231,8 +248,9 @@ def show_report(report, votes_text=None):
         print(cyan(f"  {line}"))
 
     for achievement in report["achievements"]:
-        print(green(f"\n  Achievement unlocked: {achievement['name']} "
-                    f"({achievement['description']})"))
+        print(
+            green(f"\n  Achievement unlocked: {achievement['name']} ({achievement['description']})")
+        )
 
     if report["died"]:
         life = report["life"]
@@ -240,12 +258,9 @@ def show_report(report, votes_text=None):
         heading("GAME OVER")
         print(red(bold(f"  {report['cause']}.")))
         print(f"  Died at age {after['age']} on day {after['day']}.")
-        print(f"  Life score: {bold(life['score'])}   "
-              f"achievements: {len(life['achievements'])}")
-        print(f"  Next character inherits: {heirloom} and "
-              f"{life['inheritance']} money")
-        print("  Epitaph choices: " + " / ".join(
-            f'"{text}"' for text in report["epitaphs"]))
+        print(f"  Life score: {bold(life['score'])}   achievements: {len(life['achievements'])}")
+        print(f"  Next character inherits: {heirloom} and {life['inheritance']} money")
+        print("  Epitaph choices: " + " / ".join(f'"{text}"' for text in report["epitaphs"]))
         print(dim("  Type 'new' to start a new life."))
 
 

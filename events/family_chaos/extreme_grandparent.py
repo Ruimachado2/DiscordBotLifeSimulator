@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "You unplug the entire stadium reaching for your drink. 40,000 fans watch Nana's screen go black, and your face is now printed on the team dartboard.",
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
-            "effects": {"happiness": "+L", "social": "+M", "money": "+XS", "stress": "+S"}
+            "effects": {"happiness": "+L", "social": "+M", "money": "+XS", "stress": "+S"},
         },
         {
             "label": "Be her hype person",
@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You shout so loudly that Nana's hearing aid feeds back through the stadium speakers. 40,000 people briefly lose their balance.",
             "critical_failure": "You trip over a cable on a lap of honour and unplug Nana mid-final. She loses, the crowd boos you by name, and the whistle company drops you by text.",
             "checks": {"social": 1, "health": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
         },
         {
             "label": "Stage an intervention",
@@ -47,7 +47,7 @@ EVENT = {
             "failure": "Nana listens patiently, then challenges you to a 1v1. She destroys you in front of her 2 million followers. The clip is titled 'grandchild gets cooked'.",
             "critical_failure": "Nana turns the intervention into a tournament. You are knocked out of your own intervention in the first round, and the clip gets 9 million views.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"stress": "-M", "social": "+S"}
+            "effects": {"stress": "-M", "social": "+S"},
         },
         {
             "label": "Ask for a cut of her money",
@@ -59,7 +59,7 @@ EVENT = {
             "failure": "Nana removes you from the will and replaces you with her rival, a 91-year-old man known as 'GrandpaGrenade'.",
             "critical_failure": "Nana writes you out of the will live on stream, leaves everything to GrandpaGrenade and makes you hand over the cheque in person.",
             "checks": {"social": 1, "money": 1},
-            "effects": {"money": "+S", "happiness": "+S"}
-        }
-    ]
+            "effects": {"money": "+S", "happiness": "+S"},
+        },
+    ],
 }

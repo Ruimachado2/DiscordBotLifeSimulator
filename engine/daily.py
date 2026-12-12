@@ -4,13 +4,13 @@ drifting back to normal, health, old age and death.
 """
 
 import database
-from .data.forms import FORMS
+
 from .data.constants import (
-    CHILDREN_JOY,
-    CHILDREN_LEAVE_HOME_AT,
     CHILD_MONEY_PER_DAY,
     CHILD_STRESS_MAX,
     CHILD_STRESS_PER_DAY,
+    CHILDREN_JOY,
+    CHILDREN_LEAVE_HOME_AT,
     DRIFT,
     DRIFT_DISTANCE,
     FRIENDS_FROM,
@@ -25,12 +25,13 @@ from .data.constants import (
     LONELY_BELOW,
     OLD_AGE_FROM,
     PARTNER,
-    PETS_JOY,
     PET_MONEY_PER_DAY,
+    PETS_JOY,
     SMART_WORK_PER_POINT,
     SMART_WORK_THRESHOLD,
     WORK_STRESS_PER_DAY,
 )
+from .data.forms import FORMS
 from .effects import living_cost, max_health, traits_of
 from .helpers import merge
 from .names import names_of
@@ -73,26 +74,32 @@ def family_upkeep(character):
     effects = PARTNER.get(character["partner"], ("", {}))[1]
 
     if effects:
-        lines.append(("Married life" if character["partner"] == "married"
-                      else "Dating", dict(effects)))
+        lines.append(
+            ("Married life" if character["partner"] == "married" else "Dating", dict(effects))
+        )
 
     kids = character["children"]
 
     if kids and character["age"] < CHILDREN_LEAVE_HOME_AT:
-        lines.append(("Raising the kids" if kids > 1 else "Raising your kid", merge(
-            {"money": CHILD_MONEY_PER_DAY * kids,
-             "stress": min(CHILD_STRESS_MAX, CHILD_STRESS_PER_DAY * kids)},
-            CHILDREN_JOY,
-        )))
+        lines.append(
+            (
+                "Raising the kids" if kids > 1 else "Raising your kid",
+                merge(
+                    {
+                        "money": CHILD_MONEY_PER_DAY * kids,
+                        "stress": min(CHILD_STRESS_MAX, CHILD_STRESS_PER_DAY * kids),
+                    },
+                    CHILDREN_JOY,
+                ),
+            )
+        )
     elif kids:
         lines.append(("The grown-up kids visit", dict(GROWN_UP_CHILDREN)))
 
     lines += compatibility_upkeep(character)
 
     if character["pets"]:
-        lines.append(("Pets", merge(
-            {"money": PET_MONEY_PER_DAY * character["pets"]}, PETS_JOY
-        )))
+        lines.append(("Pets", merge({"money": PET_MONEY_PER_DAY * character["pets"]}, PETS_JOY)))
 
     return lines
 
@@ -108,14 +115,13 @@ def family_text(character):
 
     if character["partner"] != "single":
         partner = PARTNER[character["partner"]][0]
-        parts.append(partner + (f" ({names['partner']})"
-                                if names.get("partner") else ""))
+        parts.append(partner + (f" ({names['partner']})" if names.get("partner") else ""))
 
     for field, word in (("children", "child"), ("pets", "pet")):
         count = character[field]
 
         if count:
-            plural = ("children" if word == "child" else "pets")
+            plural = "children" if word == "child" else "pets"
             text = f"{count} {word if count == 1 else plural}"
             who = names.get(field, [])[:count]
             parts.append(text + (f" ({', '.join(who)})" if who else ""))
@@ -168,14 +174,16 @@ def daily_upkeep(character):
 
     if money_after > LIFESTYLE_FREE_MONEY:
         habit = max(0, 1 + personality_amount(character, "lifestyle"))
-        spending = int((money_after - LIFESTYLE_FREE_MONEY)
-                       * LIFESTYLE_SPENDING * habit)
+        spending = int((money_after - LIFESTYLE_FREE_MONEY) * LIFESTYLE_SPENDING * habit)
         joy = max(0, personality_amount(character, "treat_joy"))
 
         if spending:
-            lines.append(("Treats and lifestyle", merge(
-                {"money": -spending}, {"happiness": joy} if joy else {}
-            )))
+            lines.append(
+                (
+                    "Treats and lifestyle",
+                    merge({"money": -spending}, {"happiness": joy} if joy else {}),
+                )
+            )
 
     if money_after < 0:
         lines.append(("In debt", {"stress": 3, "happiness": -2}))
@@ -192,8 +200,11 @@ def daily_upkeep(character):
 def item_upkeep(character):
     """What owned items do every day (running costs, small joys)."""
 
-    return [(trait["name"], dict(trait["daily"]))
-            for _, trait in traits_of(character) if trait.get("daily")]
+    return [
+        (trait["name"], dict(trait["daily"]))
+        for _, trait in traits_of(character)
+        if trait.get("daily")
+    ]
 
 
 def health_upkeep(character):
@@ -210,9 +221,7 @@ def health_upkeep(character):
         lines.append(("Not looking after yourself", {"health": -2}))
     elif health < top and healing:
         recovery = form_of(character).get("healing", HEALTH_RECOVERY_PER_DAY)
-        lines.append(("Rest and recovery", {
-            "health": min(recovery, top - health)
-        }))
+        lines.append(("Rest and recovery", {"health": min(recovery, top - health)}))
 
     if health > top:
         lines.append(("Getting older", {"health": -1}))
@@ -222,8 +231,7 @@ def health_upkeep(character):
         or character["stress"] >= FRIENDS_HELP_WHEN["stress"]
     ):
         lines.append(("Friends cheer you up", dict(FRIENDS_HELP)))
-    elif character["social"] < LONELY_BELOW + personality_amount(
-            character, "lonely_below"):
+    elif character["social"] < LONELY_BELOW + personality_amount(character, "lonely_below"):
         lines.append(("Lonely", dict(LONELY)))
 
     drift = {}

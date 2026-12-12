@@ -4,6 +4,7 @@ forgotten when they're single again, and how well the two get along.
 """
 
 import database
+
 from .data.personality import (
     COMPATIBILITY,
     COMPATIBILITY_CATEGORIES,
@@ -19,9 +20,7 @@ def partner_personality_of(character):
     if character["partner"] == "single":
         return {}
 
-    return personality_of(
-        {"personality": character.get("partner_personality") or "{}"}
-    )
+    return personality_of({"personality": character.get("partner_personality") or "{}"})
 
 
 def sync_partner():
@@ -43,8 +42,7 @@ def compatibility(character):
     mine = personality_of(character)
     theirs = partner_personality_of(character)
     score = sum(
-        (1 if (mine[scale] > 0) == (theirs[scale] > 0) else -1)
-        for scale in mine if scale in theirs
+        (1 if (mine[scale] > 0) == (theirs[scale] > 0) else -1) for scale in mine if scale in theirs
     )
 
     return max(-COMPATIBILITY_MAX, min(COMPATIBILITY_MAX, score))
@@ -68,8 +66,7 @@ def compatibility_upkeep(character):
 def compatibility_modifiers(option, character):
     """[(reason, amount)] on relationship and family events."""
 
-    if (character["partner"] == "single"
-            or option.get("category") not in COMPATIBILITY_CATEGORIES):
+    if character["partner"] == "single" or option.get("category") not in COMPATIBILITY_CATEGORIES:
         return []
 
     label, _, bonus = COMPATIBILITY[compatibility(character)]
@@ -84,8 +81,7 @@ def partner_text(character):
         return ""
 
     theirs = partner_personality_of(character)
-    traits = ", ".join(trait_label(s, v) for s, v in theirs.items()) \
-        or "Perfectly balanced"
+    traits = ", ".join(trait_label(s, v) for s, v in theirs.items()) or "Perfectly balanced"
     name = names_of(character).get("partner") or "Your partner"
 
     return f"{name}: {traits} · {compatibility_label(character)}"

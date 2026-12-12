@@ -25,7 +25,7 @@ EVENT = {
             "failure": "You accidentally reveal you prefer wraps. Gasps. A man faints. The baguette statue is quietly turned to face the wall.",
             "critical_failure": "You trip at the podium and knock the head off the baguette statue. Someone shouts 'The prophecy is broken!' and a schism begins before lunch.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"social": "+L", "happiness": "+L", "stress": "+S"}
+            "effects": {"social": "+L", "happiness": "+L", "stress": "+S"},
         },
         {
             "label": "Run the merch stand",
@@ -37,7 +37,7 @@ EVENT = {
             "failure": "You price everything in pence by mistake. You sell out in eight minutes and make £11.",
             "critical_failure": "A wasp lands on the till, you knock the stand over, and the crowd takes it as a sign that everything is free. You give away 4,000 tote bags.",
             "checks": {"intelligence": 1, "money": 1},
-            "effects": {"money": "+M", "social": "+S"}
+            "effects": {"money": "+M", "social": "+S"},
         },
         {
             "label": "Hide inside the statue",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "A seagull gets in through the nostril. You burst out mid-ceremony, covered in feathers. They call it The Second Coming.",
             "critical_failure": "Devotees tear off pieces of the statue for luck. By lunchtime it's mostly gone, and you're standing in the lobby holding a crust, in your pants.",
             "checks": {"health": 1},
-            "effects": {"stress": "-M", "happiness": "+M"}
+            "effects": {"stress": "-M", "happiness": "+M"},
         },
         {
             "label": "Announce a new prophecy",
@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "You declare 'the soup is coming'. A soup lorry crashes into the lobby. The baguette statue drowns in mulligatawny, and everyone blames you.",
             "conditions": {"social": {"min": 50}},
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"money": "+S", "happiness": "+M", "social": "+M"}
-        }
-    ]
+            "effects": {"money": "+S", "happiness": "+M", "social": "+M"},
+        },
+    ],
 }

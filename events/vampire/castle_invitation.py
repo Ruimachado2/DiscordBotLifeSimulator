@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "health": "+L"},
             "failure_effects": {"social": "-S"},
-            "sets": {"form": "vampire"}
+            "sets": {"form": "vampire"},
         },
         {
             "label": "Go for the food, leave before dessert",
@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "You fall asleep in the cheese course and wake up undead in a coffin, wearing a name badge that says 'Dessert (Former)'. Garlic bread now makes you scream.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "money": "+XS"},
-            "failure_sets": {"form": "vampire"}
+            "failure_sets": {"form": "vampire"},
         },
         {
             "label": "Bring a garlic baguette as a gift",
@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"social": "-M"}
+            "failure_effects": {"social": "-M"},
         },
         {
             "label": "Decline politely",
@@ -67,7 +67,7 @@ EVENT = {
             "critical_failure": "The Count is devastated and holds the dinner party in your garden instead. It starts at midnight. You are not invited.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"}
-        }
-    ]
+            "failure_effects": {"stress": "+M"},
+        },
+    ],
 }

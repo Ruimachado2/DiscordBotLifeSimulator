@@ -5,7 +5,6 @@ next change-over.
 
 from datetime import datetime, timedelta
 
-
 # The first poll of the day is posted at this hour (the computer's local
 # time). With a faster pace (/pace), the others are spread evenly
 # through the day from there.

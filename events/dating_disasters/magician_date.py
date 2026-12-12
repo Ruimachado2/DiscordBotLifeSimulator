@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "Your trick floods the restaurant, the dove escapes and Marvello saws you in half to calm things down. You're fine. The date isn't.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},
-            "sets": {"partner": "dating"}
+            "sets": {"partner": "dating"},
         },
         {
             "label": "Volunteer for everything",
@@ -36,7 +36,7 @@ EVENT = {
             "failure": "You're made to disappear and Marvello can't remember how to bring you back. You spend the evening in a cupboard in Swindon.",
             "critical_failure": "Marvello makes you vanish and then forgets you entirely. You spend two days in a magician's trunk at an airport in Belgium.",
             "checks": {"happiness": 1, "health": 1},
-            "effects": {"happiness": "+L", "stress": "-S"}
+            "effects": {"happiness": "+L", "stress": "-S"},
         },
         {
             "label": "Make yourself disappear",
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "You get stuck in the window. Marvello sees, assumes it's part of the act, and charges the restaurant for tickets.",
             "critical_failure": "You climb out of the window straight into Marvello's magic club, meeting next door. Forty magicians applaud.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"stress": "-M", "happiness": "+S"}
+            "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Ask for a normal chat",
@@ -61,7 +61,7 @@ EVENT = {
             "critical_failure": "You ask what they do, and Marvello saws the table in half by way of an answer. You go home holding your half of the salad.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "sets": {"partner": "dating"}
-        }
-    ]
+            "sets": {"partner": "dating"},
+        },
+    ],
 }

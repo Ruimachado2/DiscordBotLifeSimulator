@@ -29,7 +29,7 @@ EVENT = {
             ),
             "critical_failure": "You accidentally print the same fortune 500,000 times: 'You will be disappointed by this cookie.' Every diner in the country agrees.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "happiness": "+M", "money": "+XS"}
+            "effects": {"intelligence": "+M", "happiness": "+M", "money": "+XS"},
         },
         {
             "label": "Make the fortunes oddly specific",
@@ -49,7 +49,7 @@ EVENT = {
             ),
             "critical_failure": "Your fortune 'Someone will ring you at 7:14' causes three million phone calls at 7:14. The network collapses and the outage is named after you.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+L", "money": "+XS", "social": "+S"}
+            "effects": {"happiness": "+L", "money": "+XS", "social": "+S"},
         },
         {
             "label": "Copy-paste 'Help, I'm trapped'",
@@ -69,7 +69,7 @@ EVENT = {
             ),
             "critical_failure": "An international rescue team abseils through the factory skylight, live on the news. Your neighbours see it. You have to send the rescuers a fruit basket.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-M", "money": "+XS"}
+            "effects": {"stress": "-M", "money": "+XS"},
         },
         {
             "label": "Hide a treasure map in them",
@@ -89,7 +89,7 @@ EVENT = {
             ),
             "critical_failure": "The map leads everyone to the factory, where they dig up the floor until the cookie line falls into the basement. Somehow, it's your face on the 'wanted' poster.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
-        }
-    ]
+            "effects": {"social": "+L", "happiness": "+M"},
+        },
+    ],
 }

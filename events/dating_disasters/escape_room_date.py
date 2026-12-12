@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "You enter the wrong code so many times the room locks down. The fire brigade frees you both at dawn. Persimmon files a report.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+M", "happiness": "+L", "social": "+M"},
-            "sets": {"partner": "dating"}
+            "sets": {"partner": "dating"},
         },
         {
             "label": "Break down the door",
@@ -37,7 +37,7 @@ EVENT = {
             "failure": "You charge the wrong wall. It was cardboard. You fall into the next room, interrupting someone's very emotional wedding proposal.",
             "critical_failure": "You charge just as the owner opens the door. You sail across the lobby and into a display of souvenir ducks.",
             "checks": {"health": 1},
-            "effects": {"health": "+S", "happiness": "+M"}
+            "effects": {"health": "+S", "happiness": "+M"},
         },
         {
             "label": "Hold a romantic duck picnic",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "The ducks fill the room to the ceiling. The owner rescues you both through the air vent, sneezing rubber dust.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+L", "stress": "-M"},
-            "sets": {"partner": "dating"}
+            "sets": {"partner": "dating"},
         },
         {
             "label": "Let Persimmon lead",
@@ -62,7 +62,7 @@ EVENT = {
             "failure": "Persimmon's plan involves you being lowered into a vent on a rope made of shoelaces. You get stuck. The ducks look on, judging.",
             "critical_failure": "Persimmon's plan involves stacking ducks into a staircase, with you as the bottom step. The owner finds you there in the morning.",
             "checks": {"stress": -1, "social": 1},
-            "effects": {"stress": "-M", "social": "+S"}
-        }
-    ]
+            "effects": {"stress": "-M", "social": "+S"},
+        },
+    ],
 }

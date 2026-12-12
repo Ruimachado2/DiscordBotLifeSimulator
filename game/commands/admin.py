@@ -7,6 +7,7 @@ from discord import app_commands
 
 import database
 import engine
+
 from ..client import bot, schedule_ticks
 from ..cycle import finish_day, start_day
 from ..epitaph import pending_epitaph, settle_epitaph
@@ -15,10 +16,7 @@ from ..schedule import PACES, poll_hours
 from ..text import legacy_text, personality_block
 
 
-@bot.tree.command(
-    name="start",
-    description="Start the shared life simulator."
-)
+@bot.tree.command(name="start", description="Start the shared life simulator.")
 @app_commands.describe(
     name="Optional: a name for this life",
     image="Optional: a picture or GIF for this life",
@@ -27,17 +25,16 @@ from ..text import legacy_text, personality_block
 @app_commands.checks.has_permissions(administrator=True)
 async def start(
     interaction: discord.Interaction,
-    name: str = None,
-    image: discord.Attachment = None,
-    image_url: str = None,
+    name: str | None = None,
+    image: discord.Attachment | None = None,
+    image_url: str | None = None,
 ):
 
     state = database.get_game_state()
 
     if state["active"]:
         await interaction.response.send_message(
-            "A voting session is already active!",
-            ephemeral=True
+            "A voting session is already active!", ephemeral=True
         )
         return
 
@@ -68,43 +65,38 @@ async def start(
         if legacy:
             message += " " + legacy_text(legacy)
 
-        message += ("\n\n**Personality** (it changes their odds and which "
-                    "events happen):\n" + personality_block(character))
+        message += (
+            "\n\n**Personality** (it changes their odds and which "
+            "events happen):\n" + personality_block(character)
+        )
 
         if not character["life_name"]:
-            message += ("\nAn admin can give this life a name and picture "
-                        "with `/name`.")
+            message += "\nAn admin can give this life a name and picture with `/name`."
     else:
         message = f"Starting a new day in the life of **{life}**!"
 
     await interaction.followup.send(message)
 
-    success = await start_day(
-        bot,
-        interaction.channel
-    )
+    success = await start_day(bot, interaction.channel)
 
     if not success:
         return
 
 
 @bot.tree.command(
-    name="pace",
-    description="How many polls a day (each poll is one day of the life)."
+    name="pace", description="How many polls a day (each poll is one day of the life)."
 )
 @app_commands.describe(polls_per_day="1 to 4 polls a day")
-@app_commands.choices(polls_per_day=[
-    app_commands.Choice(name=f"{n} a day", value=n) for n in PACES
-])
+@app_commands.choices(
+    polls_per_day=[app_commands.Choice(name=f"{n} a day", value=n) for n in PACES]
+)
 @app_commands.checks.has_permissions(administrator=True)
-async def pace(interaction: discord.Interaction,
-               polls_per_day: app_commands.Choice[int]):
+async def pace(interaction: discord.Interaction, polls_per_day: app_commands.Choice[int]):
 
     database.update_game_state(pace=polls_per_day.value)
     schedule_ticks()
 
-    hours = ", ".join(f"{h:02d}:00" for h in poll_hours(
-        polls_per_day.value))
+    hours = ", ".join(f"{h:02d}:00" for h in poll_hours(polls_per_day.value))
 
     await interaction.response.send_message(
         f"⏱️ Now **{polls_per_day.value} poll(s) a day**, changing over at "
@@ -112,10 +104,7 @@ async def pace(interaction: discord.Interaction,
     )
 
 
-@bot.tree.command(
-    name="name",
-    description="Give the current life a name and a picture or GIF."
-)
+@bot.tree.command(name="name", description="Give the current life a name and a picture or GIF.")
 @app_commands.describe(
     name="A name for this life",
     image="A picture or GIF for this life",
@@ -124,15 +113,13 @@ async def pace(interaction: discord.Interaction,
 @app_commands.checks.has_permissions(administrator=True)
 async def name(
     interaction: discord.Interaction,
-    name: str = None,
-    image: discord.Attachment = None,
-    image_url: str = None,
+    name: str | None = None,
+    image: discord.Attachment | None = None,
+    image_url: str | None = None,
 ):
 
     if name is None and image is None and not image_url:
-        await interaction.response.send_message(
-            "Give a name, a picture, or both.", ephemeral=True
-        )
+        await interaction.response.send_message("Give a name, a picture, or both.", ephemeral=True)
         return
 
     await interaction.response.defer()
@@ -146,18 +133,13 @@ async def name(
     embed = discord.Embed(
         title=f"✨ Meet {engine.life_name(character)}",
         description="This life has a new name and look.",
-        color=discord.Color.teal()
+        color=discord.Color.teal(),
     )
 
-    await interaction.followup.send(
-        **dress_embed(embed, character, large=True)
-    )
+    await interaction.followup.send(**dress_embed(embed, character, large=True))
 
 
-@bot.tree.command(
-    name="nextday",
-    description="Force the current voting session to end."
-)
+@bot.tree.command(name="nextday", description="Force the current voting session to end.")
 @app_commands.checks.has_permissions(administrator=True)
 async def nextday(interaction: discord.Interaction):
 
@@ -165,35 +147,25 @@ async def nextday(interaction: discord.Interaction):
 
     if not state["active"]:
         await interaction.response.send_message(
-            "There is no active voting session.",
-            ephemeral=True
+            "There is no active voting session.", ephemeral=True
         )
         return
 
-    await interaction.response.send_message(
-        "Closing the poll and calculating the results!"
-    )
+    await interaction.response.send_message("Closing the poll and calculating the results!")
 
     await finish_day(bot)
 
 
-@bot.tree.command(
-    name="reset",
-    description="Reset the entire shared life."
-)
+@bot.tree.command(name="reset", description="Reset the entire shared life.")
 @app_commands.checks.has_permissions(administrator=True)
 async def reset(interaction: discord.Interaction):
 
-    await interaction.response.send_message(
-        "Resetting the game..."
-    )
+    await interaction.response.send_message("Resetting the game...")
 
     database.update_game_state(epitaph=None, epitaph_message=None)
     engine.new_life(inherit=False)
 
-    await interaction.followup.send(
-        "The character has been reset. Use `/start` to begin again!"
-    )
+    await interaction.followup.send("The character has been reset. Use `/start` to begin again!")
 
 
 @start.error
@@ -209,12 +181,6 @@ async def admin_error(interaction, error):
         message = "Something went wrong."
 
     if interaction.response.is_done():
-        await interaction.followup.send(
-            message,
-            ephemeral=True
-        )
+        await interaction.followup.send(message, ephemeral=True)
     else:
-        await interaction.response.send_message(
-            message,
-            ephemeral=True
-        )
+        await interaction.response.send_message(message, ephemeral=True)

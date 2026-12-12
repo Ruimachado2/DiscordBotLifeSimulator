@@ -21,7 +21,7 @@ EVENT = {
             "failure": "You fail the initiation: completing a crossword in pen in under four minutes. You are sentenced to deck quoits until sunset.",
             "critical_failure": "You try to cheat on the crossword with a dictionary. Big Margaret confiscates it and sentences you to sit beside Big Margaret at bingo all cruise.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
         },
         {
             "label": "Lead a counter-mutiny",
@@ -35,7 +35,7 @@ EVENT = {
             "checks": {"health": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "+S", "stress": "+S"},
-            "failure_effects": {"health": "-L", "happiness": "-S"}
+            "failure_effects": {"health": "-L", "happiness": "-S"},
         },
         {
             "label": "Negotiate peace",
@@ -47,7 +47,7 @@ EVENT = {
             "failure": "You offer digestives. A gasp ripples through the crowd. You have insulted them deeply and are made to walk the (very short, very safe) plank into the pool.",
             "critical_failure": "You offer ginger nuts. A pensioner faints. You're thrown in the deep end and made to tread water while they eat your biscuits.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": "+M", "stress": "-M", "social": "+S"}
+            "effects": {"intelligence": "+M", "stress": "-M", "social": "+S"},
         },
         {
             "label": "Hide in the sauna",
@@ -59,7 +59,7 @@ EVENT = {
             "failure": "The pensioners turn the sauna up 'to keep the hostages docile'. You emerge three days later the texture of a raisin.",
             "critical_failure": "The pensioners lock the sauna and turn it up to full. You emerge a week later as a raisin, and the captain only speaks in steam.",
             "checks": {"health": 1},
-            "effects": {"stress": "-L", "health": "+S"}
-        }
-    ]
+            "effects": {"stress": "-L", "health": "+S"},
+        },
+    ],
 }

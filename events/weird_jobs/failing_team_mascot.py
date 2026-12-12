@@ -31,7 +31,7 @@ EVENT = {
             ),
             "critical_failure": "Your dance is so frantic you set off the stadium sprinklers. The pitch floods, the match is abandoned and the Turnips somehow lose 3-0 anyway.",
             "checks": {"health": 1, "happiness": 1},
-            "effects": {"happiness": "+L", "social": "+M"}
+            "effects": {"happiness": "+L", "social": "+M"},
         },
         {
             "label": "Start a fight with their mascot",
@@ -51,7 +51,7 @@ EVENT = {
             ),
             "critical_failure": "The eagle throws you clean into the away end. Their fans crowd-surf you back. Both sets of fans boo you, which is a first for the stadium.",
             "checks": {"health": 1},
-            "effects": {"social": "+L", "happiness": "+M", "stress": "-S"}
+            "effects": {"social": "+L", "happiness": "+M", "stress": "-S"},
         },
         {
             "label": "Secretly coach the team",
@@ -71,7 +71,7 @@ EVENT = {
             ),
             "critical_failure": "The referee hears the turnip shouting and sends you off. Without their mascot, the Turnips lose so badly they're relegated into a league invented for the occasion.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "social": "+S", "money": "+XS"}
+            "effects": {"intelligence": "+M", "social": "+S", "money": "+XS"},
         },
         {
             "label": "Hide inside the costume",
@@ -91,7 +91,7 @@ EVENT = {
             ),
             "critical_failure": "The groundskeeper mistakes you for a giant vegetable and tries to compost you. You spend the night in a skip, arguing with a fox.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-M", "money": "+XS"}
-        }
-    ]
+            "effects": {"stress": "-M", "money": "+XS"},
+        },
+    ],
 }

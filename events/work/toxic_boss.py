@@ -22,7 +22,7 @@ EVENT = {
             "failure": "Your boss takes it personally and gives you the worst projects for months.",
             "critical_failure": "Your voice cracks halfway and you accidentally address your boss as 'Your Majesty'. The team will never forget it. Neither will your boss.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-M", "social": "+XS"}
+            "effects": {"happiness": "+M", "stress": "-M", "social": "+XS"},
         },
         {
             "label": "Keep your head down",
@@ -36,7 +36,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"money": "+XS", "stress": "-XS"},
-            "failure_sets": {"personality": {"cheerful": "-1"}}
+            "failure_sets": {"personality": {"cheerful": "-1"}},
         },
         {
             "label": "Report it to HR",
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "HR sides with management. Now everyone knows you complained.",
             "critical_failure": "HR accidentally forwards your complaint to the whole company, including your boss, with your name in the subject line.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-M", "happiness": "+S"}
+            "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Quit on the spot",
@@ -64,7 +64,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"stress": "-XL", "happiness": "+M", "money": "-S"},
             "sets": {"income": 0},
-            "failure_sets": {"income": 0}
-        }
-    ]
+            "failure_sets": {"income": 0},
+        },
+    ],
 }

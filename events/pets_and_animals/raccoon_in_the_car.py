@@ -24,7 +24,7 @@ EVENT = {
             "failure": "The raccoon calls in a solicitor. Not a real one, just a bigger raccoon in a waistcoat. You lose the car for three weeks pending appeal.",
             "critical_failure": "The raccoon locks the doors from inside and honks the horn every night at 3 a.m. The neighbours blame you. The raccoon gets a fan club.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"stress": "-M", "happiness": "+S"}
+            "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Charge it rent",
@@ -36,7 +36,7 @@ EVENT = {
             "failure": "The raccoon pays rent with your own wallet, which it took from your coat. It also kept the change.",
             "critical_failure": "The raccoon sublets the back seat to three cousins and charges them more than it pays you. They throw parties. You have to knock to use your car.",
             "checks": {"money": 1, "social": 1},
-            "effects": {"money": "+S", "happiness": "+M"}
+            "effects": {"money": "+S", "happiness": "+M"},
         },
         {
             "label": "Drive off with it inside",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "The raccoon locks you out at a petrol station and drives off without you. Your car is later spotted heading north, windows down, music up.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
-            "effects": {"happiness": "+L", "social": "+S", "stress": "-S"}
+            "effects": {"happiness": "+L", "social": "+S", "stress": "-S"},
         },
         {
             "label": "Sell the car, raccoon included",
@@ -61,7 +61,7 @@ EVENT = {
             "failure": "Nobody wants it. The listing goes viral as 'cursed hatchback'. You are recognised in the supermarket.",
             "critical_failure": "The buyer turns out to be another raccoon in a trench coat. It drives off in your car and pays you in a bag of acorns.",
             "checks": {"social": 1},
-            "effects": {"money": "+S", "stress": "-S"}
-        }
-    ]
+            "effects": {"money": "+S", "stress": "-S"},
+        },
+    ],
 }

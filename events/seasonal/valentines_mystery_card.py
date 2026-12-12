@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You follow the glitter trail for an hour and it leads back to your own front door. You may have sent it to yourself last year. Time is a flat circle.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"social": "-S"}
+            "failure_effects": {"social": "-S"},
         },
         {
             "label": "Pin it proudly on the fridge",
@@ -36,7 +36,7 @@ EVENT = {
             "failure": "The not-knowing starts to eat at you. Every neighbour's 'good morning' now sounds suspicious.",
             "critical_failure": "The glitter migrates. It's in the milk, the bed, your eyebrows. You will sparkle at your own funeral.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-S"}
+            "effects": {"happiness": "+M", "stress": "-S"},
         },
         {
             "label": "Show it to {partner}",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "{partner} hires an actual private investigator. The investigator sends you both a bill and, worse, a Valentine.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"happiness": "-M", "stress": "+S"}
+            "failure_effects": {"happiness": "-M", "stress": "+S"},
         },
         {
             "label": "Send one back. To everyone.",
@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "A neighbour reads yours as a proposal and says yes in front of everyone. Untangling it takes a week and a written statement.",
             "checks": {"social": 1},
             "effects": {"money": "-XS", "social": "+M", "happiness": "+S"},
-            "failure_effects": {"social": "-S"}
-        }
-    ]
+            "failure_effects": {"social": "-S"},
+        },
+    ],
 }

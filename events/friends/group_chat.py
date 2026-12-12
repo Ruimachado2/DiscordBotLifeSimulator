@@ -25,7 +25,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-M", "happiness": "-M"},
-            "failure_sets": {"flags": ["-best_friend"]}
+            "failure_sets": {"flags": ["-best_friend"]},
         },
         {
             "label": "Apologise in person",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You trip on the doorstep and fling the snacks over {friend}, who is wearing a new hat to hide the haircut. The hat is ruined. So is your week.",
             "checks": {"social": 1},
             "difficulty": "easy",
-            "effects": {"social": "+S", "stress": "-S", "money": "-XS"}
+            "effects": {"social": "+S", "stress": "-S", "money": "-XS"},
         },
         {
             "label": "Double down",
@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S", "money": "-XS"},
             "failure_effects": {"social": "-L", "happiness": "-M"},
-            "failure_sets": {"flags": ["-best_friend"]}
+            "failure_sets": {"flags": ["-best_friend"]},
         },
         {
             "label": "Throw your phone in a lake",
@@ -64,7 +64,7 @@ EVENT = {
             "failure": "Your friend sees you do it, assumes it's grief, and is genuinely touched. You're still out a phone.",
             "critical_failure": "A swan fishes the phone out and brings it back, still working. The group chat pings 312 times on the walk home, and the swan follows you.",
             "checks": {"stress": -1},
-            "effects": {"money": "-M", "stress": "-L"}
-        }
-    ]
+            "effects": {"money": "-M", "stress": "-L"},
+        },
+    ],
 }

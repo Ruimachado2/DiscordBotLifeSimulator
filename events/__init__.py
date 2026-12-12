@@ -140,7 +140,6 @@ checks       (optional) Stats that help or hurt the dice roll. 1 means a
 import importlib
 from pathlib import Path
 
-
 REQUIRED_KEYS = {"id", "title", "description", "options"}
 
 
@@ -150,7 +149,8 @@ def _load_events():
     package_dir = Path(__file__).parent
 
     folders = sorted(
-        path for path in package_dir.iterdir()
+        path
+        for path in package_dir.iterdir()
         if path.is_dir() and not path.name.startswith(("_", "."))
     )
 
@@ -159,9 +159,7 @@ def _load_events():
             if file.name.startswith("_"):
                 continue
 
-            module = importlib.import_module(
-                f"{__name__}.{folder.name}.{file.stem}"
-            )
+            module = importlib.import_module(f"{__name__}.{folder.name}.{file.stem}")
 
             event = getattr(module, "EVENT", None)
 
@@ -171,14 +169,11 @@ def _load_events():
             missing = REQUIRED_KEYS - event.keys()
 
             if missing:
-                raise ValueError(
-                    f"{file} is missing: {', '.join(sorted(missing))}"
-                )
+                raise ValueError(f"{file} is missing: {', '.join(sorted(missing))}")
 
             if event["id"] in seen:
                 raise ValueError(
-                    f"Event id '{event['id']}' is used by both "
-                    f"{seen[event['id']]} and {file}"
+                    f"Event id '{event['id']}' is used by both {seen[event['id']]} and {file}"
                 )
 
             seen[event["id"]] = file

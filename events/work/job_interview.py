@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+XS", "stress": "+S"},
             "failure_effects": {"happiness": "-S"},
-            "sets": {"income": 10}
+            "sets": {"income": 10},
         },
         {
             "label": "Wing it with charm",
@@ -38,7 +38,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
             "failure_effects": {"happiness": "-S", "social": "-XS"},
-            "sets": {"income": 9}
+            "sets": {"income": 9},
         },
         {
             "label": "Exaggerate your CV",
@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+XS", "stress": "+M"},
             "failure_effects": {"social": "-M"},
-            "sets": {"income": 12}
+            "sets": {"income": 12},
         },
         {
             "label": "Negotiate a higher salary",
@@ -67,7 +67,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "stress": "+S"},
             "failure_effects": {"happiness": "-M"},
-            "sets": {"income": 14}
-        }
-    ]
+            "sets": {"income": 14},
+        },
+    ],
 }

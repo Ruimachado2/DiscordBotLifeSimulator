@@ -20,18 +20,15 @@ def personality_of(character):
     raw = character.get("personality") or "{}"
     scores = json.loads(raw) if isinstance(raw, str) else dict(raw)
 
-    return {scale: score for scale, score in scores.items()
-            if scale in PERSONALITY and score}
+    return {scale: score for scale, score in scores.items() if scale in PERSONALITY and score}
 
 
 def roll_personality():
     """A random personality for a new life, as stored (JSON)."""
 
-    scores, chances = zip(*SCORE_CHANCES.items())
+    scores, chances = zip(*SCORE_CHANCES.items(), strict=True)
 
-    return json.dumps({
-        scale: random.choices(scores, chances)[0] for scale in PERSONALITY
-    })
+    return json.dumps({scale: random.choices(scores, chances)[0] for scale in PERSONALITY})
 
 
 def change_personality(character, changes):
@@ -70,8 +67,7 @@ def personality_traits(character):
     for scale, score in personality_of(character).items():
         info = PERSONALITY[scale]
         side = "high" if score > 0 else "low"
-        traits.append((info["emoji"], trait_label(scale, score),
-                       info[f"{side}_description"]))
+        traits.append((info["emoji"], trait_label(scale, score), info[f"{side}_description"]))
 
     return traits
 
@@ -105,9 +101,11 @@ def personality_modifiers(option, character, difficulty):
 
     for scale, score in personality_of(character).items():
         info = PERSONALITY[scale]
-        amount = sum(per_point * score
-                     for stat, per_point in info.get("checks", {}).items()
-                     if stat in checks)
+        amount = sum(
+            per_point * score
+            for stat, per_point in info.get("checks", {}).items()
+            if stat in checks
+        )
 
         if difficulty == "hard":
             amount += info.get("hard_options", 0) * score

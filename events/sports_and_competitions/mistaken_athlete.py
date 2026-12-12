@@ -24,7 +24,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
             "failure_effects": {"health": "-L", "happiness": "-S"},
-            "sets": {"personality": {"active": "+1"}}
+            "sets": {"personality": {"active": "+1"}},
         },
         {
             "label": "Become the goalkeeper",
@@ -36,7 +36,7 @@ EVENT = {
             "failure": "You spend the match sitting in the goal eating a sandwich someone threw at you. The final score is 14-0.",
             "critical_failure": "You trip over the post, bring the net down and get completely tangled in it. The match is abandoned while the groundskeepers cut you free.",
             "checks": {"stress": -1, "health": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
         },
         {
             "label": "Fake an injury immediately",
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "The physio sprays you with the magic spray and you are declared 'fully fit'. You are put straight back on. Now everyone is watching you.",
             "critical_failure": "You're carried straight into an ambulance. The hospital puts your leg in a full cast for an injury you don't have, and you can't explain without confessing.",
             "checks": {"social": 1},
-            "effects": {"stress": "-M", "social": "+S"}
+            "effects": {"stress": "-M", "social": "+S"},
         },
         {
             "label": "Sign the contract quickly",
@@ -60,7 +60,7 @@ EVENT = {
             "failure": "The real Big Steve turns up just as you're signing. He is enormous. He is not happy. He takes the pen.",
             "critical_failure": "Big Steve arrives with lawyers, agents and a very large bodyguard. You're sued for identity theft, kit theft and pen theft, all at once.",
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"money": "+M", "stress": "-S"}
-        }
-    ]
+            "effects": {"money": "+M", "stress": "-S"},
+        },
+    ],
 }

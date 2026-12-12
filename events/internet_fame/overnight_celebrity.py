@@ -46,7 +46,7 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"stress": "+M", "happiness": "-M"},
             "critical_success_effects": {"social": "=100", "money": 1000},
-            "critical_failure_effects": {"social": "=0"}
+            "critical_failure_effects": {"social": "=0"},
         },
         {
             "label": "Delete every app",
@@ -57,12 +57,10 @@ EVENT = {
                 "forgets you within a day and you don't even notice."
             ),
             "success": (
-                "Peace and quiet. The journalists give up by teatime and "
-                "you have a lovely bath."
+                "Peace and quiet. The journalists give up by teatime and you have a lovely bath."
             ),
             "mild_success": (
-                "You delete everything, then reinstall one app 'just to "
-                "check'. Half the calm."
+                "You delete everything, then reinstall one app 'just to check'. Half the calm."
             ),
             "mild_failure": (
                 "The journalists start shouting questions through the "
@@ -80,7 +78,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "critical_success_effects": {"stress": "=0"},
-            "critical_failure_effects": {"stress": 25}
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Sell merch immediately",
@@ -98,8 +96,7 @@ EVENT = {
                 "down. Half the profit, a very confused fanbase."
             ),
             "mild_failure": (
-                "You sell four mugs. One is returned with a note: 'not the "
-                "eyebrow I remember'."
+                "You sell four mugs. One is returned with a note: 'not the eyebrow I remember'."
             ),
             "failure": (
                 "A rival account sells cheaper fake merch faster. You're "
@@ -113,7 +110,7 @@ EVENT = {
             "effects": {"money": "+L", "social": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
             "critical_success_effects": {"money": 3000},
-            "critical_failure_effects": {"money": -200}
+            "critical_failure_effects": {"money": -200},
         },
         {
             "label": "Post a humble explanation",
@@ -128,12 +125,10 @@ EVENT = {
                 "out of it with some fans and less panic."
             ),
             "mild_success": (
-                "The post is well received, though half the replies are "
-                "just eyebrow emojis."
+                "The post is well received, though half the replies are just eyebrow emojis."
             ),
             "mild_failure": (
-                "A typo turns 'please stop' into 'please shop'. The merch "
-                "requests flood in."
+                "A typo turns 'please stop' into 'please shop'. The merch requests flood in."
             ),
             "failure": (
                 "Nobody believes you're a normal person. Theories spread "
@@ -147,7 +142,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+S", "stress": "-S"},
             "critical_success_effects": {"social": 15},
-            "critical_failure_effects": {"stress": 15}
-        }
-    ]
+            "critical_failure_effects": {"stress": 15},
+        },
+    ],
 }

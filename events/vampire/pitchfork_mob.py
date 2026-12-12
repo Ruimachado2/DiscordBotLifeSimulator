@@ -28,7 +28,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"health": "-S", "social": "+L", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Gave an inspiring speech to the angry mob, who were not inspired"
+            "deadly": "Gave an inspiring speech to the angry mob, who were not inspired",
         },
         {
             "label": "Escape through the secret tunnel",
@@ -41,7 +41,7 @@ EVENT = {
             "critical_failure": "The tunnel comes out in the middle of the mob's meeting point. You pop up like a mole. Everyone stares. Everyone screams. You get the worst of it.",
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"health": "-S", "stress": "-M"},
-            "failure_effects": {"health": "-L", "stress": "+M"}
+            "failure_effects": {"health": "-L", "stress": "+M"},
         },
         {
             "label": "Bribe them to go home",
@@ -55,7 +55,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"money": "-L", "stress": "-M"},
-            "failure_effects": {"money": "-M"}
+            "failure_effects": {"money": "-M"},
         },
         {
             "label": "Join the mob",
@@ -69,7 +69,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"health": "-S", "happiness": "+M", "social": "+M"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Joined the mob hunting the vampire and lost track of time until sunrise"
-        }
-    ]
+            "deadly": "Joined the mob hunting the vampire and lost track of time until sunrise",
+        },
+    ],
 }

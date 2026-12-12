@@ -22,7 +22,7 @@ EVENT = {
             "failure": "The goat eats the rings, the vows and the vicar's notes. You get married anyway, off by heart.",
             "critical_failure": "The goat eats the rings, the vows, the vicar's robe and most of the marquee. You get married in a field, in the rain, with the goat as witness.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": "+L", "social": "+M"}
+            "effects": {"happiness": "+L", "social": "+M"},
         },
         {
             "label": "Buy a new cake in an hour",
@@ -34,7 +34,7 @@ EVENT = {
             "failure": "The only cake left is shaped like a dinosaur. It is in all the photos.",
             "critical_failure": "You trip on the way back and land face first in the cake. You're covered in icing in every photo. The goat licks you clean.",
             "checks": {"health": 1, "intelligence": 1},
-            "effects": {"money": "-M", "happiness": "+M", "stress": "+S"}
+            "effects": {"money": "-M", "happiness": "+M", "stress": "+S"},
         },
         {
             "label": "Elope right now",
@@ -48,7 +48,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"stress": "+S", "social": "-S"}
+            "failure_effects": {"stress": "+S", "social": "-S"},
         },
         {
             "label": "Let Grandma handle it",
@@ -61,7 +61,7 @@ EVENT = {
             "critical_failure": "Grandma handles it by challenging the goat to a fight. The goat wins. Grandma demands a rematch at the reception.",
             "checks": {"social": 1},
             "difficulty": "easy",
-            "effects": {"stress": "-M", "happiness": "+M"}
-        }
-    ]
+            "effects": {"stress": "-M", "happiness": "+M"},
+        },
+    ],
 }

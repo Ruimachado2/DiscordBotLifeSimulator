@@ -9,8 +9,8 @@ EVENT = {
     "title": "The Eviction of Love",
     "description": (
         "Your parents have hired a mariachi band to follow you around "
-        "the house singing \"Time to Go\". Your mum has started "
-        "introducing you to guests as \"our lodger\".\n\n"
+        'the house singing "Time to Go". Your mum has started '
+        'introducing you to guests as "our lodger".\n\n'
         "This is no longer a hint."
     ),
     "options": [
@@ -26,7 +26,7 @@ EVENT = {
             "checks": {"social": 1, "money": 1},
             "effects": {"happiness": "+M", "social": "+M", "money": "-M"},
             "sets": {"living": "shared"},
-            "failure_sets": {"living": "shared"}
+            "failure_sets": {"living": "shared"},
         },
         {
             "label": "Start paying them rent",
@@ -38,7 +38,7 @@ EVENT = {
             "failure": "Your parents take the money, then put the rent up. Then they charge for Wi-Fi.",
             "critical_failure": "Your parents take the rent, raise it, charge for hot water and rehire the band with your money. The new song is called 'Time to Pay'.",
             "checks": {"money": 1},
-            "effects": {"money": "-L", "stress": "-M", "happiness": "+XS"}
+            "effects": {"money": "-L", "stress": "-M", "happiness": "+XS"},
         },
         {
             "label": "Out-sing the mariachi band",
@@ -53,7 +53,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"happiness": "-M", "social": "-M"},
-            "failure_sets": {"living": "shared"}
+            "failure_sets": {"living": "shared"},
         },
         {
             "label": "Pretend you've already left",
@@ -67,7 +67,7 @@ EVENT = {
             "checks": {"stress": -1, "intelligence": 1},
             "effects": {"stress": "-S", "money": "+XS"},
             "failure_effects": {"happiness": "-M", "social": "-S"},
-            "failure_sets": {"living": "shared"}
-        }
-    ]
+            "failure_sets": {"living": "shared"},
+        },
+    ],
 }

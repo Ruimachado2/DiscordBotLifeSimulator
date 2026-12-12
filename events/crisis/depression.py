@@ -24,7 +24,7 @@ EVENT = {
             "conditions": {"money": {"min": 15}},
             "checks": {"money": 1},
             "effects": {"happiness": "+XL", "stress": "-L", "money": "-S"},
-            "sets": {"personality": {"cheerful": "+1"}}
+            "sets": {"personality": {"cheerful": "+1"}},
         },
         {
             "label": "Open up to a friend",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "Just as you finally open up, your friend's phone rings. They answer it. It's about car insurance.",
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
-            "effects": {"happiness": "+L", "social": "+S", "stress": "-S"}
+            "effects": {"happiness": "+L", "social": "+S", "stress": "-S"},
         },
         {
             "label": "Start a daily routine",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "You manage a few days, then the routine falls apart.",
             "critical_failure": "Your routine is so ambitious it includes a 5 a.m. ice bath. You last one morning and spend the week in bed with a cold.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"happiness": "+M", "health": "+M", "stress": "-S"}
+            "effects": {"happiness": "+M", "health": "+M", "stress": "-S"},
         },
         {
             "label": "Push through alone",
@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "You keep it all bottled up until it comes out in the supermarket, in tears, in front of the reduced-price yoghurts.",
             "checks": {"stress": -1, "health": 1},
             "difficulty": "hard",
-            "effects": {"happiness": "+S", "social": "-S", "stress": "+S"}
-        }
-    ]
+            "effects": {"happiness": "+S", "social": "-S", "stress": "+S"},
+        },
+    ],
 }

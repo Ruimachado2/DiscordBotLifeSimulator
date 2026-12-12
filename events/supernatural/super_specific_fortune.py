@@ -5,9 +5,9 @@ EVENT = {
     "title": "The Oddly Specific Fortune Teller",
     "description": (
         "Madame Zelda, a fortune teller at the seaside pier, gazes into her "
-        "crystal ball and gasps. \"On Tuesday at 4:17pm,\" she declares, \"a "
+        'crystal ball and gasps. "On Tuesday at 4:17pm," she declares, "a '
         "man named Clive will offer you a damp sandwich. Your fate depends "
-        "on what you do next.\"\n\n"
+        'on what you do next."\n\n'
         "It is Tuesday. It is 4:16pm. A man is walking towards you holding "
         "a sandwich. His name badge says CLIVE."
     ),
@@ -22,7 +22,7 @@ EVENT = {
             "failure": "The sandwich is exactly as damp as prophesied. You spend the evening regretting it, and Clive follows you home asking for a review.",
             "critical_failure": "The sandwich is damp, the cucumber is warm, and Clive takes your bite as a contract. You now work weekends in his sandwich van, unpaid.",
             "checks": {"health": 1, "happiness": 1},
-            "effects": {"happiness": "+M", "money": "+S"}
+            "effects": {"happiness": "+M", "money": "+S"},
         },
         {
             "label": "Refuse the sandwich",
@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You refuse, and the universe does not like it. For the rest of the month, strangers keep appearing to offer you damp sandwiches. All of them are called Clive.",
             "critical_failure": "You refuse, and the sandwich lands face down on your shoe. Seagulls follow you home and wait outside every morning.",
             "checks": {"stress": -1},
-            "effects": {"happiness": "+M", "stress": "-M"}
+            "effects": {"happiness": "+M", "stress": "-M"},
         },
         {
             "label": "Ask Zelda for more details",
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "Zelda's next prediction is that you will step in something at 4:32pm. You spend all afternoon frozen on a bench. At 4:32pm a seagull sorts it out from above.",
             "critical_failure": "Zelda predicts doom at 4:45pm. You hide under the pier, the tide comes in, and a lifeguard has to rescue you, smirking.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"money": "+S", "happiness": "+S"}
+            "effects": {"money": "+S", "happiness": "+S"},
         },
         {
             "label": "Become a fortune teller too",
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "Your first prediction is that a customer will find love. He immediately falls into the sea. Your booth is shut down by the pier management within the hour.",
             "critical_failure": "You predict the pier will stand forever. Within the hour a section falls into the sea with your booth on it. You float home on the sign.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"social": "+M", "money": "+XS", "happiness": "+S"}
-        }
-    ]
+            "effects": {"social": "+M", "money": "+XS", "happiness": "+S"},
+        },
+    ],
 }

@@ -25,7 +25,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M"},
             "sets": {"income": 14},
-            "failure_sets": {"income": 6}
+            "failure_sets": {"income": 6},
         },
         {
             "label": "Late-night radio host",
@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "money": "+S"},
             "sets": {"income": 10},
-            "failure_sets": {"income": 8}
+            "failure_sets": {"income": 8},
         },
         {
             "label": "Night security guard",
@@ -54,7 +54,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S", "money": "+S"},
             "sets": {"income": 8},
-            "failure_sets": {"income": 8}
+            "failure_sets": {"income": 8},
         },
         {
             "label": "Live off your centuries of savings",
@@ -67,7 +67,7 @@ EVENT = {
             "critical_failure": "The bank does have records from 1720, and would like a word about your overdraft. With interest. You leave very quickly through a window.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+L", "stress": "-S"},
-            "failure_effects": {"happiness": "-S"}
-        }
-    ]
+            "failure_effects": {"happiness": "-S"},
+        },
+    ],
 }

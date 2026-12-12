@@ -26,7 +26,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"health": "+L", "happiness": "+L"},
             "failure_effects": {"health": "-M", "stress": "+S"},
-            "sets": {"form": "human"}
+            "sets": {"form": "human"},
         },
         {
             "label": "Try Grandma's soup",
@@ -40,7 +40,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"health": "+M", "stress": "-S"},
-            "sets": {"form": "human"}
+            "sets": {"form": "human"},
         },
         {
             "label": "Win the pub quiz",
@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+M"},
             "failure_effects": {"intelligence": "-S"},
-            "sets": {"form": "human"}
+            "sets": {"form": "human"},
         },
         {
             "label": "Stay a zombie",
@@ -67,7 +67,7 @@ EVENT = {
             "critical_failure": "Bits of you fall off all over town. The library starts a lost property shelf just for you. Your nose is on it, between two umbrellas.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S"}
-        }
-    ]
+            "failure_effects": {"health": "-S"},
+        },
+    ],
 }

@@ -6,7 +6,7 @@ EVENT = {
     "description": (
         "You come home to find your cat, Professor Biscuits, sitting at your "
         "laptop. It has finished your tax return, corrected three of your "
-        "emails and left a sticky note that just says \"Do better.\"\n\n"
+        'emails and left a sticky note that just says "Do better."\n\n'
         "It is now looking at you the way a teacher looks at a student who "
         "has eaten the glue."
     ),
@@ -21,7 +21,7 @@ EVENT = {
             "failure": "The cat listens to your problems, sighs heavily, and knocks your phone off the table. Somehow you feel worse than if it had actually said something.",
             "critical_failure": "The cat's advice is to sleep in a sunbeam and ignore everyone. You try it for a day and lose your keys, your phone and most of your dignity.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": "+L", "happiness": "+S"}
+            "effects": {"intelligence": "+L", "happiness": "+S"},
         },
         {
             "label": "Put it to work",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "The cat starts its own firm, poaches all your clients and sends you an invoice for 'emotional labour'.",
             "critical_failure": "The cat audits YOU and reports you to the tax office. You spend a month explaining that your accountant is a cat. Only the cat believes you.",
             "checks": {"social": 1, "money": 1},
-            "effects": {"money": "+S", "social": "+S"}
+            "effects": {"money": "+S", "social": "+S"},
         },
         {
             "label": "Reassert dominance",
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "The cat calmly changes the Wi-Fi password. You do not know the new one. Nobody knows the new one. Except the cat.",
             "critical_failure": "The cat locks you out and orders itself a sushi platter on your account. You watch it eat through the window, slowly, with eye contact.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-S"}
+            "effects": {"happiness": "+M", "stress": "-S"},
         },
         {
             "label": "Enrol yourself in its classes",
@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "You fail so badly the cat enrols you in remedial classes taught by the goldfish next door. The goldfish is also disappointed.",
             "conditions": {"intelligence": {"min": 40}},
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+L", "stress": "-S"}
-        }
-    ]
+            "effects": {"intelligence": "+L", "stress": "-S"},
+        },
+    ],
 }

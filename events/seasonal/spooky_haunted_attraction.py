@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "You get lost in the haunted maze for six hours. When you finally escape, your hair has a white streak in it and you can't hear the word 'boo' without fainting.",
             "checks": {"stress": -1, "health": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+L"}
+            "failure_effects": {"stress": "+L"},
         },
         {
             "label": "Make friends with the ghost",
@@ -40,7 +40,7 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "critical_success_effects": {"money": 300},
-            "critical_failure_effects": {"stress": "=100"}
+            "critical_failure_effects": {"stress": "=100"},
         },
         {
             "label": "Sell the ghost tours yourself",
@@ -53,7 +53,7 @@ EVENT = {
             "critical_failure": "The ghost is furious at being exploited and haunts your wallet. Every coin you touch turns ice cold. Your customers sue for 'emotional chills'.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+L"},
-            "failure_effects": {"money": "-M", "social": "-S"}
+            "failure_effects": {"money": "-M", "social": "-S"},
         },
         {
             "label": "Stay home with sweets",
@@ -66,7 +66,7 @@ EVENT = {
             "critical_failure": "You stay home to avoid ghosts. A ghost from the attraction gets bored and comes to visit you instead. It eats all your sweets, somehow.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"happiness": "-S"}
-        }
-    ]
+            "failure_effects": {"happiness": "-S"},
+        },
+    ],
 }

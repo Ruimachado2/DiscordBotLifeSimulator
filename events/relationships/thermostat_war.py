@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "The counsellor reveals their own thermostat war at home and cries for the whole hour. You pay them, then comfort them.",
             "checks": {"social": 1, "stress": -1},
             "difficulty": "easy",
-            "effects": {"money": "-S", "stress": "-M", "happiness": "+S"}
+            "effects": {"money": "-S", "stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Make a spreadsheet of grievances",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "{partner} replies with a forty-page report and a laminated chart. Your spreadsheet crashes the computer, and somehow the boiler.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"}
+            "failure_effects": {"stress": "+M", "happiness": "-S"},
         },
         {
             "label": "Storm out dramatically",
@@ -52,7 +52,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"stress": "-L"},
             "failure_effects": {"happiness": "-L", "stress": "+M"},
-            "failure_sets": {"partner": "single"}
+            "failure_sets": {"partner": "single"},
         },
         {
             "label": "Apologise with interpretive dance",
@@ -65,7 +65,7 @@ EVENT = {
             "critical_failure": "Mid-twirl, you kick the thermostat and it jumps to 30 degrees. {partner} thinks that was the plan all along.",
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+S", "social": "-S"}
-        }
-    ]
+            "failure_effects": {"stress": "+S", "social": "-S"},
+        },
+    ],
 }

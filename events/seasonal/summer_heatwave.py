@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "You fall asleep on a lilo and wake up a long way out to sea, being politely escorted home by a coastguard and two curious seals. You are very, very pink.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S"}
+            "failure_effects": {"health": "-S"},
         },
         {
             "label": "Fill a paddling pool and invite everyone",
@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "The pool bursts, floods your garden, then the next garden, and washes a garden gnome all the way to the main road. The neighbours want compensation and the gnome back.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"social": "-S", "stress": "+S"}
+            "failure_effects": {"social": "-S", "stress": "+S"},
         },
         {
             "label": "Live inside the freezer aisle",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "You climb into the walk-in freezer for 'just a moment' and the door clicks shut. The staff find you an hour later, frosty, holding a frozen chicken for warmth.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"happiness": "-S"}
+            "failure_effects": {"happiness": "-S"},
         },
         {
             "label": "Buy a fancy air conditioner",
@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "You plug it in and the whole street's power goes out. Everyone knows it was you. Nobody waves at you all summer.",
             "checks": {"money": 1},
             "effects": {"money": "-L", "stress": "-L", "health": "+S"},
-            "failure_effects": {"stress": "+S"}
-        }
-    ]
+            "failure_effects": {"stress": "+S"},
+        },
+    ],
 }

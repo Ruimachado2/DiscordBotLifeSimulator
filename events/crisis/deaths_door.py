@@ -26,7 +26,7 @@ EVENT = {
             "checks": {"money": 1},
             "difficulty": "easy",
             "effects": {"health": 40, "stress": "-M", "money": "-XL"},
-            "failure_effects": {"health": "+XL"}
+            "failure_effects": {"health": "+XL"},
         },
         {
             "label": "Public hospital",
@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "You wait so long that you're mistaken for staff and spend four hours pushing trolleys. You're seen, eventually.",
             "checks": {"stress": -1},
             "effects": {"health": "+XXL", "stress": "+M"},
-            "failure_effects": {"health": "+M", "stress": "+S"}
+            "failure_effects": {"health": "+M", "stress": "+S"},
         },
         {
             "label": "Grandma's healing soup",
@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "It turns out to be the original 1952 batch. You feel a tiny bit better and can't taste anything for a month.",
             "checks": {"happiness": 1, "social": 1},
             "effects": {"health": "+XL", "happiness": "+S"},
-            "failure_effects": {"health": "+S", "happiness": "-XS"}
+            "failure_effects": {"health": "+S", "happiness": "-XS"},
         },
         {
             "label": "Walk it off",
@@ -68,7 +68,7 @@ EVENT = {
             "effects": {"health": "+L"},
             "failure_effects": {"health": "-L"},
             "failure_sets": {"personality": {"daring": "-1"}},
-            "deadly": "Tried to walk it off. It did not walk off"
-        }
-    ]
+            "deadly": "Tried to walk it off. It did not walk off",
+        },
+    ],
 }

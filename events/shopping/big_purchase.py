@@ -26,7 +26,7 @@ EVENT = {
             "effects": {"money": "-XL", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["item_car"]},
-            "failure_sets": {"flags": ["item_car"]}
+            "failure_sets": {"flags": ["item_car"]},
         },
         {
             "label": "Buy a garden hot tub",
@@ -42,7 +42,7 @@ EVENT = {
             "effects": {"money": "-XL", "stress": "-M"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["item_hot_tub"]},
-            "failure_sets": {"flags": ["item_hot_tub"]}
+            "failure_sets": {"flags": ["item_hot_tub"]},
         },
         {
             "label": "Build a gaming PC",
@@ -58,7 +58,7 @@ EVENT = {
             "effects": {"money": "-L", "happiness": "+S", "intelligence": "+S"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["item_gaming_pc"]},
-            "failure_sets": {"flags": ["item_gaming_pc"]}
+            "failure_sets": {"flags": ["item_gaming_pc"]},
         },
         {
             "label": "Save the money",
@@ -70,7 +70,7 @@ EVENT = {
             "failure": "You save the money, then lie awake calculating how many hot tubs it would buy. The answer is not soothing.",
             "critical_failure": "You save the money so hard you start reusing teabags. Four times. The fourth cup is just warm sadness.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"}
+            "effects": {"stress": "-S"},
         },
         {
             "label": "Just window-shop",
@@ -82,7 +82,7 @@ EVENT = {
             "failure": "A car salesperson talks at you for two hours. You learn everything about suspension and nothing about how to leave.",
             "critical_failure": "You set off three shop alarms, get stuck in a display car and are photographed for the local paper. The headline says 'Browser'.",
             "checks": {"social": 1},
-            "effects": {"happiness": "+S"}
-        }
-    ]
+            "effects": {"happiness": "+S"},
+        },
+    ],
 }

@@ -21,7 +21,7 @@ EVENT = {
             "failure": "SoupLord replies with a 41-page rebuttal. Page 41 is just a photo of you eating soup badly. It is devastating.",
             "critical_failure": "You accidentally send all 40 pages to your local paper instead. They print only the diagrams, upside down, under the headline 'Local Spoon Crisis'.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+L", "happiness": "+M", "stress": "+S"}
+            "effects": {"intelligence": "+L", "happiness": "+M", "stress": "+S"},
         },
         {
             "label": "Challenge them to a soup-off",
@@ -34,7 +34,7 @@ EVENT = {
             "critical_failure": "You trip on the way to the table and wear the soup like a hat. 300 spectators film it. The clip is on the evening news, twice.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
-            "effects": {"social": "+L", "happiness": "+M", "stress": "-XS"}
+            "effects": {"social": "+L", "happiness": "+M", "stress": "-XS"},
         },
         {
             "label": "Switch to chopsticks",
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "You've been eating one bowl of soup for three days now. You are very hungry and very stubborn.",
             "critical_failure": "You poke yourself in the eye with a chopstick and fall face-first into the bowl. The clip is titled 'Peasant Drowns in Minestrone'. Your reputation doesn't survive.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"social": "+M", "happiness": "+M"}
+            "effects": {"social": "+M", "happiness": "+M"},
         },
         {
             "label": "Log off and go outside",
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "Someone recognises you in the park and shouts 'PEASANT GRIP!' A small crowd forms. A child hands you a spoon to demonstrate.",
             "critical_failure": "You walk straight into a documentary crew filming 'The Spoon Wars'. They follow you home and interview your neighbours about your grip.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-L", "health": "+S"}
-        }
-    ]
+            "effects": {"stress": "-L", "health": "+S"},
+        },
+    ],
 }

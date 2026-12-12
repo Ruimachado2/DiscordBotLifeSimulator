@@ -8,9 +8,10 @@ from collections import Counter
 from datetime import datetime
 
 import database
+from events import EVENTS, get_event
+
 from .data import flavour
 from .data.achievements import ACHIEVEMENTS
-from events import EVENTS, get_event
 from .data.constants import (
     HEIRLOOMS,
     INHERITANCE_MAX,
@@ -32,19 +33,16 @@ def epitaph_options(character, life):
     """
 
     draw = random.Random(f"{character.get('fate_seed', 0)}:epitaph")
-    fitting = [text for test, text in flavour.EPITAPHS
-               if test(character, life)]
+    fitting = [text for test, text in flavour.EPITAPHS if test(character, life)]
     draw.shuffle(fitting)
     generic = list(flavour.GENERIC_EPITAPHS)
     draw.shuffle(generic)
 
-    picked = fitting[:flavour.EPITAPH_CHOICES - 1]
-    picked += [t for t in generic if t not in picked][
-        :flavour.EPITAPH_CHOICES - len(picked)]
+    picked = fitting[: flavour.EPITAPH_CHOICES - 1]
+    picked += [t for t in generic if t not in picked][: flavour.EPITAPH_CHOICES - len(picked)]
 
     values = name_values(character)
-    values.update(age=character["age"], children=character["children"],
-                  pets=character["pets"])
+    values.update(age=character["age"], children=character["children"], pets=character["pets"])
 
     return [fill_text(text, values) for text in picked]
 
@@ -66,18 +64,14 @@ def life_summary(character, died):
             if row["age"] is not None and row["age"] < 25:
                 young_categories[event["category"]] += 1
 
-        agreed = ((row["voters"] or 0) >= UNANIMOUS_MIN_VOTERS
-                  and row["votes"] == row["voters"])
+        agreed = (row["voters"] or 0) >= UNANIMOUS_MIN_VOTERS and row["votes"] == row["voters"]
         run = run + 1 if agreed else 0
         unanimous_run = max(unanimous_run, run)
 
     dice = [row["dice"] for row in history]
 
     def most_in_five(number):
-        return max(
-            (dice[i:i + 5].count(number) for i in range(len(dice))),
-            default=0
-        )
+        return max((dice[i : i + 5].count(number) for i in range(len(dice))), default=0)
 
     return {
         "character": character,
@@ -86,9 +80,9 @@ def life_summary(character, died):
         "natural_20s": sum(row["dice"] == 20 for row in history),
         "natural_1s": sum(row["dice"] == 1 for row in history),
         "unanimous": sum(
-            1 for row in history
-            if (row["voters"] or 0) >= UNANIMOUS_MIN_VOTERS
-            and row["votes"] == row["voters"]
+            1
+            for row in history
+            if (row["voters"] or 0) >= UNANIMOUS_MIN_VOTERS and row["votes"] == row["voters"]
         ),
         "fate": sum(1 for row in history if row["fate"]),
         "categories": categories,
@@ -131,8 +125,7 @@ def heirloom_for(character):
 
 
 def inheritance_for(character):
-    return min(INHERITANCE_MAX,
-               int(max(0, character["money"]) * INHERITANCE_SHARE))
+    return min(INHERITANCE_MAX, int(max(0, character["money"]) * INHERITANCE_SHARE))
 
 
 def record_life(character):
@@ -187,8 +180,7 @@ def new_life(inherit=True):
     )
     sync_names()
 
-    if not (inherit and last and not previous["alive"]
-            and previous["life"] == last["id"]):
+    if not (inherit and last and not previous["alive"] and previous["life"] == last["id"]):
         return None
 
     database.set_character(

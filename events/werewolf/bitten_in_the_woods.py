@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "It wants more sausages. You have none. It bites you out of sheer disappointment. You're a werewolf now, and you smell faintly of mustard forever.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_sets": {"form": "werewolf"}
+            "failure_sets": {"form": "werewolf"},
         },
         {
             "label": "Fight it off",
@@ -38,7 +38,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"health": "-M"},
-            "failure_sets": {"form": "werewolf"}
+            "failure_sets": {"form": "werewolf"},
         },
         {
             "label": "Ask to join the pack",
@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
-            "sets": {"form": "werewolf"}
+            "sets": {"form": "werewolf"},
         },
         {
             "label": "Zip up the tent and hide",
@@ -66,7 +66,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"}
-        }
-    ]
+            "failure_effects": {"stress": "+M"},
+        },
+    ],
 }

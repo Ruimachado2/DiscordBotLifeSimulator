@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"money": "+S", "social": "+L", "happiness": "+S"},
-            "sets": {"personality": {"outgoing": "+1"}}
+            "sets": {"personality": {"outgoing": "+1"}},
         },
         {
             "label": "Sign with the cereal company",
@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "You sneeze cereal over the director, the camera and a visiting executive. Your face is now printed on the box as a warning.",
             "conditions": {"social": {"min": 40}},
             "checks": {"intelligence": 1},
-            "effects": {"money": "+M", "stress": "-S"}
+            "effects": {"money": "+M", "stress": "-S"},
         },
         {
             "label": "Delete everything and hide",
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "Deleting it makes it MORE viral. There is now a documentary called 'Where Is Sneeze Person?'",
             "critical_failure": "You hide in a cave and get filmed by a nature documentary crew. Your sneeze echoes round the walls for nine seconds. It's even more viral.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-M", "happiness": "+S"}
+            "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Claim the fan did it",
@@ -60,7 +60,7 @@ EVENT = {
             "failure": "Nobody believes you. The fan, however, is now more famous than you, and it won't return your calls.",
             "critical_failure": "The fan sues you for defamation and wins. It gets your toaster in the settlement and now posts daily videos of itself being happy.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"money": "+S", "happiness": "+M", "social": "+S"}
-        }
-    ]
+            "effects": {"money": "+S", "happiness": "+M", "social": "+S"},
+        },
+    ],
 }

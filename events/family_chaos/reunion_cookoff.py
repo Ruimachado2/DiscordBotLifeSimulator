@@ -21,7 +21,7 @@ EVENT = {
             "failure": "Your signature dish sets off every smoke alarm in a three-mile radius. The fire brigade arrive, taste it, and politely ask you to stop.",
             "critical_failure": "Grandad offers to help with the blowtorch. Your dish, the barbecue and Aunt Gwendolyn's eyebrows are all gone in one bright second.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"happiness": "+L", "social": "+M"}
+            "effects": {"happiness": "+L", "social": "+M"},
         },
         {
             "label": "Sabotage the competition",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "You are caught red-handed with a pepper grinder in Gran's trifle. You are banished to the kids' table for the next 15 reunions.",
             "critical_failure": "Grandad catches you salting the dishes and chases you round the garden with the blowtorch. The family now frisk you for condiments at every gathering.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"happiness": "+M", "money": "+XS", "stress": "-S"}
+            "effects": {"happiness": "+M", "money": "+XS", "stress": "-S"},
         },
         {
             "label": "Volunteer as judge",
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "You eat 37 dishes and declare the cat's food bowl the winner by mistake. Two branches of the family no longer speak to you.",
             "critical_failure": "You eat so much you fall asleep mid-judging and are carried home like a sack. When you wake up, both sides of the family have declared you their enemy.",
             "checks": {"health": 1, "social": 1},
-            "effects": {"social": "+L", "happiness": "+M", "health": "+XS"}
+            "effects": {"social": "+L", "happiness": "+M", "health": "+XS"},
         },
         {
             "label": "Order a takeaway",
@@ -57,7 +57,7 @@ EVENT = {
             "failure": "The delivery driver shouts 'BURGER BARON ORDER FOR YOU!' across the garden mid-judging. Grandad turns off the blowtorch in disgust.",
             "critical_failure": "The Burger Baron mascot delivers your order in person, dancing, and asks Grandad to sign for it. You are disowned until pudding.",
             "checks": {"money": 1, "stress": -1},
-            "effects": {"stress": "-M", "happiness": "+M", "money": "-S"}
-        }
-    ]
+            "effects": {"stress": "-M", "happiness": "+M", "money": "-S"},
+        },
+    ],
 }

@@ -44,7 +44,7 @@ EVENT = {
                 "faints into the cheese stall."
             ),
             "checks": {"social": 1},
-            "effects": {"money": "+S", "happiness": "+S"}
+            "effects": {"money": "+S", "happiness": "+S"},
         },
         {
             "label": "Rent out your shadow",
@@ -79,7 +79,7 @@ EVENT = {
                 "month."
             ),
             "checks": {"health": 1},
-            "effects": {"money": "+S", "health": "+S", "stress": "-S"}
+            "effects": {"money": "+S", "health": "+S", "stress": "-S"},
         },
         {
             "label": "Train pigeons as couriers",
@@ -117,7 +117,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"money": "+L", "intelligence": "+S", "stress": "+S"},
-            "failure_effects": {"money": "-S", "stress": "+S"}
+            "failure_effects": {"money": "-S", "stress": "+S"},
         },
         {
             "label": "Write a book on getting rich",
@@ -153,7 +153,7 @@ EVENT = {
             ),
             "conditions": {"intelligence": {"min": 40}},
             "checks": {"intelligence": 1},
-            "effects": {"money": "+S", "intelligence": "+S", "happiness": "+S"}
-        }
-    ]
+            "effects": {"money": "+S", "intelligence": "+S", "happiness": "+S"},
+        },
+    ],
 }

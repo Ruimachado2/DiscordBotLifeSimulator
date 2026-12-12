@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "A child climbs you, a dog barks and you leap onto the café roof. The police arrive. The news describes you as 'a large and hairy gnome'.",
             "checks": {"stress": -1, "health": 1},
             "effects": {"money": "+S", "stress": "-S"},
-            "failure_effects": {"social": "-M", "stress": "+S"}
+            "failure_effects": {"social": "-M", "stress": "+S"},
         },
         {
             "label": "Dig up the display beds",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You dig straight through the water main. The garden centre floods, the koi escape into the car park and the bill comes with a diagram.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"money": "-M"}
+            "failure_effects": {"money": "-M"},
         },
         {
             "label": "Help the pensioner with her begonias",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "The pensioner mistakes your help for an attack and sprays you with the plant mister, then with a fire extinguisher. You flee into the gnomes.",
             "checks": {"social": 1},
             "difficulty": "easy",
-            "effects": {"social": "+M", "happiness": "+S"}
+            "effects": {"social": "+M", "happiness": "+S"},
         },
         {
             "label": "Howl at the water feature",
@@ -65,7 +65,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"health": "-M", "happiness": "-S"}
-        }
-    ]
+            "failure_effects": {"health": "-M", "happiness": "-S"},
+        },
+    ],
 }

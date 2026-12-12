@@ -19,7 +19,7 @@ EVENT = {
             "failure": "You struggle with the admission process and feel uncertain.",
             "critical_failure": "You send every application with your shopping list attached instead of your personal statement. Nobody writes back.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+L", "money": "-S", "stress": "+S"}
+            "effects": {"intelligence": "+L", "money": "-S", "stress": "+S"},
         },
         {
             "label": "Get a full-time job",
@@ -33,7 +33,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "intelligence": "-XS"},
             "sets": {"income": 7},
-            "failure_sets": {"income": 4}
+            "failure_sets": {"income": 4},
         },
         {
             "label": "Travel for a year",
@@ -48,7 +48,7 @@ EVENT = {
             "checks": {"money": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "money": "-M"},
-            "sets": {"personality": {"curious": "+1"}}
+            "sets": {"personality": {"curious": "+1"}},
         },
         {
             "label": "Take a year off",
@@ -60,7 +60,7 @@ EVENT = {
             "failure": "You spend most of the year feeling directionless.",
             "critical_failure": "You spend the whole year on the sofa and leave it once, to answer the door to a parcel that wasn't yours.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+S", "intelligence": "+XS"}
-        }
-    ]
+            "effects": {"happiness": "+S", "intelligence": "+XS"},
+        },
+    ],
 }

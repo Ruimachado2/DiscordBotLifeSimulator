@@ -30,33 +30,32 @@ Where things are:
     helpers.py     small helpers
 """
 
-from .data.constants import *
+from . import dates
+from .cards import *
+from .daily import *
 from .data import flavour
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
+from .data.constants import *
 from .data.forms import FORMS
-from .data.traits import TRAITS
 from .data.personality import PERSONALITY
-
-from .helpers import *
-from .stages import *
-from .effects import *
-from .options import *
-from .modifiers import *
-from .draw import *
-from .rolls import *
+from .data.traits import TRAITS
 from .dates import *
-from .names import *
-from .personality import *
-from .growth import *
-from .partner import *
-from .recap import *
-from .voters import *
-from .daily import *
-from .lives import *
 from .day import *
-from .cards import *
-from . import dates
+from .draw import *
+from .effects import *
+from .growth import *
+from .helpers import *
+from .lives import *
+from .modifiers import *
+from .names import *
+from .options import *
+from .partner import *
+from .personality import *
+from .recap import *
+from .rolls import *
+from .stages import *
+from .voters import *
 
 # The date is changed with engine.dates.TODAY: a copy here would do
 # nothing, so don't offer one.
-del TODAY
+del TODAY  # noqa: F821 -- TODAY comes from the star import above

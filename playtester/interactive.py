@@ -9,8 +9,8 @@ from datetime import datetime
 import database
 import engine
 from events import get_event
-from . import runlog
-from . import session
+
+from . import runlog, session
 from .actions import log_note, parse_votes, play, set_field
 from .display import (
     show_draw,
@@ -22,7 +22,6 @@ from .display import (
 )
 from .event_view import show_event
 from .output import bold, dim, green, red, yellow
-
 
 HELP = """
 Commands
@@ -58,17 +57,24 @@ Commands
 
 def interactive(seed, log_path):
 
-    print(bold("Life Simulator playtest") +
-          dim(f"   seed {seed}   database: {database.connection.DB_PATH}"
-              "   type 'help' for commands"))
+    print(
+        bold("Life Simulator playtest")
+        + dim(
+            f"   seed {seed}   database: {database.connection.DB_PATH}   type 'help' for commands"
+        )
+    )
 
     if log_path:
-        session.SESSION_LOG = runlog.RunLog(log_path, f"Interactive session (seed {seed})", {
-            "Date": datetime.now().strftime("%Y-%m-%d %H:%M"),
-            "Seed": seed,
-            "Database": database.connection.DB_PATH,
-            "Ageing": engine.ageing_text(),
-        })
+        session.SESSION_LOG = runlog.RunLog(
+            log_path,
+            f"Interactive session (seed {seed})",
+            {
+                "Date": datetime.now().strftime("%Y-%m-%d %H:%M"),
+                "Seed": seed,
+                "Database": database.connection.DB_PATH,
+                "Ageing": engine.ageing_text(),
+            },
+        )
         print(dim(f"  Logging to {log_path}"))
 
     try:
@@ -89,8 +95,7 @@ def interactive_loop():
         if dead:
             show_stats(character)
             print(red(f"\n  {character['cause_of_death']}."))
-            print(dim("  This character is dead. Type 'new' for a new life, "
-                      "or 'history'/'quit'."))
+            print(dim("  This character is dead. Type 'new' for a new life, or 'history'/'quit'."))
             options = []
         else:
             if event is None:
@@ -131,9 +136,11 @@ def interactive_loop():
                     print(green("  Fresh character created."))
                     if legacy:
                         trait = engine.TRAITS[legacy["heirloom"]]
-                        text = (f"Inherited {trait['name']} and "
-                                f"{legacy['inheritance']} money from life "
-                                f"#{legacy['from_life']}")
+                        text = (
+                            f"Inherited {trait['name']} and "
+                            f"{legacy['inheritance']} money from life "
+                            f"#{legacy['from_life']}"
+                        )
                         log_note(text)
                         print(green(f"  {text}."))
 
@@ -166,12 +173,14 @@ def interactive_loop():
                     if forced is None:
                         raise ValueError(f"no event with id '{args[0]}'")
                     character = database.get_character()
-                    blockers = engine.event_blockers(
-                        forced, character, engine.past_event_ids()
-                    )
+                    blockers = engine.event_blockers(forced, character, engine.past_event_ids())
                     if blockers:
-                        print(yellow("  Note: this event wouldn't normally "
-                                     "happen now: " + "; ".join(blockers)))
+                        print(
+                            yellow(
+                                "  Note: this event wouldn't normally "
+                                "happen now: " + "; ".join(blockers)
+                            )
+                        )
                     if not engine.available_options(forced, character):
                         raise ValueError("no options available for it now")
                     log_note(f"Forced event {forced['id']}")
@@ -211,10 +220,10 @@ def interactive_loop():
                     winner, tied = engine.pick_winner(votes)
                     if len(tied) > 1:
                         letters = ", ".join(chr(65 + i) for i in tied)
-                        print(yellow(f"  Tie between {letters}: "
-                                     f"randomly picked {chr(65 + winner)}"))
-                        log_note(f"Tie between {letters}: randomly "
-                                 f"picked {chr(65 + winner)}")
+                        print(
+                            yellow(f"  Tie between {letters}: randomly picked {chr(65 + winner)}")
+                        )
+                        log_note(f"Tie between {letters}: randomly picked {chr(65 + winner)}")
                     play(event, options, winner, votes=votes)
                     event = None
                     break
@@ -233,8 +242,7 @@ def interactive_loop():
                     break
 
                 else:
-                    print(red(f"  Unknown command '{command}'. "
-                              "Type 'help'."))
+                    print(red(f"  Unknown command '{command}'. Type 'help'."))
 
             except ValueError as error:
                 print(red(f"  {error}"))

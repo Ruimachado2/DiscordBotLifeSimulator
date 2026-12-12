@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "The globe falls into a box marked 'SOLD'. You spend three days on someone's mantelpiece being shaken by their grandparent every evening at six.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+M"}
+            "failure_effects": {"health": "-M", "stress": "+M"},
         },
         {
             "label": "Befriend the tiny snowman",
@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
-            "critical_success_effects": {"money": 250}
+            "critical_success_effects": {"money": 250},
         },
         {
             "label": "Wave for help",
@@ -53,7 +53,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+L"},
-            "critical_failure_effects": {"stress": "=100"}
+            "critical_failure_effects": {"stress": "=100"},
         },
         {
             "label": "Enjoy the snow globe life",
@@ -66,7 +66,7 @@ EVENT = {
             "critical_failure": "You relax so hard you freeze solid. A shopkeeper thaws you on the radiator. You're fine, but you sneeze snowflakes until New Year.",
             "checks": {"stress": -1, "happiness": 1},
             "effects": {"stress": "-L", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "happiness": "-S"}
-        }
-    ]
+            "failure_effects": {"health": "-S", "happiness": "-S"},
+        },
+    ],
 }

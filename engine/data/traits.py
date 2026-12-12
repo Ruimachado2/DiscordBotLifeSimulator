@@ -36,7 +36,6 @@ TRAITS = {
         "description": "Thousands hang on your every post",
         "checks": {"social": 1},
     },
-
     "best_friend": {
         "name": "Best friend",
         "description": "Someone who always has your back",
@@ -64,7 +63,6 @@ TRAITS = {
         "description": "Inherited memories of a happy life",
         "checks": {"happiness": 1},
     },
-
     # Items from the shop.
     "item_car": {
         "name": "Second-hand car",

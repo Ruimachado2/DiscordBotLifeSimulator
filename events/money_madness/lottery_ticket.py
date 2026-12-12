@@ -46,7 +46,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"money": "-XS", "happiness": "+S"},
             "critical_success_effects": {"money": 5000, "happiness": 25},
-            "critical_failure_effects": {"stress": 25}
+            "critical_failure_effects": {"stress": 25},
         },
         {
             "label": "Buy a scratchcard instead",
@@ -80,7 +80,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"money": "-XS", "happiness": "+S"},
             "critical_success_effects": {"money": 1000},
-            "critical_failure_effects": {"stress": 20, "social": -10}
+            "critical_failure_effects": {"stress": 20, "social": -10},
         },
         {
             "label": "Hand the found ticket to the stranger",
@@ -114,7 +114,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "critical_success_effects": {"money": 2500},
-            "critical_failure_effects": {"happiness": "=0"}
+            "critical_failure_effects": {"happiness": "=0"},
         },
         {
             "label": "Walk past and keep your money",
@@ -148,7 +148,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "critical_success_effects": {"money": 500},
-            "critical_failure_effects": {"stress": 30}
-        }
-    ]
+            "critical_failure_effects": {"stress": 30},
+        },
+    ],
 }

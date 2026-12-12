@@ -26,7 +26,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "health": "+XS"},
-            "failure_sets": {"form": "frog"}
+            "failure_sets": {"form": "frog"},
         },
         {
             "label": "Argue about the signage",
@@ -40,7 +40,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "money": "+M"},
-            "failure_sets": {"form": "frog"}
+            "failure_sets": {"form": "frog"},
         },
         {
             "label": "Offer to carry her shopping",
@@ -53,7 +53,7 @@ EVENT = {
             "critical_failure": "You drop the whole bag. Toads escape, a potion explodes and you're turned into a frog, then popped in the shopping bag with the toads.",
             "checks": {"social": 1, "health": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_sets": {"form": "frog"}
+            "failure_sets": {"form": "frog"},
         },
         {
             "label": "Drive off immediately",
@@ -66,7 +66,7 @@ EVENT = {
             "critical_failure": "The spell hits the car full on. It hops on the motorway and eats your sat nav. The mechanic just laughs and sends a very large bill.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"money": "-M", "happiness": "+S"}
-        }
-    ]
+            "failure_effects": {"money": "-M", "happiness": "+S"},
+        },
+    ],
 }

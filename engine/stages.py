@@ -3,8 +3,8 @@ Life stages and forms: which stage an age is in, how fast it passes,
 and which events a stage or form allows.
 """
 
-from .data.forms import FORMS
 from .data.constants import STAGES
+from .data.forms import FORMS
 
 
 def stage_of(age):
@@ -30,9 +30,7 @@ def stage_name(age):
 def ageing_text():
     """How fast each stage ages, e.g. for log headers."""
 
-    return ", ".join(
-        f"{name} {days} days/year" for _, name, _, days, _ in STAGES
-    )
+    return ", ".join(f"{name} {days} days/year" for _, name, _, days, _ in STAGES)
 
 
 def form_of(character):

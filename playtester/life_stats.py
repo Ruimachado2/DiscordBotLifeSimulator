@@ -6,6 +6,7 @@ tokens... summarised at the end of a log.
 import collections
 
 import engine
+
 from .log_text import SHORT, percent, signed
 
 
@@ -51,8 +52,7 @@ class LifeStats:
         self.categories[report["event"]["category"]] += 1
         self.events.add(report["event"]["id"])
         self.followups += bool(report["event"].get("followup_only"))
-        self.flags.update(f for f in report["flag_changes"]
-                          if not f.startswith("-"))
+        self.flags.update(f for f in report["flag_changes"] if not f.startswith("-"))
 
         for stat in engine.STATS:
             self.stat_values[stat].append(after[stat])
@@ -78,8 +78,7 @@ class LifeStats:
 
         if report["lucky"]:
             self.lucky_used += 1
-            self.lucky_saved += bool(result and result["level"]
-                                     >= engine.MIXED_SUCCESS)
+            self.lucky_saved += bool(result and result["level"] >= engine.MIXED_SUCCESS)
 
         if not result:
             self.nobody_voted += 1
@@ -109,40 +108,57 @@ class LifeStats:
         out = []
         decided = sum(self.outcomes.values())
 
-        out.append(f"**Days:** {self.days} ("
-                   + ", ".join(f"{name} {days}"
-                               for name, days in self.stage_days.items())
-                   + ")\n")
+        out.append(
+            f"**Days:** {self.days} ("
+            + ", ".join(f"{name} {days}" for name, days in self.stage_days.items())
+            + ")\n"
+        )
 
         out.append("| Stat | Average | Lowest | Highest |")
         out.append("|---|---|---|---|")
-        for stat in engine.BOUNDED_STATS + ("money",):
+        for stat in (*engine.BOUNDED_STATS, "money"):
             values = self.stat_values[stat]
-            out.append(f"| {SHORT[stat]} | {sum(values) / len(values):.0f} "
-                       f"| {min(values)} | {max(values)} |")
+            out.append(
+                f"| {SHORT[stat]} | {sum(values) / len(values):.0f} "
+                f"| {min(values)} | {max(values)} |"
+            )
         out.append("")
 
-        out.append(f"**Money:** {self.debt_days} days in debt "
-                   f"({percent(self.debt_days, self.days)}). Where it went: "
-                   + ", ".join(f"{name} {signed(amount)}" for name, amount
-                               in self.money_flow.most_common()) + "  ")
+        out.append(
+            f"**Money:** {self.debt_days} days in debt "
+            f"({percent(self.debt_days, self.days)}). Where it went: "
+            + ", ".join(
+                f"{name} {signed(amount)}" for name, amount in self.money_flow.most_common()
+            )
+            + "  "
+        )
 
-        out.append("**Daily life (days it happened):** " + ", ".join(
-            f"{name} {count}" for name, count in self.daily_life.most_common()
-        ) + "  ")
+        out.append(
+            "**Daily life (days it happened):** "
+            + ", ".join(f"{name} {count}" for name, count in self.daily_life.most_common())
+            + "  "
+        )
 
         if decided:
-            out.append("**Outcomes:** " + ", ".join(
-                f"{name} {count} ({percent(count, decided)})"
-                for name, count in self.outcomes.most_common()
-            ) + f". Natural 20s: {self.naturals[20]}, natural 1s: "
-                f"{self.naturals[1]}.  ")
+            out.append(
+                "**Outcomes:** "
+                + ", ".join(
+                    f"{name} {count} ({percent(count, decided)})"
+                    for name, count in self.outcomes.most_common()
+                )
+                + f". Natural 20s: {self.naturals[20]}, natural 1s: "
+                f"{self.naturals[1]}.  "
+            )
 
-            out.append("**Options picked:** " + ", ".join(
-                f"{level} {count} (worked {percent(worked, count)})"
-                for level, (count, worked) in sorted(self.difficulty.items())
-            ) + f". Deadly options picked: {self.deadly_picked}. "
-                f"Fate decided: {self.fate}.  ")
+            out.append(
+                "**Options picked:** "
+                + ", ".join(
+                    f"{level} {count} (worked {percent(worked, count)})"
+                    for level, (count, worked) in sorted(self.difficulty.items())
+                )
+                + f". Deadly options picked: {self.deadly_picked}. "
+                f"Fate decided: {self.fate}.  "
+            )
 
         if self.voters:
             out.append(
@@ -157,9 +173,13 @@ class LifeStats:
         if self.omens or self.tokens_earned:
             out.append(
                 f"**Omens:** {sum(self.omens.values())} days"
-                + (" (" + ", ".join(f"{name} {count}" for name, count
-                                    in self.omens.most_common(3)) + ")"
-                   if self.omens else "")
+                + (
+                    " ("
+                    + ", ".join(f"{name} {count}" for name, count in self.omens.most_common(3))
+                    + ")"
+                    if self.omens
+                    else ""
+                )
                 + f". **Tokens:** {self.tokens_earned} earned, "
                 f"{self.lucky_used} lucky rerolls ({self.lucky_saved} "
                 f"turned a failure around).  "
@@ -168,15 +188,18 @@ class LifeStats:
         out.append(
             f"**Events:** {len(self.events)} different, follow-ups "
             f"{self.followups}. Most common categories: "
-            + ", ".join(f"{name} {count}"
-                        for name, count in self.categories.most_common(5))
+            + ", ".join(f"{name} {count}" for name, count in self.categories.most_common(5))
             + "  "
         )
 
         if self.flags:
-            out.append("**Flags gained:** " + ", ".join(
-                name if count == 1 else f"{name} ×{count}"
-                for name, count in self.flags.most_common()
-            ) + "  ")
+            out.append(
+                "**Flags gained:** "
+                + ", ".join(
+                    name if count == 1 else f"{name} ×{count}"
+                    for name, count in self.flags.most_common()
+                )
+                + "  "
+            )
 
         return out

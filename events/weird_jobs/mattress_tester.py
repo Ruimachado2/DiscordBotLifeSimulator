@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "You sleep so deeply you miss closing time, the whole next day and half of Wednesday. Nigel wakes you with a megaphone and a written warning.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"money": "+S", "happiness": "+M", "stress": "-M"},
-            "sets": {"personality": {"active": "-1"}}
+            "sets": {"personality": {"active": "-1"}},
         },
         {
             "label": "Write brutally honest reviews",
@@ -51,7 +51,7 @@ EVENT = {
             ),
             "critical_failure": "You describe a mattress as 'haunted'. It sells out to ghost hunters, who all return it, furious that it isn't haunted enough.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+S", "money": "+XS"}
+            "effects": {"intelligence": "+S", "money": "+XS"},
         },
         {
             "label": "Bounce on every bed",
@@ -70,7 +70,7 @@ EVENT = {
             ),
             "critical_failure": "You bounce through the shop window, across the road and onto the roof of a passing bus. Nigel watches you go. You're reduced to clear at the next stop.",
             "checks": {"health": 1, "happiness": 1},
-            "effects": {"happiness": "+L", "health": "+S", "social": "+S"}
+            "effects": {"happiness": "+L", "health": "+S", "social": "+S"},
         },
         {
             "label": "Unionise the display beds",
@@ -90,7 +90,7 @@ EVENT = {
             "critical_failure": "Nigel joins the union and is elected leader. The first motion is shorter naps. It passes unanimously, because everyone was asleep.",
             "conditions": {"social": {"min": 50}},
             "checks": {"social": 1},
-            "effects": {"social": "+M", "stress": "-S", "money": "+XS"}
-        }
-    ]
+            "effects": {"social": "+M", "stress": "-S", "money": "+XS"},
+        },
+    ],
 }

@@ -7,7 +7,7 @@ EVENT = {
     "weight": 0.4,
     "title": "Replaced by a Goat",
     "description": (
-        "Management has announced \"exciting changes\". Your job will "
+        'Management has announced "exciting changes". Your job will '
         "now be done by Bartleby, a goat in a tiny tie. Early reports "
         "say Bartleby is more productive than the entire department.\n\n"
         "You have until Friday."
@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+M", "stress": "+M"},
             "failure_effects": {"happiness": "-M"},
-            "failure_sets": {"income": 0}
+            "failure_sets": {"income": 0},
         },
         {
             "label": "Take the redundancy money",
@@ -34,12 +34,12 @@ EVENT = {
             "success": "The redundancy package is surprisingly generous. You buy a hammock.",
             "mild_success": "The package is fine, but taxed in ways nobody can explain. You can afford half a hammock. It's a deckchair.",
             "mild_failure": "The package is a cheque so small the bank charges more than it's worth to cash it. You frame it instead.",
-            "failure": "The \"package\" is a voucher for the canteen. Bartleby works there now.",
+            "failure": 'The "package" is a voucher for the canteen. Bartleby works there now.',
             "critical_failure": "The package is a bale of Bartleby's old hay and a gift card for the company shop, which closed yesterday.",
             "checks": {"social": 1},
             "effects": {"money": "+XL", "stress": "-S"},
             "sets": {"income": 0},
-            "failure_sets": {"income": 0}
+            "failure_sets": {"income": 0},
         },
         {
             "label": "Befriend the goat",
@@ -54,7 +54,7 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-S"},
             "sets": {"income": "+2"},
-            "failure_sets": {"income": 0}
+            "failure_sets": {"income": 0},
         },
         {
             "label": "Start a rival goat business",
@@ -70,7 +70,7 @@ EVENT = {
             "effects": {"money": "+M", "stress": "+M"},
             "failure_effects": {"money": "-L"},
             "sets": {"income": 15},
-            "failure_sets": {"income": 0}
-        }
-    ]
+            "failure_sets": {"income": 0},
+        },
+    ],
 }

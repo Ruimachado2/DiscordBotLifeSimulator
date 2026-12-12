@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "You howl so loudly the church bells answer. The whole village wakes, sees you on the roof and holds an emergency meeting about you in the street.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"social": "-M"}
+            "failure_effects": {"social": "-M"},
         },
         {
             "label": "Raid the butcher's",
@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "You eat the butcher's prize-winning competition sausage and fall asleep in the window display. The whole high street sees you when the shutters go up.",
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "health": "+S"},
-            "failure_effects": {"money": "-M", "health": "-S"}
+            "failure_effects": {"money": "-M", "health": "-S"},
         },
         {
             "label": "Chase cars down the high street",
@@ -50,7 +50,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
-            "failure_effects": {"health": "-L", "stress": "+S"}
+            "failure_effects": {"health": "-L", "stress": "+S"},
         },
         {
             "label": "Curl up by the fire",
@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "You roll into the fireplace in your sleep and spend the rest of the night running round the garden with a smoking tail. So much for cosy.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-M", "health": "+S"}
-        }
-    ]
+            "effects": {"stress": "-M", "health": "+S"},
+        },
+    ],
 }

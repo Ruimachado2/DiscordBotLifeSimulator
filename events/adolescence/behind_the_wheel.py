@@ -23,7 +23,7 @@ EVENT = {
             "conditions": {"money": {"min": 15}},
             "checks": {"intelligence": 1, "money": 1},
             "difficulty": "easy",
-            "effects": {"happiness": "+M", "intelligence": "+S", "money": "-S"}
+            "effects": {"happiness": "+M", "intelligence": "+S", "money": "-S"},
         },
         {
             "label": "Let a parent teach you",
@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You scrape the family car against a pillar. Nobody speaks at dinner.",
             "critical_failure": "You reverse the family car into the family greenhouse. The tomatoes are lost. Lessons are cancelled indefinitely.",
             "checks": {"stress": -1, "social": 1},
-            "effects": {"happiness": "+S", "social": "+XS", "stress": "+S"}
+            "effects": {"happiness": "+S", "social": "+XS", "stress": "+S"},
         },
         {
             "label": "Teach yourself in a car park",
@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "You take out three trolleys, a bollard and the 'Drive Carefully' sign. You're banned from the supermarket for life.",
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+S", "intelligence": "+XS", "stress": "-XS"},
-            "failure_sets": {"personality": {"daring": "-1"}}
+            "failure_sets": {"personality": {"daring": "-1"}},
         },
         {
             "label": "Don't bother",
@@ -61,7 +61,7 @@ EVENT = {
             "critical_failure": "You miss the last bus and the night bus. A friend's parent collects you in a dressing gown and lectures you all the way home.",
             "checks": {"social": 1},
             "difficulty": "easy",
-            "effects": {"money": "+XS", "stress": "-XS"}
-        }
-    ]
+            "effects": {"money": "+XS", "stress": "-XS"},
+        },
+    ],
 }

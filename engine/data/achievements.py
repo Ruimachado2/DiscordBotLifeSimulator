@@ -24,7 +24,9 @@ The summary has:
                     included, so "every category" is near impossible)
 """
 
-ACHIEVEMENTS = [
+from typing import Any
+
+ACHIEVEMENTS: list[dict[str, Any]] = [
     {
         "id": "born_lucky",
         "name": "Born Lucky",
@@ -77,8 +79,7 @@ ACHIEVEMENTS = [
         "id": "nine_lives",
         "name": "Nine Lives",
         "description": "End a day alive with 5 health or less",
-        "check": lambda life: not life["died"]
-        and life["character"]["health"] <= 5,
+        "check": lambda life: not life["died"] and life["character"]["health"] <= 5,
     },
     {
         "id": "own_front_door",
@@ -96,8 +97,9 @@ ACHIEVEMENTS = [
         "id": "with_great_power",
         "name": "With Great Power",
         "description": "Gain spider powers before turning 25",
-        "check": lambda life: "spider_powers" in life["character"]["flags"]
-        and life["character"]["age"] < 25,
+        "check": lambda life: (
+            "spider_powers" in life["character"]["flags"] and life["character"]["age"] < 25
+        ),
     },
     {
         "id": "frequent_flyer",
@@ -133,8 +135,9 @@ ACHIEVEMENTS = [
         "id": "happily_ever_after",
         "name": "Happily Ever After",
         "description": "Still married at 80",
-        "check": lambda life: life["character"]["partner"] == "married"
-        and life["character"]["age"] >= 80,
+        "check": lambda life: (
+            life["character"]["partner"] == "married" and life["character"]["age"] >= 80
+        ),
     },
     {
         "id": "full_house",
@@ -152,30 +155,33 @@ ACHIEVEMENTS = [
         "id": "friends_forever",
         "name": "Friends Forever",
         "description": "Still have your best friend at 75",
-        "check": lambda life: "best_friend" in life["character"]["flags"]
-        and life["character"]["age"] >= 75,
+        "check": lambda life: (
+            "best_friend" in life["character"]["flags"] and life["character"]["age"] >= 75
+        ),
     },
     {
         "id": "creature_of_the_night",
         "name": "Creature of the Night",
         "description": "Reach 100 as a vampire",
-        "check": lambda life: life["character"]["form"] == "vampire"
-        and life["character"]["age"] >= 100,
+        "check": lambda life: (
+            life["character"]["form"] == "vampire" and life["character"]["age"] >= 100
+        ),
     },
     {
         "id": "frog_prince",
         "name": "Kiss and Make Up",
         "description": "Turn back into a human after being a frog",
-        "check": lambda life: life["character"]["form"] == "human"
-        and "was_frog" in life["character"]["flags"],
+        "check": lambda life: (
+            life["character"]["form"] == "human" and "was_frog" in life["character"]["flags"]
+        ),
     },
     {
         "id": "shapeshifter",
         "name": "Shapeshifter",
         "description": "Be two different creatures in one life",
-        "check": lambda life: sum(
-            flag.startswith("was_") for flag in life["character"]["flags"]
-        ) >= 2,
+        "check": lambda life: (
+            sum(flag.startswith("was_") for flag in life["character"]["flags"]) >= 2
+        ),
     },
     {
         "id": "living_legend",

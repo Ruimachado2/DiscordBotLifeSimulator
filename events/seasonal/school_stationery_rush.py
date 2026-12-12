@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "You charge so hard you crash into the glue stick tower. It topples. You are stuck to the floor, a pencil case and a stranger until the shop closes.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"health": "-S", "happiness": "-S"}
+            "failure_effects": {"health": "-S", "happiness": "-S"},
         },
         {
             "label": "Buy a planner and become a new person",
@@ -37,7 +37,7 @@ EVENT = {
             "failure": "You lose the planner on the bus home. Somewhere, a stranger now knows all your plans for the year.",
             "critical_failure": "You write every plan in the planner, then realise it's last year's. You have been carefully organising a year that already happened.",
             "checks": {"intelligence": 1},
-            "effects": {"money": "-S", "stress": "-M", "intelligence": "+S"}
+            "effects": {"money": "-S", "stress": "-M", "intelligence": "+S"},
         },
         {
             "label": "Reuse last year's chewed pen",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "The old pen leaks, then snaps, then somehow the ink gets in your hair. Everyone calls you 'the Smurf' until October.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"happiness": "-S"}
+            "failure_effects": {"happiness": "-S"},
         },
         {
             "label": "Rescue the office stapler",
@@ -64,7 +64,7 @@ EVENT = {
             "conditions": {"age": {"min": 18}},
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"social": "-S"}
-        }
-    ]
+            "failure_effects": {"social": "-S"},
+        },
+    ],
 }

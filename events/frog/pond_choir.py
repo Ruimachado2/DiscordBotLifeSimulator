@@ -23,7 +23,7 @@ EVENT = {
             "checks": {"happiness": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
-            "failure_effects": {"social": "-M"}
+            "failure_effects": {"social": "-M"},
         },
         {
             "label": "Sing a human song",
@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "You pick a song with a key change. Frogs don't do key changes. Three of them faint, one falls in the water and Maestro calls it 'an act of war'.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"happiness": "-S"}
+            "failure_effects": {"happiness": "-S"},
         },
         {
             "label": "Hum along at the back",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "Maestro hands you the solo. You panic, hum the theme from a quiz show and fall off your lily pad. The choir laughs until sunrise.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-M", "social": "+S"}
+            "effects": {"stress": "-M", "social": "+S"},
         },
         {
             "label": "Ask Maestro how to become human",
@@ -61,7 +61,7 @@ EVENT = {
             "failure": "'Why would you want to?' he asks, and you don't have a good answer.",
             "critical_failure": "Maestro laughs so hard at the question that the whole choir joins in. You spend the night being serenaded with a song called 'The Frog Who Thought'.",
             "checks": {"social": 1},
-            "effects": {"happiness": "+M", "stress": "-S"}
-        }
-    ]
+            "effects": {"happiness": "+M", "stress": "-S"},
+        },
+    ],
 }

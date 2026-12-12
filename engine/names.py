@@ -7,6 +7,7 @@ import json
 import random
 
 import database
+
 from .data import flavour
 from .data.constants import PLACEHOLDER, TEXT_FIELDS
 
@@ -31,8 +32,12 @@ def sync_names(character=None):
 
     names = names_of(character)
     old = json.dumps(names, sort_keys=True)
-    taken = {names.get("self"), names.get("partner"), names.get("friend"),
-             *names.get("children", [])}
+    taken = {
+        names.get("self"),
+        names.get("partner"),
+        names.get("friend"),
+        *names.get("children", []),
+    }
 
     if not names.get("self"):
         names["self"] = _new_name(flavour.PEOPLE_NAMES, taken)
@@ -48,10 +53,11 @@ def sync_names(character=None):
     else:
         names.pop("friend", None)
 
-    for key, count, pool in (("children", character["children"],
-                              flavour.PEOPLE_NAMES),
-                             ("pets", character["pets"], flavour.PET_NAMES)):
-        group = names.get(key, [])[:max(0, count)]
+    for key, count, pool in (
+        ("children", character["children"], flavour.PEOPLE_NAMES),
+        ("pets", character["pets"], flavour.PET_NAMES),
+    ):
+        group = names.get(key, [])[: max(0, count)]
 
         while len(group) < count:
             group.append(_new_name(pool, taken | set(group)))
@@ -71,22 +77,17 @@ def name_values(character):
     names = names_of(character)
     values = {
         "name": character.get("life_name") or names.get("self"),
-        "partner": names.get("partner")
-        if character["partner"] != "single" else None,
+        "partner": names.get("partner") if character["partner"] != "single" else None,
         "child": (names.get("children") or [None])[0],
         "pet": (names.get("pets") or [None])[0],
-        "friend": names.get("friend")
-        if "best_friend" in character["flags"] else None,
+        "friend": names.get("friend") if "best_friend" in character["flags"] else None,
     }
 
-    return {key: value or flavour.NAME_FALLBACKS[key]
-            for key, value in values.items()}
+    return {key: value or flavour.NAME_FALLBACKS[key] for key, value in values.items()}
 
 
 def fill_text(text, values):
-    return PLACEHOLDER.sub(
-        lambda m: str(values.get(m.group(1), m.group(0))), text
-    )
+    return PLACEHOLDER.sub(lambda m: str(values.get(m.group(1), m.group(0))), text)
 
 
 def personalise(event, character):

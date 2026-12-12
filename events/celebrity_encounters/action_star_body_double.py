@@ -25,7 +25,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+M", "stress": "+S"},
             "failure_effects": {"health": "-XXL", "happiness": "-S"},
-            "deadly": "Missed the lorry full of custard during a helicopter stunt"
+            "deadly": "Missed the lorry full of custard during a helicopter stunt",
         },
         {
             "label": "Do his chat show interview",
@@ -37,7 +37,7 @@ EVENT = {
             "failure": "You confidently describe the film as 'a gentle romance about bees'. It's a war film. Rex's career takes a strange turn into bee movies.",
             "critical_failure": "The real Rex walks on set mid-interview. You both claim to be Rex. The host settles it with a quiz about Rex. You lose.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"money": "+S", "social": "+M"}
+            "effects": {"money": "+S", "social": "+M"},
         },
         {
             "label": "Attend his family birthday",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "Gran's eyesight is perfect. She knows instantly. She doesn't tell anyone, but she makes you do the washing up and win the pub quiz for her.",
             "critical_failure": "You blow out Gran's candles, drop the cake and call every cousin by the wrong name. Rex is banned from Christmas forever.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": "+L", "social": "+M", "stress": "-XS"}
+            "effects": {"happiness": "+L", "social": "+M", "stress": "-XS"},
         },
         {
             "label": "Turn it down",
@@ -61,7 +61,7 @@ EVENT = {
             "failure": "They hire a mannequin instead. The mannequin gets an award. You watch it from your sofa.",
             "critical_failure": "The mannequin that replaced you becomes a global star with its own perfume. Its face is on every bus you take.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-M", "happiness": "+S"}
-        }
-    ]
+            "effects": {"stress": "-M", "happiness": "+S"},
+        },
+    ],
 }

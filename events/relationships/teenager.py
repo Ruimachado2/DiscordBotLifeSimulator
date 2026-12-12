@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"social": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"happiness": "-M", "health": "-XS"}
+            "failure_effects": {"happiness": "-M", "health": "-XS"},
         },
         {
             "label": "Give them space",
@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "You give them so much space they rent your spare room to a friend. You find out at breakfast.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-M", "happiness": "+S"}
+            "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Embarrass them on purpose",
@@ -53,7 +53,7 @@ EVENT = {
             "critical_failure": "You wear the wig to parents' evening. The teacher mistakes you for a new pupil and gives you a detention. {child} watches you serve it.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"}
+            "failure_effects": {"happiness": "-S", "stress": "+S"},
         },
         {
             "label": "Family camping trip",
@@ -65,7 +65,7 @@ EVENT = {
             "failure": "It rains for four days. The tent floats away. {child} says 'I told you so' 312 times.",
             "critical_failure": "A goose steals the car keys. You're stranded two extra nights, and {child} spends them writing you a very detailed complaint.",
             "checks": {"health": 1, "social": 1},
-            "effects": {"money": "-S", "happiness": "+M", "social": "+M"}
-        }
-    ]
+            "effects": {"money": "-S", "happiness": "+M", "social": "+M"},
+        },
+    ],
 }

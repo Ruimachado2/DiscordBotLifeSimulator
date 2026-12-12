@@ -24,7 +24,7 @@ EVENT = {
             "failure": "You wait six hours in A&E and they send you home with a plaster.",
             "critical_failure": "The hospital mixes up your notes and you're nearly operated on for an ingrown toenail. You escape in a gown, still bitten, still faintly glowing.",
             "checks": {"money": 1},
-            "effects": {"health": "+M", "stress": "-XS", "money": "-XS"}
+            "effects": {"health": "+M", "stress": "-XS", "money": "-XS"},
         },
         {
             "label": "Ignore it",
@@ -36,7 +36,7 @@ EVENT = {
             "failure": "You spend the night with a burning fever and strange dreams of webs.",
             "critical_failure": "The fever is so wild you sleepwalk out of the house and wake up wrapped in your neighbour's net curtains, dangling from a lamppost.",
             "checks": {"health": 1},
-            "effects": {"health": "+XS", "stress": "-XS"}
+            "effects": {"health": "+XS", "stress": "-XS"},
         },
         {
             "label": "Catch the spider",
@@ -48,11 +48,11 @@ EVENT = {
             "failure": "It bites you again. Twice.",
             "critical_failure": "You knock over a whole shelf of tanks trying to catch it. Forty more glowing spiders are now loose, and they all seem to know your name.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "stress": "+S"}
+            "effects": {"intelligence": "+M", "stress": "+S"},
         },
         {
             "label": "Post about it online",
-            "description": "\"Got bit by a glowing spider lol\"",
+            "description": '"Got bit by a glowing spider lol"',
             "critical_success": "Your post goes global. A late-night chat show wants you, a band writes a song called 'Glowing Bite', and the lab quietly starts following you.",
             "success": "Your post blows up. Everyone wants to know what happens next.",
             "mild_success": "The post gets a few hundred likes, mostly from people asking if you've tried turning it off and on again.",
@@ -60,7 +60,7 @@ EVENT = {
             "failure": "The lab asks you to delete the post. Their lawyers ask more firmly.",
             "critical_failure": "Your post is flagged as fake, your account is suspended, and your only remaining follower is an account called GlowingSpider_Official.",
             "checks": {"social": 1},
-            "effects": {"social": "+M", "happiness": "+S"}
-        }
-    ]
+            "effects": {"social": "+M", "happiness": "+S"},
+        },
+    ],
 }

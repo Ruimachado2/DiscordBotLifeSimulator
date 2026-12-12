@@ -30,7 +30,7 @@ EVENT = {
             ),
             "critical_failure": "Mr Pickles takes offence at your firm handshake and bites your finger, then your tie, then your CV, page by page, keeping eye contact throughout.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"money": "+S", "intelligence": "+S", "happiness": "+S"}
+            "effects": {"money": "+S", "intelligence": "+S", "happiness": "+S"},
         },
         {
             "label": "Squawk back at him",
@@ -50,7 +50,7 @@ EVENT = {
             ),
             "critical_failure": "Your squawk accidentally declares war on all parrots. Flocks follow you home for a month. Someone leaves a single feather on your pillow.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"money": "+S", "social": "+M", "happiness": "+M"}
+            "effects": {"money": "+S", "social": "+M", "happiness": "+M"},
         },
         {
             "label": "Bribe him with a cracker",
@@ -70,7 +70,7 @@ EVENT = {
             ),
             "critical_failure": "The cracker is the wrong brand. Mr Pickles throws it at you, then throws a tantrum, then has security carry you out in a large birdcage.",
             "checks": {"money": 1},
-            "effects": {"money": "+S", "stress": "-S"}
+            "effects": {"money": "+S", "stress": "-S"},
         },
         {
             "label": "Ask who's interviewing who",
@@ -90,7 +90,7 @@ EVENT = {
             ),
             "critical_failure": "Mr Pickles asks where you see yourself in five years. You say 'not here'. The parrot nods slowly and has you removed from the building.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"intelligence": "+M", "happiness": "+M", "money": "+XS"}
-        }
-    ]
+            "effects": {"intelligence": "+M", "happiness": "+M", "money": "+XS"},
+        },
+    ],
 }

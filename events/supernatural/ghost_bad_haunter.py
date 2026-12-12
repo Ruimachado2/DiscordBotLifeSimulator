@@ -6,7 +6,7 @@ EVENT = {
     "description": (
         "Your home is haunted. You know this because a translucent man "
         "named Gerald keeps floating into the kitchen at 3am and saying "
-        "\"boo\" in the tone of someone asking for the Wi-Fi password.\n\n"
+        '"boo" in the tone of someone asking for the Wi-Fi password.\n\n'
         "Tonight he knocked over a single teaspoon, then apologised for "
         "twenty minutes. He says if he doesn't scare someone by Friday, "
         "the Ghost Council will downgrade him to a draught."
@@ -19,10 +19,10 @@ EVENT = {
             "success": "After a week of training, Gerald rattles chains so well the neighbours move out. He thanks you with a spectral fruit basket that tastes faintly of 1874.",
             "mild_success": "Gerald manages one decent scare, on the postman. He's safe from demotion, but now rehearses his moans with you every night.",
             "mild_failure": "Gerald's big haunt is mostly rattling a spoon. The Ghost Council lets him off with a warning and a pamphlet about 'presence'.",
-            "failure": "Gerald's big moment arrives. He floats through the wall, trips on nothing, and moans \"wooo\" so politely that the Ghost Council demotes him to a mildly cold patch. He now lives in your sock drawer.",
+            "failure": 'Gerald\'s big moment arrives. He floats through the wall, trips on nothing, and moans "wooo" so politely that the Ghost Council demotes him to a mildly cold patch. He now lives in your sock drawer.',
             "critical_failure": "Gerald tries so hard he scares himself, faints through the floor and starts haunting the flat below. They complain about your ghost.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"happiness": "+M", "social": "+M", "stress": "-S"}
+            "effects": {"happiness": "+M", "social": "+M", "stress": "-S"},
         },
         {
             "label": "Pretend to be terrified",
@@ -34,19 +34,19 @@ EVENT = {
             "failure": "You overact so badly that Gerald realises you're faking. He sulks for a month, which mostly means sighing loudly inside the walls and dimming the lights during your favourite programmes.",
             "critical_failure": "You fake-faint so convincingly that Gerald calls an ambulance. The paramedics find nothing wrong with you, but confiscate the teaspoon.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-M"}
+            "effects": {"happiness": "+M", "stress": "-M"},
         },
         {
             "label": "Charge tourists to see him",
             "description": "Ghost tours, five pounds a head.",
             "critical_success": "Gerald's tours sell out for a year. He gets an agent, a fan club and a podcast. You take fifteen per cent and buy new teaspoons.",
-            "success": "\"Gerald's Gentle Haunting Experience\" becomes a hit with families. He signs autographs in fog on the bathroom mirror and you rake it in.",
+            "success": '"Gerald\'s Gentle Haunting Experience" becomes a hit with families. He signs autographs in fog on the bathroom mirror and you rake it in.',
             "mild_success": "The tours make a bit of money, but Gerald opens each one with a long talk about his childhood in 1820. Most people leave early.",
             "mild_failure": "Gerald appears for one tourist, who thinks it's a projector trick. You refund half of them and keep the rest for teaspoons.",
-            "failure": "The first coach party arrives and Gerald gets stage fright, hiding in the airing cupboard all evening. Forty tourists demand refunds and one leaves a review simply reading \"just a cupboard\".",
+            "failure": 'The first coach party arrives and Gerald gets stage fright, hiding in the airing cupboard all evening. Forty tourists demand refunds and one leaves a review simply reading "just a cupboard".',
             "critical_failure": "Gerald panics and possesses the tour coach. It drives itself to Scarborough with forty tourists inside. All forty sue you.",
             "checks": {"social": 1, "money": 1},
-            "effects": {"money": "+S", "social": "+S"}
+            "effects": {"money": "+S", "social": "+S"},
         },
         {
             "label": "Introduce him to a dating app",
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "Gerald's profile photo is just a blur, and his first date turns out to be a smoke alarm. He's heartbroken, and now he moans at 3am for emotional reasons.",
             "critical_failure": "Gerald's date is a Victorian ghost who disapproves of you. Now two ghosts moan in your kitchen at 3am, and one is judging your cutlery.",
             "checks": {"social": 1},
-            "effects": {"happiness": "+L", "stress": "-S"}
-        }
-    ]
+            "effects": {"happiness": "+L", "stress": "-S"},
+        },
+    ],
 }

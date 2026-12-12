@@ -3,9 +3,9 @@ Card effects: turning sizes like "+M" into numbers, applying "sets"
 and flags, traits, costs and the character's maximum health.
 """
 
+from .data.constants import DIFFICULTY, EFFECT_SIZES, LIVING, MONEY_SIZES
 from .data.forms import FORMS
 from .data.traits import TRAITS
-from .data.constants import DIFFICULTY, EFFECT_SIZES, LIVING, MONEY_SIZES
 from .personality import change_personality
 from .stages import stage_of
 
@@ -34,10 +34,7 @@ def effect_amount(stat, value, character):
 def resolve_effects(effects, character):
     """A card's effects dict with every size turned into a number."""
 
-    return {
-        stat: effect_amount(stat, value, character)
-        for stat, value in (effects or {}).items()
-    }
+    return {stat: effect_amount(stat, value, character) for stat, value in (effects or {}).items()}
 
 
 def apply_flag_changes(flags, changes):

@@ -21,7 +21,7 @@ EVENT = {
             "critical_failure": "Zelda's cure makes you a werewolf in the daytime too. It wears off, eventually, by which point Zelda and your money have moved to Spain.",
             "checks": {"social": 1},
             "effects": {"money": "-L", "stress": "-M"},
-            "sets": {"form": "human"}
+            "sets": {"form": "human"},
         },
         {
             "label": "Find a scientific cure",
@@ -36,7 +36,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "happiness": "+M"},
             "failure_effects": {"social": "-S"},
-            "sets": {"form": "human"}
+            "sets": {"form": "human"},
         },
         {
             "label": "Embrace the wolf",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "You embrace the wolf a little too much and chase the postie down the street. The post office stops delivering to you. You're on a list.",
             "checks": {"happiness": 1},
             "difficulty": "easy",
-            "effects": {"happiness": "+M", "social": "+S"}
+            "effects": {"happiness": "+M", "social": "+S"},
         },
         {
             "label": "Ask your vet",
@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "The vet gives you a flea treatment, a worming tablet and a new name, 'Rex'. You're still a werewolf, and now you have a kennel booking.",
             "checks": {"social": 1, "health": 1},
             "effects": {"money": "-S", "stress": "-S"},
-            "sets": {"form": "human"}
-        }
-    ]
+            "sets": {"form": "human"},
+        },
+    ],
 }

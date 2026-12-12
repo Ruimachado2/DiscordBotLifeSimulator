@@ -23,7 +23,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L", "health": "-S"},
             "failure_effects": {"health": "-XL", "social": "-S"},
-            "deadly": "Ate the hottest chilli wing in the world. The chilli won"
+            "deadly": "Ate the hottest chilli wing in the world. The chilli won",
         },
         {
             "label": "Smuggle in a pint of milk",
@@ -35,7 +35,7 @@ EVENT = {
             "failure": "The milk carton bursts mid-challenge, live on the pub's video stream. You are disqualified and now known locally as 'the Milk Bandit'.",
             "critical_failure": "The milk is off. You realise this on wing two, in front of everyone, and spend twenty minutes making noises the pub's video stream will never forget.",
             "checks": {"intelligence": 1},
-            "effects": {"social": "+M", "happiness": "+M"}
+            "effects": {"social": "+M", "happiness": "+M"},
         },
         {
             "label": "Bribe the chef",
@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "The chef takes the bribe, then announces it over the speakers. You are disqualified and made to eat a ghost pepper as 'community service'.",
             "conditions": {"money": {"min": 25}},
             "checks": {"money": 1, "social": 1},
-            "effects": {"social": "+M", "stress": "-M", "money": "-S"}
+            "effects": {"social": "+M", "stress": "-M", "money": "-S"},
         },
         {
             "label": "Become the commentator",
@@ -60,7 +60,7 @@ EVENT = {
             "failure": "You get so excited you lick your fingers after touching the sauce bowl. You commentate the rest of the night in a high-pitched whisper.",
             "critical_failure": "You rub your eye after touching the sauce bowl. You commentate the final half-blind, screaming 'IT BURNS', and everyone assumes you're just very passionate.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": "+M", "happiness": "+M", "stress": "-XS"}
-        }
-    ]
+            "effects": {"social": "+M", "happiness": "+M", "stress": "-XS"},
+        },
+    ],
 }

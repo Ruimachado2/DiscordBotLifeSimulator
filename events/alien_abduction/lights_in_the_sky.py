@@ -26,7 +26,7 @@ EVENT = {
             "critical_failure": "The light catches you mid-leap. You wake up in a neighbour's garden two days later, in a stranger's dressing gown, humming.",
             "checks": {"health": 1},
             "difficulty": "easy",
-            "effects": {"health": "+XS", "stress": "+M"}
+            "effects": {"health": "+XS", "stress": "+M"},
         },
         {
             "label": "Try to communicate",
@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "Your friendly tune turns out to be an alien declaration of war. Your fillings pick up their radio for a month.",
             "checks": {"intelligence": 1, "happiness": 1},
             "difficulty": "hard",
-            "effects": {"intelligence": "+L", "happiness": "+M", "stress": "+S"}
+            "effects": {"intelligence": "+L", "happiness": "+M", "stress": "+S"},
         },
         {
             "label": "Film everything",
@@ -51,7 +51,7 @@ EVENT = {
             "failure": "The footage is just a blurry white blob. People think you faked it.",
             "critical_failure": "Your phone films nothing but your own screaming face. It goes viral anyway, for all the wrong reasons.",
             "checks": {"social": 1},
-            "effects": {"social": "+M", "happiness": "+S", "stress": "+S"}
+            "effects": {"social": "+M", "happiness": "+S", "stress": "+S"},
         },
         {
             "label": "Pretend it isn't happening",
@@ -63,7 +63,7 @@ EVENT = {
             "failure": "You open your eyes on a metal table, surrounded by grey faces.",
             "critical_failure": "You open your eyes in a room full of grey faces taking notes. One of them is reading your diary.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S", "happiness": "+XS"}
-        }
-    ]
+            "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+    ],
 }

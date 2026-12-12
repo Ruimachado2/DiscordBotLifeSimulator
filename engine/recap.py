@@ -4,6 +4,7 @@ achievements and the most active voters since the last recap.
 """
 
 import database
+
 from .data.achievements import ACHIEVEMENTS_BY_ID
 from .data.constants import MIXED_SUCCESS, OUTCOME_NAMES
 
@@ -14,8 +15,12 @@ SPARK_WIDTH = 14
 
 # Outcome names saved in older history rows.
 OLD_OUTCOME_NAMES = {
-    "Critical failure": 0, "Failure": 1, "Partial failure": 2,
-    "Mixed success": 3, "Success": 4, "Critical success": 5,
+    "Critical failure": 0,
+    "Failure": 1,
+    "Partial failure": 2,
+    "Mixed success": 3,
+    "Success": 4,
+    "Critical success": 5,
 }
 LEVELS = {name: level for level, name in OUTCOME_NAMES.items()}
 
@@ -29,10 +34,11 @@ def sparkline(values, low=None, high=None):
     if len(values) > SPARK_WIDTH:
         size = len(values) / SPARK_WIDTH
         values = [
-            sum(chunk) / len(chunk) for chunk in (
-                values[round(i * size):round((i + 1) * size)]
-                for i in range(SPARK_WIDTH)
-            ) if chunk
+            sum(chunk) / len(chunk)
+            for chunk in (
+                values[round(i * size) : round((i + 1) * size)] for i in range(SPARK_WIDTH)
+            )
+            if chunk
         ]
 
     low = min(values) if low is None else low
@@ -40,8 +46,7 @@ def sparkline(values, low=None, high=None):
     span = (high - low) or 1
 
     return "".join(
-        SPARKS[min(len(SPARKS) - 1,
-                   max(0, int((v - low) / span * (len(SPARKS) - 1) + 0.5)))]
+        SPARKS[min(len(SPARKS) - 1, max(0, int((v - low) / span * (len(SPARKS) - 1) + 0.5)))]
         for v in values
     )
 
@@ -70,15 +75,13 @@ def recap(after_day):
 
     stats = {}
 
-    for stat in ("happiness", "health", "intelligence", "social", "stress",
-                 "money"):
+    for stat in ("happiness", "health", "intelligence", "social", "stress", "money"):
         series = [day[stat] for day in days]
         bounds = (None, None) if stat == "money" else (0, 100)
         stats[stat] = (series[0], series[-1], sparkline(series, *bounds))
 
     history = database.get_history_since(after_day)
-    ranked = sorted(history, key=lambda row: (outcome_level(row["outcome"]),
-                                              row["day"]))
+    ranked = sorted(history, key=lambda row: (outcome_level(row["outcome"]), row["day"]))
 
     return {
         "first_day": days[0]["day"],
@@ -88,8 +91,10 @@ def recap(after_day):
         "worst": ranked[0] if ranked and not successful(ranked[0]) else None,
         "decisions": len(history),
         "successes": sum(successful(row) for row in history),
-        "achievements": [ACHIEVEMENTS_BY_ID[a]["name"]
-                         for a in database.get_unlocked_since(after_day)
-                         if a in ACHIEVEMENTS_BY_ID],
+        "achievements": [
+            ACHIEVEMENTS_BY_ID[a]["name"]
+            for a in database.get_unlocked_since(after_day)
+            if a in ACHIEVEMENTS_BY_ID
+        ],
         "voters": database.get_voter_days_since(after_day)[:3],
     }

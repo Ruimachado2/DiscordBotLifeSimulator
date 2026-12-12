@@ -22,7 +22,7 @@ EVENT = {
             "failure": "You slip with the shears and turn your half into what can only be described as a hedge potato. Clive laughs so hard he falls off his chair.",
             "critical_failure": "You get carried away with the electric shears and cut the whole hedge to the ground. Both topiaries are gone and Clive can now see into your kitchen.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"happiness": "+L", "social": "+M", "stress": "+XS"}
+            "effects": {"happiness": "+L", "social": "+M", "stress": "+XS"},
         },
         {
             "label": "Invite Clive round for tea",
@@ -34,7 +34,7 @@ EVENT = {
             "failure": "Clive accepts, eats every biscuit you own, and leaves without a word. The next morning the hedge you is also wearing a clown nose.",
             "critical_failure": "Clive takes the invitation as a surrender and plants a flag in your lawn. By morning there are three more topiaries of you, all mid-sneeze.",
             "checks": {"social": 1},
-            "effects": {"social": "+L", "stress": "-M"}
+            "effects": {"social": "+L", "stress": "-M"},
         },
         {
             "label": "Escalate to the residents' committee",
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "The committee is just Clive in four different hats. The motion is rejected, and you are fined for 'excessive complaining'.",
             "critical_failure": "The committee rules against you and orders a second topiary, of you losing the hearing. Clive volunteers to sculpt it personally.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"stress": "-M", "happiness": "+M"}
+            "effects": {"stress": "-M", "happiness": "+M"},
         },
         {
             "label": "Lean into it",
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "Your face becomes a local meme overnight. A school class visits on a field trip. The teacher points at the nose bit specifically.",
             "critical_failure": "A tour coach stops for photos and blocks the road for three hours. The council fines you for running an unlicensed attraction. Clive photographs you paying it.",
             "checks": {"happiness": 1, "stress": -1},
-            "effects": {"money": "+S", "happiness": "+M"}
-        }
-    ]
+            "effects": {"money": "+S", "happiness": "+M"},
+        },
+    ],
 }

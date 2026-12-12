@@ -25,7 +25,7 @@ EVENT = {
             "failure": "You buy two of everything, including two prams, which don't fit through the door. Or in the house at all.",
             "critical_failure": "You buy two of everything, including two cots, two prams and, somehow, two cars. Neither car has room for the prams.",
             "checks": {"intelligence": 1},
-            "effects": {"money": "-M", "stress": "-S", "happiness": "+M"}
+            "effects": {"money": "-M", "stress": "-S", "happiness": "+M"},
         },
         {
             "label": "Read every parenting book",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You read so many books you forget to sleep. You nod off standing up at the twins' first check-up, holding a book about sleep.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"}
+            "failure_effects": {"stress": "+M"},
         },
         {
             "label": "Call in the grandparents",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "The grandparents bring in a strict 1950s routine. The twins thrive. You are sent to bed at 7pm and lose the remote.",
             "checks": {"social": 1},
             "difficulty": "easy",
-            "effects": {"stress": "-M", "social": "+S"}
+            "effects": {"stress": "-M", "social": "+S"},
         },
         {
             "label": "Embrace the chaos",
@@ -65,7 +65,7 @@ EVENT = {
             "checks": {"happiness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+L", "health": "-S"}
-        }
-    ]
+            "failure_effects": {"stress": "+L", "health": "-S"},
+        },
+    ],
 }

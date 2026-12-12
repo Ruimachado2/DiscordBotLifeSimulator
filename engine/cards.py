@@ -3,10 +3,9 @@ Card checks: mistakes in event cards are found when the engine loads,
 so a broken card stops the bot instead of breaking a poll.
 """
 
-from .data import flavour
 from events import EVENTS, get_event
-from .data.forms import FORMS
-from .data.personality import PERSONALITY
+
+from .data import flavour
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
@@ -19,6 +18,8 @@ from .data.constants import (
     STATS,
     TEXT_FIELDS,
 )
+from .data.forms import FORMS
+from .data.personality import PERSONALITY
 
 
 def card_problems(event):
@@ -32,15 +33,16 @@ def card_problems(event):
                 problems.append(f"{where}: unknown stat '{stat}'")
             elif isinstance(value, str) and value.startswith("="):
                 if not value[1:].lstrip("-").isdigit() or (
-                        stat != "money" and not 0 <= int(value[1:]) <= 100):
-                    problems.append(f"{where}: '{value}' should be = and a "
-                                    f"number (0-100 for {stat})")
+                    stat != "money" and not 0 <= int(value[1:]) <= 100
+                ):
+                    problems.append(
+                        f"{where}: '{value}' should be = and a number (0-100 for {stat})"
+                    )
             elif isinstance(value, str):
                 sizes = MONEY_SIZES if stat == "money" else EFFECT_SIZES
                 if value[:1] not in "+-" or value[1:] not in sizes:
                     problems.append(
-                        f"{where}: '{value}' should be + or - and one of "
-                        f"{', '.join(sizes)}"
+                        f"{where}: '{value}' should be + or - and one of {', '.join(sizes)}"
                     )
             elif not isinstance(value, int):
                 problems.append(f"{where}: {stat} must be a size or a number")
@@ -48,8 +50,11 @@ def card_problems(event):
     def check_followup(where, followup):
         if followup is None:
             return
-        if (not isinstance(followup, dict) or "event" not in followup
-                or not isinstance(followup.get("in_days"), int)):
+        if (
+            not isinstance(followup, dict)
+            or "event" not in followup
+            or not isinstance(followup.get("in_days"), int)
+        ):
             problems.append(f"{where}: needs {{'event': id, 'in_days': n}}")
         elif not get_event(followup["event"]):
             problems.append(f"{where}: unknown event '{followup['event']}'")
@@ -66,8 +71,9 @@ def card_problems(event):
             return
         for scale in scales:
             if scale not in PERSONALITY:
-                problems.append(f"{where}: unknown personality '{scale}' "
-                                f"(use {', '.join(PERSONALITY)})")
+                problems.append(
+                    f"{where}: unknown personality '{scale}' (use {', '.join(PERSONALITY)})"
+                )
 
     def check_sets(where, sets):
         for field, value in (sets or {}).items():
@@ -76,48 +82,50 @@ def card_problems(event):
             elif field == "personality":
                 check_personality(where, value)
             elif field == "living" and value not in LIVING:
-                problems.append(f"{where}: living must be one of "
-                                f"{', '.join(LIVING)}")
+                problems.append(f"{where}: living must be one of {', '.join(LIVING)}")
             elif field == "form" and value not in FORMS:
-                problems.append(f"{where}: form must be one of "
-                                f"{', '.join(FORMS)}")
+                problems.append(f"{where}: form must be one of {', '.join(FORMS)}")
             elif field == "partner" and value not in PARTNER:
-                problems.append(f"{where}: partner must be one of "
-                                f"{', '.join(PARTNER)}")
+                problems.append(f"{where}: partner must be one of {', '.join(PARTNER)}")
             elif field in ("income", "children", "pets"):
-                if not (isinstance(value, int) or (
-                        isinstance(value, str) and value[:1] in "+-"
-                        and value[1:].isdigit())):
-                    problems.append(f"{where}: {field} must be a number "
-                                    "or a change like \"+1\"")
+                if not (
+                    isinstance(value, int)
+                    or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
+                ):
+                    problems.append(f'{where}: {field} must be a number or a change like "+1"')
             elif field not in ("living", "partner", "form", "personality"):
                 problems.append(f"{where}: can't set '{field}'")
 
     if "requires" in event:
         problems.append("'requires' was replaced by flags (see events/__init__.py)")
 
-    texts = [("title", event.get("title", "")),
-             ("description", event.get("description", ""))]
-    texts += [(f"option '{option.get('label')}' {field}", option[field])
-              for option in event["options"] for field in TEXT_FIELDS
-              if isinstance(option.get(field), str)]
+    texts = [("title", event.get("title", "")), ("description", event.get("description", ""))]
+    texts += [
+        (f"option '{option.get('label')}' {field}", option[field])
+        for option in event["options"]
+        for field in TEXT_FIELDS
+        if isinstance(option.get(field), str)
+    ]
 
     for where, text in texts:
         for name in PLACEHOLDER.findall(text):
             if name not in flavour.NAME_FALLBACKS:
-                problems.append(f"{where}: unknown name {{{name}}} (use "
-                                + ", ".join("{" + n + "}"
-                                            for n in flavour.NAME_FALLBACKS)
-                                + ")")
+                problems.append(
+                    f"{where}: unknown name {{{name}}} (use "
+                    + ", ".join("{" + n + "}" for n in flavour.NAME_FALLBACKS)
+                    + ")"
+                )
 
     for form in event.get("forms", []):
         if form not in FORMS:
             problems.append(f"unknown form '{form}'")
 
-    if "season" in event and event["season"] not in (
-            s["id"] for s in flavour.SEASONS):
-        problems.append(f"unknown season '{event['season']}' (use "
-                        + ", ".join(s["id"] for s in flavour.SEASONS) + ")")
+    if "season" in event and event["season"] not in (s["id"] for s in flavour.SEASONS):
+        problems.append(
+            f"unknown season '{event['season']}' (use "
+            + ", ".join(s["id"] for s in flavour.SEASONS)
+            + ")"
+        )
 
     for stage in event.get("stages", []):
         if stage not in STAGE_IDS:
@@ -140,25 +148,22 @@ def card_problems(event):
         for key in ("critical_success_effects", "critical_failure_effects"):
             check_effects(f"{where} {key}", option.get(key))
         check_followup(where + " followup", option.get("followup"))
-        check_followup(where + " failure_followup",
-                       option.get("failure_followup"))
+        check_followup(where + " failure_followup", option.get("failure_followup"))
 
-        missing = [field for field in OUTCOME_TEXTS.values()
-                   if not str(option.get(field, "")).strip()]
+        missing = [
+            field for field in OUTCOME_TEXTS.values() if not str(option.get(field, "")).strip()
+        ]
         if missing:
-            problems.append(f"{where}: needs a text for "
-                            f"{', '.join(missing)}")
+            problems.append(f"{where}: needs a text for {', '.join(missing)}")
 
         if option.get("difficulty", "normal") not in DIFFICULTY:
-            problems.append(f"{where}: difficulty must be one of "
-                            f"{', '.join(DIFFICULTY)}")
+            problems.append(f"{where}: difficulty must be one of {', '.join(DIFFICULTY)}")
 
         for key in ("sets", "failure_sets"):
             check_sets(f"{where} {key}", option.get(key))
 
         if "personality" in option.get("conditions", {}):
-            check_personality(where + " conditions",
-                              option["conditions"]["personality"])
+            check_personality(where + " conditions", option["conditions"]["personality"])
 
         if "flags" in option.get("conditions", {}):
             check_flags(where + " conditions", option["conditions"]["flags"])
@@ -167,10 +172,7 @@ def card_problems(event):
 
 
 def _check_cards():
-    problems = [
-        f"{event['id']}: {problem}"
-        for event in EVENTS for problem in card_problems(event)
-    ]
+    problems = [f"{event['id']}: {problem}" for event in EVENTS for problem in card_problems(event)]
 
     if problems:
         raise ValueError("Problems in event cards:\n" + "\n".join(problems))

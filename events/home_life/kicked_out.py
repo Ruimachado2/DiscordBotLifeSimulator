@@ -12,8 +12,8 @@ EVENT = {
         "It started with the blue cat. Then the chemistry set in the "
         "bath. Today, the fire brigade returned your mum's car from the "
         "top of a bus shelter.\n\n"
-        "Your parents sit you down. \"We love you,\" they say, \"but "
-        "you need to pack a bag.\""
+        'Your parents sit you down. "We love you," they say, "but '
+        'you need to pack a bag."'
     ),
     "options": [
         {
@@ -29,7 +29,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
-            "failure_sets": {"living": "shared"}
+            "failure_sets": {"living": "shared"},
         },
         {
             "label": "Move in with a friend",
@@ -43,7 +43,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S", "stress": "+S"},
             "sets": {"living": "shared"},
-            "failure_sets": {"living": "shared"}
+            "failure_sets": {"living": "shared"},
         },
         {
             "label": "Get a job and pay board",
@@ -58,7 +58,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"money": "+S", "stress": "+S"},
             "sets": {"income": 3},
-            "failure_sets": {"income": 3, "living": "shared"}
+            "failure_sets": {"income": 3, "living": "shared"},
         },
         {
             "label": "Build a treehouse in the park",
@@ -73,7 +73,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "+XS"},
             "failure_effects": {"health": "-M", "happiness": "-S"},
             "sets": {"living": "shared"},
-            "failure_sets": {"living": "shared"}
-        }
-    ]
+            "failure_sets": {"living": "shared"},
+        },
+    ],
 }

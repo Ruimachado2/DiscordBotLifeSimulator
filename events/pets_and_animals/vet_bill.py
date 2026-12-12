@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "The vet removes the duck, then {pet} eats the vet's stethoscope in the waiting room. You pay for both and drive home very carefully.",
             "checks": {"social": 1},
             "difficulty": "easy",
-            "effects": {"money": "-M", "stress": "-M"}
+            "effects": {"money": "-M", "stress": "-M"},
         },
         {
             "label": "Wait and see",
@@ -36,7 +36,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"happiness": "-L", "stress": "+S"},
-            "failure_sets": {"pets": "-1"}
+            "failure_sets": {"pets": "-1"},
         },
         {
             "label": "Pet insurance claim",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "The insurer rejects the claim, cancels your policy and charges you an admin fee for the trouble. The rejection letter has a little duck on it.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "money": "+XS"},
-            "failure_effects": {"money": "-M", "stress": "+S"}
+            "failure_effects": {"money": "-M", "stress": "+S"},
         },
         {
             "label": "Make it famous",
@@ -63,7 +63,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "social": "+M"},
-            "failure_effects": {"money": "-M", "social": "-S"}
-        }
-    ]
+            "failure_effects": {"money": "-M", "social": "-S"},
+        },
+    ],
 }

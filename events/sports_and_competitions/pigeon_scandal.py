@@ -22,7 +22,7 @@ EVENT = {
             "failure": "Sir Flapsworth stares at you in silence for six hours, then pecks your magnifying glass and walks out. You somehow feel like the guilty one.",
             "critical_failure": "Sir Flapsworth turns the lamp round and interrogates YOU. Within the hour you've confessed to every bus fare you ever skipped.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": "+M", "social": "+M"}
+            "effects": {"intelligence": "+M", "social": "+M"},
         },
         {
             "label": "Go undercover as a pigeon",
@@ -34,7 +34,7 @@ EVENT = {
             "failure": "You commit so hard that you are entered in the next race. You come last. You are disqualified for 'not flying'. Also for 'being a person'.",
             "critical_failure": "You're mistaken for a real pigeon and shipped to a racing loft in the next county. Two days later you're released at a race start and have to walk home.",
             "checks": {"social": 1, "health": 1},
-            "effects": {"happiness": "+L", "social": "+M"}
+            "effects": {"happiness": "+L", "social": "+M"},
         },
         {
             "label": "Ride the bus yourself",
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "You fall asleep and wake up at the end of the line in a town where pigeons are the government. They have heard about you.",
             "critical_failure": "You fall asleep, are mistaken for lost property and spend the night locked in the depot. At dawn the pigeons ride past and wave.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "stress": "-M"}
+            "effects": {"intelligence": "+M", "stress": "-M"},
         },
         {
             "label": "Accept the bribe",
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "The treats are actually a bag of birdseed. Every pigeon in the county now follows you everywhere, cooing accusingly.",
             "critical_failure": "The bribe was a sting by the Pigeon Racing Board. You're stripped of your INSPECTOR hat and publicly pecked by the whole committee.",
             "checks": {"money": 1, "social": 1},
-            "effects": {"money": "+S", "stress": "-S"}
-        }
-    ]
+            "effects": {"money": "+S", "stress": "-S"},
+        },
+    ],
 }

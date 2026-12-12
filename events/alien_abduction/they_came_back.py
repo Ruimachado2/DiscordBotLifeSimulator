@@ -11,7 +11,7 @@ EVENT = {
         "3 a.m. Your room fills with white light and the hum is back, "
         "louder than ever. A tall grey figure stands at the end of "
         "your bed and holds out a long, thin hand.\n\n"
-        "In your head, a calm voice says: \"Come with us.\""
+        'In your head, a calm voice says: "Come with us."'
     ),
     "options": [
         {
@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "They drop you off in the middle of the ocean, on a very confused fishing boat. It takes six weeks to get home.",
             "checks": {"happiness": 1, "health": 1},
             "effects": {"happiness": "+XL", "intelligence": "+L", "social": "-M"},
-            "sets": {"personality": {"curious": "+1"}}
+            "sets": {"personality": {"curious": "+1"}},
         },
         {
             "label": "Fight them off",
@@ -40,7 +40,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-S", "health": "-S"},
             "failure_effects": {"health": "-XXL"},
-            "deadly": "Challenged a spaceship to a fistfight"
+            "deadly": "Challenged a spaceship to a fistfight",
         },
         {
             "label": "Ask them to fix the world",
@@ -52,7 +52,7 @@ EVENT = {
             "failure": "They listen, then shake their heads. Humanity is on its own.",
             "critical_failure": "They misunderstand and fix the weather to permanent drizzle. Somehow everyone knows it was your idea.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"intelligence": "+M", "happiness": "+L"}
+            "effects": {"intelligence": "+M", "happiness": "+L"},
         },
         {
             "label": "Hide under the duvet",
@@ -65,7 +65,7 @@ EVENT = {
             "critical_failure": "They tuck you in, then take your duvet with them. You can see it some nights, flying over the house like a flag.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-M", "social": "-XS"}
-        }
-    ]
+            "effects": {"stress": "-M", "social": "-XS"},
+        },
+    ],
 }

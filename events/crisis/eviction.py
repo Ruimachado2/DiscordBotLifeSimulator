@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "Your family sends a cheque, a lecture and a twelve-page budget plan. The cheque bounces. The lecture does not.",
             "conditions": {"social": {"min": 25}},
             "checks": {"social": 1},
-            "effects": {"money": "+M", "happiness": "-XS", "stress": "-M"}
+            "effects": {"money": "+M", "happiness": "-XS", "stress": "-M"},
         },
         {
             "label": "Move in with a friend",
@@ -37,7 +37,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"money": "+S", "social": "+XS", "happiness": "-XS", "stress": "-S"},
             "sets": {"living": "shared"},
-            "failure_sets": {"living": "shared"}
+            "failure_sets": {"living": "shared"},
         },
         {
             "label": "Take any job you can find",
@@ -51,7 +51,7 @@ EVENT = {
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"money": "+M", "health": "-S", "stress": "+L"},
             "sets": {"income": 5},
-            "failure_sets": {"income": 5}
+            "failure_sets": {"income": 5},
         },
         {
             "label": "Sell your belongings",
@@ -64,7 +64,7 @@ EVENT = {
             "critical_failure": "You accidentally sell the fridge that came with the flat. Now you owe the rent and a fridge.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "-M"},
-            "sets": {"personality": {"spender": "-1"}}
+            "sets": {"personality": {"spender": "-1"}},
         },
         {
             "label": "Ignore it and hope for the best",
@@ -76,7 +76,7 @@ EVENT = {
             "failure": "You come home to find the locks changed and your things on the street.",
             "critical_failure": "The landlord changes the locks while you're inside. You climb out of the window and ask a neighbour to pass you your shoes.",
             "checks": {"social": 1},
-            "effects": {"money": "+XS", "stress": "-XS", "happiness": "+XS"}
-        }
-    ]
+            "effects": {"money": "+XS", "stress": "-XS", "happiness": "+XS"},
+        },
+    ],
 }

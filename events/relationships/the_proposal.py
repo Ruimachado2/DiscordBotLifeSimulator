@@ -27,7 +27,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "-M", "happiness": "+L", "stress": "-S"},
             "sets": {"partner": "married"},
-            "followup": {"event": "rel_wedding_day", "in_days": 5}
+            "followup": {"event": "rel_wedding_day", "in_days": 5},
         },
         {
             "label": "Ring in a slice of cake",
@@ -42,7 +42,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"stress": "+M", "money": "-S"},
             "sets": {"partner": "married"},
-            "followup": {"event": "rel_wedding_day", "in_days": 5}
+            "followup": {"event": "rel_wedding_day", "in_days": 5},
         },
         {
             "label": "Organise a flash mob",
@@ -56,7 +56,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "-S", "happiness": "+L", "social": "+M"},
             "sets": {"partner": "married"},
-            "followup": {"event": "rel_wedding_day", "in_days": 5}
+            "followup": {"event": "rel_wedding_day", "in_days": 5},
         },
         {
             "label": "Not yet",
@@ -69,7 +69,7 @@ EVENT = {
             "critical_failure": "You hide the ring in a plant pot. {partner} repots the plant. There is a long silence.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-S", "happiness": "+XS"}
-        }
-    ]
+            "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+    ],
 }

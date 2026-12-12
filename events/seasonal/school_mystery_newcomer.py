@@ -16,7 +16,7 @@ EVENT = {
     "options": [
         {
             "label": "Ask them straight out",
-            "description": "\"Who are you, really?\"",
+            "description": '"Who are you, really?"',
             "critical_success": "They take off their sunglasses, laugh and admit they're a retired spy who just wanted a quiet job. They make you their trusted sidekick for the term.",
             "success": "They explain they're simply shy and the sunglasses help. You end up chatting for an hour about conkers. You've made a new friend.",
             "mild_success": "They answer every question with another question, but they smile while doing it. You think it went well.",
@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "You ask so dramatically that the whole room goes quiet. They calmly reply 'Someone who will remember this.' It's going to be a long term.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"}
+            "failure_effects": {"stress": "+M"},
         },
         {
             "label": "Investigate with {friend}",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You and {friend} follow them into a building that turns out to be the police station. Explaining the binoculars takes all afternoon.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+S", "happiness": "+M"},
-            "failure_effects": {"social": "-S", "stress": "+S"}
+            "failure_effects": {"social": "-S", "stress": "+S"},
         },
         {
             "label": "Sit at the front and impress them",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "You bring them a polished apple. They are allergic to apples. The ambulance is called, everyone survives, and you are now a legend for the wrong reasons.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "social": "+S"},
-            "failure_effects": {"social": "-M"}
+            "failure_effects": {"social": "-M"},
         },
         {
             "label": "Join their 'Advanced Mysteries' night class",
@@ -65,7 +65,7 @@ EVENT = {
             "conditions": {"age": {"min": 18}},
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "intelligence": "+L", "social": "+S"},
-            "failure_effects": {"happiness": "-S"}
-        }
-    ]
+            "failure_effects": {"happiness": "-S"},
+        },
+    ],
 }

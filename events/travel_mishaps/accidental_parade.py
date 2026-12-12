@@ -21,7 +21,7 @@ EVENT = {
             "failure": "You wave so enthusiastically that you knock the head off the papier-mâché marrow. A silence falls. Old women weep.",
             "critical_failure": "Your sash snags on the marrow float and drags you the length of the route. You're the main attraction, unwillingly.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
         },
         {
             "label": "Do a dance routine",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "You pull a muscle in the first ten seconds and finish the parade being carried on the float, propped up next to the marrow like a second, sadder vegetable.",
             "critical_failure": "You trip over the float, land on the marrow and burst it. Seeds rain down on the crowd. They call it a terrible omen. For you.",
             "checks": {"health": 1},
-            "effects": {"happiness": "+L", "health": "+S", "social": "+S", "stress": "+XS"}
+            "effects": {"happiness": "+L", "health": "+S", "social": "+S", "stress": "+XS"},
         },
         {
             "label": "Quietly slip away",
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "The crowd thinks you are part of the act and follows you. The parade now goes through a launderette, a car park and your hotel lobby.",
             "critical_failure": "You slip into what turns out to be the marrow's dressing room. You're chased through town by twelve people in vegetable costumes.",
             "checks": {"stress": -1, "intelligence": 1},
-            "effects": {"stress": "-M", "happiness": "+S"}
+            "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Sell the sash online",
@@ -57,7 +57,7 @@ EVENT = {
             "failure": "The sash is from a pound shop. The festival committee finds your listing and bans you from all future vegetable-based celebrations.",
             "critical_failure": "The committee buys the sash back from you for 10p and names you Traitor of the Marrow. Your face is on posters in every shop.",
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"money": "+S", "happiness": "+S"}
-        }
-    ]
+            "effects": {"money": "+S", "happiness": "+S"},
+        },
+    ],
 }

@@ -17,9 +17,7 @@ import os
 from dotenv import load_dotenv
 
 import database
-import game.commands  # registers the slash commands
 from game.client import bot
-
 
 load_dotenv()
 
@@ -29,9 +27,7 @@ TOKEN = os.getenv("DISCORD_TOKEN")
 async def main():
 
     if not TOKEN:
-        raise RuntimeError(
-            "DISCORD_TOKEN is missing from your .env file!"
-        )
+        raise RuntimeError("DISCORD_TOKEN is missing from your .env file!")
 
     database.initialize()
 

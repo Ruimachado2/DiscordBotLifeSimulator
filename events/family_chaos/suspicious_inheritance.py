@@ -21,7 +21,7 @@ EVENT = {
             "failure": "The accordion plays itself at 3am every night. The Fish Council send a herring to collect the debt. The herring is very persistent.",
             "critical_failure": "The accordion plays itself, the lighthouse lamp spins you round the room and the Fish Council repossess your sofa. A herring now lives in your bath.",
             "checks": {"happiness": 1, "stress": -1},
-            "effects": {"money": "+S", "happiness": "+M"}
+            "effects": {"money": "+S", "happiness": "+M"},
         },
         {
             "label": "Ask for a death certificate",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "The certificate is perfectly legitimate and signed by six notaries. You have insulted a ghost. The ghost now lives in your airing cupboard and sulks.",
             "critical_failure": "The certificate is real, the ghost is offended and the six notaries turn up to haunt you as well. Your house now has a waiting list for the bathroom.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "social": "+M"}
+            "effects": {"intelligence": "+M", "social": "+M"},
         },
         {
             "label": "Play the cursed accordion",
@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "The accordion won't stop. You dance down to the harbour against your will, followed by every seagull in the county, and accidentally start a ferry strike.",
             "checks": {"happiness": 1, "social": 1},
             "difficulty": "hard",
-            "effects": {"happiness": "+L", "social": "+M", "stress": "-S"}
+            "effects": {"happiness": "+L", "social": "+M", "stress": "-S"},
         },
         {
             "label": "Just make him a cup of tea",
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "You use the wrong mug. He is so offended that he writes you out of the will and leaves everything to your cat. Your cat is insufferable about it.",
             "critical_failure": "You serve decaf. Great-Uncle Bartholomew howls, rattles every cup you own and leaves the fortune to your cat, who now charges you rent for the kitchen.",
             "checks": {"social": 1},
-            "effects": {"money": "+XS", "stress": "-M"}
-        }
-    ]
+            "effects": {"money": "+XS", "stress": "-M"},
+        },
+    ],
 }

@@ -10,28 +10,31 @@ from datetime import datetime
 
 import database
 import engine
-from . import runlog
-from . import session
-from .life_stats import LifeStats
+
+from . import runlog, session
 from .autopilot import replay_command, simulated_day
+from .life_stats import LifeStats
 from .output import bold, dim, heading
 
 
 def simulate_lives(lives, max_days, policy, seed, log_dir):
     """Play many whole lives with simulated choices and summarise them."""
 
-    print(bold(f"Simulating {lives} lives ({policy} choices, "
-               f"up to {max_days} days each, seed {seed})"))
+    print(
+        bold(
+            f"Simulating {lives} lives ({policy} choices, up to {max_days} days each, seed {seed})"
+        )
+    )
 
     ages, days_lived = [], []
     causes = collections.Counter()
-    samples = collections.defaultdict(list)   # stat -> values sampled daily
+    samples = collections.defaultdict(list)  # stat -> values sampled daily
     in_debt_days = 0
     total_days = 0
     life_rows = []
     scores = []
     achievement_counts = collections.Counter()
-    all_lives = LifeStats()   # numbers across every life
+    all_lives = LifeStats()  # numbers across every life
 
     for number in range(1, lives + 1):
         # Each life gets its own seed so it can be replayed on its own.
@@ -80,10 +83,11 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
         life_rows.append((number, life_seed, end["age"], end["day"], cause))
 
     heading("Lifespan")
-    print(f"  Age at end:   median {statistics.median(ages)}, "
-          f"min {min(ages)}, max {max(ages)}")
-    print(f"  Days played:  median {statistics.median(days_lived)}, "
-          f"min {min(days_lived)}, max {max(days_lived)}")
+    print(f"  Age at end:   median {statistics.median(ages)}, min {min(ages)}, max {max(ages)}")
+    print(
+        f"  Days played:  median {statistics.median(days_lived)}, "
+        f"min {min(days_lived)}, max {max(days_lived)}"
+    )
 
     heading("How lives ended")
     for cause, count in causes.most_common(15):
@@ -91,8 +95,7 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
 
     heading("Stats across every day played")
     stat_rows = []
-    print(f"  {'stat':<13}{'p10':>6}{'median':>8}{'p90':>6}"
-          f"{'% at 0':>8}{'% at 100':>10}")
+    print(f"  {'stat':<13}{'p10':>6}{'median':>8}{'p90':>6}{'% at 0':>8}{'% at 100':>10}")
     for stat in engine.STATS:
         values = sorted(samples[stat])
         p10 = values[len(values) // 10]
@@ -101,44 +104,55 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
         at0 = sum(v <= 0 for v in values) / len(values) * 100
         at100 = sum(v >= 100 for v in values) / len(values) * 100
         top = "" if stat == "money" else f"{at100:>9.1f}%"
-        print(f"  {stat:<13}{p10:>6}{median:>8}{p90:>6}"
-              f"{at0:>7.1f}%{top}")
+        print(f"  {stat:<13}{p10:>6}{median:>8}{p90:>6}{at0:>7.1f}%{top}")
         stat_rows.append((stat, p10, median, p90))
     debt = in_debt_days / total_days * 100
     print(f"\n  Days spent in debt: {debt:.1f}%")
 
     heading("Score and achievements")
     if scores:
-        print(f"  Life score:   median {statistics.median(scores)}, "
-              f"min {min(scores)}, max {max(scores)}")
+        print(
+            f"  Life score:   median {statistics.median(scores)}, "
+            f"min {min(scores)}, max {max(scores)}"
+        )
     for achievement in engine.ACHIEVEMENTS:
         count = achievement_counts[achievement["id"]]
-        print(f"  {count / lives * 100:5.0f}%  {achievement['name']:<20}"
-              f"{dim(achievement['description'])}")
+        print(
+            f"  {count / lives * 100:5.0f}%  {achievement['name']:<20}"
+            f"{dim(achievement['description'])}"
+        )
 
     if log_dir:
         with open(log_dir / "summary.md", "w", encoding="utf-8") as f:
             f.write(f"# Simulation of {lives} lives\n\n")
             f.write(f"- **Date:** {datetime.now():%Y-%m-%d %H:%M}\n")
-            f.write(f"- **Seeds:** {seed} to {seed + lives - 1} "
-                    f"(one per life)\n")
-            f.write(f"- **Policy:** {policy}"
-                    + (f", {session.VOTERS} simulated voters" if session.VOTERS else "")
-                    + "\n")
+            f.write(f"- **Seeds:** {seed} to {seed + lives - 1} (one per life)\n")
+            f.write(
+                f"- **Policy:** {policy}"
+                + (f", {session.VOTERS} simulated voters" if session.VOTERS else "")
+                + "\n"
+            )
             if scores:
-                f.write(f"- **Life score:** median "
-                        f"{statistics.median(scores)}, min {min(scores)}, "
-                        f"max {max(scores)}\n")
+                f.write(
+                    f"- **Life score:** median "
+                    f"{statistics.median(scores)}, min {min(scores)}, "
+                    f"max {max(scores)}\n"
+                )
             f.write(f"- **Ageing:** {engine.ageing_text()}\n")
-            f.write(f"- **Age at end:** median {statistics.median(ages)}, "
-                    f"min {min(ages)}, max {max(ages)}\n")
+            f.write(
+                f"- **Age at end:** median {statistics.median(ages)}, "
+                f"min {min(ages)}, max {max(ages)}\n"
+            )
             f.write(f"- **Days in debt:** {debt:.1f}%\n\n")
 
-            f.write("## Lives\n\n| Life | Seed | Age | Days | How it ended |\n"
-                    "|---|---|---|---|---|\n")
+            f.write(
+                "## Lives\n\n| Life | Seed | Age | Days | How it ended |\n|---|---|---|---|---|\n"
+            )
             for number, life_seed, age, days, cause in life_rows:
-                f.write(f"| [Life {number}](life_{number:03d}.md) | "
-                        f"{life_seed} | {age} | {days} | {cause} |\n")
+                f.write(
+                    f"| [Life {number}](life_{number:03d}.md) | "
+                    f"{life_seed} | {age} | {days} | {cause} |\n"
+                )
 
             f.write("\n## How lives ended\n\n")
             for cause, count in causes.most_common():
@@ -150,11 +164,15 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
             f.write("\n## Achievements (share of lives)\n\n")
             for achievement in engine.ACHIEVEMENTS:
                 count = achievement_counts[achievement["id"]]
-                f.write(f"- {count / lives * 100:.0f}% {achievement['name']}"
-                        f" ({achievement['description']})\n")
+                f.write(
+                    f"- {count / lives * 100:.0f}% {achievement['name']}"
+                    f" ({achievement['description']})\n"
+                )
 
-            f.write("\n## Stats across every day played\n\n"
-                    "| Stat | p10 | Median | p90 |\n|---|---|---|---|\n")
+            f.write(
+                "\n## Stats across every day played\n\n"
+                "| Stat | p10 | Median | p90 |\n|---|---|---|---|\n"
+            )
             for stat, p10, median, p90 in stat_rows:
                 f.write(f"| {stat} | {p10} | {median} | {p90} |\n")
 

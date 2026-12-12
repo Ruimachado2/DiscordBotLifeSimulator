@@ -21,7 +21,7 @@ EVENT = {
             "failure": "The goose takes the loaf AND the keys and waddles into the pond. You watch your car keys sink while it eats your bread in front of you.",
             "critical_failure": "The goose takes the loaf as an insult, hisses for a full minute and summons the rest of the pond. They eat your windscreen wipers.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-M"}
+            "effects": {"happiness": "+M", "stress": "-M"},
         },
         {
             "label": "Challenge it to a duel",
@@ -36,7 +36,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+M", "happiness": "+M", "stress": "+S"},
             "failure_effects": {"health": "-XL", "happiness": "-S"},
-            "deadly": "Lost a duel at dawn to a goose"
+            "deadly": "Lost a duel at dawn to a goose",
         },
         {
             "label": "Hire a goose lawyer",
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "Reginald switches sides mid-hearing. You now owe the goose damages, paid in crumpets, monthly, for life.",
             "critical_failure": "Reginald turns out to be married to the goose. The judge, also a goose, finds you guilty of bread-related crimes and confiscates your shoes.",
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"stress": "-M", "intelligence": "+S", "money": "-S"}
+            "effects": {"stress": "-M", "intelligence": "+S", "money": "-S"},
         },
         {
             "label": "Move to another town",
@@ -60,7 +60,7 @@ EVENT = {
             "failure": "You open the door of your new flat. The goose is already inside, sitting on your sofa, eating your welcome basket.",
             "critical_failure": "The goose not only finds you, it gets elected to your new town council and approves planning permission for a pond in your living room.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-L", "happiness": "+S"}
-        }
-    ]
+            "effects": {"stress": "-L", "happiness": "+S"},
+        },
+    ],
 }

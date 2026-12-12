@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "They're allergic to the cake, the plate and, it turns out, your jumper. The ambulance crew give you both a stern talk about labelling.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M", "money": "-XS"},
-            "sets": {"flags": ["best_friend"]}
+            "sets": {"flags": ["best_friend"]},
         },
         {
             "label": "Ask about the canoe",
@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "They take you out in the canoe to demonstrate. It sinks in the duck pond, and you spend an hour waist-deep in pondweed holding the cardboard chef aloft.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "intelligence": "+S"},
-            "sets": {"flags": ["best_friend"]}
+            "sets": {"flags": ["best_friend"]},
         },
         {
             "label": "Help them unpack",
@@ -51,7 +51,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M", "health": "-XS"},
             "failure_effects": {"social": "-M", "stress": "+S"},
-            "sets": {"flags": ["best_friend"]}
+            "sets": {"flags": ["best_friend"]},
         },
         {
             "label": "Keep yourself to yourself",
@@ -64,7 +64,7 @@ EVENT = {
             "critical_failure": "They mistake your polite wave for a cry for help and call the fire brigade. You are rescued from your own front garden, in your dressing gown.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-S"}
-        }
-    ]
+            "effects": {"stress": "-S"},
+        },
+    ],
 }

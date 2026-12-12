@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "Your research is so thorough that they spot you going through their bins. You give them a lovely scarf. They give you a restraining look.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "-S", "social": "+L", "happiness": "+M"},
-            "failure_effects": {"social": "-S"}
+            "failure_effects": {"social": "-S"},
         },
         {
             "label": "Regift something from the cupboard",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You regift a present that was itself a regift, which was originally from them. The whole party works out the cycle in real time. It is a long silence.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"social": "-M"}
+            "failure_effects": {"social": "-M"},
         },
         {
             "label": "Make something by hand",
@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
-            "critical_success_effects": {"money": "+XL"}
+            "critical_success_effects": {"money": "+XL"},
         },
         {
             "label": "Swap names with {friend}",
@@ -65,7 +65,7 @@ EVENT = {
             "critical_failure": "The swap goes wrong and you somehow end up buying a present for yourself. You open it in front of everyone. You act surprised. Nobody is fooled.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "social": "+S"},
-            "failure_effects": {"social": "-M", "stress": "+S"}
-        }
-    ]
+            "failure_effects": {"social": "-M", "stress": "+S"},
+        },
+    ],
 }

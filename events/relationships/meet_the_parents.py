@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"health": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M", "stress": "+S"},
-            "failure_effects": {"happiness": "-M", "stress": "+M"}
+            "failure_effects": {"happiness": "-M", "stress": "+M"},
         },
         {
             "label": "Bring an impressive gift",
@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "The vase is identical to the trophy they lost last year to their arch-rivals. Their dad has to lie down in a darkened room.",
             "checks": {"social": 1},
             "difficulty": "easy",
-            "effects": {"money": "-S", "social": "+M", "stress": "-S"}
+            "effects": {"money": "-S", "social": "+M", "stress": "-S"},
         },
         {
             "label": "Talk about anything but dancing",
@@ -52,7 +52,7 @@ EVENT = {
             "failure": "Every topic leads back to dancing. Weather? Dancing. Politics? Dancing. You leave knowing the history of the cha-cha.",
             "critical_failure": "You admit you can't dance. The room goes silent. Their mum puts on a record and says 'we can fix that'. Lessons start at six.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"social": "+M", "intelligence": "+S"}
+            "effects": {"social": "+M", "intelligence": "+S"},
         },
         {
             "label": "Fake a sprained ankle",
@@ -66,7 +66,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-M", "happiness": "-S"},
-            "failure_sets": {"partner": "single"}
-        }
-    ]
+            "failure_sets": {"partner": "single"},
+        },
+    ],
 }

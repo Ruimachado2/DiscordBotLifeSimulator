@@ -25,7 +25,7 @@ EVENT = {
             "difficulty": "easy",
             "conditions": {"partner": ["dating", "married"]},
             "effects": {"happiness": "+L", "social": "+M"},
-            "sets": {"form": "human"}
+            "sets": {"form": "human"},
         },
         {
             "label": "Wait by the castle for royalty",
@@ -40,7 +40,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-S"},
-            "sets": {"form": "human"}
+            "sets": {"form": "human"},
         },
         {
             "label": "Advertise online",
@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"social": "-S"},
-            "sets": {"form": "human"}
+            "sets": {"form": "human"},
         },
         {
             "label": "Find the witch and say sorry",
@@ -67,7 +67,7 @@ EVENT = {
             "critical_failure": "The witch reads your slimy note as 'I hate you' and makes you an even smaller frog. You spend a week living in a jam jar.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+M"},
-            "sets": {"form": "human"}
-        }
-    ]
+            "sets": {"form": "human"},
+        },
+    ],
 }

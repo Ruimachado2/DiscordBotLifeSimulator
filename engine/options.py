@@ -87,10 +87,7 @@ def option_blockers(option, character):
 def real_options(event, character):
     """The event's own options the character can pick right now."""
 
-    return [
-        option for option in event["options"]
-        if not option_blockers(option, character)
-    ]
+    return [option for option in event["options"] if not option_blockers(option, character)]
 
 
 def fate_offered(event, character):
@@ -118,13 +115,11 @@ def available_options(event, character):
 
     options = real_options(event, character)
 
-    if (len(options) >= 2 and not event.get("no_vote")
-            and fate_offered(event, character)):
+    if len(options) >= 2 and not event.get("no_vote") and fate_offered(event, character):
         options.append(FATE_OPTION)
 
     # With a community token, the event can be vetoed.
-    if (character.get("tokens") and not event.get("no_vote")
-            and not event.get("no_tokens")):
+    if character.get("tokens") and not event.get("no_vote") and not event.get("no_tokens"):
         options.append(VETO_OPTION)
 
     return options

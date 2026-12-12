@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You finish the clean, go to bed, and wake up to find every cupboard emptied onto the floor and the doll sitting on top of the pile, wearing your sock as a hat.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"}
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Sell it online",
@@ -38,7 +38,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "+XS"},
             "failure_effects": {"stress": "+S"},
-            "critical_success_effects": {"money": "+XL"}
+            "critical_success_effects": {"money": "+XL"},
         },
         {
             "label": "Bury it in the garden",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "The doll comes back every day, a little closer to your bed and a little more covered in rhubarb. You start leaving it biscuits. It's a relationship now.",
             "checks": {"health": 1},
             "effects": {"stress": "-M", "health": "+XS"},
-            "failure_effects": {"stress": "+M"}
+            "failure_effects": {"stress": "+M"},
         },
         {
             "label": "Adopt it as a house guest",
@@ -64,7 +64,7 @@ EVENT = {
             "critical_failure": "The doll invites its friends. You now have eleven small wooden house guests, and they hold meetings at night.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "social": "+XS"},
-            "failure_effects": {"social": "-S"}
-        }
-    ]
+            "failure_effects": {"social": "-S"},
+        },
+    ],
 }

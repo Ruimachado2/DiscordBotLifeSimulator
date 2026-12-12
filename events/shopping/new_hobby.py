@@ -26,7 +26,7 @@ EVENT = {
             "effects": {"money": "-S", "health": "+S"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["item_gym"]},
-            "failure_sets": {"flags": ["item_gym"]}
+            "failure_sets": {"flags": ["item_gym"]},
         },
         {
             "label": "Season ticket for the local team",
@@ -42,7 +42,7 @@ EVENT = {
             "effects": {"money": "-M", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["item_season_ticket"]},
-            "failure_sets": {"flags": ["item_season_ticket"]}
+            "failure_sets": {"flags": ["item_season_ticket"]},
         },
         {
             "label": "Fit a fancy kitchen",
@@ -58,7 +58,7 @@ EVENT = {
             "effects": {"money": "-XL", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["item_kitchen"]},
-            "failure_sets": {"flags": ["item_kitchen"]}
+            "failure_sets": {"flags": ["item_kitchen"]},
         },
         {
             "label": "Save the money",
@@ -70,7 +70,7 @@ EVENT = {
             "failure": "You save the money and take up staring out of the window. You're not very good at it.",
             "critical_failure": "You save the money so hard your new hobby becomes counting it. Twice a day. It's always the same amount.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"}
+            "effects": {"stress": "-S"},
         },
         {
             "label": "Try free taster sessions",
@@ -82,7 +82,7 @@ EVENT = {
             "failure": "At the free salsa taster, you step on everyone's feet in the room, including the instructor's, twice.",
             "critical_failure": "You get banned from three free taster sessions in one week. The fencing club has your photo by the door.",
             "checks": {"social": 1},
-            "effects": {"happiness": "+S", "social": "+S"}
-        }
-    ]
+            "effects": {"happiness": "+S", "social": "+S"},
+        },
+    ],
 }

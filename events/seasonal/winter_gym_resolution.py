@@ -27,7 +27,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "effects": {"health": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
-            "sets": {"personality": {"active": "+1"}}
+            "sets": {"personality": {"active": "+1"}},
         },
         {
             "label": "Cold-water swimming",
@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "You jump in, freeze solid in a heroic pose and have to be thawed by a lifeguard with a hairdryer. Someone sells the photo as a postcard.",
             "checks": {"health": 1},
             "effects": {"health": "+S", "stress": "-M"},
-            "failure_effects": {"health": "-S"}
+            "failure_effects": {"health": "-S"},
         },
         {
             "label": "Walk to the shops instead",
@@ -54,7 +54,7 @@ EVENT = {
             "critical_failure": "You slide down the icy hill on your back like a penguin, straight into a bin. The bin wins.",
             "checks": {"health": 1},
             "effects": {"health": "+S", "happiness": "+XS"},
-            "failure_effects": {"happiness": "-S"}
+            "failure_effects": {"happiness": "-S"},
         },
         {
             "label": "Let the resolution go",
@@ -66,7 +66,7 @@ EVENT = {
             "failure": "Every advert you see is now a gym advert. The resolution haunts you, doing sit-ups.",
             "critical_failure": "The gym's cancellation office turns out to be inside the gym, up four flights of stairs. You arrive gasping, and they're closed.",
             "checks": {"happiness": 1},
-            "effects": {"stress": "-S", "happiness": "+S"}
-        }
-    ]
+            "effects": {"stress": "-S", "happiness": "+S"},
+        },
+    ],
 }

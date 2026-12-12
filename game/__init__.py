@@ -18,12 +18,12 @@ is available as game.<name>.
     commands/      the slash commands (main.py loads them)
 """
 
-from .schedule import *
 from .channel import *
-from .identity import *
-from .text import *
-from .embeds import *
-from .views import *
-from .epitaph import *
 from .cycle import *
+from .embeds import *
+from .epitaph import *
+from .identity import *
 from .recap import *
+from .schedule import *
+from .text import *
+from .views import *

@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "Your relaxing retreat turns out to be a boot camp. You spend the week doing press-ups in the rain, worrying about work.",
             "checks": {"money": 1, "happiness": 1},
             "effects": {"stress": "-XXL", "happiness": "+M", "money": "-XS"},
-            "sets": {"personality": {"driven": "-1"}}
+            "sets": {"personality": {"driven": "-1"}},
         },
         {
             "label": "Exercise it out",
@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You push too hard and end up sore and injured.",
             "critical_failure": "You fall off the treadmill, take out the rowing machine and land in the smoothie bar. Two weeks on crutches.",
             "checks": {"health": 1},
-            "effects": {"stress": "-L", "health": "+M"}
+            "effects": {"stress": "-L", "health": "+M"},
         },
         {
             "label": "Spend time with friends",
@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "You fall asleep at the table and wake up alone, as the staff are stacking the chairs around you.",
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
-            "effects": {"stress": "-L", "happiness": "+M", "social": "+S"}
+            "effects": {"stress": "-L", "happiness": "+M", "social": "+S"},
         },
         {
             "label": "Power through",
@@ -63,7 +63,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+S", "intelligence": "+XS", "health": "-M", "stress": "+S"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Worked themselves to death. Their boss sent a fruit basket"
-        }
-    ]
+            "deadly": "Worked themselves to death. Their boss sent a fruit basket",
+        },
+    ],
 }

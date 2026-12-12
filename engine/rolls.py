@@ -42,8 +42,7 @@ def vote_modifiers(votes, winner, streak):
 
     if voters >= UNANIMOUS_MIN_VOTERS and votes.get(winner) == voters:
         modifiers.append(("The community agrees", UNANIMOUS_BONUS))
-    elif len(counts) >= 2 and voters >= 2 and \
-            counts[1] >= counts[0] * TORN_RATIO:
+    elif len(counts) >= 2 and voters >= 2 and counts[1] >= counts[0] * TORN_RATIO:
         modifiers.append(("The community is torn", TORN_PENALTY))
 
     if streak >= STREAK_DAYS:
@@ -86,8 +85,15 @@ def calculate_outcome(roll, total):
         level = CRITICAL_SUCCESS
     else:
         total = max(2, min(19, total))
-        level = (FAILURE if total <= 5 else PARTIAL_FAILURE if total <= 9
-                 else MIXED_SUCCESS if total <= 14 else SUCCESS)
+        level = (
+            FAILURE
+            if total <= 5
+            else PARTIAL_FAILURE
+            if total <= 9
+            else MIXED_SUCCESS
+            if total <= 14
+            else SUCCESS
+        )
 
     return OUTCOME_NAMES[level], level
 
@@ -111,7 +117,7 @@ def resolve_option(option, character, roll=None, extra_modifiers=()):
     capped = state_modifier != sum(amount for _, amount in modifiers)
 
     if difficulty_bonus:
-        modifiers = modifiers + [(f"{difficulty} option", difficulty_bonus)]
+        modifiers = [*modifiers, (f"{difficulty} option", difficulty_bonus)]
 
     if roll is None:
         roll = random.randint(1, 20)
@@ -130,33 +136,28 @@ def resolve_option(option, character, roll=None, extra_modifiers=()):
         roll_changes = scale(rewards, multiplier)
     elif "failure_effects" in option:
         multiplier = FAILURE_EFFECT_MULTIPLIERS[level]
-        roll_changes = scale(
-            resolve_effects(option["failure_effects"], character), multiplier
-        )
+        roll_changes = scale(resolve_effects(option["failure_effects"], character), multiplier)
     else:
         multiplier = DEFAULT_FAILURE_MULTIPLIERS[level] * reward_scale
         roll_changes = scale(rewards, multiplier)
 
     # Wild extras on a natural 20 or 1, on top and never scaled: the
     # lottery jackpot, the day everything goes wrong at once.
-    extreme = {CRITICAL_SUCCESS: "critical_success_effects",
-               CRITICAL_FAILURE: "critical_failure_effects"}.get(level)
+    extreme = {
+        CRITICAL_SUCCESS: "critical_success_effects",
+        CRITICAL_FAILURE: "critical_failure_effects",
+    }.get(level)
 
     if extreme and extreme in option:
-        roll_changes = merge(
-            roll_changes, resolve_effects(option[extreme], character)
-        )
+        roll_changes = merge(roll_changes, resolve_effects(option[extreme], character))
 
         # "=N" means the stat ends the day's roll at exactly N, whatever
         # else the option did to it.
         for stat, value in option[extreme].items():
             if isinstance(value, str) and value.startswith("="):
-                roll_changes[stat] = (int(value[1:]) - character[stat]
-                                      - costs.get(stat, 0))
+                roll_changes[stat] = int(value[1:]) - character[stat] - costs.get(stat, 0)
 
-    sets = resolve_sets(
-        option.get("sets" if succeeded else "failure_sets"), character
-    )
+    sets = resolve_sets(option.get("sets" if succeeded else "failure_sets"), character)
     flag_changes = sets.pop("flags", [])
 
     # A card changes the personality only once per life, however often
@@ -182,8 +183,7 @@ def resolve_option(option, character, roll=None, extra_modifiers=()):
         "outcome": outcome,
         "level": level,
         "multiplier": multiplier,
-        "uses_failure_effects": level < MIXED_SUCCESS
-        and "failure_effects" in option,
+        "uses_failure_effects": level < MIXED_SUCCESS and "failure_effects" in option,
         "costs": costs,
         "roll_changes": roll_changes,
         "effects": merge(costs, roll_changes),

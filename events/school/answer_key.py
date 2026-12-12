@@ -21,7 +21,7 @@ EVENT = {
             "failure": "You study hard but still get a worse grade than the cheaters.",
             "critical_failure": "You study so hard you fall asleep in the exam and drool on your answer sheet. The teacher holds it up with tongs.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": "+M", "stress": "+S"}
+            "effects": {"intelligence": "+M", "stress": "+S"},
         },
         {
             "label": "Use the answer key",
@@ -34,7 +34,7 @@ EVENT = {
             "critical_failure": "You copy the key so faithfully you also copy the teacher's note at the bottom: 'hide this'. You're suspended and your parents are called in.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "sets": {"personality": {"curious": "-1"}}
+            "sets": {"personality": {"curious": "-1"}},
         },
         {
             "label": "Report it to a teacher",
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "Word gets out that you snitched. People stop talking to you.",
             "critical_failure": "The teacher decides YOU stole the key. You spend a week in detention while the real culprit gets a certificate for honesty.",
             "checks": {"social": 1},
-            "effects": {"intelligence": "+XS", "happiness": "+S", "social": "+XS"}
+            "effects": {"intelligence": "+XS", "happiness": "+S", "social": "+XS"},
         },
         {
             "label": "Start a study group instead",
@@ -59,7 +59,7 @@ EVENT = {
             "critical_failure": "Someone brings the answer key to the study group 'for reference'. The whole group is caught, and everyone gets detention, including you.",
             "conditions": {"social": {"min": 35}},
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"intelligence": "+M", "social": "+M"}
-        }
-    ]
+            "effects": {"intelligence": "+M", "social": "+M"},
+        },
+    ],
 }

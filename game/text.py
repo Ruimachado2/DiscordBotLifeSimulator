@@ -6,7 +6,6 @@ achievements, the legacy and daily upkeep.
 import engine
 from engine import format_modifier
 
-
 STAT_LABELS = {
     "happiness": "😊 Happiness",
     "health": "❤️ Health",
@@ -27,20 +26,14 @@ def describe_changes(changes):
 def status_text(character):
     """The character sheet, shared by the results and /status."""
 
-    living, rent = engine.LIVING.get(
-        character["living"], (character["living"], 0)
-    )
+    living, rent = engine.LIVING.get(character["living"], (character["living"], 0))
 
-    lines = [
-        f"{STAT_LABELS[stat]}: {character[stat]}/100"
-        for stat in engine.BOUNDED_STATS
-    ]
+    lines = [f"{STAT_LABELS[stat]}: {character[stat]}/100" for stat in engine.BOUNDED_STATS]
 
     form = engine.form_of(character)
 
     if character["form"] != "human":
-        lines.insert(0, f"{form['emoji']} **{form['name']}**: "
-                        f"{form['description']}")
+        lines.insert(0, f"{form['emoji']} **{form['name']}**: {form['description']}")
 
     lines.append(f"{STAT_LABELS['money']}: {character['money']}")
     lines.append(f"🧬 {engine.personality_text(character)}")
@@ -49,10 +42,7 @@ def status_text(character):
 
     if momentum:
         lines.append(momentum)
-    lines.append(
-        f"🏠 {living} • 💼 Income {character['income']}/day"
-        f" • 🧾 Rent {rent}/day"
-    )
+    lines.append(f"🏠 {living} • 💼 Income {character['income']}/day • 🧾 Rent {rent}/day")
 
     family = engine.family_text(character)
 
@@ -81,8 +71,7 @@ def personality_block(character):
     if not traits:
         return "🧬 Perfectly balanced: no strong leanings either way."
 
-    return "\n".join(f"{emoji} **{label}**: {description}"
-                     for emoji, label, description in traits)
+    return "\n".join(f"{emoji} **{label}**: {description}" for emoji, label, description in traits)
 
 
 def life_changes_text(report):
@@ -113,27 +102,20 @@ def trait_changes_text(report):
 
         if trait:
             verb = "Lost" if change.startswith("-") else "New trait"
-            lines.append(
-                f"{verb}: **{trait['name']}** ({trait['description']})"
-            )
+            lines.append(f"{verb}: **{trait['name']}** ({trait['description']})")
 
     return "\n".join(lines)
 
 
 def achievements_text(achievements):
-    return "\n".join(
-        f"**{a['name']}**: {a['description']}" for a in achievements
-    )
+    return "\n".join(f"**{a['name']}**: {a['description']}" for a in achievements)
 
 
 def legacy_text(legacy):
     """What a new character inherited, for the /start message."""
 
     trait = engine.TRAITS[legacy["heirloom"]]
-    text = (
-        f"They inherit the **{trait['name']}** from life "
-        f"#{legacy['from_life']}"
-    )
+    text = f"They inherit the **{trait['name']}** from life #{legacy['from_life']}"
 
     if legacy["inheritance"]:
         text += f" and **{legacy['inheritance']}** money"
@@ -143,6 +125,5 @@ def legacy_text(legacy):
 
 def upkeep_text(report):
     return "\n".join(
-        f"{reason}: {describe_changes(changes)}"
-        for reason, changes in report["upkeep"]
+        f"{reason}: {describe_changes(changes)}" for reason, changes in report["upkeep"]
     )

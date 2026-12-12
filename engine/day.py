@@ -5,14 +5,15 @@ Playing one day: play_day() puts all the other pieces together.
 import random
 
 import database
+
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
     FATE_BONUS,
     FOLLOWUP_GRACE_DAYS,
     MIXED_SUCCESS,
     STREAK_MIN_VOTERS,
-    TOKENS_MAX,
     TOKEN_EVERY,
+    TOKENS_MAX,
 )
 from .dates import omen_for, omen_modifiers
 from .effects import apply_flag_changes, resolve_sets
@@ -32,8 +33,7 @@ from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
 
 
-def play_day(event, option_index=None, votes=None, roll=None,
-             omen="auto", lucky=False):
+def play_day(event, option_index=None, votes=None, roll=None, omen="auto", lucky=False):
     """
     Play out one whole day and save everything: the chosen option's
     roll and effects, daily upkeep, death checks and the new day.
@@ -87,8 +87,7 @@ def play_day(event, option_index=None, votes=None, roll=None,
     leanings = {}
 
     # A veto throws the event away: nothing else happens today.
-    if (option_index is not None
-            and available_options(event, before)[option_index].get("veto")):
+    if option_index is not None and available_options(event, before)[option_index].get("veto"):
         database.set_character(tokens=before["tokens"] - 1)
         report["vetoed"] = True
         report["after_event"] = report["after"] = database.get_character()
@@ -105,8 +104,7 @@ def play_day(event, option_index=None, votes=None, roll=None,
         report["voters"] = voters
         report["streak"] = streak
 
-        if (streak and streak % TOKEN_EVERY == 0
-                and before["tokens"] < TOKENS_MAX):
+        if streak and streak % TOKEN_EVERY == 0 and before["tokens"] < TOKENS_MAX:
             database.set_character(tokens=before["tokens"] + 1)
             report["token_earned"] = True
 
@@ -124,15 +122,18 @@ def play_day(event, option_index=None, votes=None, roll=None,
             report["fate"] = True
 
         report["chosen"] = chosen
-        result = resolve_option(option, before, roll=roll,
-                                extra_modifiers=extra)
+        result = resolve_option(option, before, roll=roll, extra_modifiers=extra)
 
         # A lucky token rerolls a failure (the better roll counts). Only
         # tokens the community had when the poll opened can be used.
         tokens = database.get_character()["tokens"]
 
-        if (lucky and before["tokens"] and not event.get("no_tokens")
-                and result["level"] < MIXED_SUCCESS):
+        if (
+            lucky
+            and before["tokens"]
+            and not event.get("no_tokens")
+            and result["level"] < MIXED_SUCCESS
+        ):
             second = resolve_option(option, before, extra_modifiers=extra)
             database.set_character(tokens=tokens - 1)
             report["lucky"] = (result["roll"], second["roll"])
@@ -148,9 +149,7 @@ def play_day(event, option_index=None, votes=None, roll=None,
         # What the community's pick says about who the character is
         # (not for random picks: fate or no-vote nights).
         if not report["fate"] and not report["no_vote"]:
-            leanings = choice_leanings(
-                chosen, real_options(event, before), before
-            )
+            leanings = choice_leanings(chosen, real_options(event, before), before)
 
         database.update_character(result["effects"])
 
@@ -165,9 +164,9 @@ def play_day(event, option_index=None, votes=None, roll=None,
             database.set_character(**event_sets)
 
         if flag_changes:
-            database.set_character(flags=apply_flag_changes(
-                database.get_character()["flags"], flag_changes
-            ))
+            database.set_character(
+                flags=apply_flag_changes(database.get_character()["flags"], flag_changes)
+            )
 
         now = database.get_character()
 
@@ -177,9 +176,9 @@ def play_day(event, option_index=None, votes=None, roll=None,
 
             if now["form"] != "human":
                 flag_changes.append(f"was_{now['form']}")
-                database.set_character(flags=apply_flag_changes(
-                    now["flags"], [f"was_{now['form']}"]
-                ))
+                database.set_character(
+                    flags=apply_flag_changes(now["flags"], [f"was_{now['form']}"])
+                )
 
         report["flag_changes"] = flag_changes
 
@@ -193,11 +192,16 @@ def play_day(event, option_index=None, votes=None, roll=None,
         database.unschedule(event["id"], before["day"])
 
         database.save_history(
-            before["day"], event["id"], event["title"],
+            before["day"],
+            event["id"],
+            event["title"],
             option["label"] + (" (fate)" if report["fate"] else ""),
             (votes or {}).get(option_index, 1),
-            result["roll"], result["outcome"],
-            voters=report["voters"], fate=report["fate"], age=before["age"]
+            result["roll"],
+            result["outcome"],
+            voters=report["voters"],
+            fate=report["fate"],
+            age=before["age"],
         )
 
         report["option"] = option
@@ -206,10 +210,7 @@ def play_day(event, option_index=None, votes=None, roll=None,
         if result["deadly"]:
             kill(result["deadly"])
         elif database.get_character()["health"] <= 0:
-            kill(
-                f"Didn't survive \"{event['title']}\" "
-                f"(the community chose: {option['label']})"
-            )
+            kill(f'Didn\'t survive "{event["title"]}" (the community chose: {option["label"]})')
 
     report["after_event"] = database.get_character()
 
@@ -232,8 +233,7 @@ def play_day(event, option_index=None, votes=None, roll=None,
             else:
                 kill("Their health finally gave out")
 
-        elif random.random() < old_age_death_chance(
-                character["age"], character["form"]):
+        elif random.random() < old_age_death_chance(character["age"], character["form"]):
             kill("Died peacefully of old age")
 
         # The personality slowly grows from choices and how life goes.

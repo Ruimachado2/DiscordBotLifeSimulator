@@ -3,29 +3,26 @@ The Discord client: the bot object, the poll scheduler, and what
 happens when it connects (restoring an open poll after a restart).
 """
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import discord
-from discord.ext import commands
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
+from discord.ext import commands
 
 import database
 import engine
 from events import EVENTS
+
 from .cycle import tick
 from .epitaph import EpitaphView, pending_epitaph
 from .recap import post_weekly_recap
 from .schedule import RECAP_DAY, RECAP_HOUR, poll_hours
 from .views import VotingView
 
-
 intents = discord.Intents.default()
 
 
-bot = commands.Bot(
-    command_prefix="!",
-    intents=intents
-)
+bot = commands.Bot(command_prefix="!", intents=intents)
 
 
 scheduler = AsyncIOScheduler()
@@ -65,7 +62,7 @@ def schedule_ticks():
         hour=",".join(str(h) for h in poll_hours(pace)),
         minute=0,
         id="poll_tick",
-        replace_existing=True
+        replace_existing=True,
     )
 
 
@@ -77,17 +74,13 @@ async def restore_active_poll():
 
     if pending and state["epitaph_message"]:
         bot.add_view(
-            EpitaphView(pending["life"], pending["options"]),
-            message_id=state["epitaph_message"]
+            EpitaphView(pending["life"], pending["options"]), message_id=state["epitaph_message"]
         )
 
     if not state["active"]:
         return
 
-    event = next(
-        (e for e in EVENTS if e["id"] == state["current_event"]),
-        None
-    )
+    event = next((e for e in EVENTS if e["id"] == state["current_event"]), None)
 
     if event is None:
         return
@@ -103,16 +96,14 @@ async def restore_active_poll():
         # Re-register persistent buttons (no-vote events have none).
         if not event.get("no_vote"):
             bot.add_view(
-                VotingView(
-                    engine.personalise(event, character), day, character
-                ),
-                message_id=state["message_id"]
+                VotingView(engine.personalise(event, character), day, character),
+                message_id=state["message_id"],
             )
 
         # The bot was off when the poll should have closed: catch up.
         end_time = datetime.fromisoformat(state["ends_at"])
 
-        if end_time <= datetime.now(timezone.utc):
+        if end_time <= datetime.now(UTC):
             await tick(bot)
 
         print("Active poll restored.")
@@ -143,7 +134,7 @@ async def on_ready():
             hour=RECAP_HOUR,
             minute=0,
             id="weekly_recap",
-            replace_existing=True
+            replace_existing=True,
         )
         scheduler.start()
 

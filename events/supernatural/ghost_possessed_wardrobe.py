@@ -6,9 +6,9 @@ EVENT = {
     "description": (
         "Your wardrobe is possessed by the spirit of a fashion critic who "
         "died in 1963. Every morning when you open it, a disembodied voice "
-        "sighs \"oh, darling, no\".\n\n"
+        'sighs "oh, darling, no".\n\n'
         "Today it has locked itself and refuses to release any clothes until "
-        "you \"make better choices\". You are in your pyjamas and have to "
+        'you "make better choices". You are in your pyjamas and have to '
         "leave in ten minutes."
     ),
     "options": [
@@ -22,7 +22,7 @@ EVENT = {
             "failure": "The ghost has not updated its taste since 1963. You spend the day in a ruffled shirt, a top hat and spats, and a pigeon tries to nest in your hat.",
             "critical_failure": "The ghost dresses you as Elizabeth I, ruff and all. You get stuck in the bus doors and end up in the local paper.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
         },
         {
             "label": "Go out in your pyjamas",
@@ -34,7 +34,7 @@ EVENT = {
             "failure": "It starts raining. Then it starts hailing. Your dinosaur pyjamas are soaked, soggy and somehow also shrinking. The wardrobe laughs for an hour.",
             "critical_failure": "Your pyjama bottoms catch in the lift doors and stay on the fourth floor. You don't. The wardrobe sends the lift a thank-you note.",
             "checks": {"stress": -1, "social": 1},
-            "effects": {"happiness": "+M", "stress": "-S"}
+            "effects": {"happiness": "+M", "stress": "-S"},
         },
         {
             "label": "Argue with the wardrobe",
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "The ghost has fifty years of practice being rude about clothes. It devastates you with a single comment about your favourite jumper. You'll never wear it again.",
             "critical_failure": "The ghost destroys your arguments, then your jumper, then your confidence. You now dress out of the laundry basket.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "happiness": "+S", "stress": "-S"}
+            "effects": {"intelligence": "+M", "happiness": "+S", "stress": "-S"},
         },
         {
             "label": "Buy a new, unhaunted wardrobe",
@@ -55,10 +55,10 @@ EVENT = {
             "success": "You build a new wardrobe with only two leftover screws. The old ghost moves into the neighbour's chest of drawers, and you can hear it criticising them through the wall.",
             "mild_success": "The new wardrobe works, but the door only opens at one precise angle. At least it doesn't comment on your trousers.",
             "mild_failure": "The new wardrobe is fine, but the ghost now haunts the instruction booklet. Every time you open it, it sighs at diagram four.",
-            "failure": "You spend six hours building it and it collapses into a pile of boards. Then the boards start sighing \"oh, darling, no\". The ghost has followed you.",
+            "failure": 'You spend six hours building it and it collapses into a pile of boards. Then the boards start sighing "oh, darling, no". The ghost has followed you.',
             "critical_failure": "The new wardrobe collapses on top of you. When you dig yourself out, both wardrobes are discussing your outfits. They agree.",
             "checks": {"money": 1, "intelligence": 1},
-            "effects": {"stress": "-L", "happiness": "+S", "money": "-L"}
-        }
-    ]
+            "effects": {"stress": "-L", "happiness": "+S", "money": "-L"},
+        },
+    ],
 }

@@ -26,7 +26,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "money": "+S"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
-            "critical_success_effects": {"money": "+XXL"}
+            "critical_success_effects": {"money": "+XXL"},
         },
         {
             "label": "Become the hunt's referee",
@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "You blow the whistle so hard you faint into the duck pond. The hunt continues around you. Somebody hides an egg in your hood.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"}
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Hide the eggs somewhere evil",
@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "You forget where you hid them. Weeks later, in the summer heat, the park develops a mysterious chocolate smell and an ant problem.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"social": "-S"}
+            "failure_effects": {"social": "-S"},
         },
         {
             "label": "Sit on a bench and watch",
@@ -64,7 +64,7 @@ EVENT = {
             "failure": "The hunt spills over onto your bench. You're trampled, egged and accused of hoarding.",
             "critical_failure": "A goose decides your bench is its bench. The goose is right. You lose the bench, your sandwich and your hat.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-M", "happiness": "+S"}
-        }
-    ]
+            "effects": {"stress": "-M", "happiness": "+S"},
+        },
+    ],
 }

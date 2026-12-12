@@ -21,7 +21,7 @@ EVENT = {
             "failure": "They nod along and change absolutely nothing.",
             "critical_failure": "They hear 'ground rules' as a party theme and throw a Rules Party in your honour. It goes on until Tuesday.",
             "checks": {"social": 1},
-            "effects": {"social": "+S", "stress": "-M"}
+            "effects": {"social": "+S", "stress": "-M"},
         },
         {
             "label": "Complain to the housing office",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "The paperwork takes months, and your roommate finds out you complained.",
             "critical_failure": "The housing office sends the final warning to you by mistake. Your roommate frames it and hangs it in the kitchen.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-M", "happiness": "+XS"}
+            "effects": {"stress": "-M", "happiness": "+XS"},
         },
         {
             "label": "Join the parties",
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "You fall behind on coursework and feel terrible every morning.",
             "critical_failure": "You wake up on the roof in someone else's shoes, ten minutes before a lecture, with no idea which building you're on.",
             "checks": {"social": 1, "health": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
         },
         {
             "label": "Move out",
@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "You lose your deposit, and your new neighbour turns out to be your old roommate's cousin. The parties have followed you.",
             "conditions": {"money": {"min": 30}},
             "checks": {"money": 1},
-            "effects": {"stress": "-L", "happiness": "+S", "money": "-S"}
-        }
-    ]
+            "effects": {"stress": "-L", "happiness": "+S", "money": "-S"},
+        },
+    ],
 }

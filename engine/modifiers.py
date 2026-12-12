@@ -50,8 +50,7 @@ def roll_modifiers(option, character):
 
     if checks:
         total = sum(
-            stat_score(stat, character[stat]) * direction
-            for stat, direction in checks.items()
+            stat_score(stat, character[stat]) * direction for stat, direction in checks.items()
         )
         skill = round(total / len(checks))
 
@@ -61,29 +60,21 @@ def roll_modifiers(option, character):
 
     # The character's form (werewolves are strong, vampires charming...).
     form = form_of(character)
-    form_bonus = sum(
-        amount for stat, amount in form.get("checks", {}).items()
-        if stat in checks
-    )
+    form_bonus = sum(amount for stat, amount in form.get("checks", {}).items() if stat in checks)
 
     if form_bonus:
         modifiers.append((form["name"], form_bonus))
 
     # Traits that help with the stats being checked.
     for _, trait in traits_of(character):
-        bonus = sum(
-            amount for stat, amount in trait.get("checks", {}).items()
-            if stat in checks
-        )
+        bonus = sum(amount for stat, amount in trait.get("checks", {}).items() if stat in checks)
 
         if bonus:
             modifiers.append((trait["name"], bonus))
 
     # Personality: scales whose stats the option checks, and daring or
     # caution on hard and easy options.
-    modifiers += personality_modifiers(
-        option, character, option.get("difficulty", "normal")
-    )
+    modifiers += personality_modifiers(option, character, option.get("difficulty", "normal"))
 
     # Streaks, and how well the couple gets on (relationship events).
     modifiers += momentum_modifiers(character)
@@ -110,8 +101,7 @@ def total_modifier(modifiers):
     (their reason starts with WILD), which are added after the cap.
     """
 
-    wild = sum(amount for reason, amount in modifiers
-               if reason.startswith(WILD))
+    wild = sum(amount for reason, amount in modifiers if reason.startswith(WILD))
     total = sum(amount for _, amount in modifiers) - wild
 
     return max(-MAX_MODIFIER, min(MAX_MODIFIER, total)) + wild

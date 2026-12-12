@@ -7,7 +7,7 @@ EVENT = {
     "description": (
         "You've been texting someone for weeks. Late-night messages, "
         "inside jokes, the works. Tonight they finally ask: "
-        "\"Want to go out this weekend?\"\n\n"
+        '"Want to go out this weekend?"\n\n'
         "Your heart is pounding."
     ),
     "options": [
@@ -21,11 +21,11 @@ EVENT = {
             "failure": "The date is awkward and the texting slowly fizzles out.",
             "critical_failure": "You spill a milkshake on them, laugh at the wrong moment and get hiccups for an hour. They change their number.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": "+L", "social": "+S", "stress": "+XS"}
+            "effects": {"happiness": "+L", "social": "+S", "stress": "+XS"},
         },
         {
             "label": "Play it cool",
-            "description": "Wait an hour, then reply \"sure, why not\".",
+            "description": 'Wait an hour, then reply "sure, why not".',
             "critical_success": "Your reply is so effortlessly cool that they spend all week trying to impress you. You feel like a film star.",
             "success": "Your cool reply works. They seem even more interested.",
             "mild_success": "It works, but now they're playing it cool too. You spend three days in a standoff over a single emoji.",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "They take your reply as a lack of interest and ask someone else.",
             "critical_failure": "You wait an hour, then send 'sure, why not' to your maths teacher by mistake. Your crush goes out with someone else.",
             "checks": {"social": 1},
-            "effects": {"social": "+M", "happiness": "+M"}
+            "effects": {"social": "+M", "happiness": "+M"},
         },
         {
             "label": "Ask your friends for advice",
@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "A friend accidentally forwards the screenshots to your crush, who reads all 200 of your messages about them.",
             "conditions": {"social": {"min": 40}},
             "checks": {"social": 1},
-            "effects": {"social": "+S", "happiness": "+M", "stress": "-XS"}
+            "effects": {"social": "+S", "happiness": "+M", "stress": "-XS"},
         },
         {
             "label": "Say no",
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "Things get weird between you and you lose a friend.",
             "critical_failure": "They post a long, sad song about you online. Everyone you know takes their side, including your own cousin.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S", "intelligence": "+XS"}
-        }
-    ]
+            "effects": {"stress": "-S", "intelligence": "+XS"},
+        },
+    ],
 }

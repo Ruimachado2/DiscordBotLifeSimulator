@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "Kevin's costume snags on the coat stand and drags half the restaurant into a conga line. You're banned. Kevin isn't.",
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},
-            "sets": {"partner": "dating"}
+            "sets": {"partner": "dating"},
         },
         {
             "label": "Demand to see their face",
@@ -36,7 +36,7 @@ EVENT = {
             "failure": "Inside the badger head is a smaller badger head. And inside that, another. You leave before the fifth one.",
             "critical_failure": "You pull the head off and the waiter screams. Kevin is not a person in a costume. Kevin is just a very large badger.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"social": "+M", "stress": "-S"}
+            "effects": {"social": "+M", "stress": "-S"},
         },
         {
             "label": "Show up as a mascot too",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "Your penguin suit jams in the restaurant's revolving door. You go round for an hour while Kevin films it for the club's channel.",
             "checks": {"social": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+L"},
-            "sets": {"partner": "dating"}
+            "sets": {"partner": "dating"},
         },
         {
             "label": "Take Kevin to a fancy dinner",
@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "Kevin's tail catches a candle and sets off the sprinklers. Everyone is soaked, the soup is cold and the bill still arrives.",
             "conditions": {"money": {"min": 50}},
             "checks": {"money": 1, "social": 1},
-            "effects": {"happiness": "+L", "social": "+M", "money": "-M"}
-        }
-    ]
+            "effects": {"happiness": "+L", "social": "+M", "money": "-M"},
+        },
+    ],
 }

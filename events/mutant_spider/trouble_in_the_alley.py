@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "You leap in heroically, stick to a drainpipe by accident and dangle there while the muggers take your wallet too. The woman calls an ambulance. For you.",
             "checks": {"health": 1},
             "effects": {"happiness": "+L", "social": "+M", "health": "-S", "stress": "+S"},
-            "sets": {"personality": {"daring": "+1"}}
+            "sets": {"personality": {"daring": "+1"}},
         },
         {
             "label": "Call the police",
@@ -37,7 +37,7 @@ EVENT = {
             "failure": "By the time the police arrive, the muggers are long gone.",
             "critical_failure": "The police arrive, notice your strangely sticky hands and arrest you instead. It takes three hours and one very confused pensioner to sort it out.",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": "+S", "stress": "-XS"}
+            "effects": {"happiness": "+S", "stress": "-XS"},
         },
         {
             "label": "Become a masked vigilante",
@@ -53,7 +53,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "stress": "+M", "health": "-M"},
             "failure_effects": {"health": "-XXL", "happiness": "-S"},
-            "deadly": "Tripped over their own cape mid-rescue. A hero to the end"
+            "deadly": "Tripped over their own cape mid-rescue. A hero to the end",
         },
         {
             "label": "Walk away",
@@ -66,7 +66,7 @@ EVENT = {
             "critical_failure": "The woman from the alley turns out to live next door. Every morning, for the rest of your life, you get a long, silent stare over the fence.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-XS", "happiness": "+XS"}
-        }
-    ]
+            "effects": {"stress": "-XS", "happiness": "+XS"},
+        },
+    ],
 }

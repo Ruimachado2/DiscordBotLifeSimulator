@@ -51,7 +51,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+L", "happiness": "-M"},
             "critical_success_effects": {"stress": "=0", "intelligence": 15},
-            "critical_failure_effects": {"stress": "=100"}
+            "critical_failure_effects": {"stress": "=100"},
         },
         {
             "label": "Skip the wedding",
@@ -86,7 +86,7 @@ EVENT = {
             ),
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
-            "critical_failure_effects": {"social": -25, "happiness": -15}
+            "critical_failure_effects": {"social": -25, "happiness": -15},
         },
         {
             "label": "Send a lookalike to the audit",
@@ -122,7 +122,7 @@ EVENT = {
             "effects": {"money": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+L", "happiness": "-S"},
             "critical_success_effects": {"money": 500},
-            "critical_failure_effects": {"money": "=0", "stress": "=100"}
+            "critical_failure_effects": {"money": "=0", "stress": "=100"},
         },
         {
             "label": "Hide in a removal box",
@@ -155,7 +155,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"},
             "critical_success_effects": {"stress": "=0"},
-            "critical_failure_effects": {"happiness": -20, "social": -10}
-        }
-    ]
+            "critical_failure_effects": {"happiness": -20, "social": -10},
+        },
+    ],
 }

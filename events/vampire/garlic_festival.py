@@ -29,7 +29,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"health": "-S", "social": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Inhaled the Garlic Festival's prize-winning garlic bread and simply crumbled"
+            "deadly": "Inhaled the Garlic Festival's prize-winning garlic bread and simply crumbled",
         },
         {
             "label": "Sabotage it with onions",
@@ -42,7 +42,7 @@ EVENT = {
             "critical_failure": "You mix up the sacks in the dark and personally carry in four extra sacks of garlic. The festival is a record success. Your arms are not.",
             "checks": {"intelligence": 1},
             "effects": {"health": "-S", "stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-L", "stress": "+M"}
+            "failure_effects": {"health": "-L", "stress": "+M"},
         },
         {
             "label": "Hide in your coffin all weekend",
@@ -56,7 +56,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"health": "-S", "stress": "-S"},
-            "failure_effects": {"health": "-M"}
+            "failure_effects": {"health": "-M"},
         },
         {
             "label": "Become the Garlic Queen",
@@ -71,7 +71,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"health": "-S", "social": "+L", "happiness": "+L"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Crowned Garlic Queen, then dissolved on stage during the acceptance speech"
-        }
-    ]
+            "deadly": "Crowned Garlic Queen, then dissolved on stage during the acceptance speech",
+        },
+    ],
 }

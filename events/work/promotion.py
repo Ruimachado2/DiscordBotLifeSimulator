@@ -8,7 +8,7 @@ EVENT = {
     "description": (
         "Your boss calls you into their office. There's a cake shaped "
         "like a briefcase on the desk. \"We're considering you for a "
-        "promotion,\" they say. \"But so is Derek.\"\n\n"
+        'promotion," they say. "But so is Derek."\n\n'
         "Derek is standing right outside the door, glaring at the cake."
     ),
     "options": [
@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "+M"},
             "failure_effects": {"happiness": "-M"},
-            "sets": {"income": "+5", "personality": {"driven": "+1"}}
+            "sets": {"income": "+5", "personality": {"driven": "+1"}},
         },
         {
             "label": "Out-schmooze Derek",
@@ -38,7 +38,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "+S"},
             "failure_effects": {"social": "-S", "happiness": "-S"},
-            "sets": {"income": "+4"}
+            "sets": {"income": "+4"},
         },
         {
             "label": "Let Derek have it",
@@ -50,7 +50,7 @@ EVENT = {
             "failure": "Derek becomes your boss. His first act is banning cake.",
             "critical_failure": "Derek becomes your boss, bans cake, moves your desk next to the bins and sends you a weekly feedback sandwich with no bread.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-M", "happiness": "+S"}
+            "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Threaten to quit",
@@ -65,7 +65,7 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "+M"},
             "failure_effects": {"happiness": "-M"},
             "sets": {"income": "+8"},
-            "failure_sets": {"income": 0}
-        }
-    ]
+            "failure_sets": {"income": 0},
+        },
+    ],
 }

@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "They're sick on the rollercoaster, then on the teacups, then on the lizard. The lizard has not forgiven anyone.",
             "checks": {"happiness": 1},
             "effects": {"money": "-S", "happiness": "+L", "stress": "+S"},
-            "sets": {"personality": {"spender": "+1"}}
+            "sets": {"personality": {"spender": "+1"}},
         },
         {
             "label": "Teach them a skill",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "They take your pension at snap, then the lizard wins the rest. It has a very good poker face.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"money": "-S", "happiness": "+S"}
+            "failure_effects": {"money": "-S", "happiness": "+S"},
         },
         {
             "label": "Let the lizard run the household",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "The lizard takes over the airing cupboard and starts a following. The children bring it offerings of crisps. You are not invited.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-M", "happiness": "+S"}
+            "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Join their band",
@@ -64,7 +64,7 @@ EVENT = {
             "critical_failure": "The neighbours call the council, the council sends a man, and the man joins the band. He is terrible. The police arrive next.",
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
-            "effects": {"happiness": "+L", "social": "+L", "health": "-XS"}
-        }
-    ]
+            "effects": {"happiness": "+L", "social": "+L", "health": "-XS"},
+        },
+    ],
 }

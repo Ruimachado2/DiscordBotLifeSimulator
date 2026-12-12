@@ -9,8 +9,8 @@ EVENT = {
     "title": "The Job Centre",
     "description": (
         "The job centre adviser, a man with three pens behind each "
-        "ear, slides four leaflets across the desk. \"These are the "
-        "only jobs left,\" he whispers. \"Choose wisely.\"\n\n"
+        'ear, slides four leaflets across the desk. "These are the '
+        'only jobs left," he whispers. "Choose wisely."\n\n'
         "One of the leaflets is slightly damp."
     ),
     "options": [
@@ -26,7 +26,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+XS", "stress": "+M"},
             "sets": {"income": 10},
-            "failure_sets": {"income": 5}
+            "failure_sets": {"income": 5},
         },
         {
             "label": "Kitchen porter at Burger Baron",
@@ -40,7 +40,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"social": "+S", "stress": "+S", "health": "-XS"},
             "sets": {"income": 7},
-            "failure_sets": {"income": 5}
+            "failure_sets": {"income": 5},
         },
         {
             "label": "Professional queue stander",
@@ -54,11 +54,11 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-XS", "happiness": "+XS"},
             "sets": {"income": 6},
-            "failure_sets": {"income": 3}
+            "failure_sets": {"income": 3},
         },
         {
             "label": "The damp leaflet",
-            "description": "\"Assistant to a Mysterious Inventor. Excellent pay. Some risk.\"",
+            "description": '"Assistant to a Mysterious Inventor. Excellent pay. Some risk."',
             "critical_success": "The inventor is a genius and pays in gold coins and prototypes. Your eyebrows survive completely. There's a jetpack in your hall.",
             "success": "The inventor is brilliant and pays in gold coins. Your eyebrows are mostly back.",
             "mild_success": "You get the job and the gold coins, plus a faint glow in the dark. Your eyebrows are about half back.",
@@ -69,7 +69,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "stress": "+S"},
             "failure_effects": {"health": "-L"},
-            "sets": {"income": 13}
-        }
-    ]
+            "sets": {"income": 13},
+        },
+    ],
 }

@@ -26,7 +26,7 @@ EVENT = {
             "checks": {"happiness": 1, "health": 1},
             "effects": {"happiness": "+L", "money": "-S", "stress": "-S"},
             "sets": {"pets": "+1"},
-            "failure_sets": {"pets": "+1"}
+            "failure_sets": {"pets": "+1"},
         },
         {
             "label": "Win over the hostile cat",
@@ -41,7 +41,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-M", "money": "-S"},
             "sets": {"pets": "+1"},
-            "failure_sets": {"pets": "+1"}
+            "failure_sets": {"pets": "+1"},
         },
         {
             "label": "Adopt the tortoise",
@@ -56,7 +56,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-M", "money": "-XS"},
             "sets": {"pets": "+1"},
-            "failure_sets": {"pets": "+1"}
+            "failure_sets": {"pets": "+1"},
         },
         {
             "label": "Just volunteer",
@@ -69,7 +69,7 @@ EVENT = {
             "critical_failure": "All twelve dogs spot the same squirrel and drag you through a pond, a hedge and a wedding. You get home scraped, soaked and in several photographs.",
             "checks": {"health": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"}
-        }
-    ]
+            "failure_effects": {"health": "-S", "stress": "+S"},
+        },
+    ],
 }

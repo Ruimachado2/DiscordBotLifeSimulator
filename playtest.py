@@ -21,6 +21,5 @@ The tester's code is in playtester/ (see playtester/__init__.py).
 
 from playtester.cli import main
 
-
 if __name__ == "__main__":
     main()

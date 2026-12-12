@@ -48,7 +48,7 @@ EVENT = {
                 "Rolling'."
             ),
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": "+L", "happiness": "+L"}
+            "effects": {"social": "+L", "happiness": "+L"},
         },
         {
             "label": "Fix the village finances",
@@ -82,7 +82,7 @@ EVENT = {
                 "goat. Bramble eats the paperwork, then the buttons."
             ),
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "money": "+S", "stress": "+S"}
+            "effects": {"intelligence": "+M", "money": "+S", "stress": "+S"},
         },
         {
             "label": "Make peace with Bramble",
@@ -116,7 +116,7 @@ EVENT = {
                 "bell tower."
             ),
             "checks": {"social": 1, "stress": -1},
-            "effects": {"social": "+M", "stress": "-M", "happiness": "+S"}
+            "effects": {"social": "+M", "stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Resign immediately",
@@ -150,7 +150,7 @@ EVENT = {
                 "act is a plaster."
             ),
             "checks": {"stress": -1},
-            "effects": {"stress": "-L", "happiness": "+S"}
-        }
-    ]
+            "effects": {"stress": "-L", "happiness": "+S"},
+        },
+    ],
 }

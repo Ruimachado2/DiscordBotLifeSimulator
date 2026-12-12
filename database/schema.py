@@ -68,36 +68,44 @@ def initialize():
         """)
 
         # Older databases were created before these columns existed.
-        add_missing_columns(db, "history", {
-            "event_id": "TEXT",
-            "voters": "INTEGER",
-            "fate": "INTEGER DEFAULT 0",
-            "age": "INTEGER",
-        })
-        add_missing_columns(db, "character", {
-            "income": "INTEGER DEFAULT 0",
-            "living": "TEXT DEFAULT 'parents'",
-            "alive": "INTEGER DEFAULT 1",
-            "cause_of_death": "TEXT",
-            "flags": "TEXT DEFAULT ''",
-            "year_day": "INTEGER DEFAULT 0",
-            "vote_streak": "INTEGER DEFAULT 0",
-            "life": "INTEGER DEFAULT 1",
-            "fate_seed": "INTEGER DEFAULT 0",
-            "partner": "TEXT DEFAULT 'single'",
-            "children": "INTEGER DEFAULT 0",
-            "pets": "INTEGER DEFAULT 0",
-            "form": "TEXT DEFAULT 'human'",
-            "form_day": "INTEGER DEFAULT 1",
-            "life_name": "TEXT",
-            "life_image": "TEXT",
-            "tokens": "INTEGER DEFAULT 0",
-            "names": "TEXT DEFAULT '{}'",
-            "personality": "TEXT DEFAULT '{}'",
-            "momentum": "INTEGER DEFAULT 0",
-            "leanings": "TEXT DEFAULT '{}'",
-            "partner_personality": "TEXT DEFAULT '{}'",
-        })
+        add_missing_columns(
+            db,
+            "history",
+            {
+                "event_id": "TEXT",
+                "voters": "INTEGER",
+                "fate": "INTEGER DEFAULT 0",
+                "age": "INTEGER",
+            },
+        )
+        add_missing_columns(
+            db,
+            "character",
+            {
+                "income": "INTEGER DEFAULT 0",
+                "living": "TEXT DEFAULT 'parents'",
+                "alive": "INTEGER DEFAULT 1",
+                "cause_of_death": "TEXT",
+                "flags": "TEXT DEFAULT ''",
+                "year_day": "INTEGER DEFAULT 0",
+                "vote_streak": "INTEGER DEFAULT 0",
+                "life": "INTEGER DEFAULT 1",
+                "fate_seed": "INTEGER DEFAULT 0",
+                "partner": "TEXT DEFAULT 'single'",
+                "children": "INTEGER DEFAULT 0",
+                "pets": "INTEGER DEFAULT 0",
+                "form": "TEXT DEFAULT 'human'",
+                "form_day": "INTEGER DEFAULT 1",
+                "life_name": "TEXT",
+                "life_image": "TEXT",
+                "tokens": "INTEGER DEFAULT 0",
+                "names": "TEXT DEFAULT '{}'",
+                "personality": "TEXT DEFAULT '{}'",
+                "momentum": "INTEGER DEFAULT 0",
+                "leanings": "TEXT DEFAULT '{}'",
+                "partner_personality": "TEXT DEFAULT '{}'",
+            },
+        )
 
         # Achievements unlocked in the current life.
         db.execute("""
@@ -123,10 +131,16 @@ def initialize():
                 image TEXT
             )
         """)
-        add_missing_columns(db, "lives", {
-            "name": "TEXT", "image": "TEXT", "epitaph": "TEXT",
-            "personality": "TEXT",
-        })
+        add_missing_columns(
+            db,
+            "lives",
+            {
+                "name": "TEXT",
+                "image": "TEXT",
+                "epitaph": "TEXT",
+                "personality": "TEXT",
+            },
+        )
 
         # Follow-up events waiting to happen on (or after) a given day.
         db.execute("""
@@ -201,14 +215,18 @@ def initialize():
                 epitaph_message INTEGER
             )
         """)
-        add_missing_columns(db, "game_state", {
-            "recap_day": "INTEGER DEFAULT 0",
-            "omen": "TEXT",
-            "pace": "INTEGER DEFAULT 1",
-            "vetoed": "TEXT DEFAULT ''",
-            "epitaph": "TEXT",
-            "epitaph_message": "INTEGER",
-        })
+        add_missing_columns(
+            db,
+            "game_state",
+            {
+                "recap_day": "INTEGER DEFAULT 0",
+                "omen": "TEXT",
+                "pace": "INTEGER DEFAULT 1",
+                "vetoed": "TEXT DEFAULT ''",
+                "epitaph": "TEXT",
+                "epitaph_message": "INTEGER",
+            },
+        )
 
         # The character's stats at the end of each day of the current
         # life, for the weekly recap.

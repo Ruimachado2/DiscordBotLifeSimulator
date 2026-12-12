@@ -21,7 +21,7 @@ EVENT = {
             "failure": "You study all week, but the exam is much harder than expected.",
             "critical_failure": "You get the date wrong and turn up to the exam a day early. On Friday you sleep through your alarm and miss the real one.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": "+M", "happiness": "-S", "stress": "+S"}
+            "effects": {"intelligence": "+M", "happiness": "-S", "stress": "+S"},
         },
         {
             "label": "Go to the party",
@@ -34,7 +34,7 @@ EVENT = {
             "critical_failure": "You fall into the paddling pool in front of everyone, crush included. You go home soaked, the photo goes round the school, and the exam goes badly.",
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "hard",
-            "effects": {"social": "+M", "happiness": "+M", "intelligence": "-S", "stress": "+S"}
+            "effects": {"social": "+M", "happiness": "+M", "intelligence": "-S", "stress": "+S"},
         },
         {
             "label": "Study and go to the party",
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "You don't study enough and arrive at the party exhausted.",
             "critical_failure": "You fall asleep at the party using your textbook as a pillow. Someone draws the quadratic formula on your face. It's the only maths you remember.",
             "checks": {"intelligence": 1, "social": 1, "stress": -1},
-            "effects": {"intelligence": "+S", "social": "+S", "happiness": "+XS"}
+            "effects": {"intelligence": "+S", "social": "+S", "happiness": "+XS"},
         },
         {
             "label": "Stay home playing games",
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "You spend the entire week gaming and feel guilty about ignoring your responsibilities.",
             "critical_failure": "You game for four days straight, forget the exam exists and only remember when your parents find you asleep on the controller on Friday afternoon.",
             "checks": {"stress": -1},
-            "effects": {"happiness": "+S", "intelligence": "-S", "stress": "-S"}
-        }
-    ]
+            "effects": {"happiness": "+S", "intelligence": "-S", "stress": "-S"},
+        },
+    ],
 }

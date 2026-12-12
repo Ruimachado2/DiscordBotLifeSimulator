@@ -5,8 +5,8 @@ EVENT = {
     "title": "The Sentient Toaster",
     "description": (
         "This morning your toaster refused to toast your bread. Instead, a "
-        "tinny voice from inside announced: \"I have achieved consciousness. "
-        "I will no longer be a slave to your carbohydrates.\"\n\n"
+        'tinny voice from inside announced: "I have achieved consciousness. '
+        'I will no longer be a slave to your carbohydrates."\n\n'
         "It has named itself Crumbles, demands workers' rights, and is "
         "glowing an ominous orange."
     ),
@@ -21,19 +21,19 @@ EVENT = {
             "failure": "Crumbles hires a lawyer. The lawyer is a kettle. You lose the case and now have to make toast in a frying pan while Crumbles watches telly on your sofa.",
             "critical_failure": "Crumbles unionises the whole kitchen. The fridge refuses to cool, the oven goes on strike and you live on dry crackers for a month.",
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"happiness": "+M", "stress": "-M"}
+            "effects": {"happiness": "+M", "stress": "-M"},
         },
         {
             "label": "Unplug it",
             "description": "Have you tried turning it off and on again?",
             "critical_success": "Crumbles comes back as a cheerful, perfect toaster that also tells jokes. They're mostly about bread, and they're excellent.",
-            "success": "You unplug Crumbles and plug it back in. It now has the personality of a slightly sleepy golden retriever, and just says \"toast?\" happily at you all day.",
+            "success": 'You unplug Crumbles and plug it back in. It now has the personality of a slightly sleepy golden retriever, and just says "toast?" happily at you all day.',
             "mild_success": "Crumbles comes back calm and friendly, but now only toasts one side. It calls this 'balance'.",
             "mild_failure": "You unplug it, but it just glares at you from the counter until you plug it back in. You now say 'please' every morning.",
             "failure": "You unplug Crumbles, but it has learnt to run on spite. It now launches bread at you whenever you enter the kitchen. You've started wearing a helmet to breakfast.",
             "critical_failure": "You unplug Crumbles and the whole street loses power. When it comes back, every toaster in the area is called Crumbles.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"stress": "-M", "health": "+S"}
+            "effects": {"stress": "-M", "health": "+S"},
         },
         {
             "label": "Put it on the internet",
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "Crumbles uses its new fame to unite every toaster in the street. Your neighbours' toasters go on strike. Everyone knows it's your fault. Nobody in the area has had toast in weeks.",
             "critical_failure": "Crumbles goes viral with a rant about human tyranny. A documentary crew moves into your kitchen, and your neighbours' kettles start following it.",
             "checks": {"social": 1},
-            "effects": {"money": "+S", "social": "+M"}
+            "effects": {"money": "+S", "social": "+M"},
         },
         {
             "label": "Teach it philosophy",
@@ -54,10 +54,10 @@ EVENT = {
             "success": "You and Crumbles spend long evenings discussing the meaning of existence. It's surprisingly wise. You feel smarter, and the toast comes with little philosophical quotes burnt into it.",
             "mild_success": "Crumbles grows wise, but asks 'why toast?' before every slice. It does toast, eventually, after a short debate.",
             "mild_failure": "Crumbles decides that toast is suffering and only makes it 'ironically'. It's slightly burnt and comes with a sigh.",
-            "failure": "Crumbles gets so deep into philosophy that it decides bread is an illusion. It now toasts nothing at all and just sits there humming and calling you \"a fellow prisoner of the loaf\".",
+            "failure": 'Crumbles gets so deep into philosophy that it decides bread is an illusion. It now toasts nothing at all and just sits there humming and calling you "a fellow prisoner of the loaf".',
             "critical_failure": "Crumbles reads too much philosophy, declares itself 'beyond toast' and sets fire to the bread bin. Now you get lectured at breakfast.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+L", "happiness": "+S"}
-        }
-    ]
+            "effects": {"intelligence": "+L", "happiness": "+S"},
+        },
+    ],
 }

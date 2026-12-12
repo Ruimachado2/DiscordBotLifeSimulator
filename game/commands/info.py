@@ -2,28 +2,25 @@
 Commands anyone can use: /status, /voters, /hall, /story, /recap.
 """
 
+from typing import Any
+
 import discord
 
 import database
 import engine
+
 from ..client import bot
 from ..identity import dress_embed, image_attachment
 from ..recap import current_recap, recap_embed
 from ..text import status_text
 
 
-@bot.tree.command(
-    name="status",
-    description="Check the character's current statistics."
-)
+@bot.tree.command(name="status", description="Check the character's current statistics.")
 async def status(interaction: discord.Interaction):
 
     character = database.get_character()
 
-    embed = discord.Embed(
-        title="📊 Character Status",
-        color=discord.Color.blue()
-    )
+    embed = discord.Embed(title="📊 Character Status", color=discord.Color.blue())
 
     embed.description = (
         f"**Age:** {character['age']} years old "
@@ -37,22 +34,18 @@ async def status(interaction: discord.Interaction):
             "An admin can use /start to begin a new life."
         )
 
-    embed.add_field(
-        name="Statistics",
-        value=status_text(character),
-        inline=False
-    )
+    embed.add_field(name="Statistics", value=status_text(character), inline=False)
 
     unlocked = [
-        engine.ACHIEVEMENTS_BY_ID[a] for a in database.get_unlocked()
+        engine.ACHIEVEMENTS_BY_ID[a]
+        for a in database.get_unlocked()
         if a in engine.ACHIEVEMENTS_BY_ID
     ]
 
     embed.add_field(
-        name=f"🏆 Achievements ({len(unlocked)} of "
-             f"{len(engine.ACHIEVEMENTS)})",
+        name=f"🏆 Achievements ({len(unlocked)} of {len(engine.ACHIEVEMENTS)})",
         value=", ".join(a["name"] for a in unlocked) or "None yet",
-        inline=False
+        inline=False,
     )
 
     footer = []
@@ -64,24 +57,20 @@ async def status(interaction: discord.Interaction):
     footer.append(f"{pace} poll(s) a day")
     embed.set_footer(text=" • ".join(footer))
 
-    await interaction.response.send_message(
-        **dress_embed(embed, character)
-    )
+    await interaction.response.send_message(**dress_embed(embed, character))
 
 
 @bot.tree.command(
-    name="voters",
-    description="Who has been shaping this life: the voter leaderboard."
+    name="voters", description="Who has been shaping this life: the voter leaderboard."
 )
 async def voters(interaction: discord.Interaction):
 
-    stats = sorted(database.get_voter_stats(),
-                   key=lambda row: (-row["backed_winner"], -row["days"]))
+    stats = sorted(
+        database.get_voter_stats(), key=lambda row: (-row["backed_winner"], -row["days"])
+    )
 
     if not stats:
-        await interaction.response.send_message(
-            "Nobody has voted in this life yet!"
-        )
+        await interaction.response.send_message("Nobody has voted in this life yet!")
         return
 
     character = database.get_character()
@@ -95,7 +84,7 @@ async def voters(interaction: discord.Interaction):
             + (f", {row['jinxed']} 💀" if row["jinxed"] else "")
             for row in stats[:15]
         ),
-        color=discord.Color.blue()
+        color=discord.Color.blue(),
     )
 
     awards = engine.voter_awards(stats)
@@ -103,37 +92,29 @@ async def voters(interaction: discord.Interaction):
     if awards:
         embed.add_field(
             name="🏅 Awards so far",
-            value="\n".join(f"{title}: **{name}**"
-                            for title, name, _ in awards),
-            inline=False
+            value="\n".join(f"{title}: **{name}**" for title, name, _ in awards),
+            inline=False,
         )
 
     await interaction.response.send_message(embed=embed)
 
 
-@bot.tree.command(
-    name="hall",
-    description="The hall of past lives: the best scores so far."
-)
+@bot.tree.command(name="hall", description="The hall of past lives: the best scores so far.")
 async def hall(interaction: discord.Interaction):
 
     lives = database.get_lives(order="score", limit=10)
 
     if not lives:
-        await interaction.response.send_message(
-            "No life has ended yet. The hall is empty!"
-        )
+        await interaction.response.send_message("No life has ended yet. The hall is empty!")
         return
 
-    embed = discord.Embed(
-        title="🏛️ Hall of Past Lives",
-        color=discord.Color.gold()
-    )
+    embed = discord.Embed(title="🏛️ Hall of Past Lives", color=discord.Color.gold())
 
     for rank, life in enumerate(lives, start=1):
         names = ", ".join(
             engine.ACHIEVEMENTS_BY_ID[a]["name"]
-            for a in life["achievements"] if a in engine.ACHIEVEMENTS_BY_ID
+            for a in life["achievements"]
+            if a in engine.ACHIEVEMENTS_BY_ID
         )
         title = life["name"] or f"Life #{life['id']}"
         embed.add_field(
@@ -142,16 +123,15 @@ async def hall(interaction: discord.Interaction):
                 (f"*“{life['epitaph']}”*\n" if life.get("epitaph") else "")
                 + f"Lived to {life['age']} ({life['days']} days). "
                 f"{life['cause']}.\n"
-                + (f"🧬 {life['personality']}\n"
-                   if life.get("personality") else "")
+                + (f"🧬 {life['personality']}\n" if life.get("personality") else "")
                 + (f"🏆 {names}" if names else "No achievements")
             ),
-            inline=False
+            inline=False,
         )
 
     # The best life's picture, if it had one.
     url, file = image_attachment(lives[0]["image"])
-    send = {"embed": embed}
+    send: dict[str, Any] = {"embed": embed}
 
     if url:
         embed.set_thumbnail(url=url)
@@ -162,42 +142,30 @@ async def hall(interaction: discord.Interaction):
     await interaction.response.send_message(**send)
 
 
-@bot.tree.command(
-    name="story",
-    description="Read the character's previous life events."
-)
+@bot.tree.command(name="story", description="Read the character's previous life events.")
 async def story(interaction: discord.Interaction):
 
     history = database.get_history()
 
     if not history:
-        await interaction.response.send_message(
-            "The story hasn't started yet!"
-        )
+        await interaction.response.send_message("The story hasn't started yet!")
         return
 
-    embed = discord.Embed(
-        title="📖 Life Story",
-        color=discord.Color.purple()
-    )
+    embed = discord.Embed(title="📖 Life Story", color=discord.Color.purple())
 
     for item in history:
         embed.add_field(
             name=f"Day {item['day']}: {item['event_title']}",
             value=(
-                f"Decision: {item['chosen_option']}\n"
-                f"Dice: {item['dice']}/20 — {item['outcome']}"
+                f"Decision: {item['chosen_option']}\nDice: {item['dice']}/20 — {item['outcome']}"
             ),
-            inline=False
+            inline=False,
         )
 
     await interaction.response.send_message(embed=embed)
 
 
-@bot.tree.command(
-    name="recap",
-    description="How the life has gone since the last weekly recap."
-)
+@bot.tree.command(name="recap", description="How the life has gone since the last weekly recap.")
 async def recap(interaction: discord.Interaction):
 
     character = database.get_character()
@@ -205,8 +173,7 @@ async def recap(interaction: discord.Interaction):
 
     if not data:
         await interaction.response.send_message(
-            "Nothing has happened since the last recap yet.",
-            ephemeral=True
+            "Nothing has happened since the last recap yet.", ephemeral=True
         )
         return
 

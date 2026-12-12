@@ -21,7 +21,7 @@ EVENT = {
             "failure": "You forget there's a trapdoor in the stage. You vanish mid-chorus and reappear forty minutes later in the catering tent, holding a sausage roll.",
             "critical_failure": "You fall off the stage into the crowd and are crowd-surfed out of the stadium, into a taxi and home. Nobody notices you've gone.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": "+L", "social": "+L", "money": "+XS", "stress": "+M"}
+            "effects": {"happiness": "+L", "social": "+L", "money": "+XS", "stress": "+M"},
         },
         {
             "label": "Mime and let backup do it",
@@ -34,7 +34,7 @@ EVENT = {
             "critical_failure": "The backing track switches to your own voicemail greeting. Your phone number trends worldwide. You change it twice by Friday.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"money": "+S", "stress": "-S"}
+            "effects": {"money": "+S", "stress": "-S"},
         },
         {
             "label": "Tell the truth",
@@ -46,7 +46,7 @@ EVENT = {
             "failure": "Nobody believes you. The crowd thinks it's a bit. You are carried to the stage on their shoulders, still holding your milk.",
             "critical_failure": "You're pushed on stage and announce you're only here for milk. It becomes the tour slogan, on every T-shirt. You never see a penny.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"happiness": "+M", "social": "+S"}
+            "effects": {"happiness": "+M", "social": "+S"},
         },
         {
             "label": "Swap places with the real Kaz",
@@ -59,7 +59,7 @@ EVENT = {
             "critical_failure": "Kaz moves into your flat, takes your sofa and your friends, and the fans decide you're the impostor. Which, to be fair, you are.",
             "conditions": {"social": {"min": 55}},
             "checks": {"social": 1},
-            "effects": {"money": "+S", "happiness": "+L", "social": "+M", "stress": "+S"}
-        }
-    ]
+            "effects": {"money": "+S", "happiness": "+L", "social": "+M", "stress": "+S"},
+        },
+    ],
 }

@@ -21,7 +21,7 @@ EVENT = {
             "failure": "You fall asleep in the middle of your second exam.",
             "critical_failure": "You fall asleep in the first exam, sleepwalk through the second and answer the third in a language you made up.",
             "checks": {"health": 1, "intelligence": 1},
-            "effects": {"intelligence": "+L", "health": "-M", "stress": "+M"}
+            "effects": {"intelligence": "+L", "health": "-M", "stress": "+M"},
         },
         {
             "label": "Make a study schedule",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "You spend so long colour-coding the schedule that there's no time left to study.",
             "critical_failure": "You spend the whole week laminating the schedule and colour-coding the lamination. You revise for none of it.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": "+M", "stress": "+XS"}
+            "effects": {"intelligence": "+M", "stress": "+XS"},
         },
         {
             "label": "Join a study group",
@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "The group spends every session ordering pizza. You learn everyone's favourite topping and nothing else.",
             "conditions": {"social": {"min": 35}},
             "checks": {"social": 1, "intelligence": 1},
-            "effects": {"intelligence": "+M", "social": "+S"}
+            "effects": {"intelligence": "+M", "social": "+S"},
         },
         {
             "label": "Drop the hardest class",
@@ -58,7 +58,7 @@ EVENT = {
             "failure": "You lose your fees for the class and still struggle with the rest.",
             "critical_failure": "You drop the wrong class by mistake. The hardest one is still on, and you've lost the fees for your easiest.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-L", "intelligence": "-XS", "money": "-XS"}
-        }
-    ]
+            "effects": {"stress": "-L", "intelligence": "-XS", "money": "-XS"},
+        },
+    ],
 }

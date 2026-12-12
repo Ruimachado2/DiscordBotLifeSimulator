@@ -13,7 +13,7 @@ EVENT = {
         "has turned up aged nine and is demanding sweets.\n\n"
         "An official from the Department of Temporal Tidiness arrives with a "
         "clipboard and says either you fix this by teatime or the universe "
-        "gets a \"strongly worded letter\"."
+        'gets a "strongly worded letter".'
     ),
     "options": [
         {
@@ -26,25 +26,25 @@ EVENT = {
             "failure": "Full power was too much. Everything is fixed, except your house is now located in the year 3000 and the neighbours are polite robots who keep trying to recycle you.",
             "critical_failure": "Everything is fixed, except your house has been sent to 1066. You now appear in the Bayeux Tapestry, holding a microwave.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"stress": "-L", "happiness": "+M", "health": "+S"}
+            "effects": {"stress": "-L", "happiness": "+M", "health": "+S"},
         },
         {
             "label": "Charm the Temporal official",
             "description": "Offer biscuits and a sob story.",
             "critical_success": "The official loves your custard creams so much she makes you an Honorary Temporal Tidiness Inspector, with a badge and a biscuit allowance.",
-            "success": "The official is moved by your story and your custard creams. She signs a form declaring the paradox \"basically fine\" and leaves you a free annual time-travel pass.",
+            "success": 'The official is moved by your story and your custard creams. She signs a form declaring the paradox "basically fine" and leaves you a free annual time-travel pass.',
             "mild_success": "The official signs off the paradox, but takes the whole packet of custard creams as 'evidence'.",
             "mild_failure": "The official accepts the biscuits but not the sob story. The paradox stays 'under review'. Your nan is still nine.",
             "failure": "The official doesn't eat biscuits. Biscuits haven't been invented in her time zone yet. She fines you for introducing illegal snacks to the timeline and confiscates your kettle.",
             "critical_failure": "The official arrests you for smuggling biscuits across time zones. You spend the night in temporal custody with the knight, who snores in Latin.",
             "checks": {"social": 1},
-            "effects": {"social": "+L", "stress": "-M"}
+            "effects": {"social": "+L", "stress": "-M"},
         },
         {
             "label": "Embrace the chaos",
             "description": "Open a dinosaur-and-knight theme park.",
             "critical_success": "Paradox Park is a global sensation. The dinosaur gets a TV show, the knight is knighted again, and you're richer than anyone in history.",
-            "success": "\"Paradox Park\" is an instant hit. Kids ride the dinosaur, the knight gives jousting lessons, and young nan runs the sweet stall. You become extremely rich and only slightly worried.",
+            "success": '"Paradox Park" is an instant hit. Kids ride the dinosaur, the knight gives jousting lessons, and young nan runs the sweet stall. You become extremely rich and only slightly worried.',
             "mild_success": "Paradox Park turns a profit, but most of it goes on dinosaur food and the knight's demands for payment in gold.",
             "mild_failure": "The dinosaur steps on your foot at the grand opening. The park closes for repairs, to the park and to you.",
             "failure": "The dinosaur eats the ticket booth on the first day, the knight challenges a bus to a duel, and young nan sells all the sweets to herself. The park closes after one hour.",
@@ -53,7 +53,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M", "stress": "+M"},
             "failure_effects": {"health": "-L"},
-            "deadly": "Erased from the timeline. Nobody remembers them, which is sad, but also how it works"
+            "deadly": "Erased from the timeline. Nobody remembers them, which is sad, but also how it works",
         },
         {
             "label": "Hide under the duvet",
@@ -65,7 +65,7 @@ EVENT = {
             "failure": "You come out from under the duvet to find that you are now the dinosaur. Nobody seems to have noticed. Your nan still wants sweets.",
             "critical_failure": "You come out from the duvet to find you are now the knight, and the dinosaur wants a joust. Your nan is selling tickets.",
             "checks": {"stress": -1, "health": 1},
-            "effects": {"stress": "-L", "health": "+S"}
-        }
-    ]
+            "effects": {"stress": "-L", "health": "+S"},
+        },
+    ],
 }

@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "{pet} takes the course at full speed, clears the fence and the car park, and is found an hour later in the café eating Duchess's cake.",
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",
-            "effects": {"happiness": "+L", "money": "+S", "stress": "+S"}
+            "effects": {"happiness": "+L", "money": "+S", "stress": "+S"},
         },
         {
             "label": "Fancy costume",
@@ -35,7 +35,7 @@ EVENT = {
             "failure": "{pet} eats the top hat. It squeaks again.",
             "critical_failure": "{pet} panics at the tuxedo, bolts through the judges' tent and wears it like a cape round the green. The vicar is knocked into the tombola.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"money": "-XS", "happiness": "+M", "social": "+M"}
+            "effects": {"money": "-XS", "happiness": "+M", "social": "+M"},
         },
         {
             "label": "Spy on Duchess",
@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "You fall out of the hedge onto the judges' table in the middle of Duchess's routine. You're banned from the show, the café and the bunting committee.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "money": "+S"},
-            "failure_effects": {"social": "-M", "happiness": "-S"}
+            "failure_effects": {"social": "-M", "happiness": "-S"},
         },
         {
             "label": "Just enjoy the day",
@@ -61,7 +61,7 @@ EVENT = {
             "critical_failure": "Duchess wins again and {pet} picks the podium moment to be sick on the rosette. Duchess's owner adds ten minutes to the speech to mention it.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-M", "happiness": "+S"}
-        }
-    ]
+            "effects": {"stress": "-M", "happiness": "+S"},
+        },
+    ],
 }

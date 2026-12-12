@@ -26,7 +26,7 @@ EVENT = {
             "critical_failure": "You proudly show them a window as a sample. It reflects three hunters reaching for their stakes, and not you. You slam the door just in time, minus a sleeve.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"health": "-S", "stress": "-M"},
-            "failure_effects": {"health": "-L", "stress": "+M"}
+            "failure_effects": {"health": "-L", "stress": "+M"},
         },
         {
             "label": "Turn into a bat and fly away",
@@ -41,7 +41,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"health": "-S", "happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Staked on their own doorstep by the Vampire Hunters' Guild, mid-flap"
+            "deadly": "Staked on their own doorstep by the Vampire Hunters' Guild, mid-flap",
         },
         {
             "label": "Invite them in for tea",
@@ -55,7 +55,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"health": "-S", "social": "+M", "stress": "-S"},
             "failure_effects": {"health": "-XL", "happiness": "-M"},
-            "deadly": "Invited the vampire hunters in for tea. They brought the stake"
+            "deadly": "Invited the vampire hunters in for tea. They brought the stake",
         },
         {
             "label": "Move to another country",
@@ -69,7 +69,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"money": "-L", "stress": "-S"},
-            "failure_effects": {"health": "-M", "stress": "+M"}
-        }
-    ]
+            "failure_effects": {"health": "-M", "stress": "+M"},
+        },
+    ],
 }

@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"health": "+S"},
-            "failure_effects": {"social": "-M"}
+            "failure_effects": {"social": "-M"},
         },
         {
             "label": "Order a brain-shaped jelly",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You eat the jelly with your bare hands, growling, and end up wearing the last of it as a hat. The party ends in screaming.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"social": "-M", "happiness": "-S"}
+            "failure_effects": {"social": "-M", "happiness": "-S"},
         },
         {
             "label": "Explain that you're a zombie",
@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"health": "-M", "social": "-M"}
+            "failure_effects": {"health": "-M", "social": "-M"},
         },
         {
             "label": "Sew yourself back together first",
@@ -65,7 +65,7 @@ EVENT = {
             "critical_failure": "You sew your arm on, then your other hand to it, then your fringe to the needle. The host has to call a tailor to separate you.",
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"health": "+M"},
-            "failure_effects": {"happiness": "-S"}
-        }
-    ]
+            "failure_effects": {"happiness": "-S"},
+        },
+    ],
 }

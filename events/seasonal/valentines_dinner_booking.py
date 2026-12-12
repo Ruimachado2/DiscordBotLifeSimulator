@@ -26,7 +26,7 @@ EVENT = {
             "critical_failure": "The violinist proposes to {partner}, the swan eats your starter and the bill has a 'swan surcharge'. The evening ends in a very awkward silence.",
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "-M", "happiness": "+L", "stress": "-S"},
-            "failure_effects": {"happiness": "-M"}
+            "failure_effects": {"happiness": "-M"},
         },
         {
             "label": "Book it for one. Proudly.",
@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "The restaurant mistakes you for a food critic, then mistakes you for a burglar, and finally lets the swan escort you out.",
             "checks": {"happiness": 1},
             "effects": {"money": "-S", "happiness": "+M"},
-            "failure_effects": {"happiness": "-S"}
+            "failure_effects": {"happiness": "-S"},
         },
         {
             "label": "Host an anti-Valentine's party",
@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "Your 'anti-love' party ends with two of your friends getting engaged in your kitchen. Using your ring-shaped onion ring. You are deeply betrayed.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"social": "-S", "happiness": "-S"}
+            "failure_effects": {"social": "-S", "happiness": "-S"},
         },
         {
             "label": "Ignore Valentine's entirely",
@@ -64,7 +64,7 @@ EVENT = {
             "failure": "Your phone fills up with couples' photos. You scroll angrily until midnight and feel worse with every swipe.",
             "critical_failure": "A delivery driver hands you a dozen roses meant for next door, the neighbours see, and by morning the whole street thinks you have a secret admirer who keeps getting the address wrong.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-M"}
-        }
-    ]
+            "effects": {"stress": "-M"},
+        },
+    ],
 }

@@ -26,7 +26,7 @@ EVENT = {
             "failure": "You trip over the bread shrine during your first sermon. A splinter faction declares the shrine itself the true prophet.",
             "critical_failure": "You announce the world will end at noon on Tuesday. Tuesday comes. Nothing happens. The Sandwichites forgive you, but they want refunds.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": "+L", "happiness": "+M", "money": "+XS", "stress": "+S"}
+            "effects": {"social": "+L", "happiness": "+M", "money": "+XS", "stress": "+S"},
         },
         {
             "label": "Explain it meant nothing",
@@ -38,7 +38,7 @@ EVENT = {
             "failure": "'Meant nothing' is decoded as an anagram. The cult doubles in size and now has a choir.",
             "critical_failure": "Your explanation is decoded as three anagrams, a date and a sandwich recipe. The cult triples. They make the recipe. It's terrible.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-L", "happiness": "+S"}
+            "effects": {"stress": "-L", "happiness": "+S"},
         },
         {
             "label": "Reveal what the sandwich did",
@@ -50,7 +50,7 @@ EVENT = {
             "failure": "You blurt out 'it was rude to a pigeon'. A pigeon rights group and the Sandwichites go to war on your lawn.",
             "critical_failure": "You claim the sandwich insulted a duke. An actual duke hears about it and sues. The Sandwichites rally behind you, which makes it much worse.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"money": "+S", "intelligence": "+S", "happiness": "+M"}
+            "effects": {"money": "+S", "intelligence": "+S", "happiness": "+M"},
         },
         {
             "label": "Eat the shrine",
@@ -62,7 +62,7 @@ EVENT = {
             "failure": "Some of those rolls were three weeks old. You spend the weekend regretting your theology.",
             "critical_failure": "The shrine was held together with wallpaper paste. You spend a week in bed, and the Sandwichites declare your stomach ache a sign.",
             "checks": {"health": 1},
-            "effects": {"health": "+M", "happiness": "+M", "stress": "-S"}
-        }
-    ]
+            "effects": {"health": "+M", "happiness": "+M", "stress": "-S"},
+        },
+    ],
 }

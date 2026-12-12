@@ -4,7 +4,7 @@ EVENT = {
     "id": "invent_pitch_show",
     "title": "Bright Sparks",
     "description": (
-        "You've been invited onto \"Bright Sparks\", a TV show where "
+        'You\'ve been invited onto "Bright Sparks", a TV show where '
         "hopeful inventors pitch to five very rich, very stern investors. "
         "Your invention is the Umbrella Hat Deluxe: an umbrella hat with "
         "a built-in sandwich holder and a small fan.\n\n"
@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "social": "+M", "stress": "+S"},
-            "failure_effects": {"money": "-M", "happiness": "-S"}
+            "failure_effects": {"money": "-M", "happiness": "-S"},
         },
         {
             "label": "Show them the numbers",
@@ -36,19 +36,19 @@ EVENT = {
             "failure": "Your charts show that you have sold one Umbrella Hat Deluxe, to your nan, who then returned it. The investors laugh so hard that the episode gets the highest ratings ever. Just not for you.",
             "critical_failure": "You open the wrong file: your holiday photos. Two hours in, Baroness Prudence asks to see the one with the donkey again. No deal.",
             "checks": {"intelligence": 1},
-            "effects": {"money": "+S", "intelligence": "+M"}
+            "effects": {"money": "+S", "intelligence": "+M"},
         },
         {
             "label": "Pitch a completely new idea",
             "description": "Panic and improvise.",
             "critical_success": "You pitch 'socks for spoons' and 'spoons for socks'. A bidding war breaks out. The episode wins an award and the investors are still confused.",
-            "success": "You panic and pitch \"socks for spoons\". There's a long silence. Then all five investors shout \"I'm in!\" at the same time. Nobody knows why it worked.",
+            "success": 'You panic and pitch "socks for spoons". There\'s a long silence. Then all five investors shout "I\'m in!" at the same time. Nobody knows why it worked.',
             "mild_success": "You pitch 'a pocket for your pocket'. One investor is mildly interested and offers you a small sum never to mention it again.",
             "mild_failure": "You pitch 'a hat for hats', then put the Umbrella Hat on top of another hat to demonstrate. It does not help.",
-            "failure": "You panic and pitch \"a very sad duck\", then realise you don't have a sad duck or any idea what you meant. The presenter gently guides you off the stage while the audience watches in total silence.",
+            "failure": 'You panic and pitch "a very sad duck", then realise you don\'t have a sad duck or any idea what you meant. The presenter gently guides you off the stage while the audience watches in total silence.',
             "critical_failure": "You pitch 'a duck that tells the time'. A live duck is brought on set. It bites Baroness Prudence. The duck becomes famous. You do not.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"money": "+S", "happiness": "+M"}
+            "effects": {"money": "+S", "happiness": "+M"},
         },
         {
             "label": "Refuse all offers on principle",
@@ -60,7 +60,7 @@ EVENT = {
             "failure": "You turn down every offer. Then the investors reveal they were only going to offer to pay for your bus fare home. You walk home in the rain. Your umbrella hat's fan is broken.",
             "critical_failure": "You turn down every offer, then discover you've signed the wrong form and agreed to be the presenter's driver. For a year.",
             "checks": {"stress": -1, "happiness": 1},
-            "effects": {"happiness": "+L", "stress": "-M"}
-        }
-    ]
+            "effects": {"happiness": "+L", "stress": "-M"},
+        },
+    ],
 }

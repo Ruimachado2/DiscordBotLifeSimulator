@@ -44,7 +44,7 @@ EVENT = {
                 "plate by heart."
             ),
             "checks": {"stress": -1},
-            "effects": {"stress": "-L", "happiness": "+S", "money": "-L"}
+            "effects": {"stress": "-L", "happiness": "+S", "money": "-L"},
         },
         {
             "label": "Take it to the United Councils",
@@ -79,7 +79,7 @@ EVENT = {
                 "evacuated."
             ),
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"social": "+L", "intelligence": "+M", "happiness": "+M"}
+            "effects": {"social": "+L", "intelligence": "+M", "happiness": "+M"},
         },
         {
             "label": "Declare your car independent",
@@ -111,7 +111,7 @@ EVENT = {
                 "province of Velmoravia and you need a visa to sit in it."
             ),
             "checks": {"happiness": 1, "social": 1},
-            "effects": {"happiness": "+L", "social": "+M", "money": "+XS"}
+            "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},
         },
         {
             "label": "Hide in the bakery",
@@ -145,7 +145,7 @@ EVENT = {
                 "cycle on live television. The baker sells the footage."
             ),
             "checks": {"stress": -1, "health": 1},
-            "effects": {"stress": "-M", "health": "+S", "happiness": "+S"}
-        }
-    ]
+            "effects": {"stress": "-M", "health": "+S", "happiness": "+S"},
+        },
+    ],
 }

@@ -25,8 +25,7 @@ EVENT = {
                 "feel like a genius and the kettle boils for free."
             ),
             "mild_success": (
-                "It runs for an hour, then just for the lamp. Half a "
-                "miracle, but a bright one."
+                "It runs for an hour, then just for the lamp. Half a miracle, but a bright one."
             ),
             "mild_failure": (
                 "It spins backwards and unwinds every clock in the house. "
@@ -46,7 +45,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "critical_success_effects": {"money": 4000},
-            "critical_failure_effects": {"money": "=0"}
+            "critical_failure_effects": {"money": "=0"},
         },
         {
             "label": "Patent it first",
@@ -61,8 +60,7 @@ EVENT = {
                 "you feel very important and quite clever."
             ),
             "mild_success": (
-                "The patent is approved, but only for 'decorative spinning "
-                "object'. Half the glory."
+                "The patent is approved, but only for 'decorative spinning object'. Half the glory."
             ),
             "mild_failure": (
                 "The patent office asks for the form in triplicate, then in "
@@ -80,7 +78,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "intelligence": "+S", "social": "+S"},
             "critical_success_effects": {"money": 2500},
-            "critical_failure_effects": {"stress": "=100"}
+            "critical_failure_effects": {"stress": "=100"},
         },
         {
             "label": "Show it to {friend}",
@@ -95,8 +93,7 @@ EVENT = {
                 "three dinners to explain it, badly."
             ),
             "mild_success": (
-                "{friend} is impressed but thinks it's a fidget spinner. "
-                "Half the awe."
+                "{friend} is impressed but thinks it's a fidget spinner. Half the awe."
             ),
             "mild_failure": (
                 "The machine stops the moment {friend} looks at it, then "
@@ -114,7 +111,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "critical_success_effects": {"social": 25},
-            "critical_failure_effects": {"social": -25}
+            "critical_failure_effects": {"social": -25},
         },
         {
             "label": "Smash it with a hammer",
@@ -125,16 +122,11 @@ EVENT = {
                 "universe has said thank you."
             ),
             "success": (
-                "You smash it and feel wonderfully relieved. The laws of "
-                "physics breathe a sigh."
+                "You smash it and feel wonderfully relieved. The laws of physics breathe a sigh."
             ),
-            "mild_success": (
-                "It takes eleven swings, but it stops. Half the relief, a "
-                "sore arm."
-            ),
+            "mild_success": ("It takes eleven swings, but it stops. Half the relief, a sore arm."),
             "mild_failure": (
-                "Every piece keeps spinning on its own. You now have twelve "
-                "smaller machines."
+                "Every piece keeps spinning on its own. You now have twelve smaller machines."
             ),
             "failure": (
                 "The hammer bounces off and hits the shed. The shed falls "
@@ -148,7 +140,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "critical_success_effects": {"stress": "=0"},
-            "critical_failure_effects": {"happiness": -20}
-        }
-    ]
+            "critical_failure_effects": {"happiness": -20},
+        },
+    ],
 }

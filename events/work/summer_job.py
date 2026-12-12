@@ -19,7 +19,7 @@ EVENT = {
             "failure": "The job is exhausting and your manager is difficult.",
             "critical_failure": "You serve soup to the wrong table, the table is a food critic, and the review is about you personally. One star. For the chair.",
             "checks": {"social": 1, "health": 1},
-            "effects": {"money": "+M", "social": "+XS", "stress": "+S"}
+            "effects": {"money": "+M", "social": "+XS", "stress": "+S"},
         },
         {
             "label": "Work at a supermarket",
@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "You get locked in the freezer aisle for an afternoon on your first week. The rest of your summer is mostly spent thawing.",
             "checks": {"health": 1},
             "difficulty": "easy",
-            "effects": {"money": "+S", "stress": "+XS"}
+            "effects": {"money": "+S", "stress": "+XS"},
         },
         {
             "label": "Start a small business",
@@ -47,7 +47,7 @@ EVENT = {
             "checks": {"intelligence": 1, "money": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "intelligence": "+S", "stress": "+M"},
-            "failure_effects": {"money": "-M", "stress": "+S"}
+            "failure_effects": {"money": "-M", "stress": "+S"},
         },
         {
             "label": "Enjoy your summer",
@@ -59,7 +59,7 @@ EVENT = {
             "failure": "Summer flies by and you regret not earning anything.",
             "critical_failure": "You spend the whole summer on the sofa watching other people's holiday photos online. Then the sofa breaks.",
             "checks": {"social": 1},
-            "effects": {"happiness": "+L", "money": "-XS"}
-        }
-    ]
+            "effects": {"happiness": "+L", "money": "-XS"},
+        },
+    ],
 }

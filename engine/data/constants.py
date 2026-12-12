@@ -6,8 +6,8 @@ engine modules.
 """
 
 import re
-import database
 
+import database
 
 STATS = ("happiness", "health", "intelligence", "social", "money", "stress")
 
@@ -135,10 +135,10 @@ SMART_WORK_THRESHOLD = 15
 
 
 # Social: good friends soften bad days, and loneliness wears you down.
-FRIENDS_FROM = 70            # social at or above this...
+FRIENDS_FROM = 70  # social at or above this...
 
 
-FRIENDS_HELP_WHEN = {"happiness": 35, "stress": 60}   # ...on a bad day
+FRIENDS_HELP_WHEN = {"happiness": 35, "stress": 60}  # ...on a bad day
 
 
 FRIENDS_HELP = {"happiness": 2, "stress": -2}
@@ -226,8 +226,7 @@ FATE_BONUS = 2
 FATE_OPTION = {
     "fate": True,
     "label": "Let fate decide",
-    "description": "A random option from above, with fate's blessing "
-                   f"(+{FATE_BONUS} to the roll).",
+    "description": f"A random option from above, with fate's blessing (+{FATE_BONUS} to the roll).",
     "success": "",
     "failure": "",
     "effects": {},
@@ -246,7 +245,7 @@ VETO_OPTION = {
     "veto": True,
     "label": "Veto this event",
     "description": "Spend a community token to throw this event away. "
-                   "A new one is drawn straight away.",
+    "A new one is drawn straight away.",
     "success": "",
     "failure": "",
     "effects": {},
@@ -312,9 +311,17 @@ STARTING_MONEY = 50
 FOLLOWUP_GRACE_DAYS = 7
 
 
-TEXT_FIELDS = ("label", "description", "success", "failure",
-               "mild_success", "mild_failure",
-               "critical_success", "critical_failure", "deadly")
+TEXT_FIELDS = (
+    "label",
+    "description",
+    "success",
+    "failure",
+    "mild_success",
+    "mild_failure",
+    "critical_success",
+    "critical_failure",
+    "deadly",
+)
 
 
 PLACEHOLDER = re.compile(r"\{(\w+)\}")

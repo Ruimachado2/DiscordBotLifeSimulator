@@ -7,7 +7,6 @@ import textwrap
 
 import engine
 
-
 WIDTH = 78
 
 
@@ -19,22 +18,28 @@ class Colour:
         return f"\033[{code}m{text}\033[0m" if cls.on else str(text)
 
 
-def bold(t): return Colour.wrap("1", t)
+def bold(t):
+    return Colour.wrap("1", t)
 
 
-def dim(t): return Colour.wrap("2", t)
+def dim(t):
+    return Colour.wrap("2", t)
 
 
-def red(t): return Colour.wrap("31", t)
+def red(t):
+    return Colour.wrap("31", t)
 
 
-def green(t): return Colour.wrap("32", t)
+def green(t):
+    return Colour.wrap("32", t)
 
 
-def yellow(t): return Colour.wrap("33", t)
+def yellow(t):
+    return Colour.wrap("33", t)
 
 
-def cyan(t): return Colour.wrap("36", t)
+def cyan(t):
+    return Colour.wrap("36", t)
 
 
 def signed(n):
@@ -58,10 +63,7 @@ def wrap(text, indent="  "):
         if not paragraph.strip():
             print()
             continue
-        print(textwrap.fill(
-            paragraph, WIDTH,
-            initial_indent=indent, subsequent_indent=indent
-        ))
+        print(textwrap.fill(paragraph, WIDTH, initial_indent=indent, subsequent_indent=indent))
 
 
 def bar(value):
@@ -87,12 +89,10 @@ def describe_conditions(conditions):
 
 
 def describe_checks(checks):
-    return ", ".join(
-        f"{stat}{'+' if d > 0 else '-'}" for stat, d in (checks or {}).items()
-    )
+    return ", ".join(f"{stat}{'+' if d > 0 else '-'}" for stat, d in (checks or {}).items())
 
 
 def describe_changes(changes):
-    return ", ".join(
-        f"{stat} {coloured_signed(v, stat)}" for stat, v in changes.items()
-    ) or dim("nothing")
+    return ", ".join(f"{stat} {coloured_signed(v, stat)}" for stat, v in changes.items()) or dim(
+        "nothing"
+    )

@@ -3,14 +3,15 @@ The poll cycle: posting the day's poll, finishing it (votes, dice,
 results), vetoes, and the scheduled change-over (tick).
 """
 
-from datetime import timezone
+from datetime import UTC
 
 import discord
 
 import database
 import engine
-from events import EVENTS
 from engine import available_options, choose_event, pick_winner
+from events import EVENTS
+
 from .channel import find_channel
 from .embeds import death_embed, make_embed, results_embed
 from .epitaph import pending_epitaph, settle_epitaph, start_epitaph_vote
@@ -64,8 +65,8 @@ async def start_day(bot, channel):
         active=1,
         current_event=event["id"],
         channel_id=channel.id,
-        ends_at=end_time.astimezone(timezone.utc).isoformat(),
-        omen=omen["id"] if omen else None
+        ends_at=end_time.astimezone(UTC).isoformat(),
+        omen=omen["id"] if omen else None,
     )
 
     embed = make_embed(shown, day, character, omen, end_time)
@@ -78,9 +79,7 @@ async def start_day(bot, channel):
 
     message = await channel.send(**send)
 
-    database.update_game_state(
-        message_id=message.id
-    )
+    database.update_game_state(message_id=message.id)
 
     return True
 
@@ -99,10 +98,7 @@ async def finish_day(bot):
     character = database.get_character()
     day = character["day"]
 
-    event = next(
-        (e for e in EVENTS if e["id"] == state["current_event"]),
-        None
-    )
+    event = next((e for e in EVENTS if e["id"] == state["current_event"]), None)
 
     if event is None:
         return
@@ -124,15 +120,15 @@ async def finish_day(bot):
             winning_option = None
 
         report = engine.play_day(
-            event, winning_option, votes=votes, omen=omen,
-            lucky=lucky_armed(day, votes)
+            event, winning_option, votes=votes, omen=omen, lucky=lucky_armed(day, votes)
         )
 
         if not report["vetoed"]:
-            database.add_voter_credit(engine.credit_voters(
-                database.get_user_votes(day), options, winning_option,
-                report["result"]
-            ))
+            database.add_voter_credit(
+                engine.credit_voters(
+                    database.get_user_votes(day), options, winning_option, report["result"]
+                )
+            )
 
     report["option_index"] = winning_option
 
@@ -142,35 +138,20 @@ async def finish_day(bot):
         return
 
     if report["result"]:
-        await channel.send(**dress_embed(
-            results_embed(report, votes), report["before"]
-        ))
+        await channel.send(**dress_embed(results_embed(report, votes), report["before"]))
     elif report["achievements"]:
-        await channel.send(
-            "🏆 " + achievements_text(report["achievements"])
-        )
+        await channel.send("🏆 " + achievements_text(report["achievements"]))
     else:
-        await channel.send(
-            "Nobody voted today! The day passes without a decision."
-        )
+        await channel.send("Nobody voted today! The day passes without a decision.")
 
     if report["died"]:
-        await channel.send(**dress_embed(
-            death_embed(report), report["after"], large=True
-        ))
+        await channel.send(**dress_embed(death_embed(report), report["after"], large=True))
         await start_epitaph_vote(channel, report)
     else:
-        embed = discord.Embed(
-            title=f"🌙 End of day {day}",
-            color=discord.Color.blurple()
-        )
+        embed = discord.Embed(title=f"🌙 End of day {day}", color=discord.Color.blurple())
 
         if report["upkeep"]:
-            embed.add_field(
-                name="🧾 Daily life",
-                value=upkeep_text(report),
-                inline=False
-            )
+            embed.add_field(name="🧾 Daily life", value=upkeep_text(report), inline=False)
 
         if report["birthday"]:
             age = report["after"]["age"]
@@ -179,14 +160,10 @@ async def finish_day(bot):
             if engine.stage_of(age) != engine.stage_of(age - 1):
                 text += f" A new chapter begins: **{engine.stage_name(age)}**."
 
-            embed.add_field(
-                name="🎂 Happy birthday!", value=text, inline=False
-            )
+            embed.add_field(name="🎂 Happy birthday!", value=text, inline=False)
 
         embed.add_field(
-            name="📈 Character status",
-            value=status_text(report["after"]),
-            inline=False
+            name="📈 Character status", value=status_text(report["after"]), inline=False
         )
 
         await channel.send(**dress_embed(embed, report["after"]))
@@ -200,9 +177,7 @@ async def close_poll(channel, state):
 
     if state["message_id"]:
         try:
-            poll_message = await channel.fetch_message(
-                state["message_id"]
-            )
+            poll_message = await channel.fetch_message(state["message_id"])
 
             await poll_message.edit(view=None)
 
@@ -210,11 +185,7 @@ async def close_poll(channel, state):
             pass
 
     database.update_game_state(
-        active=0,
-        current_event=None,
-        message_id=None,
-        ends_at=None,
-        omen=None
+        active=0, current_event=None, message_id=None, ends_at=None, omen=None
     )
 
 
@@ -232,4 +203,4 @@ async def veto(channel, state, event, day):
     await close_poll(channel, state)
     database.clear_votes(day)
     vetoed = [e for e in (state["vetoed"] or "").split(",") if e]
-    database.update_game_state(vetoed=",".join(vetoed + [event["id"]]))
+    database.update_game_state(vetoed=",".join([*vetoed, event["id"]]))

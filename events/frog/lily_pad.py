@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "You miss, your tongue wraps round a reed and catapults you into the duck. The startled duck sits on you for an hour.",
             "checks": {"health": 1},
             "effects": {"health": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"}
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Defend the lily pad",
@@ -36,7 +36,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-M"}
+            "failure_effects": {"health": "-M"},
         },
         {
             "label": "Sunbathe all day",
@@ -50,7 +50,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"health": "-S"}
+            "failure_effects": {"health": "-S"},
         },
         {
             "label": "Make friends with the other frogs",
@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "You try to shake hands and shove the oldest frog into the water. The whole pond turns its back on you, and a newt starts a rumour.",
             "checks": {"social": 1},
             "effects": {"social": "+M"},
-            "failure_effects": {"social": "-S"}
-        }
-    ]
+            "failure_effects": {"social": "-S"},
+        },
+    ],
 }

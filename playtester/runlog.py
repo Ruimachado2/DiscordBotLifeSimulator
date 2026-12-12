@@ -12,10 +12,10 @@ from pathlib import Path
 
 import database
 import engine
+
 from .event_view import life_change_lines
 from .life_stats import LifeStats
 from .log_text import changes_text, living_text, signed, stats_line
-
 
 LOG_DIR = Path(__file__).resolve().parent.parent / "logs"
 
@@ -33,7 +33,7 @@ class RunLog:
         self.outcomes = collections.Counter()
         self.stats = LifeStats()
         self.days = 0
-        self.file = open(self.path, "w", encoding="utf-8")
+        self.file = open(self.path, "w", encoding="utf-8")  # noqa: SIM115 -- kept open for the whole life
 
         self.write(f"# {title}\n")
         for key, value in details.items():
@@ -41,8 +41,10 @@ class RunLog:
         self.write("")
 
         start = database.get_character()
-        self.write(f"**Starting character:** age {start['age']} · "
-                   f"{stats_line(start, start)} · {living_text(start)}\n")
+        self.write(
+            f"**Starting character:** age {start['age']} · "
+            f"{stats_line(start, start)} · {living_text(start)}\n"
+        )
         self.write(f"**Personality:** {engine.personality_text(start)}\n")
         self.write("---\n")
 
@@ -63,23 +65,25 @@ class RunLog:
 
         if report["vetoed"]:
             self.write(f"## Day {before['day']} · Vetoed: {event['title']}")
-            self.write(f"🎟️ *The community spent a token to skip "
-                       f"`{event['id']}`. {after['tokens']} left.*\n")
+            self.write(
+                f"🎟️ *The community spent a token to skip "
+                f"`{event['id']}`. {after['tokens']} left.*\n"
+            )
             return
 
         self.days += 1
         self.stats.add(report)
 
-        self.write(f"## Day {before['day']} · Age {before['age']} · "
-                   f"{event['title']}")
+        self.write(f"## Day {before['day']} · Age {before['age']} · {event['title']}")
         source = " · follow-up" if event.get("followup_only") else ""
-        self.write(f"`{event['id']}` · {event['category']}{source} · "
-                   f"{living_text(before)}\n")
+        self.write(f"`{event['id']}` · {event['category']}{source} · {living_text(before)}\n")
 
         if report["omen"]:
             omen = report["omen"]
-            self.write(f"{omen['emoji']} *Omen: {omen['name']} "
-                       f"({signed(omen['modifier'])} to every roll)*\n")
+            self.write(
+                f"{omen['emoji']} *Omen: {omen['name']} "
+                f"({signed(omen['modifier'])} to every roll)*\n"
+            )
 
         # The options, as they appeared in the poll.
         options = engine.available_options(event, before)
@@ -100,8 +104,7 @@ class RunLog:
                 continue
 
             modifier = engine.option_modifier(option, before, omen_mods)
-            tags = [f"{engine.success_chance(modifier)}%",
-                    f"roll {signed(modifier)}"]
+            tags = [f"{engine.success_chance(modifier)}%", f"roll {signed(modifier)}"]
             difficulty = option.get("difficulty", "normal")
 
             if difficulty != "normal":
@@ -128,8 +131,7 @@ class RunLog:
         for option in event["options"]:
             if option not in options:
                 reasons = engine.option_blockers(option, before)
-                self.write(f"- ~~{option['label']}~~ "
-                           f"(locked: {', '.join(reasons)})")
+                self.write(f"- ~~{option['label']}~~ (locked: {', '.join(reasons)})")
 
         self.write("")
 
@@ -137,10 +139,10 @@ class RunLog:
         if result:
             self.outcomes[result["outcome"]] += 1
 
-            mods = ", ".join(
-                f"{reason} {signed(amount)}"
-                for reason, amount in result["modifiers"]
-            ) or "no modifiers"
+            mods = (
+                ", ".join(f"{reason} {signed(amount)}" for reason, amount in result["modifiers"])
+                or "no modifiers"
+            )
 
             if result["modifier_capped"]:
                 mods += f", capped at ±{engine.MAX_MODIFIER}"
@@ -149,19 +151,20 @@ class RunLog:
                 self.write(f"Fate picked **{report['option']['label']}**.\n")
 
             if report["lucky"]:
-                self.write(f"🍀 Lucky token: rolled {report['lucky'][0]}, "
-                           f"rerolled {report['lucky'][1]}.\n")
+                self.write(
+                    f"🍀 Lucky token: rolled {report['lucky'][0]}, rerolled {report['lucky'][1]}.\n"
+                )
 
-            self.write(f"🎲 **{result['roll']} {signed(result['modifier'])} "
-                       f"= {result['total']}** → **{result['outcome']}** "
-                       f"({mods})\n")
+            self.write(
+                f"🎲 **{result['roll']} {signed(result['modifier'])} "
+                f"= {result['total']}** → **{result['outcome']}** "
+                f"({mods})\n"
+            )
             self.write(f"> {result['narrative']}\n")
 
             effects = changes_text(result["effects"])
             if result["sets"]:
-                effects += " · sets " + ", ".join(
-                    f"{k} = {v}" for k, v in result["sets"].items()
-                )
+                effects += " · sets " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())
             if report["flag_changes"]:
                 effects += " · flags " + ", ".join(report["flag_changes"])
             for event_id, day in report["scheduled"]:
@@ -180,9 +183,10 @@ class RunLog:
 
         self.write(f"**Now:** {stats_line(before, after)}")
 
-        if any(after[f] != before[f] for f in
-               ("living", "income", "partner", "children", "pets",
-                "form")):
+        if any(
+            after[f] != before[f]
+            for f in ("living", "income", "partner", "children", "pets", "form")
+        ):
             self.write(f"**Life change:** {living_text(after)}")
 
         if report["birthday"]:
@@ -198,18 +202,20 @@ class RunLog:
             self.write(f"\n🌱 *{line}*")
 
         for achievement in report["achievements"]:
-            self.write(f"\n🏆 **{achievement['name']}**: "
-                       f"{achievement['description']}")
+            self.write(f"\n🏆 **{achievement['name']}**: {achievement['description']}")
 
         if report["died"]:
             life = report["life"]
             self.write(f"\n# 🪦 {report['cause']}")
-            self.write(f"Died at age {after['age']} on day {after['day']}. "
-                       f"**Life score {life['score']}.** Passes on: "
-                       f"{engine.TRAITS[life['heirloom']]['name']} and "
-                       f"{life['inheritance']} money.")
-            self.write("Epitaph choices: " + " / ".join(
-                f"*“{text}”*" for text in report["epitaphs"]))
+            self.write(
+                f"Died at age {after['age']} on day {after['day']}. "
+                f"**Life score {life['score']}.** Passes on: "
+                f"{engine.TRAITS[life['heirloom']]['name']} and "
+                f"{life['inheritance']} money."
+            )
+            self.write(
+                "Epitaph choices: " + " / ".join(f"*“{text}”*" for text in report["epitaphs"])
+            )
 
         self.write("")
 
@@ -219,20 +225,20 @@ class RunLog:
         self.write("---\n")
         self.write("## Summary\n")
         if not end["alive"]:
-            self.write(f"- **Ended:** {end['cause_of_death']} "
-                       f"(age {end['age']}, day {end['day']})")
+            self.write(f"- **Ended:** {end['cause_of_death']} (age {end['age']}, day {end['day']})")
         else:
-            self.write(f"- **Still alive** at age {end['age']}, "
-                       f"day {end['day']}")
+            self.write(f"- **Still alive** at age {end['age']}, day {end['day']}")
         self.write(f"- **Days logged:** {self.days}")
-        unlocked = [engine.ACHIEVEMENTS_BY_ID[a]["name"]
-                    for a in database.get_unlocked()
-                    if a in engine.ACHIEVEMENTS_BY_ID]
+        unlocked = [
+            engine.ACHIEVEMENTS_BY_ID[a]["name"]
+            for a in database.get_unlocked()
+            if a in engine.ACHIEVEMENTS_BY_ID
+        ]
         self.write(f"- **Achievements:** {', '.join(unlocked) or 'none'}")
         self.write(f"- **Final:** {stats_line(end, end)} · {living_text(end)}")
-        self.write("- **Outcomes:** " + ", ".join(
-            f"{k} {v}" for k, v in self.outcomes.most_common()
-        ))
+        self.write(
+            "- **Outcomes:** " + ", ".join(f"{k} {v}" for k, v in self.outcomes.most_common())
+        )
         for key, value in (extra or {}).items():
             self.write(f"- **{key}:** {value}")
 

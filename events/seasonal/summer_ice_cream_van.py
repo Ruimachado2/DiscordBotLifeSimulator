@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "You run straight through a garden sprinkler, a barbecue and a family photo shoot. The van is long gone. The photo, featuring you, mid-air, wins a competition.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "health": "+S"},
-            "failure_effects": {"health": "-S"}
+            "failure_effects": {"health": "-S"},
         },
         {
             "label": "Rally the street into an ambush",
@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "A local news crew films the 'ice-cream blockade' and calls it a riot. Your face, holding a wafer like a weapon, is the evening headline.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"social": "-S"}
+            "failure_effects": {"social": "-S"},
         },
         {
             "label": "Make your own ice cream",
@@ -50,7 +50,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-XS", "happiness": "+M", "intelligence": "+XS"},
             "failure_effects": {"stress": "+S"},
-            "critical_success_effects": {"money": "+L"}
+            "critical_success_effects": {"money": "+L"},
         },
         {
             "label": "Let it go",
@@ -62,7 +62,7 @@ EVENT = {
             "failure": "You hear the van every day now, always two streets away. You are starting to think it's personal.",
             "critical_failure": "The van finally parks right outside your house, just as you've given up, and plays its song at full volume until midnight. It never sells you anything.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-M"}
-        }
-    ]
+            "effects": {"stress": "-M"},
+        },
+    ],
 }

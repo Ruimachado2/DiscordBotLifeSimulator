@@ -24,12 +24,10 @@ EVENT = {
                 "happier, and you can suddenly do the crossword in pen."
             ),
             "mild_success": (
-                "You feel slightly cleverer and slightly purple. Half the "
-                "glow, half the genius."
+                "You feel slightly cleverer and slightly purple. Half the glow, half the genius."
             ),
             "mild_failure": (
-                "You hiccup purple bubbles all afternoon. Mildly alarming, "
-                "mostly embarrassing."
+                "You hiccup purple bubbles all afternoon. Mildly alarming, mostly embarrassing."
             ),
             "failure": (
                 "You glow in the dark for three nights. Your neighbours "
@@ -44,7 +42,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "critical_success_effects": {"intelligence": "=100"},
-            "critical_failure_effects": {"health": "=15"}
+            "critical_failure_effects": {"health": "=15"},
         },
         {
             "label": "Just give it a little lick",
@@ -58,12 +56,9 @@ EVENT = {
                 "It fizzes on your tongue like sherbet and you feel clever "
                 "and cheerful for the rest of the day."
             ),
-            "mild_success": (
-                "A pleasant tingle and a sudden urge to hum. Half a buzz."
-            ),
+            "mild_success": ("A pleasant tingle and a sudden urge to hum. Half a buzz."),
             "mild_failure": (
-                "Your tongue goes numb and you talk like a cartoon duck "
-                "until bedtime."
+                "Your tongue goes numb and you talk like a cartoon duck until bedtime."
             ),
             "failure": (
                 "Your tongue turns purple and stays that way. Everyone "
@@ -77,7 +72,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+S", "intelligence": "+S"},
             "critical_success_effects": {"social": 20},
-            "critical_failure_effects": {"intelligence": -20}
+            "critical_failure_effects": {"intelligence": -20},
         },
         {
             "label": "Sell it to a fancy restaurant",
@@ -88,17 +83,13 @@ EVENT = {
                 "want your autograph."
             ),
             "success": (
-                "The restaurant pays well and names a dish after you. It's "
-                "a soup. It glows."
+                "The restaurant pays well and names a dish after you. It's a soup. It glows."
             ),
             "mild_success": (
                 "The chef pays a fair price but insists on calling you "
                 "'Mushroom Person'. Half the fame, half the cash."
             ),
-            "mild_failure": (
-                "The chef haggles you down to a free starter. You eat it. "
-                "It's fine."
-            ),
+            "mild_failure": ("The chef haggles you down to a free starter. You eat it. It's fine."),
             "failure": (
                 "The chef laughs you out of the kitchen. You carry the "
                 "humming mushroom home on the bus, which is awkward."
@@ -111,7 +102,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "social": "+S"},
             "critical_success_effects": {"money": 1500},
-            "critical_failure_effects": {"social": -25}
+            "critical_failure_effects": {"social": -25},
         },
         {
             "label": "Put it back and walk away",
@@ -121,18 +112,11 @@ EVENT = {
                 "to thank you. Birds follow you home singing. You feel "
                 "absurdly, gloriously happy."
             ),
-            "success": (
-                "You walk on, proud of your restraint. The woods are calm "
-                "and so are you."
-            ),
+            "success": ("You walk on, proud of your restraint. The woods are calm and so are you."),
             "mild_success": (
-                "You walk away, mostly calm, though you glance back twice. "
-                "It's still humming."
+                "You walk away, mostly calm, though you glance back twice. It's still humming."
             ),
-            "mild_failure": (
-                "You can't stop thinking about the mushroom. You dream in "
-                "purple."
-            ),
+            "mild_failure": ("You can't stop thinking about the mushroom. You dream in purple."),
             "failure": (
                 "The squirrel follows you home and stares through the window "
                 "all evening, clearly disappointed in you."
@@ -145,7 +129,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "critical_success_effects": {"happiness": 20},
-            "critical_failure_effects": {"stress": 25}
-        }
-    ]
+            "critical_failure_effects": {"stress": 25},
+        },
+    ],
 }

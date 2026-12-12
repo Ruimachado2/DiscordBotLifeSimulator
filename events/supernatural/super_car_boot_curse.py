@@ -5,8 +5,8 @@ EVENT = {
     "title": "The Cursed Car Boot Bargain",
     "description": (
         "At a car boot sale you buy a porcelain clown for 50p. The seller, "
-        "a very old woman, takes the coin, whispers \"no refunds, no "
-        "returns, no escape\" and drives off at a frankly alarming speed.\n\n"
+        'a very old woman, takes the coin, whispers "no refunds, no '
+        'returns, no escape" and drives off at a frankly alarming speed.\n\n'
         "Since then, every time you put the clown in the bin, it is back on "
         "your mantelpiece the next morning. Wearing a different hat."
     ),
@@ -21,7 +21,7 @@ EVENT = {
             "failure": "You sell it, drive home, and find it already sitting in your passenger seat with its seatbelt on. It has also acquired a tiny receipt for your £2.",
             "critical_failure": "You sell it, and the buyer sells it straight back to you for £5. You don't remember agreeing. The clown's new hat says 'SUCKER'.",
             "checks": {"social": 1, "money": 1},
-            "effects": {"money": "+XS", "stress": "-M"}
+            "effects": {"money": "+XS", "stress": "-M"},
         },
         {
             "label": "Hire an exorcist",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "The exorcist takes one look at the clown, screams, and leaves through your window without opening it. You still have to pay his call-out fee. And the window fee.",
             "critical_failure": "The exorcist is possessed by the clown. He now sits on your mantelpiece wearing the hats and charging you by the hour.",
             "checks": {"money": 1, "stress": -1},
-            "effects": {"stress": "-L", "health": "+S", "money": "-M"}
+            "effects": {"stress": "-L", "health": "+S", "money": "-M"},
         },
         {
             "label": "Befriend the clown",
@@ -45,19 +45,19 @@ EVENT = {
             "failure": "Mr Biscuits does not want friendship. Mr Biscuits wants the good armchair. You now sit on the floor in your own home while the clown watches the telly.",
             "critical_failure": "Mr Biscuits treats your friendship as a contract. It now has your bed, your slippers and the remote. You sleep in the bath.",
             "checks": {"happiness": 1, "social": 1},
-            "effects": {"happiness": "+L", "social": "+S"}
+            "effects": {"happiness": "+L", "social": "+S"},
         },
         {
             "label": "Read the small print",
             "description": "There's a label on its bottom.",
             "critical_success": "The label reads 'Curse void if owner says please and thank you'. You say both, and the clown leaves you a cream tea for two and a winning raffle ticket.",
-            "success": "The label reads \"Curse void if owner says please\". You say please. The clown politely evaporates, leaving behind a voucher for a free cream tea.",
+            "success": 'The label reads "Curse void if owner says please". You say please. The clown politely evaporates, leaving behind a voucher for a free cream tea.',
             "mild_success": "The label says the curse ends after one more full moon. You only have to put up with the hats for another three weeks.",
             "mild_failure": "The label is just a price sticker: 49p. The clown sniggers. You feel cheated out of a penny and still haunted.",
             "failure": "The label is written in an ancient language. You try reading it aloud and accidentally summon three more clowns. They're all wearing your hats.",
             "critical_failure": "You read the label aloud and the curse transfers to you. Every morning you wake up on the mantelpiece, wearing a different hat.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "stress": "-M", "happiness": "+S"}
-        }
-    ]
+            "effects": {"intelligence": "+M", "stress": "-M", "happiness": "+S"},
+        },
+    ],
 }

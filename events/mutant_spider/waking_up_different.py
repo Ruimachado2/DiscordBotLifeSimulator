@@ -25,7 +25,7 @@ EVENT = {
             "failure": "You misjudge a jump and land in a skip full of rubbish.",
             "critical_failure": "You attempt a triple backflip off the church roof and land in the vicar's compost heap. You smell of eggshells for a week and the vicar has questions.",
             "checks": {"health": 1, "happiness": 1},
-            "effects": {"health": "+M", "happiness": "+L", "stress": "+S"}
+            "effects": {"health": "+M", "happiness": "+L", "stress": "+S"},
         },
         {
             "label": "Keep it a secret",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You sneeze, shoot up to the supermarket ceiling and stick there for twenty minutes. Several shoppers film it. You insist it was a magic trick.",
             "checks": {"stress": -1, "intelligence": 1},
             "difficulty": "easy",
-            "effects": {"stress": "-S", "intelligence": "+S"}
+            "effects": {"stress": "-S", "intelligence": "+S"},
         },
         {
             "label": "Tell your best friend",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "Your friend faints, wakes up and tells the entire group chat you've joined a cult. Your parents ring to ask if you're eating properly.",
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
-            "effects": {"social": "+M", "happiness": "+M", "stress": "-S"}
+            "effects": {"social": "+M", "happiness": "+M", "stress": "-S"},
         },
         {
             "label": "Win money at arm wrestling",
@@ -63,7 +63,7 @@ EVENT = {
             "failure": "You win too easily. Someone accuses you of cheating and a fight breaks out.",
             "critical_failure": "You fling the champion clean through the window. Nobody pays out, the police are called, and you escape out the back with a bar stool stuck to your hand.",
             "checks": {"health": 1, "social": 1},
-            "effects": {"money": "+M", "social": "+S", "stress": "+XS"}
-        }
-    ]
+            "effects": {"money": "+M", "social": "+S", "stress": "+XS"},
+        },
+    ],
 }

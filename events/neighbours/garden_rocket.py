@@ -8,8 +8,8 @@ EVENT = {
         "For months your neighbour Dolores has been building something huge "
         "under a tarpaulin in her back garden. Today she pulls the cover off: "
         "it's a forty-metre rocket made of bin lids and old washing machines.\n\n"
-        "She knocks on your door. \"Launch is at teatime. I need a co-pilot. "
-        "Bring snacks.\""
+        'She knocks on your door. "Launch is at teatime. I need a co-pilot. '
+        'Bring snacks."'
     ),
     "options": [
         {
@@ -25,19 +25,19 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "stress": "+M"},
             "failure_effects": {"health": "-XXL"},
-            "deadly": "Launched into orbit in a rocket made of bin lids. Technically still up there"
+            "deadly": "Launched into orbit in a rocket made of bin lids. Technically still up there",
         },
         {
             "label": "Run mission control",
             "description": "Headset on. Lots of serious nodding.",
             "critical_success": "Your countdown is so precise a space agency rings to ask for your notes. Dolores radios down from orbit to call you the best mission control on the street.",
-            "success": "You count down perfectly from your kitchen table. The launch is flawless and you get to say \"We have liftoff\" into a hairbrush.",
+            "success": 'You count down perfectly from your kitchen table. The launch is flawless and you get to say "We have liftoff" into a hairbrush.',
             "mild_success": "The launch goes well, but you lose radio contact for an hour and spend it shouting into a hairbrush. Dolores lands safely in a car park.",
             "mild_failure": "You accidentally count down in French. The rocket launches late and Dolores has to land it while reading the manual.",
-            "failure": "You say \"three, two, one\" too early and launch the rocket with Dolores still putting her shoes on. It is last seen heading for the coast.",
+            "failure": 'You say "three, two, one" too early and launch the rocket with Dolores still putting her shoes on. It is last seen heading for the coast.',
             "critical_failure": "You press the wrong button and launch your own kitchen table. It lands in the town square. The rocket stays exactly where it was.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "happiness": "+M"}
+            "effects": {"intelligence": "+M", "happiness": "+M"},
         },
         {
             "label": "Sell tickets to the launch",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "The launch is delayed by four hours due to 'a squirrel in the engine'. You spend the evening issuing refunds to an angry crowd in the rain.",
             "critical_failure": "The rocket launches early and the blast blows away your stall, your deckchairs and your cash box. The hot dogs land in the next county.",
             "checks": {"social": 1, "money": 1},
-            "effects": {"money": "+S", "social": "+M"}
+            "effects": {"money": "+S", "social": "+M"},
         },
         {
             "label": "Report it to the council",
@@ -61,7 +61,7 @@ EVENT = {
             "failure": "The council fines YOU, because Dolores registered the rocket at your address. You are now legally the owner of a space programme.",
             "critical_failure": "The council declares your house the official launch site and orders you to evacuate it. You watch the countdown from a camping chair in the rain.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"stress": "-M", "money": "+XS"}
-        }
-    ]
+            "effects": {"stress": "-M", "money": "+XS"},
+        },
+    ],
 }

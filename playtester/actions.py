@@ -5,6 +5,7 @@ character by hand (set).
 
 import database
 import engine
+
 from . import session
 from .event_view import show_report
 from .output import yellow
@@ -20,12 +21,10 @@ def play(event, options, index, roll=None, votes=None):
     if event.get("no_vote") and index is not None:
         index = engine.no_vote_choice(event, database.get_character())
         votes = None
-        print(yellow(f"  No vote tonight: the moon picks "
-                     f"{chr(65 + index)}."))
+        print(yellow(f"  No vote tonight: the moon picks {chr(65 + index)}."))
         log_note("No-vote event: the option was picked at random")
 
-    report = engine.play_day(event, index, votes=votes, roll=roll,
-                             lucky=session.LUCKY)
+    report = engine.play_day(event, index, votes=votes, roll=roll, lucky=session.LUCKY)
     session.LUCKY = False
 
     if report["vetoed"]:
@@ -40,9 +39,7 @@ def play(event, options, index, roll=None, votes=None):
 
     votes_text = None
     if votes:
-        votes_text = "  ".join(
-            f"{chr(65 + i)}={votes.get(i, 0)}" for i in range(len(options))
-        )
+        votes_text = "  ".join(f"{chr(65 + i)}={votes.get(i, 0)}" for i in range(len(options)))
 
     show_report(report, votes_text)
     return report
@@ -76,18 +73,16 @@ def set_field(field, value):
         else:
             scale, _, score = value.partition(" ")
             if scale not in engine.PERSONALITY:
-                raise ValueError("personality must be one of "
-                                 + ", ".join(engine.PERSONALITY))
-            database.set_character(personality=engine.change_personality(
-                database.get_character(), {scale: int(score)}
-            ))
+                raise ValueError("personality must be one of " + ", ".join(engine.PERSONALITY))
+            database.set_character(
+                personality=engine.change_personality(database.get_character(), {scale: int(score)})
+            )
         return
 
     if field == "form":
         if value not in engine.FORMS:
             raise ValueError(f"form must be one of {', '.join(engine.FORMS)}")
-        database.set_character(form=value,
-                               form_day=database.get_character()["day"])
+        database.set_character(form=value, form_day=database.get_character()["day"])
         return
 
     if field == "partner":
@@ -102,8 +97,7 @@ def set_field(field, value):
         database.set_character(living=value)
         return
 
-    if field not in engine.STATS + ("age", "day", "income", "children",
-                                    "pets", "tokens"):
+    if field not in (*engine.STATS, "age", "day", "income", "children", "pets", "tokens"):
         raise ValueError(f"unknown field '{field}'")
 
     value = int(value)

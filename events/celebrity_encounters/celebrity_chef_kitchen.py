@@ -21,7 +21,7 @@ EVENT = {
             "failure": "The blowtorch sets off every sprinkler in the building. Florian, soaking wet, whispers 'that's it, that's the show' and names the episode after you.",
             "critical_failure": "You blowtorch the judges' table, the lobster tank and Florian's eyebrows. The episode is banned in three countries.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"money": "+S", "happiness": "+M", "social": "+M"}
+            "effects": {"money": "+S", "happiness": "+M", "social": "+M"},
         },
         {
             "label": "Free the lobster",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "Lionel does not want to be freed. Lionel wants to fight. Lionel pinches your nose for the entire ad break.",
             "critical_failure": "Lionel clamps onto your ear and rides you round the studio like a horse. The clip goes viral as 'The Lobster Knight'.",
             "checks": {"health": 1},
-            "effects": {"happiness": "+L", "social": "+M"}
+            "effects": {"happiness": "+L", "social": "+M"},
         },
         {
             "label": "Out-shout Florian",
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "Florian shouts louder. You shout louder. You both lose your voices and finish the show using a whiteboard. It's somehow nominated for an award.",
             "critical_failure": "You both shout so loudly that the smoke alarms join in and the studio is evacuated. You're both cautioned for 'aggravated shouting'.",
             "checks": {"social": 1, "health": 1},
-            "effects": {"social": "+L", "happiness": "+M", "stress": "-S"}
+            "effects": {"social": "+L", "happiness": "+M", "stress": "-S"},
         },
         {
             "label": "Find the toilet",
@@ -57,7 +57,7 @@ EVENT = {
             "failure": "The door you open is the walk-in freezer. You're found two hours later next to a frozen trifle, which you've named Steve.",
             "critical_failure": "You lock yourself in a store cupboard by mistake. A sack of flour falls on you, and you spend the live finale as a ghost.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-L", "health": "+S"}
-        }
-    ]
+            "effects": {"stress": "-L", "health": "+S"},
+        },
+    ],
 }

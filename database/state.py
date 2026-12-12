@@ -11,26 +11,29 @@ from .connection import connect
 def get_game_state():
     with connect() as db:
         db.row_factory = sqlite3.Row
-        result = db.execute(
-            "SELECT * FROM game_state WHERE id = 1"
-        ).fetchone()
+        result = db.execute("SELECT * FROM game_state WHERE id = 1").fetchone()
         return dict(result)
 
 
 def update_game_state(**kwargs):
     allowed = {
-        "active", "current_event", "channel_id",
-        "message_id", "ends_at", "omen", "pace", "vetoed",
-        "epitaph", "epitaph_message", "recap_day"
+        "active",
+        "current_event",
+        "channel_id",
+        "message_id",
+        "ends_at",
+        "omen",
+        "pace",
+        "vetoed",
+        "epitaph",
+        "epitaph_message",
+        "recap_day",
     }
 
     with connect() as db:
         for key, value in kwargs.items():
             if key in allowed:
-                db.execute(
-                    f"UPDATE game_state SET {key} = ? WHERE id = 1",
-                    (value,)
-                )
+                db.execute(f"UPDATE game_state SET {key} = ? WHERE id = 1", (value,))
 
 
 def reset_game():

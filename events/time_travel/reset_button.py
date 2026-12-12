@@ -24,8 +24,7 @@ EVENT = {
                 "breakfast properly. You feel rested and cheerful."
             ),
             "mild_success": (
-                "Click. Only the kettle resets. It boils again. Still, it's "
-                "a nice cup of tea."
+                "Click. Only the kettle resets. It boils again. Still, it's a nice cup of tea."
             ),
             "mild_failure": (
                 "Click. Your phone resets to factory settings, and so does "
@@ -44,13 +43,14 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"money": "-S"},
-            "critical_success_effects": {
-                "health": "=100", "happiness": "=100", "stress": "=0"
-            },
+            "critical_success_effects": {"health": "=100", "happiness": "=100", "stress": "=0"},
             "critical_failure_effects": {
-                "happiness": "=50", "health": "=50", "intelligence": "=50",
-                "social": "=50", "stress": "=50"
-            }
+                "happiness": "=50",
+                "health": "=50",
+                "intelligence": "=50",
+                "social": "=50",
+                "stress": "=50",
+            },
         },
         {
             "label": "Press it twice, really fast",
@@ -69,12 +69,10 @@ EVENT = {
                 "pub quiz. Half useful, half smug."
             ),
             "mild_failure": (
-                "Click-click. You get déjà vu every time you open a door. "
-                "Every door."
+                "Click-click. You get déjà vu every time you open a door. Every door."
             ),
             "failure": (
-                "Click-click. Your morning plays twice, including stubbing "
-                "your toe. Twice."
+                "Click-click. Your morning plays twice, including stubbing your toe. Twice."
             ),
             "critical_failure": (
                 "Click-click. Your brain resets to the factory version. "
@@ -86,7 +84,7 @@ EVENT = {
             "effects": {"intelligence": "+L", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
             "critical_success_effects": {"money": 2000},
-            "critical_failure_effects": {"intelligence": "=5"}
+            "critical_failure_effects": {"intelligence": "=5"},
         },
         {
             "label": "Unplug it",
@@ -100,13 +98,9 @@ EVENT = {
                 "You find a tiny plug on the back and pull it. The ticking "
                 "stops. You feel calm and quite clever."
             ),
-            "mild_success": (
-                "The ticking slows to a polite tock. Good enough. Half a "
-                "victory."
-            ),
+            "mild_success": ("The ticking slows to a polite tock. Good enough. Half a victory."),
             "mild_failure": (
-                "There's no plug. You spend an hour looking for one and "
-                "find a lost sock instead."
+                "There's no plug. You spend an hour looking for one and find a lost sock instead."
             ),
             "failure": (
                 "You unplug the toaster by mistake. The button keeps ticking. "
@@ -119,7 +113,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "intelligence": "+S"},
             "critical_success_effects": {"stress": "=0"},
-            "critical_failure_effects": {"happiness": -20}
+            "critical_failure_effects": {"happiness": -20},
         },
         {
             "label": "Sell it online",
@@ -138,8 +132,7 @@ EVENT = {
                 "expensive for something that ticks."
             ),
             "mild_failure": (
-                "The buyer presses it before paying. The sale resets. So "
-                "does the listing."
+                "The buyer presses it before paying. The sale resets. So does the listing."
             ),
             "failure": (
                 "Nobody believes the listing. You get forty messages asking "
@@ -153,7 +146,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M"},
             "critical_success_effects": {"money": 1500},
-            "critical_failure_effects": {"stress": 25}
-        }
-    ]
+            "critical_failure_effects": {"stress": 25},
+        },
+    ],
 }

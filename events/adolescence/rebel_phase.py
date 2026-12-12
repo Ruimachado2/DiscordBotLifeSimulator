@@ -21,7 +21,7 @@ EVENT = {
             "failure": "Your mum is waiting in the kitchen when you climb back in. Grounded.",
             "critical_failure": "You get stuck halfway through your bedroom window. Your parents find you there at 7 a.m. and take photos before helping.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"social": "+M", "happiness": "+M", "stress": "+S"}
+            "effects": {"social": "+M", "happiness": "+M", "stress": "+S"},
         },
         {
             "label": "Argue for more freedom",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "The argument turns into a shouting match. Curfew is now 9 p.m.",
             "critical_failure": "Halfway through your speech your voice cracks and you storm off. Curfew is now 8 p.m. and the wifi goes off at nine.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"happiness": "+M", "stress": "-S"}
+            "effects": {"happiness": "+M", "stress": "-S"},
         },
         {
             "label": "Dye your hair blue",
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "It turns out green. Very, very green.",
             "critical_failure": "Your hair comes out purple, your hands blue and the bath bright green. Scrubbing the grout is now one of your chores.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "social": "+XS"}
+            "effects": {"happiness": "+M", "social": "+XS"},
         },
         {
             "label": "Follow the rules",
@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "You stay in, and the band announces it was their final concert ever. Someone famous turned up. Everyone was there except you.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-XS", "intelligence": "+XS"}
-        }
-    ]
+            "effects": {"stress": "-XS", "intelligence": "+XS"},
+        },
+    ],
 }

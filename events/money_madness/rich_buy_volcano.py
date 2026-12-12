@@ -51,7 +51,7 @@ EVENT = {
             "effects": {"happiness": "+XL", "social": "+M", "money": -200},
             "failure_effects": {"health": "-XL"},
             "sets": {"personality": {"spender": "+1"}},
-            "deadly": "Fell into their own volcano at the housewarming"
+            "deadly": "Fell into their own volcano at the housewarming",
         },
         {
             "label": "Solid-gold hamster wheel",
@@ -87,7 +87,7 @@ EVENT = {
                 "Whiskerton is fine. Your lawyer is busy."
             ),
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+L", "health": "+M", "money": -120}
+            "effects": {"happiness": "+L", "health": "+M", "money": -120},
         },
         {
             "label": "The face-shaped island",
@@ -121,7 +121,7 @@ EVENT = {
                 "to someone else."
             ),
             "checks": {"money": 1, "social": 1},
-            "effects": {"happiness": "+L", "social": "+M", "money": -250}
+            "effects": {"happiness": "+L", "social": "+M", "money": -250},
         },
         {
             "label": "Give it all to a pigeon charity",
@@ -156,7 +156,7 @@ EVENT = {
                 "name is on the plaque."
             ),
             "checks": {"social": 1, "stress": -1},
-            "effects": {"happiness": "+M", "stress": "-L", "social": "+M", "money": -100}
-        }
-    ]
+            "effects": {"happiness": "+M", "stress": "-L", "social": "+M", "money": -100},
+        },
+    ],
 }

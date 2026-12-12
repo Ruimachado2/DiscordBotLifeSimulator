@@ -25,10 +25,10 @@ from .data.personality import (
 from .effects import resolve_effects
 from .personality import personality_of, trait_label
 
-
 # -----------------------------------
 # MOMENTUM
 # -----------------------------------
+
 
 def next_momentum(momentum, level):
     """
@@ -65,12 +65,10 @@ def momentum_text(character):
     momentum = character.get("momentum") or 0
 
     if momentum >= ROLL_AFTER:
-        return (f"🔥 On a roll: {momentum} successes in a row "
-                f"(+{MOMENTUM_BONUS} to rolls)")
+        return f"🔥 On a roll: {momentum} successes in a row (+{MOMENTUM_BONUS} to rolls)"
 
     if momentum <= -SLUMP_AFTER:
-        return (f"🌧️ In a slump: {-momentum} failures in a row "
-                f"(-{MOMENTUM_BONUS} to rolls)")
+        return f"🌧️ In a slump: {-momentum} failures in a row (-{MOMENTUM_BONUS} to rolls)"
 
     return ""
 
@@ -84,12 +82,16 @@ def momentum_change_text(change):
     old, new = change
 
     if new == ROLL_AFTER:
-        return (f"🔥 On a roll! {new} high successes in a row: "
-                f"+{MOMENTUM_BONUS} to every roll until the streak breaks.")
+        return (
+            f"🔥 On a roll! {new} high successes in a row: "
+            f"+{MOMENTUM_BONUS} to every roll until the streak breaks."
+        )
 
     if new == -SLUMP_AFTER:
-        return (f"🌧️ In a slump: {-new} failures in a row. "
-                f"-{MOMENTUM_BONUS} to every roll until something works.")
+        return (
+            f"🌧️ In a slump: {-new} failures in a row. "
+            f"-{MOMENTUM_BONUS} to every roll until something works."
+        )
 
     if old >= ROLL_AFTER and new < ROLL_AFTER:
         return "The winning streak is over."
@@ -103,6 +105,7 @@ def momentum_change_text(change):
 # -----------------------------------
 # PERSONALITY GROWTH
 # -----------------------------------
+
 
 def leanings_of(character):
     raw = character.get("leanings") or "{}"
@@ -149,8 +152,7 @@ def choice_leanings(picked, offered, character):
     scales = set(mine).union(*each)
 
     return {
-        scale: mine.get(scale, 0)
-        - sum(o.get(scale, 0) for o in each) / len(each)
+        scale: mine.get(scale, 0) - sum(o.get(scale, 0) for o in each) / len(each)
         for scale in scales
     }
 
@@ -208,9 +210,11 @@ def personality_changes(before, after):
 
     old, new = personality_of(before), personality_of(after)
 
-    return [(scale, old.get(scale, 0), new.get(scale, 0))
-            for scale in PERSONALITY
-            if old.get(scale, 0) != new.get(scale, 0)]
+    return [
+        (scale, old.get(scale, 0), new.get(scale, 0))
+        for scale in PERSONALITY
+        if old.get(scale, 0) != new.get(scale, 0)
+    ]
 
 
 def growth_text(scale, old, new):

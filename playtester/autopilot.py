@@ -8,8 +8,8 @@ from datetime import datetime
 
 import database
 import engine
-from . import runlog
-from . import session
+
+from . import runlog, session
 from .display import show_stats
 from .event_view import show_event, show_report
 from .output import bold, dim, heading, red, signed
@@ -27,8 +27,7 @@ def pick_for_policy(options, policy):
 
     if policy == "careful":
         # Careful voters avoid deadly options, and fate (it might pick one).
-        safe = [i for i in choices
-                if not options[i].get("deadly") and not options[i].get("fate")]
+        safe = [i for i in choices if not options[i].get("deadly") and not options[i].get("fate")]
         choices = safe or choices
 
     return random.choice(choices)
@@ -80,14 +79,19 @@ def simulated_day(policy, before_play=None):
 
 
 def replay_command(seed, policy, days):
-    return (f"python playtest.py --new --seed {seed} --auto {days} "
-            f"--policy {policy}" + (f" --voters {session.VOTERS}" if session.VOTERS else "")
-            + f" --date {engine.today()}")
+    return (
+        f"python playtest.py --new --seed {seed} --auto {days} "
+        f"--policy {policy}"
+        + (f" --voters {session.VOTERS}" if session.VOTERS else "")
+        + f" --date {engine.today()}"
+    )
 
 
 def autopilot(days, verbose, policy, seed, log_path):
-    print(bold(f"Autopilot: {days} days, {policy} choices, seed {seed}") +
-          dim(f"   database: {database.connection.DB_PATH}"))
+    print(
+        bold(f"Autopilot: {days} days, {policy} choices, seed {seed}")
+        + dim(f"   database: {database.connection.DB_PATH}")
+    )
 
     outcomes = collections.Counter()
     categories = collections.Counter()
@@ -99,14 +103,18 @@ def autopilot(days, verbose, policy, seed, log_path):
 
     log = None
     if log_path:
-        log = runlog.RunLog(log_path, f"Autopilot run (seed {seed})", {
-            "Date": datetime.now().strftime("%Y-%m-%d %H:%M"),
-            "Seed": seed,
-            "Policy": policy,
-            "Days requested": days,
-            "Ageing": engine.ageing_text(),
-            "Replay": f"`{replay_command(seed, policy, days)}`",
-        })
+        log = runlog.RunLog(
+            log_path,
+            f"Autopilot run (seed {seed})",
+            {
+                "Date": datetime.now().strftime("%Y-%m-%d %H:%M"),
+                "Seed": seed,
+                "Policy": policy,
+                "Days requested": days,
+                "Ageing": engine.ageing_text(),
+                "Replay": f"`{replay_command(seed, policy, days)}`",
+            },
+        )
 
     def show_before(character, event):
         if verbose:
@@ -128,18 +136,18 @@ def autopilot(days, verbose, policy, seed, log_path):
         if verbose:
             show_report(report)
         else:
-            index = engine.available_options(event, before).index(
-                report["chosen"]
-            )
+            index = engine.available_options(event, before).index(report["chosen"])
             changes = " ".join(
                 f"{stat[:3]}{signed(after[stat] - before[stat])}"
                 for stat in engine.STATS
                 if after[stat] != before[stat]
             )
-            print(f"  Day {before['day']:>3} age {before['age']}  "
-                  f"{event['id']:<30} {chr(65 + index)}  "
-                  f"d{result['roll']:>2}{signed(result['modifier']):>3}"
-                  f"={result['total']:>3} {result['outcome']:<17} {changes}")
+            print(
+                f"  Day {before['day']:>3} age {before['age']}  "
+                f"{event['id']:<30} {chr(65 + index)}  "
+                f"d{result['roll']:>2}{signed(result['modifier']):>3}"
+                f"={result['total']:>3} {result['outcome']:<17} {changes}"
+            )
             if report["died"]:
                 print(red(f"  DIED: {report['cause']}"))
 
@@ -149,14 +157,13 @@ def autopilot(days, verbose, policy, seed, log_path):
     end = database.get_character()
 
     heading("Summary")
-    print("  Stats   " + "  ".join(
-        f"{stat}: {start[stat]}->{end[stat]}" for stat in engine.STATS))
-    print(f"  Living: {end['living']}   income: {end['income']}/day   "
-          f"alive: {'yes' if end['alive'] else 'no'}")
-    print("  Outcomes   " + ", ".join(
-        f"{k}: {v}" for k, v in outcomes.most_common()))
-    print("  Categories " + ", ".join(
-        f"{k}: {v}" for k, v in categories.most_common()))
+    print("  Stats   " + "  ".join(f"{stat}: {start[stat]}->{end[stat]}" for stat in engine.STATS))
+    print(
+        f"  Living: {end['living']}   income: {end['income']}/day   "
+        f"alive: {'yes' if end['alive'] else 'no'}"
+    )
+    print("  Outcomes   " + ", ".join(f"{k}: {v}" for k, v in outcomes.most_common()))
+    print("  Categories " + ", ".join(f"{k}: {v}" for k, v in categories.most_common()))
 
     if log:
         log.close()

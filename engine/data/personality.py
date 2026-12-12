@@ -40,8 +40,12 @@ PERSONALITY = {
         "emoji": "🗣️",
         "checks": {"social": 1},
         "normals": {"social": 6},
-        "categories": {"friends": 0.25, "dating_disasters": 0.25,
-                       "celebrity_encounters": 0.25, "internet_fame": 0.25},
+        "categories": {
+            "friends": 0.25,
+            "dating_disasters": 0.25,
+            "celebrity_encounters": 0.25,
+            "internet_fame": 0.25,
+        },
         "lonely_below": 10,
     },
     "cheerful": {
@@ -62,8 +66,13 @@ PERSONALITY = {
         "emoji": "🔍",
         "checks": {"intelligence": 1},
         "normals": {"intelligence": 5},
-        "categories": {"school": 0.25, "college": 0.25, "inventions": 0.25,
-                       "time_travel": 0.25, "alien_abduction": 0.25},
+        "categories": {
+            "school": 0.25,
+            "college": 0.25,
+            "inventions": 0.25,
+            "time_travel": 0.25,
+            "alien_abduction": 0.25,
+        },
     },
     "active": {
         "low": "Couch potato",
@@ -73,8 +82,7 @@ PERSONALITY = {
         "emoji": "🏃",
         "checks": {"health": 1},
         "normals": {"stress": 2},
-        "categories": {"sports_and_competitions": 0.25,
-                       "travel_mishaps": 0.25, "home_life": -0.15},
+        "categories": {"sports_and_competitions": 0.25, "travel_mishaps": 0.25, "home_life": -0.15},
     },
     "driven": {
         "low": "Laid-back",
@@ -83,8 +91,7 @@ PERSONALITY = {
         "high_description": "Ambitious, well paid, always a bit tense",
         "emoji": "💼",
         "normals": {"stress": 4},
-        "categories": {"work": 0.25, "weird_jobs": 0.25,
-                       "money_madness": 0.25},
+        "categories": {"work": 0.25, "weird_jobs": 0.25, "money_madness": 0.25},
         "wages": 0.10,
     },
     "daring": {
@@ -93,8 +100,11 @@ PERSONALITY = {
         "low_description": "Good at safe choices, hates risky ones",
         "high_description": "Thrives on risky choices, bored by safe ones",
         "emoji": "🎢",
-        "categories": {"supernatural": 0.25, "mutant_spider": 0.25,
-                       "sports_and_competitions": 0.15},
+        "categories": {
+            "supernatural": 0.25,
+            "mutant_spider": 0.25,
+            "sports_and_competitions": 0.15,
+        },
         "hard_options": 1,
     },
     "spender": {

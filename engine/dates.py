@@ -9,7 +9,6 @@ from datetime import date
 from .data import flavour
 from .data.constants import WILD
 
-
 # The real date, for seasons and date omens. The offline tester sets it
 # so a run can be replayed on another day; None means today.
 TODAY = None
@@ -36,13 +35,14 @@ def omen_for(character, day=None):
     day = day or today()
 
     for (month, date_day, weekday), omen in flavour.DATE_OMENS:
-        if ((month is None or day.month == month)
-                and (date_day is None or day.day == date_day)
-                and (weekday is None or day.weekday() == weekday)):
+        if (
+            (month is None or day.month == month)
+            and (date_day is None or day.day == date_day)
+            and (weekday is None or day.weekday() == weekday)
+        ):
             return omen
 
-    draw = random.Random(f"{character.get('fate_seed', 0)}:omen:"
-                         f"{character['day']}")
+    draw = random.Random(f"{character.get('fate_seed', 0)}:omen:{character['day']}")
 
     if draw.random() < flavour.OMEN_CHANCE:
         weights = [omen.get("weight", 1) for omen in flavour.OMENS]

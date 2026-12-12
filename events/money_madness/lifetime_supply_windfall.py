@@ -46,7 +46,7 @@ EVENT = {
                 "single one."
             ),
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"money": "+S", "happiness": "+S"}
+            "effects": {"money": "+S", "happiness": "+S"},
         },
         {
             "label": "Build a spoon fortress",
@@ -82,7 +82,7 @@ EVENT = {
                 "singed and humming slightly."
             ),
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"happiness": "+L", "money": "+XS", "social": "+S"}
+            "effects": {"happiness": "+L", "money": "+XS", "social": "+S"},
         },
         {
             "label": "Become a spoon musician",
@@ -116,7 +116,7 @@ EVENT = {
                 "still rattling."
             ),
             "checks": {"happiness": 1, "social": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
         },
         {
             "label": "Demand they take them back",
@@ -151,7 +151,7 @@ EVENT = {
                 "cereal bee, every weekend."
             ),
             "checks": {"social": 1, "stress": -1},
-            "effects": {"money": "+XS", "stress": "-M"}
-        }
-    ]
+            "effects": {"money": "+XS", "stress": "-M"},
+        },
+    ],
 }

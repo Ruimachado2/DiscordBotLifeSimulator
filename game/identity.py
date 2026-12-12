@@ -10,7 +10,6 @@ import discord
 import database
 import engine
 
-
 # Pictures the admin uploads for a life are kept here (Discord's own
 # attachment links expire after a day or so).
 IMAGE_DIR = Path("data/images")
@@ -33,9 +32,7 @@ async def save_life_image(attachment, life):
 
     suffix = Path(attachment.filename).suffix.lower()
 
-    if suffix not in IMAGE_TYPES or not (
-        attachment.content_type or "image/"
-    ).startswith("image/"):
+    if suffix not in IMAGE_TYPES or not (attachment.content_type or "image/").startswith("image/"):
         raise ValueError("That isn't a picture. Use a PNG, JPG, GIF or WEBP.")
 
     if attachment.size > IMAGE_MAX_BYTES:
@@ -71,9 +68,7 @@ async def set_life_identity(name=None, image=None, image_url=None):
 
     if image is not None:
         try:
-            values["life_image"] = await save_life_image(
-                image, character["life"]
-            )
+            values["life_image"] = await save_life_image(image, character["life"])
         except ValueError as error:
             return str(error)
 

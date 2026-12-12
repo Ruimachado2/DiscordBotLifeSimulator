@@ -5,8 +5,8 @@ EVENT = {
     "title": "Great-Aunt Mildred's Trifle",
     "description": (
         "Clearing out the attic, you find Great-Aunt Mildred's trifle recipe, "
-        "written in purple ink on an envelope marked \"DO NOT MAKE\". "
-        "Step four says \"Add custard while chanting.\"\n\n"
+        'written in purple ink on an envelope marked "DO NOT MAKE". '
+        'Step four says "Add custard while chanting."\n\n'
         "You have a family gathering tomorrow and absolutely nothing to bring."
     ),
     "options": [
@@ -20,7 +20,7 @@ EVENT = {
             "failure": "The moment the custard goes in, it starts raining frogs. Only indoors. Only on you. The frogs seem as confused as everyone else.",
             "critical_failure": "You mispronounce one word of the chant. It rains frogs, then toads, then a single confused newt that now follows you everywhere. The trifle is gone.",
             "checks": {"happiness": 1, "intelligence": 1},
-            "effects": {"happiness": "+L", "social": "+M"}
+            "effects": {"happiness": "+L", "social": "+M"},
         },
         {
             "label": "Skip the chanting",
@@ -32,7 +32,7 @@ EVENT = {
             "failure": "The trifle is fine, but every spoon you own now hums the chant on its own. Forever. Including at funerals.",
             "critical_failure": "The trifle is fine, but every spoon, fork and kettle in the house now chants loudly on the hour. The neighbours have formed a rival choir.",
             "checks": {"stress": -1},
-            "effects": {"happiness": "+M", "stress": "-M"}
+            "effects": {"happiness": "+M", "stress": "-M"},
         },
         {
             "label": "Improve the recipe",
@@ -44,7 +44,7 @@ EVENT = {
             "failure": "Mildred's ghost appears in the kitchen, tastes it, and says \"No.\" She then haunts your oven, which now only heats up to 'disappointed'.",
             "critical_failure": "Mildred's ghost appears, tastes it and moves in for good. Everything you cook is now critiqued, and your fridge whispers 'no' whenever you open it.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "happiness": "+M", "social": "+S"}
+            "effects": {"intelligence": "+M", "happiness": "+M", "social": "+S"},
         },
         {
             "label": "Buy one and lie",
@@ -56,7 +56,7 @@ EVENT = {
             "failure": "Grandad finds the price sticker stuck to the bottom of the bowl and reads it out loud. Slowly. To everyone.",
             "critical_failure": "The lid plays the supermarket jingle when you open it. Grandad sings along. Everyone sings along. You are never asked to bring pudding again.",
             "checks": {"social": 1, "money": 1},
-            "effects": {"social": "+M", "stress": "-S", "money": "-XS"}
-        }
-    ]
+            "effects": {"social": "+M", "stress": "-S", "money": "-XS"},
+        },
+    ],
 }

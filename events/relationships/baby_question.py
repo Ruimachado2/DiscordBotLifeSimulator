@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+L", "stress": "+M"},
             "failure_effects": {"happiness": "-S"},
-            "sets": {"children": "+1"}
+            "sets": {"children": "+1"},
         },
         {
             "label": "Adopt",
@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "-M", "happiness": "+L", "stress": "+S"},
             "sets": {"children": "+1"},
-            "failure_sets": {"children": "+1"}
+            "failure_sets": {"children": "+1"},
         },
         {
             "label": "Get a dog first",
@@ -54,7 +54,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+M", "money": "-XS"},
             "sets": {"pets": "+1"},
-            "failure_sets": {"pets": "+1"}
+            "failure_sets": {"pets": "+1"},
         },
         {
             "label": "Not right now",
@@ -67,7 +67,7 @@ EVENT = {
             "critical_failure": "You say 'not right now' into the barbecue's karaoke microphone by accident. {partner} is crushed and the whole garden boos.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S"},
-            "failure_effects": {"happiness": "-S", "social": "-XS"}
-        }
-    ]
+            "failure_effects": {"happiness": "-S", "social": "-XS"},
+        },
+    ],
 }

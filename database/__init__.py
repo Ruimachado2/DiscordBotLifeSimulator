@@ -14,13 +14,13 @@ the files below is available as database.<name>.
     recap.py       daily stats and what the weekly recap reads
 """
 
-from .connection import connect, use
 from . import connection
-from .schema import *
 from .character import *
-from .state import *
-from .votes import *
-from .history import *
+from .connection import connect, use
 from .followups import *
+from .history import *
 from .lives import *
 from .recap import *
+from .schema import *
+from .state import *
+from .votes import *

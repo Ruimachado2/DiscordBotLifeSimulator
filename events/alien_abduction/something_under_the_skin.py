@@ -26,7 +26,7 @@ EVENT = {
             "failure": "The X-ray machine explodes. The bill does not.",
             "critical_failure": "The implant crashes the whole hospital's computers. You're sent home with the lump, a bill and somebody else's crutches.",
             "checks": {"money": 1},
-            "effects": {"health": "+M", "stress": "-S", "money": "-XS"}
+            "effects": {"health": "+M", "stress": "-S", "money": "-XS"},
         },
         {
             "label": "Leave it alone",
@@ -38,7 +38,7 @@ EVENT = {
             "failure": "You start speaking in a language nobody recognises. Including you.",
             "critical_failure": "You start speaking backwards, glowing faintly at night and receiving all of your neighbour's post.",
             "checks": {"happiness": 1, "intelligence": 1},
-            "effects": {"intelligence": "+L", "stress": "+S"}
+            "effects": {"intelligence": "+L", "stress": "+S"},
         },
         {
             "label": "Sell it online",
@@ -50,7 +50,7 @@ EVENT = {
             "failure": "Your buyer turns out to be a government agent with a lot of questions.",
             "critical_failure": "Your buyer turns out to be the aliens. They leave one-star feedback and take the implant back. And your toaster.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"money": "+L", "stress": "+S"}
+            "effects": {"money": "+L", "stress": "+S"},
         },
         {
             "label": "Wrap your head in tin foil",
@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "The foil works as an antenna. You now receive the signal, three radio stations and a cricket match, all at once.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-M", "social": "-XS"}
-        }
-    ]
+            "effects": {"stress": "-M", "social": "-XS"},
+        },
+    ],
 }

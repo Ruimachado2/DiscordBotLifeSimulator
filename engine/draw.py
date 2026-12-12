@@ -7,6 +7,7 @@ import random
 
 import database
 from events import EVENTS, get_event
+
 from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS
 from .dates import current_season
 from .effects import traits_of
@@ -48,8 +49,11 @@ def event_blockers(event, character, happened):
         reasons.append(
             f"age {character['age']} ({stage_of(character['age'])[0]}) "
             f"not in {allowed}"
-            + (f" ages {event.get('min_age', '')}-{event.get('max_age', '')}"
-               if "min_age" in event or "max_age" in event else "")
+            + (
+                f" ages {event.get('min_age', '')}-{event.get('max_age', '')}"
+                if "min_age" in event or "max_age" in event
+                else ""
+            )
         )
 
     if not fits_form(event, character):
@@ -122,9 +126,9 @@ def eligible_events(character, happened, recent_titles, scheduled=()):
         return [followup], "follow-up"
 
     possible = [
-        event for event in EVENTS
-        if not event.get("followup_only")
-        and can_happen(event, character, happened)
+        event
+        for event in EVENTS
+        if not event.get("followup_only") and can_happen(event, character, happened)
     ]
 
     fresh = [e for e in possible if e["title"] not in recent_titles]
@@ -138,7 +142,8 @@ def eligible_events(character, happened, recent_titles, scheduled=()):
     # Nothing fits: fall back to any ordinary event that still has
     # at least two options the character can pick.
     fallback = [
-        event for event in EVENTS
+        event
+        for event in EVENTS
         if not event.get("conditions")
         and fits_form(event, character)
         and not event.get("followup_only")
@@ -186,8 +191,7 @@ def choose_event(character=None, exclude=()):
         character = database.get_character()
 
     eligible, _ = eligible_events(
-        character, past_event_ids(), recent_event_titles(),
-        database.get_scheduled()
+        character, past_event_ids(), recent_event_titles(), database.get_scheduled()
     )
     eligible = [e for e in eligible if e["id"] not in exclude] or eligible
 

@@ -44,11 +44,9 @@ def voter_awards(stats):
     awards = []
 
     for stat, title, text, minimum in VOTER_AWARDS:
-        best = max(stats, key=lambda row: (row[stat], row["days"]),
-                   default=None)
+        best = max(stats, key=lambda row: (row[stat], row["days"]), default=None)
 
         if best and best[stat] >= minimum:
-            awards.append((title, best["name"] or "Someone",
-                           text.format(n=best[stat])))
+            awards.append((title, best["name"] or "Someone", text.format(n=best[stat])))
 
     return awards

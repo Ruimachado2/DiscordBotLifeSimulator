@@ -9,7 +9,7 @@ EVENT = {
     "description": (
         "Remember the raccoon from your car? It's back. It has brought its "
         "entire extended family, a small marching band and a hand-painted "
-        "banner that reads \"RACCOON RIGHTS NOW\".\n\n"
+        'banner that reads "RACCOON RIGHTS NOW".\n\n'
         "They are camped on your lawn and the leader is waving a list of "
         "demands written on a pizza box."
     ),
@@ -24,7 +24,7 @@ EVENT = {
             "failure": "You accidentally agree to clause 7, which hands over your kitchen on bank holidays. They have already started redecorating.",
             "critical_failure": "You sign clause 12 by mistake, which makes the raccoons the legal owners of your home. You may stay as long as you take the bins out.",
             "checks": {"intelligence": 1, "social": 1},
-            "effects": {"stress": "-L", "social": "+M"}
+            "effects": {"stress": "-L", "social": "+M"},
         },
         {
             "label": "Join the protest",
@@ -36,7 +36,7 @@ EVENT = {
             "failure": "The police arrive and, after a quick look, decide you are the ringleader. The raccoons all deny knowing you.",
             "critical_failure": "You're arrested mid-chant and the raccoons refuse to pay your bail. The marching band plays a sad song outside the police station all night.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
         },
         {
             "label": "Out-raccoon them",
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "You get stuck in the bin. The raccoons put the lid on and roll you down the street to the sound of the marching band.",
             "critical_failure": "You climb into the bin just as the bin lorry arrives. You get a very bumpy ride to the tip while the marching band plays you off.",
             "checks": {"health": 1},
-            "effects": {"happiness": "+M", "health": "+S", "stress": "-M"}
+            "effects": {"happiness": "+M", "health": "+S", "stress": "-M"},
         },
         {
             "label": "Start a raccoon business",
@@ -61,7 +61,7 @@ EVENT = {
             "critical_failure": "The band steals the mayor's chain at their first gig and goes on the run. The police would like a word with the manager. That's you.",
             "conditions": {"money": {"min": 30}},
             "checks": {"money": 1, "social": 1},
-            "effects": {"money": "+M", "happiness": "+S"}
-        }
-    ]
+            "effects": {"money": "+M", "happiness": "+S"},
+        },
+    ],
 }

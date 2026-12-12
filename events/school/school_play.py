@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "You trip during the audition, bring the curtain down with you and get tangled in it. Someone films it. It's on every phone in school by lunch.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M", "stress": "+M"},
-            "failure_sets": {"personality": {"outgoing": "-1"}}
+            "failure_sets": {"personality": {"outgoing": "-1"}},
         },
         {
             "label": "Join the stage crew",
@@ -34,7 +34,7 @@ EVENT = {
             "failure": "A piece of scenery collapses mid-show. Everyone knows it was yours.",
             "critical_failure": "Your fog machine goes off at full blast. Nobody can see the stage, the fire alarm goes off and the whole school is evacuated onto the field.",
             "checks": {"intelligence": 1, "health": 1},
-            "effects": {"social": "+S", "happiness": "+S", "intelligence": "+XS"}
+            "effects": {"social": "+S", "happiness": "+S", "intelligence": "+XS"},
         },
         {
             "label": "Rewrite the script",
@@ -47,7 +47,7 @@ EVENT = {
             "critical_failure": "Your rewrite accidentally includes a scene mocking the head. It gets the biggest laugh of the night, followed by a week of detention.",
             "conditions": {"intelligence": {"min": 60}},
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "happiness": "+M", "social": "+XS"}
+            "effects": {"intelligence": "+M", "happiness": "+M", "social": "+XS"},
         },
         {
             "label": "Skip it",
@@ -60,7 +60,7 @@ EVENT = {
             "critical_failure": "You skip the play, but someone falls ill and you're roped in anyway. You end up on stage, unrehearsed, dressed as a cow.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"stress": "-S", "intelligence": "+XS"}
-        }
-    ]
+            "effects": {"stress": "-S", "intelligence": "+XS"},
+        },
+    ],
 }

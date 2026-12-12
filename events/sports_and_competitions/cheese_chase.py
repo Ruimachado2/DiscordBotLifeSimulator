@@ -24,7 +24,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "stress": "+XS"},
             "failure_effects": {"health": "-XXL", "happiness": "-S"},
-            "deadly": "Flattened by a runaway wheel of cheese"
+            "deadly": "Flattened by a runaway wheel of cheese",
         },
         {
             "label": "Roll down like a log",
@@ -36,7 +36,7 @@ EVENT = {
             "failure": "You roll off course, through a hedge, through a garden party and into a duck pond. The ducks award you nothing.",
             "critical_failure": "You roll off the side of the hill, through a farmyard and into the back of a lorry heading north. You're returned two days later by a baffled driver.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"happiness": "+L", "stress": "-M"}
+            "effects": {"happiness": "+L", "stress": "-M"},
         },
         {
             "label": "Bring a snowboard",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "The board finds grip at exactly the wrong moment and launches you over the crowd, a hedge and into the vicar's garden party. Into the trifle.",
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"social": "+L", "happiness": "+M"},
-            "sets": {"personality": {"daring": "+1"}}
+            "sets": {"personality": {"daring": "+1"}},
         },
         {
             "label": "Run the cheese betting stall",
@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "The cheese rolls into your cash box and the crowd chasing it rolls over you. You lose the money, the stall and both shoes.",
             "checks": {"money": 1, "intelligence": 1},
             "difficulty": "easy",
-            "effects": {"money": "+S", "stress": "-S"}
-        }
-    ]
+            "effects": {"money": "+S", "stress": "-S"},
+        },
+    ],
 }

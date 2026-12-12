@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You carve so intensely you nick your thumb, then set your fringe alight with the judging candle. Your pumpkin wins nothing. Your eyebrows leave you.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"health": "-S", "happiness": "-S"}
+            "failure_effects": {"health": "-S", "happiness": "-S"},
         },
         {
             "label": "Grow a giant pumpkin",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "The pumpkin grows so big it crushes your garden shed. Then the ground beneath it gives way. You now have a pumpkin in a sinkhole.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "happiness": "+L", "social": "+M"},
-            "failure_effects": {"stress": "+M"}
+            "failure_effects": {"stress": "+M"},
         },
         {
             "label": "Carve the judge's face",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "The candle inside makes the judge's pumpkin face look evil, and their child screams. The whole village now believes you have a grudge.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
-            "failure_effects": {"social": "-M"}
+            "failure_effects": {"social": "-M"},
         },
         {
             "label": "Make pumpkin soup instead",
@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "Your soup bubbles, glows and forms what looks a lot like a face. It whispers 'more salt'. You move out for the weekend.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"health": "+S", "stress": "-M"},
-            "failure_effects": {"happiness": "-S"}
-        }
-    ]
+            "failure_effects": {"happiness": "-S"},
+        },
+    ],
 }

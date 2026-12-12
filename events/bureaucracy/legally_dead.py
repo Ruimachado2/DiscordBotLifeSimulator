@@ -43,7 +43,7 @@ EVENT = {
                 "twice and also, somehow, registered as a small fishing boat."
             ),
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": "+S", "stress": "-M", "money": "-XS"}
+            "effects": {"intelligence": "+S", "stress": "-M", "money": "-XS"},
         },
         {
             "label": "Attend your own funeral",
@@ -78,7 +78,7 @@ EVENT = {
                 "won't speak to you."
             ),
             "checks": {"social": 1},
-            "effects": {"social": "+L", "happiness": "+M"}
+            "effects": {"social": "+L", "happiness": "+M"},
         },
         {
             "label": "Haunt the clerk",
@@ -113,7 +113,7 @@ EVENT = {
                 "queue."
             ),
             "checks": {"happiness": 1, "health": 1},
-            "effects": {"happiness": "+L", "stress": "-S"}
+            "effects": {"happiness": "+L", "stress": "-S"},
         },
         {
             "label": "Enjoy being dead",
@@ -145,7 +145,7 @@ EVENT = {
                 "have to explain each time. The driver now waves."
             ),
             "checks": {"stress": -1},
-            "effects": {"stress": "-L", "happiness": "+M", "money": "+XS"}
-        }
-    ]
+            "effects": {"stress": "-L", "happiness": "+M", "money": "+XS"},
+        },
+    ],
 }

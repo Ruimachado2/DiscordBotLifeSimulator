@@ -9,7 +9,7 @@ EVENT = {
     "title": "The Time Machine Microwave",
     "description": (
         "You put a leftover curry in your second-hand microwave and press "
-        "the button marked \"DO NOT PRESS\" by mistake. There is a flash, a "
+        'the button marked "DO NOT PRESS" by mistake. There is a flash, a '
         "ding, and suddenly it is last Wednesday.\n\n"
         "You can see past-you through the window, eating the same curry. "
         "The microwave is still humming. It seems to want another go."
@@ -25,7 +25,7 @@ EVENT = {
             "failure": "You try to stop yourself waving, but you trip, and past-you sees future-you and screams. Now there are two of you in the memory, both waving at the wrong person.",
             "critical_failure": "You trip into past-you, who drops the curry on the person you were waving at. The memory is now a wave, a scream and a stain.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"happiness": "+L", "stress": "-M"}
+            "effects": {"happiness": "+L", "stress": "-M"},
         },
         {
             "label": "Check tomorrow's lottery numbers",
@@ -37,7 +37,7 @@ EVENT = {
             "failure": "You jump ahead, memorise the numbers, then get back and realise the microwave also reheated your brain. You can only remember the number 7. You buy forty tickets with 7 on them.",
             "critical_failure": "You jump too far and come back with the numbers for 2071. You spend a small fortune testing them. None of them win.",
             "checks": {"intelligence": 1, "money": 1},
-            "effects": {"money": "+M", "happiness": "+S"}
+            "effects": {"money": "+M", "happiness": "+S"},
         },
         {
             "label": "Have a chat with past-you",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "Past-you thinks you're an intruder and chases you out with a spatula. You now have a bruise you remember both giving and receiving.",
             "critical_failure": "You're arrested for breaking into your own flat. Past-you gives a statement to the police. It is not flattering.",
             "checks": {"social": 1},
-            "effects": {"social": "+S", "intelligence": "+M", "happiness": "+S"}
+            "effects": {"social": "+S", "intelligence": "+M", "happiness": "+S"},
         },
         {
             "label": "Unplug it immediately",
@@ -58,10 +58,10 @@ EVENT = {
             "success": "You unplug it and pop back to the present with a small fizz. Your curry is perfectly reheated. You decide never to mention this to anyone.",
             "mild_success": "You unplug it and pop back to the present, but the curry is still frozen in the middle. Some things time can't fix.",
             "mild_failure": "You unplug it, but it goes on dinging at random for an hour. You jump at every ding for a week.",
-            "failure": "You pull the plug and the microwave keeps humming anyway. It's not plugged in. It was never plugged in. It flashes \"SEE YOU SOON\" on its little clock.",
+            "failure": 'You pull the plug and the microwave keeps humming anyway. It\'s not plugged in. It was never plugged in. It flashes "SEE YOU SOON" on its little clock.',
             "critical_failure": "You unplug it and arrive back in the present a day late. Your curry has gone off. The microwave clock reads 'MISS ME?'.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-M", "health": "+XS"}
-        }
-    ]
+            "effects": {"stress": "-M", "health": "+XS"},
+        },
+    ],
 }

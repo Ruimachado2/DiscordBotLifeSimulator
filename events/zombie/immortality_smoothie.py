@@ -26,7 +26,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"stress": "-L"},
             "failure_effects": {"health": "-S"},
-            "sets": {"form": "zombie"}
+            "sets": {"form": "zombie"},
         },
         {
             "label": "Just a small taste",
@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "You take one sip, slip and fall headfirst into the blender. You come out a zombie, covered in kale, holding someone else's ear.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+XS"},
-            "failure_sets": {"form": "zombie"}
+            "failure_sets": {"form": "zombie"},
         },
         {
             "label": "Report the juice bar",
@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "You report it, and the inspector nominates the bar for a national award. Your name is printed on the certificate as 'the customer who recommended us'.",
             "checks": {"intelligence": 1},
             "difficulty": "easy",
-            "effects": {"social": "+S", "stress": "-S"}
+            "effects": {"social": "+S", "stress": "-S"},
         },
         {
             "label": "Order a normal coffee",
@@ -66,7 +66,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "money": "-XS"},
             "failure_effects": {"health": "-S"},
-            "failure_sets": {"form": "zombie"}
-        }
-    ]
+            "failure_sets": {"form": "zombie"},
+        },
+    ],
 }

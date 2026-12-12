@@ -7,6 +7,7 @@ import discord
 
 import database
 import engine
+
 from .channel import find_channel
 from .identity import dress_embed
 from .text import STAT_LABELS
@@ -15,46 +16,57 @@ MEDALS = ("🥇", "🥈", "🥉")
 
 
 def moment_text(row):
-    return (f"Day {row['day']}: **{row['event_title']}**, "
-            f"{row['outcome'].lower()} ({row['chosen_option']})")
+    return (
+        f"Day {row['day']}: **{row['event_title']}**, "
+        f"{row['outcome'].lower()} ({row['chosen_option']})"
+    )
 
 
 def recap_embed(data, character, title="📅 Weekly recap"):
     """The recap as an embed (data from engine.recap)."""
 
     life = engine.life_name(character)
-    days = (f"Day {data['first_day']}" if data["first_day"] == data["last_day"]
-            else f"Days {data['first_day']}–{data['last_day']}")
+    days = (
+        f"Day {data['first_day']}"
+        if data["first_day"] == data["last_day"]
+        else f"Days {data['first_day']}–{data['last_day']}"
+    )
 
     embed = discord.Embed(
         title=f"{title}: {life}",
-        description=(f"{days}: {data['decisions']} decisions, "
-                     f"{data['successes']} of them went well."),
+        description=(
+            f"{days}: {data['decisions']} decisions, {data['successes']} of them went well."
+        ),
         color=discord.Color.teal(),
     )
 
-    embed.add_field(name="📈 How the stats moved", value="\n".join(
-        f"{STAT_LABELS[stat]} {first} → **{last}** `{spark}`"
-        for stat, (first, last, spark) in data["stats"].items()
-    ), inline=False)
+    embed.add_field(
+        name="📈 How the stats moved",
+        value="\n".join(
+            f"{STAT_LABELS[stat]} {first} → **{last}** `{spark}`"
+            for stat, (first, last, spark) in data["stats"].items()
+        ),
+        inline=False,
+    )
 
     if data["best"]:
-        embed.add_field(name="🌟 Best moment",
-                        value=moment_text(data["best"]), inline=False)
+        embed.add_field(name="🌟 Best moment", value=moment_text(data["best"]), inline=False)
 
     if data["worst"]:
-        embed.add_field(name="💥 Worst moment",
-                        value=moment_text(data["worst"]), inline=False)
+        embed.add_field(name="💥 Worst moment", value=moment_text(data["worst"]), inline=False)
 
     if data["achievements"]:
-        embed.add_field(name="🏆 Achievements",
-                        value=", ".join(data["achievements"]), inline=False)
+        embed.add_field(name="🏆 Achievements", value=", ".join(data["achievements"]), inline=False)
 
     if data["voters"]:
-        embed.add_field(name="🗳️ Most active voters", value="\n".join(
-            f"{MEDALS[i]} **{name}**: {days} day{'s' if days != 1 else ''}"
-            for i, (name, days) in enumerate(data["voters"])
-        ), inline=False)
+        embed.add_field(
+            name="🗳️ Most active voters",
+            value="\n".join(
+                f"{MEDALS[i]} **{name}**: {days} day{'s' if days != 1 else ''}"
+                for i, (name, days) in enumerate(data["voters"])
+            ),
+            inline=False,
+        )
 
     footer = f"🧬 {engine.personality_text(character)}"
     momentum = engine.momentum_text(character)

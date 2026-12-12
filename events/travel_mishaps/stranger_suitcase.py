@@ -21,7 +21,7 @@ EVENT = {
             "failure": "You cannot bend your arms or fit through doors. You spend the afternoon wedged in a revolving door while tourists take photos.",
             "critical_failure": "You overheat in the waistcoats and faint on a bridge. The fire brigade rescues you with a ladder and a pair of shears.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"social": "+M", "happiness": "+M", "money": "+XS"}
+            "effects": {"social": "+M", "happiness": "+M", "money": "+XS"},
         },
         {
             "label": "Follow 'THE PLAN'",
@@ -33,7 +33,7 @@ EVENT = {
             "failure": "The plan was a scavenger hunt for a hen party. You are now a bridesmaid for a woman named Doreen. The dress is tweed.",
             "critical_failure": "The plan was for a bank heist. You're halfway through the vault door holding the rubber chicken before you realise. You run.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "happiness": "+L"}
+            "effects": {"intelligence": "+M", "happiness": "+L"},
         },
         {
             "label": "Investigate the purring",
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "It's a very small, very rude badger. It eats your passport, your boarding pass, and your faith in airlines.",
             "critical_failure": "It's a badger that eats your passport, your boarding pass and your shoes. You go through customs barefoot, carrying it.",
             "checks": {"health": 1, "stress": -1},
-            "effects": {"happiness": "+L", "stress": "-M"}
+            "effects": {"happiness": "+L", "stress": "-M"},
         },
         {
             "label": "Return it to lost property",
@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "Lost property accuses you of stealing the suitcase. You spend six hours answering questions about the rubber chicken.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"money": "+S", "stress": "-S"}
-        }
-    ]
+            "effects": {"money": "+S", "stress": "-S"},
+        },
+    ],
 }

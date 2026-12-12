@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "-S", "stress": "+S"},
-            "failure_effects": {"stress": "+M", "money": "-S"}
+            "failure_effects": {"stress": "+M", "money": "-S"},
         },
         {
             "label": "Let them do it themselves",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "Their volcano erupts at 2am all over the kitchen ceiling. They hand in a photo of the stain instead. It is not well received.",
             "checks": {"stress": -1, "social": 1},
             "difficulty": "easy",
-            "effects": {"happiness": "+M", "stress": "-S"}
+            "effects": {"happiness": "+M", "stress": "-S"},
         },
         {
             "label": "Suggest a different project",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "The robot escapes the hall, makes toast for half the town, and is last seen heading for the motorway. The council writes to you.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+S", "social": "-S"}
+            "failure_effects": {"stress": "+S", "social": "-S"},
         },
         {
             "label": "Buy a volcano kit online",
@@ -63,7 +63,7 @@ EVENT = {
             "failure": "The kit arrives three days late. It's a model of a lighthouse.",
             "critical_failure": "It arrives three weeks late. It's a 500-piece model of the Eiffel Tower and a bill for international postage.",
             "checks": {"social": 1},
-            "effects": {"money": "-S", "stress": "-M"}
-        }
-    ]
+            "effects": {"money": "-S", "stress": "-M"},
+        },
+    ],
 }

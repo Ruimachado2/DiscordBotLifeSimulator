@@ -12,7 +12,7 @@ EVENT = {
         "You come home to find your bedroom has been turned into a "
         "home gym. Your bed is now in the garden shed. Your dad has "
         "left a newspaper on the kitchen table with flat adverts "
-        "circled in red and the words \"NO PRESSURE\" written on top.\n\n"
+        'circled in red and the words "NO PRESSURE" written on top.\n\n'
         "From now on, wherever you live, someone has to pay rent."
     ),
     "options": [
@@ -28,7 +28,7 @@ EVENT = {
             "checks": {"money": 1, "intelligence": 1},
             "effects": {"happiness": "+L", "money": "-XL", "stress": "+S"},
             "sets": {"living": "own_place"},
-            "failure_sets": {"living": "own_place"}
+            "failure_sets": {"living": "own_place"},
         },
         {
             "label": "Move in with flatmates",
@@ -42,7 +42,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M", "money": "-M"},
             "sets": {"living": "shared"},
-            "failure_sets": {"living": "shared"}
+            "failure_sets": {"living": "shared"},
         },
         {
             "label": "Move into the shed",
@@ -55,7 +55,7 @@ EVENT = {
             "critical_failure": "The hedgehogs take the shed, the lawnmower and your duvet. You spend the night on the trampoline under a beach towel.",
             "checks": {"happiness": 1},
             "difficulty": "easy",
-            "effects": {"money": "+XS", "happiness": "+S", "social": "-S"}
+            "effects": {"money": "+XS", "happiness": "+S", "social": "-S"},
         },
         {
             "label": "Refuse to leave",
@@ -64,13 +64,13 @@ EVENT = {
             "success": "Your parents give up. You may stay, as long as you never touch the thermostat again.",
             "mild_success": "You can stay, but your bed stays in the shed. You sleep in the home gym, on the rowing machine.",
             "mild_failure": "Your parents gently cut the chain, pack your things and drive you to a flatshare. They do it lovingly, but they don't look back.",
-            "failure": "Your parents change the locks and leave your stuff on the lawn with a \"FREE\" sign. Your neighbour takes your bed.",
+            "failure": 'Your parents change the locks and leave your stuff on the lawn with a "FREE" sign. Your neighbour takes your bed.',
             "critical_failure": "Your parents sell the house with you still chained to the fridge. The new owners keep the fridge. You move into a flatshare with a chain and a magnet.",
             "checks": {"social": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"stress": "-S", "money": "+XS"},
             "failure_effects": {"happiness": "-M", "money": "-S"},
-            "failure_sets": {"living": "shared"}
-        }
-    ]
+            "failure_sets": {"living": "shared"},
+        },
+    ],
 }

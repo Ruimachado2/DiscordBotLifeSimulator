@@ -7,16 +7,19 @@ import sqlite3
 from .connection import connect
 
 
-def save_history(day, event_id, title, option, votes, dice, outcome,
-                 voters=None, fate=False, age=None):
+def save_history(
+    day, event_id, title, option, votes, dice, outcome, voters=None, fate=False, age=None
+):
     with connect() as db:
-        db.execute("""
+        db.execute(
+            """
             INSERT INTO history
             (day, event_id, event_title, chosen_option, votes, dice, outcome,
              voters, fate, age)
             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-        """, (day, event_id, title, option, votes, dice, outcome,
-              voters, int(fate), age))
+        """,
+            (day, event_id, title, option, votes, dice, outcome, voters, int(fate), age),
+        )
 
 
 def get_life_history():

@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "You dig a magnificent tunnel, crawl in to admire it and the roof collapses. You are found two hours later by a dog, who is very pleased with themself.",
             "checks": {"health": 1},
             "effects": {"health": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-M"}
+            "failure_effects": {"health": "-M"},
         },
         {
             "label": "Hibernate properly",
@@ -35,7 +35,7 @@ EVENT = {
             "failure": "The power cuts out at noon. You spend the day under every blanket you own, eating cold beans by candlelight.",
             "critical_failure": "By evening you have read the back of every packet in the house, named the radiator and challenged your own reflection to chess. You lost.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-M", "happiness": "+S"}
+            "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
             "label": "Start a street snow war",
@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "You lob a snowball onto a roof and trigger a small avalanche that buries you, your shoe and your dignity. The neighbours film it. It does numbers.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"happiness": "-S", "health": "-XS"}
+            "failure_effects": {"happiness": "-S", "health": "-XS"},
         },
         {
             "label": "Order a delivery anyway",
@@ -60,7 +60,7 @@ EVENT = {
             "failure": "The driver gets stuck at the end of your road. You wade out to collect it and come back with half a pizza and one wet sock.",
             "critical_failure": "Your delivery is left at the wrong house, which is now under three metres of snow. You'll see that curry again in spring.",
             "checks": {"money": 1},
-            "effects": {"money": "-S", "happiness": "+M"}
-        }
-    ]
+            "effects": {"money": "-S", "happiness": "+M"},
+        },
+    ],
 }

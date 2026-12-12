@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
-            "failure_effects": {"health": "-L"}
+            "failure_effects": {"health": "-L"},
         },
         {
             "label": "Explain that you're actually a person",
@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Eaten by a heron while explaining they were really a person"
+            "deadly": "Eaten by a heron while explaining they were really a person",
         },
         {
             "label": "Play dead",
@@ -53,7 +53,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Played dead in front of a heron. The heron did not mind"
+            "deadly": "Played dead in front of a heron. The heron did not mind",
         },
         {
             "label": "Fight the heron",
@@ -68,7 +68,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Bravely took on a heron. The heron won"
-        }
-    ]
+            "deadly": "Bravely took on a heron. The heron won",
+        },
+    ],
 }
