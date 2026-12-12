@@ -2,6 +2,7 @@
 Commands anyone can use: /status, /voters, /hall, /story, /recap.
 """
 
+from datetime import datetime
 from typing import Any
 
 import discord
@@ -12,6 +13,7 @@ import engine
 from ..client import bot
 from ..identity import dress_embed, image_attachment
 from ..recap import current_recap, recap_embed
+from ..schedule import crazy_on, current_pace
 from ..text import status_text
 
 
@@ -53,8 +55,13 @@ async def status(interaction: discord.Interaction):
     if character["vote_streak"]:
         footer.append(f"Turnout streak: {character['vote_streak']} day(s)")
 
-    pace = database.get_game_state()["pace"] or 1
-    footer.append(f"{pace} poll(s) a day")
+    state = database.get_game_state()
+    footer.append(f"{current_pace(state)} poll(s) a day")
+
+    crazy = crazy_on(datetime.now().astimezone().date(), state)
+
+    if crazy:
+        footer.append(f"{crazy['emoji']} Crazy Day: {crazy['name']}")
     embed.set_footer(text=" • ".join(footer))
 
     await interaction.response.send_message(**dress_embed(embed, character))

@@ -8,11 +8,11 @@ from discord import app_commands
 import database
 import engine
 
-from ..client import bot, schedule_ticks
+from ..client import bot
 from ..cycle import finish_day, start_day
 from ..epitaph import pending_epitaph, settle_epitaph
 from ..identity import dress_embed, set_life_identity
-from ..schedule import PACES, poll_hours
+from ..schedule import PACES, crazy_hours_text, poll_hours
 from ..text import legacy_text, personality_block
 
 
@@ -86,7 +86,7 @@ async def start(
 @bot.tree.command(
     name="pace", description="How many polls a day (each poll is one day of the life)."
 )
-@app_commands.describe(polls_per_day="1 to 4 polls a day")
+@app_commands.describe(polls_per_day="1 to 3 polls a day")
 @app_commands.choices(
     polls_per_day=[app_commands.Choice(name=f"{n} a day", value=n) for n in PACES]
 )
@@ -94,13 +94,13 @@ async def start(
 async def pace(interaction: discord.Interaction, polls_per_day: app_commands.Choice[int]):
 
     database.update_game_state(pace=polls_per_day.value)
-    schedule_ticks()
 
     hours = ", ".join(f"{h:02d}:00" for h in poll_hours(polls_per_day.value))
 
     await interaction.response.send_message(
         f"⏱️ Now **{polls_per_day.value} poll(s) a day**, changing over at "
-        f"{hours}. The open poll keeps its closing time."
+        f"{hours}. The open poll keeps its closing time. On a crazy day "
+        f"there's also a new poll {crazy_hours_text()}."
     )
 
 

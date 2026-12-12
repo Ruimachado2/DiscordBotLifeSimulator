@@ -18,7 +18,7 @@ from .text import (
 )
 
 
-def make_embed(event, day, character, omen=None, ends_at=None):
+def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
     description = event["description"]
 
     if ends_at:
@@ -34,6 +34,10 @@ def make_embed(event, day, character, omen=None, ends_at=None):
         description=description,
         color=(discord.Color.red() if event.get("conditions") else discord.Color.blue()),
     )
+
+    if crazy:
+        # (title, text) from game.cycle.crazy_notice
+        embed.add_field(name=crazy[0], value=crazy[1], inline=False)
 
     if omen:
         embed.add_field(

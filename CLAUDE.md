@@ -51,7 +51,8 @@ rename a file.
 - Personality: `personality.py` (rolled per life); growth and momentum: `growth.py`
 - Partner personality and compatibility: `partner.py`
 - Weekly recap: `engine/recap.py` (data) and `game/recap.py` (post)
-- Seasons and omens: `dates.py`. Change the date with `engine.dates.TODAY`, never a copy of it
+- Seasons, omens and crazy days: `dates.py`. Change the date with `engine.dates.TODAY`, never a copy of it
+- Poll times: `game/schedule.py` (pace 1–3 a day from 01:00, default 2; crazy days add a poll every 2 hours, 09:00–01:00). The scheduler wakes every hour and only acts on change-over hours, so nothing needs rescheduling. Crazy dates and their chance are in `engine/data/flavour.py`
 - Achievements, score, epitaphs, new lives: `lives.py`; voter credit: `voters.py`
 
 ## Adding an event card

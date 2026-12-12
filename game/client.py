@@ -16,7 +16,7 @@ from events import EVENTS
 from .cycle import tick
 from .epitaph import EpitaphView, pending_epitaph
 from .recap import post_weekly_recap
-from .schedule import RECAP_DAY, RECAP_HOUR, poll_hours
+from .schedule import RECAP_DAY, RECAP_HOUR, is_change_over
 from .views import VotingView
 
 intents = discord.Intents.default()
@@ -32,7 +32,13 @@ restored = False
 
 
 async def poll_tick():
-    """Close the open poll and post the next one (see tick)."""
+    """
+    Runs on every hour: on a change-over hour (the pace, plus the
+    crazy-day hours), close the open poll and post the next one.
+    """
+
+    if not is_change_over(datetime.now().astimezone(), database.get_game_state()):
+        return
 
     try:
         await tick(bot)
@@ -52,18 +58,13 @@ async def weekly_recap():
 
 
 def schedule_ticks():
-    """(Re)schedule the poll change-overs for the current pace."""
+    """
+    Check for a poll change-over at the top of every hour. Which hours
+    count is worked out then (see poll_tick), so /pace and crazy days
+    need no rescheduling.
+    """
 
-    pace = database.get_game_state()["pace"] or 1
-
-    scheduler.add_job(
-        poll_tick,
-        "cron",
-        hour=",".join(str(h) for h in poll_hours(pace)),
-        minute=0,
-        id="poll_tick",
-        replace_existing=True,
-    )
+    scheduler.add_job(poll_tick, "cron", minute=0, id="poll_tick", replace_existing=True)
 
 
 async def restore_active_poll():

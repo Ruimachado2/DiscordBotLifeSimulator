@@ -7,7 +7,8 @@ is available as game.<name>.
     client.py      the bot object, the poll scheduler, restoring an open
                    poll after a restart
     cycle.py       the poll cycle: post a poll, finish it, veto, tick
-    schedule.py    poll hours for each pace, the next change-over
+    schedule.py    poll hours for each pace and crazy days, the next
+                   change-over
     embeds.py      the poll, results and death messages
     text.py        text pieces shared by the embeds
     views.py       poll buttons and the lucky-token button

@@ -209,7 +209,7 @@ def initialize():
                 message_id INTEGER,
                 ends_at TEXT,
                 omen TEXT,
-                pace INTEGER DEFAULT 1,
+                pace INTEGER DEFAULT 2,
                 vetoed TEXT DEFAULT '',
                 epitaph TEXT,
                 epitaph_message INTEGER
@@ -221,7 +221,7 @@ def initialize():
             {
                 "recap_day": "INTEGER DEFAULT 0",
                 "omen": "TEXT",
-                "pace": "INTEGER DEFAULT 1",
+                "pace": "INTEGER DEFAULT 2",
                 "vetoed": "TEXT DEFAULT ''",
                 "epitaph": "TEXT",
                 "epitaph_message": "INTEGER",

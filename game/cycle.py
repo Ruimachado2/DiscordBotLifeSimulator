@@ -3,7 +3,7 @@ The poll cycle: posting the day's poll, finishing it (votes, dice,
 results), vetoes, and the scheduled change-over (tick).
 """
 
-from datetime import UTC
+from datetime import UTC, datetime, timedelta
 
 import discord
 
@@ -16,15 +16,15 @@ from .channel import find_channel
 from .embeds import death_embed, make_embed, results_embed
 from .epitaph import pending_epitaph, settle_epitaph, start_epitaph_vote
 from .identity import dress_embed
-from .schedule import next_tick
+from .schedule import crazy_hours_text, crazy_on, next_tick
 from .text import achievements_text, status_text, upkeep_text
 from .views import VotingView, lucky_armed
 
 
 async def tick(bot):
     """
-    A poll change-over (at the times /pace sets): close the open poll,
-    close an epitaph vote, and post the next poll.
+    A poll change-over (at the hours /pace and crazy days set): close
+    the open poll, close an epitaph vote, and post the next poll.
     """
 
     state = database.get_game_state()
@@ -40,6 +40,31 @@ async def tick(bot):
 
     if channel and not state["active"]:
         await start_day(bot, channel)
+
+
+def crazy_notice(state, day):
+    """
+    What a poll posted on this date says about crazy days, as (title,
+    text), or None: that today is one, or a warning that tomorrow is.
+    """
+
+    today = crazy_on(day, state)
+
+    if today:
+        return (
+            f"{today['emoji']} CRAZY DAY: {today['name']}",
+            f"{today['text']} A new poll {crazy_hours_text()}!",
+        )
+
+    tomorrow = crazy_on(day + timedelta(days=1), state)
+
+    if tomorrow:
+        return (
+            f"{tomorrow['emoji']} Crazy Day tomorrow: {tomorrow['name']}",
+            f"{tomorrow['text']} Tomorrow there's a new poll {crazy_hours_text()}.",
+        )
+
+    return None
 
 
 async def start_day(bot, channel):
@@ -59,7 +84,10 @@ async def start_day(bot, channel):
     day = character["day"]
     omen = engine.omen_for(character)
 
-    end_time = next_tick(state["pace"] or 1)
+    # The first poll of a game is posted before the channel is saved.
+    state = {**state, "channel_id": channel.id}
+    end_time = next_tick(state)
+    crazy = crazy_notice(state, datetime.now().astimezone().date())
 
     database.update_game_state(
         active=1,
@@ -69,7 +97,7 @@ async def start_day(bot, channel):
         omen=omen["id"] if omen else None,
     )
 
-    embed = make_embed(shown, day, character, omen, end_time)
+    embed = make_embed(shown, day, character, omen, end_time, crazy)
 
     send = dress_embed(embed, character)
 

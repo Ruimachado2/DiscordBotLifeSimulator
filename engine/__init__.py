@@ -23,7 +23,8 @@ Where things are:
     growth.py      momentum, and the personality growing from choices
     partner.py     the partner's personality and compatibility
     recap.py       the weekly recap of how the life is going
-    dates.py       seasons and omens (engine.dates.TODAY sets the date)
+    dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
+                   the date)
     voters.py      voter credit and awards
     lives.py       achievements, score, epitaphs, new lives
     cards.py       checks every event card when the engine loads

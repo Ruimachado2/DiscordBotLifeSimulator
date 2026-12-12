@@ -1,6 +1,7 @@
 """
-Real-world dates: the season (which weights some categories) and the
-day's omen. TODAY overrides the date (the offline tester sets it).
+Real-world dates: the season (which weights some categories), the
+day's omen and crazy days. TODAY overrides the date (the offline
+tester sets it).
 """
 
 import random
@@ -47,6 +48,29 @@ def omen_for(character, day=None):
     if draw.random() < flavour.OMEN_CHANCE:
         weights = [omen.get("weight", 1) for omen in flavour.OMENS]
         return draw.choices(flavour.OMENS, weights)[0]
+
+    return None
+
+
+def crazy_day(day=None, seed=""):
+    """
+    The crazy day this date is (see data/flavour.py), or None. Special
+    dates always are; any other date is drawn from the date and the
+    seed (the bot uses its channel), so the answer never changes.
+    """
+
+    day = day or today()
+
+    for (month, date_day, weekday), crazy in flavour.CRAZY_DATES:
+        if (
+            (month is None or day.month == month)
+            and (date_day is None or day.day == date_day)
+            and (weekday is None or day.weekday() == weekday)
+        ):
+            return crazy
+
+    if random.Random(f"{seed}:crazy:{day.isoformat()}").random() < flavour.CRAZY_DAY_CHANCE:
+        return flavour.CRAZY_DAY
 
     return None
 
