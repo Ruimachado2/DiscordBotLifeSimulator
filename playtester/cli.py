@@ -103,6 +103,10 @@ def main():
 
     database.initialize()
 
+    # The playtester plays one game: game 1 (the bot keeps one per server).
+    database.open_game(1)
+    database.select_game(1)
+
     session.VOTERS = args.voters
     engine.dates.TODAY = args.date or date.today()
 

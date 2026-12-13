@@ -1,9 +1,11 @@
 """
 The Discord client: the bot object, the poll scheduler (and closing
 menu votes on time), and what happens when it connects (restoring an open
-poll or menu vote after a restart).
+poll or menu vote after a restart). Scheduled jobs and the restore run
+for every game, one server at a time.
 """
 
+import traceback
 from datetime import UTC, datetime, timedelta
 
 import discord
@@ -16,6 +18,7 @@ from events import EVENTS
 
 from .cycle import tick
 from .epitaph import EpitaphView, pending_epitaph
+from .games import GameTree
 from .menus import MENU_KINDS, MenuView, close_menu, menu_due, menu_open, saved_options
 from .recap import post_weekly_recap
 from .schedule import RECAP_DAY, RECAP_HOUR, is_change_over
@@ -24,7 +27,7 @@ from .views import VotingView
 intents = discord.Intents.default()
 
 
-bot = commands.Bot(command_prefix="!", intents=intents)
+bot = commands.Bot(command_prefix="!", intents=intents, tree_cls=GameTree)
 
 
 scheduler = AsyncIOScheduler()
@@ -33,11 +36,33 @@ scheduler = AsyncIOScheduler()
 restored = False
 
 
-async def poll_tick():
+async def for_every_game(job, *args):
     """
-    Runs on every hour. An open poll closes at its own time (set when it
-    was posted, so a /pace change only affects the next poll); with no
-    poll open, the next one is posted on a change-over hour.
+    Run job(*args) once for each game, with that game chosen. A problem
+    in one server's game is printed and doesn't stop the others.
+    """
+
+    for game_id in database.list_games():
+        with database.game(game_id):
+            try:
+                await job(*args)
+
+            except Exception:
+                print(f"Game {game_id}: {job.__name__} failed")
+                traceback.print_exc()
+
+
+async def poll_tick():
+    """Runs on every hour, for every game (see game_poll_tick)."""
+
+    await for_every_game(game_poll_tick)
+
+
+async def game_poll_tick():
+    """
+    An open poll closes at its own time (set when it was posted, so a
+    /pace change only affects the next poll); with no poll open, the
+    next one is posted on a change-over hour.
     """
 
     now = datetime.now().astimezone()
@@ -46,7 +71,7 @@ async def poll_tick():
     for kind in MENU_KINDS:
         if menu_due(state, kind):
             # In case the menu vote's own closing job was lost.
-            await run_close_menu(kind)
+            await close_menu_now(kind)
 
     if state["active"] and state["ends_at"]:
         # A little slack: the job can run a moment before the hour.
@@ -64,7 +89,9 @@ async def poll_tick():
         print(f"Could not run the poll change-over: {error}")
 
 
-async def run_close_menu(kind):
+async def close_menu_now(kind):
+    """Close the current game's menu vote."""
+
     try:
         await close_menu(bot, kind)
 
@@ -72,22 +99,36 @@ async def run_close_menu(kind):
         print(f"Could not close the {kind} vote: {error}")
 
 
-def schedule_menu_close(kind, when):
-    """Close a menu vote at its time (one job per kind; a new vote replaces it)."""
+async def run_close_menu(game_id, kind):
+    """The scheduled job: close one game's menu vote."""
+
+    with database.game(game_id):
+        await close_menu_now(kind)
+
+
+def schedule_menu_close(game_id, kind, when):
+    """
+    Close a game's menu vote at its time (one job per game and kind; a
+    new vote replaces it).
+    """
 
     scheduler.add_job(
         run_close_menu,
         "date",
         run_date=when,
-        args=[kind],
-        id=f"{kind}_close",
+        args=[game_id, kind],
+        id=f"{game_id}_{kind}_close",
         replace_existing=True,
     )
 
 
 async def weekly_recap():
-    """Post the week's recap (see game.recap)."""
+    """Post the week's recap in every game (see game.recap)."""
 
+    await for_every_game(game_weekly_recap)
+
+
+async def game_weekly_recap():
     try:
         await post_weekly_recap(bot)
 
@@ -105,8 +146,14 @@ def schedule_ticks():
     scheduler.add_job(poll_tick, "cron", minute=0, id="poll_tick", replace_existing=True)
 
 
+async def restore_games():
+    """Restore every game's buttons after a restart."""
+
+    await for_every_game(restore_active_poll)
+
+
 async def restore_active_poll():
-    """Restore voting buttons after a restart, and catch up if late."""
+    """Restore a game's voting buttons after a restart, and catch up if late."""
 
     state = database.get_game_state()
     pending = pending_epitaph()
@@ -159,7 +206,7 @@ async def restore_menu(state, kind):
     """Give an open menu vote its buttons back, and close it on time."""
 
     if menu_due(state, kind):
-        await run_close_menu(kind)
+        await close_menu_now(kind)
         return
 
     if state[f"{kind}_message"]:
@@ -168,7 +215,9 @@ async def restore_menu(state, kind):
             MenuView(kind, state[f"{kind}_visit"], options), message_id=state[f"{kind}_message"]
         )
 
-    schedule_menu_close(kind, datetime.fromisoformat(state[f"{kind}_ends_at"]))
+    schedule_menu_close(
+        database.current_game(), kind, datetime.fromisoformat(state[f"{kind}_ends_at"])
+    )
     print(f"Open {kind} vote restored.")
 
 
@@ -181,7 +230,7 @@ async def on_ready():
     if not restored:
         await bot.tree.sync()
 
-        await restore_active_poll()
+        await restore_games()
 
         restored = True
 

@@ -46,6 +46,15 @@ repos:
         pass_filenames: false
         files: ^(engine|events)/
 
+      # Two games in one database must not see or change each other's
+      # rows. Standard library only, like the card checker.
+      - id: games-check
+        name: games are kept apart in the database
+        language: python
+        entry: python -m playtester.games_check
+        pass_filenames: false
+        files: ^(database|engine|events|playtester)/
+
       # The playtester relies on engine/ never touching Discord or game/.
       - id: engine-no-discord
         name: engine/ does not import Discord or game/

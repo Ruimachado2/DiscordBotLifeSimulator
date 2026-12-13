@@ -12,6 +12,7 @@ import engine
 from engine import pick_winner
 
 from .channel import find_channel
+from .games import GameView
 
 
 class EpitaphButton(discord.ui.Button):
@@ -41,7 +42,7 @@ class EpitaphButton(discord.ui.Button):
         )
 
 
-class EpitaphView(discord.ui.View):
+class EpitaphView(GameView):
     def __init__(self, life, options):
         super().__init__(timeout=None)
 

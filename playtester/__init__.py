@@ -14,4 +14,6 @@ The offline tester's code. Run it with: python playtest.py
     life_stats.py   numbers counted across lives, for the log summaries
     log_text.py     text helpers for the logs
     session.py      state shared during one run (lucky, vetoes...)
+    games_check.py  checks that games in one database stay apart
+                    (python -m playtester.games_check)
 """

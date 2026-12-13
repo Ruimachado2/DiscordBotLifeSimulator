@@ -35,7 +35,7 @@ rename a file.
 | `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, flavour (names, seasons, omens) |
 | `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
 | `game/` | The Discord side: poll cycle, embeds, buttons, menu votes (shop, activities), epitaph vote, weekly recap; `game/commands/` holds the slash commands |
-| `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file |
+| `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file. One file holds many games: every call is for the current game (see Systems) |
 | `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot |
 | `logs/` | Markdown logs written by the playtester (tracked in git) |
 | `data/` | Runtime databases and pictures (git-ignored; only the **root** `data/` is ignored, not `engine/data/`) |
@@ -43,6 +43,7 @@ rename a file.
 ## Systems (where to look)
 
 - A day: `engine/day.py` `play_day()` runs everything below in order
+- Games: one per Discord server (game id = guild id), all in one database. Every table but `voters` has a `game_id`, and every query must filter on it. The game is chosen once per entry point, never passed around: `GameTree` and `GameView` in `game/games.py` choose it for commands and buttons, `for_every_game()` in `game/client.py` for scheduled jobs, and the playtester uses game 1. Code outside `with database.game(id):` fails loudly. `engine/` never knows about games
 - Drawing the event: `draw.py` (weights, seasons, follow-ups, item traits, personality)
 - Options and conditions: `options.py`; card validation: `cards.py`
 - Dice, outcome levels, votes: `rolls.py`; modifiers and odds: `modifiers.py`
@@ -87,6 +88,7 @@ suite. Checks are the card checker plus seeded playtester runs.
 .venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~20s)
 .venv/Scripts/python.exe playtest.py --auto 60 --seed 1 --no-log    # 60 simulated days
 .venv/Scripts/python.exe playtest.py --date 2026-10-31 ...          # test a season
+.venv/Scripts/python.exe -m playtester.games_check                  # games can't see each other (<1s)
 ```
 
 - `--seed` makes runs repeatable. For refactors, compare the output
@@ -99,13 +101,17 @@ suite. Checks are the card checker plus seeded playtester runs.
 - Pass `--db <scratch path>` or `--no-log` so test runs don't touch
   `data/playtest.db` or add files to `logs/` unless a log is wanted.
 - The bot itself needs a Discord token. Don't start it unless asked.
+- The database has a schema version (`SCHEMA_VERSION` in
+  `database/schema.py`). An older file is refused, not upgraded: delete
+  it. Once a real game is running, changing the tables needs an upgrade
+  step instead.
 
 ### Code checks (pre-commit)
 
 Dev tools are in `requirements-dev.txt`; settings in `pyproject.toml`
 and `.pre-commit-config.yaml`. Each commit runs Ruff (lint with fixes,
-then format), the card checker, an "engine/ doesn't import Discord or
-game/" check and mypy. GitHub Actions (`.github/workflows/checks.yml`)
+then format), the card checker, the games check, an "engine/ doesn't
+import Discord or game/" check and mypy. GitHub Actions (`.github/workflows/checks.yml`)
 runs the same hooks on every push and pull request, plus a seeded
 playtest, so it must stay green.
 

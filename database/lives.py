@@ -4,14 +4,15 @@ Finished lives (the hall), achievements and the epitaph vote.
 
 import sqlite3
 
-from .connection import connect
+from .connection import connect, current_game
 from .votes import remember_voter
 
 
 def unlock(achievement, day):
     with connect() as db:
         db.execute(
-            "INSERT OR IGNORE INTO unlocked (achievement, day) VALUES (?, ?)", (achievement, day)
+            "INSERT OR IGNORE INTO unlocked (game_id, achievement, day) VALUES (?, ?, ?)",
+            (current_game(), achievement, day),
         )
 
 
@@ -20,23 +21,30 @@ def get_unlocked():
 
     with connect() as db:
         return [
-            row[0] for row in db.execute("SELECT achievement FROM unlocked ORDER BY day, rowid")
+            row[0]
+            for row in db.execute(
+                "SELECT achievement FROM unlocked WHERE game_id = ? ORDER BY day, rowid",
+                (current_game(),),
+            )
         ]
 
 
 def set_epitaph(life, text):
     with connect() as db:
-        db.execute("UPDATE lives SET epitaph = ? WHERE id = ?", (text, life))
+        db.execute(
+            "UPDATE lives SET epitaph = ? WHERE game_id = ? AND id = ?",
+            (text, current_game(), life),
+        )
 
 
 def save_epitaph_vote(life, user_id, option, name=None):
     with connect() as db:
         db.execute(
             """
-            INSERT INTO epitaph_votes (life, user_id, option) VALUES (?, ?, ?)
-            ON CONFLICT(life, user_id) DO UPDATE SET option = excluded.option
+            INSERT INTO epitaph_votes (game_id, life, user_id, option) VALUES (?, ?, ?, ?)
+            ON CONFLICT(game_id, life, user_id) DO UPDATE SET option = excluded.option
         """,
-            (life, user_id, option),
+            (current_game(), life, user_id, option),
         )
         remember_voter(db, user_id, name)
 
@@ -47,9 +55,9 @@ def get_epitaph_votes(life):
             db.execute(
                 """
             SELECT option, COUNT(*) FROM epitaph_votes
-            WHERE life = ? GROUP BY option
+            WHERE game_id = ? AND life = ? GROUP BY option
         """,
-                (life,),
+                (current_game(), life),
             ).fetchall()
         )
 
@@ -72,11 +80,12 @@ def record_life(
         db.execute(
             """
             INSERT OR REPLACE INTO lives
-            (id, age, days, cause, score, achievements, heirloom,
+            (game_id, id, age, days, cause, score, achievements, heirloom,
              inheritance, ended, name, image, personality)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """,
             (
+                current_game(),
                 life,
                 age,
                 days,
@@ -94,17 +103,21 @@ def record_life(
 
 
 def get_lives(order="score", limit=10):
-    """Past lives, best score first (order="score") or newest first."""
+    """This game's past lives, best score first (order="score") or newest first."""
 
     column = "score DESC, id DESC" if order == "score" else "id DESC"
 
     with connect() as db:
         db.row_factory = sqlite3.Row
-        rows = db.execute(f"SELECT * FROM lives ORDER BY {column} LIMIT ?", (limit,)).fetchall()
+        rows = db.execute(
+            f"SELECT * FROM lives WHERE game_id = ? ORDER BY {column} LIMIT ?",
+            (current_game(), limit),
+        ).fetchall()
 
     lives = [dict(row) for row in rows]
 
     for life in lives:
+        del life["game_id"]
         life["achievements"] = [a for a in life["achievements"].split(",") if a]
 
     return lives
