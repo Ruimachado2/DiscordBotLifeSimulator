@@ -68,6 +68,7 @@ Commands
 
 def interactive(seed, log_path):
 
+    # Print sarting header
     print(
         bold("Life Simulator playtest")
         + dim(
@@ -75,6 +76,7 @@ def interactive(seed, log_path):
         )
     )
 
+    # Set up the log if requested
     if log_path:
         session.SESSION_LOG = runlog.RunLog(
             log_path,
@@ -88,6 +90,7 @@ def interactive(seed, log_path):
         )
         print(dim(f"  Logging to {log_path}"))
 
+    # Start the interactive loop, and make sure to close the log at the end of the session.
     try:
         interactive_loop()
     finally:
@@ -99,22 +102,26 @@ def interactive(seed, log_path):
 def interactive_loop():
     event = None
 
+    # The game loop: only stop when the user types "quit" or Ctrl-D.
     while True:
         character = database.get_character()
         dead = not character["alive"]
 
         if dead:
+            # The character is dead and this run ended. You can start a new life, or look at the history or hall of fame.
             show_stats(character)
             print(red(f"\n  {character['cause_of_death']}."))
             print(dim("  This character is dead. Type 'new' for a new life, or 'history'/'quit'."))
             options = []
         else:
+            # Print the stats and draw the event only if we don't have an event already
             if event is None:
                 show_stats(character)
                 show_draw(character)
                 event = engine.choose_event(character, exclude=session.VETOED)
             options = show_event(event, character)
 
+        # The command prompt loop: only stop when the user picks an option, or types "quit" or Ctrl-D.
         while True:
             try:
                 line = input(bold("\n> ")).strip()
@@ -128,6 +135,7 @@ def interactive_loop():
             command, *args = line.split()
             command = command.lower()
 
+            # Possible commands and actions. (The main gameplay mechanic is at the end: pick an option by letter.)
             try:
                 if command in ("quit", "exit", "q"):
                     return
@@ -188,11 +196,16 @@ def interactive_loop():
                 elif command == "event":
                     if not args:
                         raise ValueError("usage: event <id>")
-                    forced = get_event(args[0])
-                    if forced is None:
+                    forced_event = get_event(args[0])
+
+                    if forced_event is None:
                         raise ValueError(f"no event with id '{args[0]}'")
+
                     character = database.get_character()
-                    blockers = engine.event_blockers(forced, character, engine.past_event_ids())
+                    blockers = engine.event_blockers(
+                        forced_event, character, engine.past_event_ids()
+                    )
+
                     if blockers:
                         print(
                             yellow(
@@ -200,15 +213,18 @@ def interactive_loop():
                                 "happen now: " + "; ".join(blockers)
                             )
                         )
-                    if not engine.available_options(forced, character):
+
+                    if not engine.available_options(forced_event, character):
                         raise ValueError("no options available for it now")
-                    log_note(f"Forced event {forced['id']}")
-                    event = forced
+
+                    log_note(f"Forced event {forced_event['id']}")
+                    event = forced_event
                     break
 
                 elif command == "set":
                     if len(args) < 2:
                         raise ValueError("usage: set <field> <value>")
+
                     value = " ".join(args[1:])
                     set_field(args[0].lower(), value)
                     engine.sync_names()
@@ -247,16 +263,21 @@ def interactive_loop():
                     event = None
                     break
 
+                # Main gameplay mechanic: pick an option by letter (optionally forcing the dice roll in testing).
                 elif len(command) == 1 and command.isalpha():
-                    index = ord(command) - ord("a")
-                    if not 0 <= index < len(options):
+                    option_index = ord(command) - ord("a")
+                    if not 0 <= option_index < len(options):
                         raise ValueError(f"no option {command.upper()}")
+
+                    # Optionally force dice roll (Only for testing).
                     roll = None
                     if args:
                         roll = int(args[0])
                         if not 1 <= roll <= 20:
                             raise ValueError("roll must be 1-20")
-                    play(event, options, index, roll=roll)
+
+                    # Pay the event
+                    play(event, options, option_index, roll=roll)
                     event = None
                     break
 
