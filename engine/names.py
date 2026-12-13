@@ -10,7 +10,7 @@ from typing import Any, cast
 
 import database
 
-from .data import flavour
+from .data import names as name_lists
 from .data.constants import PLACEHOLDER, TEXT_FIELDS
 from .types import Character, Event, Option
 
@@ -48,7 +48,7 @@ def sync_names(character: Character | None = None) -> Names:
     }
 
     if not names.get("self"):
-        names["self"] = _new_name(flavour.PEOPLE_NAMES, taken)
+        names["self"] = _new_name(name_lists.PEOPLE_NAMES, taken)
 
     # Lovers leave from the front, so the one cards call {lover} is the
     # one who goes. A new partner on the same day is a lover stepping up,
@@ -60,18 +60,18 @@ def sync_names(character: Character | None = None) -> Names:
     if character["partner"] == "single":
         names.pop("partner", None)
     elif not names.get("partner"):
-        names["partner"] = gone[0] if gone else _new_name(flavour.PEOPLE_NAMES, taken)
+        names["partner"] = gone[0] if gone else _new_name(name_lists.PEOPLE_NAMES, taken)
 
     if "best_friend" in character["flags"]:
         if not names.get("friend"):
-            names["friend"] = _new_name(flavour.PEOPLE_NAMES, taken)
+            names["friend"] = _new_name(name_lists.PEOPLE_NAMES, taken)
     else:
         names.pop("friend", None)
 
     for key, count, pool in (
-        ("lovers", character.get("lovers", 0), flavour.PEOPLE_NAMES),
-        ("children", character["children"], flavour.PEOPLE_NAMES),
-        ("pets", character["pets"], flavour.PET_NAMES),
+        ("lovers", character.get("lovers", 0), name_lists.PEOPLE_NAMES),
+        ("children", character["children"], name_lists.PEOPLE_NAMES),
+        ("pets", character["pets"], name_lists.PET_NAMES),
     ):
         group = names.get(key, [])[: max(0, count)]
 
@@ -100,7 +100,7 @@ def name_values(character: Character) -> dict[str, str]:
         "friend": names.get("friend") if "best_friend" in character["flags"] else None,
     }
 
-    return {key: value or flavour.NAME_FALLBACKS[key] for key, value in values.items()}
+    return {key: value or name_lists.NAME_FALLBACKS[key] for key, value in values.items()}
 
 
 def fill_text(text: str, values: Mapping[str, object]) -> str:
