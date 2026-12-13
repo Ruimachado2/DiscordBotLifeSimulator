@@ -10,6 +10,7 @@ from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
     LIVING,
+    MAX_OPTIONS,
     MENUS,
     MONEY_SIZES,
     OUTCOME_TEXTS,
@@ -102,6 +103,9 @@ def card_problems(event):
 
     if len(menus) > 1:
         problems.append(f"a card can only be in one menu, not {' and '.join(menus)}")
+
+    if not 2 <= len(event["options"]) <= MAX_OPTIONS:
+        problems.append(f"needs 2 to {MAX_OPTIONS} options, not {len(event['options'])}")
 
     if "requires" in event:
         problems.append("'requires' was replaced by flags (see events/__init__.py)")

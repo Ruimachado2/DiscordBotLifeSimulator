@@ -42,6 +42,21 @@ TRAITS = {
         "description": "Someone who always has your back",
         "checks": {"social": 1, "stress": 1},
     },
+    # Crumbles, the sentient toaster (events/sentient_toaster/). Adopting it
+    # gives a helpful pet; offending it starts a grudge. Either way its
+    # events turn up twice as often while the flag lasts.
+    "pet_toaster": {
+        "name": "Crumbles the pet toaster",
+        "description": "A sentient toaster with your back",
+        "checks": {"intelligence": 1},
+        "categories": {"sentient_toaster": 1},
+    },
+    "toaster_grudge": {
+        "name": "Crumbles' grudge",
+        "description": "A toaster is plotting against you",
+        "checks": {"stress": -1},
+        "categories": {"sentient_toaster": 1},
+    },
     # Heirlooms: when a life ends, the next character inherits one, picked
     # by the stat the last character was best at (see HEIRLOOMS in constants.py).
     "heirloom_encyclopaedia": {

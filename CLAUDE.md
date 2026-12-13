@@ -56,6 +56,7 @@ rename a file.
 - Poll times: `game/schedule.py` (`PACE_HOURS`: 1, 2 or 3 a day, default 2; crazy days add a poll every 2 hours, 09:00–01:00). The scheduler wakes every hour: an open poll closes at its saved `ends_at`, otherwise a poll is posted on a change-over hour, so `/pace` can change at any time without rescheduling. Crazy dates and their chance are in `engine/data/flavour.py`
 - Achievements, score, epitaphs, new lives: `lives.py`; voter credit: `voters.py`
 - Menus (votes players start themselves; no day passes): `engine/menus.py` (choices, majority vote, doing it) and `game/menus.py` (the vote, run alongside the day's poll for `MENU_MINUTES`). `/shop` buys items (`item_` traits); `/activity` picks the gym, a job hunt, a course or a night out. Anyone can start one; `/shoplimit` and `/activitylimit` set uses a day (0–3, default 1, per local date). Their cards have `"shop": True` (`events/shopping/`) or `"activity": True` (`events/activities/`); activities lead to events through flags (`gym_regular` → `events/fitness/`) and follow-ups (course → `course_exam`). Playtester: `shop` and `do`, no limit; the autopilot uses them on 10% and 30% of days
+- Story chains with flags: the sentient toaster (`invent_sentient_toaster`) can be adopted. Success sets `pet_toaster` (helpful events), failure sets `toaster_grudge` (sabotage events), all in `events/sentient_toaster/`. Both flags are traits that make that folder twice as likely; some grudge options end it with `-toaster_grudge`
 - Fitness: a 0–100 stat (starts at 50, fades without training). 70+ gives +1 on rolls that check health and faster healing; 25 or less gives −1. Numbers in `constants.py` (`FIT_FROM`, `FITNESS_FADE_EVERY`...)
 
 ## Adding an event card
@@ -72,6 +73,7 @@ rename a file.
    - effects use sizes (`"+M"`, `"-S"`), not raw numbers, unless it's a
      deliberate wild card. Bad values are costs and always happen
    - keep at least two options with no conditions and no money cost
+   - most cards have 4 options, but 2 to `MAX_OPTIONS` (7) is fine
    - `{partner}`, `{child}`, `{pet}`, `{friend}` need conditions that make
      sure that person exists
 3. Run `python -c "import engine"`. `engine/cards.py` checks every card on
