@@ -5,14 +5,20 @@ votes, and resetting everything.
 
 import sqlite3
 
-from .connection import connect
+from .connection import connect, current_game
 
 
 def get_game_state():
     with connect() as db:
         db.row_factory = sqlite3.Row
-        result = db.execute("SELECT * FROM game_state WHERE id = 1").fetchone()
-        return dict(result)
+        row = db.execute("SELECT * FROM game_state WHERE game_id = ?", (current_game(),)).fetchone()
+
+    if row is None:
+        raise RuntimeError(f"Game {current_game()} has no state: call open_game() first")
+
+    result = dict(row)
+    del result["game_id"]
+    return result
 
 
 def update_game_state(**kwargs):
@@ -44,28 +50,33 @@ def update_game_state(**kwargs):
         "activity_ends_at",
     }
 
+    game = current_game()
+
     with connect() as db:
         for key, value in kwargs.items():
             if key in allowed:
-                db.execute(f"UPDATE game_state SET {key} = ? WHERE id = 1", (value,))
+                db.execute(f"UPDATE game_state SET {key} = ? WHERE game_id = ?", (value, game))
 
 
 def reset_game():
-    """Start a brand new life: default stats, no history or votes."""
+    """Start a brand new life in this game: default stats, no history or votes."""
+
+    game = current_game()
 
     with connect() as db:
-        db.execute("DELETE FROM history")
-        db.execute("DELETE FROM votes")
-        db.execute("DELETE FROM scheduled")
-        db.execute("DELETE FROM unlocked")
-        db.execute("DELETE FROM voter_stats")
-        db.execute("DELETE FROM lucky_votes")
-        db.execute("DELETE FROM daily_stats")
-        db.execute("DELETE FROM shop_votes")
-        db.execute("DELETE FROM activity_votes")
-        db.execute("UPDATE game_state SET recap_day = 0 WHERE id = 1")
+        db.execute("DELETE FROM history WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM votes WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM scheduled WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM unlocked WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM voter_stats WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM lucky_votes WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM daily_stats WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM shop_votes WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM activity_votes WHERE game_id = ?", (game,))
+        db.execute("UPDATE game_state SET recap_day = 0 WHERE game_id = ?", (game,))
 
-        db.execute("""
+        db.execute(
+            """
             UPDATE character
             SET age=16,
                 day=1,
@@ -96,10 +107,13 @@ def reset_game():
                 momentum=0,
                 leanings='{}',
                 partner_personality='{}'
-            WHERE id=1
-        """)
+            WHERE game_id = ?
+        """,
+            (game,),
+        )
 
-        db.execute("""
+        db.execute(
+            """
             UPDATE game_state
             SET active=0,
                 current_event=NULL,
@@ -113,5 +127,22 @@ def reset_game():
                 activity_items=NULL,
                 activity_message=NULL,
                 activity_ends_at=NULL
-            WHERE id=1
-        """)
+            WHERE game_id = ?
+        """,
+            (game,),
+        )
+
+
+def open_game(game_id):
+    """Make a game's rows if it has none yet (a new Discord server)."""
+
+    with connect() as db:
+        db.execute("INSERT OR IGNORE INTO character (game_id) VALUES (?)", (game_id,))
+        db.execute("INSERT OR IGNORE INTO game_state (game_id) VALUES (?)", (game_id,))
+
+
+def list_games():
+    """Every game's id."""
+
+    with connect() as db:
+        return [row[0] for row in db.execute("SELECT game_id FROM game_state ORDER BY game_id")]

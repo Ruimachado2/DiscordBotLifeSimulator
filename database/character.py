@@ -4,7 +4,7 @@ The character: reading it, changing its stats and fields, and ageing it.
 
 import sqlite3
 
-from .connection import connect
+from .connection import connect, current_game
 
 # Stats kept between 0 and 100. Money has no limit (and can go into debt).
 BOUNDED_STATS = ("happiness", "health", "fitness", "intelligence", "social", "stress")
@@ -13,7 +13,13 @@ BOUNDED_STATS = ("happiness", "health", "fitness", "intelligence", "social", "st
 def get_character():
     with connect() as db:
         db.row_factory = sqlite3.Row
-        result = dict(db.execute("SELECT * FROM character WHERE id = 1").fetchone())
+        row = db.execute("SELECT * FROM character WHERE game_id = ?", (current_game(),)).fetchone()
+
+    if row is None:
+        raise RuntimeError(f"Game {current_game()} has no character: call open_game() first")
+
+    result = dict(row)
+    del result["game_id"]
 
     # Flags are stored as "a,b,c" and handed out as a sorted list.
     result["flags"] = sorted(f for f in (result["flags"] or "").split(",") if f)
@@ -21,6 +27,8 @@ def get_character():
 
 
 def update_character(effects):
+    game = current_game()
+
     with connect() as db:
         for stat, amount in effects.items():
             if stat in BOUNDED_STATS:
@@ -28,12 +36,14 @@ def update_character(effects):
                     f"""
                     UPDATE character
                     SET {stat} = MAX(0, MIN(100, {stat} + ?))
-                    WHERE id = 1
+                    WHERE game_id = ?
                     """,
-                    (amount,),
+                    (amount, game),
                 )
             elif stat == "money":
-                db.execute("UPDATE character SET money = money + ? WHERE id = 1", (amount,))
+                db.execute(
+                    "UPDATE character SET money = money + ? WHERE game_id = ?", (amount, game)
+                )
 
 
 def advance_day(days_per_year):
@@ -51,9 +61,9 @@ def advance_day(days_per_year):
                 age = age + (CASE WHEN year_day + 1 >= ? THEN 1 ELSE 0 END),
                 year_day = (CASE WHEN year_day + 1 >= ? THEN 0
                             ELSE year_day + 1 END)
-            WHERE id = 1
+            WHERE game_id = ?
         """,
-            (days_per_year, days_per_year),
+            (days_per_year, days_per_year, current_game()),
         )
 
 
@@ -97,7 +107,9 @@ def set_character(**values):
     if "flags" in values:
         values["flags"] = ",".join(sorted(set(values["flags"])))
 
+    game = current_game()
+
     with connect() as db:
         for key, value in values.items():
             if key in allowed:
-                db.execute(f"UPDATE character SET {key} = ? WHERE id = 1", (value,))
+                db.execute(f"UPDATE character SET {key} = ? WHERE game_id = ?", (value, game))

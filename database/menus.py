@@ -4,7 +4,7 @@ one table per kind ("shop_votes", "activity_votes"), kept by visit
 number so an old vote's buttons can't vote in a new one.
 """
 
-from .connection import connect
+from .connection import connect, current_game
 from .votes import remember_voter
 
 # The kinds of menu (engine MENUS) and their vote tables.
@@ -17,12 +17,12 @@ def save_menu_vote(kind, visit, user_id, option, name=None):
     with connect() as db:
         db.execute(
             f"""
-            INSERT INTO {MENU_VOTE_TABLES[kind]} (visit, user_id, option)
-            VALUES (?, ?, ?)
-            ON CONFLICT(visit, user_id)
+            INSERT INTO {MENU_VOTE_TABLES[kind]} (game_id, visit, user_id, option)
+            VALUES (?, ?, ?, ?)
+            ON CONFLICT(game_id, visit, user_id)
             DO UPDATE SET option = excluded.option
         """,
-            (visit, user_id, option),
+            (current_game(), visit, user_id, option),
         )
         remember_voter(db, user_id, name)
 
@@ -32,8 +32,9 @@ def get_menu_votes(kind, visit):
 
     with connect() as db:
         rows = db.execute(
-            f"SELECT option, COUNT(*) FROM {MENU_VOTE_TABLES[kind]} WHERE visit = ? GROUP BY option",
-            (visit,),
+            f"SELECT option, COUNT(*) FROM {MENU_VOTE_TABLES[kind]}"
+            " WHERE game_id = ? AND visit = ? GROUP BY option",
+            (current_game(), visit),
         ).fetchall()
 
         return dict(rows)

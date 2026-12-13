@@ -4,7 +4,15 @@ What happened each day: the story so far and past events.
 
 import sqlite3
 
-from .connection import connect
+from .connection import connect, current_game
+
+
+def without_game(row):
+    """A row as a dict, without its game_id (callers only see their own game)."""
+
+    result = dict(row)
+    result.pop("game_id", None)
+    return result
 
 
 def save_history(
@@ -14,11 +22,23 @@ def save_history(
         db.execute(
             """
             INSERT INTO history
-            (day, event_id, event_title, chosen_option, votes, dice, outcome,
-             voters, fate, age)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            (game_id, day, event_id, event_title, chosen_option, votes, dice,
+             outcome, voters, fate, age)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """,
-            (day, event_id, title, option, votes, dice, outcome, voters, int(fate), age),
+            (
+                current_game(),
+                day,
+                event_id,
+                title,
+                option,
+                votes,
+                dice,
+                outcome,
+                voters,
+                int(fate),
+                age,
+            ),
         )
 
 
@@ -27,23 +47,27 @@ def get_life_history():
 
     with connect() as db:
         db.row_factory = sqlite3.Row
-        rows = db.execute("SELECT * FROM history ORDER BY id").fetchall()
-        return [dict(row) for row in rows]
+        rows = db.execute(
+            "SELECT * FROM history WHERE game_id = ? ORDER BY id", (current_game(),)
+        ).fetchall()
+        return [without_game(row) for row in rows]
 
 
 def get_past_events():
     """Every (event_id, event_title) that has happened so far."""
 
     with connect() as db:
-        return db.execute("""
-            SELECT DISTINCT event_id, event_title FROM history
-        """).fetchall()
+        return db.execute(
+            "SELECT DISTINCT event_id, event_title FROM history WHERE game_id = ?",
+            (current_game(),),
+        ).fetchall()
 
 
 def get_history():
     with connect() as db:
         db.row_factory = sqlite3.Row
-        rows = db.execute("""
-            SELECT * FROM history ORDER BY id DESC LIMIT 10
-        """).fetchall()
-        return [dict(row) for row in rows]
+        rows = db.execute(
+            "SELECT * FROM history WHERE game_id = ? ORDER BY id DESC LIMIT 10",
+            (current_game(),),
+        ).fetchall()
+        return [without_game(row) for row in rows]

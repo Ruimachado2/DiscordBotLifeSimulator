@@ -5,7 +5,7 @@ Voters are saved by Discord user ID, with their latest username.
 
 import sqlite3
 
-from .connection import connect
+from .connection import connect, current_game
 
 
 def remember_voter(db, user_id, name):
@@ -28,12 +28,12 @@ def save_vote(day, user_id, option, name=None):
     with connect() as db:
         db.execute(
             """
-            INSERT INTO votes (day, user_id, option)
-            VALUES (?, ?, ?)
-            ON CONFLICT(day, user_id)
+            INSERT INTO votes (game_id, day, user_id, option)
+            VALUES (?, ?, ?, ?)
+            ON CONFLICT(game_id, day, user_id)
             DO UPDATE SET option = excluded.option
         """,
-            (day, user_id, option),
+            (current_game(), day, user_id, option),
         )
         remember_voter(db, user_id, name)
 
@@ -43,50 +43,67 @@ def get_user_votes(day):
 
     with connect() as db:
         return dict(
-            db.execute("SELECT user_id, option FROM votes WHERE day = ?", (day,)).fetchall()
+            db.execute(
+                "SELECT user_id, option FROM votes WHERE game_id = ? AND day = ?",
+                (current_game(), day),
+            ).fetchall()
         )
 
 
 def clear_votes(day):
     """Forget a day's poll (after a veto, a new poll starts that day)."""
 
+    game = current_game()
+
     with connect() as db:
-        db.execute("DELETE FROM votes WHERE day = ?", (day,))
-        db.execute("DELETE FROM lucky_votes WHERE day = ?", (day,))
+        db.execute("DELETE FROM votes WHERE game_id = ? AND day = ?", (game, day))
+        db.execute("DELETE FROM lucky_votes WHERE game_id = ? AND day = ?", (game, day))
 
 
 def toggle_lucky(day, user_id, name=None):
     """Press or un-press the lucky token button. Returns True if now on."""
 
+    game = current_game()
+
     with connect() as db:
         remember_voter(db, user_id, name)
         removed = db.execute(
-            "DELETE FROM lucky_votes WHERE day = ? AND user_id = ?", (day, user_id)
+            "DELETE FROM lucky_votes WHERE game_id = ? AND day = ? AND user_id = ?",
+            (game, day, user_id),
         ).rowcount
 
         if removed:
             return False
 
-        db.execute("INSERT INTO lucky_votes (day, user_id) VALUES (?, ?)", (day, user_id))
+        db.execute(
+            "INSERT INTO lucky_votes (game_id, day, user_id) VALUES (?, ?, ?)", (game, day, user_id)
+        )
         return True
 
 
 def get_lucky_votes(day):
     with connect() as db:
-        return db.execute("SELECT COUNT(*) FROM lucky_votes WHERE day = ?", (day,)).fetchone()[0]
+        return db.execute(
+            "SELECT COUNT(*) FROM lucky_votes WHERE game_id = ? AND day = ?", (current_game(), day)
+        ).fetchone()[0]
 
 
 def add_voter_credit(credits):
     """Add {user_id: {stat: amount}} to the voters' stats for this life."""
 
+    game = current_game()
+
     with connect() as db:
         for user_id, stats in credits.items():
-            db.execute("INSERT OR IGNORE INTO voter_stats (user_id) VALUES (?)", (user_id,))
+            db.execute(
+                "INSERT OR IGNORE INTO voter_stats (game_id, user_id) VALUES (?, ?)",
+                (game, user_id),
+            )
 
             for stat, amount in stats.items():
                 db.execute(
-                    f"UPDATE voter_stats SET {stat} = {stat} + ? WHERE user_id = ?",
-                    (amount, user_id),
+                    f"UPDATE voter_stats SET {stat} = {stat} + ? WHERE game_id = ? AND user_id = ?",
+                    (amount, game, user_id),
                 )
 
 
@@ -95,12 +112,21 @@ def get_voter_stats():
 
     with connect() as db:
         db.row_factory = sqlite3.Row
-        rows = db.execute("""
+        rows = db.execute(
+            """
             SELECT voter_stats.*, voters.name
             FROM voter_stats LEFT JOIN voters USING (user_id)
-        """).fetchall()
+            WHERE voter_stats.game_id = ?
+        """,
+            (current_game(),),
+        ).fetchall()
 
-    return [dict(row) for row in rows]
+    stats = [dict(row) for row in rows]
+
+    for row in stats:
+        del row["game_id"]
+
+    return stats
 
 
 def get_votes(day):
@@ -109,10 +135,10 @@ def get_votes(day):
             """
             SELECT option, COUNT(*)
             FROM votes
-            WHERE day = ?
+            WHERE game_id = ? AND day = ?
             GROUP BY option
         """,
-            (day,),
+            (current_game(), day),
         ).fetchall()
 
         return dict(rows)

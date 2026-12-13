@@ -3,11 +3,17 @@ Everything the game saves, in SQLite. Use it as one module:
 database.get_character(), database.save_vote()... Every public name from
 the files below is available as database.<name>.
 
-    connection.py  opening the database; use() picks another file
+One database holds many games (one per Discord server). Every function
+works on the current game, chosen with `with database.game(game_id):`
+(or select_game() once, in the playtester); open_game() makes a new
+one. Calling a function before choosing a game fails loudly.
+
+    connection.py  opening the database; use() picks another file;
+                   game() chooses the game
     schema.py      the tables, created when the bot starts
     character.py   the character's stats and fields
     state.py       the open poll, pace, shop and activities; resetting
-                   the game
+                   the game; opening and listing games
     votes.py       poll votes, lucky presses, voter credit
     menus.py       votes in the shop and activity votes
     history.py     what happened each day
@@ -18,7 +24,7 @@ the files below is available as database.<name>.
 
 from . import connection
 from .character import *
-from .connection import connect, use
+from .connection import connect, current_game, game, select_game, use
 from .followups import *
 from .history import *
 from .lives import *
