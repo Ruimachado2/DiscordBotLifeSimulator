@@ -19,7 +19,7 @@ options      The choices players vote on (see below). Most cards have 4,
              engine/data/constants.py): a big choice can offer more.
 
 Any text (title, description, labels, outcomes) can use these names,
-which the engine fills in (engine/data/flavour.py has the name lists):
+which the engine fills in (engine/data/names.py has the name lists):
   {name}     the life's name (or a first name it was given)
   {partner}  the partner's name     {child}  the eldest child's name
   {lover}    the longest-standing lover (the one who leaves first)
@@ -83,7 +83,7 @@ shop, activity (optional, default False) The card is part of a menu
              Give the flag a trait in engine/data/traits.py.
 season       (optional) Only drawn during this season of the real-world
              date: winter, valentines, spring, summer, back_to_school,
-             spooky or festive (SEASONS in engine/data/flavour.py).
+             spooky or festive (SEASONS in engine/data/seasons.py).
 
 Option fields
 -------------

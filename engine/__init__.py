@@ -38,7 +38,6 @@ Where things are:
 from . import dates
 from .cards import *
 from .daily import *
-from .data import flavour
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from .data.constants import *
 from .data.forms import FORMS
