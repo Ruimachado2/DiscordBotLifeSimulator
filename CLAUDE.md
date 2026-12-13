@@ -51,6 +51,7 @@ rename a file.
 - Daily costs, drift, health, ageing, death: `daily.py`; stages and forms: `stages.py`
 - Personality: `personality.py` (rolled per life); growth and momentum: `growth.py`
 - Partner personality and compatibility: `partner.py`
+- More than one partner: `lovers` counts partners beside the main one (`{"lovers": "+1"}`, `{lover}` in text). Kept from a dating/married partner it's an affair (daily stress) unless the `open_relationship` flag is set (dropped when the partner leaves). Every extra partner gives an uncapped −`JUGGLING_PENALTY` on romance categories and on options that add a partner, so big harems need natural 20s. Cards in `events/affairs/`; achievements Spinning Plates (3), The Harem (5), Took It to the Grave. Rules in `partner.py`, numbers in `constants.py`
 - Weekly recap: `engine/recap.py` (data) and `game/recap.py` (post)
 - Seasons, omens and crazy days: `dates.py`. Change the date with `engine.dates.TODAY`, never a copy of it
 - Poll times: `game/schedule.py` (`PACE_HOURS`: 1, 2 or 3 a day, default 2; crazy days add a poll every 2 hours, 09:00–01:00). The scheduler wakes every hour: an open poll closes at its saved `ends_at`, otherwise a poll is posted on a change-over hour, so `/pace` can change at any time without rescheduling. Crazy dates and their chance are in `engine/data/flavour.py`
@@ -107,9 +108,9 @@ suite. Checks are the card checker plus seeded playtester runs.
   `data/playtest.db` or add files to `logs/` unless a log is wanted.
 - The bot itself needs a Discord token. Don't start it unless asked.
 - The database has a schema version (`SCHEMA_VERSION` in
-  `database/schema.py`). An older file is refused, not upgraded: delete
-  it. Once a real game is running, changing the tables needs an upgrade
-  step instead.
+  `database/schema.py`). A table change raises it and adds an upgrade
+  step to `UPGRADES` (e.g. `ALTER TABLE ... ADD COLUMN`), so running
+  games keep their file. A version with no upgrade step is refused.
 
 ### Code checks (pre-commit)
 

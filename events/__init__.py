@@ -22,6 +22,7 @@ Any text (title, description, labels, outcomes) can use these names,
 which the engine fills in (engine/data/flavour.py has the name lists):
   {name}     the life's name (or a first name it was given)
   {partner}  the partner's name     {child}  the eldest child's name
+  {lover}    the longest-standing lover (the one who leaves first)
   {pet}      the first pet's name   {friend} the best friend's name
 If nobody fits, they read "your partner", "your pet"... so a card that
 says {partner} should check the character has one (conditions).
@@ -41,8 +42,8 @@ conditions   (optional) Character state needed for the event to appear:
              personality {"personality": {"daring": {"min": 1}}} (scores
                       go from -2 to 2; engine/data/personality.py)
              Fields: happiness, health, fitness, intelligence, social,
-             money, stress, income, living, partner, children, pets,
-             form, age, flags.
+             money, stress, income, living, partner, lovers, children,
+             pets, form, age, flags.
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis events use a higher weight,
              rare events (aliens!) a lower one.
@@ -130,6 +131,14 @@ sets         (optional) Fields changed on a success:
              {"income": "+5"}     a raise (or "-3" for a pay cut)
              {"living": "shared"} parents (free), shared or own_place
              {"partner": "dating"} single, dating or married
+             {"lovers": "+1"}     another partner beside the main one
+                                  ("-1" when the {lover} leaves, 0 for
+                                  all of them). Lovers kept from a
+                                  partner are an affair, unless the
+                                  "open_relationship" flag is set.
+                                  Juggling partners makes romance rolls
+                                  harder (JUGGLING_PENALTY in
+                                  engine/data/constants.py).
              {"children": "+1"}   a new baby ("+2" for twins)
              {"pets": "+1"}       a new pet ("-1" when one leaves)
              {"form": "werewolf"} human, werewolf, vampire, frog, zombie

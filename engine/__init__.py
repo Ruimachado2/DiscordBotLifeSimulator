@@ -21,7 +21,8 @@ Where things are:
     names.py       names of the people and pets in card text
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
-    partner.py     the partner's personality and compatibility
+    partner.py     the partner's personality and compatibility; lovers,
+                   affairs and the juggling penalty
     menus.py       the shop and activities: votes players start themselves
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets

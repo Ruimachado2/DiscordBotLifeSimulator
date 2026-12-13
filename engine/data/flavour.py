@@ -153,6 +153,16 @@ DATE_OMENS: list[tuple[DateRule, Omen]] = [
             "emoji": "🎃",
             "name": "Halloween night",
             "text": "Something spooky is in the air.",
+            "modifier": -3,
+        },
+    ),
+    (
+        (10, None, None),
+        {
+            "id": "halloween",
+            "emoji": "🎃",
+            "name": "Halloween month",
+            "text": "It's spooky season",
             "modifier": -1,
         },
     ),
@@ -163,6 +173,16 @@ DATE_OMENS: list[tuple[DateRule, Omen]] = [
             "emoji": "🎆",
             "name": "New Year's Day",
             "text": "Fresh starts and good intentions.",
+            "modifier": 3,
+        },
+    ),
+    (
+        (4, 1, None),
+        {
+            "id": "april_fools",
+            "emoji": "🤡",
+            "name": "April Fools' Day",
+            "text": "Nothing is quite what it seems.",
             "modifier": 1,
         },
     ),
@@ -302,7 +322,7 @@ SEASONS: list[Season] = [
 # -----------------------------------
 # NAMES
 # -----------------------------------
-# Cards can write {name}, {partner}, {child}, {pet} and {friend}; the
+# Cards can write {name}, {partner}, {lover}, {child}, {pet} and {friend}; the
 # engine fills them in. Names are picked when someone joins the
 # character's life and kept until they leave. These are deliberately
 # names that fit anyone.
@@ -375,6 +395,7 @@ NAME_FALLBACKS: dict[str, str] = {
     "child": "your kid",
     "pet": "your pet",
     "friend": "your best friend",
+    "lover": "your lover",
 }
 
 
@@ -383,7 +404,7 @@ NAME_FALLBACKS: dict[str, str] = {
 # -----------------------------------
 # When a life ends the community votes on an epitaph from three
 # candidates: up to two that fit this life (a test on the character
-# and the life record, and a text), the rest from GENERIC_EPITAPHS. Texts can use {name}, {partner},
+# and the life record, and a text), the rest from GENERIC_EPITAPHS. Texts can use {name}, {partner}, {lover},
 # {age}, {children} and {pets}.
 
 EPITAPHS: list[tuple[Callable[[Character, LifeRecord], bool], str]] = [
@@ -395,6 +416,11 @@ EPITAPHS: list[tuple[Callable[[Character, LifeRecord], bool], str]] = [
     (lambda c, life: "was_zombie" in c["flags"], "Died twice. Counting it as a win."),
     # Family.
     (lambda c, life: c["partner"] == "married", "Loved by {partner}, tolerated by everyone else."),
+    (lambda c, life: c["lovers"] >= 2, "Loved by many. On a strict rota."),
+    (
+        lambda c, life: c["lovers"] >= 1 and c["partner"] != "single",
+        "{partner} and {lover} finally met. At the funeral.",
+    ),
     (lambda c, life: c["children"] >= 3, "{children} kids. Zero regrets. Some regrets."),
     (lambda c, life: c["children"] >= 1, "Survived parenthood. Mostly."),
     (lambda c, life: c["pets"] >= 2, "The pets were in charge the whole time."),

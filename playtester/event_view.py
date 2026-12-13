@@ -230,7 +230,7 @@ def show_report(report, votes_text=None):
                 f"    {stat:<13} {before[stat]:>4} -> {after[stat]:<4} "
                 f"({coloured_signed(after[stat] - before[stat], stat)})"
             )
-    for field in ("living", "partner", "children", "pets", "form"):
+    for field in ("living", "partner", "lovers", "children", "pets", "form"):
         if after[field] != before[field]:
             print(f"    {field:<13} {before[field]} -> {after[field]}")
 

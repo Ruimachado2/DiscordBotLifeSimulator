@@ -9,7 +9,7 @@ from .data.constants import FIT_FROM, FITNESS_ROLL_BONUS, MAX_MODIFIER, UNFIT_BE
 from .effects import difficulty_of, traits_of
 from .growth import momentum_modifiers
 from .helpers import stat_value
-from .partner import compatibility_modifiers
+from .partner import compatibility_modifiers, juggling_modifiers
 from .personality import personality_modifiers
 from .stages import form_of
 from .types import Character, Modifier, Option
@@ -84,6 +84,9 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     # Streaks, and how well the couple gets on (relationship events).
     modifiers += momentum_modifiers(character)
     modifiers += compatibility_modifiers(option, character)
+
+    # More than one partner makes romance harder (uncapped).
+    modifiers += juggling_modifiers(option, character)
 
     # Fitness helps anything physical (options that check health).
     if "health" in checks and "fitness" not in checks:

@@ -230,6 +230,8 @@ class Character(TypedDict):
     """"parents", "shared" or "own_place"."""
     partner: str
     """"single", "dating" or "married"."""
+    lovers: int
+    """Partners beside the main one (affairs, an open relationship...)."""
     children: int
     pets: int
     form: str
@@ -249,7 +251,7 @@ class Character(TypedDict):
 
     # Stored as JSON text; personality.py, growth.py and names.py read them.
     names: str
-    """The names of the partner, children, pets and friend."""
+    """The names of the partner, lovers, children, pets and friend."""
     personality: str
     """Scores, {scale: score}."""
     leanings: str

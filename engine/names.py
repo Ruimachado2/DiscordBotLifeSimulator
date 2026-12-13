@@ -1,5 +1,5 @@
 """
-Names in card text: the names of the partner, children, pets and best
+Names in card text: the names of the partner, lovers, children, pets and best
 friend, and filling in {partner}, {child}... placeholders.
 """
 
@@ -15,7 +15,7 @@ from .data.constants import PLACEHOLDER, TEXT_FIELDS
 from .types import Character, Event, Option
 
 # The names in a life: {"self", "partner", "friend": name,
-# "children", "pets": [names]} (only those who exist).
+# "lovers", "children", "pets": [names]} (only those who exist).
 Names = dict[str, Any]
 
 
@@ -44,15 +44,23 @@ def sync_names(character: Character | None = None) -> Names:
         names.get("partner"),
         names.get("friend"),
         *names.get("children", []),
+        *names.get("lovers", []),
     }
 
     if not names.get("self"):
         names["self"] = _new_name(flavour.PEOPLE_NAMES, taken)
 
+    # Lovers leave from the front, so the one cards call {lover} is the
+    # one who goes. A new partner on the same day is a lover stepping up,
+    # so they keep their name.
+    lovers = names.get("lovers", [])
+    gone = lovers[: max(0, len(lovers) - character.get("lovers", 0))]
+    names["lovers"] = lovers[len(gone) :]
+
     if character["partner"] == "single":
         names.pop("partner", None)
     elif not names.get("partner"):
-        names["partner"] = _new_name(flavour.PEOPLE_NAMES, taken)
+        names["partner"] = gone[0] if gone else _new_name(flavour.PEOPLE_NAMES, taken)
 
     if "best_friend" in character["flags"]:
         if not names.get("friend"):
@@ -61,6 +69,7 @@ def sync_names(character: Character | None = None) -> Names:
         names.pop("friend", None)
 
     for key, count, pool in (
+        ("lovers", character.get("lovers", 0), flavour.PEOPLE_NAMES),
         ("children", character["children"], flavour.PEOPLE_NAMES),
         ("pets", character["pets"], flavour.PET_NAMES),
     ):
@@ -85,6 +94,7 @@ def name_values(character: Character) -> dict[str, str]:
     values = {
         "name": character.get("life_name") or names.get("self"),
         "partner": names.get("partner") if character["partner"] != "single" else None,
+        "lover": (names.get("lovers") or [None])[0] if character.get("lovers") else None,
         "child": (names.get("children") or [None])[0],
         "pet": (names.get("pets") or [None])[0],
         "friend": names.get("friend") if "best_friend" in character["flags"] else None,

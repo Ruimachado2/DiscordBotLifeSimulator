@@ -145,6 +145,34 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
             life["character"]["partner"] == "married" and life["character"]["age"] >= 80
         ),
     },
+    # Partners at once: the main partner plus lovers (engine/partner.py).
+    {
+        "id": "spinning_plates",
+        "name": "Spinning Plates",
+        "description": "Have three partners at once",
+        "check": lambda life: (
+            (life["character"]["partner"] != "single") + life["character"]["lovers"] >= 3
+        ),
+    },
+    {
+        "id": "the_harem",
+        "name": "The Harem",
+        "description": "Have five partners at once",
+        "check": lambda life: (
+            (life["character"]["partner"] != "single") + life["character"]["lovers"] >= 5
+        ),
+    },
+    {
+        "id": "took_it_to_the_grave",
+        "name": "Took It to the Grave",
+        "description": "Die with a secret lover nobody found out about",
+        "check": lambda life: (
+            life["died"]
+            and life["character"]["partner"] != "single"
+            and life["character"]["lovers"] >= 1
+            and "open_relationship" not in life["character"]["flags"]
+        ),
+    },
     {
         "id": "full_house",
         "name": "Full House",

@@ -38,7 +38,7 @@ from .data.forms import FORMS
 from .effects import living_cost, max_health, traits_of
 from .helpers import merge, stat_value
 from .names import names_of
-from .partner import compatibility_upkeep
+from .partner import compatibility_upkeep, has_affair, lover_upkeep
 from .personality import personality_amount, personality_normals
 from .stages import days_per_year, form_of
 from .types import Character, Upkeep
@@ -72,7 +72,7 @@ def drive_wages(character: Character) -> int:
 
 
 def family_upkeep(character: Character) -> list[Upkeep]:
-    """The daily effects of a partner, children and pets."""
+    """The daily effects of a partner, lovers, children and pets."""
 
     lines: list[Upkeep] = []
     effects = PARTNER.get(character["partner"], ("", {}))[1]
@@ -101,6 +101,7 @@ def family_upkeep(character: Character) -> list[Upkeep]:
         lines.append(("The grown-up kids visit", dict(GROWN_UP_CHILDREN)))
 
     lines += compatibility_upkeep(character)
+    lines += lover_upkeep(character)
 
     if character["pets"]:
         lines.append(("Pets", merge({"money": PET_MONEY_PER_DAY * character["pets"]}, PETS_JOY)))
@@ -110,8 +111,8 @@ def family_upkeep(character: Character) -> list[Upkeep]:
 
 def family_text(character: Character) -> str:
     """
-    e.g. "Married (Sam), 2 children (Remy, Lou), 1 pet (Toast)"
-    (empty for a single with no kids or pets).
+    e.g. "Married (Sam), 1 secret lover (Kit), 2 children (Remy, Lou),
+    1 pet (Toast)" (empty for a single with no lovers, kids or pets).
     """
 
     names = names_of(character)
@@ -120,6 +121,18 @@ def family_text(character: Character) -> str:
     if character["partner"] != "single":
         partner = PARTNER[character["partner"]][0]
         parts.append(partner + (f" ({names['partner']})" if names.get("partner") else ""))
+
+        if "open_relationship" in character["flags"]:
+            parts.append("open relationship")
+
+    lovers = character.get("lovers", 0)
+
+    if lovers:
+        word = "secret lover" if has_affair(character) else "lover"
+        who = names.get("lovers", [])[:lovers]
+        parts.append(
+            f"{lovers} {word}{'' if lovers == 1 else 's'}" + (f" ({', '.join(who)})" if who else "")
+        )
 
     for field, word in (("children", "child"), ("pets", "pet")):
         count = stat_value(character, field)

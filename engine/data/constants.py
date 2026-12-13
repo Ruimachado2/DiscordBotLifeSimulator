@@ -58,17 +58,45 @@ LIVING: dict[str, tuple[str, int]] = {
 }
 
 
-# Relationships. Three character fields that cards change with "sets"
+# Relationships. Four character fields that cards change with "sets"
 # and check in "conditions", like "living":
 #   partner   "single", "dating" or "married"   {"partner": "dating"}
 #   children  how many                           {"children": "+1"}
 #   pets      how many                           {"pets": "-1"}
+#   lovers    partners beside the main one        {"lovers": "+1"}
 # Partner status -> (description, daily effects).
 PARTNER: dict[str, tuple[str, Changes]] = {
     "single": ("Single", {}),
     "dating": ("Dating", {"happiness": 1, "money": -1}),
     "married": ("Married", {"happiness": 1}),
 }
+
+
+# More than one partner. "lovers" counts the partners beside the main
+# one ({"lovers": "+1"} in sets, {"lovers": {"min": 1}} in conditions);
+# a single character's lovers count too. Kept secret from a dating or
+# married partner it's an affair, unless the "open_relationship" flag
+# says the partner agreed (it's dropped when the main partner leaves).
+#
+# Every lover costs money and brings a little joy. An affair adds stress
+# for each lover, up to AFFAIR_STRESS_MAX a day.
+LOVER_PER_DAY = {"money": -1, "happiness": 1}
+
+
+AFFAIR_STRESS_PER_DAY = 1
+
+
+AFFAIR_STRESS_MAX = 3
+
+
+# Juggling: every partner beyond the first makes romance harder. Options
+# in JUGGLING_CATEGORIES get -JUGGLING_PENALTY per extra partner, and an
+# option that would add a partner counts the one it adds too. The
+# penalty ignores MAX_MODIFIER, so a big harem needs very lucky dice.
+JUGGLING_PENALTY = 3
+
+
+JUGGLING_CATEGORIES = ("affairs", "relationships", "dating_disasters")
 
 
 # Children cost money and stress (per child, stress at most

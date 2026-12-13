@@ -97,7 +97,7 @@ def set_field(field, value):
         database.set_character(living=value)
         return
 
-    if field not in (*engine.STATS, "age", "day", "income", "children", "pets", "tokens"):
+    if field not in (*engine.STATS, "age", "day", "income", "children", "pets", "lovers", "tokens"):
         raise ValueError(f"unknown field '{field}'")
 
     value = int(value)
