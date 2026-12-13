@@ -9,6 +9,7 @@ The offline tester's code. Run it with: python playtest.py
     display.py      the character, the draw, the hall, the story
     event_view.py   an event card with odds, and a day's report
     menus.py        the shop and activities: what's on offer, picks, votes
+    sql.py          the "sql" command: run your own query on the database
     output.py       colours and text helpers
     runlog.py       the logs written to logs/
     life_stats.py   numbers counted across lives, for the log summaries

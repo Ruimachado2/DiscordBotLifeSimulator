@@ -23,6 +23,7 @@ from .display import (
 from .event_view import show_event
 from .menus import menu_command
 from .output import bold, dim, green, red, yellow
+from .sql import sql_command
 
 HELP = """
 Commands
@@ -52,6 +53,9 @@ Commands
                   "set flags spider_powers,abducted" ("set flags -" clears)
                   "set personality daring 2" (-2 to 2), "set personality
                   random" (a new roll) or "set personality -" (balanced)
+  sql             list the database tables and their columns
+  sql <query>     run a query, e.g. "sql SELECT * FROM character";
+                  :game is this game's id ("... WHERE game_id = :game")
   stats           show the character
   recap           the weekly recap, for the whole life so far
   hall            show the hall of past lives
@@ -130,6 +134,9 @@ def interactive_loop():
 
                 if command == "help":
                     print(HELP)
+
+                elif command == "sql":
+                    sql_command(line[len(command) :].strip())
 
                 elif command == "stats":
                     show_stats(database.get_character())
