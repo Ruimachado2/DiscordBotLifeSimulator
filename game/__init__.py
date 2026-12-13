@@ -17,6 +17,7 @@ is available as game.<name>.
     recap.py       the weekly recap post (and /recap)
     identity.py    a life's name and picture
     channel.py     finding the game's channel
+    games.py       one game per server: commands and buttons pick theirs
     commands/      the slash commands (main.py loads them)
 """
 
@@ -24,6 +25,7 @@ from .channel import *
 from .cycle import *
 from .embeds import *
 from .epitaph import *
+from .games import *
 from .identity import *
 from .menus import *
 from .recap import *

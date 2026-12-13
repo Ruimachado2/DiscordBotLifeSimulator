@@ -10,6 +10,8 @@ import discord
 import database
 from engine import available_options
 
+from .games import GameView
+
 
 class VoteButton(discord.ui.Button):
     def __init__(self, day, index, option):
@@ -81,7 +83,7 @@ class LuckyButton(discord.ui.Button):
         )
 
 
-class VotingView(discord.ui.View):
+class VotingView(GameView):
     def __init__(self, event, day, character):
         super().__init__(timeout=None)
 

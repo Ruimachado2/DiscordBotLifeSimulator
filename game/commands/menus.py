@@ -5,6 +5,8 @@
 
 import discord
 
+import database
+
 from ..client import bot, schedule_menu_close
 from ..menus import MENU_TEXT, open_menu
 
@@ -19,7 +21,7 @@ async def start_menu(interaction, kind):
         await interaction.followup.send(f"{emoji} {problem}", ephemeral=True)
         return
 
-    schedule_menu_close(kind, ends_at)
+    schedule_menu_close(database.current_game(), kind, ends_at)
 
     await interaction.followup.send(
         f"{emoji} The vote is open in the game's channel!", ephemeral=True

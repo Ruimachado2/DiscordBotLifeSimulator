@@ -19,6 +19,7 @@ import engine
 from engine import format_modifier
 
 from .channel import find_channel
+from .games import GameView
 from .identity import dress_embed
 from .text import describe_changes, status_text
 
@@ -411,7 +412,7 @@ class MenuButton(discord.ui.Button):
         )
 
 
-class MenuView(discord.ui.View):
+class MenuView(GameView):
     def __init__(self, kind, visit, options):
         super().__init__(timeout=None)
 
