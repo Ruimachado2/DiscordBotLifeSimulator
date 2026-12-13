@@ -5,10 +5,11 @@ and which events a stage or form allows.
 
 from .data.constants import STAGES
 from .data.forms import FORMS
+from .types import Character, Event, Form, Stage
 
 
-def stage_of(age):
-    """The life stage (id, name, first age, days per year, money scale)."""
+def stage_of(age: int) -> Stage:
+    """The life stage this age is in."""
 
     current = STAGES[0]
 
@@ -19,25 +20,25 @@ def stage_of(age):
     return current
 
 
-def days_per_year(age):
-    return stage_of(age)[3]
+def days_per_year(age: int) -> int:
+    return stage_of(age).days_per_year
 
 
-def stage_name(age):
-    return stage_of(age)[1]
+def stage_name(age: int) -> str:
+    return stage_of(age).name
 
 
-def ageing_text():
+def ageing_text() -> str:
     """How fast each stage ages, e.g. for log headers."""
 
-    return ", ".join(f"{name} {days} days/year" for _, name, _, days, _ in STAGES)
+    return ", ".join(f"{stage.name} {stage.days_per_year} days/year" for stage in STAGES)
 
 
-def form_of(character):
+def form_of(character: Character) -> Form:
     return FORMS.get(character.get("form", "human"), FORMS["human"])
 
 
-def fits_form(event, character):
+def fits_form(event: Event, character: Character) -> bool:
     """
     Can the event happen in the character's current form? Events that
     list "forms" happen only in those. Others happen in any form except
@@ -52,12 +53,12 @@ def fits_form(event, character):
     return not FORMS[form].get("own_events_only")
 
 
-def fits_age(event, age):
+def fits_age(event: Event, age: int) -> bool:
     """Is the character in one of the event's stages (and age limits)?"""
 
     stages = event.get("stages")
 
-    if stages and stage_of(age)[0] not in stages:
+    if stages and stage_of(age).id not in stages:
         return False
 
     return event.get("min_age", 0) <= age <= event.get("max_age", 999)

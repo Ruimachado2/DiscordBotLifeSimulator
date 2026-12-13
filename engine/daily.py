@@ -36,14 +36,15 @@ from .data.constants import (
 )
 from .data.forms import FORMS
 from .effects import living_cost, max_health, traits_of
-from .helpers import merge
+from .helpers import merge, stat_value
 from .names import names_of
 from .partner import compatibility_upkeep
 from .personality import personality_amount, personality_normals
 from .stages import days_per_year, form_of
+from .types import Character, Upkeep
 
 
-def drift_change(value, normal, rate):
+def drift_change(value: int, normal: int, rate: float) -> int:
     """Today's pull back towards normal (rounded towards no change)."""
 
     distance = normal - value
@@ -53,7 +54,7 @@ def drift_change(value, normal, rate):
     return int(distance * rate * gentleness)
 
 
-def smart_work_bonus(character):
+def smart_work_bonus(character: Character) -> int:
     """Extra (or lost) wages from intelligence; 0 without a job."""
 
     away = character["intelligence"] - 50
@@ -64,16 +65,16 @@ def smart_work_bonus(character):
     return round(character["income"] * away * SMART_WORK_PER_POINT)
 
 
-def drive_wages(character):
+def drive_wages(character: Character) -> int:
     """Extra (or less) pay from being driven or laid-back; 0 without a job."""
 
     return round(character["income"] * personality_amount(character, "wages"))
 
 
-def family_upkeep(character):
+def family_upkeep(character: Character) -> list[Upkeep]:
     """The daily effects of a partner, children and pets."""
 
-    lines = []
+    lines: list[Upkeep] = []
     effects = PARTNER.get(character["partner"], ("", {}))[1]
 
     if effects:
@@ -107,7 +108,7 @@ def family_upkeep(character):
     return lines
 
 
-def family_text(character):
+def family_text(character: Character) -> str:
     """
     e.g. "Married (Sam), 2 children (Remy, Lou), 1 pet (Toast)"
     (empty for a single with no kids or pets).
@@ -121,7 +122,7 @@ def family_text(character):
         parts.append(partner + (f" ({names['partner']})" if names.get("partner") else ""))
 
     for field, word in (("children", "child"), ("pets", "pet")):
-        count = character[field]
+        count = stat_value(character, field)
 
         if count:
             plural = "children" if word == "child" else "pets"
@@ -132,13 +133,13 @@ def family_text(character):
     return ", ".join(parts)
 
 
-def daily_upkeep(character):
+def daily_upkeep(character: Character) -> list[Upkeep]:
     """
     What happens at the end of every day, besides the event, as a list
     of (reason, {stat: change}).
     """
 
-    lines = []
+    lines: list[Upkeep] = []
     form = form_of(character)
 
     if form.get("daily"):
@@ -178,7 +179,7 @@ def daily_upkeep(character):
     if money_after > LIFESTYLE_FREE_MONEY:
         habit = max(0, 1 + personality_amount(character, "lifestyle"))
         spending = int((money_after - LIFESTYLE_FREE_MONEY) * LIFESTYLE_SPENDING * habit)
-        joy = max(0, personality_amount(character, "treat_joy"))
+        joy = int(max(0, personality_amount(character, "treat_joy")))
 
         if spending:
             lines.append(
@@ -200,7 +201,7 @@ def daily_upkeep(character):
     return lines
 
 
-def item_upkeep(character):
+def item_upkeep(character: Character) -> list[Upkeep]:
     """What owned items do every day (running costs, small joys)."""
 
     return [
@@ -210,10 +211,10 @@ def item_upkeep(character):
     ]
 
 
-def health_upkeep(character):
+def health_upkeep(character: Character) -> list[Upkeep]:
     """Health and the stats settling back, at the end of each day."""
 
-    lines = []
+    lines: list[Upkeep] = []
     health = character["health"]
     top = max_health(character["age"], character["form"])
     healing = not form_of(character).get("no_healing")
@@ -241,12 +242,12 @@ def health_upkeep(character):
     elif character["social"] < LONELY_BELOW + personality_amount(character, "lonely_below"):
         lines.append(("Lonely", dict(LONELY)))
 
-    drift = {}
+    drift: dict[str, int] = {}
     shifts = personality_normals(character)
 
     for stat, (normal, rate) in DRIFT.items():
         normal = max(0, min(100, normal + shifts.get(stat, 0)))
-        change = drift_change(character[stat], normal, rate)
+        change = drift_change(stat_value(character, stat), normal, rate)
 
         if change:
             drift[stat] = change
@@ -267,7 +268,7 @@ def health_upkeep(character):
     return lines
 
 
-def old_age_death_chance(age, form="human"):
+def old_age_death_chance(age: int, form: str = "human") -> float:
     """
     Daily chance of dying of old age. It's set per year of age (9% at
     75, 18% at 76, ...) and spread over that year's days, so it doesn't
@@ -282,5 +283,5 @@ def old_age_death_chance(age, form="human"):
     return 1 - (1 - per_year) ** (1 / days_per_year(age))
 
 
-def kill(cause):
+def kill(cause: str) -> None:
     database.set_character(alive=0, cause_of_death=cause, health=0)

@@ -3,6 +3,7 @@ Playing one day: play_day() puts all the other pieces together.
 """
 
 import random
+from typing import Literal
 
 import database
 
@@ -18,6 +19,7 @@ from .data.constants import (
 from .dates import omen_for, omen_modifiers
 from .effects import apply_flag_changes, resolve_sets
 from .growth import (
+    Leanings,
     choice_leanings,
     grow_personality,
     next_momentum,
@@ -31,9 +33,17 @@ from .options import available_options, real_options
 from .partner import partner_text, sync_partner
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
+from .types import DayReport, Event, Omen
 
 
-def play_day(event, option_index=None, votes=None, roll=None, omen="auto", lucky=False):
+def play_day(
+    event: Event,
+    option_index: int | None = None,
+    votes: dict[int, int] | None = None,
+    roll: int | None = None,
+    omen: Omen | Literal["auto"] | None = "auto",
+    lucky: bool = False,
+) -> DayReport:
     """
     Play out one whole day and save everything: the chosen option's
     roll and effects, daily upkeep, death checks and the new day.
@@ -56,9 +66,12 @@ def play_day(event, option_index=None, votes=None, roll=None, omen="auto", lucky
     if omen == "auto":
         omen = omen_for(before)
 
-    report = {
+    report: DayReport = {
         "event": event,
         "before": before,
+        # The character after the event and at the end of the day, filled in below.
+        "after_event": before,
+        "after": before,
         "option": None,
         "result": None,
         "upkeep": [],
@@ -84,7 +97,7 @@ def play_day(event, option_index=None, votes=None, roll=None, omen="auto", lucky
         "personality_changes": [],
         "new_partner": None,
     }
-    leanings = {}
+    leanings: Leanings = {}
 
     # A veto throws the event away: nothing else happens today.
     if option_index is not None and available_options(event, before)[option_index].get("veto"):
@@ -271,7 +284,8 @@ def play_day(event, option_index=None, votes=None, roll=None, omen="auto", lucky
     report["achievements"] = check_achievements(after, report["died"])
 
     if report["died"]:
-        report["life"] = record_life(after)
-        report["epitaphs"] = epitaph_options(after, report["life"])
+        life = record_life(after)
+        report["life"] = life
+        report["epitaphs"] = epitaph_options(after, life)
 
     return report

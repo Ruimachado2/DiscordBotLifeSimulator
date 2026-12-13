@@ -5,23 +5,30 @@ friend, and filling in {partner}, {child}... placeholders.
 
 import json
 import random
+from collections.abc import Mapping
+from typing import Any, cast
 
 import database
 
 from .data import flavour
 from .data.constants import PLACEHOLDER, TEXT_FIELDS
+from .types import Character, Event, Option
+
+# The names in a life: {"self", "partner", "friend": name,
+# "children", "pets": [names]} (only those who exist).
+Names = dict[str, Any]
 
 
-def names_of(character):
+def names_of(character: Character) -> Names:
     return json.loads(character.get("names") or "{}")
 
 
-def _new_name(pool, taken):
+def _new_name(pool: list[str], taken: set[str | None]) -> str:
     free = [name for name in pool if name not in taken] or pool
     return random.choice(free)
 
 
-def sync_names(character=None):
+def sync_names(character: Character | None = None) -> Names:
     """
     Give names to people and pets who just joined the character's life,
     and forget those who left. Saves and returns the names.
@@ -71,7 +78,7 @@ def sync_names(character=None):
     return names
 
 
-def name_values(character):
+def name_values(character: Character) -> dict[str, str]:
     """What each placeholder becomes for this character right now."""
 
     names = names_of(character)
@@ -86,29 +93,30 @@ def name_values(character):
     return {key: value or flavour.NAME_FALLBACKS[key] for key, value in values.items()}
 
 
-def fill_text(text, values):
+def fill_text(text: str, values: Mapping[str, object]) -> str:
     return PLACEHOLDER.sub(lambda m: str(values.get(m.group(1), m.group(0))), text)
 
 
-def personalise(event, character):
+def personalise(event: Event, character: Character) -> Event:
     """
     A copy of the event with {partner}, {pet}... filled in with this
     character's names. Safe to call more than once.
     """
 
     values = name_values(character)
-    copy = dict(event)
+    copy = event.copy()
     copy["title"] = fill_text(event["title"], values)
     copy["description"] = fill_text(event["description"], values)
     copy["options"] = []
 
     for option in event["options"]:
-        option = dict(option)
+        # The text fields are named by a variable, so mypy sees a plain dict.
+        shown = cast(dict[str, Any], option.copy())
 
         for field in TEXT_FIELDS:
-            if isinstance(option.get(field), str):
-                option[field] = fill_text(option[field], values)
+            if isinstance(shown.get(field), str):
+                shown[field] = fill_text(shown[field], values)
 
-        copy["options"].append(option)
+        copy["options"].append(cast(Option, shown))
 
     return copy

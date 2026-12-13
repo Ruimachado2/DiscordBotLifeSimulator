@@ -12,6 +12,8 @@ nothing"), and a choice only happens if more than half of the votes
 picked it. It rolls the dice like any option, but doesn't use up a day.
 """
 
+from typing import Any, cast
+
 import database
 from events import EVENTS
 
@@ -21,27 +23,34 @@ from .names import personalise
 from .options import option_blockers, unmet_conditions
 from .rolls import resolve_option, vote_modifiers
 from .stages import fits_age, fits_form
+from .types import Character, Event, MenuReport, Option
 
 
-def menu_of(event):
+def _marked(event: Event, kind: str) -> bool:
+    """Does the card have "shop": True (or another menu kind)? The kind is a variable, so mypy sees a plain dict."""
+
+    return bool(cast(dict[str, Any], event).get(kind))
+
+
+def menu_of(event: Event) -> str | None:
     """The menu a card belongs to ("shop", "activity"), or None."""
 
-    return next((kind for kind in MENUS if event.get(kind)), None)
+    return next((kind for kind in MENUS if _marked(event, kind)), None)
 
 
-def menu_cards(kind):
+def menu_cards(kind: str) -> list[Event]:
     """The cards whose options make up this menu."""
 
-    return [event for event in EVENTS if event.get(kind)]
+    return [event for event in EVENTS if _marked(event, kind)]
 
 
-def menu_entries(kind, character):
+def menu_entries(kind: str, character: Character) -> list[Option]:
     """
     Every choice this character's menu could show, available or not,
     with a "choice_key" ("<card id>:<option number>") that finds it again.
     """
 
-    entries = []
+    entries: list[Option] = []
 
     for card in menu_cards(kind):
         if (
@@ -54,12 +63,14 @@ def menu_entries(kind, character):
         shown = personalise(card, character)
 
         for index, option in enumerate(shown["options"]):
-            entries.append({**option, "choice_key": f"{card['id']}:{index}"})
+            entry = option.copy()
+            entry["choice_key"] = f"{card['id']}:{index}"
+            entries.append(entry)
 
     return entries
 
 
-def menu_choices(kind, character):
+def menu_choices(kind: str, character: Character) -> list[Option]:
     """The choices the character can pick right now (conditions met, affordable)."""
 
     return [
@@ -67,7 +78,7 @@ def menu_choices(kind, character):
     ]
 
 
-def menu_options(kind, character, keys=None):
+def menu_options(kind: str, character: Character, keys: list[str] | None = None) -> list[Option]:
     """
     The menu vote's options: the choices, then "Buy nothing" or "Do nothing".
 
@@ -85,7 +96,7 @@ def menu_options(kind, character, keys=None):
     return [*choices, MENUS[kind]["leave"]]
 
 
-def menu_winner(votes):
+def menu_winner(votes: dict[int, int]) -> int | None:
     """
     The option more than MENU_MAJORITY of the votes picked, or None when
     nothing has a majority (or nobody voted).
@@ -100,7 +111,13 @@ def menu_winner(votes):
     return None
 
 
-def take_choice(kind, choice, votes=None, winner=None, roll=None):
+def take_choice(
+    kind: str,
+    choice: Option,
+    votes: dict[int, int] | None = None,
+    winner: int | None = None,
+    roll: int | None = None,
+) -> MenuReport:
     """
     Do what the community picked from a menu and save it: costs, the
     roll's effects, flags and follow-ups. The day doesn't move on.
@@ -113,10 +130,11 @@ def take_choice(kind, choice, votes=None, winner=None, roll=None):
 
     before = database.get_character()
 
-    report = {
+    report: MenuReport = {
         "kind": kind,
         "choice": choice,
         "before": before,
+        "after": before,  # the character after the choice, filled in below
         "blocked": option_blockers(choice, before),
         "result": None,
         "flag_changes": [],
@@ -152,7 +170,7 @@ def take_choice(kind, choice, votes=None, winner=None, roll=None):
         choice["event_id"],
         MENUS[kind]["title"],
         choice["label"],
-        (votes or {}).get(winner, 1),
+        (votes or {}).get(winner, 1) if winner is not None else 1,
         result["roll"],
         result["outcome"],
         voters=report["voters"],

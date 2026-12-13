@@ -131,8 +131,17 @@ playtest, so it must stay green.
   Never skip hooks with `--no-verify`.
 - Long lines (E501) and "ambiguous" characters (× –) are allowed on
   purpose: card text stays on one line.
-- mypy is lenient for now (`check_untyped_defs = false`). Tighten it in
-  `pyproject.toml` as type hints are added.
+- `engine/` (and `events/__init__.py`) is fully typed and mypy is strict
+  there: every new function needs type hints. `game/`, `database/` and
+  the playtester are still lenient; type them next and add them to the
+  strict list in `pyproject.toml`.
+- Cards, options, the character, results and the `engine/data/` tables
+  stay plain dicts; their shapes are TypedDicts in `engine/types.py`
+  (`Event`, `Option`, `Character`, `RollResult`, `DayReport`...). A new
+  card field, character column, report key or data field goes there too:
+  `cards.py` refuses card fields it doesn't list. mypy catches a wrong
+  `event["key"]`, not a wrong `event.get("key")`. For a key held in a
+  variable use `stat_value(character, stat)` (helpers.py) or a `cast`.
 - Keep Ruff and mypy versions the same in `requirements-dev.txt` and
   `.pre-commit-config.yaml`.
 - Add pure-reformat commits to `.git-blame-ignore-revs`.

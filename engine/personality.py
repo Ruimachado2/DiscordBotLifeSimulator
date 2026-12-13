@@ -5,6 +5,8 @@ effects of each scale (see data/personality.py for the numbers).
 
 import json
 import random
+from collections.abc import Mapping
+from typing import Literal
 
 from .data.personality import (
     PERSONALITY,
@@ -12,18 +14,28 @@ from .data.personality import (
     SCORE_MAX,
     SCORE_MIN,
 )
+from .types import Character, Event, Modifier, Option, Scores
+
+# The special effects a scale can have, per point of score (data/personality.py).
+PersonalityEffect = Literal["wages", "lifestyle", "treat_joy", "lonely_below"]
 
 
-def personality_of(character):
+def personality_of(character: Character) -> Scores:
     """The character's scores, {scale: score}, without the zeros."""
 
-    raw = character.get("personality") or "{}"
+    return read_scores(character.get("personality"))
+
+
+def read_scores(raw: str | Mapping[str, int] | None) -> Scores:
+    """Scores as stored (JSON) or as a dict, without the zeros."""
+
+    raw = raw or "{}"
     scores = json.loads(raw) if isinstance(raw, str) else dict(raw)
 
     return {scale: score for scale, score in scores.items() if scale in PERSONALITY and score}
 
 
-def roll_personality():
+def roll_personality() -> str:
     """A random personality for a new life, as stored (JSON)."""
 
     scores, chances = zip(*SCORE_CHANCES.items(), strict=True)
@@ -31,7 +43,7 @@ def roll_personality():
     return json.dumps({scale: random.choices(scores, chances)[0] for scale in PERSONALITY})
 
 
-def change_personality(character, changes):
+def change_personality(character: Character, changes: Mapping[str, str | int]) -> str:
     """
     The personality after a card's "sets", e.g. {"daring": "+1"} or
     {"daring": 2}, kept between SCORE_MIN and SCORE_MAX (as stored).
@@ -47,7 +59,7 @@ def change_personality(character, changes):
     return json.dumps(scores)
 
 
-def trait_label(scale, score):
+def trait_label(scale: str, score: int) -> str:
     """e.g. "Very outgoing", "Shy" (empty for 0)."""
 
     info = PERSONALITY[scale]
@@ -59,20 +71,20 @@ def trait_label(scale, score):
     return word
 
 
-def personality_traits(character):
+def personality_traits(character: Character) -> list[tuple[str, str, str]]:
     """[(emoji, label, description)] for every scale that isn't 0."""
 
-    traits = []
+    traits: list[tuple[str, str, str]] = []
 
     for scale, score in personality_of(character).items():
         info = PERSONALITY[scale]
-        side = "high" if score > 0 else "low"
-        traits.append((info["emoji"], trait_label(scale, score), info[f"{side}_description"]))
+        description = info["high_description"] if score > 0 else info["low_description"]
+        traits.append((info["emoji"], trait_label(scale, score), description))
 
     return traits
 
 
-def personality_text(character):
+def personality_text(character: Character) -> str:
     """e.g. "Very outgoing, Cautious, Big spender"."""
 
     labels = [label for _, label, _ in personality_traits(character)]
@@ -80,7 +92,7 @@ def personality_text(character):
     return ", ".join(labels) if labels else "Perfectly balanced"
 
 
-def personality_amount(character, effect):
+def personality_amount(character: Character, effect: PersonalityEffect) -> float:
     """The total of one special effect (wages, lonely_below...)."""
 
     return sum(
@@ -89,7 +101,7 @@ def personality_amount(character, effect):
     )
 
 
-def personality_modifiers(option, character, difficulty):
+def personality_modifiers(option: Option, character: Character, difficulty: str) -> list[Modifier]:
     """
     Roll modifiers from the personality, as [(reason, amount)]: scales
     whose stats the option checks, and daring or caution on hard and
@@ -97,7 +109,7 @@ def personality_modifiers(option, character, difficulty):
     """
 
     checks = option.get("checks", {})
-    modifiers = []
+    modifiers: list[Modifier] = []
 
     for scale, score in personality_of(character).items():
         info = PERSONALITY[scale]
@@ -118,10 +130,10 @@ def personality_modifiers(option, character, difficulty):
     return modifiers
 
 
-def personality_normals(character):
+def personality_normals(character: Character) -> dict[str, int]:
     """How far each stat's everyday normal moves, {stat: shift}."""
 
-    shifts = {}
+    shifts: dict[str, int] = {}
 
     for scale, score in personality_of(character).items():
         for stat, per_point in PERSONALITY[scale].get("normals", {}).items():
@@ -130,11 +142,11 @@ def personality_normals(character):
     return shifts
 
 
-def personality_weight(event, character):
+def personality_weight(event: Event, character: Character) -> float:
     """How much likelier (or rarer) an event is for this personality."""
 
     category = event.get("category")
-    multiplier = 1
+    multiplier: float = 1
 
     for scale, score in personality_of(character).items():
         per_point = PERSONALITY[scale].get("categories", {}).get(category, 0)

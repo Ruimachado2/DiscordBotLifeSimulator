@@ -3,6 +3,8 @@ Card checks: mistakes in event cards are found when the engine loads,
 so a broken card stops the bot instead of breaking a poll.
 """
 
+from typing import Any, cast
+
 from events import EVENTS, get_event
 
 from .data import flavour
@@ -22,14 +24,29 @@ from .data.constants import (
 )
 from .data.forms import FORMS
 from .data.personality import PERSONALITY
+from .types import Event, Option
+
+# The fields a card may use: the ones in types.py, less the special
+# options' markers the engine adds itself.
+EVENT_FIELDS = Event.__required_keys__ | Event.__optional_keys__
+OPTION_FIELDS = (Option.__required_keys__ | Option.__optional_keys__) - {
+    "fate",
+    "veto",
+    "leave",
+    "choice_key",
+}
 
 
-def card_problems(event):
+def card_problems(event: Event) -> list[str]:
     """Mistakes in a card's use of the engine's fields (empty if none)."""
 
-    problems = []
+    problems: list[str] = []
 
-    def check_effects(where, effects):
+    for field in sorted(event.keys() - EVENT_FIELDS):
+        problems.append(f"unknown field '{field}' (see engine/types.py)")
+
+    # Cards are written by hand, so these take Any: anything could be there.
+    def check_effects(where: str, effects: Any) -> None:
         for stat, value in (effects or {}).items():
             if stat not in STATS:
                 problems.append(f"{where}: unknown stat '{stat}'")
@@ -49,7 +66,7 @@ def card_problems(event):
             elif not isinstance(value, int):
                 problems.append(f"{where}: {stat} must be a size or a number")
 
-    def check_followup(where, followup):
+    def check_followup(where: str, followup: Any) -> None:
         if followup is None:
             return
         if (
@@ -61,13 +78,13 @@ def card_problems(event):
         elif not get_event(followup["event"]):
             problems.append(f"{where}: unknown event '{followup['event']}'")
 
-    def check_flags(where, flags):
+    def check_flags(where: str, flags: Any) -> None:
         if not isinstance(flags, list) or not all(
             isinstance(f, str) and f.lstrip("-") for f in flags
         ):
             problems.append(f"{where}: flags must be a list of names")
 
-    def check_personality(where, scales):
+    def check_personality(where: str, scales: Any) -> None:
         if not isinstance(scales, dict):
             problems.append(f"{where}: personality must be {{scale: ...}}")
             return
@@ -77,7 +94,7 @@ def card_problems(event):
                     f"{where}: unknown personality '{scale}' (use {', '.join(PERSONALITY)})"
                 )
 
-    def check_sets(where, sets):
+    def check_sets(where: str, sets: Any) -> None:
         for field, value in (sets or {}).items():
             if field == "flags":
                 check_flags(where, value)
@@ -113,7 +130,8 @@ def card_problems(event):
     texts = [("title", event.get("title", "")), ("description", event.get("description", ""))]
     texts += [
         (f"option '{option.get('label')}' {field}", option[field])
-        for option in event["options"]
+        # The fields are named by a variable, so mypy sees plain dicts.
+        for option in cast(list[dict[str, Any]], event["options"])
         for field in TEXT_FIELDS
         if isinstance(option.get(field), str)
     ]
@@ -154,6 +172,8 @@ def card_problems(event):
 
     for option in event["options"]:
         where = f"option '{option.get('label')}'"
+        for field in sorted(option.keys() - OPTION_FIELDS):
+            problems.append(f"{where}: unknown field '{field}' (see engine/types.py)")
         check_effects(where, option.get("effects"))
         check_effects(where + " failure_effects", option.get("failure_effects"))
         for key in ("critical_success_effects", "critical_failure_effects"):
@@ -185,7 +205,7 @@ def card_problems(event):
     return problems
 
 
-def check_menu_choice(menu, where, option):
+def check_menu_choice(menu: str, where: str, option: Option) -> list[str]:
     """
     A menu card's options (shop items, activities) can't hurt or kill:
     menus don't check for deaths, so risks belong in events they lead to.
@@ -202,7 +222,7 @@ def check_menu_choice(menu, where, option):
         problems.append(f"{where}: a {menu} choice can't be deadly")
 
     for key in ("effects", "failure_effects", "critical_failure_effects"):
-        health = option.get(key, {}).get("health", 0)
+        health = cast(dict[str, Any], option).get(key, {}).get("health", 0)
 
         if (isinstance(health, str) and health.startswith(("-", "="))) or (
             isinstance(health, int) and health < 0
@@ -212,7 +232,7 @@ def check_menu_choice(menu, where, option):
     return problems
 
 
-def _check_cards():
+def _check_cards() -> None:
     problems = [f"{event['id']}: {problem}" for event in EVENTS for problem in card_problems(event)]
 
     if problems:

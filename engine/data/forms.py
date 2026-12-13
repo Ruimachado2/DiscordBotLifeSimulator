@@ -17,7 +17,9 @@ Each form can have:
     worn_out     cause of death when health runs out in daily life
 """
 
-FORMS = {
+from ..types import Form
+
+FORMS: dict[str, Form] = {
     "human": {
         "name": "Human",
         "emoji": "🧑",

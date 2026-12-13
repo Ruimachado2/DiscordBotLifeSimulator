@@ -30,6 +30,8 @@ Where things are:
     lives.py       achievements, score, epitaphs, new lives
     cards.py       checks every event card when the engine loads
     helpers.py     small helpers
+    types.py       the shapes of cards, the character, results and data
+                   tables (type hints only)
 """
 
 from . import dates
@@ -57,6 +59,7 @@ from .personality import *
 from .recap import *
 from .rolls import *
 from .stages import *
+from .types import *
 from .voters import *
 
 # The date is changed with engine.dates.TODAY: a copy here would do

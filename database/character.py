@@ -3,14 +3,19 @@ The character: reading it, changing its stats and fields, and ageing it.
 """
 
 import sqlite3
+from typing import TYPE_CHECKING, cast
 
 from .connection import connect, current_game
+
+if TYPE_CHECKING:
+    # Only for type checks: importing the engine here for real would be circular.
+    from engine.types import Character
 
 # Stats kept between 0 and 100. Money has no limit (and can go into debt).
 BOUNDED_STATS = ("happiness", "health", "fitness", "intelligence", "social", "stress")
 
 
-def get_character():
+def get_character() -> "Character":
     with connect() as db:
         db.row_factory = sqlite3.Row
         row = db.execute("SELECT * FROM character WHERE game_id = ?", (current_game(),)).fetchone()
@@ -23,7 +28,7 @@ def get_character():
 
     # Flags are stored as "a,b,c" and handed out as a sorted list.
     result["flags"] = sorted(f for f in (result["flags"] or "").split(",") if f)
-    return result
+    return cast("Character", result)
 
 
 def update_character(effects):

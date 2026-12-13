@@ -23,14 +23,19 @@ from .data.personality import (
     STAT_LEANINGS,
 )
 from .effects import resolve_effects
+from .helpers import stat_value
 from .personality import personality_of, trait_label
+from .types import Character, Modifier, Option
+
+# How far a choice or a day leans each personality scale, {scale: points}.
+Leanings = dict[str, float]
 
 # -----------------------------------
 # MOMENTUM
 # -----------------------------------
 
 
-def next_momentum(momentum, level):
+def next_momentum(momentum: int, level: int) -> int:
     """
     The streak after today's result: positive counts high successes in
     a row, negative counts failures in a row. A mild success ends both.
@@ -45,7 +50,7 @@ def next_momentum(momentum, level):
     return min(0, momentum) - 1
 
 
-def momentum_modifiers(character):
+def momentum_modifiers(character: Character) -> list[Modifier]:
     """[(reason, amount)] for rolls: on a roll, or in a slump."""
 
     momentum = character.get("momentum") or 0
@@ -59,7 +64,7 @@ def momentum_modifiers(character):
     return []
 
 
-def momentum_text(character):
+def momentum_text(character: Character) -> str:
     """e.g. "🔥 On a roll: 4 successes in a row" (empty if neither)."""
 
     momentum = character.get("momentum") or 0
@@ -73,7 +78,7 @@ def momentum_text(character):
     return ""
 
 
-def momentum_change_text(change):
+def momentum_change_text(change: tuple[int, int] | None) -> str:
     """What today did to the streak, in words (empty if nothing notable)."""
 
     if not change:
@@ -107,15 +112,15 @@ def momentum_change_text(change):
 # -----------------------------------
 
 
-def leanings_of(character):
+def leanings_of(character: Character) -> Leanings:
     raw = character.get("leanings") or "{}"
     return json.loads(raw) if isinstance(raw, str) else dict(raw)
 
 
-def option_leanings(option, character):
+def option_leanings(option: Option, character: Character) -> Leanings:
     """What picking this option says about the character, {scale: value}."""
 
-    leanings = {}
+    leanings: Leanings = {}
     checks = option.get("checks", {})
 
     for stat, scale in CHOICE_CHECKS.items():
@@ -138,7 +143,7 @@ def option_leanings(option, character):
     return leanings
 
 
-def choice_leanings(picked, offered, character):
+def choice_leanings(picked: Option, offered: list[Option], character: Character) -> Leanings:
     """
     The picked option's leanings compared with the average of the
     options on offer, so choosing at random leans nowhere.
@@ -157,13 +162,13 @@ def choice_leanings(picked, offered, character):
     }
 
 
-def stat_leanings(character):
+def stat_leanings(character: Character) -> Leanings:
     """Leanings from living at the extremes of a stat today."""
 
-    leanings = {}
+    leanings: Leanings = {}
 
     for stat, (scale, high, low) in STAT_LEANINGS.items():
-        value = character[stat]
+        value = stat_value(character, stat)
 
         if high is not None and value >= high:
             leanings[scale] = leanings.get(scale, 0) + STAT_LEANING
@@ -173,7 +178,9 @@ def stat_leanings(character):
     return leanings
 
 
-def grow_personality(character, *leaning_sets):
+def grow_personality(
+    character: Character, *leaning_sets: Leanings
+) -> tuple[str, str, list[tuple[str, int, int]]]:
     """
     Add today's leanings. Returns the new (personality, leanings) to
     store, and the scales that moved as [(scale, old, new)].
@@ -181,7 +188,7 @@ def grow_personality(character, *leaning_sets):
 
     scores = personality_of(character)
     leanings = leanings_of(character)
-    moved = []
+    moved: list[tuple[str, int, int]] = []
 
     for extra in leaning_sets:
         for scale, value in extra.items():
@@ -205,7 +212,7 @@ def grow_personality(character, *leaning_sets):
     return json.dumps(scores), json.dumps(leanings), moved
 
 
-def personality_changes(before, after):
+def personality_changes(before: Character, after: Character) -> list[tuple[str, int, int]]:
     """Scales whose score differs between two characters: [(s, old, new)]."""
 
     old, new = personality_of(before), personality_of(after)
@@ -217,10 +224,10 @@ def personality_changes(before, after):
     ]
 
 
-def growth_text(scale, old, new):
+def growth_text(scale: str, old: int, new: int) -> str:
     """e.g. "Daring → Very daring", "Shy → Balanced"."""
 
-    def label(score):
+    def label(score: int) -> str:
         return trait_label(scale, score) if score else "Balanced"
 
     return f"{label(old)} → {label(new)}"
