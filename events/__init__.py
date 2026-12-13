@@ -11,7 +11,9 @@ Event fields
 id           Unique name, used to save the game state. Don't rename it once
              the event has been played.
 title, description
-options      The choices players vote on (see below).
+options      The choices players vote on (see below). Most cards have 4,
+             but any card can have from 2 up to MAX_OPTIONS (7, in
+             engine/data/constants.py): a big choice can offer more.
 
 Any text (title, description, labels, outcomes) can use these names,
 which the engine fills in (engine/data/flavour.py has the name lists):

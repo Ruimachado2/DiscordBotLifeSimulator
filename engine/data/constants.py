@@ -237,6 +237,12 @@ STREAK_DAYS = 3
 STREAK_BONUS = 1
 
 
+# Most cards have 4 options, but any card can have 2 up to this many.
+# The poll adds fate, veto and lucky buttons on top, and Discord fits 5
+# buttons on a row, so this keeps a poll to two tidy rows.
+MAX_OPTIONS = 7
+
+
 # Some polls get an extra option: let fate pick one of the others at
 # random, with a bonus to the roll.
 FATE_CHANCE = 0.25
