@@ -3,10 +3,13 @@ The weekly recap: how the stats moved, the best and worst moments, the
 achievements and the most active voters since the last recap.
 """
 
+from collections.abc import Sequence
+
 import database
 
 from .data.achievements import ACHIEVEMENTS_BY_ID
 from .data.constants import MIXED_SUCCESS, OUTCOME_NAMES
+from .types import Recap, Row
 
 SPARKS = "▁▂▃▄▅▆▇█"
 
@@ -25,7 +28,7 @@ OLD_OUTCOME_NAMES = {
 LEVELS = {name: level for level, name in OUTCOME_NAMES.items()}
 
 
-def sparkline(values, low=None, high=None):
+def sparkline(values: Sequence[float], low: float | None = None, high: float | None = None) -> str:
     """e.g. "▂▃▅▇▆" for a list of numbers, at most SPARK_WIDTH long."""
 
     if not values:
@@ -51,15 +54,15 @@ def sparkline(values, low=None, high=None):
     )
 
 
-def outcome_level(outcome):
+def outcome_level(outcome: str) -> int:
     return LEVELS.get(outcome, OLD_OUTCOME_NAMES.get(outcome, 2))
 
 
-def successful(row):
+def successful(row: Row) -> bool:
     return outcome_level(row["outcome"]) >= MIXED_SUCCESS
 
 
-def recap(after_day):
+def recap(after_day: int) -> Recap | None:
     """
     Everything since after_day (0 = the whole life):
     {"first_day", "last_day", "stats": {stat: (first, last, sparkline)},
@@ -73,7 +76,7 @@ def recap(after_day):
     if not days:
         return None
 
-    stats = {}
+    stats: dict[str, tuple[int, int, str]] = {}
 
     for stat in ("happiness", "health", "fitness", "intelligence", "social", "stress", "money"):
         # Days saved before a stat existed have no value for it.

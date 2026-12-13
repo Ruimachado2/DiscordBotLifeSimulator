@@ -4,9 +4,15 @@ when it ends.
 """
 
 from .data.constants import VOTER_AWARDS
+from .types import Option, RollResult, Row
 
 
-def credit_voters(user_votes, options, winner, result):
+def credit_voters(
+    user_votes: dict[int, int],
+    options: list[Option],
+    winner: int | None,
+    result: RollResult | None,
+) -> dict[int, dict[str, int]]:
     """
     What each voter gets credited with for a day's poll, as
     {user_id: {stat: amount}}: voting at all, backing the winner,
@@ -14,7 +20,7 @@ def credit_voters(user_votes, options, winner, result):
     (lucky) or a natural 1 (jinxed).
     """
 
-    credits = {}
+    credits: dict[int, dict[str, int]] = {}
 
     for user_id, index in user_votes.items():
         if index >= len(options):
@@ -35,13 +41,13 @@ def credit_voters(user_votes, options, winner, result):
     return credits
 
 
-def voter_awards(stats):
+def voter_awards(stats: list[Row]) -> list[tuple[str, str, str]]:
     """
     The end-of-life awards from each voter's stats in this life, as
     [(title, name, description)]. A tie goes to whoever voted on more days.
     """
 
-    awards = []
+    awards: list[tuple[str, str, str]] = []
 
     for stat, title, text, minimum in VOTER_AWARDS:
         best = max(stats, key=lambda row: (row[stat], row["days"]), default=None)

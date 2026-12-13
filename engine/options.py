@@ -4,13 +4,15 @@ take, and the extra options (fate, veto) added to a poll.
 """
 
 import random
+from typing import Any, cast
 
 from .data.constants import FATE_CHANCE, FATE_OPTION, VETO_OPTION
 from .effects import money_cost
 from .personality import personality_of
+from .types import Character, Conditions, Event, Option
 
 
-def unmet_conditions(conditions, character):
+def unmet_conditions(conditions: Conditions | None, character: Character) -> list[str]:
     """
     Readable reasons why conditions aren't met; empty if they are.
 
@@ -21,7 +23,7 @@ def unmet_conditions(conditions, character):
     {"personality": {"daring": {"min": 1}}}  personality scores
     """
 
-    reasons = []
+    reasons: list[str] = []
 
     for field, rule in (conditions or {}).items():
         if field == "flags":
@@ -49,7 +51,8 @@ def unmet_conditions(conditions, character):
 
             continue
 
-        value = character[field]
+        # Any other field is a column of the character, named by the card.
+        value = cast(dict[str, Any], character)[field]
 
         if isinstance(rule, dict):
             if "min" in rule and value < rule["min"]:
@@ -68,11 +71,11 @@ def unmet_conditions(conditions, character):
     return reasons
 
 
-def meets_conditions(conditions, character):
+def meets_conditions(conditions: Conditions | None, character: Character) -> bool:
     return not unmet_conditions(conditions, character)
 
 
-def option_blockers(option, character):
+def option_blockers(option: Option, character: Character) -> list[str]:
     """Why an option can't be picked right now; empty if it can."""
 
     reasons = unmet_conditions(option.get("conditions"), character)
@@ -84,13 +87,13 @@ def option_blockers(option, character):
     return reasons
 
 
-def real_options(event, character):
+def real_options(event: Event, character: Character) -> list[Option]:
     """The event's own options the character can pick right now."""
 
     return [option for option in event["options"] if not option_blockers(option, character)]
 
 
-def fate_offered(event, character):
+def fate_offered(event: Event, character: Character) -> bool:
     """
     Does today's poll get a "Let fate decide" option? Decided from the
     life's fate seed, the day and the event, so it's the same every time
@@ -104,7 +107,7 @@ def fate_offered(event, character):
     return draw < FATE_CHANCE
 
 
-def available_options(event, character):
+def available_options(event: Event, character: Character) -> list[Option]:
     """
     The options offered in the poll: the event's own options the
     character can pick, plus sometimes "Let fate decide" at the end.

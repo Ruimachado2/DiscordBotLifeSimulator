@@ -5,6 +5,9 @@ names for the people and pets in the character's life, and epitaphs.
 The engine uses these; edit the lists here to add more.
 """
 
+from collections.abc import Callable
+
+from ..types import Character, CrazyDay, DateRule, LifeRecord, Omen, Season
 
 # -----------------------------------
 # OMENS
@@ -19,7 +22,7 @@ The engine uses these; edit the lists here to add more.
 
 OMEN_CHANCE = 0.2
 
-OMENS = [
+OMENS: list[Omen] = [
     {
         "id": "mercury_retrograde",
         "emoji": "🪐",
@@ -132,7 +135,7 @@ OMENS = [
 # Dates that always have their own omen: (month, day or None, weekday or
 # None) -> omen. Friday the 13th is (None, 13, 4): any month, the 13th,
 # a Friday (Monday is 0).
-DATE_OMENS = [
+DATE_OMENS: list[tuple[DateRule, Omen]] = [
     (
         (None, 13, 4),
         {
@@ -178,14 +181,14 @@ DATE_OMENS = [
 
 CRAZY_DAY_CHANCE = 1 / 30
 
-CRAZY_DAY = {
+CRAZY_DAY: CrazyDay = {
     "id": "random",
     "emoji": "🌀",
     "name": "Crazy Day",
     "text": "The universe has had too much coffee.",
 }
 
-CRAZY_DATES = [
+CRAZY_DATES: list[tuple[DateRule, CrazyDay]] = [
     (
         (None, 13, 4),
         {
@@ -231,7 +234,7 @@ CRAZY_DATES = [
 # Real-world dates make some kinds of event more likely. Each season has
 # a test on the date and a weight multiplier per event category.
 
-SEASONS = [
+SEASONS: list[Season] = [
     {
         "id": "winter",
         "emoji": "❄️",
@@ -366,7 +369,7 @@ PET_NAMES = [
 
 # What a placeholder becomes when nobody fits it (cards should check
 # the character has a partner before writing {partner}, but just in case).
-NAME_FALLBACKS = {
+NAME_FALLBACKS: dict[str, str] = {
     "name": "you",
     "partner": "your partner",
     "child": "your kid",
@@ -383,7 +386,7 @@ NAME_FALLBACKS = {
 # and the life record, and a text), the rest from GENERIC_EPITAPHS. Texts can use {name}, {partner},
 # {age}, {children} and {pets}.
 
-EPITAPHS = [
+EPITAPHS: list[tuple[Callable[[Character, LifeRecord], bool], str]] = [
     # Creatures.
     (lambda c, life: "was_vampire" in c["flags"], "Bit off more than they could chew."),
     (lambda c, life: "was_vampire" in c["flags"], "Avoided garlic. Couldn't avoid everything."),

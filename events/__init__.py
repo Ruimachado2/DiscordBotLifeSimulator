@@ -6,6 +6,9 @@ it holds one event as a dictionary named EVENT. To add an event, drop a new
 file in the right folder; it is picked up automatically. To add a category,
 create a new folder with an empty __init__.py.
 
+engine/types.py lists the same fields as type hints. A new field goes in
+both places: the card checker refuses fields types.py doesn't know.
+
 Event fields
 ------------
 id           Unique name, used to save the game state. Don't rename it once
@@ -155,13 +158,19 @@ checks       (optional) Stats that help or hurt the dice roll. 1 means a
 
 import importlib
 from pathlib import Path
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    # Only for type checks: the engine imports this package, so a real
+    # import would be circular.
+    from engine.types import Event
 
 REQUIRED_KEYS = {"id", "title", "description", "options"}
 
 
-def _load_events():
-    events = []
-    seen = {}
+def _load_events() -> list["Event"]:
+    events: list[Event] = []
+    seen: dict[str, Path] = {}
     package_dir = Path(__file__).parent
 
     folders = sorted(
@@ -208,5 +217,5 @@ def _load_events():
 EVENTS = _load_events()
 
 
-def get_event(event_id):
+def get_event(event_id: str) -> "Event | None":
     return next((e for e in EVENTS if e["id"] == event_id), None)

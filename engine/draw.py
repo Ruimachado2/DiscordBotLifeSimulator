@@ -4,6 +4,7 @@ and the weighted draw.
 """
 
 import random
+from collections.abc import Container, Iterable
 
 import database
 from events import EVENTS, get_event
@@ -15,12 +16,13 @@ from .menus import menu_of
 from .options import meets_conditions, real_options, unmet_conditions
 from .personality import personality_weight
 from .stages import fits_age, fits_form, stage_of
+from .types import Character, Event
 
 
-def past_event_ids():
+def past_event_ids() -> set[str]:
     """Ids of every event that has already happened."""
 
-    ids = set()
+    ids: set[str] = set()
 
     for event_id, title in database.get_past_events():
         if event_id:
@@ -32,18 +34,18 @@ def past_event_ids():
     return ids
 
 
-def recent_event_titles():
+def recent_event_titles() -> set[str]:
     history = database.get_history()
     return {item["event_title"] for item in history[:RECENT_EVENTS_BLOCKED]}
 
 
-def event_blockers(event, character, happened):
+def event_blockers(event: Event, character: Character, happened: set[str]) -> list[str]:
     """
     Readable reasons why an event can't happen right now (ignoring the
     recent-repeat rule); empty if it can.
     """
 
-    reasons = []
+    reasons: list[str] = []
 
     if menu_of(event):
         reasons.append(f"part of the {menu_of(event)} menu: players pick it themselves")
@@ -51,7 +53,7 @@ def event_blockers(event, character, happened):
     if not fits_age(event, character["age"]):
         allowed = "/".join(event.get("stages") or STAGE_IDS)
         reasons.append(
-            f"age {character['age']} ({stage_of(character['age'])[0]}) "
+            f"age {character['age']} ({stage_of(character['age']).id}) "
             f"not in {allowed}"
             + (
                 f" ages {event.get('min_age', '')}-{event.get('max_age', '')}"
@@ -79,17 +81,17 @@ def event_blockers(event, character, happened):
     return reasons
 
 
-def fits_season(event):
+def fits_season(event: Event) -> bool:
     """A seasonal card ("season": "spooky") only happens in its season."""
 
     if "season" not in event:
         return True
 
     season = current_season()
-    return bool(season) and season["id"] == event["season"]
+    return season is not None and season["id"] == event["season"]
 
 
-def can_happen(event, character, happened):
+def can_happen(event: Event, character: Character, happened: set[str]) -> bool:
     """Same rules as event_blockers, but stops at the first one that fails."""
 
     return (
@@ -103,7 +105,9 @@ def can_happen(event, character, happened):
     )
 
 
-def due_followup(character, happened, scheduled):
+def due_followup(
+    character: Character, happened: set[str], scheduled: Iterable[tuple[str, int]]
+) -> Event | None:
     """The first scheduled follow-up that is due and can happen, if any."""
 
     for event_id, day in scheduled:
@@ -118,7 +122,12 @@ def due_followup(character, happened, scheduled):
     return None
 
 
-def eligible_events(character, happened, recent_titles, scheduled=()):
+def eligible_events(
+    character: Character,
+    happened: set[str],
+    recent_titles: set[str],
+    scheduled: Iterable[tuple[str, int]] = (),
+) -> tuple[list[Event], str]:
     """
     The events that could be picked today, and which rule produced the
     list: "follow-up", "normal", "allowing repeats" or "fallback".
@@ -160,19 +169,19 @@ def eligible_events(character, happened, recent_titles, scheduled=()):
     return fallback, "fallback"
 
 
-def days_in_form(character):
+def days_in_form(character: Character) -> int:
     """How many days the character has been in their current form."""
 
     return character["day"] - character.get("form_day", 1)
 
 
-def event_weight(event, character):
+def event_weight(event: Event, character: Character) -> float:
     """
     How likely an event is to be drawn. "weight_grows" adds weight for
     every 10 days in the current form: vampire hunters close in.
     """
 
-    weight = event.get("weight", 1)
+    weight: float = event.get("weight", 1)
 
     if "weight_grows" in event:
         weight += event["weight_grows"] * days_in_form(character) / 10
@@ -190,7 +199,7 @@ def event_weight(event, character):
     return weight
 
 
-def choose_event(character=None, exclude=()):
+def choose_event(character: Character | None = None, exclude: Container[str] = ()) -> Event:
     """Draw today's event. exclude: ids not to draw (vetoed today)."""
 
     if character is None:

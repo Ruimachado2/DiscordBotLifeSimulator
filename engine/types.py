@@ -1,0 +1,516 @@
+"""
+The shapes of the dictionaries the engine passes around: event cards
+and their options, the character, what a roll or a day produces, and
+the tables in data/.
+
+They stay plain dictionaries (cards are written as dict literals and the
+character comes straight from the database), so these types change
+nothing when the game runs. They are there so your editor and mypy know
+which keys exist: hover over `event` to see it is an Event, or jump from
+`event.get("no_tokens")` to the field below.
+
+The full card format, with examples and the rules for writing cards, is
+in events/__init__.py. A new card field goes in both places: the card
+checker (cards.py) refuses fields that aren't listed here.
+"""
+
+from collections.abc import Callable
+from datetime import date
+from typing import Any, NamedTuple, NotRequired, TypedDict
+
+__all__ = [
+    "Changes",
+    "Character",
+    "Conditions",
+    "CrazyDay",
+    "DateRule",
+    "DayReport",
+    "Effects",
+    "Event",
+    "Followup",
+    "Form",
+    "Legacy",
+    "LifeRecord",
+    "MenuInfo",
+    "MenuReport",
+    "Modifier",
+    "Omen",
+    "Option",
+    "PersonalityScale",
+    "Recap",
+    "RollResult",
+    "Row",
+    "Scores",
+    "Season",
+    "Sets",
+    "Stage",
+    "Trait",
+    "Upkeep",
+]
+
+
+# -----------------------------------
+# SMALL SHAPES
+# -----------------------------------
+
+Conditions = dict[str, Any]
+"""What the character needs: {"money": {"min": 10}}, {"flags": ["-famous"]}..."""
+
+Effects = dict[str, str | int]
+"""Stat changes as written on cards: sizes ("+M"), exact numbers (5) or set values ("=0")."""
+
+Sets = dict[str, Any]
+"""Fields changed by an outcome: {"income": 10}, {"flags": ["famous"]}..."""
+
+Changes = dict[str, int]
+"""Stat changes as plain numbers, once the sizes are worked out: {"money": -15}."""
+
+Modifier = tuple[str, int]
+"""Something added to the D20, as (reason, amount): ("Poor health", -2)."""
+
+Upkeep = tuple[str, Changes]
+"""One line of the daily upkeep, as (reason, changes): ("Wages", {"money": 10})."""
+
+Scores = dict[str, int]
+"""Personality scores, {scale: score}, from -2 to 2."""
+
+Row = dict[str, Any]
+"""A database row (history, lives, voter stats...), as a dict."""
+
+DateRule = tuple[int | None, int | None, int | None]
+"""(month, day, weekday) a special date matches; None matches any (Monday is 0)."""
+
+
+# -----------------------------------
+# EVENT CARDS
+# -----------------------------------
+
+
+class Followup(TypedDict):
+    """An event that happens some days later."""
+
+    event: str
+    """The follow-up event's id."""
+    in_days: int
+
+
+class Option(TypedDict):
+    """One choice on an event card, or a special poll option (fate, veto, leave)."""
+
+    label: str
+    description: str
+    effects: Effects
+    """Stat changes: costs always happen, rewards depend on the roll."""
+
+    # The six outcome texts. Every card option has all six (cards.py checks);
+    # the special options below only have success and failure.
+    critical_failure: NotRequired[str]
+    failure: NotRequired[str]
+    mild_failure: NotRequired[str]
+    mild_success: NotRequired[str]
+    success: NotRequired[str]
+    critical_success: NotRequired[str]
+
+    checks: NotRequired[dict[str, int]]
+    """Stats that help (1) or hurt (-1) the roll: {"intelligence": 1}."""
+    difficulty: NotRequired[str]
+    """"easy", "normal" (the default) or "hard"."""
+    failure_effects: NotRequired[Effects]
+    """What a failure does instead of losing the rewards."""
+    critical_success_effects: NotRequired[Effects]
+    """Extra effects on a natural 20 only."""
+    critical_failure_effects: NotRequired[Effects]
+    """Extra effects on a natural 1 only."""
+    sets: NotRequired[Sets]
+    """Fields changed on a success."""
+    failure_sets: NotRequired[Sets]
+    """Fields changed on a failure."""
+    followup: NotRequired[Followup]
+    """An event some days after a success."""
+    failure_followup: NotRequired[Followup]
+    """An event some days after a failure."""
+    deadly: NotRequired[str]
+    """Epitaph text: on a natural 1 the character dies of this."""
+    conditions: NotRequired[Conditions]
+    """The option is only offered when the character meets these."""
+
+    # Added when the card loads (events/__init__.py).
+    category: NotRequired[str]
+    """The card's folder, e.g. "work"."""
+    event_id: NotRequired[str]
+    """The id of the card this option is on."""
+
+    # Special options the engine adds; never written on cards.
+    fate: NotRequired[bool]
+    """"Let fate decide" (FATE_OPTION): a random option with a bonus."""
+    veto: NotRequired[bool]
+    """"Veto this event" (VETO_OPTION): spends a community token."""
+    leave: NotRequired[bool]
+    """A menu's "Buy nothing" or "Do nothing" (MENUS)."""
+    choice_key: NotRequired[str]
+    """A menu choice's "<card id>:<option number>" (menus.py)."""
+
+
+class Event(TypedDict):
+    """An event card: one file in events/<category>/."""
+
+    id: str
+    """Saved in the game state: never rename it once played."""
+    title: str
+    description: str
+    options: list[Option]
+    category: str
+    """The card's folder, e.g. "work" (added when the card loads)."""
+
+    stages: NotRequired[list[str]]
+    """Life stages it can happen in (default: all)."""
+    min_age: NotRequired[int]
+    max_age: NotRequired[int]
+    conditions: NotRequired[Conditions]
+    """Character state needed for the event to appear."""
+    weight: NotRequired[int | float]
+    """How likely it is to be drawn (default 1)."""
+    weight_grows: NotRequired[int | float]
+    """Extra weight for every 10 days in the current form."""
+    once: NotRequired[bool]
+    """It can only happen once a life."""
+    forms: NotRequired[list[str]]
+    """The forms it happens in (default: humans and most creatures)."""
+    season: NotRequired[str]
+    """Only drawn in this season (SEASONS in data/flavour.py)."""
+    sets: NotRequired[Sets]
+    """Changes made whatever is picked, usually story flags."""
+    followup: NotRequired[Followup]
+    """An event some days later, whatever is picked."""
+    followup_only: NotRequired[bool]
+    """Never drawn at random, only as a follow-up."""
+    no_vote: NotRequired[bool]
+    """Nobody votes: the option is picked by chance and the poll has no buttons."""
+    no_tokens: NotRequired[bool]
+    """Community tokens can't be used: no veto option and no lucky reroll."""
+    shop: NotRequired[bool]
+    """A /shop card: its options are items to buy, never a day's event."""
+    activity: NotRequired[bool]
+    """An /activity card: its options are things to do, never a day's event."""
+
+
+# -----------------------------------
+# THE CHARACTER
+# -----------------------------------
+
+
+class Character(TypedDict):
+    """The current life, as database.get_character() returns it."""
+
+    # Stats, 0-100 (money has no top).
+    happiness: int
+    health: int
+    fitness: int
+    intelligence: int
+    social: int
+    stress: int
+    money: int
+    income: int
+    """Money earned each day (0 = unemployed)."""
+
+    age: int
+    day: int
+    """Days played in this life, from 1."""
+    year_day: int
+    """Days since the last birthday."""
+    alive: int
+    """1 while alive, 0 once dead."""
+    cause_of_death: str | None
+    life: int
+    """Which life of the game this is, from 1."""
+    life_name: str | None
+    life_image: str | None
+
+    living: str
+    """"parents", "shared" or "own_place"."""
+    partner: str
+    """"single", "dating" or "married"."""
+    children: int
+    pets: int
+    form: str
+    """"human", "werewolf", "vampire"... (data/forms.py)."""
+    form_day: int
+    """The day the current form began."""
+    flags: list[str]
+    """Story flags and traits, sorted."""
+
+    tokens: int
+    """Community tokens: each can veto an event or reroll a failure."""
+    vote_streak: int
+    fate_seed: int
+    """Makes "Let fate decide" repeatable for this life."""
+    momentum: int
+    """High successes in a row (positive) or failures in a row (negative)."""
+
+    # Stored as JSON text; personality.py, growth.py and names.py read them.
+    names: str
+    """The names of the partner, children, pets and friend."""
+    personality: str
+    """Scores, {scale: score}."""
+    leanings: str
+    """How far each scale leans towards changing, {scale: points}."""
+    partner_personality: str
+    """The partner's scores ("{}" when single)."""
+
+
+# -----------------------------------
+# WHAT A ROLL, A DAY OR A LIFE PRODUCES
+# -----------------------------------
+
+
+class RollResult(TypedDict):
+    """What an option does once the dice are rolled (rolls.resolve_option)."""
+
+    roll: int
+    """The D20, 1-20."""
+    modifiers: list[Modifier]
+    modifier: int
+    """Everything added to the roll, after the cap and the difficulty."""
+    modifier_capped: bool
+    """True if MAX_MODIFIER cut the modifiers down."""
+    difficulty: str
+    total: int
+    """roll + modifier."""
+    outcome: str
+    """The outcome level's name (OUTCOME_NAMES in constants.py)."""
+    level: int
+    """0 (critical failure) to 5 (critical success): CRITICAL_FAILURE... in constants.py."""
+    multiplier: float
+    """How much of the rewards (or failure effects) the roll gave."""
+    uses_failure_effects: bool
+    costs: Changes
+    """The bad effects, which happen whatever the roll."""
+    roll_changes: Changes
+    """What the roll added on top of the costs."""
+    effects: Changes
+    """costs and roll_changes together: what happens to the stats."""
+    sets: Sets
+    """Fields to change, without the flags."""
+    flag_changes: list[str]
+    followup: Followup | None
+    deadly: str | None
+    """The cause of death, if the option killed the character."""
+    narrative: str
+    """The card's text for this outcome."""
+
+
+class LifeRecord(TypedDict):
+    """A finished life, as saved in the hall of past lives (lives.record_life)."""
+
+    life: int
+    age: int
+    days: int
+    cause: str | None
+    score: int
+    achievements: list[str]
+    heirloom: str
+    """The trait flag the next life inherits."""
+    inheritance: int
+    """The money the next life inherits."""
+    ended: str
+    """The date, "YYYY-MM-DD"."""
+    name: str | None
+    image: str | None
+    personality: str
+
+
+class Legacy(TypedDict):
+    """What a new life received from the one before (lives.new_life)."""
+
+    from_life: int
+    heirloom: str
+    inheritance: int
+
+
+class DayReport(TypedDict):
+    """Everything that happened in one day (day.play_day), for display."""
+
+    event: Event
+    """The event, with names filled in."""
+    before: Character
+    after_event: Character
+    """The character after the event, before the daily upkeep."""
+    after: Character
+    """The character at the end of the day."""
+
+    chosen: Option | None
+    """The option the community picked (maybe "Let fate decide")."""
+    option: Option | None
+    """The option that was played (fate's pick, if fate decided)."""
+    result: RollResult | None
+    fate: bool
+    no_vote: bool
+    vetoed: bool
+    """The event was vetoed: nothing else happened and the day didn't move on."""
+    lucky: tuple[int, int] | None
+    """A lucky token's (first roll, second roll)."""
+    omen: "Omen | None"
+
+    voters: int | None
+    streak: int
+    token_earned: bool
+
+    upkeep: list[Upkeep]
+    flag_changes: list[str]
+    scheduled: list[tuple[str, int]]
+    """Follow-ups booked today, as (event id, day)."""
+    form_change: tuple[str, str] | None
+    """(old form, new form)."""
+    momentum: tuple[int, int] | None
+    """(old momentum, new momentum)."""
+    personality_changes: list[tuple[str, int, int]]
+    """(scale, old score, new score)."""
+    new_partner: str | None
+    """The new partner's description, on the day they arrive."""
+
+    birthday: bool
+    died: bool
+    cause: str | None
+    achievements: list[dict[str, Any]]
+    """Achievements unlocked today (data/achievements.py)."""
+    life: LifeRecord | None
+    """The finished life, when the character died."""
+    epitaphs: list[str] | None
+    """The epitaphs to vote on, when the character died."""
+
+
+class MenuReport(TypedDict):
+    """What a menu choice did (menus.take_choice)."""
+
+    kind: str
+    """"shop" or "activity"."""
+    choice: Option
+    before: Character
+    after: Character
+    blocked: list[str]
+    """Why it couldn't happen any more; nothing changed then."""
+    result: RollResult | None
+    flag_changes: list[str]
+    scheduled: list[tuple[str, int]]
+    votes: dict[int, int] | None
+    voters: int | None
+
+
+class Recap(TypedDict):
+    """The weekly recap (recap.recap)."""
+
+    first_day: int
+    last_day: int
+    stats: dict[str, tuple[int, int, str]]
+    """{stat: (first value, last value, sparkline)}."""
+    best: Row | None
+    """The best history row, if it was a success."""
+    worst: Row | None
+    """The worst history row, if it was a failure."""
+    decisions: int
+    successes: int
+    achievements: list[str]
+    voters: list[Any]
+    """The three most active voters, as (name, days)."""
+
+
+# -----------------------------------
+# THE TABLES IN data/
+# -----------------------------------
+
+
+class Stage(NamedTuple):
+    """A life stage (STAGES in data/constants.py)."""
+
+    id: str
+    name: str
+    from_age: int
+    days_per_year: int
+    """How many days a year of age takes."""
+    money_scale: float
+    """What money sizes on cards are multiplied by."""
+
+
+class Form(TypedDict):
+    """What the character is: human, werewolf... (data/forms.py)."""
+
+    name: str
+    emoji: str
+    description: str
+    daily: NotRequired[Changes]
+    checks: NotRequired[dict[str, int]]
+    ageless: NotRequired[bool]
+    no_healing: NotRequired[bool]
+    healing: NotRequired[int]
+    no_money: NotRequired[bool]
+    own_events_only: NotRequired[bool]
+    worn_out: NotRequired[str]
+
+
+class Trait(TypedDict):
+    """A flag that gives a lasting bonus (data/traits.py)."""
+
+    name: str
+    description: str
+    checks: NotRequired[dict[str, int]]
+    daily: NotRequired[Changes]
+    categories: NotRequired[dict[str, float]]
+
+
+class PersonalityScale(TypedDict):
+    """One personality scale, such as outgoing or daring (data/personality.py)."""
+
+    low: str
+    high: str
+    low_description: str
+    high_description: str
+    emoji: str
+    checks: NotRequired[dict[str, int]]
+    normals: NotRequired[dict[str, int]]
+    categories: NotRequired[dict[str, float]]
+    # Special effects, per point of score (personality_amount).
+    lonely_below: NotRequired[int]
+    wages: NotRequired[float]
+    hard_options: NotRequired[int]
+    lifestyle: NotRequired[float]
+    treat_joy: NotRequired[int]
+
+
+class Season(TypedDict):
+    """A time of year that makes some categories likelier (data/flavour.py)."""
+
+    id: str
+    emoji: str
+    name: str
+    when: Callable[[date], bool]
+    categories: dict[str, float]
+
+
+class Omen(TypedDict):
+    """A sign that changes the day's roll (data/flavour.py)."""
+
+    id: str
+    emoji: str
+    name: str
+    text: str
+    modifier: int
+    weight: NotRequired[float]
+    wild: NotRequired[bool]
+    """True: added after MAX_MODIFIER caps the rest."""
+
+
+class MenuInfo(TypedDict):
+    """A kind of menu: shop or activity (MENUS in data/constants.py)."""
+
+    title: str
+    leave: Option
+    """The last choice, which does nothing ("Buy nothing", "Do nothing")."""
+
+
+class CrazyDay(TypedDict):
+    """A day with extra polls (data/flavour.py)."""
+
+    id: str
+    emoji: str
+    name: str
+    text: str

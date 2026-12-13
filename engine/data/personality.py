@@ -26,12 +26,14 @@ Cards can test a personality in conditions,
 {"personality": {"daring": "+1"}} (once per life for each card).
 """
 
+from ..types import Changes, PersonalityScale
+
 # How likely each score is when a life starts (they add up to 1).
 SCORE_CHANCES = {-2: 0.1, -1: 0.2, 0: 0.4, 1: 0.2, 2: 0.1}
 
 SCORE_MIN, SCORE_MAX = -2, 2
 
-PERSONALITY = {
+PERSONALITY: dict[str, PersonalityScale] = {
     "outgoing": {
         "low": "Shy",
         "high": "Outgoing",
@@ -146,7 +148,7 @@ CHOICE_CHECKS = {
 
 # How the character lives: a day at or above "high" leans the scale up by
 # STAT_LEANING, a day at or below "low" leans it down.
-STAT_LEANINGS = {
+STAT_LEANINGS: dict[str, tuple[str, int | None, int | None]] = {
     "social": ("outgoing", 85, 25),
     "happiness": ("cheerful", 90, 25),
     "intelligence": ("curious", 85, 30),
@@ -167,7 +169,7 @@ COMPATIBILITY_MAX = 3
 
 # Compatibility -> (label, daily effects of the relationship, roll bonus
 # on relationship and family events).
-COMPATIBILITY = {
+COMPATIBILITY: dict[int, tuple[str, Changes, int]] = {
     3: ("Made for each other", {"happiness": 2}, 1),
     2: ("Great match", {"happiness": 1}, 1),
     1: ("Good match", {}, 0),

@@ -3,14 +3,18 @@ Card effects: turning sizes like "+M" into numbers, applying "sets"
 and flags, traits, costs and the character's maximum health.
 """
 
+from collections.abc import Iterable
+
 from .data.constants import DIFFICULTY, EFFECT_SIZES, LIVING, MONEY_SIZES
 from .data.forms import FORMS
 from .data.traits import TRAITS
+from .helpers import stat_value
 from .personality import change_personality
 from .stages import stage_of
+from .types import Changes, Character, Effects, Option, Sets, Trait
 
 
-def effect_amount(stat, value, character):
+def effect_amount(stat: str, value: str | int, character: Character) -> int:
     """
     One card effect as a change: "+M" or "-S" (a size), a plain number
     (exactly that much), or "=100" (whatever it takes to reach 100).
@@ -20,24 +24,24 @@ def effect_amount(stat, value, character):
         return int(value)
 
     if value.startswith("="):
-        return int(value[1:]) - character[stat]
+        return int(value[1:]) - stat_value(character, stat)
 
     sign = -1 if value.startswith("-") else 1
     size = value.lstrip("+-")
 
     if stat == "money":
-        return sign * round(MONEY_SIZES[size] * stage_of(character["age"])[4])
+        return sign * round(MONEY_SIZES[size] * stage_of(character["age"]).money_scale)
 
     return sign * EFFECT_SIZES[size]
 
 
-def resolve_effects(effects, character):
+def resolve_effects(effects: Effects | None, character: Character) -> Changes:
     """A card's effects dict with every size turned into a number."""
 
     return {stat: effect_amount(stat, value, character) for stat, value in (effects or {}).items()}
 
 
-def apply_flag_changes(flags, changes):
+def apply_flag_changes(flags: Iterable[str], changes: Iterable[str]) -> list[str]:
     """
     The character's flags after changes like ["famous", "-has_cat"]
     (a name adds the flag, "-name" removes it).
@@ -54,14 +58,14 @@ def apply_flag_changes(flags, changes):
     return sorted(result)
 
 
-def resolve_sets(sets, character):
+def resolve_sets(sets: Sets | None, character: Character) -> Sets:
     """
     Turn an option's "sets" into final values. A string like "+5" or
     "-3" changes the current value instead (e.g. a raise in income).
     Flag changes are left as they are (see apply_flag_changes).
     """
 
-    final = {}
+    final: Sets = {}
 
     for field, value in (sets or {}).items():
         if field == "flags":
@@ -73,24 +77,24 @@ def resolve_sets(sets, character):
             continue
 
         if isinstance(value, str) and value[:1] in "+-":
-            value = max(0, character[field] + int(value))
+            value = max(0, stat_value(character, field) + int(value))
 
         final[field] = value
 
     return final
 
 
-def traits_of(character):
+def traits_of(character: Character) -> list[tuple[str, Trait]]:
     """The character's traits as (flag, trait) pairs."""
 
     return [(f, TRAITS[f]) for f in character.get("flags", []) if f in TRAITS]
 
 
-def difficulty_of(option):
+def difficulty_of(option: Option) -> tuple[str, int, float]:
     return DIFFICULTY[option.get("difficulty", "normal")]
 
 
-def money_cost(option, character):
+def money_cost(option: Option, character: Character) -> int:
     """The money an option costs up front (0 if it's free)."""
 
     money = option["effects"].get("money", 0)
@@ -98,11 +102,11 @@ def money_cost(option, character):
     return max(0, -effect_amount("money", money, character))
 
 
-def living_cost(character):
+def living_cost(character: Character) -> int:
     return LIVING.get(character["living"], ("", 0))[1]
 
 
-def max_health(age, form="human"):
+def max_health(age: int, form: str = "human") -> int:
     """Health slowly stops recovering fully after 50 (not if ageless)."""
 
     if FORMS[form].get("ageless"):

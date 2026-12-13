@@ -9,6 +9,8 @@ import re
 
 import database
 
+from ..types import Changes, MenuInfo, Option, Stage
+
 STATS = ("happiness", "health", "fitness", "intelligence", "social", "money", "stress")
 
 
@@ -49,7 +51,7 @@ FAILURE_EFFECT_MULTIPLIERS = {2: 0.5, 1: 1, 0: 1.5}
 
 
 # Where the character lives -> (description, rent and bills per day).
-LIVING = {
+LIVING: dict[str, tuple[str, int]] = {
     "parents": ("Living with parents", 0),
     "shared": ("Sharing a flat", 5),
     "own_place": ("Own place", 9),
@@ -62,7 +64,7 @@ LIVING = {
 #   children  how many                           {"children": "+1"}
 #   pets      how many                           {"pets": "-1"}
 # Partner status -> (description, daily effects).
-PARTNER = {
+PARTNER: dict[str, tuple[str, Changes]] = {
     "single": ("Single", {}),
     "dating": ("Dating", {"happiness": 1, "money": -1}),
     "married": ("Married", {"happiness": 1}),
@@ -113,7 +115,7 @@ WORK_STRESS_PER_DAY = 1
 # The pull is gentler close to normal (see drift_change): a stat a little
 # off normal barely moves, so the community's choices last, while one
 # far off drifts at the full rate, so nothing sticks at the extremes.
-DRIFT = {
+DRIFT: dict[str, tuple[int, float]] = {
     "happiness": (50, 0.15),
     "social": (50, 0.12),
     "intelligence": (50, 0.06),
@@ -183,14 +185,14 @@ OLD_AGE_FROM = 75
 # stage ages at its own speed (a whole life is about 430 days), and
 # money effects given as sizes are multiplied by the money scale.
 STAGES = [
-    ("teen", "Teen", 16, 14, 1.0),
-    ("young_adult", "Young adult", 18, 10, 1.0),
-    ("adult", "Adult", 25, 7, 1.5),
-    ("senior", "Senior", 65, 5, 1.5),
+    Stage("teen", "Teen", 16, 14, 1.0),
+    Stage("young_adult", "Young adult", 18, 10, 1.0),
+    Stage("adult", "Adult", 25, 7, 1.5),
+    Stage("senior", "Senior", 65, 5, 1.5),
 ]
 
 
-STAGE_IDS = [stage[0] for stage in STAGES]
+STAGE_IDS = [stage.id for stage in STAGES]
 
 
 # What effect sizes on cards are worth. "+M" happiness is +7, "-S" money
@@ -204,7 +206,7 @@ MONEY_SIZES = {"XS": 5, "S": 10, "M": 15, "L": 25, "XL": 50, "XXL": 100}
 
 # Option difficulty -> (name, roll bonus, reward multiplier). Hard options
 # are less likely to work but pay out more; easy ones are the reverse.
-DIFFICULTY = {
+DIFFICULTY: dict[str, tuple[str, int, float]] = {
     "easy": ("Easy", 3, 0.75),
     "normal": ("Normal", 0, 1),
     "hard": ("Hard", -3, 1.5),
@@ -251,7 +253,7 @@ FATE_CHANCE = 0.25
 FATE_BONUS = 2
 
 
-FATE_OPTION = {
+FATE_OPTION: Option = {
     "fate": True,
     "label": "Let fate decide",
     "description": f"A random option from above, with fate's blessing (+{FATE_BONUS} to the roll).",
@@ -269,7 +271,7 @@ TOKEN_EVERY = 5
 TOKENS_MAX = 3
 
 
-VETO_OPTION = {
+VETO_OPTION: Option = {
     "veto": True,
     "label": "Veto this event",
     "description": "Spend a community token to throw this event away. "
@@ -290,7 +292,7 @@ MENU_MAJORITY = 0.5
 
 # Each kind of menu: its name in the story, and its last choice, after
 # the cards' own (picking it means nothing happens).
-MENUS = {
+MENUS: dict[str, MenuInfo] = {
     "shop": {
         "title": "The shop",
         "leave": {

@@ -21,7 +21,9 @@ events/shopping/) are traits whose flag starts with "item_". Activities
 (/activity) give some too, like "gym_regular".
 """
 
-TRAITS = {
+from ..types import Trait
+
+TRAITS: dict[str, Trait] = {
     "spider_powers": {
         "name": "Spider powers",
         "description": "Sticks to walls, lifts cars",

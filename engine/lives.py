@@ -6,6 +6,7 @@ what the next life inherits, and starting a new one.
 import random
 from collections import Counter
 from datetime import datetime
+from typing import Any
 
 import database
 from events import EVENTS, get_event
@@ -22,11 +23,13 @@ from .data.constants import (
     STARTING_MONEY,
     UNANIMOUS_MIN_VOTERS,
 )
+from .helpers import stat_value
 from .names import fill_text, name_values, sync_names
 from .personality import personality_text, roll_personality
+from .types import Character, Legacy, LifeRecord
 
 
-def epitaph_options(character, life):
+def epitaph_options(character: Character, life: LifeRecord) -> list[str]:
     """
     The epitaphs the community chooses between when a life ends: up to
     two that fit this life, the rest from the ones that fit anyone.
@@ -41,18 +44,22 @@ def epitaph_options(character, life):
     picked = fitting[: flavour.EPITAPH_CHOICES - 1]
     picked += [t for t in generic if t not in picked][: flavour.EPITAPH_CHOICES - len(picked)]
 
-    values = name_values(character)
-    values.update(age=character["age"], children=character["children"], pets=character["pets"])
+    values = {
+        **name_values(character),
+        "age": character["age"],
+        "children": character["children"],
+        "pets": character["pets"],
+    }
 
     return [fill_text(text, values) for text in picked]
 
 
-def life_summary(character, died):
+def life_summary(character: Character, died: bool) -> dict[str, Any]:
     """What achievements are checked against (see data/achievements.py)."""
 
     history = database.get_life_history()
-    categories = Counter()
-    young_categories = Counter()
+    categories: Counter[str] = Counter()
+    young_categories: Counter[str] = Counter()
     unanimous_run = run = 0
 
     for row in history:
@@ -70,7 +77,7 @@ def life_summary(character, died):
 
     dice = [row["dice"] for row in history]
 
-    def most_in_five(number):
+    def most_in_five(number: int) -> int:
         return max((dice[i : i + 5].count(number) for i in range(len(dice))), default=0)
 
     return {
@@ -94,7 +101,7 @@ def life_summary(character, died):
     }
 
 
-def check_achievements(character, died):
+def check_achievements(character: Character, died: bool) -> list[dict[str, Any]]:
     """Unlock and return the achievements newly earned today."""
 
     unlocked = set(database.get_unlocked())
@@ -109,7 +116,7 @@ def check_achievements(character, died):
     return new
 
 
-def life_score(character, achievements):
+def life_score(character: Character, achievements: list[str]) -> int:
     return (
         character["day"] * SCORE_PER_DAY
         + len(achievements) * SCORE_PER_ACHIEVEMENT
@@ -117,22 +124,22 @@ def life_score(character, achievements):
     )
 
 
-def heirloom_for(character):
+def heirloom_for(character: Character) -> str:
     """The heirloom flag the next character gets from this one."""
 
-    best = max(HEIRLOOMS, key=lambda stat: character[stat])
+    best = max(HEIRLOOMS, key=lambda stat: stat_value(character, stat))
     return HEIRLOOMS[best]
 
 
-def inheritance_for(character):
+def inheritance_for(character: Character) -> int:
     return min(INHERITANCE_MAX, int(max(0, character["money"]) * INHERITANCE_SHARE))
 
 
-def record_life(character):
+def record_life(character: Character) -> LifeRecord:
     """Add the life that just ended to the hall of past lives."""
 
     achievements = database.get_unlocked()
-    life = {
+    life: LifeRecord = {
         "life": character["life"],
         "age": character["age"],
         "days": character["day"],
@@ -152,13 +159,13 @@ def record_life(character):
     return life
 
 
-def life_name(character):
+def life_name(character: Character) -> str:
     """The name the admin gave this life, or "Life #3"."""
 
     return character.get("life_name") or f"Life #{character['life']}"
 
 
-def new_life(inherit=True):
+def new_life(inherit: bool = True) -> Legacy | None:
     """
     Start a new character. If the previous character died (and their
     life was recorded), the new one inherits their heirloom and a share

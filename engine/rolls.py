@@ -4,6 +4,8 @@ level of a roll and what the chosen option does.
 """
 
 import random
+from collections.abc import Iterable
+from typing import cast
 
 from .data.constants import (
     CRITICAL_FAILURE,
@@ -25,22 +27,23 @@ from .data.constants import (
     UNANIMOUS_MIN_VOTERS,
 )
 from .effects import difficulty_of, resolve_effects, resolve_sets
-from .helpers import is_good, merge, scale
+from .helpers import is_good, merge, scale, stat_value
 from .modifiers import roll_modifiers, total_modifier
 from .options import available_options
+from .types import Character, Event, Modifier, Option, RollResult
 
 
-def vote_modifiers(votes, winner, streak):
+def vote_modifiers(votes: dict[int, int], winner: int | None, streak: int) -> list[Modifier]:
     """
     Roll modifiers from how the community voted, as (reason, amount):
     agreement, a close split, and the turnout streak.
     """
 
-    modifiers = []
+    modifiers: list[Modifier] = []
     voters = sum(votes.values())
     counts = sorted(votes.values(), reverse=True)
 
-    if voters >= UNANIMOUS_MIN_VOTERS and votes.get(winner) == voters:
+    if voters >= UNANIMOUS_MIN_VOTERS and winner is not None and votes.get(winner) == voters:
         modifiers.append(("The community agrees", UNANIMOUS_BONUS))
     elif len(counts) >= 2 and voters >= 2 and counts[1] >= counts[0] * TORN_RATIO:
         modifiers.append(("The community is torn", TORN_PENALTY))
@@ -51,7 +54,7 @@ def vote_modifiers(votes, winner, streak):
     return modifiers
 
 
-def no_vote_choice(event, character):
+def no_vote_choice(event: Event, character: Character) -> int:
     """
     For a "no_vote" event (a werewolf's full moon): nobody votes, the
     option is picked at random. Returns its index.
@@ -60,7 +63,7 @@ def no_vote_choice(event, character):
     return random.randrange(len(available_options(event, character)))
 
 
-def pick_winner(votes):
+def pick_winner(votes: dict[int, int]) -> tuple[int, list[int]]:
     """
     The winning option index from {option_index: vote_count}, and the
     list of tied options (a tie is settled randomly).
@@ -72,7 +75,7 @@ def pick_winner(votes):
     return random.choice(tied), tied
 
 
-def calculate_outcome(roll, total):
+def calculate_outcome(roll: int, total: int) -> tuple[str, int]:
     """
     A natural 1 or 20 is always a critical. Otherwise the roll plus the
     character's modifier decides, kept between 2 and 19 so only the
@@ -98,7 +101,12 @@ def calculate_outcome(roll, total):
     return OUTCOME_NAMES[level], level
 
 
-def resolve_option(option, character, roll=None, extra_modifiers=()):
+def resolve_option(
+    option: Option,
+    character: Character,
+    roll: int | None = None,
+    extra_modifiers: Iterable[Modifier] = (),
+) -> RollResult:
     """
     Roll the dice for an option and work out what happens, without
     changing anything. Pass roll to force a dice result, and
@@ -143,21 +151,26 @@ def resolve_option(option, character, roll=None, extra_modifiers=()):
 
     # Wild extras on a natural 20 or 1, on top and never scaled: the
     # lottery jackpot, the day everything goes wrong at once.
-    extreme = {
-        CRITICAL_SUCCESS: "critical_success_effects",
-        CRITICAL_FAILURE: "critical_failure_effects",
-    }.get(level)
+    extreme = (
+        option.get("critical_success_effects")
+        if level == CRITICAL_SUCCESS
+        else option.get("critical_failure_effects")
+        if level == CRITICAL_FAILURE
+        else None
+    )
 
-    if extreme and extreme in option:
-        roll_changes = merge(roll_changes, resolve_effects(option[extreme], character))
+    if extreme is not None:
+        roll_changes = merge(roll_changes, resolve_effects(extreme, character))
 
         # "=N" means the stat ends the day's roll at exactly N, whatever
         # else the option did to it.
-        for stat, value in option[extreme].items():
+        for stat, value in extreme.items():
             if isinstance(value, str) and value.startswith("="):
-                roll_changes[stat] = int(value[1:]) - character[stat] - costs.get(stat, 0)
+                roll_changes[stat] = (
+                    int(value[1:]) - stat_value(character, stat) - costs.get(stat, 0)
+                )
 
-    sets = resolve_sets(option.get("sets" if succeeded else "failure_sets"), character)
+    sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
     flag_changes = sets.pop("flags", [])
 
     # A card changes the personality only once per life, however often
@@ -170,7 +183,7 @@ def resolve_option(option, character, roll=None, extra_modifiers=()):
         else:
             flag_changes.append(shaped)
 
-    followup = option.get("followup" if succeeded else "failure_followup")
+    followup = option.get("followup") if succeeded else option.get("failure_followup")
     deadly = option.get("deadly") if level == CRITICAL_FAILURE else None
 
     return {
@@ -195,10 +208,12 @@ def resolve_option(option, character, roll=None, extra_modifiers=()):
     }
 
 
-def narrative(option, level, deadly=None):
+def narrative(option: Option, level: int, deadly: str | None = None) -> str:
     """What happened: the card's text for the outcome."""
 
     if deadly:
         return f"☠️ {deadly}."
 
-    return option[OUTCOME_TEXTS[level]]
+    # The text field is named by a variable, so mypy sees a plain dict.
+    texts = cast(dict[str, str], option)
+    return texts[OUTCOME_TEXTS[level]]

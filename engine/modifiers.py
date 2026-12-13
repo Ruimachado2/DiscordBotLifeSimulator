@@ -3,15 +3,19 @@ Roll modifiers: how the character's stats, traits and the option's
 checks add to the D20, and the success chance shown on polls.
 """
 
+from collections.abc import Iterable
+
 from .data.constants import FIT_FROM, FITNESS_ROLL_BONUS, MAX_MODIFIER, UNFIT_BELOW, WILD
 from .effects import difficulty_of, traits_of
 from .growth import momentum_modifiers
+from .helpers import stat_value
 from .partner import compatibility_modifiers
 from .personality import personality_modifiers
 from .stages import form_of
+from .types import Character, Modifier, Option
 
 
-def money_score(money):
+def money_score(money: int) -> int:
     """Money's effect on a roll: being broke hurts, being rich helps."""
 
     if money < 0:
@@ -29,7 +33,7 @@ def money_score(money):
     return 3
 
 
-def stat_score(stat, value):
+def stat_score(stat: str, value: int) -> float:
     if stat == "money":
         return money_score(value)
 
@@ -37,20 +41,21 @@ def stat_score(stat, value):
     return (value - 50) / 15
 
 
-def roll_modifiers(option, character):
+def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     """
     The bonuses and penalties added to the D20 for this option,
     as a list of (reason, amount).
     """
 
-    modifiers = []
+    modifiers: list[Modifier] = []
 
     # Stats relevant to this option, averaged.
     checks = option.get("checks", {})
 
     if checks:
         total = sum(
-            stat_score(stat, character[stat]) * direction for stat, direction in checks.items()
+            stat_score(stat, stat_value(character, stat)) * direction
+            for stat, direction in checks.items()
         )
         skill = round(total / len(checks))
 
@@ -102,7 +107,7 @@ def roll_modifiers(option, character):
     return modifiers
 
 
-def total_modifier(modifiers):
+def total_modifier(modifiers: Iterable[Modifier]) -> int:
     """
     The modifiers added up and kept within MAX_MODIFIER, except wild ones
     (their reason starts with WILD), which are added after the cap.
@@ -114,7 +119,7 @@ def total_modifier(modifiers):
     return max(-MAX_MODIFIER, min(MAX_MODIFIER, total)) + wild
 
 
-def option_modifier(option, character, extra=()):
+def option_modifier(option: Option, character: Character, extra: Iterable[Modifier] = ()) -> int:
     """
     Everything added to the D20 for this option: the character's state
     and any extra modifiers such as an omen (capped at MAX_MODIFIER),
@@ -126,7 +131,7 @@ def option_modifier(option, character, extra=()):
     return state + difficulty_of(option)[1]
 
 
-def success_chance(modifier):
+def success_chance(modifier: int) -> int:
     """
     The chance (in %) that a roll with this modifier is at least a mixed
     success: a natural 20 always is, a natural 1 never, and otherwise the
