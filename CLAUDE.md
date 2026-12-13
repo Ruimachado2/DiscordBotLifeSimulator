@@ -91,6 +91,9 @@ suite. Checks are the card checker plus seeded playtester runs.
 .venv/Scripts/python.exe -m playtester.games_check                  # games can't see each other (<1s)
 ```
 
+- At the interactive prompt, `sql` lists the tables and `sql <query>` runs
+  any query on the playtest database (`:game` is the current game id), to
+  look at saved state mid-game.
 - `--seed` makes runs repeatable. For refactors, compare the output
   before and after with the same seed: it should match exactly.
 - A seed only replays on the same code. Each log header has its
