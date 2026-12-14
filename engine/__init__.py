@@ -34,6 +34,7 @@ Where things are:
     voters.py      voter credit and awards
     wishes.py      the character's wants and fears
     lives.py       achievements, score, epitaphs, new lives
+    deaths.py      the death collection: every way the game's lives ended
     cards.py       checks every event card when the engine loads
     helpers.py     small helpers
     types.py       the shapes of cards, the character, results and data
@@ -54,6 +55,7 @@ from .data.traits import TRAITS
 from .data.wishes import FEARS, WANTS
 from .dates import *
 from .day import *
+from .deaths import *
 from .depression import *
 from .draw import *
 from .effects import *

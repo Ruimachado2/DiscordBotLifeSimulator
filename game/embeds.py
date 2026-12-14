@@ -294,6 +294,11 @@ def death_embed(report):
         inline=False,
     )
 
+    note = engine.death_note(report["cause"], life["life"])
+
+    if note:
+        embed.add_field(name="🪦 Death collection", value=note + " (see /deaths)", inline=False)
+
     heirloom = engine.TRAITS[life["heirloom"]]
     embed.add_field(
         name="🎁 Passed on",

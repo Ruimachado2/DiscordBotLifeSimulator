@@ -281,6 +281,9 @@ class RunLog:
         if report["died"]:
             life = report["life"]
             self.write(f"\n# 🪦 {report['cause']}")
+            note = engine.death_note(report["cause"], life["life"])
+            if note:
+                self.write(f"*{note}*  ")
             self.write(
                 f"Died at age {after['age']} on day {after['day']}. "
                 f"**Life score {life['score']}.** Passes on: "

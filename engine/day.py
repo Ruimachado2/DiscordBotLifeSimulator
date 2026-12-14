@@ -34,6 +34,9 @@ import database
 from .cast import apply_cast_changes, sync_cast
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
+    DEATH_HEALTH,
+    DEATH_OLD_AGE,
+    DEATH_STRESS,
     FATE_BONUS,
     FOLLOWUP_GRACE_DAYS,
     MIXED_SUCCESS,
@@ -406,12 +409,12 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
         if form_of(character).get("worn_out"):
             kill(form_of(character)["worn_out"])
         elif character["stress"] >= 80:
-            kill("Worn out by stress")
+            kill(DEATH_STRESS)
         else:
-            kill("Their health finally gave out")
+            kill(DEATH_HEALTH)
 
     elif random.random() < old_age_death_chance(character["age"], character["form"]):
-        kill("Died peacefully of old age")
+        kill(DEATH_OLD_AGE)
 
     # Low days build up into depression; good days lift it.
     if database.get_character()["alive"]:

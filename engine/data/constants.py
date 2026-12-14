@@ -374,6 +374,14 @@ VETO_OPTION: Option = {
 }
 
 
+# The causes of death in daily life (cards have their own "deadly"
+# texts). They are part of the death collection (engine/deaths.py), so
+# changing one makes it a new way to die.
+DEATH_STRESS = "Worn out by stress"
+DEATH_HEALTH = "Their health finally gave out"
+DEATH_OLD_AGE = "Died peacefully of old age"
+
+
 # Stress meltdowns (engine/meltdowns.py). From MELTDOWN_FROM stress the
 # day's event may be a meltdown instead: MELTDOWN_BASE, plus
 # MELTDOWN_PER_POINT for every point of stress above it, plus

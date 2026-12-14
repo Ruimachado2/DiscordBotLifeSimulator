@@ -25,6 +25,7 @@ from .data.constants import (
     STARTING_MONEY,
     UNANIMOUS_MIN_VOTERS,
 )
+from .deaths import is_new_death, previous_death
 from .helpers import stat_value
 from .meltdowns import is_meltdown
 from .names import fill_text, name_values, sync_names
@@ -109,6 +110,10 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
         "hot_streak": most_in_five(20),
         "cold_streak": most_in_five(1),
         "unanimous_run": unanimous_run,
+        "new_death": died
+        and bool(database.get_lives(limit=1))
+        and is_new_death(character["cause_of_death"]),
+        "same_death": died and character["cause_of_death"] == previous_death(),
         "meltdowns": len(meltdown_days),
         "meltdown_spiral": spiral,
         "wishes": database.wish_outcomes(),
