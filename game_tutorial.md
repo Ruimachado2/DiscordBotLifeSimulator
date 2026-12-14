@@ -432,7 +432,11 @@ a daily wage, and events can bring raises, promotions or the sack.
 | Shared flat | 5 |
 | Own place | 9 |
 
-Events move the character out (and sometimes back in).
+Events move the character out (and sometimes back in). Moving straight
+out of your parents' house into a place of your own costs a lot up
+front; living with flatmates first is cheaper, and a flat of your own
+often turns up from there (a tiny flat to rent, a council draw or some
+house-sitting).
 
 ### Savings
 
@@ -1518,6 +1522,10 @@ A life's score is:
 
 ### Achievements
 
+`/achievements` shows how close the life is to each one it hasn't
+earned yet ("Peak Fitness: 63/80") and gives hints for the ones that
+need finding.
+
 | Achievement | How |
 |---|---|
 | Born Lucky | Roll three natural 20s in five days |
@@ -1526,7 +1534,7 @@ A life's score is:
 | Rock Bottom | Sink to 50 money in debt |
 | Zen Master | Get stress down to 4 or less |
 | Social Butterfly | Reach 90 social |
-| Peak Fitness | Reach 90 fitness |
+| Peak Fitness | Reach 80 fitness |
 | Big Brain | Reach 90 intelligence |
 | Living the Dream | Reach 90 happiness |
 | Nine Lives | End a day alive with 5 health or less |
@@ -1538,7 +1546,7 @@ A life's score is:
 | Hopeless Romantic | Go on three disastrous dates |
 | Seen It All | Live through events from 26 different categories |
 | Through the Fog | Come out the other side of a depression |
-| Hive Mind | Five unanimous decisions in a row (3+ voters) |
+| Hive Mind | Three unanimous decisions in a row (3+ voters) |
 | Fate's Plaything | Let fate decide ten times |
 | Happily Ever After | Still married at 80 |
 | Spinning Plates | Have three partners at once |
@@ -1591,6 +1599,7 @@ A life's score is:
 | Command | What it does |
 |---|---|
 | `/status` | The character's stats, age, home, job, family, personality, traits and streaks |
+| `/achievements` | This life's achievements, the closest ones still to earn (with how far along you are) and hints for the ones that need finding |
 | `/story` | The character's recent events |
 | `/recap` | How the life has gone since the last weekly recap |
 | `/voters` | The voter leaderboard for this life |

@@ -13,7 +13,7 @@ from events import EVENTS, get_event
 
 from .cast import sync_cast
 from .data import epitaphs
-from .data.achievements import ACHIEVEMENTS
+from .data.achievements import ACHIEVEMENTS, HINTS, PROGRESS
 from .data.constants import (
     HEIRLOOMS,
     INHERITANCE_MAX,
@@ -135,6 +135,39 @@ def check_achievements(character: Character, died: bool) -> list[dict[str, Any]]
             new.append(achievement)
 
     return new
+
+
+def achievement_progress(character: Character) -> list[dict[str, Any]]:
+    """
+    The achievements this life hasn't earned yet, closest first, each
+    with "now" and "goal" when there's a number to count towards and a
+    "hint" when there's one (data/achievements.py PROGRESS and HINTS).
+    """
+
+    unlocked = set(database.get_unlocked())
+    life = life_summary(character, died=False)
+    locked = []
+
+    for achievement in ACHIEVEMENTS:
+        if achievement["id"] in unlocked:
+            continue
+
+        entry = dict(achievement)
+        counter = PROGRESS.get(achievement["id"])
+
+        if counter:
+            entry["now"], entry["goal"] = counter(life)
+        if achievement["id"] in HINTS:
+            entry["hint"] = HINTS[achievement["id"]]
+
+        locked.append(entry)
+
+    def closeness(entry: dict[str, Any]) -> float:
+        if "goal" not in entry:
+            return -1
+        return max(0, entry["now"]) / entry["goal"]
+
+    return sorted(locked, key=closeness, reverse=True)
 
 
 def life_score(character: Character, achievements: list[str]) -> int:

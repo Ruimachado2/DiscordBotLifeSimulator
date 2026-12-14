@@ -1,5 +1,6 @@
 """
-Commands anyone can use: /status, /voters, /hall, /deaths, /story, /recap.
+Commands anyone can use: /status, /achievements, /voters, /hall, /deaths,
+/story, /recap.
 """
 
 from datetime import datetime
@@ -113,6 +114,60 @@ async def voters(interaction: discord.Interaction):
         )
 
     await interaction.response.send_message(embed=embed)
+
+
+@bot.tree.command(
+    name="achievements", description="This life's achievements, and how close the next ones are."
+)
+async def achievements(interaction: discord.Interaction):
+
+    character = database.get_character()
+    unlocked = [
+        engine.ACHIEVEMENTS_BY_ID[a]
+        for a in database.get_unlocked()
+        if a in engine.ACHIEVEMENTS_BY_ID
+    ]
+    locked = engine.achievement_progress(character)
+
+    embed = discord.Embed(
+        title=f"🏆 Achievements ({len(unlocked)} of {len(engine.ACHIEVEMENTS)})",
+        color=discord.Color.gold(),
+    )
+    embed.add_field(
+        name="Earned this life",
+        value=(", ".join(a["name"] for a in unlocked) or "None yet")[:1024],
+        inline=False,
+    )
+    embed.add_field(
+        name="Closest",
+        value="\n".join(achievement_line(a) for a in locked[:8]) or "Nothing left to earn!",
+        inline=False,
+    )
+
+    hinted = [a for a in locked[8:] if a.get("hint")]
+
+    if hinted:
+        embed.add_field(
+            name="Hints",
+            value="\n".join(f"**{a['name']}**: {a['hint']}" for a in hinted[:6])[:1024],
+            inline=False,
+        )
+
+    embed.set_footer(text=f"{len(locked)} still to earn")
+    await interaction.response.send_message(embed=embed)
+
+
+def achievement_line(achievement):
+    """One locked achievement: what it needs, how far along, any hint."""
+
+    line = f"**{achievement['name']}**: {achievement['description']}"
+
+    if "goal" in achievement:
+        line += f" ({max(0, achievement['now'])}/{achievement['goal']})"
+    elif achievement.get("hint"):
+        line += f". *{achievement['hint']}*"
+
+    return line
 
 
 @bot.tree.command(name="hall", description="The hall of past lives: the best scores so far.")
