@@ -1,13 +1,13 @@
 """
-Card checks: mistakes in event cards are found when the engine loads,
-so a broken card stops the bot instead of breaking a poll.
+Card checks: mistakes in event cards (and omens) are found when the
+engine loads, so a broken card stops the bot instead of breaking a poll.
 """
 
 from typing import Any, cast
 
 from events import EVENTS, get_event
 
-from .data import flavour
+from .data import names, omens, seasons
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
@@ -138,10 +138,10 @@ def card_problems(event: Event) -> list[str]:
 
     for where, text in texts:
         for name in PLACEHOLDER.findall(text):
-            if name not in flavour.NAME_FALLBACKS:
+            if name not in names.NAME_FALLBACKS:
                 problems.append(
                     f"{where}: unknown name {{{name}}} (use "
-                    + ", ".join("{" + n + "}" for n in flavour.NAME_FALLBACKS)
+                    + ", ".join("{" + n + "}" for n in names.NAME_FALLBACKS)
                     + ")"
                 )
 
@@ -149,10 +149,10 @@ def card_problems(event: Event) -> list[str]:
         if form not in FORMS:
             problems.append(f"unknown form '{form}'")
 
-    if "season" in event and event["season"] not in (s["id"] for s in flavour.SEASONS):
+    if "season" in event and event["season"] not in (s["id"] for s in seasons.SEASONS):
         problems.append(
             f"unknown season '{event['season']}' (use "
-            + ", ".join(s["id"] for s in flavour.SEASONS)
+            + ", ".join(s["id"] for s in seasons.SEASONS)
             + ")"
         )
 
@@ -232,8 +232,26 @@ def check_menu_choice(menu: str, where: str, option: Option) -> list[str]:
     return problems
 
 
+def omen_problems() -> list[str]:
+    """
+    Every omen needs its own id: an open poll saves only the id and looks
+    the omen up again when it closes, so a shared id gives the wrong one.
+    """
+
+    seen: set[str] = set()
+    problems = []
+
+    for omen in omens.OMENS + [omen for _, omen in omens.DATE_OMENS]:
+        if omen["id"] in seen:
+            problems.append(f'omen "{omen["id"]}" ({omen["name"]}): another omen has this id')
+        seen.add(omen["id"])
+
+    return problems
+
+
 def _check_cards() -> None:
     problems = [f"{event['id']}: {problem}" for event in EVENTS for problem in card_problems(event)]
+    problems += omen_problems()
 
     if problems:
         raise ValueError("Problems in event cards:\n" + "\n".join(problems))

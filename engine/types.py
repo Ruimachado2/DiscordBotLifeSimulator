@@ -177,7 +177,7 @@ class Event(TypedDict):
     forms: NotRequired[list[str]]
     """The forms it happens in (default: humans and most creatures)."""
     season: NotRequired[str]
-    """Only drawn in this season (SEASONS in data/flavour.py)."""
+    """Only drawn in this season (SEASONS in data/seasons.py)."""
     sets: NotRequired[Sets]
     """Changes made whatever is picked, usually story flags."""
     followup: NotRequired[Followup]
@@ -483,7 +483,7 @@ class PersonalityScale(TypedDict):
 
 
 class Season(TypedDict):
-    """A time of year that makes some categories likelier (data/flavour.py)."""
+    """A time of year that makes some categories likelier (data/seasons.py)."""
 
     id: str
     emoji: str
@@ -493,7 +493,7 @@ class Season(TypedDict):
 
 
 class Omen(TypedDict):
-    """A sign that changes the day's roll (data/flavour.py)."""
+    """A sign that changes the day's roll (data/omens.py)."""
 
     id: str
     emoji: str
@@ -514,7 +514,7 @@ class MenuInfo(TypedDict):
 
 
 class CrazyDay(TypedDict):
-    """A day with extra polls (data/flavour.py)."""
+    """A day with extra polls (data/crazy_days.py)."""
 
     id: str
     emoji: str
