@@ -34,6 +34,8 @@ from .data.tokens import (
     INTERACTIONS_PER_TOKEN,
     LOUD_BLAMED_FAVOUR,
     LOUD_WEIGHT,
+    NAME_LENGTH,
+    NAMEABLE,
     PERSONAL_TOKENS_MAX,
     POSSESSION_DISLIKED,
     SPELLS,
@@ -453,8 +455,56 @@ def settle_sponsors(day: int, event: Event, index: int, result: RollResult) -> l
     return lines
 
 
-# Awards counted from token actions: {stat: (action, target or None)}.
-TOKEN_AWARD_STATS = {"kingmaker": ("loud", "won"), "patron": ("sponsor", "worked")}
+# Name it
+
+
+def pending_names() -> dict[str, tuple[str, str]]:
+    """Names players picked that aren't used yet: {key: (name, player's name)}."""
+
+    pending = {}
+
+    for action in token_actions("name"):
+        kind, _, name = (action["target"] or "").partition(":")
+
+        if kind in NAMEABLE:
+            pending[kind] = (name, action["name"] or "someone")
+
+    return pending
+
+
+def reserve_name(user_id: int, key: str, name: str, playtest: bool = False) -> str:
+    """
+    A player spends a token to name the next partner, baby or pet (key
+    "partner", "children" or "pets"). Returns a problem, or "" if it worked.
+    """
+
+    character = database.get_character()
+    problem = token_problem(user_id, character, playtest)
+    name = " ".join(name.split())
+
+    if problem:
+        return problem
+    if key not in NAMEABLE:
+        return "You can name the next partner, baby or pet."
+    if not name or len(name) > NAME_LENGTH:
+        return f"A name needs 1 to {NAME_LENGTH} characters."
+    if not all(letter.isalpha() or letter in " -'." for letter in name):
+        return "Names can only have letters, spaces, hyphens, dots and apostrophes."
+    if key in pending_names():
+        picked, by = pending_names()[key]
+        return f"{by} already picked the next {NAMEABLE[key]}'s name: {picked}."
+
+    spend_token(user_id, playtest)
+    database.add_token_action(character["day"], user_id, "name", f"{key}:{name}")
+    return ""
+
+
+# Awards counted from token actions: {stat: (action, how its target starts)}.
+TOKEN_AWARD_STATS = {
+    "kingmaker": ("loud", "won"),
+    "patron": ("sponsor", "worked"),
+    "godparent": ("name", "used:"),
+}
 
 
 def with_token_stats(stats: list[Row]) -> list[Row]:
@@ -469,7 +519,7 @@ def with_token_stats(stats: list[Row]) -> list[Row]:
                 for action in actions
                 if action["user_id"] == row["user_id"]
                 and action["action"] == kind
-                and (target is None or action["target"] == target)
+                and (action["target"] or "").startswith(target)
             )
 
     return stats

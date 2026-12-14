@@ -113,4 +113,28 @@ async def token_loud(interaction: discord.Interaction):
     )
 
 
+@token_group.command(name="name", description="Spend a token: name the next partner, baby or pet.")
+@app_commands.describe(who="Who gets the name", name="The name")
+@app_commands.choices(
+    who=[
+        app_commands.Choice(name=f"The next {word}", value=key)
+        for key, word in engine.NAMEABLE.items()
+    ]
+)
+async def token_name(interaction: discord.Interaction, who: app_commands.Choice[str], name: str):
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    problem = engine.reserve_name(interaction.user.id, who.value, name)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    picked = engine.pending_names()[who.value][0]
+    await announce(
+        interaction,
+        f"🍼 **{interaction.user.display_name}** has picked a name: the next "
+        f"{engine.NAMEABLE[who.value]} will be called **{picked}**.",
+    )
+
+
 bot.tree.add_command(token_group)

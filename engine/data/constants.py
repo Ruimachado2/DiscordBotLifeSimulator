@@ -543,6 +543,7 @@ VOTER_AWARDS = [
     ("backfired", "🔁 Hoist by their own petard", "had {n} curses come back at them", 1),
     ("kingmaker", "📣 Kingmaker", "shouted the winning option through {n} times", 1),
     ("patron", "💰 Patron", "sponsored {n} options that worked", 1),
+    ("godparent", "🍼 Godparent", "named {n} of the people and pets in this life", 1),
 ]
 
 

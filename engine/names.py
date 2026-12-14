@@ -14,6 +14,7 @@ import database
 from .cast import cast_names
 from .data import names as name_lists
 from .data.constants import PLACEHOLDER, TEXT_FIELDS
+from .data.tokens import FAVOUR_MAX, NAMED_FAVOUR
 from .types import Character, Event, Option
 
 # The names in a life: {"self", "partner", "friend": name,
@@ -28,6 +29,26 @@ def names_of(character: Character) -> Names:
 def _new_name(pool: list[str], taken: set[str | None]) -> str:
     free = [name for name in pool if name not in taken] or pool
     return random.choice(free)
+
+
+def _claim_name(key: str) -> str | None:
+    """
+    The name a player picked with a token for the next of these
+    ("partner", "children", "pets"), if any (tokens.py). Using it marks
+    it used and the character likes the player a little more for it.
+    """
+
+    for action in database.get_token_actions("name"):
+        kind, _, name = (action["target"] or "").partition(":")
+
+        if kind == key:
+            database.set_token_target(action["id"], f"used:{key}:{name}")
+            player = database.get_player(action["user_id"])
+            favour = min(FAVOUR_MAX, player["favour"] + NAMED_FAVOUR)
+            database.set_player(action["user_id"], favour=favour)
+            return name
+
+    return None
 
 
 def sync_names(character: Character | None = None) -> Names:
@@ -62,7 +83,9 @@ def sync_names(character: Character | None = None) -> Names:
     if character["partner"] == "single":
         names.pop("partner", None)
     elif not names.get("partner"):
-        names["partner"] = gone[0] if gone else _new_name(name_lists.PEOPLE_NAMES, taken)
+        names["partner"] = (
+            gone[0] if gone else _claim_name("partner") or _new_name(name_lists.PEOPLE_NAMES, taken)
+        )
 
     if "best_friend" in character["flags"]:
         if not names.get("friend"):
@@ -78,7 +101,8 @@ def sync_names(character: Character | None = None) -> Names:
         group = names.get(key, [])[: max(0, count)]
 
         while len(group) < count:
-            group.append(_new_name(pool, taken | set(group)))
+            claimed = _claim_name(key) if key != "lovers" else None
+            group.append(claimed or _new_name(pool, taken | set(group)))
             taken.add(group[-1])
 
         names[key] = group

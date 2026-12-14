@@ -54,6 +54,13 @@ SPONSOR_BONUS = 1
 SPONSOR_MAX = 2
 SPONSOR_FAVOUR = 1
 
+# Name it: a player picks the name of the next partner, baby or pet
+# (NAMEABLE: {names key: what players call it}). When the name is used
+# the character loves it: NAMED_FAVOUR. Names are NAME_LENGTH at most.
+NAMEABLE = {"partner": "partner", "children": "baby", "pets": "pet"}
+NAMED_FAVOUR = 1
+NAME_LENGTH = 24
+
 # How spells change the caster's favour.
 BLESS_FAVOUR = 1
 CURSE_FAVOUR = -2
