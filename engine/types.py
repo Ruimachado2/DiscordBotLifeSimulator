@@ -160,6 +160,8 @@ class Option(TypedDict):
     """A menu choice's "<card id>:<option number>" (menus.py)."""
     mutation: NotRequired[str]
     """A mutation's own option (data/mutations.py): the mutation's flag."""
+    demon: NotRequired[bool]
+    """The mischievous demon's option (data/demon.py)."""
 
 
 class Event(TypedDict):
@@ -202,6 +204,9 @@ class Event(TypedDict):
     """Someone reacting to a big change (crossovers.py): the trigger, e.g.
     "mutation". Reaction cards are followup_only: they're booked for the
     day after the change."""
+    ambush: NotRequired[str]
+    """A hunter's ambush (wanted.py): only happens while the character is
+    wanted by them (data/wanted.py), never drawn as usual."""
     """Never drawn at random, only as a follow-up."""
     no_vote: NotRequired[bool]
     """Nobody votes: the option is picked by chance and the poll has no buttons."""
@@ -417,6 +422,8 @@ class DayReport(TypedDict):
     depression: Literal["started", "lifted"] | None
     place_news: list[str]
     """Arriving somewhere, coming home, a job lost while away (places.py)."""
+    demon_news: list[str]
+    """The demon moving in or out, and money he doubled (demon.py)."""
     """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
@@ -581,6 +588,17 @@ class Possession(TypedDict):
     voter: int
     was: int
     now: int
+
+
+class Hunter(TypedDict):
+    """Someone who hunts the character while they're wanted (data/wanted.py)."""
+
+    name: str
+    emoji: str
+    closes: NotRequired[str]
+    """A menu ("shop") the character is kept out of while wanted."""
+    closed_text: NotRequired[str]
+    """What players are told when they try that menu."""
 
 
 class Faction(TypedDict):
