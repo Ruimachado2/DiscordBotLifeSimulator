@@ -38,6 +38,7 @@ Commands
                   with 3+ votes, one may be possessed)
   skip            nobody votes: the day passes with no decision
   lucky           arm a community token: a failed roll is rerolled once
+  stakes          make the next roll a high-stakes poll (everything counts double)
   bless, curse    list the blessings or curses a player can cast
   bless <id>      cast one as "you" (no token needed here; one a day),
   curse <id>      e.g. "curse curse_hiccups". Favour shows in "token"
@@ -106,7 +107,7 @@ Commands
 
 # Testing commands that --play turns off: they show or change what
 # players can't.
-TESTING_COMMANDS = {"reroll", "event", "events", "draw", "set", "sql"}
+TESTING_COMMANDS = {"reroll", "event", "events", "draw", "set", "sql", "stakes"}
 
 
 def interactive(seed, log_path):
@@ -351,6 +352,11 @@ def interactive_loop():
                     session.LUCKY = True
                     log_note("Armed a lucky token")
                     print(green("  Lucky token armed for the next roll."))
+
+                elif command == "stakes":
+                    session.STAKES = True
+                    log_note("The next roll is high stakes")
+                    print(green("  The next roll is high stakes: everything counts double."))
 
                 elif command == "skip":
                     play(event, options, None)

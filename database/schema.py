@@ -363,6 +363,27 @@ def initialize():
             )
         """)
 
+        # Channel moments (engine/moments.py): players' guesses for the
+        # open poll (/predict), and the last high-stakes poll (the day
+        # and the local date it was posted). New tables need no new
+        # schema version.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS predictions (
+                game_id INTEGER,
+                day INTEGER,
+                user_id INTEGER,
+                guess TEXT,
+                PRIMARY KEY (game_id, day, user_id)
+            )
+        """)
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS high_stakes (
+                game_id INTEGER PRIMARY KEY,
+                day INTEGER,
+                date TEXT
+            )
+        """)
+
         # What players spent their personal tokens on (engine/tokens.py),
         # in the current life. until_day is a spell's last day.
         db.execute("""

@@ -63,6 +63,7 @@ from .growth import (
 from .helpers import merge
 from .henchperson import sync_henchperson, take_the_fall
 from .lives import check_achievements, epitaph_options, record_life
+from .moments import raise_stakes
 from .moodlets import expire_moodlets, sync_moodlets
 from .mutations import resolve_random_mutations
 from .names import names_of, personalise, sync_names
@@ -84,6 +85,7 @@ def play_day(
     roll: int | None = None,
     omen: Omen | Literal["auto"] | None = "auto",
     lucky: bool = False,
+    stakes: float = 1,
 ) -> DayReport:
     """
     Play out one whole day and save everything: the chosen option's
@@ -95,6 +97,8 @@ def play_day(
     split, turnout streak) don't apply.
     omen is today's omen ("auto" works it out; None for no omen).
     lucky: the community armed a token to reroll a failed roll.
+    stakes: how much the option's stat changes count (2 on the weekly
+    high-stakes poll, moments.py).
 
     If the community vetoed the event, nothing else happens: a token is
     spent and report["vetoed"] is True, and the day doesn't move on.
@@ -108,6 +112,7 @@ def play_day(
         omen = omen_for(before)
 
     report = _start_report(event, before, omen)
+    report["stakes"] = stakes
 
     if option_index is not None and available_options(event, before)[option_index].get("veto"):
         return _veto(report)
@@ -207,6 +212,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "disaster_news": [],
         "personality_changes": [],
         "new_partner": None,
+        "stakes": 1,
     }
 
 
@@ -259,7 +265,7 @@ def _play_choice(
 
     event, before = report["event"], report["before"]
     chosen, option = _pick_option(report, option_index, modifiers)
-    result = _roll(report, option, roll, modifiers, lucky)
+    result = raise_stakes(_roll(report, option, roll, modifiers, lucky), report["stakes"])
 
     # A henchperson may take the fall for a failure (henchperson.py).
     report["hench"] = take_the_fall(option, result, before)

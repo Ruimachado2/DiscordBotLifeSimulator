@@ -20,6 +20,7 @@ one. Calling a function before choosing a game fails loudly.
     menus.py       votes in the shop and activity votes
     history.py     what happened each day
     followups.py   follow-up events waiting for their day
+    moments.py     /predict guesses and the last high-stakes poll
     moodlets.py    when each of the character's moods wears off
     demon.py       when life last changed, for the mischievous demon
     henchperson.py the henchperson's name and loyalty
@@ -41,6 +42,7 @@ from .henchperson import *
 from .history import *
 from .lives import *
 from .menus import *
+from .moments import *
 from .moodlets import *
 from .players import *
 from .recap import *

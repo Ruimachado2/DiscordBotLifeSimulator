@@ -296,6 +296,35 @@ DEPRESSED_DAILY = {"social": -1}
 OLD_AGE_FROM = 75
 
 
+# Channel moments (engine/moments.py). High stakes: the first poll of
+# every HIGH_STAKES_WEEKDAY (0 = Monday, 5 = Saturday) counts
+# HIGH_STAKES_MULTIPLIER times: every stat change the option makes,
+# good and bad, is multiplied.
+HIGH_STAKES_WEEKDAY = 5
+
+
+HIGH_STAKES_MULTIPLIER = 2
+
+
+# Predictions (/predict): before a poll closes, players guess how the
+# roll will go. A right "success" or "failure" counts as
+# PREDICTION_INTERACTIONS interactions towards the player's next
+# personal token; a right "natural 20" or "natural 1" gives
+# PREDICTION_JACKPOT_TOKENS personal tokens (up to the usual maximum).
+PREDICTIONS = {
+    "success": "a success",
+    "failure": "a failure",
+    "natural_20": "a natural 20",
+    "natural_1": "a natural 1",
+}
+
+
+PREDICTION_INTERACTIONS = 2
+
+
+PREDICTION_JACKPOT_TOKENS = 1
+
+
 # The last act of a life (engine/twilight.py). From FRAIL_FROM the
 # character can have a health scare overnight (a fall, a bad chest...;
 # the list is in engine/data/twilight.py): SCARE_CHANCE at FRAIL_FROM,

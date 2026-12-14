@@ -99,6 +99,16 @@ async def start_day(bot, channel):
 
     embed = make_embed(shown, day, character, omen, end_time, crazy)
 
+    if mark_high_stakes(day):
+        embed.add_field(
+            name="🔥 High stakes",
+            value=(
+                f"This week's big decision: whatever happens counts "
+                f"×{engine.HIGH_STAKES_MULTIPLIER:g}, good and bad."
+            ),
+            inline=False,
+        )
+
     send = dress_embed(embed, character)
 
     if not event.get("no_vote"):
@@ -110,6 +120,45 @@ async def start_day(bot, channel):
     database.update_game_state(message_id=message.id)
 
     return True
+
+
+def mark_high_stakes(day):
+    """
+    Is the poll for this day high stakes? The first poll posted on the
+    high-stakes weekday becomes it (engine/moments.py).
+    """
+
+    today = datetime.now().astimezone().date()
+    last = database.get_high_stakes()
+
+    if last and last["day"] == day:
+        return True
+
+    if engine.is_high_stakes_date(today) and (not last or last["date"] != today.isoformat()):
+        database.set_high_stakes(day, today.isoformat())
+        return True
+
+    return False
+
+
+def poll_stakes(day):
+    last = database.get_high_stakes()
+    return engine.HIGH_STAKES_MULTIPLIER if last and last["day"] == day else 1
+
+
+def predictions_text(right):
+    """Who guessed the roll right with /predict, and what they earned."""
+
+    if not right:
+        return ""
+
+    lines = []
+
+    for user_id, guess, earned in right:
+        reward = " and earned a personal token 🪙" if earned else ""
+        lines.append(f"🔮 <@{user_id}> called {engine.PREDICTIONS[guess]}{reward}.")
+
+    return "\n".join(lines)
 
 
 async def finish_day(bot):
@@ -135,10 +184,13 @@ async def finish_day(bot):
     options = available_options(event, character)
     omen = engine.omen_by_id(state["omen"])
 
+    stakes = poll_stakes(day)
+    user_votes = {}
+
     if event.get("no_vote"):
         votes = {}
         winning_option = engine.no_vote_choice(event, character)
-        report = engine.play_day(event, winning_option, omen=omen)
+        report = engine.play_day(event, winning_option, omen=omen, stakes=stakes)
     else:
         # Credit goes by how people really voted, before hexes and possession.
         user_votes = database.get_user_votes(day)
@@ -161,7 +213,12 @@ async def finish_day(bot):
             winning_option = None
 
         report = engine.play_day(
-            event, winning_option, votes=votes, omen=omen, lucky=lucky_armed(day, votes)
+            event,
+            winning_option,
+            votes=votes,
+            omen=omen,
+            lucky=lucky_armed(day, votes),
+            stakes=stakes,
         )
 
         if not report["vetoed"]:
@@ -177,13 +234,23 @@ async def finish_day(bot):
         final = database.get_user_votes(day)
         loud = engine.settle_loud_voices(day, final, winning_option, report["result"])
         earned = earned_text(engine.count_interactions(user_votes))
+
+        # Players who guessed how the roll would go (/predict).
+        guessed = ""
+
+        if report["result"]:
+            guessed = predictions_text(
+                engine.settle_predictions(database.get_predictions(day), report["result"])
+            )
+
         report["tokens_earned"] = "\n".join(
-            line for line in (*hexed, *report["sponsors"], *loud, earned) if line
+            line for line in (*hexed, *report["sponsors"], *loud, earned, guessed) if line
         )
 
     report["option_index"] = winning_option
 
     if report["vetoed"]:
+        database.clear_predictions()  # guesses were for the event thrown away
         await veto(channel, state, event, day)
         await start_day(bot, channel)
         return
@@ -197,6 +264,16 @@ async def finish_day(bot):
 
     if report["died"]:
         await channel.send(**dress_embed(death_embed(report), report["after"], large=True))
+
+        # A deadly option that killed: the channel sees who voted for it.
+        blamed = engine.blamed_voters(user_votes, winning_option)
+
+        if report["result"] and report["result"]["deadly"] and blamed:
+            await channel.send(
+                "☠️ **Voted for this:** " + ", ".join(f"<@{user}>" for user in blamed),
+                allowed_mentions=discord.AllowedMentions.none(),
+            )
+
         await start_epitaph_vote(channel, report)
     else:
         embed = discord.Embed(title=f"🌙 End of day {day}", color=discord.Color.blurple())
@@ -225,6 +302,7 @@ async def finish_day(bot):
         await channel.send(**dress_embed(embed, report["after"]))
 
     await close_poll(channel, state)
+    database.clear_predictions()
     database.update_game_state(vetoed="")
 
 

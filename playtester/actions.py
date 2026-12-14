@@ -24,8 +24,12 @@ def play(event, options, index, roll=None, votes=None):
         print(yellow(f"  No vote tonight: the moon picks {chr(65 + index)}."))
         log_note("No-vote event: the option was picked at random")
 
-    report = engine.play_day(event, index, votes=votes, roll=roll, lucky=session.LUCKY)
+    stakes = engine.HIGH_STAKES_MULTIPLIER if session.STAKES else 1
+    report = engine.play_day(
+        event, index, votes=votes, roll=roll, lucky=session.LUCKY, stakes=stakes
+    )
     session.LUCKY = False
+    session.STAKES = False
 
     if report["vetoed"]:
         session.VETOED.append(event["id"])
