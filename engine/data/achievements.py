@@ -34,6 +34,8 @@ The summary has:
 
 from typing import Any
 
+from .wanted import MOST_WANTED
+
 ACHIEVEMENTS: list[dict[str, Any]] = [
     {
         "id": "born_lucky",
@@ -337,6 +339,44 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Back Through the Coats",
         "description": "Find the way out of Lintwold",
         "check": lambda life: "escaped_lintwold" in life["character"]["flags"],
+    },
+    {
+        "id": "goddess_favourite",
+        "name": "Teacher's Pet",
+        "description": "Become Grizelda's favourite",
+        "check": lambda life: "goddess_favourite" in life["character"]["flags"],
+    },
+    {
+        "id": "thrice_smashed",
+        "name": "Thrice Smashed",
+        "description": "Smash Grizelda's altar three times",
+        "check": lambda life: "goddess_darkness" in life["character"]["flags"],
+    },
+    {
+        "id": "where_is_the_pet",
+        "name": "Where Did the Pet Go?",
+        "description": "Offer a pet at Grizelda's altar",
+        "check": lambda life: "offered_a_pet" in life["character"]["flags"],
+    },
+    {
+        "id": "most_wanted",
+        "name": "Most Wanted",
+        "description": f"Be wanted by {MOST_WANTED} hunters at once",
+        "check": lambda life: (
+            sum(f.startswith("wanted_") for f in life["character"]["flags"]) >= MOST_WANTED
+        ),
+    },
+    {
+        "id": "took_the_stick",
+        "name": "Took the Stick",
+        "description": "Beat the shopkeeper and take his stick",
+        "check": lambda life: "item_shopkeepers_stick" in life["character"]["flags"],
+    },
+    {
+        "id": "goose_king",
+        "name": "Goose King",
+        "description": "Win single combat with the geese",
+        "check": lambda life: "item_goose_crown" in life["character"]["flags"],
     },
     {
         "id": "a_demon_moved_in",

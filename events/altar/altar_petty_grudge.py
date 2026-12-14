@@ -1,0 +1,72 @@
+# Grizelda when her favour is low (faction "goddess", standing -4 or less).
+
+EVENT = {
+    "id": "altar_petty_grudge",
+    "title": "Grizelda Hasn't Forgotten",
+    "description": (
+        "Your shoelaces untie themselves. All of them. At once. Your tea goes cold the "
+        "second you pour it. Every traffic light on the way to work turns red as you "
+        "reach it.\n\n"
+        "Somewhere in the woods, a stone goddess with folded arms is having a lovely day."
+    ),
+    "faction": None,
+    "conditions": {"rep": {"goddess": {"max": -4}}},
+    "options": [
+        {
+            "label": "Take her a peace offering",
+            "description": "Flowers, chocolates and a very long card.",
+            "critical_success": "She reads the whole card, sniffs, and lets the traffic lights go green. You're forgiven a bit.",
+            "success": "The shoelaces stay tied. That means she's listening. She thinks a bit better of you.",
+            "mild_success": "Your tea stays hot for nearly a minute. Progress.",
+            "mild_failure": "She takes the chocolates and keeps the grudge.",
+            "failure": "She sends the flowers back, dead.",
+            "critical_failure": "She sends back the card, corrected, in red pen.",
+            "checks": {"social": 1},
+            "effects": {"money": "-S", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"rep": {"goddess": "+3"}},
+        },
+        {
+            "label": "Out-petty the goddess",
+            "description": "Velcro shoes. A flask. Walk to work.",
+            "critical_success": "You win so thoroughly that Grizelda laughs despite herself. You're still enemies, but respected ones.",
+            "success": "Velcro shoes, a thermos, a bike. She can't touch you. You feel smug all day.",
+            "mild_success": "You beat her on the shoes and the tea, but not the traffic lights.",
+            "mild_failure": "She starts on your umbrellas. You didn't plan for umbrellas.",
+            "failure": "She makes all your socks slightly damp. For ever, probably.",
+            "critical_failure": "She escalates to pigeons. You lose.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"rep": {"goddess": "+1"}},
+            "failure_sets": {"rep": {"goddess": "-1"}},
+        },
+        {
+            "label": "Shout at the sky",
+            "description": "'I KNOW IT'S YOU.'",
+            "critical_success": "The sky goes quiet. Then a small voice says 'sorry'. You're both a bit embarrassed.",
+            "success": "It feels great. The traffic lights still hate you, but you've said your piece.",
+            "mild_success": "The neighbours stare, but you feel a bit better.",
+            "mild_failure": "A pigeon lands on your head in reply.",
+            "failure": "It starts raining only on you.",
+            "critical_failure": "A small, very precise lightning bolt sets your hat on fire.",
+            "checks": {"happiness": 1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+M", "health": "-XS"},
+            "failure_sets": {"rep": {"goddess": "-1"}},
+        },
+        {
+            "label": "Ignore it all",
+            "description": "She wants a reaction. Don't give her one.",
+            "critical_success": "You stay so calm that she gets bored and finds someone else to bother.",
+            "success": "You tie your laces calmly, drink your cold tea, and wait at the lights. Zen.",
+            "mild_success": "You mostly manage. The cold tea gets to you a bit.",
+            "mild_failure": "You crack at the fifth red light.",
+            "failure": "You crack at the first red light.",
+            "critical_failure": "You crack so badly you're late for everything all week.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+        },
+    ],
+}

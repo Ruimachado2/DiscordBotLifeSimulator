@@ -777,6 +777,7 @@ each goes from −10 to 10 and starts at 0 every life.
 | 🏡 The Neighbours | neighbour events |
 | 🍞 The Appliances | sentient toaster and invention events |
 | 🦙 The Cult of the Lesser Llama | cult events |
+| 🗿 Grizelda, Goddess of Small Grudges | offerings at her altar (see below) |
 
 **How standing changes**: every event that belongs to a faction moves
 it by the result: +1 on a success, +2 on a natural 20, −1 on a
@@ -796,6 +797,77 @@ standing on purpose.
 At **4 or more**, a faction pays friendly visits; at **−4 or less**, it
 makes trouble. Being Honoured earns **Pillar of the Community**; being
 hated by two factions at once earns **Public Enemy**.
+
+### The altar of Grizelda 🗿
+
+Deep in the woods is the altar of **Grizelda, Goddess of Small
+Grudges**. Your standing with her is her **favour**. You find the altar
+as an event, or go there on purpose with `/activity` ("A Walk in the
+Woods": the altar comes up the next day; or just leave her flowers for
++1 favour).
+
+**Offerings** raise her favour:
+
+| Offering | Costs | Favour (success / failure) |
+|---|---|---|
+| Money | some money | +2 / +1 |
+| A little blood | some health | +3 / +1 |
+| Your pet | the pet, and a lot of happiness | +5 / +3 |
+
+**Boons** spend it. At **5 favour or more**, Grizelda may visit and ask
+what you want: riches (−4 favour), a random mutation (−5), a curse on
+your rival (−3), or, at **8 or more**, to become **her favourite** (−8:
++1 on happiness, health, social and intelligence rolls for the rest of
+the life). Asking for nothing pleases her (+1).
+
+**Smashing the altar** gets you the gems in her eyes (good money), but
+she remembers, and it gets worse every time:
+
+1. **First smash**: −5 favour, and the next day six enormous spiders
+   move in.
+2. **Second smash**: −5 favour and a **ball and chain** (−2 on fitness
+   rolls, −1 on health rolls, +1 stress a day) until you get it off: a
+   blacksmith, a hairpin, or begging her forgiveness.
+3. **Third smash** (hard, and a natural 1 can kill): her favour drops
+   to −10, and **Grizelda's darkness** follows you for the rest of the
+   life: −1 on almost every roll, +1 stress a day.
+
+At **−4 favour or less**, she plays petty tricks on you until you make
+peace. Becoming her favourite earns **Teacher's Pet**, smashing the
+altar three times **Thrice Smashed**, and offering a pet **Where Did the
+Pet Go?**.
+### Wanted 🚨
+
+Some crimes don't stay quiet. Walk out with the shopping when the
+self-checkout breaks, paint a rude mural of the mayor, ride off on the
+cult's sacred llama or steal the geese's bread, and if you get away
+with it, you get the loot **and** become **wanted**. The hunter
+remembers for the rest of the life.
+
+| Hunter | Wanted for | While you're wanted |
+|---|---|---|
+| 🛒 The Shopkeeper | The self-checkout trolley | +1 stress a day; **`/shop` is closed** |
+| 📋 The Bailiffs | The rude mural | −1 on social rolls, +1 stress a day |
+| 🦙 The Llama Cultists | Borrowing the sacred llama | −1 on happiness rolls, +1 stress a day |
+| 🪿 The Geese | The bread | −1 on health rolls, +1 stress a day |
+
+**Ambushes**: every day you're wanted, each hunter has a **15%** chance
+to catch up with you, and the day's event is their ambush instead. You
+can't veto an ambush or use a lucky reroll. Every ambush you survive
+makes the next one from that hunter **10% likelier** (up to 60%): they
+bring friends.
+
+Every ambush has a way out. Paying up always works (it costs money, and
+can still go badly); talking, tricking or fighting your way out can
+end it too, if it succeeds. Running away only buys time. Win a fight
+and you keep a trophy: **the shopkeeper's big stick** (+1 on social
+and health rolls) or **the crown of the Goose King** (+1 on happiness
+rolls, animal events likelier). Lose a fight on a natural 1 and you
+may not get up.
+
+The wanted line in `/status` shows who's after you and their chance of
+an ambush. Being wanted by three hunters at once earns **Most Wanted**;
+the trophies earn **Took the Stick** and **Goose King**.
 
 ---
 
@@ -889,7 +961,8 @@ day**.
 - `/activity`: vote on what to do: the gym (pay for a session, train
   with your membership, go for a run), look for a job (or ask for a
   raise, or hunt for a better one), a course (evening classes or the
-  library), or a night out (a big one, or quiet drinks).
+  library), a night out (a big one, or quiet drinks), or a walk in the
+  woods to Grizelda's altar (see [The altar of Grizelda](#the-altar-of-grizelda-)).
 
 Rules:
 
@@ -1363,6 +1436,12 @@ A life's score is:
 | The Mood Took Them | Go mad when a strange mood fails |
 | Naturalised | Become a citizen of Flumpania |
 | Back Through the Coats | Find the way out of Lintwold |
+| Teacher's Pet | Become Grizelda's favourite |
+| Thrice Smashed | Smash Grizelda's altar three times |
+| Where Did the Pet Go? | Offer a pet at Grizelda's altar |
+| Most Wanted | Be wanted by three hunters at once |
+| Took the Stick | Beat the shopkeeper and take his stick |
+| Goose King | Win single combat with the geese |
 | A Demon Moved In | Get stuck in a rut long enough for Pib to move in |
 | Exorcist | Get rid of Pib yourself |
 

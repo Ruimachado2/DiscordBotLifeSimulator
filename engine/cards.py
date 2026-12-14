@@ -32,6 +32,7 @@ from .data.moodlets import MOODLETS
 from .data.mutations import MUTATIONS, RANDOM_MUTATION
 from .data.personality import PERSONALITY
 from .data.places import HOME, PLACES
+from .data.wanted import HUNTERS
 from .factions import rep_condition_problems
 from .types import Event, Option
 
@@ -236,6 +237,19 @@ def card_problems(event: Event) -> list[str]:
             )
         if not event.get("followup_only"):
             problems.append("reaction cards need followup_only: True (they're booked, not drawn)")
+
+    if "ambush" in event:
+        hunter = event["ambush"]
+        if hunter not in HUNTERS:
+            problems.append(f"unknown hunter '{hunter}' (use {', '.join(HUNTERS)})")
+        elif not any(
+            f"-wanted_{hunter}" in (sets or {}).get("flags", [])
+            for option in event["options"]
+            for sets in (option.get("sets"), option.get("failure_sets"))
+        ):
+            problems.append(f"an ambush needs an option that clears '-wanted_{hunter}'")
+        if menu or event.get("meltdown") or event.get("place", HOME) != HOME:
+            problems.append("ambush cards happen at home, and aren't menus or meltdowns")
 
     check_followup("followup", event.get("followup"))
 

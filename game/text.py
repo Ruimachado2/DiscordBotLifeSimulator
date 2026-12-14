@@ -73,6 +73,11 @@ def status_text(character):
     if risk:
         lines.append(risk)
 
+    wanted = engine.wanted_text(character)
+
+    if wanted:
+        lines.append(wanted)
+
     wishes = engine.wishes_text(character)
 
     if wishes:
