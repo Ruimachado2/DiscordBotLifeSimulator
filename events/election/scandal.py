@@ -1,0 +1,89 @@
+# Running for the Council, part five (after election_hustings): a scandal
+# surfaces. Leaving it unhandled (the election_scandal flag) locks the best
+# option on election_polling_day, which comes next.
+
+EVENT = {
+    "id": "election_scandal",
+    "title": "Scandal!",
+    "description": (
+        "The night before polling day, the local paper runs its front page: "
+        "'CANDIDATE'S SHOCKING PAST'. It turns out that eleven years ago you returned a "
+        "library book four months late and paid the fine in buttons.\n\n"
+        "The town is gripped. The goat has made no comment, which everyone agrees is "
+        "very statesmanlike."
+    ),
+    "followup_only": True,
+    "options": [
+        {
+            "label": "Own it",
+            "description": "Yes, it was buttons. They were good buttons.",
+            "critical_success": "You hold up the original buttons at a press conference. The town finds it charming. 'BUTTONGATE: VOTERS SAY FAIR ENOUGH.'",
+            "success": "You admit it, apologise to the library and the story dies by lunchtime. People like a bit of honesty.",
+            "mild_success": "You own it. Some people tut, but most have had a late library book themselves.",
+            "mild_failure": "You own it, but you also own up to the other book, which nobody knew about. The story grows legs.",
+            "failure": "You own it so defensively that it sounds like you'd do it again. The story runs for days.",
+            "critical_failure": "You own it, then admit the buttons were off the library's own coats. The paper prints a second edition.",
+            "checks": {"social": 1, "stress": -1},
+            "effects": {"happiness": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["-election_scandal"]},
+            "failure_sets": {"flags": ["election_scandal"]},
+            "followup": {"event": "election_polling_day", "in_days": 1},
+            "failure_followup": {"event": "election_polling_day", "in_days": 1},
+        },
+        {
+            "label": "Deny everything",
+            "description": "What library? What buttons? What book?",
+            "critical_success": "You deny it so calmly that the paper prints an apology and a correction, and the librarian starts doubting her own records.",
+            "success": "You deny it. Nobody can prove the buttons were yours. The story fizzles out.",
+            "mild_success": "Your denial is shaky, but the paper moves on to a story about a big marrow.",
+            "mild_failure": "The librarian produces the buttons, in a little bag, labelled with your name.",
+            "failure": "The paper prints a photo of you handing over the buttons. Who takes a photo of that? Someone did.",
+            "critical_failure": "You deny it on live radio, and the librarian rings in. With the buttons. You can hear them rattle.",
+            "checks": {"intelligence": 1, "stress": -1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"stress": "+M", "social": "-S"},
+            "sets": {"flags": ["-election_scandal"]},
+            "failure_sets": {"flags": ["election_scandal"]},
+            "followup": {"event": "election_polling_day", "in_days": 1},
+            "failure_followup": {"event": "election_polling_day", "in_days": 1},
+        },
+        {
+            "label": "Blame the goat",
+            "description": "It's eaten worse. Who's to say it didn't eat the book?",
+            "critical_success": "Your theory catches on: the goat ate the book, you paid for its crime. The paper calls you 'a hero of the stacks'. The council is not amused.",
+            "success": "Enough people believe the goat did it that the story turns on Councillor Bramble. The council goes quiet and cross.",
+            "mild_success": "Some people buy it. The goat's supporters don't. The council writes you a frosty note.",
+            "mild_failure": "Nobody buys it. A goat can't use a library card. Probably.",
+            "failure": "The paper prints 'CANDIDATE BLAMES GOAT' next to a sad picture of the goat. The town is furious with you.",
+            "critical_failure": "It turns out the goat has a library card, a spotless record and a reading list. You look awful.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"stress": "+M", "social": "-S"},
+            "sets": {"flags": ["-election_scandal"], "rep": {"council": "-1"}},
+            "failure_sets": {"flags": ["election_scandal"], "rep": {"council": "-1"}},
+            "followup": {"event": "election_polling_day", "in_days": 1},
+            "failure_followup": {"event": "election_polling_day", "in_days": 1},
+        },
+        {
+            "label": "Have your backers vouch for you",
+            "description": "Nobody argues with the people who endorsed you.",
+            "conditions": {"flags": ["election_endorsed"]},
+            "critical_success": "Your backers write to the paper together: 'We have all paid fines in buttons.' The scandal becomes a movement.",
+            "success": "Your backers vouch for your good character, loudly and everywhere. The story dies.",
+            "mild_success": "Your backers vouch for you, though one adds 'mostly'. Close enough.",
+            "mild_failure": "Your backers vouch for you, but then say they'd 'need to see the buttons'.",
+            "failure": "Your backers go strangely quiet. One of them is the librarian.",
+            "critical_failure": "Your backers hold an emergency meeting and withdraw their support live on local radio. Then they put it back. Then withdraw it again. Chaos.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["-election_scandal"]},
+            "failure_sets": {"flags": ["election_scandal"]},
+            "followup": {"event": "election_polling_day", "in_days": 1},
+            "failure_followup": {"event": "election_polling_day", "in_days": 1},
+        },
+    ],
+}

@@ -1217,9 +1217,10 @@ disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
 celebrity encounters, bureaucracy, crisis, inventions, the supernatural,
 aliens, time travel, mutant spiders, the sentient toaster, the frog,
-werewolves, vampires, zombies, fitness, depression, moods, strange moods, the
-recurring cast, factions, mutations, meltdowns, seasonal events, and
-the places away from home: Flumpania and Lintwold.
+werewolves, vampires, zombies, fitness, depression, moods, strange
+moods, the recurring cast, the epic chains (the heist, the council
+election, the inherited manor), factions, mutations, meltdowns,
+seasonal events, and the places away from home: Flumpania and Lintwold.
 
 First, if stress is 75 or more, the day may be a
 [meltdown](#13-stress-meltdowns) instead. Otherwise the bot picks
@@ -1237,6 +1238,14 @@ an event at random from the ones that **can** happen:
   the right situation). Every event keeps at least two free options.
 - The **last 5 events** aren't repeated unless there's nothing else.
 - A **follow-up** that is due always comes first.
+
+**Epic chains** are big stories told over several polls in a row, each
+once a life: **the heist** (pull off a ridiculous robbery), **running
+for the council** (campaign, debate, survive a scandal, win the count)
+and **the inherited manor** (a crumbling house, its ghost and its
+secrets). What you pick early on (an inside man, a slogan, a ghost made
+friendly) opens better options later, and a failure can send the story
+somewhere worse instead of ending it. Each has its own achievement.
 
 What makes an event **more likely**: its own weight, the character's
 personality, traits, items, moods, spells and mutations, the season,
@@ -1538,6 +1547,9 @@ A life's score is:
 | Took a Bullet for You | Have your henchperson die in your place |
 | Everything Is Fine | Have two spreading disasters at once |
 | Snail Kingdom | Let the snails take over |
+| Master Thief | Pull off the heist |
+| Councillor | Win a seat on the council |
+| Lord of the Manor | Settle the inherited manor and its ghost |
 
 ---
 

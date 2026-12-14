@@ -1,0 +1,92 @@
+# The Inherited Manor, the end (after manor_unfinished_business): the seventh
+# night. Laying Spindle to rest or keeping him on wins the house (the
+# manor_settled flag); selling to a hotel or losing to the house end it too.
+
+EVENT = {
+    "id": "manor_last_night",
+    "title": "The Seventh Night",
+    "description": (
+        "The last night. There is a storm, obviously. At midnight every candle in "
+        "Mallowmere Hall lights itself, the portraits turn to face you, and Spindle "
+        "appears in his very best tailcoat.\n\n"
+        "'The house is listening,' he says. 'Choose well. It has opinions.'"
+    ),
+    "followup_only": True,
+    "options": [
+        {
+            "label": "Clear his name and let him rest",
+            "description": "Read the truth aloud to the whole house.",
+            "critical_success": "Every portrait applauds. Spindle serves one last perfect dinner, bows, and fades away smiling. The house sighs and settles. It's yours.",
+            "success": "You read out the truth. Spindle straightens his tie, says 'thank you', and drifts peacefully into the light. Mallowmere Hall is yours.",
+            "mild_success": "Spindle takes a while to go, and keeps coming back to say goodbye again, but he gets there. The house is yours.",
+            "mild_failure": "Spindle can't quite let go. The house decides you're not finished yet and turns you out at dawn. No manor.",
+            "failure": "Spindle fades halfway and gets stuck as a pair of white gloves. The house blames you and locks you out for good.",
+            "critical_failure": "You read the truth to the wrong portrait. The real Lady Agatha takes offence, and the house throws you out of an upstairs window.",
+            "difficulty": "easy",
+            "checks": {"social": 1},
+            "conditions": {"flags": ["manor_name_cleared"]},
+            "effects": {"happiness": "+L", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["manor_settled"], "living": "own_place"},
+        },
+        {
+            "label": "Put the ruby gravy boat back on the sideboard",
+            "description": "Back where it belongs, after two hundred years.",
+            "critical_success": "The gravy boat clicks into place and fills with gravy of its own accord. Spindle weeps, bows, and goes to his rest. The manor is yours.",
+            "success": "Spindle polishes the gravy boat one last time, sets it down, and fades away content. The house is yours, gravy and all.",
+            "mild_success": "It wobbles, it settles. So does Spindle, eventually. The house is yours.",
+            "mild_failure": "You put it on the wrong sideboard. Spindle can't rest, and the house shows you the door at dawn.",
+            "failure": "You drop the gravy boat on the flagstones. The house will not forgive this. You're out by morning.",
+            "critical_failure": "The gravy boat shatters into a thousand rubies. Spindle faints, which is hard for a ghost, and the house throws you out.",
+            "difficulty": "easy",
+            "checks": {"happiness": 1},
+            "conditions": {"flags": ["manor_gravy_boat"]},
+            "effects": {"happiness": "+L", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["manor_settled"], "living": "own_place"},
+        },
+        {
+            "label": "Offer Spindle a job for the afterlife",
+            "description": "Full board, every Sunday off, unlimited polishing.",
+            "critical_success": "Spindle accepts with tears in his eyes and makes you a cup of tea so perfect you cry too. You both live there happily ever after. Well, one of you does.",
+            "success": "Spindle accepts, on condition you learn the forks. Mallowmere Hall is yours, butler included.",
+            "mild_success": "Spindle haggles for two Sundays off and a new tray, then accepts. The house is yours.",
+            "mild_failure": "Spindle says he couldn't possibly work for someone who owns a microwave. The house agrees and turns you out.",
+            "failure": "Spindle hands in his notice, two hundred years late. The house sides with him, and you're out by morning.",
+            "critical_failure": "Spindle is so offended by your wage offer that he haunts the solicitors into giving the house to a cat.",
+            "checks": {"social": 1},
+            "conditions": {"flags": ["-manor_ghost_cross"]},
+            "effects": {"happiness": "+L", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["manor_settled"], "living": "own_place"},
+        },
+        {
+            "label": "Sell it to Snoozewell Hotels",
+            "description": "Their brochure says 'boutique haunted getaway'.",
+            "critical_success": "Snoozewell pay a fortune and make Spindle head night porter. Guests love him. You get free weekends forever.",
+            "success": "Snoozewell buy it for a very nice sum. Spindle grumbles, but the uniforms are smart.",
+            "mild_success": "Snoozewell knock the price down because of the 'spectral staff', but it's still a good deal.",
+            "mild_failure": "Spindle haunts the hotel's surveyors out of the county. The sale falls through and you pay their taxi.",
+            "failure": "Spindle tips soup over the hotel's chief executive. The deal is off and you pay for the dry cleaning.",
+            "critical_failure": "Snoozewell's lawyers find a clause saying you owe them for the inconvenience. Spindle looks smug.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"money": "+XL"},
+        },
+        {
+            "label": "Sit up all night in the east wing",
+            "description": "Outstare the house itself. Nobody has lasted till dawn.",
+            "critical_success": "At dawn the house creaks, sighs, and opens every curtain for you. Spindle bows low. 'The house accepts you.' It's yours.",
+            "success": "The floorboards scream, the wallpaper weeps, and you sit there knitting. At dawn the house gives in. It's yours.",
+            "mild_success": "You last until dawn by singing hymns very loudly. The house gives in, mostly to make you stop. It's yours.",
+            "mild_failure": "You make it to four in the morning, then the wardrobe opens and you run. The house wins.",
+            "failure": "You wake up on the front lawn in your pyjamas, suitcase packed beside you, gates locked. The house wins.",
+            "critical_failure": "The east wing folds in on itself like a book. Spindle sighs. 'Nobody ever listens.'",
+            "difficulty": "hard",
+            "checks": {"health": 1, "stress": -1},
+            "effects": {"happiness": "+XL"},
+            "failure_effects": {"health": "-M", "stress": "+M"},
+            "sets": {"flags": ["manor_settled"], "living": "own_place"},
+            "deadly": "Out-stubborned by a haunted house",
+        },
+    ],
+}

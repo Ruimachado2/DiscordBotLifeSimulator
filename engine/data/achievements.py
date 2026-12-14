@@ -420,6 +420,24 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Let the snails take over",
         "check": lambda life: "ruled_by_snails" in life["character"]["flags"],
     },
+    {
+        "id": "master_thief",
+        "name": "Master Thief",
+        "description": "Pull off the heist",
+        "check": lambda life: "heist_pulled_off" in life["character"]["flags"],
+    },
+    {
+        "id": "councillor",
+        "name": "Councillor",
+        "description": "Win a seat on the council",
+        "check": lambda life: "elected_councillor" in life["character"]["flags"],
+    },
+    {
+        "id": "lord_of_the_manor",
+        "name": "Lord of the Manor",
+        "description": "Settle the inherited manor and its ghost",
+        "check": lambda life: "manor_settled" in life["character"]["flags"],
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}
