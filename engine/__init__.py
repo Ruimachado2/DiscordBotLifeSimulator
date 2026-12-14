@@ -35,6 +35,7 @@ Where things are:
     voters.py      voter credit and awards
     wishes.py      the character's wants and fears
     possession.py  the possessed voter: one vote secretly turned round
+    hexes.py       tokens spent on other players: possess, mute, swap, steal
     tokens.py      players' personal tokens, favour, blessings and curses
     lives.py       achievements, score, epitaphs, new lives
     deaths.py      the death collection: every way the game's lives ended
@@ -60,6 +61,7 @@ from .data.tokens import (
     CURSE_BREAKS_ON,
     CURSES,
     DONATE_COST,
+    HEXES,
     INTERACTIONS_PER_TOKEN,
     LOUD_WEIGHT,
     NAMEABLE,
@@ -78,6 +80,7 @@ from .effects import *
 from .factions import *
 from .growth import *
 from .helpers import *
+from .hexes import *
 from .lives import *
 from .meltdowns import *
 from .menus import *

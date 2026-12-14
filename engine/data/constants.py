@@ -546,6 +546,8 @@ VOTER_AWARDS = [
     ("godparent", "🍼 Godparent", "named {n} of the people and pets in this life", 1),
     ("exorcist", "🕯️ Exorcist", "lifted {n} curses", 1),
     ("donated", "🎁 Philanthropist", "gave the community {n} tokens", 1),
+    ("troublemaker", "😈 Troublemaker", "hexed other voters {n} times", 1),
+    ("punching_bag", "🎯 Punching bag", "was hexed {n} times", 2),
 ]
 
 
