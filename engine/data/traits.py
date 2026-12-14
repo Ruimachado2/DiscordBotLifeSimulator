@@ -24,6 +24,73 @@ events/shopping/) are traits whose flag starts with "item_". Activities
 from ..types import Trait
 
 TRAITS: dict[str, Trait] = {
+    # Strange moods (events/strange_moods/): the mood itself, how the
+    # materials went, the madness when it fails, and the artefacts.
+    "in_strange_mood": {
+        "name": "In a strange mood",
+        "description": "Muttering, sketching, staring at doorknobs",
+        "checks": {"social": -1},
+        "daily": {"stress": 1},
+    },
+    "fey_inspired": {
+        "name": "The right materials",
+        "description": "The mood is pleased. Their hands are steady",
+        "checks": {"intelligence": 2, "happiness": 2, "health": 2, "fitness": 2},
+    },
+    "fey_wrong_material": {
+        "name": "The wrong materials",
+        "description": "Not quite what the mood demanded. It noticed",
+        "checks": {"intelligence": -2, "happiness": -2},
+    },
+    "gone_mad": {
+        "name": "Gone mad",
+        "description": "The mood broke something. Talks to the furniture",
+        "checks": {"intelligence": -2, "social": -2},
+        "daily": {"stress": 2},
+        "categories": {"strange_moods": 2},
+    },
+    "item_artefact_orrery": {
+        "name": "The Orrery of Small Tuesdays",
+        "description": "A brass clockwork model of a week that never ends",
+        "checks": {"intelligence": 3},
+    },
+    "item_artefact_lute": {
+        "name": "The Silver Lute of Polite Applause",
+        "description": "Made of the good cutlery. Everyone claps",
+        "checks": {"social": 3},
+    },
+    "item_artefact_crown": {
+        "name": "The Stained-Glass Crown",
+        "description": "Light pours through it in colours that cheer",
+        "checks": {"happiness": 3},
+    },
+    "item_artefact_armour": {
+        "name": "Bottle-Top Armour of the Last Orders",
+        "description": "Ten thousand bottle tops. Clinks. Protects",
+        "checks": {"health": 2, "fitness": 1},
+    },
+    "item_artefact_baffling": {
+        "name": "A Baffling Artefact",
+        "description": "Nobody knows what it is, but it hums nicely",
+        "checks": {"intelligence": 1, "happiness": 1},
+    },
+    "item_artefact_bone_flute": {
+        "name": "The Sunday Roast Bone Flute",
+        "description": "Plays one haunting note. People listen",
+        "checks": {"social": 3},
+        "daily": {"stress": 1},
+    },
+    "item_artefact_hair_tapestry": {
+        "name": "The Drain Hair Tapestry",
+        "description": "Shows the future, mostly. Smells of shampoo",
+        "checks": {"intelligence": 3, "social": -1},
+    },
+    "item_artefact_tooth_throne": {
+        "name": "The Throne of Lost Teeth",
+        "description": "Sit on it and nothing can hurt you. Nobody visits",
+        "checks": {"health": 3},
+        "daily": {"happiness": -1},
+    },
     "spider_powers": {
         "name": "Spider powers",
         "description": "Sticks to walls, lifts cars",
@@ -65,7 +132,7 @@ TRAITS: dict[str, Trait] = {
     "depressed": {
         "name": "Depression",
         "description": "Everything feels heavy; good days help it lift",
-        "categories": {"depression": 2},
+        "categories": {"depression": 2, "strange_moods": 2},
     },
     # Heirlooms: when a life ends, the next character inherits one, picked
     # by the stat the last character was best at (see HEIRLOOMS in constants.py).

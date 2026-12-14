@@ -238,6 +238,20 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Die before turning 25",
         "check": lambda life: life["died"] and life["character"]["age"] < 25,
     },
+    {
+        "id": "legendary_artisan",
+        "name": "Legendary Artisan",
+        "description": "Make an artefact in a strange mood",
+        "check": lambda life: any(
+            f.startswith("item_artefact_") for f in life["character"]["flags"]
+        ),
+    },
+    {
+        "id": "the_mood_took_them",
+        "name": "The Mood Took Them",
+        "description": "Go mad when a strange mood fails",
+        "check": lambda life: "gone_mad" in life["character"]["flags"],
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}
