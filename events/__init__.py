@@ -19,9 +19,10 @@ options      The choices players vote on (see below). Most cards have 4,
              engine/data/constants.py): a big choice can offer more.
 
 Any text (title, description, labels, outcomes) can use these names,
-which the engine fills in (engine/data/flavour.py has the name lists):
+which the engine fills in (engine/data/names.py has the name lists):
   {name}     the life's name (or a first name it was given)
   {partner}  the partner's name     {child}  the eldest child's name
+  {lover}    the longest-standing lover (the one who leaves first)
   {pet}      the first pet's name   {friend} the best friend's name
 If nobody fits, they read "your partner", "your pet"... so a card that
 says {partner} should check the character has one (conditions).
@@ -41,8 +42,8 @@ conditions   (optional) Character state needed for the event to appear:
              personality {"personality": {"daring": {"min": 1}}} (scores
                       go from -2 to 2; engine/data/personality.py)
              Fields: happiness, health, fitness, intelligence, social,
-             money, stress, income, living, partner, children, pets,
-             form, age, flags.
+             money, stress, income, living, partner, lovers, children,
+             pets, form, age, flags.
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis events use a higher weight,
              rare events (aliens!) a lower one.
@@ -82,7 +83,7 @@ shop, activity (optional, default False) The card is part of a menu
              Give the flag a trait in engine/data/traits.py.
 season       (optional) Only drawn during this season of the real-world
              date: winter, valentines, spring, summer, back_to_school,
-             spooky or festive (SEASONS in engine/data/flavour.py).
+             spooky or festive (SEASONS in engine/data/seasons.py).
 
 Option fields
 -------------
@@ -130,16 +131,31 @@ sets         (optional) Fields changed on a success:
              {"income": "+5"}     a raise (or "-3" for a pay cut)
              {"living": "shared"} parents (free), shared or own_place
              {"partner": "dating"} single, dating or married
+             {"lovers": "+1"}     another partner beside the main one
+                                  ("-1" when the {lover} leaves, 0 for
+                                  all of them). Lovers kept from a
+                                  partner are an affair, unless the
+                                  "open_relationship" flag is set.
+                                  Juggling partners makes romance rolls
+                                  harder (JUGGLING_PENALTY in
+                                  engine/data/constants.py).
              {"children": "+1"}   a new baby ("+2" for twins)
              {"pets": "+1"}       a new pet ("-1" when one leaves)
              {"form": "werewolf"} human, werewolf, vampire, frog, zombie
                                   (engine/data/forms.py; the old form is
                                   remembered as a flag, e.g. was_werewolf)
              {"flags": ["famous", "-has_cat"]} gain famous, lose has_cat
+             {"gloom": "-3"}      ease low days building up into
+                                  depression ("+2" to add to it). A
+                                  depressed character has the
+                                  "depressed" flag, and it lifts when
+                                  gloom reaches 0 (engine/depression.py)
              {"personality": {"daring": "+1"}} nudge a personality score
                                   (or set it: {"daring": 2})
              Flags listed in engine/data/traits.py are traits that help
-             some rolls.
+             some rolls. Flags starting with "mood_" are moodlets
+             (engine/data/moodlets.py): moods like "mood_soggy" that
+             wear off after a few days, and two of them can fuse.
 failure_sets (optional) The same, on a failure. To make something happen
              either way (e.g. quitting a job), put it in both.
 followup     (optional) An event that happens some days after a success:

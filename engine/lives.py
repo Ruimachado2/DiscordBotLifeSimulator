@@ -11,7 +11,7 @@ from typing import Any
 import database
 from events import EVENTS, get_event
 
-from .data import flavour
+from .data import epitaphs
 from .data.achievements import ACHIEVEMENTS
 from .data.constants import (
     HEIRLOOMS,
@@ -37,13 +37,13 @@ def epitaph_options(character: Character, life: LifeRecord) -> list[str]:
     """
 
     draw = random.Random(f"{character.get('fate_seed', 0)}:epitaph")
-    fitting = [text for test, text in flavour.EPITAPHS if test(character, life)]
+    fitting = [text for test, text in epitaphs.EPITAPHS if test(character, life)]
     draw.shuffle(fitting)
-    generic = list(flavour.GENERIC_EPITAPHS)
+    generic = list(epitaphs.GENERIC_EPITAPHS)
     draw.shuffle(generic)
 
-    picked = fitting[: flavour.EPITAPH_CHOICES - 1]
-    picked += [t for t in generic if t not in picked][: flavour.EPITAPH_CHOICES - len(picked)]
+    picked = fitting[: epitaphs.EPITAPH_CHOICES - 1]
+    picked += [t for t in generic if t not in picked][: epitaphs.EPITAPH_CHOICES - len(picked)]
 
     values = {
         **name_values(character),

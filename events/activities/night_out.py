@@ -9,6 +9,7 @@ EVENT = {
     "options": [
         {
             "label": "A big night out",
+            "failure_sets": {"flags": ["mood_hungover"]},
             "description": "Dancing, karaoke, a kebab at 2am.",
             "critical_success": "You are the star of the night: you win karaoke, make three new friends and dance until the lights come on. Legendary.",
             "success": "A brilliant night. You dance, you laugh, you sing badly and loudly, and you get home happy and very tired.",

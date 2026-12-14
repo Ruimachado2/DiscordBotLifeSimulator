@@ -65,6 +65,8 @@ def show_stats(character):
         print(f"  {'partner':<13}{engine.partner_text(character)}")
     if engine.momentum_text(character):
         print(f"  {'momentum':<13}{engine.momentum_text(character)}")
+    if engine.depression_text(character):
+        print(f"  {'mood':<13}{engine.depression_text(character)}")
     items = [t["name"] for f, t in engine.traits_of(character) if f.startswith("item_")]
     if items:
         print(f"  {'items':<13}{', '.join(items)}")
@@ -107,11 +109,15 @@ def show_stats(character):
             f"{engine.old_age_death_chance(character['age'], character['form']) * 100:.1f}%/day"
         )
     )
-    if character["flags"]:
-        names = [
-            engine.TRAITS[f]["name"] + " (trait)" if f in engine.TRAITS else f
-            for f in character["flags"]
-        ]
+    moods = engine.moodlets_of(character)
+    if moods:
+        print(
+            f"  {'moods':<13}"
+            + ", ".join(f"{m['emoji']} {m['name']} ({days}d)" for _, m, days in moods)
+        )
+    flags = [f for f in character["flags"] if not engine.is_mood(f)]
+    if flags:
+        names = [engine.TRAITS[f]["name"] + " (trait)" if f in engine.TRAITS else f for f in flags]
         print(f"  {'flags':<13}{', '.join(names)}")
     unlocked = database.get_unlocked()
     print(

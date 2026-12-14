@@ -15,7 +15,8 @@ below it, in the order they happen:
          _save_history()     the history row
          _check_event_death()
     check_wishes()       a want or a fear coming true (wishes.py)
-    2. _end_of_day()     daily upkeep, health and old-age deaths, growth
+    2. _end_of_day()     daily upkeep, health and old-age deaths,
+                         depression, growth
     3. _new_day()        the day moves on, with new wants and fears (or
                          the death is recorded)
     4. _unlock_achievements()  and the hall of past lives
@@ -40,6 +41,7 @@ from .data.constants import (
     TOKENS_MAX,
 )
 from .dates import omen_for, omen_modifiers
+from .depression import update_depression
 from .effects import apply_flag_changes, resolve_sets
 from .growth import (
     Leanings,
@@ -51,6 +53,7 @@ from .growth import (
 )
 from .helpers import merge
 from .lives import check_achievements, epitaph_options, record_life
+from .moodlets import expire_moodlets, sync_moodlets
 from .names import personalise, sync_names
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
@@ -143,6 +146,8 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "birthday": False,
         "flag_changes": [],
         "wishes": [],
+        "combos": [],
+        "moods_ended": [],
         "scheduled": [],
         "chosen": None,
         "fate": False,
@@ -158,6 +163,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "lucky": None,
         "epitaphs": None,
         "momentum": None,
+        "depression": None,
         "personality_changes": [],
         "new_partner": None,
     }
@@ -294,7 +300,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
     """
     Save what the roll did to the character: stat effects, the option's
     sets, the event's own sets (they happen whatever was chosen), flags,
-    and a change of form.
+    a change of form, and moods (moodlets).
     """
 
     event, before = report["event"], report["before"]
@@ -326,6 +332,9 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
             database.set_character(flags=apply_flag_changes(now["flags"], [f"was_{now['form']}"]))
 
     report["flag_changes"] = flag_changes
+
+    # Moods just gained start their days, and two moods may fuse.
+    report["combos"] = sync_moodlets(flag_changes, starts=before["day"] + 1)
 
 
 def _book_followups(report: DayReport, result: RollResult) -> None:
@@ -399,6 +408,10 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
     elif random.random() < old_age_death_chance(character["age"], character["form"]):
         kill("Died peacefully of old age")
 
+    # Low days build up into depression; good days lift it.
+    if database.get_character()["alive"]:
+        report["depression"] = update_depression(report["before"])
+
     # The personality slowly grows from choices and how life goes.
     character = database.get_character()
 
@@ -412,7 +425,8 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
 
 def _new_day(report: DayReport) -> None:
     """
-    Move the day on for the living (noting a birthday), or record the
+    Move the day on for the living (noting a birthday and moods that
+    wore off), or record the
     death. Then fill in what changed over the day and save its stats.
     """
 
@@ -424,6 +438,7 @@ def _new_day(report: DayReport) -> None:
     if character["alive"]:
         database.advance_day(days_per_year(character["age"]))
         report["wishes"] += refresh_wishes(report["wishes"])
+        report["moods_ended"] = expire_moodlets()
         after = database.get_character()
         report["birthday"] = after["age"] != before["age"]
     else:

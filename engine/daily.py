@@ -11,6 +11,8 @@ from .data.constants import (
     CHILD_STRESS_PER_DAY,
     CHILDREN_JOY,
     CHILDREN_LEAVE_HOME_AT,
+    DEBT_STRESS_CAP,
+    DEBT_TOLL,
     DRIFT,
     DRIFT_DISTANCE,
     FIT_FROM,
@@ -27,18 +29,22 @@ from .data.constants import (
     LONELY,
     LONELY_BELOW,
     OLD_AGE_FROM,
+    PARENTS_HELP_PER_DAY,
     PARTNER,
     PET_MONEY_PER_DAY,
     PETS_JOY,
+    SMALL_DEBT,
+    SMALL_DEBT_TOLL,
     SMART_WORK_PER_POINT,
     SMART_WORK_THRESHOLD,
     WORK_STRESS_PER_DAY,
 )
 from .data.forms import FORMS
+from .depression import depression_normals, depression_upkeep
 from .effects import living_cost, max_health, traits_of
 from .helpers import merge, stat_value
 from .names import names_of
-from .partner import compatibility_upkeep
+from .partner import compatibility_upkeep, has_affair, lover_upkeep
 from .personality import personality_amount, personality_normals
 from .stages import days_per_year, form_of
 from .types import Character, Upkeep
@@ -72,7 +78,7 @@ def drive_wages(character: Character) -> int:
 
 
 def family_upkeep(character: Character) -> list[Upkeep]:
-    """The daily effects of a partner, children and pets."""
+    """The daily effects of a partner, lovers, children and pets."""
 
     lines: list[Upkeep] = []
     effects = PARTNER.get(character["partner"], ("", {}))[1]
@@ -101,6 +107,7 @@ def family_upkeep(character: Character) -> list[Upkeep]:
         lines.append(("The grown-up kids visit", dict(GROWN_UP_CHILDREN)))
 
     lines += compatibility_upkeep(character)
+    lines += lover_upkeep(character)
 
     if character["pets"]:
         lines.append(("Pets", merge({"money": PET_MONEY_PER_DAY * character["pets"]}, PETS_JOY)))
@@ -110,8 +117,8 @@ def family_upkeep(character: Character) -> list[Upkeep]:
 
 def family_text(character: Character) -> str:
     """
-    e.g. "Married (Sam), 2 children (Remy, Lou), 1 pet (Toast)"
-    (empty for a single with no kids or pets).
+    e.g. "Married (Sam), 1 secret lover (Kit), 2 children (Remy, Lou),
+    1 pet (Toast)" (empty for a single with no lovers, kids or pets).
     """
 
     names = names_of(character)
@@ -120,6 +127,18 @@ def family_text(character: Character) -> str:
     if character["partner"] != "single":
         partner = PARTNER[character["partner"]][0]
         parts.append(partner + (f" ({names['partner']})" if names.get("partner") else ""))
+
+        if "open_relationship" in character["flags"]:
+            parts.append("open relationship")
+
+    lovers = character.get("lovers", 0)
+
+    if lovers:
+        word = "secret lover" if has_affair(character) else "lover"
+        who = names.get("lovers", [])[:lovers]
+        parts.append(
+            f"{lovers} {word}{'' if lovers == 1 else 's'}" + (f" ({', '.join(who)})" if who else "")
+        )
 
     for field, word in (("children", "child"), ("pets", "pet")):
         count = stat_value(character, field)
@@ -189,8 +208,7 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
                 )
             )
 
-    if money_after < 0:
-        lines.append(("In debt", {"stress": 3, "happiness": -2}))
+    lines += debt_upkeep(character, money_after)
 
     if character["income"]:
         lines.append(("Work", {"stress": WORK_STRESS_PER_DAY}))
@@ -198,6 +216,37 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
     lines += family_upkeep(character)
     lines += item_upkeep(character)
     lines += health_upkeep(character)
+    return lines
+
+
+def debt_upkeep(character: Character, money_after: int) -> list[Upkeep]:
+    """
+    What debt does today: parents chip in for a broke character still
+    at home, and what's left owing weighs on them, more the deeper it is
+    (but debt alone never pushes stress past DEBT_STRESS_CAP).
+    """
+
+    if money_after >= 0:
+        return []
+
+    lines: list[Upkeep] = []
+
+    if character["living"] == "parents" and not character["income"]:
+        help_out = min(PARENTS_HELP_PER_DAY, -money_after)
+        lines.append(("Parents help out", {"money": help_out}))
+        money_after += help_out
+
+    if money_after < -SMALL_DEBT:
+        reason, toll = "In debt", dict(DEBT_TOLL)
+    elif money_after < 0:
+        reason, toll = "A little in debt", dict(SMALL_DEBT_TOLL)
+    else:
+        return lines
+
+    if character["stress"] >= DEBT_STRESS_CAP:
+        toll.pop("stress", None)
+
+    lines.append((reason, toll))
     return lines
 
 
@@ -242,8 +291,10 @@ def health_upkeep(character: Character) -> list[Upkeep]:
     elif character["social"] < LONELY_BELOW + personality_amount(character, "lonely_below"):
         lines.append(("Lonely", dict(LONELY)))
 
+    lines += depression_upkeep(character)
+
     drift: dict[str, int] = {}
-    shifts = personality_normals(character)
+    shifts = merge(personality_normals(character), depression_normals(character))
 
     for stat, (normal, rate) in DRIFT.items():
         normal = max(0, min(100, normal + shifts.get(stat, 0)))

@@ -30,6 +30,7 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
     causes = collections.Counter()
     samples = collections.defaultdict(list)  # stat -> values sampled daily
     in_debt_days = 0
+    depressed_days = depressions = 0
     total_days = 0
     life_rows = []
     scores = []
@@ -71,6 +72,10 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
                 samples[stat].append(after[stat])
             if after["money"] < 0:
                 in_debt_days += 1
+            if engine.is_depressed(after):
+                depressed_days += 1
+            if report.get("depression") == "started":
+                depressions += 1
 
             if report["died"]:
                 break
@@ -111,6 +116,10 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
         stat_rows.append((stat, p10, median, p90))
     debt = in_debt_days / total_days * 100
     print(f"\n  Days spent in debt: {debt:.1f}%")
+    print(
+        f"  Days depressed:     {depressed_days / total_days * 100:.1f}%"
+        f"  ({depressions} depressions in {lives} lives)"
+    )
 
     heading("Score and achievements")
     if scores:

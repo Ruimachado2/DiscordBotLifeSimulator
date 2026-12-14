@@ -10,6 +10,7 @@ EVENT = {
         'your hand that says "VIP" and sixty-four unread messages.\n\n'
         'Your phone has a new contact called "DO NOT CALL".'
     ),
+    "sets": {"flags": ["mood_hungover"]},
     "options": [
         {
             "label": "Piece the night together",

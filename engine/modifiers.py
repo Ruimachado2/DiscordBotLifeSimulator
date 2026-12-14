@@ -6,10 +6,11 @@ checks add to the D20, and the success chance shown on polls.
 from collections.abc import Iterable
 
 from .data.constants import FIT_FROM, FITNESS_ROLL_BONUS, MAX_MODIFIER, UNFIT_BELOW, WILD
+from .depression import depression_modifiers, is_depressed
 from .effects import difficulty_of, traits_of
 from .growth import momentum_modifiers
 from .helpers import stat_value
-from .partner import compatibility_modifiers
+from .partner import compatibility_modifiers, juggling_modifiers
 from .personality import personality_modifiers
 from .stages import form_of
 from .types import Character, Modifier, Option
@@ -85,6 +86,9 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     modifiers += momentum_modifiers(character)
     modifiers += compatibility_modifiers(option, character)
 
+    # More than one partner makes romance harder (uncapped).
+    modifiers += juggling_modifiers(option, character)
+
     # Fitness helps anything physical (options that check health).
     if "health" in checks and "fitness" not in checks:
         if character["fitness"] >= FIT_FROM:
@@ -99,7 +103,10 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     if character["health"] <= 25:
         modifiers.append(("Poor health", -2))
 
-    if character["happiness"] <= 20:
+    # Depression weighs on everything (and already covers feeling low).
+    modifiers += depression_modifiers(option, character)
+
+    if character["happiness"] <= 20 and not is_depressed(character):
         modifiers.append(("Feeling low", -1))
     elif character["happiness"] >= 80:
         modifiers.append(("In high spirits", 1))

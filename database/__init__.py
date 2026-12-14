@@ -18,6 +18,7 @@ one. Calling a function before choosing a game fails loudly.
     menus.py       votes in the shop and activity votes
     history.py     what happened each day
     followups.py   follow-up events waiting for their day
+    moodlets.py    when each of the character's moods wears off
     lives.py       finished lives, achievements, epitaph votes
     recap.py       daily stats and what the weekly recap reads
     wishes.py      the character's wants and fears
@@ -30,6 +31,7 @@ from .followups import *
 from .history import *
 from .lives import *
 from .menus import *
+from .moodlets import *
 from .recap import *
 from .schema import *
 from .state import *
