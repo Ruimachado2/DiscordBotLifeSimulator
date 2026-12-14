@@ -338,6 +338,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Find the way out of Lintwold",
         "check": lambda life: "escaped_lintwold" in life["character"]["flags"],
     },
+    {
+        "id": "got_away_with_it",
+        "name": "Got Away With It",
+        "description": "Survive the last day of a chase without giving the loot back",
+        "check": lambda life: "escaped_a_chase" in life["character"]["flags"],
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}
