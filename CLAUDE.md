@@ -117,7 +117,7 @@ suite. Checks are the card checker plus seeded playtester runs.
 .venv/Scripts/python.exe -c "import engine"                    # load + check all cards (<1s)
 .venv/Scripts/python.exe playtest.py --help
 .venv/Scripts/python.exe playtest.py --play                       # play by hand as on Discord: no draw, ids or testing commands
-.venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~1 min)
+.venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~20s)
 .venv/Scripts/python.exe playtest.py --auto 60 --seed 1 --no-log    # 60 simulated days
 .venv/Scripts/python.exe playtest.py --balance 500 --seed 1         # balance report: % of lives where X happens (~25 min, 4 cores)
 .venv/Scripts/python.exe playtest.py --date 2026-10-31 ...          # test a season
@@ -132,7 +132,7 @@ suite. Checks are the card checker plus seeded playtester runs.
 - A seed only replays on the same code. Each log header has its
   `Replay` command and `Code` commit: check out that commit to replay
   an old log.
-- `--lives 20` takes about 6–7 minutes. Run long simulations in the
+- `--lives 20` takes about 2.5 minutes. Run long simulations in the
   background.
 - `--balance N` plays N independent lives over every CPU (`--jobs`) and
   writes `logs/<time>_balance<N>_seed<S>.md`: how often each system,
