@@ -23,6 +23,7 @@ EVENT = {
         },
         {
             "label": "Study at the library",
+            "sets": {"flags": ["mood_inspired"]},
             "description": "Free books, quiet tables, a librarian who sees all.",
             "critical_success": "You find a book that changes how you think about everything. The librarian gives you a nod of deep respect.",
             "success": "A long, quiet afternoon of reading. You leave with a head full of facts and a strong desire to share them.",

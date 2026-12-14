@@ -49,6 +49,22 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
             inline=False,
         )
 
+    risk = engine.meltdown_risk_text(character)
+
+    if event.get("meltdown"):
+        embed.add_field(
+            name="🌋 Meltdown!",
+            value="Stress got the better of them. No vetoes: only how to get through it.",
+            inline=False,
+        )
+    elif risk:
+        embed.add_field(name="⚠️ Stress is boiling over", value=risk, inline=False)
+
+    wishes = engine.wishes_text(character)
+
+    if wishes:
+        embed.add_field(name="💭 On their mind", value=wishes, inline=False)
+
     for index, option in enumerate(available_options(event, character)):
         letter = chr(65 + index)
 
@@ -200,6 +216,11 @@ def results_embed(report, votes):
 
     if traits:
         embed.add_field(name="✨ Traits", value=traits, inline=False)
+
+    wishes = "\n".join(engine.wish_line(*wish) for wish in report["wishes"])
+
+    if wishes:
+        embed.add_field(name="💭 Wants and fears", value=wishes, inline=False)
 
     changes = life_changes_text(report)
 

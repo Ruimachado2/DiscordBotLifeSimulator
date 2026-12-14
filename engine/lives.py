@@ -11,7 +11,8 @@ from typing import Any
 import database
 from events import EVENTS, get_event
 
-from .data import flavour
+from .cast import sync_cast
+from .data import epitaphs
 from .data.achievements import ACHIEVEMENTS
 from .data.constants import (
     HEIRLOOMS,
@@ -20,14 +21,17 @@ from .data.constants import (
     SCORE_MONEY_PER_POINT,
     SCORE_PER_ACHIEVEMENT,
     SCORE_PER_DAY,
+    SPIRAL_DAYS,
     STARTING_MONEY,
     UNANIMOUS_MIN_VOTERS,
 )
 from .deaths import is_new_death, previous_death
 from .helpers import stat_value
+from .meltdowns import is_meltdown
 from .names import fill_text, name_values, sync_names
 from .personality import personality_text, roll_personality
 from .types import Character, Legacy, LifeRecord
+from .wishes import refresh_wishes
 
 
 def epitaph_options(character: Character, life: LifeRecord) -> list[str]:
@@ -37,13 +41,13 @@ def epitaph_options(character: Character, life: LifeRecord) -> list[str]:
     """
 
     draw = random.Random(f"{character.get('fate_seed', 0)}:epitaph")
-    fitting = [text for test, text in flavour.EPITAPHS if test(character, life)]
+    fitting = [text for test, text in epitaphs.EPITAPHS if test(character, life)]
     draw.shuffle(fitting)
-    generic = list(flavour.GENERIC_EPITAPHS)
+    generic = list(epitaphs.GENERIC_EPITAPHS)
     draw.shuffle(generic)
 
-    picked = fitting[: flavour.EPITAPH_CHOICES - 1]
-    picked += [t for t in generic if t not in picked][: flavour.EPITAPH_CHOICES - len(picked)]
+    picked = fitting[: epitaphs.EPITAPH_CHOICES - 1]
+    picked += [t for t in generic if t not in picked][: epitaphs.EPITAPH_CHOICES - len(picked)]
 
     values = {
         **name_values(character),
@@ -78,6 +82,13 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
 
     dice = [row["dice"] for row in history]
 
+    # Meltdowns, and the most of them within SPIRAL_DAYS days.
+    meltdown_days = [row["day"] for row in history if is_meltdown(row["event_id"])]
+    spiral = max(
+        (sum(1 for d in meltdown_days if day <= d < day + SPIRAL_DAYS) for day in meltdown_days),
+        default=0,
+    )
+
     def most_in_five(number: int) -> int:
         return max((dice[i : i + 5].count(number) for i in range(len(dice))), default=0)
 
@@ -103,6 +114,9 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
         and bool(database.get_lives(limit=1))
         and is_new_death(character["cause_of_death"]),
         "same_death": died and character["cause_of_death"] == previous_death(),
+        "meltdowns": len(meltdown_days),
+        "meltdown_spiral": spiral,
+        "wishes": database.wish_outcomes(),
     }
 
 
@@ -190,7 +204,9 @@ def new_life(inherit: bool = True) -> Legacy | None:
         fate_seed=random.randrange(1_000_000_000),
         personality=roll_personality(),
     )
+    sync_cast()
     sync_names()
+    refresh_wishes()
 
     if not (inherit and last and not previous["alive"] and previous["life"] == last["id"]):
         return None

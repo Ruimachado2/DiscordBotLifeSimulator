@@ -106,6 +106,8 @@ class RunLog:
             effects += " · sets " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())
         if report["flag_changes"]:
             effects += " · flags " + ", ".join(report["flag_changes"])
+        for combo in report["combos"]:
+            effects += " · 💥 " + engine.combo_text(combo)
         for event_id, day in report["scheduled"]:
             effects += f" · follow-up `{event_id}` on day {day}"
 
@@ -228,6 +230,10 @@ class RunLog:
                 effects += " · sets " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())
             if report["flag_changes"]:
                 effects += " · flags " + ", ".join(report["flag_changes"])
+            for change in report["cast_changes"]:
+                effects += " · " + engine.cast_change_text(*change)
+            for combo in report["combos"]:
+                effects += " · 💥 " + engine.combo_text(combo)
             for event_id, day in report["scheduled"]:
                 effects += f" · follow-up `{event_id}` on day {day}"
             self.write(f"**Effects:** {effects}  ")
@@ -242,11 +248,18 @@ class RunLog:
             )
             self.write(f"**Daily life:** {upkeep}  ")
 
+        if report["wishes"]:
+            wishes = "; ".join(engine.wish_line(*wish) for wish in report["wishes"])
+            self.write(f"**On their mind:** {wishes}  ")
+        if report["moods_ended"]:
+            ended = ", ".join(engine.MOODLETS[flag]["name"] for flag in report["moods_ended"])
+            self.write(f"**Wore off:** {ended}  ")
+
         self.write(f"**Now:** {stats_line(before, after)}")
 
         if any(
             after[f] != before[f]
-            for f in ("living", "income", "partner", "children", "pets", "form")
+            for f in ("living", "income", "partner", "lovers", "children", "pets", "form")
         ):
             self.write(f"**Life change:** {living_text(after)}")
 

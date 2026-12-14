@@ -65,11 +65,21 @@ def show_stats(character):
         print(f"  {'partner':<13}{engine.partner_text(character)}")
     if engine.momentum_text(character):
         print(f"  {'momentum':<13}{engine.momentum_text(character)}")
+    if engine.depression_text(character):
+        print(f"  {'mood':<13}{engine.depression_text(character)}")
     items = [t["name"] for f, t in engine.traits_of(character) if f.startswith("item_")]
     if items:
         print(f"  {'items':<13}{', '.join(items)}")
     if character["tokens"]:
         print(f"  {'tokens':<13}{character['tokens']} (veto an event or reroll a failure)")
+    risk = engine.meltdown_risk_text(character)
+    if risk:
+        print(red(f"  {'meltdown':<13}{risk}"))
+    for line in engine.cast_text().splitlines():
+        print(f"  {'cast':<13}{line}")
+    for kind, _, wish, days in engine.current_wishes(character):
+        left = f" ({days}d left)" if kind == "want" else ""
+        print(f"  {kind:<13}{wish['text']}{left}")
     season = engine.current_season()
     omen = engine.omen_for(character)
     print(
@@ -104,11 +114,15 @@ def show_stats(character):
             f"{engine.old_age_death_chance(character['age'], character['form']) * 100:.1f}%/day"
         )
     )
-    if character["flags"]:
-        names = [
-            engine.TRAITS[f]["name"] + " (trait)" if f in engine.TRAITS else f
-            for f in character["flags"]
-        ]
+    moods = engine.moodlets_of(character)
+    if moods:
+        print(
+            f"  {'moods':<13}"
+            + ", ".join(f"{m['emoji']} {m['name']} ({days}d)" for _, m, days in moods)
+        )
+    flags = [f for f in character["flags"] if not engine.is_mood(f)]
+    if flags:
+        names = [engine.TRAITS[f]["name"] + " (trait)" if f in engine.TRAITS else f for f in flags]
         print(f"  {'flags':<13}{', '.join(names)}")
     unlocked = database.get_unlocked()
     print(
@@ -140,7 +154,8 @@ def show_draw(character):
     happened = engine.past_event_ids()
     recent = engine.recent_event_titles()
     eligible, rule = engine.eligible_events(character, happened, recent, database.get_scheduled())
-    total_weight = sum(engine.event_weight(e, character) for e in eligible)
+    wished = engine.wish_categories()
+    total_weight = sum(engine.event_weight(e, character, wished) for e in eligible)
 
     heading("Event draw")
     print(
@@ -154,9 +169,9 @@ def show_draw(character):
         print(dim(f"  Events already happened: {', '.join(sorted(happened))}"))
     print()
 
-    ordered = sorted(eligible, key=lambda e: -engine.event_weight(e, character))
+    ordered = sorted(eligible, key=lambda e: -engine.event_weight(e, character, wished))
     for event in ordered:
-        weight = engine.event_weight(event, character)
+        weight = engine.event_weight(event, character, wished)
         chance = weight / total_weight * 100
         tags = []
         if event.get("conditions"):

@@ -10,6 +10,7 @@ EVENT = {
         "It has 11 million views. People are remixing it with orchestras. "
         "A cereal company wants to talk."
     ),
+    "sets": {"flags": ["mood_viral"]},
     "options": [
         {
             "label": "Become the Sneeze Person",

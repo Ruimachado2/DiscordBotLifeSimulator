@@ -17,16 +17,22 @@ Where things are:
     rolls.py       votes, the dice, outcome levels and their texts
     effects.py     card effects, "sets", flags and traits
     daily.py       daily costs, stat drift, health, old age, death
+    depression.py  gloom building up from low days, and depression
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
+    cast.py        the recurring cast: a rival, a neighbour, a mentor, an ex
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
-    partner.py     the partner's personality and compatibility
+    partner.py     the partner's personality and compatibility; lovers,
+                   affairs and the juggling penalty
     menus.py       the shop and activities: votes players start themselves
+    meltdowns.py   stress meltdowns and the spiral that follows
+    moodlets.py    moods that wear off after a few days, and fuse
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
                    the date)
     voters.py      voter credit and awards
+    wishes.py      the character's wants and fears
     lives.py       achievements, score, epitaphs, new lives
     deaths.py      the death collection: every way the game's lives ended
     cards.py       checks every event card when the engine loads
@@ -37,23 +43,29 @@ Where things are:
 
 from . import dates
 from .cards import *
+from .cast import *
 from .daily import *
-from .data import flavour
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
+from .data.cast import CAST
 from .data.constants import *
 from .data.forms import FORMS
+from .data.moodlets import COMBOS, MOODLETS
 from .data.personality import PERSONALITY
 from .data.traits import TRAITS
+from .data.wishes import FEARS, WANTS
 from .dates import *
 from .day import *
 from .deaths import *
+from .depression import *
 from .draw import *
 from .effects import *
 from .growth import *
 from .helpers import *
 from .lives import *
+from .meltdowns import *
 from .menus import *
 from .modifiers import *
+from .moodlets import *
 from .names import *
 from .options import *
 from .partner import *
@@ -63,6 +75,7 @@ from .rolls import *
 from .stages import *
 from .types import *
 from .voters import *
+from .wishes import *
 
 # The date is changed with engine.dates.TODAY: a copy here would do
 # nothing, so don't offer one.
