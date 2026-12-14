@@ -20,7 +20,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"money": "-S", "fitness": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
-            "sets": {"flags": ["gym_regular"]},
+            "sets": {"flags": ["gym_regular", "mood_pumped"]},
             "failure_sets": {"flags": ["gym_regular"]},
         },
         {
@@ -36,7 +36,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
-            "sets": {"flags": ["gym_regular"]},
+            "sets": {"flags": ["gym_regular", "mood_pumped"]},
             "failure_sets": {"flags": ["gym_regular"]},
         },
         {

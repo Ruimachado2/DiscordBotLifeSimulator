@@ -139,7 +139,9 @@ sets         (optional) Fields changed on a success:
              {"personality": {"daring": "+1"}} nudge a personality score
                                   (or set it: {"daring": 2})
              Flags listed in engine/data/traits.py are traits that help
-             some rolls.
+             some rolls. Flags starting with "mood_" are moodlets
+             (engine/data/moodlets.py): moods like "mood_soggy" that
+             wear off after a few days, and two of them can fuse.
 failure_sets (optional) The same, on a failure. To make something happen
              either way (e.g. quitting a job), put it in both.
 followup     (optional) An event that happens some days after a success:

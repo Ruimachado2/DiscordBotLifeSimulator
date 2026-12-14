@@ -23,6 +23,7 @@ from .data.constants import (
     TEXT_FIELDS,
 )
 from .data.forms import FORMS
+from .data.moodlets import MOODLETS
 from .data.personality import PERSONALITY
 from .types import Event, Option
 
@@ -83,6 +84,10 @@ def card_problems(event: Event) -> list[str]:
             isinstance(f, str) and f.lstrip("-") for f in flags
         ):
             problems.append(f"{where}: flags must be a list of names")
+            return
+        for flag in flags:
+            if flag.lstrip("-").startswith("mood_") and flag.lstrip("-") not in MOODLETS:
+                problems.append(f"{where}: unknown mood '{flag}' (see engine/data/moodlets.py)")
 
     def check_personality(where: str, scales: Any) -> None:
         if not isinstance(scales, dict):

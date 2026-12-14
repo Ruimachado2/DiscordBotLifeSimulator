@@ -1,0 +1,71 @@
+# You Are the Meme: only while a living meme (humiliated + going viral).
+
+EVENT = {
+    "id": "moods_the_meme",
+    "title": "You Are the Meme",
+    "description": (
+        "Your worst moment now has a caption, a theme tune and a dance. People are "
+        "doing it at weddings.\n\n"
+        "A man in a suit is waiting outside your door. He has a business card that "
+        "just says 'MERCHANDISE'."
+    ),
+    "conditions": {"flags": ["mood_meme"]},
+    "weight": 4,
+    "options": [
+        {
+            "label": "Sell the T-shirts",
+            "description": "If you can't beat them, profit.",
+            "critical_success": "Your face sells a million T-shirts. You buy a small boat and name it after the meme. The meme is now a brand.",
+            "success": "The T-shirts sell out twice. You laugh all the way to the bank, wearing one.",
+            "mild_success": "The T-shirts sell, but the man in the suit takes eighty percent. Still, it's money for being embarrassed.",
+            "mild_failure": "The shirts are printed upside down. A few sell, ironically.",
+            "failure": "Nobody buys them. A rival meme comes out the same day, and yours is old news by lunch.",
+            "critical_failure": "The man in the suit vanishes with the money and leaves you with four thousand T-shirts of your own face.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"money": "+L"},
+            "failure_effects": {"money": "-M", "happiness": "-S"},
+        },
+        {
+            "label": "Do the dance at the wedding",
+            "description": "Own it. Completely.",
+            "critical_success": "You turn up at a stranger's wedding, do your own dance, and the room goes wild. The bride cries. You're invited to every wedding this year.",
+            "success": "You do the dance with total commitment. The crowd adores you. You are a legend, not a joke.",
+            "mild_success": "You do the dance, slightly wrong. The crowd corrects you, lovingly.",
+            "mild_failure": "You get the dance wrong and people say you're 'not doing it properly'. It's your dance.",
+            "failure": "You trip mid-dance and fall into the cake. It becomes a second, worse meme.",
+            "critical_failure": "You fall into the cake, the cake falls onto the groom, and the groom falls into the pond. A third meme is born.",
+            "checks": {"social": 1, "happiness": 1},
+            "effects": {"social": "+L", "happiness": "+M"},
+            "failure_effects": {"social": "-M"},
+            "sets": {"flags": ["mood_smug"]},
+            "failure_sets": {"flags": ["mood_humiliated"]},
+        },
+        {
+            "label": "Go offline for a week",
+            "description": "It'll blow over. It has to.",
+            "critical_success": "You spend a week in a cottage with no signal. When you come back, the internet has moved on and you've learned to bake.",
+            "success": "Away from the phone, the meme fades. By the time you check, it's yesterday's news.",
+            "mild_success": "It mostly blows over. Your nan still sends it to you once a day.",
+            "mild_failure": "You last a day. Then you check, and there's a remix.",
+            "failure": "Your absence starts a 'where is the meme?' trend, which is worse than the meme.",
+            "critical_failure": "A hiker finds your cottage and films you. The meme returns, stronger, with a new verse.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["-mood_meme"]},
+        },
+        {
+            "label": "Explain the context",
+            "description": "In a long, heartfelt thread.",
+            "critical_success": "Your thread is so funny and honest that people love you for real now. The meme becomes a fond nickname.",
+            "success": "People read the thread and are kind about it. A few even say sorry.",
+            "mild_success": "The thread gets a few nice replies, and a few people asking where to buy the T-shirt.",
+            "mild_failure": "Nobody reads past the first line. Someone screenshots your thread and turns it into a meme too.",
+            "failure": "The thread makes it worse. It's quoted in a newspaper under 'people who should log off'.",
+            "critical_failure": "Your thread has a typo that becomes the new catchphrase. It's on mugs by Friday.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"social": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+        },
+    ],
+}

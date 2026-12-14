@@ -34,6 +34,7 @@ __all__ = [
     "MenuInfo",
     "MenuReport",
     "Modifier",
+    "Moodlet",
     "Omen",
     "Option",
     "PersonalityScale",
@@ -357,6 +358,10 @@ class DayReport(TypedDict):
 
     upkeep: list[Upkeep]
     flag_changes: list[str]
+    combos: list[tuple[str, str, str]]
+    """Moods that fused today, as (mood, mood, the new mood)."""
+    moods_ended: list[str]
+    """Mood flags that wore off overnight."""
     scheduled: list[tuple[str, int]]
     """Follow-ups booked today, as (event id, day)."""
     form_change: tuple[str, str] | None
@@ -391,6 +396,8 @@ class MenuReport(TypedDict):
     """Why it couldn't happen any more; nothing changed then."""
     result: RollResult | None
     flag_changes: list[str]
+    combos: list[tuple[str, str, str]]
+    """Moods that fused, as (mood, mood, the new mood)."""
     scheduled: list[tuple[str, int]]
     votes: dict[int, int] | None
     voters: int | None
@@ -455,6 +462,13 @@ class Trait(TypedDict):
     checks: NotRequired[dict[str, int]]
     daily: NotRequired[Changes]
     categories: NotRequired[dict[str, float]]
+
+
+class Moodlet(Trait):
+    """A mood that wears off after a few days (data/moodlets.py)."""
+
+    emoji: str
+    days: int
 
 
 class PersonalityScale(TypedDict):
