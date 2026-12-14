@@ -49,6 +49,22 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
             inline=False,
         )
 
+    risk = engine.meltdown_risk_text(character)
+
+    if event.get("meltdown"):
+        embed.add_field(
+            name="🌋 Meltdown!",
+            value="Stress got the better of them. No vetoes: only how to get through it.",
+            inline=False,
+        )
+    elif risk:
+        embed.add_field(name="⚠️ Stress is boiling over", value=risk, inline=False)
+
+    wishes = engine.wishes_text(character)
+
+    if wishes:
+        embed.add_field(name="💭 On their mind", value=wishes, inline=False)
+
     for index, option in enumerate(available_options(event, character)):
         letter = chr(65 + index)
 
@@ -123,7 +139,8 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
         f"{engine.STREAK_DAYS}+ days with {engine.STREAK_MIN_VOTERS}+ "
         f"voters: +{engine.STREAK_BONUS} • every "
         f"{engine.TOKEN_EVERY} streak days: a token\n"
-        "Chances are before these voting bonuses."
+        "Chances are before these voting bonuses.\n"
+        f"👻 With {engine.POSSESS_MIN_VOTERS}+ voters, someone's vote may be secretly reversed."
     )
 
     embed.set_footer(text=footer)
@@ -181,6 +198,12 @@ def results_embed(report, votes):
 
         embed.add_field(name="🎯 Roll modifiers", value=modifier_text, inline=False)
 
+    if report.get("possession"):
+        embed.add_field(name="👻 A voter was possessed", value=report["possession"], inline=False)
+
+    if report.get("tokens_earned"):
+        embed.add_field(name="🪙 Personal tokens", value=report["tokens_earned"], inline=False)
+
     if result["effects"]:
         embed.add_field(name="📊 Effects", value=describe_changes(result["effects"]), inline=False)
 
@@ -196,10 +219,20 @@ def results_embed(report, votes):
             inline=False,
         )
 
+    standing = engine.rep_change_text(report["rep_changes"])
+
+    if standing:
+        embed.add_field(name="🤝 Standing", value="\n".join(standing), inline=False)
+
     traits = trait_changes_text(report)
 
     if traits:
         embed.add_field(name="✨ Traits", value=traits, inline=False)
+
+    wishes = "\n".join(engine.wish_line(*wish) for wish in report["wishes"])
+
+    if wishes:
+        embed.add_field(name="💭 Wants and fears", value=wishes, inline=False)
 
     changes = life_changes_text(report)
 
@@ -272,6 +305,11 @@ def death_embed(report):
         ),
         inline=False,
     )
+
+    note = engine.death_note(report["cause"], life["life"])
+
+    if note:
+        embed.add_field(name="🪦 Death collection", value=note + " (see /deaths)", inline=False)
 
     heirloom = engine.TRAITS[life["heirloom"]]
     embed.add_field(

@@ -21,7 +21,7 @@ from engine import format_modifier
 from .channel import find_channel
 from .games import GameView
 from .identity import dress_embed
-from .text import describe_changes, status_text
+from .text import describe_changes, earned_text, status_text
 
 # How many times a day each menu can be opened (/shoplimit,
 # /activitylimit); 0 turns it off. A "day" is the computer's local date,
@@ -190,6 +190,13 @@ async def open_menu(bot, kind, user):
 
     database.update_game_state(**{f"{kind}_message": message.id})
 
+    # Opening a menu counts towards the opener's next personal token.
+    database.remember_player_name(user.id, user.name)
+    earned = earned_text(engine.count_interactions([user.id]))
+
+    if earned:
+        await channel.send(earned)
+
     return None, ends_at
 
 
@@ -219,6 +226,14 @@ async def close_menu(bot, kind):
     votes = database.get_menu_votes(kind, state[f"{kind}_visit"])
     winner = engine.menu_winner(votes)
     closed = f"{text['emoji']} The {text['name']} vote has closed."
+
+    # Every menu vote counts towards the voter's next personal token.
+    earned = earned_text(
+        engine.count_interactions(database.get_user_menu_votes(kind, state[f"{kind}_visit"]))
+    )
+
+    if earned:
+        await channel.send(earned)
 
     if not character["alive"]:
         await channel.send(f"{closed} There's nobody left to do it.")
@@ -364,6 +379,16 @@ def result_embed(report):
             embed.add_field(
                 name=f"✨ New: {trait['name']}", value=trait["description"], inline=False
             )
+        elif flag in engine.MOODLETS:
+            mood = engine.MOODLETS[flag]
+            embed.add_field(
+                name=f"{mood['emoji']} Now: {mood['name']}",
+                value=f"{mood['description']} ({mood['days']} days)",
+                inline=False,
+            )
+
+    for combo in report["combos"]:
+        embed.add_field(name="💥 Moods fused", value=engine.combo_text(combo), inline=False)
 
     if result["sets"].get("income") is not None:
         embed.add_field(

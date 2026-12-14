@@ -1,0 +1,313 @@
+"""
+Personal tokens (data/tokens.py): each player's own tokens, earned by
+playing, and how the character feels about them (favour). Players spend
+tokens with /token, one action a day, always in public: kind actions
+raise their favour and mean ones lower it. A disliked player's vote
+counts for less and they are likelier to be possessed; a favoured one
+wins ties.
+
+The first things to spend them on are spells: blessings and curses that
+work like traits for a few days. A natural 20 breaks every curse and
+sends it back at whoever cast it.
+"""
+
+import random
+from collections.abc import Iterable
+from typing import cast
+
+import database
+
+from .data.tokens import (
+    BACKFIRE_FAVOUR,
+    BLESS_FAVOUR,
+    BLESSINGS,
+    CURSE_BREAKS_ON,
+    CURSE_FAVOUR,
+    CURSES,
+    DISLIKED_AT,
+    DISLIKED_VOTE,
+    FAVOUR_MAX,
+    FAVOUR_MIN,
+    FAVOUR_WORDS,
+    FAVOURED_AT,
+    INTERACTIONS_PER_TOKEN,
+    PERSONAL_TOKENS_MAX,
+    POSSESSION_DISLIKED,
+    SPELLS,
+)
+from .effects import apply_flag_changes
+from .types import Character, RollResult, Row, TokenAction
+
+SPELL_ACTIONS = ("curse", "bless")
+
+
+def player(user_id: int) -> Row:
+    """A player's row in this life: tokens, favour, interactions, name..."""
+
+    return cast(Row, database.get_player(user_id))
+
+
+# Earning tokens
+
+
+def count_interactions(user_ids: Iterable[int]) -> list[tuple[int, int]]:
+    """
+    Count one interaction for each of these players (a vote, opening a
+    menu...). Every INTERACTIONS_PER_TOKEN earns a token, up to
+    PERSONAL_TOKENS_MAX. Returns (user_id, tokens now) for those who
+    earned one.
+    """
+
+    earned = []
+
+    for user_id in user_ids:
+        row = player(user_id)
+        interactions = row["interactions"] + 1
+        tokens = row["tokens"]
+
+        if interactions % INTERACTIONS_PER_TOKEN == 0 and tokens < PERSONAL_TOKENS_MAX:
+            tokens += 1
+            earned.append((user_id, tokens))
+
+        database.set_player(user_id, interactions=interactions, tokens=tokens)
+
+    return earned
+
+
+# Favour
+
+
+def change_favour(user_id: int, amount: int) -> int:
+    """Change how the character feels about a player; returns the new favour."""
+
+    favour = max(FAVOUR_MIN, min(FAVOUR_MAX, player(user_id)["favour"] + amount))
+    database.set_player(user_id, favour=favour)
+    return favour
+
+
+def favour_word(favour: int) -> str:
+    """What a favour is called ("Likes you", "Wary of you"...)."""
+
+    return next(word for limit, word in FAVOUR_WORDS if favour <= limit)
+
+
+def vote_weight(user_id: int) -> float:
+    """How much a player's vote counts: less when the character dislikes them."""
+
+    return DISLIKED_VOTE if player(user_id)["favour"] <= DISLIKED_AT else 1.0
+
+
+def weigh_votes(user_votes: dict[int, int]) -> dict[int, float]:
+    """{option_index: weighted votes} from {user_id: option_index}."""
+
+    weighted: dict[int, float] = {}
+
+    for user_id, index in user_votes.items():
+        weighted[index] = weighted.get(index, 0) + vote_weight(user_id)
+
+    return weighted
+
+
+def pick_poll_winner(user_votes: dict[int, int]) -> tuple[int, list[int]]:
+    """
+    The winning option from {user_id: option_index}, with votes weighed
+    by favour, and the options that tied. A tie goes to an option a
+    favoured player voted for, if there is one; otherwise it's random.
+    """
+
+    weighted = weigh_votes(user_votes)
+    highest = max(weighted.values())
+    tied = [index for index, count in weighted.items() if count == highest]
+    favoured = [
+        index
+        for index in tied
+        if any(
+            user_votes[user] == index and player(user)["favour"] >= FAVOURED_AT
+            for user in user_votes
+        )
+    ]
+
+    return random.choice(favoured or tied), tied
+
+
+def possession_weights(user_ids: Iterable[int]) -> dict[int, float]:
+    """How likely each voter is to be the possessed one: disliked players more."""
+
+    return {
+        user_id: POSSESSION_DISLIKED if player(user_id)["favour"] <= DISLIKED_AT else 1.0
+        for user_id in user_ids
+    }
+
+
+# Spending tokens
+
+
+def acted_today(user_id: int, day: int) -> bool:
+    """Has this player already spent a token today?"""
+
+    return any(action["user_id"] == user_id for action in token_actions(day=day))
+
+
+def token_problem(user_id: int, character: Character, playtest: bool = False) -> str:
+    """
+    Why this player can't spend a token now, or "" if they can. playtest
+    skips the rules about having a token and having voted.
+    """
+
+    row = player(user_id)
+
+    if not character["alive"]:
+        return "The character is dead. Tokens can't help now."
+    if acted_today(user_id, character["day"]):
+        return "You've already used a token today. One a day."
+    if playtest:
+        return ""
+    if not row["days"]:
+        return "Only people who have voted in this life can use tokens."
+    if row["tokens"] < 1:
+        left = INTERACTIONS_PER_TOKEN - row["interactions"] % INTERACTIONS_PER_TOKEN
+        return f"You have no tokens. Your next one comes in {left} more vote(s)."
+
+    return ""
+
+
+def spend_token(user_id: int, playtest: bool = False) -> None:
+    """Take one of a player's tokens (none in the playtester)."""
+
+    if not playtest:
+        database.set_player(user_id, tokens=player(user_id)["tokens"] - 1)
+
+
+def token_actions(action: str | None = None, day: int | None = None) -> list[TokenAction]:
+    """What players spent tokens on this life, oldest first."""
+
+    return cast(list[TokenAction], database.get_token_actions(action, day))
+
+
+# Spells: blessings and curses
+
+
+def active_spells(character: Character) -> list[TokenAction]:
+    """The blessings and curses on the character now."""
+
+    return [
+        action
+        for kind in SPELL_ACTIONS
+        for action in token_actions(kind)
+        if (action["until_day"] or -1) >= character["day"]
+    ]
+
+
+def cast_spell(spell: str, user_id: int, playtest: bool = False) -> str:
+    """
+    A player spends a token on a blessing or a curse: it lasts its days,
+    changes their favour and is counted for the voter awards. Returns a
+    problem, or "" if it worked.
+    """
+
+    character = database.get_character()
+
+    if spell not in SPELLS:
+        return "There's no such spell."
+
+    problem = token_problem(user_id, character, playtest)
+
+    if problem:
+        return problem
+
+    if any(action["target"] == spell for action in active_spells(character)):
+        return f"The character already has {SPELLS[spell]['name']}."
+
+    cursed = spell in CURSES
+    row = player(user_id)
+    spend_token(user_id, playtest)
+    change_favour(user_id, CURSE_FAVOUR if cursed else BLESS_FAVOUR)
+    counter = "curses" if cursed else "blessings"
+    database.set_player(user_id, **{counter: row[counter] + 1})
+
+    database.set_character(flags=apply_flag_changes(character["flags"], [spell]))
+    database.add_token_action(
+        character["day"],
+        user_id,
+        "curse" if cursed else "bless",
+        spell,
+        character["day"] + SPELLS[spell]["days"] - 1,
+    )
+
+    return ""
+
+
+def update_spells(result: RollResult | None) -> tuple[list[str], list[str]]:
+    """
+    At the end of the day: spells past their last day wear off, and a
+    natural 20 breaks every curse and sends it back (the caster loses
+    all their tokens and some favour). Returns (spells ended, names of
+    the players it backfired on).
+    """
+
+    character = database.get_character()
+    broken = result is not None and result["roll"] == CURSE_BREAKS_ON
+    lasting = {action["target"] for action in active_spells(character)}
+    backfires = []
+
+    for action in active_spells(character):
+        if broken and action["target"] in CURSES:
+            database.end_token_action(action["id"])
+            lasting.discard(action["target"])
+            row = player(action["user_id"])
+            database.set_player(action["user_id"], tokens=0, backfired=row["backfired"] + 1)
+            change_favour(action["user_id"], BACKFIRE_FAVOUR)
+            backfires.append(action["name"] or "someone")
+
+    ended = [flag for flag in character["flags"] if flag in SPELLS and flag not in lasting]
+
+    if ended:
+        database.set_character(
+            flags=apply_flag_changes(character["flags"], [f"-{flag}" for flag in ended])
+        )
+
+    return ended, backfires
+
+
+def spells_text(character: Character) -> list[str]:
+    """The spells on the character, one line each, with who cast them."""
+
+    lines = []
+
+    for action in active_spells(character):
+        spell = SPELLS[action["target"] or ""]
+        left = (action["until_day"] or 0) - character["day"] + 1
+        verb = "cursed" if action["action"] == "curse" else "blessed"
+        lines.append(
+            f"{spell['emoji']} {spell['name']} ({spell['description']}), "
+            f"{verb} by {action['name'] or 'someone'}: {left} day(s) left"
+        )
+
+    return lines
+
+
+def player_text(user_id: int, character: Character) -> str:
+    """A player's own tokens and favour, for /token status."""
+
+    row = player(user_id)
+    left = INTERACTIONS_PER_TOKEN - row["interactions"] % INTERACTIONS_PER_TOKEN
+    lines = [
+        f"🪙 **Tokens:** {row['tokens']} of {PERSONAL_TOKENS_MAX}"
+        + (f" (next one in {left} vote(s))" if row["tokens"] < PERSONAL_TOKENS_MAX else ""),
+        f"💗 **The character:** {favour_word(row['favour'])} ({row['favour']:+d})",
+    ]
+
+    if row["favour"] <= DISLIKED_AT:
+        lines.append(f"Your vote counts {DISLIKED_VOTE:g}, and spirits find you easy to possess.")
+    elif row["favour"] >= FAVOURED_AT:
+        lines.append("You win ties: the character listens to you.")
+
+    if acted_today(user_id, character["day"]):
+        lines.append("You've used your token action for today.")
+
+    return "\n".join(lines)
+
+
+# Names for the spells, for commands and the playtester.
+CURSE_IDS = list(CURSES)
+BLESSING_IDS = list(BLESSINGS)

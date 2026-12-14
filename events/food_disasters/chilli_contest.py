@@ -12,6 +12,7 @@ EVENT = {
     "options": [
         {
             "label": "Eat all twelve wings",
+            "sets": {"flags": ["mood_smug"]},
             "description": "Glory or the hospital. No in-between.",
             "critical_success": "You eat all twelve, then drink the sauce bowl. The chef bows. The pub renames the challenge after you, and your sweat briefly tastes of victory.",
             "success": "You finish all twelve without blinking. The pub falls silent. Your photo goes on the wall next to a fire extinguisher. Legend.",

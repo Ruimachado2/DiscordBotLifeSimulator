@@ -208,6 +208,10 @@ def show_report(report, votes_text=None):
             print(f"  Sets:           {result['sets']}")
         if report["flag_changes"]:
             print(f"  Flags:          {', '.join(report['flag_changes'])}")
+        for line in engine.rep_change_text(report["rep_changes"]):
+            print(cyan(f"  Standing:       {line}"))
+        for combo in report["combos"]:
+            print(cyan(f"  Moods fused:    {engine.combo_text(combo).replace('**', '')}"))
         for event_id, day in report["scheduled"]:
             print(cyan(f"  Follow-up:      {event_id} scheduled for day {day}"))
         if result["deadly"]:
@@ -222,6 +226,17 @@ def show_report(report, votes_text=None):
         for reason, changes in report["upkeep"]:
             print(f"    {reason:<36} {describe_changes(changes)}")
 
+    for change in report["cast_changes"]:
+        print(cyan("  " + engine.cast_change_text(*change)))
+    for wish in report["wishes"]:
+        print(cyan("  " + engine.wish_line(*wish).replace("*", "")))
+    for flag in report["moods_ended"]:
+        print(dim(f"  {engine.MOODLETS[flag]['name']} wore off"))
+    for name in report["backfires"]:
+        print(yellow(f"  🔁 The natural 20 broke {name}'s curse: it backfired on them"))
+    for flag in report["spells_ended"]:
+        print(dim(f"  {engine.SPELLS[flag]['name']} wore off"))
+
     print()
     print("  Day summary")
     for stat in (*engine.STATS, "income"):
@@ -230,7 +245,7 @@ def show_report(report, votes_text=None):
                 f"    {stat:<13} {before[stat]:>4} -> {after[stat]:<4} "
                 f"({coloured_signed(after[stat] - before[stat], stat)})"
             )
-    for field in ("living", "partner", "children", "pets", "form"):
+    for field in ("living", "partner", "lovers", "children", "pets", "form"):
         if after[field] != before[field]:
             print(f"    {field:<13} {before[field]} -> {after[field]}")
 
@@ -258,6 +273,9 @@ def show_report(report, votes_text=None):
         heading("GAME OVER")
         print(red(bold(f"  {report['cause']}.")))
         print(f"  Died at age {after['age']} on day {after['day']}.")
+        note = engine.death_note(report["cause"], life["life"])
+        if note:
+            print(f"  {note}")
         print(f"  Life score: {bold(life['score'])}   achievements: {len(life['achievements'])}")
         print(f"  Next character inherits: {heirloom} and {life['inheritance']} money")
         print("  Epitaph choices: " + " / ".join(f'"{text}"' for text in report["epitaphs"]))
@@ -265,13 +283,18 @@ def show_report(report, votes_text=None):
 
 
 def life_change_lines(report):
-    """Momentum, personality and a new partner, as plain lines."""
+    """Momentum, depression, personality and a new partner, as plain lines."""
 
     lines = []
     momentum = engine.momentum_change_text(report.get("momentum"))
 
     if momentum:
         lines.append(momentum)
+
+    mood = engine.depression_change_text(report.get("depression"))
+
+    if mood:
+        lines.append(mood)
 
     for scale, old, new in report.get("personality_changes", []):
         lines.append(f"Personality: {engine.growth_text(scale, old, new)}")

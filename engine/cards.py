@@ -1,13 +1,15 @@
 """
-Card checks: mistakes in event cards are found when the engine loads,
-so a broken card stops the bot instead of breaking a poll.
+Card checks: mistakes in event cards (and omens) are found when the
+engine loads, so a broken card stops the bot instead of breaking a poll.
 """
 
 from typing import Any, cast
 
 from events import EVENTS, get_event
 
-from .data import flavour
+from .cast import featured_cast
+from .data import names, omens, seasons
+from .data.cast import CAST
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
@@ -22,9 +24,12 @@ from .data.constants import (
     STATS,
     TEXT_FIELDS,
 )
+from .data.factions import FACTIONS
 from .data.forms import FORMS
+from .data.moodlets import MOODLETS
 from .data.mutations import MUTATIONS, RANDOM_MUTATION
 from .data.personality import PERSONALITY
+from .factions import rep_condition_problems
 from .types import Event, Option
 
 # The fields a card may use: the ones in types.py, less the special
@@ -92,6 +97,8 @@ def card_problems(event: Event) -> list[str]:
                 problems.append(
                     f"{where}: unknown mutation '{flag}' (see engine/data/mutations.py)"
                 )
+            if flag.lstrip("-").startswith("mood_") and flag.lstrip("-") not in MOODLETS:
+                problems.append(f"{where}: unknown mood '{flag}' (see engine/data/moodlets.py)")
 
     def check_personality(where: str, scales: Any) -> None:
         if not isinstance(scales, dict):
@@ -103,25 +110,58 @@ def card_problems(event: Event) -> list[str]:
                     f"{where}: unknown personality '{scale}' (use {', '.join(PERSONALITY)})"
                 )
 
+    def check_cast(where: str, rule: Any, is_set: bool) -> None:
+        if not isinstance(rule, dict):
+            problems.append(f"{where}: cast must be {{role: ...}}")
+            return
+        for role, value in rule.items():
+            if role not in CAST:
+                problems.append(f"{where}: unknown cast role '{role}' (use {', '.join(CAST)})")
+            elif is_set and not (
+                value in ("gone", "friend")
+                or isinstance(value, int)
+                or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
+            ):
+                problems.append(
+                    f'{where}: cast {role} must be a change like "+1", "gone" or "friend"'
+                )
+            elif not is_set and value not in ("met", "unmet") and not isinstance(value, dict):
+                problems.append(f'{where}: cast {role} must be "met", "unmet" or {{"min", "max"}}')
+
     def check_sets(where: str, sets: Any) -> None:
         for field, value in (sets or {}).items():
             if field == "flags":
                 check_flags(where, value)
+            elif field == "cast":
+                check_cast(where, value, is_set=True)
             elif field == "personality":
                 check_personality(where, value)
+            elif field == "rep":
+                if not isinstance(value, dict):
+                    problems.append(f'{where}: rep must be {{faction: "+n"}}')
+                    continue
+                for key, change in value.items():
+                    if key not in FACTIONS:
+                        problems.append(
+                            f"{where}: unknown faction '{key}' (use {', '.join(FACTIONS)})"
+                        )
+                    elif not (
+                        isinstance(change, str) and change[:1] in "+-" and change[1:].isdigit()
+                    ):
+                        problems.append(f'{where}: rep change for {key} must be like "+2" or "-1"')
             elif field == "living" and value not in LIVING:
                 problems.append(f"{where}: living must be one of {', '.join(LIVING)}")
             elif field == "form" and value not in FORMS:
                 problems.append(f"{where}: form must be one of {', '.join(FORMS)}")
             elif field == "partner" and value not in PARTNER:
                 problems.append(f"{where}: partner must be one of {', '.join(PARTNER)}")
-            elif field in ("income", "children", "pets"):
+            elif field in ("income", "children", "pets", "lovers", "gloom"):
                 if not (
                     isinstance(value, int)
                     or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
                 ):
                     problems.append(f'{where}: {field} must be a number or a change like "+1"')
-            elif field not in ("living", "partner", "form", "personality"):
+            elif field not in ("living", "partner", "form", "personality", "rep", "cast"):
                 problems.append(f"{where}: can't set '{field}'")
 
     menus = [kind for kind in MENUS if event.get(kind)]
@@ -147,10 +187,10 @@ def card_problems(event: Event) -> list[str]:
 
     for where, text in texts:
         for name in PLACEHOLDER.findall(text):
-            if name not in flavour.NAME_FALLBACKS:
+            if name not in names.NAME_FALLBACKS:
                 problems.append(
                     f"{where}: unknown name {{{name}}} (use "
-                    + ", ".join("{" + n + "}" for n in flavour.NAME_FALLBACKS)
+                    + ", ".join("{" + n + "}" for n in names.NAME_FALLBACKS)
                     + ")"
                 )
 
@@ -158,10 +198,10 @@ def card_problems(event: Event) -> list[str]:
         if form not in FORMS:
             problems.append(f"unknown form '{form}'")
 
-    if "season" in event and event["season"] not in (s["id"] for s in flavour.SEASONS):
+    if "season" in event and event["season"] not in (s["id"] for s in seasons.SEASONS):
         problems.append(
             f"unknown season '{event['season']}' (use "
-            + ", ".join(s["id"] for s in flavour.SEASONS)
+            + ", ".join(s["id"] for s in seasons.SEASONS)
             + ")"
         )
 
@@ -178,6 +218,20 @@ def card_problems(event: Event) -> list[str]:
 
     if "flags" in event.get("conditions", {}):
         check_flags("conditions", event["conditions"]["flags"])
+
+    # A card that names someone from the cast must make sure they're
+    # around (or, for an introduction, not met yet).
+    cast_rule = event.get("conditions", {}).get("cast", {})
+    check_cast("conditions", cast_rule, is_set=False)
+
+    for role in sorted(featured_cast(event) - set(cast_rule)):
+        problems.append(f'names {{{role}}} but has no "cast" condition on {role}')
+
+    if "rep" in event.get("conditions", {}):
+        problems += [f"conditions: {p}" for p in rep_condition_problems(event["conditions"]["rep"])]
+
+    if event.get("faction") is not None and event.get("faction") not in FACTIONS:
+        problems.append(f"unknown faction '{event.get('faction')}' (use {', '.join(FACTIONS)})")
 
     for option in event["options"]:
         where = f"option '{option.get('label')}'"
@@ -207,6 +261,15 @@ def card_problems(event: Event) -> list[str]:
 
         if "flags" in option.get("conditions", {}):
             check_flags(where + " conditions", option["conditions"]["flags"])
+
+        if "rep" in option.get("conditions", {}):
+            problems += [
+                f"{where} conditions: {p}"
+                for p in rep_condition_problems(option["conditions"]["rep"])
+            ]
+
+        if "cast" in option.get("conditions", {}):
+            check_cast(where + " conditions", option["conditions"]["cast"], is_set=False)
 
         if menu:
             problems += check_menu_choice(menu, where, option)
@@ -270,9 +333,27 @@ def mutation_problems() -> list[str]:
     return problems
 
 
+def omen_problems() -> list[str]:
+    """
+    Every omen needs its own id: an open poll saves only the id and looks
+    the omen up again when it closes, so a shared id gives the wrong one.
+    """
+
+    seen: set[str] = set()
+    problems = []
+
+    for omen in omens.OMENS + [omen for _, omen in omens.DATE_OMENS]:
+        if omen["id"] in seen:
+            problems.append(f'omen "{omen["id"]}" ({omen["name"]}): another omen has this id')
+        seen.add(omen["id"])
+
+    return problems
+
+
 def _check_cards() -> None:
     problems = [f"{event['id']}: {problem}" for event in EVENTS for problem in card_problems(event)]
     problems += mutation_problems()
+    problems += omen_problems()
 
     if problems:
         raise ValueError("Problems in event cards:\n" + "\n".join(problems))

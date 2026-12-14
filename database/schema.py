@@ -7,9 +7,28 @@ rows are made by open_game() (state.py).
 from . import connection
 from .connection import connect
 
-# Raise this when the tables change in a way an old file can't keep up
-# with. An older file is refused instead of half working.
-SCHEMA_VERSION = 2
+# Raise this when the tables change. A file one step behind is brought
+# up to date by UPGRADES; anything older is refused instead of half
+# working.
+SCHEMA_VERSION = 5
+
+
+# How to bring a file from each old version to the next one.
+UPGRADES = {
+    # 2 -> 3: extra partners (lovers) beside the main one.
+    2: ["ALTER TABLE character ADD COLUMN lovers INTEGER DEFAULT 0"],
+    # 3 -> 4: gloom, building up towards depression.
+    3: ["ALTER TABLE character ADD COLUMN gloom INTEGER DEFAULT 0"],
+    # 4 -> 5: personal tokens and favour (engine/tokens.py).
+    4: [
+        "ALTER TABLE voter_stats ADD COLUMN interactions INTEGER DEFAULT 0",
+        "ALTER TABLE voter_stats ADD COLUMN tokens INTEGER DEFAULT 0",
+        "ALTER TABLE voter_stats ADD COLUMN favour INTEGER DEFAULT 0",
+        "ALTER TABLE voter_stats ADD COLUMN blessings INTEGER DEFAULT 0",
+        "ALTER TABLE voter_stats ADD COLUMN curses INTEGER DEFAULT 0",
+        "ALTER TABLE voter_stats ADD COLUMN backfired INTEGER DEFAULT 0",
+    ],
+}
 
 
 def initialize():
@@ -18,6 +37,12 @@ def initialize():
         has_tables = db.execute(
             "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table'"
         ).fetchone()[0]
+
+        while has_tables and version in UPGRADES:
+            for statement in UPGRADES[version]:
+                db.execute(statement)
+            version += 1
+            db.execute(f"PRAGMA user_version = {version}")
 
         if has_tables and version != SCHEMA_VERSION:
             raise RuntimeError(
@@ -58,7 +83,9 @@ def initialize():
                 personality TEXT DEFAULT '{}',
                 momentum INTEGER DEFAULT 0,
                 leanings TEXT DEFAULT '{}',
-                partner_personality TEXT DEFAULT '{}'
+                partner_personality TEXT DEFAULT '{}',
+                lovers INTEGER DEFAULT 0,
+                gloom INTEGER DEFAULT 0
             )
         """)
 
@@ -153,6 +180,12 @@ def initialize():
                 lucky INTEGER DEFAULT 0,
                 jinxed INTEGER DEFAULT 0,
                 fate INTEGER DEFAULT 0,
+                interactions INTEGER DEFAULT 0,
+                tokens INTEGER DEFAULT 0,
+                favour INTEGER DEFAULT 0,
+                blessings INTEGER DEFAULT 0,
+                curses INTEGER DEFAULT 0,
+                backfired INTEGER DEFAULT 0,
                 PRIMARY KEY (game_id, user_id)
             )
         """)
@@ -239,6 +272,70 @@ def initialize():
                 money INTEGER,
                 stress INTEGER,
                 PRIMARY KEY (game_id, day)
+            )
+        """)
+
+        # The character's standing with each faction (engine/factions.py),
+        # for the current life.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS reputation (
+                game_id INTEGER,
+                faction TEXT,
+                standing INTEGER,
+                PRIMARY KEY (game_id, faction)
+            )
+        """)
+
+        # The recurring cast (engine/data/cast.py): who they are, how they
+        # feel about the character (-5 to 5) and whether they've met
+        # (0 not yet, 1 met, -1 gone). A new table needs no new schema
+        # version: old files simply gain it.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS cast_members (
+                game_id INTEGER,
+                role TEXT,
+                name TEXT,
+                opinion INTEGER DEFAULT 0,
+                met INTEGER DEFAULT 0,
+                PRIMARY KEY (game_id, role)
+            )
+        """)
+
+        # Wants and fears (kind "want" or "fear"): the current ones have
+        # no outcome yet. A new table needs no new schema version: old
+        # files simply gain it.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS wishes (
+                game_id INTEGER NOT NULL,
+                kind TEXT,
+                wish TEXT,
+                until_day INTEGER,
+                outcome TEXT
+            )
+        """)
+        db.execute("CREATE INDEX IF NOT EXISTS wishes_game ON wishes (game_id, kind)")
+
+        # Moodlets: the last day each mood flag (mood_...) lasts. A new
+        # table needs no new schema version: old files simply gain it.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS moodlets (
+                game_id INTEGER,
+                flag TEXT,
+                until_day INTEGER,
+                PRIMARY KEY (game_id, flag)
+            )
+        """)
+
+        # What players spent their personal tokens on (engine/tokens.py),
+        # in the current life. until_day is a spell's last day.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS token_actions (
+                game_id INTEGER,
+                day INTEGER,
+                user_id INTEGER,
+                action TEXT,
+                target TEXT,
+                until_day INTEGER
             )
         """)
 

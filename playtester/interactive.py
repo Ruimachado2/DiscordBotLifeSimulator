@@ -11,7 +11,7 @@ import engine
 from events import get_event
 
 from . import runlog, session
-from .actions import log_note, parse_votes, play, set_field
+from .actions import log_note, parse_votes, play, possess_counts, set_field
 from .display import (
     show_draw,
     show_event_list,
@@ -22,17 +22,25 @@ from .display import (
 )
 from .event_view import show_event
 from .menus import menu_command
-from .output import bold, dim, green, red, yellow
+from .output import bold, cyan, dim, green, red, yellow
 from .sql import sql_command
+
+# The tester's own player, for personal tokens.
+PLAYER = 1
 
 HELP = """
 Commands
   a, b, c...      pick that option (as if it won the vote) and roll
   a 17            pick option A and force the dice to land on 17
   r               pick a random option
-  vote 3 1 4 0    simulate vote counts per option (ties settled randomly)
+  vote 3 1 4 0    simulate vote counts per option (ties settled randomly;
+                  with 3+ votes, one may be possessed)
   skip            nobody votes: the day passes with no decision
   lucky           arm a community token: a failed roll is rerolled once
+  bless, curse    list the blessings or curses a player can cast
+  bless <id>      cast one as "you" (no token needed here; one a day),
+  curse <id>      e.g. "curse curse_hiccups". Favour shows in "token"
+  token           your personal tokens and favour
 
   shop            open the shop: what's on sale and the odds (any time)
   shop b          buy B (as if it won the shop vote); "shop b 17" forces the dice
@@ -47,7 +55,9 @@ Commands
 
   set <field> <v> change a field, e.g. "set money 5", "set age 40",
                   "set income 8", "set living own_place",
-                  "set partner married", "set children 2", "set pets 1",
+                  "set partner married", "set lovers 2", "set children 2",
+                  "set pets 1", "set gloom 8" (8+ makes the character
+                  depressed at the end of the day),
                   "set form vampire" (human, werewolf, vampire, frog, zombie),
                   "set name Brenda" (the life's name), "set tokens 2"
                   "set flags spider_powers,abducted" ("set flags -" clears)
@@ -233,6 +243,13 @@ def interactive_loop():
                     # Options and modifiers depend on stats: redraw them.
                     break
 
+                elif command in ("bless", "curse"):
+                    if spell_command(command, args):
+                        break
+
+                elif command == "token":
+                    print(engine.player_text(PLAYER, database.get_character()))
+
                 elif command == "lucky":
                     if not database.get_character()["tokens"]:
                         raise ValueError("no tokens (try 'set tokens 1')")
@@ -252,6 +269,7 @@ def interactive_loop():
 
                 elif command == "vote":
                     votes = parse_votes(args, options)
+                    possession = possess_counts(votes, options)
                     winner, tied = engine.pick_winner(votes)
                     if len(tied) > 1:
                         letters = ", ".join(chr(65 + i) for i in tied)
@@ -259,6 +277,18 @@ def interactive_loop():
                             yellow(f"  Tie between {letters}: randomly picked {chr(65 + winner)}")
                         )
                         log_note(f"Tie between {letters}: randomly picked {chr(65 + winner)}")
+                    if possession:
+                        line = (
+                            f"  👻 Voter #{possession['voter']} was possessed: their vote for "
+                            f"{chr(65 + possession['was'])} became a vote for {chr(65 + possession['now'])}"
+                            + (
+                                " (it changed the decision!)"
+                                if engine.possession_changed_result(votes, possession, winner)
+                                else ""
+                            )
+                        )
+                        print(cyan(line))
+                        log_note(line.strip())
                     play(event, options, winner, votes=votes)
                     event = None
                     break
@@ -286,3 +316,31 @@ def interactive_loop():
 
             except ValueError as error:
                 print(red(f"  {error}"))
+
+
+def spell_command(command, args):
+    """
+    "bless" / "curse": list the spells; with an id, cast it as the
+    tester's player. Returns True when the screen should be redrawn.
+    """
+
+    spells = engine.BLESSINGS if command == "bless" else engine.CURSES
+
+    if not args:
+        for flag, spell in spells.items():
+            print(f"  {flag:<24} {spell['emoji']} {spell['name']}: {spell['description']}")
+        return False
+
+    if args[0] not in spells:
+        raise ValueError(f"no {command} called {args[0]} (type '{command}' for the list)")
+
+    database.remember_player_name(PLAYER, "you")
+    problem = engine.cast_spell(args[0], PLAYER, playtest=True)
+
+    if problem:
+        raise ValueError(problem)
+
+    log_note(f"Cast {spells[args[0]]['name']}")
+    print(green(f"  Cast {spells[args[0]]['name']}."))
+    print(engine.player_text(PLAYER, database.get_character()))
+    return True

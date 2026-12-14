@@ -54,6 +54,31 @@ def parse_votes(args, options):
     return {i: c for i, c in enumerate(counts) if c > 0}
 
 
+def possess_counts(votes, options):
+    """
+    The possessed voter, for vote counts typed in the playtester: each
+    vote counts as a voter (#1, #2...). Changes votes in place and
+    returns the possession, or None.
+    """
+
+    user_votes = {}
+
+    for index, count in sorted(votes.items()):
+        for _ in range(count):
+            user_votes[len(user_votes) + 1] = index
+
+    possession = engine.possess(user_votes, options)
+
+    if possession:
+        votes[possession["was"]] -= 1
+        votes[possession["now"]] = votes.get(possession["now"], 0) + 1
+
+        if not votes[possession["was"]]:
+            del votes[possession["was"]]
+
+    return possession
+
+
 def set_field(field, value):
     if field == "flags":
         flags = [] if value == "-" else value.split(",")
@@ -97,7 +122,17 @@ def set_field(field, value):
         database.set_character(living=value)
         return
 
-    if field not in (*engine.STATS, "age", "day", "income", "children", "pets", "tokens"):
+    if field not in (
+        *engine.STATS,
+        "age",
+        "day",
+        "income",
+        "children",
+        "pets",
+        "lovers",
+        "gloom",
+        "tokens",
+    ):
         raise ValueError(f"unknown field '{field}'")
 
     value = int(value)

@@ -7,7 +7,9 @@ from collections.abc import Iterable
 
 from .data.constants import DIFFICULTY, EFFECT_SIZES, LIVING, MONEY_SIZES
 from .data.forms import FORMS
+from .data.moodlets import MOODLETS
 from .data.mutations import MUTATIONS
+from .data.tokens import SPELLS
 from .data.traits import TRAITS
 from .helpers import stat_value
 from .personality import change_personality
@@ -63,7 +65,8 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
     """
     Turn an option's "sets" into final values. A string like "+5" or
     "-3" changes the current value instead (e.g. a raise in income).
-    Flag changes are left as they are (see apply_flag_changes).
+    Flag and cast changes are left as they are (see apply_flag_changes
+    and cast.apply_cast_changes).
     """
 
     final: Sets = {}
@@ -73,8 +76,17 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
             final[field] = list(value)
             continue
 
+        if field == "cast":
+            final[field] = dict(value)
+            continue
+
         if field == "personality":
             final[field] = change_personality(character, value)
+            continue
+
+        if field == "rep":
+            # Faction standing changes, kept as they are (factions.py).
+            final[field] = dict(value)
             continue
 
         if isinstance(value, str) and value[:1] in "+-":
@@ -86,12 +98,16 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
 
 
 def traits_of(character: Character) -> list[tuple[str, Trait]]:
-    """The character's traits as (flag, trait) pairs, mutations included."""
+    """
+    The character's traits as (flag, trait) pairs, mutations included,
+    with the moods they are in (moodlets work like traits while they
+    last) and the players' blessings and curses (data/tokens.py).
+    """
 
     return [
-        (f, TRAITS.get(f) or MUTATIONS[f])
+        (f, TRAITS.get(f) or MUTATIONS.get(f) or MOODLETS.get(f) or SPELLS[f])
         for f in character.get("flags", [])
-        if f in TRAITS or f in MUTATIONS
+        if f in TRAITS or f in MUTATIONS or f in MOODLETS or f in SPELLS
     ]
 
 
