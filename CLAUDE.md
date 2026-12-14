@@ -22,6 +22,17 @@ and `events/__init__.py`; this file points at them and doesn't copy them.
 Don't add a changelog: git history does that. If nothing above changed,
 leave the file alone. Mention the CLAUDE.md change in your summary.
 
+## Keeping the player guide current (do this every update)
+
+`game_tutorial.md` explains every rule to **players**, not coders. Any
+change players can notice must update it in the same commit: a new or
+changed mechanic, balance number, stat, form, trait or item, shop or
+activity choice, achievement, omen, season, command, or event category.
+Write for players: plain British English, no code names, flags or file
+paths, real numbers ("−2 on every roll", not `DEPRESSED_ROLL_PENALTY`).
+Fix the existing section in place; add a section (and a contents line)
+only for a new system. Mention the guide change in your summary.
+
 ## Layout
 
 Every package's `__init__.py` starts with a map of its files. Read the map
@@ -31,6 +42,7 @@ rename a file.
 | Path | What it is |
 |---|---|
 | `main.py` | Starts the bot. The token is `DISCORD_TOKEN` in `.env` |
+| `game_tutorial.md` | The player guide: every rule explained for players. Update it with every player-facing change |
 | `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
 | `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, omens, crazy days, seasons, names, epitaphs |
 | `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
