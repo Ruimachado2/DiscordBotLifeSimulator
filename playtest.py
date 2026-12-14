@@ -7,6 +7,7 @@ It uses the real game rules (engine/) and a separate database
     python playtest.py                 continue the test character
     python playtest.py --new           start a fresh test character
     python playtest.py --seed 42       same dice and events every run
+    python playtest.py --play          play it like on Discord (no testing details)
     python playtest.py --auto 30       play 30 days on autopilot
     python playtest.py --auto 30 -v    ...showing every detail
     python playtest.py --lives 200     simulate 200 whole lives (balance check)

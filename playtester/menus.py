@@ -8,7 +8,7 @@ Discord, the tester can use them as often as it likes.
 import database
 import engine
 
-from . import session
+from . import play_view, session
 from .actions import log_note, parse_votes
 from .output import bold, coloured_signed, cyan, describe_changes, dim, green, heading, yellow
 
@@ -51,6 +51,9 @@ def show_menu(kind, character):
         )
         print(dim(f"     {option['description']}"))
 
+        if session.PLAY:
+            continue
+
         effects = engine.resolve_effects(option["effects"], character)
         rewards = {s: v for s, v in effects.items() if engine.is_good(s, v)}
         costs = {s: v for s, v in effects.items() if not engine.is_good(s, v)}
@@ -76,7 +79,7 @@ def show_menu(kind, character):
         if engine.option_blockers(entry, character)
     ]
 
-    if locked:
+    if locked and not session.PLAY:
         print(dim("  Not available now: " + ", ".join(locked)))
 
     return options
@@ -104,6 +107,11 @@ def show_choice(report, votes_text=None):
     )
     print(f"  {result['narrative']}")
     print(green(f"  Effects: {describe_changes(result['effects'])}"))
+
+    if session.PLAY:
+        for line in play_view.trait_lines(report):
+            print(green(f"  {line}"))
+        return
 
     if result["sets"]:
         print(green("  Sets: " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())))
@@ -151,6 +159,9 @@ def menu_command(kind, args):
 
         if len(args[0]) != 1 or not 0 <= index < len(options):
             raise ValueError(f"no choice {args[0].upper()} (type '{command}' to see them)")
+
+        if len(args) > 1 and session.PLAY:
+            raise ValueError("no forcing the dice in --play")
 
         if len(args) > 1:
             roll = int(args[1])

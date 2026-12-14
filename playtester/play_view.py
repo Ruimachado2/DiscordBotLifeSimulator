@@ -1,0 +1,316 @@
+"""
+--play: the day as players see it on Discord. The status, the poll and
+the results, with no ids, weights, flags or other testing details.
+"""
+
+import engine
+
+from .output import bar, bold, cyan, dim, green, heading, red, signed, wrap, yellow
+
+
+def changes_text(changes):
+    """Stat changes in plain words: "happiness +5, money -10"."""
+
+    return ", ".join(f"{stat} {signed(amount)}" for stat, amount in changes.items())
+
+
+def show_status(character):
+    """The character sheet, much like /status."""
+
+    status = (
+        f"{engine.life_name(character)}  |  Day {character['day']}  |  "
+        f"Age {character['age']} ({engine.stage_name(character['age'])})"
+    )
+
+    if not character["alive"]:
+        status += "  |  DECEASED"
+
+    heading(status)
+
+    form = engine.form_of(character)
+
+    if character["form"] != "human":
+        print(f"  {form['emoji']} {bold(form['name'])}: {form['description']}")
+
+    for stat in engine.BOUNDED_STATS:
+        print(f"  {stat:<13}{character[stat]:>4}  {bar(character[stat])}")
+
+    living, rent = engine.LIVING.get(character["living"], (character["living"], 0))
+    print(f"  {'money':<13}{character['money']:>4}")
+    print(f"  {'home':<13}{living}, income {character['income']}/day, rent {rent}/day")
+    print(f"  {'personality':<13}{engine.personality_text(character)}")
+
+    lines = [
+        ("family", engine.family_text(character)),
+        ("partner", engine.partner_text(character)),
+        ("momentum", engine.momentum_text(character)),
+        ("mood", engine.depression_text(character)),
+        ("standing", engine.reputation_text()),
+    ]
+
+    for label, text in lines:
+        if text:
+            print(f"  {label:<13}{text}")
+
+    if character["tokens"]:
+        print(f"  {'tokens':<13}{character['tokens']} community token(s)")
+
+    for flag, trait in engine.traits_of(character):
+        if not engine.is_mood(flag) and flag not in engine.SPELLS:
+            print(f"  {'trait':<13}{trait['name']}: {trait['description']}")
+
+    for line in engine.spells_text(character):
+        print(f"  {'spell':<13}{line}")
+
+    moods = engine.moodlets_of(character)
+
+    if moods:
+        print(
+            f"  {'moods':<13}"
+            + ", ".join(f"{m['emoji']} {m['name']} ({days}d)" for _, m, days in moods)
+        )
+
+    for line in engine.cast_text().splitlines():
+        print(f"  {'cast':<13}{line}")
+
+
+def show_poll(event, character):
+    """The day's poll, as the Discord poll shows it. Returns the options."""
+
+    event = engine.personalise(event, character)
+    omen = engine.omen_for(character)
+
+    heading(f"📖 {event['title']}")
+    wrap(event["description"])
+
+    if omen:
+        print(
+            yellow(
+                f"\n  {omen['emoji']} Omen: {omen['name']}. {omen['text']} "
+                f"Every roll today: {signed(omen['modifier'])}"
+            )
+        )
+
+    risk = engine.meltdown_risk_text(character)
+
+    if event.get("meltdown"):
+        print(red("\n  🌋 Meltdown! Stress got the better of them. No vetoes."))
+    elif risk:
+        print(red(f"\n  ⚠️ {risk}"))
+
+    wishes = engine.wishes_text(character)
+
+    if wishes:
+        print()
+        for line in wishes.replace("*", "").splitlines():
+            print(cyan(f"  {line}"))
+
+    options = engine.available_options(event, character)
+    print()
+
+    for index, option in enumerate(options):
+        letter = chr(65 + index)
+
+        if option.get("veto") or option.get("fate"):
+            emoji = "🎟️" if option.get("veto") else "🎲"
+            print(bold(f"  {letter}. {emoji} {option['label']}"))
+            print(dim(f"     {option['description']}"))
+            continue
+
+        modifier = engine.option_modifier(option, character, engine.omen_modifiers(omen))
+        difficulty = engine.difficulty_of(option)[0]
+        extras = ""
+
+        if difficulty != "Normal":
+            extras += f", {difficulty.lower()}"
+
+        cost = engine.money_cost(option, character)
+
+        print(
+            bold(f"  {letter}. {option['label']}")
+            + f"   🎲 {engine.success_chance(modifier)}% (roll {signed(modifier)}{extras})"
+            + (yellow(f"   💸 costs {cost}") if cost else "")
+            + (red("   ☠️ deadly on a natural 1") if option.get("deadly") else "")
+        )
+        print(dim(f"     {option['description']}"))
+
+    if event.get("no_vote"):
+        print(cyan("\n  🌕 No vote tonight: the full moon decides."))
+    elif event.get("no_tokens") and character["tokens"]:
+        print(cyan("\n  🎟️ Tokens don't work here."))
+    elif character["tokens"]:
+        print(cyan(f"\n  🎟️ Community tokens: {character['tokens']} ('lucky' arms a reroll)"))
+
+    season = engine.current_season()
+    footer = f"Day {character['day']}"
+
+    if season:
+        footer += f" • {season['emoji']} {season['name']}"
+
+    if character["vote_streak"]:
+        footer += f" • Turnout streak: {character['vote_streak']} day(s)"
+
+    print(dim(f"\n  {footer}"))
+
+    return options
+
+
+def show_results(report, votes_text=None):
+    """How the day went, as the Discord results message shows it."""
+
+    after = report["after"]
+    result = report["result"]
+
+    if report["vetoed"]:
+        heading("🎟️ Vetoed")
+        print(cyan(f"  The community spent a token to skip {report['event']['title']}."))
+        return
+
+    if not result:
+        heading("Nobody voted")
+        print(yellow("  No decision was made."))
+    else:
+        option = report["option"]
+        heading("🎲 The Results Are In!")
+
+        if report["fate"]:
+            print(f"  Decision: 🎲 Let fate decide... fate chose {bold(option['label'])}")
+        else:
+            print(f"  Decision: {bold(option['label'])}")
+
+        if votes_text:
+            print(f"  Votes:    {votes_text}")
+
+        if report["lucky"]:
+            first, second = report["lucky"]
+            print(cyan(f"  🍀 Lucky token: rolled {first}, rerolled {second}"))
+
+        print(
+            f"  Dice:     {result['roll']} {signed(result['modifier'])} = "
+            f"{bold(result['total'])}/20"
+        )
+
+        colour = green if result["level"] >= engine.SUCCESS else yellow
+        print(f"  Outcome:  {colour(bold(result['outcome']))}")
+        print()
+        wrap(result["narrative"])
+
+        if result["modifiers"]:
+            print()
+            print("  🎯 Roll modifiers")
+            for reason, amount in result["modifiers"]:
+                print(f"    {reason}: {signed(amount)}")
+
+        if result["effects"]:
+            print(f"\n  📊 Effects: {changes_text(result['effects'])}")
+
+    if report["form_change"]:
+        new = engine.FORMS[report["form_change"][1]]
+        if report["form_change"][1] == "human":
+            print(green("\n  The character is human again!"))
+        else:
+            print(green(f"\n  {new['emoji']} Transformation! Now a {new['name'].lower()}."))
+
+    for line in engine.rep_change_text(report["rep_changes"]):
+        print(cyan(f"  🤝 {line}"))
+
+    for line in trait_lines(report):
+        print(cyan(f"  {line}"))
+
+    for wish in report["wishes"]:
+        print(cyan("  💭 " + engine.wish_line(*wish).replace("*", "")))
+
+    for line in life_lines(report):
+        print(cyan(f"  🌱 {line}"))
+
+    for name in report["backfires"]:
+        print(yellow(f"  🔁 The natural 20 broke {name}'s curse: it backfired on them"))
+
+    for flag in report["spells_ended"]:
+        print(dim(f"  {engine.SPELLS[flag]['name']} wore off"))
+
+    if report["birthday"]:
+        print(green(f"\n  🎂 Birthday! Now {after['age']}."))
+
+    if report["token_earned"]:
+        print(green(f"  🎟️ Token earned! The community now has {after['tokens']}."))
+
+    for achievement in report["achievements"]:
+        print(green(f"\n  🏆 {achievement['name']}: {achievement['description']}"))
+
+    if report["died"]:
+        show_death(report)
+
+
+def trait_lines(report):
+    """Traits and moods gained or lost (a day or a menu choice); other flags stay hidden."""
+
+    lines = []
+
+    for change in report["flag_changes"]:
+        name = change.lstrip("-")
+        lost = change.startswith("-")
+
+        if name == "depressed":
+            continue
+
+        if name in engine.TRAITS:
+            trait = engine.TRAITS[name]
+            verb = "Lost" if lost else "New trait"
+            lines.append(f"✨ {verb}: {trait['name']} ({trait['description']})")
+        elif name in engine.MOODLETS:
+            mood = engine.MOODLETS[name]
+            verb = "No longer" if lost else "Now"
+            lines.append(f"{mood['emoji']} {verb} {mood['name']}")
+
+    lines += [f"💥 {engine.combo_text(combo).replace('**', '')}" for combo in report["combos"]]
+
+    for flag in report.get("moods_ended", []):
+        mood = engine.MOODLETS[flag]
+        lines.append(f"{mood['emoji']} No longer {mood['name'].lower()}")
+
+    return lines
+
+
+def life_lines(report):
+    """Momentum, depression, personality, a new partner and the cast."""
+
+    lines = []
+
+    for text in (
+        engine.momentum_change_text(report.get("momentum")),
+        engine.depression_change_text(report.get("depression")),
+    ):
+        if text:
+            lines.append(text)
+
+    for scale, old, new in report.get("personality_changes", []):
+        lines.append(engine.growth_text(scale, old, new))
+
+    if report.get("new_partner"):
+        lines.append(f"Meet {report['new_partner']}")
+
+    lines += [engine.cast_change_text(*change) for change in report["cast_changes"]]
+
+    return lines
+
+
+def show_death(report):
+    after = report["after"]
+    life = report["life"]
+    heirloom = engine.TRAITS[life["heirloom"]]["name"]
+
+    heading("🪦 Rest in Peace")
+    print(red(bold(f"  {report['cause']}.")))
+    print(f"  They lived to {after['age']}, surviving {after['day']} days of decisions.")
+    print(f"  🏆 Life score: {bold(life['score'])}")
+
+    note = engine.death_note(report["cause"], life["life"])
+
+    if note:
+        print(f"  🪦 {note}")
+
+    inheritance = f" and {life['inheritance']} money" if life["inheritance"] else ""
+    print(f"  🎁 The next character inherits the {heirloom}{inheritance}.")
+    print("  Epitaph choices: " + " / ".join(f'"{text}"' for text in report["epitaphs"]))
+    print(dim("  Type 'new' to start a new life."))

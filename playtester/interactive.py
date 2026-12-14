@@ -10,7 +10,7 @@ import database
 import engine
 from events import get_event
 
-from . import runlog, session
+from . import play_view, runlog, session
 from .actions import log_note, parse_votes, play, possess_counts, set_field
 from .display import (
     show_draw,
@@ -75,16 +75,44 @@ Commands
   quit            leave
 """
 
+# The commands in --play mode: what a player could do on Discord.
+PLAY_HELP = """
+Commands
+  a, b, c...      vote for that option (it wins) and roll
+  r               pick a random option
+  vote 3 1 4 0    vote counts per option, as if several people voted
+  skip            nobody votes: the day passes with no decision
+  lucky           spend a community token: a failed roll is rerolled once
+  bless, curse    list the blessings or curses; "bless <id>" casts one
+  token           your personal tokens and how the character feels about you
+  shop            the shop; "shop b" buys B
+  do              activities (gym, job, course, night out); "do a" picks A
+  stats           show the character
+  recap           the life so far
+  hall            the hall of past lives
+  history         past events
+  new             start a new life (after a death)
+  help            show this list
+  quit            leave
+"""
+
+# Testing commands that --play turns off: they show or change what
+# players can't.
+TESTING_COMMANDS = {"reroll", "event", "events", "draw", "set", "sql"}
+
 
 def interactive(seed, log_path):
 
-    # Print sarting header
-    print(
-        bold("Life Simulator playtest")
-        + dim(
-            f"   seed {seed}   database: {database.connection.DB_PATH}   type 'help' for commands"
+    # Print the starting header
+    if session.PLAY:
+        print(bold("Life Simulator") + dim("   type 'help' for commands"))
+    else:
+        print(
+            bold("Life Simulator playtest")
+            + dim(
+                f"   seed {seed}   database: {database.connection.DB_PATH}   type 'help' for commands"
+            )
         )
-    )
 
     # Set up the log if requested
     if log_path:
@@ -98,7 +126,8 @@ def interactive(seed, log_path):
                 "Ageing": engine.ageing_text(),
             },
         )
-        print(dim(f"  Logging to {log_path}"))
+        if not session.PLAY:
+            print(dim(f"  Logging to {log_path}"))
 
     # Start the interactive loop, and make sure to close the log at the end of the session.
     try:
@@ -106,7 +135,8 @@ def interactive(seed, log_path):
     finally:
         if session.SESSION_LOG:
             session.SESSION_LOG.close()
-            print(dim(f"  Log saved: {log_path}"))
+            if not session.PLAY:
+                print(dim(f"  Log saved: {log_path}"))
 
 
 def interactive_loop():
@@ -119,17 +149,21 @@ def interactive_loop():
 
         if dead:
             # The character is dead and this run ended. You can start a new life, or look at the history or hall of fame.
-            show_stats(character)
+            status_view(character)
             print(red(f"\n  {character['cause_of_death']}."))
             print(dim("  This character is dead. Type 'new' for a new life, or 'history'/'quit'."))
             options = []
         else:
             # Print the stats and draw the event only if we don't have an event already
             if event is None:
-                show_stats(character)
-                show_draw(character)
+                status_view(character)
+                if not session.PLAY:
+                    show_draw(character)
                 event = engine.choose_event(character, exclude=session.VETOED)
-            options = show_event(event, character)
+            if session.PLAY:
+                options = play_view.show_poll(event, character)
+            else:
+                options = show_event(event, character)
 
         # The command prompt loop: only stop when the user picks an option, or types "quit" or Ctrl-D.
         while True:
@@ -151,13 +185,16 @@ def interactive_loop():
                     return
 
                 if command == "help":
-                    print(HELP)
+                    print(PLAY_HELP if session.PLAY else HELP)
+
+                elif session.PLAY and command in TESTING_COMMANDS:
+                    print(red(f"  '{command}' is a testing command: not in --play."))
 
                 elif command == "sql":
                     sql_command(line[len(command) :].strip())
 
                 elif command == "stats":
-                    show_stats(database.get_character())
+                    status_view(database.get_character())
 
                 elif command == "history":
                     show_history()
@@ -301,6 +338,8 @@ def interactive_loop():
 
                     # Optionally force dice roll (Only for testing).
                     roll = None
+                    if args and session.PLAY:
+                        raise ValueError("no forcing the dice in --play")
                     if args:
                         roll = int(args[0])
                         if not 1 <= roll <= 20:
@@ -316,6 +355,15 @@ def interactive_loop():
 
             except ValueError as error:
                 print(red(f"  {error}"))
+
+
+def status_view(character):
+    """The character: as players see it in --play, every detail otherwise."""
+
+    if session.PLAY:
+        play_view.show_status(character)
+    else:
+        show_stats(character)
 
 
 def spell_command(command, args):
