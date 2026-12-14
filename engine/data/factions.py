@@ -56,6 +56,15 @@ FACTIONS: dict[str, Faction] = {
         "emoji": "🦙",
         "categories": [],
     },
+    # A petty goddess with an altar in the woods (events/altar/). Standing
+    # is her favour: offerings raise it, boons spend it, and smashing her
+    # altar brings worse and worse wrath. Altar cards set "faction": None
+    # and change it on purpose with "rep".
+    "goddess": {
+        "name": "Grizelda, Goddess of Small Grudges",
+        "emoji": "🗿",
+        "categories": ["altar"],
+    },
 }
 
 REP_MIN = -10

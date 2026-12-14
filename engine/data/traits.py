@@ -228,6 +228,25 @@ TRAITS: dict[str, Trait] = {
         "checks": {"happiness": 1},
         "categories": {"food_disasters": 0.5, "family_chaos": 0.25},
     },
+    # Grizelda's altar (events/altar/): her favourite, and her wrath.
+    "goddess_favourite": {
+        "name": "Grizelda's favourite",
+        "description": "A petty goddess has decided you're one of the good ones",
+        "checks": {"happiness": 1, "health": 1, "social": 1, "intelligence": 1},
+    },
+    "ball_and_chain": {
+        "name": "Ball and chain",
+        "description": "Grizelda's second warning, clamped round your ankle",
+        "checks": {"fitness": -2, "health": -1},
+        "daily": {"stress": 1},
+        "categories": {"altar": 1.0},
+    },
+    "goddess_darkness": {
+        "name": "Grizelda's darkness",
+        "description": "Smashed her altar three times. The lights flicker wherever you go",
+        "checks": {"happiness": -1, "health": -1, "social": -1, "intelligence": -1, "fitness": -1},
+        "daily": {"stress": 1},
+    },
     # Wanted (data/wanted.py): hunted by someone the character wronged,
     # until an ambush card clears it.
     "wanted_shopkeeper": {
