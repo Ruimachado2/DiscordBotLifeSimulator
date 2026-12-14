@@ -140,6 +140,9 @@ sets         (optional) Fields changed on a success:
                                   (or set it: {"daring": 2})
              Flags listed in engine/data/traits.py are traits that help
              some rolls.
+    "rep"        faction standing changes: {"frogs": "+2", "cult": "-1"}
+                 (engine/data/factions.py). Also a condition:
+                 "conditions": {"rep": {"frogs": {"min": 4}}}
 failure_sets (optional) The same, on a failure. To make something happen
              either way (e.g. quitting a job), put it in both.
 followup     (optional) An event that happens some days after a success:

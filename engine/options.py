@@ -8,6 +8,7 @@ from typing import Any, cast
 
 from .data.constants import FATE_CHANCE, FATE_OPTION, VETO_OPTION
 from .effects import money_cost
+from .factions import reputation
 from .personality import personality_of
 from .types import Character, Conditions, Event, Option
 
@@ -21,6 +22,7 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
     {"living": ["shared", "own_place"]}  one of several values
     {"flags": ["abducted", "-famous"]}   has / hasn't these flags
     {"personality": {"daring": {"min": 1}}}  personality scores
+    {"rep": {"frogs": {"min": 4}}}       standing with a faction
     """
 
     reasons: list[str] = []
@@ -35,6 +37,18 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
                     reasons.append(f"has flag {flag[1:]}")
                 elif not flag.startswith("-") and flag not in have:
                     reasons.append(f"needs flag {flag}")
+
+            continue
+
+        if field == "rep":
+            # {"rep": {"frogs": {"min": 4}}}: standing with a faction.
+            standing = reputation()
+
+            for key, limits in rule.items():
+                if standing[key] < limits.get("min", -99):
+                    reasons.append(f"{key} standing {standing[key]} < {limits['min']}")
+                if standing[key] > limits.get("max", 99):
+                    reasons.append(f"{key} standing {standing[key]} > {limits['max']}")
 
             continue
 

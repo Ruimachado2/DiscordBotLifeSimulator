@@ -20,6 +20,7 @@ The summary has:
     fate            times the community let fate decide
     categories      how many events of each category happened
     young_categories  the same, counting only events before age 25
+    reputation      {faction: standing} (data/factions.py)
     all_categories  how many event categories exist (creature folders
                     included, so "every category" is near impossible)
 """
@@ -200,6 +201,18 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Gone Too Soon",
         "description": "Die before turning 25",
         "check": lambda life: life["died"] and life["character"]["age"] < 25,
+    },
+    {
+        "id": "pillar_of_the_community",
+        "name": "Pillar of the Community",
+        "description": "Be Honoured by a faction (standing 10)",
+        "check": lambda life: max(life["reputation"].values()) >= 10,
+    },
+    {
+        "id": "public_enemy",
+        "name": "Public Enemy",
+        "description": "Be hated by two factions at once",
+        "check": lambda life: sum(v <= -4 for v in life["reputation"].values()) >= 2,
     },
 ]
 

@@ -58,6 +58,11 @@ def status_text(character):
     if character.get("tokens"):
         lines.append(f"🎟️ Community tokens: {character['tokens']}")
 
+    standing = engine.reputation_text()
+
+    if standing:
+        lines.append(f"🤝 Standing: {standing}")
+
     for _, trait in engine.traits_of(character):
         lines.append(f"✨ {trait['name']}: {trait['description']}")
 

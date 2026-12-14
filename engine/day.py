@@ -39,6 +39,7 @@ from .data.constants import (
 )
 from .dates import omen_for, omen_modifiers
 from .effects import apply_flag_changes, resolve_sets
+from .factions import apply_rep_changes, rep_changes
 from .growth import (
     Leanings,
     choice_leanings,
@@ -134,6 +135,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "cause": None,
         "birthday": False,
         "flag_changes": [],
+        "rep_changes": [],
         "scheduled": [],
         "chosen": None,
         "fate": False,
@@ -296,6 +298,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
 
     event_sets = resolve_sets(event.get("sets"), before)
     flag_changes = event_sets.pop("flags", []) + result["flag_changes"]
+    event_rep = event_sets.pop("rep", {})
 
     if event_sets:
         database.set_character(**event_sets)
@@ -317,6 +320,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
             database.set_character(flags=apply_flag_changes(now["flags"], [f"was_{now['form']}"]))
 
     report["flag_changes"] = flag_changes
+    report["rep_changes"] = apply_rep_changes(rep_changes(event, result, event_rep))
 
 
 def _book_followups(report: DayReport, result: RollResult) -> None:

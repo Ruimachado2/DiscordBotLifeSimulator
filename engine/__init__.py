@@ -22,6 +22,7 @@ Where things are:
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
     partner.py     the partner's personality and compatibility
+    factions.py    standing with the factions, changed by card outcomes
     menus.py       the shop and activities: votes players start themselves
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
@@ -40,6 +41,7 @@ from .daily import *
 from .data import flavour
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from .data.constants import *
+from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.personality import PERSONALITY
 from .data.traits import TRAITS
@@ -47,6 +49,7 @@ from .dates import *
 from .day import *
 from .draw import *
 from .effects import *
+from .factions import *
 from .growth import *
 from .helpers import *
 from .lives import *

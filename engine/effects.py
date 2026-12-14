@@ -76,6 +76,11 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
             final[field] = change_personality(character, value)
             continue
 
+        if field == "rep":
+            # Faction standing changes, kept as they are (factions.py).
+            final[field] = dict(value)
+            continue
+
         if isinstance(value, str) and value[:1] in "+-":
             value = max(0, stat_value(character, field) + int(value))
 

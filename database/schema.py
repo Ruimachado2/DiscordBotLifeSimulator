@@ -242,4 +242,15 @@ def initialize():
             )
         """)
 
+        # The character's standing with each faction (engine/factions.py),
+        # for the current life.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS reputation (
+                game_id INTEGER,
+                faction TEXT,
+                standing INTEGER,
+                PRIMARY KEY (game_id, faction)
+            )
+        """)
+
         db.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")

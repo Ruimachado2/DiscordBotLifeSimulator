@@ -196,6 +196,11 @@ def results_embed(report, votes):
             inline=False,
         )
 
+    standing = engine.rep_change_text(report["rep_changes"])
+
+    if standing:
+        embed.add_field(name="🤝 Standing", value="\n".join(standing), inline=False)
+
     traits = trait_changes_text(report)
 
     if traits:

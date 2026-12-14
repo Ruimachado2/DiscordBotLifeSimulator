@@ -208,6 +208,8 @@ def show_report(report, votes_text=None):
             print(f"  Sets:           {result['sets']}")
         if report["flag_changes"]:
             print(f"  Flags:          {', '.join(report['flag_changes'])}")
+        for line in engine.rep_change_text(report["rep_changes"]):
+            print(cyan(f"  Standing:       {line}"))
         for event_id, day in report["scheduled"]:
             print(cyan(f"  Follow-up:      {event_id} scheduled for day {day}"))
         if result["deadly"]:

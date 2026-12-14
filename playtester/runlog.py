@@ -106,6 +106,8 @@ class RunLog:
             effects += " · sets " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())
         if report["flag_changes"]:
             effects += " · flags " + ", ".join(report["flag_changes"])
+        for line in engine.rep_change_text(report["rep_changes"]):
+            effects += " · " + line
         for event_id, day in report["scheduled"]:
             effects += f" · follow-up `{event_id}` on day {day}"
 
@@ -228,6 +230,8 @@ class RunLog:
                 effects += " · sets " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())
             if report["flag_changes"]:
                 effects += " · flags " + ", ".join(report["flag_changes"])
+            for line in engine.rep_change_text(report["rep_changes"]):
+                effects += " · " + line
             for event_id, day in report["scheduled"]:
                 effects += f" · follow-up `{event_id}` on day {day}"
             self.write(f"**Effects:** {effects}  ")
