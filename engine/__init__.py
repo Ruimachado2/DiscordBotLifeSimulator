@@ -25,6 +25,7 @@ Where things are:
     growth.py      momentum, and the personality growing from choices
     partner.py     the partner's personality and compatibility; lovers,
                    affairs and the juggling penalty
+    factions.py    standing with the factions, changed by card outcomes
     menus.py       the shop and activities: votes players start themselves
     meltdowns.py   stress meltdowns and the spiral that follows
     moodlets.py    moods that wear off after a few days, and fuse
@@ -48,6 +49,7 @@ from .daily import *
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from .data.cast import CAST
 from .data.constants import *
+from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.moodlets import COMBOS, MOODLETS
 from .data.personality import PERSONALITY
@@ -59,6 +61,7 @@ from .deaths import *
 from .depression import *
 from .draw import *
 from .effects import *
+from .factions import *
 from .growth import *
 from .helpers import *
 from .lives import *

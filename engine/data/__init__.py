@@ -7,6 +7,7 @@ with no rules in them.
     achievements.py  achievements and how they are earned
     forms.py         human, werewolf, vampire, frog, zombie
     traits.py        flags that give a lasting bonus to some rolls
+    factions.py      the factions, and what their standings are called
     moodlets.py      moods (mood_ flags) that wear off after a few days
     personality.py   the personality scales each life rolls
     cast.py          the recurring cast: a rival, a neighbour, a mentor, an ex

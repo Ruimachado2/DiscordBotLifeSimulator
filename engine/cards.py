@@ -24,9 +24,11 @@ from .data.constants import (
     STATS,
     TEXT_FIELDS,
 )
+from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.moodlets import MOODLETS
 from .data.personality import PERSONALITY
+from .factions import rep_condition_problems
 from .types import Event, Option
 
 # The fields a card may use: the ones in types.py, less the special
@@ -127,6 +129,19 @@ def card_problems(event: Event) -> list[str]:
                 check_cast(where, value, is_set=True)
             elif field == "personality":
                 check_personality(where, value)
+            elif field == "rep":
+                if not isinstance(value, dict):
+                    problems.append(f'{where}: rep must be {{faction: "+n"}}')
+                    continue
+                for key, change in value.items():
+                    if key not in FACTIONS:
+                        problems.append(
+                            f"{where}: unknown faction '{key}' (use {', '.join(FACTIONS)})"
+                        )
+                    elif not (
+                        isinstance(change, str) and change[:1] in "+-" and change[1:].isdigit()
+                    ):
+                        problems.append(f'{where}: rep change for {key} must be like "+2" or "-1"')
             elif field == "living" and value not in LIVING:
                 problems.append(f"{where}: living must be one of {', '.join(LIVING)}")
             elif field == "form" and value not in FORMS:
@@ -139,7 +154,7 @@ def card_problems(event: Event) -> list[str]:
                     or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
                 ):
                     problems.append(f'{where}: {field} must be a number or a change like "+1"')
-            elif field not in ("living", "partner", "form", "personality", "cast"):
+            elif field not in ("living", "partner", "form", "personality", "rep", "cast"):
                 problems.append(f"{where}: can't set '{field}'")
 
     menus = [kind for kind in MENUS if event.get(kind)]
@@ -205,6 +220,12 @@ def card_problems(event: Event) -> list[str]:
     for role in sorted(featured_cast(event) - set(cast_rule)):
         problems.append(f'names {{{role}}} but has no "cast" condition on {role}')
 
+    if "rep" in event.get("conditions", {}):
+        problems += [f"conditions: {p}" for p in rep_condition_problems(event["conditions"]["rep"])]
+
+    if event.get("faction") is not None and event.get("faction") not in FACTIONS:
+        problems.append(f"unknown faction '{event.get('faction')}' (use {', '.join(FACTIONS)})")
+
     for option in event["options"]:
         where = f"option '{option.get('label')}'"
         for field in sorted(option.keys() - OPTION_FIELDS):
@@ -233,6 +254,12 @@ def card_problems(event: Event) -> list[str]:
 
         if "flags" in option.get("conditions", {}):
             check_flags(where + " conditions", option["conditions"]["flags"])
+
+        if "rep" in option.get("conditions", {}):
+            problems += [
+                f"{where} conditions: {p}"
+                for p in rep_condition_problems(option["conditions"]["rep"])
+            ]
 
         if "cast" in option.get("conditions", {}):
             check_cast(where + " conditions", option["conditions"]["cast"], is_set=False)

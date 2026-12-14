@@ -1,0 +1,71 @@
+# How the character meets the cult. Its outcome counts for the cult.
+
+EVENT = {
+    "id": "faction_cult_leaflet",
+    "title": "The Lesser Llama Wants You",
+    "description": (
+        "A smiling man in a beige robe hands you a leaflet. It shows a small, "
+        "unimpressive llama surrounded by golden light. 'The Lesser Llama sees "
+        "you,' he says. 'It is not very impressed either. Come to our potluck.'\n\n"
+        "There's a flapjack stapled to the leaflet."
+    ),
+    "faction": "cult",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "options": [
+        {
+            "label": "Go to the potluck",
+            "description": "Free food is free food.",
+            "critical_success": "The potluck is wonderful. Everyone is lovely, the llama-shaped quiche is amazing, and they make you an honorary Lesser Acolyte on the spot.",
+            "success": "You eat well, chant a little, and leave with a beige robe and a lot of new friends. They hope you'll come back.",
+            "mild_success": "The food is fine and the chanting is short. You leave with a flapjack and a vague feeling of belonging.",
+            "mild_failure": "You eat someone's sacred hummus by mistake. They forgive you, but they don't forget.",
+            "failure": "You laugh during the Silent Llama Minute. Everyone turns round. Slowly.",
+            "critical_failure": "You knock over the llama statue. Its head comes off. The room goes very quiet, and you are asked to leave by the back door.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Ask a lot of questions",
+            "description": "Why the LESSER llama?",
+            "critical_success": "Your questions are so good they make you head of the Theology Committee. The answer, it turns out, is 'humility'. You like that.",
+            "success": "The man is delighted anybody asked. He talks for an hour. You come away knowing far too much about llamas and liking these people.",
+            "mild_success": "You learn that the Greater Llama exists, but they don't talk about it. Intriguing.",
+            "mild_failure": "Your questions make the man nervous. He gives you a second flapjack to stop you asking more.",
+            "failure": "You ask about the Greater Llama. Everyone gasps. The man takes the flapjack back.",
+            "critical_failure": "You accidentally prove the Lesser Llama doesn't exist. The man cries. You're on their list now.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+M"},
+            "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Eat the flapjack and walk off",
+            "description": "No commitment. Just a snack.",
+            "critical_success": "It's the best flapjack you've ever had. You feel at peace with the world, and with llamas, for some reason.",
+            "success": "A good flapjack. You walk away happy. Somewhere, a small llama approves of you, a little.",
+            "mild_success": "It's an okay flapjack. You throw the leaflet away but keep thinking about the llama.",
+            "mild_failure": "The flapjack is very dry. You walk off coughing while the man waves.",
+            "failure": "The flapjack contains raisins that look like little eyes. You can't stop thinking about them.",
+            "critical_failure": "You choke on the flapjack. The man saves you with the Llama Manoeuvre and now you owe the cult your life.",
+            "checks": {"health": 1},
+            "effects": {"happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"rep": {"cult": "-1"}},
+        },
+        {
+            "label": "Report them to the council",
+            "description": "This seems like a council thing.",
+            "critical_success": "The council is thrilled. It turns out the cult owes thirty years of parking fines. You get a thank-you card from the council, and a curse from the cult.",
+            "success": "The council takes notes and promises to 'look into llama activity'. The cult hears about it, of course.",
+            "mild_success": "The council sends a form. The cult finds out and leaves a very passive-aggressive note.",
+            "mild_failure": "The council asks you to fill in the form in triplicate. The cult sends you a flyer anyway.",
+            "failure": "The council official in charge of cults is a member of the cult.",
+            "critical_failure": "The council fines YOU for not having a permit to report a cult. The cult laughs.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"rep": {"council": "+1", "cult": "-2"}},
+            "failure_sets": {"rep": {"cult": "-1"}},
+        },
+    ],
+}

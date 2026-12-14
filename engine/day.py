@@ -47,6 +47,7 @@ from .data.constants import (
 from .dates import omen_for, omen_modifiers
 from .depression import update_depression
 from .effects import apply_flag_changes, resolve_sets
+from .factions import apply_rep_changes, rep_changes
 from .growth import (
     Leanings,
     choice_leanings,
@@ -149,6 +150,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "cause": None,
         "birthday": False,
         "flag_changes": [],
+        "rep_changes": [],
         "cast_changes": [],
         "wishes": [],
         "combos": [],
@@ -316,6 +318,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
 
     event_sets = resolve_sets(event.get("sets"), before)
     flag_changes = event_sets.pop("flags", []) + result["flag_changes"]
+    event_rep = event_sets.pop("rep", {})
     report["cast_changes"] = apply_cast_changes(
         {**event_sets.pop("cast", {}), **result["cast_changes"]}
     )
@@ -340,6 +343,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
             database.set_character(flags=apply_flag_changes(now["flags"], [f"was_{now['form']}"]))
 
     report["flag_changes"] = flag_changes
+    report["rep_changes"] = apply_rep_changes(rep_changes(event, result, event_rep))
 
     # Moods just gained start their days, and two moods may fuse.
     report["combos"] = sync_moodlets(flag_changes, starts=before["day"] + 1)

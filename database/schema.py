@@ -260,6 +260,17 @@ def initialize():
             )
         """)
 
+        # The character's standing with each faction (engine/factions.py),
+        # for the current life.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS reputation (
+                game_id INTEGER,
+                faction TEXT,
+                standing INTEGER,
+                PRIMARY KEY (game_id, faction)
+            )
+        """)
+
         # The recurring cast (engine/data/cast.py): who they are, how they
         # feel about the character (-5 to 5) and whether they've met
         # (0 not yet, 1 met, -1 gone). A new table needs no new schema

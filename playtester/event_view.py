@@ -208,6 +208,8 @@ def show_report(report, votes_text=None):
             print(f"  Sets:           {result['sets']}")
         if report["flag_changes"]:
             print(f"  Flags:          {', '.join(report['flag_changes'])}")
+        for line in engine.rep_change_text(report["rep_changes"]):
+            print(cyan(f"  Standing:       {line}"))
         for combo in report["combos"]:
             print(cyan(f"  Moods fused:    {engine.combo_text(combo).replace('**', '')}"))
         for event_id, day in report["scheduled"]:

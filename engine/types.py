@@ -28,6 +28,7 @@ __all__ = [
     "DayReport",
     "Effects",
     "Event",
+    "Faction",
     "Followup",
     "Form",
     "Legacy",
@@ -181,6 +182,8 @@ class Event(TypedDict):
     """The forms it happens in (default: humans and most creatures)."""
     season: NotRequired[str]
     """Only drawn in this season (SEASONS in data/seasons.py)."""
+    faction: NotRequired[str | None]
+    """The faction its outcome counts for (default: from its folder; data/factions.py)."""
     sets: NotRequired[Sets]
     """Changes made whatever is picked, usually story flags."""
     followup: NotRequired[Followup]
@@ -301,6 +304,8 @@ class RollResult(TypedDict):
     sets: Sets
     """Fields to change, without the flags."""
     flag_changes: list[str]
+    rep_changes: dict[str, str]
+    """The option's own standing changes ("rep" in sets), e.g. {"frogs": "+2"}."""
     cast_changes: dict[str, Any]
     """Changes to how the cast feels ({"rival": "+1"}), from the option's sets."""
     followup: Followup | None
@@ -368,6 +373,8 @@ class DayReport(TypedDict):
 
     upkeep: list[Upkeep]
     flag_changes: list[str]
+    rep_changes: list[tuple[str, int, int]]
+    """Faction standing changes today: (faction, before, after)."""
     cast_changes: list[tuple[str, int | None, int | None]]
     """The cast met, changed or gone today, as (role, opinion before,
     opinion after); None is not met yet (before) or gone (after)."""
@@ -480,6 +487,14 @@ class Trait(TypedDict):
     checks: NotRequired[dict[str, int]]
     daily: NotRequired[Changes]
     categories: NotRequired[dict[str, float]]
+
+
+class Faction(TypedDict):
+    """A faction the character can stand well or badly with (data/factions.py)."""
+
+    name: str
+    emoji: str
+    categories: list[str]
 
 
 class CastRole(TypedDict):

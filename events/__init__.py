@@ -173,6 +173,9 @@ sets         (optional) Fields changed on a success:
              some rolls. Flags starting with "mood_" are moodlets
              (engine/data/moodlets.py): moods like "mood_soggy" that
              wear off after a few days, and two of them can fuse.
+    "rep"        faction standing changes: {"frogs": "+2", "cult": "-1"}
+                 (engine/data/factions.py). Also a condition:
+                 "conditions": {"rep": {"frogs": {"min": 4}}}
 failure_sets (optional) The same, on a failure. To make something happen
              either way (e.g. quitting a job), put it in both.
 followup     (optional) An event that happens some days after a success:

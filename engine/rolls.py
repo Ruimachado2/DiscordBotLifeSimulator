@@ -172,6 +172,7 @@ def resolve_option(
 
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
     flag_changes = sets.pop("flags", [])
+    rep_changes = sets.pop("rep", {})
     cast_changes = sets.pop("cast", {})
 
     # A card changes the personality only once per life, however often
@@ -203,6 +204,7 @@ def resolve_option(
         "effects": merge(costs, roll_changes),
         "sets": sets,
         "flag_changes": flag_changes,
+        "rep_changes": rep_changes,
         "cast_changes": cast_changes,
         "followup": followup,
         "deadly": deadly,

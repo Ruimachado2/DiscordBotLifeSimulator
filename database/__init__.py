@@ -22,6 +22,7 @@ one. Calling a function before choosing a game fails loudly.
     moodlets.py    when each of the character's moods wears off
     lives.py       finished lives, achievements, epitaph votes
     recap.py       daily stats and what the weekly recap reads
+    reputation.py  the character's standing with each faction
     wishes.py      the character's wants and fears
 """
 
@@ -35,6 +36,7 @@ from .lives import *
 from .menus import *
 from .moodlets import *
 from .recap import *
+from .reputation import *
 from .schema import *
 from .state import *
 from .votes import *

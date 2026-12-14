@@ -63,6 +63,11 @@ def status_text(character):
     if character.get("tokens"):
         lines.append(f"🎟️ Community tokens: {character['tokens']}")
 
+    standing = engine.reputation_text()
+
+    if standing:
+        lines.append(f"🤝 Standing: {standing}")
+
     risk = engine.meltdown_risk_text(character)
 
     if risk:

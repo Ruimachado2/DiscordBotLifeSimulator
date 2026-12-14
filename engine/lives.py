@@ -26,6 +26,7 @@ from .data.constants import (
     UNANIMOUS_MIN_VOTERS,
 )
 from .deaths import is_new_death, previous_death
+from .factions import reputation
 from .helpers import stat_value
 from .meltdowns import is_meltdown
 from .names import fill_text, name_values, sync_names
@@ -110,6 +111,7 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
         "hot_streak": most_in_five(20),
         "cold_streak": most_in_five(1),
         "unanimous_run": unanimous_run,
+        "reputation": reputation(),
         "new_death": died
         and bool(database.get_lives(limit=1))
         and is_new_death(character["cause_of_death"]),
