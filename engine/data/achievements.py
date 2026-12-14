@@ -439,6 +439,24 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Let the snails take over",
         "check": lambda life: "ruled_by_snails" in life["character"]["flags"],
     },
+    {
+        "id": "master_thief",
+        "name": "Master Thief",
+        "description": "Pull off the heist",
+        "check": lambda life: "heist_pulled_off" in life["character"]["flags"],
+    },
+    {
+        "id": "councillor",
+        "name": "Councillor",
+        "description": "Win a seat on the council",
+        "check": lambda life: "elected_councillor" in life["character"]["flags"],
+    },
+    {
+        "id": "lord_of_the_manor",
+        "name": "Lord of the Manor",
+        "description": "Settle the inherited manor and its ghost",
+        "check": lambda life: "manor_settled" in life["character"]["flags"],
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}
@@ -496,6 +514,9 @@ PROGRESS: dict[str, Callable[[dict[str, Any]], tuple[int, int]]] = {
 # Hints for the achievements that need finding, shown in /achievements
 # until they're earned. Nudges for players, not spoilers.
 HINTS: dict[str, str] = {
+    "master_thief": "Somebody's always got a ridiculous plan. Say yes to the next one",
+    "councillor": "The council seat has been held by the same candidate for a very long time",
+    "lord_of_the_manor": "Watch the post for a letter from a solicitor",
     "own_front_door": "Leave your parents' house, then keep an eye out for a flat of your own",
     "peak_fitness": "Train with /activity and keep at it: fitness fades without the gym",
     "with_great_power": "Some spiders are worth getting bitten by",

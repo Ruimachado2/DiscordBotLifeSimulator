@@ -1,0 +1,81 @@
+# The Inherited Manor, part two (after manor_the_letter): the first night and
+# Spindle, the ghost butler. Leads to manor_secret_room, unless the character
+# flees the house.
+
+EVENT = {
+    "id": "manor_first_night",
+    "title": "The First Night at Mallowmere",
+    "description": (
+        "Mallowmere Hall is enormous, damp and freezing, and every portrait follows "
+        "you with its eyes. At three in the morning you're woken by the clink of "
+        "cutlery.\n\n"
+        "Downstairs, the dining table has been laid for one, with eleven forks. A "
+        "tall, see-through man in a tailcoat stands beside it holding a silver tray, "
+        "looking at you as if you're late."
+    ),
+    "followup_only": True,
+    "options": [
+        {
+            "label": "Sit down and eat",
+            "description": "It would be rude not to. Pick a fork. Any fork.",
+            "critical_success": "You pick the right fork first time. 'Spindle,' says the ghost, bowing. 'Butler since 1801. At last, someone with manners.' He adores you.",
+            "success": "You eat the soup with the soup spoon. The ghost introduces himself as Spindle, butler since 1801, and very nearly smiles.",
+            "mild_success": "You get the fork wrong but say thank you nicely. Spindle, the ghost butler, decides you'll do. Just.",
+            "mild_failure": "You eat the soup with the fish fork. Spindle, the ghost butler, closes his eyes in pain and writes something in a little book.",
+            "failure": "You drink the finger bowl. Spindle, the ghost butler, has never been so insulted in two hundred years, and he's been dead for most of them.",
+            "critical_failure": "You put your elbows on the table and ask for ketchup. Spindle, the ghost butler, shatters every glass in the house and swears vengeance.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["manor_ghost_friend"]},
+            "failure_sets": {"flags": ["manor_ghost_cross"]},
+            "followup": {"event": "manor_secret_room", "in_days": 1},
+            "failure_followup": {"event": "manor_secret_room", "in_days": 1},
+        },
+        {
+            "label": "Shine a torch and shout 'Who's there?'",
+            "description": "Show this house who's in charge.",
+            "critical_success": "'Spindle, the butler,' says the ghost, 'and there's no need to shout.' You chat until dawn. He's a dreadful snob, but good company.",
+            "success": "The ghost, a butler called Spindle, is so startled he drops his tray. You both apologise. It's a start.",
+            "mild_success": "Your torch flickers, but you hold your nerve long enough to learn his name: Spindle. He'll be back tomorrow. So will you.",
+            "mild_failure": "The torch dies. Something says 'ahem' right in your ear. You run to the village in your pyjamas and never go back.",
+            "failure": "You scream louder than any ghost ever could and drive home without stopping. The manor can rot.",
+            "critical_failure": "You leave through a closed window and spend the night in a hedge. Somebody else can have the moat.",
+            "checks": {"stress": -1},
+            "effects": {"happiness": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+            "followup": {"event": "manor_secret_room", "in_days": 1},
+        },
+        {
+            "label": "Hide under the duvet until morning",
+            "description": "Ghosts can't get you under a duvet. Everyone knows that.",
+            "critical_success": "You sleep like a log. In the morning there's a full breakfast by the bed and a note: 'Spindle, butler. We shall speak later.'",
+            "success": "Nothing gets under the duvet. In the morning, a note on the pillow says 'Breakfast is at eight. Spindle.'",
+            "mild_success": "You doze off at five. A cold voice wishes you good morning at seven. Apparently his name is Spindle.",
+            "mild_failure": "The duvet is gently but firmly removed and folded. A see-through butler called Spindle tuts at your pyjamas.",
+            "failure": "Ice-cold hands tuck you in very tightly, all night. In the morning a ghost called Spindle asks if you slept well.",
+            "critical_failure": "The bed makes itself with you still in it. A ghost butler called Spindle has to unpick you at noon. He's not impressed.",
+            "checks": {"happiness": 1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+            "followup": {"event": "manor_secret_room", "in_days": 1},
+            "failure_followup": {"event": "manor_secret_room", "in_days": 1},
+        },
+        {
+            "label": "Ring a ghost-hunter from the parish magazine",
+            "description": "'Spooks Shooed. No Ghost, No Fee (Some Fee).'",
+            "critical_success": "The ghost-hunter turns up with a hoover and a colander. Spindle is so thrilled to have guests that he introduces himself and makes tea.",
+            "success": "The ghost-hunter detects 'a very tidy presence'. Spindle, the ghost butler, appears to complain about his muddy boots. Now you've met.",
+            "mild_success": "The ghost-hunter waves a crystal about and leaves with your money. Spindle, the ghost butler, appears just to say you were robbed.",
+            "mild_failure": "The ghost-hunter hoovers the drawing-room curtains. Spindle, the ghost butler, is livid, and blames you, which is fair.",
+            "failure": "The ghost-hunter sprinkles salt all over the good carpet. Spindle, the ghost butler, will not forget this.",
+            "critical_failure": "The ghost-hunter tries to suck Spindle into a hoover. Spindle swears revenge on you and every vacuum cleaner ever made.",
+            "checks": {"intelligence": 1},
+            "effects": {"money": "-M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "failure_sets": {"flags": ["manor_ghost_cross"]},
+            "followup": {"event": "manor_secret_room", "in_days": 1},
+            "failure_followup": {"event": "manor_secret_room", "in_days": 1},
+        },
+    ],
+}
