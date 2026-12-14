@@ -374,6 +374,19 @@ VETO_OPTION: Option = {
 }
 
 
+# Stress meltdowns (engine/meltdowns.py). From MELTDOWN_FROM stress the
+# day's event may be a meltdown instead: MELTDOWN_BASE, plus
+# MELTDOWN_PER_POINT for every point of stress above it, plus
+# SPIRAL_BONUS for every meltdown in the last SPIRAL_DAYS days (the
+# spiral), up to MELTDOWN_MAX.
+MELTDOWN_FROM = 75
+MELTDOWN_BASE = 0.08
+MELTDOWN_PER_POINT = 0.012
+SPIRAL_BONUS = 0.1
+SPIRAL_DAYS = 7
+MELTDOWN_MAX = 0.6
+
+
 # Wants and fears (data/wishes.py). A want that doesn't come true in
 # WANT_DAYS is let go; a fear that never comes up fades after FEAR_DAYS.
 WANT_DAYS = 10

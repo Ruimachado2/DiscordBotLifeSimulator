@@ -22,6 +22,8 @@ The summary has:
     young_categories  the same, counting only events before age 25
     all_categories  how many event categories exist (creature folders
                     included, so "every category" is near impossible)
+    meltdowns       stress meltdowns so far (engine/meltdowns.py)
+    meltdown_spiral most meltdowns within SPIRAL_DAYS days
     wishes          how this life's wants and fears ended, counted by
                     outcome: granted, missed, came_true, conquered, faded
 """
@@ -239,6 +241,18 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Gone Too Soon",
         "description": "Die before turning 25",
         "check": lambda life: life["died"] and life["character"]["age"] < 25,
+    },
+    {
+        "id": "tantrum_spiral",
+        "name": "Tantrum Spiral",
+        "description": "Have three stress meltdowns in one week",
+        "check": lambda life: life["meltdown_spiral"] >= 3,
+    },
+    {
+        "id": "pressure_cooker",
+        "name": "Pressure Cooker",
+        "description": "Have ten stress meltdowns in one life",
+        "check": lambda life: life["meltdowns"] >= 10,
     },
     {
         "id": "dreams_come_true",

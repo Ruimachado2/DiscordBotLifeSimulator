@@ -63,6 +63,11 @@ def status_text(character):
     if character.get("tokens"):
         lines.append(f"🎟️ Community tokens: {character['tokens']}")
 
+    risk = engine.meltdown_risk_text(character)
+
+    if risk:
+        lines.append(risk)
+
     wishes = engine.wishes_text(character)
 
     if wishes:

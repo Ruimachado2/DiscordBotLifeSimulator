@@ -72,6 +72,9 @@ def show_stats(character):
         print(f"  {'items':<13}{', '.join(items)}")
     if character["tokens"]:
         print(f"  {'tokens':<13}{character['tokens']} (veto an event or reroll a failure)")
+    risk = engine.meltdown_risk_text(character)
+    if risk:
+        print(red(f"  {'meltdown':<13}{risk}"))
     for line in engine.cast_text().splitlines():
         print(f"  {'cast':<13}{line}")
     for kind, _, wish, days in engine.current_wishes(character):

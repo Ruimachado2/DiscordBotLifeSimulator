@@ -26,6 +26,7 @@ Where things are:
     partner.py     the partner's personality and compatibility; lovers,
                    affairs and the juggling penalty
     menus.py       the shop and activities: votes players start themselves
+    meltdowns.py   stress meltdowns and the spiral that follows
     moodlets.py    moods that wear off after a few days, and fuse
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
@@ -59,6 +60,7 @@ from .effects import *
 from .growth import *
 from .helpers import *
 from .lives import *
+from .meltdowns import *
 from .menus import *
 from .modifiers import *
 from .moodlets import *
