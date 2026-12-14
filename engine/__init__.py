@@ -27,6 +27,7 @@ Where things are:
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
                    the date)
     voters.py      voter credit and awards
+    curses.py      curse a friend: voters put timed curses on the character
     lives.py       achievements, score, epitaphs, new lives
     cards.py       checks every event card when the engine loads
     helpers.py     small helpers
@@ -36,10 +37,12 @@ Where things are:
 
 from . import dates
 from .cards import *
+from .curses import *
 from .daily import *
 from .data import flavour
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from .data.constants import *
+from .data.curses import CURSES
 from .data.forms import FORMS
 from .data.personality import PERSONALITY
 from .data.traits import TRAITS

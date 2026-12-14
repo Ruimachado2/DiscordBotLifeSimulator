@@ -6,6 +6,7 @@ and flags, traits, costs and the character's maximum health.
 from collections.abc import Iterable
 
 from .data.constants import DIFFICULTY, EFFECT_SIZES, LIVING, MONEY_SIZES
+from .data.curses import CURSES
 from .data.forms import FORMS
 from .data.traits import TRAITS
 from .helpers import stat_value
@@ -85,9 +86,13 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
 
 
 def traits_of(character: Character) -> list[tuple[str, Trait]]:
-    """The character's traits as (flag, trait) pairs."""
+    """The character's traits as (flag, trait) pairs, curses included."""
 
-    return [(f, TRAITS[f]) for f in character.get("flags", []) if f in TRAITS]
+    return [
+        (f, TRAITS.get(f) or CURSES[f])
+        for f in character.get("flags", [])
+        if f in TRAITS or f in CURSES
+    ]
 
 
 def difficulty_of(option: Option) -> tuple[str, int, float]:

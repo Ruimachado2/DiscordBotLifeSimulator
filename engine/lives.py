@@ -98,6 +98,7 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
         "hot_streak": most_in_five(20),
         "cold_streak": most_in_five(1),
         "unanimous_run": unanimous_run,
+        "curses": len(database.get_curses()),
     }
 
 

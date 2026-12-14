@@ -23,6 +23,8 @@ __all__ = [
     "Character",
     "Conditions",
     "CrazyDay",
+    "Curse",
+    "CurseRow",
     "DateRule",
     "DayReport",
     "Effects",
@@ -357,6 +359,10 @@ class DayReport(TypedDict):
 
     upkeep: list[Upkeep]
     flag_changes: list[str]
+    curses_ended: list[str]
+    """Curses that wore off (or broke) at the end of the day."""
+    curse_broken: bool
+    """A natural 20 broke the curses."""
     scheduled: list[tuple[str, int]]
     """Follow-ups booked today, as (event id, day)."""
     form_change: tuple[str, str] | None
@@ -455,6 +461,24 @@ class Trait(TypedDict):
     checks: NotRequired[dict[str, int]]
     daily: NotRequired[Changes]
     categories: NotRequired[dict[str, float]]
+
+
+class Curse(Trait):
+    """A curse a voter can cast with /curse (data/curses.py)."""
+
+    emoji: str
+    days: int
+
+
+class CurseRow(TypedDict):
+    """A curse cast this life, as saved (database/curses.py)."""
+
+    curse: str
+    user_id: int
+    until_day: int
+    """The last day it lasts."""
+    name: str | None
+    """The voter's name."""
 
 
 class PersonalityScale(TypedDict):

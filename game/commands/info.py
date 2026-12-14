@@ -1,11 +1,12 @@
 """
-Commands anyone can use: /status, /voters, /hall, /story, /recap.
+Commands anyone can use: /status, /voters, /hall, /story, /recap, /curse.
 """
 
 from datetime import datetime
 from typing import Any
 
 import discord
+from discord import app_commands
 
 import database
 import engine
@@ -194,3 +195,35 @@ async def recap(interaction: discord.Interaction):
 
     embed = recap_embed(data, character, title="📅 Recap so far")
     await interaction.response.send_message(**dress_embed(embed, character))
+
+
+@bot.tree.command(
+    name="curse",
+    description="Spend a community token to curse the character for a few days. Once per life.",
+)
+@app_commands.describe(curse="The curse to cast")
+@app_commands.choices(
+    curse=[
+        app_commands.Choice(name=f"{c['name']} ({c['days']} days)", value=key)
+        for key, c in engine.CURSES.items()
+    ]
+)
+async def curse(interaction: discord.Interaction, curse: app_commands.Choice[str]):
+
+    database.remember_voter_name(interaction.user.id, interaction.user.display_name)
+    problem = engine.cast_curse(curse.value, interaction.user.id)
+
+    if problem:
+        await interaction.response.send_message(f"🧿 {problem}", ephemeral=True)
+        return
+
+    chosen = engine.CURSES[curse.value]
+    character = database.get_character()
+
+    await interaction.response.send_message(
+        f"🧿 **{interaction.user.display_name}** spent a community token to cast the "
+        f"{chosen['emoji']} **{chosen['name']}** on the character: "
+        f"{chosen['description'].lower()[:1] + chosen['description'][1:]}. It lasts {chosen['days']} day(s), unless a "
+        f"natural {engine.CURSE_BREAKS_ON} breaks it. "
+        f"Community tokens left: {character['tokens']}."
+    )

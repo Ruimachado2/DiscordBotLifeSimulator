@@ -242,4 +242,15 @@ def initialize():
             )
         """)
 
+        # Curses voters put on the character with /curse (engine/curses.py),
+        # for the current life. until_day is the last day it lasts.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS curses (
+                game_id INTEGER,
+                curse TEXT,
+                user_id INTEGER,
+                until_day INTEGER
+            )
+        """)
+
         db.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")

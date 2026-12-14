@@ -20,11 +20,13 @@ one. Calling a function before choosing a game fails loudly.
     followups.py   follow-up events waiting for their day
     lives.py       finished lives, achievements, epitaph votes
     recap.py       daily stats and what the weekly recap reads
+    curses.py      curses voters put on the character
 """
 
 from . import connection
 from .character import *
 from .connection import connect, current_game, game, select_game, use
+from .curses import *
 from .followups import *
 from .history import *
 from .lives import *

@@ -20,6 +20,7 @@ The summary has:
     fate            times the community let fate decide
     categories      how many events of each category happened
     young_categories  the same, counting only events before age 25
+    curses          how many curses voters cast on this life (/curse)
     all_categories  how many event categories exist (creature folders
                     included, so "every category" is near impossible)
 """
@@ -200,6 +201,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Gone Too Soon",
         "description": "Die before turning 25",
         "check": lambda life: life["died"] and life["character"]["age"] < 25,
+    },
+    {
+        "id": "with_friends_like_these",
+        "name": "With Friends Like These",
+        "description": "Be cursed by three different voters in one life",
+        "check": lambda life: life["curses"] >= 3,
     },
 ]
 

@@ -58,8 +58,11 @@ def status_text(character):
     if character.get("tokens"):
         lines.append(f"🎟️ Community tokens: {character['tokens']}")
 
-    for _, trait in engine.traits_of(character):
-        lines.append(f"✨ {trait['name']}: {trait['description']}")
+    for flag, trait in engine.traits_of(character):
+        if flag not in engine.CURSES:
+            lines.append(f"✨ {trait['name']}: {trait['description']}")
+
+    lines += engine.curses_text(character)
 
     return "\n".join(lines)
 

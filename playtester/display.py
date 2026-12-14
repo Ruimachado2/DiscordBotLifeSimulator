@@ -68,6 +68,8 @@ def show_stats(character):
     items = [t["name"] for f, t in engine.traits_of(character) if f.startswith("item_")]
     if items:
         print(f"  {'items':<13}{', '.join(items)}")
+    for line in engine.curses_text(character):
+        print(f"  {'cursed':<13}{line}")
     if character["tokens"]:
         print(f"  {'tokens':<13}{character['tokens']} (veto an event or reroll a failure)")
     season = engine.current_season()

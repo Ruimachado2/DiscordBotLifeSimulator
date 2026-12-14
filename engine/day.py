@@ -28,6 +28,7 @@ from typing import Literal
 
 import database
 
+from .curses import update_curses
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
     FATE_BONUS,
@@ -114,6 +115,13 @@ def play_day(
         _end_of_day(report, leanings)
 
     _new_day(report)
+
+    if report["after"]["alive"]:
+        report["curses_ended"], report["curse_broken"] = update_curses(report["result"])
+
+        if report["curses_ended"]:
+            report["after"] = database.get_character()
+
     _unlock_achievements(report)
     return report
 
@@ -134,6 +142,8 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "cause": None,
         "birthday": False,
         "flag_changes": [],
+        "curses_ended": [],
+        "curse_broken": False,
         "scheduled": [],
         "chosen": None,
         "fate": False,

@@ -19,6 +19,13 @@ def remember_voter(db, user_id, name):
         )
 
 
+def remember_voter_name(user_id, name):
+    """Keep a voter's latest name (for things they do outside a vote, like /curse)."""
+
+    with connect() as db:
+        remember_voter(db, user_id, name)
+
+
 def save_vote(day, user_id, option, name=None):
     """
     Record a vote. Voters are kept by their Discord user id, which never

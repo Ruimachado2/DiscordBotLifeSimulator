@@ -22,7 +22,7 @@ from .display import (
 )
 from .event_view import show_event
 from .menus import menu_command
-from .output import bold, dim, green, red, yellow
+from .output import bold, cyan, dim, green, red, yellow
 from .sql import sql_command
 
 HELP = """
@@ -60,6 +60,7 @@ Commands
   recap           the weekly recap, for the whole life so far
   hall            show the hall of past lives
   history         show past events
+  curse <id>      cast a curse (costs a token; "curse" lists them); one per life
   new             start a fresh character
   help            show this list
   quit            leave
@@ -219,6 +220,17 @@ def interactive_loop():
 
                     log_note(f"Forced event {forced_event['id']}")
                     event = forced_event
+                    break
+
+                elif command == "curse":
+                    if not args:
+                        raise ValueError("usage: curse <id>, one of " + ", ".join(engine.CURSES))
+                    problem = engine.cast_curse(args[0], 0, require_vote=False)
+                    if problem:
+                        raise ValueError(problem)
+                    print(cyan(f"  Cursed with the {engine.CURSES[args[0]]['name']}."))
+                    log_note(f"Cursed with the {engine.CURSES[args[0]]['name']}")
+                    # Modifiers depend on the curse: redraw them.
                     break
 
                 elif command == "set":

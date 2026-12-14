@@ -181,6 +181,18 @@ async def finish_day(bot):
         if report["upkeep"]:
             embed.add_field(name="🧾 Daily life", value=upkeep_text(report), inline=False)
 
+        if report["curses_ended"]:
+            names = ", ".join(engine.CURSES[c]["name"] for c in report["curses_ended"])
+            embed.add_field(
+                name="🧿 Curse lifted",
+                value=(
+                    f"The natural {engine.CURSE_BREAKS_ON} broke it: {names}"
+                    if report["curse_broken"]
+                    else f"Wore off: {names}"
+                ),
+                inline=False,
+            )
+
         if report["birthday"]:
             age = report["after"]["age"]
             text = f"The character is now {age}."

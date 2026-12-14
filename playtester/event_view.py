@@ -252,6 +252,10 @@ def show_report(report, votes_text=None):
             green(f"\n  Achievement unlocked: {achievement['name']} ({achievement['description']})")
         )
 
+    for curse in report["curses_ended"]:
+        how = "broken by the natural 20" if report["curse_broken"] else "wore off"
+        print(cyan(f"  Curse lifted: {engine.CURSES[curse]['name']} ({how})"))
+
     if report["died"]:
         life = report["life"]
         heirloom = engine.TRAITS[life["heirloom"]]["name"]
