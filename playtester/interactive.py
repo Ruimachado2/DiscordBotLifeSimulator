@@ -13,6 +13,7 @@ from events import get_event
 from . import play_view, runlog, session
 from .actions import log_note, parse_votes, play, possess_counts, set_field
 from .display import (
+    show_achievements,
     show_draw,
     show_event_list,
     show_hall,
@@ -75,6 +76,7 @@ Commands
   stats           show the character
   recap           the weekly recap, for the whole life so far
   hall            show the hall of past lives
+  achievements    this life's achievements, and how close the next ones are
   history         show past events
   new             start a fresh character
   help            show this list
@@ -96,6 +98,7 @@ Commands
   stats           show the character
   recap           the life so far
   hall            the hall of past lives
+  achievements    how close the next achievements are
   history         past events
   new             start a new life (after a death)
   help            show this list
@@ -221,6 +224,9 @@ def interactive_loop():
 
                 elif command == "recap":
                     show_recap()
+
+                elif command == "achievements":
+                    show_achievements(database.get_character())
 
                 elif command == "hall":
                     show_hall()

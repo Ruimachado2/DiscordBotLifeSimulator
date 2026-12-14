@@ -43,11 +43,13 @@ from .data.forms import FORMS
 from .depression import depression_normals, depression_upkeep
 from .effects import living_cost, max_health, traits_of
 from .helpers import merge, stat_value
+from .injuries import injuries_of
 from .names import names_of
 from .partner import compatibility_upkeep, has_affair, lover_upkeep
 from .personality import personality_amount, personality_normals
 from .places import away_upkeep, time_passes, wages_paid
 from .stages import days_per_year, form_of
+from .twilight import twilight_upkeep
 from .types import Character, Upkeep
 
 
@@ -176,7 +178,13 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
 
     if form.get("no_money"):
         # No job, no rent, no shopping: skip straight to health.
-        return lines + family_upkeep(character) + away_upkeep(character) + health_upkeep(character)
+        return (
+            lines
+            + family_upkeep(character)
+            + away_upkeep(character)
+            + twilight_upkeep(character)
+            + health_upkeep(character)
+        )
 
     if character["income"]:
         lines.append(("Wages", {"money": character["income"]}))
@@ -226,6 +234,7 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
     lines += family_upkeep(character)
     lines += away_upkeep(character)
     lines += item_upkeep(character)
+    lines += twilight_upkeep(character)
     lines += health_upkeep(character)
     return lines
 
@@ -276,7 +285,7 @@ def health_upkeep(character: Character) -> list[Upkeep]:
 
     lines: list[Upkeep] = []
     health = character["health"]
-    top = max_health(character["age"], character["form"])
+    top = max_health(character["age"], character["form"], len(injuries_of(character)))
     healing = not form_of(character).get("no_healing")
 
     if character["stress"] >= 80:
