@@ -514,6 +514,15 @@ STARTING_MONEY = 50
 FOLLOWUP_GRACE_DAYS = 7
 
 
+# Away from home (engine/places.py, data/places.py). Abroad, the home job
+# pays nothing and is given away after JOB_WAITS_DAYS days away. A
+# character with a partner or children at home misses them every day.
+JOB_WAITS_DAYS = 5
+
+
+HOMESICK = {"stress": 2, "happiness": -1}
+
+
 TEXT_FIELDS = (
     "label",
     "description",

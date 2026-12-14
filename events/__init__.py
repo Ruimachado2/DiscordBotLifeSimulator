@@ -48,9 +48,12 @@ conditions   (optional) Character state needed for the event to appear:
                       {"cast": {"rival": "met"}}, or how they feel about
                       the character, {"cast": {"rival": {"max": -4}}}
                       (-5 to 5; engine/data/cast.py)
+             place    {"place": "flumpania"} where the character is, and
+                      {"days_away": {"min": 5}} days since they got there
+                      (engine/data/places.py)
              Fields: happiness, health, fitness, intelligence, social,
              money, stress, income, living, partner, lovers, children,
-             pets, form, age, flags.
+             pets, form, place, days_away, age, flags.
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis events use a higher weight,
              rare events (aliens!) a lower one.
@@ -94,6 +97,12 @@ shop, activity (optional, default False) The card is part of a menu
              sets and failure_sets (you get it whatever the roll), with
              a "-item_..." flag condition so it can't be bought twice.
              Give the flag a trait in engine/data/traits.py.
+place        (optional, default "home") Where the event happens: it's
+             only drawn while the character is there, and home events
+             wait while they're away. Cards for a place live in its
+             folder (events/flumpania/, events/lintwold/). Places are
+             listed in engine/data/places.py; menu and meltdown cards
+             are always at home.
 season       (optional) Only drawn during this season of the real-world
              date: winter, valentines, spring, summer, back_to_school,
              spooky or festive (SEASONS in engine/data/seasons.py).
@@ -154,6 +163,11 @@ sets         (optional) Fields changed on a success:
                                   engine/data/constants.py).
              {"children": "+1"}   a new baby ("+2" for twins)
              {"pets": "+1"}       a new pet ("-1" when one leaves)
+             {"place": "flumpania"} send the character somewhere else
+                                  ("home" brings them back). Put it on the
+                                  options, not the event's own sets: those
+                                  are applied after the option's, so they
+                                  would undo a trip home
              {"form": "werewolf"} human, werewolf, vampire, frog, zombie
                                   (engine/data/forms.py; the old form is
                                   remembered as a flag, e.g. was_werewolf)

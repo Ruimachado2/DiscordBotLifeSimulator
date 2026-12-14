@@ -10,13 +10,13 @@ below it, in the order they happen:
     1. _play_choice()    the community's decision, made of:
          _pick_option()      the chosen option (or fate's pick)
          _roll()             the D20, with a lucky token's reroll
-         _apply_result()     effects, sets, flags and form changes
+         _apply_result()     effects, sets, flags, form and place changes
          _book_followups()   follow-up events for later days
          _save_history()     the history row
          _check_event_death()
     check_wishes()       a want or a fear coming true (wishes.py)
     2. _end_of_day()     daily upkeep, health and old-age deaths,
-                         depression, growth
+                         depression, life away from home, growth
     3. _new_day()        the day moves on, with new wants and fears (or
                          the death is recorded)
     4. _unlock_achievements()  and the hall of past lives
@@ -63,6 +63,7 @@ from .mutations import resolve_random_mutations
 from .names import names_of, personalise, sync_names
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
+from .places import moved, time_passes, update_place
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
 from .tokens import settle_sponsors, sponsor_modifiers, update_spells
@@ -190,6 +191,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "epitaphs": None,
         "momentum": None,
         "depression": None,
+        "place_news": [],
         "personality_changes": [],
         "new_partner": None,
     }
@@ -363,6 +365,10 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
             flag_changes.append(f"was_{now['form']}")
             database.set_character(flags=apply_flag_changes(now["flags"], [f"was_{now['form']}"]))
 
+    # A new place remembers the day they got there (places.py).
+    if now["place"] != before["place"]:
+        report["place_news"] += moved(before, database.get_character())
+
     report["flag_changes"] = flag_changes
     report["rep_changes"] = apply_rep_changes(rep_changes(event, result, event_rep))
 
@@ -438,8 +444,14 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
         else:
             kill(DEATH_HEALTH)
 
-    elif random.random() < old_age_death_chance(character["age"], character["form"]):
+    elif time_passes(character) and random.random() < old_age_death_chance(
+        character["age"], character["form"]
+    ):
         kill(DEATH_OLD_AGE)
+
+    # Away from home: the job at home gives up, or home waits (places.py).
+    if database.get_character()["alive"]:
+        report["place_news"] += update_place(database.get_character())
 
     # Low days build up into depression; good days lift it.
     if database.get_character()["alive"]:
@@ -470,7 +482,7 @@ def _new_day(report: DayReport) -> None:
     character = database.get_character()
 
     if character["alive"]:
-        database.advance_day(days_per_year(character["age"]))
+        database.advance_day(days_per_year(character["age"]), ages=time_passes(character))
         report["wishes"] += refresh_wishes(report["wishes"])
         report["moods_ended"] = expire_moodlets()
         after = database.get_character()

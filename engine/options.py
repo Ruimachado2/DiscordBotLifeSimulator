@@ -12,6 +12,7 @@ from .effects import money_cost
 from .factions import reputation
 from .mutations import mutation_option
 from .personality import personality_of
+from .places import days_away
 from .types import Character, Conditions, Event, Option
 
 
@@ -26,6 +27,8 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
     {"personality": {"daring": {"min": 1}}}  personality scores
     {"rep": {"frogs": {"min": 4}}}       standing with a faction
     {"cast": {"rival": {"max": -3}}}     the recurring cast (data/cast.py)
+    {"days_away": {"min": 5}}            days since arriving where they
+                                         are (places.py)
     """
 
     reasons: list[str] = []
@@ -73,8 +76,12 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
 
             continue
 
-        # Any other field is a column of the character, named by the card.
-        value = cast(dict[str, Any], character)[field]
+        # Any other field is a column of the character, named by the card
+        # (or the days spent where they are).
+        if field == "days_away":
+            value = days_away(character)
+        else:
+            value = cast(dict[str, Any], character)[field]
 
         if isinstance(rule, dict):
             if "min" in rule and value < rule["min"]:

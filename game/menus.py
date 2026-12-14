@@ -133,6 +133,10 @@ def menu_problem(state, kind, character):
             f"today (the limit is {limit}). Try again tomorrow."
         )
 
+    if not engine.is_home(character):
+        place = engine.place_of(character)
+        return f"{place['emoji']} {place['name']}: the {text['name']} has to wait until the character is home."
+
     if not engine.menu_choices(kind, character):
         return text["nothing"]
 

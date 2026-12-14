@@ -51,14 +51,19 @@ def update_character(effects):
                 )
 
 
-def advance_day(days_per_year):
+def advance_day(days_per_year, ages=True):
     """
     Move to the next day. The character turns a year older once
     days_per_year days have passed at their current age (year_day
     counts them), so each life stage can age at its own speed.
+    ages=False moves only the day on (where time stands still).
     """
 
     with connect() as db:
+        if not ages:
+            db.execute("UPDATE character SET day = day + 1 WHERE game_id = ?", (current_game(),))
+            return
+
         db.execute(
             """
             UPDATE character
@@ -109,6 +114,8 @@ def set_character(**values):
         "partner_personality",
         "lovers",
         "gloom",
+        "place",
+        "place_day",
     }
 
     if "flags" in values:

@@ -113,7 +113,9 @@ def reset_game():
                 leanings='{}',
                 partner_personality='{}',
                 lovers=0,
-                gloom=0
+                gloom=0,
+                place='home',
+                place_day=1
             WHERE game_id = ?
         """,
             (game,),

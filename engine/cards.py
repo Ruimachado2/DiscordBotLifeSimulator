@@ -29,6 +29,7 @@ from .data.forms import FORMS
 from .data.moodlets import MOODLETS
 from .data.mutations import MUTATIONS, RANDOM_MUTATION
 from .data.personality import PERSONALITY
+from .data.places import HOME, PLACES
 from .factions import rep_condition_problems
 from .types import Event, Option
 
@@ -153,6 +154,8 @@ def card_problems(event: Event) -> list[str]:
                 problems.append(f"{where}: living must be one of {', '.join(LIVING)}")
             elif field == "form" and value not in FORMS:
                 problems.append(f"{where}: form must be one of {', '.join(FORMS)}")
+            elif field == "place" and value not in PLACES:
+                problems.append(f"{where}: place must be one of {', '.join(PLACES)}")
             elif field == "partner" and value not in PARTNER:
                 problems.append(f"{where}: partner must be one of {', '.join(PARTNER)}")
             elif field in ("income", "children", "pets", "lovers", "gloom"):
@@ -161,7 +164,7 @@ def card_problems(event: Event) -> list[str]:
                     or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
                 ):
                     problems.append(f'{where}: {field} must be a number or a change like "+1"')
-            elif field not in ("living", "partner", "form", "personality", "rep", "cast"):
+            elif field not in ("living", "partner", "form", "place", "personality", "rep", "cast"):
                 problems.append(f"{where}: can't set '{field}'")
 
     menus = [kind for kind in MENUS if event.get(kind)]
@@ -204,6 +207,20 @@ def card_problems(event: Event) -> list[str]:
             + ", ".join(s["id"] for s in seasons.SEASONS)
             + ")"
         )
+
+    if event.get("place", HOME) not in PLACES:
+        problems.append(f"unknown place '{event.get('place')}' (use {', '.join(PLACES)})")
+    elif event.get("place", HOME) != HOME and (menu or event.get("meltdown")):
+        problems.append("menu and meltdown cards happen at home: they can't have a place")
+
+    for where, rule in [("conditions", event.get("conditions", {}))] + [
+        (f"option '{option.get('label')}' conditions", option.get("conditions", {}))
+        for option in event["options"]
+    ]:
+        wanted = rule.get("place", [])
+        for place in [wanted] if isinstance(wanted, str) else wanted:
+            if place not in PLACES:
+                problems.append(f"{where}: unknown place '{place}' (use {', '.join(PLACES)})")
 
     for stage in event.get("stages", []):
         if stage not in STAGE_IDS:

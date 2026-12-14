@@ -120,6 +120,12 @@ def set_field(field, value):
         database.set_character(partner=value)
         return
 
+    if field == "place":
+        if value not in engine.PLACES:
+            raise ValueError(f"place must be one of {', '.join(engine.PLACES)}")
+        database.set_character(place=value, place_day=database.get_character()["day"])
+        return
+
     if field == "living":
         if value not in engine.LIVING:
             raise ValueError(f"living must be one of {', '.join(engine.LIVING)}")

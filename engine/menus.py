@@ -23,6 +23,7 @@ from .effects import apply_flag_changes
 from .moodlets import sync_moodlets
 from .names import personalise
 from .options import option_blockers, unmet_conditions
+from .places import fits_place
 from .rolls import resolve_option, vote_modifiers
 from .stages import fits_age, fits_form
 from .types import Character, Event, MenuReport, Option
@@ -58,6 +59,7 @@ def menu_entries(kind: str, character: Character) -> list[Option]:
         if (
             not fits_age(card, character["age"])
             or not fits_form(card, character)
+            or not fits_place(card, character)
             or unmet_conditions(card.get("conditions"), character)
         ):
             continue

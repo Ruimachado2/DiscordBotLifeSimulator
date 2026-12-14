@@ -1,0 +1,53 @@
+EVENT = {
+    "id": "lintwold_hanger_woods",
+    "title": "The Hanger Woods",
+    "place": "lintwold",
+    "description": (
+        "You come to a forest of wire coat hangers, tall as trees, "
+        "clinking softly in the breeze. Lost scarves hang from the "
+        "branches. Somewhere deep inside, someone is humming."
+    ),
+    "options": [
+        {
+            "label": "Follow the humming",
+            "description": "Whoever it is might know the way out.",
+            "critical_success": "You find an old woman knitting in a clearing. She's been lost here for 'ages' and knows every path. She tells you the light comes to those who wait.",
+            "success": "The humming comes from a friendly hermit who gives you hot cocoa and tells you stories about the world before the coats.",
+            "mild_success": "You find the hummer: a kettle, boiling on its own. It makes you a cup of tea. Lintwold is odd.",
+            "mild_failure": "The humming moves every time you get close. After hours, you give up, tired and spooked.",
+            "failure": "The humming comes from a nest of giant moths. They are not friendly. You run.",
+            "critical_failure": "You follow the humming into a tangle of hangers and get properly stuck. It takes a whole night to wriggle free.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "critical_failure_effects": {"health": "-XS"},
+        },
+        {
+            "label": "Climb the tallest hanger",
+            "description": "See the lie of the land.",
+            "critical_success": "From the top you can see all of Lintwold, and far off, a tiny glint, like a wardrobe door ajar. You'll know where to look.",
+            "success": "From the top, the grey hills roll on for ever under a violet sky. It's breathtaking. You feel strangely calm.",
+            "mild_success": "You get halfway up before it gets too wobbly. Still a decent view of the lint.",
+            "mild_failure": "The hanger bends under your weight and slowly lowers you to the ground. Embarrassing, but safe.",
+            "failure": "You slip and slide all the way down the hanger, burning your hands on the wire.",
+            "critical_failure": "The hanger springs back like a catapult and flings you into the woods. You land hard in a pile of scarves.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"health": "-M"},
+        },
+        {
+            "label": "Make camp and rest",
+            "description": "Wrap up in a lost scarf and have a sit.",
+            "critical_success": "You build a cosy den of lost scarves and sleep better than you have in years. You wake up feeling brand new.",
+            "success": "You wrap yourself in three scarves and rest under the clinking branches. It's oddly soothing.",
+            "mild_success": "You get some rest. One of the scarves is itchy, but you make do.",
+            "mild_failure": "The clinking keeps you awake all night. You're grumpy by morning.",
+            "failure": "A scarf you're wrapped in belongs to the Moth Duchess. Her guards wake you up very rudely.",
+            "critical_failure": "You camp under a hanger that falls in the night. You wake up pinned to the ground like a coat.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-M", "health": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "critical_failure_effects": {"health": "-S"},
+        },
+    ],
+}

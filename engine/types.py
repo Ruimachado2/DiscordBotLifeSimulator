@@ -206,6 +206,8 @@ class Event(TypedDict):
     """A /shop card: its options are items to buy, never a day's event."""
     activity: NotRequired[bool]
     """An /activity card: its options are things to do, never a day's event."""
+    place: NotRequired[str]
+    """Where it happens (default "home"): only drawn while the character is there (data/places.py)."""
 
 
 # -----------------------------------
@@ -252,6 +254,10 @@ class Character(TypedDict):
     """"human", "werewolf", "vampire"... (data/forms.py)."""
     form_day: int
     """The day the current form began."""
+    place: str
+    """Where the character is: "home", "flumpania", "lintwold" (data/places.py)."""
+    place_day: int
+    """The day they got there."""
     flags: list[str]
     """Story flags and traits, sorted."""
 
@@ -404,6 +410,8 @@ class DayReport(TypedDict):
     momentum: tuple[int, int] | None
     """(old momentum, new momentum)."""
     depression: Literal["started", "lifted"] | None
+    place_news: list[str]
+    """Arriving somewhere, coming home, a job lost while away (places.py)."""
     """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
@@ -499,6 +507,18 @@ class Trait(TypedDict):
     checks: NotRequired[dict[str, int]]
     daily: NotRequired[Changes]
     categories: NotRequired[dict[str, float]]
+
+
+class Place(Trait):
+    """Somewhere the character can be (data/places.py). While there, it works like a trait."""
+
+    emoji: str
+    abroad: NotRequired[bool]
+    """Life at home goes on without them: no wages from the home job (lost after
+    JOB_WAITS_DAYS), and missing the family."""
+    time_stands_still: NotRequired[bool]
+    """No time passes at home: no ageing, no wages, rent or family costs, and
+    follow-ups at home wait."""
 
 
 class Mutation(Trait):

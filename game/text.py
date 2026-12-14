@@ -119,9 +119,9 @@ def personality_block(character):
 
 
 def life_changes_text(report):
-    """Momentum, depression, personality, a new partner and the cast, as lines (may be empty)."""
+    """Places, momentum, depression, personality, a new partner and the cast, as lines (may be empty)."""
 
-    lines = []
+    lines = list(report.get("place_news", []))
     momentum = engine.momentum_change_text(report.get("momentum"))
 
     if momentum:
