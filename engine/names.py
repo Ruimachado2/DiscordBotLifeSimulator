@@ -129,6 +129,10 @@ def name_values(character: Character) -> dict[str, str]:
     # The recurring cast ({rival}, {mentor}...): named when a life starts.
     values.update(cast_names())
 
+    # The henchperson (henchperson.py), once hired.
+    hench = database.get_henchperson() if "has_henchperson" in character["flags"] else None
+    values["hench"] = hench["name"] if hench else None
+
     return {key: value or name_lists.NAME_FALLBACKS[key] for key, value in values.items()}
 
 

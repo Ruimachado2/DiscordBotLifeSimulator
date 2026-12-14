@@ -58,6 +58,7 @@ from .growth import (
     stat_leanings,
 )
 from .helpers import merge
+from .henchperson import sync_henchperson, take_the_fall
 from .lives import check_achievements, epitaph_options, record_life
 from .moodlets import expire_moodlets, sync_moodlets
 from .mutations import resolve_random_mutations
@@ -193,6 +194,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "momentum": None,
         "depression": None,
         "place_news": [],
+        "hench": None,
         "personality_changes": [],
         "new_partner": None,
     }
@@ -248,6 +250,9 @@ def _play_choice(
     event, before = report["event"], report["before"]
     chosen, option = _pick_option(report, option_index, modifiers)
     result = _roll(report, option, roll, modifiers, lucky)
+
+    # A henchperson may take the fall for a failure (henchperson.py).
+    report["hench"] = take_the_fall(option, result, before)
 
     # Momentum: successes (or failures) in a row.
     momentum = next_momentum(before["momentum"], result["level"])
@@ -480,6 +485,7 @@ def _new_day(report: DayReport) -> None:
     sync_cast(names_of(report["after_event"]))  # a partner who left becomes the ex
     sync_names()
     sync_partner()
+    sync_henchperson(database.get_character())
     character = database.get_character()
 
     if character["alive"]:

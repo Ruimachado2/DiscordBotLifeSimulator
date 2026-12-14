@@ -333,6 +333,16 @@ def initialize():
             )
         """)
 
+        # The henchperson (engine/henchperson.py): their name and loyalty.
+        # A new table needs no new schema version.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS henchperson (
+                game_id INTEGER PRIMARY KEY,
+                name TEXT,
+                loyalty INTEGER
+            )
+        """)
+
         # What players spent their personal tokens on (engine/tokens.py),
         # in the current life. until_day is a spell's last day.
         db.execute("""

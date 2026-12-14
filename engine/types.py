@@ -417,6 +417,8 @@ class DayReport(TypedDict):
     depression: Literal["started", "lifted"] | None
     place_news: list[str]
     """Arriving somewhere, coming home, a job lost while away (places.py)."""
+    hench: str | None
+    """The henchperson taking the fall today (henchperson.py)."""
     """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
@@ -581,6 +583,13 @@ class Possession(TypedDict):
     voter: int
     was: int
     now: int
+
+
+class Henchperson(TypedDict):
+    """The character's henchperson (henchperson.py, database/henchperson.py)."""
+
+    name: str
+    loyalty: int
 
 
 class Faction(TypedDict):

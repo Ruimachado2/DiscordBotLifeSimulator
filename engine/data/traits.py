@@ -228,4 +228,11 @@ TRAITS: dict[str, Trait] = {
         "checks": {"happiness": 1},
         "categories": {"food_disasters": 0.5, "family_chaos": 0.25},
     },
+    # The henchperson (data/henchperson.py): hired help who takes the fall.
+    "has_henchperson": {
+        "name": "Henchperson",
+        "description": "Takes the fall when things go wrong, until their loyalty runs out. Needs paying",
+        "daily": {"money": -2},
+        "categories": {"henchperson": 1.0},
+    },
 }

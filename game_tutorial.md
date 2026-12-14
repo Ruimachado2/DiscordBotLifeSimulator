@@ -864,7 +864,8 @@ day**.
 - `/activity`: vote on what to do: the gym (pay for a session, train
   with your membership, go for a run), look for a job (or ask for a
   raise, or hunt for a better one), a course (evening classes or the
-  library), or a night out (a big one, or quiet drinks).
+  library), a night out (a big one, or quiet drinks), or hiring a
+  henchperson (see [Henchpeople](#henchpeople-)).
 
 Rules:
 
@@ -880,6 +881,26 @@ Rules:
   later.
 
 ---
+
+### Henchpeople 🫡
+
+`/activity` "Help Wanted" hires a **henchperson** (one at a time), who
+gets a name and **3 loyalty** to start. The expensive, terrifying one
+costs more and starts more loyal; a bad hire starts less loyal. They
+cost **2 money a day** in wages.
+
+**They take the fall.** Whenever a roll is a **high failure or a
+natural 1**, the henchperson takes the hit instead: you still pay the
+option's costs, but the failure itself doesn't happen to you. Each time
+costs them a point of loyalty, and at **0** they quit on the spot and
+take **15 money** of petty cash with them.
+
+On a natural 1 on a ☠️ deadly option, **they die in your place**
+(earning **Took a Bullet for You**).
+
+Keep them sweet: give them a bonus through "Help Wanted" (+1 loyalty,
+up to 6), and handle their own events (a pay rise, a suspicious
+five-year plan) carefully. You can also let them go.
 
 ## 21. Forms: werewolves, vampires, frogs and zombies
 
@@ -1338,6 +1359,7 @@ A life's score is:
 | The Mood Took Them | Go mad when a strange mood fails |
 | Naturalised | Become a citizen of Flumpania |
 | Back Through the Coats | Find the way out of Lintwold |
+| Took a Bullet for You | Have your henchperson die in your place |
 
 ---
 

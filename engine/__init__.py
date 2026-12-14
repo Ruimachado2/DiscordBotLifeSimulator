@@ -24,6 +24,7 @@ Where things are:
     cast.py        the recurring cast: a rival, a neighbour, a mentor, an ex
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
+    henchperson.py hired help who takes the fall for failures
     partner.py     the partner's personality and compatibility; lovers,
                    affairs and the juggling penalty
     crossovers.py  systems meeting: two states together change rolls and
@@ -89,6 +90,7 @@ from .effects import *
 from .factions import *
 from .growth import *
 from .helpers import *
+from .henchperson import *
 from .hexes import *
 from .lives import *
 from .meltdowns import *
