@@ -1308,6 +1308,9 @@ an event at random from the ones that **can** happen:
 - An option is only offered if the character can take it (enough money,
   the right situation). Every event keeps at least two free options.
 - The **last 5 events** aren't repeated unless there's nothing else.
+- Older repeats are rarer too: an event seen yesterday is only **a tenth
+  as likely**, slowly back to normal over **40 days**. An event of the same
+  kind as one in the last **3 days** is **half as likely**, so days vary.
 - A **follow-up** that is due always comes first.
 
 **Epic chains** are big stories told over several polls in a row, each

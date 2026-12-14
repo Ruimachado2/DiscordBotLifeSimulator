@@ -30,6 +30,23 @@ WILD = "⚡"
 RECENT_EVENTS_BLOCKED = 5
 
 
+# Fewer repeats (engine/draw.py). An event seen in the last
+# REPEAT_WINDOW days is drawn less often: REPEAT_FLOOR times as often the
+# day after, slowly back to normal by the end of the window. An event
+# from a category seen in the last CATEGORY_RECENT_DAYS days is drawn
+# CATEGORY_RECENT_FACTOR times as often, so the days vary more.
+REPEAT_WINDOW = 40
+
+
+REPEAT_FLOOR = 0.1
+
+
+CATEGORY_RECENT_DAYS = 3
+
+
+CATEGORY_RECENT_FACTOR = 0.5
+
+
 # Outcome levels.
 CRITICAL_FAILURE, FAILURE, PARTIAL_FAILURE = 0, 1, 2
 

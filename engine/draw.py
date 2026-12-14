@@ -10,7 +10,15 @@ import database
 from events import EVENTS, get_event
 
 from .crossovers import crossover_weights
-from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS, WISH_WEIGHT
+from .data.constants import (
+    CATEGORY_RECENT_DAYS,
+    CATEGORY_RECENT_FACTOR,
+    RECENT_EVENTS_BLOCKED,
+    REPEAT_FLOOR,
+    REPEAT_WINDOW,
+    STAGE_IDS,
+    WISH_WEIGHT,
+)
 from .dates import current_season
 from .effects import traits_of
 from .meltdowns import meltdown_event
@@ -43,6 +51,42 @@ def past_event_ids() -> set[str]:
 def recent_event_titles() -> set[str]:
     history = database.get_history()
     return {item["event_title"] for item in history[:RECENT_EVENTS_BLOCKED]}
+
+
+def recent_draws(character: Character) -> dict[str, int]:
+    """{event_id: days since it happened} for the last REPEAT_WINDOW days."""
+
+    day = character["day"]
+    return {
+        event_id: day - last
+        for event_id, last in database.get_recent_days(day - REPEAT_WINDOW).items()
+    }
+
+
+def repeat_factor(event: Event, recent: Mapping[str, int]) -> float:
+    """
+    How much less likely a recent event is: REPEAT_FLOOR the day after,
+    back to normal at the end of REPEAT_WINDOW. Recent categories too.
+    """
+
+    factor = 1.0
+    days = recent.get(event["id"])
+
+    if days is not None:
+        factor *= REPEAT_FLOOR + (1 - REPEAT_FLOOR) * min(1, days / REPEAT_WINDOW)
+
+    categories = set()
+
+    for event_id, ago in recent.items():
+        seen = get_event(event_id)
+
+        if seen and ago <= CATEGORY_RECENT_DAYS:
+            categories.add(seen.get("category"))
+
+    if event.get("category") in categories:
+        factor *= CATEGORY_RECENT_FACTOR
+
+    return factor
 
 
 def event_blockers(event: Event, character: Character, happened: set[str]) -> list[str]:
@@ -208,12 +252,14 @@ def event_weight(
     character: Character,
     wished: Container[str] = (),
     boosts: Mapping[str, float] | None = None,
+    recent: Mapping[str, int] | None = None,
 ) -> float:
     """
     How likely an event is to be drawn. "weight_grows" adds weight for
     every 10 days in the current form: vampire hunters close in. wished
     is the categories that could make the want or fear happen
-    (wish_categories()): they're likelier.
+    (wish_categories()): they're likelier. recent is recent_draws(): events
+    and categories seen lately are less likely (repeat_factor()).
     """
 
     weight: float = event.get("weight", 1)
@@ -239,6 +285,9 @@ def event_weight(
 
     if season:
         weight *= season["categories"].get(event.get("category"), 1)
+
+    if recent:
+        weight *= repeat_factor(event, recent)
 
     return weight
 
@@ -269,6 +318,7 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
 
     wished = wish_categories()
     boosts = crossover_weights(character)
-    weights = [event_weight(event, character, wished, boosts) for event in eligible]
+    recent = recent_draws(character)
+    weights = [event_weight(event, character, wished, boosts, recent) for event in eligible]
 
     return random.choices(eligible, weights=weights)[0]
