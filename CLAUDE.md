@@ -43,6 +43,7 @@ rename a file.
 |---|---|
 | `main.py` | Starts the bot. The token is `DISCORD_TOKEN` in `.env` |
 | `game_tutorial.md` | The player guide: every rule explained for players. Update it with every player-facing change |
+| `admin_guide.md` | The server admin guide: invite, permissions, the game channel, admin commands. Update it when admin commands, the bot's Discord permissions or intents, or poll times change |
 | `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
 | `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, omens, crazy days, seasons, names, epitaphs |
 | `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
