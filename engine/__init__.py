@@ -47,6 +47,7 @@ Where things are:
     possession.py  the possessed voter: one vote secretly turned round
     hexes.py       tokens spent on other players: possess, mute, swap, steal
     tokens.py      players' personal tokens, favour, blessings and curses
+    twilight.py    old age: health scares, frail or hale, the bucket list
     lives.py       achievements, score, epitaphs, new lives
     deaths.py      the death collection: every way the game's lives ended
     cards.py       checks every event card when the engine loads
@@ -117,6 +118,7 @@ from .recap import *
 from .rolls import *
 from .stages import *
 from .tokens import *
+from .twilight import *
 from .types import *
 from .voters import *
 from .wanted import *

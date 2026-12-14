@@ -272,6 +272,48 @@ DEPRESSED_DAILY = {"social": -1}
 OLD_AGE_FROM = 75
 
 
+# The last act of a life (engine/twilight.py). From FRAIL_FROM the
+# character can have a health scare overnight (a fall, a bad chest...;
+# the list is in engine/data/twilight.py): SCARE_CHANCE at FRAIL_FROM,
+# SCARE_CHANCE_PER_YEAR more for every year after, up to
+# SCARE_CHANCE_MAX. A fit character (fitness FIT_FROM or more) has
+# them FIT_SCARE_FACTOR as often.
+FRAIL_FROM = 68
+
+
+SCARE_CHANCE = 0.03
+
+
+SCARE_CHANCE_PER_YEAR = 0.01
+
+
+SCARE_CHANCE_MAX = 0.15
+
+
+FIT_SCARE_FACTOR = 0.5
+
+
+# How frail or hale the character is changes the old-age death chance:
+# at FRAIL_HEALTH health or less it's FRAIL_DEATH_FACTOR times as
+# likely; fit (FIT_FROM) with HALE_HEALTH health or more, it's
+# HALE_DEATH_FACTOR times.
+FRAIL_HEALTH = 25
+
+
+FRAIL_DEATH_FACTOR = 2.0
+
+
+HALE_HEALTH = 50
+
+
+HALE_DEATH_FACTOR = 0.5
+
+
+# Bucket-list dreams ticked off in old age: "bucket_" flags from the
+# cards in events/twilight/. BUCKET_LIST_GOAL of them earns Bucket List.
+BUCKET_LIST_GOAL = 3
+
+
 # Life stages, in order: (id, name, first age, days per year of age,
 # money scale). Cards list the stages they happen in ("stages"), each
 # stage ages at its own speed (a whole life is about 430 days), and
