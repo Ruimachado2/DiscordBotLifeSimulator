@@ -14,3 +14,7 @@ LUCKY = False
 # How many voters simulated runs pretend to have (0 = no poll, just a
 # pick, so the voting rules don't apply). Set by --voters.
 VOTERS = 0
+
+# --play: show the game as players see it on Discord, with no testing
+# details (draw odds, ids, flags) and no testing commands.
+PLAY = False

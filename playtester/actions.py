@@ -6,7 +6,7 @@ character by hand (set).
 import database
 import engine
 
-from . import session
+from . import play_view, session
 from .event_view import show_report
 from .output import yellow
 
@@ -41,7 +41,11 @@ def play(event, options, index, roll=None, votes=None):
     if votes:
         votes_text = "  ".join(f"{chr(65 + i)}={votes.get(i, 0)}" for i in range(len(options)))
 
-    show_report(report, votes_text)
+    if session.PLAY:
+        play_view.show_results(report, votes_text)
+    else:
+        show_report(report, votes_text)
+
     return report
 
 

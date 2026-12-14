@@ -112,6 +112,7 @@ suite. Checks are the card checker plus seeded playtester runs.
 ```
 .venv/Scripts/python.exe -c "import engine"                    # load + check all cards (<1s)
 .venv/Scripts/python.exe playtest.py --help
+.venv/Scripts/python.exe playtest.py --play                       # play by hand as on Discord: no draw, ids or testing commands
 .venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~20s)
 .venv/Scripts/python.exe playtest.py --auto 60 --seed 1 --no-log    # 60 simulated days
 .venv/Scripts/python.exe playtest.py --date 2026-10-31 ...          # test a season

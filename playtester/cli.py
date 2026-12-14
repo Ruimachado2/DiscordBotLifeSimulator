@@ -64,12 +64,20 @@ def main():
         metavar="YYYY-MM-DD",
         help="pretend it's this date (seasons and date omens); default today",
     )
+    parser.add_argument(
+        "--play",
+        action="store_true",
+        help="play it like the Discord game: no event draw, ids or testing commands",
+    )
     parser.add_argument("--no-log", action="store_true", help="don't write a log file in logs/")
     parser.add_argument(
         "--db", default=str(DEFAULT_DB), help="database file (default: data/playtest.db)"
     )
     parser.add_argument("--no-colour", action="store_true", help="plain text output")
     args = parser.parse_args()
+
+    if args.play and (args.auto or args.lives):
+        parser.error("--play is for playing by hand, not with --auto or --lives")
 
     # Never touch the real game's database by accident.
     if Path(args.db).resolve() == (PROJECT_ROOT / "data" / "life.db").resolve():
@@ -108,6 +116,7 @@ def main():
     database.select_game(1)
 
     session.VOTERS = args.voters
+    session.PLAY = args.play
     engine.dates.TODAY = args.date or date.today()
 
     if args.new:
