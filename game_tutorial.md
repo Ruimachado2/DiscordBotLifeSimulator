@@ -26,16 +26,23 @@ choices.
 10. [Personality](#10-personality)
 11. [Love, family and pets](#11-love-family-and-pets)
 12. [Depression](#12-depression)
-13. [Traits and items](#13-traits-and-items)
-14. [The shop and activities](#14-the-shop-and-activities)
-15. [Forms: werewolves, vampires, frogs and zombies](#15-forms-werewolves-vampires-frogs-and-zombies)
-16. [Which events turn up](#16-which-events-turn-up)
-17. [Omens, seasons and crazy days](#17-omens-seasons-and-crazy-days)
-18. [Community tokens: vetoes and lucky rerolls](#18-community-tokens-vetoes-and-lucky-rerolls)
-19. [Death, epitaphs and the next life](#19-death-epitaphs-and-the-next-life)
-20. [Achievements and score](#20-achievements-and-score)
-21. [Commands](#21-commands)
-22. [Quick tips](#22-quick-tips)
+13. [Stress meltdowns](#13-stress-meltdowns)
+14. [Moods](#14-moods)
+15. [Wants and fears](#15-wants-and-fears)
+16. [The recurring cast](#16-the-recurring-cast)
+17. [Factions](#17-factions)
+18. [Traits and items](#18-traits-and-items)
+19. [Mutations](#19-mutations)
+20. [The shop and activities](#20-the-shop-and-activities)
+21. [Forms: werewolves, vampires, frogs and zombies](#21-forms-werewolves-vampires-frogs-and-zombies)
+22. [Which events turn up](#22-which-events-turn-up)
+23. [Omens, seasons and crazy days](#23-omens-seasons-and-crazy-days)
+24. [Community tokens: vetoes and lucky rerolls](#24-community-tokens-vetoes-and-lucky-rerolls)
+25. [Personal tokens, favour, blessings and curses](#25-personal-tokens-favour-blessings-and-curses)
+26. [Death, epitaphs and the next life](#26-death-epitaphs-and-the-next-life)
+27. [Achievements and score](#27-achievements-and-score)
+28. [Commands](#28-commands)
+29. [Quick tips](#29-quick-tips)
 
 ---
 
@@ -61,11 +68,14 @@ Use `/status` at any time to see how they're doing.
 
 1. **The poll opens.** The bot draws an event (a job interview, a
    suspicious toaster, a vampire at the door...) and posts it with its
-   options as buttons. Each button shows the chance it works.
+   options as buttons. Each button shows the chance it works. The poll
+   also shows the character's current want and fear, and the meltdown
+   risk when stress is high. A mutant may get an extra 🧬 option.
 2. **Everyone votes.** Press a button. You can change your vote until
    the poll closes.
 3. **The poll closes** at the next change-over time. The option with
-   the most votes wins (a tie is settled at random).
+   the most votes wins (see [Voting](#3-voting) for votes that count
+   less, ties and the possessed voter).
 4. **The dice is rolled** for the winning option, and the result is
    posted: what happened, how the stats changed and why.
 5. **The night passes.** Wages come in, rent goes out, health
@@ -99,7 +109,27 @@ How you vote matters, not just what you vote for.
 | **The community is torn** (the runner-up got at least 80% of the winner's votes, or a tie) | −1 |
 | **Turnout streak**: 3 days or more in a row with at least 3 voters | +1 |
 
-The turnout streak also earns [community tokens](#18-community-tokens-vetoes-and-lucky-rerolls).
+The turnout streak also earns [community tokens](#24-community-tokens-vetoes-and-lucky-rerolls).
+
+### Not every vote counts the same
+
+The character has feelings about each player (their **favour**, see
+[personal tokens](#25-personal-tokens-favour-blessings-and-curses)):
+
+- A player the character is **wary of or worse** (favour −3 or lower)
+  has their vote counted as **half** a vote.
+- A tie goes to an option that a **favoured** player (favour 3 or more)
+  voted for. Otherwise ties are settled at random.
+
+### The possessed voter
+
+When a poll with at least 3 voters closes, there's a **50% chance** one
+voter is secretly possessed: their vote flips to the opposite option
+(A becomes the last option, B the one before it, and so on; a vote in
+the middle goes to a random other option). The results reveal who it
+was and whether it changed the outcome. Players the character dislikes
+are three times as likely to be possessed. Your own voter stats still
+count the vote you really made.
 
 ### Special options
 
@@ -107,7 +137,7 @@ The turnout streak also earns [community tokens](#18-community-tokens-vetoes-and
   wins, one of the other options is picked at random, and fate adds
   **+2** to its roll.
 - **Veto this event** (red): only there when the community has a
-  token. See [tokens](#18-community-tokens-vetoes-and-lucky-rerolls).
+  token. See [tokens](#24-community-tokens-vetoes-and-lucky-rerolls).
 - **🍀 Lucky token**: a separate button, also only there with a token.
 
 ### No-vote nights
@@ -187,9 +217,15 @@ Some options work *against* a stat (being rich can make a
   something works.
 - A mild success ends either streak.
 
-**Everything else**: personality, traits and items, the character's
-form, how well they get on with their partner, the day's omen, the
-community's vote and fate's blessing.
+**People.** On a card that features someone from the
+[recurring cast](#16-the-recurring-cast), how they feel about the
+character counts: half their opinion, rounded towards zero (a sworn
+enemy is −2, someone who would die for you +2).
+
+**Everything else**: personality, traits and items, moods, blessings
+and curses, mutations, the character's form, how well they get on with
+their partner, the day's omen, the community's vote and fate's
+blessing.
 
 ### The cap
 
@@ -291,7 +327,7 @@ results post:
 | Grown-up children (55+) | +1 happiness, from their visits |
 | Pets | −1 money each, −1 stress |
 
-**Items** with running costs or daily joys (see [Traits and items](#13-traits-and-items)).
+**Items** with running costs or daily joys (see [Traits and items](#18-traits-and-items)).
 
 **Health**
 
@@ -450,6 +486,10 @@ The character is single, dating or married. Events start, deepen and
 end relationships. Dating costs 1 money a day and gives +1 happiness;
 married life gives +1 happiness.
 
+When a partner leaves, they become the character's **ex**, a member of
+the [recurring cast](#16-the-recurring-cast) who starts out "not a
+fan" and may turn up again.
+
 ### Compatibility
 
 A new partner rolls a personality too. For each scale where you both
@@ -519,9 +559,170 @@ off: wages and parents' help aren't affected.
 
 ---
 
-## 13. Traits and items
+## 13. Stress meltdowns
 
-Traits are lasting bonuses, shown in `/status`. Most add to rolls that
+Push stress too high and the character may snap. From **stress 75**,
+the day's event can be replaced by a **meltdown**: a tantrum, a
+breakdown, something thrown across the room. The poll and `/status`
+show the meltdown risk.
+
+| | Chance the day is a meltdown |
+|---|---|
+| Stress 75 | 8% |
+| Each point of stress above 75 | +1.2% |
+| Each meltdown in the last 7 days (the spiral) | +10% |
+| Most it can be | 60% |
+
+Meltdowns tend to make things worse (failing one adds more stress), so
+one can lead to another. Three in a week earns **Tantrum Spiral**, ten
+in a life **Pressure Cooker**. The way out is to bring stress down
+below 75.
+
+---
+
+## 14. Moods
+
+Moods are short-lived feelings that events give the character. They
+work like traits while they last (bonuses or penalties to rolls, small
+daily effects, some kinds of event likelier) and then wear off by
+themselves. `/status` shows them with the days left. Getting the same
+mood again starts its days afresh.
+
+| Mood | Lasts | What it does |
+|---|---|---|
+| Humiliated | 3 days | −1 social rolls; +1 stress a day |
+| Smells of fish | 2 days | −2 social rolls |
+| Soggy | 2 days | −1 happiness rolls |
+| Electrified | 2 days | +1 intelligence rolls, −1 health rolls |
+| Hungover | 1 day | −2 intelligence rolls, −1 health rolls |
+| Smug | 3 days | +1 happiness rolls, −1 social rolls |
+| Inspired | 3 days | +2 intelligence rolls |
+| Heartbroken | 4 days | −1 social rolls; −2 happiness a day |
+| In love | 3 days | +1 social rolls; +1 happiness and −1 stress a day |
+| Pumped | 2 days | +1 health rolls |
+| Paranoid | 3 days | −1 stress rolls; +1 stress a day |
+| Going viral | 3 days | +2 social rolls |
+
+### Moods that fuse
+
+Two moods at once can fuse into a third:
+
+| Moods | Become |
+|---|---|
+| Soggy + Electrified | **Short-circuited** (3 days): −2 intelligence rolls, −2 health a day |
+| Humiliated + Going viral | **Living meme** (4 days): +1 social rolls, +1 stress a day, more internet fame events |
+| Hungover + Inspired | **Mad genius** (2 days): +3 intelligence rolls, −1 health rolls, more invention and time travel events |
+| Pumped + Smug | **Insufferable** (3 days): +2 health rolls, −2 social rolls |
+| Heartbroken + Hungover | **Sad karaoke** (2 days): −1 social rolls; −2 stress and −1 happiness a day |
+| Smells of fish + In love | **Heartbroken**: love does not conquer the smell of fish |
+
+Some events only happen while the character is in a certain mood.
+
+---
+
+## 15. Wants and fears
+
+The character always has **one thing they want** and **one thing they
+fear**, shown on every poll, so the community has something to aim for
+and something to dodge. Events that could make either happen turn up
+three times as often.
+
+| | What happens |
+|---|---|
+| **Want granted**: it happens (a pet arrives, a wedding, a success in a fitting event...) | +10 happiness, −5 stress |
+| **Want let go**: not granted within 10 days | −3 happiness |
+| **Fear came true**: a high or extreme failure in an event that fits it | +10 stress, −5 happiness |
+| **Fear conquered**: a high success (or better) in an event that fits it | +7 happiness, −7 stress |
+| **Fear faded**: it never came up in 10 days | nothing |
+
+Once a want or fear is over, a new one comes along the next day.
+
+Wants include a pet, falling in love, getting married, a baby, internet
+fame, winning something, striking it rich, an adventure abroad, a
+better job, a place of their own, a brilliant invention, meeting a
+celebrity, a brilliant night with friends, or something truly strange.
+Fears include animals (especially geese), ghosts, embarrassment online,
+flying, aliens, the boss, the neighbours, new food, going broke, being
+dumped, hospitals and family gatherings. Some only make sense in some
+situations (a single character won't fear being dumped).
+
+Achievements: **Dreams Come True** (30 wants granted in one life),
+**Fearless** (30 fears conquered) and **Living Nightmare** (5 fears
+come true).
+
+---
+
+## 16. The recurring cast
+
+Some people keep coming back. Every life has its own:
+
+| | Who |
+|---|---|
+| 😈 Rival | Someone who keeps turning up to compete with them |
+| 🔭 Nosy neighbour | Mrs Pemberton, Old Ron, Brenda from Number 9... |
+| 🧙 Mysterious mentor | Professor Quill, Madame Zeta, Sensei Kevin... |
+| 💔 Ex | Whoever the character's last partner was |
+
+They get their names when the life starts, but the character only
+knows them once an event has introduced them. After that they turn up
+in their own events, and each remembers how they've been treated:
+
+| Opinion | Called | On their events |
+|---|---|---|
+| −5 | Sworn enemy | −2 |
+| −4 to −3 | Holds a grudge | −2 or −1 |
+| −2 to −1 | Not a fan | −1 or 0 |
+| 0 | Neutral | 0 |
+| 1 to 2 | Warming up | 0 or +1 |
+| 3 to 4 | A big fan | +1 or +2 |
+| 5 | Would die for you | +2 |
+
+The roll bonus is half their opinion, rounded towards zero. Events can
+also send someone away for good, or turn them into the character's
+best friend. A partner who leaves becomes the ex, starting as "not a
+fan".
+
+---
+
+## 17. Factions
+
+Groups in town remember how the character treated them. Standing with
+each goes from −10 to 10 and starts at 0 every life.
+
+| Faction | Moved by |
+|---|---|
+| 🧛 The Vampires | vampire events |
+| 🐸 The Frogs | frog events |
+| 📋 The Council | bureaucracy events |
+| 🏡 The Neighbours | neighbour events |
+| 🍞 The Appliances | sentient toaster and invention events |
+| 🦙 The Cult of the Lesser Llama | cult events |
+
+**How standing changes**: every event that belongs to a faction moves
+it by the result: +1 on a success, +2 on a natural 20, −1 on a
+failure, −2 on a natural 1. Some options also raise or lower a
+standing on purpose.
+
+| Standing | Called |
+|---|---|
+| −10 to −7 | Sworn enemy |
+| −6 to −4 | Hated |
+| −3 to −1 | Disliked |
+| 0 | Unknown |
+| 1 to 3 | Liked |
+| 4 to 9 | Trusted |
+| 10 | Honoured |
+
+At **4 or more**, a faction pays friendly visits; at **−4 or less**, it
+makes trouble. Being Honoured earns **Pillar of the Community**; being
+hated by two factions at once earns **Public Enemy**.
+
+---
+
+## 18. Traits and items
+
+Traits are lasting bonuses, shown in `/status`. (Moods, blessings,
+curses and mutations work the same way; they have their own sections.) Most add to rolls that
 check a stat; some cost money or bring joy every day; some make certain
 kinds of event more likely.
 
@@ -569,7 +770,34 @@ chance to make peace.
 
 ---
 
-## 14. The shop and activities
+## 19. Mutations
+
+Some events mutate the character. Unlike [forms](#21-forms-werewolves-vampires-frogs-and-zombies),
+mutations **stack**: a character can have gills, a third arm and a
+second head all at once. Each works like a trait, with a good side and
+a bad side, and each brings its **own option**: on about half of polls,
+a mutant gets an extra 🧬 option from one of their mutations, whatever
+the event is.
+
+| Mutation | Rolls | Every day | Its option |
+|---|---|---|---|
+| Third arm | +1 health, −1 social | | Use your third arm |
+| Gills | +1 health | +1 stress | Escape into the nearest water |
+| Photosynthesis | −1 social | +1 money, +1 happiness | Stand in the sun and think about it |
+| Precognition | +1 intelligence | +1 stress | Trust your vision of the future |
+| Telepathy | +2 social | +2 stress | Read everyone's mind |
+| Rubber bones | +2 health, −1 fitness | | Bounce your way through |
+| Eye in the back of your head | +1 intelligence, +1 stress, −1 social | | Look behind you |
+| Radioactive glow | +1 social | −1 health | Glow menacingly |
+| Quills | +1 stress, −2 social | | Puff up your quills |
+| A second head | +2 intelligence, −1 social | +1 stress | Let Gary decide |
+
+Mutations only come from events during a life: a new life never starts
+with one. Gaining one earns **Mutant**; four at once, **Abomination**.
+
+---
+
+## 20. The shop and activities
 
 These are votes **any player can start**, without waiting for an event.
 They run for an hour alongside the day's poll and **don't use up a
@@ -597,7 +825,7 @@ Rules:
 
 ---
 
-## 15. Forms: werewolves, vampires, frogs and zombies
+## 21. Forms: werewolves, vampires, frogs and zombies
 
 Everyone starts human, but some events change that. Each form has its
 own events, and can usually be undone by the right event.
@@ -614,18 +842,20 @@ Being two different creatures in one life earns **Shapeshifter**.
 
 ---
 
-## 16. Which events turn up
+## 22. Which events turn up
 
-There are hundreds of event cards in about 35 categories: school,
+There are hundreds of event cards in about 40 categories: school,
 college, work, weird jobs, money madness, relationships, dating
 disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
 celebrity encounters, bureaucracy, crisis, inventions, the supernatural,
 aliens, time travel, mutant spiders, the sentient toaster, the frog,
-werewolves, vampires, zombies, fitness, depression and seasonal events.
+werewolves, vampires, zombies, fitness, depression, moods, the
+recurring cast, factions, mutations, meltdowns and seasonal events.
 
-Each day the bot picks one at random from the events that **can**
-happen:
+First, if stress is 75 or more, the day may be a
+[meltdown](#13-stress-meltdowns) instead. Otherwise the bot picks
+an event at random from the ones that **can** happen:
 
 - **Age**: many events only happen at certain stages of life.
 - **Situation**: some need a job, a partner, a child, money, a certain
@@ -639,11 +869,13 @@ happen:
 - A **follow-up** that is due always comes first.
 
 What makes an event **more likely**: its own weight, the character's
-personality, traits and items, and the season.
+personality, traits, items, moods, spells and mutations, the season,
+and the current [want and fear](#15-wants-and-fears) (events that could
+make them happen are three times as likely).
 
 ---
 
-## 17. Omens, seasons and crazy days
+## 23. Omens, seasons and crazy days
 
 ### Omens
 
@@ -692,7 +924,7 @@ other day has about a 1 in 30 chance. The bot warns you the day before.
 
 ---
 
-## 18. Community tokens: vetoes and lucky rerolls
+## 24. Community tokens: vetoes and lucky rerolls
 
 Turnout earns tokens. Every **5 days in a row** with at least 3 voters
 gives the community a token, up to **3** at once. A token can be spent
@@ -710,7 +942,72 @@ A few special events can't be vetoed or rerolled.
 
 ---
 
-## 19. Death, epitaphs and the next life
+## 25. Personal tokens, favour, blessings and curses
+
+Besides the community's tokens, every player earns **their own**.
+
+**Earning them**: every 10 things you do in the game earns a token, up
+to 3 at a time. Each poll vote counts, and so does each shop or
+activity vote, and opening one. Personal tokens belong to the current
+life: when it ends, everyone starts again from nothing.
+
+**Spending them** with `/token`:
+
+- One token action a day per player.
+- Only players who have voted in this life can spend tokens.
+- Everything is announced in the channel with your name.
+- `/token status` shows your tokens and the character's favour
+  (only you see it).
+
+### Favour
+
+The character has feelings about every player, from −5 to 5. Kind
+actions raise it and mean ones lower it.
+
+| Favour | Called | Effect |
+|---|---|---|
+| −5 to −4 | Can't stand you | Your vote counts half; three times as likely to be possessed |
+| −3 | Wary of you | the same |
+| −2 to −1 | Not keen | |
+| 0 | Neutral | |
+| 1 to 2 | Likes you | |
+| 3 to 4 | Trusts you | You win ties |
+| 5 | Adores you | You win ties |
+
+### Blessings and curses
+
+Spend a token to put a spell on the character. It works like a trait
+for a few days, and only one of each spell can be on them at a time.
+A **blessing** raises your favour by 1; a **curse** lowers it by 2.
+
+| Blessing | Days | Effect |
+|---|---|---|
+| 🧦 Lucky Socks | 3 | +1 on happiness, health, social and intelligence rolls |
+| ✨ Glowing Skin | 3 | +2 social rolls; +1 happiness a day |
+| 🎬 Main Character Energy | 2 | +1 social rolls, +2 happiness rolls |
+| 🧠 Big Brain Week | 3 | +2 intelligence rolls |
+| 🥘 Iron Stomach | 3 | +2 health rolls; more food disasters |
+| 🧘 Inner Zen | 3 | −2 stress a day |
+
+| Curse | Days | Effect |
+|---|---|---|
+| 🫧 Eternal Hiccups | 3 | −2 social rolls, −1 intelligence rolls |
+| 🧈 Butterfingers | 3 | −2 health rolls, −1 fitness rolls; more food disasters |
+| 🌧️ Personal Raincloud | 3 | −1 happiness rolls; −2 happiness and +1 stress a day |
+| 🐈‍⬛ The Black Cat | 2 | −1 on happiness, health, social and intelligence rolls |
+| 🗯️ Oversharing | 3 | −2 social rolls; +2 stress a day; more dating disasters |
+| 💸 The Leaky Wallet | 3 | −3 money a day; more money madness |
+
+**Curses can backfire.** A natural 20 on the day's roll breaks every
+curse on the character and sends it back: each caster loses **all**
+their tokens and 1 more favour.
+
+Blessings and curses count towards the voter awards: the guardian
+angel, the menace, and the one hoist by their own petard.
+
+---
+
+## 26. Death, epitaphs and the next life
 
 The character can die from:
 
@@ -727,7 +1024,9 @@ When they die:
    **voter awards**: the most influential voter (backed the winner most
    often), the most dedicated, the agent of chaos (voted for deadly
    options), the lucky charm (behind natural 20s), the jinx (behind
-   natural 1s) and fate's favourite.
+   natural 1s), fate's favourite, the guardian angel (most blessings),
+   the menace (most curses) and the one hoist by their own petard
+   (most curses sent back at them).
 2. Everyone votes on the **epitaph**: a few choices, some written for
    this particular life. It's settled at the next poll time.
 3. The life goes into the **hall of past lives** (`/hall`).
@@ -735,11 +1034,23 @@ When they die:
    - an [heirloom](#heirlooms), picked by the last character's best stat
    - a quarter of their money (up to 250), on top of the usual 50
 
-Each new life gets a fresh random personality.
+Each new life gets a fresh random personality, a new want and fear, a
+new recurring cast, and starts unknown to every faction. Personal
+tokens and favour start again from nothing too. Mutations are never
+inherited.
+
+### The death collection
+
+Losing is part of the fun. Every different way a life has ended in
+your server goes into the **death collection** (`/deaths`): every
+deadly option's fate, being worn out by stress, health giving out, old
+age, falling apart as a zombie... Dying in a way no earlier life has
+earns **A Fresh Way to Go**; dying exactly like the life before earns
+**History Repeats Itself**.
 
 ---
 
-## 20. Achievements and score
+## 27. Achievements and score
 
 ### Score
 
@@ -784,10 +1095,21 @@ A life's score is:
 | Shapeshifter | Be two different creatures in one life |
 | Living Legend | Reach the age of 80 |
 | Gone Too Soon | Die before turning 25 |
+| A Fresh Way to Go | Die in a way no earlier life in this game has |
+| History Repeats Itself | Die exactly the same way as the life before |
+| Mutant | Gain a mutation |
+| Abomination | Have four mutations at once |
+| Pillar of the Community | Be Honoured by a faction (standing 10) |
+| Public Enemy | Be hated by two factions at once (−4 or lower) |
+| Tantrum Spiral | Have three stress meltdowns in one week |
+| Pressure Cooker | Have ten stress meltdowns in one life |
+| Dreams Come True | Get thirty things you wanted in one life |
+| Fearless | Conquer thirty fears in one life |
+| Living Nightmare | Have five worst fears come true in one life |
 
 ---
 
-## 21. Commands
+## 28. Commands
 
 **For everyone**
 
@@ -798,6 +1120,10 @@ A life's score is:
 | `/recap` | How the life has gone since the last weekly recap |
 | `/voters` | The voter leaderboard for this life |
 | `/hall` | The hall of past lives: the best scores so far |
+| `/deaths` | The death collection: every way a life here has ended |
+| `/token status` | Your own tokens and how the character feels about you (only you see it) |
+| `/token bless` | Spend a token on a blessing |
+| `/token curse` | Spend a token on a curse |
 | `/shop` | Start a shop vote |
 | `/activity` | Start an activity vote |
 
@@ -819,7 +1145,7 @@ voters.
 
 ---
 
-## 22. Quick tips
+## 29. Quick tips
 
 - **Agree when you can.** A unanimous vote is +1; a close split is −1.
 - **Show up.** Three days in a row with 3+ voters is +1 on every roll,
@@ -837,3 +1163,9 @@ voters.
 - **Keep training.** Fitness fades; 70+ means better health rolls and
   faster healing.
 - **Deadly options** only kill on a natural 1, but it's always 5%.
+- **Aim for the want, dodge the fear.** Both are on every poll, and
+  getting the want is +10 happiness.
+- **Mind the meltdowns.** From stress 75, meltdowns feed on each other.
+  Calm it down before it spirals.
+- **Be nice to the character.** Curses make them dislike you, and a
+  disliked player's vote only counts half.
