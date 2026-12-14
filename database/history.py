@@ -63,6 +63,21 @@ def get_past_events():
         ).fetchall()
 
 
+def count_events(event_ids):
+    """How many times any of these events happened in the current life."""
+
+    ids = list(event_ids)
+
+    if not ids:
+        return 0
+
+    with connect() as db:
+        return db.execute(
+            f"SELECT COUNT(*) FROM history WHERE game_id = ? AND event_id IN ({', '.join('?' * len(ids))})",
+            (current_game(), *ids),
+        ).fetchone()[0]
+
+
 def get_history():
     with connect() as db:
         db.row_factory = sqlite3.Row

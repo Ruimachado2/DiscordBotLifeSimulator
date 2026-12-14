@@ -8,7 +8,7 @@ EVENT = {
     "description": (
         "There is money in your account and it has started making noises. "
         "Every advert seems to be speaking to you personally.\n\n"
-        "Three big purchases are calling your name. Your bank balance is "
+        "Big purchases are calling your name. Your bank balance is "
         "hiding behind the sofa."
     ),
     "options": [
@@ -59,6 +59,23 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["item_gaming_pc"]},
             "failure_sets": {"flags": ["item_gaming_pc"]},
+        },
+        {
+            "label": "Buy the Ankh from the curiosity shop",
+            "description": "A gold cross with a loop. The shopkeeper says it 'stops you dying, once'. No refunds.",
+            "critical_success": "The shopkeeper throws in a velvet bag and a wink. The Ankh is warm in your hand, like it's alive. You feel very hard to kill.",
+            "success": "You hand over a frightening amount of money and the Ankh is yours. It hums faintly when you hold it.",
+            "mild_success": "It's yours, though the shopkeeper won't stop whispering 'use it wisely'. The Ankh hums.",
+            "mild_failure": "You pay, and the Ankh is yours, but you're sure you saw the shopkeeper's reflection wave goodbye.",
+            "failure": "You pay too much and drop it on the way out. It's not even scratched. It's yours. It's watching you.",
+            "critical_failure": "The shopkeeper takes the money, hands you the Ankh and vanishes, along with the shop. You own it. You can't find the street again.",
+            # Only shown to the rich, so it's a big decision, not a default buy.
+            "conditions": {"flags": ["-item_ankh"], "money": {"min": 300}},
+            "checks": {"money": 1},
+            "effects": {"money": "-XXL", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["item_ankh"]},
+            "failure_sets": {"flags": ["item_ankh"]},
         },
     ],
 }

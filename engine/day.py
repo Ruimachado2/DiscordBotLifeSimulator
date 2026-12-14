@@ -31,8 +31,9 @@ from typing import Literal
 
 import database
 
+from .ankh import cheat_death
 from .cast import apply_cast_changes, sync_cast
-from .crossovers import book_reaction
+from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
     DEATH_HEALTH,
@@ -46,6 +47,7 @@ from .data.constants import (
     TOKENS_MAX,
 )
 from .dates import omen_for, omen_modifiers
+from .demon import demon_money, demon_pranks, update_demon
 from .depression import update_depression
 from .disasters import spread_disasters
 from .effects import apply_flag_changes, resolve_sets
@@ -59,6 +61,7 @@ from .growth import (
     stat_leanings,
 )
 from .helpers import merge
+from .henchperson import sync_henchperson, take_the_fall
 from .lives import check_achievements, epitaph_options, record_life
 from .moodlets import expire_moodlets, sync_moodlets
 from .mutations import resolve_random_mutations
@@ -140,6 +143,9 @@ def play_day(
     if report["after_event"]["alive"]:
         _end_of_day(report, leanings)
 
+    # The Ankh may undo a death (ankh.py).
+    report["ankh"] = cheat_death(database.get_character())
+
     _new_day(report)
 
     # Players' blessings and curses wear off, or a natural 20 breaks the curses.
@@ -194,6 +200,9 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "momentum": None,
         "depression": None,
         "place_news": [],
+        "demon_news": [],
+        "ankh": None,
+        "hench": None,
         "disaster_news": [],
         "personality_changes": [],
         "new_partner": None,
@@ -250,6 +259,9 @@ def _play_choice(
     event, before = report["event"], report["before"]
     chosen, option = _pick_option(report, option_index, modifiers)
     result = _roll(report, option, roll, modifiers, lucky)
+
+    # A henchperson may take the fall for a failure (henchperson.py).
+    report["hench"] = take_the_fall(option, result, before)
 
     # Momentum: successes (or failures) in a row.
     momentum = next_momentum(before["momentum"], result["level"])
@@ -335,7 +347,15 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
     """
 
     event, before = report["event"], report["before"]
-    database.update_character(result["effects"])
+    effects = demon_money(result["effects"], before)
+
+    if effects != result["effects"]:
+        result["effects"] = effects
+        report["demon_news"].append(
+            f"😈 Pib loves a gamble: the money doubled to {effects['money']:+d}."
+        )
+
+    database.update_character(effects)
 
     if result["sets"]:
         database.set_character(**result["sets"])
@@ -433,7 +453,7 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
     it can bring, and a little personality growth for the living.
     """
 
-    upkeep = daily_upkeep(report["after_event"])
+    upkeep = daily_upkeep(report["after_event"]) + demon_pranks(report["after_event"])
 
     # Fires, floods, snails and rumours spread overnight (disasters.py).
     disaster_upkeep, report["disaster_news"] = spread_disasters(report["after_event"])
@@ -486,6 +506,7 @@ def _new_day(report: DayReport) -> None:
     sync_cast(names_of(report["after_event"]))  # a partner who left becomes the ex
     sync_names()
     sync_partner()
+    sync_henchperson(database.get_character())
     character = database.get_character()
 
     if character["alive"]:
@@ -496,6 +517,9 @@ def _new_day(report: DayReport) -> None:
         report["birthday"] = after["age"] != before["age"]
         # Someone may react tomorrow to a big change today (crossovers.py).
         book_reaction(report, after)
+        # A rut brings the demon; a big change sends him away (demon.py).
+        report["demon_news"] += update_demon(report, after, reaction_triggers(report, after))
+        after = database.get_character()
     else:
         after = character
         report["died"] = True

@@ -228,6 +228,91 @@ TRAITS: dict[str, Trait] = {
         "checks": {"happiness": 1},
         "categories": {"food_disasters": 0.5, "family_chaos": 0.25},
     },
+    # Grizelda's altar (events/altar/): her favourite, and her wrath.
+    "goddess_favourite": {
+        "name": "Grizelda's favourite",
+        "description": "A petty goddess has decided you're one of the good ones",
+        "checks": {"happiness": 1, "health": 1, "social": 1, "intelligence": 1},
+    },
+    "ball_and_chain": {
+        "name": "Ball and chain",
+        "description": "Grizelda's second warning, clamped round your ankle",
+        "checks": {"fitness": -2, "health": -1},
+        "daily": {"stress": 1},
+        "categories": {"altar": 1.0},
+    },
+    "goddess_darkness": {
+        "name": "Grizelda's darkness",
+        "description": "Smashed her altar three times. The lights flicker wherever you go",
+        "checks": {"happiness": -1, "health": -1, "social": -1, "intelligence": -1, "fitness": -1},
+        "daily": {"stress": 1},
+    },
+    # Wanted (data/wanted.py): hunted by someone the character wronged,
+    # until an ambush card clears it.
+    "wanted_shopkeeper": {
+        "name": "Wanted by the shopkeeper",
+        "description": "Banned from the shop, and the shopkeeper knows where you live",
+        "daily": {"stress": 1},
+    },
+    "wanted_bailiffs": {
+        "name": "Wanted by the bailiffs",
+        "description": "Clipboards at dawn. Every knock at the door could be them",
+        "checks": {"social": -1},
+        "daily": {"stress": 1},
+    },
+    "wanted_cult": {
+        "name": "Wanted by the llama cult",
+        "description": "Hooded figures hum outside the window at night",
+        "checks": {"happiness": -1},
+        "daily": {"stress": 1},
+    },
+    "wanted_geese": {
+        "name": "Wanted by the geese",
+        "description": "Every pond, every park, every honk. They remember",
+        "checks": {"health": -1},
+        "daily": {"stress": 1},
+    },
+    # Won from a hunter (events/wanted/).
+    "item_shopkeepers_stick": {
+        "name": "The shopkeeper's big stick",
+        "description": "Taken from the shopkeeper himself. Nobody argues with you in a queue now",
+        "checks": {"social": 1, "health": 1},
+    },
+    "item_goose_crown": {
+        "name": "Crown of the Goose King",
+        "description": "The geese bow when you pass. Mostly",
+        "checks": {"happiness": 1},
+        "categories": {"pets_and_animals": 0.5},
+    },
+    # The mischievous demon (data/demon.py): Pib, while he's living there.
+    "demon_haunting": {
+        "name": "Haunted by Pib",
+        "description": "A minor demon of mild inconvenience lives here now. A prank a night, money doubled, chaos offered",
+        "categories": {"demon": 2.0},
+    },
+    # The Ankh (data/ankh.py), and how it can leave you after it's used.
+    "item_ankh": {
+        "name": "The Ankh",
+        "description": "Cheats death once. Crumbles to dust when it does. Nobody comes back quite the same",
+    },
+    "ankh_glow": {
+        "name": "Faint glow",
+        "description": "Came back from the dead glowing. Handy in a power cut, awkward on a date",
+        "checks": {"intelligence": 1, "social": -1},
+    },
+    "ankh_whispers": {
+        "name": "A voice from the other side",
+        "description": "Someone on the other side keeps giving advice. Some of it is good",
+        "checks": {"intelligence": 2, "happiness": -1},
+        "daily": {"stress": 1},
+    },
+    # The henchperson (data/henchperson.py): hired help who takes the fall.
+    "has_henchperson": {
+        "name": "Henchperson",
+        "description": "Takes the fall when things go wrong, until their loyalty runs out. Needs paying",
+        "daily": {"money": -2},
+        "categories": {"henchperson": 1.0},
+    },
     # Spreading disasters (data/disasters.py): while one is happening its
     # own cards (events/disasters/) are much likelier; and how they end.
     "disaster_fire": {

@@ -79,6 +79,9 @@ def show_stats(character):
     risk = engine.meltdown_risk_text(character)
     if risk:
         print(red(f"  {'meltdown':<13}{risk}"))
+    wanted = engine.wanted_text(character)
+    if wanted:
+        print(red(f"  {'wanted':<13}{wanted}"))
     disasters = engine.disasters_text(character)
     if disasters:
         print(red(f"  {'disasters':<13}{disasters}"))

@@ -73,6 +73,11 @@ def status_text(character):
     if risk:
         lines.append(risk)
 
+    wanted = engine.wanted_text(character)
+
+    if wanted:
+        lines.append(wanted)
+
     disasters = engine.disasters_text(character)
 
     if disasters:
@@ -126,7 +131,13 @@ def personality_block(character):
 def life_changes_text(report):
     """Places, momentum, depression, personality, a new partner and the cast, as lines (may be empty)."""
 
-    lines = list(report.get("place_news", [])) + list(report.get("disaster_news", []))
+    lines = (
+        ([report["ankh"]] if report.get("ankh") else [])
+        + ([report["hench"]] if report.get("hench") else [])
+        + list(report.get("place_news", []))
+        + list(report.get("demon_news", []))
+        + list(report.get("disaster_news", []))
+    )
     momentum = engine.momentum_change_text(report.get("momentum"))
 
     if momentum:

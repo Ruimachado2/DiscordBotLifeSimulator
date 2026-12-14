@@ -17,6 +17,7 @@ Where things are:
     rolls.py       votes, the dice, outcome levels and their texts
     effects.py     card effects, "sets", flags and traits
     daily.py       daily costs, stat drift, health, old age, death
+    ankh.py        the Ankh: cheating death once, and coming back wrong
     disasters.py   fires, floods, snails and rumours that spread every night
     depression.py  gloom building up from low days, and depression
     stages.py      life stages and forms
@@ -25,6 +26,7 @@ Where things are:
     cast.py        the recurring cast: a rival, a neighbour, a mentor, an ex
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
+    henchperson.py hired help who takes the fall for failures
     partner.py     the partner's personality and compatibility; lovers,
                    affairs and the juggling penalty
     crossovers.py  systems meeting: two states together change rolls and
@@ -34,6 +36,8 @@ Where things are:
                    abroad (Flumpania) or where time stands still
     menus.py       the shop and activities: votes players start themselves
     meltdowns.py   stress meltdowns and the spiral that follows
+    wanted.py      hunters after a wronged character, and their ambushes
+    demon.py       the mischievous demon who moves in when life is in a rut
     moodlets.py    moods that wear off after a few days, and fuse
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
@@ -52,6 +56,7 @@ Where things are:
 """
 
 from . import dates
+from .ankh import *
 from .cards import *
 from .cast import *
 from .crossovers import *
@@ -81,10 +86,12 @@ from .data.tokens import (
     SPONSOR_BONUS,
 )
 from .data.traits import TRAITS
+from .data.wanted import HUNTERS
 from .data.wishes import FEARS, WANTS
 from .dates import *
 from .day import *
 from .deaths import *
+from .demon import *
 from .depression import *
 from .disasters import *
 from .draw import *
@@ -92,6 +99,7 @@ from .effects import *
 from .factions import *
 from .growth import *
 from .helpers import *
+from .henchperson import *
 from .hexes import *
 from .lives import *
 from .meltdowns import *
@@ -111,6 +119,7 @@ from .stages import *
 from .tokens import *
 from .types import *
 from .voters import *
+from .wanted import *
 from .wishes import *
 
 # The date is changed with engine.dates.TODAY: a copy here would do
