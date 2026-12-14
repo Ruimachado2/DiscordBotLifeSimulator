@@ -41,6 +41,7 @@ Commands
   bless <id>      cast one as "you" (no token needed here; one a day),
   curse <id>      e.g. "curse curse_hiccups". Favour shows in "token"
   token           your personal tokens and favour
+  sponsor b       sponsor option B as "you": +1 to its roll if it wins
 
   shop            open the shop: what's on sale and the odds (any time)
   shop b          buy B (as if it won the shop vote); "shop b 17" forces the dice
@@ -246,6 +247,18 @@ def interactive_loop():
                 elif command in ("bless", "curse"):
                     if spell_command(command, args):
                         break
+
+                elif command == "sponsor":
+                    if not args:
+                        raise ValueError("usage: sponsor <letter>")
+                    database.remember_player_name(PLAYER, "you")
+                    problem = engine.sponsor_option(
+                        PLAYER, event, ord(args[0].lower()) - ord("a"), playtest=True
+                    )
+                    if problem:
+                        raise ValueError(problem)
+                    log_note(f"Sponsored option {args[0].upper()}")
+                    print(green(f"  Sponsored option {args[0].upper()}."))
 
                 elif command == "token":
                     print(engine.player_text(PLAYER, database.get_character()))

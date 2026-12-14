@@ -47,6 +47,13 @@ FAVOURED_AT = 3
 LOUD_WEIGHT = 2
 LOUD_BLAMED_FAVOUR = -1
 
+# Sponsor an option: SPONSOR_BONUS to its roll if it wins, at most
+# SPONSOR_MAX from every sponsor together. If it then succeeds the
+# sponsor gains SPONSOR_FAVOUR, and if it fails they lose it.
+SPONSOR_BONUS = 1
+SPONSOR_MAX = 2
+SPONSOR_FAVOUR = 1
+
 # How spells change the caster's favour.
 BLESS_FAVOUR = 1
 CURSE_FAVOUR = -2

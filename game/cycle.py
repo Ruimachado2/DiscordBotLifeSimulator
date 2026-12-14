@@ -171,7 +171,9 @@ async def finish_day(bot):
         # voter's next personal token.
         loud = engine.settle_loud_voices(day, user_votes, winning_option, report["result"])
         earned = earned_text(engine.count_interactions(user_votes))
-        report["tokens_earned"] = "\n".join(line for line in (*loud, earned) if line)
+        report["tokens_earned"] = "\n".join(
+            line for line in (*report["sponsors"], *loud, earned) if line
+        )
 
     report["option_index"] = winning_option
 

@@ -542,6 +542,7 @@ VOTER_AWARDS = [
     ("curses", "🧿 Menace", "cursed the character {n} times", 1),
     ("backfired", "🔁 Hoist by their own petard", "had {n} curses come back at them", 1),
     ("kingmaker", "📣 Kingmaker", "shouted the winning option through {n} times", 1),
+    ("patron", "💰 Patron", "sponsored {n} options that worked", 1),
 ]
 
 
