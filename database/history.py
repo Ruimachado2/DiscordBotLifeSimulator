@@ -42,6 +42,18 @@ def save_history(
         )
 
 
+def get_recent_days(since_day):
+    """{event_id: last day it happened} for events from since_day on."""
+
+    with connect() as db:
+        rows = db.execute(
+            "SELECT event_id, MAX(day) FROM history WHERE game_id = ? AND day >= ? "
+            "AND event_id IS NOT NULL GROUP BY event_id",
+            (current_game(), since_day),
+        ).fetchall()
+        return dict(rows)
+
+
 def get_life_history():
     """Every decision of the current life, oldest first."""
 
