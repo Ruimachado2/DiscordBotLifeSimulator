@@ -4,12 +4,12 @@ and the weighted draw.
 """
 
 import random
-from collections.abc import Container, Iterable
+from collections.abc import Container, Iterable, Mapping
 
 import database
 from events import EVENTS, get_event
 
-from .crossovers import crossover_weight
+from .crossovers import crossover_weights
 from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS, WISH_WEIGHT
 from .dates import current_season
 from .effects import traits_of
@@ -197,7 +197,12 @@ def days_in_form(character: Character) -> int:
     return character["day"] - character.get("form_day", 1)
 
 
-def event_weight(event: Event, character: Character, wished: Container[str] = ()) -> float:
+def event_weight(
+    event: Event,
+    character: Character,
+    wished: Container[str] = (),
+    boosts: Mapping[str, float] | None = None,
+) -> float:
     """
     How likely an event is to be drawn. "weight_grows" adds weight for
     every 10 days in the current form: vampire hunters close in. wished
@@ -215,7 +220,11 @@ def event_weight(event: Event, character: Character, wished: Container[str] = ()
     for _, trait in traits_of(character):
         weight *= 1 + trait.get("categories", {}).get(event.get("category"), 0)
 
-    weight *= crossover_weight(event.get("category", ""), character)
+    # Crossovers (crossovers.py); boosts is crossover_weights(), passed in
+    # when weighing many events at once.
+    if boosts is None:
+        boosts = crossover_weights(character)
+    weight *= boosts.get(event.get("category", ""), 1)
 
     if event.get("category") in wished:
         weight *= 1 + WISH_WEIGHT
@@ -247,6 +256,7 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
     eligible = [e for e in eligible if e["id"] not in exclude] or eligible
 
     wished = wish_categories()
-    weights = [event_weight(event, character, wished) for event in eligible]
+    boosts = crossover_weights(character)
+    weights = [event_weight(event, character, wished, boosts) for event in eligible]
 
     return random.choices(eligible, weights=weights)[0]

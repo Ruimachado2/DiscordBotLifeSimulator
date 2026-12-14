@@ -66,15 +66,19 @@ def crossover_modifiers(option: Option, character: Character) -> list[Modifier]:
     return [(fill_text(crossover["name"], values), crossover["bonus"]) for crossover in found]
 
 
-def crossover_weight(category: str, character: Character) -> float:
-    """How much likelier the active crossovers make a category."""
+def crossover_weights(character: Character) -> dict[str, float]:
+    """
+    How much likelier the active crossovers make each category. Worked
+    out once per draw: checking every crossover for every event is slow.
+    """
 
-    weight = 1.0
+    weights: dict[str, float] = {}
 
     for _, crossover in active_crossovers(character):
-        weight *= crossover.get("weights", {}).get(category, 1)
+        for category, multiplier in crossover.get("weights", {}).items():
+            weights[category] = weights.get(category, 1) * multiplier
 
-    return weight
+    return weights
 
 
 # -----------------------------------
