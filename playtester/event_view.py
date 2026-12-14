@@ -232,6 +232,8 @@ def show_report(report, votes_text=None):
         print(cyan("  " + engine.wish_line(*wish).replace("*", "")))
     for flag in report["moods_ended"]:
         print(dim(f"  {engine.MOODLETS[flag]['name']} wore off"))
+    for line in report["sponsors"]:
+        print(cyan("  " + line))
     for name in report["backfires"]:
         print(yellow(f"  🔁 The natural 20 broke {name}'s curse: it backfired on them"))
     for flag in report["spells_ended"]:

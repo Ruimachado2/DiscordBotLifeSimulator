@@ -380,6 +380,8 @@ class DayReport(TypedDict):
     """Blessings and curses that wore off (or broke) at the end of the day."""
     backfires: list[str]
     """Players a broken curse went back to (a natural 20)."""
+    sponsors: list[str]
+    """How the players who sponsored the winning option did."""
     rep_changes: list[tuple[str, int, int]]
     """Faction standing changes today: (faction, before, after)."""
     cast_changes: list[tuple[str, int | None, int | None]]

@@ -63,6 +63,7 @@ from .data.tokens import (
     LOUD_WEIGHT,
     PERSONAL_TOKENS_MAX,
     SPELLS,
+    SPONSOR_BONUS,
 )
 from .data.traits import TRAITS
 from .data.wishes import FEARS, WANTS

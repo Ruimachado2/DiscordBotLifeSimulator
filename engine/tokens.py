@@ -37,9 +37,13 @@ from .data.tokens import (
     PERSONAL_TOKENS_MAX,
     POSSESSION_DISLIKED,
     SPELLS,
+    SPONSOR_BONUS,
+    SPONSOR_FAVOUR,
+    SPONSOR_MAX,
 )
 from .effects import apply_flag_changes
-from .types import Character, RollResult, Row, TokenAction
+from .options import available_options
+from .types import Character, Event, Modifier, RollResult, Row, TokenAction
 
 SPELL_ACTIONS = ("curse", "bless")
 
@@ -379,8 +383,78 @@ def settle_loud_voices(
     return lines
 
 
+# Sponsoring an option
+
+
+def sponsor_option(user_id: int, event: Event, index: int, playtest: bool = False) -> str:
+    """
+    A player spends a token to back one option of today's event: if it
+    wins, its roll gets SPONSOR_BONUS, and the sponsor's favour goes up
+    or down with how it turns out. Returns a problem, or "" if it worked.
+    """
+
+    character = database.get_character()
+    problem = token_problem(user_id, character, playtest)
+
+    if problem:
+        return problem
+
+    options = available_options(event, character)
+
+    if not 0 <= index < len(options):
+        return "Today's event doesn't have that option."
+
+    if options[index].get("veto") or options[index].get("fate"):
+        return "You can only sponsor a real option, not a veto or fate."
+
+    spend_token(user_id, playtest)
+    database.add_token_action(character["day"], user_id, "sponsor", f"{event['id']}:{index}")
+    return ""
+
+
+def sponsors_of(day: int, event: Event, index: int) -> list[TokenAction]:
+    """The players who sponsored this option of this event today."""
+
+    target = f"{event['id']}:{index}"
+    return [action for action in token_actions("sponsor", day) if action["target"] == target]
+
+
+def sponsor_modifiers(day: int, event: Event, index: int) -> list[Modifier]:
+    """The roll bonus from the players who sponsored this option."""
+
+    sponsors = sponsors_of(day, event, index)
+
+    if not sponsors:
+        return []
+
+    names = ", ".join(action["name"] or "someone" for action in sponsors)
+    return [(f"Sponsored by {names}", min(SPONSOR_MAX, SPONSOR_BONUS * len(sponsors)))]
+
+
+def settle_sponsors(day: int, event: Event, index: int, result: RollResult) -> list[str]:
+    """
+    After the roll: the winner's sponsors gain favour if it worked and
+    lose it if it didn't. Returns a line for each sponsor.
+    """
+
+    lines = []
+    worked = result["level"] >= MIXED_SUCCESS
+
+    for action in sponsors_of(day, event, index):
+        name = action["name"] or "Someone"
+        change_favour(action["user_id"], SPONSOR_FAVOUR if worked else -SPONSOR_FAVOUR)
+        database.set_token_target(action["id"], "worked" if worked else "failed")
+        lines.append(
+            f"💰 {name} sponsored it, and it worked: the character is grateful."
+            if worked
+            else f"💰 {name} sponsored it, and it went wrong: the character holds it against them."
+        )
+
+    return lines
+
+
 # Awards counted from token actions: {stat: (action, target or None)}.
-TOKEN_AWARD_STATS = {"kingmaker": ("loud", "won")}
+TOKEN_AWARD_STATS = {"kingmaker": ("loud", "won"), "patron": ("sponsor", "worked")}
 
 
 def with_token_stats(stats: list[Row]) -> list[Row]:
