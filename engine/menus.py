@@ -20,6 +20,7 @@ from events import EVENTS
 from .cast import apply_cast_changes
 from .data.constants import MENU_MAJORITY, MENUS
 from .effects import apply_flag_changes
+from .henchperson import sync_henchperson
 from .moodlets import sync_moodlets
 from .names import personalise
 from .options import option_blockers, unmet_conditions
@@ -176,6 +177,7 @@ def take_choice(
         )
 
     apply_cast_changes(result["cast_changes"])
+    sync_henchperson(database.get_character())  # a henchperson just hired gets a name
     report["combos"] = sync_moodlets(result["flag_changes"], starts=before["day"])
 
     if result["followup"]:

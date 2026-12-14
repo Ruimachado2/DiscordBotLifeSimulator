@@ -426,6 +426,8 @@ class DayReport(TypedDict):
     """The demon moving in or out, and money he doubled (demon.py)."""
     ankh: str | None
     """How the Ankh brought the character back from the dead today (ankh.py)."""
+    hench: str | None
+    """The henchperson taking the fall today (henchperson.py)."""
     """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
@@ -601,6 +603,13 @@ class Hunter(TypedDict):
     """A menu ("shop") the character is kept out of while wanted."""
     closed_text: NotRequired[str]
     """What players are told when they try that menu."""
+
+
+class Henchperson(TypedDict):
+    """The character's henchperson (henchperson.py, database/henchperson.py)."""
+
+    name: str
+    loyalty: int
 
 
 class Faction(TypedDict):
