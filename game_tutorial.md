@@ -35,14 +35,15 @@ choices.
 19. [Mutations](#19-mutations)
 20. [The shop and activities](#20-the-shop-and-activities)
 21. [Forms: werewolves, vampires, frogs and zombies](#21-forms-werewolves-vampires-frogs-and-zombies)
-22. [Which events turn up](#22-which-events-turn-up)
-23. [Omens, seasons and crazy days](#23-omens-seasons-and-crazy-days)
-24. [Community tokens: vetoes and lucky rerolls](#24-community-tokens-vetoes-and-lucky-rerolls)
-25. [Personal tokens, favour, blessings, curses and hexes](#25-personal-tokens-favour-blessings-curses-and-hexes)
-26. [Death, epitaphs and the next life](#26-death-epitaphs-and-the-next-life)
-27. [Achievements and score](#27-achievements-and-score)
-28. [Commands](#28-commands)
-29. [Quick tips](#29-quick-tips)
+22. [Away from home: Flumpania and Lintwold](#22-away-from-home-flumpania-and-lintwold)
+23. [Which events turn up](#23-which-events-turn-up)
+24. [Omens, seasons and crazy days](#24-omens-seasons-and-crazy-days)
+25. [Community tokens: vetoes and lucky rerolls](#25-community-tokens-vetoes-and-lucky-rerolls)
+26. [Personal tokens, favour, blessings, curses and hexes](#26-personal-tokens-favour-blessings-curses-and-hexes)
+27. [Death, epitaphs and the next life](#27-death-epitaphs-and-the-next-life)
+28. [Achievements and score](#28-achievements-and-score)
+29. [Commands](#29-commands)
+30. [Quick tips](#30-quick-tips)
 
 ---
 
@@ -109,12 +110,12 @@ How you vote matters, not just what you vote for.
 | **The community is torn** (the runner-up got at least 80% of the winner's votes, or a tie) | −1 |
 | **Turnout streak**: 3 days or more in a row with at least 3 voters | +1 |
 
-The turnout streak also earns [community tokens](#24-community-tokens-vetoes-and-lucky-rerolls).
+The turnout streak also earns [community tokens](#25-community-tokens-vetoes-and-lucky-rerolls).
 
 ### Not every vote counts the same
 
 The character has feelings about each player (their **favour**, see
-[personal tokens](#25-personal-tokens-favour-blessings-curses-and-hexes)):
+[personal tokens](#26-personal-tokens-favour-blessings-curses-and-hexes)):
 
 - A player the character is **wary of or worse** (favour −3 or lower)
   has their vote counted as **half** a vote.
@@ -122,7 +123,7 @@ The character has feelings about each player (their **favour**, see
   voted for. Otherwise ties are settled at random.
 - A player using their **📣 loud voice** has their vote counted twice
   that day, and another player can **mute** or **swap** your vote with
-  a hex (see [personal tokens](#25-personal-tokens-favour-blessings-curses-and-hexes)).
+  a hex (see [personal tokens](#26-personal-tokens-favour-blessings-curses-and-hexes)).
 
 ### The possessed voter
 
@@ -142,7 +143,7 @@ stats still count the vote you really made.
   wins, one of the other options is picked at random, and fate adds
   **+2** to its roll.
 - **Veto this event** (red): only there when the community has a
-  token. See [tokens](#24-community-tokens-vetoes-and-lucky-rerolls).
+  token. See [tokens](#25-community-tokens-vetoes-and-lucky-rerolls).
 - **🍀 Lucky token**: a separate button, also only there with a token.
 
 ### No-vote nights
@@ -890,7 +891,73 @@ Being two different creatures in one life earns **Shapeshifter**.
 
 ---
 
-## 22. Which events turn up
+## 22. Away from home: Flumpania and Lintwold
+
+Most of a life happens at home, but a couple of events can whisk the
+character off somewhere else for a while. While they're away:
+
+- **Only that place's events happen.** Everything at home waits: no
+  home events, no meltdowns, and `/shop` and `/activity` have nothing
+  to offer. Follow-ups due at home may run out while you're gone
+  (except in Lintwold, where they wait for you).
+- **The place works like a trait**, shown in the status: it changes
+  some rolls and does something every night.
+- The status and the day's results say where the character is, and
+  when they get back.
+
+### The Grand Duchy of Flumpania 🦢
+
+Nod off at the airport (**The Wrong Flight**) and you may wake up in
+Flumpania, a tiny country of three words, soup and a swan in charge.
+Most choices on that first day leave you there; only a successful
+"Demand a flight home" (or losing the election to the swan) sends you
+straight back.
+
+- Being a foreigner: **−2 on social rolls**, but the slower pace takes
+  **1 stress off** every night.
+- **Life at home carries on without you.** Your job at home pays
+  nothing while you're away, and after **5 days** it's given to someone
+  else. If you have a partner or children at home, you miss them:
+  **+2 stress and −1 happiness** every night.
+- Rent and bills at home still have to be paid.
+- You can find **a job abroad** (the Royal Soup Kitchen). It pays while
+  you're in Flumpania, but stays behind when you go home.
+- **The visa lasts 8 days.** When it runs out you choose: fly home,
+  take the citizenship test, or overstay and hope (8 more days if it
+  works, deported home if it doesn't).
+- Pass the citizenship test and you become a **Flumpanian citizen**
+  (+1 on social rolls): no visa ever runs out again, and you can stay
+  for good.
+- Every so often, from your second day, the **airport desk** offers a
+  way home: buy a ticket, stow away with the turnips, or stay a little
+  longer.
+- Learning the language gives **Speaks Flumpanian** (+1 on social and
+  intelligence rolls, for life), and beating the swan in the election
+  makes you **Grand Duke of Flumpania** (+1 on social and happiness
+  rolls), at least until the swan stages a coup.
+
+### Lintwold, the land behind the coats 🧥
+
+Push too far into the back of the wardrobe (**The Back of the
+Wardrobe**) and you may come out in Lintwold: grey hills of lint, lost
+socks, mothball bandits and a Moth Duchess. Walking in or taking a
+torch always gets you there; shutting the door or sending the pet in
+first only does if it goes wrong.
+
+- **You're stuck.** The way out (**A Crack of Light**) doesn't show
+  itself until you've been there **5 days**, so expect about six events
+  in Lintwold. After that it turns up most days, and an escape attempt
+  can still fail.
+- **Time stands still at home**: no ageing, no wages, rent, family
+  costs or spending, and follow-ups at home wait for you.
+- Being lost: **−1 on intelligence rolls** and **+1 stress** every night.
+- Win over the Moth Duchess and she draws you **a map**, which gives
+  an easy way out when the light appears.
+- Finding the way home earns **Back Through the Coats**.
+
+---
+
+## 23. Which events turn up
 
 There are hundreds of event cards in about 40 categories: school,
 college, work, weird jobs, money madness, relationships, dating
@@ -899,7 +966,8 @@ and animals, food disasters, travel mishaps, sports, internet fame,
 celebrity encounters, bureaucracy, crisis, inventions, the supernatural,
 aliens, time travel, mutant spiders, the sentient toaster, the frog,
 werewolves, vampires, zombies, fitness, depression, moods, strange moods, the
-recurring cast, factions, mutations, meltdowns and seasonal events.
+recurring cast, factions, mutations, meltdowns, seasonal events, and
+the places away from home: Flumpania and Lintwold.
 
 First, if stress is 75 or more, the day may be a
 [meltdown](#13-stress-meltdowns) instead. Otherwise the bot picks
@@ -909,6 +977,8 @@ an event at random from the ones that **can** happen:
 - **Situation**: some need a job, a partner, a child, money, a certain
   home or a past event (you can't get divorced if you're single).
 - **Form**: creature events only happen to that creature.
+- **Place**: away from home, only that place's events happen (see
+  [Away from home](#22-away-from-home-flumpania-and-lintwold)).
 - **Season**: a few events only happen at a certain time of year.
 - **Once-only** events never come back.
 - An option is only offered if the character can take it (enough money,
@@ -923,7 +993,7 @@ make them happen are three times as likely).
 
 ---
 
-## 23. Omens, seasons and crazy days
+## 24. Omens, seasons and crazy days
 
 ### Omens
 
@@ -972,7 +1042,7 @@ other day has about a 1 in 30 chance. The bot warns you the day before.
 
 ---
 
-## 24. Community tokens: vetoes and lucky rerolls
+## 25. Community tokens: vetoes and lucky rerolls
 
 Turnout earns tokens. Every **5 days in a row** with at least 3 voters
 gives the community a token, up to **3** at once. A token can be spent
@@ -993,7 +1063,7 @@ personal tokens become 1 community token (see below).
 
 ---
 
-## 25. Personal tokens, favour, blessings, curses and hexes
+## 26. Personal tokens, favour, blessings, curses and hexes
 
 Besides the community's tokens, every player earns **their own**.
 
@@ -1096,7 +1166,7 @@ at least twice).
 
 ---
 
-## 26. Death, epitaphs and the next life
+## 27. Death, epitaphs and the next life
 
 The character can die from:
 
@@ -1140,7 +1210,7 @@ earns **A Fresh Way to Go**; dying exactly like the life before earns
 
 ---
 
-## 27. Achievements and score
+## 28. Achievements and score
 
 ### Score
 
@@ -1198,10 +1268,12 @@ A life's score is:
 | Living Nightmare | Have five worst fears come true in one life |
 | Legendary Artisan | Make an artefact in a strange mood |
 | The Mood Took Them | Go mad when a strange mood fails |
+| Naturalised | Become a citizen of Flumpania |
+| Back Through the Coats | Find the way out of Lintwold |
 
 ---
 
-## 28. Commands
+## 29. Commands
 
 **For everyone**
 
@@ -1243,7 +1315,7 @@ voters.
 
 ---
 
-## 29. Quick tips
+## 30. Quick tips
 
 - **Agree when you can.** A unanimous vote is +1; a close split is −1.
 - **Show up.** Three days in a row with 3+ voters is +1 on every roll,

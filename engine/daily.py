@@ -46,6 +46,7 @@ from .helpers import merge, stat_value
 from .names import names_of
 from .partner import compatibility_upkeep, has_affair, lover_upkeep
 from .personality import personality_amount, personality_normals
+from .places import away_upkeep, time_passes, wages_paid
 from .stages import days_per_year, form_of
 from .types import Character, Upkeep
 
@@ -161,12 +162,21 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
     lines: list[Upkeep] = []
     form = form_of(character)
 
+    if not time_passes(character):
+        # Nothing at home moves: only the place itself and health.
+        return item_upkeep(character) + health_upkeep(character)
+
+    if not wages_paid(character):
+        # Away from the job at home: no wages, and no work to stress about.
+        character = character.copy()
+        character["income"] = 0
+
     if form.get("daily"):
         lines.append((f"Life as a {form['name'].lower()}", dict(form["daily"])))
 
     if form.get("no_money"):
         # No job, no rent, no shopping: skip straight to health.
-        return lines + family_upkeep(character) + health_upkeep(character)
+        return lines + family_upkeep(character) + away_upkeep(character) + health_upkeep(character)
 
     if character["income"]:
         lines.append(("Wages", {"money": character["income"]}))
@@ -214,6 +224,7 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
         lines.append(("Work", {"stress": WORK_STRESS_PER_DAY}))
 
     lines += family_upkeep(character)
+    lines += away_upkeep(character)
     lines += item_upkeep(character)
     lines += health_upkeep(character)
     return lines

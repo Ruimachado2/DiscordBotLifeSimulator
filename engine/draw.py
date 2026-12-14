@@ -16,6 +16,7 @@ from .meltdowns import meltdown_event
 from .menus import menu_of
 from .options import meets_conditions, real_options, unmet_conditions
 from .personality import personality_weight
+from .places import fits_place, is_home
 from .stages import fits_age, fits_form, stage_of
 from .types import Character, Event
 from .wishes import wish_categories
@@ -70,6 +71,12 @@ def event_blockers(event: Event, character: Character, happened: set[str]) -> li
     if not fits_form(event, character):
         reasons.append(f"not for a {character['form']}")
 
+    if not fits_place(event, character):
+        reasons.append(
+            f"happens in {event.get('place', 'home')}, the character is in "
+            f"{character.get('place', 'home')}"
+        )
+
     reasons += unmet_conditions(event.get("conditions"), character)
 
     options = len(real_options(event, character))
@@ -103,6 +110,7 @@ def can_happen(event: Event, character: Character, happened: set[str]) -> bool:
         not menu_of(event)
         and fits_age(event, character["age"])
         and fits_form(event, character)
+        and fits_place(event, character)
         and fits_season(event)
         and not (event.get("once") and event["id"] in happened)
         and meets_conditions(event.get("conditions"), character)
@@ -167,6 +175,7 @@ def eligible_events(
         for event in EVENTS
         if not event.get("conditions")
         and fits_form(event, character)
+        and fits_place(event, character)
         and not event.get("followup_only")
         and not event.get("meltdown")
         and not menu_of(event)
@@ -218,8 +227,9 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
     if character is None:
         character = database.get_character()
 
-    # High stress can snap: a meltdown replaces the day's event.
-    meltdown = meltdown_event(character)
+    # High stress can snap: a meltdown replaces the day's event (at home:
+    # meltdown cards are about home life).
+    meltdown = meltdown_event(character) if is_home(character) else None
 
     if meltdown and meltdown["id"] not in exclude:
         return meltdown

@@ -9,6 +9,7 @@ from .data.constants import DIFFICULTY, EFFECT_SIZES, LIVING, MONEY_SIZES
 from .data.forms import FORMS
 from .data.moodlets import MOODLETS
 from .data.mutations import MUTATIONS
+from .data.places import HOME, PLACES
 from .data.tokens import SPELLS
 from .data.traits import TRAITS
 from .helpers import stat_value
@@ -101,14 +102,22 @@ def traits_of(character: Character) -> list[tuple[str, Trait]]:
     """
     The character's traits as (flag, trait) pairs, mutations included,
     with the moods they are in (moodlets work like traits while they
-    last) and the players' blessings and curses (data/tokens.py).
+    last), the players' blessings and curses (data/tokens.py), and the
+    place they are in when it isn't home (data/places.py), as
+    "place_<id>".
     """
 
-    return [
+    traits: list[tuple[str, Trait]] = [
         (f, TRAITS.get(f) or MUTATIONS.get(f) or MOODLETS.get(f) or SPELLS[f])
         for f in character.get("flags", [])
         if f in TRAITS or f in MUTATIONS or f in MOODLETS or f in SPELLS
     ]
+    place = character.get("place", HOME)
+
+    if place != HOME:
+        traits.append((f"place_{place}", PLACES[place]))
+
+    return traits
 
 
 def difficulty_of(option: Option) -> tuple[str, int, float]:

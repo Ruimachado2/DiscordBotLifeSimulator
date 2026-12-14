@@ -91,6 +91,27 @@ TRAITS: dict[str, Trait] = {
         "checks": {"health": 3},
         "daily": {"happiness": -1},
     },
+    # Flumpania (events/flumpania/, data/places.py): what a stay there
+    # can leave the character with.
+    "speaks_flumpanian": {
+        "name": "Speaks Flumpanian",
+        "description": "All three words, and the eyebrows that go with them",
+        "checks": {"social": 1, "intelligence": 1},
+    },
+    "flumpanian_citizen": {
+        "name": "Flumpanian citizen",
+        "description": "A passport with a turnip on it. No visa ever runs out",
+        "checks": {"social": 1},
+    },
+    "flumpania_grand_duke": {
+        "name": "Grand Duke of Flumpania (disputed)",
+        "description": "Won an election against a swan. The swan disagrees",
+        "checks": {"social": 1, "happiness": 1},
+    },
+    "job_abroad": {
+        "name": "A job abroad",
+        "description": "Pays while abroad; stays behind when they go home",
+    },
     "spider_powers": {
         "name": "Spider powers",
         "description": "Sticks to walls, lifts cars",

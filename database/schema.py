@@ -10,7 +10,7 @@ from .connection import connect
 # Raise this when the tables change. A file one step behind is brought
 # up to date by UPGRADES; anything older is refused instead of half
 # working.
-SCHEMA_VERSION = 5
+SCHEMA_VERSION = 6
 
 
 # How to bring a file from each old version to the next one.
@@ -27,6 +27,11 @@ UPGRADES = {
         "ALTER TABLE voter_stats ADD COLUMN blessings INTEGER DEFAULT 0",
         "ALTER TABLE voter_stats ADD COLUMN curses INTEGER DEFAULT 0",
         "ALTER TABLE voter_stats ADD COLUMN backfired INTEGER DEFAULT 0",
+    ],
+    # 5 -> 6: places away from home (engine/places.py).
+    5: [
+        "ALTER TABLE character ADD COLUMN place TEXT DEFAULT 'home'",
+        "ALTER TABLE character ADD COLUMN place_day INTEGER DEFAULT 1",
     ],
 }
 
@@ -85,7 +90,9 @@ def initialize():
                 leanings TEXT DEFAULT '{}',
                 partner_personality TEXT DEFAULT '{}',
                 lovers INTEGER DEFAULT 0,
-                gloom INTEGER DEFAULT 0
+                gloom INTEGER DEFAULT 0,
+                place TEXT DEFAULT 'home',
+                place_day INTEGER DEFAULT 1
             )
         """)
 

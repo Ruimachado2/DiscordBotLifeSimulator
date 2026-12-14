@@ -1,0 +1,63 @@
+"""
+Places: where the character is. Most of a life happens at home, but a
+few cards send them somewhere else for a while (engine/places.py has the
+rules).
+
+While the character is away, only cards with that "place" are drawn,
+home cards wait (no meltdowns, shop or activities either), and the place
+works like a trait: its checks help or hurt rolls and its daily changes
+happen every day.
+
+    "id": {
+        "name": "Shown to players",
+        "emoji": "...",
+        "description": "What being there does, in a few words",
+        "checks": {"social": -2},   # (optional) roll changes, like a trait
+        "daily": {"stress": 1},     # (optional) every day while there
+        "abroad": True,             # (optional) life at home goes on: the
+                                    # home job pays nothing and is lost after
+                                    # JOB_WAITS_DAYS, and the family is missed
+        "time_stands_still": True,  # (optional) no time passes at home: no
+                                    # ageing, wages, rent or family costs,
+                                    # and follow-ups at home wait
+    }
+
+Cards send the character with "sets": {"place": "flumpania"} and bring
+them back with {"place": "home"}. "conditions": {"days_away": {"min": 5}}
+counts the days since they arrived.
+"""
+
+from ..types import Place
+
+HOME = "home"
+
+PLACES: dict[str, Place] = {
+    HOME: {
+        "name": "Home",
+        "emoji": "🏠",
+        "description": "Where life usually happens",
+    },
+    # The Grand Duchy of Flumpania (events/flumpania/), reached by the
+    # wrong flight. Life at home carries on without the character, so
+    # staying long costs the job; a visa runs out, and a citizenship
+    # lets them stay for good.
+    "flumpania": {
+        "name": "Abroad in Flumpania",
+        "emoji": "🦢",
+        "description": "A foreigner in a land of three words and soup: -2 on social rolls",
+        "checks": {"social": -2},
+        "daily": {"stress": -1},
+        "abroad": True,
+    },
+    # Lintwold, the land behind the coats (events/lintwold/), reached
+    # through the back of a wardrobe. Time stands still at home, and the
+    # only way out opens after a few days.
+    "lintwold": {
+        "name": "Lost in Lintwold",
+        "emoji": "🧥",
+        "description": "Behind the coats, where time stands still at home and the way out is hidden",
+        "checks": {"intelligence": -1},
+        "daily": {"stress": 1},
+        "time_stands_still": True,
+    },
+}

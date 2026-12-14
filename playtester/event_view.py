@@ -285,9 +285,9 @@ def show_report(report, votes_text=None):
 
 
 def life_change_lines(report):
-    """Momentum, depression, personality and a new partner, as plain lines."""
+    """Places, momentum, depression, personality and a new partner, as plain lines."""
 
-    lines = []
+    lines = list(report.get("place_news", []))
     momentum = engine.momentum_change_text(report.get("momentum"))
 
     if momentum:

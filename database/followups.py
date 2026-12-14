@@ -33,6 +33,16 @@ def unschedule(event_id, up_to_day):
         )
 
 
+def postpone_scheduled(event_ids, days=1):
+    """Put these events' follow-ups back by some days (time standing still)."""
+
+    with connect() as db:
+        db.executemany(
+            "UPDATE scheduled SET day = day + ? WHERE game_id = ? AND event_id = ?",
+            [(days, current_game(), event_id) for event_id in event_ids],
+        )
+
+
 def drop_expired(before_day):
     """Forget follow-ups that were due before before_day."""
 

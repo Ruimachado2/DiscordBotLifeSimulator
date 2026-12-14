@@ -27,6 +27,8 @@ Where things are:
     partner.py     the partner's personality and compatibility; lovers,
                    affairs and the juggling penalty
     factions.py    standing with the factions, changed by card outcomes
+    places.py      home, and the places cards send the character to:
+                   abroad (Flumpania) or where time stands still
     menus.py       the shop and activities: votes players start themselves
     meltdowns.py   stress meltdowns and the spiral that follows
     moodlets.py    moods that wear off after a few days, and fuse
@@ -58,6 +60,7 @@ from .data.forms import FORMS
 from .data.moodlets import COMBOS, MOODLETS
 from .data.mutations import MUTATIONS
 from .data.personality import PERSONALITY
+from .data.places import HOME, PLACES
 from .data.tokens import (
     BLESSINGS,
     CURSE_BREAKS_ON,
@@ -93,6 +96,7 @@ from .names import *
 from .options import *
 from .partner import *
 from .personality import *
+from .places import *
 from .possession import *
 from .recap import *
 from .rolls import *
