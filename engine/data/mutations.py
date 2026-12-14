@@ -230,9 +230,6 @@ MUTATIONS: dict[str, Mutation] = {
 # (decided once per poll, so it doesn't change while people vote).
 MUTATION_OPTION_CHANCE = 0.5
 
-# The chance that a new life starts with a mutation.
-BORN_MUTANT_CHANCE = 0.1
-
 # Picking this flag on a card gives a random mutation the character
 # doesn't have yet.
 RANDOM_MUTATION = "mut_random"

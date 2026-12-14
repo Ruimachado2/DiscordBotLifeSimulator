@@ -23,9 +23,7 @@ from .data.constants import (
     STARTING_MONEY,
     UNANIMOUS_MIN_VOTERS,
 )
-from .data.mutations import BORN_MUTANT_CHANCE, RANDOM_MUTATION
 from .helpers import stat_value
-from .mutations import resolve_random_mutations
 from .names import fill_text, name_values, sync_names
 from .personality import personality_text, roll_personality
 from .types import Character, Legacy, LifeRecord
@@ -189,16 +187,13 @@ def new_life(inherit: bool = True) -> Legacy | None:
     )
     sync_names()
 
-    # Now and then, someone is born a little different.
-    if random.random() < BORN_MUTANT_CHANCE:
-        fresh = database.get_character()
-        database.set_character(flags=resolve_random_mutations([RANDOM_MUTATION], fresh))
-
     if not (inherit and last and not previous["alive"] and previous["life"] == last["id"]):
         return None
 
-    flags = [last["heirloom"]] + database.get_character()["flags"]
-    database.set_character(flags=flags, money=STARTING_MONEY + last["inheritance"])
+    database.set_character(
+        flags=[last["heirloom"]],
+        money=STARTING_MONEY + last["inheritance"],
+    )
 
     return {
         "from_life": last["id"],
