@@ -135,6 +135,29 @@ LIFESTYLE_FREE_MONEY = 100
 LIFESTYLE_SPENDING = 0.02
 
 
+# Debt weighs on the mind every day, more the deeper it goes: owing
+# up to SMALL_DEBT is a nag, anything more is a real worry.
+SMALL_DEBT = 20
+
+
+SMALL_DEBT_TOLL = {"stress": 1, "happiness": -1}
+
+
+DEBT_TOLL = {"stress": 3, "happiness": -2}
+
+
+# Debt keeps you on edge, but on its own it won't push stress up to
+# where it harms health: at DEBT_STRESS_CAP or more it only costs
+# happiness. Something else has to tip a debtor over.
+DEBT_STRESS_CAP = 75
+
+
+# Parents chip in when a character living at home with no wages is in
+# debt: up to this much a day, never past 0. A way out for broke teens
+# that's slow enough that debt still matters.
+PARENTS_HELP_PER_DAY = 3
+
+
 # Having a job is a little stressful every day.
 WORK_STRESS_PER_DAY = 1
 

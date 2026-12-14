@@ -11,6 +11,8 @@ from .data.constants import (
     CHILD_STRESS_PER_DAY,
     CHILDREN_JOY,
     CHILDREN_LEAVE_HOME_AT,
+    DEBT_STRESS_CAP,
+    DEBT_TOLL,
     DRIFT,
     DRIFT_DISTANCE,
     FIT_FROM,
@@ -27,9 +29,12 @@ from .data.constants import (
     LONELY,
     LONELY_BELOW,
     OLD_AGE_FROM,
+    PARENTS_HELP_PER_DAY,
     PARTNER,
     PET_MONEY_PER_DAY,
     PETS_JOY,
+    SMALL_DEBT,
+    SMALL_DEBT_TOLL,
     SMART_WORK_PER_POINT,
     SMART_WORK_THRESHOLD,
     WORK_STRESS_PER_DAY,
@@ -203,8 +208,7 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
                 )
             )
 
-    if money_after < 0:
-        lines.append(("In debt", {"stress": 3, "happiness": -2}))
+    lines += debt_upkeep(character, money_after)
 
     if character["income"]:
         lines.append(("Work", {"stress": WORK_STRESS_PER_DAY}))
@@ -212,6 +216,37 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
     lines += family_upkeep(character)
     lines += item_upkeep(character)
     lines += health_upkeep(character)
+    return lines
+
+
+def debt_upkeep(character: Character, money_after: int) -> list[Upkeep]:
+    """
+    What debt does today: parents chip in for a broke character still
+    at home, and what's left owing weighs on them, more the deeper it is
+    (but debt alone never pushes stress past DEBT_STRESS_CAP).
+    """
+
+    if money_after >= 0:
+        return []
+
+    lines: list[Upkeep] = []
+
+    if character["living"] == "parents" and not character["income"]:
+        help_out = min(PARENTS_HELP_PER_DAY, -money_after)
+        lines.append(("Parents help out", {"money": help_out}))
+        money_after += help_out
+
+    if money_after < -SMALL_DEBT:
+        reason, toll = "In debt", dict(DEBT_TOLL)
+    elif money_after < 0:
+        reason, toll = "A little in debt", dict(SMALL_DEBT_TOLL)
+    else:
+        return lines
+
+    if character["stress"] >= DEBT_STRESS_CAP:
+        toll.pop("stress", None)
+
+    lines.append((reason, toll))
     return lines
 
 
