@@ -92,6 +92,14 @@ reaction     (optional) Someone reacting to a big change the day before:
              after the change, engine/crossovers.py may book one whose
              conditions fit (they say who reacts: a partner, the rival...).
              Reaction cards live in events/reactions/.
+ambush       (optional) A hunter's id (engine/data/wanted.py): the card is
+             never drawn at random; it only happens as that hunter's
+             ambush while the character is wanted by them (has the
+             "wanted_<hunter>" flag; engine/wanted.py). An option must
+             clear the flag ("-wanted_<hunter>" in its sets or
+             failure_sets). Ambush cards live in events/wanted/, and a
+             card makes the character wanted with {"flags":
+             ["wanted_shopkeeper"]} in its sets.
 shop, activity (optional, default False) The card is part of a menu
              players open themselves instead of an event: "shop": True
              for /shop (items to buy), "activity": True for /activity

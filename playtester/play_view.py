@@ -98,6 +98,10 @@ def show_poll(event, character):
     elif risk:
         print(red(f"\n  ⚠️ {risk}"))
 
+    if event.get("ambush"):
+        hunter = engine.HUNTERS[event["ambush"]]
+        print(red(f"\n  🚨 Ambush! {hunter['emoji']} {hunter['name']} caught up with them."))
+
     wishes = engine.wishes_text(character)
 
     if wishes:

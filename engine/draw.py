@@ -21,6 +21,7 @@ from .personality import personality_weight
 from .places import fits_place, is_home
 from .stages import fits_age, fits_form, stage_of
 from .types import Character, Event
+from .wanted import ambush_event
 from .wishes import wish_categories
 
 
@@ -57,6 +58,9 @@ def event_blockers(event: Event, character: Character, happened: set[str]) -> li
 
     if event.get("meltdown"):
         reasons.append("only happens as a stress meltdown")
+
+    if event.get("ambush"):
+        reasons.append(f"only happens as an ambush while wanted by {event['ambush']}")
 
     if not fits_age(event, character["age"]):
         allowed = "/".join(event.get("stages") or STAGE_IDS)
@@ -162,6 +166,7 @@ def eligible_events(
         for event in EVENTS
         if not event.get("followup_only")
         and not event.get("meltdown")
+        and not event.get("ambush")
         and can_happen(event, character, happened)
     ]
 
@@ -183,6 +188,7 @@ def eligible_events(
         and fits_place(event, character)
         and not event.get("followup_only")
         and not event.get("meltdown")
+        and not event.get("ambush")
         and not menu_of(event)
         and not event.get("once")
         and len(real_options(event, character)) >= 2
@@ -249,6 +255,12 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
 
     if meltdown and meltdown["id"] not in exclude:
         return meltdown
+
+    # Someone the character wronged may catch up with them (wanted.py).
+    ambush = ambush_event(character) if is_home(character) else None
+
+    if ambush and ambush["id"] not in exclude:
+        return ambush
 
     eligible, _ = eligible_events(
         character, past_event_ids(), recent_event_titles(), database.get_scheduled()

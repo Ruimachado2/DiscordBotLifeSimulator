@@ -772,6 +772,39 @@ At **4 or more**, a faction pays friendly visits; at **−4 or less**, it
 makes trouble. Being Honoured earns **Pillar of the Community**; being
 hated by two factions at once earns **Public Enemy**.
 
+### Wanted 🚨
+
+Some crimes don't stay quiet. Walk out with the shopping when the
+self-checkout breaks, paint a rude mural of the mayor, ride off on the
+cult's sacred llama or steal the geese's bread, and if you get away
+with it, you get the loot **and** become **wanted**. The hunter
+remembers for the rest of the life.
+
+| Hunter | Wanted for | While you're wanted |
+|---|---|---|
+| 🛒 The Shopkeeper | The self-checkout trolley | +1 stress a day; **`/shop` is closed** |
+| 📋 The Bailiffs | The rude mural | −1 on social rolls, +1 stress a day |
+| 🦙 The Llama Cultists | Borrowing the sacred llama | −1 on happiness rolls, +1 stress a day |
+| 🪿 The Geese | The bread | −1 on health rolls, +1 stress a day |
+
+**Ambushes**: every day you're wanted, each hunter has a **15%** chance
+to catch up with you, and the day's event is their ambush instead. You
+can't veto an ambush or use a lucky reroll. Every ambush you survive
+makes the next one from that hunter **10% likelier** (up to 60%): they
+bring friends.
+
+Every ambush has a way out. Paying up always works (it costs money, and
+can still go badly); talking, tricking or fighting your way out can
+end it too, if it succeeds. Running away only buys time. Win a fight
+and you keep a trophy: **the shopkeeper's big stick** (+1 on social
+and health rolls) or **the crown of the Goose King** (+1 on happiness
+rolls, animal events likelier). Lose a fight on a natural 1 and you
+may not get up.
+
+The wanted line in `/status` shows who's after you and their chance of
+an ambush. Being wanted by three hunters at once earns **Most Wanted**;
+the trophies earn **Took the Stick** and **Goose King**.
+
 ---
 
 ## 18. Traits and items
@@ -1338,6 +1371,9 @@ A life's score is:
 | The Mood Took Them | Go mad when a strange mood fails |
 | Naturalised | Become a citizen of Flumpania |
 | Back Through the Coats | Find the way out of Lintwold |
+| Most Wanted | Be wanted by three hunters at once |
+| Took the Stick | Beat the shopkeeper and take his stick |
+| Goose King | Win single combat with the geese |
 
 ---
 

@@ -1,0 +1,67 @@
+# Starts the geese's hunt (data/wanted.py): the bread was theirs.
+
+EVENT = {
+    "id": "wanted_bread_of_the_geese",
+    "title": "The Bread of the Geese",
+    "description": (
+        "A child at the park pond has dropped a whole bag of bread and run off crying. "
+        "Twelve geese are walking towards it, slowly, in a line. You are much closer "
+        "than the geese.\n\n"
+        "It's very nice bread. Seeded. The geese have seen you see it."
+    ),
+    "options": [
+        {
+            "label": "Grab the bread and run",
+            "description": "It's seeded. You'll never get another chance.",
+            "critical_success": "You snatch the bread, outrun the geese and eat the best sandwich of your life on the bus. From the pond behind you comes a long, terrible honk. The geese want you now.",
+            "success": "You grab the bread and leg it. The geese don't follow. They don't need to. They know your face, and they are patient.",
+            "mild_success": "You get half the bag before the lead goose bites your ankle. You escape, but the geese remember. You're wanted by the geese.",
+            "mild_failure": "The geese reach the bread first and chase you round the pond twice.",
+            "failure": "The geese knock you into the pond. A dog walker films it.",
+            "critical_failure": "Twelve geese, one bag of bread, you in the middle. You'll be finding feathers in places for a week.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "health": "+S"},
+            "failure_effects": {"health": "-M", "social": "-S"},
+            "sets": {"flags": ["wanted_geese"]},
+        },
+        {
+            "label": "Feed the geese politely",
+            "description": "One slice each. Form an orderly queue.",
+            "critical_success": "The geese bow to you, one by one. You think you've been knighted by the pond.",
+            "success": "The geese eat nicely and honk their thanks. It's a lovely moment.",
+            "mild_success": "Most of the geese are polite. One isn't. You keep your fingers.",
+            "mild_failure": "The geese want the whole bag at once and they take it, with some of your sleeve.",
+            "failure": "A goose bites you for being too slow with the bread.",
+            "critical_failure": "The geese decide you ARE the bread. You run.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Return the bread to the crying child",
+            "description": "A hero's choice.",
+            "critical_success": "The child's parents are so grateful they invite you to a barbecue. The geese, strangely, applaud.",
+            "success": "The child stops crying and gives you a sticky thumbs-up. You feel like a good person.",
+            "mild_success": "The child takes the bread without a word. Kids.",
+            "mild_failure": "You can't find the child. You end up holding a bag of bread, surrounded by geese.",
+            "failure": "The child's parents think you're a weird stranger with bread. It's a long conversation.",
+            "critical_failure": "The child screams 'BREAD THIEF' and points at you. The whole park turns round.",
+            "checks": {"social": 1, "happiness": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Back away from the geese",
+            "description": "Slowly. No sudden moves.",
+            "critical_success": "You back away so smoothly the geese think you were never there. A master of stealth.",
+            "success": "You back away. The geese let you go. Wise.",
+            "mild_success": "One goose follows you to the gate, then turns back. Close one.",
+            "mild_failure": "You back into a bin. The noise sets the geese off.",
+            "failure": "You trip over backwards. The geese honk with laughter.",
+            "critical_failure": "You back away straight into the pond. The geese take it as a challenge.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+S", "health": "-XS"},
+        },
+    ],
+}

@@ -137,6 +137,11 @@ def menu_problem(state, kind, character):
         place = engine.place_of(character)
         return f"{place['emoji']} {place['name']}: the {text['name']} has to wait until the character is home."
 
+    closed = engine.closed_menu(kind, character)
+
+    if closed:
+        return closed
+
     if not engine.menu_choices(kind, character):
         return text["nothing"]
 

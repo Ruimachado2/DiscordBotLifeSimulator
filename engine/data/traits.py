@@ -228,4 +228,41 @@ TRAITS: dict[str, Trait] = {
         "checks": {"happiness": 1},
         "categories": {"food_disasters": 0.5, "family_chaos": 0.25},
     },
+    # Wanted (data/wanted.py): hunted by someone the character wronged,
+    # until an ambush card clears it.
+    "wanted_shopkeeper": {
+        "name": "Wanted by the shopkeeper",
+        "description": "Banned from the shop, and the shopkeeper knows where you live",
+        "daily": {"stress": 1},
+    },
+    "wanted_bailiffs": {
+        "name": "Wanted by the bailiffs",
+        "description": "Clipboards at dawn. Every knock at the door could be them",
+        "checks": {"social": -1},
+        "daily": {"stress": 1},
+    },
+    "wanted_cult": {
+        "name": "Wanted by the llama cult",
+        "description": "Hooded figures hum outside the window at night",
+        "checks": {"happiness": -1},
+        "daily": {"stress": 1},
+    },
+    "wanted_geese": {
+        "name": "Wanted by the geese",
+        "description": "Every pond, every park, every honk. They remember",
+        "checks": {"health": -1},
+        "daily": {"stress": 1},
+    },
+    # Won from a hunter (events/wanted/).
+    "item_shopkeepers_stick": {
+        "name": "The shopkeeper's big stick",
+        "description": "Taken from the shopkeeper himself. Nobody argues with you in a queue now",
+        "checks": {"social": 1, "health": 1},
+    },
+    "item_goose_crown": {
+        "name": "Crown of the Goose King",
+        "description": "The geese bow when you pass. Mostly",
+        "checks": {"happiness": 1},
+        "categories": {"pets_and_animals": 0.5},
+    },
 }
