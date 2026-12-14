@@ -581,6 +581,7 @@ TOKEN_AWARD_STATS = {
     "godparent": ("name", "used:"),
     "exorcist": ("exorcise", "lifted:"),
     "donated": ("donate", ""),
+    "troublemaker": ("hex", ""),
 }
 
 
@@ -598,6 +599,14 @@ def with_token_stats(stats: list[Row]) -> list[Row]:
                 and action["action"] == kind
                 and (action["target"] or "").startswith(target)
             )
+
+        # Hexes on other players (hexes.py): target is "kind:user_id:status".
+        row["punching_bag"] = sum(
+            1
+            for action in actions
+            if action["action"] == "hex"
+            and (action["target"] or "").split(":")[1:2] == [str(row["user_id"])]
+        )
 
     return stats
 

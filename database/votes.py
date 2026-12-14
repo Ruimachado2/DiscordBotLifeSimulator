@@ -48,6 +48,16 @@ def move_vote(day, user_id, option):
         )
 
 
+def remove_vote(day, user_id):
+    """Throw a vote away (a muted voter, engine/hexes.py)."""
+
+    with connect() as db:
+        db.execute(
+            "DELETE FROM votes WHERE game_id = ? AND day = ? AND user_id = ?",
+            (current_game(), day, user_id),
+        )
+
+
 def get_user_votes(day):
     """{user_id: option_index} for a day's poll."""
 

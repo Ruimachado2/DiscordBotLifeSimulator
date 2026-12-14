@@ -70,6 +70,20 @@ EXORCISE_FAVOUR = 1
 DONATE_COST = 3
 DONATE_FAVOUR = 2
 
+# Hexes: tokens spent on another player instead of the character
+# (engine/hexes.py). Each player can be hexed once a day. Whoever is
+# hexed gets a free revenge hex on whoever did it, for REVENGE_DAYS.
+# Steal works on a D20 of STEAL_ROLL or more; otherwise the thief is
+# caught and the token goes to their target.
+HEXES = {
+    "possess": ("👻", "Possess", "their vote is turned round in today's poll"),
+    "mute": ("🤐", "Mute", "their vote doesn't count in today's poll"),
+    "swap": ("🔀", "Swap", "your vote and theirs swap places in today's poll"),
+    "steal": ("🦝", "Steal", "try to take one of their tokens"),
+}
+REVENGE_DAYS = 2
+STEAL_ROLL = 11
+
 # How spells change the caster's favour.
 BLESS_FAVOUR = 1
 CURSE_FAVOUR = -2
