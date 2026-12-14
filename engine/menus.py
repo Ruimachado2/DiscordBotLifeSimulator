@@ -38,7 +38,12 @@ def _marked(event: Event, kind: str) -> bool:
 def menu_of(event: Event) -> str | None:
     """The menu a card belongs to ("shop", "activity"), or None."""
 
-    return next((kind for kind in MENUS if _marked(event, kind)), None)
+    # A plain loop: this runs for every card on every draw.
+    for kind in MENUS:
+        if _marked(event, kind):
+            return kind
+
+    return None
 
 
 def menu_cards(kind: str) -> list[Event]:

@@ -269,6 +269,12 @@ def _load_events() -> list["Event"]:
 
 EVENTS = _load_events()
 
+# Every card by its id, for get_event(). EVENTS never changes after
+# loading, so this stays in step with it.
+_BY_ID: "dict[str, Event]" = {event["id"]: event for event in EVENTS}
+
 
 def get_event(event_id: str) -> "Event | None":
-    return next((e for e in EVENTS if e["id"] == event_id), None)
+    """The card with this id, or None (looked up, not searched for: it's called a lot)."""
+
+    return _BY_ID.get(event_id)
