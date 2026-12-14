@@ -1,0 +1,57 @@
+# The idol chase, part one (after chase_idol_temptation).
+
+EVENT = {
+    "id": "chase_idol_boulder_1",
+    "title": "The Boulder Is Still Coming",
+    "description": (
+        "CHASE. You've been running since yesterday. The boulder has followed you out of "
+        "the museum, down the high street, through the park and twice round the "
+        "roundabout. It does not get tired. It does not stop for traffic lights.\n\n"
+        "It's gaining."
+    ),
+    "followup_only": True,
+    "no_tokens": True,
+    "options": [
+        {
+            "label": "Keep running",
+            "description": "Faster. Uphill, if possible. Boulders hate uphill.",
+            "critical_success": "You sprint up the steepest hill in town. The boulder slows, stops, and rolls gently back down into the duck pond. You're free!",
+            "success": "You outrun it at last. It rolls off into a field and stops, defeated. You collapse, gasping, alive.",
+            "mild_success": "You dodge down an alley too narrow for it. It wedges in, stuck. You get away, wheezing.",
+            "mild_failure": "You trip on a kerb. It's right behind you. You get up and keep running, limping. This isn't over.",
+            "failure": "You run straight into a dead end and have to climb a fence with the boulder grinding at your heels. It's still coming.",
+            "critical_failure": "You run into a lamp post. The boulder clips you as you stagger away. You're hurt, and it's still coming.",
+            "checks": {"fitness": 1, "health": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-M", "stress": "+M"},
+            "failure_followup": {"event": "chase_idol_boulder_2", "in_days": 1},
+        },
+        {
+            "label": "Hide in a phone box",
+            "description": "It's round. You're clever. Wait for it to roll past.",
+            "critical_success": "The boulder rolls straight past the phone box, round the corner and into the river. Splash. Gone. You ring your mum to tell her.",
+            "success": "It rolls past without seeing you. Boulders have terrible eyesight. You wait an hour and go home.",
+            "mild_success": "It stops outside the phone box, thinks, and rolls on. You've lost it.",
+            "mild_failure": "It parks outside the phone box and waits. You climb out of the top as it nods off.",
+            "failure": "It knocks the phone box over with you inside. You crawl out and run. It follows.",
+            "critical_failure": "It rolls the phone box down the hill with you in it. You climb out, dizzy, and it's still behind you.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_followup": {"event": "chase_idol_boulder_2", "in_days": 1},
+        },
+        {
+            "label": "Give the idol back",
+            "description": "Run to the museum, put it back, and pay for the damage.",
+            "critical_success": "You put the idol back and the boulder rolls quietly back into its wall. The museum is so relieved they only charge you a little.",
+            "success": "You return the idol, the boulder stops dead, and the museum sends you a bill. The chase is over.",
+            "mild_success": "The idol goes back. So does the boulder. The bill for the high street is enormous, but it's over.",
+            "mild_failure": "The boulder stops, but only after flattening your bike. You pay for that too. It's over, at least.",
+            "failure": "The boulder stops, and so does your bank account. It's over.",
+            "critical_failure": "You put the idol back upside down. The boulder rolls one last lap of honour over your foot. Then it's over.",
+            "checks": {"social": 1},
+            "effects": {"money": "-L", "stress": "-M"},
+            "failure_effects": {"health": "-S"},
+        },
+    ],
+}

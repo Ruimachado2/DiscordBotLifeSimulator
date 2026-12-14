@@ -1,0 +1,58 @@
+# The bingo chase, last chance (after chase_bingo_scooters_1).
+
+EVENT = {
+    "id": "chase_bingo_scooters_2",
+    "title": "Doris Has You Surrounded",
+    "description": (
+        "CHASE. Day two. They've charged their batteries overnight and called in "
+        "reinforcements from the Tuesday whist club. You're in a car park and they've "
+        "formed a circle around you. Very slowly, the circle is getting smaller.\n\n"
+        "Doris raises her whistle. This ends now."
+    ),
+    "followup_only": True,
+    "no_tokens": True,
+    "options": [
+        {
+            "label": "Leap over the scooters",
+            "description": "They're low. You're desperate.",
+            "critical_success": "You vault over Doris's scooter like a gymnast and away. Behind you, a slow, grudging round of applause. You got away with it.",
+            "success": "You hurdle two scooters and a shopping trolley and you're through. They can't turn fast enough. Free!",
+            "mild_success": "You clip a basket on the way over but land running. You're away, and you got away with it.",
+            "mild_failure": "You catch your foot on a handlebar and land in a heap. They take the money back, and your pride.",
+            "failure": "You land on a scooter and get driven back to the bingo hall. They take the money and make you call the numbers all night.",
+            "critical_failure": "You land badly, very badly, in front of forty pensioners.",
+            "checks": {"fitness": 1, "health": 1},
+            "effects": {"happiness": "+L", "stress": "-L"},
+            "failure_effects": {"health": "-L", "money": "-M"},
+            "sets": {"flags": ["escaped_a_chase"]},
+            "deadly": "Jumped over a mobility scooter and didn't land it",
+        },
+        {
+            "label": "Challenge Doris to a game of bingo",
+            "description": "Winner takes the jar. Loser does the washing up.",
+            "critical_success": "You win with a full house on the last number. Doris shakes your hand. The jar's yours, fair and square.",
+            "success": "You win! The pensioners honour the bet, muttering. It's over and the money's yours.",
+            "mild_success": "You win on a technicality. Doris says she'll appeal. It's over.",
+            "mild_failure": "Doris wins. She's been playing for sixty years. You give the money back.",
+            "failure": "Doris wins, and you do the washing up for the whole club, and you give the money back.",
+            "critical_failure": "Doris wins before you've even got a pen. You give the money back and wash up for a month.",
+            "checks": {"intelligence": 1, "happiness": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"money": "-M", "stress": "+M"},
+            "sets": {"flags": ["escaped_a_chase"]},
+        },
+        {
+            "label": "Surrender with dignity",
+            "description": "Hands up. Ask for a cup of tea.",
+            "critical_success": "They're so impressed by your manners that they let you keep half. And they give you a cup of tea.",
+            "success": "They take the money, give you a cup of tea and a lecture. It's over.",
+            "mild_success": "They take the money and give you a very weak cup of tea. It's over.",
+            "mild_failure": "They take the money, and there's no tea. It's over.",
+            "failure": "They take the money and your shoelaces. It's over.",
+            "critical_failure": "They take the money and put your photo on the bingo hall wall. Forever.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"social": "-M", "money": "-S"},
+        },
+    ],
+}

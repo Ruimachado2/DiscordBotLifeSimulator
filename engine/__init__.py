@@ -34,6 +34,8 @@ Where things are:
                    abroad (Flumpania) or where time stands still
     menus.py       the shop and activities: votes players start themselves
     meltdowns.py   stress meltdowns and the spiral that follows
+    wanted.py      hunters after a wronged character, and their ambushes
+    demon.py       the mischievous demon who moves in when life is in a rut
     moodlets.py    moods that wear off after a few days, and fuse
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
@@ -81,10 +83,12 @@ from .data.tokens import (
     SPONSOR_BONUS,
 )
 from .data.traits import TRAITS
+from .data.wanted import HUNTERS
 from .data.wishes import FEARS, WANTS
 from .dates import *
 from .day import *
 from .deaths import *
+from .demon import *
 from .depression import *
 from .draw import *
 from .effects import *
@@ -110,6 +114,7 @@ from .stages import *
 from .tokens import *
 from .types import *
 from .voters import *
+from .wanted import *
 from .wishes import *
 
 # The date is changed with engine.dates.TODAY: a copy here would do

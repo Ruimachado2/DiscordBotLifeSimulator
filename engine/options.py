@@ -8,6 +8,7 @@ from typing import Any, cast
 
 from .cast import cast_problems
 from .data.constants import FATE_CHANCE, FATE_OPTION, VETO_OPTION
+from .demon import demon_option
 from .effects import money_cost
 from .factions import reputation
 from .mutations import mutation_option, mutations_of
@@ -142,7 +143,8 @@ def fate_offered(event: Event, character: Character) -> bool:
 def available_options(event: Event, character: Character) -> list[Option]:
     """
     The options offered in the poll: the event's own options the
-    character can pick, sometimes a mutation's option (mutations.py),
+    character can pick, sometimes a mutation's option (mutations.py) or
+    the demon's (demon.py),
     and sometimes "Let fate decide" at the end.
 
     The character doesn't change while a poll is open, so this returns
@@ -156,6 +158,12 @@ def available_options(event: Event, character: Character) -> list[Option]:
 
     if mutant and len(options) >= 2:
         options.append(mutant)
+
+    # The mischievous demon sometimes offers to handle it (demon.py).
+    demon = demon_option(event, character, len(options))
+
+    if demon and len(options) >= 2:
+        options.append(demon)
 
     if len(options) >= 2 and not event.get("no_vote") and fate_offered(event, character):
         options.append(FATE_OPTION)

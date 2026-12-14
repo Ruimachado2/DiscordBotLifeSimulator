@@ -1,0 +1,57 @@
+"""
+Wanted: people the character has wronged, who now hunt them for the
+rest of the life (engine/wanted.py has the rules), like an angry
+shopkeeper waiting at the exit.
+
+A card makes the character wanted with a flag in its sets:
+{"flags": ["wanted_shopkeeper"]}. The flag is a trait (data/traits.py),
+so being hunted shows in the status and changes some rolls. While it's
+set, the day's event may be an ambush instead: a card with
+"ambush": "<hunter id>" in events/wanted/. Every ambush the character
+survives makes the next one likelier (the hunter brings friends). An
+ambush card always has a way to clear the flag ("-wanted_<id>").
+
+    "id": {
+        "name": "Shown to players",
+        "emoji": "...",
+        "closes": "shop",   # (optional) a menu they keep you out of
+        "closed_text": "Why the menu is closed",
+    }
+"""
+
+from ..types import Hunter
+
+HUNTERS: dict[str, Hunter] = {
+    # The self-checkout thief (events/wanted/shoplift_self_checkout.py).
+    "shopkeeper": {
+        "name": "The Shopkeeper",
+        "emoji": "🛒",
+        "closes": "shop",
+        "closed_text": "🛒 The shopkeeper is waiting behind the till with a very large stick. No shopping until you're no longer wanted.",
+    },
+    # The council's own heavies, after the rude mural.
+    "bailiffs": {
+        "name": "The Bailiffs",
+        "emoji": "📋",
+    },
+    # The Cult of the Lesser Llama, after their sacred llama went missing.
+    "cult": {
+        "name": "The Llama Cultists",
+        "emoji": "🦙",
+    },
+    # The geese, after the bread.
+    "geese": {
+        "name": "The Geese",
+        "emoji": "🪿",
+    },
+}
+
+# The chance (0 to 1) that a hunter ambushes on a given day: AMBUSH_BASE,
+# plus AMBUSH_PER_ESCAPE for every ambush by them already survived in this
+# life, up to AMBUSH_MAX. With several hunters, each rolls in turn.
+AMBUSH_BASE = 0.15
+AMBUSH_PER_ESCAPE = 0.1
+AMBUSH_MAX = 0.6
+
+# Wanted by this many hunters at once unlocks Most Wanted.
+MOST_WANTED = 3

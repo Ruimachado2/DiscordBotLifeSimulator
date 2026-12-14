@@ -1,0 +1,59 @@
+# The egg chase, last chance (after chase_egg_hen_1).
+
+EVENT = {
+    "id": "chase_egg_hen_2",
+    "title": "Bertha's Last Stand",
+    "description": (
+        "CHASE. Bertha has been after you for two days. She has learned to open doors. "
+        "She has learned to use the stairs. This morning you found her sitting on your "
+        "kitchen table, eating your cereal and staring at you.\n\n"
+        "She stands up. She spreads her wings. They're enormous. This ends today."
+    ),
+    "followup_only": True,
+    "no_tokens": True,
+    "options": [
+        {
+            "label": "Wrestle the hen",
+            "description": "It's you or the hen.",
+            "critical_success": "You pin Bertha in one move. She clucks once, in surrender, and leaves you a single golden feather as a sign of respect. You keep everything.",
+            "success": "A long, feathery struggle, and you win. Bertha flaps off home in disgrace. You got away with it.",
+            "mild_success": "You win, just. You'll be picking feathers out of your hair for a week, but you got away with it.",
+            "mild_failure": "Bertha wins on points. She pecks you thoroughly and goes home, satisfied.",
+            "failure": "Bertha wins by a knockout. You wake up on the kitchen floor. She's gone, and so is your cereal.",
+            "critical_failure": "Bertha is much, much stronger than you.",
+            "difficulty": "hard",
+            "checks": {"fitness": 1, "health": 1},
+            "effects": {"happiness": "+L", "stress": "-L"},
+            "failure_effects": {"health": "-L"},
+            "sets": {"flags": ["escaped_a_chase"]},
+            "deadly": "Lost a wrestling match with a giant hen",
+        },
+        {
+            "label": "Offer to look after her eggs",
+            "description": "Babysit. For a giant hen. What could go wrong?",
+            "critical_success": "Bertha considers, then nods. You keep her eggs warm for a week. She trusts you now. She even lets you keep the money.",
+            "success": "You become Bertha's official egg-sitter. She stops chasing you. You got away with it, sort of.",
+            "mild_success": "She lets you look after one egg. It's enough. She calms down.",
+            "mild_failure": "You sit on the egg. It hatches early. Bertha is furious, but takes the chick and goes.",
+            "failure": "You drop the egg. Bertha takes you very personally, then goes.",
+            "critical_failure": "The egg hatches into another, smaller Bertha. Both of them peck you.",
+            "checks": {"social": 1, "happiness": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-M", "stress": "+M"},
+            "sets": {"flags": ["escaped_a_chase"]},
+        },
+        {
+            "label": "Give her everything",
+            "description": "The money, the cereal, the house keys if she wants them.",
+            "critical_success": "Bertha takes the money, and leaves you the cereal. It's a kind of mercy.",
+            "success": "You hand over the egg money. Bertha leaves. It's over.",
+            "mild_success": "You hand it over. She takes the cereal too. It's over.",
+            "mild_failure": "She takes the money and the cereal and a slipper. It's over.",
+            "failure": "She takes everything and pecks you on the way out. It's over.",
+            "critical_failure": "She takes everything, and you suspect she'll be back for the other slipper.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"health": "-S", "money": "-S"},
+        },
+    ],
+}

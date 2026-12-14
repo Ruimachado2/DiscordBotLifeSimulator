@@ -1,0 +1,73 @@
+# The llama cult catches up (data/wanted.py). Drawn only while wanted.
+
+EVENT = {
+    "id": "ambush_cult",
+    "title": "The Humming Outside",
+    "description": (
+        "AMBUSH. You wake at midnight to humming. Thirty hooded figures stand in a "
+        "circle on your lawn, holding candles. In the middle, Bartholomew the sacred "
+        "llama glares at your bedroom window.\n\n"
+        "'The Llama remembers,' they chant. 'The Llama demands a penance.'"
+    ),
+    "ambush": "cult",
+    "no_tokens": True,
+    "options": [
+        {
+            "label": "Do the penance",
+            "description": "It involves a lot of hay and some light chanting.",
+            "critical_success": "You perform the penance so well that Bartholomew forgives you and the cult offers you a hood of your own. You're no longer wanted.",
+            "success": "You carry hay, chant, and apologise to the llama in front of everyone. You're forgiven and no longer wanted.",
+            "mild_success": "The penance takes all night, but it's done. You're no longer wanted.",
+            "mild_failure": "You're forgiven, but Bartholomew spits on you to seal it. You're no longer wanted.",
+            "failure": "The penance includes a 'donation'. A big one. You're no longer wanted, but you are poorer.",
+            "critical_failure": "The penance lasts three days and costs a fortune. You're no longer wanted. You may be in the cult now, a bit.",
+            "difficulty": "easy",
+            "checks": {"social": 1},
+            "effects": {"stress": "-M", "health": "-S"},
+            "failure_effects": {"money": "-M"},
+            "sets": {"flags": ["-wanted_cult"], "rep": {"cult": "+2"}},
+            "failure_sets": {"flags": ["-wanted_cult"], "rep": {"cult": "+1"}},
+        },
+        {
+            "label": "Hum louder than them",
+            "description": "Two can play at this game.",
+            "critical_success": "Your hum is so deep and powerful that the cultists fall silent, bow and leave. They never come back.",
+            "success": "You out-hum the lot of them. Shaken, they leave you in peace for good.",
+            "mild_success": "It's a draw, but they're tired, and they agree to call it even. You're no longer wanted.",
+            "mild_failure": "You lose your voice after ten minutes. They hum on, triumphant, until dawn.",
+            "failure": "The neighbours call the police about the humming. Only you get in trouble.",
+            "critical_failure": "You hum so hard you faint. You wake up wearing a small golden crown. Nobody will explain.",
+            "checks": {"health": 1, "happiness": 1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+M", "health": "-S"},
+            "sets": {"flags": ["-wanted_cult"]},
+        },
+        {
+            "label": "Offer Bartholomew a carrot",
+            "description": "Go over their heads. Straight to the llama.",
+            "critical_success": "Bartholomew eats the carrot and lies down at your feet. The cult has no choice: the Llama has spoken. You're no longer wanted.",
+            "success": "Bartholomew accepts the carrot. The cult argues about it for an hour, then leaves. You're no longer wanted.",
+            "mild_success": "Bartholomew takes the carrot and leaves with it. The cult follows, grumbling. It counts: you're no longer wanted.",
+            "mild_failure": "Bartholomew spits the carrot back at you. The cult gasps.",
+            "failure": "Bartholomew eats the carrot and your hand, briefly.",
+            "critical_failure": "It's a parsnip. You can't tell the difference in the dark. Bartholomew is furious.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"health": "-S", "stress": "+S"},
+            "sets": {"flags": ["-wanted_cult"]},
+        },
+        {
+            "label": "Turn off the lights and go back to bed",
+            "description": "If you can't see them, they aren't there.",
+            "critical_success": "You sleep like a baby. In the morning they're gone and someone has weeded your garden.",
+            "success": "You put in earplugs and sleep. They'll be back, but tonight you rest.",
+            "mild_success": "You get a few hours. The humming gets into your dreams. They'll be back.",
+            "mild_failure": "You can't sleep for the humming. You lie there until dawn.",
+            "failure": "They hum all night. You go to work with eyes like a raccoon.",
+            "critical_failure": "They come back every night for a week. You start humming in your sleep.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+M", "health": "-XS"},
+        },
+    ],
+}

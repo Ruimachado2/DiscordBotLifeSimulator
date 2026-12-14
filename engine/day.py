@@ -33,7 +33,7 @@ import database
 
 from .ankh import cheat_death
 from .cast import apply_cast_changes, sync_cast
-from .crossovers import book_reaction
+from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
     DEATH_HEALTH,
@@ -47,6 +47,7 @@ from .data.constants import (
     TOKENS_MAX,
 )
 from .dates import omen_for, omen_modifiers
+from .demon import demon_money, demon_pranks, update_demon
 from .depression import update_depression
 from .effects import apply_flag_changes, resolve_sets
 from .factions import apply_rep_changes, rep_changes
@@ -197,6 +198,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "momentum": None,
         "depression": None,
         "place_news": [],
+        "demon_news": [],
         "ankh": None,
         "personality_changes": [],
         "new_partner": None,
@@ -338,7 +340,15 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
     """
 
     event, before = report["event"], report["before"]
-    database.update_character(result["effects"])
+    effects = demon_money(result["effects"], before)
+
+    if effects != result["effects"]:
+        result["effects"] = effects
+        report["demon_news"].append(
+            f"😈 Pib loves a gamble: the money doubled to {effects['money']:+d}."
+        )
+
+    database.update_character(effects)
 
     if result["sets"]:
         database.set_character(**result["sets"])
@@ -436,7 +446,7 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
     it can bring, and a little personality growth for the living.
     """
 
-    upkeep = daily_upkeep(report["after_event"])
+    upkeep = daily_upkeep(report["after_event"]) + demon_pranks(report["after_event"])
     report["upkeep"] = upkeep
     database.update_character(merge(*(changes for _, changes in upkeep)))
 
@@ -495,6 +505,9 @@ def _new_day(report: DayReport) -> None:
         report["birthday"] = after["age"] != before["age"]
         # Someone may react tomorrow to a big change today (crossovers.py).
         book_reaction(report, after)
+        # A rut brings the demon; a big change sends him away (demon.py).
+        report["demon_news"] += update_demon(report, after, reaction_triggers(report, after))
+        after = database.get_character()
     else:
         after = character
         report["died"] = True

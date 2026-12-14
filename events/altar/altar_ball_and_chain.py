@@ -1,0 +1,72 @@
+# Getting rid of Grizelda's ball and chain (altar_offering.py, the second smash).
+
+EVENT = {
+    "id": "altar_ball_and_chain",
+    "title": "The Ball and Chain",
+    "description": (
+        "The iron ball Grizelda chained to your ankle clanks along behind you "
+        "everywhere: to work, to the shops, to the toilet at 3am. It has the letter G "
+        "on it. It has started to feel like it has opinions.\n\n"
+        "Today you've had enough."
+    ),
+    "faction": None,
+    "conditions": {"flags": ["ball_and_chain"]},
+    "weight": 2,
+    "options": [
+        {
+            "label": "Pay a blacksmith to cut it off",
+            "description": "There's one at the craft fair. He has a beard and a big saw.",
+            "critical_success": "One swing and it's off. The blacksmith keeps the ball as a doorstop and gives you a discount for the story.",
+            "success": "After an hour of sparks and swearing, you're free. Your ankle is so light you keep tripping over nothing.",
+            "mild_success": "It's off. So is a bit of your sock. A fair price.",
+            "mild_failure": "The saw breaks. The blacksmith refunds half and stares at the G for a long time.",
+            "failure": "He can't cut it. 'That's goddess iron, that is,' he says, and charges you anyway.",
+            "critical_failure": "The chain cuts the saw. The blacksmith charges you for the saw.",
+            "checks": {"social": 1},
+            "effects": {"money": "-L", "fitness": "+S", "stress": "-M"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["-ball_and_chain"]},
+        },
+        {
+            "label": "Pick the lock with a hairpin",
+            "description": "You've seen it in films.",
+            "critical_success": "Click. Free. You feel like a master criminal. Grizelda, somewhere, sighs.",
+            "success": "Ninety minutes of fiddling, and the lock gives. You're free!",
+            "mild_success": "You get it open, then accidentally lock it to the radiator, then open it again. Free.",
+            "mild_failure": "The hairpin snaps off in the lock. Now it can't be opened at all.",
+            "failure": "You spend all night on it and give yourself a cramp in both hands.",
+            "critical_failure": "The lock grows a second lock out of spite.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["-ball_and_chain"]},
+        },
+        {
+            "label": "Beg Grizelda's forgiveness",
+            "description": "Go back to the altar. On your knees. Dragging the ball.",
+            "critical_success": "She lets you grovel for exactly the right amount of time, then the chain falls off. 'Don't do it again.' You won't.",
+            "success": "After a long, humiliating apology, the chain opens with a click. She's still cross, but less.",
+            "mild_success": "She lets you off, but makes you promise to dust her statue every Sunday.",
+            "mild_failure": "She listens, sighs, and does nothing. The ball clanks smugly.",
+            "failure": "She says 'not yet'. You drag the ball home in the rain.",
+            "critical_failure": "She adds a second, smaller ball. 'For company,' she says.",
+            "checks": {"social": 1, "stress": -1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+M", "health": "-XS"},
+            "sets": {"flags": ["-ball_and_chain"], "rep": {"goddess": "+2"}},
+        },
+        {
+            "label": "Learn to love it",
+            "description": "It's a lifestyle now. Great for the calves.",
+            "critical_success": "You start lifting it every morning. You've never been fitter. People ask where you got it.",
+            "success": "You name the ball Gerald and take him for walks. Your legs are getting really strong.",
+            "mild_success": "You've stopped noticing it, mostly. Your left leg is enormous.",
+            "mild_failure": "You trip over Gerald on the stairs.",
+            "failure": "Gerald rolls down a hill and takes you with him.",
+            "critical_failure": "Gerald rolls into the canal and takes you with him.",
+            "checks": {"fitness": 1, "happiness": 1},
+            "effects": {"fitness": "+M", "happiness": "+S"},
+            "failure_effects": {"health": "-M"},
+        },
+    ],
+}
