@@ -1,0 +1,70 @@
+# The Dissertation Writes Itself
+
+EVENT = {
+    "id": "college_cursed_dissertation",
+    "stages": ["young_adult"],
+    "title": "The Dissertation Writes Itself",
+    "description": (
+        "You left your laptop open overnight and your dissertation has started "
+        "writing itself. It's now forty thousand words long. You only wrote "
+        "three hundred.\n\n"
+        "The new chapters are mostly about a duck called Professor Waddle. "
+        "Some of them are surprisingly good."
+    ),
+    "options": [
+        {
+            "label": "Hand it in as it is",
+            "description": "Professor Waddle deserves to be read.",
+            "critical_success": "Your examiners are stunned. The duck chapters are published, and Professor Waddle is given an honorary degree.",
+            "success": "A first-class mark. Your tutor's only note is 'More duck.'",
+            "mild_success": "A solid pass. The examiners ask who Professor Waddle is, but they don't take marks off.",
+            "mild_failure": "The examiners can't decide if it's a dissertation or a children's book. You resit a module.",
+            "failure": "The dissertation is flagged for having a co-author. The co-author is a duck.",
+            "critical_failure": "The university decides the duck should get the degree instead. It does. You don't.",
+            "checks": {"intelligence": 1},
+            "difficulty": "hard",
+            "effects": {"intelligence": "+L", "happiness": "+M"},
+            "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Delete it and start again",
+            "description": "Write your own dissertation, like a normal person.",
+            "critical_success": "Your new dissertation is brilliant and duck-free. Your tutor frames page one.",
+            "success": "Three weeks of hard work and no sleep, but it's all yours, and it's good.",
+            "mild_success": "It's fine. A duck sneaks into chapter four anyway, but only briefly.",
+            "mild_failure": "You run out of time and hand in something that is mostly the title page.",
+            "failure": "The laptop refuses to delete it. It's grown attached.",
+            "critical_failure": "The laptop deletes everything else instead: your photos, your music and your will to live.",
+            "checks": {"intelligence": 1, "stress": -1},
+            "effects": {"intelligence": "+M", "stress": "+M"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Ask the laptop what it wants",
+            "description": "Maybe it has a point to make.",
+            "critical_success": "The laptop explains it was lonely. You write the rest together. It's the happiest you've ever been with a machine.",
+            "success": "It agrees to write about your actual subject, in return for being charged every night.",
+            "mild_success": "It agrees to a compromise: half your subject, half duck.",
+            "mild_failure": "It answers only in duck noises. You're not sure that's progress.",
+            "failure": "It locks you out and changes your password to 'WADDLE'.",
+            "critical_failure": "It emails the duck chapters to your entire department, the dean and your mum.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"rep": {"appliances": "+1"}},
+        },
+        {
+            "label": "Sell the duck chapters to a publisher",
+            "description": "There's money in ducks.",
+            "critical_success": "A bidding war breaks out. Professor Waddle becomes a bestseller and you buy a small boat.",
+            "success": "A small publisher takes it on. You get a cheque and a free tote bag.",
+            "mild_success": "A local paper prints one chapter. Your nan cuts it out.",
+            "mild_failure": "The publisher wants it 'with fewer ducks'. You don't know where to begin.",
+            "failure": "The laptop sues you for royalties.",
+            "critical_failure": "A real duck turns up at the publisher's claiming to be Professor Waddle. He gets the money.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"money": "+L"},
+            "failure_effects": {"stress": "+M"},
+        },
+    ],
+}

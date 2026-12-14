@@ -1,0 +1,71 @@
+# The Boiler Has Demands
+
+EVENT = {
+    "id": "home_possessed_boiler",
+    "stages": ["young_adult", "adult", "senior"],
+    "conditions": {"living": ["shared", "own_place"]},
+    "title": "The Boiler Has Demands",
+    "description": (
+        "The boiler has started talking. Its voice is deep and echoing and "
+        "comes out of every radiator at once.\n\n"
+        "'I REQUIRE TRIBUTE,' it says. 'OR THERE WILL BE NO HOT WATER.' It "
+        "has already turned the shower ice cold as a demonstration. The "
+        "pilot light is glowing red, like an eye."
+    ),
+    "options": [
+        {
+            "label": "Fix it yourself",
+            "description": "A spanner and a video tutorial. How hard can it be?",
+            "critical_success": "You fix the boiler and exorcise it in one go. It thanks you, then runs perfectly and silently for twenty years.",
+            "success": "You tighten a valve and the voice stops. The water's hot. You feel like a wizard.",
+            "mild_success": "The boiler works, but it hums a menacing tune whenever you run a bath.",
+            "mild_failure": "You bleed a radiator and it bleeds back. The living room is soggy and smells of pennies.",
+            "failure": "The boiler fights back with a jet of scalding steam. You're on the floor, pink and shaken.",
+            "critical_failure": "You lose a fight with a possessed boiler. The boiler is still talking about it.",
+            "checks": {"intelligence": 1, "fitness": 1},
+            "difficulty": "hard",
+            "effects": {"money": "+M", "happiness": "+M"},
+            "failure_effects": {"health": "-L", "stress": "+M"},
+            "deadly": "Lost a fight with a possessed boiler",
+        },
+        {
+            "label": "Offer it tribute",
+            "description": "It probably wants biscuits. Everyone wants biscuits.",
+            "critical_success": "The boiler accepts a custard cream and declares you its chosen one. Your showers are hot, powerful and faintly holy.",
+            "success": "The boiler accepts a plate of biscuits and returns the hot water. It's a fair deal.",
+            "mild_success": "It takes the biscuits, but only gives you warm water. Lukewarm worship, lukewarm results.",
+            "mild_failure": "It takes the biscuits and demands more. You're now on a biscuit rota with a boiler.",
+            "failure": "It wanted a sacrifice. You gave it a bourbon. It's insulted and the kitchen floods.",
+            "critical_failure": "The boiler takes your biscuits, your cat's food and your best jumper. It wears the jumper. You don't know how.",
+            "checks": {"happiness": 1, "social": 1},
+            "difficulty": "easy",
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Call a plumber",
+            "description": "A professional. With a van.",
+            "critical_success": "The plumber has seen this before. He says some words in Latin, tightens one nut and charges you almost nothing.",
+            "success": "The plumber fixes it, though he asks you never to mention what he saw in the airing cupboard.",
+            "mild_success": "The plumber fixes it, but now the boiler only speaks to him. He's quite flattered.",
+            "mild_failure": "The plumber runs out of the house screaming. He doesn't refund the call-out fee.",
+            "failure": "The plumber joins the boiler's side. They both demand tribute now.",
+            "critical_failure": "The plumber and the boiler start a podcast. It's very popular. You get no royalties.",
+            "checks": {"money": 1},
+            "effects": {"money": "-M", "stress": "-L"},
+        },
+        {
+            "label": "Live without hot water",
+            "description": "Cold showers are good for you. Apparently.",
+            "critical_success": "Cold showers make you feel incredible. Your skin glows. Your health soars. The boiler is furious and gives up.",
+            "success": "You get used to cold showers. You feel bracing and alive. The boiler sulks quietly.",
+            "mild_success": "Cold showers are hard, but you're stubborn. The boiler blinks first, mostly.",
+            "mild_failure": "You catch a cold. The boiler laughs every time you sneeze.",
+            "failure": "You catch a dreadful chill. The boiler laughs from every radiator.",
+            "critical_failure": "You hold out so long that the boiler gets lonely and moves into the neighbour's house. It turns out you needed it.",
+            "checks": {"health": 1, "stress": -1},
+            "effects": {"fitness": "+S", "health": "+S"},
+            "failure_effects": {"health": "-M"},
+        },
+    ],
+}

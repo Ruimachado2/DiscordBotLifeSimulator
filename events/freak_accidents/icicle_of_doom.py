@@ -1,0 +1,68 @@
+# An enormous icicle has formed above the front door overnight.
+
+EVENT = {
+    "id": "freak_icicle_of_doom",
+    "title": "The Icicle",
+    "description": (
+        "It froze hard overnight, and the leaky gutter has made something above the front door. "
+        "It's about the size of a canoe and as sharp as a pencil. It drips, occasionally, onto "
+        "the doormat, as if it's practising.\n\n"
+        "{name} needs to go out. The icicle seems to know."
+    ),
+    "options": [
+        {
+            "label": "Knock it down with a broom",
+            "description": "Stand well back. Well, back-ish.",
+            "critical_success": "One swipe and it shatters into a thousand harmless sparkles. It's beautiful. The neighbours clap.",
+            "success": "You whack it down and leap clear. It smashes on the step. You did it.",
+            "mild_success": "It comes down in chunks. One bounces off your shoulder, but it's done.",
+            "mild_failure": "The broom snaps and half the icicle drops. It misses you by an eyebrow.",
+            "failure": "It comes down in one piece, right where you're standing.",
+            "critical_failure": "It drops straight down, the way icicles do.",
+            "checks": {"fitness": 1, "intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Skewered by an icicle on their own doorstep",
+        },
+        {
+            "label": "Sprint out underneath it",
+            "description": "It can't fall that fast.",
+            "critical_success": "You're out and down the path before the icicle even notices. It drops on the doormat in frustration.",
+            "success": "You sprint out. It drops a second behind you. Thrilling.",
+            "mild_success": "You make it, but the shock sends you flat on your back on the icy path.",
+            "mild_failure": "You slip on the step underneath it. It wobbles. You scramble clear, bruised.",
+            "failure": "It falls just as you pass under it and clips you on the way down.",
+            "critical_failure": "It was waiting for this.",
+            "checks": {"fitness": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+S", "stress": "-S"},
+            "failure_effects": {"health": "-L"},
+            "deadly": "Raced an icicle out of the front door and lost",
+        },
+        {
+            "label": "Go out the back door",
+            "description": "Let it melt in its own time.",
+            "critical_success": "You go out the back and find a tenner frozen into the garden path. A good day.",
+            "success": "You go out the back. Simple. Why do people overthink things?",
+            "mild_success": "You go out the back and have to climb over the side gate. Fine.",
+            "mild_failure": "The back door's frozen shut too. You're late for everything.",
+            "failure": "You slip on the back step instead. There was an icicle there too.",
+            "critical_failure": "You climb the gate and get stuck on top of it in front of the whole street.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"health": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Stay in until it thaws",
+            "description": "Duvet, tea, no risk.",
+            "critical_success": "A cosy day in. You read a whole book and feel completely restored.",
+            "success": "A nice quiet day indoors. The icicle melts by teatime.",
+            "mild_success": "A dull day in, but safe and warm.",
+            "mild_failure": "You miss something important and spend the day fretting.",
+            "failure": "The icicle doesn't melt. Neither does your boredom.",
+            "critical_failure": "The icicle falls at teatime and takes the porch with it.",
+            "effects": {"stress": "-M"},
+            "failure_effects": {"happiness": "-S"},
+        },
+    ],
+}

@@ -1,0 +1,66 @@
+# Tug of War Against the Sea
+
+EVENT = {
+    "id": "sport_tug_of_war_tide",
+    "title": "Tug of War Against the Sea",
+    "description": (
+        "Every summer the seaside town of Grimsmouth holds its strangest "
+        "tradition: a tug of war against the sea. One end of a rope is in "
+        "the town's hands. The other end disappears into the waves.\n\n"
+        "The sea has never lost. The sea has, in fact, kept the rope for most of the last century."
+    ),
+    "options": [
+        {
+            "label": "Anchor the rope",
+            "description": "The back of the line. The big job.",
+            "critical_success": "With one almighty heave you drag the rope out and a startled octopus with it. The town wins for the first time in 112 years.",
+            "success": "You dig in and hold. It's declared a draw for the first time anyone remembers. Free chips for life.",
+            "mild_success": "You hold on for ages before the sea wins, but the mayor says you were 'very brave about it'.",
+            "mild_failure": "A big wave and you're pulled ankle-deep into the sea. The rope burns are impressive.",
+            "failure": "The sea gives one tug and you go in up to your neck. You're fished out by a lifeboat crew who've seen it all.",
+            "critical_failure": "The sea pulls you out past the pier. You're returned by a fishing boat with a crab attached to your nose.",
+            "checks": {"fitness": 1, "health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "social": "+M", "fitness": "+S"},
+            "failure_effects": {"health": "-L"},
+            "failure_sets": {"flags": ["mood_soggy"]},
+        },
+        {
+            "label": "Pull in the middle",
+            "description": "Safety in numbers.",
+            "critical_success": "You start a chant so rousing that the sea seems, for a moment, to hesitate. The town calls it the closest year ever.",
+            "success": "You pull, you cheer, you lose, you have a wonderful time. That's the tradition.",
+            "mild_success": "You lose with the rest, gracefully, with only slightly damp shoes.",
+            "mild_failure": "The line falls like dominoes and you end up at the bottom of a heap of wet townsfolk.",
+            "failure": "A wave knocks the whole team flat. Your sandwich, left on the sand, is taken by the sea as a prize.",
+            "critical_failure": "You're the only one who doesn't let go. You're towed along the beach for a hundred metres in front of everyone.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Negotiate with the sea",
+            "description": "Shout at it, politely.",
+            "critical_success": "You make a heartfelt speech. The sea goes still, then gently returns three lost rings, a bicycle and the 1974 trophy.",
+            "success": "Something in the way you talk to it works. The sea lets go of the rope. The town gives you a sash.",
+            "mild_success": "The sea doesn't let go, but it does seem calmer. A nice wave splashes your feet. Friendly, maybe.",
+            "mild_failure": "People stare. A seagull steals your notes.",
+            "failure": "The sea answers with a big wave right in your face. The town agrees that's a no.",
+            "critical_failure": "You offend the sea. It's been rough at Grimsmouth ever since, and everyone knows whose fault it is.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Sit on the pier with an ice cream",
+            "description": "Watch the town lose. Again.",
+            "critical_success": "A lovely afternoon, a 99 with two flakes, and a dolphin leaps right in front of you. A perfect day.",
+            "success": "Sun, sea, ice cream and the pleasure of watching other people get wet.",
+            "mild_success": "Nice, though a seagull eyes your ice cream the whole time like a loan shark.",
+            "mild_failure": "The seagull wins. It takes the whole cone and the flake.",
+            "failure": "A big wave hits the pier and soaks you and your ice cream through.",
+            "critical_failure": "The rope snaps, whips up and knocks your ice cream into your face from forty metres away. Uncanny.",
+            "effects": {"stress": "-M", "happiness": "+S"},
+        },
+    ],
+}

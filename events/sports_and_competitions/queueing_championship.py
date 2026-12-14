@@ -1,0 +1,65 @@
+# The National Queueing Championship
+
+EVENT = {
+    "id": "sport_queueing_championship",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "The National Queueing Championship",
+    "description": (
+        "The National Queueing Championship is in town. Competitors stand "
+        "in a line for nine hours while judges in blazers score posture, "
+        "patience and the quality of their tutting.\n\n"
+        "Last year's champion has not moved since. Nobody is sure he knows it's over."
+    ),
+    "options": [
+        {
+            "label": "Enter the main queue",
+            "description": "Nine hours. No snacks. No eye contact.",
+            "critical_success": "You queue so perfectly that the queue behind you forms a second, smaller queue just to watch. Gold medal, standing ovation, standing in line to collect it.",
+            "success": "You stand still for nine hours with flawless dignity. The judges award you silver and a commemorative ticket stub.",
+            "mild_success": "You place respectably, though you shifted your weight twice and a judge wrote 'fidgety' in your file forever.",
+            "mild_failure": "You sigh audibly in hour six. The whole queue turns round. You are not disqualified, but you are judged.",
+            "failure": "You ask someone if this is the queue. It is the queue. Everyone knows it is the queue. You are asked to leave.",
+            "critical_failure": "You accidentally push in. The crowd gasps. Three pensioners faint. Your name is read aloud at the closing ceremony as a cautionary tale.",
+            "checks": {"stress": -1, "health": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Enter freestyle tutting",
+            "description": "The judges want artistry.",
+            "critical_success": "Your tut is so crisp and disapproving that a passing bus stops out of shame. The trophy is yours, and you tut at it lovingly.",
+            "success": "Your tutting routine moves the judges to quiet, dignified tears. First place in Freestyle.",
+            "mild_success": "Your tut is solid but derivative. Third place. A judge says you have 'a tut with potential'.",
+            "mild_failure": "You tut too early and lose the room. A rival tuts at your tutting. It's devastating.",
+            "failure": "Your tut comes out as a sneeze. The judges confer for twenty minutes and then tut at you in unison.",
+            "critical_failure": "You tut so hard your jaw clicks out of place. You spend the evening in A&E, tutting silently through a bandage.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+M"},
+            "sets": {"flags": ["mood_smug"]},
+        },
+        {
+            "label": "Sell tea down the line",
+            "description": "Captive audience. Hot drinks. Fortune.",
+            "critical_success": "You sell 600 cups of tea and a man buys your flask for sentimental reasons. The organisers make you Official Tea Person.",
+            "success": "A long line of thirsty, patient people. You sell out twice and go home rich-ish.",
+            "mild_success": "Good sales, though half the queue refuse to break formation to pay and you have to walk the whole line.",
+            "mild_failure": "Competitors aren't allowed drinks. The spectators are. There are four spectators.",
+            "failure": "You trip over the queue and spill tea down twelve competitors. They do not break formation. They just stare.",
+            "critical_failure": "Your urn boils over, sets off the sprinklers and soaks the entire championship. The queue holds. Your stall does not.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"money": "+S", "happiness": "+S"},
+        },
+        {
+            "label": "Watch from the café",
+            "description": "Queueing is a spectator sport now.",
+            "critical_success": "You spot a match-fixing ring (a man was secretly sitting on a shooting stick) and become a local hero.",
+            "success": "A peaceful day of commentary with strangers. Someone lends you binoculars and a biscuit.",
+            "mild_success": "Calm enough, though nothing happened for six hours. That's the point, apparently.",
+            "mild_failure": "You fall asleep and miss the only movement of the day: a cough in hour four.",
+            "failure": "You accidentally join the queue on your way to the toilet and are made to stand for seven hours.",
+            "critical_failure": "You cheer at the wrong moment and are banned from all future queueing events, which also means the post office.",
+            "checks": {"happiness": 1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+        },
+    ],
+}

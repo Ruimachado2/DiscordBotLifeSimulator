@@ -1,0 +1,66 @@
+# The Swan Toll Bridge
+
+EVENT = {
+    "id": "pet_swan_toll",
+    "title": "The Swan Toll",
+    "description": (
+        "A swan is standing in the middle of the footbridge you cross every "
+        "day. It has a small wooden booth, a striped barrier and a sign "
+        "that says 'TOLL: ONE CRUST'.\n\n"
+        "You don't have a crust. The swan does not accept cards."
+    ),
+    "stages": ["teen", "young_adult", "adult"],
+    "options": [
+        {
+            "label": "Go back and get a crust",
+            "description": "It's a fair price for a short cut.",
+            "critical_success": "The swan accepts your crust and gives you a lifetime pass, a tiny receipt and a respectful bow.",
+            "success": "You pay the crust. The barrier lifts. The swan nods you through. Civilised.",
+            "mild_success": "You pay, but the swan says it's gone up to two crusts. You owe it one.",
+            "mild_failure": "By the time you get back, there's a queue of ducks. You're very late.",
+            "failure": "The crust is the wrong kind of bread. The swan rejects it with contempt.",
+            "critical_failure": "The swan takes the crust, then puts the price up to 'everything you own' and blocks the bridge forever.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-M"},
+        },
+        {
+            "label": "Jump the barrier",
+            "description": "It's a swan. How bad can it be?",
+            "critical_success": "You vault the barrier like an action hero. The swan is so impressed it gives you a slow clap with its wings.",
+            "success": "You hop over and run for it. The swan hisses but lets you go. You feel like a rebel.",
+            "mild_success": "You make it over but lose a shoe to the swan, who wears it as a hat.",
+            "mild_failure": "The swan catches your coat and holds on. You have to leave it behind.",
+            "failure": "The swan breaks your arm. Swans really can do that, it turns out.",
+            "critical_failure": "The swan grabs your ankle mid-jump and drags you off the bridge into the river.",
+            "checks": {"fitness": 1, "health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "stress": "-S"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Jumped a swan's toll barrier without paying",
+        },
+        {
+            "label": "Take the long way round",
+            "description": "Twenty minutes, but no swan.",
+            "critical_success": "The long way round leads past a bakery giving out free samples. You have a lovely walk and a lot of croissants.",
+            "success": "A nice walk. You arrive a bit late but feeling refreshed.",
+            "mild_success": "You're late, but you see a rainbow, so that's something.",
+            "mild_failure": "It starts raining halfway round. You arrive soaked.",
+            "failure": "You get lost and end up back at the bridge. The swan waves.",
+            "critical_failure": "The long way round has its own swan. It charges double.",
+            "checks": {"fitness": 1},
+            "effects": {"stress": "-S", "fitness": "+S"},
+        },
+        {
+            "label": "Report it to the council",
+            "description": "This can't be legal.",
+            "critical_success": "The council investigate and find the swan has a valid licence. But they give you a free bridge pass for reporting it. Everybody wins.",
+            "success": "The council remove the booth. The swan sulks but moves to the pond.",
+            "mild_success": "The council agree to 'look into it'. The toll is halved in the meantime.",
+            "mild_failure": "The council say swans belong to the Crown and they can't touch it.",
+            "failure": "The council give the swan a grant to build a bigger booth.",
+            "critical_failure": "The council fine YOU for 'disrespecting a toll official'. The swan testifies.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-M", "intelligence": "+S"},
+        },
+    ],
+}

@@ -1,0 +1,70 @@
+# The Tax Dragon
+
+EVENT = {
+    "id": "money_dragon_tax_return",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "The Tax Dragon",
+    "description": (
+        "Your tax return has been selected for inspection. The inspector arrives at your "
+        "door: an enormous green dragon in reading glasses, carrying a clipboard in one claw. "
+        "She ducks into your kitchen, sits on the floor and asks about your receipts.\n\n"
+        "Her nostrils are smoking slightly. She seems to be in a mood."
+    ),
+    "options": [
+        {
+            "label": "Show her every receipt",
+            "description": "Shoeboxes. Carrier bags. A biscuit tin.",
+            "critical_success": "Your receipts are so complete the dragon purrs. She finds you've overpaid for years and gives you a big refund.",
+            "success": "The dragon is satisfied. She stamps your form with a sooty claw and leaves without setting anything alight.",
+            "mild_success": "She accepts most of it. She eats the receipt for the kebab, which seems fair.",
+            "mild_failure": "Half the receipts have faded to blank. The dragon breathes on them to 'help'. They're ash now.",
+            "failure": "The dragon finds a mistake on page four. She fines you and singes your eyebrows as a warning.",
+            "critical_failure": "The dragon finds a receipt for a dragon-slaying course you did for a laugh in 2015. Things go very quiet.",
+            "checks": {"intelligence": 1},
+            "effects": {"money": "+M", "stress": "-M"},
+            "failure_effects": {"money": "-S", "stress": "+M"},
+        },
+        {
+            "label": "Offer her a cup of tea",
+            "description": "A big cup. The biggest you've got.",
+            "critical_success": "The dragon loves your tea so much she declares your tax affairs 'in excellent order' and visits every Sunday after.",
+            "success": "The dragon relaxes over a mixing bowl of tea and lets a few things slide. You part on good terms.",
+            "mild_success": "She likes the tea but not the biscuits. The inspection goes on, a little friendlier.",
+            "mild_failure": "The tea is too hot. Dragons can't stand it too hot, oddly. She's not pleased.",
+            "failure": "You use the last of the milk. Dragons take milk. Things get frosty, then very warm.",
+            "critical_failure": "The dragon calls your tea 'weak' and it is noted in your official file forever.",
+            "checks": {"social": 1, "happiness": 1},
+            "difficulty": "easy",
+            "effects": {"stress": "-M", "social": "+S"},
+        },
+        {
+            "label": "Claim she's a business expense",
+            "description": "Bold. Technically creative.",
+            "critical_success": "The dragon is so impressed by your nerve she agrees. You claim her back on your taxes and she claims you on hers.",
+            "success": "The dragon laughs a long smoky laugh and lets you off with a warning. A rare thing.",
+            "mild_success": "She considers it, then refuses, but admires the attempt. No fine.",
+            "mild_failure": "The dragon doesn't get the joke. She writes it down as 'attempted tax fraud (dragon)'.",
+            "failure": "The dragon doubles your bill and adds a fee for 'wasting her afternoon'.",
+            "critical_failure": "The dragon books you in for an inspection every year for the rest of your life.",
+            "checks": {"intelligence": 1, "social": 1},
+            "difficulty": "hard",
+            "effects": {"money": "+L", "happiness": "+M"},
+            "failure_effects": {"money": "-S", "stress": "+M"},
+        },
+        {
+            "label": "Argue your expenses to her face",
+            "description": "Those crisps were for business. Stand firm.",
+            "critical_success": "Your argument is so strong the dragon backs down and apologises. You become the only person she's ever lost to.",
+            "success": "You stand your ground and the dragon grudgingly accepts every claim. You've never felt braver.",
+            "mild_success": "She accepts most of it, but your fringe is now a bit shorter than it was.",
+            "mild_failure": "The dragon roars and you agree to everything she says, mostly to keep your eyebrows.",
+            "failure": "The argument heats up, then so does the kitchen. You'll need new cupboards and some new skin.",
+            "critical_failure": "The dragon says 'I'll stop you there' and does.",
+            "checks": {"social": 1, "health": 1},
+            "difficulty": "hard",
+            "effects": {"money": "+L", "happiness": "+L"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Toasted by a dragon over a disputed expense claim",
+        },
+    ],
+}

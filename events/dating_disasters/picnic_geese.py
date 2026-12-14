@@ -1,0 +1,71 @@
+# The Goose Ambush
+
+EVENT = {
+    "id": "date_picnic_geese",
+    "stages": ["teen", "young_adult", "adult"],
+    "conditions": {"partner": "single"},
+    "title": "The Goose Ambush",
+    "description": (
+        "You've planned the perfect first date: a picnic by the lake, "
+        "strawberries, a nice blanket.\n\n"
+        "Unfortunately the lake belongs to the geese, and the geese have "
+        "noticed the strawberries. There are forty of them. They are "
+        "walking towards you in formation."
+    ),
+    "options": [
+        {
+            "label": "Offer the geese a strawberry tax",
+            "description": "Diplomacy. One strawberry each.",
+            "critical_success": "The geese accept the tax and form a guard of honour around your blanket. Your date is so impressed they ask to see you again. You start dating.",
+            "success": "The geese take their cut and leave you in peace. Your date thinks you're a natural leader. You start dating.",
+            "mild_success": "The geese accept, but take the cream too. Your date laughs about it all evening and agrees to a second date.",
+            "mild_failure": "The geese take the strawberries and come back for the sandwiches. You eat a lonely crisp each and call it a night.",
+            "failure": "The geese see the tax as weakness and take the blanket, the basket and one of your shoes.",
+            "critical_failure": "The geese take everything, including your date, who now lives on the island with them and seems happier.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
+            "sets": {"partner": "dating"},
+        },
+        {
+            "label": "Challenge the goose king",
+            "description": "The big one with the scar. Man to goose.",
+            "critical_success": "You stare down the goose king. He bows. The whole flock bows. Your date is speechless, then asks you out properly. You start dating.",
+            "success": "You win the honk-off. The geese retreat. Your date has never seen anything so heroic. You start dating.",
+            "mild_success": "You and the goose king call it a draw. He keeps the scones. Your date is impressed enough to see you again.",
+            "mild_failure": "The goose king hits you with one wing and you fall into the lake. Your date helps you out, then goes home.",
+            "failure": "The goose king chases you three times round the lake while your date films it. It gets a million views.",
+            "critical_failure": "You lose a duel of honour to a goose. It's the last thing you ever lose.",
+            "checks": {"fitness": 1, "health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "social": "+M"},
+            "failure_effects": {"health": "-L", "happiness": "-M"},
+            "sets": {"partner": "dating"},
+            "deadly": "Lost a duel of honour to a goose",
+        },
+        {
+            "label": "Move the picnic indoors",
+            "description": "There's a café. It has a roof.",
+            "critical_success": "The café owner gives you the window table and free cake. You watch the geese sulk outside and laugh until closing time.",
+            "success": "You eat strawberries in the café while the geese glare through the window. It's honestly very romantic.",
+            "mild_success": "You get inside, but one goose gets in with you and sits at the next table. It orders nothing.",
+            "mild_failure": "The café is closed. You eat the picnic in the car while the geese stand on the bonnet.",
+            "failure": "The geese follow you into the café. The café is now a goose café. Prices go up.",
+            "critical_failure": "The geese follow you home. They are still in your garden. They have started a family.",
+            "checks": {"stress": -1},
+            "effects": {"happiness": "+M", "stress": "-S", "money": "-XS"},
+        },
+        {
+            "label": "Run",
+            "description": "Grab your date's hand and leg it.",
+            "critical_success": "You sprint hand in hand across the park, laughing, the geese far behind. It's the most romantic thing either of you has ever done.",
+            "success": "You escape, breathless and giggling. The strawberries are gone, but the date is a roaring success.",
+            "mild_success": "You escape with half a strawberry each. Your date laughs so hard they snort. It's adorable.",
+            "mild_failure": "You run the wrong way, into the lake. The geese look disappointed in you.",
+            "failure": "You run, but drop your date's hand and leave them behind. They text you later: 'wow'.",
+            "critical_failure": "You run so fast you leave your date, the picnic and your dignity behind. The geese make a nest out of all three.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "fitness": "+S"},
+            "failure_effects": {"happiness": "-S", "social": "-S"},
+        },
+    ],
+}

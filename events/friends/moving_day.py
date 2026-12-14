@@ -1,0 +1,70 @@
+# The Sofa That Would Not Move
+
+EVENT = {
+    "id": "friend_moving_day",
+    "stages": ["young_adult", "adult"],
+    "title": "The Sofa That Would Not Move",
+    "description": (
+        "Your mate is moving to a fourth-floor flat and promised pizza for "
+        "help. Six hours in, the sofa is wedged on the second landing. It "
+        "has stopped moving in a way that feels personal.\n\n"
+        "Somebody says 'pivot' for the ninetieth time. The sofa creaks, "
+        "almost as if it's laughing."
+    ),
+    "options": [
+        {
+            "label": "Pivot",
+            "description": "One more go. PIVOT.",
+            "critical_success": "The sofa slides round the corner like it's on ice. Everyone cheers, and the pizza is waiting on top as though it planned it.",
+            "success": "With one perfect pivot the sofa pops free. You become known across the building as 'the Pivot'.",
+            "mild_success": "It moves, but only after you remove its legs, its cushions and some of the banister.",
+            "mild_failure": "You pivot it into a new, worse position. It's now upside down and somehow higher than before.",
+            "failure": "The sofa pivots you instead. You are pinned to the wall for forty minutes while the pizza goes cold.",
+            "critical_failure": "The sofa drops a flight on to your foot, then settles in the hallway for good. The building adopts it as a communal sofa.",
+            "checks": {"fitness": 1, "intelligence": 1},
+            "effects": {"social": "+M", "fitness": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Hoist it up the outside of the building",
+            "description": "Ropes, a window and a lot of confidence.",
+            "critical_success": "You haul it up the wall like a pulley wizard. A crowd gathers below and applauds, and a passing removal firm offers you a job.",
+            "success": "The sofa glides up the building and through the window. You're a hero, and there's pizza.",
+            "mild_success": "The sofa gets in, though the window doesn't come back out. Your mate now has a draughty, cosy lounge.",
+            "mild_failure": "The rope snaps at the second floor. The sofa lands in a skip, where a fox moves in at once.",
+            "failure": "You lean out to guide it and end up dangling from the rope like a conker. The fire brigade are not impressed.",
+            "critical_failure": "You and the sofa go out of the window together. Only the sofa survives, and the fox keeps it.",
+            "checks": {"fitness": 1, "stress": -1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "social": "+L", "stress": "+S"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Fell four floors helping a mate with a sofa. The sofa was fine",
+        },
+        {
+            "label": "Cut it in half",
+            "description": "Two small sofas are still sofas.",
+            "critical_success": "You saw it neatly in two and your mate now has two armchairs. Interior designers call it 'bold'.",
+            "success": "The halves fit up the stairs easily, and with some gaffer tape they almost look like one sofa again.",
+            "mild_success": "It works, but you discover £3.20, two remotes and a hamster living in the middle.",
+            "mild_failure": "The sofa is a sofa bed. The metal frame snaps shut on your saw and keeps it.",
+            "failure": "Halfway through, you realise it's the neighbour's sofa. They're standing behind you, holding a mug.",
+            "critical_failure": "You cut through a spring that launches the saw down the stairwell. It narrowly misses the landlord, who is now very much involved.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "money": "-XS"},
+        },
+        {
+            "label": "Sneak off with the pizza",
+            "description": "They'll never notice. Probably.",
+            "critical_success": "You slip away with two pizzas and a garlic bread. Nobody notices, and your mate later thanks you for 'all your help'.",
+            "success": "You enjoy a quiet pizza in the park. When you return, the sofa has somehow been moved. You take some credit.",
+            "mild_success": "You get away with one slice before the others see the empty box. They're cross, but full of pizza is better than empty.",
+            "mild_failure": "Your mate spots you on the street with the box. You're allowed to stay friends, but you're carrying the fridge.",
+            "failure": "Everybody sees you go. The new flat's housewarming invitations go out without your name.",
+            "critical_failure": "You trip over the sofa while sneaking past and cartwheel the pizza into the stairwell. Everyone is hungry and furious with you.",
+            "checks": {"stress": -1},
+            "difficulty": "easy",
+            "effects": {"happiness": "+S", "stress": "-S"},
+            "failure_effects": {"social": "-M"},
+        },
+    ],
+}

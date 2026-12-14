@@ -1,0 +1,70 @@
+# The Fire Drill
+
+EVENT = {
+    "id": "work_fire_drill",
+    "stages": ["young_adult", "adult"],
+    "conditions": {"income": {"min": 1}},
+    "title": "The Fire Drill",
+    "description": (
+        "The alarm goes off for the monthly fire drill. Gary from Facilities, in a hi-vis "
+        "vest two sizes too small, is timing everyone with a stopwatch and a whistle he "
+        "blows constantly.\n\n"
+        "Gary has announced that the slowest department will 'face consequences'."
+    ),
+    "options": [
+        {
+            "label": "Follow the rules exactly",
+            "description": "Walk, don't run. Leave your bag. Assemble.",
+            "critical_success": "You are the first out, perfectly calm, bag-free. Gary gives you his whistle. It is the greatest honour Facilities can give.",
+            "success": "You reach the assembly point in record time. Gary nods at you. A rare and precious nod.",
+            "mild_success": "You get out in good time, but stand at the wrong assembly point with a group from the dentist next door.",
+            "mild_failure": "You walk so carefully that a pensioner with a walking frame overtakes you on the stairs.",
+            "failure": "You follow the signs exactly, but someone has put them up backwards. You end up on the roof.",
+            "critical_failure": "You obey the rules so closely that you refuse to leave until a real fire officer gives the order. Gary has you carried out.",
+            "checks": {"intelligence": 1},
+            "difficulty": "easy",
+            "effects": {"stress": "-S", "social": "+S"},
+        },
+        {
+            "label": "Rescue the office plant",
+            "description": "Nobody gets left behind. Not even Fernando.",
+            "critical_success": "You carry Fernando the fern out like a hero in a disaster film. The local paper runs a photo. Fernando looks wonderful.",
+            "success": "You emerge from the smoke-free building clutching the fern. Your colleagues cheer. Gary docks you thirty seconds.",
+            "mild_success": "You save the fern, but drop half its soil on the stairs. Facilities send you a bill for hoovering.",
+            "mild_failure": "You grab the wrong plant. It's plastic. Everyone saw.",
+            "failure": "The fern is heavier than it looks. You get stuck in the revolving door with it for ten minutes. Your department comes last.",
+            "critical_failure": "The plant is a cactus. You carry it hugged to your chest for four flights. Your department comes last and you come out spiky.",
+            "checks": {"health": 1, "happiness": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Stay at your desk and keep working",
+            "description": "It's only a drill. You have emails.",
+            "critical_success": "You clear your entire inbox in the silence. Your manager is stunned by your output and doesn't ask how.",
+            "success": "You get a full hour of peace and finish a week's work. Nobody notices you never left.",
+            "mild_success": "You get some work done before Gary finds you, blows his whistle in your ear and marks you down as 'deceased'.",
+            "mild_failure": "Gary finds you instantly and makes you do the drill again, alone, while he times you.",
+            "failure": "The building is locked behind everyone. You spend the night in the office with the vending machine, which is no company.",
+            "critical_failure": "You're named in the safety report as 'the reason we can't have nice things'. It's read out at every induction for years.",
+            "checks": {"stress": -1},
+            "effects": {"money": "+S", "intelligence": "+S"},
+            "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Abseil down the outside",
+            "description": "Lanyards tied together. Fastest route.",
+            "critical_success": "You glide down the building like a secret agent and land at the assembly point before the alarm finishes. Gary resigns in awe.",
+            "success": "You bounce down five floors on a rope of lanyards and land in a hedge. Your department wins by a mile.",
+            "mild_success": "The lanyards hold until the first floor. You drop the last bit into the smokers' shelter. Your department still wins.",
+            "mild_failure": "The lanyards stretch. You end up dangling outside the CEO's window during his video call with investors.",
+            "failure": "The knot gives way on the third floor. You land in the skip by the car park, which is mostly full of old swivel chairs.",
+            "critical_failure": "Every lanyard snaps at once. Gary blows his whistle all the way down.",
+            "checks": {"health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "social": "+M"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Abseiled out of a fire drill on a string of lanyards",
+        },
+    ],
+}

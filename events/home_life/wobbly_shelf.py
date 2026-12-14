@@ -1,0 +1,71 @@
+# Putting Up a Shelf
+
+EVENT = {
+    "id": "home_wobbly_shelf",
+    "stages": ["young_adult", "adult", "senior"],
+    "conditions": {"living": ["shared", "own_place"]},
+    "title": "Putting Up a Shelf",
+    "description": (
+        "You only wanted to put up one shelf. That was four hours ago.\n\n"
+        "There are now eleven holes in the wall, none of them in the same "
+        "place. The spirit level says everything is fine, which is a lie. "
+        "The shelf is on the floor looking smug. Behind one of the holes, "
+        "something is fizzing."
+    ),
+    "options": [
+        {
+            "label": "Drill one more hole",
+            "description": "Twelfth time lucky.",
+            "critical_success": "The twelfth hole is perfect. The shelf goes up dead straight. You put a single plant on it and stand back, glowing.",
+            "success": "The shelf goes up and stays up. A tiny bit wonky, but it's yours.",
+            "mild_success": "The shelf is up. It slopes, so everything you put on it slides gently to the left.",
+            "mild_failure": "You drill into the pipe. The wall now has a small, beautiful fountain.",
+            "failure": "You drill into something that sparks. All your hair stands on end and stays there for a week.",
+            "critical_failure": "You find the one wire the house was hiding.",
+            "checks": {"intelligence": 1, "fitness": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "stress": "-M"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Drilled into the one wire the house was hiding",
+        },
+        {
+            "label": "Fill the holes and pretend nothing happened",
+            "description": "Toothpaste works as filler. Probably.",
+            "critical_success": "You fill the holes so neatly with toothpaste that the wall looks better than before. It even smells minty.",
+            "success": "The holes are gone. Nobody will ever know. You put the shelf in the cupboard.",
+            "mild_success": "Mostly filled. One hole keeps reappearing every morning, but you've decided not to think about it.",
+            "mild_failure": "The toothpaste dries and falls out. The wall now has eleven small white freckles.",
+            "failure": "The wall is now soft and minty. A mouse has started living in one of the holes.",
+            "critical_failure": "You fill the holes with the wrong tube. It was glue. Your hand is now part of the wall.",
+            "checks": {"intelligence": 1},
+            "difficulty": "easy",
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Embrace the holes as art",
+            "description": "It's a statement piece now.",
+            "critical_success": "A visiting gallery owner sees your wall and buys it. Not a picture of it. The actual wall. You're an artist now.",
+            "success": "Your friends think the holes are a deliberate design choice. One of them asks where you got it done.",
+            "mild_success": "You hang little pictures on the holes. It's sort of charming.",
+            "mild_failure": "Your landlord sees the holes and doesn't think they're art.",
+            "failure": "The holes start whistling when the wind blows. All night. A different note each.",
+            "critical_failure": "The wall falls down. Behind it is the neighbour, in the bath. He's very calm about it.",
+            "checks": {"happiness": 1, "social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"money": "-S"},
+        },
+        {
+            "label": "Call your dad",
+            "description": "Every family has someone who owns a stud finder.",
+            "critical_success": "Your dad arrives, puts the shelf up in four minutes, fixes your door and leaves you a casserole. You love your dad.",
+            "success": "Your dad comes round, sighs once, and puts the shelf up perfectly. He doesn't even make a joke about it.",
+            "mild_success": "Your dad puts it up, but tells the story at every family dinner for the next year.",
+            "mild_failure": "Your dad puts the shelf up. Then three more. Then a shed. You only wanted one shelf.",
+            "failure": "Your dad drills a hole of his own. Then another. You're now both looking at fourteen holes in silence.",
+            "critical_failure": "Your dad falls off the ladder, blames the shelf and refuses to leave until it's 'sorted'. It's been a month.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-L", "happiness": "+S"},
+        },
+    ],
+}

@@ -1,0 +1,53 @@
+# The Car Boot Haggling Championship
+
+EVENT = {
+    "id": "money_car_boot_haggle",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "The Car Boot Haggling Championship",
+    "description": (
+        "The Sunday car boot sale has become the county's fiercest marketplace. You have "
+        "a fiver, a carrier bag and a dream. On one table sits a dusty painting of a "
+        "disappointed horse that a man on the telly would probably call 'interesting'.\n\n"
+        "The seller is a woman called Doreen, who has never lost a haggle in her life."
+    ),
+    "options": [
+        {
+            "label": "Haggle Doreen down",
+            "description": "Start at 50p. Hold your nerve.",
+            "critical_success": "You get the painting for 20p and a free teapot. It's a lost masterpiece. An auction house calls by teatime.",
+            "success": "After a twenty-minute stare-down, Doreen cracks. The painting sells on for a tidy profit.",
+            "mild_success": "You get it for a quid. It's worth about two. A small, sweet victory.",
+            "mild_failure": "Doreen haggles you up. You pay £8 for a painting marked £5. You're not sure how.",
+            "failure": "Doreen sells you the painting, a broken lamp and a box of mystery cables for your whole fiver.",
+            "critical_failure": "You leave with nothing, owing Doreen money, and having agreed to help her move house.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"money": "+M", "happiness": "+S"},
+            "failure_effects": {"money": "-XS"},
+        },
+        {
+            "label": "Sell your own junk instead",
+            "description": "Open the boot. Hope for the best.",
+            "critical_success": "A collector buys your old lunchbox for an outrageous sum. You also sell a sock. Just the one.",
+            "success": "You clear out years of clutter and go home with cash and a lovely empty cupboard.",
+            "mild_success": "You sell a few bits. Mostly to Doreen, who will sell them back to you next week.",
+            "mild_failure": "Nobody wants your stuff. A man offers to take it all away for a fiver. You pay him.",
+            "failure": "It rains. All your stuff gets wet. You go home with more junk than you came with, somehow.",
+            "critical_failure": "You accidentally sell your car keys. You walk home carrying a box of soggy board games.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"money": "+S", "stress": "-S"},
+        },
+        {
+            "label": "Just buy a bacon roll",
+            "description": "The real treasure was the breakfast.",
+            "critical_success": "The best bacon roll of your life, and the van gives you a free tea because you 'have a nice face'.",
+            "success": "Hot, greasy, perfect. You wander the stalls happily, buying nothing and loving it.",
+            "mild_success": "Good roll. Slightly too much brown sauce. No regrets.",
+            "mild_failure": "A dog steals half the roll. You share the rest with him. You're friends now, sort of.",
+            "failure": "You drip sauce all over a very expensive-looking rug on the next stall. You now own the rug.",
+            "critical_failure": "The bacon van catches fire. Everyone blames the last customer. That's you.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+        },
+    ],
+}

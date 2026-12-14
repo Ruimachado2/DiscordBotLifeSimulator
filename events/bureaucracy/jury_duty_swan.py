@@ -1,0 +1,70 @@
+# The Crown Versus the Swan
+
+EVENT = {
+    "id": "admin_jury_duty_swan",
+    "title": "The Crown Versus the Swan",
+    "description": (
+        "You've been called for jury duty. The defendant is a swan, "
+        "accused of stealing a whole picnic from a bowls club, including "
+        "the hamper.\n\n"
+        "The swan sits in the dock, wearing a tiny wig, staring at each "
+        "member of the jury in turn. It has hired an excellent lawyer."
+    ),
+    "stages": ["young_adult", "adult", "senior"],
+    "options": [
+        {
+            "label": "Weigh the evidence carefully",
+            "description": "Justice is blind. The swan is not.",
+            "critical_success": "Your brilliant summing-up solves the case: it was the geese. The judge thanks you personally, and the swan bows.",
+            "success": "You lead the jury to a fair verdict. The judge praises your common sense.",
+            "mild_success": "You reach a verdict, though the jury spent most of the time arguing about lunch.",
+            "mild_failure": "The trial goes on for six weeks. You miss your holiday and two birthdays.",
+            "failure": "The jury can't decide, so the swan is released. It looks straight at you on the way out.",
+            "critical_failure": "You're accused of contempt of court for laughing at the wig. The swan's lawyer makes it stick.",
+            "checks": {"intelligence": 1, "stress": -1},
+            "effects": {"intelligence": "+M", "happiness": "+S", "stress": "+S"},
+            "sets": {"rep": {"council": "+1"}},
+        },
+        {
+            "label": "Cross-examine the swan yourself",
+            "description": "Jurors aren't meant to. You have questions.",
+            "critical_success": "The swan cracks under your questions and confesses with a single honk. You're made an honorary judge.",
+            "success": "Your questions are so sharp that the swan's lawyer asks for a recess. The case is won.",
+            "mild_success": "The judge lets you ask one question. It's a good one. The swan blinks.",
+            "mild_failure": "The judge tells you to sit down. The swan hisses at you as you do.",
+            "failure": "The swan leaps out of the dock and lays into you in front of the whole court. You lose a fight to the defendant.",
+            "critical_failure": "The swan breaks your arm with one wing, then the other one, then a bit of your pride.",
+            "checks": {"intelligence": 1, "fitness": 1},
+            "difficulty": "hard",
+            "effects": {"social": "+L", "happiness": "+M"},
+            "failure_effects": {"health": "-L"},
+            "deadly": "Cross-examined a swan without legal protection",
+        },
+        {
+            "label": "Vote with whoever has snacks",
+            "description": "Juror number four has a big tin of toffees.",
+            "critical_success": "Juror four's toffees bring the whole jury together. You reach a fair verdict and make eleven lifelong friends.",
+            "success": "You side with the toffees. The verdict seems right and the toffees are excellent.",
+            "mild_success": "The toffees run out before the verdict. You stick with them out of loyalty.",
+            "mild_failure": "The toffees were bought with the swan's stolen picnic money. Awkward.",
+            "failure": "A toffee pulls out a filling. You have to go to the dentist during the summing-up.",
+            "critical_failure": "The swan's lawyer argues the toffees were a bribe. You're now on trial. The swan is on your jury.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Try to get out of jury duty",
+            "description": "Claim you're biased against birds.",
+            "critical_success": "You're excused so politely that the court sends you a thank-you card and a voucher for the café.",
+            "success": "The judge excuses you. You spend the day in the park, avoiding swans.",
+            "mild_success": "You're excused, but only after a long lecture about civic duty.",
+            "mild_failure": "The judge says everyone is biased against birds and keeps you on.",
+            "failure": "You're made foreman. Everyone looks to you for answers. You have none.",
+            "critical_failure": "The swan hears you say you're biased against birds. It takes it personally. It knows where you live.",
+            "checks": {"stress": -1, "intelligence": 1},
+            "effects": {"stress": "-M"},
+        },
+    ],
+}

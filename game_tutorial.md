@@ -1281,11 +1281,12 @@ several big things happen on one day, the first one in this list wins.
 
 ## 24. Which events turn up
 
-There are hundreds of event cards in about 40 categories: school,
+There are about 600 event cards in over 40 categories: school,
 college, work, weird jobs, money madness, relationships, dating
 disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
-celebrity encounters, bureaucracy, crisis, inventions, the supernatural,
+celebrity encounters, bureaucracy, crisis, inventions, freak
+accidents, daredevil stunts, the supernatural,
 aliens, time travel, mutant spiders, the sentient toaster, the frog,
 werewolves, vampires, zombies, fitness, depression, moods, strange
 moods, the recurring cast, old age (the last act), the epic chains (the

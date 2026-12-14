@@ -1,0 +1,65 @@
+# A seaside deckchair that will not let itself be put up.
+
+EVENT = {
+    "id": "freak_deckchair_ambush",
+    "title": "The Deckchair Fights Back",
+    "description": (
+        "It's a sunny day on the promenade and {name} has hired a deckchair. It's striped. "
+        "It's wooden. It has seventeen hinges, and every one of them has a different idea "
+        "about what shape it should be.\n\n"
+        "A small crowd has gathered. One man is selling ice creams to them."
+    ),
+    "options": [
+        {
+            "label": "Wrestle it into shape",
+            "description": "You versus the chair. Only one of you sits down today.",
+            "critical_success": "With one heroic heave the chair clicks into place. The crowd cheers. A child asks for your autograph.",
+            "success": "After ten minutes of grunting, it's a chair. You sit in it with enormous pride.",
+            "mild_success": "It's chair-shaped, roughly. You sit in it at a slant, but you're sitting.",
+            "mild_failure": "The chair folds up with your fingers in it. You sit on the sand instead, sucking your thumb.",
+            "failure": "The chair folds up with you in it and has to be prised open by the lifeguard.",
+            "critical_failure": "The chair snaps shut like a crocodile and the tide comes in while you're trapped in it.",
+            "checks": {"intelligence": 1, "fitness": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-L", "social": "-S"},
+        },
+        {
+            "label": "Ask the crowd for help",
+            "description": "Someone must know how these things work.",
+            "critical_success": "A retired engineer sets it up in four seconds and buys you an ice cream. New friend!",
+            "success": "Three strangers help. Together you build a chair, and a lasting bond.",
+            "mild_success": "Someone helps, mostly by pointing. It gets there in the end.",
+            "mild_failure": "Everyone tries to help at once. Nobody gets a chair, and two people fall out.",
+            "failure": "The crowd films you instead. You're on the local news as 'Deckchair Disaster'.",
+            "critical_failure": "The helper gets trapped in the chair instead, and you're blamed.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Sit on a towel like a sensible person",
+            "description": "The chair can stay folded and think about what it's done.",
+            "critical_success": "You have a perfect day on your towel. The chair, unused, slowly collapses in shame.",
+            "success": "A lovely day on the sand. Who needs chairs?",
+            "mild_success": "A nice day, if a bit gritty.",
+            "mild_failure": "A seagull steals your sandwich. The deckchair seems to laugh.",
+            "failure": "Sand gets everywhere. Everywhere.",
+            "critical_failure": "The deckchair blows over in the wind and lands on you. It wasn't done with you.",
+            "effects": {"stress": "-S"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Return it and demand a refund",
+            "description": "It's faulty. It's clearly faulty.",
+            "critical_success": "The attendant refunds you double and gives you a free ice cream for your trouble.",
+            "success": "You get your money back. Justice, served by the seaside.",
+            "mild_success": "You get half your money back and a lecture about hinges.",
+            "mild_failure": "The attendant demonstrates the chair perfectly in one move. You go red and pay again.",
+            "failure": "No refund. And now there's a hire fee for 'chair distress'.",
+            "critical_failure": "You're banned from the promenade for 'abusing the furniture'.",
+            "checks": {"social": 1, "stress": -1},
+            "effects": {"money": "+S"},
+            "failure_effects": {"money": "-S", "stress": "+S"},
+        },
+    ],
+}

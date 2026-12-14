@@ -1,0 +1,67 @@
+# The School Trip Coach
+
+EVENT = {
+    "id": "travel_school_coach",
+    "title": "The School Trip Detour",
+    "description": (
+        "The school trip to the science museum is going wrong. The coach "
+        "driver, Clive, has taken a 'short cut' and you're now somewhere "
+        "in the hills, on a road that keeps getting narrower. Clive says "
+        "he's 'following his heart'.\n\n"
+        "The teacher is asleep. A sheep is staring through the window."
+    ),
+    "stages": ["teen"],
+    "options": [
+        {
+            "label": "Take charge of the map",
+            "description": "Someone has to.",
+            "critical_success": "You navigate the coach back to the motorway and arrive at the museum early. The class carries you in on their shoulders.",
+            "success": "You find the right road and get everyone to the museum only an hour late. Clive is quietly grateful.",
+            "mild_success": "You get back on track eventually, via a garden centre. Everyone buys a cactus.",
+            "mild_failure": "The map is upside down. You end up in Wales.",
+            "failure": "You lead the coach into a farmyard. It takes three tractors to get it out.",
+            "critical_failure": "You direct the coach onto a ferry by mistake. The whole class misses a week of school. Your parents are not happy.",
+            "checks": {"intelligence": 1},
+            "effects": {"social": "+M", "intelligence": "+S"},
+        },
+        {
+            "label": "Start a sing-song",
+            "description": "Keep morale up. It's going to be a long day.",
+            "critical_success": "Your sing-song is so good that Clive stops the coach to film it. It becomes the school's official song.",
+            "success": "The whole coach joins in. Even the teacher wakes up and sings. Best school trip ever.",
+            "mild_success": "Some people join in. The rest put their headphones on.",
+            "mild_failure": "Nobody joins in. You sing the whole of a pop song alone. It's a long song.",
+            "failure": "Clive gets so emotional he drives into a hedge.",
+            "critical_failure": "Your singing wakes the teacher, who gives you detention for the rest of term.",
+            "checks": {"social": 1, "happiness": 1},
+            "effects": {"social": "+M", "happiness": "+M"},
+        },
+        {
+            "label": "Climb onto the roof for signal",
+            "description": "One bar. You just need one bar.",
+            "critical_success": "You get four bars, call for help, and a helicopter arrives with sandwiches. You're a legend at school.",
+            "success": "You get a signal, find the way and climb back down to cheers.",
+            "mild_success": "One bar. Enough for a text. Help arrives in a few hours.",
+            "mild_failure": "No signal, and you get stuck up there until the coach stops.",
+            "failure": "Clive starts the coach while you're still on the roof. You hold on for dear life.",
+            "critical_failure": "Clive goes under a low bridge while you're still on the roof.",
+            "checks": {"fitness": 1, "health": 1},
+            "difficulty": "hard",
+            "effects": {"social": "+L", "happiness": "+M"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Went looking for phone signal on the roof of a school coach",
+        },
+        {
+            "label": "Go back to sleep",
+            "description": "Not your problem. You're sixteen.",
+            "critical_success": "You wake up at the museum. Somehow, everything sorted itself out. You had a lovely dream about a llama.",
+            "success": "You sleep through the whole thing and wake up rested and happy.",
+            "mild_success": "You sleep, but drool on the person next to you. They forgive you. Eventually.",
+            "mild_failure": "You wake up with a moustache drawn on your face.",
+            "failure": "You wake up alone on the coach in a field. Everyone has gone to look for help.",
+            "critical_failure": "You sleep through the whole trip and get left behind at a motorway service station overnight.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-M"},
+        },
+    ],
+}

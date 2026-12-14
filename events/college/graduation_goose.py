@@ -1,0 +1,72 @@
+# The Graduation Goose
+
+EVENT = {
+    "id": "college_graduation_goose",
+    "stages": ["young_adult"],
+    "title": "The Graduation Goose",
+    "description": (
+        "It's graduation day. You're in a gown and a silly hat, your family "
+        "are crying in the third row, and you've just been handed your "
+        "degree.\n\n"
+        "As you leave the stage, a large and very angry goose snatches the "
+        "scroll from your hand and waddles off towards the lake. The whole "
+        "hall is watching."
+    ),
+    "options": [
+        {
+            "label": "Chase the goose",
+            "description": "That's your degree. You earned it.",
+            "critical_success": "You catch the goose in a flying leap over the lake. The crowd roars. The goose, impressed, gives back the scroll and a feather.",
+            "success": "After a long chase you get your degree back, a bit damp. Everyone cheers.",
+            "mild_success": "You get half the scroll back. The goose keeps the other half as a souvenir.",
+            "mild_failure": "The goose leads you into the lake. You get the degree back, completely soaked.",
+            "failure": "The goose turns round and attacks. Geese always turn round in the end.",
+            "critical_failure": "The goose calls for backup. Forty geese answer. Your family watch from the third row.",
+            "checks": {"fitness": 1, "health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "social": "+M"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Lost a fight with a goose at their own graduation",
+        },
+        {
+            "label": "Let the goose have it",
+            "description": "It clearly wants it more.",
+            "critical_success": "The university gives you a new scroll and the goose an honorary degree. You're both in the photo. It's lovely.",
+            "success": "The university prints you a new one. The goose is seen reading yours by the lake.",
+            "mild_success": "A replacement degree arrives by post in six weeks. It's spelt your name wrong.",
+            "mild_failure": "Your mum is furious. She paid for those photos.",
+            "failure": "The university says the goose now officially holds your degree. You'll have to ask it for references.",
+            "critical_failure": "The goose gets the job you were going to apply for. It's very good at it.",
+            "checks": {"stress": -1},
+            "difficulty": "easy",
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Make a speech about it",
+            "description": "Seize the microphone. This is a moment.",
+            "critical_success": "Your speech about 'chasing your goals, and geese' is so moving it goes viral and you're asked to give it at other universities.",
+            "success": "The audience laughs and claps. The vice-chancellor wipes away a tear.",
+            "mild_success": "Some laughs. Some confused coughing. It's over quickly.",
+            "mild_failure": "The microphone squeals so loudly the goose drops the scroll. Then so does everyone else.",
+            "failure": "You're dragged off stage by the ushers mid-sentence.",
+            "critical_failure": "You lose your nerve and just honk into the microphone. The goose honks back. It's a better speech.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"social": "+L", "happiness": "+S"},
+            "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Bribe the goose with bread",
+            "description": "There's a sandwich in your gown pocket.",
+            "critical_success": "The goose swaps the scroll for the sandwich and the two of you become lifelong friends. It visits on your birthday.",
+            "success": "A fair trade: one cheese sandwich for one degree.",
+            "mild_success": "The goose takes the bread, then thinks about it, then gives you back the scroll. Mostly.",
+            "mild_failure": "The goose eats the bread and the scroll.",
+            "failure": "Every duck on campus smells the bread at once.",
+            "critical_failure": "It was a peanut butter sandwich. The goose is allergic. You're now wanted by the university for goose crimes.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+        },
+    ],
+}

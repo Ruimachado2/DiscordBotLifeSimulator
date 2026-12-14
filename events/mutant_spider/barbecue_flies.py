@@ -1,0 +1,71 @@
+# The Barbecue
+# A family barbecue, a lot of flies, and a brand-new appetite.
+
+EVENT = {
+    "id": "spider_barbecue_flies",
+    "conditions": {"flags": ["spider_powers"]},
+    "title": "The Barbecue",
+    "description": (
+        "It's a sunny afternoon and your auntie is running the barbecue "
+        "like a military operation. The sausages are burnt. The burgers "
+        "are burnt. The salad is somehow burnt.\n\n"
+        "But the flies. Fat, buzzing, delicious-looking flies. Your mouth "
+        "is watering. This is new."
+    ),
+    "options": [
+        {
+            "label": "Eat a burnt sausage instead",
+            "description": "Be normal. Be polite. Chew.",
+            "critical_success": "You eat three sausages and compliment your auntie so warmly she cries. The flies leave in disgust.",
+            "success": "The sausage is charcoal, but you manage. Auntie is proud of you.",
+            "mild_success": "You eat it, slowly, while staring at a bluebottle the whole time. Your cousin notices but says nothing.",
+            "mild_failure": "Halfway through the sausage, your tongue flicks out and gets a fly. Only your gran saw.",
+            "failure": "You spit the sausage out and catch three flies on the way. Everyone saw.",
+            "critical_failure": "You eat the sausage, then a fly, then a wasp, then the wasp's friends. You spend the evening in A&E with a very puffy face.",
+            "checks": {"stress": -1},
+            "difficulty": "easy",
+            "effects": {"social": "+S", "happiness": "+XS"},
+            "failure_effects": {"social": "-M"},
+        },
+        {
+            "label": "Web up the flies for later",
+            "description": "Subtle. Quiet. A little snack in the hedge.",
+            "critical_success": "You build a beautiful web in the hedge, catch every fly in the garden and your auntie thanks you for getting rid of them.",
+            "success": "A quiet web, a tidy larder. The barbecue is fly-free and you have a snack for later.",
+            "mild_success": "You catch the flies but also the tablecloth. Lunch is served on the lawn.",
+            "mild_failure": "Your uncle walks straight into the web and thinks he's been attacked by a ghost.",
+            "failure": "The web catches the dog. The dog is not happy. The dog is still stuck.",
+            "critical_failure": "The web catches the barbecue, which catches fire, which catches the shed. The fire brigade has a lovely afternoon.",
+            "checks": {"intelligence": 1},
+            "effects": {"health": "+S", "happiness": "+S"},
+            "failure_effects": {"social": "-M", "money": "-S"},
+        },
+        {
+            "label": "Snap them out of the air",
+            "description": "You're hungry. Embrace it.",
+            "critical_success": "You catch every fly in the garden in a blur. Your little cousins think you're a superhero, and nobody believes them.",
+            "success": "Snap, snap, snap. Delicious. Nobody quite saw what happened.",
+            "mild_success": "You eat well, but your auntie thinks you're yawning a lot. She sends you to bed early.",
+            "mild_failure": "You lunge for a fly and headbutt the gazebo. It collapses onto the trifle.",
+            "failure": "The whole family watches you catch a fly with your tongue. The silence is deafening.",
+            "critical_failure": "You lunge at a fly, miss, fall over the fence and land in next door's pond. The fly watches you sink.",
+            "checks": {"health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "health": "+S"},
+            "failure_effects": {"social": "-L", "health": "-S"},
+        },
+        {
+            "label": "Say you feel ill and go home",
+            "description": "Run before you do something you'll regret.",
+            "critical_success": "Your auntie wraps you up three plates to take home. None of it is burnt. A miracle.",
+            "success": "A quiet evening at home, away from temptation. Good call.",
+            "mild_success": "You escape, but now the family thinks you're seriously ill. They ring every hour.",
+            "mild_failure": "On the way out you tread on the dog, knock over the ketchup and say goodbye to the wrong auntie.",
+            "failure": "Your auntie is deeply offended. She won't speak to you until next Christmas.",
+            "critical_failure": "Your auntie follows you home with a thermometer, a casserole and her suitcase. She's staying until you're better.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
+        },
+    ],
+}
