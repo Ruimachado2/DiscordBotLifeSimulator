@@ -9,7 +9,7 @@ import discord
 
 import database
 import engine
-from engine import available_options, choose_event, pick_winner
+from engine import available_options, choose_event
 from events import EVENTS
 
 from .channel import find_channel
@@ -17,7 +17,7 @@ from .embeds import death_embed, make_embed, results_embed
 from .epitaph import pending_epitaph, settle_epitaph, start_epitaph_vote
 from .identity import dress_embed
 from .schedule import crazy_hours_text, crazy_on, next_tick
-from .text import achievements_text, status_text, upkeep_text
+from .text import achievements_text, earned_text, status_text, upkeep_text
 from .views import VotingView, lucky_armed
 
 
@@ -142,15 +142,16 @@ async def finish_day(bot):
     else:
         # Credit goes by how people really voted, before any possession.
         user_votes = database.get_user_votes(day)
-        possession = engine.possess(user_votes, options)
+        possession = engine.possess(user_votes, options, engine.possession_weights(user_votes))
 
         if possession:
             database.move_vote(day, possession["voter"], possession["now"])
 
         votes = database.get_votes(day)
 
+        # Votes are weighed by how the character feels about each player.
         if votes:
-            winning_option, _ = pick_winner(votes)
+            winning_option, _ = engine.pick_poll_winner(database.get_user_votes(day))
         else:
             winning_option = None
 
@@ -165,6 +166,9 @@ async def finish_day(bot):
 
         if possession:
             report["possession"] = possession_text(possession, options, votes, winning_option)
+
+        # Every vote counts towards the voter's next personal token.
+        report["tokens_earned"] = earned_text(engine.count_interactions(user_votes))
 
     report["option_index"] = winning_option
 
@@ -188,6 +192,11 @@ async def finish_day(bot):
 
         if report["upkeep"]:
             embed.add_field(name="🧾 Daily life", value=upkeep_text(report), inline=False)
+
+        spells = spells_ended_text(report)
+
+        if spells:
+            embed.add_field(name="🔮 Spells", value=spells, inline=False)
 
         if report["birthday"]:
             age = report["after"]["age"]
@@ -257,3 +266,23 @@ def possession_text(possession, options, votes, winner):
         return text + " **It changed the community's decision.**"
 
     return text + " Luckily, it didn't change the result."
+
+
+def spells_ended_text(report):
+    """Blessings and curses that ended overnight, and curses that backfired."""
+
+    lines = []
+
+    if report["backfires"]:
+        names = ", ".join(f"**{name}**" for name in report["backfires"])
+        lines.append(
+            f"🔁 The natural {engine.CURSE_BREAKS_ON} broke the curse and sent it back: "
+            f"{names} lost every token they had, and the character trusts them a bit less."
+        )
+
+    ended = [engine.SPELLS[flag]["name"] for flag in report["spells_ended"]]
+
+    if ended:
+        lines.append("Wore off: " + ", ".join(ended))
+
+    return "\n".join(lines)

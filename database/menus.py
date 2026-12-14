@@ -27,6 +27,19 @@ def save_menu_vote(kind, visit, user_id, option, name=None):
         remember_voter(db, user_id, name)
 
 
+def get_user_menu_votes(kind, visit):
+    """{user_id: option_index} for a menu vote."""
+
+    with connect() as db:
+        return dict(
+            db.execute(
+                f"SELECT user_id, option FROM {MENU_VOTE_TABLES[kind]}"
+                " WHERE game_id = ? AND visit = ?",
+                (current_game(), visit),
+            ).fetchall()
+        )
+
+
 def get_menu_votes(kind, visit):
     """{option_index: vote_count} for a menu vote."""
 

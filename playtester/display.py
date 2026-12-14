@@ -74,6 +74,8 @@ def show_stats(character):
         print(f"  {'standing':<13}{engine.reputation_text()}")
     if character["tokens"]:
         print(f"  {'tokens':<13}{character['tokens']} (veto an event or reroll a failure)")
+    for line in engine.spells_text(character):
+        print(f"  {'spell':<13}{line}")
     risk = engine.meltdown_risk_text(character)
     if risk:
         print(red(f"  {'meltdown':<13}{risk}"))

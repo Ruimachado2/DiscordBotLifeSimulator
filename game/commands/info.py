@@ -97,6 +97,7 @@ async def voters(interaction: discord.Interaction):
             + (f", {row['deadly']} deadly" if row["deadly"] else "")
             + (f", {row['lucky']} 🍀" if row["lucky"] else "")
             + (f", {row['jinxed']} 💀" if row["jinxed"] else "")
+            + f", {row['tokens']} 🪙, favour {row['favour']:+d}"
             for row in stats[:15]
         ),
         color=discord.Color.blue(),

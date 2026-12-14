@@ -16,6 +16,7 @@ one. Calling a function before choosing a game fails loudly.
     state.py       the open poll, pace, shop and activities; resetting
                    the game; opening and listing games
     votes.py       poll votes, lucky presses, voter credit
+    players.py     players' personal tokens, favour and token actions
     menus.py       votes in the shop and activity votes
     history.py     what happened each day
     followups.py   follow-up events waiting for their day
@@ -35,6 +36,7 @@ from .history import *
 from .lives import *
 from .menus import *
 from .moodlets import *
+from .players import *
 from .recap import *
 from .reputation import *
 from .schema import *

@@ -76,6 +76,8 @@ def seen_by(game_id):
             "history_since": database.get_history_since(0),
             "unlocked_since": database.get_unlocked_since(0),
             "voter_days_since": database.get_voter_days_since(0),
+            "player": database.get_player(VOTERS[0]),
+            "token_actions": database.get_token_actions(),
         }
 
 
@@ -98,6 +100,9 @@ def fill(game_id, seed, days):
             database.save_epitaph_vote(LIFE, user, 2, f"voter{user}")
 
         database.add_voter_credit({user: {"days": 1} for user in VOTERS})
+        engine.count_interactions(VOTERS)
+        database.set_player(VOTERS[0], tokens=2, favour=game_id % 5)
+        database.add_token_action(DAY, VOTERS[0], "curse", "curse_hiccups", DAY + 2)
         database.schedule_event("course_exam", DAY + 100)
         database.update_game_state(channel_id=game_id, pace=3)
 

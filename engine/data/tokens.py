@@ -1,0 +1,162 @@
+"""
+Personal tokens (engine/tokens.py): each player's own tokens and how
+the character feels about them (favour), for the current life only.
+
+Players earn a token for every INTERACTIONS_PER_TOKEN things they do in
+the game (a poll vote, a vote in the shop or an activity, opening one),
+holding at most PERSONAL_TOKENS_MAX. They spend them with /token: one
+action a day each, always announced with their name.
+
+Favour goes from FAVOUR_MIN to FAVOUR_MAX. Kind actions raise it and
+mean ones lower it. A disliked player's vote counts for less and they
+are likelier to be the possessed voter; a favoured player wins ties.
+
+Spells (blessings and curses) are traits (data/traits.py) that last a
+few days:
+
+    "curse_name": {
+        "name": "Shown to players",
+        "emoji": "🧿",
+        "description": "What it does, in a few words",
+        "days": 3,                    # how long it lasts
+        "checks": {"social": -2},     # like traits
+        "daily": {"happiness": -2},   # (optional) every day
+        "categories": {...},          # (optional) likelier events
+    }
+"""
+
+from ..types import Spell
+
+INTERACTIONS_PER_TOKEN = 10
+PERSONAL_TOKENS_MAX = 3
+
+FAVOUR_MIN = -5
+FAVOUR_MAX = 5
+
+# At DISLIKED_AT favour or less a player's vote counts DISLIKED_VOTE, and
+# they are POSSESSION_DISLIKED times as likely to be possessed. At
+# FAVOURED_AT or more they win ties.
+DISLIKED_AT = -3
+DISLIKED_VOTE = 0.5
+POSSESSION_DISLIKED = 3
+FAVOURED_AT = 3
+
+# How spells change the caster's favour.
+BLESS_FAVOUR = 1
+CURSE_FAVOUR = -2
+
+# A natural CURSE_BREAKS_ON on the day's roll breaks every curse and
+# sends it back: each caster loses all their tokens and BACKFIRE_FAVOUR.
+CURSE_BREAKS_ON = 20
+BACKFIRE_FAVOUR = -1
+
+# What each favour is called, from the lowest up: the first entry whose
+# number is at or above the favour.
+FAVOUR_WORDS = [
+    (-4, "Can't stand you"),
+    (-3, "Wary of you"),
+    (-1, "Not keen"),
+    (0, "Neutral"),
+    (2, "Likes you"),
+    (4, "Trusts you"),
+    (FAVOUR_MAX, "Adores you"),
+]
+
+CURSES: dict[str, Spell] = {
+    "curse_hiccups": {
+        "name": "Curse of the Eternal Hiccups",
+        "emoji": "🫧",
+        "description": "Hiccups. Constantly. Including in job interviews",
+        "days": 3,
+        "checks": {"social": -2, "intelligence": -1},
+    },
+    "curse_butterfingers": {
+        "name": "Curse of Butterfingers",
+        "emoji": "🧈",
+        "description": "Drops everything, including the ball",
+        "days": 3,
+        "checks": {"health": -2, "fitness": -1},
+        "categories": {"food_disasters": 1},
+    },
+    "curse_raincloud": {
+        "name": "Curse of the Personal Raincloud",
+        "emoji": "🌧️",
+        "description": "A small cloud follows them everywhere. It rains on them only",
+        "days": 3,
+        "checks": {"happiness": -1},
+        "daily": {"happiness": -2, "stress": 1},
+    },
+    "curse_bad_luck": {
+        "name": "Curse of the Black Cat",
+        "emoji": "🐈‍⬛",
+        "description": "Ladders, mirrors, cats. The works",
+        "days": 2,
+        "checks": {"happiness": -1, "health": -1, "social": -1, "intelligence": -1},
+    },
+    "curse_chatterbox": {
+        "name": "Curse of Oversharing",
+        "emoji": "🗯️",
+        "description": "Says every thought out loud. Every single one",
+        "days": 3,
+        "checks": {"social": -2},
+        "daily": {"stress": 2},
+        "categories": {"dating_disasters": 1, "friends": 0.5},
+    },
+    "curse_broke": {
+        "name": "Curse of the Leaky Wallet",
+        "emoji": "💸",
+        "description": "Money just... falls out. Nobody knows where it goes",
+        "days": 3,
+        "daily": {"money": -3},
+        "categories": {"money_madness": 1},
+    },
+}
+
+BLESSINGS: dict[str, Spell] = {
+    "bless_lucky_socks": {
+        "name": "Lucky Socks",
+        "emoji": "🧦",
+        "description": "Odd socks, perfect luck",
+        "days": 3,
+        "checks": {"happiness": 1, "health": 1, "social": 1, "intelligence": 1},
+    },
+    "bless_glowing_skin": {
+        "name": "Glowing Skin",
+        "emoji": "✨",
+        "description": "Radiant. People keep asking about the moisturiser",
+        "days": 3,
+        "checks": {"social": 2},
+        "daily": {"happiness": 1},
+    },
+    "bless_main_character": {
+        "name": "Main Character Energy",
+        "emoji": "🎬",
+        "description": "The soundtrack swells whenever they walk in",
+        "days": 2,
+        "checks": {"social": 1, "happiness": 2},
+    },
+    "bless_big_brain": {
+        "name": "Big Brain Week",
+        "emoji": "🧠",
+        "description": "Everything clicks. Even the crossword",
+        "days": 3,
+        "checks": {"intelligence": 2},
+    },
+    "bless_iron_stomach": {
+        "name": "Iron Stomach",
+        "emoji": "🥘",
+        "description": "Can eat anything. Has been tested",
+        "days": 3,
+        "checks": {"health": 2},
+        "categories": {"food_disasters": 0.5},
+    },
+    "bless_zen": {
+        "name": "Inner Zen",
+        "emoji": "🧘",
+        "description": "Nothing gets to them. Nothing at all",
+        "days": 3,
+        "daily": {"stress": -2},
+    },
+}
+
+SPELLS: dict[str, Spell] = {**CURSES, **BLESSINGS}

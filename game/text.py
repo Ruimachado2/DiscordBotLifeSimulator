@@ -79,8 +79,10 @@ def status_text(character):
         lines.append(wishes)
 
     for flag, trait in engine.traits_of(character):
-        if not engine.is_mood(flag):
+        if not engine.is_mood(flag) and flag not in engine.SPELLS:
             lines.append(f"✨ {trait['name']}: {trait['description']}")
+
+    lines += engine.spells_text(character)
 
     moods = moods_text(character)
 
@@ -189,3 +191,16 @@ def upkeep_text(report):
     return "\n".join(
         f"{reason}: {describe_changes(changes)}" for reason, changes in report["upkeep"]
     )
+
+
+def earned_text(earned):
+    """Who earned a personal token, as lines (empty if nobody did)."""
+
+    lines = []
+
+    for user_id, tokens in earned:
+        lines.append(
+            f"🪙 <@{user_id}> earned a personal token ({tokens} now). Spend it with /token."
+        )
+
+    return "\n".join(lines)
