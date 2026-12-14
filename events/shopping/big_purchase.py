@@ -69,7 +69,8 @@ EVENT = {
             "mild_failure": "You pay, and the Ankh is yours, but you're sure you saw the shopkeeper's reflection wave goodbye.",
             "failure": "You pay too much and drop it on the way out. It's not even scratched. It's yours. It's watching you.",
             "critical_failure": "The shopkeeper takes the money, hands you the Ankh and vanishes, along with the shop. You own it. You can't find the street again.",
-            "conditions": {"flags": ["-item_ankh"]},
+            # Only shown to the rich, so it's a big decision, not a default buy.
+            "conditions": {"flags": ["-item_ankh"], "money": {"min": 300}},
             "checks": {"money": 1},
             "effects": {"money": "-XXL", "stress": "-S"},
             "failure_effects": {"stress": "+M"},

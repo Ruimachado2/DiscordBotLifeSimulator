@@ -820,7 +820,8 @@ what the last one was best at:
 ### The Ankh ☥
 
 A gold cross with a loop that **cheats death once**. Buy it in `/shop`
-("Burning a Hole", the most expensive thing there), or get it from a
+("Burning a Hole": only offered once you have 300 money, and it costs
+150 of it), or get it from a
 rare market stall that wasn't there yesterday (haggle, do the old woman
 a favour, or try to steal it).
 
