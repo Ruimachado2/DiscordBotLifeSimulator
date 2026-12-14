@@ -27,6 +27,7 @@ Where things are:
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
                    the date)
     voters.py      voter credit and awards
+    possession.py  the possessed voter: one vote secretly turned round
     lives.py       achievements, score, epitaphs, new lives
     cards.py       checks every event card when the engine loads
     helpers.py     small helpers
@@ -56,6 +57,7 @@ from .names import *
 from .options import *
 from .partner import *
 from .personality import *
+from .possession import *
 from .recap import *
 from .rolls import *
 from .stages import *
