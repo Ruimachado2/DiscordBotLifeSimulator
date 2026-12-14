@@ -15,6 +15,7 @@ import engine
 
 from . import runlog, session
 from .autopilot import autopilot
+from .balance import balance_report
 from .interactive import interactive
 from .lives import simulate_lives
 from .output import Colour
@@ -43,20 +44,36 @@ def main():
         "--lives", type=int, metavar="N", help="simulate N whole lives and summarise them"
     )
     parser.add_argument(
-        "--max-days", type=int, default=3000, help="with --lives, stop a life after this many days"
+        "--balance",
+        type=int,
+        metavar="N",
+        help="play N whole lives and write a balance report: how often everything happens",
+    )
+    parser.add_argument(
+        "--jobs",
+        type=int,
+        default=0,
+        metavar="N",
+        help="with --balance, processes to use (default: one per CPU)",
+    )
+    parser.add_argument(
+        "--max-days",
+        type=int,
+        default=3000,
+        help="with --lives/--balance, stop a life after this many days",
     )
     parser.add_argument(
         "--policy",
         choices=("random", "careful"),
         default="careful",
-        help="with --auto/--lives: how the simulated players vote (careful avoids deadly options)",
+        help="with --auto/--lives/--balance: how the simulated players vote (careful avoids deadly options)",
     )
     parser.add_argument(
         "--voters",
         type=int,
         default=0,
         metavar="N",
-        help="with --auto/--lives: simulate a poll with N voters, so the voting rules apply",
+        help="with --auto/--lives/--balance: simulate a poll with N voters, so the voting rules apply",
     )
     parser.add_argument(
         "--date",
@@ -76,8 +93,8 @@ def main():
     parser.add_argument("--no-colour", action="store_true", help="plain text output")
     args = parser.parse_args()
 
-    if args.play and (args.auto or args.lives):
-        parser.error("--play is for playing by hand, not with --auto or --lives")
+    if args.play and (args.auto or args.lives or args.balance):
+        parser.error("--play is for playing by hand, not with --auto, --lives or --balance")
 
     # Never touch the real game's database by accident.
     if Path(args.db).resolve() == (PROJECT_ROOT / "data" / "life.db").resolve():
@@ -100,7 +117,7 @@ def main():
         seed = random.SystemRandom().randrange(1, 1_000_000)
     random.seed(seed)
 
-    if args.lives:
+    if args.lives or args.balance:
         # Simulations use a throwaway in-memory database: much faster,
         # and the test character in data/playtest.db is left alone.
         database.use("file:lifesim?mode=memory&cache=shared", uri=True)
@@ -125,7 +142,16 @@ def main():
     stamp = runlog.timestamp()
     log_dir = runlog.LOG_DIR
 
-    if args.lives:
+    if args.balance:
+        balance_report(
+            args.balance,
+            args.max_days,
+            args.policy,
+            seed,
+            args.jobs,
+            None if args.no_log else log_dir / f"{stamp}_balance{args.balance}_seed{seed}.md",
+        )
+    elif args.lives:
         simulate_lives(
             args.lives,
             args.max_days,
