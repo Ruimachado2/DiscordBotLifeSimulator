@@ -11,16 +11,22 @@ import database
 
 from .data.ankh import ANKH_FLAG, ANKH_HEALTH, COMEBACKS
 from .data.forms import FORMS
+from .data.places import HOME
 from .effects import apply_flag_changes
 from .mutations import resolve_random_mutations
 from .types import Character, Sets
 
 
 def fits(changes: Sets, character: Character) -> bool:
-    """Can this comeback happen to the character (not already that form)?"""
+    """
+    Can this comeback happen to the character? Not a form they already
+    are, and no new form away from home: places have no cards for a frog.
+    """
 
     form = changes.get("form")
-    return form is None or (form in FORMS and form != character["form"])
+    return form is None or (
+        form in FORMS and form != character["form"] and character.get("place", HOME) == HOME
+    )
 
 
 def cheat_death(character: Character) -> str | None:

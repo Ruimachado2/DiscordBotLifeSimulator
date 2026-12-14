@@ -7,7 +7,7 @@ picked at random among those that fit.
 
     (how they came back, what changes)
     changes: "flags" (added; "mut_random" is a new mutation) and/or
-    "form" (skipped if they're already that form or can't take it)
+    "form" (skipped if they're already that form, or away from home)
 """
 
 from ..types import Sets
