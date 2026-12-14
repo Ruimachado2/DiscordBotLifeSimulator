@@ -60,6 +60,14 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
     elif risk:
         embed.add_field(name="⚠️ Stress is boiling over", value=risk, inline=False)
 
+    if event.get("ambush"):
+        hunter = engine.HUNTERS[event["ambush"]]
+        embed.add_field(
+            name=f"🚨 Ambush! {hunter['emoji']} {hunter['name']} caught up with them",
+            value="Being wanted has consequences. Every ambush survived makes the next one likelier.",
+            inline=False,
+        )
+
     wishes = engine.wishes_text(character)
 
     if wishes:

@@ -98,6 +98,10 @@ def show_poll(event, character):
     elif risk:
         print(red(f"\n  ⚠️ {risk}"))
 
+    if event.get("ambush"):
+        hunter = engine.HUNTERS[event["ambush"]]
+        print(red(f"\n  🚨 Ambush! {hunter['emoji']} {hunter['name']} caught up with them."))
+
     wishes = engine.wishes_text(character)
 
     if wishes:
@@ -275,7 +279,12 @@ def trait_lines(report):
 def life_lines(report):
     """Places, momentum, depression, personality, a new partner and the cast."""
 
-    lines = ([report["hench"]] if report.get("hench") else []) + list(report.get("place_news", []))
+    lines = (
+        ([report["ankh"]] if report.get("ankh") else [])
+        + ([report["hench"]] if report.get("hench") else [])
+        + list(report.get("place_news", []))
+        + list(report.get("demon_news", []))
+    )
 
     for text in (
         engine.momentum_change_text(report.get("momentum")),

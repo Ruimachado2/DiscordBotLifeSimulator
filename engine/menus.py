@@ -28,6 +28,7 @@ from .places import fits_place
 from .rolls import resolve_option, vote_modifiers
 from .stages import fits_age, fits_form
 from .types import Character, Event, MenuReport, Option
+from .wanted import closed_menu
 
 
 def _marked(event: Event, kind: str) -> bool:
@@ -60,6 +61,10 @@ def menu_entries(kind: str, character: Character) -> list[Option]:
     """
 
     entries: list[Option] = []
+
+    # A hunter can keep the character out (wanted.py: the shopkeeper).
+    if closed_menu(kind, character):
+        return entries
 
     for card in menu_cards(kind):
         if (

@@ -1,0 +1,57 @@
+# The bingo chase, part one (after chase_bingo_jackpot).
+
+EVENT = {
+    "id": "chase_bingo_scooters_1",
+    "title": "Forty Mobility Scooters",
+    "description": (
+        "CHASE. They've been after you since last night. Forty pensioners on mobility "
+        "scooters, top speed four miles an hour, in a tight wedge formation. They are "
+        "relentless. They have flasks of tea. They do not need to sleep.\n\n"
+        "Doris is at the front, and she's blowing a whistle."
+    ),
+    "followup_only": True,
+    "no_tokens": True,
+    "options": [
+        {
+            "label": "Run for it",
+            "description": "Four miles an hour. You can do five, surely.",
+            "critical_success": "You jog off, then run, then catch a bus. The scooters are left far behind. Doris shakes her fist at the bus. You're free.",
+            "success": "You run until the whistle fades. Their batteries give out before your legs do. You're free.",
+            "mild_success": "It takes all morning, but they need to charge their scooters. You slip away.",
+            "mild_failure": "You get a stitch. Doris gains. You keep going, but they're still on your tail.",
+            "failure": "They cut you off at the zebra crossing. You escape through a garden, scratched, and they follow.",
+            "critical_failure": "A scooter runs over your foot. You hobble away and they follow at a steady four miles an hour.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_followup": {"event": "chase_bingo_scooters_2", "in_days": 1},
+        },
+        {
+            "label": "Hide in the garden centre",
+            "description": "They'll stop for the plants. Everyone stops for the plants.",
+            "critical_success": "They see the half-price geraniums and forget you entirely. You walk out of the back with a free tomato plant.",
+            "success": "The scooters pile in after you, then get distracted by a sale. You sneak out.",
+            "mild_success": "They stop for tea in the café. You get away while they argue about scones.",
+            "mild_failure": "They block every exit with scooters and wait. You climb out over the compost.",
+            "failure": "Doris spots you behind the gnomes. The chase moves on, through the gnomes.",
+            "critical_failure": "You knock over the whole gnome display. The scooters close in. You run, covered in gnome.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+M", "money": "-S"},
+            "failure_followup": {"event": "chase_bingo_scooters_2", "in_days": 1},
+        },
+        {
+            "label": "Hand back the money",
+            "description": "Plus a bit for their trouble. And the tea.",
+            "critical_success": "You give it all back and they're so touched they invite you to bingo next week. The chase is over and you have forty new grandparents.",
+            "success": "You pay back every penny, plus interest. Doris accepts with a sniff. It's over.",
+            "mild_success": "They take the money and give you a stern talking-to. It's over.",
+            "mild_failure": "They take the money and your scarf. It's over, but you're cold.",
+            "failure": "They take the money and run you over anyway, gently. It's over.",
+            "critical_failure": "They take the money and tell your mum. It's over, but your mum isn't.",
+            "checks": {"social": 1},
+            "effects": {"money": "-L", "stress": "-M"},
+            "failure_effects": {"social": "-S"},
+        },
+    ],
+}

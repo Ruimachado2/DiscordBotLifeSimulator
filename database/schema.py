@@ -333,6 +333,15 @@ def initialize():
             )
         """)
 
+        # The mischievous demon (engine/demon.py): the day of the last big
+        # change in the life. A new table needs no new schema version.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS demon (
+                game_id INTEGER PRIMARY KEY,
+                last_change INTEGER
+            )
+        """)
+
         # The henchperson (engine/henchperson.py): their name and loyalty.
         # A new table needs no new schema version.
         db.execute("""
