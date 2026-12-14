@@ -139,7 +139,8 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
         f"{engine.STREAK_DAYS}+ days with {engine.STREAK_MIN_VOTERS}+ "
         f"voters: +{engine.STREAK_BONUS} • every "
         f"{engine.TOKEN_EVERY} streak days: a token\n"
-        "Chances are before these voting bonuses."
+        "Chances are before these voting bonuses.\n"
+        f"👻 With {engine.POSSESS_MIN_VOTERS}+ voters, someone's vote may be secretly reversed."
     )
 
     embed.set_footer(text=footer)
@@ -196,6 +197,9 @@ def results_embed(report, votes):
             modifier_text += f"\n(capped at ±{MAX_MODIFIER})"
 
         embed.add_field(name="🎯 Roll modifiers", value=modifier_text, inline=False)
+
+    if report.get("possession"):
+        embed.add_field(name="👻 A voter was possessed", value=report["possession"], inline=False)
 
     if result["effects"]:
         embed.add_field(name="📊 Effects", value=describe_changes(result["effects"]), inline=False)

@@ -355,6 +355,14 @@ FATE_OPTION: Option = {
 }
 
 
+# The possessed voter (engine/possession.py): as a poll with at least
+# POSSESS_MIN_VOTERS voters closes, this is the chance that one of them
+# has their vote secretly turned to the opposite option. With two polls
+# a day, about one possession a day.
+POSSESSION_CHANCE = 0.5
+POSSESS_MIN_VOTERS = 3
+
+
 # Community tokens: one for every TOKEN_EVERY days of turnout streak, up
 # to TOKENS_MAX. A token can veto an event, or reroll a failed roll.
 TOKEN_EVERY = 5

@@ -11,7 +11,7 @@ import engine
 from events import get_event
 
 from . import runlog, session
-from .actions import log_note, parse_votes, play, set_field
+from .actions import log_note, parse_votes, play, possess_counts, set_field
 from .display import (
     show_draw,
     show_event_list,
@@ -22,7 +22,7 @@ from .display import (
 )
 from .event_view import show_event
 from .menus import menu_command
-from .output import bold, dim, green, red, yellow
+from .output import bold, cyan, dim, green, red, yellow
 from .sql import sql_command
 
 HELP = """
@@ -30,7 +30,8 @@ Commands
   a, b, c...      pick that option (as if it won the vote) and roll
   a 17            pick option A and force the dice to land on 17
   r               pick a random option
-  vote 3 1 4 0    simulate vote counts per option (ties settled randomly)
+  vote 3 1 4 0    simulate vote counts per option (ties settled randomly;
+                  with 3+ votes, one may be possessed)
   skip            nobody votes: the day passes with no decision
   lucky           arm a community token: a failed roll is rerolled once
 
@@ -254,6 +255,7 @@ def interactive_loop():
 
                 elif command == "vote":
                     votes = parse_votes(args, options)
+                    possession = possess_counts(votes, options)
                     winner, tied = engine.pick_winner(votes)
                     if len(tied) > 1:
                         letters = ", ".join(chr(65 + i) for i in tied)
@@ -261,6 +263,18 @@ def interactive_loop():
                             yellow(f"  Tie between {letters}: randomly picked {chr(65 + winner)}")
                         )
                         log_note(f"Tie between {letters}: randomly picked {chr(65 + winner)}")
+                    if possession:
+                        line = (
+                            f"  👻 Voter #{possession['voter']} was possessed: their vote for "
+                            f"{chr(65 + possession['was'])} became a vote for {chr(65 + possession['now'])}"
+                            + (
+                                " (it changed the decision!)"
+                                if engine.possession_changed_result(votes, possession, winner)
+                                else ""
+                            )
+                        )
+                        print(cyan(line))
+                        log_note(line.strip())
                     play(event, options, winner, votes=votes)
                     event = None
                     break

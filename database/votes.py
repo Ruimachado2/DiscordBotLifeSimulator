@@ -38,6 +38,16 @@ def save_vote(day, user_id, option, name=None):
         remember_voter(db, user_id, name)
 
 
+def move_vote(day, user_id, option):
+    """Change a vote already cast (the possessed voter, engine/possession.py)."""
+
+    with connect() as db:
+        db.execute(
+            "UPDATE votes SET option = ? WHERE game_id = ? AND day = ? AND user_id = ?",
+            (option, current_game(), day, user_id),
+        )
+
+
 def get_user_votes(day):
     """{user_id: option_index} for a day's poll."""
 

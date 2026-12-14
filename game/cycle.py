@@ -140,6 +140,13 @@ async def finish_day(bot):
         winning_option = engine.no_vote_choice(event, character)
         report = engine.play_day(event, winning_option, omen=omen)
     else:
+        # Credit goes by how people really voted, before any possession.
+        user_votes = database.get_user_votes(day)
+        possession = engine.possess(user_votes, options)
+
+        if possession:
+            database.move_vote(day, possession["voter"], possession["now"])
+
         votes = database.get_votes(day)
 
         if votes:
@@ -153,10 +160,11 @@ async def finish_day(bot):
 
         if not report["vetoed"]:
             database.add_voter_credit(
-                engine.credit_voters(
-                    database.get_user_votes(day), options, winning_option, report["result"]
-                )
+                engine.credit_voters(user_votes, options, winning_option, report["result"])
             )
+
+        if possession:
+            report["possession"] = possession_text(possession, options, votes, winning_option)
 
     report["option_index"] = winning_option
 
@@ -232,3 +240,20 @@ async def veto(channel, state, event, day):
     database.clear_votes(day)
     vetoed = [e for e in (state["vetoed"] or "").split(",") if e]
     database.update_game_state(vetoed=",".join([*vetoed, event["id"]]))
+
+
+def possession_text(possession, options, votes, winner):
+    """The reveal of the day's possessed voter, for the results."""
+
+    def name(index):
+        return f"**{chr(65 + index)}. {options[index]['label']}**"
+
+    text = (
+        f"<@{possession['voter']}> was possessed! Their vote for {name(possession['was'])} "
+        f"was secretly turned into a vote for {name(possession['now'])}."
+    )
+
+    if engine.possession_changed_result(votes, possession, winner):
+        return text + " **It changed the community's decision.**"
+
+    return text + " Luckily, it didn't change the result."

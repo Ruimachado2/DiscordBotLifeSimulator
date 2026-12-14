@@ -34,6 +34,7 @@ Where things are:
                    the date)
     voters.py      voter credit and awards
     wishes.py      the character's wants and fears
+    possession.py  the possessed voter: one vote secretly turned round
     lives.py       achievements, score, epitaphs, new lives
     deaths.py      the death collection: every way the game's lives ended
     cards.py       checks every event card when the engine loads
@@ -73,6 +74,7 @@ from .names import *
 from .options import *
 from .partner import *
 from .personality import *
+from .possession import *
 from .recap import *
 from .rolls import *
 from .stages import *

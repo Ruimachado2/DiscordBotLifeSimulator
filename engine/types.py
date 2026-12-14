@@ -40,6 +40,7 @@ __all__ = [
     "Omen",
     "Option",
     "PersonalityScale",
+    "Possession",
     "Recap",
     "RollResult",
     "Row",
@@ -487,6 +488,14 @@ class Trait(TypedDict):
     checks: NotRequired[dict[str, int]]
     daily: NotRequired[Changes]
     categories: NotRequired[dict[str, float]]
+
+
+class Possession(TypedDict):
+    """A possessed voter (possession.py): whose vote moved, and from where to where."""
+
+    voter: int
+    was: int
+    now: int
 
 
 class Faction(TypedDict):
