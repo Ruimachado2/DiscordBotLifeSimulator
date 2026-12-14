@@ -247,6 +247,18 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: life["died"] and life["character"]["age"] < 25,
     },
     {
+        "id": "mutant",
+        "name": "Mutant",
+        "description": "Gain a mutation",
+        "check": lambda life: any(f.startswith("mut_") for f in life["character"]["flags"]),
+    },
+    {
+        "id": "abomination",
+        "name": "Abomination",
+        "description": "Have four mutations at once",
+        "check": lambda life: sum(f.startswith("mut_") for f in life["character"]["flags"]) >= 4,
+    },
+    {
         "id": "pillar_of_the_community",
         "name": "Pillar of the Community",
         "description": "Be Honoured by a faction (standing 10)",

@@ -173,6 +173,9 @@ sets         (optional) Fields changed on a success:
              some rolls. Flags starting with "mood_" are moodlets
              (engine/data/moodlets.py): moods like "mood_soggy" that
              wear off after a few days, and two of them can fuse.
+             Flags starting with "mut_" are mutations
+             (engine/data/mutations.py), and "mut_random" gives one the
+             character doesn't have yet.
     "rep"        faction standing changes: {"frogs": "+2", "cult": "-1"}
                  (engine/data/factions.py). Also a condition:
                  "conditions": {"rep": {"frogs": {"min": 4}}}

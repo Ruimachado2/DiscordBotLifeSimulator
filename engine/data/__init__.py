@@ -10,6 +10,7 @@ with no rules in them.
     tokens.py        personal tokens, favour, and the blessings and curses
     factions.py      the factions, and what their standings are called
     moodlets.py      moods (mood_ flags) that wear off after a few days
+    mutations.py     mut_ flags: traits that stack and add their own option
     personality.py   the personality scales each life rolls
     cast.py          the recurring cast: a rival, a neighbour, a mentor, an ex
     wishes.py        the wants and fears a character can have

@@ -80,7 +80,8 @@ def status_text(character):
 
     for flag, trait in engine.traits_of(character):
         if not engine.is_mood(flag) and flag not in engine.SPELLS:
-            lines.append(f"✨ {trait['name']}: {trait['description']}")
+            emoji = "🧬" if flag in engine.MUTATIONS else "✨"
+            lines.append(f"{emoji} {trait['name']}: {trait['description']}")
 
     lines += engine.spells_text(character)
 
@@ -157,6 +158,10 @@ def trait_changes_text(report):
 
         if trait:
             verb = "Lost" if change.startswith("-") else "New trait"
+
+            if change.lstrip("-") in engine.MUTATIONS:
+                verb = "Lost a mutation" if change.startswith("-") else "🧬 Mutated"
+
             lines.append(f"{verb}: **{trait['name']}** ({trait['description']})")
         elif mood:
             verb = "No longer" if change.startswith("-") else "Now"

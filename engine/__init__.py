@@ -20,6 +20,7 @@ Where things are:
     depression.py  gloom building up from low days, and depression
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
+    mutations.py   mutations: stacking traits with their own poll options
     cast.py        the recurring cast: a rival, a neighbour, a mentor, an ex
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
@@ -54,6 +55,7 @@ from .data.constants import *
 from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.moodlets import COMBOS, MOODLETS
+from .data.mutations import MUTATIONS
 from .data.personality import PERSONALITY
 from .data.tokens import (
     BLESSINGS,
@@ -79,6 +81,7 @@ from .meltdowns import *
 from .menus import *
 from .modifiers import *
 from .moodlets import *
+from .mutations import *
 from .names import *
 from .options import *
 from .partner import *

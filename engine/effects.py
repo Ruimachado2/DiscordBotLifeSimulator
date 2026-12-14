@@ -8,6 +8,7 @@ from collections.abc import Iterable
 from .data.constants import DIFFICULTY, EFFECT_SIZES, LIVING, MONEY_SIZES
 from .data.forms import FORMS
 from .data.moodlets import MOODLETS
+from .data.mutations import MUTATIONS
 from .data.tokens import SPELLS
 from .data.traits import TRAITS
 from .helpers import stat_value
@@ -98,15 +99,15 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
 
 def traits_of(character: Character) -> list[tuple[str, Trait]]:
     """
-    The character's traits as (flag, trait) pairs, with the moods they
-    are in (moodlets work like traits while they last) and the players'
-    blessings and curses (data/tokens.py).
+    The character's traits as (flag, trait) pairs, mutations included,
+    with the moods they are in (moodlets work like traits while they
+    last) and the players' blessings and curses (data/tokens.py).
     """
 
     return [
-        (f, TRAITS.get(f) or MOODLETS.get(f) or SPELLS[f])
+        (f, TRAITS.get(f) or MUTATIONS.get(f) or MOODLETS.get(f) or SPELLS[f])
         for f in character.get("flags", [])
-        if f in TRAITS or f in MOODLETS or f in SPELLS
+        if f in TRAITS or f in MUTATIONS or f in MOODLETS or f in SPELLS
     ]
 
 

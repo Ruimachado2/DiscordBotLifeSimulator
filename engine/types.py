@@ -37,6 +37,7 @@ __all__ = [
     "MenuReport",
     "Modifier",
     "Moodlet",
+    "Mutation",
     "Omen",
     "Option",
     "PersonalityScale",
@@ -156,6 +157,8 @@ class Option(TypedDict):
     """A menu's "Buy nothing" or "Do nothing" (MENUS)."""
     choice_key: NotRequired[str]
     """A menu choice's "<card id>:<option number>" (menus.py)."""
+    mutation: NotRequired[str]
+    """A mutation's own option (data/mutations.py): the mutation's flag."""
 
 
 class Event(TypedDict):
@@ -494,6 +497,13 @@ class Trait(TypedDict):
     checks: NotRequired[dict[str, int]]
     daily: NotRequired[Changes]
     categories: NotRequired[dict[str, float]]
+
+
+class Mutation(Trait):
+    """A mutation: a trait with its own poll option (data/mutations.py)."""
+
+    emoji: str
+    option: Option
 
 
 class Spell(Trait):
