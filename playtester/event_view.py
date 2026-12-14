@@ -222,6 +222,9 @@ def show_report(report, votes_text=None):
         for reason, changes in report["upkeep"]:
             print(f"    {reason:<36} {describe_changes(changes)}")
 
+    for wish in report["wishes"]:
+        print(cyan("  " + engine.wish_line(*wish).replace("*", "")))
+
     print()
     print("  Day summary")
     for stat in (*engine.STATS, "income"):

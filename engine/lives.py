@@ -27,6 +27,7 @@ from .helpers import stat_value
 from .names import fill_text, name_values, sync_names
 from .personality import personality_text, roll_personality
 from .types import Character, Legacy, LifeRecord
+from .wishes import refresh_wishes
 
 
 def epitaph_options(character: Character, life: LifeRecord) -> list[str]:
@@ -98,6 +99,7 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
         "hot_streak": most_in_five(20),
         "cold_streak": most_in_five(1),
         "unanimous_run": unanimous_run,
+        "wishes": database.wish_outcomes(),
     }
 
 
@@ -186,6 +188,7 @@ def new_life(inherit: bool = True) -> Legacy | None:
         personality=roll_personality(),
     )
     sync_names()
+    refresh_wishes()
 
     if not (inherit and last and not previous["alive"] and previous["life"] == last["id"]):
         return None

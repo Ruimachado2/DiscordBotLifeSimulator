@@ -20,6 +20,7 @@ one. Calling a function before choosing a game fails loudly.
     followups.py   follow-up events waiting for their day
     lives.py       finished lives, achievements, epitaph votes
     recap.py       daily stats and what the weekly recap reads
+    wishes.py      the character's wants and fears
 """
 
 from . import connection
@@ -33,3 +34,4 @@ from .recap import *
 from .schema import *
 from .state import *
 from .votes import *
+from .wishes import *

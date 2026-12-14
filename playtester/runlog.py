@@ -242,6 +242,10 @@ class RunLog:
             )
             self.write(f"**Daily life:** {upkeep}  ")
 
+        if report["wishes"]:
+            wishes = "; ".join(engine.wish_line(*wish) for wish in report["wishes"])
+            self.write(f"**On their mind:** {wishes}  ")
+
         self.write(f"**Now:** {stats_line(before, after)}")
 
         if any(

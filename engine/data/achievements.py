@@ -22,6 +22,8 @@ The summary has:
     young_categories  the same, counting only events before age 25
     all_categories  how many event categories exist (creature folders
                     included, so "every category" is near impossible)
+    wishes          how this life's wants and fears ended, counted by
+                    outcome: granted, missed, came_true, conquered, faded
 """
 
 from typing import Any
@@ -200,6 +202,24 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Gone Too Soon",
         "description": "Die before turning 25",
         "check": lambda life: life["died"] and life["character"]["age"] < 25,
+    },
+    {
+        "id": "dreams_come_true",
+        "name": "Dreams Come True",
+        "description": "Get thirty things you wanted in one life",
+        "check": lambda life: life["wishes"]["granted"] >= 30,
+    },
+    {
+        "id": "fearless",
+        "name": "Fearless",
+        "description": "Conquer thirty fears in one life",
+        "check": lambda life: life["wishes"]["conquered"] >= 30,
+    },
+    {
+        "id": "living_nightmare",
+        "name": "Living Nightmare",
+        "description": "Have five worst fears come true in one life",
+        "check": lambda life: life["wishes"]["came_true"] >= 5,
     },
 ]
 

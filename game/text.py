@@ -58,6 +58,11 @@ def status_text(character):
     if character.get("tokens"):
         lines.append(f"🎟️ Community tokens: {character['tokens']}")
 
+    wishes = engine.wishes_text(character)
+
+    if wishes:
+        lines.append(wishes)
+
     for _, trait in engine.traits_of(character):
         lines.append(f"✨ {trait['name']}: {trait['description']}")
 
