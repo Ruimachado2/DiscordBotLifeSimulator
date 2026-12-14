@@ -58,6 +58,11 @@ def status_text(character):
     if character.get("tokens"):
         lines.append(f"🎟️ Community tokens: {character['tokens']}")
 
+    risk = engine.meltdown_risk_text(character)
+
+    if risk:
+        lines.append(risk)
+
     for _, trait in engine.traits_of(character):
         lines.append(f"✨ {trait['name']}: {trait['description']}")
 

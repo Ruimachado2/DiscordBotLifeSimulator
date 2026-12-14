@@ -67,6 +67,12 @@ followup     (optional) An event that happens a number of days after this
              "in_days": 10}.
 followup_only (optional, default False) The event is never drawn at
              random; it only happens as someone's follow-up.
+meltdown     (optional, default False) The event is never drawn at
+             random; it only happens when high stress makes the
+             character snap (engine/meltdowns.py). Meltdown cards live
+             in events/meltdowns/ and usually make things worse on a
+             failure (more stress, a lost job, a broken item), so one
+             meltdown can lead to the next.
 shop, activity (optional, default False) The card is part of a menu
              players open themselves instead of an event: "shop": True
              for /shop (items to buy), "activity": True for /activity

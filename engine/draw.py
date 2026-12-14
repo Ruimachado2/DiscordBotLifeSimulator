@@ -12,6 +12,7 @@ from events import EVENTS, get_event
 from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS
 from .dates import current_season
 from .effects import traits_of
+from .meltdowns import meltdown_event
 from .menus import menu_of
 from .options import meets_conditions, real_options, unmet_conditions
 from .personality import personality_weight
@@ -49,6 +50,9 @@ def event_blockers(event: Event, character: Character, happened: set[str]) -> li
 
     if menu_of(event):
         reasons.append(f"part of the {menu_of(event)} menu: players pick it themselves")
+
+    if event.get("meltdown"):
+        reasons.append("only happens as a stress meltdown")
 
     if not fits_age(event, character["age"]):
         allowed = "/".join(event.get("stages") or STAGE_IDS)
@@ -142,7 +146,9 @@ def eligible_events(
     possible = [
         event
         for event in EVENTS
-        if not event.get("followup_only") and can_happen(event, character, happened)
+        if not event.get("followup_only")
+        and not event.get("meltdown")
+        and can_happen(event, character, happened)
     ]
 
     fresh = [e for e in possible if e["title"] not in recent_titles]
@@ -161,6 +167,7 @@ def eligible_events(
         if not event.get("conditions")
         and fits_form(event, character)
         and not event.get("followup_only")
+        and not event.get("meltdown")
         and not menu_of(event)
         and not event.get("once")
         and len(real_options(event, character)) >= 2
@@ -204,6 +211,12 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
 
     if character is None:
         character = database.get_character()
+
+    # High stress can snap: a meltdown replaces the day's event.
+    meltdown = meltdown_event(character)
+
+    if meltdown and meltdown["id"] not in exclude:
+        return meltdown
 
     eligible, _ = eligible_events(
         character, past_event_ids(), recent_event_titles(), database.get_scheduled()

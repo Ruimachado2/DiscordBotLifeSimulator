@@ -183,6 +183,8 @@ class Event(TypedDict):
     followup: NotRequired[Followup]
     """An event some days later, whatever is picked."""
     followup_only: NotRequired[bool]
+    meltdown: NotRequired[bool]
+    """Only happens as a stress meltdown (meltdowns.py), never drawn as usual."""
     """Never drawn at random, only as a follow-up."""
     no_vote: NotRequired[bool]
     """Nobody votes: the option is picked by chance and the poll has no buttons."""

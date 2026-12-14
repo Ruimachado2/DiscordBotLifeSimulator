@@ -23,6 +23,7 @@ Where things are:
     growth.py      momentum, and the personality growing from choices
     partner.py     the partner's personality and compatibility
     menus.py       the shop and activities: votes players start themselves
+    meltdowns.py   stress meltdowns and the spiral that follows
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
                    the date)
@@ -50,6 +51,7 @@ from .effects import *
 from .growth import *
 from .helpers import *
 from .lives import *
+from .meltdowns import *
 from .menus import *
 from .modifiers import *
 from .names import *

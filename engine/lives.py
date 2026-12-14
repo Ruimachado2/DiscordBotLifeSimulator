@@ -20,10 +20,12 @@ from .data.constants import (
     SCORE_MONEY_PER_POINT,
     SCORE_PER_ACHIEVEMENT,
     SCORE_PER_DAY,
+    SPIRAL_DAYS,
     STARTING_MONEY,
     UNANIMOUS_MIN_VOTERS,
 )
 from .helpers import stat_value
+from .meltdowns import is_meltdown
 from .names import fill_text, name_values, sync_names
 from .personality import personality_text, roll_personality
 from .types import Character, Legacy, LifeRecord
@@ -77,6 +79,13 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
 
     dice = [row["dice"] for row in history]
 
+    # Meltdowns, and the most of them within SPIRAL_DAYS days.
+    meltdown_days = [row["day"] for row in history if is_meltdown(row["event_id"])]
+    spiral = max(
+        (sum(1 for d in meltdown_days if day <= d < day + SPIRAL_DAYS) for day in meltdown_days),
+        default=0,
+    )
+
     def most_in_five(number: int) -> int:
         return max((dice[i : i + 5].count(number) for i in range(len(dice))), default=0)
 
@@ -98,6 +107,8 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
         "hot_streak": most_in_five(20),
         "cold_streak": most_in_five(1),
         "unanimous_run": unanimous_run,
+        "meltdowns": len(meltdown_days),
+        "meltdown_spiral": spiral,
     }
 
 
