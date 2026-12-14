@@ -25,6 +25,9 @@ from .menus import menu_command
 from .output import bold, cyan, dim, green, red, yellow
 from .sql import sql_command
 
+# The tester's own player, for personal tokens.
+PLAYER = 1
+
 HELP = """
 Commands
   a, b, c...      pick that option (as if it won the vote) and roll
@@ -34,6 +37,10 @@ Commands
                   with 3+ votes, one may be possessed)
   skip            nobody votes: the day passes with no decision
   lucky           arm a community token: a failed roll is rerolled once
+  bless, curse    list the blessings or curses a player can cast
+  bless <id>      cast one as "you" (no token needed here; one a day),
+  curse <id>      e.g. "curse curse_hiccups". Favour shows in "token"
+  token           your personal tokens and favour
 
   shop            open the shop: what's on sale and the odds (any time)
   shop b          buy B (as if it won the shop vote); "shop b 17" forces the dice
@@ -236,6 +243,13 @@ def interactive_loop():
                     # Options and modifiers depend on stats: redraw them.
                     break
 
+                elif command in ("bless", "curse"):
+                    if spell_command(command, args):
+                        break
+
+                elif command == "token":
+                    print(engine.player_text(PLAYER, database.get_character()))
+
                 elif command == "lucky":
                     if not database.get_character()["tokens"]:
                         raise ValueError("no tokens (try 'set tokens 1')")
@@ -302,3 +316,31 @@ def interactive_loop():
 
             except ValueError as error:
                 print(red(f"  {error}"))
+
+
+def spell_command(command, args):
+    """
+    "bless" / "curse": list the spells; with an id, cast it as the
+    tester's player. Returns True when the screen should be redrawn.
+    """
+
+    spells = engine.BLESSINGS if command == "bless" else engine.CURSES
+
+    if not args:
+        for flag, spell in spells.items():
+            print(f"  {flag:<24} {spell['emoji']} {spell['name']}: {spell['description']}")
+        return False
+
+    if args[0] not in spells:
+        raise ValueError(f"no {command} called {args[0]} (type '{command}' for the list)")
+
+    database.remember_player_name(PLAYER, "you")
+    problem = engine.cast_spell(args[0], PLAYER, playtest=True)
+
+    if problem:
+        raise ValueError(problem)
+
+    log_note(f"Cast {spells[args[0]]['name']}")
+    print(green(f"  Cast {spells[args[0]]['name']}."))
+    print(engine.player_text(PLAYER, database.get_character()))
+    return True

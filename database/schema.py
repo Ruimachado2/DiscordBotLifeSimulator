@@ -10,7 +10,7 @@ from .connection import connect
 # Raise this when the tables change. A file one step behind is brought
 # up to date by UPGRADES; anything older is refused instead of half
 # working.
-SCHEMA_VERSION = 4
+SCHEMA_VERSION = 5
 
 
 # How to bring a file from each old version to the next one.
@@ -19,6 +19,15 @@ UPGRADES = {
     2: ["ALTER TABLE character ADD COLUMN lovers INTEGER DEFAULT 0"],
     # 3 -> 4: gloom, building up towards depression.
     3: ["ALTER TABLE character ADD COLUMN gloom INTEGER DEFAULT 0"],
+    # 4 -> 5: personal tokens and favour (engine/tokens.py).
+    4: [
+        "ALTER TABLE voter_stats ADD COLUMN interactions INTEGER DEFAULT 0",
+        "ALTER TABLE voter_stats ADD COLUMN tokens INTEGER DEFAULT 0",
+        "ALTER TABLE voter_stats ADD COLUMN favour INTEGER DEFAULT 0",
+        "ALTER TABLE voter_stats ADD COLUMN blessings INTEGER DEFAULT 0",
+        "ALTER TABLE voter_stats ADD COLUMN curses INTEGER DEFAULT 0",
+        "ALTER TABLE voter_stats ADD COLUMN backfired INTEGER DEFAULT 0",
+    ],
 }
 
 
@@ -171,6 +180,12 @@ def initialize():
                 lucky INTEGER DEFAULT 0,
                 jinxed INTEGER DEFAULT 0,
                 fate INTEGER DEFAULT 0,
+                interactions INTEGER DEFAULT 0,
+                tokens INTEGER DEFAULT 0,
+                favour INTEGER DEFAULT 0,
+                blessings INTEGER DEFAULT 0,
+                curses INTEGER DEFAULT 0,
+                backfired INTEGER DEFAULT 0,
                 PRIMARY KEY (game_id, user_id)
             )
         """)
@@ -308,6 +323,19 @@ def initialize():
                 flag TEXT,
                 until_day INTEGER,
                 PRIMARY KEY (game_id, flag)
+            )
+        """)
+
+        # What players spent their personal tokens on (engine/tokens.py),
+        # in the current life. until_day is a spell's last day.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS token_actions (
+                game_id INTEGER,
+                day INTEGER,
+                user_id INTEGER,
+                action TEXT,
+                target TEXT,
+                until_day INTEGER
             )
         """)
 

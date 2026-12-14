@@ -201,6 +201,9 @@ def results_embed(report, votes):
     if report.get("possession"):
         embed.add_field(name="👻 A voter was possessed", value=report["possession"], inline=False)
 
+    if report.get("tokens_earned"):
+        embed.add_field(name="🪙 Personal tokens", value=report["tokens_earned"], inline=False)
+
     if result["effects"]:
         embed.add_field(name="📊 Effects", value=describe_changes(result["effects"]), inline=False)
 

@@ -64,6 +64,7 @@ from .options import available_options, real_options
 from .partner import partner_text, sync_partner
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
+from .tokens import update_spells
 from .types import Character, DayReport, Event, Modifier, Omen, Option, RollResult
 from .wishes import check_wishes, refresh_wishes
 
@@ -130,6 +131,14 @@ def play_day(
         _end_of_day(report, leanings)
 
     _new_day(report)
+
+    # Players' blessings and curses wear off, or a natural 20 breaks the curses.
+    if report["after"]["alive"]:
+        report["spells_ended"], report["backfires"] = update_spells(report["result"])
+
+        if report["spells_ended"]:
+            report["after"] = database.get_character()
+
     _unlock_achievements(report)
     return report
 
@@ -150,6 +159,8 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "cause": None,
         "birthday": False,
         "flag_changes": [],
+        "spells_ended": [],
+        "backfires": [],
         "rep_changes": [],
         "cast_changes": [],
         "wishes": [],

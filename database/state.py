@@ -69,6 +69,7 @@ def reset_game():
         db.execute("DELETE FROM scheduled WHERE game_id = ?", (game,))
         db.execute("DELETE FROM unlocked WHERE game_id = ?", (game,))
         db.execute("DELETE FROM voter_stats WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM token_actions WHERE game_id = ?", (game,))
         db.execute("DELETE FROM lucky_votes WHERE game_id = ?", (game,))
         db.execute("DELETE FROM daily_stats WHERE game_id = ?", (game,))
         db.execute("DELETE FROM shop_votes WHERE game_id = ?", (game,))

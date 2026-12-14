@@ -47,7 +47,9 @@ __all__ = [
     "Scores",
     "Season",
     "Sets",
+    "Spell",
     "Stage",
+    "TokenAction",
     "Trait",
     "Upkeep",
     "Wish",
@@ -374,6 +376,10 @@ class DayReport(TypedDict):
 
     upkeep: list[Upkeep]
     flag_changes: list[str]
+    spells_ended: list[str]
+    """Blessings and curses that wore off (or broke) at the end of the day."""
+    backfires: list[str]
+    """Players a broken curse went back to (a natural 20)."""
     rep_changes: list[tuple[str, int, int]]
     """Faction standing changes today: (faction, before, after)."""
     cast_changes: list[tuple[str, int | None, int | None]]
@@ -488,6 +494,29 @@ class Trait(TypedDict):
     checks: NotRequired[dict[str, int]]
     daily: NotRequired[Changes]
     categories: NotRequired[dict[str, float]]
+
+
+class Spell(Trait):
+    """A blessing or a curse a player can cast with /token (data/tokens.py)."""
+
+    emoji: str
+    days: int
+
+
+class TokenAction(TypedDict):
+    """Something a player spent a personal token on (database/players.py)."""
+
+    id: int
+    day: int
+    user_id: int
+    action: str
+    """"bless", "curse"..."""
+    target: str | None
+    """What it was aimed at: a spell's flag..."""
+    until_day: int | None
+    """A spell's last day (-1 once it ended)."""
+    name: str | None
+    """The player's name."""
 
 
 class Possession(TypedDict):

@@ -10,13 +10,19 @@ from .data.constants import POSSESS_MIN_VOTERS, POSSESSION_CHANCE
 from .types import Option, Possession
 
 
-def possess(user_votes: dict[int, int], options: list[Option]) -> Possession | None:
+def possess(
+    user_votes: dict[int, int],
+    options: list[Option],
+    weights: dict[int, float] | None = None,
+) -> Possession | None:
     """
     Maybe possess one voter: {user_id: option_index} is the poll's
     votes. Their vote moves to the option opposite it in the list (A
     becomes the last option, B the one before...), or a random other
     option when theirs is in the middle. A veto vote becomes a vote for
-    any real option. Returns who and what, or None.
+    any real option. weights makes some voters likelier to be picked
+    (tokens.py: players the character dislikes); a weight of 0 means
+    never. Returns who and what, or None.
     """
 
     if len(user_votes) < POSSESS_MIN_VOTERS or random.random() >= POSSESSION_CHANCE:
@@ -27,7 +33,18 @@ def possess(user_votes: dict[int, int], options: list[Option]) -> Possession | N
     if len(real) < 2:
         return None
 
-    voter = random.choice(sorted(user_votes))
+    voters = sorted(user_votes)
+
+    if weights is None:
+        voter = random.choice(voters)
+    else:
+        chances = [weights.get(user, 1.0) for user in voters]
+
+        if not any(chances):
+            return None
+
+        voter = random.choices(voters, weights=chances)[0]
+
     was = user_votes[voter]
 
     if was in real:

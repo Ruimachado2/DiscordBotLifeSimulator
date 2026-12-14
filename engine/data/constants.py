@@ -538,6 +538,9 @@ VOTER_AWARDS = [
     ("lucky", "🍀 Lucky charm", "was behind {n} natural 20s", 1),
     ("jinxed", "💀 Jinx", "was behind {n} natural 1s", 1),
     ("fate", "🎲 Fate's favourite", "let fate decide {n} times", 2),
+    ("blessings", "😇 Guardian angel", "blessed the character {n} times", 1),
+    ("curses", "🧿 Menace", "cursed the character {n} times", 1),
+    ("backfired", "🔁 Hoist by their own petard", "had {n} curses come back at them", 1),
 ]
 
 
