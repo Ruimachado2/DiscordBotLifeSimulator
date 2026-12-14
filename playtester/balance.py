@@ -200,7 +200,7 @@ HIGHLIGHTS = [
             ("Had 3 or more meltdowns", lambda f: f["meltdowns"] >= 3, (0, 25)),
             ("Went mad (strange mood gone wrong)", has_flag("gone_mad"), (0, 10)),
             ("Died of old age", lambda f: f["cause"] == engine.DEATH_OLD_AGE, (0, 50)),
-            ("Died in a freak mishap", lambda f: f["cause"] in engine.MISHAPS, (5, 40)),
+            ("Died in a freak mishap", lambda f: f["cause"] in engine.MISHAPS, (5, 45)),
         ],
     ),
     (
