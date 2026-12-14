@@ -43,6 +43,11 @@ def status_text(character):
 
     if momentum:
         lines.append(momentum)
+
+    mood = engine.depression_text(character)
+
+    if mood:
+        lines.append(mood)
     lines.append(f"🏠 {living} • 💼 Income {character['income']}/day • 🧾 Rent {rent}/day")
 
     family = engine.family_text(character)
@@ -63,10 +68,40 @@ def status_text(character):
     if standing:
         lines.append(f"🤝 Standing: {standing}")
 
-    for _, trait in engine.traits_of(character):
-        lines.append(f"✨ {trait['name']}: {trait['description']}")
+    risk = engine.meltdown_risk_text(character)
+
+    if risk:
+        lines.append(risk)
+
+    wishes = engine.wishes_text(character)
+
+    if wishes:
+        lines.append(wishes)
+
+    for flag, trait in engine.traits_of(character):
+        if not engine.is_mood(flag):
+            lines.append(f"✨ {trait['name']}: {trait['description']}")
+
+    moods = moods_text(character)
+
+    if moods:
+        lines.append(moods)
+
+    cast = engine.cast_text()
+
+    if cast:
+        lines.append(cast)
 
     return "\n".join(lines)
+
+
+def moods_text(character):
+    """The moods (moodlets) the character is in, with the days they have left."""
+
+    return " • ".join(
+        f"{mood['emoji']} {mood['name']} ({days}d)"
+        for _, mood, days in engine.moodlets_of(character)
+    )
 
 
 def personality_block(character):
@@ -81,7 +116,7 @@ def personality_block(character):
 
 
 def life_changes_text(report):
-    """Momentum, personality and a new partner, as lines (may be empty)."""
+    """Momentum, depression, personality, a new partner and the cast, as lines (may be empty)."""
 
     lines = []
     momentum = engine.momentum_change_text(report.get("momentum"))
@@ -89,26 +124,47 @@ def life_changes_text(report):
     if momentum:
         lines.append(momentum)
 
+    mood = engine.depression_change_text(report.get("depression"))
+
+    if mood:
+        lines.append(mood)
+
     for scale, old, new in report.get("personality_changes", []):
         lines.append(f"🧬 {engine.growth_text(scale, old, new)}")
 
     if report.get("new_partner"):
         lines.append(f"💞 Meet {report['new_partner']}")
 
+    lines += [engine.cast_change_text(*change) for change in report.get("cast_changes", [])]
+
     return "\n".join(lines)
 
 
 def trait_changes_text(report):
-    """Traits gained or lost today (other flags stay hidden)."""
+    """Traits and moods gained or lost today (other flags stay hidden)."""
 
     lines = []
 
     for change in report["flag_changes"]:
+        # Depression has its own lines (life_changes_text).
+        if change.lstrip("-") == "depressed":
+            continue
+
         trait = engine.TRAITS.get(change.lstrip("-"))
+        mood = engine.MOODLETS.get(change.lstrip("-"))
 
         if trait:
             verb = "Lost" if change.startswith("-") else "New trait"
             lines.append(f"{verb}: **{trait['name']}** ({trait['description']})")
+        elif mood:
+            verb = "No longer" if change.startswith("-") else "Now"
+            lines.append(f"{mood['emoji']} {verb} **{mood['name']}** ({mood['description']})")
+
+    lines += [f"💥 {engine.combo_text(combo)}" for combo in report.get("combos", [])]
+
+    for flag in report.get("moods_ended", []):
+        mood = engine.MOODLETS[flag]
+        lines.append(f"{mood['emoji']} No longer {mood['name'].lower()}")
 
     return "\n".join(lines)
 

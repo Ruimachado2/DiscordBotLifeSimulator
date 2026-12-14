@@ -1,5 +1,5 @@
 """
-Commands anyone can use: /status, /voters, /hall, /story, /recap.
+Commands anyone can use: /status, /voters, /hall, /deaths, /story, /recap.
 """
 
 from datetime import datetime
@@ -155,6 +155,47 @@ async def hall(interaction: discord.Interaction):
         send["file"] = file
 
     await interaction.response.send_message(**send)
+
+
+@bot.tree.command(
+    name="deaths", description="The death collection: every way a life here has ended."
+)
+async def deaths(interaction: discord.Interaction):
+
+    collection = engine.death_collection()
+
+    if not collection:
+        await interaction.response.send_message(
+            "No life has ended yet. The death collection is empty, for now."
+        )
+        return
+
+    known, total, one_offs = engine.collection_count()
+    lines = []
+
+    for cause, found in collection.items():
+        times = f" ×{found['times']}" if found["times"] > 1 else ""
+        source = found["source"] or "a one-off disaster"
+        lines.append(f"💀 **{cause}**{times}\n-# {source}, first in life #{found['first_life']}")
+
+    # Discord allows 4096 characters in a description: when there are
+    # too many, the first found are left out.
+    text = "\n".join(lines)
+
+    while len(text) > 4000:
+        lines.pop(0)
+        text = "\n".join(lines)
+
+    embed = discord.Embed(
+        title="🪦 The Death Collection", description=text, color=discord.Color.dark_grey()
+    )
+    embed.set_footer(
+        text=f"{known} of {total} ways to die found"
+        + (f", plus {one_offs} one-off disaster(s)" if one_offs else "")
+        + ". Losing is fun."
+    )
+
+    await interaction.response.send_message(embed=embed)
 
 
 @bot.tree.command(name="story", description="Read the character's previous life events.")

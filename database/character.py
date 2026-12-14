@@ -107,6 +107,8 @@ def set_character(**values):
         "momentum",
         "leanings",
         "partner_personality",
+        "lovers",
+        "gloom",
     }
 
     if "flags" in values:

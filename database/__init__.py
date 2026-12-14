@@ -12,26 +12,32 @@ one. Calling a function before choosing a game fails loudly.
                    game() chooses the game
     schema.py      the tables, created when the bot starts
     character.py   the character's stats and fields
+    cast.py        the recurring cast: rival, neighbour, mentor, ex
     state.py       the open poll, pace, shop and activities; resetting
                    the game; opening and listing games
     votes.py       poll votes, lucky presses, voter credit
     menus.py       votes in the shop and activity votes
     history.py     what happened each day
     followups.py   follow-up events waiting for their day
+    moodlets.py    when each of the character's moods wears off
     lives.py       finished lives, achievements, epitaph votes
     recap.py       daily stats and what the weekly recap reads
     reputation.py  the character's standing with each faction
+    wishes.py      the character's wants and fears
 """
 
 from . import connection
+from .cast import *
 from .character import *
 from .connection import connect, current_game, game, select_game, use
 from .followups import *
 from .history import *
 from .lives import *
 from .menus import *
+from .moodlets import *
 from .recap import *
 from .reputation import *
 from .schema import *
 from .state import *
 from .votes import *
+from .wishes import *
