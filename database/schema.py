@@ -333,6 +333,15 @@ def initialize():
             )
         """)
 
+        # The mischievous demon (engine/demon.py): the day of the last big
+        # change in the life. A new table needs no new schema version.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS demon (
+                game_id INTEGER PRIMARY KEY,
+                last_change INTEGER
+            )
+        """)
+
         # What players spent their personal tokens on (engine/tokens.py),
         # in the current life. until_day is a spell's last day.
         db.execute("""

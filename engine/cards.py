@@ -25,6 +25,7 @@ from .data.constants import (
     TEXT_FIELDS,
 )
 from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS
+from .data.demon import DEMON_NAME, DEMON_OPTION
 from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.moodlets import MOODLETS
@@ -44,6 +45,7 @@ OPTION_FIELDS = (Option.__required_keys__ | Option.__optional_keys__) - {
     "leave",
     "choice_key",
     "mutation",
+    "demon",
 }
 
 
@@ -373,6 +375,24 @@ def mutation_problems() -> list[str]:
     return problems
 
 
+def demon_problems() -> list[str]:
+    """The demon's poll option (data/demon.py), checked like a card's on a stand-in card."""
+
+    card: Event = {
+        "id": "demon_option",
+        "category": "demon",
+        "title": DEMON_NAME,
+        "description": DEMON_NAME,
+        "options": [DEMON_OPTION, DEMON_OPTION],
+    }
+    problems = [f"the demon's option: {problem}" for problem in card_problems(card)]
+
+    if PLACEHOLDER.search(str(DEMON_OPTION)):
+        problems.append("the demon's option can't use {names}")
+
+    return problems
+
+
 def crossover_problems() -> list[str]:
     """Crossovers (data/crossovers.py) must name real categories, stats and cast."""
 
@@ -420,6 +440,7 @@ def omen_problems() -> list[str]:
 def _check_cards() -> None:
     problems = [f"{event['id']}: {problem}" for event in EVENTS for problem in card_problems(event)]
     problems += mutation_problems()
+    problems += demon_problems()
     problems += crossover_problems()
     problems += omen_problems()
 

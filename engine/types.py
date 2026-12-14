@@ -160,6 +160,8 @@ class Option(TypedDict):
     """A menu choice's "<card id>:<option number>" (menus.py)."""
     mutation: NotRequired[str]
     """A mutation's own option (data/mutations.py): the mutation's flag."""
+    demon: NotRequired[bool]
+    """The mischievous demon's option (data/demon.py)."""
 
 
 class Event(TypedDict):
@@ -420,6 +422,8 @@ class DayReport(TypedDict):
     depression: Literal["started", "lifted"] | None
     place_news: list[str]
     """Arriving somewhere, coming home, a job lost while away (places.py)."""
+    demon_news: list[str]
+    """The demon moving in or out, and money he doubled (demon.py)."""
     """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
