@@ -28,9 +28,7 @@ def possess(
     if len(user_votes) < POSSESS_MIN_VOTERS or random.random() >= POSSESSION_CHANCE:
         return None
 
-    real = [index for index, option in enumerate(options) if not option.get("veto")]
-
-    if len(real) < 2:
+    if len(possessable_options(options)) < 2:
         return None
 
     voters = sorted(user_votes)
@@ -46,16 +44,34 @@ def possess(
         voter = random.choices(voters, weights=chances)[0]
 
     was = user_votes[voter]
+    return {"voter": voter, "was": was, "now": turned_vote(was, options)}
 
-    if was in real:
-        now = real[len(real) - 1 - real.index(was)]
 
-        if now == was:
-            now = random.choice([index for index in real if index != was])
-    else:
-        now = random.choice(real)
+def possessable_options(options: list[Option]) -> list[int]:
+    """The options a possessed vote can move to (not the veto)."""
 
-    return {"voter": voter, "was": was, "now": now}
+    return [index for index, option in enumerate(options) if not option.get("veto")]
+
+
+def turned_vote(was: int, options: list[Option]) -> int:
+    """
+    Where a possessed vote goes: the option opposite it in the list (A
+    becomes the last option, B the one before...), or a random other
+    option when it's in the middle. A veto vote goes to any real option.
+    Needs at least two real options.
+    """
+
+    real = possessable_options(options)
+
+    if was not in real:
+        return random.choice(real)
+
+    now = real[len(real) - 1 - real.index(was)]
+
+    if now == was:
+        now = random.choice([index for index in real if index != was])
+
+    return now
 
 
 def honest_votes(votes: dict[int, int], possession: Possession) -> dict[int, int]:

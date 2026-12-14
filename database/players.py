@@ -108,6 +108,16 @@ def get_token_actions(action=None, day=None):
     return [dict(row) for row in rows]
 
 
+def set_token_target(action_id, target):
+    """Change what a token action was aimed at (or how it turned out)."""
+
+    with connect() as db:
+        db.execute(
+            "UPDATE token_actions SET target = ? WHERE game_id = ? AND rowid = ?",
+            (target, current_game(), action_id),
+        )
+
+
 def end_token_action(action_id):
     """End a lasting action now (a spell that wore off or broke)."""
 

@@ -65,7 +65,7 @@ from .options import available_options, real_options
 from .partner import partner_text, sync_partner
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
-from .tokens import update_spells
+from .tokens import settle_sponsors, sponsor_modifiers, update_spells
 from .types import Character, DayReport, Event, Modifier, Omen, Option, RollResult
 from .wishes import check_wishes, refresh_wishes
 
@@ -117,7 +117,13 @@ def play_day(
     leanings: Leanings = {}
 
     if option_index is not None:
+        modifiers += sponsor_modifiers(before["day"], event, option_index)
         leanings = _play_choice(report, option_index, votes, roll, modifiers, lucky)
+
+        if report["result"]:
+            report["sponsors"] = settle_sponsors(
+                before["day"], event, option_index, report["result"]
+            )
 
     report["after_event"] = database.get_character()
     database.drop_expired(before["day"] - FOLLOWUP_GRACE_DAYS)
@@ -162,6 +168,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "flag_changes": [],
         "spells_ended": [],
         "backfires": [],
+        "sponsors": [],
         "rep_changes": [],
         "cast_changes": [],
         "wishes": [],

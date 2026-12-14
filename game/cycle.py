@@ -140,9 +140,14 @@ async def finish_day(bot):
         winning_option = engine.no_vote_choice(event, character)
         report = engine.play_day(event, winning_option, omen=omen)
     else:
-        # Credit goes by how people really voted, before any possession.
+        # Credit goes by how people really voted, before hexes and possession.
         user_votes = database.get_user_votes(day)
-        possession = engine.possess(user_votes, options, engine.possession_weights(user_votes))
+
+        # Players' hexes on each other (possess, mute, swap), then maybe
+        # a random possession on top.
+        hexed = engine.apply_hexes(day, options)
+        current = database.get_user_votes(day)
+        possession = engine.possess(current, options, engine.possession_weights(current, day))
 
         if possession:
             database.move_vote(day, possession["voter"], possession["now"])
@@ -151,7 +156,7 @@ async def finish_day(bot):
 
         # Votes are weighed by how the character feels about each player.
         if votes:
-            winning_option, _ = engine.pick_poll_winner(database.get_user_votes(day))
+            winning_option, _ = engine.pick_poll_winner(database.get_user_votes(day), day)
         else:
             winning_option = None
 
@@ -167,8 +172,14 @@ async def finish_day(bot):
         if possession:
             report["possession"] = possession_text(possession, options, votes, winning_option)
 
-        # Every vote counts towards the voter's next personal token.
-        report["tokens_earned"] = earned_text(engine.count_interactions(user_votes))
+        # Loud voices are settled, and every vote counts towards the
+        # voter's next personal token.
+        final = database.get_user_votes(day)
+        loud = engine.settle_loud_voices(day, final, winning_option, report["result"])
+        earned = earned_text(engine.count_interactions(user_votes))
+        report["tokens_earned"] = "\n".join(
+            line for line in (*hexed, *report["sponsors"], *loud, earned) if line
+        )
 
     report["option_index"] = winning_option
 

@@ -541,6 +541,13 @@ VOTER_AWARDS = [
     ("blessings", "😇 Guardian angel", "blessed the character {n} times", 1),
     ("curses", "🧿 Menace", "cursed the character {n} times", 1),
     ("backfired", "🔁 Hoist by their own petard", "had {n} curses come back at them", 1),
+    ("kingmaker", "📣 Kingmaker", "shouted the winning option through {n} times", 1),
+    ("patron", "💰 Patron", "sponsored {n} options that worked", 1),
+    ("godparent", "🍼 Godparent", "named {n} of the people and pets in this life", 1),
+    ("exorcist", "🕯️ Exorcist", "lifted {n} curses", 1),
+    ("donated", "🎁 Philanthropist", "gave the community {n} tokens", 1),
+    ("troublemaker", "😈 Troublemaker", "hexed other voters {n} times", 1),
+    ("punching_bag", "🎯 Punching bag", "was hexed {n} times", 2),
 ]
 
 
