@@ -228,6 +228,30 @@ FIT_RECOVERY = 1
 FITNESS_FADE_EVERY = 3
 
 
+# Injuries (engine/injuries.py): lasting "inj_" traits (listed in
+# engine/data/traits.py). A failure that costs INJURY_HEALTH_LOSS health
+# or more can leave one: INJURY_CHANCES gives the chance for a high and
+# an extreme failure. Each injury lowers the most health the character
+# can have by INJURY_MAX_HEALTH (never below MIN_MAX_HEALTH). A card
+# heals one with "-inj_any" in its sets (the physio, events/activities/).
+INJURY_HEALTH_LOSS = 5
+
+
+INJURY_CHANCES = {0: 0.6, 1: 0.35, 2: 0.1}  # extreme, high and mild failure
+
+
+INJURY_MAX_HEALTH = 5
+
+
+MIN_MAX_HEALTH = 20
+
+
+HEAL_INJURY = "inj_any"
+
+
+INJURY_PREFIX = "inj_"
+
+
 # Depression (engine/depression.py). Low days build up "gloom": a day
 # ending with happiness at GLOOMY_HAPPINESS or less adds 1, and 1 more
 # if stress is also GLOOMY_STRESS or more. Any other day takes 1 away.
@@ -270,6 +294,77 @@ DEPRESSED_DAILY = {"social": -1}
 
 
 OLD_AGE_FROM = 75
+
+
+# Channel moments (engine/moments.py). High stakes: the first poll of
+# every HIGH_STAKES_WEEKDAY (0 = Monday, 5 = Saturday) counts
+# HIGH_STAKES_MULTIPLIER times: every stat change the option makes,
+# good and bad, is multiplied.
+HIGH_STAKES_WEEKDAY = 5
+
+
+HIGH_STAKES_MULTIPLIER = 2
+
+
+# Predictions (/predict): before a poll closes, players guess how the
+# roll will go. A right "success" or "failure" counts as
+# PREDICTION_INTERACTIONS interactions towards the player's next
+# personal token; a right "natural 20" or "natural 1" gives
+# PREDICTION_JACKPOT_TOKENS personal tokens (up to the usual maximum).
+PREDICTIONS = {
+    "success": "a success",
+    "failure": "a failure",
+    "natural_20": "a natural 20",
+    "natural_1": "a natural 1",
+}
+
+
+PREDICTION_INTERACTIONS = 2
+
+
+PREDICTION_JACKPOT_TOKENS = 1
+
+
+# The last act of a life (engine/twilight.py). From FRAIL_FROM the
+# character can have a health scare overnight (a fall, a bad chest...;
+# the list is in engine/data/twilight.py): SCARE_CHANCE at FRAIL_FROM,
+# SCARE_CHANCE_PER_YEAR more for every year after, up to
+# SCARE_CHANCE_MAX. A fit character (fitness FIT_FROM or more) has
+# them FIT_SCARE_FACTOR as often.
+FRAIL_FROM = 68
+
+
+SCARE_CHANCE = 0.03
+
+
+SCARE_CHANCE_PER_YEAR = 0.01
+
+
+SCARE_CHANCE_MAX = 0.15
+
+
+FIT_SCARE_FACTOR = 0.5
+
+
+# How frail or hale the character is changes the old-age death chance:
+# at FRAIL_HEALTH health or less it's FRAIL_DEATH_FACTOR times as
+# likely; fit (FIT_FROM) with HALE_HEALTH health or more, it's
+# HALE_DEATH_FACTOR times.
+FRAIL_HEALTH = 25
+
+
+FRAIL_DEATH_FACTOR = 2.0
+
+
+HALE_HEALTH = 50
+
+
+HALE_DEATH_FACTOR = 0.5
+
+
+# Bucket-list dreams ticked off in old age: "bucket_" flags from the
+# cards in events/twilight/. BUCKET_LIST_GOAL of them earns Bucket List.
+BUCKET_LIST_GOAL = 3
 
 
 # Life stages, in order: (id, name, first age, days per year of age,

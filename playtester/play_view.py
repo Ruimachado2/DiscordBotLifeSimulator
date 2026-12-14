@@ -185,6 +185,9 @@ def show_results(report, votes_text=None):
         if votes_text:
             print(f"  Votes:    {votes_text}")
 
+        if report["stakes"] != 1:
+            print(cyan(f"  🔥 High stakes: everything counted ×{report['stakes']:g}"))
+
         if report["lucky"]:
             first, second = report["lucky"]
             print(cyan(f"  🍀 Lucky token: rolled {first}, rerolled {second}"))

@@ -11,6 +11,7 @@ from .data.constants import FATE_CHANCE, FATE_OPTION, VETO_OPTION
 from .demon import demon_option
 from .effects import money_cost
 from .factions import reputation
+from .injuries import injuries_of
 from .mutations import mutation_option, mutations_of
 from .personality import personality_of
 from .places import days_away
@@ -31,6 +32,7 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
     {"days_away": {"min": 5}}            days since arriving where they
                                          are (places.py)
     {"mutations": {"min": 2}}            how many mutations they have
+    {"injuries": {"min": 1}}             how many injuries they have
     """
 
     reasons: list[str] = []
@@ -84,6 +86,8 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
             value = days_away(character)
         elif field == "mutations":
             value = len(mutations_of(character))
+        elif field == "injuries":
+            value = len(injuries_of(character))
         else:
             value = cast(dict[str, Any], character)[field]
 

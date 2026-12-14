@@ -13,6 +13,7 @@ from events import get_event
 from . import play_view, runlog, session
 from .actions import log_note, parse_votes, play, possess_counts, set_field
 from .display import (
+    show_achievements,
     show_draw,
     show_event_list,
     show_hall,
@@ -37,6 +38,7 @@ Commands
                   with 3+ votes, one may be possessed)
   skip            nobody votes: the day passes with no decision
   lucky           arm a community token: a failed roll is rerolled once
+  stakes          make the next roll a high-stakes poll (everything counts double)
   bless, curse    list the blessings or curses a player can cast
   bless <id>      cast one as "you" (no token needed here; one a day),
   curse <id>      e.g. "curse curse_hiccups". Favour shows in "token"
@@ -74,6 +76,7 @@ Commands
   stats           show the character
   recap           the weekly recap, for the whole life so far
   hall            show the hall of past lives
+  achievements    this life's achievements, and how close the next ones are
   history         show past events
   new             start a fresh character
   help            show this list
@@ -95,6 +98,7 @@ Commands
   stats           show the character
   recap           the life so far
   hall            the hall of past lives
+  achievements    how close the next achievements are
   history         past events
   new             start a new life (after a death)
   help            show this list
@@ -103,7 +107,7 @@ Commands
 
 # Testing commands that --play turns off: they show or change what
 # players can't.
-TESTING_COMMANDS = {"reroll", "event", "events", "draw", "set", "sql"}
+TESTING_COMMANDS = {"reroll", "event", "events", "draw", "set", "sql", "stakes"}
 
 
 def interactive(seed, log_path):
@@ -220,6 +224,9 @@ def interactive_loop():
 
                 elif command == "recap":
                     show_recap()
+
+                elif command == "achievements":
+                    show_achievements(database.get_character())
 
                 elif command == "hall":
                     show_hall()
@@ -345,6 +352,11 @@ def interactive_loop():
                     session.LUCKY = True
                     log_note("Armed a lucky token")
                     print(green("  Lucky token armed for the next roll."))
+
+                elif command == "stakes":
+                    session.STAKES = True
+                    log_note("The next roll is high stakes")
+                    print(green("  The next roll is high stakes: everything counts double."))
 
                 elif command == "skip":
                     play(event, options, None)

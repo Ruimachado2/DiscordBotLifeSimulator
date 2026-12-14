@@ -28,6 +28,7 @@ from .data.constants import (
 )
 from .effects import difficulty_of, resolve_effects, resolve_sets
 from .helpers import is_good, merge, scale, stat_value
+from .injuries import resolve_injuries
 from .modifiers import roll_modifiers, total_modifier
 from .mutations import resolve_random_mutations
 from .options import available_options
@@ -172,7 +173,12 @@ def resolve_option(
                 )
 
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
-    flag_changes = resolve_random_mutations(sets.pop("flags", []), character)
+    flag_changes = resolve_injuries(
+        resolve_random_mutations(sets.pop("flags", []), character),
+        character,
+        level,
+        merge(costs, roll_changes),
+    )
     rep_changes = sets.pop("rep", {})
     cast_changes = sets.pop("cast", {})
 

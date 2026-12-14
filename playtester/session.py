@@ -11,6 +11,9 @@ SESSION_LOG = None
 VETOED: list[str] = []
 LUCKY = False
 
+# Whether the next roll is a high-stakes poll (the "stakes" command).
+STAKES = False
+
 # How many voters simulated runs pretend to have (0 = no poll, just a
 # pick, so the voting rules don't apply). Set by --voters.
 VOTERS = 0

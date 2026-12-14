@@ -152,6 +152,31 @@ stats still count the vote you really made.
 Some events take the choice away from you. On a werewolf's full moon,
 for example, there are no buttons: an option is picked at random.
 
+### High-stakes Saturdays 🔥
+
+The first poll posted every **Saturday** is the week's big decision.
+Whatever the chosen option does to the stats counts **double**, good
+and bad: twice the reward, twice the cost, twice the damage on a
+failure. The poll says so when it opens, and so do the results.
+
+### Predictions 🔮
+
+While a poll is open, anyone can use `/predict` to guess how the roll
+will go: a success, a failure, a natural 20 or a natural 1. Only you
+see your guess, and you can change it until the poll closes.
+
+- A right **success** or **failure** counts as 2 interactions towards
+  your next [personal token](#27-personal-tokens-favour-blessings-curses-and-hexes).
+- A right **natural 20** or **natural 1** gives you a personal token
+  straight away (up to the usual maximum).
+
+The results name everyone who guessed right.
+
+### Blame
+
+If a ☠️ deadly option kills the character, the bot posts the list of
+everyone who voted for it, right after the death. Choose wisely.
+
 ---
 
 ## 4. The dice and the odds
@@ -432,7 +457,11 @@ a daily wage, and events can bring raises, promotions or the sack.
 | Shared flat | 5 |
 | Own place | 9 |
 
-Events move the character out (and sometimes back in).
+Events move the character out (and sometimes back in). Moving straight
+out of your parents' house into a place of your own costs a lot up
+front; living with flatmates first is cheaper, and a flat of your own
+often turns up from there (a tiny flat to rent, a council draw or some
+house-sitting).
 
 ### Savings
 
@@ -485,10 +514,28 @@ adults, and so on).
 **Getting older**
 
 - From 50, the most health the character can have drops by 1.5 a year
-  (never below 30). At 70 the top is 70.
+  (never below 30). At 70 the top is 70. Each
+  [injury](#injuries) takes 5 more off.
+- From 68 the character can have a **health scare** overnight: a fall
+  on the stairs, a bad chest, a dizzy spell, the heart skipping a beat.
+  Each costs 5 to 12 health (some add a little stress or sadness). The
+  chance is 3% a night at 68, 1% more for every year after, up to 15%.
+  A fit character (fitness 70+) has them half as often.
 - From 75 there's a chance each year of dying peacefully of old age:
   9% at 75, 18% at 76, 27% at 77... up to 95%. It's spread over the
-  year's days.
+  year's days. A **frail** character (health 25 or less) is twice as
+  likely to go; a **hale** one (fitness 70+ and health 50+) half as
+  likely. Keeping fit in old age really does buy time.
+
+**The last act**
+
+Seniors get their own events: the bucket list, writing a memoir, a
+letter from the ex, one last contest with the rival, a fall in the
+hallway, writing the will and one last adventure. Some options are
+risky, and a few are ☠️ deadly. Doing a big thing on the list (a
+skydive, a road trip, a first tattoo, a memoir, making peace with the
+ex, beating the rival, a voyage, a summit) ticks off a **bucket-list
+dream**. Tick off three for the Bucket List achievement.
 
 ---
 
@@ -908,6 +955,28 @@ kinds of event more likely.
 | Gym regular | Going to the gym | Fitness events much likelier, sport a bit likelier |
 | Course certificate | Passing a course | +1 on intelligence rolls |
 
+### Injuries
+
+A bad failure that **hurts** (5 health or more) can leave a lasting
+injury: a 60% chance on an extreme failure, 35% on a high failure and
+10% on a mild one. Injuries stay until they're treated, and each one
+takes **5 off the most health** the character can have (never below
+20).
+
+| Injury | Effect |
+|---|---|
+| Bad knee | −1 on fitness rolls |
+| Bad back | −1 on fitness and health rolls |
+| Dodgy shoulder | −1 on fitness rolls |
+| Weak chest | −1 on health rolls |
+| Wonky wrist | −1 on intelligence rolls |
+| Impressive scar | −1 on health rolls, +1 on social rolls |
+
+To heal one, use `/activity` while injured: book a physio (costs
+money), go gentle swimming (free but hard) or try the miracle cream from
+the market (cheap). Each heals one injury on a success. Three injuries
+at once earns Held Together with Tape.
+
 ### Heirlooms
 
 When a life ends, the next character inherits an heirloom, picked by
@@ -1028,7 +1097,8 @@ day**.
   raise, or hunt for a better one), a course (evening classes or the
   library), a night out (a big one, or quiet drinks), a walk in the
   woods to Grizelda's altar (see [The altar of Grizelda](#the-altar-of-grizelda-)),
-  or hiring a henchperson (see [Henchpeople](#henchpeople-)).
+  hiring a henchperson (see [Henchpeople](#henchpeople-)), or, while
+  injured, seeing to an injury (see [Injuries](#injuries)).
 
 Rules:
 
@@ -1217,9 +1287,11 @@ disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
 celebrity encounters, bureaucracy, crisis, inventions, the supernatural,
 aliens, time travel, mutant spiders, the sentient toaster, the frog,
-werewolves, vampires, zombies, fitness, depression, moods, strange moods, the
-recurring cast, factions, mutations, meltdowns, seasonal events, and
-the places away from home: Flumpania and Lintwold.
+werewolves, vampires, zombies, fitness, depression, moods, strange
+moods, the recurring cast, old age (the last act), the epic chains (the
+heist, the council election, the inherited manor), factions, mutations,
+meltdowns, seasonal events, and the places away from home: Flumpania and
+Lintwold.
 
 First, if stress is 75 or more, the day may be a
 [meltdown](#13-stress-meltdowns) instead. Otherwise the bot picks
@@ -1237,6 +1309,14 @@ an event at random from the ones that **can** happen:
   the right situation). Every event keeps at least two free options.
 - The **last 5 events** aren't repeated unless there's nothing else.
 - A **follow-up** that is due always comes first.
+
+**Epic chains** are big stories told over several polls in a row, each
+once a life: **the heist** (pull off a ridiculous robbery), **running
+for the council** (campaign, debate, survive a scandal, win the count)
+and **the inherited manor** (a crumbling house, its ghost and its
+secrets). What you pick early on (an inside man, a slogan, a ghost made
+friendly) opens better options later, and a failure can send the story
+somewhere worse instead of ending it. Each has its own achievement.
 
 What makes an event **more likely**: its own weight, the character's
 personality, traits, items, moods, spells and mutations, the season,
@@ -1426,7 +1506,7 @@ The character can die from:
 - health reaching 0 during an event
 - health reaching 0 overnight: "worn out by stress" (stress 80+), or
   their health simply giving out
-- old age, from 75 (vampires never die of old age)
+- old age, from 75, likelier when frail (vampires never die of old age)
 - a zombie falling apart
 
 ...unless they own **the Ankh**, which undoes one death of any kind
@@ -1477,6 +1557,10 @@ A life's score is:
 
 ### Achievements
 
+`/achievements` shows how close the life is to each one it hasn't
+earned yet ("Peak Fitness: 63/80") and gives hints for the ones that
+need finding.
+
 | Achievement | How |
 |---|---|
 | Born Lucky | Roll three natural 20s in five days |
@@ -1485,10 +1569,11 @@ A life's score is:
 | Rock Bottom | Sink to 50 money in debt |
 | Zen Master | Get stress down to 4 or less |
 | Social Butterfly | Reach 90 social |
-| Peak Fitness | Reach 90 fitness |
+| Peak Fitness | Reach 80 fitness |
 | Big Brain | Reach 90 intelligence |
 | Living the Dream | Reach 90 happiness |
 | Nine Lives | End a day alive with 5 health or less |
+| Held Together with Tape | Have three injuries at once |
 | Own Front Door | Get a place of your own |
 | Corner Office | Earn 25 a day |
 | With Great Power | Gain spider powers before turning 25 |
@@ -1496,7 +1581,7 @@ A life's score is:
 | Hopeless Romantic | Go on three disastrous dates |
 | Seen It All | Live through events from 26 different categories |
 | Through the Fog | Come out the other side of a depression |
-| Hive Mind | Five unanimous decisions in a row (3+ voters) |
+| Hive Mind | Three unanimous decisions in a row (3+ voters) |
 | Fate's Plaything | Let fate decide ten times |
 | Happily Ever After | Still married at 80 |
 | Spinning Plates | Have three partners at once |
@@ -1509,6 +1594,7 @@ A life's score is:
 | Kiss and Make Up | Turn back into a human after being a frog |
 | Shapeshifter | Be two different creatures in one life |
 | Living Legend | Reach the age of 80 |
+| Bucket List | Tick off 3 bucket-list dreams in old age |
 | Gone Too Soon | Die before turning 25 |
 | A Fresh Way to Go | Die in a way no earlier life in this game has |
 | History Repeats Itself | Die exactly the same way as the life before |
@@ -1538,6 +1624,9 @@ A life's score is:
 | Took a Bullet for You | Have your henchperson die in your place |
 | Everything Is Fine | Have two spreading disasters at once |
 | Snail Kingdom | Let the snails take over |
+| Master Thief | Pull off the heist |
+| Councillor | Win a seat on the council |
+| Lord of the Manor | Settle the inherited manor and its ghost |
 
 ---
 
@@ -1548,6 +1637,7 @@ A life's score is:
 | Command | What it does |
 |---|---|
 | `/status` | The character's stats, age, home, job, family, personality, traits and streaks |
+| `/achievements` | This life's achievements, the closest ones still to earn (with how far along you are) and hints for the ones that need finding |
 | `/story` | The character's recent events |
 | `/recap` | How the life has gone since the last weekly recap |
 | `/voters` | The voter leaderboard for this life |
@@ -1562,6 +1652,7 @@ A life's score is:
 | `/token exorcise` | Spend a token: you can't be possessed today, and the newest curse is lifted |
 | `/token donate` | Give 3 of your tokens to the community as 1 community token |
 | `/token hex` | Spend a token on another voter: possess, mute, swap or steal |
+| `/predict` | Guess how the open poll's roll will go (see [Predictions](#predictions-)) |
 | `/shop` | Start a shop vote |
 | `/activity` | Start an activity vote |
 

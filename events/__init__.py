@@ -52,9 +52,11 @@ conditions   (optional) Character state needed for the event to appear:
                       {"days_away": {"min": 5}} days since they got there
                       (engine/data/places.py)
              mutations {"mutations": {"min": 2}} how many mutations
+             injuries {"injuries": {"min": 1}} how many injuries
+                      (engine/injuries.py)
              Fields: happiness, health, fitness, intelligence, social,
              money, stress, income, living, partner, lovers, children,
-             pets, form, place, days_away, mutations, age, flags.
+             pets, form, place, days_away, mutations, injuries, age, flags.
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis events use a higher weight,
              rare events (aliens!) a lower one.
@@ -206,6 +208,9 @@ sets         (optional) Fields changed on a success:
              Flags starting with "mut_" are mutations
              (engine/data/mutations.py), and "mut_random" gives one the
              character doesn't have yet.
+             Flags starting with "inj_" are injuries (engine/injuries.py):
+             bad failures that hurt can give one by themselves, and
+             "-inj_any" heals one the character has.
     "rep"        faction standing changes: {"frogs": "+2", "cult": "-1"}
                  (engine/data/factions.py). Also a condition:
                  "conditions": {"rep": {"frogs": {"min": 4}}}

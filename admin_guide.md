@@ -190,8 +190,8 @@ These need the Administrator permission (see the next section).
 | `/nextday` | Closes the open poll now and works out the result, instead of waiting for the change-over |
 | `/reset` | **Wipes the current character** and starts over from scratch, with nothing inherited from the old life. There's no undo and no "are you sure?", so be careful |
 
-Everyone else can use `/status`, `/story`, `/voters`, `/hall`,
-`/deaths`, `/recap`, `/shop`, `/activity` and `/token`.
+Everyone else can use `/status`, `/achievements`, `/story`, `/voters`, `/hall`,
+`/deaths`, `/recap`, `/predict`, `/shop`, `/activity` and `/token`.
 
 ---
 

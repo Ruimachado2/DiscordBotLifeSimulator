@@ -5,7 +5,14 @@ and flags, traits, costs and the character's maximum health.
 
 from collections.abc import Iterable
 
-from .data.constants import DIFFICULTY, EFFECT_SIZES, LIVING, MONEY_SIZES
+from .data.constants import (
+    DIFFICULTY,
+    EFFECT_SIZES,
+    INJURY_MAX_HEALTH,
+    LIVING,
+    MIN_MAX_HEALTH,
+    MONEY_SIZES,
+)
 from .data.forms import FORMS
 from .data.moodlets import MOODLETS
 from .data.mutations import MUTATIONS
@@ -136,10 +143,12 @@ def living_cost(character: Character) -> int:
     return LIVING.get(character["living"], ("", 0))[1]
 
 
-def max_health(age: int, form: str = "human") -> int:
-    """Health slowly stops recovering fully after 50 (not if ageless)."""
+def max_health(age: int, form: str = "human", injuries: int = 0) -> int:
+    """
+    The most health the character can have: it slowly drops after 50
+    (not if ageless), and every injury takes INJURY_MAX_HEALTH off.
+    """
 
-    if FORMS[form].get("ageless"):
-        return 100
+    top = 100 if FORMS[form].get("ageless") else max(30, min(100, 100 - int((age - 50) * 1.5)))
 
-    return max(30, min(100, 100 - int((age - 50) * 1.5)))
+    return max(MIN_MAX_HEALTH, top - INJURY_MAX_HEALTH * injuries)

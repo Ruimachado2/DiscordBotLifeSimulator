@@ -13,6 +13,8 @@ from .data.cast import CAST
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
+    HEAL_INJURY,
+    INJURY_PREFIX,
     LIVING,
     MAX_OPTIONS,
     MENUS,
@@ -34,6 +36,7 @@ from .data.personality import PERSONALITY
 from .data.places import HOME, PLACES
 from .data.wanted import HUNTERS
 from .factions import rep_condition_problems
+from .injuries import INJURIES
 from .types import Event, Option
 
 # The fields a card may use: the ones in types.py, less the special
@@ -102,6 +105,10 @@ def card_problems(event: Event) -> list[str]:
                 problems.append(
                     f"{where}: unknown mutation '{flag}' (see engine/data/mutations.py)"
                 )
+            if name.startswith(INJURY_PREFIX) and name not in INJURIES and name != HEAL_INJURY:
+                problems.append(f"{where}: unknown injury '{flag}' (see engine/data/traits.py)")
+            if name == HEAL_INJURY and not flag.startswith("-"):
+                problems.append(f"{where}: '{HEAL_INJURY}' only heals: write '-{HEAL_INJURY}'")
             if flag.lstrip("-").startswith("mood_") and flag.lstrip("-") not in MOODLETS:
                 problems.append(f"{where}: unknown mood '{flag}' (see engine/data/moodlets.py)")
 

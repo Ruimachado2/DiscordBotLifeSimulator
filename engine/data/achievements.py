@@ -32,8 +32,10 @@ The summary has:
                     outcome: granted, missed, came_true, conquered, faded
 """
 
+from collections.abc import Callable
 from typing import Any
 
+from .constants import BUCKET_LIST_GOAL, INJURY_PREFIX
 from .wanted import MOST_WANTED
 
 ACHIEVEMENTS: list[dict[str, Any]] = [
@@ -76,8 +78,8 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
     {
         "id": "peak_fitness",
         "name": "Peak Fitness",
-        "description": "Reach 90 fitness",
-        "check": lambda life: life["character"]["fitness"] >= 90,
+        "description": "Reach 80 fitness",
+        "check": lambda life: life["character"]["fitness"] >= 80,
     },
     {
         "id": "big_brain",
@@ -96,6 +98,14 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Nine Lives",
         "description": "End a day alive with 5 health or less",
         "check": lambda life: not life["died"] and life["character"]["health"] <= 5,
+    },
+    {
+        "id": "held_together_with_tape",
+        "name": "Held Together with Tape",
+        "description": "Have three injuries at once",
+        "check": lambda life: (
+            sum(flag.startswith(INJURY_PREFIX) for flag in life["character"]["flags"]) >= 3
+        ),
     },
     {
         "id": "own_front_door",
@@ -147,8 +157,8 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
     {
         "id": "hive_mind",
         "name": "Hive Mind",
-        "description": "Five unanimous decisions in a row (3+ voters)",
-        "check": lambda life: life["unanimous_run"] >= 5,
+        "description": "Three unanimous decisions in a row (3+ voters)",
+        "check": lambda life: life["unanimous_run"] >= 3,
     },
     {
         "id": "fates_plaything",
@@ -241,6 +251,15 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Living Legend",
         "description": "Reach the age of 80",
         "check": lambda life: life["character"]["age"] >= 80,
+    },
+    {
+        "id": "bucket_list",
+        "name": "Bucket List",
+        "description": f"Tick off {BUCKET_LIST_GOAL} bucket-list dreams in old age",
+        "check": lambda life: (
+            sum(flag.startswith("bucket_") for flag in life["character"]["flags"])
+            >= BUCKET_LIST_GOAL
+        ),
     },
     {
         "id": "gone_too_soon",
@@ -420,6 +439,91 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Let the snails take over",
         "check": lambda life: "ruled_by_snails" in life["character"]["flags"],
     },
+    {
+        "id": "master_thief",
+        "name": "Master Thief",
+        "description": "Pull off the heist",
+        "check": lambda life: "heist_pulled_off" in life["character"]["flags"],
+    },
+    {
+        "id": "councillor",
+        "name": "Councillor",
+        "description": "Win a seat on the council",
+        "check": lambda life: "elected_councillor" in life["character"]["flags"],
+    },
+    {
+        "id": "lord_of_the_manor",
+        "name": "Lord of the Manor",
+        "description": "Settle the inherited manor and its ghost",
+        "check": lambda life: "manor_settled" in life["character"]["flags"],
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}
+
+
+def _partners(life: dict[str, Any]) -> int:
+    character = life["character"]
+    return (character["partner"] != "single") + character.get("lovers", 0)
+
+
+def _stat(name: str, goal: int) -> Callable[[dict[str, Any]], tuple[int, int]]:
+    return lambda life: (life["character"][name], goal)
+
+
+# How close the life is to an achievement it hasn't earned yet, shown in
+# /achievements: {id: life summary -> (now, goal)}. Only for the ones
+# with a number to count towards.
+PROGRESS: dict[str, Callable[[dict[str, Any]], tuple[int, int]]] = {
+    "born_lucky": lambda life: (life["hot_streak"], 3),
+    "money_bags": _stat("money", 2000),
+    "social_butterfly": _stat("social", 90),
+    "peak_fitness": _stat("fitness", 80),
+    "big_brain": _stat("intelligence", 90),
+    "living_the_dream": _stat("happiness", 90),
+    "corner_office": _stat("income", 25),
+    "hopeless_romantic": lambda life: (life["categories"]["dating_disasters"], 3),
+    "seen_it_all": lambda life: (len(life["categories"]), 26),
+    "hive_mind": lambda life: (life["unanimous_run"], 3),
+    "fates_plaything": lambda life: (life["fate"], 10),
+    "full_house": _stat("children", 4),
+    "zookeeper": _stat("pets", 3),
+    "spinning_plates": lambda life: (_partners(life), 3),
+    "the_harem": lambda life: (_partners(life), 5),
+    "living_legend": _stat("age", 80),
+    "bucket_list": lambda life: (
+        sum(f.startswith("bucket_") for f in life["character"]["flags"]),
+        BUCKET_LIST_GOAL,
+    ),
+    "held_together_with_tape": lambda life: (
+        sum(f.startswith(INJURY_PREFIX) for f in life["character"]["flags"]),
+        3,
+    ),
+    "abomination": lambda life: (
+        sum(f.startswith("mut_") for f in life["character"]["flags"]),
+        4,
+    ),
+    "pillar_of_the_community": lambda life: (max(life["reputation"].values(), default=0), 10),
+    "pressure_cooker": lambda life: (life["meltdowns"], 10),
+    "dreams_come_true": lambda life: (life["wishes"]["granted"], 30),
+    "fearless": lambda life: (life["wishes"]["conquered"], 30),
+    "living_nightmare": lambda life: (life["wishes"]["came_true"], 5),
+}
+
+
+# Hints for the achievements that need finding, shown in /achievements
+# until they're earned. Nudges for players, not spoilers.
+HINTS: dict[str, str] = {
+    "master_thief": "Somebody's always got a ridiculous plan. Say yes to the next one",
+    "councillor": "The council seat has been held by the same candidate for a very long time",
+    "lord_of_the_manor": "Watch the post for a letter from a solicitor",
+    "own_front_door": "Leave your parents' house, then keep an eye out for a flat of your own",
+    "peak_fitness": "Train with /activity and keep at it: fitness fades without the gym",
+    "with_great_power": "Some spiders are worth getting bitten by",
+    "frog_prince": "A kiss can undo what a kiss did",
+    "naturalised": "Take the wrong flight and stay long enough to fill in the forms",
+    "back_through_the_coats": "There's more at the back of the wardrobe than coats",
+    "goddess_favourite": "Somebody keeps leaving flowers on the path in the woods (/activity)",
+    "hive_mind": "Agree on everything: three polls in a row with every vote the same",
+    "fates_plaything": "Let fate decide, again and again",
+}

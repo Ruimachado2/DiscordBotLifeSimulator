@@ -17,6 +17,7 @@ Where things are:
     rolls.py       votes, the dice, outcome levels and their texts
     effects.py     card effects, "sets", flags and traits
     daily.py       daily costs, stat drift, health, old age, death
+    injuries.py    lasting injuries from failures that hurt, and healing
     ankh.py        the Ankh: cheating death once, and coming back wrong
     disasters.py   fires, floods, snails and rumours that spread every night
     depression.py  gloom building up from low days, and depression
@@ -45,8 +46,11 @@ Where things are:
     voters.py      voter credit and awards
     wishes.py      the character's wants and fears
     possession.py  the possessed voter: one vote secretly turned round
+    moments.py     the weekly high-stakes poll, /predict guesses, and who
+                   voted for a death
     hexes.py       tokens spent on other players: possess, mute, swap, steal
     tokens.py      players' personal tokens, favour, blessings and curses
+    twilight.py    old age: health scares, frail or hale, the bucket list
     lives.py       achievements, score, epitaphs, new lives
     deaths.py      the death collection: every way the game's lives ended
     cards.py       checks every event card when the engine loads
@@ -101,10 +105,12 @@ from .growth import *
 from .helpers import *
 from .henchperson import *
 from .hexes import *
+from .injuries import *
 from .lives import *
 from .meltdowns import *
 from .menus import *
 from .modifiers import *
+from .moments import *
 from .moodlets import *
 from .mutations import *
 from .names import *
@@ -117,6 +123,7 @@ from .recap import *
 from .rolls import *
 from .stages import *
 from .tokens import *
+from .twilight import *
 from .types import *
 from .voters import *
 from .wanted import *

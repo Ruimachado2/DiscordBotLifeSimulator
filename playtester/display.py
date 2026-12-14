@@ -119,9 +119,10 @@ def show_stats(character):
     print(
         dim(
             f"  max health at this age: "
-            f"{engine.max_health(character['age'], character['form'])}"
+            f"{engine.max_health(character['age'], character['form'], len(engine.injuries_of(character)))}"
             f"   old-age death chance: "
-            f"{engine.old_age_death_chance(character['age'], character['form']) * 100:.1f}%/day"
+            f"{engine.old_age_death_chance(character['age'], character['form']) * engine.old_age_factor(character) * 100:.1f}%/day"
+            f"   health scare chance: {engine.health_scare_chance(character) * 100:.0f}%/night"
         )
     )
     moods = engine.moodlets_of(character)
@@ -216,6 +217,26 @@ def show_event_list(character):
             else:
                 status = green("can happen")
             print(f"    {event['id']:<32} {status}")
+
+
+def show_achievements(character):
+    """Like /achievements: what this life has earned and what's closest."""
+
+    unlocked = [
+        engine.ACHIEVEMENTS_BY_ID[a]
+        for a in database.get_unlocked()
+        if a in engine.ACHIEVEMENTS_BY_ID
+    ]
+    heading(f"Achievements ({len(unlocked)} of {len(engine.ACHIEVEMENTS)})")
+    print("  Earned: " + (", ".join(a["name"] for a in unlocked) or "none yet"))
+
+    for achievement in engine.achievement_progress(character):
+        line = f"  {achievement['name']}: {achievement['description']}"
+        if "goal" in achievement:
+            line += f" ({max(0, achievement['now'])}/{achievement['goal']})"
+        if achievement.get("hint"):
+            line += dim(f"  hint: {achievement['hint']}")
+        print(line)
 
 
 def show_hall():

@@ -435,6 +435,8 @@ class DayReport(TypedDict):
     """(scale, old score, new score)."""
     new_partner: str | None
     """The new partner's description, on the day they arrive."""
+    stakes: float
+    """How much the option's stat changes counted (2 on a high-stakes poll)."""
 
     birthday: bool
     died: bool
