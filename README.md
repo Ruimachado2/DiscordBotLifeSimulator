@@ -7,6 +7,8 @@ Discord Bot that implements a group game of life simulator with group voting to 
 | Folder / file | What it holds |
 |---|---|
 | `main.py` | Starts the bot (`python main.py`); the token comes from `.env` |
+| `admin_guide.md` | Setting the bot up on a server: invite, permissions, the game channel |
+| `game_tutorial.md` | The player guide: every rule, for players |
 | `game/` | The Discord side: polls, buttons, embeds, the poll cycle; `game/commands/` has the slash commands |
 | `engine/` | The game rules, split by topic (see `engine/__init__.py` for the map) |
 | `engine/data/` | The numbers and lists to tune: `constants.py`, achievements, forms, traits, omens, crazy days, seasons, names, epitaphs |
