@@ -58,8 +58,9 @@ def status_text(character):
     if character.get("tokens"):
         lines.append(f"🎟️ Community tokens: {character['tokens']}")
 
-    for _, trait in engine.traits_of(character):
-        lines.append(f"✨ {trait['name']}: {trait['description']}")
+    for flag, trait in engine.traits_of(character):
+        emoji = "🧬" if flag in engine.MUTATIONS else "✨"
+        lines.append(f"{emoji} {trait['name']}: {trait['description']}")
 
     return "\n".join(lines)
 
@@ -103,6 +104,10 @@ def trait_changes_text(report):
 
         if trait:
             verb = "Lost" if change.startswith("-") else "New trait"
+
+            if change.lstrip("-") in engine.MUTATIONS:
+                verb = "Lost a mutation" if change.startswith("-") else "🧬 Mutated"
+
             lines.append(f"{verb}: **{trait['name']}** ({trait['description']})")
 
     return "\n".join(lines)

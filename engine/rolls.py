@@ -29,6 +29,7 @@ from .data.constants import (
 from .effects import difficulty_of, resolve_effects, resolve_sets
 from .helpers import is_good, merge, scale, stat_value
 from .modifiers import roll_modifiers, total_modifier
+from .mutations import resolve_random_mutations
 from .options import available_options
 from .types import Character, Event, Modifier, Option, RollResult
 
@@ -171,7 +172,7 @@ def resolve_option(
                 )
 
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
-    flag_changes = sets.pop("flags", [])
+    flag_changes = resolve_random_mutations(sets.pop("flags", []), character)
 
     # A card changes the personality only once per life, however often
     # the event comes back (a "shaped_by_<event>" flag remembers it).

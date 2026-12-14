@@ -19,6 +19,7 @@ Where things are:
     daily.py       daily costs, stat drift, health, old age, death
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
+    mutations.py   mutations: stacking traits with their own poll options
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
     partner.py     the partner's personality and compatibility
@@ -41,6 +42,7 @@ from .data import flavour
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from .data.constants import *
 from .data.forms import FORMS
+from .data.mutations import MUTATIONS
 from .data.personality import PERSONALITY
 from .data.traits import TRAITS
 from .dates import *
@@ -52,6 +54,7 @@ from .helpers import *
 from .lives import *
 from .menus import *
 from .modifiers import *
+from .mutations import *
 from .names import *
 from .options import *
 from .partner import *

@@ -8,6 +8,7 @@ from typing import Any, cast
 
 from .data.constants import FATE_CHANCE, FATE_OPTION, VETO_OPTION
 from .effects import money_cost
+from .mutations import mutation_option
 from .personality import personality_of
 from .types import Character, Conditions, Event, Option
 
@@ -110,13 +111,20 @@ def fate_offered(event: Event, character: Character) -> bool:
 def available_options(event: Event, character: Character) -> list[Option]:
     """
     The options offered in the poll: the event's own options the
-    character can pick, plus sometimes "Let fate decide" at the end.
+    character can pick, sometimes a mutation's option (mutations.py),
+    and sometimes "Let fate decide" at the end.
 
     The character doesn't change while a poll is open, so this returns
     the same list (and the same vote indexes) for the whole poll.
     """
 
     options = real_options(event, character)
+
+    # A mutant sometimes gets one of their mutations' options too.
+    mutant = mutation_option(event, character, len(options))
+
+    if mutant and len(options) >= 2:
+        options.append(mutant)
 
     if len(options) >= 2 and not event.get("no_vote") and fate_offered(event, character):
         options.append(FATE_OPTION)

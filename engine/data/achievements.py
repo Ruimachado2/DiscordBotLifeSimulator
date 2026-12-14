@@ -201,6 +201,18 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Die before turning 25",
         "check": lambda life: life["died"] and life["character"]["age"] < 25,
     },
+    {
+        "id": "mutant",
+        "name": "Mutant",
+        "description": "Gain a mutation",
+        "check": lambda life: any(f.startswith("mut_") for f in life["character"]["flags"]),
+    },
+    {
+        "id": "abomination",
+        "name": "Abomination",
+        "description": "Have four mutations at once",
+        "check": lambda life: sum(f.startswith("mut_") for f in life["character"]["flags"]) >= 4,
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}

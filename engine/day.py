@@ -49,6 +49,7 @@ from .growth import (
 )
 from .helpers import merge
 from .lives import check_achievements, epitaph_options, record_life
+from .mutations import resolve_random_mutations
 from .names import personalise, sync_names
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
@@ -295,7 +296,9 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
         database.set_character(**result["sets"])
 
     event_sets = resolve_sets(event.get("sets"), before)
-    flag_changes = event_sets.pop("flags", []) + result["flag_changes"]
+    flag_changes = (
+        resolve_random_mutations(event_sets.pop("flags", []), before) + result["flag_changes"]
+    )
 
     if event_sets:
         database.set_character(**event_sets)

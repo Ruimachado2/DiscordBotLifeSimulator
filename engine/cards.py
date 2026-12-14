@@ -23,6 +23,7 @@ from .data.constants import (
     TEXT_FIELDS,
 )
 from .data.forms import FORMS
+from .data.mutations import MUTATIONS, RANDOM_MUTATION
 from .data.personality import PERSONALITY
 from .types import Event, Option
 
@@ -34,6 +35,7 @@ OPTION_FIELDS = (Option.__required_keys__ | Option.__optional_keys__) - {
     "veto",
     "leave",
     "choice_key",
+    "mutation",
 }
 
 
@@ -83,6 +85,13 @@ def card_problems(event: Event) -> list[str]:
             isinstance(f, str) and f.lstrip("-") for f in flags
         ):
             problems.append(f"{where}: flags must be a list of names")
+            return
+        for flag in flags:
+            name = flag.lstrip("-")
+            if name.startswith("mut_") and name not in MUTATIONS and name != RANDOM_MUTATION:
+                problems.append(
+                    f"{where}: unknown mutation '{flag}' (see engine/data/mutations.py)"
+                )
 
     def check_personality(where: str, scales: Any) -> None:
         if not isinstance(scales, dict):
@@ -232,8 +241,38 @@ def check_menu_choice(menu: str, where: str, option: Option) -> list[str]:
     return problems
 
 
+def mutation_problems() -> list[str]:
+    """
+    Mistakes in the mutations' own options (data/mutations.py). They're
+    checked like a card's options, on a stand-in card holding one.
+    """
+
+    problems = []
+
+    for flag, mutation in MUTATIONS.items():
+        if not flag.startswith("mut_") or flag == RANDOM_MUTATION:
+            problems.append(
+                f"mutation '{flag}': must start with mut_ (and isn't {RANDOM_MUTATION})"
+            )
+
+        card: Event = {
+            "id": flag,
+            "category": "mutations",
+            "title": mutation["name"],
+            "description": mutation["description"],
+            "options": [mutation["option"], mutation["option"]],
+        }
+        problems += [f"mutation '{flag}': {problem}" for problem in card_problems(card)]
+
+        if PLACEHOLDER.search(str(mutation["option"])):
+            problems.append(f"mutation '{flag}': its option can't use {{names}}")
+
+    return problems
+
+
 def _check_cards() -> None:
     problems = [f"{event['id']}: {problem}" for event in EVENTS for problem in card_problems(event)]
+    problems += mutation_problems()
 
     if problems:
         raise ValueError("Problems in event cards:\n" + "\n".join(problems))
