@@ -61,6 +61,7 @@ from .data.tokens import (
     CURSES,
     INTERACTIONS_PER_TOKEN,
     LOUD_WEIGHT,
+    NAMEABLE,
     PERSONAL_TOKENS_MAX,
     SPELLS,
     SPONSOR_BONUS,
