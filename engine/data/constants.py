@@ -58,17 +58,45 @@ LIVING: dict[str, tuple[str, int]] = {
 }
 
 
-# Relationships. Three character fields that cards change with "sets"
+# Relationships. Four character fields that cards change with "sets"
 # and check in "conditions", like "living":
 #   partner   "single", "dating" or "married"   {"partner": "dating"}
 #   children  how many                           {"children": "+1"}
 #   pets      how many                           {"pets": "-1"}
+#   lovers    partners beside the main one        {"lovers": "+1"}
 # Partner status -> (description, daily effects).
 PARTNER: dict[str, tuple[str, Changes]] = {
     "single": ("Single", {}),
     "dating": ("Dating", {"happiness": 1, "money": -1}),
     "married": ("Married", {"happiness": 1}),
 }
+
+
+# More than one partner. "lovers" counts the partners beside the main
+# one ({"lovers": "+1"} in sets, {"lovers": {"min": 1}} in conditions);
+# a single character's lovers count too. Kept secret from a dating or
+# married partner it's an affair, unless the "open_relationship" flag
+# says the partner agreed (it's dropped when the main partner leaves).
+#
+# Every lover costs money and brings a little joy. An affair adds stress
+# for each lover, up to AFFAIR_STRESS_MAX a day.
+LOVER_PER_DAY = {"money": -1, "happiness": 1}
+
+
+AFFAIR_STRESS_PER_DAY = 1
+
+
+AFFAIR_STRESS_MAX = 3
+
+
+# Juggling: every partner beyond the first makes romance harder. Options
+# in JUGGLING_CATEGORIES get -JUGGLING_PENALTY per extra partner, and an
+# option that would add a partner counts the one it adds too. The
+# penalty ignores MAX_MODIFIER, so a big harem needs very lucky dice.
+JUGGLING_PENALTY = 3
+
+
+JUGGLING_CATEGORIES = ("affairs", "relationships", "dating_disasters")
 
 
 # Children cost money and stress (per child, stress at most
@@ -105,6 +133,29 @@ LIFESTYLE_FREE_MONEY = 100
 
 
 LIFESTYLE_SPENDING = 0.02
+
+
+# Debt weighs on the mind every day, more the deeper it goes: owing
+# up to SMALL_DEBT is a nag, anything more is a real worry.
+SMALL_DEBT = 20
+
+
+SMALL_DEBT_TOLL = {"stress": 1, "happiness": -1}
+
+
+DEBT_TOLL = {"stress": 3, "happiness": -2}
+
+
+# Debt keeps you on edge, but on its own it won't push stress up to
+# where it harms health: at DEBT_STRESS_CAP or more it only costs
+# happiness. Something else has to tip a debtor over.
+DEBT_STRESS_CAP = 75
+
+
+# Parents chip in when a character living at home with no wages is in
+# debt: up to this much a day, never past 0. A way out for broke teens
+# that's slow enough that debt still matters.
+PARENTS_HELP_PER_DAY = 3
 
 
 # Having a job is a little stressful every day.
@@ -175,6 +226,47 @@ FIT_RECOVERY = 1
 # Fitness fades without training: on top of the drift, fitness above its
 # normal loses 1 point every FITNESS_FADE_EVERY days.
 FITNESS_FADE_EVERY = 3
+
+
+# Depression (engine/depression.py). Low days build up "gloom": a day
+# ending with happiness at GLOOMY_HAPPINESS or less adds 1, and 1 more
+# if stress is also GLOOMY_STRESS or more. Any other day takes 1 away.
+# At DEPRESSION_AT gloom the character is depressed (the "depressed"
+# flag). Gloom stops at GLOOM_MAX.
+GLOOMY_HAPPINESS = 30
+
+
+GLOOMY_STRESS = 60
+
+
+DEPRESSION_AT = 8
+
+
+GLOOM_MAX = 12
+
+
+# While depressed, a good day (happiness at RECOVERY_HAPPINESS or more
+# and stress under GLOOMY_STRESS) takes GOOD_DAY_RELIEF gloom away
+# instead of 1; the depression lifts when gloom reaches 0. Cards can
+# help with {"gloom": "-3"} in sets.
+RECOVERY_HAPPINESS = 45
+
+
+GOOD_DAY_RELIEF = 2
+
+
+# What depression does: a penalty on every roll (but not on its own
+# events: getting help is the way out), a lower everyday happiness
+# (stats settle back to a sadder normal) and withdrawing from people
+# every day. (No lost wages: debt is a common cause, and paying it off
+# has to stay possible.)
+DEPRESSED_ROLL_PENALTY = 2
+
+
+DEPRESSED_HAPPINESS_NORMAL = -15
+
+
+DEPRESSED_DAILY = {"social": -1}
 
 
 OLD_AGE_FROM = 75
@@ -293,6 +385,22 @@ MELTDOWN_PER_POINT = 0.012
 SPIRAL_BONUS = 0.1
 SPIRAL_DAYS = 7
 MELTDOWN_MAX = 0.6
+
+
+# Wants and fears (data/wishes.py). A want that doesn't come true in
+# WANT_DAYS is let go; a fear that never comes up fades after FEAR_DAYS.
+WANT_DAYS = 10
+FEAR_DAYS = 10
+
+# What a want or a fear does when it comes true, is let go or is beaten.
+WANT_GRANTED: Changes = {"happiness": 10, "stress": -5}
+WANT_MISSED: Changes = {"happiness": -3}
+FEAR_CAME_TRUE: Changes = {"stress": 10, "happiness": -5}
+FEAR_CONQUERED: Changes = {"happiness": 7, "stress": -7}
+
+# Events that could make a want or a fear happen are this much likelier
+# (2 = three times as likely), so they have a fair chance of coming up.
+WISH_WEIGHT = 2
 
 
 # Votes the players start themselves instead of waiting for an event:

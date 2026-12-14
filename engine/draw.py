@@ -9,7 +9,7 @@ from collections.abc import Container, Iterable
 import database
 from events import EVENTS, get_event
 
-from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS
+from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS, WISH_WEIGHT
 from .dates import current_season
 from .effects import traits_of
 from .meltdowns import meltdown_event
@@ -18,6 +18,7 @@ from .options import meets_conditions, real_options, unmet_conditions
 from .personality import personality_weight
 from .stages import fits_age, fits_form, stage_of
 from .types import Character, Event
+from .wishes import wish_categories
 
 
 def past_event_ids() -> set[str]:
@@ -182,10 +183,12 @@ def days_in_form(character: Character) -> int:
     return character["day"] - character.get("form_day", 1)
 
 
-def event_weight(event: Event, character: Character) -> float:
+def event_weight(event: Event, character: Character, wished: Container[str] = ()) -> float:
     """
     How likely an event is to be drawn. "weight_grows" adds weight for
-    every 10 days in the current form: vampire hunters close in.
+    every 10 days in the current form: vampire hunters close in. wished
+    is the categories that could make the want or fear happen
+    (wish_categories()): they're likelier.
     """
 
     weight: float = event.get("weight", 1)
@@ -197,6 +200,9 @@ def event_weight(event: Event, character: Character) -> float:
 
     for _, trait in traits_of(character):
         weight *= 1 + trait.get("categories", {}).get(event.get("category"), 0)
+
+    if event.get("category") in wished:
+        weight *= 1 + WISH_WEIGHT
 
     season = current_season()
 
@@ -223,6 +229,7 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
     )
     eligible = [e for e in eligible if e["id"] not in exclude] or eligible
 
-    weights = [event_weight(event, character) for event in eligible]
+    wished = wish_categories()
+    weights = [event_weight(event, character, wished) for event in eligible]
 
     return random.choices(eligible, weights=weights)[0]

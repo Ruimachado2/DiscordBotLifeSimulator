@@ -1,0 +1,71 @@
+# The Harem Holiday: three or more lovers, one summer
+
+EVENT = {
+    "id": "affair_harem_holiday",
+    "stages": ["young_adult", "adult", "senior"],
+    "conditions": {"lovers": {"min": 3}},
+    "weight": 0.5,
+    "title": "The Harem Holiday",
+    "description": (
+        "Every one of your lovers wants a summer holiday with you. All in "
+        "August. Your travel agent has stopped returning your calls and "
+        "has started calling you 'the sultan'.\n\n"
+        "You count the weeks. There are not enough weeks."
+    ),
+    "options": [
+        {
+            "label": "One big villa for everyone",
+            "description": "One pool. Many sun loungers. Hopefully enough.",
+            "critical_success": "The villa holiday is legendary. Everyone gets on, there's a talent show, and the photos go straight into a framed collage on your wall.",
+            "success": "A week in a villa with all of them. Tense on day one, wonderful by day three.",
+            "mild_success": "The villa is fun, apart from the daily war over sun loungers. Everyone survives.",
+            "mild_failure": "There are only three sun loungers. {lover} flies home early and doesn't come back to you.",
+            "failure": "A fight over the last pain au chocolat splits the group. {lover} leaves the holiday, and you.",
+            "critical_failure": "The villa floods, the rota collapses and {lover} leaves you for the pool cleaner.",
+            "checks": {"social": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+XL", "social": "+M", "money": "-L"},
+            "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "failure_sets": {"lovers": "-1"},
+        },
+        {
+            "label": "Back-to-back holidays",
+            "description": "A different beach every week. Bring sun cream.",
+            "critical_success": "You do it: four beaches, four weeks, no mix-ups. You come home very tanned and very tired.",
+            "success": "Week after week of beaches. Everyone gets their holiday; you get a strange tan.",
+            "mild_success": "It works, mostly. You call one of them by the wrong name in Portugal, once.",
+            "mild_failure": "You send {lover} a postcard from the wrong country. They work it out and end things.",
+            "failure": "By week three you're so tired you fall asleep at dinner. {lover} ends it on the spot.",
+            "critical_failure": "Two of the holidays are at the same resort. On the same week. {lover} leaves you on the beach.",
+            "checks": {"health": 1, "stress": -1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "money": "-M", "stress": "+M"},
+            "failure_effects": {"stress": "+M"},
+            "failure_sets": {"lovers": "-1"},
+        },
+        {
+            "label": "Say work won't let you go",
+            "description": "Blame the boss. Everyone hates the boss.",
+            "critical_success": "Everyone believes you, and they all send you care packages. You have a lovely, quiet August.",
+            "success": "They grumble, but they believe you. A peaceful summer at home.",
+            "mild_success": "They believe you, but {lover} keeps sending pictures from the beach. Pointedly.",
+            "mild_failure": "{lover} rings your boss to check. Awkward.",
+            "failure": "{lover} turns up at your work to 'surprise' you and finds it closed for the summer.",
+            "critical_failure": "All of them turn up at your work to 'surprise' you. At the same time. Your boss asks for an explanation.",
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+M", "happiness": "-S"},
+        },
+        {
+            "label": "Stay home with a paddling pool",
+            "description": "Invite everyone. Bring your own towel.",
+            "critical_success": "The paddling pool party is the best day of the summer. The neighbours ask to join.",
+            "success": "A sunny afternoon in a paddling pool with everyone you love. Cheap and cheerful.",
+            "mild_success": "It's a bit cramped in the pool, but there are ice lollies.",
+            "mild_failure": "It rains. Everyone stands in the pool anyway, damp and quiet.",
+            "failure": "The pool bursts. Everyone goes home wet and grumpy.",
+            "critical_failure": "The pool bursts, floods the neighbour's garden, and the neighbour is your boss.",
+            "difficulty": "easy",
+            "effects": {"happiness": "+S", "stress": "-XS"},
+        },
+    ],
+}

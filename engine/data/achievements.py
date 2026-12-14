@@ -24,6 +24,8 @@ The summary has:
                     included, so "every category" is near impossible)
     meltdowns       stress meltdowns so far (engine/meltdowns.py)
     meltdown_spiral most meltdowns within SPIRAL_DAYS days
+    wishes          how this life's wants and fears ended, counted by
+                    outcome: granted, missed, came_true, conquered, faded
 """
 
 from typing import Any
@@ -128,6 +130,15 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: len(life["categories"]) >= 26,
     },
     {
+        "id": "through_the_fog",
+        "name": "Through the Fog",
+        "description": "Come out the other side of a depression",
+        "check": lambda life: (
+            "was_depressed" in life["character"]["flags"]
+            and "depressed" not in life["character"]["flags"]
+        ),
+    },
+    {
         "id": "hive_mind",
         "name": "Hive Mind",
         "description": "Five unanimous decisions in a row (3+ voters)",
@@ -145,6 +156,34 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Still married at 80",
         "check": lambda life: (
             life["character"]["partner"] == "married" and life["character"]["age"] >= 80
+        ),
+    },
+    # Partners at once: the main partner plus lovers (engine/partner.py).
+    {
+        "id": "spinning_plates",
+        "name": "Spinning Plates",
+        "description": "Have three partners at once",
+        "check": lambda life: (
+            (life["character"]["partner"] != "single") + life["character"]["lovers"] >= 3
+        ),
+    },
+    {
+        "id": "the_harem",
+        "name": "The Harem",
+        "description": "Have five partners at once",
+        "check": lambda life: (
+            (life["character"]["partner"] != "single") + life["character"]["lovers"] >= 5
+        ),
+    },
+    {
+        "id": "took_it_to_the_grave",
+        "name": "Took It to the Grave",
+        "description": "Die with a secret lover nobody found out about",
+        "check": lambda life: (
+            life["died"]
+            and life["character"]["partner"] != "single"
+            and life["character"]["lovers"] >= 1
+            and "open_relationship" not in life["character"]["flags"]
         ),
     },
     {
@@ -214,6 +253,24 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Pressure Cooker",
         "description": "Have ten stress meltdowns in one life",
         "check": lambda life: life["meltdowns"] >= 10,
+    },
+    {
+        "id": "dreams_come_true",
+        "name": "Dreams Come True",
+        "description": "Get thirty things you wanted in one life",
+        "check": lambda life: life["wishes"]["granted"] >= 30,
+    },
+    {
+        "id": "fearless",
+        "name": "Fearless",
+        "description": "Conquer thirty fears in one life",
+        "check": lambda life: life["wishes"]["conquered"] >= 30,
+    },
+    {
+        "id": "living_nightmare",
+        "name": "Living Nightmare",
+        "description": "Have five worst fears come true in one life",
+        "check": lambda life: life["wishes"]["came_true"] >= 5,
     },
 ]
 

@@ -11,7 +11,8 @@ from typing import Any
 import database
 from events import EVENTS, get_event
 
-from .data import flavour
+from .cast import sync_cast
+from .data import epitaphs
 from .data.achievements import ACHIEVEMENTS
 from .data.constants import (
     HEIRLOOMS,
@@ -29,6 +30,7 @@ from .meltdowns import is_meltdown
 from .names import fill_text, name_values, sync_names
 from .personality import personality_text, roll_personality
 from .types import Character, Legacy, LifeRecord
+from .wishes import refresh_wishes
 
 
 def epitaph_options(character: Character, life: LifeRecord) -> list[str]:
@@ -38,13 +40,13 @@ def epitaph_options(character: Character, life: LifeRecord) -> list[str]:
     """
 
     draw = random.Random(f"{character.get('fate_seed', 0)}:epitaph")
-    fitting = [text for test, text in flavour.EPITAPHS if test(character, life)]
+    fitting = [text for test, text in epitaphs.EPITAPHS if test(character, life)]
     draw.shuffle(fitting)
-    generic = list(flavour.GENERIC_EPITAPHS)
+    generic = list(epitaphs.GENERIC_EPITAPHS)
     draw.shuffle(generic)
 
-    picked = fitting[: flavour.EPITAPH_CHOICES - 1]
-    picked += [t for t in generic if t not in picked][: flavour.EPITAPH_CHOICES - len(picked)]
+    picked = fitting[: epitaphs.EPITAPH_CHOICES - 1]
+    picked += [t for t in generic if t not in picked][: epitaphs.EPITAPH_CHOICES - len(picked)]
 
     values = {
         **name_values(character),
@@ -109,6 +111,7 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
         "unanimous_run": unanimous_run,
         "meltdowns": len(meltdown_days),
         "meltdown_spiral": spiral,
+        "wishes": database.wish_outcomes(),
     }
 
 
@@ -196,7 +199,9 @@ def new_life(inherit: bool = True) -> Legacy | None:
         fate_seed=random.randrange(1_000_000_000),
         personality=roll_personality(),
     )
+    sync_cast()
     sync_names()
+    refresh_wishes()
 
     if not (inherit and last and not previous["alive"] and previous["life"] == last["id"]):
         return None
