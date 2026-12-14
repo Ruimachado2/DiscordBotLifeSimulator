@@ -17,6 +17,7 @@ import multiprocessing
 import os
 import random
 import statistics
+import sys
 import time
 from datetime import date, datetime
 
@@ -428,6 +429,15 @@ def build_report(lives, settings):
 # -----------------------------------
 
 
+def show_progress(number, count):
+    """Lives done so far: on one line in a terminal, every 10% in a file."""
+
+    if sys.stdout.isatty():
+        print(f"\r  {number}/{count} lives", end="", flush=True)
+    elif number % max(1, count // 10) == 0 or number == count:
+        print(f"  {number}/{count} lives", flush=True)
+
+
 def balance_report(count, max_days, policy, seed, jobs, log_path):
     """Play count lives over jobs processes and write the balance report."""
 
@@ -446,14 +456,14 @@ def balance_report(count, max_days, policy, seed, jobs, log_path):
         setup_worker(session.VOTERS, today)
         for number, job in enumerate(work, 1):
             lives.append(play_life(job))
-            print(f"\r  {number}/{count} lives", end="", flush=True)
+            show_progress(number, count)
     else:
         context = multiprocessing.get_context("spawn")
         with context.Pool(jobs, setup_worker, (session.VOTERS, today)) as pool:
             for number, facts in enumerate(pool.imap(play_life, work), 1):
                 lives.append(facts)
-                print(f"\r  {number}/{count} lives", end="", flush=True)
-    print(f"  ({time.monotonic() - started:.0f}s)")
+                show_progress(number, count)
+    print(f"  Done in {time.monotonic() - started:.0f}s")
 
     settings = {
         "Date": f"{datetime.now():%Y-%m-%d %H:%M}",
