@@ -13,6 +13,8 @@ EVENT = {
         "The eyes of the statue are made of real gems. They seem to follow you."
     ),
     "faction": None,
+    # Rarer than most cards: /activity can also lead here.
+    "weight": 0.5,
     "options": [
         {
             "label": "Offer some money",
@@ -39,8 +41,8 @@ EVENT = {
             "failure": "The pin slips and it's rather more than a drop. Grizelda accepts it while you look for a plaster.",
             "critical_failure": "You pass out face-first on the altar. You wake at dusk, pale, with a crick in your neck. She took what she wanted.",
             "checks": {"health": 1},
-            "effects": {"health": "-S", "stress": "-S"},
-            "failure_effects": {"health": "-M"},
+            "effects": {"health": "-XS", "stress": "-S"},
+            "failure_effects": {"health": "-S"},
             "sets": {"rep": {"goddess": "+3"}},
             "failure_sets": {"rep": {"goddess": "+1"}},
         },
