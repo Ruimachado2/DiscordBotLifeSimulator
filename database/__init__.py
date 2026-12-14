@@ -21,6 +21,7 @@ one. Calling a function before choosing a game fails loudly.
     moodlets.py    when each of the character's moods wears off
     lives.py       finished lives, achievements, epitaph votes
     recap.py       daily stats and what the weekly recap reads
+    wishes.py      the character's wants and fears
 """
 
 from . import connection
@@ -35,3 +36,4 @@ from .recap import *
 from .schema import *
 from .state import *
 from .votes import *
+from .wishes import *

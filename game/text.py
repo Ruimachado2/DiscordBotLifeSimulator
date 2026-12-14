@@ -63,6 +63,11 @@ def status_text(character):
     if character.get("tokens"):
         lines.append(f"🎟️ Community tokens: {character['tokens']}")
 
+    wishes = engine.wishes_text(character)
+
+    if wishes:
+        lines.append(wishes)
+
     for flag, trait in engine.traits_of(character):
         if not engine.is_mood(flag):
             lines.append(f"✨ {trait['name']}: {trait['description']}")

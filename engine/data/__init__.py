@@ -9,6 +9,7 @@ with no rules in them.
     traits.py        flags that give a lasting bonus to some rolls
     moodlets.py      moods (mood_ flags) that wear off after a few days
     personality.py   the personality scales each life rolls
+    wishes.py        the wants and fears a character can have
     omens.py         omens: random ones and the dates that always have one
     crazy_days.py    dates with extra polls, and the chance of a random one
     seasons.py       times of year that make some categories likelier

@@ -374,6 +374,22 @@ VETO_OPTION: Option = {
 }
 
 
+# Wants and fears (data/wishes.py). A want that doesn't come true in
+# WANT_DAYS is let go; a fear that never comes up fades after FEAR_DAYS.
+WANT_DAYS = 10
+FEAR_DAYS = 10
+
+# What a want or a fear does when it comes true, is let go or is beaten.
+WANT_GRANTED: Changes = {"happiness": 10, "stress": -5}
+WANT_MISSED: Changes = {"happiness": -3}
+FEAR_CAME_TRUE: Changes = {"stress": 10, "happiness": -5}
+FEAR_CONQUERED: Changes = {"happiness": 7, "stress": -7}
+
+# Events that could make a want or a fear happen are this much likelier
+# (2 = three times as likely), so they have a fair chance of coming up.
+WISH_WEIGHT = 2
+
+
 # Votes the players start themselves instead of waiting for an event:
 # the shop (/shop, "shop" in the playtester) and activities (/activity,
 # "do" in the playtester). Cards marked "shop": True or "activity": True

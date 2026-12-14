@@ -224,6 +224,8 @@ def show_report(report, votes_text=None):
         for reason, changes in report["upkeep"]:
             print(f"    {reason:<36} {describe_changes(changes)}")
 
+    for wish in report["wishes"]:
+        print(cyan("  " + engine.wish_line(*wish).replace("*", "")))
     for flag in report["moods_ended"]:
         print(dim(f"  {engine.MOODLETS[flag]['name']} wore off"))
 

@@ -260,6 +260,20 @@ def initialize():
             )
         """)
 
+        # Wants and fears (kind "want" or "fear"): the current ones have
+        # no outcome yet. A new table needs no new schema version: old
+        # files simply gain it.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS wishes (
+                game_id INTEGER NOT NULL,
+                kind TEXT,
+                wish TEXT,
+                until_day INTEGER,
+                outcome TEXT
+            )
+        """)
+        db.execute("CREATE INDEX IF NOT EXISTS wishes_game ON wishes (game_id, kind)")
+
         # Moodlets: the last day each mood flag (mood_...) lasts. A new
         # table needs no new schema version: old files simply gain it.
         db.execute("""

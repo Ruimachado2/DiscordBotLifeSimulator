@@ -47,6 +47,7 @@ __all__ = [
     "Stage",
     "Trait",
     "Upkeep",
+    "Wish",
 ]
 
 
@@ -362,6 +363,9 @@ class DayReport(TypedDict):
 
     upkeep: list[Upkeep]
     flag_changes: list[str]
+    wishes: list[tuple[str, str, str]]
+    """Wants and fears that came true, were beaten, let go or new today,
+    as (kind, wish id, what happened): see wishes.py."""
     combos: list[tuple[str, str, str]]
     """Moods that fused today, as (mood, mood, the new mood)."""
     moods_ended: list[str]
@@ -468,6 +472,20 @@ class Trait(TypedDict):
     checks: NotRequired[dict[str, int]]
     daily: NotRequired[Changes]
     categories: NotRequired[dict[str, float]]
+
+
+class Wish(TypedDict):
+    """Something the character wants, or is afraid of (data/wishes.py)."""
+
+    text: str
+    emoji: str
+    categories: list[str]
+    """Events that may make it happen (they're drawn more often)."""
+    check: Callable[["DayReport"], bool]
+    """True on the day it comes true."""
+    conquer: NotRequired[Callable[["DayReport"], bool]]
+    """Fears only: True on the day the fear is faced and beaten."""
+    conditions: NotRequired[Conditions]
 
 
 class Moodlet(Trait):

@@ -14,9 +14,11 @@ below it, in the order they happen:
          _book_followups()   follow-up events for later days
          _save_history()     the history row
          _check_event_death()
+    check_wishes()       a want or a fear coming true (wishes.py)
     2. _end_of_day()     daily upkeep, health and old-age deaths,
                          depression, growth
-    3. _new_day()        the day moves on (or the death is recorded)
+    3. _new_day()        the day moves on, with new wants and fears (or
+                         the death is recorded)
     4. _unlock_achievements()  and the hall of past lives
 
 The steps save to the database as they go, so each one reads the
@@ -58,6 +60,7 @@ from .partner import partner_text, sync_partner
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
 from .types import Character, DayReport, Event, Modifier, Omen, Option, RollResult
+from .wishes import check_wishes, refresh_wishes
 
 
 def play_day(
@@ -112,6 +115,11 @@ def play_day(
     report["after_event"] = database.get_character()
     database.drop_expired(before["day"] - FOLLOWUP_GRACE_DAYS)
 
+    # Did the event make a want or a fear come true?
+    if report["after_event"]["alive"] and report["result"]:
+        report["wishes"] = check_wishes(report)
+        report["after_event"] = database.get_character()
+
     # 2. Daily upkeep, 3. a new day, 4. achievements and the end of a life.
     if report["after_event"]["alive"]:
         _end_of_day(report, leanings)
@@ -137,6 +145,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "cause": None,
         "birthday": False,
         "flag_changes": [],
+        "wishes": [],
         "combos": [],
         "moods_ended": [],
         "scheduled": [],
@@ -428,6 +437,7 @@ def _new_day(report: DayReport) -> None:
 
     if character["alive"]:
         database.advance_day(days_per_year(character["age"]))
+        report["wishes"] += refresh_wishes(report["wishes"])
         report["moods_ended"] = expire_moodlets()
         after = database.get_character()
         report["birthday"] = after["age"] != before["age"]

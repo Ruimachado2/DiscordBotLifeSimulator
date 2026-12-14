@@ -30,6 +30,7 @@ Where things are:
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
                    the date)
     voters.py      voter credit and awards
+    wishes.py      the character's wants and fears
     lives.py       achievements, score, epitaphs, new lives
     cards.py       checks every event card when the engine loads
     helpers.py     small helpers
@@ -46,6 +47,7 @@ from .data.forms import FORMS
 from .data.moodlets import COMBOS, MOODLETS
 from .data.personality import PERSONALITY
 from .data.traits import TRAITS
+from .data.wishes import FEARS, WANTS
 from .dates import *
 from .day import *
 from .depression import *
@@ -66,6 +68,7 @@ from .rolls import *
 from .stages import *
 from .types import *
 from .voters import *
+from .wishes import *
 
 # The date is changed with engine.dates.TODAY: a copy here would do
 # nothing, so don't offer one.

@@ -72,6 +72,9 @@ def show_stats(character):
         print(f"  {'items':<13}{', '.join(items)}")
     if character["tokens"]:
         print(f"  {'tokens':<13}{character['tokens']} (veto an event or reroll a failure)")
+    for kind, _, wish, days in engine.current_wishes(character):
+        left = f" ({days}d left)" if kind == "want" else ""
+        print(f"  {kind:<13}{wish['text']}{left}")
     season = engine.current_season()
     omen = engine.omen_for(character)
     print(
@@ -146,7 +149,8 @@ def show_draw(character):
     happened = engine.past_event_ids()
     recent = engine.recent_event_titles()
     eligible, rule = engine.eligible_events(character, happened, recent, database.get_scheduled())
-    total_weight = sum(engine.event_weight(e, character) for e in eligible)
+    wished = engine.wish_categories()
+    total_weight = sum(engine.event_weight(e, character, wished) for e in eligible)
 
     heading("Event draw")
     print(
@@ -160,9 +164,9 @@ def show_draw(character):
         print(dim(f"  Events already happened: {', '.join(sorted(happened))}"))
     print()
 
-    ordered = sorted(eligible, key=lambda e: -engine.event_weight(e, character))
+    ordered = sorted(eligible, key=lambda e: -engine.event_weight(e, character, wished))
     for event in ordered:
-        weight = engine.event_weight(event, character)
+        weight = engine.event_weight(event, character, wished)
         chance = weight / total_weight * 100
         tags = []
         if event.get("conditions"):
