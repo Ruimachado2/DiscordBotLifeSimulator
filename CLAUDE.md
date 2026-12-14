@@ -43,6 +43,7 @@ rename a file.
 |---|---|
 | `main.py` | Starts the bot. The token is `DISCORD_TOKEN` in `.env` |
 | `game_tutorial.md` | The player guide: every rule explained for players. Update it with every player-facing change |
+| `admin_guide.md` | The server admin guide: invite, permissions, the game channel, admin commands. Update it when admin commands, the bot's Discord permissions or intents, or poll times change |
 | `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
 | `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, omens, crazy days, seasons, names, epitaphs |
 | `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
@@ -84,6 +85,7 @@ rename a file.
 - Mutations: `mut_` flags that stack, work like traits and each bring their own option (`engine/data/mutations.py`, `engine/mutations.py`). On some polls (`MUTATION_OPTION_CHANCE`, fixed per poll from the fate seed) a mutant gets one of those options added to the event's own. `"mut_random"` on a card gives a new one. Mutations only come from events during a life: a new life never starts with one. The card checker checks the mutations' options too. Cards in `events/mutations/`
 - Strange moods: a follow-up chain in `events/strange_moods/`, once a life (`had_strange_mood`). A fey mood (happy enough) or a fell mood (unhappy; depression makes it likelier) has the channel vote on materials over a poll or two (`fey_*`/`fell_*` flags, `fey_inspired` or `fey_wrong_material` traits), then the creation poll offers the option for the material gathered: success gives an `item_artefact_` trait, failure `gone_mad` (a trait with its own way back). Traits in `engine/data/traits.py`
 - Places away from home: `place` and `place_day` on the character (`engine/places.py`, list in `engine/data/places.py`). Cards send them with `{"place": "flumpania"}` in option sets (not the event's own sets, which run after the option's) and back with `"home"`; `"place"` on a card means it's only drawn there, and home cards, meltdowns and menus wait while away. The place works like a trait (`place_<id>` in `traits_of()`). Abroad (Flumpania, via `travel_wrong_flight`): the home job pays nothing and is lost after `JOB_WAITS_DAYS`, family is missed, a `job_abroad` job pays there, and a visa follow-up offers citizenship. Time stands still (Lintwold, via `home_back_of_the_wardrobe`): no ageing or home upkeep, home follow-ups are put back a day each day; the way out needs `{"days_away": {"min": 5}}`. Playtester `set place lintwold`
+- Crossovers: two systems meeting (`engine/crossovers.py`, table in `engine/data/crossovers.py`). A crossover is active while its `when` conditions hold (card conditions, plus the new `{"mutations": {"min": 1}}`) and gives a roll bonus on options in some categories, on cards featuring a cast member, or checking some stats, and/or draw weights. Reactions: a big change today (`REACTION_TRIGGERS`: mutation, form, gone_mad, depressed, meltdown, lost_job, lover, home) has `REACTION_CHANCE` to book a `"reaction"` card (followup_only, `events/reactions/`) for tomorrow, from the first trigger with a fitting card. Forms with `no_mutations` (frog, zombie) can't gain mutations. New systems should add crossovers with the old ones
 - Fitness: a 0–100 stat (starts at 50, fades without training). 70+ gives +1 on rolls that check health and faster healing; 25 or less gives −1. Numbers in `constants.py` (`FIT_FROM`, `FITNESS_FADE_EVERY`...)
 
 ## Adding an event card
@@ -117,6 +119,7 @@ suite. Checks are the card checker plus seeded playtester runs.
 .venv/Scripts/python.exe playtest.py --play                       # play by hand as on Discord: no draw, ids or testing commands
 .venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~20s)
 .venv/Scripts/python.exe playtest.py --auto 60 --seed 1 --no-log    # 60 simulated days
+.venv/Scripts/python.exe playtest.py --balance 500 --seed 1         # balance report: % of lives where X happens (~25 min, 4 cores)
 .venv/Scripts/python.exe playtest.py --date 2026-10-31 ...          # test a season
 .venv/Scripts/python.exe -m playtester.games_check                  # games can't see each other (<1s)
 ```
@@ -131,6 +134,12 @@ suite. Checks are the card checker plus seeded playtester runs.
   an old log.
 - `--lives 20` takes about 2.5 minutes. Run long simulations in the
   background.
+- `--balance N` plays N independent lives over every CPU (`--jobs`) and
+  writes `logs/<time>_balance<N>_seed<S>.md`: how often each system,
+  form, place, flag, card and death shows up, with targets
+  (`HIGHLIGHTS` in `playtester/balance.py`) marking what's too common or
+  rare. Each life is its own game, so the report is the same for any
+  `--jobs`. A new system should add its line to `HIGHLIGHTS`.
 - Pass `--db <scratch path>` or `--no-log` so test runs don't touch
   `data/playtest.db` or add files to `logs/` unless a log is wanted.
 - The bot itself needs a Discord token. Don't start it unless asked.

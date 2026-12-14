@@ -5,6 +5,8 @@ The offline tester's code. Run it with: python playtest.py
     interactive.py  you pick the options; the prompt's commands
     autopilot.py    --auto: simulated voters play day after day
     lives.py        --lives: many whole lives, summarised
+    balance.py      --balance: many lives in parallel, and a report of
+                    how often everything happens (with targets)
     actions.py      playing a day, typed votes, "set" changes
     display.py      the character, the draw, the hall, the story
     event_view.py   an event card with odds, and a day's report

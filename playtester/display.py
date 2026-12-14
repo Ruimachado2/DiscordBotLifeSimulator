@@ -159,7 +159,9 @@ def show_draw(character):
     recent = engine.recent_event_titles()
     eligible, rule = engine.eligible_events(character, happened, recent, database.get_scheduled())
     wished = engine.wish_categories()
-    total_weight = sum(engine.event_weight(e, character, wished) for e in eligible)
+    boosts = engine.crossover_weights(character)
+    weights = {e["id"]: engine.event_weight(e, character, wished, boosts) for e in eligible}
+    total_weight = sum(weights.values())
 
     heading("Event draw")
     print(
@@ -173,9 +175,9 @@ def show_draw(character):
         print(dim(f"  Events already happened: {', '.join(sorted(happened))}"))
     print()
 
-    ordered = sorted(eligible, key=lambda e: -engine.event_weight(e, character, wished))
+    ordered = sorted(eligible, key=lambda e: -weights[e["id"]])
     for event in ordered:
-        weight = engine.event_weight(event, character, wished)
+        weight = weights[event["id"]]
         chance = weight / total_weight * 100
         tags = []
         if event.get("conditions"):

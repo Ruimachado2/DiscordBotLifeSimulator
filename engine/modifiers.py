@@ -6,6 +6,7 @@ checks add to the D20, and the success chance shown on polls.
 from collections.abc import Iterable
 
 from .cast import opinion_modifiers
+from .crossovers import crossover_modifiers
 from .data.constants import FIT_FROM, FITNESS_ROLL_BONUS, MAX_MODIFIER, UNFIT_BELOW, WILD
 from .depression import depression_modifiers, is_depressed
 from .effects import difficulty_of, traits_of
@@ -91,6 +92,8 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     modifiers += opinion_modifiers(option, character)
     # More than one partner makes romance harder (uncapped).
     modifiers += juggling_modifiers(option, character)
+    # Two systems meeting: a werewolf with the pets, precognition and the rival...
+    modifiers += crossover_modifiers(option, character)
 
     # Fitness helps anything physical (options that check health).
     if "health" in checks and "fitness" not in checks:

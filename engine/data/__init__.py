@@ -14,6 +14,8 @@ with no rules in them.
     personality.py   the personality scales each life rolls
     cast.py          the recurring cast: a rival, a neighbour, a mentor, an ex
     places.py        home, and the places cards send the character to
+    crossovers.py    systems meeting: two states that change rolls and
+                     draws together, and what people react to
     wishes.py        the wants and fears a character can have
     omens.py         omens: random ones and the dates that always have one
     crazy_days.py    dates with extra polls, and the chance of a random one
