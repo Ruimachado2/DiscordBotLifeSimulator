@@ -9,6 +9,7 @@ from discord import app_commands
 
 import database
 import engine
+from events import EVENTS
 
 from ..channel import find_channel
 from ..client import bot
@@ -116,6 +117,40 @@ async def token_loud(interaction: discord.Interaction):
         f"📣 **{interaction.user.display_name}** is using their loud voice: their vote counts "
         f"{engine.LOUD_WEIGHT} times in today's poll. If what they shout for goes wrong, "
         "they'll get the blame.",
+    )
+
+
+@token_group.command(
+    name="sponsor", description="Spend a token: an option of today's poll gets +1 if it wins."
+)
+@app_commands.describe(option="The option's letter (A, B, C...)")
+async def token_sponsor(interaction: discord.Interaction, option: str):
+    state = database.get_game_state()
+    event = next((e for e in EVENTS if e["id"] == state["current_event"]), None)
+
+    if not state["active"] or event is None:
+        await interaction.response.send_message(
+            "🪙 There's no poll open to sponsor.", ephemeral=True
+        )
+        return
+
+    letter = option.strip().upper()[:1]
+    index = ord(letter) - ord("A") if letter.isalpha() else -1
+    character = database.get_character()
+    event = engine.personalise(event, character)
+
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    problem = engine.sponsor_option(interaction.user.id, event, index)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    await announce(
+        interaction,
+        f"💰 **{interaction.user.display_name}** is sponsoring option **{letter}**: if it wins, "
+        f"its roll gets +{engine.SPONSOR_BONUS}. If it works the character will be grateful; "
+        "if it goes wrong, they'll remember who backed it.",
     )
 
 

@@ -185,3 +185,7 @@ playtest, so it must stay green.
 - Balance numbers go in `engine/data/`, not inline in logic.
 - Commit messages: a short title, then a `-` bullet list of what changed
   in player terms. **No `Co-Authored-By: Claude` line.**
+- Pull requests target `main`. If one is stacked on another branch,
+  change its base to `main` before merging: merging into a branch that
+  is already merged leaves the work out of `main` (this lost six token
+  actions and strange moods once).
