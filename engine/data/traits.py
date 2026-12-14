@@ -228,4 +228,10 @@ TRAITS: dict[str, Trait] = {
         "checks": {"happiness": 1},
         "categories": {"food_disasters": 0.5, "family_chaos": 0.25},
     },
+    # The mischievous demon (data/demon.py): Pib, while he's living there.
+    "demon_haunting": {
+        "name": "Haunted by Pib",
+        "description": "A minor demon of mild inconvenience lives here now. A prank a night, money doubled, chaos offered",
+        "categories": {"demon": 2.0},
+    },
 }

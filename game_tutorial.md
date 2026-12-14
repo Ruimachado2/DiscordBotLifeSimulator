@@ -366,6 +366,31 @@ third day: you have to keep training.
 **Depression** builds or eases (see [Depression](#12-depression)), and the
 **personality** grows a little (see [Personality](#10-personality)).
 
+### Pib, the demon who hates a rut 😈
+
+If life goes **25 days without a big change**, Pib, a minor demon of
+mild inconvenience, moves in. A big change is any of: a new or lost job
+or pay change, a new partner or a break-up, a new lover, a move, a baby,
+a pet arriving or leaving, a new form, going somewhere, a mutation, a
+meltdown, going mad or getting depressed.
+
+While Pib lives with you:
+
+- **A prank every night**, listed with the everyday costs: your keys in
+  the freezer (+3 stress), a bill paid in Monopoly money (−4 money),
+  every alarm set to 4:13am... Now and then he does something nice.
+- **"😈 Let Pib handle it"** joins about 2 in 5 polls. It's a hard
+  option with big rewards (happiness, money, less stress, and a
+  jackpot on a natural 20) and a big mess if it fails.
+- **Money doubles**: whatever money the day's event wins *or loses* is
+  doubled. He loves a gamble.
+- His own events turn up much more often (a deal, a dare, a party),
+  and some of them can get rid of him.
+
+He leaves on his own the moment life changes in a big way again: he
+gets bored. Having him move in earns **A Demon Moved In**; getting rid
+of him with one of his own events earns **Exorcist**.
+
 ---
 
 ## 8. Money, work, home and debt
@@ -1338,6 +1363,8 @@ A life's score is:
 | The Mood Took Them | Go mad when a strange mood fails |
 | Naturalised | Become a citizen of Flumpania |
 | Back Through the Coats | Find the way out of Lintwold |
+| A Demon Moved In | Get stuck in a rut long enough for Pib to move in |
+| Exorcist | Get rid of Pib yourself |
 
 ---
 

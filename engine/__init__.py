@@ -33,6 +33,7 @@ Where things are:
                    abroad (Flumpania) or where time stands still
     menus.py       the shop and activities: votes players start themselves
     meltdowns.py   stress meltdowns and the spiral that follows
+    demon.py       the mischievous demon who moves in when life is in a rut
     moodlets.py    moods that wear off after a few days, and fuse
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
@@ -83,6 +84,7 @@ from .data.wishes import FEARS, WANTS
 from .dates import *
 from .day import *
 from .deaths import *
+from .demon import *
 from .depression import *
 from .draw import *
 from .effects import *
