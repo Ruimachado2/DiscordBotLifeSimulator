@@ -27,6 +27,7 @@ from .data.tokens import (
     CURSES,
     DISLIKED_AT,
     DISLIKED_VOTE,
+    EXORCISE_FAVOUR,
     FAVOUR_MAX,
     FAVOUR_MIN,
     FAVOUR_WORDS,
@@ -148,11 +149,20 @@ def pick_poll_winner(user_votes: dict[int, int], day: int | None = None) -> tupl
     return random.choice(favoured or tied), tied
 
 
-def possession_weights(user_ids: Iterable[int]) -> dict[int, float]:
-    """How likely each voter is to be the possessed one: disliked players more."""
+def possession_weights(user_ids: Iterable[int], day: int | None = None) -> dict[int, float]:
+    """
+    How likely each voter is to be the possessed one: disliked players
+    more, and never someone who exorcised themselves on this day.
+    """
+
+    safe = acting_today("exorcise", day) if day is not None else set()
 
     return {
-        user_id: POSSESSION_DISLIKED if player(user_id)["favour"] <= DISLIKED_AT else 1.0
+        user_id: 0.0
+        if user_id in safe
+        else POSSESSION_DISLIKED
+        if player(user_id)["favour"] <= DISLIKED_AT
+        else 1.0
         for user_id in user_ids
     }
 
@@ -499,11 +509,46 @@ def reserve_name(user_id: int, key: str, name: str, playtest: bool = False) -> s
     return ""
 
 
+# Exorcise
+
+
+def exorcise(user_id: int, playtest: bool = False) -> tuple[str, str | None]:
+    """
+    A player spends a token so they can't be possessed today, and the
+    newest curse on the character is lifted (the character is grateful).
+    Returns (a problem or "", the name of the curse lifted or None).
+    """
+
+    character = database.get_character()
+    problem = token_problem(user_id, character, playtest)
+
+    if problem:
+        return problem, None
+
+    spend_token(user_id, playtest)
+    curses = [action for action in active_spells(character) if action["action"] == "curse"]
+    lifted = None
+
+    if curses:
+        newest = curses[-1]
+        flag = newest["target"] or ""
+        database.end_token_action(newest["id"])
+        database.set_character(flags=apply_flag_changes(character["flags"], [f"-{flag}"]))
+        change_favour(user_id, EXORCISE_FAVOUR)
+        lifted = SPELLS[flag]["name"]
+
+    database.add_token_action(
+        character["day"], user_id, "exorcise", f"lifted:{lifted}" if lifted else None
+    )
+    return "", lifted
+
+
 # Awards counted from token actions: {stat: (action, how its target starts)}.
 TOKEN_AWARD_STATS = {
     "kingmaker": ("loud", "won"),
     "patron": ("sponsor", "worked"),
     "godparent": ("name", "used:"),
+    "exorcist": ("exorcise", "lifted:"),
 }
 
 

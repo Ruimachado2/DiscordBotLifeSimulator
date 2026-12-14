@@ -142,7 +142,7 @@ async def finish_day(bot):
     else:
         # Credit goes by how people really voted, before any possession.
         user_votes = database.get_user_votes(day)
-        possession = engine.possess(user_votes, options, engine.possession_weights(user_votes))
+        possession = engine.possess(user_votes, options, engine.possession_weights(user_votes, day))
 
         if possession:
             database.move_vote(day, possession["voter"], possession["now"])
