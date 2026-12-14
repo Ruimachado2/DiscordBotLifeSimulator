@@ -485,6 +485,26 @@ DEATH_HEALTH = "Their health finally gave out"
 DEATH_OLD_AGE = "Died peacefully of old age"
 
 
+# Freak mishaps (engine/mishaps.py): every night, MISHAP_CHANCE that a
+# freak mishap ends the life, so careful play doesn't always reach old
+# age. MISHAP_RUN_DOWN_FACTOR times as likely at MISHAP_RUN_DOWN_HEALTH
+# health or less, or MISHAP_RUN_DOWN_STRESS stress or more;
+# MISHAP_FIT_FACTOR times as likely when fit (fitness FIT_FROM+).
+MISHAP_CHANCE = 0.0025
+
+
+MISHAP_RUN_DOWN_FACTOR = 2.0
+
+
+MISHAP_RUN_DOWN_HEALTH = 40
+
+
+MISHAP_RUN_DOWN_STRESS = 75
+
+
+MISHAP_FIT_FACTOR = 0.5
+
+
 # Stress meltdowns (engine/meltdowns.py). From MELTDOWN_FROM stress the
 # day's event may be a meltdown instead: MELTDOWN_BASE, plus
 # MELTDOWN_PER_POINT for every point of stress above it, plus

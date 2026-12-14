@@ -51,6 +51,7 @@ Where things are:
     hexes.py       tokens spent on other players: possess, mute, swap, steal
     tokens.py      players' personal tokens, favour, blessings and curses
     twilight.py    old age: health scares, frail or hale, the bucket list
+    mishaps.py     freak mishaps: a tiny nightly chance of a sudden silly end
     lives.py       achievements, score, epitaphs, new lives
     deaths.py      the death collection: every way the game's lives ended
     cards.py       checks every event card when the engine loads
@@ -109,6 +110,7 @@ from .injuries import *
 from .lives import *
 from .meltdowns import *
 from .menus import *
+from .mishaps import *
 from .modifiers import *
 from .moments import *
 from .moodlets import *
