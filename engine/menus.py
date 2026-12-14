@@ -15,11 +15,12 @@ picked it. It rolls the dice like any option, but doesn't use up a day.
 from typing import Any, cast
 
 import database
-from events import EVENTS
+from events import EVENTS, get_event
 
 from .cast import apply_cast_changes
 from .data.constants import MENU_MAJORITY, MENUS
 from .effects import apply_flag_changes
+from .factions import apply_rep_changes, rep_changes
 from .henchperson import sync_henchperson
 from .moodlets import sync_moodlets
 from .names import personalise
@@ -135,7 +136,7 @@ def take_choice(
 ) -> MenuReport:
     """
     Do what the community picked from a menu and save it: costs, the
-    roll's effects, flags and follow-ups. The day doesn't move on.
+    roll's effects, flags, faction standing and follow-ups. The day doesn't move on.
 
     votes is {option index: count} from the vote and winner the picked
     index (leave both out for an offline pick). report["blocked"] lists
@@ -154,6 +155,7 @@ def take_choice(
         "result": None,
         "flag_changes": [],
         "combos": [],
+        "rep_changes": [],
         "scheduled": [],
         "votes": votes,
         "voters": sum(votes.values()) if votes else None,
@@ -177,6 +179,14 @@ def take_choice(
         )
 
     apply_cast_changes(result["cast_changes"])
+
+    # Standing with the factions: the choice's own "rep", and its card's
+    # faction by the outcome, as for the day's event (factions.py).
+    card = get_event(choice["event_id"])
+
+    if card:
+        report["rep_changes"] = apply_rep_changes(rep_changes(card, result))
+
     sync_henchperson(database.get_character())  # a henchperson just hired gets a name
     report["combos"] = sync_moodlets(result["flag_changes"], starts=before["day"])
 
