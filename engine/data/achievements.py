@@ -357,6 +357,8 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Where Did the Pet Go?",
         "description": "Offer a pet at Grizelda's altar",
         "check": lambda life: "offered_a_pet" in life["character"]["flags"],
+    },
+    {
         "id": "most_wanted",
         "name": "Most Wanted",
         "description": f"Be wanted by {MOST_WANTED} hunters at once",
