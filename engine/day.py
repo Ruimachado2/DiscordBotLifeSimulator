@@ -14,7 +14,8 @@ below it, in the order they happen:
          _book_followups()   follow-up events for later days
          _save_history()     the history row
          _check_event_death()
-    2. _end_of_day()     daily upkeep, health and old-age deaths, growth
+    2. _end_of_day()     daily upkeep, health and old-age deaths,
+                         depression, growth
     3. _new_day()        the day moves on (or the death is recorded)
     4. _unlock_achievements()  and the hall of past lives
 
@@ -38,6 +39,7 @@ from .data.constants import (
     TOKENS_MAX,
 )
 from .dates import omen_for, omen_modifiers
+from .depression import update_depression
 from .effects import apply_flag_changes, resolve_sets
 from .growth import (
     Leanings,
@@ -149,6 +151,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "lucky": None,
         "epitaphs": None,
         "momentum": None,
+        "depression": None,
         "personality_changes": [],
         "new_partner": None,
     }
@@ -389,6 +392,10 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
 
     elif random.random() < old_age_death_chance(character["age"], character["form"]):
         kill("Died peacefully of old age")
+
+    # Low days build up into depression; good days lift it.
+    if database.get_character()["alive"]:
+        report["depression"] = update_depression(report["before"])
 
     # The personality slowly grows from choices and how life goes.
     character = database.get_character()

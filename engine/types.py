@@ -16,7 +16,7 @@ checker (cards.py) refuses fields that aren't listed here.
 
 from collections.abc import Callable
 from datetime import date
-from typing import Any, NamedTuple, NotRequired, TypedDict
+from typing import Any, Literal, NamedTuple, NotRequired, TypedDict
 
 __all__ = [
     "Changes",
@@ -177,7 +177,7 @@ class Event(TypedDict):
     forms: NotRequired[list[str]]
     """The forms it happens in (default: humans and most creatures)."""
     season: NotRequired[str]
-    """Only drawn in this season (SEASONS in data/flavour.py)."""
+    """Only drawn in this season (SEASONS in data/seasons.py)."""
     sets: NotRequired[Sets]
     """Changes made whatever is picked, usually story flags."""
     followup: NotRequired[Followup]
@@ -230,6 +230,8 @@ class Character(TypedDict):
     """"parents", "shared" or "own_place"."""
     partner: str
     """"single", "dating" or "married"."""
+    lovers: int
+    """Partners beside the main one (affairs, an open relationship...)."""
     children: int
     pets: int
     form: str
@@ -246,10 +248,12 @@ class Character(TypedDict):
     """Makes "Let fate decide" repeatable for this life."""
     momentum: int
     """High successes in a row (positive) or failures in a row (negative)."""
+    gloom: int
+    """Low days building up towards depression (depression.py)."""
 
     # Stored as JSON text; personality.py, growth.py and names.py read them.
     names: str
-    """The names of the partner, children, pets and friend."""
+    """The names of the partner, lovers, children, pets and friend."""
     personality: str
     """Scores, {scale: score}."""
     leanings: str
@@ -363,6 +367,8 @@ class DayReport(TypedDict):
     """(old form, new form)."""
     momentum: tuple[int, int] | None
     """(old momentum, new momentum)."""
+    depression: Literal["started", "lifted"] | None
+    """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
     new_partner: str | None
@@ -477,7 +483,7 @@ class PersonalityScale(TypedDict):
 
 
 class Season(TypedDict):
-    """A time of year that makes some categories likelier (data/flavour.py)."""
+    """A time of year that makes some categories likelier (data/seasons.py)."""
 
     id: str
     emoji: str
@@ -487,7 +493,7 @@ class Season(TypedDict):
 
 
 class Omen(TypedDict):
-    """A sign that changes the day's roll (data/flavour.py)."""
+    """A sign that changes the day's roll (data/omens.py)."""
 
     id: str
     emoji: str
@@ -508,7 +514,7 @@ class MenuInfo(TypedDict):
 
 
 class CrazyDay(TypedDict):
-    """A day with extra polls (data/flavour.py)."""
+    """A day with extra polls (data/crazy_days.py)."""
 
     id: str
     emoji: str

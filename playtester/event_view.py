@@ -230,7 +230,7 @@ def show_report(report, votes_text=None):
                 f"    {stat:<13} {before[stat]:>4} -> {after[stat]:<4} "
                 f"({coloured_signed(after[stat] - before[stat], stat)})"
             )
-    for field in ("living", "partner", "children", "pets", "form"):
+    for field in ("living", "partner", "lovers", "children", "pets", "form"):
         if after[field] != before[field]:
             print(f"    {field:<13} {before[field]} -> {after[field]}")
 
@@ -265,13 +265,18 @@ def show_report(report, votes_text=None):
 
 
 def life_change_lines(report):
-    """Momentum, personality and a new partner, as plain lines."""
+    """Momentum, depression, personality and a new partner, as plain lines."""
 
     lines = []
     momentum = engine.momentum_change_text(report.get("momentum"))
 
     if momentum:
         lines.append(momentum)
+
+    mood = engine.depression_change_text(report.get("depression"))
+
+    if mood:
+        lines.append(mood)
 
     for scale, old, new in report.get("personality_changes", []):
         lines.append(f"Personality: {engine.growth_text(scale, old, new)}")
