@@ -145,6 +145,11 @@ sets         (optional) Fields changed on a success:
                                   (engine/data/forms.py; the old form is
                                   remembered as a flag, e.g. was_werewolf)
              {"flags": ["famous", "-has_cat"]} gain famous, lose has_cat
+             {"gloom": "-3"}      ease low days building up into
+                                  depression ("+2" to add to it). A
+                                  depressed character has the
+                                  "depressed" flag, and it lifts when
+                                  gloom reaches 0 (engine/depression.py)
              {"personality": {"daring": "+1"}} nudge a personality score
                                   (or set it: {"daring": 2})
              Flags listed in engine/data/traits.py are traits that help

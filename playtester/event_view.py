@@ -265,13 +265,18 @@ def show_report(report, votes_text=None):
 
 
 def life_change_lines(report):
-    """Momentum, personality and a new partner, as plain lines."""
+    """Momentum, depression, personality and a new partner, as plain lines."""
 
     lines = []
     momentum = engine.momentum_change_text(report.get("momentum"))
 
     if momentum:
         lines.append(momentum)
+
+    mood = engine.depression_change_text(report.get("depression"))
+
+    if mood:
+        lines.append(mood)
 
     for scale, old, new in report.get("personality_changes", []):
         lines.append(f"Personality: {engine.growth_text(scale, old, new)}")

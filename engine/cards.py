@@ -106,7 +106,7 @@ def card_problems(event: Event) -> list[str]:
                 problems.append(f"{where}: form must be one of {', '.join(FORMS)}")
             elif field == "partner" and value not in PARTNER:
                 problems.append(f"{where}: partner must be one of {', '.join(PARTNER)}")
-            elif field in ("income", "children", "pets", "lovers"):
+            elif field in ("income", "children", "pets", "lovers", "gloom"):
                 if not (
                     isinstance(value, int)
                     or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())

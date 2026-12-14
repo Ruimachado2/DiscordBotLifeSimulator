@@ -107,7 +107,8 @@ def reset_game():
                 momentum=0,
                 leanings='{}',
                 partner_personality='{}',
-                lovers=0
+                lovers=0,
+                gloom=0
             WHERE game_id = ?
         """,
             (game,),

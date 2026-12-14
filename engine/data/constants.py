@@ -205,6 +205,47 @@ FIT_RECOVERY = 1
 FITNESS_FADE_EVERY = 3
 
 
+# Depression (engine/depression.py). Low days build up "gloom": a day
+# ending with happiness at GLOOMY_HAPPINESS or less adds 1, and 1 more
+# if stress is also GLOOMY_STRESS or more. Any other day takes 1 away.
+# At DEPRESSION_AT gloom the character is depressed (the "depressed"
+# flag). Gloom stops at GLOOM_MAX.
+GLOOMY_HAPPINESS = 30
+
+
+GLOOMY_STRESS = 60
+
+
+DEPRESSION_AT = 8
+
+
+GLOOM_MAX = 12
+
+
+# While depressed, a good day (happiness at RECOVERY_HAPPINESS or more
+# and stress under GLOOMY_STRESS) takes GOOD_DAY_RELIEF gloom away
+# instead of 1; the depression lifts when gloom reaches 0. Cards can
+# help with {"gloom": "-3"} in sets.
+RECOVERY_HAPPINESS = 45
+
+
+GOOD_DAY_RELIEF = 2
+
+
+# What depression does: a penalty on every roll (but not on its own
+# events: getting help is the way out), a lower everyday happiness
+# (stats settle back to a sadder normal) and withdrawing from people
+# every day. (No lost wages: debt is a common cause, and paying it off
+# has to stay possible.)
+DEPRESSED_ROLL_PENALTY = 2
+
+
+DEPRESSED_HAPPINESS_NORMAL = -15
+
+
+DEPRESSED_DAILY = {"social": -1}
+
+
 OLD_AGE_FROM = 75
 
 

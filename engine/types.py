@@ -16,7 +16,7 @@ checker (cards.py) refuses fields that aren't listed here.
 
 from collections.abc import Callable
 from datetime import date
-from typing import Any, NamedTuple, NotRequired, TypedDict
+from typing import Any, Literal, NamedTuple, NotRequired, TypedDict
 
 __all__ = [
     "Changes",
@@ -248,6 +248,8 @@ class Character(TypedDict):
     """Makes "Let fate decide" repeatable for this life."""
     momentum: int
     """High successes in a row (positive) or failures in a row (negative)."""
+    gloom: int
+    """Low days building up towards depression (depression.py)."""
 
     # Stored as JSON text; personality.py, growth.py and names.py read them.
     names: str
@@ -365,6 +367,8 @@ class DayReport(TypedDict):
     """(old form, new form)."""
     momentum: tuple[int, int] | None
     """(old momentum, new momentum)."""
+    depression: Literal["started", "lifted"] | None
+    """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
     new_partner: str | None

@@ -126,6 +126,15 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: len(life["categories"]) >= 26,
     },
     {
+        "id": "through_the_fog",
+        "name": "Through the Fog",
+        "description": "Come out the other side of a depression",
+        "check": lambda life: (
+            "was_depressed" in life["character"]["flags"]
+            and "depressed" not in life["character"]["flags"]
+        ),
+    },
+    {
         "id": "hive_mind",
         "name": "Hive Mind",
         "description": "Five unanimous decisions in a row (3+ voters)",

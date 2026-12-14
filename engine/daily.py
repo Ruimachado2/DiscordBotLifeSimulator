@@ -35,6 +35,7 @@ from .data.constants import (
     WORK_STRESS_PER_DAY,
 )
 from .data.forms import FORMS
+from .depression import depression_normals, depression_upkeep
 from .effects import living_cost, max_health, traits_of
 from .helpers import merge, stat_value
 from .names import names_of
@@ -255,8 +256,10 @@ def health_upkeep(character: Character) -> list[Upkeep]:
     elif character["social"] < LONELY_BELOW + personality_amount(character, "lonely_below"):
         lines.append(("Lonely", dict(LONELY)))
 
+    lines += depression_upkeep(character)
+
     drift: dict[str, int] = {}
-    shifts = personality_normals(character)
+    shifts = merge(personality_normals(character), depression_normals(character))
 
     for stat, (normal, rate) in DRIFT.items():
         normal = max(0, min(100, normal + shifts.get(stat, 0)))

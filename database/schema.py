@@ -10,13 +10,15 @@ from .connection import connect
 # Raise this when the tables change. A file one step behind is brought
 # up to date by UPGRADES; anything older is refused instead of half
 # working.
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 
 
 # How to bring a file from each old version to the next one.
 UPGRADES = {
     # 2 -> 3: extra partners (lovers) beside the main one.
     2: ["ALTER TABLE character ADD COLUMN lovers INTEGER DEFAULT 0"],
+    # 3 -> 4: gloom, building up towards depression.
+    3: ["ALTER TABLE character ADD COLUMN gloom INTEGER DEFAULT 0"],
 }
 
 
@@ -73,7 +75,8 @@ def initialize():
                 momentum INTEGER DEFAULT 0,
                 leanings TEXT DEFAULT '{}',
                 partner_personality TEXT DEFAULT '{}',
-                lovers INTEGER DEFAULT 0
+                lovers INTEGER DEFAULT 0,
+                gloom INTEGER DEFAULT 0
             )
         """)
 

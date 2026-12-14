@@ -17,6 +17,7 @@ Where things are:
     rolls.py       votes, the dice, outcome levels and their texts
     effects.py     card effects, "sets", flags and traits
     daily.py       daily costs, stat drift, health, old age, death
+    depression.py  gloom building up from low days, and depression
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
     personality.py a life's random personality and what it changes
@@ -46,6 +47,7 @@ from .data.personality import PERSONALITY
 from .data.traits import TRAITS
 from .dates import *
 from .day import *
+from .depression import *
 from .draw import *
 from .effects import *
 from .growth import *

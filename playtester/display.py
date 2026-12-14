@@ -65,6 +65,8 @@ def show_stats(character):
         print(f"  {'partner':<13}{engine.partner_text(character)}")
     if engine.momentum_text(character):
         print(f"  {'momentum':<13}{engine.momentum_text(character)}")
+    if engine.depression_text(character):
+        print(f"  {'mood':<13}{engine.depression_text(character)}")
     items = [t["name"] for f, t in engine.traits_of(character) if f.startswith("item_")]
     if items:
         print(f"  {'items':<13}{', '.join(items)}")
