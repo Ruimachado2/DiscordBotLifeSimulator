@@ -208,6 +208,16 @@ def show_hall():
         if names:
             print(dim(f"        {names}"))
 
+    collection = engine.death_collection()
+
+    if collection:
+        known, total, one_offs = engine.collection_count()
+        heading(f"Death collection: {known} of {total} found, {one_offs} one-off disaster(s)")
+        for cause, found in collection.items():
+            times = f" x{found['times']}" if found["times"] > 1 else ""
+            source = found["source"] or "one-off"
+            print(f"  {cause}{times}" + dim(f"  ({source}, life #{found['first_life']})"))
+
 
 def show_history():
     heading("History (most recent first)")

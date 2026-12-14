@@ -258,6 +258,9 @@ def show_report(report, votes_text=None):
         heading("GAME OVER")
         print(red(bold(f"  {report['cause']}.")))
         print(f"  Died at age {after['age']} on day {after['day']}.")
+        note = engine.death_note(report["cause"], life["life"])
+        if note:
+            print(f"  {note}")
         print(f"  Life score: {bold(life['score'])}   achievements: {len(life['achievements'])}")
         print(f"  Next character inherits: {heirloom} and {life['inheritance']} money")
         print("  Epitaph choices: " + " / ".join(f'"{text}"' for text in report["epitaphs"]))

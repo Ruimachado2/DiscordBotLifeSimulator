@@ -282,6 +282,14 @@ VETO_OPTION: Option = {
 }
 
 
+# The causes of death in daily life (cards have their own "deadly"
+# texts). They are part of the death collection (engine/deaths.py), so
+# changing one makes it a new way to die.
+DEATH_STRESS = "Worn out by stress"
+DEATH_HEALTH = "Their health finally gave out"
+DEATH_OLD_AGE = "Died peacefully of old age"
+
+
 # Votes the players start themselves instead of waiting for an event:
 # the shop (/shop, "shop" in the playtester) and activities (/activity,
 # "do" in the playtester). Cards marked "shop": True or "activity": True

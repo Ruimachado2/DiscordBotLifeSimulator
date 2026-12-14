@@ -28,6 +28,7 @@ Where things are:
                    the date)
     voters.py      voter credit and awards
     lives.py       achievements, score, epitaphs, new lives
+    deaths.py      the death collection: every way the game's lives ended
     cards.py       checks every event card when the engine loads
     helpers.py     small helpers
     types.py       the shapes of cards, the character, results and data
@@ -45,6 +46,7 @@ from .data.personality import PERSONALITY
 from .data.traits import TRAITS
 from .dates import *
 from .day import *
+from .deaths import *
 from .draw import *
 from .effects import *
 from .growth import *

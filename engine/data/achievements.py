@@ -22,6 +22,9 @@ The summary has:
     young_categories  the same, counting only events before age 25
     all_categories  how many event categories exist (creature folders
                     included, so "every category" is near impossible)
+    new_death       died today in a way no earlier life in this game has
+                    (never true for a game's first life)
+    same_death      died today the same way as the life before
 """
 
 from typing import Any
@@ -200,6 +203,18 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Gone Too Soon",
         "description": "Die before turning 25",
         "check": lambda life: life["died"] and life["character"]["age"] < 25,
+    },
+    {
+        "id": "fresh_ways_to_go",
+        "name": "A Fresh Way to Go",
+        "description": "Die in a way no earlier life in this game has",
+        "check": lambda life: life["new_death"],
+    },
+    {
+        "id": "history_repeats",
+        "name": "History Repeats Itself",
+        "description": "Die exactly the same way as the life before",
+        "check": lambda life: life["same_death"],
     },
 ]
 
