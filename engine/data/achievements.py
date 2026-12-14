@@ -34,6 +34,8 @@ The summary has:
 
 from typing import Any
 
+from .wanted import MOST_WANTED
+
 ACHIEVEMENTS: list[dict[str, Any]] = [
     {
         "id": "born_lucky",
@@ -355,6 +357,24 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Where Did the Pet Go?",
         "description": "Offer a pet at Grizelda's altar",
         "check": lambda life: "offered_a_pet" in life["character"]["flags"],
+        "id": "most_wanted",
+        "name": "Most Wanted",
+        "description": f"Be wanted by {MOST_WANTED} hunters at once",
+        "check": lambda life: (
+            sum(f.startswith("wanted_") for f in life["character"]["flags"]) >= MOST_WANTED
+        ),
+    },
+    {
+        "id": "took_the_stick",
+        "name": "Took the Stick",
+        "description": "Beat the shopkeeper and take his stick",
+        "check": lambda life: "item_shopkeepers_stick" in life["character"]["flags"],
+    },
+    {
+        "id": "goose_king",
+        "name": "Goose King",
+        "description": "Win single combat with the geese",
+        "check": lambda life: "item_goose_crown" in life["character"]["flags"],
     },
 ]
 
