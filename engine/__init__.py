@@ -60,6 +60,7 @@ from .data.tokens import (
     CURSE_BREAKS_ON,
     CURSES,
     INTERACTIONS_PER_TOKEN,
+    LOUD_WEIGHT,
     PERSONAL_TOKENS_MAX,
     SPELLS,
 )

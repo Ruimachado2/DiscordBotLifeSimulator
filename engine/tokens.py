@@ -17,6 +17,7 @@ from typing import cast
 
 import database
 
+from .data.constants import MIXED_SUCCESS
 from .data.tokens import (
     BACKFIRE_FAVOUR,
     BLESS_FAVOUR,
@@ -31,6 +32,8 @@ from .data.tokens import (
     FAVOUR_WORDS,
     FAVOURED_AT,
     INTERACTIONS_PER_TOKEN,
+    LOUD_BLAMED_FAVOUR,
+    LOUD_WEIGHT,
     PERSONAL_TOKENS_MAX,
     POSSESSION_DISLIKED,
     SPELLS,
@@ -91,31 +94,40 @@ def favour_word(favour: int) -> str:
     return next(word for limit, word in FAVOUR_WORDS if favour <= limit)
 
 
-def vote_weight(user_id: int) -> float:
-    """How much a player's vote counts: less when the character dislikes them."""
+def vote_weight(user_id: int, day: int | None = None) -> float:
+    """
+    How much a player's vote counts: less when the character dislikes
+    them, more when they used their loud voice on this day.
+    """
 
-    return DISLIKED_VOTE if player(user_id)["favour"] <= DISLIKED_AT else 1.0
+    weight = DISLIKED_VOTE if player(user_id)["favour"] <= DISLIKED_AT else 1.0
+
+    if day is not None and user_id in acting_today("loud", day):
+        weight *= LOUD_WEIGHT
+
+    return weight
 
 
-def weigh_votes(user_votes: dict[int, int]) -> dict[int, float]:
-    """{option_index: weighted votes} from {user_id: option_index}."""
+def weigh_votes(user_votes: dict[int, int], day: int | None = None) -> dict[int, float]:
+    """{option_index: weighted votes} from {user_id: option_index} on this day."""
 
     weighted: dict[int, float] = {}
 
     for user_id, index in user_votes.items():
-        weighted[index] = weighted.get(index, 0) + vote_weight(user_id)
+        weighted[index] = weighted.get(index, 0) + vote_weight(user_id, day)
 
     return weighted
 
 
-def pick_poll_winner(user_votes: dict[int, int]) -> tuple[int, list[int]]:
+def pick_poll_winner(user_votes: dict[int, int], day: int | None = None) -> tuple[int, list[int]]:
     """
     The winning option from {user_id: option_index}, with votes weighed
-    by favour, and the options that tied. A tie goes to an option a
-    favoured player voted for, if there is one; otherwise it's random.
+    by favour and loud voices, and the options that tied. A tie goes to
+    an option a favoured player voted for, if there is one; otherwise
+    it's random.
     """
 
-    weighted = weigh_votes(user_votes)
+    weighted = weigh_votes(user_votes, day)
     highest = max(weighted.values())
     tied = [index for index, count in weighted.items() if count == highest]
     favoured = [
@@ -140,6 +152,12 @@ def possession_weights(user_ids: Iterable[int]) -> dict[int, float]:
 
 
 # Spending tokens
+
+
+def acting_today(action: str, day: int) -> set[int]:
+    """The players who spent a token on this action on this day."""
+
+    return {row["user_id"] for row in token_actions(action, day)}
 
 
 def acted_today(user_id: int, day: int) -> bool:
@@ -306,6 +324,81 @@ def player_text(user_id: int, character: Character) -> str:
         lines.append("You've used your token action for today.")
 
     return "\n".join(lines)
+
+
+# Loud voice
+
+
+def use_loud_voice(user_id: int, playtest: bool = False) -> str:
+    """
+    A player spends a token so their vote counts LOUD_WEIGHT times in
+    today's poll. Returns a problem, or "" if it worked.
+    """
+
+    character = database.get_character()
+    problem = token_problem(user_id, character, playtest)
+
+    if problem:
+        return problem
+
+    spend_token(user_id, playtest)
+    database.add_token_action(character["day"], user_id, "loud")
+    return ""
+
+
+def settle_loud_voices(
+    day: int, user_votes: dict[int, int], winner: int | None, result: RollResult | None
+) -> list[str]:
+    """
+    After a poll: loud voices behind the winner are remembered (for the
+    Kingmaker award), and if the winner then failed, the character
+    blames them. Returns a line for each loud voice.
+    """
+
+    lines = []
+
+    for action in token_actions("loud", day):
+        name = action["name"] or "Someone"
+        vote = user_votes.get(action["user_id"])
+
+        if vote is None:
+            lines.append(f"📣 {name} warmed up their loud voice, then didn't vote.")
+        elif vote != winner:
+            database.set_token_target(action["id"], "lost")
+            lines.append(f"📣 {name} shouted, but the others drowned them out.")
+        elif result is not None and result["level"] < MIXED_SUCCESS:
+            database.set_token_target(action["id"], "won")
+            change_favour(action["user_id"], LOUD_BLAMED_FAVOUR)
+            lines.append(
+                f"📣 {name} shouted loudest for it, and it went wrong. They're being blamed."
+            )
+        else:
+            database.set_token_target(action["id"], "won")
+            lines.append(f"📣 {name}'s loud voice carried the day.")
+
+    return lines
+
+
+# Awards counted from token actions: {stat: (action, target or None)}.
+TOKEN_AWARD_STATS = {"kingmaker": ("loud", "won")}
+
+
+def with_token_stats(stats: list[Row]) -> list[Row]:
+    """Each voter's stats with the counts the token awards need added."""
+
+    actions = token_actions()
+
+    for row in stats:
+        for stat, (kind, target) in TOKEN_AWARD_STATS.items():
+            row[stat] = sum(
+                1
+                for action in actions
+                if action["user_id"] == row["user_id"]
+                and action["action"] == kind
+                and (target is None or action["target"] == target)
+            )
+
+    return stats
 
 
 # Names for the spells, for commands and the playtester.
