@@ -17,7 +17,7 @@ from typing import cast
 
 import database
 
-from .data.constants import MIXED_SUCCESS
+from .data.constants import MIXED_SUCCESS, TOKENS_MAX
 from .data.tokens import (
     BACKFIRE_FAVOUR,
     BLESS_FAVOUR,
@@ -27,6 +27,8 @@ from .data.tokens import (
     CURSES,
     DISLIKED_AT,
     DISLIKED_VOTE,
+    DONATE_COST,
+    DONATE_FAVOUR,
     EXORCISE_FAVOUR,
     FAVOUR_MAX,
     FAVOUR_MIN,
@@ -543,12 +545,42 @@ def exorcise(user_id: int, playtest: bool = False) -> tuple[str, str | None]:
     return "", lifted
 
 
+# Donate
+
+
+def donate(user_id: int, playtest: bool = False) -> str:
+    """
+    A player turns DONATE_COST of their tokens into one community token
+    (for vetoes and lucky rerolls, spent by vote). Returns a problem, or
+    "" if it worked.
+    """
+
+    character = database.get_character()
+    problem = token_problem(user_id, character, playtest)
+
+    if problem:
+        return problem
+    if character["tokens"] >= TOKENS_MAX:
+        return f"The community already has {TOKENS_MAX} tokens, the most it can hold."
+    if not playtest and player(user_id)["tokens"] < DONATE_COST:
+        return f"Donating takes {DONATE_COST} of your tokens."
+
+    if not playtest:
+        database.set_player(user_id, tokens=player(user_id)["tokens"] - DONATE_COST)
+
+    database.set_character(tokens=character["tokens"] + 1)
+    change_favour(user_id, DONATE_FAVOUR)
+    database.add_token_action(character["day"], user_id, "donate")
+    return ""
+
+
 # Awards counted from token actions: {stat: (action, how its target starts)}.
 TOKEN_AWARD_STATS = {
     "kingmaker": ("loud", "won"),
     "patron": ("sponsor", "worked"),
     "godparent": ("name", "used:"),
     "exorcist": ("exorcise", "lifted:"),
+    "donated": ("donate", ""),
 }
 
 

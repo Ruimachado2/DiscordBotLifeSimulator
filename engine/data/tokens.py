@@ -65,6 +65,11 @@ NAME_LENGTH = 24
 # the character is lifted (EXORCISE_FAVOUR if there was one).
 EXORCISE_FAVOUR = 1
 
+# Donate: DONATE_COST personal tokens become one community token (if the
+# community has fewer than TOKENS_MAX). Generous: DONATE_FAVOUR.
+DONATE_COST = 3
+DONATE_FAVOUR = 2
+
 # How spells change the caster's favour.
 BLESS_FAVOUR = 1
 CURSE_FAVOUR = -2
