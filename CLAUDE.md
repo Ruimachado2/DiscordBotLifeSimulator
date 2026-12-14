@@ -186,6 +186,14 @@ playtest, so it must stay green.
 - Balance numbers go in `engine/data/`, not inline in logic.
 - Commit messages: a short title, then a `-` bullet list of what changed
   in player terms. **No `Co-Authored-By: Claude` line.**
+- Branch names start with the kind of change: `feat/` (new features or
+  mechanics), `refactor/` (no change to the mechanics), `content/` (new
+  cards and other content, no mechanics change) or `gitclean/` (fixing
+  git mistakes), e.g. `content/haunted_fridge_cards`. Mixed changes take
+  the prefix that matters most to players. PR titles, descriptions and
+  comments say what the change does, and every PR description and comment
+  under a PR opens with a short header of that kind ("Refactor for
+  readability", "Event cards added", "New feature: ...", "Git cleanup: ...").
 - Pull requests target `main`. If one is stacked on another branch,
   change its base to `main` before merging: merging into a branch that
   is already merged leaves the work out of `main` (this lost six token
