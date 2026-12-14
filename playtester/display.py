@@ -79,6 +79,9 @@ def show_stats(character):
     risk = engine.meltdown_risk_text(character)
     if risk:
         print(red(f"  {'meltdown':<13}{risk}"))
+    disasters = engine.disasters_text(character)
+    if disasters:
+        print(red(f"  {'disasters':<13}{disasters}"))
     for line in engine.cast_text().splitlines():
         print(f"  {'cast':<13}{line}")
     for kind, _, wish, days in engine.current_wishes(character):

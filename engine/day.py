@@ -47,6 +47,7 @@ from .data.constants import (
 )
 from .dates import omen_for, omen_modifiers
 from .depression import update_depression
+from .disasters import spread_disasters
 from .effects import apply_flag_changes, resolve_sets
 from .factions import apply_rep_changes, rep_changes
 from .growth import (
@@ -193,6 +194,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "momentum": None,
         "depression": None,
         "place_news": [],
+        "disaster_news": [],
         "personality_changes": [],
         "new_partner": None,
     }
@@ -432,6 +434,10 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
     """
 
     upkeep = daily_upkeep(report["after_event"])
+
+    # Fires, floods, snails and rumours spread overnight (disasters.py).
+    disaster_upkeep, report["disaster_news"] = spread_disasters(report["after_event"])
+    upkeep += disaster_upkeep
     report["upkeep"] = upkeep
     database.update_character(merge(*(changes for _, changes in upkeep)))
 

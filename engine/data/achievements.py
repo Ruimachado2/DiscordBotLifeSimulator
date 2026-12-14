@@ -338,6 +338,18 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Find the way out of Lintwold",
         "check": lambda life: "escaped_lintwold" in life["character"]["flags"],
     },
+    {
+        "id": "everything_is_fine",
+        "name": "Everything Is Fine",
+        "description": "Have two spreading disasters at once",
+        "check": lambda life: "had_two_disasters" in life["character"]["flags"],
+    },
+    {
+        "id": "snail_kingdom",
+        "name": "Snail Kingdom",
+        "description": "Let the snails take over",
+        "check": lambda life: "ruled_by_snails" in life["character"]["flags"],
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}

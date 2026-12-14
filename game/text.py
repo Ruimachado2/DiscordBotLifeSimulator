@@ -73,6 +73,11 @@ def status_text(character):
     if risk:
         lines.append(risk)
 
+    disasters = engine.disasters_text(character)
+
+    if disasters:
+        lines.append(disasters)
+
     wishes = engine.wishes_text(character)
 
     if wishes:
@@ -121,7 +126,7 @@ def personality_block(character):
 def life_changes_text(report):
     """Places, momentum, depression, personality, a new partner and the cast, as lines (may be empty)."""
 
-    lines = list(report.get("place_news", []))
+    lines = list(report.get("place_news", [])) + list(report.get("disaster_news", []))
     momentum = engine.momentum_change_text(report.get("momentum"))
 
     if momentum:

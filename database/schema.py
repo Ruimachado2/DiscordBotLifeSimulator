@@ -333,6 +333,17 @@ def initialize():
             )
         """)
 
+        # Spreading disasters (engine/disasters.py): how far each has
+        # spread. A new table needs no new schema version.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS disasters (
+                game_id INTEGER,
+                disaster TEXT,
+                level INTEGER,
+                PRIMARY KEY (game_id, disaster)
+            )
+        """)
+
         # What players spent their personal tokens on (engine/tokens.py),
         # in the current life. until_day is a spell's last day.
         db.execute("""

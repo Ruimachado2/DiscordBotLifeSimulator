@@ -228,4 +228,38 @@ TRAITS: dict[str, Trait] = {
         "checks": {"happiness": 1},
         "categories": {"food_disasters": 0.5, "family_chaos": 0.25},
     },
+    # Spreading disasters (data/disasters.py): while one is happening its
+    # own cards (events/disasters/) are much likelier; and how they end.
+    "disaster_fire": {
+        "name": "House on fire",
+        "description": "It's spreading. Somebody should do something",
+        "categories": {"disasters": 3.0},
+    },
+    "disaster_flood": {
+        "name": "Flooded",
+        "description": "The water's rising. Somebody should do something",
+        "categories": {"disasters": 3.0},
+    },
+    "disaster_snails": {
+        "name": "Snail infestation",
+        "description": "More every morning. Somebody should do something",
+        "categories": {"disasters": 3.0},
+    },
+    "disaster_rumour": {
+        "name": "A rumour going round",
+        "description": "Everyone's whispering. Somebody should do something",
+        "categories": {"disasters": 3.0},
+    },
+    "ruled_by_snails": {
+        "name": "Ruled by snails",
+        "description": "The snails won. They let you stay",
+        "checks": {"social": -1},
+        "daily": {"happiness": -1},
+    },
+    "infamous": {
+        "name": "Infamous",
+        "description": "Everyone has heard something about you. Nobody knows what",
+        "checks": {"social": -1},
+        "categories": {"internet_fame": 0.5},
+    },
 }

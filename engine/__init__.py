@@ -17,6 +17,7 @@ Where things are:
     rolls.py       votes, the dice, outcome levels and their texts
     effects.py     card effects, "sets", flags and traits
     daily.py       daily costs, stat drift, health, old age, death
+    disasters.py   fires, floods, snails and rumours that spread every night
     depression.py  gloom building up from low days, and depression
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
@@ -59,6 +60,7 @@ from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from .data.cast import CAST
 from .data.constants import *
 from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS
+from .data.disasters import DISASTERS
 from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.moodlets import COMBOS, MOODLETS
@@ -84,6 +86,7 @@ from .dates import *
 from .day import *
 from .deaths import *
 from .depression import *
+from .disasters import *
 from .draw import *
 from .effects import *
 from .factions import *

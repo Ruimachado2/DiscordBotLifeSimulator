@@ -417,6 +417,8 @@ class DayReport(TypedDict):
     depression: Literal["started", "lifted"] | None
     place_news: list[str]
     """Arriving somewhere, coming home, a job lost while away (places.py)."""
+    disaster_news: list[str]
+    """Disasters spreading, ending or putting each other out (disasters.py)."""
     """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
@@ -581,6 +583,21 @@ class Possession(TypedDict):
     voter: int
     was: int
     now: int
+
+
+class Disaster(TypedDict):
+    """A disaster that spreads every night until it's dealt with (data/disasters.py)."""
+
+    name: str
+    emoji: str
+    spreads_to: list[str]
+    """Where it reaches at each level, from level 1."""
+    daily: Changes
+    """Every night, times its level."""
+    finale: str
+    finale_changes: Changes
+    finale_sets: NotRequired[dict[str, Any]]
+    finale_flags: NotRequired[list[str]]
 
 
 class Faction(TypedDict):
