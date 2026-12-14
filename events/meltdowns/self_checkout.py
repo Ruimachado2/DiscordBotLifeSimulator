@@ -1,0 +1,68 @@
+# A meltdown: the self-checkout is the last straw.
+
+EVENT = {
+    "id": "meltdown_self_checkout",
+    "title": "Unexpected Item in the Bagging Area",
+    "description": (
+        "MELTDOWN. It's been a long week. A long, long week. And now the self-checkout "
+        "has said 'unexpected item in the bagging area' for the ninth time. There is no "
+        "unexpected item. There has never been an unexpected item.\n\n"
+        "Something inside you goes 'ping'."
+    ),
+    "meltdown": True,
+    "no_tokens": True,
+    "options": [
+        {
+            "label": "Fight the machine",
+            "description": "Man versus machine. Person versus till.",
+            "critical_success": "You shout 'THERE IS NO ITEM' so powerfully that the machine reboots and pays you £5. The queue cheers. You feel incredible.",
+            "success": "You wrestle the bagging area into submission. It lets you pay. The shop gives you a free coffee to calm down, and it works.",
+            "mild_success": "You win, sort of. The machine accepts your shopping but keeps your receipt as a hostage.",
+            "mild_failure": "You argue with the machine until a member of staff gently leads you away from it by the elbow.",
+            "failure": "You kick the machine. It doesn't notice. Your toe does. You leave without your shopping, limping and furious.",
+            "critical_failure": "You climb onto the bagging area to prove there's nothing there. Security takes a photo for the 'banned' wall.",
+            "checks": {"health": 1, "stress": -1},
+            "effects": {"stress": "-L", "happiness": "+S"},
+            "failure_effects": {"stress": "+M", "social": "-M"},
+        },
+        {
+            "label": "Scream into the frozen peas",
+            "description": "They're cold. They understand.",
+            "critical_success": "You open the freezer, scream into the peas for a full minute and close it again. You feel brand new. A stranger gives you a thumbs up.",
+            "success": "A long, cold scream into the peas. Nobody notices. The stress leaves your body like steam.",
+            "mild_success": "You scream into the peas. It helps, but someone was reaching for the sweetcorn at the time.",
+            "mild_failure": "The peas are the wrong kind of cold. You scream anyway and get frost on your eyebrows.",
+            "failure": "The freezer door swings shut on your head mid-scream. The tannoy asks for 'a clean-up in frozen'.",
+            "critical_failure": "Your scream is broadcast over the shop's speakers. It is now the shop's fire alarm test sound.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-L"},
+            "failure_effects": {"stress": "+S", "social": "-S"},
+        },
+        {
+            "label": "Abandon the trolley and leave",
+            "description": "Walk away. Just walk.",
+            "critical_success": "You walk out of the shop, keep walking and end up at the seaside. You sit on the beach until sunset. Best decision you've made all year.",
+            "success": "You leave everything behind and go for a long walk. By the time you get home you feel human again.",
+            "mild_success": "You leave the shop calmly. Then you realise your car keys are in the trolley. You go back in, calmly.",
+            "mild_failure": "You storm out, but the automatic doors don't open fast enough. You walk into them. Twice.",
+            "failure": "You storm out with your shopping still in your hands. The alarms go off. A long conversation follows.",
+            "critical_failure": "You storm out, the alarms go off, and you run. You are caught by a pensioner on a mobility scooter.",
+            "checks": {"stress": -1, "health": 1},
+            "effects": {"stress": "-M", "fitness": "+S"},
+            "failure_effects": {"stress": "+M", "money": "-S"},
+        },
+        {
+            "label": "Make a speech to the queue",
+            "description": "Someone has to say it.",
+            "critical_success": "Your speech about self-checkouts brings the whole queue together. They chant your name. A staffed till opens just for you.",
+            "success": "Your passionate speech gets a round of applause. Several people share their own bagging-area horror stories. You feel heard.",
+            "mild_success": "The queue nods along, mostly. One man says 'here here' in the wrong place.",
+            "mild_failure": "Halfway through your speech you burst into tears. A kind stranger gives you a tissue and a mint.",
+            "failure": "Nobody listens. Someone films it. By the evening it's online as 'checkout meltdown, part 1'.",
+            "critical_failure": "Your speech goes viral. People make remixes. Your nan sees it and calls to ask if you're eating properly.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "stress": "-M"},
+            "failure_effects": {"social": "-M", "stress": "+M"},
+        },
+    ],
+}

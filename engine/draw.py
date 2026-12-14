@@ -9,14 +9,16 @@ from collections.abc import Container, Iterable
 import database
 from events import EVENTS, get_event
 
-from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS
+from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS, WISH_WEIGHT
 from .dates import current_season
 from .effects import traits_of
+from .meltdowns import meltdown_event
 from .menus import menu_of
 from .options import meets_conditions, real_options, unmet_conditions
 from .personality import personality_weight
 from .stages import fits_age, fits_form, stage_of
 from .types import Character, Event
+from .wishes import wish_categories
 
 
 def past_event_ids() -> set[str]:
@@ -49,6 +51,9 @@ def event_blockers(event: Event, character: Character, happened: set[str]) -> li
 
     if menu_of(event):
         reasons.append(f"part of the {menu_of(event)} menu: players pick it themselves")
+
+    if event.get("meltdown"):
+        reasons.append("only happens as a stress meltdown")
 
     if not fits_age(event, character["age"]):
         allowed = "/".join(event.get("stages") or STAGE_IDS)
@@ -142,7 +147,9 @@ def eligible_events(
     possible = [
         event
         for event in EVENTS
-        if not event.get("followup_only") and can_happen(event, character, happened)
+        if not event.get("followup_only")
+        and not event.get("meltdown")
+        and can_happen(event, character, happened)
     ]
 
     fresh = [e for e in possible if e["title"] not in recent_titles]
@@ -161,6 +168,7 @@ def eligible_events(
         if not event.get("conditions")
         and fits_form(event, character)
         and not event.get("followup_only")
+        and not event.get("meltdown")
         and not menu_of(event)
         and not event.get("once")
         and len(real_options(event, character)) >= 2
@@ -175,10 +183,12 @@ def days_in_form(character: Character) -> int:
     return character["day"] - character.get("form_day", 1)
 
 
-def event_weight(event: Event, character: Character) -> float:
+def event_weight(event: Event, character: Character, wished: Container[str] = ()) -> float:
     """
     How likely an event is to be drawn. "weight_grows" adds weight for
-    every 10 days in the current form: vampire hunters close in.
+    every 10 days in the current form: vampire hunters close in. wished
+    is the categories that could make the want or fear happen
+    (wish_categories()): they're likelier.
     """
 
     weight: float = event.get("weight", 1)
@@ -190,6 +200,9 @@ def event_weight(event: Event, character: Character) -> float:
 
     for _, trait in traits_of(character):
         weight *= 1 + trait.get("categories", {}).get(event.get("category"), 0)
+
+    if event.get("category") in wished:
+        weight *= 1 + WISH_WEIGHT
 
     season = current_season()
 
@@ -205,11 +218,18 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
     if character is None:
         character = database.get_character()
 
+    # High stress can snap: a meltdown replaces the day's event.
+    meltdown = meltdown_event(character)
+
+    if meltdown and meltdown["id"] not in exclude:
+        return meltdown
+
     eligible, _ = eligible_events(
         character, past_event_ids(), recent_event_titles(), database.get_scheduled()
     )
     eligible = [e for e in eligible if e["id"] not in exclude] or eligible
 
-    weights = [event_weight(event, character) for event in eligible]
+    wished = wish_categories()
+    weights = [event_weight(event, character, wished) for event in eligible]
 
     return random.choices(eligible, weights=weights)[0]

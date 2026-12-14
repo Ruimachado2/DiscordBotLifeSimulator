@@ -2,8 +2,8 @@
 
 EVENT = {
     "id": "depression",
-    "conditions": {"happiness": {"max": 20}},
-    "weight": 4,
+    "conditions": {"flags": ["depressed"]},
+    "weight": 2,
     "title": "The Grey Days",
     "description": (
         "For weeks now, everything has felt heavy. You struggle to "
@@ -24,7 +24,8 @@ EVENT = {
             "conditions": {"money": {"min": 15}},
             "checks": {"money": 1},
             "effects": {"happiness": "+XL", "stress": "-L", "money": "-S"},
-            "sets": {"personality": {"cheerful": "+1"}},
+            "sets": {"personality": {"cheerful": "+1"}, "gloom": "-6"},
+            "failure_effects": {"happiness": "-XS"},
         },
         {
             "label": "Open up to a friend",
@@ -38,6 +39,8 @@ EVENT = {
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+S", "stress": "-S"},
+            "sets": {"gloom": "-3"},
+            "failure_effects": {"happiness": "-XS"},
         },
         {
             "label": "Start a daily routine",
@@ -50,6 +53,8 @@ EVENT = {
             "critical_failure": "Your routine is so ambitious it includes a 5 a.m. ice bath. You last one morning and spend the week in bed with a cold.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+M", "health": "+M", "stress": "-S"},
+            "sets": {"gloom": "-3"},
+            "failure_effects": {"happiness": "-XS"},
         },
         {
             "label": "Push through alone",
@@ -63,6 +68,7 @@ EVENT = {
             "checks": {"stress": -1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+S", "social": "-S", "stress": "+S"},
+            "failure_sets": {"gloom": "+2"},
         },
     ],
 }

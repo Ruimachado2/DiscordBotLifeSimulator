@@ -1,10 +1,20 @@
 """
 The partner's personality: rolled when the character starts dating,
 forgotten when they're single again, and how well the two get along.
+Also extra partners (lovers): affairs, open relationships, and how
+juggling them makes romance harder.
 """
 
 import database
 
+from .data.constants import (
+    AFFAIR_STRESS_MAX,
+    AFFAIR_STRESS_PER_DAY,
+    JUGGLING_CATEGORIES,
+    JUGGLING_PENALTY,
+    LOVER_PER_DAY,
+    WILD,
+)
 from .data.personality import (
     COMPATIBILITY,
     COMPATIBILITY_CATEGORIES,
@@ -25,7 +35,10 @@ def partner_personality_of(character: Character) -> Scores:
 
 
 def sync_partner() -> None:
-    """Give a new partner a personality; forget it when single."""
+    """
+    Give a new partner a personality; forget it when single. An open
+    relationship ends with the partner who agreed to it.
+    """
 
     character = database.get_character()
     stored = character.get("partner_personality") or "{}"
@@ -33,8 +46,99 @@ def sync_partner() -> None:
     if character["partner"] == "single":
         if stored != "{}":
             database.set_character(partner_personality="{}")
+        if OPEN_RELATIONSHIP in character["flags"]:
+            database.set_character(flags=[f for f in character["flags"] if f != OPEN_RELATIONSHIP])
     elif stored == "{}":
         database.set_character(partner_personality=roll_personality())
+
+
+# The flag saying the main partner knows about (and agreed to) lovers.
+OPEN_RELATIONSHIP = "open_relationship"
+
+
+def partner_count(character: Character) -> int:
+    """Everyone the character is seeing right now, main partner included."""
+
+    return (character["partner"] != "single") + character.get("lovers", 0)
+
+
+def has_affair(character: Character) -> bool:
+    """Lovers kept secret from a dating or married partner."""
+
+    return (
+        character["partner"] != "single"
+        and character.get("lovers", 0) > 0
+        and OPEN_RELATIONSHIP not in character["flags"]
+    )
+
+
+def partners_added(option: Option, character: Character) -> int:
+    """
+    How many partners an option's success would add, all told (0 if
+    none): a lover becoming the main partner adds nobody.
+    """
+
+    sets = option.get("sets") or {}
+    lovers = character.get("lovers", 0)
+    change = 0
+
+    if character["partner"] == "single" and sets.get("partner") in ("dating", "married"):
+        change += 1
+    elif character["partner"] != "single" and sets.get("partner") == "single":
+        change -= 1
+
+    new_lovers = sets.get("lovers")
+
+    if isinstance(new_lovers, str) and new_lovers[:1] in "+-":
+        change += max(-lovers, int(new_lovers))
+    elif isinstance(new_lovers, int):
+        change += new_lovers - lovers
+
+    return max(0, change)
+
+
+def juggling_modifiers(option: Option, character: Character) -> list[Modifier]:
+    """
+    [(reason, amount)]: -JUGGLING_PENALTY for every partner beyond the
+    first, on romance events and on any option that adds a partner
+    (counting the one it adds). Wild, so it isn't capped.
+    """
+
+    count = partner_count(character)
+    added = partners_added(option, character)
+
+    if added:
+        extra = count + added - 1
+    elif option.get("category") in JUGGLING_CATEGORIES:
+        extra = count - 1
+    else:
+        extra = 0
+
+    if extra <= 0:
+        return []
+
+    return [(f"{WILD} Juggling {count + added} partners", -JUGGLING_PENALTY * extra)]
+
+
+def lover_upkeep(character: Character) -> list[Upkeep]:
+    """The daily cost and fun of lovers, and the stress of hiding them."""
+
+    lovers = character.get("lovers", 0)
+
+    if not lovers:
+        return []
+
+    effects = {stat: amount * lovers for stat, amount in LOVER_PER_DAY.items()}
+
+    if has_affair(character):
+        effects["stress"] = effects.get("stress", 0) + min(
+            AFFAIR_STRESS_MAX, AFFAIR_STRESS_PER_DAY * lovers
+        )
+        reason = "Keeping a secret lover" if lovers == 1 else f"Keeping {lovers} secret lovers"
+    else:
+        reason = "Your lover" if lovers == 1 else f"Your {lovers} lovers"
+
+    return [(reason, effects)]
 
 
 def compatibility(character: Character) -> int:

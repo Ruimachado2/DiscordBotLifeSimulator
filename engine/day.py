@@ -14,8 +14,11 @@ below it, in the order they happen:
          _book_followups()   follow-up events for later days
          _save_history()     the history row
          _check_event_death()
-    2. _end_of_day()     daily upkeep, health and old-age deaths, growth
-    3. _new_day()        the day moves on (or the death is recorded)
+    check_wishes()       a want or a fear coming true (wishes.py)
+    2. _end_of_day()     daily upkeep, health and old-age deaths,
+                         depression, growth
+    3. _new_day()        the day moves on, with new wants and fears (or
+                         the death is recorded)
     4. _unlock_achievements()  and the hall of past lives
 
 The steps save to the database as they go, so each one reads the
@@ -28,8 +31,12 @@ from typing import Literal
 
 import database
 
+from .cast import apply_cast_changes, sync_cast
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
+    DEATH_HEALTH,
+    DEATH_OLD_AGE,
+    DEATH_STRESS,
     FATE_BONUS,
     FOLLOWUP_GRACE_DAYS,
     MIXED_SUCCESS,
@@ -38,7 +45,9 @@ from .data.constants import (
     TOKENS_MAX,
 )
 from .dates import omen_for, omen_modifiers
+from .depression import update_depression
 from .effects import apply_flag_changes, resolve_sets
+from .factions import apply_rep_changes, rep_changes
 from .growth import (
     Leanings,
     choice_leanings,
@@ -49,12 +58,14 @@ from .growth import (
 )
 from .helpers import merge
 from .lives import check_achievements, epitaph_options, record_life
-from .names import personalise, sync_names
+from .moodlets import expire_moodlets, sync_moodlets
+from .names import names_of, personalise, sync_names
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
 from .types import Character, DayReport, Event, Modifier, Omen, Option, RollResult
+from .wishes import check_wishes, refresh_wishes
 
 
 def play_day(
@@ -109,6 +120,11 @@ def play_day(
     report["after_event"] = database.get_character()
     database.drop_expired(before["day"] - FOLLOWUP_GRACE_DAYS)
 
+    # Did the event make a want or a fear come true?
+    if report["after_event"]["alive"] and report["result"]:
+        report["wishes"] = check_wishes(report)
+        report["after_event"] = database.get_character()
+
     # 2. Daily upkeep, 3. a new day, 4. achievements and the end of a life.
     if report["after_event"]["alive"]:
         _end_of_day(report, leanings)
@@ -134,6 +150,11 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "cause": None,
         "birthday": False,
         "flag_changes": [],
+        "rep_changes": [],
+        "cast_changes": [],
+        "wishes": [],
+        "combos": [],
+        "moods_ended": [],
         "scheduled": [],
         "chosen": None,
         "fate": False,
@@ -149,6 +170,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "lucky": None,
         "epitaphs": None,
         "momentum": None,
+        "depression": None,
         "personality_changes": [],
         "new_partner": None,
     }
@@ -285,7 +307,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
     """
     Save what the roll did to the character: stat effects, the option's
     sets, the event's own sets (they happen whatever was chosen), flags,
-    and a change of form.
+    the cast's opinions, a change of form, and moods (moodlets).
     """
 
     event, before = report["event"], report["before"]
@@ -296,6 +318,10 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
 
     event_sets = resolve_sets(event.get("sets"), before)
     flag_changes = event_sets.pop("flags", []) + result["flag_changes"]
+    event_rep = event_sets.pop("rep", {})
+    report["cast_changes"] = apply_cast_changes(
+        {**event_sets.pop("cast", {}), **result["cast_changes"]}
+    )
 
     if event_sets:
         database.set_character(**event_sets)
@@ -317,6 +343,10 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
             database.set_character(flags=apply_flag_changes(now["flags"], [f"was_{now['form']}"]))
 
     report["flag_changes"] = flag_changes
+    report["rep_changes"] = apply_rep_changes(rep_changes(event, result, event_rep))
+
+    # Moods just gained start their days, and two moods may fuse.
+    report["combos"] = sync_moodlets(flag_changes, starts=before["day"] + 1)
 
 
 def _book_followups(report: DayReport, result: RollResult) -> None:
@@ -383,12 +413,16 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
         if form_of(character).get("worn_out"):
             kill(form_of(character)["worn_out"])
         elif character["stress"] >= 80:
-            kill("Worn out by stress")
+            kill(DEATH_STRESS)
         else:
-            kill("Their health finally gave out")
+            kill(DEATH_HEALTH)
 
     elif random.random() < old_age_death_chance(character["age"], character["form"]):
-        kill("Died peacefully of old age")
+        kill(DEATH_OLD_AGE)
+
+    # Low days build up into depression; good days lift it.
+    if database.get_character()["alive"]:
+        report["depression"] = update_depression(report["before"])
 
     # The personality slowly grows from choices and how life goes.
     character = database.get_character()
@@ -403,17 +437,21 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
 
 def _new_day(report: DayReport) -> None:
     """
-    Move the day on for the living (noting a birthday), or record the
+    Move the day on for the living (noting a birthday and moods that
+    wore off), or record the
     death. Then fill in what changed over the day and save its stats.
     """
 
     before = report["before"]
+    sync_cast(names_of(report["after_event"]))  # a partner who left becomes the ex
     sync_names()
     sync_partner()
     character = database.get_character()
 
     if character["alive"]:
         database.advance_day(days_per_year(character["age"]))
+        report["wishes"] += refresh_wishes(report["wishes"])
+        report["moods_ended"] = expire_moodlets()
         after = database.get_character()
         report["birthday"] = after["age"] != before["age"]
     else:

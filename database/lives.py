@@ -121,3 +121,20 @@ def get_lives(order="score", limit=10):
         life["achievements"] = [a for a in life["achievements"].split(",") if a]
 
     return lives
+
+
+def death_causes():
+    """
+    Every way this game's lives have ended, as (cause, times, first
+    life), in the order they were first found.
+    """
+
+    with connect() as db:
+        return db.execute(
+            """
+            SELECT cause, COUNT(*), MIN(id) FROM lives
+            WHERE game_id = ? AND cause IS NOT NULL
+            GROUP BY cause ORDER BY MIN(id)
+            """,
+            (current_game(),),
+        ).fetchall()

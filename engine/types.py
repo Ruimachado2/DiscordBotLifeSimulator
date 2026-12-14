@@ -16,9 +16,10 @@ checker (cards.py) refuses fields that aren't listed here.
 
 from collections.abc import Callable
 from datetime import date
-from typing import Any, NamedTuple, NotRequired, TypedDict
+from typing import Any, Literal, NamedTuple, NotRequired, TypedDict
 
 __all__ = [
+    "CastRole",
     "Changes",
     "Character",
     "Conditions",
@@ -27,6 +28,7 @@ __all__ = [
     "DayReport",
     "Effects",
     "Event",
+    "Faction",
     "Followup",
     "Form",
     "Legacy",
@@ -34,6 +36,7 @@ __all__ = [
     "MenuInfo",
     "MenuReport",
     "Modifier",
+    "Moodlet",
     "Omen",
     "Option",
     "PersonalityScale",
@@ -47,6 +50,7 @@ __all__ = [
     "Stage",
     "Trait",
     "Upkeep",
+    "Wish",
 ]
 
 
@@ -178,12 +182,16 @@ class Event(TypedDict):
     forms: NotRequired[list[str]]
     """The forms it happens in (default: humans and most creatures)."""
     season: NotRequired[str]
-    """Only drawn in this season (SEASONS in data/flavour.py)."""
+    """Only drawn in this season (SEASONS in data/seasons.py)."""
+    faction: NotRequired[str | None]
+    """The faction its outcome counts for (default: from its folder; data/factions.py)."""
     sets: NotRequired[Sets]
     """Changes made whatever is picked, usually story flags."""
     followup: NotRequired[Followup]
     """An event some days later, whatever is picked."""
     followup_only: NotRequired[bool]
+    meltdown: NotRequired[bool]
+    """Only happens as a stress meltdown (meltdowns.py), never drawn as usual."""
     """Never drawn at random, only as a follow-up."""
     no_vote: NotRequired[bool]
     """Nobody votes: the option is picked by chance and the poll has no buttons."""
@@ -231,6 +239,8 @@ class Character(TypedDict):
     """"parents", "shared" or "own_place"."""
     partner: str
     """"single", "dating" or "married"."""
+    lovers: int
+    """Partners beside the main one (affairs, an open relationship...)."""
     children: int
     pets: int
     form: str
@@ -247,10 +257,12 @@ class Character(TypedDict):
     """Makes "Let fate decide" repeatable for this life."""
     momentum: int
     """High successes in a row (positive) or failures in a row (negative)."""
+    gloom: int
+    """Low days building up towards depression (depression.py)."""
 
     # Stored as JSON text; personality.py, growth.py and names.py read them.
     names: str
-    """The names of the partner, children, pets and friend."""
+    """The names of the partner, lovers, children, pets and friend."""
     personality: str
     """Scores, {scale: score}."""
     leanings: str
@@ -293,6 +305,10 @@ class RollResult(TypedDict):
     sets: Sets
     """Fields to change, without the flags."""
     flag_changes: list[str]
+    rep_changes: dict[str, str]
+    """The option's own standing changes ("rep" in sets), e.g. {"frogs": "+2"}."""
+    cast_changes: dict[str, Any]
+    """Changes to how the cast feels ({"rival": "+1"}), from the option's sets."""
     followup: Followup | None
     deadly: str | None
     """The cause of death, if the option killed the character."""
@@ -358,12 +374,26 @@ class DayReport(TypedDict):
 
     upkeep: list[Upkeep]
     flag_changes: list[str]
+    rep_changes: list[tuple[str, int, int]]
+    """Faction standing changes today: (faction, before, after)."""
+    cast_changes: list[tuple[str, int | None, int | None]]
+    """The cast met, changed or gone today, as (role, opinion before,
+    opinion after); None is not met yet (before) or gone (after)."""
+    wishes: list[tuple[str, str, str]]
+    """Wants and fears that came true, were beaten, let go or new today,
+    as (kind, wish id, what happened): see wishes.py."""
+    combos: list[tuple[str, str, str]]
+    """Moods that fused today, as (mood, mood, the new mood)."""
+    moods_ended: list[str]
+    """Mood flags that wore off overnight."""
     scheduled: list[tuple[str, int]]
     """Follow-ups booked today, as (event id, day)."""
     form_change: tuple[str, str] | None
     """(old form, new form)."""
     momentum: tuple[int, int] | None
     """(old momentum, new momentum)."""
+    depression: Literal["started", "lifted"] | None
+    """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
     new_partner: str | None
@@ -392,6 +422,8 @@ class MenuReport(TypedDict):
     """Why it couldn't happen any more; nothing changed then."""
     result: RollResult | None
     flag_changes: list[str]
+    combos: list[tuple[str, str, str]]
+    """Moods that fused, as (mood, mood, the new mood)."""
     scheduled: list[tuple[str, int]]
     votes: dict[int, int] | None
     voters: int | None
@@ -466,6 +498,43 @@ class Possession(TypedDict):
     now: int
 
 
+class Faction(TypedDict):
+    """A faction the character can stand well or badly with (data/factions.py)."""
+
+    name: str
+    emoji: str
+    categories: list[str]
+
+
+class CastRole(TypedDict):
+    """Someone in the recurring cast (data/cast.py)."""
+
+    title: str
+    emoji: str
+    names: NotRequired[list[str]]
+
+
+class Wish(TypedDict):
+    """Something the character wants, or is afraid of (data/wishes.py)."""
+
+    text: str
+    emoji: str
+    categories: list[str]
+    """Events that may make it happen (they're drawn more often)."""
+    check: Callable[["DayReport"], bool]
+    """True on the day it comes true."""
+    conquer: NotRequired[Callable[["DayReport"], bool]]
+    """Fears only: True on the day the fear is faced and beaten."""
+    conditions: NotRequired[Conditions]
+
+
+class Moodlet(Trait):
+    """A mood that wears off after a few days (data/moodlets.py)."""
+
+    emoji: str
+    days: int
+
+
 class PersonalityScale(TypedDict):
     """One personality scale, such as outgoing or daring (data/personality.py)."""
 
@@ -486,7 +555,7 @@ class PersonalityScale(TypedDict):
 
 
 class Season(TypedDict):
-    """A time of year that makes some categories likelier (data/flavour.py)."""
+    """A time of year that makes some categories likelier (data/seasons.py)."""
 
     id: str
     emoji: str
@@ -496,7 +565,7 @@ class Season(TypedDict):
 
 
 class Omen(TypedDict):
-    """A sign that changes the day's roll (data/flavour.py)."""
+    """A sign that changes the day's roll (data/omens.py)."""
 
     id: str
     emoji: str
@@ -517,7 +586,7 @@ class MenuInfo(TypedDict):
 
 
 class CrazyDay(TypedDict):
-    """A day with extra polls (data/flavour.py)."""
+    """A day with extra polls (data/crazy_days.py)."""
 
     id: str
     emoji: str
