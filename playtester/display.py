@@ -121,7 +121,8 @@ def show_stats(character):
             f"  max health at this age: "
             f"{engine.max_health(character['age'], character['form'], len(engine.injuries_of(character)))}"
             f"   old-age death chance: "
-            f"{engine.old_age_death_chance(character['age'], character['form']) * 100:.1f}%/day"
+            f"{engine.old_age_death_chance(character['age'], character['form']) * engine.old_age_factor(character) * 100:.1f}%/day"
+            f"   health scare chance: {engine.health_scare_chance(character) * 100:.0f}%/night"
         )
     )
     moods = engine.moodlets_of(character)

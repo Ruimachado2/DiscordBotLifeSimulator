@@ -487,9 +487,26 @@ adults, and so on).
 - From 50, the most health the character can have drops by 1.5 a year
   (never below 30). At 70 the top is 70. Each
   [injury](#injuries) takes 5 more off.
+- From 68 the character can have a **health scare** overnight: a fall
+  on the stairs, a bad chest, a dizzy spell, the heart skipping a beat.
+  Each costs 5 to 12 health (some add a little stress or sadness). The
+  chance is 3% a night at 68, 1% more for every year after, up to 15%.
+  A fit character (fitness 70+) has them half as often.
 - From 75 there's a chance each year of dying peacefully of old age:
   9% at 75, 18% at 76, 27% at 77... up to 95%. It's spread over the
-  year's days.
+  year's days. A **frail** character (health 25 or less) is twice as
+  likely to go; a **hale** one (fitness 70+ and health 50+) half as
+  likely. Keeping fit in old age really does buy time.
+
+**The last act**
+
+Seniors get their own events: the bucket list, writing a memoir, a
+letter from the ex, one last contest with the rival, a fall in the
+hallway, writing the will and one last adventure. Some options are
+risky, and a few are ☠️ deadly. Doing a big thing on the list (a
+skydive, a road trip, a first tattoo, a memoir, making peace with the
+ex, beating the rival, a voyage, a summit) ticks off a **bucket-list
+dream**. Tick off three for the Bucket List achievement.
 
 ---
 
@@ -1241,9 +1258,9 @@ disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
 celebrity encounters, bureaucracy, crisis, inventions, the supernatural,
 aliens, time travel, mutant spiders, the sentient toaster, the frog,
-werewolves, vampires, zombies, fitness, depression, moods, strange moods, the
-recurring cast, factions, mutations, meltdowns, seasonal events, and
-the places away from home: Flumpania and Lintwold.
+werewolves, vampires, zombies, fitness, depression, moods, strange
+moods, the recurring cast, old age (the last act), factions, mutations,
+meltdowns, seasonal events, and the places away from home: Flumpania and Lintwold.
 
 First, if stress is 75 or more, the day may be a
 [meltdown](#13-stress-meltdowns) instead. Otherwise the bot picks
@@ -1450,7 +1467,7 @@ The character can die from:
 - health reaching 0 during an event
 - health reaching 0 overnight: "worn out by stress" (stress 80+), or
   their health simply giving out
-- old age, from 75 (vampires never die of old age)
+- old age, from 75, likelier when frail (vampires never die of old age)
 - a zombie falling apart
 
 ...unless they own **the Ankh**, which undoes one death of any kind
@@ -1534,6 +1551,7 @@ A life's score is:
 | Kiss and Make Up | Turn back into a human after being a frog |
 | Shapeshifter | Be two different creatures in one life |
 | Living Legend | Reach the age of 80 |
+| Bucket List | Tick off 3 bucket-list dreams in old age |
 | Gone Too Soon | Die before turning 25 |
 | A Fresh Way to Go | Die in a way no earlier life in this game has |
 | History Repeats Itself | Die exactly the same way as the life before |
