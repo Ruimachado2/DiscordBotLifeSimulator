@@ -9,6 +9,7 @@ from typing import cast
 
 from .data.constants import MAX_OPTIONS, MENUS
 from .data.mutations import MUTATION_OPTION_CHANCE, MUTATIONS, RANDOM_MUTATION
+from .stages import form_of
 from .types import Character, Event, Mutation, Option
 
 
@@ -18,11 +19,21 @@ def mutations_of(character: Character) -> list[tuple[str, Mutation]]:
     return [(flag, MUTATIONS[flag]) for flag in character["flags"] if flag in MUTATIONS]
 
 
+def can_mutate(character: Character) -> bool:
+    """Frogs and zombies can't get new mutations (no_mutations in data/forms.py)."""
+
+    return not form_of(character).get("no_mutations")
+
+
 def resolve_random_mutations(changes: list[str], character: Character) -> list[str]:
     """
     Flag changes with "mut_random" swapped for a mutation the character
-    doesn't have yet (or dropped, if they have them all).
+    doesn't have yet (or dropped, if they have them all). A form that
+    can't mutate drops every new mutation.
     """
+
+    if not can_mutate(character):
+        return [change for change in changes if not change.startswith("mut_")]
 
     if RANDOM_MUTATION not in changes:
         return changes

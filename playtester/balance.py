@@ -84,6 +84,8 @@ def _play_life(life_seed, max_days, policy):
         "wishes": collections.Counter(),
         "menus": collections.Counter(),
         "cast_met": set(),
+        "crossovers": set(),
+        "reactions": collections.Counter(),
         "rep_high": collections.Counter(),
         "rep_low": collections.Counter(),
         "partner": 0,
@@ -118,6 +120,11 @@ def _play_life(life_seed, max_days, policy):
         facts["categories"][event["category"]] += 1
         facts["events"][event["id"]] += 1
         facts["meltdowns"] += bool(event.get("meltdown"))
+        if event.get("reaction"):
+            facts["reactions"][event["id"]] += 1
+        facts["crossovers"].update(
+            crossover_id for crossover_id, _ in engine.active_crossovers(after)
+        )
 
         if report["result"]:
             facts["outcomes"][report["result"]["outcome"]] += 1
@@ -182,6 +189,7 @@ HIGHLIGHTS = [
             ("Had an extra lover", lambda f: f["lovers"] > 0, (5, 35)),
             ("Lived in an open relationship", has_flag("open_relationship"), None),
             ("Met the whole recurring cast", lambda f: len(f["cast_met"]) >= 4, None),
+            ("Someone reacted to a big change", lambda f: bool(f["reactions"]), (30, 90)),
         ],
     ),
     (
@@ -385,6 +393,23 @@ def build_report(lives, settings):
     for category, count in categories.most_common():
         seen = sum(category in f["categories"] for f in lives)
         out.append(f"| {category} | {pct(count, all_days)} | {pct(seen, n)} |")
+    out.append("")
+
+    # Crossovers and reactions
+    out.append("## Crossovers (share of lives where one was ever active)\n")
+    out.append("| Crossover | Lives |")
+    out.append("|---|---|")
+    for crossover_id in engine.CROSSOVERS:
+        count = sum(crossover_id in f["crossovers"] for f in lives)
+        out.append(f"| {crossover_id} | {pct(count, n)} |")
+    out.append("")
+    out.append("## Reaction cards (share of lives that had one)\n")
+    out.append("| Card | Lives |")
+    out.append("|---|---|")
+    for trigger in engine.REACTION_TRIGGERS:
+        for event_id in engine.crossovers.REACTIONS[trigger]:
+            count = sum(bool(f["reactions"][event_id]) for f in lives)
+            out.append(f"| {event_id} ({trigger}) | {pct(count, n)} |")
     out.append("")
 
     # Events: most common and never seen

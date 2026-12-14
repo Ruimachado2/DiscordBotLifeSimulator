@@ -15,6 +15,8 @@ Each form can have:
     own_events_only  True: only events that list this form in "forms"
                  can happen (the frog's life is very limited)
     worn_out     cause of death when health runs out in daily life
+    no_mutations True: can't get new mutations (old ones stay), and
+                 mutation cards aren't drawn
 """
 
 from ..types import Form
@@ -44,18 +46,20 @@ FORMS: dict[str, Form] = {
     "frog": {
         "name": "Frog",
         "emoji": "🐸",
-        "description": "Small, green, lives in a pond, needs a kiss",
+        "description": "Small, green, lives in a pond, needs a kiss. Too small to mutate",
         "daily": {"social": -1, "stress": -1},
         "no_money": True,
         "own_events_only": True,
+        "no_mutations": True,
     },
     "zombie": {
         "name": "Zombie",
         "emoji": "🧟",
-        "description": "Never stressed, never heals, slowly falling apart",
+        "description": "Never stressed, never heals, slowly falling apart. Dead flesh doesn't mutate",
         "daily": {"health": -1, "intelligence": -1, "stress": -3},
         "checks": {"health": 1},
         "no_healing": True,
         "worn_out": "Fell apart completely, one bit at a time",
+        "no_mutations": True,
     },
 }

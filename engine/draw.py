@@ -9,11 +9,13 @@ from collections.abc import Container, Iterable
 import database
 from events import EVENTS, get_event
 
+from .crossovers import crossover_weight
 from .data.constants import RECENT_EVENTS_BLOCKED, STAGE_IDS, WISH_WEIGHT
 from .dates import current_season
 from .effects import traits_of
 from .meltdowns import meltdown_event
 from .menus import menu_of
+from .mutations import can_mutate
 from .options import meets_conditions, real_options, unmet_conditions
 from .personality import personality_weight
 from .places import fits_place, is_home
@@ -70,6 +72,9 @@ def event_blockers(event: Event, character: Character, happened: set[str]) -> li
 
     if not fits_form(event, character):
         reasons.append(f"not for a {character['form']}")
+
+    if event.get("category") == "mutations" and not can_mutate(character):
+        reasons.append(f"a {character['form']} can't mutate")
 
     if not fits_place(event, character):
         reasons.append(
@@ -209,6 +214,8 @@ def event_weight(event: Event, character: Character, wished: Container[str] = ()
 
     for _, trait in traits_of(character):
         weight *= 1 + trait.get("categories", {}).get(event.get("category"), 0)
+
+    weight *= crossover_weight(event.get("category", ""), character)
 
     if event.get("category") in wished:
         weight *= 1 + WISH_WEIGHT
