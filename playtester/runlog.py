@@ -106,6 +106,8 @@ class RunLog:
             effects += " · sets " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())
         if report["flag_changes"]:
             effects += " · flags " + ", ".join(report["flag_changes"])
+        for combo in report["combos"]:
+            effects += " · 💥 " + engine.combo_text(combo)
         for event_id, day in report["scheduled"]:
             effects += f" · follow-up `{event_id}` on day {day}"
 
@@ -228,6 +230,8 @@ class RunLog:
                 effects += " · sets " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())
             if report["flag_changes"]:
                 effects += " · flags " + ", ".join(report["flag_changes"])
+            for combo in report["combos"]:
+                effects += " · 💥 " + engine.combo_text(combo)
             for event_id, day in report["scheduled"]:
                 effects += f" · follow-up `{event_id}` on day {day}"
             self.write(f"**Effects:** {effects}  ")
@@ -241,6 +245,10 @@ class RunLog:
                 for reason, changes in report["upkeep"]
             )
             self.write(f"**Daily life:** {upkeep}  ")
+
+        if report["moods_ended"]:
+            ended = ", ".join(engine.MOODLETS[flag]["name"] for flag in report["moods_ended"])
+            self.write(f"**Wore off:** {ended}  ")
 
         self.write(f"**Now:** {stats_line(before, after)}")
 

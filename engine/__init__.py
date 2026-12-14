@@ -25,6 +25,7 @@ Where things are:
     partner.py     the partner's personality and compatibility; lovers,
                    affairs and the juggling penalty
     menus.py       the shop and activities: votes players start themselves
+    moodlets.py    moods that wear off after a few days, and fuse
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
                    the date)
@@ -42,6 +43,7 @@ from .daily import *
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from .data.constants import *
 from .data.forms import FORMS
+from .data.moodlets import COMBOS, MOODLETS
 from .data.personality import PERSONALITY
 from .data.traits import TRAITS
 from .dates import *
@@ -54,6 +56,7 @@ from .helpers import *
 from .lives import *
 from .menus import *
 from .modifiers import *
+from .moodlets import *
 from .names import *
 from .options import *
 from .partner import *

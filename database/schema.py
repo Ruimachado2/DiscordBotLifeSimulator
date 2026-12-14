@@ -260,4 +260,15 @@ def initialize():
             )
         """)
 
+        # Moodlets: the last day each mood flag (mood_...) lasts. A new
+        # table needs no new schema version: old files simply gain it.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS moodlets (
+                game_id INTEGER,
+                flag TEXT,
+                until_day INTEGER,
+                PRIMARY KEY (game_id, flag)
+            )
+        """)
+
         db.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")

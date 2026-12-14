@@ -63,10 +63,25 @@ def status_text(character):
     if character.get("tokens"):
         lines.append(f"🎟️ Community tokens: {character['tokens']}")
 
-    for _, trait in engine.traits_of(character):
-        lines.append(f"✨ {trait['name']}: {trait['description']}")
+    for flag, trait in engine.traits_of(character):
+        if not engine.is_mood(flag):
+            lines.append(f"✨ {trait['name']}: {trait['description']}")
+
+    moods = moods_text(character)
+
+    if moods:
+        lines.append(moods)
 
     return "\n".join(lines)
+
+
+def moods_text(character):
+    """The moods (moodlets) the character is in, with the days they have left."""
+
+    return " • ".join(
+        f"{mood['emoji']} {mood['name']} ({days}d)"
+        for _, mood, days in engine.moodlets_of(character)
+    )
 
 
 def personality_block(character):
@@ -104,7 +119,7 @@ def life_changes_text(report):
 
 
 def trait_changes_text(report):
-    """Traits gained or lost today (other flags stay hidden)."""
+    """Traits and moods gained or lost today (other flags stay hidden)."""
 
     lines = []
 
@@ -114,10 +129,20 @@ def trait_changes_text(report):
             continue
 
         trait = engine.TRAITS.get(change.lstrip("-"))
+        mood = engine.MOODLETS.get(change.lstrip("-"))
 
         if trait:
             verb = "Lost" if change.startswith("-") else "New trait"
             lines.append(f"{verb}: **{trait['name']}** ({trait['description']})")
+        elif mood:
+            verb = "No longer" if change.startswith("-") else "Now"
+            lines.append(f"{mood['emoji']} {verb} **{mood['name']}** ({mood['description']})")
+
+    lines += [f"💥 {engine.combo_text(combo)}" for combo in report.get("combos", [])]
+
+    for flag in report.get("moods_ended", []):
+        mood = engine.MOODLETS[flag]
+        lines.append(f"{mood['emoji']} No longer {mood['name'].lower()}")
 
     return "\n".join(lines)
 

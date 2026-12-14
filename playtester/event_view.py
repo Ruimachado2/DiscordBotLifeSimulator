@@ -208,6 +208,8 @@ def show_report(report, votes_text=None):
             print(f"  Sets:           {result['sets']}")
         if report["flag_changes"]:
             print(f"  Flags:          {', '.join(report['flag_changes'])}")
+        for combo in report["combos"]:
+            print(cyan(f"  Moods fused:    {engine.combo_text(combo).replace('**', '')}"))
         for event_id, day in report["scheduled"]:
             print(cyan(f"  Follow-up:      {event_id} scheduled for day {day}"))
         if result["deadly"]:
@@ -221,6 +223,9 @@ def show_report(report, votes_text=None):
         print("  Daily upkeep")
         for reason, changes in report["upkeep"]:
             print(f"    {reason:<36} {describe_changes(changes)}")
+
+    for flag in report["moods_ended"]:
+        print(dim(f"  {engine.MOODLETS[flag]['name']} wore off"))
 
     print()
     print("  Day summary")
