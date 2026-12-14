@@ -106,8 +106,8 @@ class RunLog:
             effects += " · sets " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())
         if report["flag_changes"]:
             effects += " · flags " + ", ".join(report["flag_changes"])
-        for faction, change in result["rep_changes"].items():
-            effects += f" · rep {faction} {change}"
+        for line in engine.rep_change_text(report["rep_changes"]):
+            effects += " · " + line
         for combo in report["combos"]:
             effects += " · 💥 " + engine.combo_text(combo)
         for event_id, day in report["scheduled"]:
