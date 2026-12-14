@@ -36,14 +36,15 @@ choices.
 20. [The shop and activities](#20-the-shop-and-activities)
 21. [Forms: werewolves, vampires, frogs and zombies](#21-forms-werewolves-vampires-frogs-and-zombies)
 22. [Away from home: Flumpania and Lintwold](#22-away-from-home-flumpania-and-lintwold)
-23. [Which events turn up](#23-which-events-turn-up)
-24. [Omens, seasons and crazy days](#24-omens-seasons-and-crazy-days)
-25. [Community tokens: vetoes and lucky rerolls](#25-community-tokens-vetoes-and-lucky-rerolls)
-26. [Personal tokens, favour, blessings, curses and hexes](#26-personal-tokens-favour-blessings-curses-and-hexes)
-27. [Death, epitaphs and the next life](#27-death-epitaphs-and-the-next-life)
-28. [Achievements and score](#28-achievements-and-score)
-29. [Commands](#29-commands)
-30. [Quick tips](#30-quick-tips)
+23. [When things collide: crossovers and reactions](#23-when-things-collide-crossovers-and-reactions)
+24. [Which events turn up](#24-which-events-turn-up)
+25. [Omens, seasons and crazy days](#25-omens-seasons-and-crazy-days)
+26. [Community tokens: vetoes and lucky rerolls](#26-community-tokens-vetoes-and-lucky-rerolls)
+27. [Personal tokens, favour, blessings, curses and hexes](#27-personal-tokens-favour-blessings-curses-and-hexes)
+28. [Death, epitaphs and the next life](#28-death-epitaphs-and-the-next-life)
+29. [Achievements and score](#29-achievements-and-score)
+30. [Commands](#30-commands)
+31. [Quick tips](#31-quick-tips)
 
 ---
 
@@ -110,12 +111,12 @@ How you vote matters, not just what you vote for.
 | **The community is torn** (the runner-up got at least 80% of the winner's votes, or a tie) | −1 |
 | **Turnout streak**: 3 days or more in a row with at least 3 voters | +1 |
 
-The turnout streak also earns [community tokens](#25-community-tokens-vetoes-and-lucky-rerolls).
+The turnout streak also earns [community tokens](#26-community-tokens-vetoes-and-lucky-rerolls).
 
 ### Not every vote counts the same
 
 The character has feelings about each player (their **favour**, see
-[personal tokens](#26-personal-tokens-favour-blessings-curses-and-hexes)):
+[personal tokens](#27-personal-tokens-favour-blessings-curses-and-hexes)):
 
 - A player the character is **wary of or worse** (favour −3 or lower)
   has their vote counted as **half** a vote.
@@ -123,7 +124,7 @@ The character has feelings about each player (their **favour**, see
   voted for. Otherwise ties are settled at random.
 - A player using their **📣 loud voice** has their vote counted twice
   that day, and another player can **mute** or **swap** your vote with
-  a hex (see [personal tokens](#26-personal-tokens-favour-blessings-curses-and-hexes)).
+  a hex (see [personal tokens](#27-personal-tokens-favour-blessings-curses-and-hexes)).
 
 ### The possessed voter
 
@@ -143,7 +144,7 @@ stats still count the vote you really made.
   wins, one of the other options is picked at random, and fate adds
   **+2** to its roll.
 - **Veto this event** (red): only there when the community has a
-  token. See [tokens](#25-community-tokens-vetoes-and-lucky-rerolls).
+  token. See [tokens](#26-community-tokens-vetoes-and-lucky-rerolls).
 - **🍀 Lucky token**: a separate button, also only there with a token.
 
 ### No-vote nights
@@ -230,8 +231,9 @@ enemy is −2, someone who would die for you +2).
 
 **Everything else**: personality, traits and items, moods, blessings
 and curses, mutations, the character's form, how well they get on with
-their partner, the day's omen, the community's vote and fate's
-blessing.
+their partner, [crossovers](#crossovers) (two things meeting, like a
+werewolf and the pets), the day's omen, the community's vote and
+fate's blessing.
 
 ### The cap
 
@@ -284,6 +286,10 @@ event a few days later (the exam after the course, the date after the
 phone number). A follow-up that is due always comes before any other
 event. If it can't happen yet (wrong age, say), it waits up to a week
 and is then forgotten.
+
+Big changes (a mutation, depression, a new form...) can also bring a
+[reaction](#reactions) the next day: someone close to the character
+turns up with something to say about it.
 
 ---
 
@@ -842,7 +848,8 @@ the event is.
 | A second head | +2 intelligence, −1 social | +1 stress | Let Gary decide |
 
 Mutations only come from events during a life: a new life never starts
-with one. Gaining one earns **Mutant**; four at once, **Abomination**.
+with one. Frogs and zombies can't get new ones (see
+[Crossovers](#crossovers)). Gaining one earns **Mutant**; four at once, **Abomination**.
 
 ---
 
@@ -884,8 +891,8 @@ own events, and can usually be undone by the right event.
 | 🧑 Human | | | Perfectly ordinary |
 | 🐺 Werewolf | +1 stress | +2 on health rolls | On full moon nights nobody votes: the wolf decides |
 | 🧛 Vampire | −1 happiness | +2 on social rolls | Never ages or dies of old age; heals slowly (1 a day); vampire hunters get closer the longer it lasts |
-| 🐸 Frog | −1 social, −1 stress | | Lives in a pond: no wages, rent or spending, and only frog events happen. Needs a kiss |
-| 🧟 Zombie | −1 health, −1 intelligence, −3 stress | +1 on health rolls | Never heals by itself; slowly falls apart |
+| 🐸 Frog | −1 social, −1 stress | | Lives in a pond: no wages, rent or spending, and only frog events happen. Can't get new mutations. Needs a kiss |
+| 🧟 Zombie | −1 health, −1 intelligence, −3 stress | +1 on health rolls | Never heals by itself; slowly falls apart. Can't get new mutations |
 
 Being two different creatures in one life earns **Shapeshifter**.
 
@@ -957,7 +964,68 @@ first only does if it goes wrong.
 
 ---
 
-## 23. Which events turn up
+## 23. When things collide: crossovers and reactions
+
+The game's systems don't live in separate boxes. When two of them meet,
+something extra happens.
+
+### Crossovers
+
+While both halves are true, rolls on the matching options get a bonus
+or a penalty, shown with its reason like any other modifier. Some also
+make a kind of event turn up more often.
+
+| When | What happens |
+|---|---|
+| 🔮 Precognition, and you've met your rival | +2 on events with the rival |
+| 🔮 Precognition | +1 on crises and travel mishaps |
+| 🧠 Telepathy, with a lover on the side | +2 on affair events (you hear your partner coming) |
+| 🧠 Telepathy, with a partner | +1 on relationship and dating events |
+| 👁️ An eye in the back of your head, and a rival | +1 on events with the rival |
+| 👀 Any mutation, and you've met the neighbour | −1 on events with the neighbour, and neighbour events are 1.5× as likely |
+| 📸 Two or more mutations | +2 on internet fame events, which are twice as likely |
+| 🧛🌿 A vampire with photosynthesis | −2 on anything that checks health |
+| 🧛✨ A vampire who glows | −2 on vampire events (the hunters can see you) |
+| 🐺🦔 A werewolf with quills | +2 on werewolf events |
+| 🐟 Gills, in Flumpania | +1 on Flumpania events |
+| 🐺 A werewolf | −2 on pet and animal events |
+| 🧟 A zombie | −2 on relationship, dating and affair events |
+| 🧛 A vampire with a partner | +1 on relationship and affair events, and affairs are 1.5× as likely |
+| 🐸 A frog, with the Frogs at +4 or better | +2 on frog events |
+| 🐾 Depressed, with a pet | +2 on depression events |
+| ❤️ Depressed, with a partner | +1 on depression events, and relationship events are 1.5× as likely |
+| 🧙 Depressed, and the mentor likes you (+2 or more) | +1 on depression events |
+| 🧙 Gone mad, and the mentor doesn't dislike you | +2 on strange mood events |
+| 😈 Gone mad, and you've met the rival | −2 on events with the rival, and cast events are 1.5× as likely |
+| ✈️ In Flumpania, with a partner back home | +1 on affair events |
+
+Frogs and zombies **can't get new mutations** (too small, and too
+dead): mutation events don't turn up for them, and any mutation an
+event would give is lost. Mutations they already had stay.
+
+### Reactions
+
+When something big happens, the people around the character notice.
+After any of these, there's a 60% chance that someone reacts the next
+day, as a follow-up event:
+
+| What happened | Who may react |
+|---|---|
+| A new mutation | Your partner, your rival or the neighbour |
+| Becoming a werewolf, vampire or zombie | Your partner or the neighbour |
+| Going mad after a strange mood | Your mentor (who can bring you back) |
+| Depression setting in | Your partner or your best friend (both can ease it) |
+| A stress meltdown | Your partner or your rival |
+| Losing your job | Your parents, if you live with them |
+| Taking a lover on the side | Your partner (unless it's an open relationship) |
+| Coming home from Flumpania or Lintwold | Your partner |
+
+Only people the character actually has (and has met) can react. If
+several big things happen on one day, the first one in this list wins.
+
+---
+
+## 24. Which events turn up
 
 There are hundreds of event cards in about 40 categories: school,
 college, work, weird jobs, money madness, relationships, dating
@@ -993,7 +1061,7 @@ make them happen are three times as likely).
 
 ---
 
-## 24. Omens, seasons and crazy days
+## 25. Omens, seasons and crazy days
 
 ### Omens
 
@@ -1042,7 +1110,7 @@ other day has about a 1 in 30 chance. The bot warns you the day before.
 
 ---
 
-## 25. Community tokens: vetoes and lucky rerolls
+## 26. Community tokens: vetoes and lucky rerolls
 
 Turnout earns tokens. Every **5 days in a row** with at least 3 voters
 gives the community a token, up to **3** at once. A token can be spent
@@ -1063,7 +1131,7 @@ personal tokens become 1 community token (see below).
 
 ---
 
-## 26. Personal tokens, favour, blessings, curses and hexes
+## 27. Personal tokens, favour, blessings, curses and hexes
 
 Besides the community's tokens, every player earns **their own**.
 
@@ -1166,7 +1234,7 @@ at least twice).
 
 ---
 
-## 27. Death, epitaphs and the next life
+## 28. Death, epitaphs and the next life
 
 The character can die from:
 
@@ -1210,7 +1278,7 @@ earns **A Fresh Way to Go**; dying exactly like the life before earns
 
 ---
 
-## 28. Achievements and score
+## 29. Achievements and score
 
 ### Score
 
@@ -1273,7 +1341,7 @@ A life's score is:
 
 ---
 
-## 29. Commands
+## 30. Commands
 
 **For everyone**
 
@@ -1315,7 +1383,7 @@ voters.
 
 ---
 
-## 30. Quick tips
+## 31. Quick tips
 
 - **Agree when you can.** A unanimous vote is +1; a close split is −1.
 - **Show up.** Three days in a row with 3+ voters is +1 on every roll,
