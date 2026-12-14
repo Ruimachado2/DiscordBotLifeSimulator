@@ -18,6 +18,7 @@ with no rules in them.
                      draws together, and what people react to
     wishes.py        the wants and fears a character can have
     twilight.py      health scares in old age
+    mishaps.py       freak mishaps: sudden silly deaths on any night
     omens.py         omens: random ones and the dates that always have one
     crazy_days.py    dates with extra polls, and the chance of a random one
     seasons.py       times of year that make some categories likelier

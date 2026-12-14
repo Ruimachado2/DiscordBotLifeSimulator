@@ -12,6 +12,7 @@ from events import EVENTS
 
 from .data.constants import DEATH_HEALTH, DEATH_OLD_AGE, DEATH_STRESS
 from .data.forms import FORMS
+from .data.mishaps import MISHAPS
 from .types import Row
 
 # Deaths by a card that just ran the health out read 'Didn't survive
@@ -28,6 +29,9 @@ def _all_deaths() -> dict[str, str]:
         DEATH_HEALTH: "Daily life",
         DEATH_OLD_AGE: "Daily life",
     }
+
+    for mishap in MISHAPS:
+        deaths[mishap] = "A freak mishap"
 
     for form in FORMS.values():
         if form.get("worn_out"):

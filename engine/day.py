@@ -63,6 +63,7 @@ from .growth import (
 from .helpers import merge
 from .henchperson import sync_henchperson, take_the_fall
 from .lives import check_achievements, epitaph_options, record_life
+from .mishaps import freak_mishap
 from .moments import raise_stakes
 from .moodlets import expire_moodlets, sync_moodlets
 from .mutations import resolve_random_mutations
@@ -477,6 +478,9 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
             kill(DEATH_STRESS)
         else:
             kill(DEATH_HEALTH)
+
+    elif time_passes(character) and (cause := freak_mishap(character)):
+        kill(cause)
 
     elif time_passes(character) and random.random() < old_age_death_chance(
         character["age"], character["form"]
