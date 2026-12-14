@@ -338,6 +338,24 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Find the way out of Lintwold",
         "check": lambda life: "escaped_lintwold" in life["character"]["flags"],
     },
+    {
+        "id": "goddess_favourite",
+        "name": "Teacher's Pet",
+        "description": "Become Grizelda's favourite",
+        "check": lambda life: "goddess_favourite" in life["character"]["flags"],
+    },
+    {
+        "id": "thrice_smashed",
+        "name": "Thrice Smashed",
+        "description": "Smash Grizelda's altar three times",
+        "check": lambda life: "goddess_darkness" in life["character"]["flags"],
+    },
+    {
+        "id": "where_is_the_pet",
+        "name": "Where Did the Pet Go?",
+        "description": "Offer a pet at Grizelda's altar",
+        "check": lambda life: "offered_a_pet" in life["character"]["flags"],
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}
