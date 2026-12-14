@@ -8,7 +8,7 @@ works on the current game, chosen with `with database.game(game_id):`
 (or select_game() once, in the playtester); open_game() makes a new
 one. Calling a function before choosing a game fails loudly.
 
-    connection.py  opening the database; use() picks another file;
+    connection.py  the shared connection; use() picks another file;
                    game() chooses the game
     schema.py      the tables, created when the bot starts
     character.py   the character's stats and fields
@@ -30,7 +30,7 @@ one. Calling a function before choosing a game fails loudly.
 from . import connection
 from .cast import *
 from .character import *
-from .connection import connect, current_game, game, select_game, use
+from .connection import close, connect, current_game, game, select_game, use
 from .followups import *
 from .history import *
 from .lives import *

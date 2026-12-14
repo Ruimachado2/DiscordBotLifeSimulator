@@ -120,8 +120,8 @@ def main():
     if args.lives or args.balance:
         # Simulations use a throwaway in-memory database: much faster,
         # and the test character in data/playtest.db is left alone.
+        # (The memory DB lives as long as the database's shared connection.)
         database.use("file:lifesim?mode=memory&cache=shared", uri=True)
-        _keep_alive = database.connect()  # the memory DB lives while open
     else:
         Path(args.db).parent.mkdir(parents=True, exist_ok=True)
         database.use(args.db)

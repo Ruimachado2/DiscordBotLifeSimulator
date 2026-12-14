@@ -37,16 +37,14 @@ STRONG_STANDING = 5  # faction standing that counts as a strong friend or enemy
 # PLAYING ONE LIFE
 # -----------------------------------
 
-_keep_alive = None  # each worker's in-memory database lives while this is open
-
 
 def setup_worker(voters, today):
-    """Give this process its own in-memory database."""
-
-    global _keep_alive
+    """
+    Give this process its own in-memory database (it lives as long as the
+    process's shared connection, see database/connection.py).
+    """
 
     database.use(f"file:balance{os.getpid()}?mode=memory&cache=shared", uri=True)
-    _keep_alive = database.connect()
     database.initialize()
     session.VOTERS = voters
     engine.dates.TODAY = today

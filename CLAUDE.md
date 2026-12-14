@@ -48,7 +48,7 @@ rename a file.
 | `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, omens, crazy days, seasons, names, epitaphs |
 | `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
 | `game/` | The Discord side: poll cycle, embeds, buttons, menu votes (shop, activities), epitaph vote, weekly recap; `game/commands/` holds the slash commands |
-| `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file. One file holds many games: every call is for the current game (see Systems) |
+| `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file. One file holds many games: every call is for the current game (see Systems). Each thread reuses one open connection: always query through `with database.connect() as db:`, never `sqlite3.connect()` or `.close()` it |
 | `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot |
 | `logs/` | Markdown logs written by the playtester (tracked in git) |
 | `data/` | Runtime databases and pictures (git-ignored; only the **root** `data/` is ignored, not `engine/data/`) |
@@ -117,7 +117,7 @@ suite. Checks are the card checker plus seeded playtester runs.
 .venv/Scripts/python.exe -c "import engine"                    # load + check all cards (<1s)
 .venv/Scripts/python.exe playtest.py --help
 .venv/Scripts/python.exe playtest.py --play                       # play by hand as on Discord: no draw, ids or testing commands
-.venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~20s)
+.venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~1 min)
 .venv/Scripts/python.exe playtest.py --auto 60 --seed 1 --no-log    # 60 simulated days
 .venv/Scripts/python.exe playtest.py --balance 500 --seed 1         # balance report: % of lives where X happens (~25 min, 4 cores)
 .venv/Scripts/python.exe playtest.py --date 2026-10-31 ...          # test a season
@@ -132,7 +132,7 @@ suite. Checks are the card checker plus seeded playtester runs.
 - A seed only replays on the same code. Each log header has its
   `Replay` command and `Code` commit: check out that commit to replay
   an old log.
-- `--lives 20` takes about 1.5 minutes. Run long simulations in the
+- `--lives 20` takes about 6–7 minutes. Run long simulations in the
   background.
 - `--balance N` plays N independent lives over every CPU (`--jobs`) and
   writes `logs/<time>_balance<N>_seed<S>.md`: how often each system,
