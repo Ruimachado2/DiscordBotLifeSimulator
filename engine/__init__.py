@@ -17,11 +17,13 @@ Where things are:
     rolls.py       votes, the dice, outcome levels and their texts
     effects.py     card effects, "sets", flags and traits
     daily.py       daily costs, stat drift, health, old age, death
+    depression.py  gloom building up from low days, and depression
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
-    partner.py     the partner's personality and compatibility
+    partner.py     the partner's personality and compatibility; lovers,
+                   affairs and the juggling penalty
     menus.py       the shop and activities: votes players start themselves
     moodlets.py    moods that wear off after a few days, and fuse
     recap.py       the weekly recap of how the life is going
@@ -38,7 +40,6 @@ Where things are:
 from . import dates
 from .cards import *
 from .daily import *
-from .data import flavour
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from .data.constants import *
 from .data.forms import FORMS
@@ -47,6 +48,7 @@ from .data.personality import PERSONALITY
 from .data.traits import TRAITS
 from .dates import *
 from .day import *
+from .depression import *
 from .draw import *
 from .effects import *
 from .growth import *

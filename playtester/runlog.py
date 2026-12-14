@@ -254,7 +254,7 @@ class RunLog:
 
         if any(
             after[f] != before[f]
-            for f in ("living", "income", "partner", "children", "pets", "form")
+            for f in ("living", "income", "partner", "lovers", "children", "pets", "form")
         ):
             self.write(f"**Life change:** {living_text(after)}")
 

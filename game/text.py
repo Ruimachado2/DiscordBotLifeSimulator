@@ -43,6 +43,11 @@ def status_text(character):
 
     if momentum:
         lines.append(momentum)
+
+    mood = engine.depression_text(character)
+
+    if mood:
+        lines.append(mood)
     lines.append(f"🏠 {living} • 💼 Income {character['income']}/day • 🧾 Rent {rent}/day")
 
     family = engine.family_text(character)
@@ -91,13 +96,18 @@ def personality_block(character):
 
 
 def life_changes_text(report):
-    """Momentum, personality and a new partner, as lines (may be empty)."""
+    """Momentum, depression, personality and a new partner, as lines (may be empty)."""
 
     lines = []
     momentum = engine.momentum_change_text(report.get("momentum"))
 
     if momentum:
         lines.append(momentum)
+
+    mood = engine.depression_change_text(report.get("depression"))
+
+    if mood:
+        lines.append(mood)
 
     for scale, old, new in report.get("personality_changes", []):
         lines.append(f"🧬 {engine.growth_text(scale, old, new)}")
@@ -114,6 +124,10 @@ def trait_changes_text(report):
     lines = []
 
     for change in report["flag_changes"]:
+        # Depression has its own lines (life_changes_text).
+        if change.lstrip("-") == "depressed":
+            continue
+
         trait = engine.TRAITS.get(change.lstrip("-"))
         mood = engine.MOODLETS.get(change.lstrip("-"))
 

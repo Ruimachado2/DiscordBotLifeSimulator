@@ -32,7 +32,7 @@ rename a file.
 |---|---|
 | `main.py` | Starts the bot. The token is `DISCORD_TOKEN` in `.env` |
 | `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
-| `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, flavour (names, seasons, omens) |
+| `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, omens, crazy days, seasons, names, epitaphs |
 | `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
 | `game/` | The Discord side: poll cycle, embeds, buttons, menu votes (shop, activities), epitaph vote, weekly recap; `game/commands/` holds the slash commands |
 | `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file. One file holds many games: every call is for the current game (see Systems) |
@@ -51,14 +51,17 @@ rename a file.
 - Daily costs, drift, health, ageing, death: `daily.py`; stages and forms: `stages.py`
 - Personality: `personality.py` (rolled per life); growth and momentum: `growth.py`
 - Partner personality and compatibility: `partner.py`
+- More than one partner: `lovers` counts partners beside the main one (`{"lovers": "+1"}`, `{lover}` in text). Kept from a dating/married partner it's an affair (daily stress) unless the `open_relationship` flag is set (dropped when the partner leaves). Every extra partner gives an uncapped −`JUGGLING_PENALTY` on romance categories and on options that add a partner, so big harems need natural 20s. Cards in `events/affairs/`; achievements Spinning Plates (3), The Harem (5), Took It to the Grave. Rules in `partner.py`, numbers in `constants.py`
 - Weekly recap: `engine/recap.py` (data) and `game/recap.py` (post)
 - Seasons, omens and crazy days: `dates.py`. Change the date with `engine.dates.TODAY`, never a copy of it
-- Poll times: `game/schedule.py` (`PACE_HOURS`: 1, 2 or 3 a day, default 2; crazy days add a poll every 2 hours, 09:00–01:00). The scheduler wakes every hour: an open poll closes at its saved `ends_at`, otherwise a poll is posted on a change-over hour, so `/pace` can change at any time without rescheduling. Crazy dates and their chance are in `engine/data/flavour.py`
+- Poll times: `game/schedule.py` (`PACE_HOURS`: 1, 2 or 3 a day, default 2; crazy days add a poll every 2 hours, 09:00–01:00). The scheduler wakes every hour: an open poll closes at its saved `ends_at`, otherwise a poll is posted on a change-over hour, so `/pace` can change at any time without rescheduling. Crazy dates and their chance are in `engine/data/crazy_days.py`
 - Achievements, score, epitaphs, new lives: `lives.py`; voter credit: `voters.py`
 - Menus (votes players start themselves; no day passes): `engine/menus.py` (choices, majority vote, doing it) and `game/menus.py` (the vote, run alongside the day's poll for `MENU_MINUTES`). `/shop` buys items (`item_` traits); `/activity` picks the gym, a job hunt, a course or a night out. Anyone can start one; `/shoplimit` and `/activitylimit` set uses a day (0–3, default 1, per local date). Their cards have `"shop": True` (`events/shopping/`) or `"activity": True` (`events/activities/`); activities lead to events through flags (`gym_regular` → `events/fitness/`) and follow-ups (course → `course_exam`). Playtester: `shop` and `do`, no limit; the autopilot uses them on 10% and 30% of days
 - Story chains with flags: the sentient toaster (`invent_sentient_toaster`) can be adopted. Success sets `pet_toaster` (helpful events), failure sets `toaster_grudge` (sabotage events), all in `events/sentient_toaster/`. Both flags are traits that make that folder twice as likely; some grudge options end it with `-toaster_grudge`
 - Moodlets: moods that wear off (`engine/moodlets.py`, list in `engine/data/moodlets.py`). A mood is a `mood_` flag, so cards give and test it like any flag; the `moodlets` table only keeps its last day. They work like traits while they last, and two at once can fuse into a third (`COMBOS`). Cards that need a mood are in `events/moods/`
 - New tables: a brand-new table (`CREATE TABLE IF NOT EXISTS`, with a `game_id`, cleared in `reset_game()`) needs no new schema version; changing an existing table does
+- Depression: `depression.py`. Days ending with low happiness (worse with high stress) add `gloom` (a character column); enough sets the `depressed` flag: −2 on rolls (not on `events/depression/` cards, the way out), lower everyday happiness, −1 social a day. Other days ease it, and it lifts at 0. Cards help with `{"gloom": "-3"}` in sets. Debt is the usual cause, so depression must never make debt harder to pay off. Numbers in `constants.py` (`GLOOMY_HAPPINESS`, `DEPRESSION_AT`...); playtester `set gloom 8`; `--lives` reports days depressed
+- Debt: `debt_upkeep()` in `daily.py`. Owing under `SMALL_DEBT` is a small daily toll, deeper debt a bigger one, and the toll stops adding stress at `DEBT_STRESS_CAP` (debt alone must never cause "Worn out by stress"). Parents pay up to `PARENTS_HELP_PER_DAY` off the debt of a character living with them with no wages. Ways out of deep debt: `events/crisis/debt_advice.py` (money −60 or less) and moving home in `eviction.py`. Numbers in `constants.py`
 - Fitness: a 0–100 stat (starts at 50, fades without training). 70+ gives +1 on rolls that check health and faster healing; 25 or less gives −1. Numbers in `constants.py` (`FIT_FROM`, `FITNESS_FADE_EVERY`...)
 
 ## Adding an event card
@@ -109,9 +112,9 @@ suite. Checks are the card checker plus seeded playtester runs.
   `data/playtest.db` or add files to `logs/` unless a log is wanted.
 - The bot itself needs a Discord token. Don't start it unless asked.
 - The database has a schema version (`SCHEMA_VERSION` in
-  `database/schema.py`). An older file is refused, not upgraded: delete
-  it. Once a real game is running, changing the tables needs an upgrade
-  step instead.
+  `database/schema.py`). A table change raises it and adds an upgrade
+  step to `UPGRADES` (e.g. `ALTER TABLE ... ADD COLUMN`), so running
+  games keep their file. A version with no upgrade step is refused.
 
 ### Code checks (pre-commit)
 

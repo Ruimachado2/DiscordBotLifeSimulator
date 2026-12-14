@@ -7,9 +7,19 @@ rows are made by open_game() (state.py).
 from . import connection
 from .connection import connect
 
-# Raise this when the tables change in a way an old file can't keep up
-# with. An older file is refused instead of half working.
-SCHEMA_VERSION = 2
+# Raise this when the tables change. A file one step behind is brought
+# up to date by UPGRADES; anything older is refused instead of half
+# working.
+SCHEMA_VERSION = 4
+
+
+# How to bring a file from each old version to the next one.
+UPGRADES = {
+    # 2 -> 3: extra partners (lovers) beside the main one.
+    2: ["ALTER TABLE character ADD COLUMN lovers INTEGER DEFAULT 0"],
+    # 3 -> 4: gloom, building up towards depression.
+    3: ["ALTER TABLE character ADD COLUMN gloom INTEGER DEFAULT 0"],
+}
 
 
 def initialize():
@@ -18,6 +28,12 @@ def initialize():
         has_tables = db.execute(
             "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table'"
         ).fetchone()[0]
+
+        while has_tables and version in UPGRADES:
+            for statement in UPGRADES[version]:
+                db.execute(statement)
+            version += 1
+            db.execute(f"PRAGMA user_version = {version}")
 
         if has_tables and version != SCHEMA_VERSION:
             raise RuntimeError(
@@ -58,7 +74,9 @@ def initialize():
                 personality TEXT DEFAULT '{}',
                 momentum INTEGER DEFAULT 0,
                 leanings TEXT DEFAULT '{}',
-                partner_personality TEXT DEFAULT '{}'
+                partner_personality TEXT DEFAULT '{}',
+                lovers INTEGER DEFAULT 0,
+                gloom INTEGER DEFAULT 0
             )
         """)
 
