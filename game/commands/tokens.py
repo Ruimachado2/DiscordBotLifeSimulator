@@ -94,4 +94,23 @@ async def token_curse(interaction: discord.Interaction, curse: app_commands.Choi
     await cast(interaction, curse.value)
 
 
+@token_group.command(
+    name="loud", description="Spend a token: your vote counts double in today's poll."
+)
+async def token_loud(interaction: discord.Interaction):
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    problem = engine.use_loud_voice(interaction.user.id)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    await announce(
+        interaction,
+        f"📣 **{interaction.user.display_name}** is using their loud voice: their vote counts "
+        f"{engine.LOUD_WEIGHT} times in today's poll. If what they shout for goes wrong, "
+        "they'll get the blame.",
+    )
+
+
 bot.tree.add_command(token_group)

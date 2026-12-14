@@ -41,6 +41,12 @@ DISLIKED_VOTE = 0.5
 POSSESSION_DISLIKED = 3
 FAVOURED_AT = 3
 
+# Loud voice: the player's vote counts LOUD_WEIGHT times in today's poll.
+# If what they shouted for wins and then fails, the character blames
+# them (LOUD_BLAMED_FAVOUR).
+LOUD_WEIGHT = 2
+LOUD_BLAMED_FAVOUR = -1
+
 # How spells change the caster's favour.
 BLESS_FAVOUR = 1
 CURSE_FAVOUR = -2
