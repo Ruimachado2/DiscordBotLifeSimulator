@@ -20,6 +20,7 @@ Where things are:
     depression.py  gloom building up from low days, and depression
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
+    cast.py        the recurring cast: a rival, a neighbour, a mentor, an ex
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
     partner.py     the partner's personality and compatibility; lovers,
@@ -40,8 +41,10 @@ Where things are:
 
 from . import dates
 from .cards import *
+from .cast import *
 from .daily import *
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
+from .data.cast import CAST
 from .data.constants import *
 from .data.forms import FORMS
 from .data.moodlets import COMBOS, MOODLETS

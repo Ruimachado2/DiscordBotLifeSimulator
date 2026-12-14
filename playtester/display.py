@@ -72,6 +72,8 @@ def show_stats(character):
         print(f"  {'items':<13}{', '.join(items)}")
     if character["tokens"]:
         print(f"  {'tokens':<13}{character['tokens']} (veto an event or reroll a failure)")
+    for line in engine.cast_text().splitlines():
+        print(f"  {'cast':<13}{line}")
     for kind, _, wish, days in engine.current_wishes(character):
         left = f" ({days}d left)" if kind == "want" else ""
         print(f"  {kind:<13}{wish['text']}{left}")

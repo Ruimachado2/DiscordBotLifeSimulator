@@ -260,6 +260,21 @@ def initialize():
             )
         """)
 
+        # The recurring cast (engine/data/cast.py): who they are, how they
+        # feel about the character (-5 to 5) and whether they've met
+        # (0 not yet, 1 met, -1 gone). A new table needs no new schema
+        # version: old files simply gain it.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS cast_members (
+                game_id INTEGER,
+                role TEXT,
+                name TEXT,
+                opinion INTEGER DEFAULT 0,
+                met INTEGER DEFAULT 0,
+                PRIMARY KEY (game_id, role)
+            )
+        """)
+
         # Wants and fears (kind "want" or "fear"): the current ones have
         # no outcome yet. A new table needs no new schema version: old
         # files simply gain it.

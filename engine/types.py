@@ -19,6 +19,7 @@ from datetime import date
 from typing import Any, Literal, NamedTuple, NotRequired, TypedDict
 
 __all__ = [
+    "CastRole",
     "Changes",
     "Character",
     "Conditions",
@@ -298,6 +299,8 @@ class RollResult(TypedDict):
     sets: Sets
     """Fields to change, without the flags."""
     flag_changes: list[str]
+    cast_changes: dict[str, Any]
+    """Changes to how the cast feels ({"rival": "+1"}), from the option's sets."""
     followup: Followup | None
     deadly: str | None
     """The cause of death, if the option killed the character."""
@@ -363,6 +366,9 @@ class DayReport(TypedDict):
 
     upkeep: list[Upkeep]
     flag_changes: list[str]
+    cast_changes: list[tuple[str, int | None, int | None]]
+    """The cast met, changed or gone today, as (role, opinion before,
+    opinion after); None is not met yet (before) or gone (after)."""
     wishes: list[tuple[str, str, str]]
     """Wants and fears that came true, were beaten, let go or new today,
     as (kind, wish id, what happened): see wishes.py."""
@@ -472,6 +478,14 @@ class Trait(TypedDict):
     checks: NotRequired[dict[str, int]]
     daily: NotRequired[Changes]
     categories: NotRequired[dict[str, float]]
+
+
+class CastRole(TypedDict):
+    """Someone in the recurring cast (data/cast.py)."""
+
+    title: str
+    emoji: str
+    names: NotRequired[list[str]]
 
 
 class Wish(TypedDict):

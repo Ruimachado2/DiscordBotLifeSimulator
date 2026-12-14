@@ -73,6 +73,7 @@ def reset_game():
         db.execute("DELETE FROM daily_stats WHERE game_id = ?", (game,))
         db.execute("DELETE FROM shop_votes WHERE game_id = ?", (game,))
         db.execute("DELETE FROM activity_votes WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM cast_members WHERE game_id = ?", (game,))
         db.execute("DELETE FROM wishes WHERE game_id = ?", (game,))
         db.execute("DELETE FROM moodlets WHERE game_id = ?", (game,))
         db.execute("UPDATE game_state SET recap_day = 0 WHERE game_id = ?", (game,))

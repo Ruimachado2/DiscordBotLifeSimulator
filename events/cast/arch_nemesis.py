@@ -1,0 +1,78 @@
+# When the rival hates you enough, they become an arch-nemesis.
+
+EVENT = {
+    "id": "cast_arch_nemesis",
+    "title": "Arch-Nemesis",
+    "description": (
+        "{rival} has finally snapped. There is now a billboard on the roundabout with "
+        "your face on it and the words 'THIS PERSON RETURNS SHOPPING TROLLEYS BADLY'.\n\n"
+        "A note through your door says: 'Midnight. The village green. Come alone. "
+        "Bring a sword (or a sensible equivalent)'."
+    ),
+    "conditions": {"cast": {"rival": {"max": -4}}},
+    "weight": 3,
+    "options": [
+        {
+            "label": "Meet them at midnight",
+            "description": "With a sword (a baguette).",
+            "critical_success": "Your baguette duel on the village green is legendary. {rival} yields, drops their bread and leaves town forever, muttering. You have won.",
+            "success": "You win the duel. {rival} storms off, beaten, and puts their house up for sale the next morning. Peace at last.",
+            "mild_success": "You both end up covered in breadcrumbs. Nobody wins, but {rival} respects you now, grudgingly.",
+            "mild_failure": "{rival}'s baguette is longer. You retreat with dignity and a bruised elbow.",
+            "failure": "{rival} brought a French stick, you brought a bread roll. You lose, badly, in front of a fox.",
+            "critical_failure": "The duel gets out of hand. Someone falls in the pond. It's you. The duck is the only witness, and it's on {rival}'s side.",
+            "checks": {"health": 1, "stress": -1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "stress": "-L"},
+            "failure_effects": {"health": "-L", "happiness": "-M"},
+            "sets": {"cast": {"rival": "gone"}},
+            "failure_sets": {"cast": {"rival": "-1"}},
+            "deadly": "Lost a midnight baguette duel with an arch-nemesis",
+        },
+        {
+            "label": "Put up a bigger billboard",
+            "description": "Two can play at that game.",
+            "critical_success": "Your billboard is lit up, animated and has a jingle. {rival} sees it, laughs despite themselves, and sends a white flag. Truce.",
+            "success": "Your billboard is bigger and funnier. The town takes your side. {rival} quietly takes theirs down.",
+            "mild_success": "Your billboard goes up next to theirs. The town is enjoying the war a lot. So are you.",
+            "mild_failure": "Your billboard has a spelling mistake. {rival} puts up a third billboard pointing it out.",
+            "failure": "The council fines you both and puts up a billboard saying 'PLEASE STOP'. {rival} paid theirs in advance.",
+            "critical_failure": "Your billboard falls onto {rival}'s car. It's only a little dented, but you're in court for a month.",
+            "checks": {"intelligence": 1, "money": 1},
+            "effects": {"social": "+M", "money": "-M"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"cast": {"rival": "+2"}},
+            "failure_sets": {"cast": {"rival": "-1"}},
+        },
+        {
+            "label": "Invite them for a cup of tea",
+            "description": "Talk it out like adults. Terrifying.",
+            "critical_success": "Over three pots of tea, you and {rival} discover you were both lonely. You laugh until you cry. The billboard comes down that night.",
+            "success": "The tea is awkward, then less awkward. {rival} admits the billboard was 'a bit much'. Things calm down.",
+            "mild_success": "You talk. Not much changes, but at least you both know the other one likes biscuits.",
+            "mild_failure": "The tea goes cold while you both stare at each other. {rival} leaves without a word.",
+            "failure": "{rival} accepts, then spends the whole visit criticising your kitchen. The war gets worse.",
+            "critical_failure": "{rival} takes one sip, declares the tea 'an act of war', and throws the cup in the pond on the way out.",
+            "checks": {"social": 1, "stress": -1},
+            "effects": {"social": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"cast": {"rival": "+4"}},
+            "failure_sets": {"cast": {"rival": "-1"}},
+        },
+        {
+            "label": "Move house",
+            "description": "Somewhere they'll never find you.",
+            "critical_success": "You move to a lovely cottage with a view. {rival} never finds you. You finally sleep through the night.",
+            "success": "You move across town. It costs a fortune, but {rival} is someone else's problem now.",
+            "mild_success": "You move, and it's quiet. Every now and then you think you see {rival} in the supermarket. It's never them. Probably.",
+            "mild_failure": "You move. The next day, {rival} moves in next door. 'What a coincidence,' they say.",
+            "failure": "The removal van is booked by {rival}, who has your sofa 'lost'. You move anyway, without it.",
+            "critical_failure": "You move into a new house, then discover {rival} is your new landlord.",
+            "conditions": {"money": {"min": 60}},
+            "checks": {"money": 1},
+            "effects": {"stress": "-L", "money": "-L"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"cast": {"rival": "gone"}},
+        },
+    ],
+}

@@ -17,6 +17,7 @@ from typing import Any, cast
 import database
 from events import EVENTS
 
+from .cast import apply_cast_changes
 from .data.constants import MENU_MAJORITY, MENUS
 from .effects import apply_flag_changes
 from .moodlets import sync_moodlets
@@ -162,6 +163,7 @@ def take_choice(
             flags=apply_flag_changes(database.get_character()["flags"], result["flag_changes"])
         )
 
+    apply_cast_changes(result["cast_changes"])
     report["combos"] = sync_moodlets(result["flag_changes"], starts=before["day"])
 
     if result["followup"]:

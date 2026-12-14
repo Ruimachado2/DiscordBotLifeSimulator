@@ -11,6 +11,7 @@ from typing import Any
 import database
 from events import EVENTS, get_event
 
+from .cast import sync_cast
 from .data import epitaphs
 from .data.achievements import ACHIEVEMENTS
 from .data.constants import (
@@ -187,6 +188,7 @@ def new_life(inherit: bool = True) -> Legacy | None:
         fate_seed=random.randrange(1_000_000_000),
         personality=roll_personality(),
     )
+    sync_cast()
     sync_names()
     refresh_wishes()
 
