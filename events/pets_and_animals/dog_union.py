@@ -1,0 +1,63 @@
+# The Dog Wants a Pay Rise
+
+EVENT = {
+    "id": "pet_dog_union",
+    "title": "Industrial Action at Home",
+    "description": (
+        "You come home to find {pet} sitting by the front door holding a "
+        "small cardboard sign: 'FAIR TREATS FOR FAIR WORK'. The other "
+        "animals in the street are gathered on the lawn behind them.\n\n"
+        "{pet} has stopped doing anything you ask until talks begin."
+    ),
+    "conditions": {"pets": {"min": 1}},
+    "options": [
+        {
+            "label": "Sit down and negotiate",
+            "description": "A fair deal for everyone.",
+            "critical_success": "You and {pet} agree a deal: two extra walks a week and a biscuit on Fridays. The whole street's pets follow your example. You are a hero of labour.",
+            "success": "A fair deal is reached. {pet} goes back to work happily and fetches your slippers with real pride.",
+            "mild_success": "You agree a deal, but {pet} insists on reading the small print. Twice.",
+            "mild_failure": "Talks break down over the biscuit question. {pet} sulks under the table.",
+            "failure": "{pet} walks out of talks and calls a general strike. Nobody in the street gets their slippers fetched.",
+            "critical_failure": "{pet} hires a cat as their negotiator. You lose everything, including the sofa.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+        },
+        {
+            "label": "Give in to every demand",
+            "description": "Treats for all. You love them.",
+            "critical_success": "{pet} is so happy they become the best pet in the world. They also learn to do the washing up.",
+            "success": "Everything they asked for. {pet} is thrilled and the strike ends with lots of licking.",
+            "mild_success": "{pet} is pleased, though they now expect a cheese course with dinner.",
+            "mild_failure": "{pet} gets everything and immediately writes a longer list.",
+            "failure": "The whole street's pets hear about it and come round for treats too.",
+            "critical_failure": "You're bankrupted by treats. {pet} takes over the household budget.",
+            "checks": {"stress": -1},
+            "effects": {"happiness": "+M", "stress": "-M", "money": "-S"},
+        },
+        {
+            "label": "Cross the picket line",
+            "description": "Fetch your own slippers. Show them.",
+            "critical_success": "You fetch your own slippers so well that {pet} is impressed and gives up the strike. Respect, earned.",
+            "success": "You manage fine on your own. {pet} calls off the strike, bored.",
+            "mild_success": "You manage, mostly, though you trip over the picket sign twice.",
+            "mild_failure": "{pet} and friends boo you every time you leave the house.",
+            "failure": "You trip over three cats on the way in and land face-down in the flowerbed.",
+            "critical_failure": "Every pet in the street turns their back on you, forever. Even the goldfish.",
+            "checks": {"health": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+        },
+        {
+            "label": "Join the strike",
+            "description": "You're underpaid too, frankly.",
+            "critical_success": "You join {pet} on the picket line. Your boss sees it on the news and gives you a pay rise out of shame.",
+            "success": "A lovely day on the lawn with {pet}, holding signs and eating biscuits. You feel united.",
+            "mild_success": "A nice afternoon of protest, though the neighbours stare.",
+            "mild_failure": "You get a sunburn and a nasty look from your boss, who drives past.",
+            "failure": "Your boss sees you holding a sign saying 'MORE TREATS' outside your house. Questions are asked.",
+            "critical_failure": "You end up on the local news crawling on all fours with a sign. It follows you for years.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
+        },
+    ],
+}

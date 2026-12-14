@@ -1,0 +1,63 @@
+# Bootcamp With Sergeant Swan
+
+EVENT = {
+    "id": "fitness_swan_bootcamp",
+    "stages": ["young_adult", "adult"],
+    "title": "Bootcamp With Sergeant Swan",
+    "description": (
+        "A flyer on a lamp post promises 'MILITARY FITNESS IN THE PARK, "
+        "6AM, FIRST SESSION FREE'. You turn up. The drill instructor is a swan.\n\n"
+        "It wears a tiny beret. It hisses in a rhythm that is clearly counting. Nobody else seems surprised."
+    ),
+    "options": [
+        {
+            "label": "Do every drill it barks",
+            "description": "Press-ups, sprints, lake laps. Yes, Sergeant.",
+            "critical_success": "You complete the session without a single hiss. The swan nods, removes its beret and places it on your head. You're promoted.",
+            "success": "An hour of savage drills. You can't feel your arms. The swan seems quietly proud.",
+            "mild_success": "You get through most of it, and only get hissed at for 'lazy knees' twice.",
+            "mild_failure": "You stop for a breather and the swan stares at you until you start again, crying slightly.",
+            "failure": "You collapse on the third lap. The swan stands on your back and hisses the count over you.",
+            "critical_failure": "The swan decides you're a deserter and chases you round the park for an hour. Best cardio you've ever done. Worst morning of your life.",
+            "checks": {"fitness": 1, "health": 1},
+            "effects": {"fitness": "+L", "stress": "+XS"},
+            "failure_effects": {"health": "-M"},
+            "sets": {"personality": {"active": "+1"}},
+        },
+        {
+            "label": "Do the beginners' group at the back",
+            "description": "Gentle laps with the ducks.",
+            "critical_success": "The ducks are surprisingly encouraging. You finish the session with a spring in your step and a duck friend.",
+            "success": "A nice gentle workout, a few laps, and only one hiss from the front.",
+            "mild_success": "You jog a bit, walk a bit, and get a quack of approval.",
+            "mild_failure": "The ducks are faster than you. One of them laps you twice.",
+            "failure": "A duck trips you on purpose. You land in a puddle. The swan pretends not to notice.",
+            "critical_failure": "The ducks stage a mutiny and you're caught in the middle. Feathers everywhere.",
+            "effects": {"fitness": "+S", "happiness": "+S"},
+        },
+        {
+            "label": "Bribe it with bread",
+            "description": "Everyone has a price. Swans' is bread.",
+            "critical_success": "The swan accepts the bread and signs off your fitness certificate without a single press-up. You frame it.",
+            "success": "The swan eats the bread and gives you an easy session. Corruption has never felt so good.",
+            "mild_success": "It takes the bread and makes you do half the drills. Fair, really.",
+            "mild_failure": "It eats the bread and makes you do double for trying. It's honest, at least.",
+            "failure": "Bread is bad for swans, it reminds you, by biting you on the arm.",
+            "critical_failure": "You're reported to the Park Authority for bribery and swan-feeding. Two fines.",
+            "checks": {"social": 1},
+            "effects": {"money": "-XS", "happiness": "+M", "stress": "-S"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Walk away slowly",
+            "description": "You don't take orders from birds.",
+            "critical_success": "You stroll home past a bakery and have the nicest breakfast of the year. The swan never finds you.",
+            "success": "You leave. The swan hisses once in disgust. A normal morning resumes.",
+            "mild_success": "You leave, but the swan's eyes follow you all the way to the gate.",
+            "mild_failure": "The swan follows you to the bus stop, silently, judging.",
+            "failure": "The swan honks for backup and three geese escort you out of the park.",
+            "critical_failure": "The swan turns up outside your window every morning at 6am for a week, hissing the count.",
+            "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+    ],
+}

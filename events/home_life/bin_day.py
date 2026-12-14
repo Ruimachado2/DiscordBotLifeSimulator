@@ -1,0 +1,70 @@
+# Bin Day
+
+EVENT = {
+    "id": "home_bin_day",
+    "title": "Bin Day",
+    "description": (
+        "You've missed bin day for the third week running. The bins have "
+        "had enough.\n\n"
+        "This morning, they've wheeled themselves to the end of the drive "
+        "and are standing in a row with their lids open. One of them has "
+        "written 'TAKE US' on its side in ketchup. You can hear the lorry "
+        "pulling away."
+    ),
+    "options": [
+        {
+            "label": "Chase the lorry",
+            "description": "In your dressing gown. Bins in tow.",
+            "critical_success": "You catch the lorry in one heroic sprint. The binmen cheer, give you a high-vis jacket and make you an honorary member of the crew.",
+            "success": "You catch the lorry at the corner. The binmen take your bins and give you a thumbs up.",
+            "mild_success": "You catch the lorry, but only one bin gets emptied. The other one is sulking at the bus stop.",
+            "mild_failure": "You run the wrong way and end up three streets away in a dressing gown, holding a wheelie bin.",
+            "failure": "You trip over your own dressing gown cord and end up face-first in your own recycling.",
+            "critical_failure": "You chase the bin lorry and get collected with the recycling.",
+            "checks": {"fitness": 1, "health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+M", "fitness": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-L"},
+            "deadly": "Chased the bin lorry and got collected with the recycling",
+        },
+        {
+            "label": "Talk to the bins",
+            "description": "Apologise. Make them feel heard.",
+            "critical_success": "The bins forgive you. From now on, they wheel themselves out every Tuesday. You never miss bin day again.",
+            "success": "The bins accept your apology and go back to the side of the house, lids closed respectfully.",
+            "mild_success": "One bin forgives you. The recycling bin is still angry and rattles its lid at you.",
+            "mild_failure": "The bins listen, then roll over your foot on purpose.",
+            "failure": "The bins call a meeting with all the bins on the street. They vote against you.",
+            "critical_failure": "The neighbours see you having a deep conversation with your bins and call your mum.",
+            "checks": {"social": 1, "happiness": 1},
+            "difficulty": "easy",
+            "effects": {"stress": "-M", "happiness": "+S"},
+        },
+        {
+            "label": "Take it to the tip yourself",
+            "description": "Load the car. Hold your nose.",
+            "critical_success": "The tip is wonderful. You find a free armchair, a perfectly good lamp and a new sense of purpose.",
+            "success": "You get it all to the tip. It's oddly satisfying throwing things into the big skips.",
+            "mild_success": "You get most of it there. Your car smells of bins for a month.",
+            "mild_failure": "You get to the tip, but it's closed for 'staff training'. You drive home with the bins.",
+            "failure": "A bag splits in the boot. You can never sell that car now.",
+            "critical_failure": "You throw your car keys into the skip with the rubbish. A man in a high-vis vest laughs for a long time.",
+            "checks": {"fitness": 1},
+            "effects": {"money": "-XS", "stress": "-M"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Let the bins fend for themselves",
+            "description": "They're clearly capable.",
+            "critical_success": "The bins take themselves to the tip, empty themselves and come home clean. You have the best bins on the street.",
+            "success": "The bins sort it out. You don't ask how. They come back the next day, empty.",
+            "mild_success": "The bins come back, but one has a new sticker from a festival. It won't say where it's been.",
+            "mild_failure": "The bins don't come back. You see them at the end of the road, hanging around with the bus shelter.",
+            "failure": "The foxes find the bins first. The garden is a festival of rubbish.",
+            "critical_failure": "The bins elope with next door's bins. Now you have no bins and a lot of rubbish.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+S", "happiness": "-S"},
+        },
+    ],
+}

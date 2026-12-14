@@ -1,0 +1,70 @@
+# Sir Waffles Has Chosen You
+
+EVENT = {
+    "id": "celeb_famous_dog",
+    "title": "Sir Waffles Has Chosen You",
+    "description": (
+        "Sir Waffles, a dachshund with nine million followers, a clothing "
+        "line and a stronger social life than yours, has slipped his lead "
+        "in the park and sat on your feet.\n\n"
+        "He refuses to move. His team of four assistants is jogging over. "
+        "One of them is already drafting a press release."
+    ),
+    "stages": ["teen", "young_adult", "adult"],
+    "options": [
+        {
+            "label": "Pose for a photo with him",
+            "description": "He has a good side. So do you, probably.",
+            "critical_success": "The photo becomes the most liked picture of the year. You're offered a modelling contract, as 'the human in the background'.",
+            "success": "Sir Waffles posts it with the caption 'my new bestie'. Your phone doesn't stop buzzing for a week.",
+            "mild_success": "You blink in the photo, but Sir Waffles looks so good that nobody cares.",
+            "mild_failure": "You're cropped out entirely. The caption reads 'me and a bench'.",
+            "failure": "Sir Waffles sneezes on you at the exact moment of the photo. It's a meme now. You're 'Sneeze Person'.",
+            "critical_failure": "The photo shows you mid-yawn next to a dog in a tuxedo. His nine million followers vote you 'least photogenic human'.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"social": "+M", "happiness": "+S"},
+            "sets": {"flags": ["mood_viral"]},
+            "failure_sets": {"flags": ["mood_humiliated"]},
+        },
+        {
+            "label": "Negotiate as his new agent",
+            "description": "He clearly wants a change of management.",
+            "critical_success": "You land him a film, three adverts and a biscuit brand. Your ten per cent is enormous and he licks your face.",
+            "success": "You get Sir Waffles a dog food deal. His old team is furious, but the cheque clears.",
+            "mild_success": "You get him a small deal with a local pet shop. He's paid in sausages; you're paid in a voucher.",
+            "mild_failure": "His old team serves you with a 'cease and desist' written on a dog bone.",
+            "failure": "Sir Waffles fires you in a short video that's just him turning his back on you. Brutal.",
+            "critical_failure": "You accidentally sign him to a ten-year deal advertising a cat litter brand. The internet will never forgive you.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"money": "+M", "intelligence": "+S", "stress": "+S"},
+        },
+        {
+            "label": "Try to steal him",
+            "description": "He's sitting on your feet. Technically he stole you.",
+            "critical_success": "He jumps into your bag willingly. Then he tells his followers (somehow) that he's 'living my best life'. Nobody presses charges.",
+            "success": "You get to the bus stop before they catch you. Sir Waffles looks proud of you.",
+            "mild_success": "You make it as far as the ice cream van. It was a lovely ninety seconds.",
+            "mild_failure": "His assistants rugby-tackle you into a flowerbed. Sir Waffles films it, somehow.",
+            "failure": "His security team includes two retired police dogs. You spend the night in a holding cell that smells of biscuits.",
+            "critical_failure": "The heist is filmed by forty people. You're on the evening news as 'the Sausage Snatcher'. Your mum has seen it.",
+            "checks": {"fitness": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L"},
+            "failure_effects": {"money": "-M", "stress": "+M"},
+            "failure_sets": {"flags": ["mood_humiliated"]},
+        },
+        {
+            "label": "Give him back politely",
+            "description": "Good dogs go home.",
+            "critical_success": "His owner is so grateful that you're invited to Sir Waffles's birthday party, which has a chocolate fountain and a minor royal.",
+            "success": "The team thanks you and gives you a signed paw print. It's surprisingly moving.",
+            "mild_success": "They say 'cheers' and run off. Sir Waffles looks back at you, wistfully.",
+            "mild_failure": "Sir Waffles growls at you the whole way back. His followers decide you're a dog-napper.",
+            "failure": "His team threatens to sue you for 'emotional loss' because he now cries when he walks past your bench.",
+            "critical_failure": "Sir Waffles starts appearing outside your house every night, howling. His fans set up a camp on your lawn.",
+            "checks": {"social": 1, "stress": -1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+        },
+    ],
+}

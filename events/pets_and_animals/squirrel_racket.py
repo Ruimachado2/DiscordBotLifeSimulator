@@ -1,0 +1,66 @@
+# The Squirrel Protection Racket
+
+EVENT = {
+    "id": "pet_squirrel_racket",
+    "title": "Nice Bird Feeder You've Got There",
+    "description": (
+        "A grey squirrel in a tiny flat cap is sitting on your garden fence. "
+        "It points at your bird feeder, then at you, then makes a slow "
+        "cutting motion across its throat with one claw.\n\n"
+        "A note on the doormat says 'Two bags of nuts a week. Or else.'"
+    ),
+    "stages": ["young_adult", "adult", "senior"],
+    "options": [
+        {
+            "label": "Pay up",
+            "description": "Two bags of nuts. It's not worth the trouble.",
+            "critical_success": "The squirrels are so pleased with your prompt payment that they protect your garden from every other animal in town. Your roses have never been better.",
+            "success": "You pay the nuts. The squirrels leave your bird feeder alone. Peaceful, if a little expensive.",
+            "mild_success": "You pay, and things are calm, though the price goes up every bank holiday.",
+            "mild_failure": "You pay, but the squirrels still knock over your bin. 'Admin fee.'",
+            "failure": "The nuts aren't the right kind. The squirrels take the bird feeder as a warning.",
+            "critical_failure": "They take the nuts, the bird feeder and your garden gnome. The gnome is sent back in pieces.",
+            "checks": {"money": 1},
+            "effects": {"stress": "-M", "money": "-S"},
+        },
+        {
+            "label": "Go to the pigeons for protection",
+            "description": "Fight fire with feathers.",
+            "critical_success": "The pigeons drive out the squirrel gang and appoint you their honorary godparent. Every bird in town now bows when you pass.",
+            "success": "The pigeons take your side. The squirrels back down. You owe the pigeons a favour, but it's worth it.",
+            "mild_success": "The pigeons help, but now they want bread every day. One racket for another.",
+            "mild_failure": "The pigeons and squirrels go to war in your garden. Your lawn is the battlefield.",
+            "failure": "The pigeons sell you out to the squirrels. Both gangs now want paying.",
+            "critical_failure": "A full-scale bird and rodent war breaks out on your roof. You have to move out until it's over.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+        },
+        {
+            "label": "Confront the boss",
+            "description": "Climb the oak tree. Have words.",
+            "critical_success": "You climb the tree and make the squirrel boss an offer it can't refuse. It retires to Spain. You run the garden now.",
+            "success": "You reach the top and stare down the boss. It respects your guts and calls off the threat.",
+            "mild_success": "You get halfway up, shout a bit, and the squirrels decide you're too much trouble.",
+            "mild_failure": "You get stuck halfway up the tree. The squirrels throw acorns at you until dusk.",
+            "failure": "A branch snaps and you crash down through the hedge.",
+            "critical_failure": "The boss squirrel pushes you off the top branch personally, then adjusts its tiny cap.",
+            "checks": {"fitness": 1, "health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "stress": "-M"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Fell out of an oak tree trying to reason with a squirrel crime boss",
+        },
+        {
+            "label": "Take down the bird feeder",
+            "description": "Nothing to protect, nothing to pay.",
+            "critical_success": "The squirrels shrug and move on. The birds start using your hedge instead and sing at your window every morning.",
+            "success": "No feeder, no racket. The squirrels go next door. Not your problem.",
+            "mild_success": "The squirrels leave, but you miss the birds a bit.",
+            "mild_failure": "The squirrels see it as an insult and steal your washing.",
+            "failure": "The squirrels start charging you for the hedge instead.",
+            "critical_failure": "The squirrels take your feeder down for you and put it up in their tree, with a sign saying 'ours'.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+        },
+    ],
+}

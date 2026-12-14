@@ -1,0 +1,71 @@
+# The Industrial Trampoline
+
+EVENT = {
+    "id": "neighbour_trampoline",
+    "stages": ["teen", "young_adult"],
+    "title": "The Industrial Trampoline",
+    "description": (
+        "The family next door has bought a trampoline. It's the size of a "
+        "tennis court, has a warning label in nine languages and was "
+        "delivered by crane.\n\n"
+        "Their kids say you can have a go. One of them says, quite calmly, "
+        "that you can see the next town from the top bounce."
+    ),
+    "options": [
+        {
+            "label": "Go for the top bounce",
+            "description": "Aim for the clouds.",
+            "critical_success": "You touch a cloud. It's damp. You land perfectly to a standing ovation from the whole street.",
+            "success": "You bounce so high you wave to a man on a plane. He waves back. Absolutely magical.",
+            "mild_success": "You get very high and see the next town. It's not as nice as you hoped, but the view is great.",
+            "mild_failure": "You bounce off the edge into their pond. The koi are not impressed.",
+            "failure": "You bounce over three gardens and land in a greenhouse.",
+            "critical_failure": "You bounce so high you land on the church spire. The spire wins.",
+            "checks": {"fitness": 1, "health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+XL", "fitness": "+M"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Bounced on to the church spire from a neighbour's trampoline",
+        },
+        {
+            "label": "Teach the kids tricks",
+            "description": "You did gymnastics. Once. For a week.",
+            "critical_success": "The kids pick up backflips in an hour and the parents ask you to coach their trampoline team. Paid!",
+            "success": "You teach the kids a forward roll and become their hero. They tell everyone about you.",
+            "mild_success": "You teach them a trick you made up. They love it. It doesn't have a name yet.",
+            "mild_failure": "The kids teach you tricks instead. They're much better. It's humbling.",
+            "failure": "You do a seat drop and get stuck in the springs. The kids film it for ages before helping.",
+            "critical_failure": "You fail a somersault and land on your own face. The video travels further than you did.",
+            "checks": {"fitness": 1, "social": 1},
+            "effects": {"social": "+M", "happiness": "+M"},
+            "failure_effects": {"health": "-S"},
+            "failure_sets": {"flags": ["mood_humiliated"]},
+        },
+        {
+            "label": "Sit on it and have a picnic",
+            "description": "A very bouncy blanket.",
+            "critical_success": "The gentlest picnic of your life. You eat sandwiches in the sun and the trampoline rocks you to sleep.",
+            "success": "A lovely, wobbly picnic. The family joins in and brings a quiche.",
+            "mild_success": "Every time anyone moves, the crisps go everywhere. Still nice.",
+            "mild_failure": "A child jumps on at full speed. Your sandwiches are now on the roof.",
+            "failure": "The juice carton bounces and soaks everyone. The family looks at you like it's your fault.",
+            "critical_failure": "The trampoline launches the whole picnic over the fence, including the dog. The dog is fine. The neighbours are not.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"happiness": "+S", "stress": "-M"},
+        },
+        {
+            "label": "Complain to the council",
+            "description": "It blocks your sun. And your sanity.",
+            "critical_success": "The council rules it a 'structure of national importance' and charges entry. You get a share for spotting it.",
+            "success": "The council makes them lower it a bit. Your garden gets the sun back and the kids still wave at you.",
+            "mild_success": "The council sends a man who bounces on it for an hour and says 'it's fine'. He seemed happy.",
+            "mild_failure": "The council says they need planning forms. There are forty pages of them.",
+            "failure": "The kids find out you complained. They bounce up and stare into your window every morning.",
+            "critical_failure": "The council agrees with you and confiscates the trampoline. The whole street blames you, for ever.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+            "failure_effects": {"social": "-M"},
+        },
+    ],
+}

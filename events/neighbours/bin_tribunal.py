@@ -1,0 +1,69 @@
+# The Bin Day Tribunal
+
+EVENT = {
+    "id": "neighbour_bin_tribunal",
+    "stages": ["adult", "senior"],
+    "title": "The Bin Day Tribunal",
+    "description": (
+        "You put your bins out on Tuesday. Bin day is Wednesday. The "
+        "street has convened an emergency tribunal in the cul-de-sac, with "
+        "folding chairs, a gavel and Mrs Pemberton in a judge's wig.\n\n"
+        "The charge: 'Premature Binning'. The public gallery is full. "
+        "Someone is selling flapjacks."
+    ),
+    "options": [
+        {
+            "label": "Plead not guilty",
+            "description": "The bins put themselves out. Probably foxes.",
+            "critical_success": "Your defence is so brilliant that Mrs Pemberton takes off her wig and weeps. The bins are cleared and given an apology.",
+            "success": "You produce a calendar with a misprint. The tribunal finds you innocent and blames the printers.",
+            "mild_success": "The tribunal can't decide. You're let off with a warning and a flapjack.",
+            "mild_failure": "Guilty, but with 'mitigating circumstances'. You must hold the gavel at the next tribunal.",
+            "failure": "Guilty. Your bins are put in the stocks on the village green for a week.",
+            "critical_failure": "Guilty on all counts. A plaque goes up on your house: 'HERE LIVES A PREMATURE BINNER'.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"social": "-M", "stress": "+S"},
+        },
+        {
+            "label": "Throw yourself on the mercy of the court",
+            "description": "Cry. Really cry.",
+            "critical_success": "Your tears move the whole street. They forgive you, and Mrs Pemberton lets you wear the wig.",
+            "success": "The tribunal shows mercy. You're sentenced to bake one cake for the residents. You're quite proud of it.",
+            "mild_success": "Your sobbing earns you a lighter sentence: you have to pick up everyone's leaves for a weekend.",
+            "mild_failure": "Your crying is judged 'unconvincing'. A neighbour gives you marks out of ten. You get a four.",
+            "failure": "You overdo it and faint into the flapjacks. You're fined for the flapjacks.",
+            "critical_failure": "You cry so loudly the actual council turns up and fines everyone, mostly you.",
+            "checks": {"social": 1, "happiness": 1},
+            "difficulty": "easy",
+            "effects": {"social": "+S", "stress": "-S"},
+        },
+        {
+            "label": "Challenge the judge to trial by combat",
+            "description": "It's an ancient right. Allegedly.",
+            "critical_success": "You and Mrs Pemberton duel with wheelie bins. You win, she shakes your hand, and the street declares you 'Bin Champion'.",
+            "success": "You win a bin race down the hill and are cleared. It's the most fun the street has had in years.",
+            "mild_success": "It's a draw. The bins collide at the bottom and everyone agrees to call it even.",
+            "mild_failure": "Mrs Pemberton is 79 and much faster than you. You lose on the second lap.",
+            "failure": "You ride your bin down the hill. The bin stops at the wall. You don't.",
+            "critical_failure": "Your wheelie bin picks up speed down the hill and carries you straight under the actual bin lorry.",
+            "checks": {"fitness": 1, "health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "social": "+L"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Lost a trial by wheelie bin to the actual bin lorry",
+        },
+        {
+            "label": "Move the bins back in",
+            "description": "Quietly. Nobody saw a thing.",
+            "critical_success": "You move them back so smoothly that everyone forgets why they're there. The tribunal turns into a street party.",
+            "success": "The bins go back in, the case collapses and you buy a flapjack. Lovely.",
+            "mild_success": "The case is dropped, but your bins are now 'known to the tribunal'.",
+            "mild_failure": "One bin gets stuck at the gate. The tribunal watches you fight it for ten minutes.",
+            "failure": "You move them back in and miss the real bin day. Your bins are full for two weeks.",
+            "critical_failure": "You drop the bin and spill everything. Mrs Pemberton reads your receipts aloud to the gallery.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-M"},
+        },
+    ],
+}

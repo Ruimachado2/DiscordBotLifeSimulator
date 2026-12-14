@@ -1,0 +1,66 @@
+# The Mystery Box Unboxing
+
+EVENT = {
+    "id": "net_mystery_unboxing",
+    "stages": ["teen", "young_adult", "adult"],
+    "title": "The Mystery Box Unboxing",
+    "description": (
+        "A mysterious box arrived with no return address. It's humming. It's "
+        "warm. Someone's written 'DO NOT UNBOX ON CAMERA' on it in shaky capitals.\n\n"
+        "Unboxing videos are the most popular thing on the internet right now. Your phone is fully charged."
+    ),
+    "options": [
+        {
+            "label": "Unbox it live",
+            "description": "Whatever's in there, the audience deserves to see it.",
+            "critical_success": "Inside is a tiny, polite dragon who waves at the camera. Twenty million views. The dragon gets a sponsorship deal and pays your rent.",
+            "success": "It's a box of singing teaspoons. Bizarre, delightful, enormously viral.",
+            "mild_success": "It's a box of very angry glitter. Decent views, and glitter in your life forever.",
+            "mild_failure": "It's a smaller box. Inside that is a smaller box. You're on box nine when your viewers leave.",
+            "failure": "It's a wasps' nest. A big one. A very, very awake one. The stream ends in screaming.",
+            "critical_failure": "The box contained bees, and the bees had an agenda. They now own your flat. The stream is still running. They've learnt to use it.",
+            "checks": {"health": 1, "stress": -1},
+            "difficulty": "hard",
+            "effects": {"social": "+L", "money": "+S", "happiness": "+M"},
+            "failure_effects": {"health": "-L"},
+            "deadly": "Unboxed a mystery parcel live; the parcel unboxed them",
+            "sets": {"flags": ["mood_viral"]},
+        },
+        {
+            "label": "Open it off camera first",
+            "description": "Check it, then decide.",
+            "critical_success": "It's a gold watch and a note: 'For the only one sensible enough to check first.' You never find out who sent it.",
+            "success": "It's a lovely scarf from a distant aunt. You post a sweet thank-you video instead.",
+            "mild_success": "It's an old cassette tape of someone humming. You keep it. You're not sure why.",
+            "mild_failure": "It's a pair of very used socks. You'll never know why.",
+            "failure": "It's an angry hamster who's been in there too long. It bites. It's fair.",
+            "critical_failure": "It's a box of spiders who've been waiting for their moment. You move out for a week.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"health": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Post it back unopened",
+            "description": "Return to sender. Whoever that is.",
+            "critical_success": "The box comes back a week later with a thank-you card and a cake. The cake is also humming, but in a nice way.",
+            "success": "Off it goes. Peace returns to your hallway.",
+            "mild_success": "You post it, and it costs you a fortune because it's 'technically alive'.",
+            "mild_failure": "The post office won't take it. They've seen this box before.",
+            "failure": "It comes back the next day with your name on it in bigger capitals.",
+            "critical_failure": "The post office explodes slightly. Everyone's fine. It was the box.",
+            "effects": {"stress": "-S"},
+        },
+        {
+            "label": "Make a mystery-box conspiracy video",
+            "description": "Don't open it. Theorise.",
+            "critical_success": "Your theory video gets millions of views and a documentary deal. You never open the box. It's better that way.",
+            "success": "Forty minutes of red string and wild guesses. People love it.",
+            "mild_success": "Decent views, though the top comment is just 'open the box'.",
+            "mild_failure": "Your theories are so wild that people think the box made the video.",
+            "failure": "A rival opens their own identical box on camera and gets all the views.",
+            "critical_failure": "The box hums along to the background music of your video. Then it applauds. You leave the country briefly.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+        },
+    ],
+}

@@ -1,0 +1,69 @@
+# The Form for the Form
+
+EVENT = {
+    "id": "admin_form_for_forms",
+    "title": "The Form for the Form",
+    "description": (
+        "You need Form 9 to renew your library card. To get Form 9 you "
+        "need to fill in Form 9a, the Application to Apply for Form 9.\n\n"
+        "Form 9a must be submitted with a completed copy of Form 9. The "
+        "woman behind the glass smiles at you. She has been waiting her "
+        "whole career for someone to notice."
+    ),
+    "options": [
+        {
+            "label": "Fill in both at once",
+            "description": "Two pens. One in each hand.",
+            "critical_success": "You complete both forms simultaneously and the paradox collapses. The office gives you a round of applause and a lifetime library card.",
+            "success": "Forms 9 and 9a cancel each other out and you're handed your library card. The woman looks almost disappointed.",
+            "mild_success": "It works, but your card is issued in the name of 'Form 9a'. Close enough.",
+            "mild_failure": "Your left hand writes in a different language from your right. Both forms are rejected for 'tone'.",
+            "failure": "You're told you've now created Form 9b, which must be filed in triplicate before you leave the building.",
+            "critical_failure": "The forms fold themselves into a paper crane and fly out of the window. You're fined for releasing documents into the wild.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+M", "stress": "+S"},
+            "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Charm the woman behind the glass",
+            "description": "Everyone loves a compliment about their stamp.",
+            "critical_success": "She's so touched that she adopts you as her 'office favourite' and stamps everything you'll ever need, forever.",
+            "success": "You praise her stamp collection and she quietly slides your library card under the glass. Nobody saw anything.",
+            "mild_success": "She warms up, a bit. She gives you a form that's only slightly less impossible.",
+            "mild_failure": "She takes your compliment as a bribe and puts a little sticker on your file that says 'WATCH'.",
+            "failure": "She reports you for 'attempted friendliness'. There's a form for that, too, and you have to fill it in.",
+            "critical_failure": "It turns out she's the head of the whole department. Your name goes on a list. The list is laminated.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "sets": {"rep": {"council": "+1"}},
+            "failure_sets": {"rep": {"council": "-1"}},
+        },
+        {
+            "label": "Forge Form 9 on a napkin",
+            "description": "It's basically the same shape.",
+            "critical_success": "The napkin is accepted, framed, and used as the template for the new Form 9. You are credited in the footnotes.",
+            "success": "They don't even look at it. Your library card is in your hand within a minute.",
+            "mild_success": "They accept it, but ask you to sign it again in ketchup to match.",
+            "mild_failure": "The napkin has a coffee ring on it. They say it looks 'too official' and send you to the back of the queue.",
+            "failure": "You're caught. You're banned from the library and, oddly, from the swimming baths.",
+            "critical_failure": "Forgery squad officers burst in. They're slightly too excited. You spend the afternoon being photographed with a napkin.",
+            "checks": {"intelligence": 1, "stress": -1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "stress": "-S"},
+            "failure_effects": {"money": "-S", "stress": "+M"},
+        },
+        {
+            "label": "Give up and buy the books",
+            "description": "Bookshops don't have forms.",
+            "critical_success": "The bookshop owner is so charmed by your story that she gives you a stack of books for free and a cup of tea.",
+            "success": "You buy three lovely books and read them in the park. No paperwork. Pure joy.",
+            "mild_success": "The books are good, but one of them is about filling in forms. You can't escape.",
+            "mild_failure": "The bookshop asks you to fill in a loyalty card application. You weep openly.",
+            "failure": "You spend far too much and still can't find the book you wanted. It's only in the library.",
+            "critical_failure": "The bookshop has been bought by the council. You need Form 9.",
+            "checks": {"stress": -1},
+            "difficulty": "easy",
+            "effects": {"happiness": "+M", "intelligence": "+S", "money": "-S"},
+        },
+    ],
+}

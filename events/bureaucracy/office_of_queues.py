@@ -1,0 +1,70 @@
+# The Office of Queues
+
+EVENT = {
+    "id": "admin_office_of_queues",
+    "title": "The Office of Queues",
+    "description": (
+        "You've been sent to the Office of Queues to get a ticket for the "
+        "queue. The queue for the ticket goes round the building, across "
+        "the car park and into the next town.\n\n"
+        "The man in front of you has been queueing since 1987. He has a "
+        "tent, a kettle and a beard he's named Geoffrey."
+    ),
+    "stages": ["teen", "young_adult", "adult"],
+    "options": [
+        {
+            "label": "Queue properly, like a citizen",
+            "description": "It's the British thing to do.",
+            "critical_success": "The queue suddenly moves at incredible speed and you're served in ten minutes. The man with the tent weeps with joy and gives you Geoffrey's blessing.",
+            "success": "After a long, oddly pleasant day of chatting to strangers, you get your ticket. You've made three friends and learned to play cribbage.",
+            "mild_success": "You get a ticket, but it's for the queue for the queue. Progress, of a sort.",
+            "mild_failure": "You reach the front just as the window closes for lunch. Lunch lasts three days.",
+            "failure": "You fall asleep and wake up at the back. Someone has drawn a moustache on you.",
+            "critical_failure": "The queue absorbs you. You're given a tent and a number. Your mum visits on Sundays.",
+            "checks": {"social": 1, "stress": -1},
+            "effects": {"social": "+M", "happiness": "+S", "stress": "+S"},
+        },
+        {
+            "label": "Queue-jump through the roof",
+            "description": "Down the air vent, straight to the counter.",
+            "critical_success": "You drop from the ceiling onto the counter in a perfect three-point landing. The clerk is so impressed he serves you first and gives you a lollipop.",
+            "success": "You crawl through the vents and pop out next to the counter. Nobody can prove anything.",
+            "mild_success": "You come out one window too far and have to queue behind just two people.",
+            "mild_failure": "You get stuck in the vent for an hour. People in the queue below can hear you apologising.",
+            "failure": "The ceiling tile gives way. You land on the queue. The queue does not forgive you.",
+            "critical_failure": "You crash through three floors of ceiling and land in the archive basement under a filing cabinet.",
+            "checks": {"fitness": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "stress": "-M"},
+            "failure_effects": {"health": "-XL"},
+            "failure_sets": {"rep": {"council": "-1"}},
+            "deadly": "Fell through the ceiling of the Office of Queues while queue-jumping",
+        },
+        {
+            "label": "Start a rival, faster queue",
+            "description": "Competition drives efficiency.",
+            "critical_success": "Your queue moves so fast the council hires you to run the whole office. Geoffrey's owner is finally served.",
+            "success": "Hundreds join your queue. It leads to an ice cream van, but people are happy.",
+            "mild_success": "A few people join your queue. It goes nowhere, but they enjoy the company.",
+            "mild_failure": "Nobody joins. You stand alone, being a queue of one, looking silly.",
+            "failure": "The council fines you for running an unlicensed queue. You must queue to pay it.",
+            "critical_failure": "The two queues collide and a terrible queue war begins. It's mentioned in the national news. You're named.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"social": "+L", "happiness": "+M"},
+            "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Go home and pretend you never needed it",
+            "description": "Whatever it was for can't be that important.",
+            "critical_success": "It turns out the ticket was never needed. The law changed while you were walking home. Smug for a week.",
+            "success": "You go home and have a nice cup of tea. Nothing bad happens. Yet.",
+            "mild_success": "You go home, though you worry about it for the rest of the evening.",
+            "mild_failure": "A letter arrives the next day reminding you that you need the ticket. It's in red.",
+            "failure": "The ticket was for your bin collection. Your bins are not emptied for a month.",
+            "critical_failure": "The ticket was needed to prove you exist. The council quietly stops believing in you.",
+            "checks": {"stress": -1},
+            "difficulty": "easy",
+            "effects": {"stress": "-M"},
+        },
+    ],
+}

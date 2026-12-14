@@ -1,0 +1,69 @@
+# Your Parents Are Getting Remarried
+
+EVENT = {
+    "id": "family_parents_remarry",
+    "stages": ["adult", "senior"],
+    "title": "Your Parents Are Getting Remarried",
+    "description": (
+        "Your parents are getting remarried. To each other. Again. It's "
+        "their fourth wedding. This time the theme is 'medieval' and the "
+        "service will be led by their goose, Reverend Honk.\n\n"
+        "They'd like you to give them away. Both of them. To each other."
+    ),
+    "options": [
+        {
+            "label": "Do it properly",
+            "description": "Suit of armour. Full commitment.",
+            "critical_success": "You give them away with such dignity that Reverend Honk honks three times, which is very lucky. Everyone weeps into their mead.",
+            "success": "A lovely, ridiculous ceremony. Your parents are so happy, and the goose behaves.",
+            "mild_success": "It's lovely, apart from the armour, which you can't get out of for two days.",
+            "mild_failure": "You trip over your sword walking up the aisle. The goose takes it as a challenge.",
+            "failure": "Reverend Honk bites you during the vows. It's in every photo, from three angles.",
+            "critical_failure": "You give them away to the wrong people. The confusion lasts all through the reception.",
+            "checks": {"social": 1, "happiness": 1},
+            "effects": {"happiness": "+L", "social": "+M"},
+            "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Object when the goose asks",
+            "description": "'Does anyone know a reason...' Yes. Yes, you do.",
+            "critical_success": "Your objection is so funny that the whole hall cheers. Your parents get married anyway and thank you for 'the best bit'.",
+            "success": "You object on the grounds of 'too many weddings'. Everyone laughs, and the goose carries on.",
+            "mild_success": "You object, but Reverend Honk overrules you with a single honk. Fair enough.",
+            "mild_failure": "Nobody laughs. Your mum looks at you the way she did when you were nine.",
+            "failure": "Your parents take it seriously and postpone. Now there will be a fifth wedding, and it's your fault.",
+            "critical_failure": "The goose takes your objection personally and chases you out of the hall, down the road and up a tree.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"social": "-M"},
+        },
+        {
+            "label": "Arrange a surprise jousting display",
+            "description": "It's medieval. Go big.",
+            "critical_success": "The joust is breathtaking. Your dad, aged 70, wins on a borrowed pony. It's the best day of his life.",
+            "success": "The joust is a huge hit and the guests talk about nothing else. Your parents love it.",
+            "mild_success": "The jousters are two men from the pub on mobility scooters. It's surprisingly exciting.",
+            "mild_failure": "The horse eats the wedding cake. The jousting is cancelled, and so is pudding.",
+            "failure": "A lance goes into the bouncy castle. It deflates, with the vicar's goose inside.",
+            "critical_failure": "You end up in the saddle yourself. The other knight is Uncle Ron, and he's taken it very seriously.",
+            "checks": {"fitness": 1, "social": 1},
+            "difficulty": "hard",
+            "effects": {"money": "-M", "happiness": "+XL", "social": "+L"},
+            "failure_effects": {"health": "-L"},
+            "deadly": "Unhorsed by Uncle Ron at their parents' fourth wedding",
+        },
+        {
+            "label": "Send a card and stay home",
+            "description": "You've been to three already.",
+            "critical_success": "Your card is so heartfelt that your parents frame it and read it out at the ceremony. Everyone cries. You're at home, in your slippers.",
+            "success": "A quiet weekend in. Your parents send photos. The goose looks magnificent.",
+            "mild_success": "You stay home but have to watch the whole thing on a video call. It's four hours long.",
+            "mild_failure": "Your card arrives late, and it's a sympathy card. Wrong pile.",
+            "failure": "Your parents are hurt and seat a cardboard cut-out of you at the top table.",
+            "critical_failure": "They move the wedding to your house so you can't miss it. Reverend Honk takes your bed.",
+            "checks": {"stress": -1},
+            "difficulty": "easy",
+            "effects": {"stress": "-M"},
+        },
+    ],
+}

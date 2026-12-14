@@ -1,0 +1,70 @@
+# The Diva in Aisle Seven
+
+EVENT = {
+    "id": "celeb_opera_diva_high_note",
+    "title": "The Diva in Aisle Seven",
+    "description": (
+        "World-famous soprano Madame Ottoline Shrillwater is doing her "
+        "weekly shop. She hits a high note when she finds the last jar of "
+        "pickled onions, and every bottle in the wine aisle explodes.\n\n"
+        "She turns to you, glowing. 'You! You look like a baritone. "
+        "Sing with me!' The store manager is crying quietly behind the tills."
+    ),
+    "stages": ["adult", "senior"],
+    "options": [
+        {
+            "label": "Sing the duet",
+            "description": "Open your lungs. All the way.",
+            "critical_success": "Your voices together levitate a trolley. Ottoline signs you on the spot for her world tour, in a cape.",
+            "success": "You hold the note for nine seconds. Shoppers applaud. Ottoline kisses you on both cheeks and calls you 'darling thunder'.",
+            "mild_success": "You hold the note, but in a slightly different key. It's quite modern. Ottoline allows it.",
+            "mild_failure": "Your voice cracks so badly that a baby in the trolley next to you bursts into tears, then laughter.",
+            "failure": "You strain something important in your chest and have to be helped to a bench by the bakery.",
+            "critical_failure": "You try to match her top note and something gives way inside. The last thing you hear is a lovely bit of applause.",
+            "checks": {"health": 1, "happiness": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "social": "+L", "stress": "+S"},
+            "failure_effects": {"health": "-XL"},
+            "deadly": "Burst a lung outsinging an opera diva in the frozen foods",
+        },
+        {
+            "label": "Clap politely and back away",
+            "description": "Supermarket opera is not for you.",
+            "critical_success": "Ottoline loves a gracious audience. She sends you two free front-row tickets and a jar of her personal pickled onions.",
+            "success": "You get away with your shopping and an excellent story for the pub.",
+            "mild_success": "You escape, but with a ringing in your left ear for the rest of the day.",
+            "mild_failure": "She follows you to the checkout, singing your name operatically. Everyone looks.",
+            "failure": "She takes your backing away as a personal insult and sings a tragic aria about you in the car park.",
+            "critical_failure": "She hits a note of pure fury and your car windscreen shatters. It was parked three streets away.",
+            "checks": {"stress": -1},
+            "difficulty": "easy",
+            "effects": {"stress": "-S", "happiness": "+S"},
+        },
+        {
+            "label": "Ask for the last jar of onions",
+            "description": "You came here for pickled onions. So did she.",
+            "critical_success": "She's so charmed by your nerve that she buys you a crate of them and names her next aria after you.",
+            "success": "She hands it over with a dramatic sigh. You've never felt so powerful in a supermarket.",
+            "mild_success": "She agrees to split the jar. You get the four smallest onions.",
+            "mild_failure": "She hits a note that makes the jar explode in your hands. Vinegar everywhere.",
+            "failure": "She challenges you to a sing-off for the jar. You lose. Badly. In front of the fish counter.",
+            "critical_failure": "She has you banned from the supermarket, then every branch, then from onions in general. You're not sure how.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_sets": {"flags": ["mood_humiliated"]},
+        },
+        {
+            "label": "Offer to be her personal shopper",
+            "description": "She clearly needs someone to carry the jars.",
+            "critical_success": "She hires you at a fantastic wage. You spend a year jetting to opera houses carrying her onions in a velvet case.",
+            "success": "She pays you handsomely for one afternoon of carrying bags and saying 'bravo'.",
+            "mild_success": "She pays you in signed photographs, but there are a lot of them.",
+            "mild_failure": "She makes you carry her to the car, too. And sing to her on the way.",
+            "failure": "You drop her shopping. She weeps a note so high the car alarms on the whole street go off.",
+            "critical_failure": "You're mistaken for her bodyguard and hit by a bouquet thrown by an overexcited fan. It was full of rocks.",
+            "checks": {"fitness": 1, "social": 1},
+            "effects": {"money": "+M", "stress": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
+    ],
+}

@@ -1,0 +1,70 @@
+# The Pub Quiz Final
+
+EVENT = {
+    "id": "college_quiz_final",
+    "stages": ["young_adult"],
+    "title": "The Pub Quiz Final",
+    "description": (
+        "Your team, The Quizzly Bears, has reached the final of the student "
+        "union pub quiz. Your opponents are the Professors, an actual team of "
+        "professors who have won every year since 1981.\n\n"
+        "The prize is a hundred pounds and a trophy that's just a bit of a "
+        "lamp. The music round is next. Nobody on your team knows any music."
+    ),
+    "options": [
+        {
+            "label": "Play it straight",
+            "description": "Your best guesses. Honest answers.",
+            "critical_success": "You beat the Professors by one point on a tie-breaker about otters. The union explodes with joy. The lamp is yours.",
+            "success": "You win! The Professors shake your hands, stunned, and ask you to join them next year.",
+            "mild_success": "A close second. The Professors buy you a round, which is a kind of victory.",
+            "mild_failure": "You come third out of two teams. Nobody knows how.",
+            "failure": "You get every music question wrong, including one about 'Happy Birthday'.",
+            "critical_failure": "You write your team name wrong and are disqualified. The Professors win by default and don't even look up.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "happiness": "+M", "money": "+S"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Cheat with your phone in the loo",
+            "description": "Look up the answers in the toilets.",
+            "critical_success": "You get every answer right, nobody notices, and you win. You'll never be able to tell anyone how.",
+            "success": "You win, and feel slightly dirty about it.",
+            "mild_success": "You get some answers, but you were in the loo so long you missed the next round.",
+            "mild_failure": "Your phone drops in the loo. Your answers are all slightly soggy.",
+            "failure": "The quizmaster catches you. The Quizzly Bears are banned for life.",
+            "critical_failure": "The Professors catch you and make you stand on a chair and say 'I am a cheat' into the microphone.",
+            "checks": {"stress": -1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "money": "+M"},
+            "failure_effects": {"social": "-M"},
+        },
+        {
+            "label": "Make up fun wrong answers",
+            "description": "If you can't win, make the quizmaster laugh.",
+            "critical_success": "Your answers are so funny the quizmaster gives you a special prize, and someone puts them on the noticeboard.",
+            "success": "You lose, but the whole room is laughing. You're the stars of the night.",
+            "mild_success": "Some of your answers get a laugh. Some just get a long stare.",
+            "mild_failure": "Nobody laughs. Not even your team. Especially not your team.",
+            "failure": "The quizmaster reads out your rudest answer in front of your lecturer.",
+            "critical_failure": "One of your joke answers turns out to be the right one. You win, and nobody believes you meant it.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Challenge the Professors to an arm wrestle instead",
+            "description": "Change the game to one they can't win.",
+            "critical_success": "You beat all four Professors. The union agrees this counts. The lamp is yours.",
+            "success": "You win two out of three. The quiz is declared a draw.",
+            "mild_success": "You beat the oldest one, who is ninety-two. Nobody is impressed.",
+            "mild_failure": "The geology professor is incredibly strong. Rocks, you see.",
+            "failure": "You lose to all four, and then to the quizmaster.",
+            "critical_failure": "The physics professor uses leverage. Your arm goes a direction arms don't go.",
+            "checks": {"fitness": 1},
+            "effects": {"social": "+M", "happiness": "+M"},
+            "failure_effects": {"health": "-M"},
+        },
+    ],
+}
