@@ -38,7 +38,7 @@ choices.
 22. [Which events turn up](#22-which-events-turn-up)
 23. [Omens, seasons and crazy days](#23-omens-seasons-and-crazy-days)
 24. [Community tokens: vetoes and lucky rerolls](#24-community-tokens-vetoes-and-lucky-rerolls)
-25. [Personal tokens, favour, blessings and curses](#25-personal-tokens-favour-blessings-and-curses)
+25. [Personal tokens, favour, blessings, curses and hexes](#25-personal-tokens-favour-blessings-curses-and-hexes)
 26. [Death, epitaphs and the next life](#26-death-epitaphs-and-the-next-life)
 27. [Achievements and score](#27-achievements-and-score)
 28. [Commands](#28-commands)
@@ -114,12 +114,15 @@ The turnout streak also earns [community tokens](#24-community-tokens-vetoes-and
 ### Not every vote counts the same
 
 The character has feelings about each player (their **favour**, see
-[personal tokens](#25-personal-tokens-favour-blessings-and-curses)):
+[personal tokens](#25-personal-tokens-favour-blessings-curses-and-hexes)):
 
 - A player the character is **wary of or worse** (favour −3 or lower)
   has their vote counted as **half** a vote.
 - A tie goes to an option that a **favoured** player (favour 3 or more)
   voted for. Otherwise ties are settled at random.
+- A player using their **📣 loud voice** has their vote counted twice
+  that day, and another player can **mute** or **swap** your vote with
+  a hex (see [personal tokens](#25-personal-tokens-favour-blessings-curses-and-hexes)).
 
 ### The possessed voter
 
@@ -128,8 +131,10 @@ voter is secretly possessed: their vote flips to the opposite option
 (A becomes the last option, B the one before it, and so on; a vote in
 the middle goes to a random other option). The results reveal who it
 was and whether it changed the outcome. Players the character dislikes
-are three times as likely to be possessed. Your own voter stats still
-count the vote you really made.
+are three times as likely to be possessed, and a player who
+**exorcised** themselves that day can't be possessed at all. Another
+player can also possess you on purpose with a **hex**. Your own voter
+stats still count the vote you really made.
 
 ### Special options
 
@@ -940,9 +945,12 @@ in two ways:
 
 A few special events can't be vetoed or rerolled.
 
+Players can also **donate** their own tokens to the community: 3
+personal tokens become 1 community token (see below).
+
 ---
 
-## 25. Personal tokens, favour, blessings and curses
+## 25. Personal tokens, favour, blessings, curses and hexes
 
 Besides the community's tokens, every player earns **their own**.
 
@@ -1002,8 +1010,46 @@ A **blessing** raises your favour by 1; a **curse** lowers it by 2.
 curse on the character and sends it back: each caster loses **all**
 their tokens and 1 more favour.
 
-Blessings and curses count towards the voter awards: the guardian
-angel, the menace, and the one hoist by their own petard.
+### More ways to spend a token
+
+| Command | What it does | Favour |
+|---|---|---|
+| 📣 `/token loud` | Your vote counts **twice** in today's poll | −1 if what you shouted for wins and then fails |
+| 💰 `/token sponsor` | Back an option by its letter: if it wins, its roll gets **+1** (at most +2 from every sponsor together). Not the veto | +1 if it succeeds, −1 if it fails |
+| 🍼 `/token name` | Pick the name of the next partner, baby or pet (up to 24 letters) | +1 when the name is used |
+| 🕯️ `/token exorcise` | You can't be possessed today, and the newest curse on the character is lifted | +1 if a curse was lifted |
+| 🎁 `/token donate` | Turn **3** of your tokens into 1 community token (only while the community has fewer than 3) | +2 |
+
+### Hexes: tokens against other players
+
+`/token hex` spends a token on **another voter** instead of the
+character. Only players who have voted in this life can be hexed.
+
+| Hex | What it does |
+|---|---|
+| 👻 Possess | Their vote is turned round in today's poll, like the possessed voter |
+| 🤐 Mute | Their vote doesn't count in today's poll |
+| 🔀 Swap | Your vote and theirs swap places in today's poll |
+| 🦝 Steal | Roll a D20 straight away: **11 or more** takes one of their tokens; less and you're caught, and they keep your token as payback. If they have none, your token is wasted |
+
+- Possess, mute and swap land when today's poll closes, before the
+  random possessed voter is picked. A player who exorcised themselves
+  today can't be possessed by a hex either.
+- Each player can only be hexed **once a day**.
+- **Revenge**: whoever is hexed can hex the attacker back **for free**
+  for the next 2 days. `/token status` shows who you can take revenge
+  on. It still counts as your one token action that day.
+- Your own voter stats always count the vote you really made.
+
+### Voter awards for tokens
+
+Token actions count towards the voter awards at the end of a life: the
+guardian angel (blessings), the menace (curses), the one hoist by their
+own petard (curses sent back), the kingmaker (loud voices that won),
+the patron (sponsored options that worked), the godparent (names
+picked), the exorcist (curses lifted), the philanthropist (tokens
+donated), the troublemaker (hexes cast) and the punching bag (hexed
+at least twice).
 
 ---
 
@@ -1025,8 +1071,9 @@ When they die:
    often), the most dedicated, the agent of chaos (voted for deadly
    options), the lucky charm (behind natural 20s), the jinx (behind
    natural 1s), fate's favourite, the guardian angel (most blessings),
-   the menace (most curses) and the one hoist by their own petard
-   (most curses sent back at them).
+   the menace (most curses), the one hoist by their own petard (most
+   curses sent back at them), and the other
+   [token awards](#voter-awards-for-tokens).
 2. Everyone votes on the **epitaph**: a few choices, some written for
    this particular life. It's settled at the next poll time.
 3. The life goes into the **hall of past lives** (`/hall`).
@@ -1124,6 +1171,12 @@ A life's score is:
 | `/token status` | Your own tokens and how the character feels about you (only you see it) |
 | `/token bless` | Spend a token on a blessing |
 | `/token curse` | Spend a token on a curse |
+| `/token loud` | Spend a token: your vote counts twice today |
+| `/token sponsor` | Spend a token: +1 to an option's roll if it wins |
+| `/token name` | Spend a token: name the next partner, baby or pet |
+| `/token exorcise` | Spend a token: you can't be possessed today, and the newest curse is lifted |
+| `/token donate` | Give 3 of your tokens to the community as 1 community token |
+| `/token hex` | Spend a token on another voter: possess, mute, swap or steal |
 | `/shop` | Start a shop vote |
 | `/activity` | Start an activity vote |
 

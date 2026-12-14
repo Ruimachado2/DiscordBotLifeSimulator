@@ -41,6 +41,49 @@ DISLIKED_VOTE = 0.5
 POSSESSION_DISLIKED = 3
 FAVOURED_AT = 3
 
+# Loud voice: the player's vote counts LOUD_WEIGHT times in today's poll.
+# If what they shouted for wins and then fails, the character blames
+# them (LOUD_BLAMED_FAVOUR).
+LOUD_WEIGHT = 2
+LOUD_BLAMED_FAVOUR = -1
+
+# Sponsor an option: SPONSOR_BONUS to its roll if it wins, at most
+# SPONSOR_MAX from every sponsor together. If it then succeeds the
+# sponsor gains SPONSOR_FAVOUR, and if it fails they lose it.
+SPONSOR_BONUS = 1
+SPONSOR_MAX = 2
+SPONSOR_FAVOUR = 1
+
+# Name it: a player picks the name of the next partner, baby or pet
+# (NAMEABLE: {names key: what players call it}). When the name is used
+# the character loves it: NAMED_FAVOUR. Names are NAME_LENGTH at most.
+NAMEABLE = {"partner": "partner", "children": "baby", "pets": "pet"}
+NAMED_FAVOUR = 1
+NAME_LENGTH = 24
+
+# Exorcise: the player can't be possessed today, and the newest curse on
+# the character is lifted (EXORCISE_FAVOUR if there was one).
+EXORCISE_FAVOUR = 1
+
+# Donate: DONATE_COST personal tokens become one community token (if the
+# community has fewer than TOKENS_MAX). Generous: DONATE_FAVOUR.
+DONATE_COST = 3
+DONATE_FAVOUR = 2
+
+# Hexes: tokens spent on another player instead of the character
+# (engine/hexes.py). Each player can be hexed once a day. Whoever is
+# hexed gets a free revenge hex on whoever did it, for REVENGE_DAYS.
+# Steal works on a D20 of STEAL_ROLL or more; otherwise the thief is
+# caught and the token goes to their target.
+HEXES = {
+    "possess": ("👻", "Possess", "their vote is turned round in today's poll"),
+    "mute": ("🤐", "Mute", "their vote doesn't count in today's poll"),
+    "swap": ("🔀", "Swap", "your vote and theirs swap places in today's poll"),
+    "steal": ("🦝", "Steal", "try to take one of their tokens"),
+}
+REVENGE_DAYS = 2
+STEAL_ROLL = 11
+
 # How spells change the caster's favour.
 BLESS_FAVOUR = 1
 CURSE_FAVOUR = -2

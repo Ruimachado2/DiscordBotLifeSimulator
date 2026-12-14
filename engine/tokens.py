@@ -17,6 +17,7 @@ from typing import cast
 
 import database
 
+from .data.constants import MIXED_SUCCESS, TOKENS_MAX
 from .data.tokens import (
     BACKFIRE_FAVOUR,
     BLESS_FAVOUR,
@@ -26,17 +27,28 @@ from .data.tokens import (
     CURSES,
     DISLIKED_AT,
     DISLIKED_VOTE,
+    DONATE_COST,
+    DONATE_FAVOUR,
+    EXORCISE_FAVOUR,
     FAVOUR_MAX,
     FAVOUR_MIN,
     FAVOUR_WORDS,
     FAVOURED_AT,
     INTERACTIONS_PER_TOKEN,
+    LOUD_BLAMED_FAVOUR,
+    LOUD_WEIGHT,
+    NAME_LENGTH,
+    NAMEABLE,
     PERSONAL_TOKENS_MAX,
     POSSESSION_DISLIKED,
     SPELLS,
+    SPONSOR_BONUS,
+    SPONSOR_FAVOUR,
+    SPONSOR_MAX,
 )
 from .effects import apply_flag_changes
-from .types import Character, RollResult, Row, TokenAction
+from .options import available_options
+from .types import Character, Event, Modifier, RollResult, Row, TokenAction
 
 SPELL_ACTIONS = ("curse", "bless")
 
@@ -91,31 +103,40 @@ def favour_word(favour: int) -> str:
     return next(word for limit, word in FAVOUR_WORDS if favour <= limit)
 
 
-def vote_weight(user_id: int) -> float:
-    """How much a player's vote counts: less when the character dislikes them."""
+def vote_weight(user_id: int, day: int | None = None) -> float:
+    """
+    How much a player's vote counts: less when the character dislikes
+    them, more when they used their loud voice on this day.
+    """
 
-    return DISLIKED_VOTE if player(user_id)["favour"] <= DISLIKED_AT else 1.0
+    weight = DISLIKED_VOTE if player(user_id)["favour"] <= DISLIKED_AT else 1.0
+
+    if day is not None and user_id in acting_today("loud", day):
+        weight *= LOUD_WEIGHT
+
+    return weight
 
 
-def weigh_votes(user_votes: dict[int, int]) -> dict[int, float]:
-    """{option_index: weighted votes} from {user_id: option_index}."""
+def weigh_votes(user_votes: dict[int, int], day: int | None = None) -> dict[int, float]:
+    """{option_index: weighted votes} from {user_id: option_index} on this day."""
 
     weighted: dict[int, float] = {}
 
     for user_id, index in user_votes.items():
-        weighted[index] = weighted.get(index, 0) + vote_weight(user_id)
+        weighted[index] = weighted.get(index, 0) + vote_weight(user_id, day)
 
     return weighted
 
 
-def pick_poll_winner(user_votes: dict[int, int]) -> tuple[int, list[int]]:
+def pick_poll_winner(user_votes: dict[int, int], day: int | None = None) -> tuple[int, list[int]]:
     """
     The winning option from {user_id: option_index}, with votes weighed
-    by favour, and the options that tied. A tie goes to an option a
-    favoured player voted for, if there is one; otherwise it's random.
+    by favour and loud voices, and the options that tied. A tie goes to
+    an option a favoured player voted for, if there is one; otherwise
+    it's random.
     """
 
-    weighted = weigh_votes(user_votes)
+    weighted = weigh_votes(user_votes, day)
     highest = max(weighted.values())
     tied = [index for index, count in weighted.items() if count == highest]
     favoured = [
@@ -130,16 +151,31 @@ def pick_poll_winner(user_votes: dict[int, int]) -> tuple[int, list[int]]:
     return random.choice(favoured or tied), tied
 
 
-def possession_weights(user_ids: Iterable[int]) -> dict[int, float]:
-    """How likely each voter is to be the possessed one: disliked players more."""
+def possession_weights(user_ids: Iterable[int], day: int | None = None) -> dict[int, float]:
+    """
+    How likely each voter is to be the possessed one: disliked players
+    more, and never someone who exorcised themselves on this day.
+    """
+
+    safe = acting_today("exorcise", day) if day is not None else set()
 
     return {
-        user_id: POSSESSION_DISLIKED if player(user_id)["favour"] <= DISLIKED_AT else 1.0
+        user_id: 0.0
+        if user_id in safe
+        else POSSESSION_DISLIKED
+        if player(user_id)["favour"] <= DISLIKED_AT
+        else 1.0
         for user_id in user_ids
     }
 
 
 # Spending tokens
+
+
+def acting_today(action: str, day: int) -> set[int]:
+    """The players who spent a token on this action on this day."""
+
+    return {row["user_id"] for row in token_actions(action, day)}
 
 
 def acted_today(user_id: int, day: int) -> bool:
@@ -306,6 +342,273 @@ def player_text(user_id: int, character: Character) -> str:
         lines.append("You've used your token action for today.")
 
     return "\n".join(lines)
+
+
+# Loud voice
+
+
+def use_loud_voice(user_id: int, playtest: bool = False) -> str:
+    """
+    A player spends a token so their vote counts LOUD_WEIGHT times in
+    today's poll. Returns a problem, or "" if it worked.
+    """
+
+    character = database.get_character()
+    problem = token_problem(user_id, character, playtest)
+
+    if problem:
+        return problem
+
+    spend_token(user_id, playtest)
+    database.add_token_action(character["day"], user_id, "loud")
+    return ""
+
+
+def settle_loud_voices(
+    day: int, user_votes: dict[int, int], winner: int | None, result: RollResult | None
+) -> list[str]:
+    """
+    After a poll: loud voices behind the winner are remembered (for the
+    Kingmaker award), and if the winner then failed, the character
+    blames them. Returns a line for each loud voice.
+    """
+
+    lines = []
+
+    for action in token_actions("loud", day):
+        name = action["name"] or "Someone"
+        vote = user_votes.get(action["user_id"])
+
+        if vote is None:
+            lines.append(f"📣 {name} warmed up their loud voice, then didn't vote.")
+        elif vote != winner:
+            database.set_token_target(action["id"], "lost")
+            lines.append(f"📣 {name} shouted, but the others drowned them out.")
+        elif result is not None and result["level"] < MIXED_SUCCESS:
+            database.set_token_target(action["id"], "won")
+            change_favour(action["user_id"], LOUD_BLAMED_FAVOUR)
+            lines.append(
+                f"📣 {name} shouted loudest for it, and it went wrong. They're being blamed."
+            )
+        else:
+            database.set_token_target(action["id"], "won")
+            lines.append(f"📣 {name}'s loud voice carried the day.")
+
+    return lines
+
+
+# Sponsoring an option
+
+
+def sponsor_option(user_id: int, event: Event, index: int, playtest: bool = False) -> str:
+    """
+    A player spends a token to back one option of today's event: if it
+    wins, its roll gets SPONSOR_BONUS, and the sponsor's favour goes up
+    or down with how it turns out. Returns a problem, or "" if it worked.
+    """
+
+    character = database.get_character()
+    problem = token_problem(user_id, character, playtest)
+
+    if problem:
+        return problem
+
+    options = available_options(event, character)
+
+    if not 0 <= index < len(options):
+        return "Today's event doesn't have that option."
+
+    if options[index].get("veto") or options[index].get("fate"):
+        return "You can only sponsor a real option, not a veto or fate."
+
+    spend_token(user_id, playtest)
+    database.add_token_action(character["day"], user_id, "sponsor", f"{event['id']}:{index}")
+    return ""
+
+
+def sponsors_of(day: int, event: Event, index: int) -> list[TokenAction]:
+    """The players who sponsored this option of this event today."""
+
+    target = f"{event['id']}:{index}"
+    return [action for action in token_actions("sponsor", day) if action["target"] == target]
+
+
+def sponsor_modifiers(day: int, event: Event, index: int) -> list[Modifier]:
+    """The roll bonus from the players who sponsored this option."""
+
+    sponsors = sponsors_of(day, event, index)
+
+    if not sponsors:
+        return []
+
+    names = ", ".join(action["name"] or "someone" for action in sponsors)
+    return [(f"Sponsored by {names}", min(SPONSOR_MAX, SPONSOR_BONUS * len(sponsors)))]
+
+
+def settle_sponsors(day: int, event: Event, index: int, result: RollResult) -> list[str]:
+    """
+    After the roll: the winner's sponsors gain favour if it worked and
+    lose it if it didn't. Returns a line for each sponsor.
+    """
+
+    lines = []
+    worked = result["level"] >= MIXED_SUCCESS
+
+    for action in sponsors_of(day, event, index):
+        name = action["name"] or "Someone"
+        change_favour(action["user_id"], SPONSOR_FAVOUR if worked else -SPONSOR_FAVOUR)
+        database.set_token_target(action["id"], "worked" if worked else "failed")
+        lines.append(
+            f"💰 {name} sponsored it, and it worked: the character is grateful."
+            if worked
+            else f"💰 {name} sponsored it, and it went wrong: the character holds it against them."
+        )
+
+    return lines
+
+
+# Name it
+
+
+def pending_names() -> dict[str, tuple[str, str]]:
+    """Names players picked that aren't used yet: {key: (name, player's name)}."""
+
+    pending = {}
+
+    for action in token_actions("name"):
+        kind, _, name = (action["target"] or "").partition(":")
+
+        if kind in NAMEABLE:
+            pending[kind] = (name, action["name"] or "someone")
+
+    return pending
+
+
+def reserve_name(user_id: int, key: str, name: str, playtest: bool = False) -> str:
+    """
+    A player spends a token to name the next partner, baby or pet (key
+    "partner", "children" or "pets"). Returns a problem, or "" if it worked.
+    """
+
+    character = database.get_character()
+    problem = token_problem(user_id, character, playtest)
+    name = " ".join(name.split())
+
+    if problem:
+        return problem
+    if key not in NAMEABLE:
+        return "You can name the next partner, baby or pet."
+    if not name or len(name) > NAME_LENGTH:
+        return f"A name needs 1 to {NAME_LENGTH} characters."
+    if not all(letter.isalpha() or letter in " -'." for letter in name):
+        return "Names can only have letters, spaces, hyphens, dots and apostrophes."
+    if key in pending_names():
+        picked, by = pending_names()[key]
+        return f"{by} already picked the next {NAMEABLE[key]}'s name: {picked}."
+
+    spend_token(user_id, playtest)
+    database.add_token_action(character["day"], user_id, "name", f"{key}:{name}")
+    return ""
+
+
+# Exorcise
+
+
+def exorcise(user_id: int, playtest: bool = False) -> tuple[str, str | None]:
+    """
+    A player spends a token so they can't be possessed today, and the
+    newest curse on the character is lifted (the character is grateful).
+    Returns (a problem or "", the name of the curse lifted or None).
+    """
+
+    character = database.get_character()
+    problem = token_problem(user_id, character, playtest)
+
+    if problem:
+        return problem, None
+
+    spend_token(user_id, playtest)
+    curses = [action for action in active_spells(character) if action["action"] == "curse"]
+    lifted = None
+
+    if curses:
+        newest = curses[-1]
+        flag = newest["target"] or ""
+        database.end_token_action(newest["id"])
+        database.set_character(flags=apply_flag_changes(character["flags"], [f"-{flag}"]))
+        change_favour(user_id, EXORCISE_FAVOUR)
+        lifted = SPELLS[flag]["name"]
+
+    database.add_token_action(
+        character["day"], user_id, "exorcise", f"lifted:{lifted}" if lifted else None
+    )
+    return "", lifted
+
+
+# Donate
+
+
+def donate(user_id: int, playtest: bool = False) -> str:
+    """
+    A player turns DONATE_COST of their tokens into one community token
+    (for vetoes and lucky rerolls, spent by vote). Returns a problem, or
+    "" if it worked.
+    """
+
+    character = database.get_character()
+    problem = token_problem(user_id, character, playtest)
+
+    if problem:
+        return problem
+    if character["tokens"] >= TOKENS_MAX:
+        return f"The community already has {TOKENS_MAX} tokens, the most it can hold."
+    if not playtest and player(user_id)["tokens"] < DONATE_COST:
+        return f"Donating takes {DONATE_COST} of your tokens."
+
+    if not playtest:
+        database.set_player(user_id, tokens=player(user_id)["tokens"] - DONATE_COST)
+
+    database.set_character(tokens=character["tokens"] + 1)
+    change_favour(user_id, DONATE_FAVOUR)
+    database.add_token_action(character["day"], user_id, "donate")
+    return ""
+
+
+# Awards counted from token actions: {stat: (action, how its target starts)}.
+TOKEN_AWARD_STATS = {
+    "kingmaker": ("loud", "won"),
+    "patron": ("sponsor", "worked"),
+    "godparent": ("name", "used:"),
+    "exorcist": ("exorcise", "lifted:"),
+    "donated": ("donate", ""),
+    "troublemaker": ("hex", ""),
+}
+
+
+def with_token_stats(stats: list[Row]) -> list[Row]:
+    """Each voter's stats with the counts the token awards need added."""
+
+    actions = token_actions()
+
+    for row in stats:
+        for stat, (kind, target) in TOKEN_AWARD_STATS.items():
+            row[stat] = sum(
+                1
+                for action in actions
+                if action["user_id"] == row["user_id"]
+                and action["action"] == kind
+                and (action["target"] or "").startswith(target)
+            )
+
+        # Hexes on other players (hexes.py): target is "kind:user_id:status".
+        row["punching_bag"] = sum(
+            1
+            for action in actions
+            if action["action"] == "hex"
+            and (action["target"] or "").split(":")[1:2] == [str(row["user_id"])]
+        )
+
+    return stats
 
 
 # Names for the spells, for commands and the playtester.

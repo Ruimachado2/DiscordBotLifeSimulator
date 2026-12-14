@@ -4,6 +4,7 @@ when it ends.
 """
 
 from .data.constants import VOTER_AWARDS
+from .tokens import with_token_stats
 from .types import Option, RollResult, Row
 
 
@@ -48,6 +49,7 @@ def voter_awards(stats: list[Row]) -> list[tuple[str, str, str]]:
     """
 
     awards: list[tuple[str, str, str]] = []
+    stats = with_token_stats(stats)
 
     for stat, title, text, minimum in VOTER_AWARDS:
         best = max(stats, key=lambda row: (row[stat], row["days"]), default=None)

@@ -9,6 +9,7 @@ from discord import app_commands
 
 import database
 import engine
+from events import EVENTS
 
 from ..channel import find_channel
 from ..client import bot
@@ -74,7 +75,13 @@ async def cast(interaction, spell):
     name="status", description="Your tokens and how the character feels about you."
 )
 async def token_status(interaction: discord.Interaction):
-    text = engine.player_text(interaction.user.id, database.get_character())
+    character = database.get_character()
+    text = engine.player_text(interaction.user.id, character)
+    revenge = engine.revenge_text(interaction.user.id, character["day"])
+
+    if revenge:
+        text += "\n" + revenge
+
     await interaction.response.send_message(text, ephemeral=True)
 
 
@@ -92,6 +99,155 @@ async def token_bless(interaction: discord.Interaction, blessing: app_commands.C
 @app_commands.choices(curse=spell_choices(engine.CURSES))
 async def token_curse(interaction: discord.Interaction, curse: app_commands.Choice[str]):
     await cast(interaction, curse.value)
+
+
+@token_group.command(
+    name="loud", description="Spend a token: your vote counts double in today's poll."
+)
+async def token_loud(interaction: discord.Interaction):
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    problem = engine.use_loud_voice(interaction.user.id)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    await announce(
+        interaction,
+        f"📣 **{interaction.user.display_name}** is using their loud voice: their vote counts "
+        f"{engine.LOUD_WEIGHT} times in today's poll. If what they shout for goes wrong, "
+        "they'll get the blame.",
+    )
+
+
+@token_group.command(
+    name="sponsor", description="Spend a token: an option of today's poll gets +1 if it wins."
+)
+@app_commands.describe(option="The option's letter (A, B, C...)")
+async def token_sponsor(interaction: discord.Interaction, option: str):
+    state = database.get_game_state()
+    event = next((e for e in EVENTS if e["id"] == state["current_event"]), None)
+
+    if not state["active"] or event is None:
+        await interaction.response.send_message(
+            "🪙 There's no poll open to sponsor.", ephemeral=True
+        )
+        return
+
+    letter = option.strip().upper()[:1]
+    index = ord(letter) - ord("A") if letter.isalpha() else -1
+    character = database.get_character()
+    event = engine.personalise(event, character)
+
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    problem = engine.sponsor_option(interaction.user.id, event, index)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    await announce(
+        interaction,
+        f"💰 **{interaction.user.display_name}** is sponsoring option **{letter}**: if it wins, "
+        f"its roll gets +{engine.SPONSOR_BONUS}. If it works the character will be grateful; "
+        "if it goes wrong, they'll remember who backed it.",
+    )
+
+
+@token_group.command(name="name", description="Spend a token: name the next partner, baby or pet.")
+@app_commands.describe(who="Who gets the name", name="The name")
+@app_commands.choices(
+    who=[
+        app_commands.Choice(name=f"The next {word}", value=key)
+        for key, word in engine.NAMEABLE.items()
+    ]
+)
+async def token_name(interaction: discord.Interaction, who: app_commands.Choice[str], name: str):
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    problem = engine.reserve_name(interaction.user.id, who.value, name)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    picked = engine.pending_names()[who.value][0]
+    await announce(
+        interaction,
+        f"🍼 **{interaction.user.display_name}** has picked a name: the next "
+        f"{engine.NAMEABLE[who.value]} will be called **{picked}**.",
+    )
+
+
+@token_group.command(
+    name="exorcise",
+    description="Spend a token: you can't be possessed today, and the newest curse is lifted.",
+)
+async def token_exorcise(interaction: discord.Interaction):
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    problem, lifted = engine.exorcise(interaction.user.id)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    who = interaction.user.display_name
+    text = f"🕯️ **{who}** lit a candle and said the words: no spirit can possess them today."
+
+    if lifted:
+        text += f"\nIt also lifted **{lifted}**. The character is grateful."
+
+    await announce(interaction, text)
+
+
+@token_group.command(
+    name="donate",
+    description=f"Give {engine.DONATE_COST} of your tokens to the community as one community token.",
+)
+async def token_donate(interaction: discord.Interaction):
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    problem = engine.donate(interaction.user.id)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    tokens = database.get_character()["tokens"]
+    await announce(
+        interaction,
+        f"🎁 **{interaction.user.display_name}** gave {engine.DONATE_COST} of their own tokens "
+        f"to the community: it now has {tokens} community token(s) to veto an event or "
+        "reroll a failure, by vote. The character is touched.",
+    )
+
+
+@token_group.command(
+    name="hex", description="Spend a token on another voter: possess, mute, swap votes or steal."
+)
+@app_commands.describe(
+    voter="Who to hex", hex="What to do to them (possess, mute and swap land when the poll closes)"
+)
+@app_commands.choices(
+    hex=[
+        app_commands.Choice(name=f"{emoji} {title}: {text}"[:100], value=kind)
+        for kind, (emoji, title, text) in engine.HEXES.items()
+    ]
+)
+async def token_hex(
+    interaction: discord.Interaction, voter: discord.Member, hex: app_commands.Choice[str]
+):
+    if voter.bot:
+        await interaction.response.send_message("🪙 Bots are immune to hexes.", ephemeral=True)
+        return
+
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    database.remember_player_name(voter.id, voter.name)
+    problem, line = engine.hex_player(interaction.user.id, voter.id, hex.value)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    await announce(interaction, f"{line}\n<@{voter.id}>, you can hex them back for free.")
 
 
 bot.tree.add_command(token_group)

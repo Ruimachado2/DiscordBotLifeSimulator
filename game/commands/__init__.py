@@ -5,7 +5,8 @@ The slash commands. Importing this package registers them on the bot.
                /nextday, /reset (administrators)
     info.py    /status, /voters, /hall, /story, /recap (everyone)
     menus.py   /shop, /activity (everyone)
-    tokens.py  /token status, bless, curse: personal tokens (everyone)
+    tokens.py  /token status, bless, curse, loud, sponsor, name, exorcise,
+               donate, hex: personal tokens (everyone)
 """
 
 from . import admin, info, menus, tokens
