@@ -72,6 +72,7 @@ from .places import moved, time_passes, update_place
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
 from .tokens import settle_sponsors, sponsor_modifiers, update_spells
+from .twilight import old_age_factor
 from .types import Character, DayReport, Event, Modifier, Omen, Option, RollResult
 from .wishes import check_wishes, refresh_wishes
 
@@ -473,7 +474,7 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
 
     elif time_passes(character) and random.random() < old_age_death_chance(
         character["age"], character["form"]
-    ):
+    ) * old_age_factor(character):
         kill(DEATH_OLD_AGE)
 
     # Away from home: the job at home gives up, or home waits (places.py).
