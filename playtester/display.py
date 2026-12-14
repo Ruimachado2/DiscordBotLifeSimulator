@@ -119,7 +119,7 @@ def show_stats(character):
     print(
         dim(
             f"  max health at this age: "
-            f"{engine.max_health(character['age'], character['form'])}"
+            f"{engine.max_health(character['age'], character['form'], len(engine.injuries_of(character)))}"
             f"   old-age death chance: "
             f"{engine.old_age_death_chance(character['age'], character['form']) * 100:.1f}%/day"
         )

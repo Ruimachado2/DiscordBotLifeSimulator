@@ -34,6 +34,7 @@ The summary has:
 
 from typing import Any
 
+from .constants import INJURY_PREFIX
 from .wanted import MOST_WANTED
 
 ACHIEVEMENTS: list[dict[str, Any]] = [
@@ -96,6 +97,14 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Nine Lives",
         "description": "End a day alive with 5 health or less",
         "check": lambda life: not life["died"] and life["character"]["health"] <= 5,
+    },
+    {
+        "id": "held_together_with_tape",
+        "name": "Held Together with Tape",
+        "description": "Have three injuries at once",
+        "check": lambda life: (
+            sum(flag.startswith(INJURY_PREFIX) for flag in life["character"]["flags"]) >= 3
+        ),
     },
     {
         "id": "own_front_door",
