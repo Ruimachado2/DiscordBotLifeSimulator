@@ -489,10 +489,28 @@ adults, and so on).
 **Getting older**
 
 - From 50, the most health the character can have drops by 1.5 a year
-  (never below 30). At 70 the top is 70.
+  (never below 30). At 70 the top is 70. Each
+  [injury](#injuries) takes 5 more off.
+- From 68 the character can have a **health scare** overnight: a fall
+  on the stairs, a bad chest, a dizzy spell, the heart skipping a beat.
+  Each costs 5 to 12 health (some add a little stress or sadness). The
+  chance is 3% a night at 68, 1% more for every year after, up to 15%.
+  A fit character (fitness 70+) has them half as often.
 - From 75 there's a chance each year of dying peacefully of old age:
   9% at 75, 18% at 76, 27% at 77... up to 95%. It's spread over the
-  year's days.
+  year's days. A **frail** character (health 25 or less) is twice as
+  likely to go; a **hale** one (fitness 70+ and health 50+) half as
+  likely. Keeping fit in old age really does buy time.
+
+**The last act**
+
+Seniors get their own events: the bucket list, writing a memoir, a
+letter from the ex, one last contest with the rival, a fall in the
+hallway, writing the will and one last adventure. Some options are
+risky, and a few are ☠️ deadly. Doing a big thing on the list (a
+skydive, a road trip, a first tattoo, a memoir, making peace with the
+ex, beating the rival, a voyage, a summit) ticks off a **bucket-list
+dream**. Tick off three for the Bucket List achievement.
 
 ---
 
@@ -912,6 +930,28 @@ kinds of event more likely.
 | Gym regular | Going to the gym | Fitness events much likelier, sport a bit likelier |
 | Course certificate | Passing a course | +1 on intelligence rolls |
 
+### Injuries
+
+A bad failure that **hurts** (5 health or more) can leave a lasting
+injury: a 60% chance on an extreme failure, 35% on a high failure and
+10% on a mild one. Injuries stay until they're treated, and each one
+takes **5 off the most health** the character can have (never below
+20).
+
+| Injury | Effect |
+|---|---|
+| Bad knee | −1 on fitness rolls |
+| Bad back | −1 on fitness and health rolls |
+| Dodgy shoulder | −1 on fitness rolls |
+| Weak chest | −1 on health rolls |
+| Wonky wrist | −1 on intelligence rolls |
+| Impressive scar | −1 on health rolls, +1 on social rolls |
+
+To heal one, use `/activity` while injured: book a physio (costs
+money), go gentle swimming (free but hard) or try the miracle cream from
+the market (cheap). Each heals one injury on a success. Three injuries
+at once earns Held Together with Tape.
+
 ### Heirlooms
 
 When a life ends, the next character inherits an heirloom, picked by
@@ -1032,7 +1072,8 @@ day**.
   raise, or hunt for a better one), a course (evening classes or the
   library), a night out (a big one, or quiet drinks), a walk in the
   woods to Grizelda's altar (see [The altar of Grizelda](#the-altar-of-grizelda-)),
-  or hiring a henchperson (see [Henchpeople](#henchpeople-)).
+  hiring a henchperson (see [Henchpeople](#henchpeople-)), or, while
+  injured, seeing to an injury (see [Injuries](#injuries)).
 
 Rules:
 
@@ -1221,9 +1262,9 @@ disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
 celebrity encounters, bureaucracy, crisis, inventions, the supernatural,
 aliens, time travel, mutant spiders, the sentient toaster, the frog,
-werewolves, vampires, zombies, fitness, depression, moods, strange moods, the
-recurring cast, factions, mutations, meltdowns, seasonal events, and
-the places away from home: Flumpania and Lintwold.
+werewolves, vampires, zombies, fitness, depression, moods, strange
+moods, the recurring cast, old age (the last act), factions, mutations,
+meltdowns, seasonal events, and the places away from home: Flumpania and Lintwold.
 
 First, if stress is 75 or more, the day may be a
 [meltdown](#13-stress-meltdowns) instead. Otherwise the bot picks
@@ -1430,7 +1471,7 @@ The character can die from:
 - health reaching 0 during an event
 - health reaching 0 overnight: "worn out by stress" (stress 80+), or
   their health simply giving out
-- old age, from 75 (vampires never die of old age)
+- old age, from 75, likelier when frail (vampires never die of old age)
 - a zombie falling apart
 
 ...unless they own **the Ankh**, which undoes one death of any kind
@@ -1497,6 +1538,7 @@ need finding.
 | Big Brain | Reach 90 intelligence |
 | Living the Dream | Reach 90 happiness |
 | Nine Lives | End a day alive with 5 health or less |
+| Held Together with Tape | Have three injuries at once |
 | Own Front Door | Get a place of your own |
 | Corner Office | Earn 25 a day |
 | With Great Power | Gain spider powers before turning 25 |
@@ -1517,6 +1559,7 @@ need finding.
 | Kiss and Make Up | Turn back into a human after being a frog |
 | Shapeshifter | Be two different creatures in one life |
 | Living Legend | Reach the age of 80 |
+| Bucket List | Tick off 3 bucket-list dreams in old age |
 | Gone Too Soon | Die before turning 25 |
 | A Fresh Way to Go | Die in a way no earlier life in this game has |
 | History Repeats Itself | Die exactly the same way as the life before |

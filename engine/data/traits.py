@@ -24,6 +24,39 @@ events/shopping/) are traits whose flag starts with "item_". Activities
 from ..types import Trait
 
 TRAITS: dict[str, Trait] = {
+    # Injuries (engine/injuries.py): left by bad failures that hurt.
+    # Each also lowers the most health the character can have. The
+    # physio (/activity) or a lucky card heals them.
+    "inj_bad_knee": {
+        "name": "Bad knee",
+        "description": "Clicks on the stairs. Hates running",
+        "checks": {"fitness": -1},
+    },
+    "inj_bad_back": {
+        "name": "Bad back",
+        "description": "Lifts with the knees now. Complains with the mouth",
+        "checks": {"fitness": -1, "health": -1},
+    },
+    "inj_dodgy_shoulder": {
+        "name": "Dodgy shoulder",
+        "description": "Can't reach the top shelf without a noise",
+        "checks": {"fitness": -1},
+    },
+    "inj_weak_chest": {
+        "name": "Weak chest",
+        "description": "Wheezes up hills. Catches every cold going",
+        "checks": {"health": -1},
+    },
+    "inj_wonky_wrist": {
+        "name": "Wonky wrist",
+        "description": "Writes like a doctor now",
+        "checks": {"intelligence": -1},
+    },
+    "inj_impressive_scar": {
+        "name": "Impressive scar",
+        "description": "Hurts when it rains. Great at parties",
+        "checks": {"health": -1, "social": 1},
+    },
     # Strange moods (events/strange_moods/): the mood itself, how the
     # materials went, the madness when it fails, and the artefacts.
     "in_strange_mood": {

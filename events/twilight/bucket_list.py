@@ -1,0 +1,75 @@
+# The Bucket List
+# Old age: one last wild thing. Successes tick off a bucket-list dream
+# ("bucket_" flags; three of them earn Bucket List).
+
+EVENT = {
+    "id": "twilight_bucket_list",
+    "stages": ["senior"],
+    "weight": 3,
+    "title": "The Bucket List",
+    "description": (
+        "Clearing out a drawer, you find a list you wrote at sixteen: "
+        '"THINGS TO DO BEFORE I\'M OLD". You are, technically, old. Most '
+        "of it is still undone. Item one is underlined three times.\n\n"
+        "Time to cross something off."
+    ),
+    "options": [
+        {
+            "label": "Jump out of a plane",
+            "description": "Strapped to a stranger called Brett.",
+            "critical_success": "You whoop all the way down, land standing up and ask to go again. Brett says you're the bravest person he's ever jumped with. He cries a bit.",
+            "success": "The ground rushes up, the parachute opens, and for four minutes you're sixteen again. Crossed off.",
+            "mild_success": "You scream the whole way down and land in a cowpat, but you DID it. Crossed off, mostly.",
+            "mild_failure": "You make it to the plane door, look down and politely decline. Brett jumps alone. You wave.",
+            "failure": "The landing goes badly. Your knees will be telling this story for months.",
+            "critical_failure": "The parachute opens late, the landing is a hedge, and the hedge wins.",
+            "checks": {"health": 1, "fitness": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+L", "money": "-M", "stress": "+S"},
+            "failure_effects": {"health": "-L"},
+            "sets": {"flags": ["bucket_skydive"]},
+            "deadly": "Skydived at a great age. The landing was less great",
+        },
+        {
+            "label": "Take a road trip",
+            "description": "No map, no plan, one old car.",
+            "critical_success": "Two weeks, nine countries, one stray dog who rides shotgun the whole way. You come home brown, happy and slightly famous on a ferry.",
+            "success": "You drive to the coast, eat chips on a wall and watch the sun go down. Some things don't need to be complicated.",
+            "mild_success": "The car breaks down twice, but the mechanic makes excellent tea. It still counts.",
+            "mild_failure": "You get lost in a one-way system for six hours and end up at home again.",
+            "failure": "The car dies in a lay-by. You spend the trip in a lay-by café that only does beans.",
+            "critical_failure": "The car is stolen at the first services, with your teeth in the glovebox.",
+            "checks": {"happiness": 1, "social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["bucket_road_trip"]},
+        },
+        {
+            "label": "Get your first tattoo",
+            "description": "Something meaningful. Or an anchor.",
+            "critical_success": "A tiny swallow on your wrist. The artist says it's the best she's done all year, and the grandkids think you're the coolest person alive.",
+            "success": "An anchor on your arm. You don't sail, but that's not the point.",
+            "mild_success": "You chicken out halfway. You now have half an anchor. It looks like a fork. You love it anyway.",
+            "mild_failure": "The tattoo says MUM. You meant to get it for your own mum, but people keep thinking you're boasting.",
+            "failure": "The artist spells your own name wrong. You now answer to it out of politeness.",
+            "critical_failure": "You fall asleep in the chair and wake up with a full back piece of a heron. You did not ask for the heron.",
+            "checks": {"happiness": 1},
+            "difficulty": "easy",
+            "effects": {"happiness": "+M", "money": "-S"},
+            "sets": {"flags": ["bucket_tattoo"]},
+        },
+        {
+            "label": "Put the list back in the drawer",
+            "description": "Maybe next year.",
+            "critical_success": "You realise you've done far better things than anything on that list. You frame it anyway and laugh every time you walk past.",
+            "success": "You make a cup of tea and feel perfectly content. Lists are for young people.",
+            "mild_success": "You put it away. It whispers to you a bit at night, but mostly you sleep fine.",
+            "mild_failure": "You can't stop thinking about the list. Item one stares at you from the drawer.",
+            "failure": "You dream about the list every night for a week. In the dream it's disappointed in you.",
+            "critical_failure": "Your sixteen-year-old self's handwriting haunts you. You feel very, very old.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S", "happiness": "+XS"},
+            "failure_effects": {"happiness": "-S"},
+        },
+    ],
+}

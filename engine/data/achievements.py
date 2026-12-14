@@ -35,6 +35,7 @@ The summary has:
 from collections.abc import Callable
 from typing import Any
 
+from .constants import BUCKET_LIST_GOAL, INJURY_PREFIX
 from .wanted import MOST_WANTED
 
 ACHIEVEMENTS: list[dict[str, Any]] = [
@@ -97,6 +98,14 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Nine Lives",
         "description": "End a day alive with 5 health or less",
         "check": lambda life: not life["died"] and life["character"]["health"] <= 5,
+    },
+    {
+        "id": "held_together_with_tape",
+        "name": "Held Together with Tape",
+        "description": "Have three injuries at once",
+        "check": lambda life: (
+            sum(flag.startswith(INJURY_PREFIX) for flag in life["character"]["flags"]) >= 3
+        ),
     },
     {
         "id": "own_front_door",
@@ -242,6 +251,15 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "name": "Living Legend",
         "description": "Reach the age of 80",
         "check": lambda life: life["character"]["age"] >= 80,
+    },
+    {
+        "id": "bucket_list",
+        "name": "Bucket List",
+        "description": f"Tick off {BUCKET_LIST_GOAL} bucket-list dreams in old age",
+        "check": lambda life: (
+            sum(flag.startswith("bucket_") for flag in life["character"]["flags"])
+            >= BUCKET_LIST_GOAL
+        ),
     },
     {
         "id": "gone_too_soon",
