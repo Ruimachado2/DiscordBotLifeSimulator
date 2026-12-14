@@ -473,6 +473,14 @@ PROGRESS: dict[str, Callable[[dict[str, Any]], tuple[int, int]]] = {
     "spinning_plates": lambda life: (_partners(life), 3),
     "the_harem": lambda life: (_partners(life), 5),
     "living_legend": _stat("age", 80),
+    "bucket_list": lambda life: (
+        sum(f.startswith("bucket_") for f in life["character"]["flags"]),
+        BUCKET_LIST_GOAL,
+    ),
+    "held_together_with_tape": lambda life: (
+        sum(f.startswith(INJURY_PREFIX) for f in life["character"]["flags"]),
+        3,
+    ),
     "abomination": lambda life: (
         sum(f.startswith("mut_") for f in life["character"]["flags"]),
         4,
