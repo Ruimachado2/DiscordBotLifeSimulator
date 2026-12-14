@@ -26,6 +26,8 @@ Where things are:
     growth.py      momentum, and the personality growing from choices
     partner.py     the partner's personality and compatibility; lovers,
                    affairs and the juggling penalty
+    crossovers.py  systems meeting: two states together change rolls and
+                   draws, and big changes bring reactions the next day
     factions.py    standing with the factions, changed by card outcomes
     places.py      home, and the places cards send the character to:
                    abroad (Flumpania) or where time stands still
@@ -51,10 +53,12 @@ Where things are:
 from . import dates
 from .cards import *
 from .cast import *
+from .crossovers import *
 from .daily import *
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
 from .data.cast import CAST
 from .data.constants import *
+from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS
 from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.moodlets import COMBOS, MOODLETS

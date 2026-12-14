@@ -24,6 +24,7 @@ from .data.constants import (
     STATS,
     TEXT_FIELDS,
 )
+from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS
 from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.moodlets import MOODLETS
@@ -226,6 +227,14 @@ def card_problems(event: Event) -> list[str]:
         if stage not in STAGE_IDS:
             problems.append(f"unknown stage '{stage}'")
 
+    if "reaction" in event:
+        if event["reaction"] not in REACTION_TRIGGERS:
+            problems.append(
+                f"unknown reaction '{event['reaction']}' (use {', '.join(REACTION_TRIGGERS)})"
+            )
+        if not event.get("followup_only"):
+            problems.append("reaction cards need followup_only: True (they're booked, not drawn)")
+
     check_followup("followup", event.get("followup"))
 
     check_sets("sets", event.get("sets"))
@@ -350,6 +359,33 @@ def mutation_problems() -> list[str]:
     return problems
 
 
+def crossover_problems() -> list[str]:
+    """Crossovers (data/crossovers.py) must name real categories, stats and cast."""
+
+    categories = {event["category"] for event in EVENTS}
+    problems = []
+
+    for crossover_id, crossover in CROSSOVERS.items():
+        where = f"crossover '{crossover_id}'"
+        for category in [*crossover.get("categories", []), *crossover.get("weights", {})]:
+            if category not in categories:
+                problems.append(f"{where}: unknown category '{category}'")
+        for stat in crossover.get("checks", []):
+            if stat not in STATS:
+                problems.append(f"{where}: unknown stat '{stat}'")
+        featuring = crossover.get("featuring")
+        if featuring and featuring not in CAST:
+            problems.append(f"{where}: unknown cast member '{featuring}'")
+        if not crossover.get("bonus") and not crossover.get("weights"):
+            problems.append(f"{where}: needs a bonus or weights")
+        form = crossover["when"].get("form")
+        for name in [form] if isinstance(form, str) else form or []:
+            if name not in FORMS:
+                problems.append(f"{where}: unknown form '{name}'")
+
+    return problems
+
+
 def omen_problems() -> list[str]:
     """
     Every omen needs its own id: an open poll saves only the id and looks
@@ -370,6 +406,7 @@ def omen_problems() -> list[str]:
 def _check_cards() -> None:
     problems = [f"{event['id']}: {problem}" for event in EVENTS for problem in card_problems(event)]
     problems += mutation_problems()
+    problems += crossover_problems()
     problems += omen_problems()
 
     if problems:

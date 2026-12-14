@@ -51,9 +51,10 @@ conditions   (optional) Character state needed for the event to appear:
              place    {"place": "flumpania"} where the character is, and
                       {"days_away": {"min": 5}} days since they got there
                       (engine/data/places.py)
+             mutations {"mutations": {"min": 2}} how many mutations
              Fields: happiness, health, fitness, intelligence, social,
              money, stress, income, living, partner, lovers, children,
-             pets, form, place, days_away, age, flags.
+             pets, form, place, days_away, mutations, age, flags.
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis events use a higher weight,
              rare events (aliens!) a lower one.
@@ -84,6 +85,13 @@ meltdown     (optional, default False) The event is never drawn at
              in events/meltdowns/ and usually make things worse on a
              failure (more stress, a lost job, a broken item), so one
              meltdown can lead to the next.
+reaction     (optional) Someone reacting to a big change the day before:
+             "mutation", "form", "gone_mad", "depressed", "meltdown",
+             "lost_job", "lover" or "home" (REACTION_TRIGGERS in
+             engine/data/crossovers.py). The card must be followup_only:
+             after the change, engine/crossovers.py may book one whose
+             conditions fit (they say who reacts: a partner, the rival...).
+             Reaction cards live in events/reactions/.
 shop, activity (optional, default False) The card is part of a menu
              players open themselves instead of an event: "shop": True
              for /shop (items to buy), "activity": True for /activity

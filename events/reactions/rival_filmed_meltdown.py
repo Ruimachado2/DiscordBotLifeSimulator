@@ -1,0 +1,58 @@
+# The rival filmed the meltdown.
+
+EVENT = {
+    "id": "reaction_rival_filmed_meltdown",
+    "reaction": "meltdown",
+    "followup_only": True,
+    "conditions": {"cast": {"rival": "met"}},
+    "title": "{rival} Filmed It",
+    "description": (
+        "Of course they did. Somehow {rival} was there for your meltdown, phone held "
+        "sideways, recording.\n\n"
+        "The video is called 'Local Disaster Loses It (Full HD)'. It has a soundtrack."
+    ),
+    "options": [
+        {
+            "label": "Laugh at yourself first",
+            "description": "Post it yourself, with a better title.",
+            "critical_success": "You repost it as 'Me Every Monday'. It's a hit. People say you're relatable. {rival}'s version gets buried under yours.",
+            "success": "Laughing it off works. The comments are on your side, and {rival} looks mean.",
+            "mild_success": "Some people laugh with you, some at you. It's about even.",
+            "mild_failure": "Your joke falls flat. People think you're having another meltdown, about the video.",
+            "failure": "Your repost makes the original more popular. {rival} thanks you for the views.",
+            "critical_failure": "Someone remixes both videos into a song. It's catchy. It's everywhere. Your nan has heard it.",
+            "checks": {"social": 1, "stress": -1},
+            "effects": {"social": "+M", "stress": "-M"},
+            "failure_effects": {"social": "-M", "stress": "+M"},
+        },
+        {
+            "label": "Report the video",
+            "description": "There must be a rule about this.",
+            "critical_success": "The video is taken down and {rival}'s account is banned for a month. They have to talk to people in real life.",
+            "success": "The video comes down after a day. Most people never saw it.",
+            "mild_success": "It's taken down, but someone saved a copy. It's quieter, at least.",
+            "mild_failure": "The site says the video 'doesn't break any rules'. It has a sad-face emoji.",
+            "failure": "Reporting it makes the site recommend it to more people.",
+            "critical_failure": "{rival} finds out you reported it and makes a second video about that.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Film {rival} having a meltdown",
+            "description": "Wind them up until they snap. On camera.",
+            "critical_success": "It takes one comment about their parking. {rival} explodes, magnificently, in the supermarket. Your video gets twice the views of theirs.",
+            "success": "You get {rival} ranting at a pigeon. It's not as good as theirs, but it's close.",
+            "mild_success": "{rival} gets cross, but only a bit. The video is mostly them sighing.",
+            "mild_failure": "{rival} stays perfectly calm. You're the one getting cross, again.",
+            "failure": "{rival} turns the camera round. Now there are two videos of you losing it.",
+            "critical_failure": "You snap mid-filming. {rival} films you filming. The video is called 'Part Two'.",
+            "checks": {"social": 1, "intelligence": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+L"},
+            "sets": {"cast": {"rival": "-1"}},
+            "failure_sets": {"cast": {"rival": "-1"}},
+        },
+    ],
+}

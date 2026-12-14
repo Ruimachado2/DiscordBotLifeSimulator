@@ -32,6 +32,7 @@ from typing import Literal
 import database
 
 from .cast import apply_cast_changes, sync_cast
+from .crossovers import book_reaction
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
     DEATH_HEALTH,
@@ -487,6 +488,8 @@ def _new_day(report: DayReport) -> None:
         report["moods_ended"] = expire_moodlets()
         after = database.get_character()
         report["birthday"] = after["age"] != before["age"]
+        # Someone may react tomorrow to a big change today (crossovers.py).
+        book_reaction(report, after)
     else:
         after = character
         report["died"] = True

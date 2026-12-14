@@ -24,6 +24,7 @@ __all__ = [
     "Character",
     "Conditions",
     "CrazyDay",
+    "Crossover",
     "DateRule",
     "DayReport",
     "Effects",
@@ -197,6 +198,10 @@ class Event(TypedDict):
     followup_only: NotRequired[bool]
     meltdown: NotRequired[bool]
     """Only happens as a stress meltdown (meltdowns.py), never drawn as usual."""
+    reaction: NotRequired[str]
+    """Someone reacting to a big change (crossovers.py): the trigger, e.g.
+    "mutation". Reaction cards are followup_only: they're booked for the
+    day after the change."""
     """Never drawn at random, only as a follow-up."""
     no_vote: NotRequired[bool]
     """Nobody votes: the option is picked by chance and the poll has no buttons."""
@@ -497,6 +502,7 @@ class Form(TypedDict):
     no_money: NotRequired[bool]
     own_events_only: NotRequired[bool]
     worn_out: NotRequired[str]
+    no_mutations: NotRequired[bool]
 
 
 class Trait(TypedDict):
@@ -526,6 +532,24 @@ class Mutation(Trait):
 
     emoji: str
     option: Option
+
+
+class Crossover(TypedDict):
+    """Two of the game's systems meeting (data/crossovers.py)."""
+
+    name: str
+    """The reason shown next to the bonus; may use {partner}, {rival}..."""
+    when: Conditions
+    """Card-style conditions that make it active."""
+    categories: NotRequired[list[str]]
+    """The bonus is for options in these categories..."""
+    featuring: NotRequired[str]
+    """...or on cards featuring this cast member..."""
+    checks: NotRequired[list[str]]
+    """...or options that check one of these stats (none: every option)."""
+    bonus: NotRequired[int]
+    weights: NotRequired[dict[str, float]]
+    """Draw weight multipliers by category while it's active."""
 
 
 class Spell(Trait):
