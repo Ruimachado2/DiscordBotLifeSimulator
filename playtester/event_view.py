@@ -175,6 +175,9 @@ def show_report(report, votes_text=None):
         if roll not in (1, 20) and used != result["total"]:
             clamp_note = dim(f"  (counts as {used})")
 
+        if report["stakes"] != 1:
+            print(cyan(f"  High stakes: everything counted x{report['stakes']:g}"))
+
         if report["lucky"]:
             print(
                 cyan(

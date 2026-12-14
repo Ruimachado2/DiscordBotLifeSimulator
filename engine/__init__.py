@@ -45,6 +45,8 @@ Where things are:
     voters.py      voter credit and awards
     wishes.py      the character's wants and fears
     possession.py  the possessed voter: one vote secretly turned round
+    moments.py     the weekly high-stakes poll, /predict guesses, and who
+                   voted for a death
     hexes.py       tokens spent on other players: possess, mute, swap, steal
     tokens.py      players' personal tokens, favour, blessings and curses
     lives.py       achievements, score, epitaphs, new lives
@@ -105,6 +107,7 @@ from .lives import *
 from .meltdowns import *
 from .menus import *
 from .modifiers import *
+from .moments import *
 from .moodlets import *
 from .mutations import *
 from .names import *

@@ -152,6 +152,31 @@ stats still count the vote you really made.
 Some events take the choice away from you. On a werewolf's full moon,
 for example, there are no buttons: an option is picked at random.
 
+### High-stakes Saturdays 🔥
+
+The first poll posted every **Saturday** is the week's big decision.
+Whatever the chosen option does to the stats counts **double**, good
+and bad: twice the reward, twice the cost, twice the damage on a
+failure. The poll says so when it opens, and so do the results.
+
+### Predictions 🔮
+
+While a poll is open, anyone can use `/predict` to guess how the roll
+will go: a success, a failure, a natural 20 or a natural 1. Only you
+see your guess, and you can change it until the poll closes.
+
+- A right **success** or **failure** counts as 2 interactions towards
+  your next [personal token](#27-personal-tokens-favour-blessings-curses-and-hexes).
+- A right **natural 20** or **natural 1** gives you a personal token
+  straight away (up to the usual maximum).
+
+The results name everyone who guessed right.
+
+### Blame
+
+If a ☠️ deadly option kills the character, the bot posts the list of
+everyone who voted for it, right after the death. Choose wisely.
+
 ---
 
 ## 4. The dice and the odds
@@ -1562,6 +1587,7 @@ A life's score is:
 | `/token exorcise` | Spend a token: you can't be possessed today, and the newest curse is lifted |
 | `/token donate` | Give 3 of your tokens to the community as 1 community token |
 | `/token hex` | Spend a token on another voter: possess, mute, swap or steal |
+| `/predict` | Guess how the open poll's roll will go (see [Predictions](#predictions-)) |
 | `/shop` | Start a shop vote |
 | `/activity` | Start an activity vote |
 

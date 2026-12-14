@@ -177,6 +177,9 @@ def results_embed(report, votes):
         "" if report["no_vote"] else f"**Votes:** {votes.get(report['option_index'], 0)}\n\n"
     )
 
+    if report.get("stakes", 1) != 1:
+        roll_line = f"🔥 **High stakes:** everything counted ×{report['stakes']:g}\n" + roll_line
+
     if report["lucky"]:
         first, second = report["lucky"]
         roll_line = (
