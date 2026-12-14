@@ -290,4 +290,20 @@ TRAITS: dict[str, Trait] = {
         "description": "A minor demon of mild inconvenience lives here now. A prank a night, money doubled, chaos offered",
         "categories": {"demon": 2.0},
     },
+    # The Ankh (data/ankh.py), and how it can leave you after it's used.
+    "item_ankh": {
+        "name": "The Ankh",
+        "description": "Cheats death once. Crumbles to dust when it does. Nobody comes back quite the same",
+    },
+    "ankh_glow": {
+        "name": "Faint glow",
+        "description": "Came back from the dead glowing. Handy in a power cut, awkward on a date",
+        "checks": {"intelligence": 1, "social": -1},
+    },
+    "ankh_whispers": {
+        "name": "A voice from the other side",
+        "description": "Someone on the other side keeps giving advice. Some of it is good",
+        "checks": {"intelligence": 2, "happiness": -1},
+        "daily": {"stress": 1},
+    },
 }

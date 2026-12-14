@@ -279,7 +279,11 @@ def trait_lines(report):
 def life_lines(report):
     """Places, momentum, depression, personality, a new partner and the cast."""
 
-    lines = list(report.get("place_news", [])) + list(report.get("demon_news", []))
+    lines = (
+        ([report["ankh"]] if report.get("ankh") else [])
+        + list(report.get("place_news", []))
+        + list(report.get("demon_news", []))
+    )
 
     for text in (
         engine.momentum_change_text(report.get("momentum")),

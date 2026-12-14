@@ -930,6 +930,29 @@ what the last one was best at:
 | Gym membership | +1 health rolls | −1 money | sport |
 | Season ticket | | −1 money, +1 happiness | sport |
 | Fancy kitchen | +1 happiness rolls | | food disasters, family chaos |
+| The Ankh | Cheats death once (see below) | | |
+
+### The Ankh ☥
+
+A gold cross with a loop that **cheats death once**. Buy it in `/shop`
+("Burning a Hole": only offered once you have 300 money, and it costs
+150 of it), or get it from a
+rare market stall that wasn't there yesterday (haggle, do the old woman
+a favour, or try to steal it).
+
+When a character who owns the Ankh dies, from anything at all, it
+crumbles to dust and they come back with **40 health**. But nobody comes
+back quite the same. One of these happens at random:
+
+- a new **mutation**
+- they come back as a **frog**
+- they come back as a **zombie**
+- a **faint glow** for ever (+1 on intelligence rolls, −1 on social)
+- **a voice from the other side** (+2 on intelligence rolls, −1 on
+  happiness, +1 stress a day)
+
+The Ankh is used up, and they can buy another. Cheating death earns
+**Not Today**.
 
 ### The sentient toaster
 
@@ -1361,6 +1384,9 @@ The character can die from:
 - old age, from 75 (vampires never die of old age)
 - a zombie falling apart
 
+...unless they own **the Ankh**, which undoes one death of any kind
+(see [The Ankh](#the-ankh-)).
+
 When they die:
 
 1. The bot posts how the life ended, with its score, achievements and
@@ -1463,6 +1489,7 @@ A life's score is:
 | Goose King | Win single combat with the geese |
 | A Demon Moved In | Get stuck in a rut long enough for Pib to move in |
 | Exorcist | Get rid of Pib yourself |
+| Not Today | Cheat death with the Ankh |
 
 ---
 

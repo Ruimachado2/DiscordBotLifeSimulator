@@ -287,7 +287,11 @@ def show_report(report, votes_text=None):
 def life_change_lines(report):
     """Places, momentum, depression, personality and a new partner, as plain lines."""
 
-    lines = list(report.get("place_news", [])) + list(report.get("demon_news", []))
+    lines = (
+        ([report["ankh"]] if report.get("ankh") else [])
+        + list(report.get("place_news", []))
+        + list(report.get("demon_news", []))
+    )
     momentum = engine.momentum_change_text(report.get("momentum"))
 
     if momentum:

@@ -31,6 +31,7 @@ from typing import Literal
 
 import database
 
+from .ankh import cheat_death
 from .cast import apply_cast_changes, sync_cast
 from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
@@ -140,6 +141,9 @@ def play_day(
     if report["after_event"]["alive"]:
         _end_of_day(report, leanings)
 
+    # The Ankh may undo a death (ankh.py).
+    report["ankh"] = cheat_death(database.get_character())
+
     _new_day(report)
 
     # Players' blessings and curses wear off, or a natural 20 breaks the curses.
@@ -195,6 +199,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "depression": None,
         "place_news": [],
         "demon_news": [],
+        "ankh": None,
         "personality_changes": [],
         "new_partner": None,
     }
