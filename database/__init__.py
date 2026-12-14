@@ -12,6 +12,7 @@ one. Calling a function before choosing a game fails loudly.
                    game() chooses the game
     schema.py      the tables, created when the bot starts
     character.py   the character's stats and fields
+    cast.py        the recurring cast: rival, neighbour, mentor, ex
     state.py       the open poll, pace, shop and activities; resetting
                    the game; opening and listing games
     votes.py       poll votes, lucky presses, voter credit
@@ -23,6 +24,7 @@ one. Calling a function before choosing a game fails loudly.
 """
 
 from . import connection
+from .cast import *
 from .character import *
 from .connection import connect, current_game, game, select_game, use
 from .followups import *

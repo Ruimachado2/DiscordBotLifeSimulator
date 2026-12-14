@@ -7,7 +7,9 @@ from typing import Any, cast
 
 from events import EVENTS, get_event
 
+from .cast import featured_cast
 from .data import flavour
+from .data.cast import CAST
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
@@ -94,10 +96,30 @@ def card_problems(event: Event) -> list[str]:
                     f"{where}: unknown personality '{scale}' (use {', '.join(PERSONALITY)})"
                 )
 
+    def check_cast(where: str, rule: Any, is_set: bool) -> None:
+        if not isinstance(rule, dict):
+            problems.append(f"{where}: cast must be {{role: ...}}")
+            return
+        for role, value in rule.items():
+            if role not in CAST:
+                problems.append(f"{where}: unknown cast role '{role}' (use {', '.join(CAST)})")
+            elif is_set and not (
+                value in ("gone", "friend")
+                or isinstance(value, int)
+                or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
+            ):
+                problems.append(
+                    f'{where}: cast {role} must be a change like "+1", "gone" or "friend"'
+                )
+            elif not is_set and value not in ("met", "unmet") and not isinstance(value, dict):
+                problems.append(f'{where}: cast {role} must be "met", "unmet" or {{"min", "max"}}')
+
     def check_sets(where: str, sets: Any) -> None:
         for field, value in (sets or {}).items():
             if field == "flags":
                 check_flags(where, value)
+            elif field == "cast":
+                check_cast(where, value, is_set=True)
             elif field == "personality":
                 check_personality(where, value)
             elif field == "living" and value not in LIVING:
@@ -112,7 +134,7 @@ def card_problems(event: Event) -> list[str]:
                     or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
                 ):
                     problems.append(f'{where}: {field} must be a number or a change like "+1"')
-            elif field not in ("living", "partner", "form", "personality"):
+            elif field not in ("living", "partner", "form", "personality", "cast"):
                 problems.append(f"{where}: can't set '{field}'")
 
     menus = [kind for kind in MENUS if event.get(kind)]
@@ -170,6 +192,14 @@ def card_problems(event: Event) -> list[str]:
     if "flags" in event.get("conditions", {}):
         check_flags("conditions", event["conditions"]["flags"])
 
+    # A card that names someone from the cast must make sure they're
+    # around (or, for an introduction, not met yet).
+    cast_rule = event.get("conditions", {}).get("cast", {})
+    check_cast("conditions", cast_rule, is_set=False)
+
+    for role in sorted(featured_cast(event) - set(cast_rule)):
+        problems.append(f'names {{{role}}} but has no "cast" condition on {role}')
+
     for option in event["options"]:
         where = f"option '{option.get('label')}'"
         for field in sorted(option.keys() - OPTION_FIELDS):
@@ -198,6 +228,9 @@ def card_problems(event: Event) -> list[str]:
 
         if "flags" in option.get("conditions", {}):
             check_flags(where + " conditions", option["conditions"]["flags"])
+
+        if "cast" in option.get("conditions", {}):
+            check_cast(where + " conditions", option["conditions"]["cast"], is_set=False)
 
         if menu:
             problems += check_menu_choice(menu, where, option)

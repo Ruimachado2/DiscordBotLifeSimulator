@@ -62,7 +62,8 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
     """
     Turn an option's "sets" into final values. A string like "+5" or
     "-3" changes the current value instead (e.g. a raise in income).
-    Flag changes are left as they are (see apply_flag_changes).
+    Flag and cast changes are left as they are (see apply_flag_changes
+    and cast.apply_cast_changes).
     """
 
     final: Sets = {}
@@ -70,6 +71,10 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
     for field, value in (sets or {}).items():
         if field == "flags":
             final[field] = list(value)
+            continue
+
+        if field == "cast":
+            final[field] = dict(value)
             continue
 
         if field == "personality":

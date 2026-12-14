@@ -61,6 +61,11 @@ def status_text(character):
     for _, trait in engine.traits_of(character):
         lines.append(f"✨ {trait['name']}: {trait['description']}")
 
+    cast = engine.cast_text()
+
+    if cast:
+        lines.append(cast)
+
     return "\n".join(lines)
 
 
@@ -76,7 +81,7 @@ def personality_block(character):
 
 
 def life_changes_text(report):
-    """Momentum, personality and a new partner, as lines (may be empty)."""
+    """Momentum, personality, a new partner and the cast, as lines (may be empty)."""
 
     lines = []
     momentum = engine.momentum_change_text(report.get("momentum"))
@@ -89,6 +94,8 @@ def life_changes_text(report):
 
     if report.get("new_partner"):
         lines.append(f"💞 Meet {report['new_partner']}")
+
+    lines += [engine.cast_change_text(*change) for change in report.get("cast_changes", [])]
 
     return "\n".join(lines)
 

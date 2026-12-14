@@ -1,6 +1,7 @@
 """
-Names in card text: the names of the partner, children, pets and best
-friend, and filling in {partner}, {child}... placeholders.
+Names in card text: the names of the partner, children, pets, best
+friend and the recurring cast, and filling in {partner}, {child}...
+placeholders.
 """
 
 import json
@@ -10,6 +11,7 @@ from typing import Any, cast
 
 import database
 
+from .cast import cast_names
 from .data import flavour
 from .data.constants import PLACEHOLDER, TEXT_FIELDS
 from .types import Character, Event, Option
@@ -89,6 +91,9 @@ def name_values(character: Character) -> dict[str, str]:
         "pet": (names.get("pets") or [None])[0],
         "friend": names.get("friend") if "best_friend" in character["flags"] else None,
     }
+
+    # The recurring cast ({rival}, {mentor}...): named when a life starts.
+    values.update(cast_names())
 
     return {key: value or flavour.NAME_FALLBACKS[key] for key, value in values.items()}
 

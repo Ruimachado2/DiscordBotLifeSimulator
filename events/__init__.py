@@ -23,6 +23,9 @@ which the engine fills in (engine/data/flavour.py has the name lists):
   {name}     the life's name (or a first name it was given)
   {partner}  the partner's name     {child}  the eldest child's name
   {pet}      the first pet's name   {friend} the best friend's name
+  {rival}, {neighbour}, {mentor}, {ex}  the recurring cast
+             (engine/data/cast.py); a card that names one needs a
+             "cast" condition on them (see conditions)
 If nobody fits, they read "your partner", "your pet"... so a card that
 says {partner} should check the character has one (conditions).
 
@@ -40,6 +43,10 @@ conditions   (optional) Character state needed for the event to appear:
                       doesn't have famous)
              personality {"personality": {"daring": {"min": 1}}} (scores
                       go from -2 to 2; engine/data/personality.py)
+             cast     {"cast": {"rival": "unmet"}} (an introduction),
+                      {"cast": {"rival": "met"}}, or how they feel about
+                      the character, {"cast": {"rival": {"max": -4}}}
+                      (-5 to 5; engine/data/cast.py)
              Fields: happiness, health, fitness, intelligence, social,
              money, stress, income, living, partner, children, pets,
              form, age, flags.
@@ -138,6 +145,10 @@ sets         (optional) Fields changed on a success:
              {"flags": ["famous", "-has_cat"]} gain famous, lose has_cat
              {"personality": {"daring": "+1"}} nudge a personality score
                                   (or set it: {"daring": 2})
+             {"cast": {"rival": "-1"}} how someone in the cast feels
+                                  (meets them if needed); "gone" makes
+                                  them leave, "friend" makes them the
+                                  best friend (with the best_friend flag)
              Flags listed in engine/data/traits.py are traits that help
              some rolls.
 failure_sets (optional) The same, on a failure. To make something happen

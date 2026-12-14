@@ -375,6 +375,11 @@ NAME_FALLBACKS: dict[str, str] = {
     "child": "your kid",
     "pet": "your pet",
     "friend": "your best friend",
+    # The recurring cast (data/cast.py); cards need a "cast" condition.
+    "rival": "your rival",
+    "neighbour": "the neighbour",
+    "mentor": "your mentor",
+    "ex": "your ex",
 }
 
 

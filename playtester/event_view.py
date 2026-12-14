@@ -222,6 +222,9 @@ def show_report(report, votes_text=None):
         for reason, changes in report["upkeep"]:
             print(f"    {reason:<36} {describe_changes(changes)}")
 
+    for change in report["cast_changes"]:
+        print(cyan("  " + engine.cast_change_text(*change)))
+
     print()
     print("  Day summary")
     for stat in (*engine.STATS, "income"):

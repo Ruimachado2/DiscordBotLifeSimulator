@@ -17,6 +17,7 @@ from typing import Any, cast
 import database
 from events import EVENTS
 
+from .cast import apply_cast_changes
 from .data.constants import MENU_MAJORITY, MENUS
 from .effects import apply_flag_changes
 from .names import personalise
@@ -159,6 +160,8 @@ def take_choice(
         database.set_character(
             flags=apply_flag_changes(database.get_character()["flags"], result["flag_changes"])
         )
+
+    apply_cast_changes(result["cast_changes"])
 
     if result["followup"]:
         day = before["day"] + result["followup"]["in_days"]

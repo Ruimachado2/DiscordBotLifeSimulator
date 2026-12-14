@@ -1,0 +1,76 @@
+# The rival moves in: the start of the rivalry.
+
+EVENT = {
+    "id": "cast_rival_arrives",
+    "title": "A Rival Appears",
+    "description": (
+        "Someone new has moved in across the road. Their name is {rival}, and they "
+        "seem to do everything you do, a little bit better.\n\n"
+        "This morning you jogged past their house. {rival} was already jogging past "
+        "yours, backwards, while reading a book."
+    ),
+    "conditions": {"cast": {"rival": "unmet"}},
+    "stages": ["young_adult", "adult", "senior"],
+    "options": [
+        {
+            "label": "Challenge them to a race",
+            "description": "Right now. To the lamp post.",
+            "critical_success": "You beat {rival} to the lamp post by a whole second. They shake your hand, eyes narrowed. 'This isn't over.' It has begun.",
+            "success": "You win, just. {rival} demands a rematch, then a best of three. You have made an enemy, and it feels great.",
+            "mild_success": "It's a draw. You both claim victory. {rival} starts telling the street they won. You start telling it louder.",
+            "mild_failure": "{rival} wins easily and offers you some water. Somehow that's worse.",
+            "failure": "{rival} wins, then does a lap of honour round you. The neighbours applaud. You do not.",
+            "critical_failure": "You trip on the kerb at the start line. {rival} helps you up, wins anyway, and posts about 'being kind to slower people'.",
+            "checks": {"health": 1, "fitness": 1},
+            "effects": {"happiness": "+M", "fitness": "+S"},
+            "failure_effects": {"happiness": "-S"},
+            "sets": {"cast": {"rival": "-2"}},
+            "failure_sets": {"cast": {"rival": "-1"}},
+        },
+        {
+            "label": "Bring round a welcome cake",
+            "description": "Kill them with kindness.",
+            "critical_success": "{rival} loves the cake so much they ask for the recipe. Maybe you two could be friends? Maybe. You're still keeping an eye on them.",
+            "success": "{rival} is charmed by the cake and invites you in. Their house is nicer than yours, but they're nicer than you expected.",
+            "mild_success": "{rival} thanks you for the cake. The next day, a better cake arrives on your doorstep. It's on.",
+            "mild_failure": "{rival} looks at your cake and says 'oh, homemade, how brave'. You go home and stare at a wall.",
+            "failure": "{rival} is gluten-free, sugar-free and, it turns out, fun-free. The cake goes in their bin while you watch.",
+            "critical_failure": "You trip on their step and the cake lands on {rival}'s dog. The dog is delighted. {rival} is not.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "money": "-XS"},
+            "failure_effects": {"happiness": "-S"},
+            "sets": {"cast": {"rival": "+1"}},
+            "failure_sets": {"cast": {"rival": "-1"}},
+        },
+        {
+            "label": "Pretend you haven't noticed",
+            "description": "They mean nothing to you. Nothing.",
+            "critical_success": "Your total indifference drives {rival} up the wall. They try harder and harder to impress you, and you enjoy every minute.",
+            "success": "You ignore {rival} beautifully. They seem rattled, and you're quietly pleased.",
+            "mild_success": "You mostly ignore {rival}, apart from that one time you stared at their new car for a full minute.",
+            "mild_failure": "You try to ignore {rival}, but you end up looking them up online at 2am. They have a lot of medals.",
+            "failure": "You 'accidentally' end up at all the same places as {rival}, and they've noticed. They wave. Every time.",
+            "critical_failure": "{rival} catches you peering over their fence with binoculars. The whole street hears about it.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"cast": {"rival": "-1"}},
+            "failure_sets": {"cast": {"rival": "+0"}},
+        },
+        {
+            "label": "Spy on their routine",
+            "description": "Know your enemy.",
+            "critical_success": "You learn {rival}'s secret: they get up at 4am. You set your alarm for 3:59. The rivalry is on, and you are winning.",
+            "success": "You learn everything about {rival}: their gym times, their smoothie order, their one weakness (geese).",
+            "mild_success": "You find out a bit about {rival}, mainly that they have a lot of very boring hobbies.",
+            "mild_failure": "Your spying finds out nothing, apart from that {rival} also spies on you. With a better telescope.",
+            "failure": "{rival} spots you in a bush and offers you a cup of tea through the hedge. The shame.",
+            "critical_failure": "You fall out of the tree you were hiding in, onto {rival}'s barbecue, during a party.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "happiness": "+S"},
+            "failure_effects": {"social": "-S"},
+            "sets": {"cast": {"rival": "-1"}},
+            "failure_sets": {"cast": {"rival": "-2"}},
+        },
+    ],
+}

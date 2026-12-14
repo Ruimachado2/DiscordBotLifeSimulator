@@ -228,6 +228,8 @@ class RunLog:
                 effects += " · sets " + ", ".join(f"{k} = {v}" for k, v in result["sets"].items())
             if report["flag_changes"]:
                 effects += " · flags " + ", ".join(report["flag_changes"])
+            for change in report["cast_changes"]:
+                effects += " · " + engine.cast_change_text(*change)
             for event_id, day in report["scheduled"]:
                 effects += f" · follow-up `{event_id}` on day {day}"
             self.write(f"**Effects:** {effects}  ")
