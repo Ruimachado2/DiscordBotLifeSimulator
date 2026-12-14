@@ -43,6 +43,7 @@ from .data.forms import FORMS
 from .depression import depression_normals, depression_upkeep
 from .effects import living_cost, max_health, traits_of
 from .helpers import merge, stat_value
+from .injuries import injuries_of
 from .names import names_of
 from .partner import compatibility_upkeep, has_affair, lover_upkeep
 from .personality import personality_amount, personality_normals
@@ -284,7 +285,7 @@ def health_upkeep(character: Character) -> list[Upkeep]:
 
     lines: list[Upkeep] = []
     health = character["health"]
-    top = max_health(character["age"], character["form"])
+    top = max_health(character["age"], character["form"], len(injuries_of(character)))
     healing = not form_of(character).get("no_healing")
 
     if character["stress"] >= 80:

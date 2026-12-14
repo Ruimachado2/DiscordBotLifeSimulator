@@ -485,7 +485,8 @@ adults, and so on).
 **Getting older**
 
 - From 50, the most health the character can have drops by 1.5 a year
-  (never below 30). At 70 the top is 70.
+  (never below 30). At 70 the top is 70. Each
+  [injury](#injuries) takes 5 more off.
 - From 68 the character can have a **health scare** overnight: a fall
   on the stairs, a bad chest, a dizzy spell, the heart skipping a beat.
   Each costs 5 to 12 health (some add a little stress or sadness). The
@@ -925,6 +926,28 @@ kinds of event more likely.
 | Gym regular | Going to the gym | Fitness events much likelier, sport a bit likelier |
 | Course certificate | Passing a course | +1 on intelligence rolls |
 
+### Injuries
+
+A bad failure that **hurts** (5 health or more) can leave a lasting
+injury: a 60% chance on an extreme failure, 35% on a high failure and
+10% on a mild one. Injuries stay until they're treated, and each one
+takes **5 off the most health** the character can have (never below
+20).
+
+| Injury | Effect |
+|---|---|
+| Bad knee | −1 on fitness rolls |
+| Bad back | −1 on fitness and health rolls |
+| Dodgy shoulder | −1 on fitness rolls |
+| Weak chest | −1 on health rolls |
+| Wonky wrist | −1 on intelligence rolls |
+| Impressive scar | −1 on health rolls, +1 on social rolls |
+
+To heal one, use `/activity` while injured: book a physio (costs
+money), go gentle swimming (free but hard) or try the miracle cream from
+the market (cheap). Each heals one injury on a success. Three injuries
+at once earns Held Together with Tape.
+
 ### Heirlooms
 
 When a life ends, the next character inherits an heirloom, picked by
@@ -1045,7 +1068,8 @@ day**.
   raise, or hunt for a better one), a course (evening classes or the
   library), a night out (a big one, or quiet drinks), a walk in the
   woods to Grizelda's altar (see [The altar of Grizelda](#the-altar-of-grizelda-)),
-  or hiring a henchperson (see [Henchpeople](#henchpeople-)).
+  hiring a henchperson (see [Henchpeople](#henchpeople-)), or, while
+  injured, seeing to an injury (see [Injuries](#injuries)).
 
 Rules:
 
@@ -1506,6 +1530,7 @@ A life's score is:
 | Big Brain | Reach 90 intelligence |
 | Living the Dream | Reach 90 happiness |
 | Nine Lives | End a day alive with 5 health or less |
+| Held Together with Tape | Have three injuries at once |
 | Own Front Door | Get a place of your own |
 | Corner Office | Earn 25 a day |
 | With Great Power | Gain spider powers before turning 25 |

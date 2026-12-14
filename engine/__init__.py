@@ -17,6 +17,7 @@ Where things are:
     rolls.py       votes, the dice, outcome levels and their texts
     effects.py     card effects, "sets", flags and traits
     daily.py       daily costs, stat drift, health, old age, death
+    injuries.py    lasting injuries from failures that hurt, and healing
     ankh.py        the Ankh: cheating death once, and coming back wrong
     disasters.py   fires, floods, snails and rumours that spread every night
     depression.py  gloom building up from low days, and depression
@@ -102,6 +103,7 @@ from .growth import *
 from .helpers import *
 from .henchperson import *
 from .hexes import *
+from .injuries import *
 from .lives import *
 from .meltdowns import *
 from .menus import *
