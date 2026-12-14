@@ -1,0 +1,59 @@
+# The idol chase, last chance (after chase_idol_boulder_1).
+
+EVENT = {
+    "id": "chase_idol_boulder_2",
+    "title": "Cornered by the Boulder",
+    "description": (
+        "CHASE. Two days. No sleep. You've run through three towns. The boulder has "
+        "picked up a lot of leaves and a traffic cone on the way, and it's bigger now. "
+        "You're at the edge of the quarry, and it's rolling straight at you.\n\n"
+        "This is the end of the chase, one way or another."
+    ),
+    "followup_only": True,
+    "no_tokens": True,
+    "options": [
+        {
+            "label": "Dive aside at the last second",
+            "description": "Like in the films. Timing is everything.",
+            "critical_success": "You leap aside, the boulder sails over the edge of the quarry, and you hear a very satisfying CRUNCH far below. You did it. You actually did it.",
+            "success": "You roll clear just in time. The boulder goes over the edge. You lie on your back laughing at the sky.",
+            "mild_success": "You dive, scrape both knees, and the boulder goes over without you. You win, bleeding a bit.",
+            "mild_failure": "You dive a bit late. The boulder catches your leg on the way past and goes over. It's over, but you're hurt.",
+            "failure": "The boulder catches you full on before it goes over the edge. You wake in hospital. It's over.",
+            "critical_failure": "The boulder doesn't go over the edge. You do.",
+            "checks": {"fitness": 1, "health": 1},
+            "effects": {"happiness": "+L", "stress": "-L"},
+            "failure_effects": {"health": "-XL"},
+            "sets": {"flags": ["escaped_a_chase"]},
+            "deadly": "Flattened by a boulder after stealing a golden idol",
+        },
+        {
+            "label": "Talk to the boulder",
+            "description": "Maybe it just wants to be understood.",
+            "critical_success": "You talk to the boulder for an hour. It stops. It listens. It rolls off to start a new life as a garden feature. You keep the idol. You keep your life.",
+            "success": "You apologise to the boulder. It thinks about it and stops. Somehow, that works.",
+            "mild_success": "The boulder stops, mostly out of confusion. It's over.",
+            "mild_failure": "The boulder doesn't speak English. It flattens your shoes before rolling away bored.",
+            "failure": "The boulder isn't listening. It runs you over, slowly, then rolls off.",
+            "critical_failure": "The boulder takes your words very personally.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+L", "stress": "-M"},
+            "failure_effects": {"health": "-L"},
+            "sets": {"flags": ["escaped_a_chase"]},
+            "deadly": "Tried to reason with a boulder",
+        },
+        {
+            "label": "Throw the idol into the quarry",
+            "description": "It wants the idol, not you. Probably.",
+            "critical_success": "You throw the idol. The boulder swerves after it and over the edge. You're free, and you even find a few gold flakes on your hands.",
+            "success": "The idol goes over. The boulder follows it like a dog after a ball. It's over.",
+            "mild_success": "The idol bounces off a rock, but the boulder follows it anyway. It's over.",
+            "mild_failure": "Your throw is weak. The boulder clips you going after the idol. It's over, painfully.",
+            "failure": "You throw your phone by mistake. The boulder ignores it. You throw the idol, too late. It's over, but you're hurt.",
+            "critical_failure": "You throw the idol straight up. It lands on your head, then the boulder catches up. Ow. It's over.",
+            "checks": {"fitness": 1},
+            "effects": {"stress": "-L"},
+            "failure_effects": {"health": "-M"},
+        },
+    ],
+}

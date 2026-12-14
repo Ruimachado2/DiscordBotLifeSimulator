@@ -341,6 +341,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: "escaped_lintwold" in life["character"]["flags"],
     },
     {
+        "id": "got_away_with_it",
+        "name": "Got Away With It",
+        "description": "Survive the last day of a chase without giving the loot back",
+        "check": lambda life: "escaped_a_chase" in life["character"]["flags"],
+    },
+    {
         "id": "goddess_favourite",
         "name": "Teacher's Pet",
         "description": "Become Grizelda's favourite",

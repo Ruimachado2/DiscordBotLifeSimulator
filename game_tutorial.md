@@ -291,6 +291,24 @@ Big changes (a mutation, depression, a new form...) can also bring a
 [reaction](#reactions) the next day: someone close to the character
 turns up with something to say about it.
 
+### Chases 🏃
+
+Some events dangle something shiny: a golden idol at the museum, the
+bingo hall's rollover jackpot, a glowing egg at a farm. Grab it and
+you get a big pile of money, and someone comes after you. Grab it and
+**fail**, and they still come after you, with nothing in your pockets.
+
+- **The next poll is the chase**: a rolling boulder, forty pensioners
+  on mobility scooters, or Bertha the giant hen. You can't veto a
+  chase or use a lucky reroll.
+- **Run or hide**: success and you've got away. Failure hurts, and the
+  chase goes on to a **last stand** the poll after.
+- **Give it back** at any point: it costs money (and some dignity),
+  but the chase ends there.
+- **The last stand** ends it either way. The boldest choices are
+  deadly on a natural 1 and hurt badly on a failure; surviving one of
+  them without giving the loot back earns **Got Away With It**.
+
 ---
 
 ## 6. The stats
@@ -1436,6 +1454,7 @@ A life's score is:
 | The Mood Took Them | Go mad when a strange mood fails |
 | Naturalised | Become a citizen of Flumpania |
 | Back Through the Coats | Find the way out of Lintwold |
+| Got Away With It | Survive the last day of a chase without giving the loot back |
 | Teacher's Pet | Become Grizelda's favourite |
 | Thrice Smashed | Smash Grizelda's altar three times |
 | Where Did the Pet Go? | Offer a pet at Grizelda's altar |
