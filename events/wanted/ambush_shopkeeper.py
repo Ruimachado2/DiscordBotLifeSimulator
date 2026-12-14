@@ -1,0 +1,75 @@
+# The shopkeeper catches up (data/wanted.py). Drawn only while wanted.
+
+EVENT = {
+    "id": "ambush_shopkeeper",
+    "title": "The Shopkeeper Is Waiting",
+    "description": (
+        "AMBUSH. You open your front door and the shopkeeper is standing on the step, "
+        "holding a very large stick and an itemised receipt. His dog is with him. "
+        "The dog is also holding a stick.\n\n"
+        "'You,' he says, 'owe me for one trolley.'"
+    ),
+    "ambush": "shopkeeper",
+    "no_tokens": True,
+    "options": [
+        {
+            "label": "Pay the bill, with interest",
+            "description": "Every penny. He's already added the interest.",
+            "critical_success": "You pay, and he's so surprised he gives you back the dog's stick as a gift. You're no longer wanted.",
+            "success": "You pay in full. He tears up your photo from behind the till. You're no longer wanted.",
+            "mild_success": "You pay. He grumbles, but you're no longer wanted.",
+            "mild_failure": "You pay, but he makes you say sorry to the dog. Out loud. You're no longer wanted, at least.",
+            "failure": "You pay, and he tells everyone in the queue what you did. You're no longer wanted, just famous.",
+            "critical_failure": "You pay, he takes extra for 'emotional damages', and the dog takes your shoe. But you're no longer wanted.",
+            "difficulty": "easy",
+            "checks": {"social": 1},
+            "effects": {"money": "-L", "stress": "-M"},
+            "failure_effects": {"social": "-S"},
+            "sets": {"flags": ["-wanted_shopkeeper"]},
+            "failure_sets": {"flags": ["-wanted_shopkeeper"]},
+        },
+        {
+            "label": "Run out the back door",
+            "description": "He's old. You're fast. Probably.",
+            "critical_success": "You vault the fence, cut through three gardens and are gone. He'll be back, but you look magnificent.",
+            "success": "You get away clean. He's still out there somewhere, with his stick.",
+            "mild_success": "You escape, losing a slipper. He keeps the slipper as a trophy.",
+            "mild_failure": "The dog is faster than you. It takes a bite of your trousers, then of you.",
+            "failure": "You run into the shopkeeper's van. He gives you a whack with the stick for good measure.",
+            "critical_failure": "You trip over the dog, the dog trips over the stick, and the shopkeeper falls on you both. You don't walk right for a week.",
+            "checks": {"fitness": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+            "failure_effects": {"health": "-M"},
+        },
+        {
+            "label": "Fight him for the stick",
+            "description": "It's a really good stick.",
+            "critical_success": "You wrestle the stick off him in one move. He bows, defeated, and walks away for ever. The stick is yours.",
+            "success": "After a long, sweaty struggle, you win the stick. He gives up the hunt in shame. The stick is yours.",
+            "mild_success": "You get the stick, he gets your doormat. He calls it even and leaves you alone. You keep the stick.",
+            "mild_failure": "He whacks you three times before you even get near the stick.",
+            "failure": "He beats you black and blue with his stick, then his dog's stick.",
+            "critical_failure": "He is unbelievably good with a stick.",
+            "difficulty": "hard",
+            "checks": {"health": 1, "fitness": 1},
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"health": "-L"},
+            "sets": {"flags": ["-wanted_shopkeeper", "item_shopkeepers_stick"]},
+            "deadly": "Fought a shopkeeper for his stick, and lost",
+        },
+        {
+            "label": "Pretend to be your own twin",
+            "description": "'Oh, you want my BROTHER.'",
+            "critical_success": "He believes you completely, apologises and gives your 'twin' a lifetime ban, which doesn't bother you at all. You're no longer wanted.",
+            "success": "He squints, sighs, and decides it's not worth it. You're no longer wanted.",
+            "mild_success": "He doesn't believe you, but he's too tired to argue. He crosses you off his list. You're no longer wanted.",
+            "mild_failure": "Your fake moustache falls off mid-sentence.",
+            "failure": "He asks your 'twin' for the money instead. You pay twice, somehow, and you're still wanted.",
+            "critical_failure": "You forget which twin you are halfway through. He whacks both of you.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+M", "money": "-S"},
+            "sets": {"flags": ["-wanted_shopkeeper"]},
+        },
+    ],
+}

@@ -202,6 +202,9 @@ class Event(TypedDict):
     """Someone reacting to a big change (crossovers.py): the trigger, e.g.
     "mutation". Reaction cards are followup_only: they're booked for the
     day after the change."""
+    ambush: NotRequired[str]
+    """A hunter's ambush (wanted.py): only happens while the character is
+    wanted by them (data/wanted.py), never drawn as usual."""
     """Never drawn at random, only as a follow-up."""
     no_vote: NotRequired[bool]
     """Nobody votes: the option is picked by chance and the poll has no buttons."""
@@ -581,6 +584,17 @@ class Possession(TypedDict):
     voter: int
     was: int
     now: int
+
+
+class Hunter(TypedDict):
+    """Someone who hunts the character while they're wanted (data/wanted.py)."""
+
+    name: str
+    emoji: str
+    closes: NotRequired[str]
+    """A menu ("shop") the character is kept out of while wanted."""
+    closed_text: NotRequired[str]
+    """What players are told when they try that menu."""
 
 
 class Faction(TypedDict):
