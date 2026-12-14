@@ -74,6 +74,6 @@ REP_WORDS = [
     (-1, "Disliked"),
     (0, "Unknown"),
     (3, "Liked"),
-    (6, "Trusted"),
+    (REP_MAX - 1, "Trusted"),
     (REP_MAX, "Honoured"),
 ]
