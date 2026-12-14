@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You squeeze too hard and the croissant explodes over both of you. A shop assistant arrives with a mop and a look. You never see them again.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "sets": {"partner": "dating"},
+            "sets": {"partner": "dating", "flags": ["mood_in_love"]},
         },
         {
             "label": "Challenge them to a duel",
@@ -38,7 +38,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+M", "stress": "+S"},
-            "sets": {"partner": "dating"},
+            "sets": {"partner": "dating", "flags": ["mood_in_love"]},
         },
         {
             "label": "Write a poem on the receipt",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "You hand them the receipt for your corn plasters by mistake. They read it, nod slowly, and back away into the frozen section.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+XS"},
-            "sets": {"partner": "dating"},
+            "sets": {"partner": "dating", "flags": ["mood_in_love"]},
         },
         {
             "label": "Let them have it",

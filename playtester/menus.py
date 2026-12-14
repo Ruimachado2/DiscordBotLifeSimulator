@@ -111,6 +111,9 @@ def show_choice(report, votes_text=None):
     if report["flag_changes"]:
         print(green(f"  Flags: {', '.join(report['flag_changes'])}"))
 
+    for combo in report["combos"]:
+        print(green(f"  Moods fused: {engine.combo_text(combo).replace('**', '')}"))
+
     for event_id, day in report["scheduled"]:
         print(green(f"  Follow-up: {event_id} on day {day}"))
 

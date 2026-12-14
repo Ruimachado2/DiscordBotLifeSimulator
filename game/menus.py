@@ -364,6 +364,16 @@ def result_embed(report):
             embed.add_field(
                 name=f"✨ New: {trait['name']}", value=trait["description"], inline=False
             )
+        elif flag in engine.MOODLETS:
+            mood = engine.MOODLETS[flag]
+            embed.add_field(
+                name=f"{mood['emoji']} Now: {mood['name']}",
+                value=f"{mood['description']} ({mood['days']} days)",
+                inline=False,
+            )
+
+    for combo in report["combos"]:
+        embed.add_field(name="💥 Moods fused", value=engine.combo_text(combo), inline=False)
 
     if result["sets"].get("income") is not None:
         embed.add_field(

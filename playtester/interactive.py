@@ -47,7 +47,9 @@ Commands
 
   set <field> <v> change a field, e.g. "set money 5", "set age 40",
                   "set income 8", "set living own_place",
-                  "set partner married", "set children 2", "set pets 1",
+                  "set partner married", "set lovers 2", "set children 2",
+                  "set pets 1", "set gloom 8" (8+ makes the character
+                  depressed at the end of the day),
                   "set form vampire" (human, werewolf, vampire, frog, zombie),
                   "set name Brenda" (the life's name), "set tokens 2"
                   "set flags spider_powers,abducted" ("set flags -" clears)

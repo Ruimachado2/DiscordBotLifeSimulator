@@ -20,6 +20,7 @@ from events import EVENTS
 from .cast import apply_cast_changes
 from .data.constants import MENU_MAJORITY, MENUS
 from .effects import apply_flag_changes
+from .moodlets import sync_moodlets
 from .names import personalise
 from .options import option_blockers, unmet_conditions
 from .rolls import resolve_option, vote_modifiers
@@ -139,6 +140,7 @@ def take_choice(
         "blocked": option_blockers(choice, before),
         "result": None,
         "flag_changes": [],
+        "combos": [],
         "scheduled": [],
         "votes": votes,
         "voters": sum(votes.values()) if votes else None,
@@ -162,6 +164,7 @@ def take_choice(
         )
 
     apply_cast_changes(result["cast_changes"])
+    report["combos"] = sync_moodlets(result["flag_changes"], starts=before["day"])
 
     if result["followup"]:
         day = before["day"] + result["followup"]["in_days"]

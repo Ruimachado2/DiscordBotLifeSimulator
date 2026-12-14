@@ -59,6 +59,14 @@ TRAITS: dict[str, Trait] = {
         "checks": {"stress": -1},
         "categories": {"sentient_toaster": 1},
     },
+    # Depression (engine/depression.py): set and lifted by the engine as
+    # gloom builds up and wears off. Its roll penalty and daily toll are
+    # in constants.py; here it just brings on its own events.
+    "depressed": {
+        "name": "Depression",
+        "description": "Everything feels heavy; good days help it lift",
+        "categories": {"depression": 2},
+    },
     # Heirlooms: when a life ends, the next character inherits one, picked
     # by the stat the last character was best at (see HEIRLOOMS in constants.py).
     "heirloom_encyclopaedia": {

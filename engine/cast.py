@@ -13,9 +13,9 @@ from typing import Any
 import database
 from events import EVENTS
 
-from .data import flavour
 from .data.cast import CAST, EX_OPINION, OPINION_MAX, OPINION_MIN, OPINION_ROLL, OPINION_WORDS
 from .data.constants import PLACEHOLDER, TEXT_FIELDS
+from .data.names import PEOPLE_NAMES
 from .types import Character, Event, Modifier, Option
 
 NOT_MET, MET, GONE = 0, 1, -1
@@ -65,7 +65,7 @@ def sync_cast(names_before: dict[str, Any] | None = None) -> None:
 
     for role, info in CAST.items():
         if role not in cast:
-            pool = info.get("names", flavour.PEOPLE_NAMES)
+            pool = info.get("names", PEOPLE_NAMES)
             free = [name for name in pool if name not in taken] or pool
             name = random.choice(free)
             taken.add(name)
