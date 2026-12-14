@@ -623,6 +623,49 @@ Two moods at once can fuse into a third:
 
 Some events only happen while the character is in a certain mood.
 
+### Strange moods
+
+Once in a life, the character may be taken by a **strange mood**: an
+urge to make something, over two or three polls in a row. While it lasts
+they're *in a strange mood*: −1 on social rolls and +1 stress a day.
+
+**A fey mood** (happiness 30 or more, and not depressed) wants things
+that shine. The channel picks one:
+
+| Material | Becomes |
+|---|---|
+| Brass doorknobs | The Orrery of Small Tuesdays: +3 intelligence rolls |
+| The good cutlery | The Silver Lute of Polite Applause: +3 social rolls |
+| A stained-glass window | The Stained-Glass Crown: +3 happiness rolls |
+| Bottle tops | Bottle-Top Armour: +2 health and +1 fitness rolls |
+
+The next day it wants **something that grew**. A success gives *the
+right materials* (+2 on intelligence, happiness, health and fitness
+rolls); a failure, at either step, gives *the wrong materials* (−2 on
+intelligence and happiness rolls). Then the creation poll: finish the
+work in the material gathered, slide a sandwich under the door (a
+Baffling Artefact: +1 intelligence and +1 happiness rolls), or break
+the door down and end it with nothing.
+
+**A fell mood** (happiness 35 or less; depression makes it likelier)
+wants things nobody wants, and goes straight to the creation the next
+day. Finishing the work is a ☠️ **deadly** option (a natural 1 kills):
+
+| Material | Becomes |
+|---|---|
+| Bones from the Sunday roast | The Sunday Roast Bone Flute: +3 social rolls, +1 stress a day |
+| Hair from the shower drain | The Drain Hair Tapestry: +3 intelligence, −1 social rolls |
+| Teeth from the dentist's bin | The Throne of Lost Teeth: +3 health rolls, −1 happiness a day |
+
+Or the channel can stop it, at either step, and talk them round or get
+them out for a walk: this also eases depression.
+
+**If the work fails**, the character has **gone mad**: −2 on
+intelligence and social rolls, +2 stress a day, and more strange mood
+events, including the way back (proper help, rest, or embracing it).
+An artefact earns **Legendary Artisan**; going mad earns **The Mood
+Took Them**.
+
 ---
 
 ## 15. Wants and fears
@@ -855,7 +898,7 @@ disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
 celebrity encounters, bureaucracy, crisis, inventions, the supernatural,
 aliens, time travel, mutant spiders, the sentient toaster, the frog,
-werewolves, vampires, zombies, fitness, depression, moods, the
+werewolves, vampires, zombies, fitness, depression, moods, strange moods, the
 recurring cast, factions, mutations, meltdowns and seasonal events.
 
 First, if stress is 75 or more, the day may be a
@@ -1153,6 +1196,8 @@ A life's score is:
 | Dreams Come True | Get thirty things you wanted in one life |
 | Fearless | Conquer thirty fears in one life |
 | Living Nightmare | Have five worst fears come true in one life |
+| Legendary Artisan | Make an artefact in a strange mood |
+| The Mood Took Them | Go mad when a strange mood fails |
 
 ---
 
