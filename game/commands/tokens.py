@@ -158,4 +158,25 @@ async def token_exorcise(interaction: discord.Interaction):
     await announce(interaction, text)
 
 
+@token_group.command(
+    name="donate",
+    description=f"Give {engine.DONATE_COST} of your tokens to the community as one community token.",
+)
+async def token_donate(interaction: discord.Interaction):
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    problem = engine.donate(interaction.user.id)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    tokens = database.get_character()["tokens"]
+    await announce(
+        interaction,
+        f"🎁 **{interaction.user.display_name}** gave {engine.DONATE_COST} of their own tokens "
+        f"to the community: it now has {tokens} community token(s) to veto an event or "
+        "reroll a failure, by vote. The character is touched.",
+    )
+
+
 bot.tree.add_command(token_group)

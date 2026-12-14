@@ -59,6 +59,7 @@ from .data.tokens import (
     BLESSINGS,
     CURSE_BREAKS_ON,
     CURSES,
+    DONATE_COST,
     INTERACTIONS_PER_TOKEN,
     LOUD_WEIGHT,
     NAMEABLE,
