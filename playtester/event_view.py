@@ -292,6 +292,7 @@ def life_change_lines(report):
         + ([report["hench"]] if report.get("hench") else [])
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))
+        + list(report.get("disaster_news", []))
     )
     momentum = engine.momentum_change_text(report.get("momentum"))
 

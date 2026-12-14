@@ -954,6 +954,30 @@ back quite the same. One of these happens at random:
 The Ankh is used up, and they can buy another. Cheating death earns
 **Not Today**.
 
+### Spreading disasters 🔥🌊🐌🗣️
+
+Some events can go badly enough to start a **disaster** that grows every
+night until you deal with it: a **fire**, a **flood**, a **snail
+infestation** or a **rumour**. Each one spreads through five places (the
+fire goes kitchen, living room, stairs, bedrooms, roof).
+
+- **Every night** it costs you, and the cost grows with how far it has
+  spread: the fire costs 2 stress and 2 money a night per place it has
+  reached, so 10 of each once it's on the roof.
+- **Every night** there's a **45%** chance it spreads one place further.
+- While one is happening, events about it turn up **three times as
+  often**. A success puts it out for good; a failure spreads it straight
+  away. These events can't be vetoed or rerolled with tokens.
+- If it spreads past its last place, the **finale** happens and it's
+  over: the fire burns the house down (−40 money, and back to living
+  with your parents), the flood swamps the street (−50 money, −10
+  health), the snails take over (you're **Ruled by snails** for the rest
+  of the life: −1 on social rolls, −1 happiness a day) and the rumour
+  makes you **Infamous** (−1 on social rolls).
+- **A fire and a flood at the same time put each other out.**
+- Disasters are at home: while you're away they wait, and don't spread
+  or cost anything.
+
 ### The sentient toaster
 
 One invention event can create Crumbles, a toaster with opinions. Adopt
@@ -1512,6 +1536,8 @@ A life's score is:
 | Exorcist | Get rid of Pib yourself |
 | Not Today | Cheat death with the Ankh |
 | Took a Bullet for You | Have your henchperson die in your place |
+| Everything Is Fine | Have two spreading disasters at once |
+| Snail Kingdom | Let the snails take over |
 
 ---
 

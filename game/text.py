@@ -78,6 +78,11 @@ def status_text(character):
     if wanted:
         lines.append(wanted)
 
+    disasters = engine.disasters_text(character)
+
+    if disasters:
+        lines.append(disasters)
+
     wishes = engine.wishes_text(character)
 
     if wishes:
@@ -131,6 +136,7 @@ def life_changes_text(report):
         + ([report["hench"]] if report.get("hench") else [])
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))
+        + list(report.get("disaster_news", []))
     )
     momentum = engine.momentum_change_text(report.get("momentum"))
 
