@@ -118,6 +118,7 @@ suite. Checks are the card checker plus seeded playtester runs.
 .venv/Scripts/python.exe playtest.py --play                       # play by hand as on Discord: no draw, ids or testing commands
 .venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~20s)
 .venv/Scripts/python.exe playtest.py --auto 60 --seed 1 --no-log    # 60 simulated days
+.venv/Scripts/python.exe playtest.py --balance 500 --seed 1         # balance report: % of lives where X happens (~25 min, 4 cores)
 .venv/Scripts/python.exe playtest.py --date 2026-10-31 ...          # test a season
 .venv/Scripts/python.exe -m playtester.games_check                  # games can't see each other (<1s)
 ```
@@ -132,6 +133,12 @@ suite. Checks are the card checker plus seeded playtester runs.
   an old log.
 - `--lives 20` takes about 1.5 minutes. Run long simulations in the
   background.
+- `--balance N` plays N independent lives over every CPU (`--jobs`) and
+  writes `logs/<time>_balance<N>_seed<S>.md`: how often each system,
+  form, place, flag, card and death shows up, with targets
+  (`HIGHLIGHTS` in `playtester/balance.py`) marking what's too common or
+  rare. Each life is its own game, so the report is the same for any
+  `--jobs`. A new system should add its line to `HIGHLIGHTS`.
 - Pass `--db <scratch path>` or `--no-log` so test runs don't touch
   `data/playtest.db` or add files to `logs/` unless a log is wanted.
 - The bot itself needs a Discord token. Don't start it unless asked.
