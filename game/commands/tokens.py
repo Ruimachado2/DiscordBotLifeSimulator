@@ -137,4 +137,25 @@ async def token_name(interaction: discord.Interaction, who: app_commands.Choice[
     )
 
 
+@token_group.command(
+    name="exorcise",
+    description="Spend a token: you can't be possessed today, and the newest curse is lifted.",
+)
+async def token_exorcise(interaction: discord.Interaction):
+    database.remember_player_name(interaction.user.id, interaction.user.name)
+    problem, lifted = engine.exorcise(interaction.user.id)
+
+    if problem:
+        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        return
+
+    who = interaction.user.display_name
+    text = f"🕯️ **{who}** lit a candle and said the words: no spirit can possess them today."
+
+    if lifted:
+        text += f"\nIt also lifted **{lifted}**. The character is grateful."
+
+    await announce(interaction, text)
+
+
 bot.tree.add_command(token_group)

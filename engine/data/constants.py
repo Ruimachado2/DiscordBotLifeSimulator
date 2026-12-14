@@ -544,6 +544,7 @@ VOTER_AWARDS = [
     ("kingmaker", "📣 Kingmaker", "shouted the winning option through {n} times", 1),
     ("patron", "💰 Patron", "sponsored {n} options that worked", 1),
     ("godparent", "🍼 Godparent", "named {n} of the people and pets in this life", 1),
+    ("exorcist", "🕯️ Exorcist", "lifted {n} curses", 1),
 ]
 
 

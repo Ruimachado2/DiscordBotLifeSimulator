@@ -61,6 +61,10 @@ NAMEABLE = {"partner": "partner", "children": "baby", "pets": "pet"}
 NAMED_FAVOUR = 1
 NAME_LENGTH = 24
 
+# Exorcise: the player can't be possessed today, and the newest curse on
+# the character is lifted (EXORCISE_FAVOUR if there was one).
+EXORCISE_FAVOUR = 1
+
 # How spells change the caster's favour.
 BLESS_FAVOUR = 1
 CURSE_FAVOUR = -2
