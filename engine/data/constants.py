@@ -490,7 +490,7 @@ DEATH_OLD_AGE = "Died peacefully of old age"
 # age. MISHAP_RUN_DOWN_FACTOR times as likely at MISHAP_RUN_DOWN_HEALTH
 # health or less, or MISHAP_RUN_DOWN_STRESS stress or more;
 # MISHAP_FIT_FACTOR times as likely when fit (fitness FIT_FROM+).
-MISHAP_CHANCE = 0.0025
+MISHAP_CHANCE = 0.0015
 
 
 MISHAP_RUN_DOWN_FACTOR = 2.0
