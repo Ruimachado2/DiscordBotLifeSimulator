@@ -117,8 +117,8 @@ def differences(before, after):
 
 
 def main():
+    # The memory database lives as long as the shared connection is open.
     database.use("file:games_check?mode=memory&cache=shared", uri=True)
-    keep_alive = database.connect()  # the memory database lives while open
     database.initialize()
     session.VOTERS = len(VOTERS)
 
@@ -153,7 +153,7 @@ def main():
             if "game_id" not in columns:
                 problems.append(f"table {table} has no game_id column")
 
-    keep_alive.close()
+    database.close()
 
     if problems:
         print("Games are not kept apart:")

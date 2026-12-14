@@ -9,10 +9,18 @@ the same time can't switch it under each other.
 
 The bot uses data/life.db; the offline tester points it somewhere else
 with use().
+
+Each thread keeps one connection open and every query reuses it, rather
+than opening a new one per call: opening one costs far more than most
+queries (it reads the schema and starts with no prepared statements). The
+bot runs everything on one asyncio thread and no query waits on Discord
+in the middle, so sharing it is safe. `with connect() as db:` still saves
+the block's changes when it ends, or undoes them all on an error.
 """
 
 import os
 import sqlite3
+import threading
 from contextlib import contextmanager
 from contextvars import ContextVar
 
@@ -24,19 +32,75 @@ DB_PATH = "data/life.db"
 # tester to simulate many lives quickly).
 DB_IS_URI = False
 
+# How many different queries each connection keeps ready to run again.
+# Some are built per stat or field (UPDATE character SET {stat}...), so
+# the default of 128 is a little tight.
+CACHED_STATEMENTS = 256
+
 _current_game: ContextVar[int] = ContextVar("current_game")
+
+# This thread's open connection, the database it is for, and how many
+# connect() blocks are open on it right now.
+_local = threading.local()
 
 
 def use(path, uri=False):
     """Use another database file (or an in-memory URI) from now on."""
 
     global DB_PATH, DB_IS_URI
+    close()
     DB_PATH = str(path)
     DB_IS_URI = uri
 
 
+def close():
+    """Close this thread's connection (the next query opens a new one)."""
+
+    db = getattr(_local, "db", None)
+    if db is not None:
+        db.close()
+    _local.db = None
+    _local.depth = 0
+
+
+def _open():
+    """This thread's connection to the current database, opened if needed."""
+
+    where = (DB_PATH, DB_IS_URI)
+
+    if getattr(_local, "db", None) is None or _local.where != where:
+        close()
+        _local.db = sqlite3.connect(DB_PATH, uri=DB_IS_URI, cached_statements=CACHED_STATEMENTS)
+        _local.where = where
+
+    return _local.db
+
+
+@contextmanager
 def connect():
-    return sqlite3.connect(DB_PATH, uri=DB_IS_URI)
+    """
+    The shared connection, for one `with` block. When the outermost block
+    ends its changes are saved, or all undone if it ended with an error,
+    as with a fresh sqlite3 connection. A block opened inside another
+    leaves that to the outer one, so it can't save half of its work.
+    """
+
+    db = _open()
+    row_factory = db.row_factory
+    db.row_factory = None  # a block before may have asked for sqlite3.Row
+    outermost = _local.depth == 0
+    _local.depth += 1
+
+    try:
+        if outermost:
+            with db:
+                yield db
+        else:
+            yield db
+
+    finally:
+        _local.depth -= 1
+        db.row_factory = row_factory
 
 
 def current_game():
