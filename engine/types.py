@@ -461,6 +461,8 @@ class MenuReport(TypedDict):
     flag_changes: list[str]
     combos: list[tuple[str, str, str]]
     """Moods that fused, as (mood, mood, the new mood)."""
+    rep_changes: list[tuple[str, int, int]]
+    """Standing changes with the factions, as (faction, before, after)."""
     scheduled: list[tuple[str, int]]
     votes: dict[int, int] | None
     voters: int | None
