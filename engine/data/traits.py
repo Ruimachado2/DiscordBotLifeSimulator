@@ -228,4 +228,20 @@ TRAITS: dict[str, Trait] = {
         "checks": {"happiness": 1},
         "categories": {"food_disasters": 0.5, "family_chaos": 0.25},
     },
+    # The Ankh (data/ankh.py), and how it can leave you after it's used.
+    "item_ankh": {
+        "name": "The Ankh",
+        "description": "Cheats death once. Crumbles to dust when it does. Nobody comes back quite the same",
+    },
+    "ankh_glow": {
+        "name": "Faint glow",
+        "description": "Came back from the dead glowing. Handy in a power cut, awkward on a date",
+        "checks": {"intelligence": 1, "social": -1},
+    },
+    "ankh_whispers": {
+        "name": "A voice from the other side",
+        "description": "Someone on the other side keeps giving advice. Some of it is good",
+        "checks": {"intelligence": 2, "happiness": -1},
+        "daily": {"stress": 1},
+    },
 }

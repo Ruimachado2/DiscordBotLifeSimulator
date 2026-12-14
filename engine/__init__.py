@@ -17,6 +17,7 @@ Where things are:
     rolls.py       votes, the dice, outcome levels and their texts
     effects.py     card effects, "sets", flags and traits
     daily.py       daily costs, stat drift, health, old age, death
+    ankh.py        the Ankh: cheating death once, and coming back wrong
     depression.py  gloom building up from low days, and depression
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
@@ -51,6 +52,7 @@ Where things are:
 """
 
 from . import dates
+from .ankh import *
 from .cards import *
 from .cast import *
 from .crossovers import *

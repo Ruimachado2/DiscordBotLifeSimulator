@@ -417,6 +417,8 @@ class DayReport(TypedDict):
     depression: Literal["started", "lifted"] | None
     place_news: list[str]
     """Arriving somewhere, coming home, a job lost while away (places.py)."""
+    ankh: str | None
+    """How the Ankh brought the character back from the dead today (ankh.py)."""
     """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
