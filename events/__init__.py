@@ -24,7 +24,7 @@ which the engine fills in (engine/data/names.py has the name lists):
   {partner}  the partner's name     {child}  the eldest child's name
   {lover}    the longest-standing lover (the one who leaves first)
   {pet}      the first pet's name   {friend} the best friend's name
-  {rival}, {neighbour}, {mentor}, {ex}  the recurring cast
+  {rival}, {neighbour}, {mentor}, {ex}, {bunny}  the recurring cast
              (engine/data/cast.py); a card that names one needs a
              "cast" condition on them (see conditions)
 If nobody fits, they read "your partner", "your pet"... so a card that

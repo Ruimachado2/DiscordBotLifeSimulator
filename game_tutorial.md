@@ -238,6 +238,7 @@ Some options work *against* a stat (being rich can make a
 | Happiness 20 or less: feeling low | −1 |
 | Happiness 80 or more: in high spirits | +1 |
 | Depressed | −2 (instead of "feeling low"; not on depression events) |
+| Depressed, with the man in the bunny suit around | −1 on depression events |
 | Fitness 70+, on options that check health | +1 |
 | Fitness 25 or less, on options that check health | −1 |
 
@@ -664,6 +665,19 @@ While depressed:
 2 gloom away, and some events help more. The depression lifts at 0
 gloom. Coming through it earns the **Through the Fog** achievement.
 
+**The man in the bunny suit**: on a gloomy day (any gloom at all), the
+character may meet a creepy man in a pink bunny suit. Is he real? Nobody
+else ever quite seems to see him, and the game will never tell you.
+Once met, he's part of the [recurring cast](#16-the-recurring-cast) for
+the rest of the life, depressed or not. While he's around and the
+character is depressed, he taunts them:
+
+- good days take only **1 gloom** away instead of 2;
+- **−1 on depression events** (the way out), as he sniggers in the corner.
+
+Telling him to leave and never come back (a hard roll at one of his
+visits) gets rid of him for good, and his taunts with him.
+
 Debt is the usual cause, so depression never makes debt harder to pay
 off: wages and parents' help aren't affected.
 
@@ -815,6 +829,7 @@ Some people keep coming back. Every life has its own:
 | 🔭 Nosy neighbour | Mrs Pemberton, Old Ron, Brenda from Number 9... |
 | 🧙 Mysterious mentor | Professor Quill, Madame Zeta, Sensei Kevin... |
 | 💔 Ex | Whoever the character's last partner was |
+| 🐰 Creepy man in the bunny suit | Mr Flopsy, Sir Hopsalot, Big Gary Carrot... Only met on a gloomy day (see [Depression](#12-depression)) |
 
 They get their names when the life starts, but the character only
 knows them once an event has introduced them. After that they turn up

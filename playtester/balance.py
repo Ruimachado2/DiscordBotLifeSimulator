@@ -186,7 +186,12 @@ HIGHLIGHTS = [
             ("Had a pet", lambda f: f["pets"] > 0, (20, 80)),
             ("Had an extra lover", lambda f: f["lovers"] > 0, (5, 35)),
             ("Lived in an open relationship", has_flag("open_relationship"), None),
-            ("Met the whole recurring cast", lambda f: len(f["cast_met"]) >= 4, None),
+            (
+                "Met the whole recurring cast",
+                lambda f: len(f["cast_met"]) >= len(engine.CAST),
+                None,
+            ),
+            ("Met the creepy man in the bunny suit", lambda f: "bunny" in f["cast_met"], (5, 40)),
             ("Someone reacted to a big change", lambda f: bool(f["reactions"]), (30, 90)),
         ],
     ),

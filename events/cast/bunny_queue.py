@@ -1,0 +1,76 @@
+# The bunny-suit man turns up on an ordinary day, depressed or not.
+
+EVENT = {
+    "id": "cast_bunny_queue",
+    "title": "Behind You in the Queue",
+    "description": (
+        "You're in the supermarket queue with a basket of sensible things. Behind you, "
+        "breathing loudly through the mesh of his mouth, is {bunny}, in the bunny suit, "
+        "holding nothing but forty bags of carrots.\n\n"
+        "'Fancy seeing you here,' he says. The cashier only looks at you."
+    ),
+    "conditions": {"cast": {"bunny": "met"}},
+    "stages": ["young_adult", "adult", "senior"],
+    "options": [
+        {
+            "label": "Let him go first",
+            "description": "He's only got the one thing. Forty times.",
+            "critical_success": "{bunny} is so touched he gives you a bag of carrots. The cashier scans it, so it must be real. Mustn't it?",
+            "success": "{bunny} bows deeply and pays in coins from a pouch in the suit. He calls you 'a decent sort'. It means more than it should.",
+            "mild_success": "{bunny} goes first and takes ages. But he says thank you, and only one of the carrots is pointed at you.",
+            "mild_failure": "You let him go, and he goes, and you're still somehow last. The queue has grown four people. He waves from the door.",
+            "failure": "The cashier asks who you're talking to. When you look back, {bunny} has gone, and so has your place in the queue.",
+            "critical_failure": "The cashier scans forty bags of carrots on your card. You definitely didn't buy carrots. {bunny} winks from the car park.",
+            "checks": {"social": 1},
+            "effects": {"social": "+S", "happiness": "+S"},
+            "failure_effects": {"stress": "+S", "money": "-XS"},
+            "sets": {"cast": {"bunny": "+1"}},
+            "failure_sets": {"cast": {"bunny": "+0"}},
+        },
+        {
+            "label": "Pretend you don't know him",
+            "description": "Stare very hard at the chewing gum.",
+            "critical_success": "You ignore him so well that by the till you honestly can't remember if he was there. Neither can anyone else.",
+            "success": "You read the back of a magazine about yachts. When you turn round, he's gone. Good.",
+            "mild_success": "You ignore him, mostly. He hums the whole time. It's the tune from your old ringtone.",
+            "mild_failure": "'Don't be like that,' {bunny} says, loudly, to everyone. 'We go way back.' People stare. At you.",
+            "failure": "{bunny} taps you on the shoulder every ten seconds until you turn round. Then he says 'nothing'. Then he does it again.",
+            "critical_failure": "{bunny} starts crying, big silent sobs, and the whole queue turns on you. Only they're looking at an empty space.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"happiness": "-S", "social": "-XS"},
+            "sets": {"cast": {"bunny": "-1"}},
+            "failure_sets": {"cast": {"bunny": "-1"}},
+        },
+        {
+            "label": "Ask about the suit",
+            "description": "Does it come off? Has it ever come off?",
+            "critical_success": "{bunny} explains, at length and with diagrams, that the suit is 'more of a lifestyle'. It's honestly fascinating.",
+            "success": "'Dry clean only,' {bunny} says proudly, and shows you the label. You learn a lot about fabric.",
+            "mild_success": "{bunny} says 'what suit?' and looks genuinely confused. You decide not to push it.",
+            "mild_failure": "{bunny} unzips the back of the head a little. There's another bunny head underneath. You zip it back up for him.",
+            "failure": "'What suit?' says {bunny}, and asks you about yours. You're wearing a coat. He means your skin.",
+            "critical_failure": "{bunny} takes the head off. There's nobody inside. The head keeps talking. You leave your shopping and walk home.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "happiness": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"cast": {"bunny": "+1"}},
+            "failure_sets": {"cast": {"bunny": "+0"}},
+        },
+        {
+            "label": "Tell security",
+            "description": "There's a large rabbit harassing customers.",
+            "critical_success": "Security escort {bunny} out. He goes quietly, ears drooping. On the CCTV it's definitely a man in a suit. Definitely. Probably.",
+            "success": "The guard asks {bunny} to leave. He does, with a dignified hop. The cashier gives you a free bag for your trouble.",
+            "mild_success": "The guard can't find anyone, but walks you to your car anyway. {bunny} is sitting on the roof.",
+            "mild_failure": "The guard looks where you point, then looks at you for a long time, then writes something down.",
+            "failure": "The guard sees nobody, and asks you to leave. {bunny} holds the door for you.",
+            "critical_failure": "The guard sees nobody and you're banned from the shop. Your photo goes up by the till. {bunny} has drawn ears on it.",
+            "checks": {"social": 1, "stress": -1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+            "failure_effects": {"social": "-S"},
+            "sets": {"cast": {"bunny": "-2"}},
+            "failure_sets": {"cast": {"bunny": "-1"}},
+        },
+    ],
+}

@@ -7,12 +7,17 @@ every roll is harder (except in the depression's own events, the way
 out), everyday happiness settles lower, the character withdraws from
 people, and the cards in events/depression/ turn up. Cards help with
 {"gloom": "-3"} in sets. The numbers are in data/constants.py.
+
+The creepy man in the bunny suit (a cast member, data/cast.py) taunts a
+depressed character while he's in their life: good days lift less
+gloom, and the way-out events are harder.
 """
 
 from typing import Literal
 
 import database
 
+from .data.cast import BUNNY, BUNNY_RELIEF_CUT, BUNNY_TAUNT_PENALTY, MET
 from .data.constants import (
     DEPRESSED_DAILY,
     DEPRESSED_HAPPINESS_NORMAL,
@@ -40,6 +45,13 @@ def is_depressed(character: Character) -> bool:
     return DEPRESSED in character["flags"]
 
 
+def taunter() -> str | None:
+    """The bunny-suit man's name if he's in the character's life (met, not gone)."""
+
+    person = database.get_cast().get(BUNNY)
+    return person["name"] if person and person["met"] == MET else None
+
+
 def gloom_points(character: Character) -> int:
     """How much gloom a day like this adds: 0, 1 (unhappy) or 2 (unhappy and stressed)."""
 
@@ -64,7 +76,7 @@ def next_gloom(character: Character) -> int:
     if points:
         gloom += points
     elif is_depressed(character) and is_good_day(character):
-        gloom -= GOOD_DAY_RELIEF
+        gloom -= GOOD_DAY_RELIEF - (BUNNY_RELIEF_CUT if taunter() else 0)
     else:
         gloom -= 1
 
@@ -116,10 +128,15 @@ def depression_modifiers(option: Option, character: Character) -> list[Modifier]
     events (getting help, reaching out) are spared: they're the way out.
     """
 
-    if not is_depressed(character) or option.get("category") == "depression":
+    if not is_depressed(character):
         return []
 
-    return [("Depressed", -DEPRESSED_ROLL_PENALTY)]
+    if option.get("category") != "depression":
+        return [("Depressed", -DEPRESSED_ROLL_PENALTY)]
+
+    # The way out is spared the depression's own penalty, but not his taunts.
+    name = taunter()
+    return [(f"🐰 {name} sniggers", -BUNNY_TAUNT_PENALTY)] if name else []
 
 
 def depression_upkeep(character: Character) -> list[Upkeep]:
@@ -138,9 +155,11 @@ def depression_text(character: Character) -> str:
     """The status line: depressed, or gloom building up (empty if neither)."""
 
     if is_depressed(character):
+        name = taunter()
+        taunts = f"\n🐰 {name} keeps taunting you: good days help less" if name else ""
         return (
             f"🌫️ Depressed: -{DEPRESSED_ROLL_PENALTY} to every roll "
-            f"(gloom {character['gloom']}; good days help it lift)"
+            f"(gloom {character['gloom']}; good days help it lift){taunts}"
         )
 
     if character["gloom"] >= DEPRESSION_AT // 2:
