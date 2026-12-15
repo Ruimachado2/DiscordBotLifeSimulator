@@ -10,10 +10,10 @@ import database
 import engine
 
 from . import runlog, session
-from .display import show_stats
-from .event_view import show_event, show_report
 from .menus import show_choice
 from .output import bold, dim, heading, red, signed
+from .view_event import show_event, show_report
+from .view_tester import show_stats
 
 
 def pick_for_policy(options, policy):

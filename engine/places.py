@@ -3,7 +3,7 @@ Places: the character is usually at home, but some cards send them
 somewhere else for a while (data/places.py lists the places).
 
 While away:
-- only cards for that place are drawn (draw.py); home cards, meltdowns,
+- only cards for that place are drawn (event_draw.py); home cards, meltdowns,
   the shop and activities wait until they're back
 - the place works like a trait (effects.traits_of): its checks change
   rolls and its daily changes happen every day

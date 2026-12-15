@@ -8,9 +8,9 @@ The offline tester's code. Run it with: python playtest.py
     balance.py      --balance: many lives in parallel, and a report of
                     how often everything happens (with targets)
     actions.py      playing a day, typed votes, "set" changes
-    display.py      the character, the draw, the hall, the story
-    event_view.py   an event card with odds, and a day's report
-    play_view.py    --play: the status, poll and results as players see them
+    view_tester.py  normal mode: the character, the draw, the hall, the story
+    view_event.py   normal mode: an event card with odds, and a day's report
+    view_play.py    --play: the status, poll and results as players see them
     menus.py        the shop and activities: what's on offer, picks, votes
     sql.py          the "sql" command: run your own query on the database
     output.py       colours and text helpers

@@ -11,7 +11,7 @@ Where things are:
     data/          numbers and lists to edit (see data/__init__.py)
 
     day.py         play_day(): one whole day, using everything below
-    draw.py        choosing the day's event
+    event_draw.py  choosing the day's event
     options.py     conditions, and the options a poll offers
     modifiers.py   roll modifiers and success chances
     rolls.py       votes, the dice, outcome levels and their texts
@@ -106,8 +106,8 @@ from .deaths import *
 from .demon import *
 from .depression import *
 from .disasters import *
-from .draw import *
 from .effects import *
+from .event_draw import *
 from .experiences import *
 from .factions import *
 from .growth import *

@@ -11,11 +11,16 @@ import engine
 from engine import EMOJI
 from events import get_event
 
-from . import play_view, runlog, session
+from . import runlog, session
 from .actions import log_note, parse_votes, play, possess_counts, set_field
-from .display import (
+from .menus import menu_command
+from .output import bold, cyan, dim, green, red, yellow
+from .sql import sql_command
+from .view_event import show_event
+from .view_play import show_poll, show_status
+from .view_tester import (
     show_achievements,
-    show_draw,
+    show_event_draw,
     show_event_list,
     show_gallery,
     show_hall,
@@ -23,10 +28,6 @@ from .display import (
     show_recap,
     show_stats,
 )
-from .event_view import show_event
-from .menus import menu_command
-from .output import bold, cyan, dim, green, red, yellow
-from .sql import sql_command
 
 # The tester's own player, for personal tokens.
 PLAYER = 1
@@ -172,12 +173,9 @@ def interactive_loop():
             if event is None:
                 status_view(character)
                 if not session.PLAY:
-                    show_draw(character)
+                    show_event_draw(character)
                 event = engine.choose_event(character, exclude=session.VETOED)
-            if session.PLAY:
-                options = play_view.show_poll(event, character)
-            else:
-                options = show_event(event, character)
+            options = show_poll(event, character) if session.PLAY else show_event(event, character)
 
         # The command prompt loop: only stop when the user picks an option, or types "quit" or Ctrl-D.
         while True:
@@ -253,7 +251,7 @@ def interactive_loop():
                     show_event_list(database.get_character())
 
                 elif command == "draw":
-                    show_draw(database.get_character())
+                    show_event_draw(database.get_character())
 
                 elif command == "reroll":
                     log_note(f"Rerolled away from {event['id']}")
@@ -433,7 +431,7 @@ def status_view(character):
     """The character: as players see it in --play, every detail otherwise."""
 
     if session.PLAY:
-        play_view.show_status(character)
+        show_status(character)
     else:
         show_stats(character)
 

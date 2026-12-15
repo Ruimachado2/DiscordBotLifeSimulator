@@ -58,7 +58,7 @@ rename a file.
 
 - A day: `engine/day.py` `play_day()` runs everything below in order
 - Games: one per Discord server (game id = guild id), all in one database. Every table but `voters` has a `game_id`, and every query must filter on it. The game is chosen once per entry point, never passed around: `GameTree` and `GameView` in `game/games.py` choose it for commands and buttons, `for_every_game()` in `game/client.py` for scheduled jobs, and the playtester uses game 1. Code outside `with database.game(id):` fails loudly. `engine/` never knows about games
-- Drawing the event: `draw.py` (weights, seasons, follow-ups, item traits, personality). Fewer repeats: `repeat_factor()` makes events seen in the last `REPEAT_WINDOW` days (and categories seen in the last `CATEGORY_RECENT_DAYS`) rarer, read from `database.get_recent_days()`
+- Drawing the event: `event_draw.py` (weights, seasons, follow-ups, item traits, personality). Fewer repeats: `repeat_factor()` makes events seen in the last `REPEAT_WINDOW` days (and categories seen in the last `CATEGORY_RECENT_DAYS`) rarer, read from `database.get_recent_days()`
 - Options and conditions: `options.py`; card validation: `cards.py`
 - Dice, outcome levels, votes: `rolls.py`; modifiers and odds: `modifiers.py`
 - Effects, sets, flags, traits: `effects.py`

@@ -16,9 +16,9 @@ import database
 import engine
 from engine import EMOJI
 
-from .event_view import life_change_lines
 from .life_stats import LifeStats
 from .log_text import changes_text, living_text, signed, stats_line
+from .view_event import life_change_lines
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 LOG_DIR = PROJECT_ROOT / "logs"
