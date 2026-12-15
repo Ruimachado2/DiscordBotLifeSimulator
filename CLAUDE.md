@@ -50,6 +50,7 @@ rename a file.
 | `game/` | The Discord side: poll cycle, embeds, buttons, menu votes (shop, activities), epitaph vote, weekly recap; `game/commands/` holds the slash commands |
 | `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file. One file holds many games: every call is for the current game (see Systems). Each thread reuses one open connection: always query through `with database.connect() as db:`, never `sqlite3.connect()` or `.close()` it |
 | `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot |
+| `tests/` | Unit tests (pytest) of the engine's rules: `test_rolls.py`, `test_modifiers.py`, `test_daily.py`; fixtures in `conftest.py` |
 | `logs/` | Markdown logs written by the playtester (tracked in git) |
 | `data/` | Runtime databases and pictures (git-ignored; only the **root** `data/` is ignored, not `engine/data/`) |
 
@@ -122,11 +123,13 @@ rename a file.
 
 ## Running and checking
 
-Use the venv: `.venv/Scripts/python.exe` (Windows). There's no unit test
-suite. Checks are the card checker plus seeded playtester runs.
+Use the venv: `.venv/Scripts/python.exe` (Windows). Checks are the card
+checker, a small `pytest` suite for the engine's rules (`tests/`) and
+seeded playtester runs.
 
 ```
 .venv/Scripts/python.exe -c "import engine"                    # load + check all cards (<1s)
+.venv/Scripts/python.exe -m pytest                                # unit tests of the rules (<2s)
 .venv/Scripts/python.exe playtest.py --help
 .venv/Scripts/python.exe playtest.py --play                       # play by hand as on Discord: no draw, ids or testing commands
 .venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~20s)
@@ -136,6 +139,11 @@ suite. Checks are the card checker plus seeded playtester runs.
 .venv/Scripts/python.exe -m playtester.games_check                  # games can't see each other (<1s)
 ```
 
+- Unit tests (`tests/`) test rules, not code details: outcome levels,
+  the modifier cap, debt tolls... Use constants from `engine`, never
+  raw numbers, so they survive rebalancing, and seed `random`. The
+  `character` fixture in `tests/conftest.py` is an average character in
+  an in-memory database (game 1, a fresh life each test).
 - At the interactive prompt, `sql` lists the tables and `sql <query>` runs
   any query on the playtest database (`:game` is the current game id), to
   look at saved state mid-game.
@@ -164,7 +172,7 @@ suite. Checks are the card checker plus seeded playtester runs.
 
 Dev tools are in `requirements-dev.txt`; settings in `pyproject.toml`
 and `.pre-commit-config.yaml`. Each commit runs Ruff (lint with fixes,
-then format), the card checker, the games check, an "engine/ doesn't
+then format), the card checker, the unit tests, the games check, an "engine/ doesn't
 import Discord or game/" check and mypy. GitHub Actions (`.github/workflows/checks.yml`)
 runs the same hooks on every push and pull request, plus a seeded
 playtest, so it must stay green.

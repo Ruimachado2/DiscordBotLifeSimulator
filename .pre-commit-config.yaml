@@ -2,7 +2,8 @@
 # Set up once per clone: .venv/Scripts/pre-commit.exe install
 # Run by hand on everything: .venv/Scripts/pre-commit.exe run --all-files
 #
-# The tool versions match requirements-dev.txt: change both together.
+# The tool versions (Ruff, mypy, pytest) match requirements-dev.txt:
+# change both together.
 
 exclude: ^(data|logs)/
 
@@ -54,6 +55,16 @@ repos:
         entry: python -m playtester.games_check
         pass_filenames: false
         files: ^(database|engine|events|playtester)/
+
+      # The unit tests of the game rules (tests/). The engine and the
+      # database use only the standard library, so pytest is all it needs.
+      - id: pytest
+        name: unit tests (pytest)
+        language: python
+        additional_dependencies: [pytest==9.2.0]
+        entry: python -m pytest -q
+        pass_filenames: false
+        files: ^(database|engine|events|tests)/|^pyproject\.toml$
 
       # The playtester relies on engine/ never touching Discord or game/.
       - id: engine-no-discord

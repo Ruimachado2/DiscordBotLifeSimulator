@@ -1,0 +1,148 @@
+"""
+Daily life (engine/daily.py): debt and what it costs, parents helping
+out, wages, stats settling back and the chance of dying of old age.
+"""
+
+import engine
+from engine.types import Character, Upkeep
+
+
+def toll(lines: list[Upkeep], reason: str) -> dict[str, int] | None:
+    """The changes on the upkeep line with this reason, if there is one."""
+
+    return next((changes for name, changes in lines if name == reason), None)
+
+
+# Debt
+
+
+def test_no_debt_no_toll(character: Character) -> None:
+    assert engine.debt_upkeep(character, 0) == []
+    assert engine.debt_upkeep(character, 50) == []
+
+
+def test_small_debt_is_a_small_toll(character: Character) -> None:
+    for owed in (1, engine.SMALL_DEBT):
+        lines = engine.debt_upkeep(character, -owed)
+        assert lines == [("A little in debt", dict(engine.SMALL_DEBT_TOLL))]
+
+
+def test_deeper_debt_is_the_full_toll(character: Character) -> None:
+    lines = engine.debt_upkeep(character, -(engine.SMALL_DEBT + 1))
+    assert lines == [("In debt", dict(engine.DEBT_TOLL))]
+
+
+def test_deep_debt_weighs_more_than_small_debt() -> None:
+    assert engine.DEBT_TOLL["stress"] > engine.SMALL_DEBT_TOLL["stress"]
+
+
+def test_debt_stops_adding_stress_at_the_cap(character: Character) -> None:
+    character["stress"] = engine.DEBT_STRESS_CAP - 1
+    below = toll(engine.debt_upkeep(character, -500), "In debt")
+    assert below is not None and below["stress"] > 0
+
+    for stress in (engine.DEBT_STRESS_CAP, 100):
+        character["stress"] = stress
+
+        for owed in (1, 500):
+            for _, changes in engine.debt_upkeep(character, -owed):
+                assert "stress" not in changes
+
+
+def test_debt_still_costs_happiness_at_the_cap(character: Character) -> None:
+    character["stress"] = 100
+    changes = toll(engine.debt_upkeep(character, -500), "In debt")
+    assert changes == {"happiness": engine.DEBT_TOLL["happiness"]}
+
+
+def test_parents_help_a_broke_character_at_home(character: Character) -> None:
+    character["living"] = "parents"
+    lines = engine.debt_upkeep(character, -500)
+
+    assert toll(lines, "Parents help out") == {"money": engine.PARENTS_HELP_PER_DAY}
+    assert toll(lines, "In debt") is not None
+
+
+def test_parents_never_pay_past_zero(character: Character) -> None:
+    character["living"] = "parents"
+
+    for owed in range(1, engine.PARENTS_HELP_PER_DAY + 1):
+        lines = engine.debt_upkeep(character, -owed)
+        assert lines == [("Parents help out", {"money": owed})]
+
+
+def test_parents_help_can_ease_deep_debt_to_small(character: Character) -> None:
+    character["living"] = "parents"
+    owed = engine.SMALL_DEBT + engine.PARENTS_HELP_PER_DAY
+    lines = engine.debt_upkeep(character, -owed)
+
+    assert toll(lines, "A little in debt") is not None
+    assert toll(lines, "In debt") is None
+
+
+def test_parents_do_not_help_with_a_job_or_away_from_home(character: Character) -> None:
+    character["living"] = "parents"
+    character["income"] = 10
+    assert toll(engine.debt_upkeep(character, -100), "Parents help out") is None
+
+    character["living"] = "shared"
+    character["income"] = 0
+    assert toll(engine.debt_upkeep(character, -100), "Parents help out") is None
+
+
+# Wages and stats settling back
+
+
+def test_no_job_no_clever_bonus(character: Character) -> None:
+    character["intelligence"] = 100
+    assert engine.smart_work_bonus(character) == 0
+
+
+def test_brains_pay_only_past_the_threshold(character: Character) -> None:
+    character["income"] = 100
+
+    character["intelligence"] = 50 + engine.SMART_WORK_THRESHOLD - 1
+    assert engine.smart_work_bonus(character) == 0
+
+    character["intelligence"] = 50 + engine.SMART_WORK_THRESHOLD + 15
+    assert engine.smart_work_bonus(character) > 0
+
+    character["intelligence"] = 50 - engine.SMART_WORK_THRESHOLD - 15
+    assert engine.smart_work_bonus(character) < 0
+
+
+def test_drift_pulls_towards_normal_without_overshooting() -> None:
+    for value in (0, 20, 49, 51, 80, 100):
+        change = engine.drift_change(value, 50, 0.5)
+        assert abs(change) <= abs(50 - value)
+        assert change == 0 or (change > 0) == (value < 50)
+
+    assert engine.drift_change(50, 50, 0.5) == 0
+
+
+def test_drift_is_gentle_close_to_normal() -> None:
+    far = engine.drift_change(50 - engine.DRIFT_DISTANCE * 2, 50, 0.5)
+    near = engine.drift_change(50 - engine.DRIFT_DISTANCE // 5, 50, 0.5)
+    assert far > near >= 0
+
+
+def test_owing_money_shows_in_the_daily_upkeep(character: Character) -> None:
+    character["money"] = -200
+    reasons = [reason for reason, _ in engine.daily_upkeep(character)]
+    assert "In debt" in reasons
+
+
+# Old age
+
+
+def test_no_old_age_deaths_when_young_or_ageless() -> None:
+    assert engine.old_age_death_chance(engine.OLD_AGE_FROM - 1) == 0
+    assert engine.old_age_death_chance(engine.OLD_AGE_FROM + 10, "vampire") == 0
+
+
+def test_old_age_gets_likelier_every_year() -> None:
+    chances = [engine.old_age_death_chance(age) for age in range(engine.OLD_AGE_FROM, 95)]
+
+    assert chances[0] > 0
+    assert chances == sorted(chances)
+    assert all(chance < 1 for chance in chances)
