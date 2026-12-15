@@ -993,6 +993,22 @@ kinds of event more likely.
 | Gym regular | Going to the gym | Fitness events much likelier, sport a bit likelier |
 | Course certificate | Passing a course | +1 on intelligence rolls |
 
+### Life experiences 📖
+
+Some things, once they've happened, stay true for the rest of the
+life. They're shown at the bottom of `/status`, and the results say when
+one is gained. They **never** change the dice, the stats or which events
+turn up: they only decide which options (and the odd event) you get.
+
+| Experience | How you get it | What it opens up |
+|---|---|---|
+| 🚗 Can drive | Pass a driving lesson or test as a teen or young adult (Behind the Wheel, the hearse lesson, the badger examiner) | Options that need a driver: driving to a hotel in a gale, a senior road trip, driving the coach, buying a car, and more. The sat-nav that's fallen in love with you only turns up for drivers |
+
+Until the character can drive, those options simply aren't offered, and
+the driving-lesson events turn up often and keep coming back for another go (while they're
+still a teen or young adult). Once they can drive, the lessons stop.
+Each new life starts without any.
+
 ### Injuries
 
 A bad failure that **hurts** (5 health or more) can leave a lasting

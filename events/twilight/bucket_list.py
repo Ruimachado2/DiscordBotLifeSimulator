@@ -32,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Take a road trip",
+            "conditions": {"experiences": ["driving"]},
             "description": "No map, no plan, one old car.",
             "critical_success": "Two weeks, nine countries, one stray dog who rides shotgun the whole way. You come home brown, happy and slightly famous on a ferry.",
             "success": "You drive to the coast, eat chips on a wall and watch the sun go down. Some things don't need to be complicated.",

@@ -29,6 +29,7 @@ __all__ = [
     "DayReport",
     "Effects",
     "Event",
+    "Experience",
     "Faction",
     "Followup",
     "Form",
@@ -330,6 +331,8 @@ class RollResult(TypedDict):
     """The option's own standing changes ("rep" in sets), e.g. {"frogs": "+2"}."""
     cast_changes: dict[str, Any]
     """Changes to how the cast feels ({"rival": "+1"}), from the option's sets."""
+    experience_changes: list[str]
+    """Life experiences gained or lost ("driving", "-driving"), from the option's sets."""
     followup: Followup | None
     deadly: str | None
     """The cause of death, if the option killed the character."""
@@ -406,6 +409,8 @@ class DayReport(TypedDict):
     cast_changes: list[tuple[str, int | None, int | None]]
     """The cast met, changed or gone today, as (role, opinion before,
     opinion after); None is not met yet (before) or gone (after)."""
+    experience_changes: list[str]
+    """Life experiences gained or lost today ("driving", "-driving")."""
     wishes: list[tuple[str, str, str]]
     """Wants and fears that came true, were beaten, let go or new today,
     as (kind, wish id, what happened): see wishes.py."""
@@ -465,6 +470,8 @@ class MenuReport(TypedDict):
     """Moods that fused, as (mood, mood, the new mood)."""
     rep_changes: list[tuple[str, int, int]]
     """Standing changes with the factions, as (faction, before, after)."""
+    experience_changes: list[str]
+    """Life experiences gained or lost ("driving", "-driving")."""
     scheduled: list[tuple[str, int]]
     votes: dict[int, int] | None
     voters: int | None
@@ -631,6 +638,15 @@ class Disaster(TypedDict):
     finale_changes: Changes
     finale_sets: NotRequired[dict[str, Any]]
     finale_flags: NotRequired[list[str]]
+
+
+class Experience(TypedDict):
+    """Something that happened and stays true for the life (data/experiences.py)."""
+
+    name: str
+    emoji: str
+    gained: str
+    lost: str
 
 
 class Faction(TypedDict):

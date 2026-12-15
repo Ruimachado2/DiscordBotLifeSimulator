@@ -73,6 +73,11 @@ def show_status(character):
     for line in engine.cast_text().splitlines():
         print(f"  {'cast':<13}{line}")
 
+    experiences = engine.experiences_text()
+
+    if experiences:
+        print(f"  {'experiences':<13}{experiences}")
+
 
 def show_poll(event, character):
     """The day's poll, as the Discord poll shows it. Returns the options."""
@@ -304,6 +309,7 @@ def life_lines(report):
         lines.append(f"Meet {report['new_partner']}")
 
     lines += [engine.cast_change_text(*change) for change in report["cast_changes"]]
+    lines += [engine.experience_change_text(change) for change in report["experience_changes"]]
 
     return lines
 

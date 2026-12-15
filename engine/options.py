@@ -10,6 +10,7 @@ from .cast import cast_problems
 from .data.constants import FATE_CHANCE, FATE_OPTION, VETO_OPTION
 from .demon import demon_option
 from .effects import money_cost
+from .experiences import experience_problems
 from .factions import reputation
 from .injuries import injuries_of
 from .mutations import mutation_option, mutations_of
@@ -33,6 +34,8 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
                                          are (places.py)
     {"mutations": {"min": 2}}            how many mutations they have
     {"injuries": {"min": 1}}             how many injuries they have
+    {"experiences": ["driving", "-x"]}  has / hasn't these life
+                                         experiences (experiences.py)
     """
 
     reasons: list[str] = []
@@ -65,6 +68,11 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
         if field == "cast":
             # {"cast": {"rival": "met"}}: the recurring cast (cast.py).
             reasons += cast_problems(rule)
+            continue
+
+        if field == "experiences":
+            # {"experiences": ["driving"]}: things that have happened.
+            reasons += experience_problems(rule)
             continue
 
         if field == "personality":

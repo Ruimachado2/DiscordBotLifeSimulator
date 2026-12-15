@@ -11,9 +11,12 @@ EVENT = {
         "writes something on his clipboard. The bottom one is doing the pedals."
     ),
     "stages": ["teen", "young_adult"],
+    "conditions": {"experiences": ["-driving"]},
+    "weight": 2,
     "options": [
         {
             "label": "Drive perfectly",
+            "sets": {"experiences": ["driving"]},
             "description": "Mirror, signal, manoeuvre. Don't mention the badgers.",
             "critical_success": "You pass with zero faults. The badgers shake your hand, one paw at a time, and give you a lift home in your own car.",
             "success": "You pass. The top badger says 'very tidy'. The bottom badger was doing the brakes, but you still pass.",
@@ -30,7 +33,7 @@ EVENT = {
             "description": "Examiners love confidence.",
             "critical_success": "A flawless spin, right into a parking space. The badgers are speechless, then give you a perfect score and ask for lessons.",
             "success": "The car spins, stops neatly, and the badgers burst into applause. Against all the rules, you pass.",
-            "mild_success": "It's more of a handbrake wobble. The badgers seem quietly impressed.",
+            "mild_success": "It's more of a handbrake wobble, but the badgers seem quietly impressed and pass you.",
             "mild_failure": "You spin onto the verge. The badgers fall apart, literally, into three cross badgers.",
             "failure": "You spin into a bus shelter. The car's a write-off and so is your back.",
             "critical_failure": "You spin, and spin, and keep spinning down the hill into the duck pond.",
@@ -38,7 +41,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "money": "-S"},
             "failure_effects": {"health": "-XL"},
-            "sets": {"flags": ["mood_smug"]},
+            "sets": {"flags": ["mood_smug"], "experiences": ["driving"]},
             "deadly": "Took the handbrake turn a bit too literally on a driving test",
         },
         {

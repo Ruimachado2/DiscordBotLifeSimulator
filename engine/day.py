@@ -51,6 +51,7 @@ from .demon import demon_money, demon_pranks, update_demon
 from .depression import update_depression
 from .disasters import spread_disasters
 from .effects import apply_flag_changes, resolve_sets
+from .experiences import apply_experience_changes
 from .factions import apply_rep_changes, rep_changes
 from .growth import (
     Leanings,
@@ -191,6 +192,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "sponsors": [],
         "rep_changes": [],
         "cast_changes": [],
+        "experience_changes": [],
         "wishes": [],
         "combos": [],
         "moods_ended": [],
@@ -355,7 +357,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
     """
     Save what the roll did to the character: stat effects, the option's
     sets, the event's own sets (they happen whatever was chosen), flags,
-    the cast's opinions, a change of form, and moods (moodlets).
+    life experiences, the cast's opinions, a change of form, and moods (moodlets).
     """
 
     event, before = report["event"], report["before"]
@@ -379,6 +381,10 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
     event_rep = event_sets.pop("rep", {})
     report["cast_changes"] = apply_cast_changes(
         {**event_sets.pop("cast", {}), **result["cast_changes"]}
+    )
+
+    report["experience_changes"] = apply_experience_changes(
+        result["experience_changes"] + event_sets.pop("experiences", []), before["day"]
     )
 
     if event_sets:

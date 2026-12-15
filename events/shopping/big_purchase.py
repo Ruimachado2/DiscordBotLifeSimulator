@@ -21,7 +21,7 @@ EVENT = {
             "mild_failure": "The car is yours, but the passenger door only opens from the outside. Your friends now enter through the boot.",
             "failure": "You drive your new car home and discover it's a lovely shade of beige you didn't choose. It also only reverses with enthusiasm. Still, it's yours.",
             "critical_failure": "The car's previous owner was a clown. The horn honks a tune, the boot is full of tiny bicycles and the receipt is non-refundable. It's all yours.",
-            "conditions": {"flags": ["-item_car"]},
+            "conditions": {"flags": ["-item_car"], "experiences": ["driving"]},
             "checks": {"money": 1},
             "effects": {"money": "-XL", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},

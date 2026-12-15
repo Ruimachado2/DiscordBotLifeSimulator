@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Go full speed on the motorway",
+            "conditions": {"experiences": ["driving"]},
             "description": "Motorways are straight. Mostly.",
             "critical_success": "You reach the coast by sunset with the windows down and the music loud. The best road trip of your lives.",
             "success": "No right turns needed for 200 miles. You reach the seaside, grinning and slightly deaf.",

@@ -50,7 +50,7 @@ rename a file.
 | `game/` | The Discord side: poll cycle, embeds, buttons, menu votes (shop, activities), epitaph vote, weekly recap; `game/commands/` holds the slash commands |
 | `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file. One file holds many games: every call is for the current game (see Systems). Each thread reuses one open connection: always query through `with database.connect() as db:`, never `sqlite3.connect()` or `.close()` it |
 | `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot |
-| `tests/` | Unit tests (pytest) of the engine's rules: `test_rolls.py`, `test_modifiers.py`, `test_daily.py`; fixtures in `conftest.py` |
+| `tests/` | Unit tests (pytest) of the engine's rules: `test_rolls.py`, `test_modifiers.py`, `test_daily.py`, `test_portraits.py`, `test_experiences.py`; fixtures in `conftest.py` |
 | `logs/` | Markdown logs written by the playtester (tracked in git) |
 | `data/` | Runtime databases and pictures (git-ignored; only the **root** `data/` is ignored, not `engine/data/`) |
 
@@ -100,6 +100,7 @@ rename a file.
 - The last act (old age): `engine/twilight.py`. From `FRAIL_FROM` a nightly chance of a health scare (list in `engine/data/twilight.py`, halved when fit); the old-age death chance is doubled when frail and halved when hale (`old_age_factor()`). Senior cards in `events/twilight/`; their big successes set `bucket_` flags, and `BUCKET_LIST_GOAL` of them earns Bucket List
 - Freak mishaps: every night `MISHAP_CHANCE` of a sudden silly death (`engine/mishaps.py`, list in `engine/data/mishaps.py`, checked in `_end_of_day()` before old age), likelier when run down, rarer when fit. It keeps careful play from always reaching old age: the target is old age in at most 50% of lives (`--balance` "Died of old age"). Each mishap is in the death collection
 - Portraits and the gallery: admins give characters a picture with `/portrait` (`portrait_pictures` table, kept across lives; files in `data/images/portrait_<game>_<id>.*`). `engine/portraits.py` `featured_portraits()` matches a card to characters in `engine/data/portraits.py` by placeholder, whole word, folder or ambush hunter; the poll shows the first with a picture (`show_portrait()` in `game/identity.py`). `play_day()` saves who appeared (`appearances` table, cleared each life) for `/gallery`. A new named character is one entry in `PORTRAITS`
+- Life experiences: a plain record of things that happened and stay true for the life, like learning to drive (`engine/experiences.py`, list in `engine/data/experiences.py`, `experiences` table with the day). They never touch rolls, stats or draws: cards give one with `{"experiences": ["driving"]}` in sets (`"-driving"` takes it away) and need one with the same in conditions (`["-driving"]` on cards that teach it). Use them instead of flags for a skill or milestone that options depend on; the card checker refuses unknown ids. Playtester `set experiences driving`
 - Fitness: a 0–100 stat (starts at 50, fades without training). 70+ gives +1 on rolls that check health and faster healing; 25 or less gives −1. Numbers in `constants.py` (`FIT_FROM`, `FITNESS_FADE_EVERY`...)
 
 ## Adding an event card

@@ -40,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Drive off with it inside",
+            "conditions": {"experiences": ["driving"]},
             "description": "It can just come along, really.",
             "critical_success": "You and the raccoon drive to the coast, eat chips on the pier and watch the sunset. Strangers take photos. Possibly the best day of both your lives.",
             "success": "The raccoon turns out to be an excellent co-pilot. It reads the map, picks great music and hisses at tailgaters. Best road trip ever.",

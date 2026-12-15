@@ -54,9 +54,14 @@ conditions   (optional) Character state needed for the event to appear:
              mutations {"mutations": {"min": 2}} how many mutations
              injuries {"injuries": {"min": 1}} how many injuries
                       (engine/injuries.py)
+             experiences {"experiences": ["driving", "-x"]} has / hasn't
+                      these life experiences (engine/data/experiences.py).
+                      Use it on an option that needs a skill ("Drive to a
+                      hotel") or on a card that teaches it (["-driving"])
              Fields: happiness, health, fitness, intelligence, social,
              money, stress, income, living, partner, lovers, children,
-             pets, form, place, days_away, mutations, injuries, age, flags.
+             pets, form, place, days_away, mutations, injuries, age, flags,
+             experiences.
 weight       (optional, default 1) How likely the event is to be picked
              among the eligible ones. Crisis events use a higher weight,
              rare events (aliens!) a lower one.
@@ -211,6 +216,11 @@ sets         (optional) Fields changed on a success:
              Flags starting with "inj_" are injuries (engine/injuries.py):
              bad failures that hurt can give one by themselves, and
              "-inj_any" heals one the character has.
+    "experiences" life experiences gained: {"experiences": ["driving"]}
+                 ("-driving" takes one away). A plain record of what
+                 happened, kept for the life: it never changes rolls or
+                 stats, only which options and cards conditions allow.
+                 New ones go in engine/data/experiences.py
     "rep"        faction standing changes: {"frogs": "+2", "cult": "-1"}
                  (engine/data/factions.py). Also a condition:
                  "conditions": {"rep": {"frogs": {"min": 4}}}

@@ -20,6 +20,7 @@ from events import EVENTS, get_event
 from .cast import apply_cast_changes
 from .data.constants import MENU_MAJORITY, MENUS
 from .effects import apply_flag_changes
+from .experiences import apply_experience_changes
 from .factions import apply_rep_changes, rep_changes
 from .henchperson import sync_henchperson
 from .moodlets import sync_moodlets
@@ -156,6 +157,7 @@ def take_choice(
         "flag_changes": [],
         "combos": [],
         "rep_changes": [],
+        "experience_changes": [],
         "scheduled": [],
         "votes": votes,
         "voters": sum(votes.values()) if votes else None,
@@ -179,6 +181,9 @@ def take_choice(
         )
 
     apply_cast_changes(result["cast_changes"])
+    report["experience_changes"] = apply_experience_changes(
+        result["experience_changes"], before["day"]
+    )
 
     # Standing with the factions: the choice's own "rep", and its card's
     # faction by the outcome, as for the day's event (factions.py).

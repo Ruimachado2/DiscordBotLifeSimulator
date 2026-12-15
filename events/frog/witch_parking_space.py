@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Drive off immediately",
+            "conditions": {"experiences": ["driving"]},
             "description": "Just leave. Right now.",
             "critical_success": "You speed off as the spell hits a lamppost behind you. The lamppost is now a lovely oak tree, and you find a free space round the corner.",
             "success": "You screech out of the car park. In the mirror you see her shrug and park in the disabled bay instead.",

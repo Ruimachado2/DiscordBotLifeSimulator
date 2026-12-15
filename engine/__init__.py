@@ -42,6 +42,8 @@ Where things are:
     wanted.py      hunters after a wronged character, and their ambushes
     demon.py       the mischievous demon who moves in when life is in a rut
     moodlets.py    moods that wear off after a few days, and fuse
+    experiences.py life experiences: a record of things that happened
+                   (learning to drive...) that cards can check
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
                    the date)
@@ -73,6 +75,7 @@ from .data.cast import BUNNY, BUNNY_RELIEF_CUT, BUNNY_TAUNT_PENALTY, CAST
 from .data.constants import *
 from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS
 from .data.disasters import DISASTERS
+from .data.experiences import EXPERIENCES
 from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.moodlets import COMBOS, MOODLETS
@@ -104,6 +107,7 @@ from .depression import *
 from .disasters import *
 from .draw import *
 from .effects import *
+from .experiences import *
 from .factions import *
 from .growth import *
 from .helpers import *

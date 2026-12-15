@@ -3,6 +3,9 @@
 EVENT = {
     "id": "behind_the_wheel",
     "stages": ["teen", "young_adult"],
+    "conditions": {"experiences": ["-driving"]},
+    # Likelier than most: options elsewhere need a driver.
+    "weight": 8,
     "title": "Behind the Wheel",
     "description": (
         "You're finally old enough to learn to drive. Freedom is "
@@ -13,6 +16,7 @@ EVENT = {
     "options": [
         {
             "label": "Pay for proper lessons",
+            "sets": {"experiences": ["driving"]},
             "description": "A professional instructor. Not cheap.",
             "critical_success": "You pass with zero faults. The examiner asks how you learned to parallel park like that and takes notes.",
             "success": "You pass your test on the first try!",
@@ -27,6 +31,7 @@ EVENT = {
         },
         {
             "label": "Let a parent teach you",
+            "sets": {"experiences": ["driving"]},
             "description": "Free, but stressful for everyone.",
             "critical_success": "Your parent stays calm, you drive like a pro, and the two of you sing along to the radio. Nobody can quite believe it.",
             "success": "After a few shouting matches, you get the hang of it.",
@@ -39,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Teach yourself in a car park",
+            "sets": {"experiences": ["driving"]},
             "description": "How hard can it be?",
             "critical_success": "Within a week you can parallel park and reverse round a trolley at speed. The security guard applauds.",
             "success": "You become a surprisingly confident driver.",

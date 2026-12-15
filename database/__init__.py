@@ -22,6 +22,7 @@ one. Calling a function before choosing a game fails loudly.
     followups.py   follow-up events waiting for their day
     moments.py     /predict guesses and the last high-stakes poll
     moodlets.py    when each of the character's moods wears off
+    experiences.py life experiences (learning to drive...) and their day
     demon.py       when life last changed, for the mischievous demon
     henchperson.py the henchperson's name and loyalty
     disasters.py   how far each spreading disaster has spread
@@ -38,6 +39,7 @@ from .character import *
 from .connection import close, connect, current_game, game, select_game, use
 from .demon import *
 from .disasters import *
+from .experiences import *
 from .followups import *
 from .henchperson import *
 from .history import *

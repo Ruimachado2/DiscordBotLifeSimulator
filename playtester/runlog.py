@@ -108,6 +108,8 @@ class RunLog:
             effects += " · flags " + ", ".join(report["flag_changes"])
         for line in engine.rep_change_text(report["rep_changes"]):
             effects += " · " + line
+        for change in report["experience_changes"]:
+            effects += " · " + engine.experience_change_text(change)
         for combo in report["combos"]:
             effects += " · 💥 " + engine.combo_text(combo)
         for event_id, day in report["scheduled"]:
@@ -236,6 +238,8 @@ class RunLog:
                 effects += " · " + line
             for change in report["cast_changes"]:
                 effects += " · " + engine.cast_change_text(*change)
+            for change in report["experience_changes"]:
+                effects += " · " + engine.experience_change_text(change)
             for combo in report["combos"]:
                 effects += " · 💥 " + engine.combo_text(combo)
             for event_id, day in report["scheduled"]:

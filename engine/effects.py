@@ -97,6 +97,12 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
             final[field] = dict(value)
             continue
 
+        if field == "experiences":
+            # Life experiences gained or lost, kept as they are
+            # (experiences.py).
+            final[field] = list(value)
+            continue
+
         if isinstance(value, str) and value[:1] in "+-":
             value = max(0, stat_value(character, field) + int(value))
 

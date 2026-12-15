@@ -231,6 +231,8 @@ def show_report(report, votes_text=None):
 
     for change in report["cast_changes"]:
         print(cyan("  " + engine.cast_change_text(*change)))
+    for change in report["experience_changes"]:
+        print(cyan("  " + engine.experience_change_text(change)))
     for wish in report["wishes"]:
         print(cyan("  " + engine.wish_line(*wish).replace("*", "")))
     for flag in report["moods_ended"]:
