@@ -1,0 +1,73 @@
+# The clown's birthday: friend or foe, how it goes can turn it either way.
+
+EVENT = {
+    "id": "cast_clown_birthday",
+    "title": "The Clown's Birthday",
+    "description": (
+        "There's an invitation on your pillow, written in glitter:\n\n"
+        "'{clown} is 213 today. Party at 4 o'clock. Your house. Bring a hat.' "
+        "{clown} is already on the mantelpiece in a party hat, staring at the clock."
+    ),
+    "conditions": {"cast": {"clown": "met"}},
+    "weight": 2,
+    "options": [
+        {
+            "label": "Throw it a proper party",
+            "description": "Balloons, jelly, pass the parcel. The works.",
+            "critical_success": "It's the party of the century. {clown} wins pass the parcel, cries during the cake and gives a speech about how you're the best owner it's had in 213 years.",
+            "success": "Jelly, balloons and a very small cake. {clown} has a wonderful time and falls asleep in the trifle.",
+            "mild_success": "It's a modest do, but {clown} enjoys it. It keeps the party hat on for a week.",
+            "mild_failure": "Nobody else comes. You and {clown} sit in silence among the balloons. It's a bit sad for both of you.",
+            "failure": "The candles set off the smoke alarm and the fire brigade arrives mid-song. {clown} feels you've ruined its big day.",
+            "critical_failure": "You put 213 candles on the cake. The fire brigade has to come twice. {clown}'s best hat is a pile of ash, and it blames you.",
+            "checks": {"social": 1, "happiness": 1},
+            "effects": {"happiness": "+M", "social": "+S", "money": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"cast": {"clown": "+2"}},
+            "failure_sets": {"cast": {"clown": "-1"}},
+        },
+        {
+            "label": "Buy it a new hat",
+            "description": "A clown can never have too many.",
+            "critical_success": "You find a tiny top hat with a feather in a charity shop. {clown} puts it on and won't stop admiring itself in the kettle. You've made a friend for life.",
+            "success": "{clown} loves the hat. It wears it to bed. It wears it in the bath. It is very happy.",
+            "mild_success": "The hat is a bit big, but {clown} says it's the thought that counts, and seems to mean it.",
+            "mild_failure": "{clown} already has that hat. It doesn't say anything. It doesn't have to.",
+            "failure": "You buy it a baseball cap. {clown} looks at you as if you'd brought it a dead mouse.",
+            "critical_failure": "The hat has a price tag on it: 49p. {clown} remembers what it cost. It remembers what it's worth to you.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+S", "money": "-XS"},
+            "sets": {"cast": {"clown": "+1"}},
+            "failure_sets": {"cast": {"clown": "-1"}},
+        },
+        {
+            "label": "Sing it Happy Birthday",
+            "description": "Free, and from the heart.",
+            "critical_success": "You sing beautifully. {clown} joins in with a voice like a cracked bell, and you finish in perfect harmony. Something between you has changed.",
+            "success": "You sing it a cheerful Happy Birthday. {clown} claps its little porcelain hands. Clink, clink, clink.",
+            "mild_success": "You sing slightly off key. {clown} pretends not to notice, which is kind of it.",
+            "mild_failure": "You forget the words halfway through and hum the rest. {clown} hums back, a bit mockingly.",
+            "failure": "You sing Happy Birthday to the wrong name. {clown} goes very still.",
+            "critical_failure": "Your voice cracks so badly that {clown}'s glaze cracks too. Right across the face. It touches the crack, slowly, and looks at you.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+S"},
+            "failure_effects": {"happiness": "-S"},
+            "sets": {"cast": {"clown": "+1"}},
+            "failure_sets": {"cast": {"clown": "-2"}},
+        },
+        {
+            "label": "Pretend you didn't see the invitation",
+            "description": "It's a clown. It's not a real birthday.",
+            "critical_success": "You get away with it: {clown} thinks the invitation fell behind the radiator. It throws itself a small party and seems fine.",
+            "success": "You go out for the day. {clown} is a bit quiet when you get back, but there's no harm done.",
+            "mild_success": "You hide in the bedroom. You hear a very small party going on downstairs. It sounds lonely, but it's not your problem.",
+            "mild_failure": "{clown} finds the invitation in your bin. Unopened. It puts it back on your pillow, with 'REALLY?' written on it.",
+            "failure": "{clown} waits on the mantelpiece until midnight, wearing the party hat. It never mentions it again. It will never forget it, either.",
+            "critical_failure": "You come home to find every one of your birthday cards from your whole life on the kitchen table, cut in half.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"happiness": "-S"},
+            "failure_sets": {"cast": {"clown": "-3"}},
+        },
+    ],
+}

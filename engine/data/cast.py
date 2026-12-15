@@ -1,12 +1,12 @@
 """
 The recurring cast: people who keep coming back into a life, like a
-rival, a nosy neighbour, an odd mentor, an ex and a creepy man in a
-bunny suit. Each life gets its
+rival, a nosy neighbour, an odd mentor, an ex, a creepy man in a
+bunny suit and a cursed porcelain clown. Each life gets its
 own names for them when it starts, but the character only knows them
 once a card has introduced them.
 
 Cards use them with placeholders ({rival}, {neighbour}, {mentor}, {ex},
-{bunny})
+{bunny}, {clown})
 and need a "cast" condition on that person:
     {"cast": {"rival": "unmet"}}          not met yet (an introduction)
     {"cast": {"rival": "met"}}            met (and not gone)
@@ -31,6 +31,12 @@ they feel (OPINION_ROLL: a fan helps, a grudge gets in the way).
 
 The bunny-suit man ("bunny") is only introduced on a gloomy day, and
 taunts a depressed character while he's around (BUNNY_ numbers below).
+
+The clown ("clown") is only met at the cursed car boot sale
+(events/supernatural/super_car_boot_curse.py). How that goes decides
+whether it's a friend (befriended) or a foe (sold on, or a botched
+exorcism), or gone for good (a curse properly broken). Its own cards
+are events/cast/clown_*.py.
 
 The ex is special: whenever a partner leaves, they become the ex (and
 already met, with a grudge of EX_OPINION).
@@ -84,6 +90,20 @@ CAST: dict[str, CastRole] = {
             "Barnaby Thump",
             "Mister Nibbles",
             "Big Gary Carrot",
+        ],
+    },
+    # Met only at the cursed car boot sale; friend or foe from there.
+    "clown": {
+        "title": "cursed porcelain clown",
+        "emoji": "🤡",
+        "names": [
+            "Mr Biscuits",
+            "Coco Wobbles",
+            "Little Doris",
+            "Señor Honk",
+            "Professor Pockets",
+            "Bobo the Unforgiving",
+            "Auntie Custard",
         ],
     },
 }
