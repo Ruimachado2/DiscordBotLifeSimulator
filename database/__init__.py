@@ -28,6 +28,7 @@ one. Calling a function before choosing a game fails loudly.
     lives.py       finished lives, achievements, epitaph votes
     recap.py       daily stats and what the weekly recap reads
     reputation.py  the character's standing with each faction
+    portraits.py   characters' pictures, and who appeared in this life
     wishes.py      the character's wants and fears
 """
 
@@ -45,6 +46,7 @@ from .menus import *
 from .moments import *
 from .moodlets import *
 from .players import *
+from .portraits import *
 from .recap import *
 from .reputation import *
 from .schema import *

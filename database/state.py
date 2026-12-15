@@ -83,6 +83,7 @@ def reset_game():
         db.execute("DELETE FROM disasters WHERE game_id = ?", (game,))
         db.execute("DELETE FROM predictions WHERE game_id = ?", (game,))
         db.execute("DELETE FROM high_stakes WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM appearances WHERE game_id = ?", (game,))
         db.execute("UPDATE game_state SET recap_day = 0 WHERE game_id = ?", (game,))
 
         db.execute(

@@ -16,6 +16,7 @@ from .display import (
     show_achievements,
     show_draw,
     show_event_list,
+    show_gallery,
     show_hall,
     show_history,
     show_recap,
@@ -75,6 +76,7 @@ Commands
                   :game is this game's id ("... WHERE game_id = :game")
   stats           show the character
   recap           the weekly recap, for the whole life so far
+  gallery         everyone who has appeared in this life
   hall            show the hall of past lives
   achievements    this life's achievements, and how close the next ones are
   history         show past events
@@ -97,6 +99,7 @@ Commands
   do              activities (gym, job, course, night out); "do a" picks A
   stats           show the character
   recap           the life so far
+  gallery         everyone who has appeared in this life
   hall            the hall of past lives
   achievements    how close the next achievements are
   history         past events
@@ -224,6 +227,9 @@ def interactive_loop():
 
                 elif command == "recap":
                     show_recap()
+
+                elif command == "gallery":
+                    show_gallery()
 
                 elif command == "achievements":
                     show_achievements(database.get_character())

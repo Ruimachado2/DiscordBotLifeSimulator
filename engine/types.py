@@ -649,6 +649,35 @@ class CastRole(TypedDict):
     names: NotRequired[list[str]]
 
 
+class Portrait(TypedDict):
+    """A character the admin can give a picture (data/portraits.py)."""
+
+    title: str
+    """Who they are, after their name ("your rival")."""
+    emoji: str
+    name: NotRequired[str]
+    """A fixed name ("Pib"); without one, placeholder names them."""
+    placeholder: NotRequired[str]
+    """The card placeholder ({rival}) that names them and features them."""
+    words: NotRequired[list[str]]
+    """Whole words in a card's text that feature them ("Pib")."""
+    categories: NotRequired[list[str]]
+    """Card folders that always feature them."""
+    ambush: NotRequired[str]
+    """Ambush cards of this hunter feature them."""
+
+
+class Appearance(TypedDict):
+    """Someone who appeared in this life, for the gallery."""
+
+    portrait: str
+    name: str
+    title: str
+    emoji: str
+    first_day: int
+    times: int
+
+
 class Wish(TypedDict):
     """Something the character wants, or is afraid of (data/wishes.py)."""
 

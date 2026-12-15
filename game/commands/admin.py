@@ -1,6 +1,6 @@
 """
-Admin commands: /start, /name, /pace, /shoplimit, /activitylimit,
-/nextday, /reset.
+Admin commands: /start, /name, /portrait, /pace, /shoplimit,
+/activitylimit, /nextday, /reset.
 """
 
 import discord
@@ -12,7 +12,13 @@ import engine
 from ..client import bot
 from ..cycle import finish_day, start_day
 from ..epitaph import pending_epitaph, settle_epitaph
-from ..identity import dress_embed, set_life_identity
+from ..identity import (
+    dress_embed,
+    image_attachment,
+    remove_portrait,
+    set_life_identity,
+    set_portrait,
+)
 from ..menus import MENU_MINUTES, MENU_TEXT, MENU_VISITS, visits_left
 from ..schedule import PACES, crazy_hours_text, poll_hours
 from ..text import legacy_text, personality_block
@@ -185,6 +191,106 @@ async def name(
     await interaction.followup.send(**dress_embed(embed, character, large=True))
 
 
+def portrait_label(portrait):
+    """How the admin sees a character in the list: "😈 Pib, the mischievous demon"."""
+
+    info = engine.PORTRAITS[portrait]
+
+    if "name" in info:
+        return f"{info['emoji']} {info['name']}, {info['title']}"
+
+    return f"{info['emoji']} {info['title'][0].upper()}{info['title'][1:]}"
+
+
+async def portrait_choices(interaction: discord.Interaction, current: str):
+    """The characters matching what the admin has typed so far (25 at most)."""
+
+    typed = current.lower()
+    return [
+        app_commands.Choice(name=portrait_label(portrait), value=portrait)
+        for portrait in engine.PORTRAITS
+        if typed in portrait_label(portrait).lower() or typed in portrait
+    ][:25]
+
+
+@bot.tree.command(
+    name="portrait",
+    description="Give a game character (Pib, the rival, the partner...) a picture for their events.",
+)
+@app_commands.describe(
+    character="Who the picture is of",
+    image="A picture or GIF of them",
+    image_url="A link to a picture or GIF instead of uploading one",
+    remove="Take their picture away",
+)
+@app_commands.autocomplete(character=portrait_choices)
+@app_commands.checks.has_permissions(administrator=True)
+async def portrait(
+    interaction: discord.Interaction,
+    character: str,
+    image: discord.Attachment | None = None,
+    image_url: str | None = None,
+    remove: bool = False,
+):
+
+    if character not in engine.PORTRAITS:
+        await interaction.response.send_message("Pick a character from the list.", ephemeral=True)
+        return
+
+    label = portrait_label(character)
+
+    if remove:
+        remove_portrait(character)
+        await interaction.response.send_message(f"🖼️ {label} no longer has a picture.")
+        return
+
+    if image is None and not image_url:
+        # Nothing to change: show the picture they have now.
+        url, file = image_attachment(database.get_pictures().get(character), "portrait")
+
+        if not url:
+            await interaction.response.send_message(
+                f"{label} has no picture yet. Add one with `image` or `image_url`.",
+                ephemeral=True,
+            )
+            return
+
+        embed = discord.Embed(title=label, color=discord.Color.teal())
+        embed.set_image(url=url)
+        send = {"embed": embed, "ephemeral": True}
+
+        if file:
+            send["file"] = file
+
+        await interaction.response.send_message(**send)
+        return
+
+    # Saving an uploaded picture can take a moment.
+    await interaction.response.defer()
+    error = await set_portrait(character, image, image_url)
+
+    if error:
+        await interaction.followup.send(f"⚠️ {error}", ephemeral=True)
+        return
+
+    url, file = image_attachment(database.get_pictures()[character], "portrait")
+    embed = discord.Embed(
+        title=f"🖼️ {label}",
+        description="Their picture now shows on polls they're in, and in `/gallery`.",
+        color=discord.Color.teal(),
+    )
+
+    if url:
+        embed.set_image(url=url)
+
+    send = {"embed": embed}
+
+    if file:
+        send["file"] = file
+
+    await interaction.followup.send(**send)
+
+
 @bot.tree.command(name="nextday", description="Force the current voting session to end.")
 @app_commands.checks.has_permissions(administrator=True)
 async def nextday(interaction: discord.Interaction):
@@ -218,6 +324,7 @@ async def reset(interaction: discord.Interaction):
 @nextday.error
 @reset.error
 @name.error
+@portrait.error
 @pace.error
 @shoplimit.error
 @activitylimit.error
