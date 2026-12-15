@@ -830,6 +830,7 @@ Some people keep coming back. Every life has its own:
 | 🧙 Mysterious mentor | Professor Quill, Madame Zeta, Sensei Kevin... |
 | 💔 Ex | Whoever the character's last partner was |
 | 🐰 Creepy man in the bunny suit | Mr Flopsy, Sir Hopsalot, Big Gary Carrot... Only met on a gloomy day (see [Depression](#12-depression)) |
+| 🤡 Cursed porcelain clown | Mr Biscuits, Coco Wobbles, Bobo the Unforgiving... Only met at the cursed car boot sale (see below) |
 
 They get their names when the life starts, but the character only
 knows them once an event has introduced them. After that they turn up
@@ -850,10 +851,21 @@ also send someone away for good, or turn them into the character's
 best friend. A partner who leaves becomes the ex, starting as "not a
 fan".
 
+**The porcelain clown**: once a life, the character may buy a cursed
+clown at a car boot sale, and the channel's choice decides what it
+becomes. Befriending it (or reading the small print politely) makes it
+a friend; selling it on, or getting any of those wrong, makes it hold a
+grudge; a successful exorcism gets rid of it for good. A friendly
+clown offers to help out and, once it's "a big fan" (4 or more), may
+ask to be the character's best friend. A clown with a grudge comes
+back for revenge, and at −4 or worse it takes over the house, which is
+the channel's chance to smash it, sign a peace treaty or hand it back
+to the old woman who sold it. Its birthday can turn it either way.
+
 ### Pictures and the gallery 🖼️
 
 Your server's admins can give the game's characters a picture: Pib,
-Grizelda, Crumbles the toaster, the rival, neighbour, mentor and ex,
+Grizelda, Crumbles the toaster, the rival, neighbour, mentor, ex and clown,
 the partner, a lover, the children, the pets, the best friend, the
 henchperson and the hunters who come after a wanted character. When a
 poll's event features one of them, their picture shows on the poll.

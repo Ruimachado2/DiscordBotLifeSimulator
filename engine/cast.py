@@ -1,6 +1,7 @@
 """
 The recurring cast (data/cast.py): a rival, a nosy neighbour, a mentor,
-an ex and a man in a bunny suit who keep coming back. Each has a name, an opinion of the
+an ex, a man in a bunny suit and a cursed porcelain clown who keep
+coming back. Each has a name, an opinion of the
 character (-5 to 5) and whether they have met. Cards meet them, change
 their opinion and test it; the opinion helps or hurts rolls on cards
 that feature them.
