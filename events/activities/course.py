@@ -17,7 +17,6 @@ EVENT = {
             "failure": "You pay, then realise the course is in a language you don't speak. Which is the language it's teaching. You drop out.",
             "critical_failure": "You set fire to the pottery wheel on day one. Nobody knew that was possible. You are politely asked not to come back.",
             "checks": {"intelligence": 1},
-            "conditions": {"money": {"min": 15}},
             "effects": {"money": "-M", "stress": "+S", "intelligence": "+M"},
             "failure_effects": {"happiness": "-S"},
             "followup": {"event": "course_exam", "in_days": 4},

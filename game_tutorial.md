@@ -488,6 +488,9 @@ anything else to go wrong.
   no job gets up to 3 a day towards the debt.
 - **Debt advice**: when money is −60 or lower, a debt advice event can
   turn up.
+- **The car boot sale**: when money is −25 or lower, a car boot sale can
+  turn up. Sell the car, the hot tub or the gaming PC, or cancel the gym
+  and the season ticket, to stop their daily costs (if someone buys).
 - **Moving home**: an eviction can send them back to their parents.
 - And of course: a job.
 

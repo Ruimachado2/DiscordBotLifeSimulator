@@ -16,7 +16,7 @@ EVENT = {
             "mild_failure": "You spend most of the session working out how the rowing machine turns on. It doesn't. You row in silence, on nothing.",
             "failure": "You forget your trainers and train in your work shoes. Every step squeaks. Everyone hears. Nobody forgets.",
             "critical_failure": "You fall off the treadmill in front of the whole spin class. It's on someone's story by lunchtime, with music.",
-            "conditions": {"flags": ["-item_gym"], "money": {"min": 10}},
+            "conditions": {"flags": ["-item_gym"]},
             "checks": {"fitness": 1},
             "effects": {"money": "-S", "fitness": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
