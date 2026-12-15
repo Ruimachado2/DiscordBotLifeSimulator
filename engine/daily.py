@@ -23,6 +23,7 @@ from .data.constants import (
     FRIENDS_HELP_WHEN,
     GROWN_UP_CHILDREN,
     HEALTH_RECOVERY_PER_DAY,
+    ITEMS_UNPAID_BELOW,
     LIFESTYLE_FREE_MONEY,
     LIFESTYLE_SPENDING,
     LIVING,
@@ -242,7 +243,8 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
 def debt_upkeep(character: Character, money_after: int) -> list[Upkeep]:
     """
     What debt does today: parents chip in for a broke character still
-    at home, and what's left owing weighs on them, more the deeper it is
+    at home (housing benefit pays the rent of one who has moved out), and
+    what's left owing weighs on them, more the deeper it is
     (but debt alone never pushes stress past DEBT_STRESS_CAP).
     """
 
@@ -251,9 +253,16 @@ def debt_upkeep(character: Character, money_after: int) -> list[Upkeep]:
 
     lines: list[Upkeep] = []
 
-    if character["living"] == "parents" and not character["income"]:
-        help_out = min(PARENTS_HELP_PER_DAY, -money_after)
-        lines.append(("Parents help out", {"money": help_out}))
+    if not character["income"]:
+        if character["living"] == "parents":
+            reason, most = "Parents help out", PARENTS_HELP_PER_DAY
+        else:
+            # Housing benefit: the rent is covered, so a jobless life
+            # doesn't sink deeper on rent alone.
+            reason, most = "Housing benefit", living_cost(character)
+
+        help_out = min(most, -money_after)
+        lines.append((reason, {"money": help_out}))
         money_after += help_out
 
     if money_after < -SMALL_DEBT:
@@ -271,12 +280,19 @@ def debt_upkeep(character: Character, money_after: int) -> list[Upkeep]:
 
 
 def item_upkeep(character: Character) -> list[Upkeep]:
-    """What owned items do every day (running costs, small joys)."""
+    """
+    What owned items (and other traits) do every day: running costs and
+    small joys. Deep in debt, shop items with running costs stop their
+    direct debits, so they cost nothing and give nothing until the debt is
+    smaller.
+    """
 
+    unpaid = character["money"] < ITEMS_UNPAID_BELOW
     return [
         (trait["name"], dict(trait["daily"]))
-        for _, trait in traits_of(character)
+        for flag, trait in traits_of(character)
         if trait.get("daily")
+        and not (unpaid and flag.startswith("item_") and trait["daily"].get("money", 0) < 0)
     ]
 
 

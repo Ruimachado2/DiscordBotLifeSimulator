@@ -22,12 +22,15 @@ def test_no_debt_no_toll(character: Character) -> None:
 
 
 def test_small_debt_is_a_small_toll(character: Character) -> None:
+    character["income"] = 10
+
     for owed in (1, engine.SMALL_DEBT):
         lines = engine.debt_upkeep(character, -owed)
         assert lines == [("A little in debt", dict(engine.SMALL_DEBT_TOLL))]
 
 
 def test_deeper_debt_is_the_full_toll(character: Character) -> None:
+    character["income"] = 10
     lines = engine.debt_upkeep(character, -(engine.SMALL_DEBT + 1))
     assert lines == [("In debt", dict(engine.DEBT_TOLL))]
 
@@ -69,6 +72,35 @@ def test_parents_never_pay_past_zero(character: Character) -> None:
     for owed in range(1, engine.PARENTS_HELP_PER_DAY + 1):
         lines = engine.debt_upkeep(character, -owed)
         assert lines == [("Parents help out", {"money": owed})]
+
+
+def test_housing_benefit_pays_the_rent_of_a_jobless_debtor(character: Character) -> None:
+    for living in ("shared", "own_place"):
+        character["living"] = living
+        rent = engine.living_cost(character)
+        lines = engine.debt_upkeep(character, -500)
+        assert toll(lines, "Housing benefit") == {"money": rent}
+        assert toll(lines, "In debt") is not None
+
+
+def test_housing_benefit_never_pays_past_zero(character: Character) -> None:
+    assert engine.debt_upkeep(character, -2) == [("Housing benefit", {"money": 2})]
+
+
+def test_no_housing_benefit_with_a_job(character: Character) -> None:
+    character["income"] = 10
+    assert toll(engine.debt_upkeep(character, -500), "Housing benefit") is None
+
+
+def test_items_stop_costing_deep_in_debt(character: Character) -> None:
+    character["flags"] = ["item_car", "item_season_ticket", "item_gaming_pc"]
+    character["money"] = engine.ITEMS_UNPAID_BELOW
+    paid = [name for name, _ in engine.item_upkeep(character)]
+    assert len(paid) == 3
+
+    character["money"] = engine.ITEMS_UNPAID_BELOW - 1
+    unpaid = dict(engine.item_upkeep(character))
+    assert unpaid == {"Gaming PC": {"social": -1}}
 
 
 def test_parents_help_can_ease_deep_debt_to_small(character: Character) -> None:
