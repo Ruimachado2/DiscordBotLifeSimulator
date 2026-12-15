@@ -46,6 +46,7 @@ from .data.constants import (
     TOKEN_EVERY,
     TOKENS_MAX,
 )
+from .data.demon import DEMON_EMOJI, DEMON_NAME
 from .dates import omen_for, omen_modifiers
 from .demon import demon_money, demon_pranks, update_demon
 from .depression import update_depression
@@ -366,7 +367,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
     if effects != result["effects"]:
         result["effects"] = effects
         report["demon_news"].append(
-            f"😈 Pib loves a gamble: the money became {effects['money']:+d}."
+            f"{DEMON_EMOJI} {DEMON_NAME} loves a gamble: the money became {effects['money']:+d}."
         )
 
     database.update_character(effects)

@@ -8,6 +8,7 @@ from discord import app_commands
 
 import database
 import engine
+from engine import EMOJI
 
 from ..client import bot
 from ..cycle import finish_day, start_day
@@ -59,14 +60,14 @@ async def start(
     error = await set_life_identity(name, image, image_url)
 
     if error:
-        await interaction.followup.send(f"⚠️ {error}", ephemeral=True)
+        await interaction.followup.send(f"{EMOJI.ERROR} {error}", ephemeral=True)
 
     character = database.get_character()
     life = engine.life_name(character)
 
     if new:
         message = (
-            f"👶 A new life begins: **{life}**! The community has a fresh "
+            f"{EMOJI.NEW_LIFE} A new life begins: **{life}**! The community has a fresh "
             "16-year-old to look after."
         )
 
@@ -106,7 +107,7 @@ async def pace(interaction: discord.Interaction, polls_per_day: app_commands.Cho
     hours = ", ".join(f"{h:02d}:00" for h in poll_hours(polls_per_day.value))
 
     await interaction.response.send_message(
-        f"⏱️ Now **{polls_per_day.value} poll(s) a day**, changing over at "
+        f"{EMOJI.PACE} Now **{polls_per_day.value} poll(s) a day**, changing over at "
         f"{hours}. The open poll still closes at its own time. On a crazy day "
         f"there's also a new poll {crazy_hours_text()}."
     )
@@ -178,12 +179,12 @@ async def name(
     error = await set_life_identity(name, image, image_url)
 
     if error:
-        await interaction.followup.send(f"⚠️ {error}", ephemeral=True)
+        await interaction.followup.send(f"{EMOJI.ERROR} {error}", ephemeral=True)
         return
 
     character = database.get_character()
     embed = discord.Embed(
-        title=f"✨ Meet {engine.life_name(character)}",
+        title=f"{EMOJI.MEET} Meet {engine.life_name(character)}",
         description="This life has a new name and look.",
         color=discord.Color.teal(),
     )
@@ -241,7 +242,9 @@ async def portrait(
 
     if remove:
         remove_portrait(character)
-        await interaction.response.send_message(f"🖼️ {label} no longer has a picture.")
+        await interaction.response.send_message(
+            f"{EMOJI.PORTRAIT} {label} no longer has a picture."
+        )
         return
 
     if image is None and not image_url:
@@ -270,12 +273,12 @@ async def portrait(
     error = await set_portrait(character, image, image_url)
 
     if error:
-        await interaction.followup.send(f"⚠️ {error}", ephemeral=True)
+        await interaction.followup.send(f"{EMOJI.ERROR} {error}", ephemeral=True)
         return
 
     url, file = image_attachment(database.get_pictures()[character], "portrait")
     embed = discord.Embed(
-        title=f"🖼️ {label}",
+        title=f"{EMOJI.PORTRAIT} {label}",
         description="Their picture now shows on polls they're in, and in `/gallery`.",
         color=discord.Color.teal(),
     )

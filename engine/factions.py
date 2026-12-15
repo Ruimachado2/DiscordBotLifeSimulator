@@ -9,6 +9,7 @@ from typing import cast
 import database
 
 from .data.constants import CRITICAL_FAILURE, CRITICAL_SUCCESS, MIXED_SUCCESS
+from .data.emojis import EMOJI
 from .data.factions import FACTIONS, REP_MAX, REP_MIN, REP_WORDS
 from .types import Event, RollResult
 
@@ -91,7 +92,7 @@ def rep_change_text(changes: list[tuple[str, int, int]]) -> list[str]:
 
     for key, before, after in changes:
         faction = FACTIONS[key]
-        arrow = "📈" if after > before else "📉"
+        arrow = EMOJI.STANDING_UP if after > before else EMOJI.STANDING_DOWN
         lines.append(
             f"{arrow} {faction['emoji']} {faction['name']}: {after:+d} ({rep_word(after)})"
         )

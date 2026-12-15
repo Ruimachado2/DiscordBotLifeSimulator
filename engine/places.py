@@ -23,6 +23,7 @@ import database
 from events import get_event
 
 from .data.constants import HOMESICK, JOB_WAITS_DAYS
+from .data.emojis import EMOJI
 from .data.places import HOME, PLACES
 from .effects import apply_flag_changes
 from .types import Character, Event, Place, Upkeep
@@ -126,7 +127,9 @@ def update_place(character: Character) -> list[str]:
         and days_away(character) >= JOB_WAITS_DAYS
     ):
         database.set_character(income=0)
-        news.append("💼 Your job at home has been given to someone else. You're unemployed.")
+        news.append(
+            f"{EMOJI.JOB} Your job at home has been given to someone else. You're unemployed."
+        )
 
     if place.get("time_stands_still"):
         waiting = {

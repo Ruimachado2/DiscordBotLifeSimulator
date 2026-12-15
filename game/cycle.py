@@ -9,7 +9,7 @@ import discord
 
 import database
 import engine
-from engine import available_options, choose_event
+from engine import EMOJI, available_options, choose_event
 from events import EVENTS
 
 from .channel import find_channel
@@ -101,7 +101,7 @@ async def start_day(bot, channel):
 
     if mark_high_stakes(day):
         embed.add_field(
-            name="🔥 High stakes",
+            name=f"{EMOJI.HIGH_STAKES} High stakes",
             value=(
                 f"This week's big decision: whatever happens counts "
                 f"×{engine.HIGH_STAKES_MULTIPLIER:g}, good and bad."
@@ -155,8 +155,8 @@ def predictions_text(right):
     lines = []
 
     for user_id, guess, earned in right:
-        reward = " and earned a personal token 🪙" if earned else ""
-        lines.append(f"🔮 <@{user_id}> called {engine.PREDICTIONS[guess]}{reward}.")
+        reward = f" and earned a personal token {EMOJI.PERSONAL_TOKEN}" if earned else ""
+        lines.append(f"{EMOJI.PREDICTION} <@{user_id}> called {engine.PREDICTIONS[guess]}{reward}.")
 
     return "\n".join(lines)
 
@@ -258,7 +258,7 @@ async def finish_day(bot):
     if report["result"]:
         await channel.send(**dress_embed(results_embed(report, votes), report["before"]))
     elif report["achievements"]:
-        await channel.send("🏆 " + achievements_text(report["achievements"]))
+        await channel.send(f"{EMOJI.ACHIEVEMENT} " + achievements_text(report["achievements"]))
     else:
         await channel.send("Nobody voted today! The day passes without a decision.")
 
@@ -270,21 +270,25 @@ async def finish_day(bot):
 
         if report["result"] and report["result"]["deadly"] and blamed:
             await channel.send(
-                "☠️ **Voted for this:** " + ", ".join(f"<@{user}>" for user in blamed),
+                f"{EMOJI.BLAMED} **Voted for this:** " + ", ".join(f"<@{user}>" for user in blamed),
                 allowed_mentions=discord.AllowedMentions.none(),
             )
 
         await start_epitaph_vote(channel, report)
     else:
-        embed = discord.Embed(title=f"🌙 End of day {day}", color=discord.Color.blurple())
+        embed = discord.Embed(
+            title=f"{EMOJI.END_OF_DAY} End of day {day}", color=discord.Color.blurple()
+        )
 
         if report["upkeep"]:
-            embed.add_field(name="🧾 Daily life", value=upkeep_text(report), inline=False)
+            embed.add_field(
+                name=f"{EMOJI.DAILY_LIFE} Daily life", value=upkeep_text(report), inline=False
+            )
 
         spells = spells_ended_text(report)
 
         if spells:
-            embed.add_field(name="🔮 Spells", value=spells, inline=False)
+            embed.add_field(name=f"{EMOJI.SPELLS} Spells", value=spells, inline=False)
 
         if report["birthday"]:
             age = report["after"]["age"]
@@ -293,10 +297,12 @@ async def finish_day(bot):
             if engine.stage_of(age) != engine.stage_of(age - 1):
                 text += f" A new chapter begins: **{engine.stage_name(age)}**."
 
-            embed.add_field(name="🎂 Happy birthday!", value=text, inline=False)
+            embed.add_field(name=f"{EMOJI.BIRTHDAY} Happy birthday!", value=text, inline=False)
 
         embed.add_field(
-            name="📈 Character status", value=status_text(report["after"]), inline=False
+            name=f"{EMOJI.STATUS_UPDATE} Character status",
+            value=status_text(report["after"]),
+            inline=False,
         )
 
         await channel.send(**dress_embed(embed, report["after"]))
@@ -329,7 +335,7 @@ async def veto(channel, state, event, day):
     tokens = database.get_character()["tokens"]
 
     await channel.send(
-        f"🎟️ **Vetoed!** The community spent a token to skip "
+        f"{EMOJI.VETO} **Vetoed!** The community spent a token to skip "
         f"*{event['title']}*. Here's something else instead. "
         f"({tokens} token(s) left)"
     )
@@ -365,7 +371,7 @@ def spells_ended_text(report):
     if report["backfires"]:
         names = ", ".join(f"**{name}**" for name in report["backfires"])
         lines.append(
-            f"🔁 The natural {engine.CURSE_BREAKS_ON} broke the curse and sent it back: "
+            f"{EMOJI.CURSE_BACKFIRE} The natural {engine.CURSE_BREAKS_ON} broke the curse and sent it back: "
             f"{names} lost every token they had, and the character trusts them a bit less."
         )
 

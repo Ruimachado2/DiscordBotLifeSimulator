@@ -7,12 +7,11 @@ import discord
 
 import database
 import engine
+from engine import EMOJI
 
 from .channel import find_channel
 from .identity import dress_embed
 from .text import STAT_LABELS
-
-MEDALS = ("🥇", "🥈", "🥉")
 
 
 def moment_text(row):
@@ -22,7 +21,7 @@ def moment_text(row):
     )
 
 
-def recap_embed(data, character, title="📅 Weekly recap"):
+def recap_embed(data, character, title=f"{EMOJI.RECAP} Weekly recap"):
     """The recap as an embed (data from engine.recap)."""
 
     life = engine.life_name(character)
@@ -41,7 +40,7 @@ def recap_embed(data, character, title="📅 Weekly recap"):
     )
 
     embed.add_field(
-        name="📈 How the stats moved",
+        name=f"{EMOJI.RECAP_STATS} How the stats moved",
         value="\n".join(
             f"{STAT_LABELS[stat]} {first} → **{last}** `{spark}`"
             for stat, (first, last, spark) in data["stats"].items()
@@ -50,25 +49,35 @@ def recap_embed(data, character, title="📅 Weekly recap"):
     )
 
     if data["best"]:
-        embed.add_field(name="🌟 Best moment", value=moment_text(data["best"]), inline=False)
+        embed.add_field(
+            name=f"{EMOJI.BEST_MOMENT} Best moment", value=moment_text(data["best"]), inline=False
+        )
 
     if data["worst"]:
-        embed.add_field(name="💥 Worst moment", value=moment_text(data["worst"]), inline=False)
+        embed.add_field(
+            name=f"{EMOJI.WORST_MOMENT} Worst moment",
+            value=moment_text(data["worst"]),
+            inline=False,
+        )
 
     if data["achievements"]:
-        embed.add_field(name="🏆 Achievements", value=", ".join(data["achievements"]), inline=False)
+        embed.add_field(
+            name=f"{EMOJI.ACHIEVEMENT} Achievements",
+            value=", ".join(data["achievements"]),
+            inline=False,
+        )
 
     if data["voters"]:
         embed.add_field(
-            name="🗳️ Most active voters",
+            name=f"{EMOJI.VOTERS} Most active voters",
             value="\n".join(
-                f"{MEDALS[i]} **{name}**: {days} day{'s' if days != 1 else ''}"
+                f"{EMOJI.MEDALS[i]} **{name}**: {days} day{'s' if days != 1 else ''}"
                 for i, (name, days) in enumerate(data["voters"])
             ),
             inline=False,
         )
 
-    footer = f"🧬 {engine.personality_text(character)}"
+    footer = f"{EMOJI.PERSONALITY} {engine.personality_text(character)}"
     momentum = engine.momentum_text(character)
 
     if momentum:

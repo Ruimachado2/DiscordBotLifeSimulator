@@ -17,7 +17,7 @@ from typing import Literal
 
 import database
 
-from .data.cast import BUNNY, BUNNY_RELIEF_CUT, BUNNY_TAUNT_PENALTY, MET
+from .data.cast import BUNNY, BUNNY_RELIEF_CUT, BUNNY_TAUNT_PENALTY, CAST, MET
 from .data.constants import (
     DEPRESSED_DAILY,
     DEPRESSED_HAPPINESS_NORMAL,
@@ -29,6 +29,7 @@ from .data.constants import (
     GOOD_DAY_RELIEF,
     RECOVERY_HAPPINESS,
 )
+from .data.emojis import EMOJI
 from .effects import apply_flag_changes
 from .types import Character, Modifier, Option, Upkeep
 
@@ -136,7 +137,7 @@ def depression_modifiers(option: Option, character: Character) -> list[Modifier]
 
     # The way out is spared the depression's own penalty, but not his taunts.
     name = taunter()
-    return [(f"🐰 {name} sniggers", -BUNNY_TAUNT_PENALTY)] if name else []
+    return [(f"{CAST[BUNNY]['emoji']} {name} sniggers", -BUNNY_TAUNT_PENALTY)] if name else []
 
 
 def depression_upkeep(character: Character) -> list[Upkeep]:
@@ -156,14 +157,18 @@ def depression_text(character: Character) -> str:
 
     if is_depressed(character):
         name = taunter()
-        taunts = f"\n🐰 {name} keeps taunting you: good days help less" if name else ""
+        taunts = (
+            f"\n{CAST[BUNNY]['emoji']} {name} keeps taunting you: good days help less"
+            if name
+            else ""
+        )
         return (
-            f"🌫️ Depressed: -{DEPRESSED_ROLL_PENALTY} to every roll "
+            f"{EMOJI.DEPRESSED} Depressed: -{DEPRESSED_ROLL_PENALTY} to every roll "
             f"(gloom {character['gloom']}; good days help it lift){taunts}"
         )
 
     if character["gloom"] >= DEPRESSION_AT // 2:
-        return f"🌧️ Feeling the gloom: {character['gloom']}/{DEPRESSION_AT} towards depression"
+        return f"{EMOJI.GLOOM} Feeling the gloom: {character['gloom']}/{DEPRESSION_AT} towards depression"
 
     return ""
 
@@ -173,12 +178,12 @@ def depression_change_text(change: DepressionChange | None) -> str:
 
     if change == "started":
         return (
-            "🌫️ The low days have caught up: depression sets in. "
+            f"{EMOJI.DEPRESSED} The low days have caught up: depression sets in. "
             f"-{DEPRESSED_ROLL_PENALTY} to every roll, happiness settles lower, "
             "and friendships slip, until enough good days lift it."
         )
 
     if change == "lifted":
-        return "🌤️ The fog lifts. The depression is over, and colours look brighter again."
+        return f"{EMOJI.DEPRESSION_LIFTS} The fog lifts. The depression is over, and colours look brighter again."
 
     return ""

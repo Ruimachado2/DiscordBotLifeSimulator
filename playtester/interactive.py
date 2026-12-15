@@ -8,6 +8,7 @@ from datetime import datetime
 
 import database
 import engine
+from engine import EMOJI
 from events import get_event
 
 from . import play_view, runlog, session
@@ -387,7 +388,7 @@ def interactive_loop():
                         log_note(f"Tie between {letters}: randomly picked {chr(65 + winner)}")
                     if possession:
                         line = (
-                            f"  👻 Voter #{possession['voter']} was possessed: their vote for "
+                            f"  {EMOJI.POSSESSION} Voter #{possession['voter']} was possessed: their vote for "
                             f"{chr(65 + possession['was'])} became a vote for {chr(65 + possession['now'])}"
                             + (
                                 " (it changed the decision!)"

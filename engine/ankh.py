@@ -10,6 +10,7 @@ import random
 import database
 
 from .data.ankh import ANKH_FLAG, ANKH_HEALTH, COMEBACKS
+from .data.emojis import EMOJI
 from .data.forms import FORMS
 from .data.places import HOME
 from .effects import apply_flag_changes
@@ -59,6 +60,6 @@ def cheat_death(character: Character) -> str | None:
         )
 
     return (
-        f"☥ {(character['cause_of_death'] or 'Died').rstrip('.')}... nearly. The Ankh crumbles to dust, "
+        f"{EMOJI.ANKH} {(character['cause_of_death'] or 'Died').rstrip('.')}... nearly. The Ankh crumbles to dust, "
         f"and they come back {text}."
     )

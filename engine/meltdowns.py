@@ -19,6 +19,7 @@ from .data.constants import (
     SPIRAL_BONUS,
     SPIRAL_DAYS,
 )
+from .data.emojis import EMOJI
 from .options import meets_conditions, real_options
 from .stages import fits_age, fits_form
 from .types import Character, Event
@@ -93,7 +94,7 @@ def meltdown_risk_text(character: Character) -> str | None:
         return None
 
     spiral = recent_meltdowns(character)
-    text = f"🌋 Meltdown risk: {round(chance * 100)}%"
+    text = f"{EMOJI.MELTDOWN} Meltdown risk: {round(chance * 100)}%"
 
     if spiral:
         text += f" (spiralling: {spiral} recent meltdown{'s' if spiral > 1 else ''})"

@@ -13,6 +13,7 @@ from .data.constants import (
     SLUMP_AFTER,
     SUCCESS,
 )
+from .data.emojis import EMOJI
 from .data.personality import (
     CHOICE_CHECKS,
     GROWTH_THRESHOLD,
@@ -70,10 +71,12 @@ def momentum_text(character: Character) -> str:
     momentum = character.get("momentum") or 0
 
     if momentum >= ROLL_AFTER:
-        return f"🔥 On a roll: {momentum} successes in a row (+{MOMENTUM_BONUS} to rolls)"
+        return f"{EMOJI.ON_A_ROLL} On a roll: {momentum} successes in a row (+{MOMENTUM_BONUS} to rolls)"
 
     if momentum <= -SLUMP_AFTER:
-        return f"🌧️ In a slump: {-momentum} failures in a row (-{MOMENTUM_BONUS} to rolls)"
+        return (
+            f"{EMOJI.SLUMP} In a slump: {-momentum} failures in a row (-{MOMENTUM_BONUS} to rolls)"
+        )
 
     return ""
 
@@ -88,13 +91,13 @@ def momentum_change_text(change: tuple[int, int] | None) -> str:
 
     if new == ROLL_AFTER:
         return (
-            f"🔥 On a roll! {new} high successes in a row: "
+            f"{EMOJI.ON_A_ROLL} On a roll! {new} high successes in a row: "
             f"+{MOMENTUM_BONUS} to every roll until the streak breaks."
         )
 
     if new == -SLUMP_AFTER:
         return (
-            f"🌧️ In a slump: {-new} failures in a row. "
+            f"{EMOJI.SLUMP} In a slump: {-new} failures in a row. "
             f"-{MOMENTUM_BONUS} to every roll until something works."
         )
 

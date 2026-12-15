@@ -8,7 +8,7 @@ import math
 import discord
 
 import database
-from engine import available_options
+from engine import EMOJI, available_options
 
 from .games import GameView
 
@@ -55,7 +55,7 @@ class LuckyButton(discord.ui.Button):
     def __init__(self, day):
         super().__init__(
             label="Lucky token",
-            emoji="🍀",
+            emoji=EMOJI.LUCKY,
             style=discord.ButtonStyle.success,
             custom_id=f"life_lucky_{day}",
         )
@@ -74,7 +74,7 @@ class LuckyButton(discord.ui.Button):
 
         await interaction.response.send_message(
             (
-                "🍀 You want to use a lucky token if the roll fails. "
+                f"{EMOJI.LUCKY} You want to use a lucky token if the roll fails. "
                 if on
                 else "You no longer want to use a lucky token. "
             )

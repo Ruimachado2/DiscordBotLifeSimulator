@@ -4,6 +4,7 @@ day went.
 """
 
 import engine
+from engine import EMOJI
 
 from .output import (
     bold,
@@ -240,7 +241,11 @@ def show_report(report, votes_text=None):
     for line in report["sponsors"]:
         print(cyan("  " + line))
     for name in report["backfires"]:
-        print(yellow(f"  🔁 The natural 20 broke {name}'s curse: it backfired on them"))
+        print(
+            yellow(
+                f"  {EMOJI.CURSE_BACKFIRE} The natural 20 broke {name}'s curse: it backfired on them"
+            )
+        )
     for flag in report["spells_ended"]:
         print(dim(f"  {engine.SPELLS[flag]['name']} wore off"))
 

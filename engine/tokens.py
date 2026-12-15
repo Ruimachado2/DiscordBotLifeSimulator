@@ -18,6 +18,7 @@ from typing import cast
 import database
 
 from .data.constants import MIXED_SUCCESS, TOKENS_MAX
+from .data.emojis import EMOJI
 from .data.tokens import (
     BACKFIRE_FAVOUR,
     BLESS_FAVOUR,
@@ -328,9 +329,9 @@ def player_text(user_id: int, character: Character) -> str:
     row = player(user_id)
     left = INTERACTIONS_PER_TOKEN - row["interactions"] % INTERACTIONS_PER_TOKEN
     lines = [
-        f"🪙 **Tokens:** {row['tokens']} of {PERSONAL_TOKENS_MAX}"
+        f"{EMOJI.PERSONAL_TOKEN} **Tokens:** {row['tokens']} of {PERSONAL_TOKENS_MAX}"
         + (f" (next one in {left} vote(s))" if row["tokens"] < PERSONAL_TOKENS_MAX else ""),
-        f"💗 **The character:** {favour_word(row['favour'])} ({row['favour']:+d})",
+        f"{EMOJI.FAVOUR} **The character:** {favour_word(row['favour'])} ({row['favour']:+d})",
     ]
 
     if row["favour"] <= DISLIKED_AT:
@@ -380,19 +381,19 @@ def settle_loud_voices(
         vote = user_votes.get(action["user_id"])
 
         if vote is None:
-            lines.append(f"📣 {name} warmed up their loud voice, then didn't vote.")
+            lines.append(f"{EMOJI.LOUD_VOICE} {name} warmed up their loud voice, then didn't vote.")
         elif vote != winner:
             database.set_token_target(action["id"], "lost")
-            lines.append(f"📣 {name} shouted, but the others drowned them out.")
+            lines.append(f"{EMOJI.LOUD_VOICE} {name} shouted, but the others drowned them out.")
         elif result is not None and result["level"] < MIXED_SUCCESS:
             database.set_token_target(action["id"], "won")
             change_favour(action["user_id"], LOUD_BLAMED_FAVOUR)
             lines.append(
-                f"📣 {name} shouted loudest for it, and it went wrong. They're being blamed."
+                f"{EMOJI.LOUD_VOICE} {name} shouted loudest for it, and it went wrong. They're being blamed."
             )
         else:
             database.set_token_target(action["id"], "won")
-            lines.append(f"📣 {name}'s loud voice carried the day.")
+            lines.append(f"{EMOJI.LOUD_VOICE} {name}'s loud voice carried the day.")
 
     return lines
 
@@ -459,9 +460,9 @@ def settle_sponsors(day: int, event: Event, index: int, result: RollResult) -> l
         change_favour(action["user_id"], SPONSOR_FAVOUR if worked else -SPONSOR_FAVOUR)
         database.set_token_target(action["id"], "worked" if worked else "failed")
         lines.append(
-            f"💰 {name} sponsored it, and it worked: the character is grateful."
+            f"{EMOJI.SPONSOR} {name} sponsored it, and it worked: the character is grateful."
             if worked
-            else f"💰 {name} sponsored it, and it went wrong: the character holds it against them."
+            else f"{EMOJI.SPONSOR} {name} sponsored it, and it went wrong: the character holds it against them."
         )
 
     return lines

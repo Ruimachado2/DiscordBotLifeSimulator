@@ -85,7 +85,8 @@ def spread_disasters(character: Character) -> tuple[list[Upkeep], list[str]]:
         for disaster in CANCEL_OUT:
             _end(disaster)
             del levels[disaster]
-        news.append("🔥🌊 The flood has put out the fire. Honestly, it's a win.")
+        fire_and_flood = "".join(DISASTERS[disaster]["emoji"] for disaster in CANCEL_OUT)
+        news.append(f"{fire_and_flood} The flood has put out the fire. Honestly, it's a win.")
 
     for disaster, level in levels.items():
         data = DISASTERS[disaster]

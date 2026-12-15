@@ -45,7 +45,7 @@ rename a file.
 | `game_tutorial.md` | The player guide: every rule explained for players. Update it with every player-facing change |
 | `admin_guide.md` | The server admin guide: invite, permissions, the game channel, admin commands. Update it when admin commands, the bot's Discord permissions or intents, or poll times change |
 | `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
-| `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, omens, crazy days, seasons, names, epitaphs |
+| `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, omens, crazy days, seasons, names, epitaphs, `emojis.py` (every emoji the code prints) |
 | `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
 | `game/` | The Discord side: poll cycle, embeds, buttons, menu votes (shop, activities), epitaph vote, weekly recap; `game/commands/` holds the slash commands |
 | `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file. One file holds many games: every call is for the current game (see Systems). Each thread reuses one open connection: always query through `with database.connect() as db:`, never `sqlite3.connect()` or `.close()` it |
@@ -216,6 +216,11 @@ playtest, so it must stay green.
   package's `__init__.py` star imports. Keep the file map in the
   docstring current.
 - Balance numbers go in `engine/data/`, not inline in logic.
+- Emojis the code prints are named by meaning in `engine/data/emojis.py`
+  (`EMOJI.ROLL`); never type one into the code (`tests/test_emojis.py`
+  fails). A data-table entry (mood, form, faction, cast member...) keeps
+  its own `emoji` field. A new meaning gets its own name, even when it
+  shares an emoji today.
 - Commit messages: a short title, then a `-` bullet list of what changed
   in player terms. **No `Co-Authored-By: Claude` line.**
 - Branch names start with the kind of change: `feat/` (new features or

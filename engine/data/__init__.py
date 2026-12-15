@@ -28,6 +28,7 @@ with no rules in them.
     seasons.py       times of year that make some categories likelier
     names.py         names for people and pets, and placeholder fallbacks
     epitaphs.py      epitaphs the community chooses from when a life ends
+    emojis.py        every emoji the code prints, by what it means
 
 The event cards themselves are in the events/ folder.
 """

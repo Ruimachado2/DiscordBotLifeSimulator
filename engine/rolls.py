@@ -26,6 +26,7 @@ from .data.constants import (
     UNANIMOUS_BONUS,
     UNANIMOUS_MIN_VOTERS,
 )
+from .data.emojis import EMOJI
 from .effects import difficulty_of, resolve_effects, resolve_sets
 from .helpers import is_good, merge, scale, stat_value
 from .injuries import resolve_injuries
@@ -225,7 +226,7 @@ def narrative(option: Option, level: int, deadly: str | None = None) -> str:
     """What happened: the card's text for the outcome."""
 
     if deadly:
-        return f"☠️ {deadly}."
+        return f"{EMOJI.DEADLY} {deadly}."
 
     # The text field is named by a variable, so mypy sees a plain dict.
     texts = cast(dict[str, str], option)
