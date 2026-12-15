@@ -426,7 +426,7 @@ While Pib lives with you:
   option with big rewards (happiness, money, less stress, and a
   jackpot on a natural 20) and a big mess if it fails.
 - **Money gambles**: whatever money the day's event wins is doubled, and
-  whatever it loses goes up by half. He loves a gamble.
+  whatever it loses goes up by a quarter. He loves a gamble.
 - His own events turn up much more often (a deal, a dare, a party),
   and some of them can get rid of him.
 

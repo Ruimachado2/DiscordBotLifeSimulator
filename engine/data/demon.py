@@ -33,7 +33,7 @@ DEMON_OPTION_CHANCE = 0.4
 # less than wins: doubled losses were the biggest cause of deep debt.
 DEMON_WIN_MULTIPLIER = 2
 
-DEMON_LOSS_MULTIPLIER = 1.5
+DEMON_LOSS_MULTIPLIER = 1.25
 
 # One a night while Pib is there, picked at random: (what he did, changes).
 PRANKS: list[tuple[str, Changes]] = [

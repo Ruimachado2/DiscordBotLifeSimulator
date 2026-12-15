@@ -320,7 +320,7 @@ TRAITS: dict[str, Trait] = {
     # The mischievous demon (data/demon.py): Pib, while he's living there.
     "demon_haunting": {
         "name": "Haunted by Pib",
-        "description": "A minor demon of mild inconvenience lives here now. A prank a night, winnings doubled, losses up by half, chaos offered",
+        "description": "A minor demon of mild inconvenience lives here now. A prank a night, winnings doubled, losses up by a quarter, chaos offered",
         "categories": {"demon": 2.0},
     },
     # The Ankh (data/ankh.py), and how it can leave you after it's used.

@@ -2,7 +2,7 @@
 The mischievous demon (data/demon.py): Pib moves in when life gets
 stuck in a rut, plays a prank every night, sometimes offers to handle
 the day's event himself, and doubles the money the event wins (and
-adds half to what it loses). He leaves at the next big change, or when a card in
+adds a quarter to what it loses). He leaves at the next big change, or when a card in
 events/demon/ gets rid of him.
 
 day.py calls demon_money() on the day's effects, demon_pranks() with
@@ -76,7 +76,7 @@ def demon_option(event: Event, character: Character, offered: int) -> Option | N
 def demon_money(effects: Changes, character: Character) -> Changes:
     """
     The day's effects with Pib's gamble while he's there: money won is
-    doubled, money lost goes up by half.
+    doubled, money lost goes up by a quarter.
     """
 
     money = effects.get("money")
