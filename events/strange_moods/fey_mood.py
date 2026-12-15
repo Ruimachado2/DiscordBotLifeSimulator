@@ -9,7 +9,7 @@ EVENT = {
         "flags": ["-had_strange_mood", "-depressed", "-gone_mad"],
         "happiness": {"min": 30},
     },
-    "weight": 0.4,
+    "weight": 0.15,
     "sets": {"flags": ["in_strange_mood", "had_strange_mood"]},
     "followup": {"event": "strange_mood_second_material", "in_days": 1},
     "options": [

@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "mutation_canal_dare",
+    "weight": 0.15,
     "title": "The Canal Dare",
     "description": (
         "Your friends dare you to swim across the old canal, the one with the "

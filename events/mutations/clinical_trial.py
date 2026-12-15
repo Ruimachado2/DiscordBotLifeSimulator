@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "mutation_clinical_trial",
+    "weight": 0.15,
     "title": "Volunteers Wanted",
     "description": (
         "A leaflet on a lamp post: 'PAID CLINICAL TRIAL. Easy money. Some side effects.' "
