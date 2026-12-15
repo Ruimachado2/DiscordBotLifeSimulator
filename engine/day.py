@@ -71,6 +71,7 @@ from .names import names_of, personalise, sync_names
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
 from .places import moved, time_passes, update_place
+from .portraits import note_appearances
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
 from .tokens import settle_sponsors, sponsor_modifiers, update_spells
@@ -114,6 +115,9 @@ def play_day(
 
     report = _start_report(event, before, omen)
     report["stakes"] = stakes
+
+    # Who the card features has now appeared in the life (/gallery).
+    note_appearances(event, before)
 
     if option_index is not None and available_options(event, before)[option_index].get("veto"):
         return _veto(report)

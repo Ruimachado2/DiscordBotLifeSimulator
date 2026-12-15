@@ -15,7 +15,7 @@ is available as game.<name>.
     menus.py       /shop and /activity votes: visits a day, buttons, results
     epitaph.py     the epitaph vote after a death
     recap.py       the weekly recap post (and /recap)
-    identity.py    a life's name and picture
+    identity.py    a life's name and picture, and characters' portraits
     channel.py     finding the game's channel
     games.py       one game per server: commands and buttons pick theirs
     commands/      the slash commands (main.py loads them)

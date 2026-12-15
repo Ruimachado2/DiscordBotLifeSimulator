@@ -25,6 +25,8 @@ Where things are:
     names.py       names of the people and pets in card text
     mutations.py   mutations: stacking traits with their own poll options
     cast.py        the recurring cast: a rival, a neighbour, a mentor, an ex, the bunny man
+    portraits.py   which characters a card features (for their pictures),
+                   and who has appeared in this life (/gallery)
     personality.py a life's random personality and what it changes
     growth.py      momentum, and the personality growing from choices
     henchperson.py hired help who takes the fall for failures
@@ -77,6 +79,7 @@ from .data.moodlets import COMBOS, MOODLETS
 from .data.mutations import MUTATIONS
 from .data.personality import PERSONALITY
 from .data.places import HOME, PLACES
+from .data.portraits import PORTRAITS
 from .data.tokens import (
     BLESSINGS,
     CURSE_BREAKS_ON,
@@ -120,6 +123,7 @@ from .options import *
 from .partner import *
 from .personality import *
 from .places import *
+from .portraits import *
 from .possession import *
 from .recap import *
 from .rolls import *

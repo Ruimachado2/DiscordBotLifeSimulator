@@ -1,6 +1,6 @@
 """
 Commands anyone can use: /status, /achievements, /voters, /hall, /deaths,
-/story, /recap.
+/story, /recap, /gallery.
 """
 
 from datetime import datetime
@@ -291,3 +291,67 @@ async def recap(interaction: discord.Interaction):
 
     embed = recap_embed(data, character, title="📅 Recap so far")
     await interaction.response.send_message(**dress_embed(embed, character))
+
+
+# A message holds 10 embeds: the list, and pictures of up to 9 characters.
+GALLERY_PICTURES = 9
+
+
+@bot.tree.command(name="gallery", description="Everyone who has appeared in this life so far.")
+async def gallery(interaction: discord.Interaction):
+
+    character = database.get_character()
+    seen = engine.gallery()
+
+    if not seen:
+        await interaction.response.send_message(
+            "Nobody has turned up in this life yet. Give it a few days!", ephemeral=True
+        )
+        return
+
+    lines = []
+
+    for person in seen:
+        times = "once" if person["times"] == 1 else f"{person['times']} times"
+        lines.append(
+            f"{person['emoji']} **{person['name']}**, {person['title']}: "
+            f"since day {person['first_day']}, seen {times}"
+        )
+
+    embed = discord.Embed(
+        title="🖼️ Gallery",
+        description="\n".join(lines)[:4000],
+        color=discord.Color.teal(),
+    )
+    send = dress_embed(embed, character)
+    embeds = [embed]
+    files = [send["file"]] if "file" in send else []
+    pictures = database.get_pictures()
+    shown = set()
+
+    for person in seen:
+        portrait = person["portrait"]
+
+        if portrait not in pictures or portrait in shown:
+            continue
+
+        url, file = image_attachment(pictures[portrait], f"portrait_{portrait}")
+
+        if not url:
+            continue
+
+        if len(embeds) > GALLERY_PICTURES:
+            embed.set_footer(text="Some pictures didn't fit: the first ones met are shown.")
+            break
+
+        shown.add(portrait)
+        picture = discord.Embed(
+            title=f"{person['emoji']} {person['name']}", color=discord.Color.teal()
+        )
+        picture.set_image(url=url)
+        embeds.append(picture)
+
+        if file:
+            files.append(file)
+
+    await interaction.response.send_message(embeds=embeds, files=files)

@@ -13,6 +13,8 @@ with no rules in them.
     mutations.py     mut_ flags: traits that stack and add their own option
     personality.py   the personality scales each life rolls
     cast.py          the recurring cast: a rival, a neighbour, a mentor, an ex
+    portraits.py     characters an admin can give a picture, and how a card
+                     features them
     places.py        home, and the places cards send the character to
     crossovers.py    systems meeting: two states that change rolls and
                      draws together, and what people react to

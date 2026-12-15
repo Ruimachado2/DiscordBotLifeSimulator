@@ -1,8 +1,10 @@
 """
-A life's name and picture (/start, /name): saving the image and
-showing it on embeds.
+Pictures the admin uploads: a life's name and picture (/start, /name)
+and the characters' portraits (/portrait). Saving the image and showing
+it on embeds.
 """
 
+import contextlib
 from pathlib import Path
 
 import discord
@@ -24,10 +26,11 @@ IMAGE_MAX_BYTES = 8 * 1024 * 1024
 LIFE_NAME_MAX = 80
 
 
-async def save_life_image(attachment, life):
+async def save_image(attachment, stem):
     """
-    Save an uploaded picture or GIF for a life and return its path.
-    Raises ValueError with a message for the admin if it isn't usable.
+    Save an uploaded picture or GIF as data/images/<stem>.<type> and
+    return its path. Raises ValueError with a message for the admin if
+    it isn't usable.
     """
 
     suffix = Path(attachment.filename).suffix.lower()
@@ -40,13 +43,28 @@ async def save_life_image(attachment, life):
 
     IMAGE_DIR.mkdir(parents=True, exist_ok=True)
 
-    for old in IMAGE_DIR.glob(f"life_{life}.*"):
+    for old in IMAGE_DIR.glob(f"{stem}.*"):
         old.unlink()
 
-    path = IMAGE_DIR / f"life_{life}{suffix}"
+    path = IMAGE_DIR / f"{stem}{suffix}"
     await attachment.save(path)
 
     return str(path)
+
+
+async def picture_from(image=None, image_url=None, stem=None):
+    """
+    The picture to save from an upload or a direct https link: its path
+    or link. Raises ValueError with a message for the admin.
+    """
+
+    if image is not None:
+        return await save_image(image, stem)
+
+    if not image_url.startswith("https://"):
+        raise ValueError("The image link must start with https://")
+
+    return image_url
 
 
 async def set_life_identity(name=None, image=None, image_url=None):
@@ -66,17 +84,13 @@ async def set_life_identity(name=None, image=None, image_url=None):
 
         values["life_name"] = name
 
-    if image is not None:
+    if image is not None or image_url:
+        stem = f"life_{database.current_game()}_{character['life']}"
+
         try:
-            values["life_image"] = await save_life_image(image, character["life"])
+            values["life_image"] = await picture_from(image, image_url, stem)
         except ValueError as error:
             return str(error)
-
-    elif image_url:
-        if not image_url.startswith("https://"):
-            return "The image link must start with https://"
-
-        values["life_image"] = image_url
 
     if values:
         database.set_character(**values)
@@ -84,8 +98,11 @@ async def set_life_identity(name=None, image=None, image_url=None):
     return None
 
 
-def image_attachment(image):
-    """(url for an embed, discord.File to send with it or None)."""
+def image_attachment(image, name="life"):
+    """
+    (url for an embed, discord.File to send with it or None). name is
+    the attached file's name: two pictures on one message need two.
+    """
 
     if not image:
         return None, None
@@ -98,7 +115,7 @@ def image_attachment(image):
     if not path.exists():
         return None, None
 
-    filename = "life" + path.suffix
+    filename = name + path.suffix
     return f"attachment://{filename}", discord.File(path, filename=filename)
 
 
@@ -122,3 +139,82 @@ def dress_embed(embed, character, large=False):
         kwargs["file"] = file
 
     return kwargs
+
+
+async def set_portrait(portrait, image=None, image_url=None):
+    """
+    Give a character (engine PORTRAITS) a picture from an upload or a
+    link. Returns an error message, or None.
+    """
+
+    stem = f"portrait_{database.current_game()}_{portrait}"
+
+    try:
+        picture = await picture_from(image, image_url, stem)
+    except ValueError as error:
+        return str(error)
+
+    if image is None:
+        # A link replaces any picture uploaded before.
+        for old in IMAGE_DIR.glob(f"{stem}.*"):
+            _remove_file(old)
+
+    database.set_picture(portrait, picture)
+    return None
+
+
+def _remove_file(path):
+    with contextlib.suppress(OSError):
+        path.unlink(missing_ok=True)
+
+
+def remove_portrait(portrait):
+    """Take a character's picture away (and its saved file)."""
+
+    for old in IMAGE_DIR.glob(f"portrait_{database.current_game()}_{portrait}.*"):
+        # A file still open somewhere stays behind, unused.
+        _remove_file(old)
+
+    database.set_picture(portrait, None)
+
+
+def portrait_for(event, character):
+    """
+    The character the poll shows a picture of: (portrait id, image), the
+    first one this card features who has a picture, or (None, None).
+    """
+
+    pictures = database.get_pictures()
+
+    for portrait in engine.featured_portraits(event, character):
+        if portrait in pictures:
+            return portrait, pictures[portrait]
+
+    return None, None
+
+
+def show_portrait(send, event, character):
+    """
+    Put the picture of the character this card features (if an admin
+    gave them one) on the message about to be sent, as the big image.
+    """
+
+    portrait, picture = portrait_for(event, character)
+    url, file = image_attachment(picture, "portrait")
+
+    if not url:
+        return send
+
+    embed = send["embed"]
+    embed.set_image(url=url)
+    info = engine.PORTRAITS[portrait]
+    embed.add_field(
+        name=f"{info['emoji']} Featuring",
+        value=f"**{engine.portrait_name(portrait, character)}**, {info['title']}",
+        inline=False,
+    )
+
+    if file:
+        send["files"] = [f for f in (send.pop("file", None), file) if f]
+
+    return send

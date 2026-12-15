@@ -397,4 +397,29 @@ def initialize():
             )
         """)
 
+        # Pictures the admin gave characters with /portrait (engine/data/
+        # portraits.py): a saved file's path or an https link. They stay
+        # from one life to the next.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS portrait_pictures (
+                game_id INTEGER,
+                portrait TEXT,
+                image TEXT,
+                PRIMARY KEY (game_id, portrait)
+            )
+        """)
+
+        # Who has appeared in the current life (for /gallery), one row for
+        # each name a character went by (two partners are two rows).
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS appearances (
+                game_id INTEGER,
+                portrait TEXT,
+                name TEXT,
+                first_day INTEGER,
+                times INTEGER DEFAULT 1,
+                PRIMARY KEY (game_id, portrait, name)
+            )
+        """)
+
         db.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
