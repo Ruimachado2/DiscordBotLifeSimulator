@@ -425,8 +425,8 @@ While Pib lives with you:
 - **"😈 Let Pib handle it"** joins about 2 in 5 polls. It's a hard
   option with big rewards (happiness, money, less stress, and a
   jackpot on a natural 20) and a big mess if it fails.
-- **Money doubles**: whatever money the day's event wins *or loses* is
-  doubled. He loves a gamble.
+- **Money gambles**: whatever money the day's event wins is doubled, and
+  whatever it loses goes up by half. He loves a gamble.
 - His own events turn up much more often (a deal, a dare, a party),
   and some of them can get rid of him.
 
@@ -486,6 +486,11 @@ anything else to go wrong.
 
 - **Parents help out**: a character living with their parents and with
   no job gets up to 3 a day towards the debt.
+- **Housing benefit**: a character in debt with no job who has moved
+  out gets their rent covered (up to 5 a day in a shared flat, 9 in a
+  place of their own), so rent alone never sinks them deeper.
+- **Items stop costing**: owing more than 20, shop items stop their
+  running costs (and their daily joys) until the debt is smaller.
 - **Debt advice**: when money is −60 or lower, a debt advice event can
   turn up.
 - **The car boot sale**: when money is −25 or lower, a car boot sale can
@@ -1006,6 +1011,11 @@ money shown below in the bank, so a character in debt can't buy more.
 | Season ticket | 15 money | | −1 money, +1 happiness | sport |
 | Fancy kitchen | 50 money | +1 happiness rolls | | food disasters, family chaos |
 | The Ankh | 300 money | Cheats death once (see below) | | |
+
+Owing more than 20, items stop their direct debits: no running costs,
+but none of their daily joys either (the hot tub goes cold, the season
+ticket lapses) until the debt is 20 or less again. Their roll bonuses
+stay.
 
 ### The Ankh ☥
 

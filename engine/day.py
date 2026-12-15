@@ -360,7 +360,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
     if effects != result["effects"]:
         result["effects"] = effects
         report["demon_news"].append(
-            f"😈 Pib loves a gamble: the money doubled to {effects['money']:+d}."
+            f"😈 Pib loves a gamble: the money became {effects['money']:+d}."
         )
 
     database.update_character(effects)

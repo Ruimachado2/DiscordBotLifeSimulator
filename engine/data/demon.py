@@ -11,7 +11,8 @@ he's there:
     - on some polls (DEMON_OPTION_CHANCE) DEMON_OPTION joins the options:
       let Pib handle it. Big rewards, big disasters
     - money the day's event wins or costs is multiplied by
-      DEMON_MONEY_MULTIPLIER: he loves a gamble
+      DEMON_WIN_MULTIPLIER (or DEMON_LOSS_MULTIPLIER for a loss): he
+      loves a gamble
 He leaves when the next big change happens (he gets bored), or when a
 card in events/demon/ gets rid of him ("-demon_haunting").
 """
@@ -28,8 +29,11 @@ DEMON_RUT_DAYS = 25
 # The chance a poll offers Pib's option while he's there.
 DEMON_OPTION_CHANCE = 0.4
 
-# Money won or lost by the day's event while Pib is there.
-DEMON_MONEY_MULTIPLIER = 2
+# Money won or lost by the day's event while Pib is there. Losses grow
+# less than wins: doubled losses were the biggest cause of deep debt.
+DEMON_WIN_MULTIPLIER = 2
+
+DEMON_LOSS_MULTIPLIER = 1.5
 
 # One a night while Pib is there, picked at random: (what he did, changes).
 PRANKS: list[tuple[str, Changes]] = [

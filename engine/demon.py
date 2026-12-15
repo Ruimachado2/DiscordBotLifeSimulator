@@ -1,8 +1,8 @@
 """
 The mischievous demon (data/demon.py): Pib moves in when life gets
 stuck in a rut, plays a prank every night, sometimes offers to handle
-the day's event himself, and doubles the money the event wins or
-loses. He leaves at the next big change, or when a card in
+the day's event himself, and doubles the money the event wins (and
+adds half to what it loses). He leaves at the next big change, or when a card in
 events/demon/ gets rid of him.
 
 day.py calls demon_money() on the day's effects, demon_pranks() with
@@ -20,11 +20,12 @@ from .data.constants import MAX_OPTIONS, MENUS
 from .data.demon import (
     DEMON_EMOJI,
     DEMON_FLAG,
-    DEMON_MONEY_MULTIPLIER,
+    DEMON_LOSS_MULTIPLIER,
     DEMON_NAME,
     DEMON_OPTION,
     DEMON_OPTION_CHANCE,
     DEMON_RUT_DAYS,
+    DEMON_WIN_MULTIPLIER,
     PRANKS,
 )
 from .effects import apply_flag_changes
@@ -73,12 +74,18 @@ def demon_option(event: Event, character: Character, offered: int) -> Option | N
 
 
 def demon_money(effects: Changes, character: Character) -> Changes:
-    """The day's effects with the money won or lost doubled while Pib is there."""
+    """
+    The day's effects with Pib's gamble while he's there: money won is
+    doubled, money lost goes up by half.
+    """
 
-    if not demon_here(character) or not effects.get("money"):
+    money = effects.get("money")
+
+    if not demon_here(character) or not money:
         return effects
 
-    return {**effects, "money": effects["money"] * DEMON_MONEY_MULTIPLIER}
+    multiplier = DEMON_WIN_MULTIPLIER if money > 0 else DEMON_LOSS_MULTIPLIER
+    return {**effects, "money": round(money * multiplier)}
 
 
 def demon_pranks(character: Character) -> list[Upkeep]:

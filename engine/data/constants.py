@@ -175,6 +175,12 @@ DEBT_STRESS_CAP = 75
 PARENTS_HELP_PER_DAY = 3
 
 
+# Owing more than this, items stop their direct debits: no running
+# costs, and none of their daily joys either, until the debt is back
+# under it. Their roll bonuses stay.
+ITEMS_UNPAID_BELOW = -SMALL_DEBT
+
+
 # Having a job is a little stressful every day.
 WORK_STRESS_PER_DAY = 1
 
