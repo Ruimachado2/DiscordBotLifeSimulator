@@ -1,4 +1,4 @@
-# Settings for the code tools (Ruff and mypy). The bot itself has no
+# Settings for the code tools (Ruff, mypy and pytest). The bot itself has no
 # build step: this file only tells the tools how to check the code.
 
 [tool.ruff]
@@ -47,3 +47,9 @@ module = ["engine", "engine.*", "events"]
 check_untyped_defs = true
 disallow_untyped_defs = true
 disallow_incomplete_defs = true
+
+# The unit tests in tests/: run them with .venv/Scripts/python.exe -m pytest
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
