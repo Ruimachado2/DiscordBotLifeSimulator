@@ -4,16 +4,16 @@ achievements, the legacy and daily upkeep.
 """
 
 import engine
-from engine import format_modifier
+from engine import EMOJI, format_modifier
 
 STAT_LABELS = {
-    "happiness": "😊 Happiness",
-    "health": "❤️ Health",
-    "fitness": "💪 Fitness",
-    "intelligence": "🧠 Intelligence",
-    "social": "👥 Social",
-    "money": "💰 Money",
-    "stress": "😰 Stress",
+    "happiness": f"{EMOJI.HAPPINESS} Happiness",
+    "health": f"{EMOJI.HEALTH} Health",
+    "fitness": f"{EMOJI.FITNESS} Fitness",
+    "intelligence": f"{EMOJI.INTELLIGENCE} Intelligence",
+    "social": f"{EMOJI.SOCIAL} Social",
+    "money": f"{EMOJI.MONEY} Money",
+    "stress": f"{EMOJI.STRESS} Stress",
 }
 
 
@@ -37,7 +37,7 @@ def status_text(character):
         lines.insert(0, f"{form['emoji']} **{form['name']}**: {form['description']}")
 
     lines.append(f"{STAT_LABELS['money']}: {character['money']}")
-    lines.append(f"🧬 {engine.personality_text(character)}")
+    lines.append(f"{EMOJI.PERSONALITY} {engine.personality_text(character)}")
 
     momentum = engine.momentum_text(character)
 
@@ -48,25 +48,27 @@ def status_text(character):
 
     if mood:
         lines.append(mood)
-    lines.append(f"🏠 {living} • 💼 Income {character['income']}/day • 🧾 Rent {rent}/day")
+    lines.append(
+        f"{EMOJI.HOME} {living} • {EMOJI.JOB} Income {character['income']}/day • {EMOJI.RENT} Rent {rent}/day"
+    )
 
     family = engine.family_text(character)
 
     if family:
-        lines.append(f"👪 {family}")
+        lines.append(f"{EMOJI.FAMILY} {family}")
 
     partner = engine.partner_text(character)
 
     if partner:
-        lines.append(f"💞 {partner}")
+        lines.append(f"{EMOJI.PARTNER} {partner}")
 
     if character.get("tokens"):
-        lines.append(f"🎟️ Community tokens: {character['tokens']}")
+        lines.append(f"{EMOJI.COMMUNITY_TOKEN} Community tokens: {character['tokens']}")
 
     standing = engine.reputation_text()
 
     if standing:
-        lines.append(f"🤝 Standing: {standing}")
+        lines.append(f"{EMOJI.STANDING} Standing: {standing}")
 
     risk = engine.meltdown_risk_text(character)
 
@@ -90,7 +92,7 @@ def status_text(character):
 
     for flag, trait in engine.traits_of(character):
         if not engine.is_mood(flag) and flag not in engine.SPELLS:
-            emoji = "🧬" if flag in engine.MUTATIONS else "✨"
+            emoji = EMOJI.MUTATION if flag in engine.MUTATIONS else EMOJI.TRAIT
             lines.append(f"{emoji} {trait['name']}: {trait['description']}")
 
     lines += engine.spells_text(character)
@@ -108,7 +110,7 @@ def status_text(character):
     experiences = engine.experiences_text()
 
     if experiences:
-        lines.append(f"📖 {experiences}")
+        lines.append(f"{EMOJI.EXPERIENCE} {experiences}")
 
     return "\n".join(lines)
 
@@ -128,7 +130,7 @@ def personality_block(character):
     traits = engine.personality_traits(character)
 
     if not traits:
-        return "🧬 Perfectly balanced: no strong leanings either way."
+        return f"{EMOJI.PERSONALITY} Perfectly balanced: no strong leanings either way."
 
     return "\n".join(f"{emoji} **{label}**: {description}" for emoji, label, description in traits)
 
@@ -154,10 +156,10 @@ def life_changes_text(report):
         lines.append(mood)
 
     for scale, old, new in report.get("personality_changes", []):
-        lines.append(f"🧬 {engine.growth_text(scale, old, new)}")
+        lines.append(f"{EMOJI.PERSONALITY} {engine.growth_text(scale, old, new)}")
 
     if report.get("new_partner"):
-        lines.append(f"💞 Meet {report['new_partner']}")
+        lines.append(f"{EMOJI.PARTNER} Meet {report['new_partner']}")
 
     lines += [engine.cast_change_text(*change) for change in report.get("cast_changes", [])]
     lines += [engine.experience_change_text(c) for c in report.get("experience_changes", [])]
@@ -182,14 +184,16 @@ def trait_changes_text(report):
             verb = "Lost" if change.startswith("-") else "New trait"
 
             if change.lstrip("-") in engine.MUTATIONS:
-                verb = "Lost a mutation" if change.startswith("-") else "🧬 Mutated"
+                verb = "Lost a mutation" if change.startswith("-") else f"{EMOJI.MUTATION} Mutated"
 
             lines.append(f"{verb}: **{trait['name']}** ({trait['description']})")
         elif mood:
             verb = "No longer" if change.startswith("-") else "Now"
             lines.append(f"{mood['emoji']} {verb} **{mood['name']}** ({mood['description']})")
 
-    lines += [f"💥 {engine.combo_text(combo)}" for combo in report.get("combos", [])]
+    lines += [
+        f"{EMOJI.MOOD_COMBO} {engine.combo_text(combo)}" for combo in report.get("combos", [])
+    ]
 
     for flag in report.get("moods_ended", []):
         mood = engine.MOODLETS[flag]
@@ -227,7 +231,7 @@ def earned_text(earned):
 
     for user_id, tokens in earned:
         lines.append(
-            f"🪙 <@{user_id}> earned a personal token ({tokens} now). Spend it with /token."
+            f"{EMOJI.PERSONAL_TOKEN} <@{user_id}> earned a personal token ({tokens} now). Spend it with /token."
         )
 
     return "\n".join(lines)

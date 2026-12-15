@@ -16,7 +16,7 @@ import discord
 
 import database
 import engine
-from engine import format_modifier
+from engine import EMOJI, format_modifier
 
 from .channel import find_channel
 from .games import GameView
@@ -36,25 +36,25 @@ MENU_MINUTES = 60
 # What each menu says on Discord.
 MENU_TEXT = {
     "shop": {
-        "emoji": "🛒",
+        "emoji": EMOJI.SHOP,
         "name": "shop",
         "command": "/shop",
-        "open": "🛒 The shop is open!",
+        "open": f"{EMOJI.SHOP} The shop is open!",
         "pick": "Vote for one thing to buy",
         "always": "Whatever the dice say, you get the item; the roll decides how well it goes.",
         "nothing": "There's nothing in the shop you can buy: everything costs more than the money in the bank, or is already owned.",
-        "done": "🛍️ Bought: {label}",
+        "done": EMOJI.BOUGHT + " Bought: {label}",
         "chose_leave": "The community decided to **buy nothing** and keep the money.",
     },
     "activity": {
-        "emoji": "🏃",
+        "emoji": EMOJI.ACTIVITY,
         "name": "activity",
         "command": "/activity",
-        "open": "🏃 What shall we do?",
+        "open": f"{EMOJI.ACTIVITY} What shall we do?",
         "pick": "Vote for something to do",
         "always": "The dice decide how well it goes.",
         "nothing": "There's nothing to do right now that the character can manage.",
-        "done": "🏃 {label}",
+        "done": EMOJI.ACTIVITY + " {label}",
         "chose_leave": "The community decided to **do nothing** and put their feet up.",
     },
 }
@@ -309,7 +309,7 @@ def menu_embed(kind, options, character, ends_at, opener, state):
         description=(
             f"**{opener}** used {text['command']}. {text['pick']}: it only "
             f"happens if **more than {majority}%** of the votes pick it.\n"
-            f"{text['always']}\n\n⏰ Voting closes <t:{stamp}:R>"
+            f"{text['always']}\n\n{EMOJI.VOTING_CLOSES} Voting closes <t:{stamp}:R>"
         ),
         color=discord.Color.gold() if kind == "shop" else discord.Color.green(),
     )
@@ -319,7 +319,9 @@ def menu_embed(kind, options, character, ends_at, opener, state):
 
         if option.get("leave"):
             embed.add_field(
-                name=f"{letter}. 🚪 {option['label']}", value=option["description"], inline=False
+                name=f"{letter}. {EMOJI.MENU_LEAVE} {option['label']}",
+                value=option["description"],
+                inline=False,
             )
             continue
 
@@ -331,27 +333,27 @@ def menu_embed(kind, options, character, ends_at, opener, state):
         price = engine.money_cost(option, character)
 
         if price:
-            lines.append(f"💸 Costs **{price}** money")
+            lines.append(f"{EMOJI.COST} Costs **{price}** money")
 
         trait = choice_trait(option)
 
         if trait and kind == "shop":
-            lines.append(f"✨ {trait['description']}")
+            lines.append(f"{EMOJI.TRAIT} {trait['description']}")
         elif rewards:
-            lines.append(f"✨ If it goes well: {describe_changes(rewards)}")
+            lines.append(f"{EMOJI.TRAIT} If it goes well: {describe_changes(rewards)}")
 
         if costs:
-            lines.append(f"⚠️ Always: {describe_changes(costs)}")
+            lines.append(f"{EMOJI.ALWAYS_COSTS} Always: {describe_changes(costs)}")
 
         lines.append(
-            f"🎲 **{engine.success_chance(modifier)}%** chance it goes well "
+            f"{EMOJI.ROLL} **{engine.success_chance(modifier)}%** chance it goes well "
             f"(roll {format_modifier(modifier)})"
         )
 
         embed.add_field(name=f"{letter}. {option['label']}", value="\n".join(lines), inline=False)
 
     embed.set_footer(
-        text=f"💰 {character['money']} money • {text['command']} left today: "
+        text=f"{EMOJI.MONEY} {character['money']} money • {text['command']} left today: "
         f"{visits_left(state, kind)} of {menu_limit(state, kind)}"
     )
 
@@ -380,13 +382,15 @@ def result_embed(report):
     )
 
     if result["effects"]:
-        embed.add_field(name="📊 Effects", value=describe_changes(result["effects"]), inline=False)
+        embed.add_field(
+            name=f"{EMOJI.EFFECTS} Effects", value=describe_changes(result["effects"]), inline=False
+        )
 
     for flag in report["flag_changes"]:
         if flag in engine.TRAITS:
             trait = engine.TRAITS[flag]
             embed.add_field(
-                name=f"✨ New: {trait['name']}", value=trait["description"], inline=False
+                name=f"{EMOJI.TRAIT} New: {trait['name']}", value=trait["description"], inline=False
             )
         elif flag in engine.MOODLETS:
             mood = engine.MOODLETS[flag]
@@ -399,26 +403,34 @@ def result_embed(report):
     standing = engine.rep_change_text(report["rep_changes"])
 
     if standing:
-        embed.add_field(name="🏛️ Standing", value="\n".join(standing), inline=False)
+        embed.add_field(
+            name=f"{EMOJI.STANDING_AFTER_MENU} Standing", value="\n".join(standing), inline=False
+        )
 
     if report["experience_changes"]:
         embed.add_field(
-            name="📖 Life experience",
+            name=f"{EMOJI.EXPERIENCE} Life experience",
             value="\n".join(engine.experience_change_text(c) for c in report["experience_changes"]),
             inline=False,
         )
 
     for combo in report["combos"]:
-        embed.add_field(name="💥 Moods fused", value=engine.combo_text(combo), inline=False)
+        embed.add_field(
+            name=f"{EMOJI.MOOD_COMBO} Moods fused", value=engine.combo_text(combo), inline=False
+        )
 
     if result["sets"].get("income") is not None:
         embed.add_field(
-            name="💼 Work",
+            name=f"{EMOJI.JOB} Work",
             value=f"Now earning **{report['after']['income']}** a day.",
             inline=False,
         )
 
-    embed.add_field(name="📈 Character status", value=status_text(report["after"]), inline=False)
+    embed.add_field(
+        name=f"{EMOJI.STATUS_UPDATE} Character status",
+        value=status_text(report["after"]),
+        inline=False,
+    )
 
     return embed
 

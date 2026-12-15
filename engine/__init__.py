@@ -75,6 +75,7 @@ from .data.cast import BUNNY, BUNNY_RELIEF_CUT, BUNNY_TAUNT_PENALTY, CAST
 from .data.constants import *
 from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS
 from .data.disasters import DISASTERS
+from .data.emojis import EMOJI
 from .data.experiences import EXPERIENCES
 from .data.factions import FACTIONS
 from .data.forms import FORMS

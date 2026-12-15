@@ -17,6 +17,7 @@ import random
 
 import database
 
+from .data.emojis import EMOJI
 from .data.tokens import HEXES, PERSONAL_TOKENS_MAX, REVENGE_DAYS, STEAL_ROLL
 from .possession import possessable_options, turned_vote
 from .tokens import acting_today, player, spend_token, token_actions, token_problem
@@ -80,7 +81,7 @@ def revenge_text(user_id: int, day: int) -> str:
     if not owed:
         return ""
 
-    return "😈 You can hex " + ", ".join(owed) + " back for free (revenge)."
+    return f"{EMOJI.REVENGE} You can hex " + ", ".join(owed) + " back for free (revenge)."
 
 
 def hex_player(user_id: int, target_id: int, kind: str, playtest: bool = False) -> tuple[str, str]:

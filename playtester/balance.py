@@ -23,6 +23,7 @@ from datetime import date, datetime
 
 import database
 import engine
+from engine import EMOJI
 from events import EVENTS
 
 from . import runlog, session
@@ -319,7 +320,7 @@ def build_report(lives, settings):
             note = mark(share, target)
             if note:
                 warnings.append(f"{label}: {share:.1f}% ({note})")
-            flag = f"⚠ {note}" if note else ("ok" if target else "")
+            flag = f"{EMOJI.BALANCE_WARNING} {note}" if note else ("ok" if target else "")
             highlights.append(f"| {label} | {pct(count, n)} | {target_text(target)} | {flag} |")
         highlights.append("")
 

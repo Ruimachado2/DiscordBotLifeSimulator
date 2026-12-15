@@ -7,6 +7,7 @@ from discord import app_commands
 
 import database
 import engine
+from engine import EMOJI
 from events import get_event
 
 from ..client import bot
@@ -37,7 +38,7 @@ async def predict(interaction: discord.Interaction, guess: app_commands.Choice[s
     database.save_prediction(day, interaction.user.id, guess.value)
 
     await interaction.response.send_message(
-        f"🔮 You've called **{engine.PREDICTIONS[guess.value]}**. You can change your mind "
+        f"{EMOJI.PREDICTION} You've called **{engine.PREDICTIONS[guess.value]}**. You can change your mind "
         f"until the poll closes. A right success or failure counts "
         f"{engine.PREDICTION_INTERACTIONS} towards your next token; a right natural 20 or 1 "
         f"gives you a token.",

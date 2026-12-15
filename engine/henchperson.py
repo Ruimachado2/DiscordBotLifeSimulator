@@ -13,6 +13,7 @@ import random
 import database
 
 from .data.constants import FAILURE
+from .data.emojis import EMOJI
 from .data.henchperson import (
     HENCH_FLAG,
     HENCH_LOYALTY,
@@ -93,9 +94,7 @@ def take_the_fall(option: Option, result: RollResult, character: Character) -> s
         result["deadly"] = None
         result["narrative"] = narrative(option, result["level"])
         _leave(["hench_died_for_you"])
-        return (
-            f"🫡 {name} threw themselves in the way. They didn't get up. You live, because of them."
-        )
+        return f"{EMOJI.HENCHPERSON} {name} threw themselves in the way. They didn't get up. You live, because of them."
 
     hench["loyalty"] -= 1
 
@@ -103,9 +102,9 @@ def take_the_fall(option: Option, result: RollResult, character: Character) -> s
         _leave()
         database.update_character({"money": -QUIT_TAKES})
         return (
-            f"🫡 {name} took the fall one last time, then quit on the spot "
+            f"{EMOJI.HENCHPERSON} {name} took the fall one last time, then quit on the spot "
             f"and took {QUIT_TAKES} money of petty cash with them."
         )
 
     database.set_henchperson(name, hench["loyalty"])
-    return f"🫡 {name} took the fall for you (loyalty {hench['loyalty']} left)."
+    return f"{EMOJI.HENCHPERSON} {name} took the fall for you (loyalty {hench['loyalty']} left)."

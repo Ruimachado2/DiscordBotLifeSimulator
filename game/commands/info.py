@@ -10,6 +10,7 @@ import discord
 
 import database
 import engine
+from engine import EMOJI
 
 from ..client import bot
 from ..identity import dress_embed, image_attachment
@@ -24,7 +25,9 @@ async def status(interaction: discord.Interaction):
 
     character = database.get_character()
 
-    embed = discord.Embed(title="📊 Character Status", color=discord.Color.blue())
+    embed = discord.Embed(
+        title=f"{EMOJI.CHARACTER_STATUS} Character Status", color=discord.Color.blue()
+    )
 
     embed.description = (
         f"**Age:** {character['age']} years old "
@@ -34,7 +37,7 @@ async def status(interaction: discord.Interaction):
 
     if not character["alive"]:
         embed.description += (
-            f"\n\n🪦 **Deceased:** {character['cause_of_death']}. "
+            f"\n\n{EMOJI.GRAVE} **Deceased:** {character['cause_of_death']}. "
             "An admin can use /start to begin a new life."
         )
 
@@ -47,7 +50,7 @@ async def status(interaction: discord.Interaction):
     ]
 
     embed.add_field(
-        name=f"🏆 Achievements ({len(unlocked)} of {len(engine.ACHIEVEMENTS)})",
+        name=f"{EMOJI.ACHIEVEMENT} Achievements ({len(unlocked)} of {len(engine.ACHIEVEMENTS)})",
         value=", ".join(a["name"] for a in unlocked) or "None yet",
         inline=False,
     )
@@ -91,14 +94,14 @@ async def voters(interaction: discord.Interaction):
 
     character = database.get_character()
     embed = discord.Embed(
-        title=f"🗳️ Voters in the life of {engine.life_name(character)}",
+        title=f"{EMOJI.VOTERS} Voters in the life of {engine.life_name(character)}",
         description="\n".join(
             f"**{row['name'] or 'Someone'}**: {row['days']} days voted, "
             f"{row['backed_winner']} winning picks"
             + (f", {row['deadly']} deadly" if row["deadly"] else "")
-            + (f", {row['lucky']} 🍀" if row["lucky"] else "")
-            + (f", {row['jinxed']} 💀" if row["jinxed"] else "")
-            + f", {row['tokens']} 🪙, favour {row['favour']:+d}"
+            + (f", {row['lucky']} {EMOJI.VOTER_LUCKY}" if row["lucky"] else "")
+            + (f", {row['jinxed']} {EMOJI.VOTER_JINXED}" if row["jinxed"] else "")
+            + f", {row['tokens']} {EMOJI.PERSONAL_TOKEN}, favour {row['favour']:+d}"
             for row in stats[:15]
         ),
         color=discord.Color.blue(),
@@ -108,7 +111,7 @@ async def voters(interaction: discord.Interaction):
 
     if awards:
         embed.add_field(
-            name="🏅 Awards so far",
+            name=f"{EMOJI.VOTER_AWARDS} Awards so far",
             value="\n".join(f"{title}: **{name}**" for title, name, _ in awards),
             inline=False,
         )
@@ -130,7 +133,7 @@ async def achievements(interaction: discord.Interaction):
     locked = engine.achievement_progress(character)
 
     embed = discord.Embed(
-        title=f"🏆 Achievements ({len(unlocked)} of {len(engine.ACHIEVEMENTS)})",
+        title=f"{EMOJI.ACHIEVEMENT} Achievements ({len(unlocked)} of {len(engine.ACHIEVEMENTS)})",
         color=discord.Color.gold(),
     )
     embed.add_field(
@@ -179,7 +182,9 @@ async def hall(interaction: discord.Interaction):
         await interaction.response.send_message("No life has ended yet. The hall is empty!")
         return
 
-    embed = discord.Embed(title="🏛️ Hall of Past Lives", color=discord.Color.gold())
+    embed = discord.Embed(
+        title=f"{EMOJI.HALL_OF_LIVES} Hall of Past Lives", color=discord.Color.gold()
+    )
 
     for rank, life in enumerate(lives, start=1):
         names = ", ".join(
@@ -194,8 +199,12 @@ async def hall(interaction: discord.Interaction):
                 (f"*“{life['epitaph']}”*\n" if life.get("epitaph") else "")
                 + f"Lived to {life['age']} ({life['days']} days). "
                 f"{life['cause']}.\n"
-                + (f"🧬 {life['personality']}\n" if life.get("personality") else "")
-                + (f"🏆 {names}" if names else "No achievements")
+                + (
+                    f"{EMOJI.PERSONALITY} {life['personality']}\n"
+                    if life.get("personality")
+                    else ""
+                )
+                + (f"{EMOJI.ACHIEVEMENT} {names}" if names else "No achievements")
             ),
             inline=False,
         )
@@ -232,7 +241,9 @@ async def deaths(interaction: discord.Interaction):
     for cause, found in collection.items():
         times = f" ×{found['times']}" if found["times"] > 1 else ""
         source = found["source"] or "a one-off disaster"
-        lines.append(f"💀 **{cause}**{times}\n-# {source}, first in life #{found['first_life']}")
+        lines.append(
+            f"{EMOJI.DEATH_SEEN} **{cause}**{times}\n-# {source}, first in life #{found['first_life']}"
+        )
 
     # Discord allows 4096 characters in a description: when there are
     # too many, the first found are left out.
@@ -243,7 +254,9 @@ async def deaths(interaction: discord.Interaction):
         text = "\n".join(lines)
 
     embed = discord.Embed(
-        title="🪦 The Death Collection", description=text, color=discord.Color.dark_grey()
+        title=f"{EMOJI.GRAVE} The Death Collection",
+        description=text,
+        color=discord.Color.dark_grey(),
     )
     embed.set_footer(
         text=f"{known} of {total} ways to die found"
@@ -263,7 +276,7 @@ async def story(interaction: discord.Interaction):
         await interaction.response.send_message("The story hasn't started yet!")
         return
 
-    embed = discord.Embed(title="📖 Life Story", color=discord.Color.purple())
+    embed = discord.Embed(title=f"{EMOJI.LIFE_STORY} Life Story", color=discord.Color.purple())
 
     for item in history:
         embed.add_field(
@@ -289,7 +302,7 @@ async def recap(interaction: discord.Interaction):
         )
         return
 
-    embed = recap_embed(data, character, title="📅 Recap so far")
+    embed = recap_embed(data, character, title=f"{EMOJI.RECAP} Recap so far")
     await interaction.response.send_message(**dress_embed(embed, character))
 
 
@@ -319,7 +332,7 @@ async def gallery(interaction: discord.Interaction):
         )
 
     embed = discord.Embed(
-        title="🖼️ Gallery",
+        title=f"{EMOJI.PORTRAIT} Gallery",
         description="\n".join(lines)[:4000],
         color=discord.Color.teal(),
     )

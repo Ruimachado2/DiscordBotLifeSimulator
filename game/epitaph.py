@@ -9,7 +9,7 @@ import discord
 
 import database
 import engine
-from engine import pick_winner
+from engine import EMOJI, pick_winner
 
 from .channel import find_channel
 from .games import GameView
@@ -67,7 +67,7 @@ async def start_epitaph_vote(channel, report):
     )
 
     embed = discord.Embed(
-        title=f"🪦 Choose an epitaph for {name}",
+        title=f"{EMOJI.GRAVE} Choose an epitaph for {name}",
         description="\n".join(f"**{chr(65 + i)}.** {text}" for i, text in enumerate(options))
         + "\n\nThe vote closes when the next life begins, or at the "
         "next poll time.",
@@ -97,7 +97,7 @@ async def settle_epitaph(bot):
     channel = await find_channel(bot, state["channel_id"])
 
     if channel:
-        await channel.send(f"🪦 **Here lies {pending['name']}.** *“{text}”*")
+        await channel.send(f"{EMOJI.GRAVE} **Here lies {pending['name']}.** *“{text}”*")
 
         if state["epitaph_message"]:
             try:

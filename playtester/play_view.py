@@ -4,6 +4,7 @@ the results, with no ids, weights, flags or other testing details.
 """
 
 import engine
+from engine import EMOJI
 
 from .output import bar, bold, cyan, dim, green, heading, red, signed, wrap, yellow
 
@@ -85,7 +86,7 @@ def show_poll(event, character):
     event = engine.personalise(event, character)
     omen = engine.omen_for(character)
 
-    heading(f"📖 {event['title']}")
+    heading(f"{EMOJI.EVENT} {event['title']}")
     wrap(event["description"])
 
     if omen:
@@ -99,13 +100,17 @@ def show_poll(event, character):
     risk = engine.meltdown_risk_text(character)
 
     if event.get("meltdown"):
-        print(red("\n  🌋 Meltdown! Stress got the better of them. No vetoes."))
+        print(red(f"\n  {EMOJI.MELTDOWN} Meltdown! Stress got the better of them. No vetoes."))
     elif risk:
-        print(red(f"\n  ⚠️ {risk}"))
+        print(red(f"\n  {EMOJI.STRESS_WARNING} {risk}"))
 
     if event.get("ambush"):
         hunter = engine.HUNTERS[event["ambush"]]
-        print(red(f"\n  🚨 Ambush! {hunter['emoji']} {hunter['name']} caught up with them."))
+        print(
+            red(
+                f"\n  {EMOJI.AMBUSH} Ambush! {hunter['emoji']} {hunter['name']} caught up with them."
+            )
+        )
 
     wishes = engine.wishes_text(character)
 
@@ -121,7 +126,7 @@ def show_poll(event, character):
         letter = chr(65 + index)
 
         if option.get("veto") or option.get("fate"):
-            emoji = "🎟️" if option.get("veto") else "🎲"
+            emoji = EMOJI.VETO if option.get("veto") else EMOJI.ROLL
             print(bold(f"  {letter}. {emoji} {option['label']}"))
             print(dim(f"     {option['description']}"))
             continue
@@ -137,18 +142,22 @@ def show_poll(event, character):
 
         print(
             bold(f"  {letter}. {option['label']}")
-            + f"   🎲 {engine.success_chance(modifier)}% (roll {signed(modifier)}{extras})"
-            + (yellow(f"   💸 costs {cost}") if cost else "")
-            + (red("   ☠️ deadly on a natural 1") if option.get("deadly") else "")
+            + f"   {EMOJI.ROLL} {engine.success_chance(modifier)}% (roll {signed(modifier)}{extras})"
+            + (yellow(f"   {EMOJI.COST} costs {cost}") if cost else "")
+            + (red(f"   {EMOJI.DEADLY} deadly on a natural 1") if option.get("deadly") else "")
         )
         print(dim(f"     {option['description']}"))
 
     if event.get("no_vote"):
-        print(cyan("\n  🌕 No vote tonight: the full moon decides."))
+        print(cyan(f"\n  {EMOJI.FULL_MOON} No vote tonight: the full moon decides."))
     elif event.get("no_tokens") and character["tokens"]:
-        print(cyan("\n  🎟️ Tokens don't work here."))
+        print(cyan(f"\n  {EMOJI.COMMUNITY_TOKEN} Tokens don't work here."))
     elif character["tokens"]:
-        print(cyan(f"\n  🎟️ Community tokens: {character['tokens']} ('lucky' arms a reroll)"))
+        print(
+            cyan(
+                f"\n  {EMOJI.COMMUNITY_TOKEN} Community tokens: {character['tokens']} ('lucky' arms a reroll)"
+            )
+        )
 
     season = engine.current_season()
     footer = f"Day {character['day']}"
@@ -171,7 +180,7 @@ def show_results(report, votes_text=None):
     result = report["result"]
 
     if report["vetoed"]:
-        heading("🎟️ Vetoed")
+        heading(f"{EMOJI.VETO} Vetoed")
         print(cyan(f"  The community spent a token to skip {report['event']['title']}."))
         return
 
@@ -180,10 +189,10 @@ def show_results(report, votes_text=None):
         print(yellow("  No decision was made."))
     else:
         option = report["option"]
-        heading("🎲 The Results Are In!")
+        heading(f"{EMOJI.RESULTS} The Results Are In!")
 
         if report["fate"]:
-            print(f"  Decision: 🎲 Let fate decide... fate chose {bold(option['label'])}")
+            print(f"  Decision: {EMOJI.FATE} Let fate decide... fate chose {bold(option['label'])}")
         else:
             print(f"  Decision: {bold(option['label'])}")
 
@@ -191,11 +200,13 @@ def show_results(report, votes_text=None):
             print(f"  Votes:    {votes_text}")
 
         if report["stakes"] != 1:
-            print(cyan(f"  🔥 High stakes: everything counted ×{report['stakes']:g}"))
+            print(
+                cyan(f"  {EMOJI.HIGH_STAKES} High stakes: everything counted ×{report['stakes']:g}")
+            )
 
         if report["lucky"]:
             first, second = report["lucky"]
-            print(cyan(f"  🍀 Lucky token: rolled {first}, rerolled {second}"))
+            print(cyan(f"  {EMOJI.LUCKY} Lucky token: rolled {first}, rerolled {second}"))
 
         print(
             f"  Dice:     {result['roll']} {signed(result['modifier'])} = "
@@ -209,12 +220,12 @@ def show_results(report, votes_text=None):
 
         if result["modifiers"]:
             print()
-            print("  🎯 Roll modifiers")
+            print(f"  {EMOJI.MODIFIERS} Roll modifiers")
             for reason, amount in result["modifiers"]:
                 print(f"    {reason}: {signed(amount)}")
 
         if result["effects"]:
-            print(f"\n  📊 Effects: {changes_text(result['effects'])}")
+            print(f"\n  {EMOJI.EFFECTS} Effects: {changes_text(result['effects'])}")
 
     if report["form_change"]:
         new = engine.FORMS[report["form_change"][1]]
@@ -224,31 +235,39 @@ def show_results(report, votes_text=None):
             print(green(f"\n  {new['emoji']} Transformation! Now a {new['name'].lower()}."))
 
     for line in engine.rep_change_text(report["rep_changes"]):
-        print(cyan(f"  🤝 {line}"))
+        print(cyan(f"  {EMOJI.STANDING} {line}"))
 
     for line in trait_lines(report):
         print(cyan(f"  {line}"))
 
     for wish in report["wishes"]:
-        print(cyan("  💭 " + engine.wish_line(*wish).replace("*", "")))
+        print(cyan(f"  {EMOJI.WISHES} " + engine.wish_line(*wish).replace("*", "")))
 
     for line in life_lines(report):
-        print(cyan(f"  🌱 {line}"))
+        print(cyan(f"  {EMOJI.LIFE_CHANGES} {line}"))
 
     for name in report["backfires"]:
-        print(yellow(f"  🔁 The natural 20 broke {name}'s curse: it backfired on them"))
+        print(
+            yellow(
+                f"  {EMOJI.CURSE_BACKFIRE} The natural 20 broke {name}'s curse: it backfired on them"
+            )
+        )
 
     for flag in report["spells_ended"]:
         print(dim(f"  {engine.SPELLS[flag]['name']} wore off"))
 
     if report["birthday"]:
-        print(green(f"\n  🎂 Birthday! Now {after['age']}."))
+        print(green(f"\n  {EMOJI.BIRTHDAY} Birthday! Now {after['age']}."))
 
     if report["token_earned"]:
-        print(green(f"  🎟️ Token earned! The community now has {after['tokens']}."))
+        print(
+            green(
+                f"  {EMOJI.COMMUNITY_TOKEN} Token earned! The community now has {after['tokens']}."
+            )
+        )
 
     for achievement in report["achievements"]:
-        print(green(f"\n  🏆 {achievement['name']}: {achievement['description']}"))
+        print(green(f"\n  {EMOJI.ACHIEVEMENT} {achievement['name']}: {achievement['description']}"))
 
     if report["died"]:
         show_death(report)
@@ -269,13 +288,16 @@ def trait_lines(report):
         if name in engine.TRAITS:
             trait = engine.TRAITS[name]
             verb = "Lost" if lost else "New trait"
-            lines.append(f"✨ {verb}: {trait['name']} ({trait['description']})")
+            lines.append(f"{EMOJI.TRAIT} {verb}: {trait['name']} ({trait['description']})")
         elif name in engine.MOODLETS:
             mood = engine.MOODLETS[name]
             verb = "No longer" if lost else "Now"
             lines.append(f"{mood['emoji']} {verb} {mood['name']}")
 
-    lines += [f"💥 {engine.combo_text(combo).replace('**', '')}" for combo in report["combos"]]
+    lines += [
+        f"{EMOJI.MOOD_COMBO} {engine.combo_text(combo).replace('**', '')}"
+        for combo in report["combos"]
+    ]
 
     for flag in report.get("moods_ended", []):
         mood = engine.MOODLETS[flag]
@@ -319,17 +341,17 @@ def show_death(report):
     life = report["life"]
     heirloom = engine.TRAITS[life["heirloom"]]["name"]
 
-    heading("🪦 Rest in Peace")
+    heading(f"{EMOJI.GRAVE} Rest in Peace")
     print(red(bold(f"  {report['cause']}.")))
     print(f"  They lived to {after['age']}, surviving {after['day']} days of decisions.")
-    print(f"  🏆 Life score: {bold(life['score'])}")
+    print(f"  {EMOJI.LIFE_SCORE} Life score: {bold(life['score'])}")
 
     note = engine.death_note(report["cause"], life["life"])
 
     if note:
-        print(f"  🪦 {note}")
+        print(f"  {EMOJI.GRAVE} {note}")
 
     inheritance = f" and {life['inheritance']} money" if life["inheritance"] else ""
-    print(f"  🎁 The next character inherits the {heirloom}{inheritance}.")
+    print(f"  {EMOJI.INHERITANCE} The next character inherits the {heirloom}{inheritance}.")
     print("  Epitaph choices: " + " / ".join(f'"{text}"' for text in report["epitaphs"]))
     print(dim("  Type 'new' to start a new life."))

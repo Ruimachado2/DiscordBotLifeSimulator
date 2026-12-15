@@ -9,6 +9,7 @@ from discord import app_commands
 
 import database
 import engine
+from engine import EMOJI
 from events import EVENTS
 
 from ..channel import find_channel
@@ -46,7 +47,7 @@ async def cast(interaction, spell):
     problem = engine.cast_spell(spell, interaction.user.id)
 
     if problem:
-        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        await interaction.response.send_message(f"{EMOJI.PERSONAL_TOKEN} {problem}", ephemeral=True)
         return
 
     details = engine.SPELLS[spell]
@@ -59,7 +60,7 @@ async def cast(interaction, spell):
         f"{details['emoji']} **{interaction.user.display_name}** {verb} {name} with "
         f"**{details['name']}**: {details['description'].lower()}. "
         f"It lasts {details['days']} day(s).",
-        f"💗 {name} now feels: {engine.favour_word(player['favour'])} "
+        f"{EMOJI.FAVOUR} {name} now feels: {engine.favour_word(player['favour'])} "
         f"about {interaction.user.display_name}.",
     ]
 
@@ -109,12 +110,12 @@ async def token_loud(interaction: discord.Interaction):
     problem = engine.use_loud_voice(interaction.user.id)
 
     if problem:
-        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        await interaction.response.send_message(f"{EMOJI.PERSONAL_TOKEN} {problem}", ephemeral=True)
         return
 
     await announce(
         interaction,
-        f"📣 **{interaction.user.display_name}** is using their loud voice: their vote counts "
+        f"{EMOJI.LOUD_VOICE} **{interaction.user.display_name}** is using their loud voice: their vote counts "
         f"{engine.LOUD_WEIGHT} times in today's poll. If what they shout for goes wrong, "
         "they'll get the blame.",
     )
@@ -130,7 +131,7 @@ async def token_sponsor(interaction: discord.Interaction, option: str):
 
     if not state["active"] or event is None:
         await interaction.response.send_message(
-            "🪙 There's no poll open to sponsor.", ephemeral=True
+            f"{EMOJI.PERSONAL_TOKEN} There's no poll open to sponsor.", ephemeral=True
         )
         return
 
@@ -143,12 +144,12 @@ async def token_sponsor(interaction: discord.Interaction, option: str):
     problem = engine.sponsor_option(interaction.user.id, event, index)
 
     if problem:
-        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        await interaction.response.send_message(f"{EMOJI.PERSONAL_TOKEN} {problem}", ephemeral=True)
         return
 
     await announce(
         interaction,
-        f"💰 **{interaction.user.display_name}** is sponsoring option **{letter}**: if it wins, "
+        f"{EMOJI.SPONSOR} **{interaction.user.display_name}** is sponsoring option **{letter}**: if it wins, "
         f"its roll gets +{engine.SPONSOR_BONUS}. If it works the character will be grateful; "
         "if it goes wrong, they'll remember who backed it.",
     )
@@ -167,13 +168,13 @@ async def token_name(interaction: discord.Interaction, who: app_commands.Choice[
     problem = engine.reserve_name(interaction.user.id, who.value, name)
 
     if problem:
-        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        await interaction.response.send_message(f"{EMOJI.PERSONAL_TOKEN} {problem}", ephemeral=True)
         return
 
     picked = engine.pending_names()[who.value][0]
     await announce(
         interaction,
-        f"🍼 **{interaction.user.display_name}** has picked a name: the next "
+        f"{EMOJI.NAME_PICKED} **{interaction.user.display_name}** has picked a name: the next "
         f"{engine.NAMEABLE[who.value]} will be called **{picked}**.",
     )
 
@@ -187,11 +188,11 @@ async def token_exorcise(interaction: discord.Interaction):
     problem, lifted = engine.exorcise(interaction.user.id)
 
     if problem:
-        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        await interaction.response.send_message(f"{EMOJI.PERSONAL_TOKEN} {problem}", ephemeral=True)
         return
 
     who = interaction.user.display_name
-    text = f"🕯️ **{who}** lit a candle and said the words: no spirit can possess them today."
+    text = f"{EMOJI.EXORCISE} **{who}** lit a candle and said the words: no spirit can possess them today."
 
     if lifted:
         text += f"\nIt also lifted **{lifted}**. The character is grateful."
@@ -208,13 +209,13 @@ async def token_donate(interaction: discord.Interaction):
     problem = engine.donate(interaction.user.id)
 
     if problem:
-        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        await interaction.response.send_message(f"{EMOJI.PERSONAL_TOKEN} {problem}", ephemeral=True)
         return
 
     tokens = database.get_character()["tokens"]
     await announce(
         interaction,
-        f"🎁 **{interaction.user.display_name}** gave {engine.DONATE_COST} of their own tokens "
+        f"{EMOJI.DONATE} **{interaction.user.display_name}** gave {engine.DONATE_COST} of their own tokens "
         f"to the community: it now has {tokens} community token(s) to veto an event or "
         "reroll a failure, by vote. The character is touched.",
     )
@@ -236,7 +237,9 @@ async def token_hex(
     interaction: discord.Interaction, voter: discord.Member, hex: app_commands.Choice[str]
 ):
     if voter.bot:
-        await interaction.response.send_message("🪙 Bots are immune to hexes.", ephemeral=True)
+        await interaction.response.send_message(
+            f"{EMOJI.PERSONAL_TOKEN} Bots are immune to hexes.", ephemeral=True
+        )
         return
 
     database.remember_player_name(interaction.user.id, interaction.user.name)
@@ -244,7 +247,7 @@ async def token_hex(
     problem, line = engine.hex_player(interaction.user.id, voter.id, hex.value)
 
     if problem:
-        await interaction.response.send_message(f"🪙 {problem}", ephemeral=True)
+        await interaction.response.send_message(f"{EMOJI.PERSONAL_TOKEN} {problem}", ephemeral=True)
         return
 
     await announce(interaction, f"{line}\n<@{voter.id}>, you can hex them back for free.")

@@ -14,6 +14,7 @@ from pathlib import Path
 
 import database
 import engine
+from engine import EMOJI
 
 from .event_view import life_change_lines
 from .life_stats import LifeStats
@@ -83,7 +84,7 @@ class RunLog:
     def note(self, text):
         """Something the tester did by hand (e.g. changed a stat)."""
 
-        self.write(f"> 🛠️ *{text}*\n")
+        self.write(f"> {EMOJI.TESTER_COMMAND} *{text}*\n")
 
     def menu(self, report):
         """Log a shop visit or activity from engine.take_choice's report."""
@@ -93,7 +94,7 @@ class RunLog:
 
         if report["blocked"]:
             self.write(
-                f"🛒 *{title}: couldn't do {choice['label']} ({'; '.join(report['blocked'])}).*\n"
+                f"{EMOJI.SHOP} *{title}: couldn't do {choice['label']} ({'; '.join(report['blocked'])}).*\n"
             )
             return
 
@@ -111,13 +112,13 @@ class RunLog:
         for change in report["experience_changes"]:
             effects += " · " + engine.experience_change_text(change)
         for combo in report["combos"]:
-            effects += " · 💥 " + engine.combo_text(combo)
+            effects += f" · {EMOJI.MOOD_COMBO} " + engine.combo_text(combo)
         for event_id, day in report["scheduled"]:
             effects += f" · follow-up `{event_id}` on day {day}"
 
-        emoji = "🛒" if report["kind"] == "shop" else "🏃"
+        emoji = EMOJI.SHOP if report["kind"] == "shop" else EMOJI.ACTIVITY
         self.write(
-            f"{emoji} **{title}: {choice['label']}**{voted} · 🎲 {result['roll']} "
+            f"{emoji} **{title}: {choice['label']}**{voted} · {EMOJI.ROLL} {result['roll']} "
             f"{signed(result['modifier'])} = {result['total']} → {result['outcome']}  "
         )
         self.write(f"> {result['narrative']}\n")
@@ -133,7 +134,7 @@ class RunLog:
         if report["vetoed"]:
             self.write(f"## Day {before['day']} · Vetoed: {event['title']}")
             self.write(
-                f"🎟️ *The community spent a token to skip "
+                f"{EMOJI.VETO} *The community spent a token to skip "
                 f"`{event['id']}`. {after['tokens']} left.*\n"
             )
             return
@@ -158,11 +159,11 @@ class RunLog:
 
         for index, option in enumerate(options):
             if option.get("veto"):
-                self.write(f"- {chr(65 + index)}. 🎟️ {option['label']}")
+                self.write(f"- {chr(65 + index)}. {EMOJI.VETO} {option['label']}")
                 continue
 
             if option.get("fate"):
-                line = f"{chr(65 + index)}. 🎲 {option['label']}"
+                line = f"{chr(65 + index)}. {EMOJI.ROLL} {option['label']}"
                 if report["chosen"] is option:
                     line = f"**{line}  ← chosen**"
                     if votes:
@@ -182,7 +183,7 @@ class RunLog:
             if cost:
                 tags.append(f"costs {cost}")
             if option.get("deadly"):
-                tags.append("☠️ deadly")
+                tags.append(f"{EMOJI.DEADLY} deadly")
 
             line = f"{chr(65 + index)}. {option['label']} ({', '.join(tags)})"
 
@@ -219,11 +220,11 @@ class RunLog:
 
             if report["lucky"]:
                 self.write(
-                    f"🍀 Lucky token: rolled {report['lucky'][0]}, rerolled {report['lucky'][1]}.\n"
+                    f"{EMOJI.LUCKY} Lucky token: rolled {report['lucky'][0]}, rerolled {report['lucky'][1]}.\n"
                 )
 
             self.write(
-                f"🎲 **{result['roll']} {signed(result['modifier'])} "
+                f"{EMOJI.ROLL} **{result['roll']} {signed(result['modifier'])} "
                 f"= {result['total']}** → **{result['outcome']}** "
                 f"({mods})\n"
             )
@@ -241,7 +242,7 @@ class RunLog:
             for change in report["experience_changes"]:
                 effects += " · " + engine.experience_change_text(change)
             for combo in report["combos"]:
-                effects += " · 💥 " + engine.combo_text(combo)
+                effects += f" · {EMOJI.MOOD_COMBO} " + engine.combo_text(combo)
             for event_id, day in report["scheduled"]:
                 effects += f" · follow-up `{event_id}` on day {day}"
             self.write(f"**Effects:** {effects}  ")
@@ -275,20 +276,22 @@ class RunLog:
             stage = ""
             if engine.stage_of(after["age"]) != engine.stage_of(before["age"]):
                 stage = f" A new stage of life: {engine.stage_name(after['age'])}."
-            self.write(f"\n🎂 *Birthday! Now {after['age']}.{stage}*")
+            self.write(f"\n{EMOJI.BIRTHDAY} *Birthday! Now {after['age']}.{stage}*")
 
         if report["token_earned"]:
-            self.write(f"\n🎟️ *Token earned ({after['tokens']} now).*")
+            self.write(f"\n{EMOJI.COMMUNITY_TOKEN} *Token earned ({after['tokens']} now).*")
 
         for line in life_change_lines(report):
-            self.write(f"\n🌱 *{line}*")
+            self.write(f"\n{EMOJI.LIFE_CHANGES} *{line}*")
 
         for achievement in report["achievements"]:
-            self.write(f"\n🏆 **{achievement['name']}**: {achievement['description']}")
+            self.write(
+                f"\n{EMOJI.ACHIEVEMENT} **{achievement['name']}**: {achievement['description']}"
+            )
 
         if report["died"]:
             life = report["life"]
-            self.write(f"\n# 🪦 {report['cause']}")
+            self.write(f"\n# {EMOJI.GRAVE} {report['cause']}")
             note = engine.death_note(report["cause"], life["life"])
             if note:
                 self.write(f"*{note}*  ")

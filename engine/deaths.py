@@ -11,6 +11,7 @@ import database
 from events import EVENTS
 
 from .data.constants import DEATH_HEALTH, DEATH_OLD_AGE, DEATH_STRESS
+from .data.emojis import EMOJI
 from .data.forms import FORMS
 from .data.mishaps import MISHAPS
 from .types import Row
@@ -99,8 +100,8 @@ def death_note(cause: str | None, life: int) -> str:
 
     if found["first_life"] == life:
         where = "a one-off disaster" if found["source"] is None else f"{known} of {total} found"
-        return f"🆕 New for the death collection! ({where})"
+        return f"{EMOJI.DEATH_NEW} New for the death collection! ({where})"
 
     times = found["times"]
     suffix = {1: "st", 2: "nd", 3: "rd"}.get(times if times < 20 else times % 10, "th")
-    return f"💀 A classic: the {times}{suffix} life to go this way"
+    return f"{EMOJI.DEATH_SEEN} A classic: the {times}{suffix} life to go this way"

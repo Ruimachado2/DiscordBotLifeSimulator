@@ -12,6 +12,7 @@ import random
 import database
 from events import EVENTS
 
+from .data.emojis import EMOJI
 from .data.wanted import AMBUSH_BASE, AMBUSH_MAX, AMBUSH_PER_ESCAPE, HUNTERS
 from .options import meets_conditions, real_options
 from .stages import fits_age, fits_form
@@ -85,7 +86,7 @@ def wanted_text(character: Character) -> str | None:
     if not hunters:
         return None
 
-    return "🚨 Wanted by " + ", ".join(
+    return f"{EMOJI.WANTED} Wanted by " + ", ".join(
         f"{HUNTERS[h]['emoji']} {HUNTERS[h]['name']} ({round(ambush_chance(h) * 100)}% ambush)"
         for h in hunters
     )
