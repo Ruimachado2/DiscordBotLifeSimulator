@@ -835,6 +835,21 @@ also send someone away for good, or turn them into the character's
 best friend. A partner who leaves becomes the ex, starting as "not a
 fan".
 
+### Pictures and the gallery 🖼️
+
+Your server's admins can give the game's characters a picture: Pib,
+Grizelda, Crumbles the toaster, the rival, neighbour, mentor and ex,
+the partner, a lover, the children, the pets, the best friend, the
+henchperson and the hunters who come after a wanted character. When a
+poll's event features one of them, their picture shows on the poll.
+Pictures stay from one life to the next: the rival's picture is
+whoever the rival is this time.
+
+`/gallery` lists everyone who has appeared in the current life, when
+they first turned up and how often, with the pictures of those who
+have one. It starts empty with each new life. Shop and activity votes
+don't count, only the day's polls.
+
 ---
 
 ## 17. Factions
@@ -1672,6 +1687,7 @@ need finding.
 | `/voters` | The voter leaderboard for this life |
 | `/hall` | The hall of past lives: the best scores so far |
 | `/deaths` | The death collection: every way a life here has ended |
+| `/gallery` | Everyone who has appeared in this life, with their pictures |
 | `/token status` | Your own tokens and how the character feels about you (only you see it) |
 | `/token bless` | Spend a token on a blessing |
 | `/token curse` | Spend a token on a curse |
@@ -1695,6 +1711,7 @@ voters.
 |---|---|
 | `/start` | Start the game in this channel, or a new life after a death |
 | `/name` | Give the current life a name and a picture or GIF |
+| `/portrait` | Give a character (Pib, the rival, the partner...) a picture that shows on their polls |
 | `/pace` | 1, 2 or 3 polls a day |
 | `/shoplimit` | How many shop votes a day (0–3) |
 | `/activitylimit` | How many activity votes a day (0–3) |

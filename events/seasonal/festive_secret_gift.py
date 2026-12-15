@@ -56,6 +56,7 @@ EVENT = {
         },
         {
             "label": "Swap names with {friend}",
+            "conditions": {"flags": ["best_friend"]},
             "description": "{friend} drew someone much easier. Surely they'll trade.",
             "critical_success": "{friend} swaps without a fuss, and you now have someone easy to buy for. You both find perfect presents and win 'Best Gift' jointly.",
             "success": "{friend} agrees to trade names in return for a mince pie. You get an easy person and a festive season free of panic.",

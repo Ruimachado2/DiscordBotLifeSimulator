@@ -15,7 +15,7 @@ from events import EVENTS
 from .channel import find_channel
 from .embeds import death_embed, make_embed, results_embed
 from .epitaph import pending_epitaph, settle_epitaph, start_epitaph_vote
-from .identity import dress_embed
+from .identity import dress_embed, show_portrait
 from .schedule import crazy_hours_text, crazy_on, next_tick
 from .text import achievements_text, earned_text, status_text, upkeep_text
 from .views import VotingView, lucky_armed
@@ -109,7 +109,7 @@ async def start_day(bot, channel):
             inline=False,
         )
 
-    send = dress_embed(embed, character)
+    send = show_portrait(dress_embed(embed, character), event, character)
 
     if not event.get("no_vote"):
         # Nobody gets a say on a no-vote night: no buttons then.

@@ -280,6 +280,25 @@ def show_history():
         )
 
 
+def show_gallery():
+    """Like /gallery: everyone who has appeared in this life."""
+
+    heading("Gallery: who has appeared in this life")
+    seen = engine.gallery()
+
+    if not seen:
+        print(dim("  Nobody yet."))
+
+    pictures = database.get_pictures()
+
+    for person in seen:
+        picture = dim("  (has a picture)") if person["portrait"] in pictures else ""
+        print(
+            f"  {person['emoji']} {person['name']}, {person['title']}: "
+            f"since day {person['first_day']}, seen x{person['times']}{picture}"
+        )
+
+
 def show_recap():
     """The recap of the whole life so far, as the weekly post shows it."""
 

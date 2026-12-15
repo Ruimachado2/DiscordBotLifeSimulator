@@ -184,6 +184,7 @@ These need the Administrator permission (see the next section).
 |---|---|
 | `/start` | Starts the game in this channel, or the next life after a death. Optional name and picture |
 | `/name` | Gives the current life a name and/or a picture or GIF (PNG, JPG, GIF or WEBP, up to 8 MB, or an https link) |
+| `/portrait` | Gives one of the game's characters a picture, the same way: pick who from the list (Pib, Grizelda, the rival, the partner, the pets...), then upload or link it. When a poll features them, their picture shows big on the poll, and in `/gallery`. Pictures stay for every life. Pick someone and give no picture to see the one they have, or set `remove` to take it away |
 | `/pace` | 1, 2 or 3 polls a day |
 | `/shoplimit` | How many `/shop` votes players can start a day (0 to 3) |
 | `/activitylimit` | How many `/activity` votes players can start a day (0 to 3) |
@@ -191,7 +192,7 @@ These need the Administrator permission (see the next section).
 | `/reset` | **Wipes the current character** and starts over from scratch, with nothing inherited from the old life. There's no undo and no "are you sure?", so be careful |
 
 Everyone else can use `/status`, `/achievements`, `/story`, `/voters`, `/hall`,
-`/deaths`, `/recap`, `/predict`, `/shop`, `/activity` and `/token`.
+`/deaths`, `/recap`, `/gallery`, `/predict`, `/shop`, `/activity` and `/token`.
 
 ---
 
@@ -259,10 +260,12 @@ needs the host.
   votes get their buttons back, and a poll that should have closed while
   it was away is closed straight away. Nothing is lost.
 - **Back up the saved game.** All games are saved in the host's `data/`
-  folder (the database and the life pictures). Copying that folder now
+  folder (the database, the life pictures and the character pictures). Copying that folder now
   and then is all the backup it needs.
 - **Give each life a look.** A name and a picture with `/name` makes
   every poll and result feel like *someone*. Players love voting on it.
+  Pictures for Pib, the rival and the others with `/portrait` do the
+  same for the people around them.
 - **Let new players find it.** A line in your welcome or rules channel
   ("Vote on a shared life in #life-simulator!") brings people in.
 
@@ -280,4 +283,4 @@ needs the host.
 | Polls show as plain text, with no picture or coloured box | The bot is missing Embed Links or Attach Files in the channel |
 | Buttons stay on old polls after a restart | The bot is missing Read Message History in the channel |
 | Polls change over at odd times | They follow the host computer's clock (section 1) |
-| A picture won't upload with `/name` | It must be PNG, JPG, GIF or WEBP and 8 MB or less. Or give an https link instead |
+| A picture won't upload with `/name` or `/portrait` | It must be PNG, JPG, GIF or WEBP and 8 MB or less. Or give an https link instead |
