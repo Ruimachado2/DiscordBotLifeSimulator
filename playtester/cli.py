@@ -26,7 +26,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DB = PROJECT_ROOT / "data" / "playtest.db"
 
 
-def main():
+def main() -> None:
     parser = argparse.ArgumentParser(description="Play the life simulator in the terminal.")
     parser.add_argument("--new", action="store_true", help="start a fresh test character")
     parser.add_argument(

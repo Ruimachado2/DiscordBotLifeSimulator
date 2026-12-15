@@ -5,10 +5,12 @@ the prompt (help lists them).
 
 import random
 from datetime import datetime
+from pathlib import Path
 
 import database
 import engine
 from engine import EMOJI
+from engine.types import Character, Event, Option
 from events import get_event
 
 from . import runlog, session
@@ -116,7 +118,8 @@ Commands
 TESTING_COMMANDS = {"reroll", "event", "events", "draw", "set", "sql", "stakes"}
 
 
-def interactive(seed, log_path):
+def interactive(seed: int, log_path: Path | None) -> None:
+    """Play by hand: the header, the log if asked for, then the prompt until quit."""
 
     # Print the starting header
     if session.PLAY:
@@ -154,8 +157,10 @@ def interactive(seed, log_path):
                 print(dim(f"  Log saved: {log_path}"))
 
 
-def interactive_loop():
-    event = None
+def interactive_loop() -> None:
+    """The game and its prompt: show the day, read commands, play the picked option."""
+
+    event: Event | None = None
 
     # The game loop: only stop when the user types "quit" or Ctrl-D.
     while True:
@@ -167,7 +172,7 @@ def interactive_loop():
             status_view(character)
             print(red(f"\n  {character['cause_of_death']}."))
             print(dim("  This character is dead. Type 'new' for a new life, or 'history'/'quit'."))
-            options = []
+            options: list[Option] = []
         else:
             # Print the stats and draw the event only if we don't have an event already
             if event is None:
@@ -254,7 +259,7 @@ def interactive_loop():
                     show_event_draw(database.get_character())
 
                 elif command == "reroll":
-                    log_note(f"Rerolled away from {event['id']}")
+                    log_note(f"Rerolled away from {todays_event(event)['id']}")
                     event = engine.choose_event(database.get_character())
                     break
 
@@ -307,7 +312,7 @@ def interactive_loop():
                         raise ValueError("usage: sponsor <letter>")
                     database.remember_player_name(PLAYER, "you")
                     problem = engine.sponsor_option(
-                        PLAYER, event, ord(args[0].lower()) - ord("a"), playtest=True
+                        PLAYER, todays_event(event), ord(args[0].lower()) - ord("a"), playtest=True
                     )
                     if problem:
                         raise ValueError(problem)
@@ -365,12 +370,12 @@ def interactive_loop():
                     print(green("  The next roll is high stakes: everything counts double."))
 
                 elif command == "skip":
-                    play(event, options, None)
+                    play(todays_event(event), options, None)
                     event = None
                     break
 
                 elif command == "r":
-                    play(event, options, random.randrange(len(options)))
+                    play(todays_event(event), options, random.randrange(len(options)))
                     event = None
                     break
 
@@ -396,7 +401,7 @@ def interactive_loop():
                         )
                         print(cyan(line))
                         log_note(line.strip())
-                    play(event, options, winner, votes=votes)
+                    play(todays_event(event), options, winner, votes=votes)
                     event = None
                     break
 
@@ -416,7 +421,7 @@ def interactive_loop():
                             raise ValueError("roll must be 1-20")
 
                     # Pay the event
-                    play(event, options, option_index, roll=roll)
+                    play(todays_event(event), options, option_index, roll=roll)
                     event = None
                     break
 
@@ -427,7 +432,16 @@ def interactive_loop():
                 print(red(f"  {error}"))
 
 
-def status_view(character):
+def todays_event(event: Event | None) -> Event:
+    """Today's event, for the commands that need one: there's none once the character has died."""
+
+    if event is None:
+        raise ValueError("no event today: the character has died (type 'new')")
+
+    return event
+
+
+def status_view(character: Character) -> None:
     """The character: as players see it in --play, every detail otherwise."""
 
     if session.PLAY:
@@ -436,7 +450,7 @@ def status_view(character):
         show_stats(character)
 
 
-def spell_command(command, args):
+def spell_command(command: str, args: list[str]) -> bool:
     """
     "bless" / "curse": list the spells; with an id, cast it as the
     tester's player. Returns True when the screen should be redrawn.

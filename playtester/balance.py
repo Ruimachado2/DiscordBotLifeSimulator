@@ -19,7 +19,10 @@ import random
 import statistics
 import sys
 import time
+from collections.abc import Callable
 from datetime import date, datetime
+from pathlib import Path
+from typing import Any
 
 import database
 import engine
@@ -33,13 +36,22 @@ PARTNER_RANK = {"single": 0, "dating": 1, "married": 2}
 DEEP_DEBT = -60  # money at or below this counts as deep debt
 STRONG_STANDING = 5  # faction standing that counts as a strong friend or enemy
 
+# What happened in one life (play_life): counters, sets and numbers by name.
+# Plain data, so it can be sent back from a worker process.
+Facts = dict[str, Any]
+
+# A share-of-lives line: its label, its test on a life's facts, and its
+# target % range (or None).
+Target = tuple[float, float] | None
+Highlight = tuple[str, Callable[[Facts], object], Target]
+
 
 # -----------------------------------
 # PLAYING ONE LIFE
 # -----------------------------------
 
 
-def setup_worker(voters, today):
+def setup_worker(voters: int, today: date | None) -> None:
     """
     Give this process its own in-memory database (it lives as long as the
     process's shared connection, see database/connection.py).
@@ -51,7 +63,7 @@ def setup_worker(voters, today):
     engine.dates.TODAY = today
 
 
-def play_life(job):
+def play_life(job: tuple[int, int, str]) -> Facts:
     """
     Play one whole life and return what happened in it, as plain data
     (it's sent back from a worker process).
@@ -66,11 +78,11 @@ def play_life(job):
         return _play_life(life_seed, max_days, policy)
 
 
-def _play_life(life_seed, max_days, policy):
+def _play_life(life_seed: int, max_days: int, policy: str) -> Facts:
     random.seed(life_seed)
     engine.new_life(inherit=False)
 
-    facts = {
+    facts: Facts = {
         "seed": life_seed,
         "flags": set(),
         "forms": {"human"},
@@ -171,12 +183,14 @@ def _play_life(life_seed, max_days, policy):
 # -----------------------------------
 
 
-def has_flag(prefix):
+def has_flag(prefix: str) -> Callable[[Facts], bool]:
+    """A test for HIGHLIGHTS: did the life ever have a flag starting with prefix?"""
+
     return lambda f: any(flag.startswith(prefix) for flag in f["flags"])
 
 
 # (heading, [(label, test on a life's facts, target % range or None)])
-HIGHLIGHTS = [
+HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
     (
         "Ordinary life",
         [
@@ -274,11 +288,11 @@ PER_LIFE = [
 # -----------------------------------
 
 
-def pct(count, total):
+def pct(count: float, total: float) -> str:
     return f"{count / total * 100:.1f}%" if total else "–"
 
 
-def mark(share, target):
+def mark(share: float, target: Target) -> str:
     """ "under 40%" or "over 75%" when share (0-100) is outside target, else ""."""
 
     if not target:
@@ -291,11 +305,11 @@ def mark(share, target):
     return ""
 
 
-def target_text(target):
+def target_text(target: Target) -> str:
     return f"{target[0]}–{target[1]}%" if target else ""
 
 
-def build_report(lives, settings):
+def build_report(lives: list[Facts], settings: dict[str, object]) -> tuple[list[str], list[str]]:
     """The report as Markdown lines, and the warnings on their own."""
 
     n = len(lives)
@@ -375,7 +389,7 @@ def build_report(lives, settings):
     out.append("")
 
     # Outcomes
-    outcomes = collections.Counter()
+    outcomes: collections.Counter[str] = collections.Counter()
     for f in lives:
         outcomes.update(f["outcomes"])
     rolled = sum(outcomes.values())
@@ -384,7 +398,7 @@ def build_report(lives, settings):
     out.append("")
 
     # Wishes
-    wishes = collections.Counter()
+    wishes: collections.Counter[str] = collections.Counter()
     for f in lives:
         wishes.update(f["wishes"])
     if wishes:
@@ -396,7 +410,7 @@ def build_report(lives, settings):
     out.append("## Event categories\n")
     out.append("| Category | Share of days | Lives that saw it |")
     out.append("|---|---|---|")
-    categories = collections.Counter()
+    categories: collections.Counter[str] = collections.Counter()
     for f in lives:
         categories.update(f["categories"])
     for category, count in categories.most_common():
@@ -422,7 +436,7 @@ def build_report(lives, settings):
     out.append("")
 
     # Events: most common and never seen
-    events = collections.Counter()
+    events: collections.Counter[str] = collections.Counter()
     for f in lives:
         events.update(f["events"])
     out.append("## Most common events (share of days)\n")
@@ -437,7 +451,7 @@ def build_report(lives, settings):
 
     # Flags
     out.append("## Every flag and trait (share of lives that ever had it)\n")
-    flags = collections.Counter()
+    flags: collections.Counter[str] = collections.Counter()
     for f in lives:
         flags.update(f["flags"])
     out.append("| Flag | Lives |")
@@ -463,7 +477,7 @@ def build_report(lives, settings):
 # -----------------------------------
 
 
-def show_progress(number, count):
+def show_progress(number: int, count: int) -> None:
     """Lives done so far: on one line in a terminal, every 10% in a file."""
 
     if sys.stdout.isatty():
@@ -472,7 +486,9 @@ def show_progress(number, count):
         print(f"  {number}/{count} lives", flush=True)
 
 
-def balance_report(count, max_days, policy, seed, jobs, log_path):
+def balance_report(
+    count: int, max_days: int, policy: str, seed: int, jobs: int | None, log_path: Path | None
+) -> None:
     """Play count lives over jobs processes and write the balance report."""
 
     jobs = max(1, min(jobs or os.cpu_count() or 1, count))

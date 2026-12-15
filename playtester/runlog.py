@@ -15,6 +15,7 @@ from pathlib import Path
 import database
 import engine
 from engine import EMOJI
+from engine.types import Character, DayReport, MenuReport
 
 from .life_stats import LifeStats
 from .log_text import changes_text, living_text, signed, stats_line
@@ -24,11 +25,11 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 LOG_DIR = PROJECT_ROOT / "logs"
 
 
-def timestamp():
+def timestamp() -> str:
     return datetime.now().strftime("%Y-%m-%d_%H%M%S")
 
 
-def _git(*args):
+def _git(*args: str) -> str:
     result = subprocess.run(
         ["git", *args], cwd=PROJECT_ROOT, capture_output=True, text=True, check=True
     )
@@ -36,7 +37,7 @@ def _git(*args):
 
 
 @functools.cache
-def code_version():
+def code_version() -> str:
     """
     The git commit the run used, for the log header. A seed only replays
     a run on the same code, so check out this commit to replay an old log.
@@ -56,10 +57,10 @@ def code_version():
 class RunLog:
     """One Markdown log file for one life (or one interactive session)."""
 
-    def __init__(self, path, title, details):
+    def __init__(self, path: str | Path, title: str, details: dict[str, object]) -> None:
         self.path = Path(path)
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        self.outcomes = collections.Counter()
+        self.outcomes: collections.Counter[str] = collections.Counter()
         self.stats = LifeStats()
         self.days = 0
         self.file = open(self.path, "w", encoding="utf-8")  # noqa: SIM115 -- kept open for the whole life
@@ -78,15 +79,15 @@ class RunLog:
         self.write(f"**Personality:** {engine.personality_text(start)}\n")
         self.write("---\n")
 
-    def write(self, line=""):
+    def write(self, line: str = "") -> None:
         self.file.write(line + "\n")
 
-    def note(self, text):
+    def note(self, text: str) -> None:
         """Something the tester did by hand (e.g. changed a stat)."""
 
         self.write(f"> {EMOJI.TESTER_COMMAND} *{text}*\n")
 
-    def menu(self, report):
+    def menu(self, report: MenuReport) -> None:
         """Log a shop visit or activity from engine.take_choice's report."""
 
         choice = report["choice"]
@@ -99,6 +100,7 @@ class RunLog:
             return
 
         result = report["result"]
+        assert result is not None  # only a blocked choice has no result
         votes = report["votes"]
         voted = f" with {max(votes.values())} of {report['voters']} votes" if votes else ""
         effects = changes_text(result["effects"])
@@ -124,7 +126,7 @@ class RunLog:
         self.write(f"> {result['narrative']}\n")
         self.write(f"**Effects:** {effects}\n")
 
-    def day(self, report, votes=None):
+    def day(self, report: DayReport, votes: dict[int, int] | None = None) -> None:
         """Log one day from engine.play_day's report."""
 
         event = report["event"]
@@ -215,7 +217,7 @@ class RunLog:
             if result["modifier_capped"]:
                 mods += f", capped at ±{engine.MAX_MODIFIER}"
 
-            if report["fate"]:
+            if report["fate"] and report["option"]:
                 self.write(f"Fate picked **{report['option']['label']}**.\n")
 
             if report["lucky"]:
@@ -239,8 +241,8 @@ class RunLog:
                 effects += " · " + line
             for change in report["cast_changes"]:
                 effects += " · " + engine.cast_change_text(*change)
-            for change in report["experience_changes"]:
-                effects += " · " + engine.experience_change_text(change)
+            for experience in report["experience_changes"]:
+                effects += " · " + engine.experience_change_text(experience)
             for combo in report["combos"]:
                 effects += f" · {EMOJI.MOOD_COMBO} " + engine.combo_text(combo)
             for event_id, day in report["scheduled"]:
@@ -291,6 +293,7 @@ class RunLog:
 
         if report["died"]:
             life = report["life"]
+            assert life is not None  # a death always records the life
             self.write(f"\n# {EMOJI.GRAVE} {report['cause']}")
             note = engine.death_note(report["cause"], life["life"])
             if note:
@@ -302,12 +305,14 @@ class RunLog:
                 f"{life['inheritance']} money."
             )
             self.write(
-                "Epitaph choices: " + " / ".join(f"*“{text}”*" for text in report["epitaphs"])
+                "Epitaph choices: " + " / ".join(f"*“{text}”*" for text in report["epitaphs"] or [])
             )
 
         self.write("")
 
-    def close(self, extra=None):
+    def close(self, extra: dict[str, object] | None = None) -> Character:
+        """Write the summary at the end, close the file and return the character as it ended."""
+
         end = database.get_character()
 
         self.write("---\n")

@@ -10,6 +10,7 @@ this game's rows. Changes (UPDATE, INSERT, DELETE) are saved, like "set".
 """
 
 import sqlite3
+from collections.abc import Sequence
 
 import database
 
@@ -19,7 +20,7 @@ from .output import WIDTH, bold, dim, yellow
 CELL = 30
 
 
-def sql_command(query):
+def sql_command(query: str) -> None:
     """Run the query typed after "sql", or list the tables if there's none."""
 
     if not query:
@@ -46,7 +47,7 @@ def sql_command(query):
         show_table(columns, rows)
 
 
-def show_tables():
+def show_tables() -> None:
     """Every table and its columns: the starting point for writing queries."""
 
     with database.connect() as db:
@@ -64,17 +65,17 @@ def show_tables():
     print(dim(f"\n  Current game: {database.current_game()} (write :game in a query)"))
 
 
-def _cell(value):
+def _cell(value: object) -> str:
     text = "NULL" if value is None else str(value)
     return text if len(text) <= CELL else text[: CELL - 1] + "…"
 
 
-def _table_width(columns, rows):
+def _table_width(columns: list[str], rows: Sequence[sqlite3.Row]) -> int:
     widths = [max(len(_cell(v)) for v in [c, *(r[i] for r in rows)]) for i, c in enumerate(columns)]
     return 2 + sum(widths) + 2 * (len(widths) - 1)
 
 
-def show_table(columns, rows):
+def show_table(columns: list[str], rows: Sequence[sqlite3.Row]) -> None:
     """Rows across the screen, one per line."""
 
     widths = [max(len(_cell(v)) for v in [c, *(r[i] for r in rows)]) for i, c in enumerate(columns)]
@@ -85,7 +86,7 @@ def show_table(columns, rows):
     print(dim(f"  {len(rows)} row(s)"))
 
 
-def show_rows_down(columns, rows):
+def show_rows_down(columns: list[str], rows: Sequence[sqlite3.Row]) -> None:
     """Each row as "column: value" lines, for one row or rows too wide to fit."""
 
     width = max(len(c) for c in columns)

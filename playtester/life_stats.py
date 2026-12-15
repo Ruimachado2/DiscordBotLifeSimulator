@@ -6,6 +6,7 @@ tokens... summarised at the end of a log.
 import collections
 
 import engine
+from engine.types import DayReport
 
 from .log_text import SHORT, percent, signed
 
@@ -17,33 +18,37 @@ class LifeStats:
     Just for reading; nothing in the game uses them.
     """
 
-    def __init__(self):
+    def __init__(self) -> None:
         self.days = 0
-        self.stage_days = collections.Counter()
-        self.stat_values = collections.defaultdict(list)
+        self.stage_days: collections.Counter[str] = collections.Counter()
+        self.stat_values: collections.defaultdict[str, list[int]] = collections.defaultdict(list)
         self.debt_days = 0
-        self.money_flow = collections.Counter()
-        self.daily_life = collections.Counter()
-        self.outcomes = collections.Counter()
-        self.naturals = collections.Counter()
-        self.difficulty = collections.defaultdict(lambda: [0, 0])
+        self.money_flow: collections.Counter[str] = collections.Counter()
+        self.daily_life: collections.Counter[str] = collections.Counter()
+        self.outcomes: collections.Counter[str] = collections.Counter()
+        self.naturals: collections.Counter[int] = collections.Counter()
+        # difficulty -> [times picked, times it worked]
+        self.difficulty: collections.defaultdict[str, list[int]] = collections.defaultdict(
+            lambda: [0, 0]
+        )
         self.deadly_picked = 0
         self.fate = 0
-        self.omens = collections.Counter()
+        self.omens: collections.Counter[str] = collections.Counter()
         self.tokens_earned = 0
         self.lucky_used = 0
         self.lucky_saved = 0
         self.nobody_voted = 0
-        self.voters = []
+        self.voters: list[int] = []
         self.agreed = 0
         self.torn = 0
         self.best_streak = 0
-        self.categories = collections.Counter()
-        self.events = set()
+        self.categories: collections.Counter[str] = collections.Counter()
+        self.events: set[str] = set()
         self.followups = 0
-        self.flags = collections.Counter()
+        self.flags: collections.Counter[str] = collections.Counter()
 
-    def add(self, report):
+    def add(self, report: DayReport) -> None:
+        """Count one day's report."""
         before, after = report["before"], report["after"]
         result = report["result"]
 
@@ -55,7 +60,7 @@ class LifeStats:
         self.flags.update(f for f in report["flag_changes"] if not f.startswith("-"))
 
         for stat in engine.STATS:
-            self.stat_values[stat].append(after[stat])
+            self.stat_values[stat].append(engine.stat_value(after, stat))
 
         if after["money"] < 0:
             self.debt_days += 1
@@ -92,14 +97,15 @@ class LifeStats:
         picked = self.difficulty[result["difficulty"]]
         picked[0] += 1
         picked[1] += result["level"] >= engine.MIXED_SUCCESS
-        self.deadly_picked += bool(report["option"].get("deadly"))
+        option = report["option"]
+        self.deadly_picked += bool(option and option.get("deadly"))
         self.fate += report["fate"]
 
         reasons = [reason for reason, _ in result["modifiers"]]
         self.agreed += "The community agrees" in reasons
         self.torn += "The community is torn" in reasons
 
-    def lines(self):
+    def lines(self) -> list[str]:
         """The numbers as Markdown lines."""
 
         if not self.days:
