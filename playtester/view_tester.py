@@ -7,6 +7,7 @@ import collections
 
 import database
 import engine
+from engine.types import Character
 from events import EVENTS
 
 from .output import (
@@ -23,7 +24,7 @@ from .output import (
 )
 
 
-def show_stats(character):
+def show_stats(character: Character) -> None:
     status = (
         f"{engine.life_name(character)}  |  "
         f"Day {character['day']}  |  Age {character['age']} "
@@ -36,7 +37,7 @@ def show_stats(character):
     heading(status)
 
     for stat in engine.BOUNDED_STATS:
-        value = character[stat]
+        value = engine.stat_value(character, stat)
         note = ""
         if stat == "stress" and value >= 80:
             note = red("  overwhelmed: -2 to rolls, -3 health a day")
@@ -164,14 +165,14 @@ def show_stats(character):
         )
 
 
-def show_event_draw(character):
+def show_event_draw(character: Character) -> None:
     happened = engine.past_event_ids()
     recent = engine.recent_event_titles()
     eligible, rule = engine.eligible_events(character, happened, recent, database.get_scheduled())
     wished = engine.wish_categories()
     boosts = engine.crossover_weights(character)
-    recent = engine.recent_draws(character)
-    weights = {e["id"]: engine.event_weight(e, character, wished, boosts, recent) for e in eligible}
+    draws = engine.recent_draws(character)
+    weights = {e["id"]: engine.event_weight(e, character, wished, boosts, draws) for e in eligible}
     total_weight = sum(weights.values())
 
     heading("Event draw")
@@ -201,7 +202,7 @@ def show_event_draw(character):
         )
 
 
-def show_event_list(character):
+def show_event_list(character: Character) -> None:
     happened = engine.past_event_ids()
     recent = engine.recent_event_titles()
 
@@ -223,7 +224,7 @@ def show_event_list(character):
             print(f"    {event['id']:<32} {status}")
 
 
-def show_achievements(character):
+def show_achievements(character: Character) -> None:
     """Like /achievements: what this life has earned and what's closest."""
 
     unlocked = [
@@ -243,7 +244,7 @@ def show_achievements(character):
         print(line)
 
 
-def show_hall():
+def show_hall() -> None:
     heading("Hall of past lives (best first)")
     lives = database.get_lives(order="score", limit=10)
     if not lives:
@@ -271,7 +272,7 @@ def show_hall():
             print(f"  {cause}{times}" + dim(f"  ({source}, life #{found['first_life']})"))
 
 
-def show_history():
+def show_history() -> None:
     heading("History (most recent first)")
     rows = database.get_history()
     if not rows:
@@ -283,7 +284,7 @@ def show_history():
         )
 
 
-def show_gallery():
+def show_gallery() -> None:
     """Like /gallery: everyone who has appeared in this life."""
 
     heading("Gallery: who has appeared in this life")
@@ -302,7 +303,7 @@ def show_gallery():
         )
 
 
-def show_recap():
+def show_recap() -> None:
     """The recap of the whole life so far, as the weekly post shows it."""
 
     data = engine.recap(0)

@@ -3,8 +3,11 @@ An event card with its options and odds, and the report of how the
 day went.
 """
 
+from typing import cast
+
 import engine
 from engine import EMOJI
+from engine.types import Character, DayReport, Event, Option, Row
 
 from .output import (
     bold,
@@ -23,7 +26,9 @@ from .output import (
 )
 
 
-def show_event(event, character):
+def show_event(event: Event, character: Character) -> list[Option]:
+    """Print the event card with every option's odds and details, and return the options."""
+
     event = engine.personalise(event, character)
     omen = engine.omen_for(character)
     heading(f"{event['title']}")
@@ -131,7 +136,9 @@ def show_event(event, character):
     return options
 
 
-def show_report(report, votes_text=None):
+def show_report(report: DayReport, votes_text: str | None = None) -> None:
+    """Print how the day went, with every modifier, change and note."""
+
     before = report["before"]
     after = report["after"]
     result = report["result"]
@@ -148,6 +155,7 @@ def show_report(report, votes_text=None):
 
     if result:
         option = report["option"]
+        assert option is not None  # a result always has its option
         heading("Result")
         if report["fate"]:
             print(f"  Chosen: {bold('Let fate decide')} -> fate picked {bold(option['label'])}")
@@ -232,8 +240,8 @@ def show_report(report, votes_text=None):
 
     for change in report["cast_changes"]:
         print(cyan("  " + engine.cast_change_text(*change)))
-    for change in report["experience_changes"]:
-        print(cyan("  " + engine.experience_change_text(change)))
+    for experience in report["experience_changes"]:
+        print(cyan("  " + engine.experience_change_text(experience)))
     for wish in report["wishes"]:
         print(cyan("  " + engine.wish_line(*wish).replace("*", "")))
     for flag in report["moods_ended"]:
@@ -252,14 +260,13 @@ def show_report(report, votes_text=None):
     print()
     print("  Day summary")
     for stat in (*engine.STATS, "income"):
-        if after[stat] != before[stat]:
-            print(
-                f"    {stat:<13} {before[stat]:>4} -> {after[stat]:<4} "
-                f"({coloured_signed(after[stat] - before[stat], stat)})"
-            )
+        old, new = engine.stat_value(before, stat), engine.stat_value(after, stat)
+        if new != old:
+            print(f"    {stat:<13} {old:>4} -> {new:<4} ({coloured_signed(new - old, stat)})")
     for field in ("living", "partner", "lovers", "children", "pets", "form"):
-        if after[field] != before[field]:
-            print(f"    {field:<13} {before[field]} -> {after[field]}")
+        was, now = cast(Row, before)[field], cast(Row, after)[field]
+        if now != was:
+            print(f"    {field:<13} {was} -> {now}")
 
     if report["birthday"]:
         print(green(f"\n  Birthday! The character is now {after['age']}."))
@@ -281,6 +288,7 @@ def show_report(report, votes_text=None):
 
     if report["died"]:
         life = report["life"]
+        assert life is not None  # a death always records the life
         heirloom = engine.TRAITS[life["heirloom"]]["name"]
         heading("GAME OVER")
         print(red(bold(f"  {report['cause']}.")))
@@ -290,16 +298,15 @@ def show_report(report, votes_text=None):
             print(f"  {note}")
         print(f"  Life score: {bold(life['score'])}   achievements: {len(life['achievements'])}")
         print(f"  Next character inherits: {heirloom} and {life['inheritance']} money")
-        print("  Epitaph choices: " + " / ".join(f'"{text}"' for text in report["epitaphs"]))
+        print("  Epitaph choices: " + " / ".join(f'"{text}"' for text in report["epitaphs"] or []))
         print(dim("  Type 'new' to start a new life."))
 
 
-def life_change_lines(report):
+def life_change_lines(report: DayReport) -> list[str]:
     """Places, momentum, depression, personality and a new partner, as plain lines."""
 
     lines = (
-        ([report["ankh"]] if report.get("ankh") else [])
-        + ([report["hench"]] if report.get("hench") else [])
+        [text for text in (report.get("ankh"), report.get("hench")) if text]
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))
         + list(report.get("disaster_news", []))

@@ -3,8 +3,13 @@ State shared by the tester's modules during one run. Read and change it
 as session.LUCKY, session.VETOED...
 """
 
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from .runlog import RunLog
+
 # The log of the current interactive session (None when not logging).
-SESSION_LOG = None
+SESSION_LOG: "RunLog | None" = None
 
 # Events vetoed today (not drawn again until the day moves on), and
 # whether a lucky token is armed for the next roll.

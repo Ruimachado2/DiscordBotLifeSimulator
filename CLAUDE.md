@@ -190,10 +190,12 @@ playtest, so it must stay green.
   Never skip hooks with `--no-verify`.
 - Long lines (E501) and "ambiguous" characters (× –) are allowed on
   purpose: card text stays on one line.
-- `engine/` (and `events/__init__.py`) is fully typed and mypy is strict
-  there: every new function needs type hints. `game/`, `database/` and
-  the playtester are still lenient; type them next and add them to the
-  strict list in `pyproject.toml`.
+- `engine/` (and `events/__init__.py`) and `playtester/` are fully typed
+  and mypy is strict there: every new function needs type hints.
+  `game/` and `database/` are still lenient; type them next and add them
+  to the strict list in `pyproject.toml`. (The venv's mypy also flags two
+  discord.py calls in `game/commands/admin.py`; the pre-commit hook has no
+  discord.py, so it doesn't.)
 - Cards, options, the character, results and the `engine/data/` tables
   stay plain dicts; their shapes are TypedDicts in `engine/types.py`
   (`Event`, `Option`, `Character`, `RollResult`, `DayReport`...). A new

@@ -4,6 +4,7 @@ where the character lives, percentages.
 """
 
 import engine
+from engine.types import Changes, Character
 
 SHORT = {
     "happiness": "Happiness",
@@ -16,25 +17,25 @@ SHORT = {
 }
 
 
-def signed(n):
+def signed(n: int) -> str:
     return engine.format_modifier(n)
 
 
-def changes_text(changes):
+def changes_text(changes: Changes) -> str:
     return (
         ", ".join(f"{SHORT.get(stat, stat)} {signed(amount)}" for stat, amount in changes.items())
         or "nothing"
     )
 
 
-def stats_line(before, after):
+def stats_line(before: Character, after: Character) -> str:
     """Health 80 (-5) · Money 31 (+6) ... changed values get a (+n)."""
 
     parts = []
 
     for stat in (*engine.BOUNDED_STATS, "money"):
-        value = after[stat]
-        delta = after[stat] - before[stat]
+        value = engine.stat_value(after, stat)
+        delta = value - engine.stat_value(before, stat)
         parts.append(
             f"{SHORT[stat]} {value} ({signed(delta)})" if delta else f"{SHORT[stat]} {value}"
         )
@@ -42,7 +43,7 @@ def stats_line(before, after):
     return " · ".join(parts)
 
 
-def living_text(character):
+def living_text(character: Character) -> str:
     living, rent = engine.LIVING.get(character["living"], ("?", 0))
     family = engine.family_text(character)
     form = engine.form_of(character)
@@ -52,5 +53,5 @@ def living_text(character):
     )
 
 
-def percent(part, whole):
+def percent(part: float, whole: float) -> str:
     return f"{part / whole * 100:.0f}%" if whole else "-"

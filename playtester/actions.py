@@ -5,6 +5,7 @@ character by hand (set).
 
 import database
 import engine
+from engine.types import DayReport, Event, Option, Possession
 
 from . import session
 from .output import yellow
@@ -12,12 +13,19 @@ from .view_event import show_report
 from .view_play import show_results
 
 
-def log_note(text):
+def log_note(text: str) -> None:
     if session.SESSION_LOG:
         session.SESSION_LOG.note(text)
 
 
-def play(event, options, index, roll=None, votes=None):
+def play(
+    event: Event,
+    options: list[Option],
+    index: int | None,
+    roll: int | None = None,
+    votes: dict[int, int] | None = None,
+) -> DayReport:
+    """Play the day with the option picked (or typed votes), and print the results."""
 
     if event.get("no_vote") and index is not None:
         index = engine.no_vote_choice(event, database.get_character())
@@ -54,7 +62,7 @@ def play(event, options, index, roll=None, votes=None):
     return report
 
 
-def parse_votes(args, options):
+def parse_votes(args: list[str], options: list[Option]) -> dict[int, int]:
     if len(args) != len(options):
         raise ValueError(f"give one number per option ({len(options)})")
     counts = [int(a) for a in args]
@@ -63,14 +71,14 @@ def parse_votes(args, options):
     return {i: c for i, c in enumerate(counts) if c > 0}
 
 
-def possess_counts(votes, options):
+def possess_counts(votes: dict[int, int], options: list[Option]) -> Possession | None:
     """
     The possessed voter, for vote counts typed in the playtester: each
     vote counts as a voter (#1, #2...). Changes votes in place and
     returns the possession, or None.
     """
 
-    user_votes = {}
+    user_votes: dict[int, int] = {}
 
     for index, count in sorted(votes.items()):
         for _ in range(count):
@@ -88,7 +96,7 @@ def possess_counts(votes, options):
     return possession
 
 
-def set_field(field, value):
+def set_field(field: str, value: str) -> None:
     if field == "flags":
         flags = [] if value == "-" else value.split(",")
         database.set_character(flags=flags)
@@ -159,11 +167,11 @@ def set_field(field, value):
     ):
         raise ValueError(f"unknown field '{field}'")
 
-    value = int(value)
+    number = int(value)
     if field in engine.BOUNDED_STATS:
-        value = max(0, min(100, value))
+        number = max(0, min(100, number))
     if field == "tokens":
-        value = max(0, min(engine.TOKENS_MAX, value))
-    database.set_character(**{field: value})
+        number = max(0, min(engine.TOKENS_MAX, number))
+    database.set_character(**{field: number})
     if field == "age":
         database.set_character(year_day=0)

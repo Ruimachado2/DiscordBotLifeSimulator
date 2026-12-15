@@ -40,10 +40,11 @@ check_untyped_defs = false
 warn_unused_ignores = true
 warn_redundant_casts = true
 
-# The engine is fully typed: every function needs type hints, and their
-# bodies are checked. Add game/, database/... here once they are typed too.
+# The engine and the playtester are fully typed: every function needs type
+# hints, and their bodies are checked. Add game/, database/... here once
+# they are typed too.
 [[tool.mypy.overrides]]
-module = ["engine", "engine.*", "events"]
+module = ["engine", "engine.*", "events", "playtester", "playtester.*"]
 check_untyped_defs = true
 disallow_untyped_defs = true
 disallow_incomplete_defs = true

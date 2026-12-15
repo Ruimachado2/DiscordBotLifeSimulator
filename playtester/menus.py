@@ -7,6 +7,7 @@ Discord, the tester can use them as often as it likes.
 
 import database
 import engine
+from engine.types import Character, MenuReport, Option, Trait
 
 from . import session
 from .actions import log_note, parse_votes
@@ -17,7 +18,7 @@ from .view_play import trait_lines
 MENU_COMMANDS = {"shop": "shop", "activity": "do"}
 
 
-def choice_trait(choice):
+def choice_trait(choice: Option) -> Trait | None:
     """The trait a choice gives (from its "sets" flags), or None."""
 
     for flag in choice.get("sets", {}).get("flags", []):
@@ -27,7 +28,7 @@ def choice_trait(choice):
     return None
 
 
-def show_menu(kind, character):
+def show_menu(kind: str, character: Character) -> list[Option]:
     """Print a menu's options and return them."""
 
     options = engine.menu_options(kind, character)
@@ -86,7 +87,7 @@ def show_menu(kind, character):
     return options
 
 
-def show_choice(report, votes_text=None):
+def show_choice(report: MenuReport, votes_text: str | None = None) -> None:
     """Print what a menu vote did and how it went."""
 
     choice = report["choice"]
@@ -97,6 +98,7 @@ def show_choice(report, votes_text=None):
         return
 
     result = report["result"]
+    assert result is not None  # only a blocked choice has no result
     print(f"  Chosen: {bold(choice['label'])}")
 
     if votes_text:
@@ -133,7 +135,7 @@ def show_choice(report, votes_text=None):
         print(green(f"  Follow-up: {event_id} on day {day}"))
 
 
-def menu_command(kind, args):
+def menu_command(kind: str, args: list[str]) -> bool:
     """
     The prompt's menu commands ("shop" or "do"):
       do                show what's on offer

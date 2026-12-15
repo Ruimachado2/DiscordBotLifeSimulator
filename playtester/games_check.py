@@ -11,7 +11,9 @@ can see anything from the other two. A query that forgets its
 """
 
 import random
+import sqlite3
 import sys
+from collections.abc import Mapping
 
 import database
 import engine
@@ -27,7 +29,7 @@ LIFE = 1
 VOTERS = (101, 102, 103)
 
 
-def game_tables(db):
+def game_tables(db: sqlite3.Connection) -> list[str]:
     """Every table that belongs to a game (all but the shared voters)."""
 
     names = [
@@ -39,7 +41,7 @@ def game_tables(db):
     return [name for name in names if name != "voters"]
 
 
-def rows_of(game_id):
+def rows_of(game_id: int) -> dict[str, list[tuple[object, ...]]]:
     """Everything game_id owns, table by table, in a fixed order."""
 
     with database.connect() as db:
@@ -52,7 +54,7 @@ def rows_of(game_id):
         }
 
 
-def seen_by(game_id):
+def seen_by(game_id: int) -> dict[str, object]:
     """What every reading function returns for game_id."""
 
     with database.game(game_id):
@@ -81,7 +83,7 @@ def seen_by(game_id):
         }
 
 
-def fill(game_id, seed, days):
+def fill(game_id: int, seed: int, days: int) -> None:
     """Play a game for a while and write to every table it has."""
 
     with database.game(game_id):
@@ -112,11 +114,13 @@ def fill(game_id, seed, days):
         database.set_epitaph(database.get_character()["life"], "Checked.")
 
 
-def differences(before, after):
+def differences(before: Mapping[str, object], after: Mapping[str, object]) -> list[str]:
+    """The names whose value changed between two snapshots."""
+
     return [name for name in before if before[name] != after[name]]
 
 
-def main():
+def main() -> int:
     # The memory database lives as long as the shared connection is open.
     database.use("file:games_check?mode=memory&cache=shared", uri=True)
     database.initialize()
@@ -126,7 +130,7 @@ def main():
         database.open_game(game_id)
 
     empty = seen_by(3)
-    problems = []
+    problems: list[str] = []
 
     fill(1, seed=1, days=40)
     rows_before, seen_before = rows_of(1), seen_by(1)

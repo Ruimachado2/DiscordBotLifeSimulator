@@ -4,10 +4,14 @@ Autopilot (--auto): simulated voters play day after day.
 
 import collections
 import random
+from collections.abc import Callable
 from datetime import datetime
+from pathlib import Path
+from typing import cast
 
 import database
 import engine
+from engine.types import Character, DayReport, Event, MenuReport, Option
 
 from . import runlog, session
 from .menus import show_choice
@@ -16,7 +20,13 @@ from .view_event import show_event, show_report
 from .view_tester import show_stats
 
 
-def pick_for_policy(options, policy):
+class SimulatedDay(DayReport):
+    """A day's report from simulated_day: play_day's, plus the menus used after it."""
+
+    menus: list[MenuReport]
+
+
+def pick_for_policy(options: list[Option], policy: str) -> int:
     """
     How the simulated community votes:
     random  - any option
@@ -39,11 +49,11 @@ def pick_for_policy(options, policy):
 FOLLOW_THE_CROWD = 0.6
 
 
-def simulated_votes(options, policy):
+def simulated_votes(options: list[Option], policy: str) -> dict[int, int]:
     """A pretend community poll: {option_index: votes}."""
 
     favourite = pick_for_policy(options, policy)
-    votes = collections.Counter()
+    votes: collections.Counter[int] = collections.Counter()
 
     for _ in range(session.VOTERS):
         if random.random() < FOLLOW_THE_CROWD:
@@ -54,7 +64,9 @@ def simulated_votes(options, policy):
     return dict(votes)
 
 
-def simulated_day(policy, before_play=None):
+def simulated_day(
+    policy: str, before_play: Callable[[Character, Event], None] | None = None
+) -> SimulatedDay:
     """
     Play one day with a simulated choice and return the report.
     Autopilot and --lives both use this, in the same order of random
@@ -69,16 +81,17 @@ def simulated_day(policy, before_play=None):
         before_play(character, event)
 
     if event.get("no_vote"):
-        report = engine.play_day(event, engine.no_vote_choice(event, character))
+        played = engine.play_day(event, engine.no_vote_choice(event, character))
     elif session.VOTERS:
         votes = simulated_votes(options, policy)
         winner, _ = engine.pick_winner(votes)
-        report = engine.play_day(event, winner, votes=votes, lucky=True)
+        played = engine.play_day(event, winner, votes=votes, lucky=True)
     else:
-        report = engine.play_day(event, pick_for_policy(options, policy))
+        played = engine.play_day(event, pick_for_policy(options, policy))
 
     # Now and then someone opens the shop or picks an activity:
     # report["menus"] lists what they did.
+    report = cast(SimulatedDay, played)
     report["menus"] = []
 
     for kind, chance in MENU_CHANCES.items():
@@ -95,7 +108,7 @@ def simulated_day(policy, before_play=None):
 MENU_CHANCES = {"shop": 0.1, "activity": 0.3}
 
 
-def simulated_menu(kind, policy):
+def simulated_menu(kind: str, policy: str) -> MenuReport | None:
     """
     A pretend menu vote: the community votes (the majority rule applies
     with --voters) and does what won. Returns engine.take_choice's
@@ -121,7 +134,9 @@ def simulated_menu(kind, policy):
     return engine.take_choice(kind, options[winner], votes, winner)
 
 
-def replay_command(seed, policy, days):
+def replay_command(seed: int, policy: str, days: int) -> str:
+    """The command that plays this run again, for the log header."""
+
     return (
         f"python playtest.py --new --seed {seed} --auto {days} "
         f"--policy {policy}"
@@ -130,14 +145,14 @@ def replay_command(seed, policy, days):
     )
 
 
-def autopilot(days, verbose, policy, seed, log_path):
+def autopilot(days: int, verbose: bool, policy: str, seed: int, log_path: Path | None) -> None:
     print(
         bold(f"Autopilot: {days} days, {policy} choices, seed {seed}")
         + dim(f"   database: {database.connection.DB_PATH}")
     )
 
-    outcomes = collections.Counter()
-    categories = collections.Counter()
+    outcomes: collections.Counter[str] = collections.Counter()
+    categories: collections.Counter[str] = collections.Counter()
     start = database.get_character()
 
     if not start["alive"]:
@@ -159,7 +174,7 @@ def autopilot(days, verbose, policy, seed, log_path):
             },
         )
 
-    def show_before(character, event):
+    def show_before(character: Character, event: Event) -> None:
         if verbose:
             show_stats(character)
             show_event(event, character)
@@ -167,6 +182,7 @@ def autopilot(days, verbose, policy, seed, log_path):
     for _ in range(days):
         report = simulated_day(policy, show_before)
         result = report["result"]
+        assert result is not None  # simulated voters always pick an option
         event = report["event"]
         before, after = report["before"], report["after"]
 
@@ -182,11 +198,13 @@ def autopilot(days, verbose, policy, seed, log_path):
         if verbose:
             show_report(report)
         else:
-            index = engine.available_options(event, before).index(report["chosen"])
+            chosen = report["chosen"]
+            assert chosen is not None
+            index = engine.available_options(event, before).index(chosen)
             changes = " ".join(
-                f"{stat[:3]}{signed(after[stat] - before[stat])}"
+                f"{stat[:3]}{signed(engine.stat_value(after, stat) - engine.stat_value(before, stat))}"
                 for stat in engine.STATS
-                if after[stat] != before[stat]
+                if engine.stat_value(after, stat) != engine.stat_value(before, stat)
             )
             print(
                 f"  Day {before['day']:>3} age {before['age']}  "
@@ -201,10 +219,13 @@ def autopilot(days, verbose, policy, seed, log_path):
             if verbose:
                 show_choice(done)
             else:
-                print(
-                    f"  {'':>16}{done['kind']}: {done['choice']['label']} "
-                    f"(d{done['result']['roll']} {done['result']['outcome']})"
+                menu_result = done["result"]
+                how = (
+                    f"d{menu_result['roll']} {menu_result['outcome']}"
+                    if menu_result
+                    else "blocked: " + "; ".join(done["blocked"])
                 )
+                print(f"  {'':>16}{done['kind']}: {done['choice']['label']} ({how})")
 
         if report["died"]:
             break
@@ -212,7 +233,13 @@ def autopilot(days, verbose, policy, seed, log_path):
     end = database.get_character()
 
     heading("Summary")
-    print("  Stats   " + "  ".join(f"{stat}: {start[stat]}->{end[stat]}" for stat in engine.STATS))
+    print(
+        "  Stats   "
+        + "  ".join(
+            f"{stat}: {engine.stat_value(start, stat)}->{engine.stat_value(end, stat)}"
+            for stat in engine.STATS
+        )
+    )
     print(
         f"  Living: {end['living']}   income: {end['income']}/day   "
         f"alive: {'yes' if end['alive'] else 'no'}"

@@ -7,6 +7,7 @@ import collections
 import random
 import statistics
 from datetime import datetime
+from pathlib import Path
 
 import database
 import engine
@@ -17,7 +18,7 @@ from .life_stats import LifeStats
 from .output import bold, dim, heading
 
 
-def simulate_lives(lives, max_days, policy, seed, log_dir):
+def simulate_lives(lives: int, max_days: int, policy: str, seed: int, log_dir: Path | None) -> None:
     """Play many whole lives with simulated choices and summarise them."""
 
     print(
@@ -27,14 +28,16 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
     )
 
     ages, days_lived = [], []
-    causes = collections.Counter()
-    samples = collections.defaultdict(list)  # stat -> values sampled daily
+    causes: collections.Counter[str] = collections.Counter()
+    samples: collections.defaultdict[str, list[int]] = collections.defaultdict(
+        list
+    )  # stat -> values sampled daily
     in_debt_days = 0
     depressed_days = depressions = 0
     total_days = 0
-    life_rows = []
-    scores = []
-    achievement_counts = collections.Counter()
+    life_rows: list[tuple[int, int, int, int, str]] = []
+    scores: list[int] = []
+    achievement_counts: collections.Counter[str] = collections.Counter()
     all_lives = LifeStats()  # numbers across every life
 
     for number in range(1, lives + 1):
@@ -69,7 +72,7 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
                     log.menu(done)
 
             for stat in engine.STATS:
-                samples[stat].append(after[stat])
+                samples[stat].append(engine.stat_value(after, stat))
             if after["money"] < 0:
                 in_debt_days += 1
             if engine.is_depressed(after):
@@ -102,7 +105,7 @@ def simulate_lives(lives, max_days, policy, seed, log_dir):
         print(f"  {count:>4}  {cause}")
 
     heading("Stats across every day played")
-    stat_rows = []
+    stat_rows: list[tuple[str, int, float, int]] = []
     print(f"  {'stat':<13}{'p10':>6}{'median':>8}{'p90':>6}{'% at 0':>8}{'% at 100':>10}")
     for stat in engine.STATS:
         values = sorted(samples[stat])

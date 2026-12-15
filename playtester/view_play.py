@@ -3,19 +3,22 @@
 the results, with no ids, weights, flags or other testing details.
 """
 
+from typing import cast
+
 import engine
 from engine import EMOJI
+from engine.types import Changes, Character, DayReport, Event, MenuReport, Option
 
 from .output import bar, bold, cyan, dim, green, heading, red, signed, wrap, yellow
 
 
-def changes_text(changes):
+def changes_text(changes: Changes) -> str:
     """Stat changes in plain words: "happiness +5, money -10"."""
 
     return ", ".join(f"{stat} {signed(amount)}" for stat, amount in changes.items())
 
 
-def show_status(character):
+def show_status(character: Character) -> None:
     """The character sheet, much like /status."""
 
     status = (
@@ -34,7 +37,8 @@ def show_status(character):
         print(f"  {form['emoji']} {bold(form['name'])}: {form['description']}")
 
     for stat in engine.BOUNDED_STATS:
-        print(f"  {stat:<13}{character[stat]:>4}  {bar(character[stat])}")
+        value = engine.stat_value(character, stat)
+        print(f"  {stat:<13}{value:>4}  {bar(value)}")
 
     living, rent = engine.LIVING.get(character["living"], (character["living"], 0))
     print(f"  {'money':<13}{character['money']:>4}")
@@ -80,7 +84,7 @@ def show_status(character):
         print(f"  {'experiences':<13}{experiences}")
 
 
-def show_poll(event, character):
+def show_poll(event: Event, character: Character) -> list[Option]:
     """The day's poll, as the Discord poll shows it. Returns the options."""
 
     event = engine.personalise(event, character)
@@ -173,7 +177,7 @@ def show_poll(event, character):
     return options
 
 
-def show_results(report, votes_text=None):
+def show_results(report: DayReport, votes_text: str | None = None) -> None:
     """How the day went, as the Discord results message shows it."""
 
     after = report["after"]
@@ -189,6 +193,7 @@ def show_results(report, votes_text=None):
         print(yellow("  No decision was made."))
     else:
         option = report["option"]
+        assert option is not None  # a result always has its option
         heading(f"{EMOJI.RESULTS} The Results Are In!")
 
         if report["fate"]:
@@ -273,10 +278,10 @@ def show_results(report, votes_text=None):
         show_death(report)
 
 
-def trait_lines(report):
+def trait_lines(report: DayReport | MenuReport) -> list[str]:
     """Traits and moods gained or lost (a day or a menu choice); other flags stay hidden."""
 
-    lines = []
+    lines: list[str] = []
 
     for change in report["flag_changes"]:
         name = change.lstrip("-")
@@ -299,19 +304,21 @@ def trait_lines(report):
         for combo in report["combos"]
     ]
 
-    for flag in report.get("moods_ended", []):
+    # A day's report lists the moods that wore off; a menu choice's has none.
+    moods_ended = cast(list[str], report.get("moods_ended", []))
+
+    for flag in moods_ended:
         mood = engine.MOODLETS[flag]
         lines.append(f"{mood['emoji']} No longer {mood['name'].lower()}")
 
     return lines
 
 
-def life_lines(report):
+def life_lines(report: DayReport) -> list[str]:
     """Places, momentum, depression, personality, a new partner and the cast."""
 
     lines = (
-        ([report["ankh"]] if report.get("ankh") else [])
-        + ([report["hench"]] if report.get("hench") else [])
+        [text for text in (report.get("ankh"), report.get("hench")) if text]
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))
         + list(report.get("disaster_news", []))
@@ -336,9 +343,12 @@ def life_lines(report):
     return lines
 
 
-def show_death(report):
+def show_death(report: DayReport) -> None:
+    """The Rest in Peace message, as posted when the character dies."""
+
     after = report["after"]
     life = report["life"]
+    assert life is not None  # a death always records the life
     heirloom = engine.TRAITS[life["heirloom"]]["name"]
 
     heading(f"{EMOJI.GRAVE} Rest in Peace")
@@ -353,5 +363,5 @@ def show_death(report):
 
     inheritance = f" and {life['inheritance']} money" if life["inheritance"] else ""
     print(f"  {EMOJI.INHERITANCE} The next character inherits the {heirloom}{inheritance}.")
-    print("  Epitaph choices: " + " / ".join(f'"{text}"' for text in report["epitaphs"]))
+    print("  Epitaph choices: " + " / ".join(f'"{text}"' for text in report["epitaphs"] or []))
     print(dim("  Type 'new' to start a new life."))
