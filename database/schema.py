@@ -333,6 +333,18 @@ def initialize():
             )
         """)
 
+        # Life experiences (engine/experiences.py): things that happened
+        # and stay true for the life, and the day each happened. A new
+        # table needs no new schema version.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS experiences (
+                game_id INTEGER,
+                experience TEXT,
+                day INTEGER,
+                PRIMARY KEY (game_id, experience)
+            )
+        """)
+
         # The mischievous demon (engine/demon.py): the day of the last big
         # change in the life. A new table needs no new schema version.
         db.execute("""

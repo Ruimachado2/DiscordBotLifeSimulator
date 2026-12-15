@@ -42,6 +42,7 @@ EVENT = {
         },
         {
             "label": "Drive to a hotel",
+            "conditions": {"experiences": ["driving"]},
             "description": "Pack the car. Find a roof that doesn't move.",
             "critical_success": "The only hotel left gives you the honeymoon suite for free. You're upgraded, warm and smug.",
             "success": "You find a lovely little hotel with a log fire. The holiday is saved.",

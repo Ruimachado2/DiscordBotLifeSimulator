@@ -161,6 +161,7 @@ def _play_life(life_seed, max_days, policy):
     facts["cause"] = end["cause_of_death"] or "Still alive at the end"
     facts["score"] = report["life"]["score"] if report and report["life"] else None
     facts["achievements"] = set(database.get_unlocked())
+    facts["experiences"] = set(database.get_experiences())
     return facts
 
 
@@ -185,6 +186,7 @@ HIGHLIGHTS = [
             ("Had a child", lambda f: f["children"] > 0, (20, 70)),
             ("Had a pet", lambda f: f["pets"] > 0, (20, 80)),
             ("Had an extra lover", lambda f: f["lovers"] > 0, (5, 35)),
+            ("Learned to drive", lambda f: "driving" in f["experiences"], (45, 85)),
             ("Lived in an open relationship", has_flag("open_relationship"), None),
             (
                 "Met the whole recurring cast",

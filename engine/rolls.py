@@ -181,6 +181,7 @@ def resolve_option(
     )
     rep_changes = sets.pop("rep", {})
     cast_changes = sets.pop("cast", {})
+    experience_changes = sets.pop("experiences", [])
 
     # A card changes the personality only once per life, however often
     # the event comes back (a "shaped_by_<event>" flag remembers it).
@@ -213,6 +214,7 @@ def resolve_option(
         "flag_changes": flag_changes,
         "rep_changes": rep_changes,
         "cast_changes": cast_changes,
+        "experience_changes": experience_changes,
         "followup": followup,
         "deadly": deadly,
         "narrative": narrative(option, level, deadly),

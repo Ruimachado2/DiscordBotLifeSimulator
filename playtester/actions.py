@@ -97,6 +97,15 @@ def set_field(field, value):
         database.set_character(life_name=value)
         return
 
+    if field == "experiences":
+        # "driving" to gain one, "-driving" to lose it (several with commas).
+        changes = value.split(",")
+        for change in changes:
+            if change.lstrip("-") not in engine.EXPERIENCES:
+                raise ValueError("experiences are " + ", ".join(engine.EXPERIENCES))
+        engine.apply_experience_changes(changes, database.get_character()["day"])
+        return
+
     if field == "personality":
         # "daring 2", "random" for a fresh roll, "-" for balanced.
         if value == "random":

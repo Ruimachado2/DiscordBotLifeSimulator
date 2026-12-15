@@ -3,6 +3,8 @@
 EVENT = {
     "id": "family_hearse_lesson",
     "stages": ["teen", "young_adult"],
+    "conditions": {"experiences": ["-driving"]},
+    "weight": 2,
     "title": "Driving Lessons in a Hearse",
     "description": (
         "Dad has bought a second-hand hearse to teach you to drive. It was "
@@ -14,10 +16,11 @@ EVENT = {
     "options": [
         {
             "label": "Take the dual carriageway",
+            "sets": {"experiences": ["driving"]},
             "description": "Mirror, signal, manoeuvre. Solemnly.",
-            "critical_success": "You drive so smoothly that a funeral procession follows you by mistake and thanks you at the end. Dad is so proud he cries.",
-            "success": "You merge, overtake and exit perfectly. Traffic slows respectfully around you. Dad gives you a high five.",
-            "mild_success": "You make it, very slowly. Three funerals overtake you.",
+            "critical_success": "You drive so smoothly that a funeral procession follows you by mistake and thanks you at the end. Dad is so proud he cries. You can drive!",
+            "success": "You merge, overtake and exit perfectly. Traffic slows respectfully around you. Dad gives you a high five and says you can drive now.",
+            "mild_success": "You make it, very slowly. Three funerals overtake you, but Dad says that counts: you can drive.",
             "mild_failure": "You stall on the slip road. A queue of mourners gathers and several start to cry.",
             "failure": "You take the roundabout at fifty. The flowers spelling 'NAN' fly out and land on a bus.",
             "critical_failure": "You floor it, the brakes are as old as the car, and the hearse finally gets a passenger.",

@@ -105,6 +105,11 @@ def status_text(character):
     if cast:
         lines.append(cast)
 
+    experiences = engine.experiences_text()
+
+    if experiences:
+        lines.append(f"📖 {experiences}")
+
     return "\n".join(lines)
 
 
@@ -155,6 +160,7 @@ def life_changes_text(report):
         lines.append(f"💞 Meet {report['new_partner']}")
 
     lines += [engine.cast_change_text(*change) for change in report.get("cast_changes", [])]
+    lines += [engine.experience_change_text(c) for c in report.get("experience_changes", [])]
 
     return "\n".join(lines)
 

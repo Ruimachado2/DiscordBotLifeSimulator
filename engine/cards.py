@@ -35,6 +35,7 @@ from .data.mutations import MUTATIONS, RANDOM_MUTATION
 from .data.personality import PERSONALITY
 from .data.places import HOME, PLACES
 from .data.wanted import HUNTERS
+from .experiences import experience_rule_problems
 from .factions import rep_condition_problems
 from .injuries import INJURIES
 from .types import Event, Option
@@ -148,6 +149,8 @@ def card_problems(event: Event) -> list[str]:
                 check_cast(where, value, is_set=True)
             elif field == "personality":
                 check_personality(where, value)
+            elif field == "experiences":
+                problems.extend(experience_rule_problems(where, value))
             elif field == "rep":
                 if not isinstance(value, dict):
                     problems.append(f'{where}: rep must be {{faction: "+n"}}')
@@ -175,7 +178,16 @@ def card_problems(event: Event) -> list[str]:
                     or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
                 ):
                     problems.append(f'{where}: {field} must be a number or a change like "+1"')
-            elif field not in ("living", "partner", "form", "place", "personality", "rep", "cast"):
+            elif field not in (
+                "living",
+                "partner",
+                "form",
+                "place",
+                "personality",
+                "rep",
+                "cast",
+                "experiences",
+            ):
                 problems.append(f"{where}: can't set '{field}'")
 
     menus = [kind for kind in MENUS if event.get(kind)]
@@ -268,6 +280,9 @@ def card_problems(event: Event) -> list[str]:
     if "flags" in event.get("conditions", {}):
         check_flags("conditions", event["conditions"]["flags"])
 
+    if "experiences" in event.get("conditions", {}):
+        problems += experience_rule_problems("conditions", event["conditions"]["experiences"])
+
     # A card that names someone from the cast must make sure they're
     # around (or, for an introduction, not met yet).
     cast_rule = event.get("conditions", {}).get("cast", {})
@@ -310,6 +325,11 @@ def card_problems(event: Event) -> list[str]:
 
         if "flags" in option.get("conditions", {}):
             check_flags(where + " conditions", option["conditions"]["flags"])
+
+        if "experiences" in option.get("conditions", {}):
+            problems += experience_rule_problems(
+                where + " conditions", option["conditions"]["experiences"]
+            )
 
         if "rep" in option.get("conditions", {}):
             problems += [

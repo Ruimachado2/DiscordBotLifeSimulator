@@ -122,6 +122,9 @@ def show_choice(report, votes_text=None):
     for line in engine.rep_change_text(report["rep_changes"]):
         print(green(f"  {line}"))
 
+    for change in report["experience_changes"]:
+        print(green(f"  {engine.experience_change_text(change)}"))
+
     for combo in report["combos"]:
         print(green(f"  Moods fused: {engine.combo_text(combo).replace('**', '')}"))
 

@@ -87,6 +87,9 @@ def show_stats(character):
         print(red(f"  {'disasters':<13}{disasters}"))
     for line in engine.cast_text().splitlines():
         print(f"  {'cast':<13}{line}")
+    experiences = engine.experiences_text()
+    if experiences:
+        print(f"  {'experiences':<13}{experiences}")
     for kind, _, wish, days in engine.current_wishes(character):
         left = f" ({days}d left)" if kind == "want" else ""
         print(f"  {kind:<13}{wish['text']}{left}")

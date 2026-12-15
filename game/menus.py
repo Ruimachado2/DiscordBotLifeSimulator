@@ -401,6 +401,13 @@ def result_embed(report):
     if standing:
         embed.add_field(name="🏛️ Standing", value="\n".join(standing), inline=False)
 
+    if report["experience_changes"]:
+        embed.add_field(
+            name="📖 Life experience",
+            value="\n".join(engine.experience_change_text(c) for c in report["experience_changes"]),
+            inline=False,
+        )
+
     for combo in report["combos"]:
         embed.add_field(name="💥 Moods fused", value=engine.combo_text(combo), inline=False)
 

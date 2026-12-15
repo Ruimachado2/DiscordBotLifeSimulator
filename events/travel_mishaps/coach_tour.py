@@ -26,6 +26,7 @@ EVENT = {
         },
         {
             "label": "Drive the coach yourself",
+            "conditions": {"experiences": ["driving"]},
             "description": "You drove a milk float in 1968. How different can it be?",
             "critical_success": "You drive like a professional. Everyone cheers. The coach company offers you a job.",
             "success": "A slightly bumpy ride, but you get everyone to a beautiful garden. Heroic.",
