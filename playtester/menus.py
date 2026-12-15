@@ -8,9 +8,10 @@ Discord, the tester can use them as often as it likes.
 import database
 import engine
 
-from . import play_view, session
+from . import session
 from .actions import log_note, parse_votes
 from .output import bold, coloured_signed, cyan, describe_changes, dim, green, heading, yellow
+from .view_play import trait_lines
 
 # The prompt command for each menu.
 MENU_COMMANDS = {"shop": "shop", "activity": "do"}
@@ -109,7 +110,7 @@ def show_choice(report, votes_text=None):
     print(green(f"  Effects: {describe_changes(result['effects'])}"))
 
     if session.PLAY:
-        for line in play_view.trait_lines(report):
+        for line in trait_lines(report):
             print(green(f"  {line}"))
         return
 

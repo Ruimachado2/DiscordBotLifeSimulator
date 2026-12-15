@@ -164,7 +164,7 @@ def show_stats(character):
         )
 
 
-def show_draw(character):
+def show_event_draw(character):
     happened = engine.past_event_ids()
     recent = engine.recent_event_titles()
     eligible, rule = engine.eligible_events(character, happened, recent, database.get_scheduled())

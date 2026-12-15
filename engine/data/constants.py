@@ -30,7 +30,7 @@ WILD = "⚡"
 RECENT_EVENTS_BLOCKED = 5
 
 
-# Fewer repeats (engine/draw.py). An event seen in the last
+# Fewer repeats (engine/event_draw.py). An event seen in the last
 # REPEAT_WINDOW days is drawn less often: REPEAT_FLOOR times as often the
 # day after, slowly back to normal by the end of the window. An event
 # from a category seen in the last CATEGORY_RECENT_DAYS days is drawn
