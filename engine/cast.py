@@ -1,6 +1,6 @@
 """
-The recurring cast (data/cast.py): a rival, a nosy neighbour, a mentor
-and an ex who keep coming back. Each has a name, an opinion of the
+The recurring cast (data/cast.py): a rival, a nosy neighbour, a mentor,
+an ex and a man in a bunny suit who keep coming back. Each has a name, an opinion of the
 character (-5 to 5) and whether they have met. Cards meet them, change
 their opinion and test it; the opinion helps or hurts rolls on cards
 that feature them.
@@ -13,12 +13,20 @@ from typing import Any
 import database
 from events import EVENTS
 
-from .data.cast import CAST, EX_OPINION, OPINION_MAX, OPINION_MIN, OPINION_ROLL, OPINION_WORDS
+from .data.cast import (
+    CAST,
+    EX_OPINION,
+    GONE,
+    MET,
+    NOT_MET,
+    OPINION_MAX,
+    OPINION_MIN,
+    OPINION_ROLL,
+    OPINION_WORDS,
+)
 from .data.constants import PLACEHOLDER, TEXT_FIELDS
 from .data.names import PEOPLE_NAMES
 from .types import Character, Event, Modifier, Option
-
-NOT_MET, MET, GONE = 0, 1, -1
 
 
 def featured_cast(event: Event) -> set[str]:

@@ -178,3 +178,52 @@ def test_old_age_gets_likelier_every_year() -> None:
     assert chances[0] > 0
     assert chances == sorted(chances)
     assert all(chance < 1 for chance in chances)
+
+
+# The creepy man in the bunny suit (a cast member) taunts a depressed character.
+
+
+def _depressed_good_day(character: Character) -> None:
+    character.update(flags=["depressed"], gloom=6, happiness=engine.RECOVERY_HAPPINESS, stress=0)
+
+
+def _meet_the_bunny_man() -> None:
+    engine.apply_cast_changes({engine.BUNNY: "+0"})
+
+
+def test_good_days_lift_less_gloom_with_the_bunny_man(character: Character) -> None:
+    _depressed_good_day(character)
+    without = engine.next_gloom(character)
+
+    _meet_the_bunny_man()
+    with_him = engine.next_gloom(character)
+
+    assert without == 6 - engine.GOOD_DAY_RELIEF
+    assert with_him == without + engine.BUNNY_RELIEF_CUT
+
+
+def test_the_bunny_man_stops_taunting_once_gone(character: Character) -> None:
+    _depressed_good_day(character)
+    _meet_the_bunny_man()
+    engine.apply_cast_changes({engine.BUNNY: "gone"})
+
+    assert engine.next_gloom(character) == 6 - engine.GOOD_DAY_RELIEF
+
+
+def test_the_bunny_man_makes_the_way_out_harder(character: Character) -> None:
+    character["flags"] = ["depressed"]
+    way_out: engine.Option = {"category": "depression"}  # type: ignore[typeddict-item]
+
+    assert engine.depression_modifiers(way_out, character) == []
+
+    _meet_the_bunny_man()
+    amounts = [amount for _, amount in engine.depression_modifiers(way_out, character)]
+
+    assert amounts == [-engine.BUNNY_TAUNT_PENALTY]
+
+
+def test_the_bunny_man_only_taunts_when_depressed(character: Character) -> None:
+    _meet_the_bunny_man()
+    way_out: engine.Option = {"category": "depression"}  # type: ignore[typeddict-item]
+
+    assert engine.depression_modifiers(way_out, character) == []

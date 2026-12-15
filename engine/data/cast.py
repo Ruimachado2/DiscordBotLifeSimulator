@@ -1,10 +1,12 @@
 """
 The recurring cast: people who keep coming back into a life, like a
-rival, a nosy neighbour, an odd mentor and an ex. Each life gets its
+rival, a nosy neighbour, an odd mentor, an ex and a creepy man in a
+bunny suit. Each life gets its
 own names for them when it starts, but the character only knows them
 once a card has introduced them.
 
-Cards use them with placeholders ({rival}, {neighbour}, {mentor}, {ex})
+Cards use them with placeholders ({rival}, {neighbour}, {mentor}, {ex},
+{bunny})
 and need a "cast" condition on that person:
     {"cast": {"rival": "unmet"}}          not met yet (an introduction)
     {"cast": {"rival": "met"}}            met (and not gone)
@@ -26,6 +28,9 @@ they feel (OPINION_ROLL: a fan helps, a grudge gets in the way).
         "names": [...],                (optional) names to pick from, instead
                                        of the usual PEOPLE_NAMES
     }
+
+The bunny-suit man ("bunny") is only introduced on a gloomy day, and
+taunts a depressed character while he's around (BUNNY_ numbers below).
 
 The ex is special: whenever a partner leaves, they become the ex (and
 already met, with a grudge of EX_OPINION).
@@ -67,7 +72,24 @@ CAST: dict[str, CastRole] = {
         "title": "ex",
         "emoji": "💔",
     },
+    # Only met on a gloomy day (cards in events/cast/bunny_*.py). Real or
+    # imagined? Nobody else ever quite sees him, and no card says.
+    "bunny": {
+        "title": "creepy man in the bunny suit",
+        "emoji": "🐰",
+        "names": [
+            "Mr Flopsy",
+            "Uncle Bunbun",
+            "Sir Hopsalot",
+            "Barnaby Thump",
+            "Mister Nibbles",
+            "Big Gary Carrot",
+        ],
+    },
 }
+
+# Whether the character knows someone: not yet, yes, or gone for good.
+NOT_MET, MET, GONE = 0, 1, -1
 
 # How someone feels about the character goes from -5 (sworn enemy) to 5
 # (would die for you). The words for each feeling, from the worst up.
@@ -88,3 +110,11 @@ OPINION_ROLL = 2
 
 # How an ex feels on the day the partner leaves.
 EX_OPINION = -1
+
+# The bunny-suit man taunts a depressed character while he's in their
+# life (met and not gone): good days take this much less gloom away
+# (engine/depression.py), and the depression's own events (the way out)
+# get this penalty on every roll.
+BUNNY = "bunny"
+BUNNY_RELIEF_CUT = 1
+BUNNY_TAUNT_PENALTY = 1

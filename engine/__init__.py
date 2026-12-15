@@ -24,7 +24,7 @@ Where things are:
     stages.py      life stages and forms
     names.py       names of the people and pets in card text
     mutations.py   mutations: stacking traits with their own poll options
-    cast.py        the recurring cast: a rival, a neighbour, a mentor, an ex
+    cast.py        the recurring cast: a rival, a neighbour, a mentor, an ex, the bunny man
     portraits.py   which characters a card features (for their pictures),
                    and who has appeared in this life (/gallery)
     personality.py a life's random personality and what it changes
@@ -69,7 +69,7 @@ from .cast import *
 from .crossovers import *
 from .daily import *
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
-from .data.cast import CAST
+from .data.cast import BUNNY, BUNNY_RELIEF_CUT, BUNNY_TAUNT_PENALTY, CAST
 from .data.constants import *
 from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS
 from .data.disasters import DISASTERS
