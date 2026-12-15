@@ -5,7 +5,7 @@
 EVENT = {
     "id": "travel_wrong_flight",
     "title": "The Wrong Flight",
-    "weight": 0.7,
+    "weight": 0.14,
     "description": (
         "You nod off at the gate and wake up on a plane landing in "
         "the Grand Duchy of Flumpania, a country you are fairly sure "

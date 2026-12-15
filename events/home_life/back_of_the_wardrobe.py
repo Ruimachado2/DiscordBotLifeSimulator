@@ -5,7 +5,7 @@
 EVENT = {
     "id": "home_back_of_the_wardrobe",
     "title": "The Back of the Wardrobe",
-    "weight": 0.4,
+    "weight": 0.13,
     "description": (
         "Looking for a jumper, you push past the coats at the back of the "
         "wardrobe. And past more coats. And more. There shouldn't be this "

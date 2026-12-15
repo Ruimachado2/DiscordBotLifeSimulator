@@ -18,6 +18,7 @@ EVENT = {
             "failure": "You spend all your money on a round for people you've never met. You can't remember how the night ended, which is never good.",
             "critical_failure": "You end up on stage in a talent contest you didn't enter, doing a dance you didn't know you knew. Nobody will tell you how it ended.",
             "checks": {"social": 1},
+            "conditions": {"money": {"min": 10}},
             "effects": {"money": "-S", "social": "+M", "happiness": "+S", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
             "failure_followup": {"event": "night_out_morning_after", "in_days": 1},

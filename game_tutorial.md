@@ -722,7 +722,7 @@ Some events only happen while the character is in a certain mood.
 
 ### Strange moods
 
-Once in a life, the character may be taken by a **strange mood**: an
+Once in a life (in about one life in five), the character may be taken by a **strange mood**: an
 urge to make something, over two or three polls in a row. While it lasts
 they're *in a strange mood*: −1 on social rolls and +1 stress a day.
 
@@ -991,15 +991,18 @@ what the last one was best at:
 
 ### Shop items
 
-| Item | Bonus | Every day | More of these events |
-|---|---|---|---|
-| Second-hand car | +1 social rolls | −2 money | travel, dating |
-| Garden hot tub | | −1 money, −1 stress | neighbours |
-| Gaming PC | +1 intelligence rolls | −1 social | internet fame |
-| Gym membership | +1 health rolls | −1 money | sport |
-| Season ticket | | −1 money, +1 happiness | sport |
-| Fancy kitchen | +1 happiness rolls | | food disasters, family chaos |
-| The Ankh | Cheats death once (see below) | | |
+The shop only offers what you can afford: each item needs at least the
+money shown below in the bank, so a character in debt can't buy more.
+
+| Item | Needs | Bonus | Every day | More of these events |
+|---|---|---|---|---|
+| Second-hand car | 50 money | +1 social rolls | −2 money | travel, dating |
+| Garden hot tub | 50 money | | −1 money, −1 stress | neighbours |
+| Gaming PC | 25 money | +1 intelligence rolls | −1 social | internet fame |
+| Gym membership | 10 money | +1 health rolls | −1 money | sport |
+| Season ticket | 15 money | | −1 money, +1 happiness | sport |
+| Fancy kitchen | 50 money | +1 happiness rolls | | food disasters, family chaos |
+| The Ankh | 300 money | Cheats death once (see below) | | |
 
 ### The Ankh ☥
 
@@ -1058,7 +1061,7 @@ chance to make peace.
 
 ## 19. Mutations
 
-Some events mutate the character. Unlike [forms](#21-forms-werewolves-vampires-frogs-and-zombies),
+A few rare events mutate the character (most lives never meet one). Unlike [forms](#21-forms-werewolves-vampires-frogs-and-zombies),
 mutations **stack**: a character can have gills, a third arm and a
 second head all at once. Each works like a trait, with a good side and
 a bad side, and each brings its **own option**: on about half of polls,
@@ -1106,6 +1109,10 @@ Rules:
   Otherwise nothing happens.
 - It rolls the dice like any other option, with the same modifiers
   and voting bonuses.
+- Choices that cost money only show up when you can pay: a gym session
+  or a big night out needs 10 money, an evening course 15, the cheap
+  henchperson 10, the terrifying one 25, and a bonus for them 15. The
+  free choices (a run, quiet drinks, the library) are always there.
 - Only one shop vote and one activity vote can be open at a time.
 - Each can be used once a day by default; an admin can set 0–3 with
   `/shoplimit` and `/activitylimit`.
@@ -1154,8 +1161,8 @@ Being two different creatures in one life earns **Shapeshifter**.
 
 ## 22. Away from home: Flumpania and Lintwold
 
-Most of a life happens at home, but a couple of events can whisk the
-character off somewhere else for a while. While they're away:
+Most of a life happens at home, but a couple of rare events (a few lives in
+every ten) can whisk the character off somewhere else for a while. While they're away:
 
 - **Only that place's events happen.** Everything at home waits: no
   home events, no meltdowns, and `/shop` and `/activity` have nothing

@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "mutation_glowing_puddle",
+    "weight": 0.15,
     "title": "The Glowing Puddle",
     "description": (
         "Behind the old chemical works there's a puddle that has been glowing a soft "
