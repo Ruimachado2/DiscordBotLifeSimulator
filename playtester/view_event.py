@@ -139,8 +139,8 @@ def show_event(event: Event, character: Character) -> list[Option]:
 def show_report(report: DayReport, votes_text: str | None = None) -> None:
     """Print how the day went, with every modifier, change and note."""
 
-    before = report["before"]
-    after = report["after"]
+    before = report["character_before"]
+    after = report["character_after"]
     result = report["result"]
 
     if report["vetoed"]:

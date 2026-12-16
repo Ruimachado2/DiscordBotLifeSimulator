@@ -184,7 +184,7 @@ def autopilot(days: int, verbose: bool, policy: str, seed: int, log_path: Path |
         result = report["result"]
         assert result is not None  # simulated voters always pick an option
         event = report["event"]
-        before, after = report["before"], report["after"]
+        before, after = report["character_before"], report["character_after"]
 
         if log:
             log.day(report)

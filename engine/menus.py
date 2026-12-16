@@ -150,8 +150,8 @@ def take_choice(
     report: MenuReport = {
         "kind": kind,
         "choice": choice,
-        "before": before,
-        "after": before,  # the character after the choice, filled in below
+        "character_before": before,
+        "character_after": before,  # the character after the choice, filled in below
         "blocked": option_blockers(choice, before),
         "result": None,
         "flag_changes": [],
@@ -164,7 +164,7 @@ def take_choice(
     }
 
     if report["blocked"]:
-        report["after"] = before
+        report["character_after"] = before
         return report
 
     extra = vote_modifiers(votes, winner, before["vote_streak"]) if votes else []
@@ -214,6 +214,6 @@ def take_choice(
 
     report["result"] = result
     report["flag_changes"] = result["flag_changes"]
-    report["after"] = database.get_character()
+    report["character_after"] = database.get_character()
 
     return report

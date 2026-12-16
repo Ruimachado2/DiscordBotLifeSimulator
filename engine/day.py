@@ -22,8 +22,9 @@ below it, in the order they happen:
     4. _unlock_achievements()  and the hall of past lives
 
 The steps save to the database as they go, so each one reads the
-character again when it needs the current state. report["before"] stays
-the character as it was when the poll opened.
+character again when it needs the current state.
+report["character_before"] stays the character as it was when the poll
+opened.
 """
 
 import random
@@ -109,19 +110,21 @@ def play_day(
     Returns a report of everything that happened, for display.
     """
 
-    before = database.get_character()
-    event = personalise(event, before)
+    curr_character = database.get_character()
+    event = personalise(event, curr_character)
 
     if omen == "auto":
-        omen = omen_for(before)
+        omen = omen_for(curr_character)
 
-    report = _start_report(event, before, omen)
+    report = _start_report(event, curr_character, omen)
     report["stakes"] = stakes
 
     # Who the card features has now appeared in the life (/gallery).
-    note_appearances(event, before)
+    note_appearances(event, curr_character)
 
-    if option_index is not None and available_options(event, before)[option_index].get("veto"):
+    if option_index is not None and available_options(event, curr_character)[option_index].get(
+        "veto"
+    ):
         return _veto(report)
 
     modifiers = omen_modifiers(omen)
@@ -136,24 +139,24 @@ def play_day(
     leanings: Leanings = {}
 
     if option_index is not None:
-        modifiers += sponsor_modifiers(before["day"], event, option_index)
+        modifiers += sponsor_modifiers(curr_character["day"], event, option_index)
         leanings = _play_choice(report, option_index, votes, roll, modifiers, lucky)
 
         if report["result"]:
             report["sponsors"] = settle_sponsors(
-                before["day"], event, option_index, report["result"]
+                curr_character["day"], event, option_index, report["result"]
             )
 
-    report["after_event"] = database.get_character()
-    database.drop_expired(before["day"] - FOLLOWUP_GRACE_DAYS)
+    report["character_after_event"] = database.get_character()
+    database.drop_expired(curr_character["day"] - FOLLOWUP_GRACE_DAYS)
 
     # Did the event make a want or a fear come true?
-    if report["after_event"]["alive"] and report["result"]:
+    if report["character_after_event"]["alive"] and report["result"]:
         report["wishes"] = check_wishes(report)
-        report["after_event"] = database.get_character()
+        report["character_after_event"] = database.get_character()
 
     # 2. Daily upkeep, 3. a new day, 4. achievements and the end of a life.
-    if report["after_event"]["alive"]:
+    if report["character_after_event"]["alive"]:
         _end_of_day(report, leanings)
 
     # The Ankh may undo a death (ankh.py).
@@ -162,25 +165,26 @@ def play_day(
     _new_day(report)
 
     # Players' blessings and curses wear off, or a natural 20 breaks the curses.
-    if report["after"]["alive"]:
+    if report["character_after"]["alive"]:
         report["spells_ended"], report["backfires"] = update_spells(report["result"])
 
         if report["spells_ended"]:
-            report["after"] = database.get_character()
+            report["character_after"] = database.get_character()
 
     _unlock_achievements(report)
     return report
 
 
-def _start_report(event: Event, before: Character, omen: Omen | None) -> DayReport:
+def _start_report(event: Event, character: Character, omen: Omen | None) -> DayReport:
     """The report as it starts: nothing has happened yet."""
 
     return {
         "event": event,
-        "before": before,
-        # The character after the event and at the end of the day, filled in later.
-        "after_event": before,
-        "after": before,
+        "character_before": character,
+        # Filled in as the day goes on. They start as the character before the
+        # event, so they're never empty and readers need no None checks.
+        "character_after_event": character,
+        "character_after": character,
         "option": None,
         "result": None,
         "upkeep": [],
@@ -201,7 +205,7 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
         "chosen": None,
         "fate": False,
         "voters": None,
-        "streak": before["vote_streak"],
+        "streak": character["vote_streak"],
         "achievements": [],
         "life": None,
         "form_change": None,
@@ -227,9 +231,9 @@ def _start_report(event: Event, before: Character, omen: Omen | None) -> DayRepo
 def _veto(report: DayReport) -> DayReport:
     """A veto throws the event away: a token is spent and nothing else happens today."""
 
-    database.set_character(tokens=report["before"]["tokens"] - 1)
+    database.set_character(tokens=report["character_before"]["tokens"] - 1)
     report["vetoed"] = True
-    report["after_event"] = report["after"] = database.get_character()
+    report["character_after_event"] = report["character_after"] = database.get_character()
     return report
 
 
@@ -240,7 +244,7 @@ def _count_turnout(report: DayReport, votes: dict[int, int]) -> int:
     streak.
     """
 
-    before = report["before"]
+    before = report["character_before"]
     voters = sum(votes.values())
     streak = before["vote_streak"] + 1 if voters >= STREAK_MIN_VOTERS else 0
     database.set_character(vote_streak=streak)
@@ -271,7 +275,7 @@ def _play_choice(
     personality, for the end of the day.
     """
 
-    event, before = report["event"], report["before"]
+    event, before = report["event"], report["character_before"]
     chosen, option = _pick_option(report, option_index, modifiers)
     result = raise_stakes(_roll(report, option, roll, modifiers, lucky), report["stakes"])
 
@@ -309,7 +313,7 @@ def _pick_option(
     real option at random and adds its blessing to the modifiers.
     """
 
-    event, before = report["event"], report["before"]
+    event, before = report["event"], report["character_before"]
     chosen = available_options(event, before)[option_index]
     option = chosen
 
@@ -334,7 +338,7 @@ def _roll(
     counts). Only tokens the community had when the poll opened can be used.
     """
 
-    before = report["before"]
+    before = report["character_before"]
     result = resolve_option(option, before, roll=roll, extra_modifiers=modifiers)
     tokens = database.get_character()["tokens"]
 
@@ -361,7 +365,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
     life experiences, the cast's opinions, a change of form, and moods (moodlets).
     """
 
-    event, before = report["event"], report["before"]
+    event, before = report["event"], report["character_before"]
     effects = demon_money(result["effects"], before)
 
     if effects != result["effects"]:
@@ -424,7 +428,7 @@ def _book_followups(report: DayReport, result: RollResult) -> None:
     and take today's event off the schedule.
     """
 
-    event, before = report["event"], report["before"]
+    event, before = report["event"], report["character_before"]
 
     for followup in (event.get("followup"), result["followup"]):
         if followup:
@@ -438,7 +442,7 @@ def _book_followups(report: DayReport, result: RollResult) -> None:
 def _save_history(report: DayReport, option: Option, result: RollResult, votes_for: int) -> None:
     """Save today's row in the history: the event, the pick and how it went."""
 
-    event, before = report["event"], report["before"]
+    event, before = report["event"], report["character_before"]
     database.save_history(
         before["day"],
         event["id"],
@@ -472,10 +476,12 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
     it can bring, and a little personality growth for the living.
     """
 
-    upkeep = daily_upkeep(report["after_event"]) + demon_pranks(report["after_event"])
+    upkeep = daily_upkeep(report["character_after_event"]) + demon_pranks(
+        report["character_after_event"]
+    )
 
     # Fires, floods, snails and rumours spread overnight (disasters.py).
-    disaster_upkeep, report["disaster_news"] = spread_disasters(report["after_event"])
+    disaster_upkeep, report["disaster_news"] = spread_disasters(report["character_after_event"])
     upkeep += disaster_upkeep
     report["upkeep"] = upkeep
     database.update_character(merge(*(changes for _, changes in upkeep)))
@@ -504,7 +510,7 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
 
     # Low days build up into depression; good days lift it.
     if database.get_character()["alive"]:
-        report["depression"] = update_depression(report["before"])
+        report["depression"] = update_depression(report["character_before"])
 
     # The personality slowly grows from choices and how life goes.
     character = database.get_character()
@@ -524,8 +530,8 @@ def _new_day(report: DayReport) -> None:
     death. Then fill in what changed over the day and save its stats.
     """
 
-    before = report["before"]
-    sync_cast(names_of(report["after_event"]))  # a partner who left becomes the ex
+    before = report["character_before"]
+    sync_cast(names_of(report["character_after_event"]))  # a partner who left becomes the ex
     sync_names()
     sync_partner()
     sync_henchperson(database.get_character())
@@ -547,7 +553,7 @@ def _new_day(report: DayReport) -> None:
         report["died"] = True
         report["cause"] = character["cause_of_death"]
 
-    report["after"] = after
+    report["character_after"] = after
     report["personality_changes"] = personality_changes(before, after)
 
     if before["partner"] == "single" and after["partner"] != "single":
@@ -562,7 +568,7 @@ def _new_day(report: DayReport) -> None:
 def _unlock_achievements(report: DayReport) -> None:
     """Unlock achievements, and when the life ended, add it to the hall of past lives."""
 
-    after = report["after"]
+    after = report["character_after"]
     report["achievements"] = check_achievements(after, report["died"])
 
     if report["died"]:

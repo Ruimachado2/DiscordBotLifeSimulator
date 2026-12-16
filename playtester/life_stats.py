@@ -49,7 +49,7 @@ class LifeStats:
 
     def add(self, report: DayReport) -> None:
         """Count one day's report."""
-        before, after = report["before"], report["after"]
+        before, after = report["character_before"], report["character_after"]
         result = report["result"]
 
         self.days += 1

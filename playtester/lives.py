@@ -61,7 +61,7 @@ def simulate_lives(lives: int, max_days: int, policy: str, seed: int, log_dir: P
 
         for _ in range(max_days):
             report = simulated_day(policy)
-            after = report["after"]
+            after = report["character_after"]
             total_days += 1
             all_lives.add(report)
 

@@ -89,7 +89,7 @@ def crossover_weights(character: Character) -> dict[str, float]:
 def reaction_triggers(report: DayReport, after: Character) -> list[str]:
     """The big changes today that people could react to, in REACTION_TRIGGERS order."""
 
-    before = report["before"]
+    before = report["character_before"]
     gained = set(after["flags"]) - set(before["flags"])
     happened = {
         "mutation": any(flag.startswith("mut_") for flag in gained),

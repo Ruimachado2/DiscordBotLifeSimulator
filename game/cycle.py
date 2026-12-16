@@ -256,14 +256,16 @@ async def finish_day(bot):
         return
 
     if report["result"]:
-        await channel.send(**dress_embed(results_embed(report, votes), report["before"]))
+        await channel.send(**dress_embed(results_embed(report, votes), report["character_before"]))
     elif report["achievements"]:
         await channel.send(f"{EMOJI.ACHIEVEMENT} " + achievements_text(report["achievements"]))
     else:
         await channel.send("Nobody voted today! The day passes without a decision.")
 
     if report["died"]:
-        await channel.send(**dress_embed(death_embed(report), report["after"], large=True))
+        await channel.send(
+            **dress_embed(death_embed(report), report["character_after"], large=True)
+        )
 
         # A deadly option that killed: the channel sees who voted for it.
         blamed = engine.blamed_voters(user_votes, winning_option)
@@ -291,7 +293,7 @@ async def finish_day(bot):
             embed.add_field(name=f"{EMOJI.SPELLS} Spells", value=spells, inline=False)
 
         if report["birthday"]:
-            age = report["after"]["age"]
+            age = report["character_after"]["age"]
             text = f"The character is now {age}."
 
             if engine.stage_of(age) != engine.stage_of(age - 1):
@@ -301,11 +303,11 @@ async def finish_day(bot):
 
         embed.add_field(
             name=f"{EMOJI.STATUS_UPDATE} Character status",
-            value=status_text(report["after"]),
+            value=status_text(report["character_after"]),
             inline=False,
         )
 
-        await channel.send(**dress_embed(embed, report["after"]))
+        await channel.send(**dress_embed(embed, report["character_after"]))
 
     await close_poll(channel, state)
     database.clear_predictions()

@@ -40,7 +40,7 @@ def _texts(event: Event, character: Character) -> str:
 
 def featured_portraits(event: Event, character: Character) -> list[str]:
     """
-    The characters this card's poll features, in PORTRAITS order (the
+    The cast characters this card's poll features, in PORTRAITS order (the
     first one with a picture is the one the poll shows).
     """
 

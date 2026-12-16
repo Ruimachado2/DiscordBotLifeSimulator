@@ -105,7 +105,7 @@ def big_change(report: DayReport, after: Character, triggers: list[str]) -> bool
     meltdown, a new lover... plus any change in BIG_CHANGE_FIELDS.
     """
 
-    before = report["before"]
+    before = report["character_before"]
     return bool(triggers) or any(
         before[field] != after[field]  # type: ignore[literal-required]
         for field in BIG_CHANGE_FIELDS
@@ -119,7 +119,7 @@ def update_demon(report: DayReport, after: Character, triggers: list[str]) -> li
     rut, he moves in. Returns what happened, for the day's news.
     """
 
-    was_here = demon_here(report["before"])
+    was_here = demon_here(report["character_before"])
     here = demon_here(after)
 
     if was_here and not here:

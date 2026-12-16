@@ -166,16 +166,16 @@ def available_options(event: Event, character: Character) -> list[Option]:
     options = real_options(event, character)
 
     # A mutant sometimes gets one of their mutations' options too.
-    mutant = mutation_option(event, character, len(options))
+    mutant_options = mutation_option(event, character, len(options))
 
-    if mutant and len(options) >= 2:
-        options.append(mutant)
+    if mutant_options and len(options) >= 2:
+        options.append(mutant_options)
 
     # The mischievous demon sometimes offers to handle it (demon.py).
-    demon = demon_option(event, character, len(options))
+    demon_options = demon_option(event, character, len(options))
 
-    if demon and len(options) >= 2:
-        options.append(demon)
+    if demon_options and len(options) >= 2:
+        options.append(demon_options)
 
     if len(options) >= 2 and not event.get("no_vote") and fate_offered(event, character):
         options.append(FATE_OPTION)

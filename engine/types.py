@@ -373,10 +373,11 @@ class DayReport(TypedDict):
 
     event: Event
     """The event, with names filled in."""
-    before: Character
-    after_event: Character
+    character_before: Character
+    """The character as it was when the poll opened."""
+    character_after_event: Character
     """The character after the event, before the daily upkeep."""
-    after: Character
+    character_after: Character
     """The character at the end of the day."""
 
     chosen: Option | None
@@ -460,8 +461,10 @@ class MenuReport(TypedDict):
     kind: str
     """"shop" or "activity"."""
     choice: Option
-    before: Character
-    after: Character
+    character_before: Character
+    """The character before the choice."""
+    character_after: Character
+    """The character after the choice (the same as before if it was blocked)."""
     blocked: list[str]
     """Why it couldn't happen any more; nothing changed then."""
     result: RollResult | None

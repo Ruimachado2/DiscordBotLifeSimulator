@@ -130,7 +130,7 @@ class RunLog:
         """Log one day from engine.play_day's report."""
 
         event = report["event"]
-        before, after = report["before"], report["after"]
+        before, after = report["character_before"], report["character_after"]
         result = report["result"]
 
         if report["vetoed"]:

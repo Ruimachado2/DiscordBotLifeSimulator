@@ -60,7 +60,7 @@ def pending_epitaph():
 async def start_epitaph_vote(channel, report):
     life = report["life"]
     options = report["epitaphs"]
-    name = engine.life_name(report["after"])
+    name = engine.life_name(report["character_after"])
 
     database.update_game_state(
         epitaph=json.dumps({"life": life["life"], "name": name, "options": options})
