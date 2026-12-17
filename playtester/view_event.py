@@ -201,8 +201,8 @@ def show_report(report: DayReport, votes_text: str | None = None) -> None:
 
         colour = (
             green
-            if result["level"] >= engine.SUCCESS
-            else (yellow if result["level"] == engine.MIXED_SUCCESS else red)
+            if result["level"] >= engine.HIGH_SUCCESS
+            else (yellow if result["level"] == engine.MILD_SUCCESS else red)
         )
         source = "failure_effects" if result["uses_failure_effects"] else "rewards"
         print(

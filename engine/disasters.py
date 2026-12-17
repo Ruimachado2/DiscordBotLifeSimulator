@@ -9,7 +9,7 @@ import random
 
 import database
 
-from .data.disasters import CANCEL_OUT, DISASTERS, SPREAD_CHANCE
+from .data.disasters import DISASTERS, DISASTERS_THAT_CANCEL_OUT, SPREAD_CHANCE
 from .data.places import HOME
 from .effects import apply_flag_changes
 from .types import Character, Upkeep
@@ -81,11 +81,13 @@ def spread_disasters(character: Character) -> tuple[list[Upkeep], list[str]]:
             flags=apply_flag_changes(database.get_character()["flags"], [TWO_AT_ONCE])
         )
 
-    if all(disaster in levels for disaster in CANCEL_OUT):
-        for disaster in CANCEL_OUT:
+    if all(disaster in levels for disaster in DISASTERS_THAT_CANCEL_OUT):
+        for disaster in DISASTERS_THAT_CANCEL_OUT:
             _end(disaster)
             del levels[disaster]
-        fire_and_flood = "".join(DISASTERS[disaster]["emoji"] for disaster in CANCEL_OUT)
+        fire_and_flood = "".join(
+            DISASTERS[disaster]["emoji"] for disaster in DISASTERS_THAT_CANCEL_OUT
+        )
         news.append(f"{fire_and_flood} The flood has put out the fire. Honestly, it's a win.")
 
     for disaster, level in levels.items():

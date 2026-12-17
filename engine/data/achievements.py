@@ -27,7 +27,7 @@ The summary has:
                     (never true for a game's first life)
     same_death      died today the same way as the life before
     meltdowns       stress meltdowns so far (engine/meltdowns.py)
-    meltdown_spiral most meltdowns within SPIRAL_DAYS days
+    meltdown_spiral most meltdowns within SPIRAL_WINDOW_DAYS
     wishes          how this life's wants and fears ended, counted by
                     outcome: granted, missed, came_true, conquered, faded
 """
@@ -35,8 +35,8 @@ The summary has:
 from collections.abc import Callable
 from typing import Any
 
-from .constants import BUCKET_LIST_GOAL, INJURY_PREFIX
-from .wanted import MOST_WANTED
+from .constants import BUCKET_DREAMS_TO_GET_ACHIEVEMENT, INJURY_PREFIX
+from .wanted import HUNTERS_TO_GET_MOST_WANTED
 
 ACHIEVEMENTS: list[dict[str, Any]] = [
     {
@@ -255,10 +255,10 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
     {
         "id": "bucket_list",
         "name": "Bucket List",
-        "description": f"Tick off {BUCKET_LIST_GOAL} bucket-list dreams in old age",
+        "description": f"Tick off {BUCKET_DREAMS_TO_GET_ACHIEVEMENT} bucket-list dreams in old age",
         "check": lambda life: (
             sum(flag.startswith("bucket_") for flag in life["character"]["flags"])
-            >= BUCKET_LIST_GOAL
+            >= BUCKET_DREAMS_TO_GET_ACHIEVEMENT
         ),
     },
     {
@@ -386,9 +386,10 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
     {
         "id": "most_wanted",
         "name": "Most Wanted",
-        "description": f"Be wanted by {MOST_WANTED} hunters at once",
+        "description": f"Be wanted by {HUNTERS_TO_GET_MOST_WANTED} hunters at once",
         "check": lambda life: (
-            sum(f.startswith("wanted_") for f in life["character"]["flags"]) >= MOST_WANTED
+            sum(f.startswith("wanted_") for f in life["character"]["flags"])
+            >= HUNTERS_TO_GET_MOST_WANTED
         ),
     },
     {
@@ -493,7 +494,7 @@ PROGRESS: dict[str, Callable[[dict[str, Any]], tuple[int, int]]] = {
     "living_legend": _stat("age", 80),
     "bucket_list": lambda life: (
         sum(f.startswith("bucket_") for f in life["character"]["flags"]),
-        BUCKET_LIST_GOAL,
+        BUCKET_DREAMS_TO_GET_ACHIEVEMENT,
     ),
     "held_together_with_tape": lambda life: (
         sum(f.startswith(INJURY_PREFIX) for f in life["character"]["flags"]),

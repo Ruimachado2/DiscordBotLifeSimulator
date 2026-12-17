@@ -20,9 +20,9 @@ the event has been played. succeeded_at() and failed_at() below cover
 the usual "a good (or bad) result in these categories", and beat() a
 high success, which a fear needs to be conquered.
 
-A want that doesn't come true in WANT_DAYS is let go (a small
+A want that doesn't come true in DAYS_TO_LET_WANT_GO is let go (a small
 disappointment) and a new one comes along; a fear that never comes up
-fades after FEAR_DAYS. The rewards and penalties are in constants.py
+fades after DAYS_TO_FORGET_FEAR. The rewards and penalties are in constants.py
 (WANT_GRANTED, FEAR_CAME_TRUE...).
 """
 
@@ -30,10 +30,10 @@ from collections.abc import Callable
 from typing import Any, cast
 
 from ..types import DayReport, Wish
-from .constants import MIXED_SUCCESS, PARTIAL_FAILURE, SUCCESS
+from .constants import HIGH_SUCCESS, MILD_FAILURE, MILD_SUCCESS
 
 
-def succeeded_at(*categories: str, level: int = MIXED_SUCCESS) -> Callable[[DayReport], bool]:
+def succeeded_at(*categories: str, level: int = MILD_SUCCESS) -> Callable[[DayReport], bool]:
     """
     True when the day's event was in one of these categories and went
     well: any success, or at least the given level (beat() below).
@@ -53,7 +53,7 @@ def succeeded_at(*categories: str, level: int = MIXED_SUCCESS) -> Callable[[DayR
 def beat(*categories: str) -> Callable[[DayReport], bool]:
     """A fear beaten: a high success in one of these categories."""
 
-    return succeeded_at(*categories, level=SUCCESS)
+    return succeeded_at(*categories, level=HIGH_SUCCESS)
 
 
 def failed_at(*categories: str) -> Callable[[DayReport], bool]:
@@ -64,7 +64,7 @@ def failed_at(*categories: str) -> Callable[[DayReport], bool]:
         return (
             result is not None
             and report["event"].get("category") in categories
-            and result["level"] < PARTIAL_FAILURE
+            and result["level"] < MILD_FAILURE
         )
 
     return check
@@ -74,9 +74,9 @@ def went_up(field: str) -> Callable[[DayReport], bool]:
     """True when a field of the character (pets, income...) went up with the event."""
 
     def check(report: DayReport) -> bool:
-        before = cast(dict[str, Any], report["character_before"])
-        after = cast(dict[str, Any], report["character_after_event"])
-        return bool(after[field] > before[field])
+        character_before = cast(dict[str, Any], report["character_before"])
+        character_after_event = cast(dict[str, Any], report["character_after_event"])
+        return bool(character_after_event[field] > character_before[field])
 
     return check
 

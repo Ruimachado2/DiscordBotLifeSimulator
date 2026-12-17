@@ -95,4 +95,4 @@ DISASTERS: dict[str, Disaster] = {
 SPREAD_CHANCE = 0.45
 
 # Two of these at once put each other out.
-CANCEL_OUT = ("fire", "flood")
+DISASTERS_THAT_CANCEL_OUT = ("fire", "flood")

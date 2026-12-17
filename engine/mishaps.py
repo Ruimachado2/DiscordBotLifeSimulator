@@ -9,12 +9,12 @@ it rarer. The list is in engine/data/mishaps.py.
 import random
 
 from .data.constants import (
-    FIT_FROM,
+    FITNESS_TO_BE_FIT,
+    HEALTH_TO_BE_RUN_DOWN,
     MISHAP_CHANCE,
     MISHAP_FIT_FACTOR,
     MISHAP_RUN_DOWN_FACTOR,
-    MISHAP_RUN_DOWN_HEALTH,
-    MISHAP_RUN_DOWN_STRESS,
+    STRESS_TO_BE_RUN_DOWN,
 )
 from .data.mishaps import MISHAPS
 from .types import Character
@@ -25,13 +25,10 @@ def mishap_chance(character: Character) -> float:
 
     chance = MISHAP_CHANCE
 
-    if (
-        character["health"] <= MISHAP_RUN_DOWN_HEALTH
-        or character["stress"] >= MISHAP_RUN_DOWN_STRESS
-    ):
+    if character["health"] <= HEALTH_TO_BE_RUN_DOWN or character["stress"] >= STRESS_TO_BE_RUN_DOWN:
         chance *= MISHAP_RUN_DOWN_FACTOR
 
-    if character["fitness"] >= FIT_FROM:
+    if character["fitness"] >= FITNESS_TO_BE_FIT:
         chance *= MISHAP_FIT_FACTOR
 
     return chance

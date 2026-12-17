@@ -302,7 +302,7 @@ def menu_embed(kind, options, character, ends_at, opener, state):
 
     text = MENU_TEXT[kind]
     stamp = int(ends_at.timestamp())
-    majority = round(engine.MENU_MAJORITY * 100)
+    majority = round(engine.VOTE_SHARE_TO_PICK_MENU_CHOICE * 100)
 
     embed = discord.Embed(
         title=text["open"],
@@ -377,7 +377,9 @@ def result_embed(report):
             f"**What happened:**\n{result['narrative']}"
         ),
         color=(
-            discord.Color.green() if result["level"] >= engine.SUCCESS else discord.Color.orange()
+            discord.Color.green()
+            if result["level"] >= engine.HIGH_SUCCESS
+            else discord.Color.orange()
         ),
     )
 

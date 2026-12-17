@@ -33,7 +33,7 @@ def show_menu(kind: str, character: Character) -> list[Option]:
 
     options = engine.menu_options(kind, character)
     heading(engine.MENUS[kind]["title"])
-    majority = round(engine.MENU_MAJORITY * 100)
+    majority = round(engine.VOTE_SHARE_TO_PICK_MENU_CHOICE * 100)
     print(dim(f"  Happens only with more than {majority}% of the votes. Doesn't use up a day."))
     print()
 

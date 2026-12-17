@@ -20,7 +20,7 @@ and change how the person feels with "sets":
                                 "best_friend" flag too), keeping their name
 
 An option on a card that features someone gets a roll bonus from how
-they feel (OPINION_ROLL: a fan helps, a grudge gets in the way).
+they feel (OPINION_TO_GET_ROLL_POINT: a fan helps, a grudge gets in the way).
 
     "role": {
         "title": "rival",              how players see them ("Derek, your rival")
@@ -39,7 +39,7 @@ exorcism), or gone for good (a curse properly broken). Its own cards
 are events/cast/clown_*.py.
 
 The ex is special: whenever a partner leaves, they become the ex (and
-already met, with a grudge of EX_OPINION).
+already met, with a grudge of EX_STARTING_OPINION).
 """
 
 from ..types import CastRole
@@ -126,10 +126,10 @@ OPINION_WORDS = [
 
 # The roll bonus on options of a card that features someone: their
 # opinion divided by this (rounded towards zero), so -5 gives -2.
-OPINION_ROLL = 2
+OPINION_TO_GET_ROLL_POINT = 2
 
 # How an ex feels on the day the partner leaves.
-EX_OPINION = -1
+EX_STARTING_OPINION = -1
 
 # The bunny-suit man taunts a depressed character while he's in their
 # life (met and not gone): good days take this much less gloom away

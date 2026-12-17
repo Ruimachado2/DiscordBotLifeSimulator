@@ -46,12 +46,12 @@ HUNTERS: dict[str, Hunter] = {
     },
 }
 
-# The chance (0 to 1) that a hunter ambushes on a given day: AMBUSH_BASE,
-# plus AMBUSH_PER_ESCAPE for every ambush by them already survived in this
-# life, up to AMBUSH_MAX. With several hunters, each rolls in turn.
-AMBUSH_BASE = 0.15
-AMBUSH_PER_ESCAPE = 0.1
-AMBUSH_MAX = 0.6
+# The chance (0 to 1) that a hunter ambushes on a given day: AMBUSH_BASE_CHANCE,
+# plus AMBUSH_CHANCE_PER_ESCAPE for every ambush by them already survived in this
+# life, up to AMBUSH_MAX_CHANCE. With several hunters, each rolls in turn.
+AMBUSH_BASE_CHANCE = 0.15
+AMBUSH_CHANCE_PER_ESCAPE = 0.1
+AMBUSH_MAX_CHANCE = 0.6
 
 # Wanted by this many hunters at once unlocks Most Wanted.
-MOST_WANTED = 3
+HUNTERS_TO_GET_MOST_WANTED = 3

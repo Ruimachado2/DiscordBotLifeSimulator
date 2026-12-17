@@ -8,7 +8,7 @@ While away:
 - the place works like a trait (effects.traits_of): its checks change
   rolls and its daily changes happen every day
 - abroad, life at home carries on: the home job pays nothing and is
-  given away after JOB_WAITS_DAYS, and a partner or children at home
+  given away after DAYS_AWAY_TO_LOSE_JOB, and a partner or children at home
   are missed. A job found abroad ("job_abroad" flag) pays, and is left
   behind on the way home
 - where time stands still, nothing at home moves: no ageing, no wages,
@@ -22,7 +22,7 @@ moved() when the place changes and update_place() at the end of the day.
 import database
 from events import get_event
 
-from .data.constants import HOMESICK, JOB_WAITS_DAYS
+from .data.constants import DAYS_AWAY_TO_LOSE_JOB, HOMESICK_PER_DAY
 from .data.emojis import EMOJI
 from .data.places import HOME, PLACES
 from .effects import apply_flag_changes
@@ -71,23 +71,25 @@ def away_upkeep(character: Character) -> list[Upkeep]:
     if place_of(character).get("abroad") and (
         character["partner"] != "single" or character["children"]
     ):
-        return [("Missing everyone at home", dict(HOMESICK))]
+        return [("Missing everyone at home", dict(HOMESICK_PER_DAY))]
 
     return []
 
 
-def moved(before: Character, now: Character) -> list[str]:
+def moved(character_before: Character, character_now: Character) -> list[str]:
     """
     The character has just changed place: note the day they arrived,
     leave a job found abroad behind, and say what it means.
     """
 
-    database.set_character(place_day=before["day"])
+    database.set_character(place_day=character_before["day"])
     news = []
-    old, new = PLACES[before.get("place", HOME)], PLACES[now["place"]]
+    old, new = PLACES[character_before.get("place", HOME)], PLACES[character_now["place"]]
 
-    if old.get("abroad") and JOB_ABROAD in now["flags"]:
-        database.set_character(income=0, flags=apply_flag_changes(now["flags"], [f"-{JOB_ABROAD}"]))
+    if old.get("abroad") and JOB_ABROAD in character_now["flags"]:
+        database.set_character(
+            income=0, flags=apply_flag_changes(character_now["flags"], [f"-{JOB_ABROAD}"])
+        )
         news.append("The job abroad stays abroad: no wages until a new job is found.")
 
     if new is PLACES[HOME]:
@@ -96,13 +98,13 @@ def moved(before: Character, now: Character) -> list[str]:
 
     news.insert(0, f"{new['emoji']} {new['name']}: {new['description']}.")
 
-    if new.get("abroad") and now["income"] and JOB_ABROAD not in now["flags"]:
+    if new.get("abroad") and character_now["income"] and JOB_ABROAD not in character_now["flags"]:
         news.append(
             "The job at home pays nothing while you're away, "
-            f"and it will be given to someone else after {JOB_WAITS_DAYS} days."
+            f"and it will be given to someone else after {DAYS_AWAY_TO_LOSE_JOB} days."
         )
 
-    if new.get("abroad") and (now["partner"] != "single" or now["children"]):
+    if new.get("abroad") and (character_now["partner"] != "single" or character_now["children"]):
         news.append("Everyone at home will be missed: more stress every day you're away.")
 
     if new.get("time_stands_still"):
@@ -124,7 +126,7 @@ def update_place(character: Character) -> list[str]:
         place.get("abroad")
         and character["income"]
         and JOB_ABROAD not in character["flags"]
-        and days_away(character) >= JOB_WAITS_DAYS
+        and days_away(character) >= DAYS_AWAY_TO_LOSE_JOB
     ):
         database.set_character(income=0)
         news.append(

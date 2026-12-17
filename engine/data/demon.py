@@ -3,7 +3,7 @@ The mischievous demon (engine/demon.py has the rules): Pib, a minor
 demon of mild inconvenience, moves in when life gets stuck in a rut,
 like Spelunky's ghost arriving when you dawdle.
 
-After DEMON_RUT_DAYS days without a big change (a new job, partner,
+After DAYS_WITHOUT_CHANGE_TO_SUMMON_DEMON (with no big change: a new job, partner,
 home, child, pet, form or place, a mutation, a meltdown...), Pib arrives
 and the "demon_haunting" flag is set (a trait in data/traits.py). While
 he's there:
@@ -24,7 +24,7 @@ DEMON_EMOJI = "😈"
 DEMON_FLAG = "demon_haunting"
 
 # Days without a big change before Pib moves in.
-DEMON_RUT_DAYS = 25
+DAYS_WITHOUT_CHANGE_TO_SUMMON_DEMON = 25
 
 # The chance a poll offers Pib's option while he's there.
 DEMON_OPTION_CHANCE = 0.4

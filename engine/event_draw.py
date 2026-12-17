@@ -14,10 +14,10 @@ from .data.constants import (
     CATEGORY_RECENT_DAYS,
     CATEGORY_RECENT_FACTOR,
     RECENT_EVENTS_BLOCKED,
-    REPEAT_FLOOR,
-    REPEAT_WINDOW,
+    REPEAT_MIN_FACTOR,
+    REPEAT_WINDOW_DAYS,
     STAGE_IDS,
-    WISH_WEIGHT,
+    WISH_EXTRA_WEIGHT,
 )
 from .dates import current_season
 from .effects import traits_of
@@ -54,26 +54,26 @@ def recent_event_titles() -> set[str]:
 
 
 def recent_draws(character: Character) -> dict[str, int]:
-    """{event_id: days since it happened} for the last REPEAT_WINDOW days."""
+    """{event_id: days since it happened} for the last REPEAT_WINDOW_DAYS."""
 
     day = character["day"]
     return {
         event_id: day - last
-        for event_id, last in database.get_recent_days(day - REPEAT_WINDOW).items()
+        for event_id, last in database.get_recent_days(day - REPEAT_WINDOW_DAYS).items()
     }
 
 
 def repeat_factor(event: Event, recent: Mapping[str, int]) -> float:
     """
-    How much less likely a recent event is: REPEAT_FLOOR the day after,
-    back to normal at the end of REPEAT_WINDOW. Recent categories too.
+    How much less likely a recent event is: REPEAT_MIN_FACTOR the day after,
+    back to normal at the end of REPEAT_WINDOW_DAYS. Recent categories too.
     """
 
     factor = 1.0
     days = recent.get(event["id"])
 
     if days is not None:
-        factor *= REPEAT_FLOOR + (1 - REPEAT_FLOOR) * min(1, days / REPEAT_WINDOW)
+        factor *= REPEAT_MIN_FACTOR + (1 - REPEAT_MIN_FACTOR) * min(1, days / REPEAT_WINDOW_DAYS)
 
     categories = set()
 
@@ -279,7 +279,7 @@ def event_weight(
     weight *= boosts.get(event.get("category", ""), 1)
 
     if event.get("category") in wished:
-        weight *= 1 + WISH_WEIGHT
+        weight *= 1 + WISH_EXTRA_WEIGHT
 
     season = current_season()
 
