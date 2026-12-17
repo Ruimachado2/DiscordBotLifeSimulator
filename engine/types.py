@@ -60,7 +60,9 @@ __all__ = [
     "VoteCounts",
     "Wish",
     "WishChange",
+    "WishEnding",
     "WishKind",
+    "WishKindRules",
     "WishOutcome",
 ]
 
@@ -723,9 +725,9 @@ class Wish(TypedDict):
     emoji: str
     categories: list[str]
     """Events that may make it happen (they're drawn more often)."""
-    check: Callable[["DayReport"], bool]
+    came_true: Callable[["DayReport"], bool]
     """True on the day it comes true."""
-    conquer: NotRequired[Callable[["DayReport"], bool]]
+    conquered: NotRequired[Callable[["DayReport"], bool]]
     """Fears only: True on the day the fear is faced and beaten."""
     conditions: NotRequired[Conditions]
 
@@ -735,6 +737,21 @@ WishKind = Literal["want", "fear"]
 WishOutcome = Literal["granted", "missed", "came_true", "conquered", "faded", "new"]
 """What happened to a want or fear: a want is granted or missed (let go),
 a fear came_true, was conquered or faded, and either kind can be new."""
+
+
+class WishKindRules(NamedTuple):
+    """How one kind of wish works (wishes.py): every wish of that kind, by
+    id, and how many days one lasts before it's let go or fades."""
+
+    wishes: dict[str, Wish]
+    days_to_last: int
+
+
+class WishEnding(NamedTuple):
+    """How a want or fear ending is shown, and what it does to the character."""
+
+    title: str
+    changes: Changes
 
 
 class WishChange(NamedTuple):
