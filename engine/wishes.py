@@ -98,11 +98,11 @@ def check_wishes(report: DayReport) -> list[WishChange]:
         wish = wish_of(kind, wish_id)
         outcome: WishOutcome | None = None
 
-        if kind == "want" and wish["check"](report):
+        if kind == "want" and wish["came_true"](report):
             outcome = "granted"
-        elif kind == "fear" and wish.get("conquer", lambda r: False)(report):
+        elif kind == "fear" and wish.get("conquered", lambda r: False)(report):
             outcome = "conquered"
-        elif kind == "fear" and wish["check"](report):
+        elif kind == "fear" and wish["came_true"](report):
             outcome = "came_true"
 
         if outcome:

@@ -725,9 +725,9 @@ class Wish(TypedDict):
     emoji: str
     categories: list[str]
     """Events that may make it happen (they're drawn more often)."""
-    check: Callable[["DayReport"], bool]
+    came_true: Callable[["DayReport"], bool]
     """True on the day it comes true."""
-    conquer: NotRequired[Callable[["DayReport"], bool]]
+    conquered: NotRequired[Callable[["DayReport"], bool]]
     """Fears only: True on the day the fear is faced and beaten."""
     conditions: NotRequired[Conditions]
 
