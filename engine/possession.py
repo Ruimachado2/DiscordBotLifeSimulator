@@ -6,7 +6,7 @@ results, which name the voter and say whether it changed the outcome.
 
 import random
 
-from .data.constants import POSSESS_MIN_VOTERS, POSSESSION_CHANCE
+from .data.constants import POSSESSION_CHANCE, VOTERS_TO_ALLOW_POSSESSION
 from .types import Option, Possession, UserVotes, VoteCounts
 
 
@@ -25,7 +25,7 @@ def possess(
     never. Returns who and what, or None.
     """
 
-    if len(user_votes) < POSSESS_MIN_VOTERS or random.random() >= POSSESSION_CHANCE:
+    if len(user_votes) < VOTERS_TO_ALLOW_POSSESSION or random.random() >= POSSESSION_CHANCE:
         return None
 
     if len(possessable_options(options)) < 2:

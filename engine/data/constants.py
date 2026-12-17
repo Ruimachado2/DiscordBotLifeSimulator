@@ -23,7 +23,7 @@ MAX_MODIFIER = 5
 
 # Wild modifiers ignore that cap: they're added after it. A modifier is
 # wild when its reason starts with this mark (wild omens use it).
-WILD = "⚡"
+WILD_MARK = "⚡"
 
 
 # How many recent events are kept out of the draw to avoid repeats.
@@ -31,14 +31,14 @@ RECENT_EVENTS_BLOCKED = 5
 
 
 # Fewer repeats (engine/event_draw.py). An event seen in the last
-# REPEAT_WINDOW days is drawn less often: REPEAT_FLOOR times as often the
+# REPEAT_WINDOW_DAYS is drawn less often: REPEAT_MIN_FACTOR times as often the
 # day after, slowly back to normal by the end of the window. An event
 # from a category seen in the last CATEGORY_RECENT_DAYS days is drawn
 # CATEGORY_RECENT_FACTOR times as often, so the days vary more.
-REPEAT_WINDOW = 40
+REPEAT_WINDOW_DAYS = 40
 
 
-REPEAT_FLOOR = 0.1
+REPEAT_MIN_FACTOR = 0.1
 
 
 CATEGORY_RECENT_DAYS = 3
@@ -48,10 +48,10 @@ CATEGORY_RECENT_FACTOR = 0.5
 
 
 # Outcome levels.
-CRITICAL_FAILURE, FAILURE, PARTIAL_FAILURE = 0, 1, 2
+CRITICAL_FAILURE, HIGH_FAILURE, MILD_FAILURE = 0, 1, 2
 
 
-MIXED_SUCCESS, SUCCESS, CRITICAL_SUCCESS = 3, 4, 5
+MILD_SUCCESS, HIGH_SUCCESS, CRITICAL_SUCCESS = 3, 4, 5
 
 
 # How much of an option's rewards (its positive effects) you get.
@@ -68,7 +68,7 @@ FAILURE_EFFECT_MULTIPLIERS = {2: 0.5, 1: 1, 0: 1.5}
 
 
 # Where the character lives -> (description, rent and bills per day).
-LIVING: dict[str, tuple[str, int]] = {
+HOUSING: dict[str, tuple[str, int]] = {
     "parents": ("Living with parents", 0),
     "shared": ("Sharing a flat", 5),
     "own_place": ("Own place", 9),
@@ -82,7 +82,7 @@ LIVING: dict[str, tuple[str, int]] = {
 #   pets      how many                           {"pets": "-1"}
 #   lovers    partners beside the main one        {"lovers": "+1"}
 # Partner status -> (description, daily effects).
-PARTNER: dict[str, tuple[str, Changes]] = {
+PARTNER_STATUSES: dict[str, tuple[str, Changes]] = {
     "single": ("Single", {}),
     "dating": ("Dating", {"happiness": 1, "money": -1}),
     "married": ("Married", {"happiness": 1}),
@@ -96,71 +96,71 @@ PARTNER: dict[str, tuple[str, Changes]] = {
 # says the partner agreed (it's dropped when the main partner leaves).
 #
 # Every lover costs money and brings a little joy. An affair adds stress
-# for each lover, up to AFFAIR_STRESS_MAX a day.
+# for each lover, up to AFFAIR_STRESS_PER_DAY_MAX a day.
 LOVER_PER_DAY = {"money": -1, "happiness": 1}
 
 
 AFFAIR_STRESS_PER_DAY = 1
 
 
-AFFAIR_STRESS_MAX = 3
+AFFAIR_STRESS_PER_DAY_MAX = 3
 
 
 # Juggling: every partner beyond the first makes romance harder. Options
-# in JUGGLING_CATEGORIES get -JUGGLING_PENALTY per extra partner, and an
+# in JUGGLING_CATEGORIES get -JUGGLING_PENALTY_PER_LOVER per extra partner, and an
 # option that would add a partner counts the one it adds too. The
 # penalty ignores MAX_MODIFIER, so a big harem needs very lucky dice.
-JUGGLING_PENALTY = 3
+JUGGLING_PENALTY_PER_LOVER = 3
 
 
 JUGGLING_CATEGORIES = ("affairs", "relationships", "dating_disasters")
 
 
 # Children cost money and stress (per child, stress at most
-# CHILD_STRESS_MAX a day) and bring joy, until the character reaches
-# CHILDREN_LEAVE_HOME_AT; after that the grown-up kids just visit.
+# CHILD_STRESS_PER_DAY_MAX a day) and bring joy, until the character reaches
+# AGE_WHEN_CHILDREN_LEAVE_HOME; after that the grown-up kids just visit.
 CHILD_MONEY_PER_DAY = -1
 
 
 CHILD_STRESS_PER_DAY = 1
 
 
-CHILD_STRESS_MAX = 2
+CHILD_STRESS_PER_DAY_MAX = 2
 
 
-CHILDREN_JOY = {"happiness": 1}
+CHILDREN_JOY_PER_DAY = {"happiness": 1}
 
 
-CHILDREN_LEAVE_HOME_AT = 55
+AGE_WHEN_CHILDREN_LEAVE_HOME = 55
 
 
-GROWN_UP_CHILDREN = {"happiness": 1}
+GROWN_UP_CHILDREN_JOY_PER_DAY = {"happiness": 1}
 
 
 # Pets cost a little each and make every day nicer.
 PET_MONEY_PER_DAY = -1
 
 
-PETS_JOY = {"stress": -1}
+PETS_JOY_PER_DAY = {"stress": -1}
 
 
 # Money above this is slowly spent on treats and lifestyle (a share of it
 # every day), so savings level off instead of growing forever.
-LIFESTYLE_FREE_MONEY = 100
+MONEY_TO_START_LIFESTYLE_SPENDING = 100
 
 
-LIFESTYLE_SPENDING = 0.02
+LIFESTYLE_SPENDING_SHARE_PER_DAY = 0.02
 
 
 # Debt weighs on the mind every day, more the deeper it goes: owing
-# up to SMALL_DEBT is a nag, anything more is a real worry.
-SMALL_DEBT = 20
+# up to SMALL_DEBT_LIMIT is a nag, anything more is a real worry.
+SMALL_DEBT_LIMIT = 20
 
 
-SMALL_DEBT_TOLL = {"stress": 1, "happiness": -1}
+SMALL_DEBT_TOLL_PER_DAY = {"stress": 1, "happiness": -1}
 
 
-DEBT_TOLL = {"stress": 3, "happiness": -2}
+DEEP_DEBT_TOLL_PER_DAY = {"stress": 3, "happiness": -2}
 
 
 # Debt keeps you on edge, but on its own it won't push stress up to
@@ -178,7 +178,7 @@ PARENTS_HELP_PER_DAY = 3
 # Owing more than this, items stop their direct debits: no running
 # costs, and none of their daily joys either, until the debt is back
 # under it. Their roll bonuses stay.
-ITEMS_UNPAID_BELOW = -SMALL_DEBT
+MONEY_TO_STOP_PAYING_ITEMS = -SMALL_DEBT_LIMIT
 
 
 # Having a job is a little stressful every day.
@@ -189,7 +189,7 @@ WORK_STRESS_PER_DAY = 1
 # The pull is gentler close to normal (see drift_change): a stat a little
 # off normal barely moves, so the community's choices last, while one
 # far off drifts at the full rate, so nothing sticks at the extremes.
-DRIFT: dict[str, tuple[int, float]] = {
+STAT_DRIFT: dict[str, tuple[int, float]] = {
     "happiness": (50, 0.15),
     "social": (50, 0.12),
     "intelligence": (50, 0.06),
@@ -199,107 +199,107 @@ DRIFT: dict[str, tuple[int, float]] = {
 
 
 # From this distance on, a stat drifts at its full rate; closer, slower.
-DRIFT_DISTANCE = 25
+DISTANCE_TO_DRIFT_AT_FULL_RATE = 25
 
 
 # Intelligence at work: wages go up (or down) by this share for every
 # point of intelligence away from 50, once it's at least
-# SMART_WORK_THRESHOLD away. Intelligence 80 earns 30% more.
-SMART_WORK_PER_POINT = 0.01
+# INTELLIGENCE_GAP_TO_CHANGE_WAGES away. Intelligence 80 earns 30% more.
+WAGE_SHARE_PER_INTELLIGENCE_POINT = 0.01
 
 
-SMART_WORK_THRESHOLD = 15
+INTELLIGENCE_GAP_TO_CHANGE_WAGES = 15
 
 
 # Social: good friends soften bad days, and loneliness wears you down.
-FRIENDS_FROM = 70  # social at or above this...
+SOCIAL_TO_HAVE_FRIENDS = 70  # social at or above this...
 
 
-FRIENDS_HELP_WHEN = {"happiness": 35, "stress": 60}  # ...on a bad day
+BAD_DAY_FOR_FRIENDS_TO_HELP = {"happiness": 35, "stress": 60}  # ...on a bad day
 
 
-FRIENDS_HELP = {"happiness": 2, "stress": -2}
+FRIENDS_HELP_ON_BAD_DAY = {"happiness": 2, "stress": -2}
 
 
-LONELY_BELOW = 25
+SOCIAL_TO_BE_LONELY = 25
 
 
-LONELY = {"happiness": -1}
+LONELY_PER_DAY = {"happiness": -1}
 
 
 HEALTH_RECOVERY_PER_DAY = 2
 
 
 # Fitness (0-100, starts at 50 and slips back there without training).
-# At FIT_FROM or more, rolls that check health get +FITNESS_ROLL_BONUS
-# and health recovers FIT_RECOVERY faster; at UNFIT_BELOW or less,
+# At FITNESS_TO_BE_FIT or more, rolls that check health get +FITNESS_ROLL_BONUS
+# and health recovers FIT_EXTRA_HEALTH_RECOVERY faster; at FITNESS_TO_BE_UNFIT or less,
 # those rolls get -FITNESS_ROLL_BONUS.
-FIT_FROM = 70
+FITNESS_TO_BE_FIT = 70
 
 
-UNFIT_BELOW = 25
+FITNESS_TO_BE_UNFIT = 25
 
 
 FITNESS_ROLL_BONUS = 1
 
 
-FIT_RECOVERY = 1
+FIT_EXTRA_HEALTH_RECOVERY = 1
 
 
 # Fitness fades without training: on top of the drift, fitness above its
-# normal loses 1 point every FITNESS_FADE_EVERY days.
-FITNESS_FADE_EVERY = 3
+# normal loses 1 point every DAYS_TO_LOSE_FITNESS_POINT days.
+DAYS_TO_LOSE_FITNESS_POINT = 3
 
 
 # Injuries (engine/injuries.py): lasting "inj_" traits (listed in
-# engine/data/traits.py). A failure that costs INJURY_HEALTH_LOSS health
+# engine/data/traits.py). A failure that costs HEALTH_LOSS_TO_RISK_INJURY health
 # or more can leave one: INJURY_CHANCES gives the chance for a high and
 # an extreme failure. Each injury lowers the most health the character
-# can have by INJURY_MAX_HEALTH (never below MIN_MAX_HEALTH). A card
+# can have by MAX_HEALTH_LOST_PER_INJURY (never below LOWEST_MAX_HEALTH). A card
 # heals one with "-inj_any" in its sets (the physio, events/activities/).
-INJURY_HEALTH_LOSS = 5
+HEALTH_LOSS_TO_RISK_INJURY = 5
 
 
 INJURY_CHANCES = {0: 0.6, 1: 0.35, 2: 0.1}  # extreme, high and mild failure
 
 
-INJURY_MAX_HEALTH = 5
+MAX_HEALTH_LOST_PER_INJURY = 5
 
 
-MIN_MAX_HEALTH = 20
+LOWEST_MAX_HEALTH = 20
 
 
-HEAL_INJURY = "inj_any"
+HEAL_ANY_INJURY_FLAG = "inj_any"
 
 
 INJURY_PREFIX = "inj_"
 
 
 # Depression (engine/depression.py). Low days build up "gloom": a day
-# ending with happiness at GLOOMY_HAPPINESS or less adds 1, and 1 more
-# if stress is also GLOOMY_STRESS or more. Any other day takes 1 away.
-# At DEPRESSION_AT gloom the character is depressed (the "depressed"
+# ending with happiness at HAPPINESS_TO_ADD_GLOOM or less adds 1, and 1 more
+# if stress is also STRESS_TO_ADD_MORE_GLOOM or more. Any other day takes 1 away.
+# At GLOOM_TO_BE_DEPRESSED gloom the character is depressed (the "depressed"
 # flag). Gloom stops at GLOOM_MAX.
-GLOOMY_HAPPINESS = 30
+HAPPINESS_TO_ADD_GLOOM = 30
 
 
-GLOOMY_STRESS = 60
+STRESS_TO_ADD_MORE_GLOOM = 60
 
 
-DEPRESSION_AT = 8
+GLOOM_TO_BE_DEPRESSED = 8
 
 
 GLOOM_MAX = 12
 
 
-# While depressed, a good day (happiness at RECOVERY_HAPPINESS or more
-# and stress under GLOOMY_STRESS) takes GOOD_DAY_RELIEF gloom away
+# While depressed, a good day (happiness at HAPPINESS_FOR_GOOD_DAY or more
+# and stress under STRESS_TO_ADD_MORE_GLOOM) takes GLOOM_LIFTED_ON_GOOD_DAY gloom away
 # instead of 1; the depression lifts when gloom reaches 0. Cards can
 # help with {"gloom": "-3"} in sets.
-RECOVERY_HAPPINESS = 45
+HAPPINESS_FOR_GOOD_DAY = 45
 
 
-GOOD_DAY_RELIEF = 2
+GLOOM_LIFTED_ON_GOOD_DAY = 2
 
 
 # What depression does: a penalty on every roll (but not on its own
@@ -310,13 +310,13 @@ GOOD_DAY_RELIEF = 2
 DEPRESSED_ROLL_PENALTY = 2
 
 
-DEPRESSED_HAPPINESS_NORMAL = -15
+DEPRESSED_HAPPINESS_NORMAL_SHIFT = -15
 
 
-DEPRESSED_DAILY = {"social": -1}
+DEPRESSED_PER_DAY = {"social": -1}
 
 
-OLD_AGE_FROM = 75
+AGE_TO_RISK_OLD_AGE_DEATH = 75
 
 
 # Channel moments (engine/moments.py). High stakes: the first poll of
@@ -348,16 +348,16 @@ PREDICTION_INTERACTIONS = 2
 PREDICTION_JACKPOT_TOKENS = 1
 
 
-# The last act of a life (engine/twilight.py). From FRAIL_FROM the
+# The last act of a life (engine/twilight.py). From AGE_TO_BE_FRAIL the
 # character can have a health scare overnight (a fall, a bad chest...;
-# the list is in engine/data/twilight.py): SCARE_CHANCE at FRAIL_FROM,
+# the list is in engine/data/twilight.py): SCARE_BASE_CHANCE at AGE_TO_BE_FRAIL,
 # SCARE_CHANCE_PER_YEAR more for every year after, up to
-# SCARE_CHANCE_MAX. A fit character (fitness FIT_FROM or more) has
+# SCARE_CHANCE_MAX. A fit character (fitness FITNESS_TO_BE_FIT or more) has
 # them FIT_SCARE_FACTOR as often.
-FRAIL_FROM = 68
+AGE_TO_BE_FRAIL = 68
 
 
-SCARE_CHANCE = 0.03
+SCARE_BASE_CHANCE = 0.03
 
 
 SCARE_CHANCE_PER_YEAR = 0.01
@@ -370,24 +370,24 @@ FIT_SCARE_FACTOR = 0.5
 
 
 # How frail or hale the character is changes the old-age death chance:
-# at FRAIL_HEALTH health or less it's FRAIL_DEATH_FACTOR times as
-# likely; fit (FIT_FROM) with HALE_HEALTH health or more, it's
+# at HEALTH_TO_BE_FRAIL health or less it's FRAIL_DEATH_FACTOR times as
+# likely; fit (FITNESS_TO_BE_FIT) with HEALTH_TO_BE_HALE health or more, it's
 # HALE_DEATH_FACTOR times.
-FRAIL_HEALTH = 25
+HEALTH_TO_BE_FRAIL = 25
 
 
 FRAIL_DEATH_FACTOR = 2.0
 
 
-HALE_HEALTH = 50
+HEALTH_TO_BE_HALE = 50
 
 
 HALE_DEATH_FACTOR = 0.5
 
 
 # Bucket-list dreams ticked off in old age: "bucket_" flags from the
-# cards in events/twilight/. BUCKET_LIST_GOAL of them earns Bucket List.
-BUCKET_LIST_GOAL = 3
+# cards in events/twilight/. BUCKET_DREAMS_TO_GET_ACHIEVEMENT of them earns Bucket List.
+BUCKET_DREAMS_TO_GET_ACHIEVEMENT = 3
 
 
 # Life stages, in order: (id, name, first age, days per year of age,
@@ -425,25 +425,25 @@ DIFFICULTY: dict[str, tuple[str, int, float]] = {
 
 # Voting. A decision every voter agrees on (with at least this many
 # voters) gets a bonus; a close split (the runner-up has at least
-# TORN_RATIO of the winner's votes, or a tie) gets a penalty.
-UNANIMOUS_MIN_VOTERS = 3
+# RUNNER_UP_SHARE_TO_BE_TORN of the winner's votes, or a tie) gets a penalty.
+VOTERS_TO_GET_UNANIMOUS_BONUS = 3
 
 
 UNANIMOUS_BONUS = 1
 
 
-TORN_RATIO = 0.8
+RUNNER_UP_SHARE_TO_BE_TORN = 0.8
 
 
 TORN_PENALTY = -1
 
 
-# Turnout streak: days in a row with at least STREAK_MIN_VOTERS voters.
-# From STREAK_DAYS in a row, every roll gets STREAK_BONUS.
-STREAK_MIN_VOTERS = 3
+# Turnout streak: days in a row with at least VOTERS_TO_KEEP_STREAK voters.
+# From STREAK_DAYS_TO_GET_BONUS in a row, every roll gets STREAK_BONUS.
+VOTERS_TO_KEEP_STREAK = 3
 
 
-STREAK_DAYS = 3
+STREAK_DAYS_TO_GET_BONUS = 3
 
 
 STREAK_BONUS = 1
@@ -474,19 +474,19 @@ FATE_OPTION: Option = {
 
 
 # The possessed voter (engine/possession.py): as a poll with at least
-# POSSESS_MIN_VOTERS voters closes, this is the chance that one of them
+# VOTERS_TO_ALLOW_POSSESSION voters closes, this is the chance that one of them
 # has their vote secretly turned to the opposite option. With two polls
 # a day, about one possession a day.
 POSSESSION_CHANCE = 0.5
-POSSESS_MIN_VOTERS = 3
+VOTERS_TO_ALLOW_POSSESSION = 3
 
 
-# Community tokens: one for every TOKEN_EVERY days of turnout streak, up
-# to TOKENS_MAX. A token can veto an event, or reroll a failed roll.
-TOKEN_EVERY = 5
+# Community tokens: one for every STREAK_DAYS_TO_GET_TOKEN days of turnout streak, up
+# to COMMUNITY_TOKENS_MAX. A token can veto an event, or reroll a failed roll.
+STREAK_DAYS_TO_GET_TOKEN = 5
 
 
-TOKENS_MAX = 3
+COMMUNITY_TOKENS_MAX = 3
 
 
 VETO_OPTION: Option = {
@@ -510,41 +510,41 @@ DEATH_OLD_AGE = "Died peacefully of old age"
 
 # Freak mishaps (engine/mishaps.py): every night, MISHAP_CHANCE that a
 # freak mishap ends the life, so careful play doesn't always reach old
-# age. MISHAP_RUN_DOWN_FACTOR times as likely at MISHAP_RUN_DOWN_HEALTH
-# health or less, or MISHAP_RUN_DOWN_STRESS stress or more;
-# MISHAP_FIT_FACTOR times as likely when fit (fitness FIT_FROM+).
+# age. MISHAP_RUN_DOWN_FACTOR times as likely at HEALTH_TO_BE_RUN_DOWN
+# health or less, or STRESS_TO_BE_RUN_DOWN stress or more;
+# MISHAP_FIT_FACTOR times as likely when fit (fitness FITNESS_TO_BE_FIT+).
 MISHAP_CHANCE = 0.0015
 
 
 MISHAP_RUN_DOWN_FACTOR = 2.0
 
 
-MISHAP_RUN_DOWN_HEALTH = 40
+HEALTH_TO_BE_RUN_DOWN = 40
 
 
-MISHAP_RUN_DOWN_STRESS = 75
+STRESS_TO_BE_RUN_DOWN = 75
 
 
 MISHAP_FIT_FACTOR = 0.5
 
 
-# Stress meltdowns (engine/meltdowns.py). From MELTDOWN_FROM stress the
-# day's event may be a meltdown instead: MELTDOWN_BASE, plus
-# MELTDOWN_PER_POINT for every point of stress above it, plus
-# SPIRAL_BONUS for every meltdown in the last SPIRAL_DAYS days (the
-# spiral), up to MELTDOWN_MAX.
-MELTDOWN_FROM = 75
-MELTDOWN_BASE = 0.08
-MELTDOWN_PER_POINT = 0.012
-SPIRAL_BONUS = 0.1
-SPIRAL_DAYS = 7
-MELTDOWN_MAX = 0.6
+# Stress meltdowns (engine/meltdowns.py). From STRESS_TO_RISK_MELTDOWN stress the
+# day's event may be a meltdown instead: MELTDOWN_BASE_CHANCE, plus
+# MELTDOWN_CHANCE_PER_STRESS for every point of stress above it, plus
+# SPIRAL_CHANCE_PER_MELTDOWN for every meltdown in the last SPIRAL_WINDOW_DAYS (the
+# spiral), up to MELTDOWN_MAX_CHANCE.
+STRESS_TO_RISK_MELTDOWN = 75
+MELTDOWN_BASE_CHANCE = 0.08
+MELTDOWN_CHANCE_PER_STRESS = 0.012
+SPIRAL_CHANCE_PER_MELTDOWN = 0.1
+SPIRAL_WINDOW_DAYS = 7
+MELTDOWN_MAX_CHANCE = 0.6
 
 
 # Wants and fears (data/wishes.py). A want that doesn't come true in
-# WANT_DAYS is let go; a fear that never comes up fades after FEAR_DAYS.
-WANT_DAYS = 10
-FEAR_DAYS = 10
+# DAYS_TO_LET_WANT_GO is let go; a fear that never comes up fades after DAYS_TO_FORGET_FEAR.
+DAYS_TO_LET_WANT_GO = 10
+DAYS_TO_FORGET_FEAR = 10
 
 # What a want or a fear does when it comes true, is let go or is beaten.
 WANT_GRANTED: Changes = {"happiness": 10, "stress": -5}
@@ -554,7 +554,7 @@ FEAR_CONQUERED: Changes = {"happiness": 7, "stress": -7}
 
 # Events that could make a want or a fear happen are this much likelier
 # (2 = three times as likely), so they have a fair chance of coming up.
-WISH_WEIGHT = 2
+WISH_EXTRA_WEIGHT = 2
 
 
 # Votes the players start themselves instead of waiting for an event:
@@ -562,7 +562,7 @@ WISH_WEIGHT = 2
 # "do" in the playtester). Cards marked "shop": True or "activity": True
 # hold their choices. A choice only happens if more than this share of
 # the votes picked it; otherwise nothing happens.
-MENU_MAJORITY = 0.5
+VOTE_SHARE_TO_PICK_MENU_CHOICE = 0.5
 
 
 # Each kind of menu: its name in the story, and its last choice, after
@@ -598,20 +598,20 @@ MENUS: dict[str, MenuInfo] = {
 # extreme.
 OUTCOME_NAMES = {
     CRITICAL_FAILURE: "Extreme failure",
-    FAILURE: "High failure",
-    PARTIAL_FAILURE: "Mild failure",
-    MIXED_SUCCESS: "Mild success",
-    SUCCESS: "High success",
+    HIGH_FAILURE: "High failure",
+    MILD_FAILURE: "Mild failure",
+    MILD_SUCCESS: "Mild success",
+    HIGH_SUCCESS: "High success",
     CRITICAL_SUCCESS: "Extreme success",
 }
 
 
 OUTCOME_TEXTS = {
     CRITICAL_FAILURE: "critical_failure",
-    FAILURE: "failure",
-    PARTIAL_FAILURE: "mild_failure",
-    MIXED_SUCCESS: "mild_success",
-    SUCCESS: "success",
+    HIGH_FAILURE: "failure",
+    MILD_FAILURE: "mild_failure",
+    MILD_SUCCESS: "mild_success",
+    HIGH_SUCCESS: "success",
     CRITICAL_SUCCESS: "critical_success",
 }
 
@@ -624,7 +624,7 @@ SCORE_PER_DAY = 1
 SCORE_PER_ACHIEVEMENT = 25
 
 
-SCORE_MONEY_PER_POINT = 20
+MONEY_TO_GET_SCORE_POINT = 20
 
 
 # What the next character inherits: an heirloom (a trait from data/traits.py),
@@ -653,12 +653,12 @@ FOLLOWUP_GRACE_DAYS = 7
 
 
 # Away from home (engine/places.py, data/places.py). Abroad, the home job
-# pays nothing and is given away after JOB_WAITS_DAYS days away. A
+# pays nothing and is given away after DAYS_AWAY_TO_LOSE_JOB. A
 # character with a partner or children at home misses them every day.
-JOB_WAITS_DAYS = 5
+DAYS_AWAY_TO_LOSE_JOB = 5
 
 
-HOMESICK = {"stress": 2, "happiness": -1}
+HOMESICK_PER_DAY = {"stress": 2, "happiness": -1}
 
 
 TEXT_FIELDS = (
@@ -674,7 +674,7 @@ TEXT_FIELDS = (
 )
 
 
-PLACEHOLDER = re.compile(r"\{(\w+)\}")
+PLACEHOLDER_PATTERN = re.compile(r"\{(\w+)\}")
 
 
 # (stat, emoji and title, how it's described, needs at least)
@@ -698,10 +698,10 @@ VOTER_AWARDS = [
 ]
 
 
-# Momentum: after ROLL_AFTER high (or extreme) successes in a row the
-# character is on a roll (+MOMENTUM_BONUS to every roll); after SLUMP_AFTER
+# Momentum: after SUCCESSES_TO_BE_ON_A_ROLL high (or extreme) successes in a row the
+# character is on a roll (+MOMENTUM_BONUS to every roll); after FAILURES_TO_BE_IN_A_SLUMP
 # failures in a row, in a slump (-MOMENTUM_BONUS). A mild success doesn't
 # count and ends either streak. It lasts until the streak breaks.
-ROLL_AFTER = 4
-SLUMP_AFTER = 2
+SUCCESSES_TO_BE_ON_A_ROLL = 4
+FAILURES_TO_BE_IN_A_SLUMP = 2
 MOMENTUM_BONUS = 1

@@ -18,7 +18,7 @@ import random
 import database
 
 from .data.emojis import EMOJI
-from .data.tokens import HEXES, PERSONAL_TOKENS_MAX, REVENGE_DAYS, STEAL_ROLL
+from .data.tokens import HEXES, PERSONAL_TOKENS_MAX, REVENGE_DAYS, ROLL_TO_STEAL
 from .possession import possessable_options, turned_vote
 from .tokens import acting_today, player, spend_token, token_actions, token_problem
 from .types import Option, Row, UserVotes
@@ -40,7 +40,7 @@ def hexes(day: int | None = None) -> list[Row]:
                 "day": action["day"],
                 "kind": kind,
                 "by": action["user_id"],
-                "by_name": action["name"] or "Someone",
+                "by_name": action["player_name"] or "Someone",
                 "target": int(target),
                 "status": status,
                 "free": bool(rest),
@@ -129,7 +129,7 @@ def hex_player(user_id: int, target_id: int, kind: str, playtest: bool = False) 
 
 
 def _steal(user_id: int, target_id: int) -> tuple[str, str]:
-    """Try to take a token from the target: a D20 of STEAL_ROLL or more works."""
+    """Try to take a token from the target: a D20 of ROLL_TO_STEAL or more works."""
 
     me, them = name_of(user_id), name_of(target_id)
     target_tokens = player(target_id)["tokens"]
@@ -140,7 +140,7 @@ def _steal(user_id: int, target_id: int) -> tuple[str, str]:
     roll = random.randint(1, 20)
     mine = player(user_id)["tokens"]
 
-    if roll >= STEAL_ROLL:
+    if roll >= ROLL_TO_STEAL:
         database.set_player(target_id, tokens=target_tokens - 1)
         database.set_player(user_id, tokens=min(PERSONAL_TOKENS_MAX, mine + 1))
         return "stole", f"{me} rolled {roll} and stole one of {them}'s tokens!"

@@ -7,20 +7,20 @@ choices and the way the character lives.
 import json
 
 from .data.constants import (
-    MIXED_SUCCESS,
+    FAILURES_TO_BE_IN_A_SLUMP,
+    HIGH_SUCCESS,
+    MILD_SUCCESS,
     MOMENTUM_BONUS,
-    ROLL_AFTER,
-    SLUMP_AFTER,
-    SUCCESS,
+    SUCCESSES_TO_BE_ON_A_ROLL,
 )
 from .data.emojis import EMOJI
 from .data.personality import (
     CHOICE_CHECKS,
-    GROWTH_THRESHOLD,
+    LEANING_TO_CHANGE_PERSONALITY,
     PERSONALITY,
     SCORE_MAX,
     SCORE_MIN,
-    STAT_LEANING,
+    STAT_LEANING_PER_DAY,
     STAT_LEANINGS,
 )
 from .effects import resolve_effects
@@ -42,10 +42,10 @@ def next_momentum(momentum: int, level: int) -> int:
     a row, negative counts failures in a row. A mild success ends both.
     """
 
-    if level >= SUCCESS:
+    if level >= HIGH_SUCCESS:
         return max(0, momentum) + 1
 
-    if level >= MIXED_SUCCESS:
+    if level >= MILD_SUCCESS:
         return 0
 
     return min(0, momentum) - 1
@@ -56,10 +56,10 @@ def momentum_modifiers(character: Character) -> list[Modifier]:
 
     momentum = character.get("momentum") or 0
 
-    if momentum >= ROLL_AFTER:
+    if momentum >= SUCCESSES_TO_BE_ON_A_ROLL:
         return [(f"On a roll ({momentum} in a row)", MOMENTUM_BONUS)]
 
-    if momentum <= -SLUMP_AFTER:
+    if momentum <= -FAILURES_TO_BE_IN_A_SLUMP:
         return [(f"In a slump ({-momentum} in a row)", -MOMENTUM_BONUS)]
 
     return []
@@ -70,10 +70,10 @@ def momentum_text(character: Character) -> str:
 
     momentum = character.get("momentum") or 0
 
-    if momentum >= ROLL_AFTER:
+    if momentum >= SUCCESSES_TO_BE_ON_A_ROLL:
         return f"{EMOJI.ON_A_ROLL} On a roll: {momentum} successes in a row (+{MOMENTUM_BONUS} to rolls)"
 
-    if momentum <= -SLUMP_AFTER:
+    if momentum <= -FAILURES_TO_BE_IN_A_SLUMP:
         return (
             f"{EMOJI.SLUMP} In a slump: {-momentum} failures in a row (-{MOMENTUM_BONUS} to rolls)"
         )
@@ -89,22 +89,22 @@ def momentum_change_text(change: tuple[int, int] | None) -> str:
 
     old, new = change
 
-    if new == ROLL_AFTER:
+    if new == SUCCESSES_TO_BE_ON_A_ROLL:
         return (
             f"{EMOJI.ON_A_ROLL} On a roll! {new} high successes in a row: "
             f"+{MOMENTUM_BONUS} to every roll until the streak breaks."
         )
 
-    if new == -SLUMP_AFTER:
+    if new == -FAILURES_TO_BE_IN_A_SLUMP:
         return (
             f"{EMOJI.SLUMP} In a slump: {-new} failures in a row. "
             f"-{MOMENTUM_BONUS} to every roll until something works."
         )
 
-    if old >= ROLL_AFTER and new < ROLL_AFTER:
+    if old >= SUCCESSES_TO_BE_ON_A_ROLL and new < SUCCESSES_TO_BE_ON_A_ROLL:
         return "The winning streak is over."
 
-    if old <= -SLUMP_AFTER and new > -SLUMP_AFTER:
+    if old <= -FAILURES_TO_BE_IN_A_SLUMP and new > -FAILURES_TO_BE_IN_A_SLUMP:
         return "The slump is over."
 
     return ""
@@ -174,9 +174,9 @@ def stat_leanings(character: Character) -> Leanings:
         value = stat_value(character, stat)
 
         if high is not None and value >= high:
-            leanings[scale] = leanings.get(scale, 0) + STAT_LEANING
+            leanings[scale] = leanings.get(scale, 0) + STAT_LEANING_PER_DAY
         elif low is not None and value <= low:
-            leanings[scale] = leanings.get(scale, 0) - STAT_LEANING
+            leanings[scale] = leanings.get(scale, 0) - STAT_LEANING_PER_DAY
 
     return leanings
 
@@ -199,7 +199,7 @@ def grow_personality(
                 leanings[scale] = leanings.get(scale, 0) + value
 
     for scale, value in list(leanings.items()):
-        if abs(value) < GROWTH_THRESHOLD:
+        if abs(value) < LEANING_TO_CHANGE_PERSONALITY:
             continue
 
         old = scores.get(scale, 0)
@@ -215,10 +215,12 @@ def grow_personality(
     return json.dumps(scores), json.dumps(leanings), moved
 
 
-def personality_changes(before: Character, after: Character) -> list[tuple[str, int, int]]:
+def personality_changes(
+    character_before: Character, character_after: Character
+) -> list[tuple[str, int, int]]:
     """Scales whose score differs between two characters: [(s, old, new)]."""
 
-    old, new = personality_of(before), personality_of(after)
+    old, new = personality_of(character_before), personality_of(character_after)
 
     return [
         (scale, old.get(scale, 0), new.get(scale, 0))

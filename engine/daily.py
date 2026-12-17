@@ -6,38 +6,38 @@ drifting back to normal, health, old age and death.
 import database
 
 from .data.constants import (
+    AGE_TO_RISK_OLD_AGE_DEATH,
+    AGE_WHEN_CHILDREN_LEAVE_HOME,
+    BAD_DAY_FOR_FRIENDS_TO_HELP,
     CHILD_MONEY_PER_DAY,
-    CHILD_STRESS_MAX,
     CHILD_STRESS_PER_DAY,
-    CHILDREN_JOY,
-    CHILDREN_LEAVE_HOME_AT,
+    CHILD_STRESS_PER_DAY_MAX,
+    CHILDREN_JOY_PER_DAY,
+    DAYS_TO_LOSE_FITNESS_POINT,
     DEBT_STRESS_CAP,
-    DEBT_TOLL,
-    DRIFT,
-    DRIFT_DISTANCE,
-    FIT_FROM,
-    FIT_RECOVERY,
-    FITNESS_FADE_EVERY,
-    FRIENDS_FROM,
-    FRIENDS_HELP,
-    FRIENDS_HELP_WHEN,
-    GROWN_UP_CHILDREN,
+    DEEP_DEBT_TOLL_PER_DAY,
+    DISTANCE_TO_DRIFT_AT_FULL_RATE,
+    FIT_EXTRA_HEALTH_RECOVERY,
+    FITNESS_TO_BE_FIT,
+    FRIENDS_HELP_ON_BAD_DAY,
+    GROWN_UP_CHILDREN_JOY_PER_DAY,
     HEALTH_RECOVERY_PER_DAY,
-    ITEMS_UNPAID_BELOW,
-    LIFESTYLE_FREE_MONEY,
-    LIFESTYLE_SPENDING,
-    LIVING,
-    LONELY,
-    LONELY_BELOW,
-    OLD_AGE_FROM,
+    HOUSING,
+    INTELLIGENCE_GAP_TO_CHANGE_WAGES,
+    LIFESTYLE_SPENDING_SHARE_PER_DAY,
+    LONELY_PER_DAY,
+    MONEY_TO_START_LIFESTYLE_SPENDING,
+    MONEY_TO_STOP_PAYING_ITEMS,
     PARENTS_HELP_PER_DAY,
-    PARTNER,
+    PARTNER_STATUSES,
     PET_MONEY_PER_DAY,
-    PETS_JOY,
-    SMALL_DEBT,
-    SMALL_DEBT_TOLL,
-    SMART_WORK_PER_POINT,
-    SMART_WORK_THRESHOLD,
+    PETS_JOY_PER_DAY,
+    SMALL_DEBT_LIMIT,
+    SMALL_DEBT_TOLL_PER_DAY,
+    SOCIAL_TO_BE_LONELY,
+    SOCIAL_TO_HAVE_FRIENDS,
+    STAT_DRIFT,
+    WAGE_SHARE_PER_INTELLIGENCE_POINT,
     WORK_STRESS_PER_DAY,
 )
 from .data.forms import FORMS
@@ -59,7 +59,7 @@ def drift_change(value: int, normal: int, rate: float) -> int:
 
     distance = normal - value
 
-    gentleness = min(1, abs(distance) / DRIFT_DISTANCE)
+    gentleness = min(1, abs(distance) / DISTANCE_TO_DRIFT_AT_FULL_RATE)
 
     return int(distance * rate * gentleness)
 
@@ -69,10 +69,10 @@ def smart_work_bonus(character: Character) -> int:
 
     away = character["intelligence"] - 50
 
-    if not character["income"] or abs(away) < SMART_WORK_THRESHOLD:
+    if not character["income"] or abs(away) < INTELLIGENCE_GAP_TO_CHANGE_WAGES:
         return 0
 
-    return round(character["income"] * away * SMART_WORK_PER_POINT)
+    return round(character["income"] * away * WAGE_SHARE_PER_INTELLIGENCE_POINT)
 
 
 def drive_wages(character: Character) -> int:
@@ -85,7 +85,7 @@ def family_upkeep(character: Character) -> list[Upkeep]:
     """The daily effects of a partner, lovers, children and pets."""
 
     lines: list[Upkeep] = []
-    effects = PARTNER.get(character["partner"], ("", {}))[1]
+    effects = PARTNER_STATUSES.get(character["partner"], ("", {}))[1]
 
     if effects:
         lines.append(
@@ -94,27 +94,29 @@ def family_upkeep(character: Character) -> list[Upkeep]:
 
     kids = character["children"]
 
-    if kids and character["age"] < CHILDREN_LEAVE_HOME_AT:
+    if kids and character["age"] < AGE_WHEN_CHILDREN_LEAVE_HOME:
         lines.append(
             (
                 "Raising the kids" if kids > 1 else "Raising your kid",
                 merge(
                     {
                         "money": CHILD_MONEY_PER_DAY * kids,
-                        "stress": min(CHILD_STRESS_MAX, CHILD_STRESS_PER_DAY * kids),
+                        "stress": min(CHILD_STRESS_PER_DAY_MAX, CHILD_STRESS_PER_DAY * kids),
                     },
-                    CHILDREN_JOY,
+                    CHILDREN_JOY_PER_DAY,
                 ),
             )
         )
     elif kids:
-        lines.append(("The grown-up kids visit", dict(GROWN_UP_CHILDREN)))
+        lines.append(("The grown-up kids visit", dict(GROWN_UP_CHILDREN_JOY_PER_DAY)))
 
     lines += compatibility_upkeep(character)
     lines += lover_upkeep(character)
 
     if character["pets"]:
-        lines.append(("Pets", merge({"money": PET_MONEY_PER_DAY * character["pets"]}, PETS_JOY)))
+        lines.append(
+            ("Pets", merge({"money": PET_MONEY_PER_DAY * character["pets"]}, PETS_JOY_PER_DAY))
+        )
 
     return lines
 
@@ -129,7 +131,7 @@ def family_text(character: Character) -> str:
     parts = []
 
     if character["partner"] != "single":
-        partner = PARTNER[character["partner"]][0]
+        partner = PARTNER_STATUSES[character["partner"]][0]
         parts.append(partner + (f" ({names['partner']})" if names.get("partner") else ""))
 
         if "open_relationship" in character["flags"]:
@@ -209,14 +211,18 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
     rent = living_cost(character)
 
     if rent:
-        name = LIVING[character["living"]][0].lower()
+        name = HOUSING[character["living"]][0].lower()
         lines.append((f"Rent and bills ({name})", {"money": -rent}))
 
     money_after = character["money"] + character["income"] + work_bonus - rent
 
-    if money_after > LIFESTYLE_FREE_MONEY:
+    if money_after > MONEY_TO_START_LIFESTYLE_SPENDING:
         habit = max(0, 1 + personality_amount(character, "lifestyle"))
-        spending = int((money_after - LIFESTYLE_FREE_MONEY) * LIFESTYLE_SPENDING * habit)
+        spending = int(
+            (money_after - MONEY_TO_START_LIFESTYLE_SPENDING)
+            * LIFESTYLE_SPENDING_SHARE_PER_DAY
+            * habit
+        )
         joy = int(max(0, personality_amount(character, "treat_joy")))
 
         if spending:
@@ -265,10 +271,10 @@ def debt_upkeep(character: Character, money_after: int) -> list[Upkeep]:
         lines.append((reason, {"money": help_out}))
         money_after += help_out
 
-    if money_after < -SMALL_DEBT:
-        reason, toll = "In debt", dict(DEBT_TOLL)
+    if money_after < -SMALL_DEBT_LIMIT:
+        reason, toll = "In debt", dict(DEEP_DEBT_TOLL_PER_DAY)
     elif money_after < 0:
-        reason, toll = "A little in debt", dict(SMALL_DEBT_TOLL)
+        reason, toll = "A little in debt", dict(SMALL_DEBT_TOLL_PER_DAY)
     else:
         return lines
 
@@ -287,7 +293,7 @@ def item_upkeep(character: Character) -> list[Upkeep]:
     smaller.
     """
 
-    unpaid = character["money"] < ITEMS_UNPAID_BELOW
+    unpaid = character["money"] < MONEY_TO_STOP_PAYING_ITEMS
     return [
         (trait["name"], dict(trait["daily"]))
         for flag, trait in traits_of(character)
@@ -311,28 +317,28 @@ def health_upkeep(character: Character) -> list[Upkeep]:
     elif health < top and healing:
         recovery = form_of(character).get("healing", HEALTH_RECOVERY_PER_DAY)
 
-        if character["fitness"] >= FIT_FROM:
-            recovery += FIT_RECOVERY
+        if character["fitness"] >= FITNESS_TO_BE_FIT:
+            recovery += FIT_EXTRA_HEALTH_RECOVERY
 
         lines.append(("Rest and recovery", {"health": min(recovery, top - health)}))
 
     if health > top:
         lines.append(("Getting older", {"health": -1}))
 
-    if character["social"] >= FRIENDS_FROM and (
-        character["happiness"] <= FRIENDS_HELP_WHEN["happiness"]
-        or character["stress"] >= FRIENDS_HELP_WHEN["stress"]
+    if character["social"] >= SOCIAL_TO_HAVE_FRIENDS and (
+        character["happiness"] <= BAD_DAY_FOR_FRIENDS_TO_HELP["happiness"]
+        or character["stress"] >= BAD_DAY_FOR_FRIENDS_TO_HELP["stress"]
     ):
-        lines.append(("Friends cheer you up", dict(FRIENDS_HELP)))
-    elif character["social"] < LONELY_BELOW + personality_amount(character, "lonely_below"):
-        lines.append(("Lonely", dict(LONELY)))
+        lines.append(("Friends cheer you up", dict(FRIENDS_HELP_ON_BAD_DAY)))
+    elif character["social"] < SOCIAL_TO_BE_LONELY + personality_amount(character, "lonely_below"):
+        lines.append(("Lonely", dict(LONELY_PER_DAY)))
 
     lines += depression_upkeep(character)
 
     drift: dict[str, int] = {}
     shifts = merge(personality_normals(character), depression_normals(character))
 
-    for stat, (normal, rate) in DRIFT.items():
+    for stat, (normal, rate) in STAT_DRIFT.items():
         normal = max(0, min(100, normal + shifts.get(stat, 0)))
         change = drift_change(stat_value(character, stat), normal, rate)
 
@@ -340,12 +346,12 @@ def health_upkeep(character: Character) -> list[Upkeep]:
             drift[stat] = change
 
     # Fitness fades a little even when it's only just above normal.
-    normal = DRIFT["fitness"][0] + shifts.get("fitness", 0)
+    normal = STAT_DRIFT["fitness"][0] + shifts.get("fitness", 0)
 
     if (
         "fitness" not in drift
         and character["fitness"] > normal
-        and character["day"] % FITNESS_FADE_EVERY == 0
+        and character["day"] % DAYS_TO_LOSE_FITNESS_POINT == 0
     ):
         drift["fitness"] = -1
 
@@ -362,10 +368,10 @@ def old_age_death_chance(age: int, form: str = "human") -> float:
     depend on how fast the character ages.
     """
 
-    if age < OLD_AGE_FROM or FORMS[form].get("ageless"):
+    if age < AGE_TO_RISK_OLD_AGE_DEATH or FORMS[form].get("ageless"):
         return 0
 
-    per_year = min(0.95, 0.09 * (age - OLD_AGE_FROM + 1))
+    per_year = min(0.95, 0.09 * (age - AGE_TO_RISK_OLD_AGE_DEATH + 1))
 
     return 1 - (1 - per_year) ** (1 / days_per_year(age))
 

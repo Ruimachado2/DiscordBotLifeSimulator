@@ -66,7 +66,7 @@ async def cast(interaction, spell):
 
     if cursed:
         lines.append(
-            f"A natural {engine.CURSE_BREAKS_ON} will break it and send it back at the caster."
+            f"A natural {engine.ROLL_TO_BREAK_CURSES} will break it and send it back at the caster."
         )
 
     await announce(interaction, "\n".join(lines))
@@ -116,7 +116,7 @@ async def token_loud(interaction: discord.Interaction):
     await announce(
         interaction,
         f"{EMOJI.LOUD_VOICE} **{interaction.user.display_name}** is using their loud voice: their vote counts "
-        f"{engine.LOUD_WEIGHT} times in today's poll. If what they shout for goes wrong, "
+        f"{engine.LOUD_VOTE_WEIGHT} times in today's poll. If what they shout for goes wrong, "
         "they'll get the blame.",
     )
 
@@ -202,7 +202,7 @@ async def token_exorcise(interaction: discord.Interaction):
 
 @token_group.command(
     name="donate",
-    description=f"Give {engine.DONATE_COST} of your tokens to the community as one community token.",
+    description=f"Give {engine.PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN} of your tokens to the community as one community token.",
 )
 async def token_donate(interaction: discord.Interaction):
     database.remember_player_name(interaction.user.id, interaction.user.name)
@@ -215,7 +215,7 @@ async def token_donate(interaction: discord.Interaction):
     tokens = database.get_character()["tokens"]
     await announce(
         interaction,
-        f"{EMOJI.DONATE} **{interaction.user.display_name}** gave {engine.DONATE_COST} of their own tokens "
+        f"{EMOJI.DONATE} **{interaction.user.display_name}** gave {engine.PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN} of their own tokens "
         f"to the community: it now has {tokens} community token(s) to veto an event or "
         "reroll a failure, by vote. The character is touched.",
     )

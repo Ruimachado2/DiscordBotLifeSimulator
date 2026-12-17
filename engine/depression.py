@@ -19,15 +19,15 @@ import database
 
 from .data.cast import BUNNY, BUNNY_RELIEF_CUT, BUNNY_TAUNT_PENALTY, CAST, MET
 from .data.constants import (
-    DEPRESSED_DAILY,
-    DEPRESSED_HAPPINESS_NORMAL,
+    DEPRESSED_HAPPINESS_NORMAL_SHIFT,
+    DEPRESSED_PER_DAY,
     DEPRESSED_ROLL_PENALTY,
-    DEPRESSION_AT,
+    GLOOM_LIFTED_ON_GOOD_DAY,
     GLOOM_MAX,
-    GLOOMY_HAPPINESS,
-    GLOOMY_STRESS,
-    GOOD_DAY_RELIEF,
-    RECOVERY_HAPPINESS,
+    GLOOM_TO_BE_DEPRESSED,
+    HAPPINESS_FOR_GOOD_DAY,
+    HAPPINESS_TO_ADD_GLOOM,
+    STRESS_TO_ADD_MORE_GLOOM,
 )
 from .data.emojis import EMOJI
 from .effects import apply_flag_changes
@@ -56,16 +56,19 @@ def taunter() -> str | None:
 def gloom_points(character: Character) -> int:
     """How much gloom a day like this adds: 0, 1 (unhappy) or 2 (unhappy and stressed)."""
 
-    if character["happiness"] > GLOOMY_HAPPINESS:
+    if character["happiness"] > HAPPINESS_TO_ADD_GLOOM:
         return 0
 
-    return 1 + (character["stress"] >= GLOOMY_STRESS)
+    return 1 + (character["stress"] >= STRESS_TO_ADD_MORE_GLOOM)
 
 
 def is_good_day(character: Character) -> bool:
     """A day good enough to help a depression lift."""
 
-    return character["happiness"] >= RECOVERY_HAPPINESS and character["stress"] < GLOOMY_STRESS
+    return (
+        character["happiness"] >= HAPPINESS_FOR_GOOD_DAY
+        and character["stress"] < STRESS_TO_ADD_MORE_GLOOM
+    )
 
 
 def next_gloom(character: Character) -> int:
@@ -77,14 +80,14 @@ def next_gloom(character: Character) -> int:
     if points:
         gloom += points
     elif is_depressed(character) and is_good_day(character):
-        gloom -= GOOD_DAY_RELIEF - (BUNNY_RELIEF_CUT if taunter() else 0)
+        gloom -= GLOOM_LIFTED_ON_GOOD_DAY - (BUNNY_RELIEF_CUT if taunter() else 0)
     else:
         gloom -= 1
 
     return max(0, min(GLOOM_MAX, gloom))
 
 
-def update_depression(before: Character) -> DepressionChange | None:
+def update_depression(character_before: Character) -> DepressionChange | None:
     """
     At the end of the day: count today's gloom, and start or lift the
     depression. before is the character when the day began, to notice a
@@ -93,7 +96,7 @@ def update_depression(before: Character) -> DepressionChange | None:
     """
 
     character = database.get_character()
-    was, now = is_depressed(before), is_depressed(character)
+    was, now = is_depressed(character_before), is_depressed(character)
 
     # A card did it directly.
     if was and not now:
@@ -102,7 +105,7 @@ def update_depression(before: Character) -> DepressionChange | None:
 
     if now and not was:
         database.set_character(
-            gloom=max(character["gloom"], DEPRESSION_AT),
+            gloom=max(character["gloom"], GLOOM_TO_BE_DEPRESSED),
             flags=apply_flag_changes(character["flags"], [WAS_DEPRESSED]),
         )
         return "started"
@@ -110,7 +113,7 @@ def update_depression(before: Character) -> DepressionChange | None:
     gloom = next_gloom(character)
     database.set_character(gloom=gloom)
 
-    if not now and gloom >= DEPRESSION_AT:
+    if not now and gloom >= GLOOM_TO_BE_DEPRESSED:
         database.set_character(
             flags=apply_flag_changes(character["flags"], [DEPRESSED, WAS_DEPRESSED])
         )
@@ -143,13 +146,13 @@ def depression_modifiers(option: Option, character: Character) -> list[Modifier]
 def depression_upkeep(character: Character) -> list[Upkeep]:
     """The daily toll of depression: pulling away from people."""
 
-    return [("Depression", dict(DEPRESSED_DAILY))] if is_depressed(character) else []
+    return [("Depression", dict(DEPRESSED_PER_DAY))] if is_depressed(character) else []
 
 
 def depression_normals(character: Character) -> dict[str, int]:
     """How far depression moves the everyday normals, {stat: shift}."""
 
-    return {"happiness": DEPRESSED_HAPPINESS_NORMAL} if is_depressed(character) else {}
+    return {"happiness": DEPRESSED_HAPPINESS_NORMAL_SHIFT} if is_depressed(character) else {}
 
 
 def depression_text(character: Character) -> str:
@@ -167,8 +170,8 @@ def depression_text(character: Character) -> str:
             f"(gloom {character['gloom']}; good days help it lift){taunts}"
         )
 
-    if character["gloom"] >= DEPRESSION_AT // 2:
-        return f"{EMOJI.GLOOM} Feeling the gloom: {character['gloom']}/{DEPRESSION_AT} towards depression"
+    if character["gloom"] >= GLOOM_TO_BE_DEPRESSED // 2:
+        return f"{EMOJI.GLOOM} Feeling the gloom: {character['gloom']}/{GLOOM_TO_BE_DEPRESSED} towards depression"
 
     return ""
 

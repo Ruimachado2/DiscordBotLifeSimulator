@@ -16,7 +16,7 @@ happen every day.
         "daily": {"stress": 1},     # (optional) every day while there
         "abroad": True,             # (optional) life at home goes on: the
                                     # home job pays nothing and is lost after
-                                    # JOB_WAITS_DAYS, and the family is missed
+                                    # DAYS_AWAY_TO_LOSE_JOB, and the family is missed
         "time_stands_still": True,  # (optional) no time passes at home: no
                                     # ageing, wages, rent or family costs,
                                     # and follow-ups at home wait

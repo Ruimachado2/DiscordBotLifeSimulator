@@ -11,10 +11,10 @@ from collections.abc import Sequence
 import database
 
 from .data.constants import (
+    DAYS_TO_FORGET_FEAR,
+    DAYS_TO_LET_WANT_GO,
     FEAR_CAME_TRUE,
     FEAR_CONQUERED,
-    FEAR_DAYS,
-    WANT_DAYS,
     WANT_GRANTED,
     WANT_MISSED,
 )
@@ -24,8 +24,8 @@ from .types import Changes, Character, DayReport, Wish
 
 # Each kind: its table, how long one lasts, and what each ending does.
 KINDS: dict[str, tuple[dict[str, Wish], int]] = {
-    "want": (WANTS, WANT_DAYS),
-    "fear": (FEARS, FEAR_DAYS),
+    "want": (WANTS, DAYS_TO_LET_WANT_GO),
+    "fear": (FEARS, DAYS_TO_FORGET_FEAR),
 }
 
 ENDINGS: dict[str, tuple[str, Changes]] = {

@@ -17,35 +17,35 @@ from typing import cast
 
 import database
 
-from .data.constants import MIXED_SUCCESS, TOKENS_MAX
+from .data.constants import COMMUNITY_TOKENS_MAX, MILD_SUCCESS
 from .data.emojis import EMOJI
 from .data.tokens import (
     BACKFIRE_FAVOUR,
     BLESS_FAVOUR,
     BLESSINGS,
-    CURSE_BREAKS_ON,
     CURSE_FAVOUR,
     CURSES,
-    DISLIKED_AT,
-    DISLIKED_VOTE,
-    DONATE_COST,
+    DISLIKED_POSSESSION_FACTOR,
+    DISLIKED_VOTE_WEIGHT,
     DONATE_FAVOUR,
     EXORCISE_FAVOUR,
     FAVOUR_MAX,
     FAVOUR_MIN,
+    FAVOUR_TO_BE_DISLIKED,
+    FAVOUR_TO_BE_FAVOURED,
     FAVOUR_WORDS,
-    FAVOURED_AT,
-    INTERACTIONS_PER_TOKEN,
+    INTERACTIONS_TO_GET_TOKEN,
     LOUD_BLAMED_FAVOUR,
-    LOUD_WEIGHT,
-    NAME_LENGTH,
+    LOUD_VOTE_WEIGHT,
+    NAME_MAX_LENGTH,
     NAMEABLE,
     PERSONAL_TOKENS_MAX,
-    POSSESSION_DISLIKED,
+    PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN,
+    ROLL_TO_BREAK_CURSES,
     SPELLS,
     SPONSOR_BONUS,
+    SPONSOR_BONUS_MAX,
     SPONSOR_FAVOUR,
-    SPONSOR_MAX,
 )
 from .effects import apply_flag_changes
 from .options import available_options
@@ -66,7 +66,7 @@ def player(user_id: int) -> Row:
 def count_interactions(user_ids: Iterable[int]) -> list[tuple[int, int]]:
     """
     Count one interaction for each of these players (a vote, opening a
-    menu...). Every INTERACTIONS_PER_TOKEN earns a token, up to
+    menu...). Every INTERACTIONS_TO_GET_TOKEN earns a token, up to
     PERSONAL_TOKENS_MAX. Returns (user_id, tokens now) for those who
     earned one.
     """
@@ -78,7 +78,7 @@ def count_interactions(user_ids: Iterable[int]) -> list[tuple[int, int]]:
         interactions = row["interactions"] + 1
         tokens = row["tokens"]
 
-        if interactions % INTERACTIONS_PER_TOKEN == 0 and tokens < PERSONAL_TOKENS_MAX:
+        if interactions % INTERACTIONS_TO_GET_TOKEN == 0 and tokens < PERSONAL_TOKENS_MAX:
             tokens += 1
             earned.append((user_id, tokens))
 
@@ -110,10 +110,10 @@ def vote_weight(user_id: int, day: int | None = None) -> float:
     them, more when they used their loud voice on this day.
     """
 
-    weight = DISLIKED_VOTE if player(user_id)["favour"] <= DISLIKED_AT else 1.0
+    weight = DISLIKED_VOTE_WEIGHT if player(user_id)["favour"] <= FAVOUR_TO_BE_DISLIKED else 1.0
 
     if day is not None and user_id in acting_today("loud", day):
-        weight *= LOUD_WEIGHT
+        weight *= LOUD_VOTE_WEIGHT
 
     return weight
 
@@ -144,7 +144,7 @@ def pick_poll_winner(user_votes: UserVotes, day: int | None = None) -> tuple[int
         index
         for index in tied
         if any(
-            user_votes[user] == index and player(user)["favour"] >= FAVOURED_AT
+            user_votes[user] == index and player(user)["favour"] >= FAVOUR_TO_BE_FAVOURED
             for user in user_votes
         )
     ]
@@ -163,8 +163,8 @@ def possession_weights(user_ids: Iterable[int], day: int | None = None) -> dict[
     return {
         user_id: 0.0
         if user_id in safe
-        else POSSESSION_DISLIKED
-        if player(user_id)["favour"] <= DISLIKED_AT
+        else DISLIKED_POSSESSION_FACTOR
+        if player(user_id)["favour"] <= FAVOUR_TO_BE_DISLIKED
         else 1.0
         for user_id in user_ids
     }
@@ -202,7 +202,7 @@ def token_problem(user_id: int, character: Character, playtest: bool = False) ->
     if not row["days"]:
         return "Only people who have voted in this life can use tokens."
     if row["tokens"] < 1:
-        left = INTERACTIONS_PER_TOKEN - row["interactions"] % INTERACTIONS_PER_TOKEN
+        left = INTERACTIONS_TO_GET_TOKEN - row["interactions"] % INTERACTIONS_TO_GET_TOKEN
         return f"You have no tokens. Your next one comes in {left} more vote(s)."
 
     return ""
@@ -283,7 +283,7 @@ def update_spells(result: RollResult | None) -> tuple[list[str], list[str]]:
     """
 
     character = database.get_character()
-    broken = result is not None and result["roll"] == CURSE_BREAKS_ON
+    broken = result is not None and result["roll"] == ROLL_TO_BREAK_CURSES
     lasting = {action["target"] for action in active_spells(character)}
     backfires = []
 
@@ -294,7 +294,7 @@ def update_spells(result: RollResult | None) -> tuple[list[str], list[str]]:
             row = player(action["user_id"])
             database.set_player(action["user_id"], tokens=0, backfired=row["backfired"] + 1)
             change_favour(action["user_id"], BACKFIRE_FAVOUR)
-            backfires.append(action["name"] or "someone")
+            backfires.append(action["player_name"] or "someone")
 
     ended = [flag for flag in character["flags"] if flag in SPELLS and flag not in lasting]
 
@@ -317,7 +317,7 @@ def spells_text(character: Character) -> list[str]:
         verb = "cursed" if action["action"] == "curse" else "blessed"
         lines.append(
             f"{spell['emoji']} {spell['name']} ({spell['description']}), "
-            f"{verb} by {action['name'] or 'someone'}: {left} day(s) left"
+            f"{verb} by {action['player_name'] or 'someone'}: {left} day(s) left"
         )
 
     return lines
@@ -327,16 +327,18 @@ def player_text(user_id: int, character: Character) -> str:
     """A player's own tokens and favour, for /token status."""
 
     row = player(user_id)
-    left = INTERACTIONS_PER_TOKEN - row["interactions"] % INTERACTIONS_PER_TOKEN
+    left = INTERACTIONS_TO_GET_TOKEN - row["interactions"] % INTERACTIONS_TO_GET_TOKEN
     lines = [
         f"{EMOJI.PERSONAL_TOKEN} **Tokens:** {row['tokens']} of {PERSONAL_TOKENS_MAX}"
         + (f" (next one in {left} vote(s))" if row["tokens"] < PERSONAL_TOKENS_MAX else ""),
         f"{EMOJI.FAVOUR} **The character:** {favour_word(row['favour'])} ({row['favour']:+d})",
     ]
 
-    if row["favour"] <= DISLIKED_AT:
-        lines.append(f"Your vote counts {DISLIKED_VOTE:g}, and spirits find you easy to possess.")
-    elif row["favour"] >= FAVOURED_AT:
+    if row["favour"] <= FAVOUR_TO_BE_DISLIKED:
+        lines.append(
+            f"Your vote counts {DISLIKED_VOTE_WEIGHT:g}, and spirits find you easy to possess."
+        )
+    elif row["favour"] >= FAVOUR_TO_BE_FAVOURED:
         lines.append("You win ties: the character listens to you.")
 
     if acted_today(user_id, character["day"]):
@@ -350,7 +352,7 @@ def player_text(user_id: int, character: Character) -> str:
 
 def use_loud_voice(user_id: int, playtest: bool = False) -> str:
     """
-    A player spends a token so their vote counts LOUD_WEIGHT times in
+    A player spends a token so their vote counts LOUD_VOTE_WEIGHT times in
     today's poll. Returns a problem, or "" if it worked.
     """
 
@@ -377,23 +379,27 @@ def settle_loud_voices(
     lines = []
 
     for action in token_actions("loud", day):
-        name = action["name"] or "Someone"
+        player_name = action["player_name"] or "Someone"
         vote = user_votes.get(action["user_id"])
 
         if vote is None:
-            lines.append(f"{EMOJI.LOUD_VOICE} {name} warmed up their loud voice, then didn't vote.")
+            lines.append(
+                f"{EMOJI.LOUD_VOICE} {player_name} warmed up their loud voice, then didn't vote."
+            )
         elif vote != winner:
             database.set_token_target(action["id"], "lost")
-            lines.append(f"{EMOJI.LOUD_VOICE} {name} shouted, but the others drowned them out.")
-        elif result is not None and result["level"] < MIXED_SUCCESS:
+            lines.append(
+                f"{EMOJI.LOUD_VOICE} {player_name} shouted, but the others drowned them out."
+            )
+        elif result is not None and result["level"] < MILD_SUCCESS:
             database.set_token_target(action["id"], "won")
             change_favour(action["user_id"], LOUD_BLAMED_FAVOUR)
             lines.append(
-                f"{EMOJI.LOUD_VOICE} {name} shouted loudest for it, and it went wrong. They're being blamed."
+                f"{EMOJI.LOUD_VOICE} {player_name} shouted loudest for it, and it went wrong. They're being blamed."
             )
         else:
             database.set_token_target(action["id"], "won")
-            lines.append(f"{EMOJI.LOUD_VOICE} {name}'s loud voice carried the day.")
+            lines.append(f"{EMOJI.LOUD_VOICE} {player_name}'s loud voice carried the day.")
 
     return lines
 
@@ -401,7 +407,7 @@ def settle_loud_voices(
 # Sponsoring an option
 
 
-def sponsor_option(user_id: int, event: Event, index: int, playtest: bool = False) -> str:
+def sponsor_option(user_id: int, event: Event, option_index: int, playtest: bool = False) -> str:
     """
     A player spends a token to back one option of today's event: if it
     wins, its roll gets SPONSOR_BONUS, and the sponsor's favour goes up
@@ -416,14 +422,14 @@ def sponsor_option(user_id: int, event: Event, index: int, playtest: bool = Fals
 
     options = available_options(event, character)
 
-    if not 0 <= index < len(options):
+    if not 0 <= option_index < len(options):
         return "Today's event doesn't have that option."
 
-    if options[index].get("veto") or options[index].get("fate"):
+    if options[option_index].get("veto") or options[option_index].get("fate"):
         return "You can only sponsor a real option, not a veto or fate."
 
     spend_token(user_id, playtest)
-    database.add_token_action(character["day"], user_id, "sponsor", f"{event['id']}:{index}")
+    database.add_token_action(character["day"], user_id, "sponsor", f"{event['id']}:{option_index}")
     return ""
 
 
@@ -442,27 +448,27 @@ def sponsor_modifiers(day: int, event: Event, option_index: int) -> list[Modifie
     if not sponsors:
         return []
 
-    names = ", ".join(action["name"] or "someone" for action in sponsors)
-    return [(f"Sponsored by {names}", min(SPONSOR_MAX, SPONSOR_BONUS * len(sponsors)))]
+    names = ", ".join(action["player_name"] or "someone" for action in sponsors)
+    return [(f"Sponsored by {names}", min(SPONSOR_BONUS_MAX, SPONSOR_BONUS * len(sponsors)))]
 
 
 def settle_sponsors(day: int, event: Event, option_index: int, result: RollResult) -> list[str]:
     """
-    After the roll: the winner's sponsors gain favour if it worked and
-    lose it if it didn't. Returns a line for each sponsor.
+    After the roll: the winner's sponsors gain favour if the outcome was a success and
+    lose it in case of failure. Returns a line for each sponsor.
     """
 
     lines = []
-    worked = result["level"] >= MIXED_SUCCESS
+    was_success = result["level"] >= MILD_SUCCESS
 
     for action in sponsors_of(day, event, option_index):
-        name = action["name"] or "Someone"
-        change_favour(action["user_id"], SPONSOR_FAVOUR if worked else -SPONSOR_FAVOUR)
-        database.set_token_target(action["id"], "worked" if worked else "failed")
+        player_name = action["player_name"] or "Someone"
+        change_favour(action["user_id"], SPONSOR_FAVOUR if was_success else -SPONSOR_FAVOUR)
+        database.set_token_target(action["id"], "worked" if was_success else "failed")
         lines.append(
-            f"{EMOJI.SPONSOR} {name} sponsored it, and it worked: the character is grateful."
-            if worked
-            else f"{EMOJI.SPONSOR} {name} sponsored it, and it went wrong: the character holds it against them."
+            f"{EMOJI.SPONSOR} {player_name} sponsored it, and it worked: the character is grateful."
+            if was_success
+            else f"{EMOJI.SPONSOR} {player_name} sponsored it, and it went wrong: the character holds it against them."
         )
 
     return lines
@@ -480,7 +486,7 @@ def pending_names() -> dict[str, tuple[str, str]]:
         kind, _, name = (action["target"] or "").partition(":")
 
         if kind in NAMEABLE:
-            pending[kind] = (name, action["name"] or "someone")
+            pending[kind] = (name, action["player_name"] or "someone")
 
     return pending
 
@@ -499,8 +505,8 @@ def reserve_name(user_id: int, key: str, name: str, playtest: bool = False) -> s
         return problem
     if key not in NAMEABLE:
         return "You can name the next partner, baby or pet."
-    if not name or len(name) > NAME_LENGTH:
-        return f"A name needs 1 to {NAME_LENGTH} characters."
+    if not name or len(name) > NAME_MAX_LENGTH:
+        return f"A name needs 1 to {NAME_MAX_LENGTH} characters."
     if not all(letter.isalpha() or letter in " -'." for letter in name):
         return "Names can only have letters, spaces, hyphens, dots and apostrophes."
     if key in pending_names():
@@ -551,7 +557,7 @@ def exorcise(user_id: int, playtest: bool = False) -> tuple[str, str | None]:
 
 def donate(user_id: int, playtest: bool = False) -> str:
     """
-    A player turns DONATE_COST of their tokens into one community token
+    A player turns PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN of their tokens into one community token
     (for vetoes and lucky rerolls, spent by vote). Returns a problem, or
     "" if it worked.
     """
@@ -561,13 +567,15 @@ def donate(user_id: int, playtest: bool = False) -> str:
 
     if problem:
         return problem
-    if character["tokens"] >= TOKENS_MAX:
-        return f"The community already has {TOKENS_MAX} tokens, the most it can hold."
-    if not playtest and player(user_id)["tokens"] < DONATE_COST:
-        return f"Donating takes {DONATE_COST} of your tokens."
+    if character["tokens"] >= COMMUNITY_TOKENS_MAX:
+        return f"The community already has {COMMUNITY_TOKENS_MAX} tokens, the most it can hold."
+    if not playtest and player(user_id)["tokens"] < PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN:
+        return f"Donating takes {PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN} of your tokens."
 
     if not playtest:
-        database.set_player(user_id, tokens=player(user_id)["tokens"] - DONATE_COST)
+        database.set_player(
+            user_id, tokens=player(user_id)["tokens"] - PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN
+        )
 
     database.set_character(tokens=character["tokens"] + 1)
     change_favour(user_id, DONATE_FAVOUR)
