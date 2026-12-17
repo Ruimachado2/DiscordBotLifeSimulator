@@ -60,7 +60,9 @@ __all__ = [
     "VoteCounts",
     "Wish",
     "WishChange",
+    "WishEnding",
     "WishKind",
+    "WishKindRules",
     "WishOutcome",
 ]
 
@@ -735,6 +737,21 @@ WishKind = Literal["want", "fear"]
 WishOutcome = Literal["granted", "missed", "came_true", "conquered", "faded", "new"]
 """What happened to a want or fear: a want is granted or missed (let go),
 a fear came_true, was conquered or faded, and either kind can be new."""
+
+
+class WishKindRules(NamedTuple):
+    """How one kind of wish works (wishes.py): every wish of that kind, by
+    id, and how many days one lasts before it's let go or fades."""
+
+    wishes: dict[str, Wish]
+    days_to_last: int
+
+
+class WishEnding(NamedTuple):
+    """How a want or fear ending is shown, and what it does to the character."""
+
+    title: str
+    changes: Changes
 
 
 class WishChange(NamedTuple):
