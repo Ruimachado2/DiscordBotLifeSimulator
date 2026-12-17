@@ -7,15 +7,15 @@ twilight cards themselves are in events/twilight/.
 import random
 
 from .data.constants import (
-    BUCKET_LIST_GOAL,
-    FIT_FROM,
+    AGE_TO_BE_FRAIL,
+    BUCKET_DREAMS_TO_GET_ACHIEVEMENT,
     FIT_SCARE_FACTOR,
+    FITNESS_TO_BE_FIT,
     FRAIL_DEATH_FACTOR,
-    FRAIL_FROM,
-    FRAIL_HEALTH,
     HALE_DEATH_FACTOR,
-    HALE_HEALTH,
-    SCARE_CHANCE,
+    HEALTH_TO_BE_FRAIL,
+    HEALTH_TO_BE_HALE,
+    SCARE_BASE_CHANCE,
     SCARE_CHANCE_MAX,
     SCARE_CHANCE_PER_YEAR,
 )
@@ -25,16 +25,17 @@ from .types import Character, Upkeep
 
 
 def health_scare_chance(character: Character) -> float:
-    """Tonight's chance of a health scare (0 before FRAIL_FROM or if ageless)."""
+    """Tonight's chance of a health scare (0 before AGE_TO_BE_FRAIL or if ageless)."""
 
-    if character["age"] < FRAIL_FROM or form_of(character).get("ageless"):
+    if character["age"] < AGE_TO_BE_FRAIL or form_of(character).get("ageless"):
         return 0
 
     chance = min(
-        SCARE_CHANCE_MAX, SCARE_CHANCE + SCARE_CHANCE_PER_YEAR * (character["age"] - FRAIL_FROM)
+        SCARE_CHANCE_MAX,
+        SCARE_BASE_CHANCE + SCARE_CHANCE_PER_YEAR * (character["age"] - AGE_TO_BE_FRAIL),
     )
 
-    if character["fitness"] >= FIT_FROM:
+    if character["fitness"] >= FITNESS_TO_BE_FIT:
         chance *= FIT_SCARE_FACTOR
 
     return chance
@@ -56,10 +57,10 @@ def old_age_factor(character: Character) -> float:
     characters go sooner, fit and healthy ones hang on.
     """
 
-    if character["health"] <= FRAIL_HEALTH:
+    if character["health"] <= HEALTH_TO_BE_FRAIL:
         return FRAIL_DEATH_FACTOR
 
-    if character["fitness"] >= FIT_FROM and character["health"] >= HALE_HEALTH:
+    if character["fitness"] >= FITNESS_TO_BE_FIT and character["health"] >= HEALTH_TO_BE_HALE:
         return HALE_DEATH_FACTOR
 
     return 1.0
@@ -72,4 +73,4 @@ def bucket_list(character: Character) -> int:
 
 
 def bucket_list_done(character: Character) -> bool:
-    return bucket_list(character) >= BUCKET_LIST_GOAL
+    return bucket_list(character) >= BUCKET_DREAMS_TO_GET_ACHIEVEMENT

@@ -18,12 +18,12 @@ from .data.constants import (
     HEIRLOOMS,
     INHERITANCE_MAX,
     INHERITANCE_SHARE,
-    SCORE_MONEY_PER_POINT,
+    MONEY_TO_GET_SCORE_POINT,
     SCORE_PER_ACHIEVEMENT,
     SCORE_PER_DAY,
-    SPIRAL_DAYS,
+    SPIRAL_WINDOW_DAYS,
     STARTING_MONEY,
-    UNANIMOUS_MIN_VOTERS,
+    VOTERS_TO_GET_UNANIMOUS_BONUS,
 )
 from .deaths import is_new_death, previous_death
 from .factions import reputation
@@ -77,16 +77,21 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
             if row["age"] is not None and row["age"] < 25:
                 young_categories[event["category"]] += 1
 
-        agreed = (row["voters"] or 0) >= UNANIMOUS_MIN_VOTERS and row["votes"] == row["voters"]
+        agreed = (row["voters"] or 0) >= VOTERS_TO_GET_UNANIMOUS_BONUS and row["votes"] == row[
+            "voters"
+        ]
         run = run + 1 if agreed else 0
         unanimous_run = max(unanimous_run, run)
 
     dice = [row["dice"] for row in history]
 
-    # Meltdowns, and the most of them within SPIRAL_DAYS days.
+    # Meltdowns, and the most of them within SPIRAL_WINDOW_DAYS.
     meltdown_days = [row["day"] for row in history if is_meltdown(row["event_id"])]
     spiral = max(
-        (sum(1 for d in meltdown_days if day <= d < day + SPIRAL_DAYS) for day in meltdown_days),
+        (
+            sum(1 for d in meltdown_days if day <= d < day + SPIRAL_WINDOW_DAYS)
+            for day in meltdown_days
+        ),
         default=0,
     )
 
@@ -102,7 +107,8 @@ def life_summary(character: Character, died: bool) -> dict[str, Any]:
         "unanimous": sum(
             1
             for row in history
-            if (row["voters"] or 0) >= UNANIMOUS_MIN_VOTERS and row["votes"] == row["voters"]
+            if (row["voters"] or 0) >= VOTERS_TO_GET_UNANIMOUS_BONUS
+            and row["votes"] == row["voters"]
         ),
         "fate": sum(1 for row in history if row["fate"]),
         "categories": categories,
@@ -174,7 +180,7 @@ def life_score(character: Character, achievements: list[str]) -> int:
     return (
         character["day"] * SCORE_PER_DAY
         + len(achievements) * SCORE_PER_ACHIEVEMENT
-        + max(0, character["money"]) // SCORE_MONEY_PER_POINT
+        + max(0, character["money"]) // MONEY_TO_GET_SCORE_POINT
     )
 
 

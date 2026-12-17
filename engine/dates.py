@@ -8,7 +8,7 @@ import random
 from datetime import date
 
 from .data import crazy_days, omens, seasons
-from .data.constants import WILD
+from .data.constants import WILD_MARK
 from .types import Character, CrazyDay, Modifier, Omen, Season
 
 # The real date, for seasons and date omens. The offline tester sets it
@@ -84,5 +84,5 @@ def omen_by_id(omen_id: str) -> Omen | None:
 def omen_modifiers(omen: Omen | None) -> list[Modifier]:
     if not omen:
         return []
-    wild = f"{WILD} " if omen.get("wild") else ""
+    wild = f"{WILD_MARK} " if omen.get("wild") else ""
     return [(f"{wild}{omen['emoji']} {omen['name']}", omen["modifier"])]

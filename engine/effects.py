@@ -8,9 +8,9 @@ from collections.abc import Iterable
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
-    INJURY_MAX_HEALTH,
-    LIVING,
-    MIN_MAX_HEALTH,
+    HOUSING,
+    LOWEST_MAX_HEALTH,
+    MAX_HEALTH_LOST_PER_INJURY,
     MONEY_SIZES,
 )
 from .data.forms import FORMS
@@ -146,15 +146,15 @@ def money_cost(option: Option, character: Character) -> int:
 
 
 def living_cost(character: Character) -> int:
-    return LIVING.get(character["living"], ("", 0))[1]
+    return HOUSING.get(character["living"], ("", 0))[1]
 
 
 def max_health(age: int, form: str = "human", injuries: int = 0) -> int:
     """
     The most health the character can have: it slowly drops after 50
-    (not if ageless), and every injury takes INJURY_MAX_HEALTH off.
+    (not if ageless), and every injury takes MAX_HEALTH_LOST_PER_INJURY off.
     """
 
     top = 100 if FORMS[form].get("ageless") else max(30, min(100, 100 - int((age - 50) * 1.5)))
 
-    return max(MIN_MAX_HEALTH, top - INJURY_MAX_HEALTH * injuries)
+    return max(LOWEST_MAX_HEALTH, top - MAX_HEALTH_LOST_PER_INJURY * injuries)

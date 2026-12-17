@@ -13,15 +13,15 @@ from .data.cast import CAST
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
-    HEAL_INJURY,
+    HEAL_ANY_INJURY_FLAG,
+    HOUSING,
     INJURY_PREFIX,
-    LIVING,
     MAX_OPTIONS,
     MENUS,
     MONEY_SIZES,
     OUTCOME_TEXTS,
-    PARTNER,
-    PLACEHOLDER,
+    PARTNER_STATUSES,
+    PLACEHOLDER_PATTERN,
     STAGE_IDS,
     STATS,
     TEXT_FIELDS,
@@ -116,10 +116,16 @@ def card_problems(event: Event) -> list[str]:
                 problems.append(
                     f"{where}: unknown mutation '{flag}' (see engine/data/mutations.py)"
                 )
-            if name.startswith(INJURY_PREFIX) and name not in INJURIES and name != HEAL_INJURY:
+            if (
+                name.startswith(INJURY_PREFIX)
+                and name not in INJURIES
+                and name != HEAL_ANY_INJURY_FLAG
+            ):
                 problems.append(f"{where}: unknown injury '{flag}' (see engine/data/traits.py)")
-            if name == HEAL_INJURY and not flag.startswith("-"):
-                problems.append(f"{where}: '{HEAL_INJURY}' only heals: write '-{HEAL_INJURY}'")
+            if name == HEAL_ANY_INJURY_FLAG and not flag.startswith("-"):
+                problems.append(
+                    f"{where}: '{HEAL_ANY_INJURY_FLAG}' only heals: write '-{HEAL_ANY_INJURY_FLAG}'"
+                )
             if flag.lstrip("-").startswith("mood_") and flag.lstrip("-") not in MOODLETS:
                 problems.append(f"{where}: unknown mood '{flag}' (see engine/data/moodlets.py)")
 
@@ -174,14 +180,14 @@ def card_problems(event: Event) -> list[str]:
                         isinstance(change, str) and change[:1] in "+-" and change[1:].isdigit()
                     ):
                         problems.append(f'{where}: rep change for {key} must be like "+2" or "-1"')
-            elif field == "living" and value not in LIVING:
-                problems.append(f"{where}: living must be one of {', '.join(LIVING)}")
+            elif field == "living" and value not in HOUSING:
+                problems.append(f"{where}: living must be one of {', '.join(HOUSING)}")
             elif field == "form" and value not in FORMS:
                 problems.append(f"{where}: form must be one of {', '.join(FORMS)}")
             elif field == "place" and value not in PLACES:
                 problems.append(f"{where}: place must be one of {', '.join(PLACES)}")
-            elif field == "partner" and value not in PARTNER:
-                problems.append(f"{where}: partner must be one of {', '.join(PARTNER)}")
+            elif field == "partner" and value not in PARTNER_STATUSES:
+                problems.append(f"{where}: partner must be one of {', '.join(PARTNER_STATUSES)}")
             elif field in ("income", "children", "pets", "lovers", "gloom"):
                 if not (
                     isinstance(value, int)
@@ -222,7 +228,7 @@ def card_problems(event: Event) -> list[str]:
     ]
 
     for where, text in texts:
-        for name in PLACEHOLDER.findall(text):
+        for name in PLACEHOLDER_PATTERN.findall(text):
             if name not in names.NAME_FALLBACKS:
                 problems.append(
                     f"{where}: unknown name {{{name}}} (use "
@@ -407,7 +413,7 @@ def mutation_problems() -> list[str]:
         }
         problems += [f"mutation '{flag}': {problem}" for problem in card_problems(card)]
 
-        if PLACEHOLDER.search(str(mutation["option"])):
+        if PLACEHOLDER_PATTERN.search(str(mutation["option"])):
             problems.append(f"mutation '{flag}': its option can't use {{names}}")
 
     return problems
@@ -425,7 +431,7 @@ def demon_problems() -> list[str]:
     }
     problems = [f"the demon's option: {problem}" for problem in card_problems(card)]
 
-    if PLACEHOLDER.search(str(DEMON_OPTION)):
+    if PLACEHOLDER_PATTERN.search(str(DEMON_OPTION)):
         problems.append("the demon's option can't use {names}")
 
     return problems

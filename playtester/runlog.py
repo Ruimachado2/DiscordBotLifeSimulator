@@ -259,8 +259,10 @@ class RunLog:
             )
             self.write(f"**Daily life:** {upkeep}  ")
 
-        if report["wishes"]:
-            wishes = "; ".join(engine.wish_line(*wish) for wish in report["wishes"])
+        if report["wish_changes"]:
+            wishes = "; ".join(
+                engine.wish_line(wish_change) for wish_change in report["wish_changes"]
+            )
             self.write(f"**On their mind:** {wishes}  ")
         if report["moods_ended"]:
             ended = ", ".join(engine.MOODLETS[flag]["name"] for flag in report["moods_ended"])

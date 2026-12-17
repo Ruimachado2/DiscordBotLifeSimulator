@@ -373,7 +373,7 @@ def spells_ended_text(report):
     if report["backfires"]:
         names = ", ".join(f"**{name}**" for name in report["backfires"])
         lines.append(
-            f"{EMOJI.CURSE_BACKFIRE} The natural {engine.CURSE_BREAKS_ON} broke the curse and sent it back: "
+            f"{EMOJI.CURSE_BACKFIRE} The natural {engine.ROLL_TO_BREAK_CURSES} broke the curse and sent it back: "
             f"{names} lost every token they had, and the character trusts them a bit less."
         )
 

@@ -49,13 +49,13 @@ def show_stats(character: Character) -> None:
             note = red("  feeling low: -1 to rolls")
         elif stat == "happiness" and value >= 80:
             note = green("  high spirits: +1 to rolls")
-        elif stat == "fitness" and value >= engine.FIT_FROM:
+        elif stat == "fitness" and value >= engine.FITNESS_TO_BE_FIT:
             note = green("  in great shape: +1 to health rolls, heals faster")
-        elif stat == "fitness" and value <= engine.UNFIT_BELOW:
+        elif stat == "fitness" and value <= engine.FITNESS_TO_BE_UNFIT:
             note = red("  out of shape: -1 to health rolls")
         print(f"  {stat:<13}{value:>4}  {bar(value)}{note}")
 
-    living, rent = engine.LIVING.get(character["living"], ("?", 0))
+    living, rent = engine.HOUSING.get(character["living"], ("?", 0))
     net = character["income"] - rent
     money_note = dim(f"  (roll score {signed(engine.money_score(character['money']))})")
     print(f"  {'money':<13}{character['money']:>4}{money_note}")
@@ -155,7 +155,7 @@ def show_stats(character: Character) -> None:
     )
     print(
         f"  {'vote streak':<13}{character['vote_streak']} day(s)"
-        f" (+{engine.STREAK_BONUS} to rolls from {engine.STREAK_DAYS})"
+        f" (+{engine.STREAK_BONUS} to rolls from {engine.STREAK_DAYS_TO_GET_BONUS})"
     )
     scheduled = database.get_scheduled()
     if scheduled:

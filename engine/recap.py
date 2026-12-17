@@ -8,7 +8,7 @@ from collections.abc import Sequence
 import database
 
 from .data.achievements import ACHIEVEMENTS_BY_ID
-from .data.constants import MIXED_SUCCESS, OUTCOME_NAMES
+from .data.constants import MILD_SUCCESS, OUTCOME_NAMES
 from .types import Recap, Row
 
 SPARKS = "▁▂▃▄▅▆▇█"
@@ -59,7 +59,7 @@ def outcome_level(outcome: str) -> int:
 
 
 def successful(row: Row) -> bool:
-    return outcome_level(row["outcome"]) >= MIXED_SUCCESS
+    return outcome_level(row["outcome"]) >= MILD_SUCCESS
 
 
 def recap(after_day: int) -> Recap | None:

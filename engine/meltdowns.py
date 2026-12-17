@@ -12,12 +12,12 @@ import database
 from events import EVENTS, get_event
 
 from .data.constants import (
-    MELTDOWN_BASE,
-    MELTDOWN_FROM,
-    MELTDOWN_MAX,
-    MELTDOWN_PER_POINT,
-    SPIRAL_BONUS,
-    SPIRAL_DAYS,
+    MELTDOWN_BASE_CHANCE,
+    MELTDOWN_CHANCE_PER_STRESS,
+    MELTDOWN_MAX_CHANCE,
+    SPIRAL_CHANCE_PER_MELTDOWN,
+    SPIRAL_WINDOW_DAYS,
+    STRESS_TO_RISK_MELTDOWN,
 )
 from .data.emojis import EMOJI
 from .options import meets_conditions, real_options
@@ -33,32 +33,32 @@ def is_meltdown(event_id: str | None) -> bool:
 
 
 def recent_meltdowns(character: Character) -> int:
-    """How many meltdowns the character had in the last SPIRAL_DAYS days."""
+    """How many meltdowns the character had in the last SPIRAL_WINDOW_DAYS."""
 
     return sum(
         1
         for row in database.get_history()
-        if row["day"] > character["day"] - SPIRAL_DAYS and is_meltdown(row["event_id"])
+        if row["day"] > character["day"] - SPIRAL_WINDOW_DAYS and is_meltdown(row["event_id"])
     )
 
 
 def meltdown_chance(character: Character) -> float:
     """
     The chance (0 to 1) that today's event is a meltdown: none below
-    MELTDOWN_FROM stress, then more for every point of stress and every
+    STRESS_TO_RISK_MELTDOWN stress, then more for every point of stress and every
     recent meltdown (the spiral).
     """
 
-    if character["stress"] < MELTDOWN_FROM:
+    if character["stress"] < STRESS_TO_RISK_MELTDOWN:
         return 0.0
 
     chance = (
-        MELTDOWN_BASE
-        + (character["stress"] - MELTDOWN_FROM) * MELTDOWN_PER_POINT
-        + recent_meltdowns(character) * SPIRAL_BONUS
+        MELTDOWN_BASE_CHANCE
+        + (character["stress"] - STRESS_TO_RISK_MELTDOWN) * MELTDOWN_CHANCE_PER_STRESS
+        + recent_meltdowns(character) * SPIRAL_CHANCE_PER_MELTDOWN
     )
 
-    return min(MELTDOWN_MAX, chance)
+    return min(MELTDOWN_MAX_CHANCE, chance)
 
 
 def meltdown_event(character: Character) -> Event | None:

@@ -16,16 +16,16 @@ from events import EVENTS
 
 from .data.cast import (
     CAST,
-    EX_OPINION,
+    EX_STARTING_OPINION,
     GONE,
     MET,
     NOT_MET,
     OPINION_MAX,
     OPINION_MIN,
-    OPINION_ROLL,
+    OPINION_TO_GET_ROLL_POINT,
     OPINION_WORDS,
 )
-from .data.constants import PLACEHOLDER, TEXT_FIELDS
+from .data.constants import PLACEHOLDER_PATTERN, TEXT_FIELDS
 from .data.names import PEOPLE_NAMES
 from .types import Character, Event, Modifier, Option
 
@@ -36,7 +36,7 @@ def featured_cast(event: Event) -> set[str]:
     texts = [event["title"], event["description"]]
     texts += [str(option.get(field, "")) for option in event["options"] for field in TEXT_FIELDS]
 
-    return {name for text in texts for name in PLACEHOLDER.findall(text) if name in CAST}
+    return {name for text in texts for name in PLACEHOLDER_PATTERN.findall(text) if name in CAST}
 
 
 # Which cast members each card features, by event id.
@@ -83,7 +83,7 @@ def sync_cast(names_before: dict[str, Any] | None = None) -> None:
     partner = (names_before or {}).get("partner")
 
     if partner and character["partner"] == "single":
-        database.save_person("ex", partner, EX_OPINION, MET)
+        database.save_person("ex", partner, EX_STARTING_OPINION, MET)
 
 
 def cast_names() -> dict[str, str]:
@@ -174,7 +174,7 @@ def opinion_modifiers(option: Option, character: Character) -> list[Modifier]:
         person = cast.get(role)
 
         if person and person["met"] == MET:
-            amount = int(person["opinion"] / OPINION_ROLL)
+            amount = int(person["opinion"] / OPINION_TO_GET_ROLL_POINT)
 
             if amount:
                 modifiers.append((f"{person['name']} ({opinion_word(person['opinion'])})", amount))

@@ -201,8 +201,8 @@ def show_report(report: DayReport, votes_text: str | None = None) -> None:
 
         colour = (
             green
-            if result["level"] >= engine.SUCCESS
-            else (yellow if result["level"] == engine.MIXED_SUCCESS else red)
+            if result["level"] >= engine.HIGH_SUCCESS
+            else (yellow if result["level"] == engine.MILD_SUCCESS else red)
         )
         source = "failure_effects" if result["uses_failure_effects"] else "rewards"
         print(
@@ -242,8 +242,8 @@ def show_report(report: DayReport, votes_text: str | None = None) -> None:
         print(cyan("  " + engine.cast_change_text(*change)))
     for experience in report["experience_changes"]:
         print(cyan("  " + engine.experience_change_text(experience)))
-    for wish in report["wishes"]:
-        print(cyan("  " + engine.wish_line(*wish).replace("*", "")))
+    for wish_change in report["wish_changes"]:
+        print(cyan("  " + engine.wish_line(wish_change).replace("*", "")))
     for flag in report["moods_ended"]:
         print(dim(f"  {engine.MOODLETS[flag]['name']} wore off"))
     for line in report["sponsors"]:

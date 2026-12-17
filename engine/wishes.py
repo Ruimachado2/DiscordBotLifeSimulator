@@ -11,24 +11,24 @@ from collections.abc import Sequence
 import database
 
 from .data.constants import (
+    DAYS_TO_FORGET_FEAR,
+    DAYS_TO_LET_WANT_GO,
     FEAR_CAME_TRUE,
     FEAR_CONQUERED,
-    FEAR_DAYS,
-    WANT_DAYS,
     WANT_GRANTED,
     WANT_MISSED,
 )
 from .data.wishes import FEARS, WANTS
 from .options import meets_conditions
-from .types import Changes, Character, DayReport, Wish
+from .types import Changes, Character, DayReport, Wish, WishChange, WishKind, WishOutcome
 
 # Each kind: its table, how long one lasts, and what each ending does.
-KINDS: dict[str, tuple[dict[str, Wish], int]] = {
-    "want": (WANTS, WANT_DAYS),
-    "fear": (FEARS, FEAR_DAYS),
+KINDS: dict[WishKind, tuple[dict[str, Wish], int]] = {
+    "want": (WANTS, DAYS_TO_LET_WANT_GO),
+    "fear": (FEARS, DAYS_TO_FORGET_FEAR),
 }
 
-ENDINGS: dict[str, tuple[str, Changes]] = {
+ENDINGS: dict[WishOutcome, tuple[str, Changes]] = {
     "granted": ("Dream come true", WANT_GRANTED),
     "missed": ("Let it go", WANT_MISSED),
     "came_true": ("Worst fear came true", FEAR_CAME_TRUE),
@@ -38,11 +38,11 @@ ENDINGS: dict[str, tuple[str, Changes]] = {
 }
 
 
-def wish_of(kind: str, wish_id: str) -> Wish:
+def wish_of(kind: WishKind, wish_id: str) -> Wish:
     return KINDS[kind][0][wish_id]
 
 
-def current_wishes(character: Character) -> list[tuple[str, str, Wish, int]]:
+def current_wishes(character: Character) -> list[tuple[WishKind, str, Wish, int]]:
     """The current want and fear as (kind, wish id, wish, days left counting today)."""
 
     wishes = database.get_wishes()
@@ -70,21 +70,21 @@ def wish_categories() -> set[str]:
     }
 
 
-def check_wishes(report: DayReport) -> list[tuple[str, str, str]]:
+def check_wishes(report: DayReport) -> list[WishChange]:
     """
     After the day's event: did the want come true, or the fear come true
     or get beaten? Gives the rewards (or penalties) and returns what
-    happened as (kind, wish id, outcome).
+    happened.
     """
 
-    happened: list[tuple[str, str, str]] = []
+    happened: list[WishChange] = []
 
     for kind, (wish_id, _) in database.get_wishes().items():
         if wish_id not in KINDS[kind][0]:
             continue
 
         wish = wish_of(kind, wish_id)
-        outcome = None
+        outcome: WishOutcome | None = None
 
         if kind == "want" and wish["check"](report):
             outcome = "granted"
@@ -96,23 +96,23 @@ def check_wishes(report: DayReport) -> list[tuple[str, str, str]]:
         if outcome:
             database.end_wish(kind, outcome)
             database.update_character(ENDINGS[outcome][1])
-            happened.append((kind, wish_id, outcome))
+            happened.append(WishChange(kind, wish_id, outcome))
 
     return happened
 
 
-def refresh_wishes(avoid: Sequence[tuple[str, str, str]] = ()) -> list[tuple[str, str, str]]:
+def refresh_wishes(avoid: Sequence[WishChange] = ()) -> list[WishChange]:
     """
     At the start of a day: let go of a want that ran out of days (or no
     longer fits, like wanting to marry after a break-up), let an old
     fear fade, and roll a new want or fear where there's none. avoid is
     today's endings, so the same wish doesn't come straight back.
-    Returns what happened as (kind, wish id, outcome).
+    Returns what happened.
     """
 
     character = database.get_character()
     current = database.get_wishes()
-    happened: list[tuple[str, str, str]] = []
+    happened: list[WishChange] = []
 
     for kind, (table, days) in KINDS.items():
         if kind in current:
@@ -123,15 +123,17 @@ def refresh_wishes(avoid: Sequence[tuple[str, str, str]] = ()) -> list[tuple[str
             if known and fits and last_day >= character["day"]:
                 continue
 
-            outcome = "missed" if kind == "want" else "faded"
+            outcome: WishOutcome = "missed" if kind == "want" else "faded"
             database.end_wish(kind, outcome)
 
             # Only a want that simply ran out of time disappoints.
             if known and fits:
                 database.update_character(ENDINGS[outcome][1])
-                happened.append((kind, wish_id, outcome))
+                happened.append(WishChange(kind, wish_id, outcome))
 
-        recent = {wish_id for k, wish_id, _ in [*avoid, *happened] if k == kind}
+        recent = {
+            wish_change.wish_id for wish_change in [*avoid, *happened] if wish_change.kind == kind
+        }
         choices = [
             wish_id
             for wish_id, wish in table.items()
@@ -141,20 +143,20 @@ def refresh_wishes(avoid: Sequence[tuple[str, str, str]] = ()) -> list[tuple[str
         if choices:
             wish_id = random.choice(choices)
             database.start_wish(kind, wish_id, character["day"] + days - 1)
-            happened.append((kind, wish_id, "new"))
+            happened.append(WishChange(kind, wish_id, "new"))
 
     return happened
 
 
-def wish_line(kind: str, wish_id: str, outcome: str) -> str:
+def wish_line(wish_change: WishChange) -> str:
     """What happened to a want or fear, in a line."""
 
-    wish = wish_of(kind, wish_id)
-    title, changes = ENDINGS[outcome]
-    noun = "want" if kind == "want" else "fear"
+    wish = wish_of(wish_change.kind, wish_change.wish_id)
+    title, changes = ENDINGS[wish_change.outcome]
+    noun = "want" if wish_change.kind == "want" else "fear"
     text = f"{wish['emoji']} {title}: *{wish['text']}*"
 
-    if outcome == "new":
+    if wish_change.outcome == "new":
         text = f"{wish['emoji']} New {noun}: *{wish['text']}*"
 
     if changes:

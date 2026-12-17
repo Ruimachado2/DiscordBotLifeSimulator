@@ -13,7 +13,7 @@ import database
 
 from .cast import cast_names
 from .data import names as name_lists
-from .data.constants import PLACEHOLDER, TEXT_FIELDS
+from .data.constants import PLACEHOLDER_PATTERN, TEXT_FIELDS
 from .data.tokens import FAVOUR_MAX, NAMED_FAVOUR
 from .types import Character, Event, Option
 
@@ -137,7 +137,7 @@ def name_values(character: Character) -> dict[str, str]:
 
 
 def fill_text(text: str, values: Mapping[str, object]) -> str:
-    return PLACEHOLDER.sub(lambda m: str(values.get(m.group(1), m.group(0))), text)
+    return PLACEHOLDER_PATTERN.sub(lambda m: str(values.get(m.group(1), m.group(0))), text)
 
 
 def personalise(event: Event, character: Character) -> Event:

@@ -83,7 +83,7 @@ class LifeStats:
 
         if report["lucky"]:
             self.lucky_used += 1
-            self.lucky_saved += bool(result and result["level"] >= engine.MIXED_SUCCESS)
+            self.lucky_saved += bool(result and result["level"] >= engine.MILD_SUCCESS)
 
         if not result:
             self.nobody_voted += 1
@@ -96,7 +96,7 @@ class LifeStats:
         self.naturals[result["roll"]] += result["roll"] in (1, 20)
         picked = self.difficulty[result["difficulty"]]
         picked[0] += 1
-        picked[1] += result["level"] >= engine.MIXED_SUCCESS
+        picked[1] += result["level"] >= engine.MILD_SUCCESS
         option = report["option"]
         self.deadly_picked += bool(option and option.get("deadly"))
         self.fate += report["fate"]

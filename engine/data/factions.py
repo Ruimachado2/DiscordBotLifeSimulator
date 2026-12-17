@@ -13,7 +13,7 @@ Standing changes two ways:
 
 Cards can then ask for a standing: "conditions": {"rep": {"frogs":
 {"min": 4}}}. Faction cards in events/factions/ use that for friendly
-visits (standing FRIENDLY_AT or more) and trouble (HOSTILE_AT or less).
+visits (standing STANDING_TO_BE_FRIENDLY or more) and trouble (STANDING_TO_BE_HOSTILE or less).
 
     "key": {
         "name": "Shown to players",
@@ -70,10 +70,10 @@ FACTIONS: dict[str, Faction] = {
 REP_MIN = -10
 REP_MAX = 10
 
-# Standing at or above FRIENDLY_AT brings friendly visits; at or below
-# HOSTILE_AT, trouble (cards in events/factions/).
-FRIENDLY_AT = 4
-HOSTILE_AT = -4
+# Standing at or above STANDING_TO_BE_FRIENDLY brings friendly visits; at or below
+# STANDING_TO_BE_HOSTILE, trouble (cards in events/factions/).
+STANDING_TO_BE_FRIENDLY = 4
+STANDING_TO_BE_HOSTILE = -4
 
 # What a standing is called, from the lowest up: the first entry whose
 # number is at or above the standing.
