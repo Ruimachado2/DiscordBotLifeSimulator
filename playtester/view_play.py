@@ -245,8 +245,8 @@ def show_results(report: DayReport, votes_text: str | None = None) -> None:
     for line in trait_lines(report):
         print(cyan(f"  {line}"))
 
-    for wish in report["wishes"]:
-        print(cyan(f"  {EMOJI.WISHES} " + engine.wish_line(*wish).replace("*", "")))
+    for wish_change in report["wish_changes"]:
+        print(cyan(f"  {EMOJI.WISHES} " + engine.wish_line(wish_change).replace("*", "")))
 
     for line in life_lines(report):
         print(cyan(f"  {EMOJI.LIFE_CHANGES} {line}"))

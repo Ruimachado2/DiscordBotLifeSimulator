@@ -139,9 +139,9 @@ def _play_life(life_seed: int, max_days: int, policy: str) -> Facts:
 
         if report["result"]:
             facts["outcomes"][report["result"]["outcome"]] += 1
-        for kind, _wish, outcome in report["wishes"]:
-            if outcome != "new":
-                facts["wishes"][f"{kind} {outcome}"] += 1
+        for wish_change in report["wish_changes"]:
+            if wish_change.outcome != "new":
+                facts["wishes"][f"{wish_change.kind} {wish_change.outcome}"] += 1
         for done in report["menus"]:
             facts["menus"][done["kind"]] += 1
             facts["flags"].update(database.get_character()["flags"])

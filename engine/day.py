@@ -151,7 +151,7 @@ def play_day(
 
     # Did the event make a want or a fear come true?
     if report["character_after_event"]["alive"] and report["result"]:
-        report["wishes"] = check_wishes(report)
+        report["wish_changes"] = check_wishes(report)
         report["character_after_event"] = database.get_character()
 
     # 2. Daily upkeep, 3. a new day, 4. achievements and the end of a life.
@@ -197,7 +197,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
         "rep_changes": [],
         "cast_changes": [],
         "experience_changes": [],
-        "wishes": [],
+        "wish_changes": [],
         "combos": [],
         "moods_ended": [],
         "scheduled": [],
@@ -544,7 +544,7 @@ def _new_day(report: DayReport) -> None:
 
     if character["alive"]:
         database.advance_day(days_per_year(character["age"]), ages=time_passes(character))
-        report["wishes"] += refresh_wishes(report["wishes"])
+        report["wish_changes"] += refresh_wishes(report["wish_changes"])
         report["moods_ended"] = expire_moodlets()
         character_after = database.get_character()
         report["birthday"] = character_after["age"] != character_before["age"]

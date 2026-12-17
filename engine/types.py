@@ -59,6 +59,9 @@ __all__ = [
     "UserVotes",
     "VoteCounts",
     "Wish",
+    "WishChange",
+    "WishKind",
+    "WishOutcome",
 ]
 
 
@@ -429,9 +432,8 @@ class DayReport(TypedDict):
     opinion after); None is not met yet (before) or gone (after)."""
     experience_changes: list[str]
     """Life experiences gained or lost today ("driving", "-driving")."""
-    wishes: list[tuple[str, str, str]]
-    """Wants and fears that came true, were beaten, let go or new today,
-    as (kind, wish id, what happened): see wishes.py."""
+    wish_changes: list["WishChange"]
+    """Wants and fears that came true, were beaten, let go or new today."""
     combos: list[tuple[str, str, str]]
     """Moods that fused today, as (mood, mood, the new mood)."""
     moods_ended: list[str]
@@ -726,6 +728,21 @@ class Wish(TypedDict):
     conquer: NotRequired[Callable[["DayReport"], bool]]
     """Fears only: True on the day the fear is faced and beaten."""
     conditions: NotRequired[Conditions]
+
+
+WishKind = Literal["want", "fear"]
+
+WishOutcome = Literal["granted", "missed", "came_true", "conquered", "faded", "new"]
+"""What happened to a want or fear: a want is granted or missed (let go),
+a fear came_true, was conquered or faded, and either kind can be new."""
+
+
+class WishChange(NamedTuple):
+    """Something that happened to a want or a fear today (wishes.py)."""
+
+    kind: WishKind
+    wish_id: str
+    outcome: WishOutcome
 
 
 class Moodlet(Trait):

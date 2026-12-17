@@ -261,7 +261,7 @@ def results_embed(report, votes):
     if traits:
         embed.add_field(name=f"{EMOJI.TRAIT} Traits", value=traits, inline=False)
 
-    wishes = "\n".join(engine.wish_line(*wish) for wish in report["wishes"])
+    wishes = "\n".join(engine.wish_line(wish_change) for wish_change in report["wish_changes"])
 
     if wishes:
         embed.add_field(name=f"{EMOJI.WISHES} Wants and fears", value=wishes, inline=False)
