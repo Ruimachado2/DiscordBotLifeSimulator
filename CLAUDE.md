@@ -229,7 +229,8 @@ playtest, so it must stay green.
 - Emojis the code prints are named by meaning in `engine/data/emojis.py`
   (`EMOJI.ROLL`); never type one into the code (`tests/test_emojis.py`
   fails). A data-table entry (mood, form, faction, cast member...) keeps
-  its own `emoji` field. A new meaning gets its own name, even when it
+  its own `emoji` field, except wants and fears, which use `EMOJI.WANT_...`
+  and `EMOJI.FEAR_...`. A new meaning gets its own name, even when it
   shares an emoji today.
 - Commit messages: a short title, then a `-` bullet list of what changed
   in player terms. **No `Co-Authored-By: Claude` line.**

@@ -4,7 +4,8 @@ one means changing one line. These tests fail when an emoji is typed
 straight into the code instead.
 
 Data tables (engine/data/) and event cards (events/) keep their own
-emojis: each belongs to one entry there. Comments and docstrings may show
+emojis: each belongs to one entry there. (Wants and fears are the
+exception: their emojis are named in emojis.py.) Comments and docstrings may show
 emojis as examples.
 """
 
@@ -61,7 +62,9 @@ def test_no_emoji_typed_into_the_code():
 
 def test_every_emoji_constant_is_used():
     """A name nobody uses any more should be removed from the list."""
-    code = "\n".join(file.read_text(encoding="utf-8") for file in python_files())
+    # Data tables may use the names too (wants and fears do), but not the list itself.
+    data_tables = [file for file in sorted(SKIPPED.glob("*.py")) if file.name != "emojis.py"]
+    code = "\n".join(file.read_text(encoding="utf-8") for file in [*python_files(), *data_tables])
     names = [name for name in vars(EMOJI) if name.isupper()]
     unused = [name for name in names if not re.search(rf"\bEMOJI\.{name}\b", code)]
     assert not unused, f"Unused in engine/data/emojis.py: {unused}"
