@@ -11,7 +11,7 @@ from typing import cast
 
 import database
 import engine
-from engine.types import Character, DayReport, Event, MenuReport, Option
+from engine.types import Character, DayReport, Event, MenuReport, Option, VoteCounts
 
 from . import runlog, session
 from .menus import show_choice
@@ -49,7 +49,7 @@ def pick_for_policy(options: list[Option], policy: str) -> int:
 FOLLOW_THE_CROWD = 0.6
 
 
-def simulated_votes(options: list[Option], policy: str) -> dict[int, int]:
+def simulated_votes(options: list[Option], policy: str) -> VoteCounts:
     """A pretend community poll: {option_index: votes}."""
 
     favourite = pick_for_policy(options, policy)

@@ -18,7 +18,7 @@ from .data.constants import (
 )
 from .data.tokens import PERSONAL_TOKENS_MAX
 from .tokens import count_interactions, player
-from .types import Changes, RollResult
+from .types import Changes, RollResult, UserVotes
 
 
 def is_high_stakes_date(day: date) -> bool:
@@ -89,7 +89,7 @@ def settle_predictions(guesses: dict[int, str], result: RollResult) -> list[tupl
     return right
 
 
-def blamed_voters(user_votes: dict[int, int], winner: int | None) -> list[int]:
+def blamed_voters(user_votes: UserVotes, winner: int | None) -> list[int]:
     """The players who voted for the option that was played."""
 
     return sorted(user for user, option in user_votes.items() if option == winner)

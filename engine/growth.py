@@ -26,7 +26,7 @@ from .data.personality import (
 from .effects import resolve_effects
 from .helpers import stat_value
 from .personality import personality_of, trait_label
-from .types import Character, Modifier, Option
+from .types import Character, Modifier, Option, StatChecks
 
 # How far a choice or a day leans each personality scale, {scale: points}.
 Leanings = dict[str, float]
@@ -124,10 +124,10 @@ def option_leanings(option: Option, character: Character) -> Leanings:
     """What picking this option says about the character, {scale: value}."""
 
     leanings: Leanings = {}
-    checks = option.get("checks", {})
+    stat_checks: StatChecks = option.get("checks", {})
 
     for stat, scale in CHOICE_CHECKS.items():
-        if checks.get(stat, 0) > 0:
+        if stat_checks.get(stat, 0) > 0:
             leanings[scale] = 1
 
     difficulty = option.get("difficulty", "normal")

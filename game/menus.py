@@ -370,7 +370,7 @@ def result_embed(report):
     embed = discord.Embed(
         title=MENU_TEXT[report["kind"]]["done"].format(label=choice["label"]),
         description=(
-            f"**Votes:** {max(votes.values())} of {report['voters']}\n\n"
+            f"**Votes:** {max(votes.values())} of {report['voter_count']}\n\n"
             f"**Dice roll:** {result['roll']} {format_modifier(result['modifier'])} "
             f"= **{result['total']}**/20\n\n"
             f"**Outcome:** {result['outcome']}\n\n"

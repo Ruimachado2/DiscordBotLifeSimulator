@@ -82,6 +82,16 @@ def card_problems(event: Event) -> list[str]:
             elif not isinstance(value, int):
                 problems.append(f"{where}: {stat} must be a size or a number")
 
+    def check_stat_checks(where: str, stat_checks: Any) -> None:
+        for stat, direction in (stat_checks or {}).items():
+            if stat not in STATS:
+                problems.append(f"{where}: checks an unknown stat '{stat}'")
+            elif direction not in (1, -1):
+                problems.append(
+                    f"{where}: checks {stat} with {direction!r}; use 1 (a high {stat} helps) "
+                    f"or -1 (a low {stat} helps)"
+                )
+
     def check_followup(where: str, followup: Any) -> None:
         if followup is None:
             return
@@ -305,6 +315,7 @@ def card_problems(event: Event) -> list[str]:
         check_effects(where + " failure_effects", option.get("failure_effects"))
         for key in ("critical_success_effects", "critical_failure_effects"):
             check_effects(f"{where} {key}", option.get(key))
+        check_stat_checks(where, option.get("checks"))
         check_followup(where + " followup", option.get("followup"))
         check_followup(where + " failure_followup", option.get("failure_followup"))
 

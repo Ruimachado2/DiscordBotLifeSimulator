@@ -29,7 +29,7 @@ from .options import option_blockers, unmet_conditions
 from .places import fits_place
 from .rolls import resolve_option, vote_modifiers
 from .stages import fits_age, fits_form
-from .types import Character, Event, MenuReport, Option
+from .types import Character, Event, MenuReport, Option, VoteCounts
 from .wanted import closed_menu
 
 
@@ -113,7 +113,7 @@ def menu_options(kind: str, character: Character, keys: list[str] | None = None)
     return [*choices, MENUS[kind]["leave"]]
 
 
-def menu_winner(votes: dict[int, int]) -> int | None:
+def menu_winner(votes: VoteCounts) -> int | None:
     """
     The option more than MENU_MAJORITY of the votes picked, or None when
     nothing has a majority (or nobody voted).
@@ -131,7 +131,7 @@ def menu_winner(votes: dict[int, int]) -> int | None:
 def take_choice(
     kind: str,
     choice: Option,
-    votes: dict[int, int] | None = None,
+    votes: VoteCounts | None = None,
     winner: int | None = None,
     roll: int | None = None,
 ) -> MenuReport:
@@ -160,7 +160,7 @@ def take_choice(
         "experience_changes": [],
         "scheduled": [],
         "votes": votes,
-        "voters": sum(votes.values()) if votes else None,
+        "voter_count": sum(votes.values()) if votes else None,
     }
 
     if report["blocked"]:
@@ -208,7 +208,7 @@ def take_choice(
         (votes or {}).get(winner, 1) if winner is not None else 1,
         result["roll"],
         result["outcome"],
-        voters=report["voters"],
+        voters=report["voter_count"],
         age=before["age"],
     )
 
