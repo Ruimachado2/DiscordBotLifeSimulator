@@ -21,7 +21,7 @@ from .data.emojis import EMOJI
 from .data.tokens import HEXES, PERSONAL_TOKENS_MAX, REVENGE_DAYS, STEAL_ROLL
 from .possession import possessable_options, turned_vote
 from .tokens import acting_today, player, spend_token, token_actions, token_problem
-from .types import Option, Row
+from .types import Option, Row, UserVotes
 
 
 def hexes(day: int | None = None) -> list[Row]:
@@ -161,10 +161,10 @@ def apply_hexes(day: int, options: list[Option]) -> list[str]:
         if hex_["status"] != "waiting":
             continue
 
-        votes = database.get_user_votes(day)
+        user_votes = database.get_user_votes(day)
         emoji, title, _ = HEXES[hex_["kind"]]
         me, them = hex_["by_name"], name_of(hex_["target"])
-        target_vote = votes.get(hex_["target"])
+        target_vote = user_votes.get(hex_["target"])
 
         if target_vote is None:
             status, text = "fizzled", f"{me}'s {title} hex fizzled: {them} didn't vote."
@@ -174,7 +174,7 @@ def apply_hexes(day: int, options: list[Option]) -> list[str]:
         elif hex_["kind"] == "possess":
             status, text = _possess(day, hex_, target_vote, options)
         else:
-            status, text = _swap(day, hex_, votes, target_vote)
+            status, text = _swap(day, hex_, user_votes, target_vote)
 
         _save_status(hex_, status)
         lines.append(f"{emoji} {text}")
@@ -201,9 +201,9 @@ def _possess(day: int, hex_: Row, was: int, options: list[Option]) -> tuple[str,
     )
 
 
-def _swap(day: int, hex_: Row, votes: dict[int, int], target_vote: int) -> tuple[str, str]:
+def _swap(day: int, hex_: Row, user_votes: UserVotes, target_vote: int) -> tuple[str, str]:
     me, them = hex_["by_name"], name_of(hex_["target"])
-    my_vote = votes.get(hex_["by"])
+    my_vote = user_votes.get(hex_["by"])
 
     if my_vote is None:
         return "fizzled", f"{me} tried to swap votes with {them}, but had no vote left to swap."

@@ -43,7 +43,7 @@ def postpone_scheduled(event_ids, days=1):
         )
 
 
-def drop_expired(before_day):
+def drop_expired_followup_events(before_day):
     """Forget follow-ups that were due before before_day."""
 
     with connect() as db:

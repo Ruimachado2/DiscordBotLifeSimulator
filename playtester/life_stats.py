@@ -49,7 +49,7 @@ class LifeStats:
 
     def add(self, report: DayReport) -> None:
         """Count one day's report."""
-        before, after = report["before"], report["after"]
+        before, after = report["character_before"], report["character_after"]
         result = report["result"]
 
         self.days += 1
@@ -72,8 +72,8 @@ class LifeStats:
             if "money" in changes:
                 self.money_flow[name] += changes["money"]
 
-        if report["voters"] is not None:
-            self.voters.append(report["voters"])
+        if report["voter_count"] is not None:
+            self.voters.append(report["voter_count"])
             self.best_streak = max(self.best_streak, report["streak"])
 
         if report["omen"]:

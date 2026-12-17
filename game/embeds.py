@@ -273,7 +273,7 @@ def results_embed(report, votes):
         embed.add_field(
             name=f"{EMOJI.COMMUNITY_TOKEN} Token earned!",
             value=f"{report['streak']} days of great turnout. The community "
-            f"now has {report['after']['tokens']} token(s).",
+            f"now has {report['character_after']['tokens']} token(s).",
             inline=False,
         )
 
@@ -285,7 +285,7 @@ def results_embed(report, votes):
         )
 
     # Show voting statistics.
-    options = available_options(report["event"], report["before"])
+    options = available_options(report["event"], report["character_before"])
 
     vote_text = "\n".join(
         f"{chr(65 + index)}. {choice['label']}: **{votes.get(index, 0)} votes**"
@@ -301,7 +301,7 @@ def results_embed(report, votes):
 
 
 def death_embed(report):
-    character = report["after"]
+    character = report["character_after"]
     history = database.get_history()
 
     highlights = (

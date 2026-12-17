@@ -7,11 +7,11 @@ results, which name the voter and say whether it changed the outcome.
 import random
 
 from .data.constants import POSSESS_MIN_VOTERS, POSSESSION_CHANCE
-from .types import Option, Possession
+from .types import Option, Possession, UserVotes, VoteCounts
 
 
 def possess(
-    user_votes: dict[int, int],
+    user_votes: UserVotes,
     options: list[Option],
     weights: dict[int, float] | None = None,
 ) -> Possession | None:
@@ -74,7 +74,7 @@ def turned_vote(was: int, options: list[Option]) -> int:
     return now
 
 
-def honest_votes(votes: dict[int, int], possession: Possession) -> dict[int, int]:
+def honest_votes(votes: VoteCounts, possession: Possession) -> VoteCounts:
     """The vote counts as they would have been without the possession."""
 
     honest = dict(votes)
@@ -84,7 +84,7 @@ def honest_votes(votes: dict[int, int], possession: Possession) -> dict[int, int
     return {index: count for index, count in honest.items() if count}
 
 
-def possession_changed_result(votes: dict[int, int], possession: Possession, winner: int) -> bool:
+def possession_changed_result(votes: VoteCounts, possession: Possession, winner: int) -> bool:
     """Would the honest votes have picked something else for sure?"""
 
     honest = honest_votes(votes, possession)

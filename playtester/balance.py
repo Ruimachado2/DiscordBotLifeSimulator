@@ -118,7 +118,7 @@ def _play_life(life_seed: int, max_days: int, policy: str) -> Facts:
 
     for _ in range(max_days):
         report = simulated_day(policy)
-        after = report["after"]
+        after = report["character_after"]
         event = report["event"]
         facts["days"] += 1
 

@@ -52,9 +52,12 @@ __all__ = [
     "Sets",
     "Spell",
     "Stage",
+    "StatChecks",
     "TokenAction",
     "Trait",
     "Upkeep",
+    "UserVotes",
+    "VoteCounts",
     "Wish",
 ]
 
@@ -77,6 +80,20 @@ Changes = dict[str, int]
 
 Modifier = tuple[str, int]
 """Something added to the D20, as (reason, amount): ("Poor health", -2)."""
+
+VoteCounts = dict[int, int]
+"""How many votes each option got: {option_index: vote_count}."""
+
+UserVotes = dict[int, int]
+"""Who voted for what: {user_id: option_index}."""
+
+StatChecks = dict[str, Literal[1, -1]]
+"""The stats an option's roll depends on, and which way: 1 if a high
+stat helps, -1 if a low one does: {"intelligence": 1, "stress": -1}."""
+
+CheckBonuses = dict[str, int]
+"""Roll bonuses on options that check these stats: {"health": 2} is +2
+on any option whose StatChecks include health (forms, traits)."""
 
 Upkeep = tuple[str, Changes]
 """One line of the daily upkeep, as (reason, changes): ("Wages", {"money": 10})."""
@@ -121,7 +138,7 @@ class Option(TypedDict):
     success: NotRequired[str]
     critical_success: NotRequired[str]
 
-    checks: NotRequired[dict[str, int]]
+    checks: NotRequired[StatChecks]
     """Stats that help (1) or hurt (-1) the roll: {"intelligence": 1}."""
     difficulty: NotRequired[str]
     """"easy", "normal" (the default) or "hard"."""
@@ -373,10 +390,11 @@ class DayReport(TypedDict):
 
     event: Event
     """The event, with names filled in."""
-    before: Character
-    after_event: Character
+    character_before: Character
+    """The character as it was when the poll opened."""
+    character_after_event: Character
     """The character after the event, before the daily upkeep."""
-    after: Character
+    character_after: Character
     """The character at the end of the day."""
 
     chosen: Option | None
@@ -392,7 +410,7 @@ class DayReport(TypedDict):
     """A lucky token's (first roll, second roll)."""
     omen: "Omen | None"
 
-    voters: int | None
+    voter_count: int | None
     streak: int
     token_earned: bool
 
@@ -460,8 +478,10 @@ class MenuReport(TypedDict):
     kind: str
     """"shop" or "activity"."""
     choice: Option
-    before: Character
-    after: Character
+    character_before: Character
+    """The character before the choice."""
+    character_after: Character
+    """The character after the choice (the same as before if it was blocked)."""
     blocked: list[str]
     """Why it couldn't happen any more; nothing changed then."""
     result: RollResult | None
@@ -473,8 +493,8 @@ class MenuReport(TypedDict):
     experience_changes: list[str]
     """Life experiences gained or lost ("driving", "-driving")."""
     scheduled: list[tuple[str, int]]
-    votes: dict[int, int] | None
-    voters: int | None
+    votes: VoteCounts | None
+    voter_count: int | None
 
 
 class Recap(TypedDict):
@@ -519,7 +539,7 @@ class Form(TypedDict):
     emoji: str
     description: str
     daily: NotRequired[Changes]
-    checks: NotRequired[dict[str, int]]
+    checks: NotRequired[CheckBonuses]
     ageless: NotRequired[bool]
     no_healing: NotRequired[bool]
     healing: NotRequired[int]
@@ -534,7 +554,7 @@ class Trait(TypedDict):
 
     name: str
     description: str
-    checks: NotRequired[dict[str, int]]
+    checks: NotRequired[CheckBonuses]
     daily: NotRequired[Changes]
     categories: NotRequired[dict[str, float]]
 
@@ -723,7 +743,8 @@ class PersonalityScale(TypedDict):
     low_description: str
     high_description: str
     emoji: str
-    checks: NotRequired[dict[str, int]]
+    checks: NotRequired[CheckBonuses]
+    """Roll bonuses per point of score, on options checking these stats."""
     normals: NotRequired[dict[str, int]]
     categories: NotRequired[dict[str, float]]
     # Special effects, per point of score (personality_amount).

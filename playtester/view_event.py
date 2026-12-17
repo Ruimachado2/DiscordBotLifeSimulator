@@ -139,8 +139,8 @@ def show_event(event: Event, character: Character) -> list[Option]:
 def show_report(report: DayReport, votes_text: str | None = None) -> None:
     """Print how the day went, with every modifier, change and note."""
 
-    before = report["before"]
-    after = report["after"]
+    before = report["character_before"]
+    after = report["character_after"]
     result = report["result"]
 
     if report["vetoed"]:
@@ -273,8 +273,10 @@ def show_report(report: DayReport, votes_text: str | None = None) -> None:
         if engine.stage_of(after["age"]) != engine.stage_of(before["age"]):
             print(green(f"  New life stage: {engine.stage_name(after['age'])}"))
 
-    if report["voters"] is not None:
-        print(dim(f"\n  Voters: {report['voters']}   turnout streak: {report['streak']} day(s)"))
+    if report["voter_count"] is not None:
+        print(
+            dim(f"\n  Voters: {report['voter_count']}   turnout streak: {report['streak']} day(s)")
+        )
     if report["token_earned"]:
         print(green(f"  Token earned! Now {after['tokens']}."))
 

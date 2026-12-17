@@ -15,7 +15,7 @@ from pathlib import Path
 import database
 import engine
 from engine import EMOJI
-from engine.types import Character, DayReport, MenuReport
+from engine.types import Character, DayReport, MenuReport, VoteCounts
 
 from .life_stats import LifeStats
 from .log_text import changes_text, living_text, signed, stats_line
@@ -102,7 +102,7 @@ class RunLog:
         result = report["result"]
         assert result is not None  # only a blocked choice has no result
         votes = report["votes"]
-        voted = f" with {max(votes.values())} of {report['voters']} votes" if votes else ""
+        voted = f" with {max(votes.values())} of {report['voter_count']} votes" if votes else ""
         effects = changes_text(result["effects"])
 
         if result["sets"]:
@@ -126,11 +126,11 @@ class RunLog:
         self.write(f"> {result['narrative']}\n")
         self.write(f"**Effects:** {effects}\n")
 
-    def day(self, report: DayReport, votes: dict[int, int] | None = None) -> None:
+    def day(self, report: DayReport, votes: VoteCounts | None = None) -> None:
         """Log one day from engine.play_day's report."""
 
         event = report["event"]
-        before, after = report["before"], report["after"]
+        before, after = report["character_before"], report["character_after"]
         result = report["result"]
 
         if report["vetoed"]:

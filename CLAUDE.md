@@ -51,7 +51,7 @@ rename a file.
 | `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file. One file holds many games: every call is for the current game (see Systems). Each thread reuses one open connection: always query through `with database.connect() as db:`, never `sqlite3.connect()` or `.close()` it |
 | `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot |
 | `tests/` | Unit tests (pytest) of the engine's rules: `test_rolls.py`, `test_modifiers.py`, `test_daily.py`, `test_portraits.py`, `test_experiences.py`; fixtures in `conftest.py` |
-| `logs/` | Markdown logs written by the playtester (tracked in git) |
+| `logs/` | Markdown logs written by the playtester (git-ignored for now; the few older logs already committed stay tracked) |
 | `data/` | Runtime databases and pictures (git-ignored; only the **root** `data/` is ignored, not `engine/data/`) |
 
 ## Systems (where to look)

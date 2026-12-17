@@ -6,7 +6,7 @@ conditions, checks and stat changes.
 import textwrap
 
 import engine
-from engine.types import Changes, Conditions
+from engine.types import Changes, Conditions, StatChecks
 
 WIDTH = 78
 
@@ -89,8 +89,12 @@ def describe_conditions(conditions: Conditions | None) -> str:
     return ", ".join(parts)
 
 
-def describe_checks(checks: Changes | None) -> str:
-    return ", ".join(f"{stat}{'+' if d > 0 else '-'}" for stat, d in (checks or {}).items())
+def describe_checks(stat_checks: StatChecks | None) -> str:
+    """An option's checks in short: "intelligence+, stress-"."""
+
+    return ", ".join(
+        f"{stat}{'+' if direction > 0 else '-'}" for stat, direction in (stat_checks or {}).items()
+    )
 
 
 def describe_changes(changes: Changes) -> str:

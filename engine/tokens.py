@@ -49,7 +49,7 @@ from .data.tokens import (
 )
 from .effects import apply_flag_changes
 from .options import available_options
-from .types import Character, Event, Modifier, RollResult, Row, TokenAction
+from .types import Character, Event, Modifier, RollResult, Row, TokenAction, UserVotes
 
 SPELL_ACTIONS = ("curse", "bless")
 
@@ -118,7 +118,7 @@ def vote_weight(user_id: int, day: int | None = None) -> float:
     return weight
 
 
-def weigh_votes(user_votes: dict[int, int], day: int | None = None) -> dict[int, float]:
+def weigh_votes(user_votes: UserVotes, day: int | None = None) -> dict[int, float]:
     """{option_index: weighted votes} from {user_id: option_index} on this day."""
 
     weighted: dict[int, float] = {}
@@ -129,7 +129,7 @@ def weigh_votes(user_votes: dict[int, int], day: int | None = None) -> dict[int,
     return weighted
 
 
-def pick_poll_winner(user_votes: dict[int, int], day: int | None = None) -> tuple[int, list[int]]:
+def pick_poll_winner(user_votes: UserVotes, day: int | None = None) -> tuple[int, list[int]]:
     """
     The winning option from {user_id: option_index}, with votes weighed
     by favour and loud voices, and the options that tied. A tie goes to
@@ -366,7 +366,7 @@ def use_loud_voice(user_id: int, playtest: bool = False) -> str:
 
 
 def settle_loud_voices(
-    day: int, user_votes: dict[int, int], winner: int | None, result: RollResult | None
+    day: int, user_votes: UserVotes, winner: int | None, result: RollResult | None
 ) -> list[str]:
     """
     After a poll: loud voices behind the winner are remembered (for the
@@ -427,17 +427,17 @@ def sponsor_option(user_id: int, event: Event, index: int, playtest: bool = Fals
     return ""
 
 
-def sponsors_of(day: int, event: Event, index: int) -> list[TokenAction]:
+def sponsors_of(day: int, event: Event, option_index: int) -> list[TokenAction]:
     """The players who sponsored this option of this event today."""
 
-    target = f"{event['id']}:{index}"
+    target = f"{event['id']}:{option_index}"
     return [action for action in token_actions("sponsor", day) if action["target"] == target]
 
 
-def sponsor_modifiers(day: int, event: Event, index: int) -> list[Modifier]:
+def sponsor_modifiers(day: int, event: Event, option_index: int) -> list[Modifier]:
     """The roll bonus from the players who sponsored this option."""
 
-    sponsors = sponsors_of(day, event, index)
+    sponsors = sponsors_of(day, event, option_index)
 
     if not sponsors:
         return []
@@ -446,7 +446,7 @@ def sponsor_modifiers(day: int, event: Event, index: int) -> list[Modifier]:
     return [(f"Sponsored by {names}", min(SPONSOR_MAX, SPONSOR_BONUS * len(sponsors)))]
 
 
-def settle_sponsors(day: int, event: Event, index: int, result: RollResult) -> list[str]:
+def settle_sponsors(day: int, event: Event, option_index: int, result: RollResult) -> list[str]:
     """
     After the roll: the winner's sponsors gain favour if it worked and
     lose it if it didn't. Returns a line for each sponsor.
@@ -455,7 +455,7 @@ def settle_sponsors(day: int, event: Event, index: int, result: RollResult) -> l
     lines = []
     worked = result["level"] >= MIXED_SUCCESS
 
-    for action in sponsors_of(day, event, index):
+    for action in sponsors_of(day, event, option_index):
         name = action["name"] or "Someone"
         change_favour(action["user_id"], SPONSOR_FAVOUR if worked else -SPONSOR_FAVOUR)
         database.set_token_target(action["id"], "worked" if worked else "failed")

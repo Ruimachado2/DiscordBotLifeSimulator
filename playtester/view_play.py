@@ -180,7 +180,7 @@ def show_poll(event: Event, character: Character) -> list[Option]:
 def show_results(report: DayReport, votes_text: str | None = None) -> None:
     """How the day went, as the Discord results message shows it."""
 
-    after = report["after"]
+    after = report["character_after"]
     result = report["result"]
 
     if report["vetoed"]:
@@ -346,7 +346,7 @@ def life_lines(report: DayReport) -> list[str]:
 def show_death(report: DayReport) -> None:
     """The Rest in Peace message, as posted when the character dies."""
 
-    after = report["after"]
+    after = report["character_after"]
     life = report["life"]
     assert life is not None  # a death always records the life
     heirloom = engine.TRAITS[life["heirloom"]]["name"]

@@ -33,22 +33,28 @@ from .injuries import resolve_injuries
 from .modifiers import roll_modifiers, total_modifier
 from .mutations import resolve_random_mutations
 from .options import available_options
-from .types import Character, Event, Modifier, Option, RollResult
+from .types import Character, Event, Modifier, Option, RollResult, VoteCounts
 
 
-def vote_modifiers(votes: dict[int, int], winner: int | None, streak: int) -> list[Modifier]:
+def vote_modifiers(votes: VoteCounts | None, winner: int | None, streak: int) -> list[Modifier]:
     """
     Roll modifiers from how the community voted, as (reason, amount):
     agreement, a close split, and the turnout streak.
     """
+    if votes is None:
+        return []
 
     modifiers: list[Modifier] = []
-    voters = sum(votes.values())
+    voter_count = sum(votes.values())
     counts = sorted(votes.values(), reverse=True)
 
-    if voters >= UNANIMOUS_MIN_VOTERS and winner is not None and votes.get(winner) == voters:
+    if (
+        voter_count >= UNANIMOUS_MIN_VOTERS
+        and winner is not None
+        and votes.get(winner) == voter_count
+    ):
         modifiers.append(("The community agrees", UNANIMOUS_BONUS))
-    elif len(counts) >= 2 and voters >= 2 and counts[1] >= counts[0] * TORN_RATIO:
+    elif len(counts) >= 2 and voter_count >= 2 and counts[1] >= counts[0] * TORN_RATIO:
         modifiers.append(("The community is torn", TORN_PENALTY))
 
     if streak >= STREAK_DAYS:
@@ -66,7 +72,7 @@ def no_vote_choice(event: Event, character: Character) -> int:
     return random.randrange(len(available_options(event, character)))
 
 
-def pick_winner(votes: dict[int, int]) -> tuple[int, list[int]]:
+def pick_winner(votes: VoteCounts) -> tuple[int, list[int]]:
     """
     The winning option index from {option_index: vote_count}, and the
     list of tied options (a tie is settled randomly).

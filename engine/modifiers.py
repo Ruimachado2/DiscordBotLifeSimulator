@@ -15,7 +15,7 @@ from .helpers import stat_value
 from .partner import compatibility_modifiers, juggling_modifiers
 from .personality import personality_modifiers
 from .stages import form_of
-from .types import Character, Modifier, Option
+from .types import Character, Modifier, Option, StatChecks
 
 
 def money_score(money: int) -> int:
@@ -53,29 +53,33 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     modifiers: list[Modifier] = []
 
     # Stats relevant to this option, averaged.
-    checks = option.get("checks", {})
+    stat_checks: StatChecks = option.get("checks", {})
 
-    if checks:
+    if stat_checks:
         total = sum(
             stat_score(stat, stat_value(character, stat)) * direction
-            for stat, direction in checks.items()
+            for stat, direction in stat_checks.items()
         )
-        skill = round(total / len(checks))
+        skill = round(total / len(stat_checks))
 
         if skill:
-            names = ", ".join(stat.capitalize() for stat in checks)
+            names = ", ".join(stat.capitalize() for stat in stat_checks)
             modifiers.append((names, skill))
 
     # The character's form (werewolves are strong, vampires charming...).
     form = form_of(character)
-    form_bonus = sum(amount for stat, amount in form.get("checks", {}).items() if stat in checks)
+    form_bonus = sum(
+        amount for stat, amount in form.get("checks", {}).items() if stat in stat_checks
+    )
 
     if form_bonus:
         modifiers.append((form["name"], form_bonus))
 
     # Traits that help with the stats being checked.
     for _, trait in traits_of(character):
-        bonus = sum(amount for stat, amount in trait.get("checks", {}).items() if stat in checks)
+        bonus = sum(
+            amount for stat, amount in trait.get("checks", {}).items() if stat in stat_checks
+        )
 
         if bonus:
             modifiers.append((trait["name"], bonus))
@@ -96,7 +100,7 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     modifiers += crossover_modifiers(option, character)
 
     # Fitness helps anything physical (options that check health).
-    if "health" in checks and "fitness" not in checks:
+    if "health" in stat_checks and "fitness" not in stat_checks:
         if character["fitness"] >= FIT_FROM:
             modifiers.append(("In great shape", FITNESS_ROLL_BONUS))
         elif character["fitness"] <= UNFIT_BELOW:

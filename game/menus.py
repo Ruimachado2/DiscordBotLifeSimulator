@@ -264,7 +264,7 @@ async def close_menu(bot, kind):
                 f"it can't happen any more ({'; '.join(report['blocked'])})."
             )
         else:
-            await channel.send(**dress_embed(result_embed(report), report["after"]))
+            await channel.send(**dress_embed(result_embed(report), report["character_after"]))
 
 
 async def remove_buttons(channel, message_id):
@@ -370,7 +370,7 @@ def result_embed(report):
     embed = discord.Embed(
         title=MENU_TEXT[report["kind"]]["done"].format(label=choice["label"]),
         description=(
-            f"**Votes:** {max(votes.values())} of {report['voters']}\n\n"
+            f"**Votes:** {max(votes.values())} of {report['voter_count']}\n\n"
             f"**Dice roll:** {result['roll']} {format_modifier(result['modifier'])} "
             f"= **{result['total']}**/20\n\n"
             f"**Outcome:** {result['outcome']}\n\n"
@@ -422,13 +422,13 @@ def result_embed(report):
     if result["sets"].get("income") is not None:
         embed.add_field(
             name=f"{EMOJI.JOB} Work",
-            value=f"Now earning **{report['after']['income']}** a day.",
+            value=f"Now earning **{report['character_after']['income']}** a day.",
             inline=False,
         )
 
     embed.add_field(
         name=f"{EMOJI.STATUS_UPDATE} Character status",
-        value=status_text(report["after"]),
+        value=status_text(report["character_after"]),
         inline=False,
     )
 

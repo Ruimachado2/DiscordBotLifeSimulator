@@ -5,7 +5,7 @@ character by hand (set).
 
 import database
 import engine
-from engine.types import DayReport, Event, Option, Possession
+from engine.types import DayReport, Event, Option, Possession, UserVotes, VoteCounts
 
 from . import session
 from .output import yellow
@@ -21,21 +21,23 @@ def log_note(text: str) -> None:
 def play(
     event: Event,
     options: list[Option],
-    index: int | None,
+    option_index: int | None,
     roll: int | None = None,
-    votes: dict[int, int] | None = None,
+    votes: VoteCounts | None = None,
 ) -> DayReport:
     """Play the day with the option picked (or typed votes), and print the results."""
 
-    if event.get("no_vote") and index is not None:
-        index = engine.no_vote_choice(event, database.get_character())
+    # Some events have a "no_vote" flag, which means the player's choice is overridden by a random pick.
+    # option_index = None -> would mean a skipped event.
+    if event.get("no_vote") and option_index is not None:
+        option_index = engine.no_vote_choice(event, database.get_character())
         votes = None
-        print(yellow(f"  No vote tonight: the moon picks {chr(65 + index)}."))
+        print(yellow(f"  No vote tonight: the moon picks {chr(65 + option_index)}."))
         log_note("No-vote event: the option was picked at random")
 
     stakes = engine.HIGH_STAKES_MULTIPLIER if session.STAKES else 1
     report = engine.play_day(
-        event, index, votes=votes, roll=roll, lucky=session.LUCKY, stakes=stakes
+        event, option_index, votes=votes, roll=roll, lucky=session.LUCKY, stakes=stakes
     )
     session.LUCKY = False
     session.STAKES = False
@@ -62,7 +64,7 @@ def play(
     return report
 
 
-def parse_votes(args: list[str], options: list[Option]) -> dict[int, int]:
+def parse_votes(args: list[str], options: list[Option]) -> VoteCounts:
     if len(args) != len(options):
         raise ValueError(f"give one number per option ({len(options)})")
     counts = [int(a) for a in args]
@@ -71,14 +73,14 @@ def parse_votes(args: list[str], options: list[Option]) -> dict[int, int]:
     return {i: c for i, c in enumerate(counts) if c > 0}
 
 
-def possess_counts(votes: dict[int, int], options: list[Option]) -> Possession | None:
+def possess_counts(votes: VoteCounts, options: list[Option]) -> Possession | None:
     """
     The possessed voter, for vote counts typed in the playtester: each
     vote counts as a voter (#1, #2...). Changes votes in place and
     returns the possession, or None.
     """
 
-    user_votes: dict[int, int] = {}
+    user_votes: UserVotes = {}
 
     for index, count in sorted(votes.items()):
         for _ in range(count):

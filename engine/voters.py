@@ -5,11 +5,11 @@ when it ends.
 
 from .data.constants import VOTER_AWARDS
 from .tokens import with_token_stats
-from .types import Option, RollResult, Row
+from .types import Option, RollResult, Row, UserVotes
 
 
 def credit_voters(
-    user_votes: dict[int, int],
+    user_votes: UserVotes,
     options: list[Option],
     winner: int | None,
     result: RollResult | None,

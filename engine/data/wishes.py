@@ -74,8 +74,8 @@ def went_up(field: str) -> Callable[[DayReport], bool]:
     """True when a field of the character (pets, income...) went up with the event."""
 
     def check(report: DayReport) -> bool:
-        before = cast(dict[str, Any], report["before"])
-        after = cast(dict[str, Any], report["after_event"])
+        before = cast(dict[str, Any], report["character_before"])
+        after = cast(dict[str, Any], report["character_after_event"])
         return bool(after[field] > before[field])
 
     return check
@@ -94,7 +94,8 @@ WANTS: dict[str, Wish] = {
         "emoji": "💘",
         "categories": ["relationships", "dating_disasters"],
         "check": lambda r: (
-            r["before"]["partner"] == "single" and r["after_event"]["partner"] != "single"
+            r["character_before"]["partner"] == "single"
+            and r["character_after_event"]["partner"] != "single"
         ),
         "conditions": {"partner": "single", "age": {"min": 16}},
     },
@@ -103,7 +104,8 @@ WANTS: dict[str, Wish] = {
         "emoji": "💍",
         "categories": ["relationships"],
         "check": lambda r: (
-            r["after_event"]["partner"] == "married" and r["before"]["partner"] != "married"
+            r["character_after_event"]["partner"] == "married"
+            and r["character_before"]["partner"] != "married"
         ),
         "conditions": {"partner": "dating"},
     },
@@ -130,7 +132,9 @@ WANTS: dict[str, Wish] = {
         "text": "Wants to strike it rich",
         "emoji": "💰",
         "categories": ["money_madness"],
-        "check": lambda r: r["after_event"]["money"] - r["before"]["money"] >= 50,
+        "check": lambda r: (
+            r["character_after_event"]["money"] - r["character_before"]["money"] >= 50
+        ),
     },
     "adventure": {
         "text": "Wants an adventure abroad",
@@ -150,7 +154,8 @@ WANTS: dict[str, Wish] = {
         "emoji": "🏠",
         "categories": ["home_life"],
         "check": lambda r: (
-            r["before"]["living"] == "parents" and r["after_event"]["living"] != "parents"
+            r["character_before"]["living"] == "parents"
+            and r["character_after_event"]["living"] != "parents"
         ),
         "conditions": {"living": "parents"},
     },
@@ -245,7 +250,9 @@ FEARS: dict[str, Wish] = {
         "text": "Afraid of going broke",
         "emoji": "💸",
         "categories": ["money_madness"],
-        "check": lambda r: r["before"]["money"] >= 0 > r["after_event"]["money"],
+        "check": lambda r: (
+            r["character_before"]["money"] >= 0 > r["character_after_event"]["money"]
+        ),
         "conquer": beat("money_madness"),
     },
     "heartbreak": {
@@ -253,7 +260,8 @@ FEARS: dict[str, Wish] = {
         "emoji": "💔",
         "categories": ["relationships", "dating_disasters"],
         "check": lambda r: (
-            r["before"]["partner"] != "single" and r["after_event"]["partner"] == "single"
+            r["character_before"]["partner"] != "single"
+            and r["character_after_event"]["partner"] == "single"
         ),
         "conquer": beat("relationships"),
         "conditions": {"partner": ["dating", "married"]},
@@ -262,7 +270,9 @@ FEARS: dict[str, Wish] = {
         "text": "Afraid of hospitals",
         "emoji": "🏥",
         "categories": ["sports_and_competitions", "fitness"],
-        "check": lambda r: r["before"]["health"] > 30 >= r["after_event"]["health"],
+        "check": lambda r: (
+            r["character_before"]["health"] > 30 >= r["character_after_event"]["health"]
+        ),
         "conquer": beat("sports_and_competitions", "fitness"),
     },
     "family": {

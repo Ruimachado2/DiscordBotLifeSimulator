@@ -14,7 +14,7 @@ from .data.personality import (
     SCORE_MAX,
     SCORE_MIN,
 )
-from .types import Character, Event, Modifier, Option, Scores
+from .types import Character, Event, Modifier, Option, Scores, StatChecks
 
 # The special effects a scale can have, per point of score (data/personality.py).
 PersonalityEffect = Literal["wages", "lifestyle", "treat_joy", "lonely_below"]
@@ -108,7 +108,7 @@ def personality_modifiers(option: Option, character: Character, difficulty: str)
     easy options.
     """
 
-    checks = option.get("checks", {})
+    stat_checks: StatChecks = option.get("checks", {})
     modifiers: list[Modifier] = []
 
     for scale, score in personality_of(character).items():
@@ -116,7 +116,7 @@ def personality_modifiers(option: Option, character: Character, difficulty: str)
         amount = sum(
             per_point * score
             for stat, per_point in info.get("checks", {}).items()
-            if stat in checks
+            if stat in stat_checks
         )
 
         if difficulty == "hard":
