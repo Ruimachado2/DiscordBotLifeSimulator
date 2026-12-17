@@ -8,12 +8,12 @@ juggling them makes romance harder.
 import database
 
 from .data.constants import (
-    AFFAIR_STRESS_MAX,
     AFFAIR_STRESS_PER_DAY,
+    AFFAIR_STRESS_PER_DAY_MAX,
     JUGGLING_CATEGORIES,
-    JUGGLING_PENALTY,
+    JUGGLING_PENALTY_PER_LOVER,
     LOVER_PER_DAY,
-    WILD,
+    WILD_MARK,
 )
 from .data.personality import (
     COMPATIBILITY,
@@ -99,7 +99,7 @@ def partners_added(option: Option, character: Character) -> int:
 
 def juggling_modifiers(option: Option, character: Character) -> list[Modifier]:
     """
-    [(reason, amount)]: -JUGGLING_PENALTY for every partner beyond the
+    [(reason, amount)]: -JUGGLING_PENALTY_PER_LOVER for every partner beyond the
     first, on romance events and on any option that adds a partner
     (counting the one it adds). Wild, so it isn't capped.
     """
@@ -117,7 +117,7 @@ def juggling_modifiers(option: Option, character: Character) -> list[Modifier]:
     if extra <= 0:
         return []
 
-    return [(f"{WILD} Juggling {count + added} partners", -JUGGLING_PENALTY * extra)]
+    return [(f"{WILD_MARK} Juggling {count + added} partners", -JUGGLING_PENALTY_PER_LOVER * extra)]
 
 
 def lover_upkeep(character: Character) -> list[Upkeep]:
@@ -132,7 +132,7 @@ def lover_upkeep(character: Character) -> list[Upkeep]:
 
     if has_affair(character):
         effects["stress"] = effects.get("stress", 0) + min(
-            AFFAIR_STRESS_MAX, AFFAIR_STRESS_PER_DAY * lovers
+            AFFAIR_STRESS_PER_DAY_MAX, AFFAIR_STRESS_PER_DAY * lovers
         )
         reason = "Keeping a secret lover" if lovers == 1 else f"Keeping {lovers} secret lovers"
     else:

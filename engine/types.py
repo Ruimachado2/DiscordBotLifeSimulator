@@ -565,7 +565,7 @@ class Place(Trait):
     emoji: str
     abroad: NotRequired[bool]
     """Life at home goes on without them: no wages from the home job (lost after
-    JOB_WAITS_DAYS), and missing the family."""
+    DAYS_AWAY_TO_LOSE_JOB), and missing the family."""
     time_stands_still: NotRequired[bool]
     """No time passes at home: no ageing, no wages, rent or family costs, and
     follow-ups at home wait."""
@@ -615,7 +615,7 @@ class TokenAction(TypedDict):
     """What it was aimed at: a spell's flag..."""
     until_day: int | None
     """A spell's last day (-1 once it ended)."""
-    name: str | None
+    player_name: str | None
     """The player's name."""
 
 

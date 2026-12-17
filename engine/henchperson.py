@@ -12,16 +12,16 @@ import random
 
 import database
 
-from .data.constants import FAILURE
+from .data.constants import HIGH_FAILURE
 from .data.emojis import EMOJI
 from .data.henchperson import (
     HENCH_FLAG,
-    HENCH_LOYALTY,
     HENCH_LOYALTY_DOWN,
     HENCH_LOYALTY_MAX,
     HENCH_LOYALTY_UP,
     HENCH_NAMES,
-    QUIT_TAKES,
+    HENCH_STARTING_LOYALTY,
+    MONEY_HENCH_TAKES_ON_QUITTING,
 )
 from .effects import apply_flag_changes
 from .rolls import narrative
@@ -44,7 +44,7 @@ def sync_henchperson(character: Character) -> Henchperson | None:
         return None
 
     if hench is None:
-        hench = {"name": random.choice(HENCH_NAMES), "loyalty": HENCH_LOYALTY}
+        hench = {"name": random.choice(HENCH_NAMES), "loyalty": HENCH_STARTING_LOYALTY}
 
     change = flags.count(HENCH_LOYALTY_UP) - flags.count(HENCH_LOYALTY_DOWN)
 
@@ -83,7 +83,7 @@ def take_the_fall(option: Option, result: RollResult, character: Character) -> s
 
     hench = sync_henchperson(character)
 
-    if hench is None or result["level"] > FAILURE:
+    if hench is None or result["level"] > HIGH_FAILURE:
         return None
 
     name = hench["name"]
@@ -100,10 +100,10 @@ def take_the_fall(option: Option, result: RollResult, character: Character) -> s
 
     if hench["loyalty"] <= 0:
         _leave()
-        database.update_character({"money": -QUIT_TAKES})
+        database.update_character({"money": -MONEY_HENCH_TAKES_ON_QUITTING})
         return (
             f"{EMOJI.HENCHPERSON} {name} took the fall one last time, then quit on the spot "
-            f"and took {QUIT_TAKES} money of petty cash with them."
+            f"and took {MONEY_HENCH_TAKES_ON_QUITTING} money of petty cash with them."
         )
 
     database.set_henchperson(name, hench["loyalty"])

@@ -139,8 +139,8 @@ def set_field(field: str, value: str) -> None:
         return
 
     if field == "partner":
-        if value not in engine.PARTNER:
-            raise ValueError(f"partner must be one of {', '.join(engine.PARTNER)}")
+        if value not in engine.PARTNER_STATUSES:
+            raise ValueError(f"partner must be one of {', '.join(engine.PARTNER_STATUSES)}")
         database.set_character(partner=value)
         return
 
@@ -151,8 +151,8 @@ def set_field(field: str, value: str) -> None:
         return
 
     if field == "living":
-        if value not in engine.LIVING:
-            raise ValueError(f"living must be one of {', '.join(engine.LIVING)}")
+        if value not in engine.HOUSING:
+            raise ValueError(f"living must be one of {', '.join(engine.HOUSING)}")
         database.set_character(living=value)
         return
 
@@ -173,7 +173,7 @@ def set_field(field: str, value: str) -> None:
     if field in engine.BOUNDED_STATS:
         number = max(0, min(100, number))
     if field == "tokens":
-        number = max(0, min(engine.TOKENS_MAX, number))
+        number = max(0, min(engine.COMMUNITY_TOKENS_MAX, number))
     database.set_character(**{field: number})
     if field == "age":
         database.set_character(year_day=0)

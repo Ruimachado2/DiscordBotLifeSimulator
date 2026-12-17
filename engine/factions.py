@@ -8,7 +8,7 @@ from typing import cast
 
 import database
 
-from .data.constants import CRITICAL_FAILURE, CRITICAL_SUCCESS, MIXED_SUCCESS
+from .data.constants import CRITICAL_FAILURE, CRITICAL_SUCCESS, MILD_SUCCESS
 from .data.emojis import EMOJI
 from .data.factions import FACTIONS, REP_MAX, REP_MIN, REP_WORDS
 from .types import Event, RollResult
@@ -36,7 +36,7 @@ def outcome_rep(level: int) -> int:
 
     if level >= CRITICAL_SUCCESS:
         return 2
-    if level >= MIXED_SUCCESS:
+    if level >= MILD_SUCCESS:
         return 1
     if level <= CRITICAL_FAILURE:
         return -2
@@ -70,11 +70,11 @@ def apply_rep_changes(changes: dict[str, int]) -> list[tuple[str, int, int]]:
     done = []
 
     for key, amount in changes.items():
-        after = max(REP_MIN, min(REP_MAX, current[key] + amount))
+        standing_after = max(REP_MIN, min(REP_MAX, current[key] + amount))
 
-        if after != current[key]:
-            database.set_reputation(key, after)
-            done.append((key, current[key], after))
+        if standing_after != current[key]:
+            database.set_reputation(key, standing_after)
+            done.append((key, current[key], standing_after))
 
     return done
 
@@ -90,11 +90,11 @@ def rep_change_text(changes: list[tuple[str, int, int]]) -> list[str]:
 
     lines = []
 
-    for key, before, after in changes:
+    for key, standing_before, standing_after in changes:
         faction = FACTIONS[key]
-        arrow = EMOJI.STANDING_UP if after > before else EMOJI.STANDING_DOWN
+        arrow = EMOJI.STANDING_UP if standing_after > standing_before else EMOJI.STANDING_DOWN
         lines.append(
-            f"{arrow} {faction['emoji']} {faction['name']}: {after:+d} ({rep_word(after)})"
+            f"{arrow} {faction['emoji']} {faction['name']}: {standing_after:+d} ({rep_word(standing_after)})"
         )
 
     return lines

@@ -86,20 +86,20 @@ def crossover_weights(character: Character) -> dict[str, float]:
 # -----------------------------------
 
 
-def reaction_triggers(report: DayReport, after: Character) -> list[str]:
+def reaction_triggers(report: DayReport, character_after: Character) -> list[str]:
     """The big changes today that people could react to, in REACTION_TRIGGERS order."""
 
-    before = report["character_before"]
-    gained = set(after["flags"]) - set(before["flags"])
+    character_before = report["character_before"]
+    gained = set(character_after["flags"]) - set(character_before["flags"])
     happened = {
         "mutation": any(flag.startswith("mut_") for flag in gained),
-        "form": after["form"] != before["form"],
+        "form": character_after["form"] != character_before["form"],
         "gone_mad": "gone_mad" in gained,
         "depressed": report["depression"] == "started",
         "meltdown": bool(report["event"].get("meltdown")),
-        "lost_job": before["income"] > 0 and after["income"] == 0,
-        "lover": after["lovers"] > before["lovers"],
-        "home": before["place"] != HOME and after["place"] == HOME,
+        "lost_job": character_before["income"] > 0 and character_after["income"] == 0,
+        "lover": character_after["lovers"] > character_before["lovers"],
+        "home": character_before["place"] != HOME and character_after["place"] == HOME,
     }
 
     return [trigger for trigger in REACTION_TRIGGERS if happened[trigger]]
@@ -120,23 +120,23 @@ def reaction_card(trigger: str, character: Character) -> str | None:
     return random.choice(fitting)["id"] if fitting else None
 
 
-def book_reaction(report: DayReport, after: Character) -> str | None:
+def book_reaction(report: DayReport, character_after: Character) -> str | None:
     """
     Maybe book someone's reaction to today's big change for tomorrow
     (after is the character on the new day). Returns the card's id.
     """
 
-    triggers = reaction_triggers(report, after)
+    triggers = reaction_triggers(report, character_after)
 
     if not triggers or random.random() >= REACTION_CHANCE:
         return None
 
     for trigger in triggers:
-        card = reaction_card(trigger, after)
+        card = reaction_card(trigger, character_after)
 
         if card:
-            database.schedule_event(card, after["day"])
-            report["scheduled"].append((card, after["day"]))
+            database.schedule_event(card, character_after["day"])
+            report["scheduled"].append((card, character_after["day"]))
             return card
 
     return None

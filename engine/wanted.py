@@ -13,7 +13,7 @@ import database
 from events import EVENTS
 
 from .data.emojis import EMOJI
-from .data.wanted import AMBUSH_BASE, AMBUSH_MAX, AMBUSH_PER_ESCAPE, HUNTERS
+from .data.wanted import AMBUSH_BASE_CHANCE, AMBUSH_CHANCE_PER_ESCAPE, AMBUSH_MAX_CHANCE, HUNTERS
 from .options import meets_conditions, real_options
 from .stages import fits_age, fits_form
 from .types import Character, Event
@@ -43,7 +43,7 @@ def ambush_chance(hunter: str) -> float:
     """
 
     survived = database.count_events(event["id"] for event in ambush_cards(hunter))
-    return min(AMBUSH_MAX, AMBUSH_BASE + survived * AMBUSH_PER_ESCAPE)
+    return min(AMBUSH_MAX_CHANCE, AMBUSH_BASE_CHANCE + survived * AMBUSH_CHANCE_PER_ESCAPE)
 
 
 def ambush_event(character: Character) -> Event | None:

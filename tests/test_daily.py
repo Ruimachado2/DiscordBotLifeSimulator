@@ -24,19 +24,19 @@ def test_no_debt_no_toll(character: Character) -> None:
 def test_small_debt_is_a_small_toll(character: Character) -> None:
     character["income"] = 10
 
-    for owed in (1, engine.SMALL_DEBT):
+    for owed in (1, engine.SMALL_DEBT_LIMIT):
         lines = engine.debt_upkeep(character, -owed)
-        assert lines == [("A little in debt", dict(engine.SMALL_DEBT_TOLL))]
+        assert lines == [("A little in debt", dict(engine.SMALL_DEBT_TOLL_PER_DAY))]
 
 
 def test_deeper_debt_is_the_full_toll(character: Character) -> None:
     character["income"] = 10
-    lines = engine.debt_upkeep(character, -(engine.SMALL_DEBT + 1))
-    assert lines == [("In debt", dict(engine.DEBT_TOLL))]
+    lines = engine.debt_upkeep(character, -(engine.SMALL_DEBT_LIMIT + 1))
+    assert lines == [("In debt", dict(engine.DEEP_DEBT_TOLL_PER_DAY))]
 
 
 def test_deep_debt_weighs_more_than_small_debt() -> None:
-    assert engine.DEBT_TOLL["stress"] > engine.SMALL_DEBT_TOLL["stress"]
+    assert engine.DEEP_DEBT_TOLL_PER_DAY["stress"] > engine.SMALL_DEBT_TOLL_PER_DAY["stress"]
 
 
 def test_debt_stops_adding_stress_at_the_cap(character: Character) -> None:
@@ -55,7 +55,7 @@ def test_debt_stops_adding_stress_at_the_cap(character: Character) -> None:
 def test_debt_still_costs_happiness_at_the_cap(character: Character) -> None:
     character["stress"] = 100
     changes = toll(engine.debt_upkeep(character, -500), "In debt")
-    assert changes == {"happiness": engine.DEBT_TOLL["happiness"]}
+    assert changes == {"happiness": engine.DEEP_DEBT_TOLL_PER_DAY["happiness"]}
 
 
 def test_parents_help_a_broke_character_at_home(character: Character) -> None:
@@ -94,18 +94,18 @@ def test_no_housing_benefit_with_a_job(character: Character) -> None:
 
 def test_items_stop_costing_deep_in_debt(character: Character) -> None:
     character["flags"] = ["item_car", "item_season_ticket", "item_gaming_pc"]
-    character["money"] = engine.ITEMS_UNPAID_BELOW
+    character["money"] = engine.MONEY_TO_STOP_PAYING_ITEMS
     paid = [name for name, _ in engine.item_upkeep(character)]
     assert len(paid) == 3
 
-    character["money"] = engine.ITEMS_UNPAID_BELOW - 1
+    character["money"] = engine.MONEY_TO_STOP_PAYING_ITEMS - 1
     unpaid = dict(engine.item_upkeep(character))
     assert unpaid == {"Gaming PC": {"social": -1}}
 
 
 def test_parents_help_can_ease_deep_debt_to_small(character: Character) -> None:
     character["living"] = "parents"
-    owed = engine.SMALL_DEBT + engine.PARENTS_HELP_PER_DAY
+    owed = engine.SMALL_DEBT_LIMIT + engine.PARENTS_HELP_PER_DAY
     lines = engine.debt_upkeep(character, -owed)
 
     assert toll(lines, "A little in debt") is not None
@@ -133,13 +133,13 @@ def test_no_job_no_clever_bonus(character: Character) -> None:
 def test_brains_pay_only_past_the_threshold(character: Character) -> None:
     character["income"] = 100
 
-    character["intelligence"] = 50 + engine.SMART_WORK_THRESHOLD - 1
+    character["intelligence"] = 50 + engine.INTELLIGENCE_GAP_TO_CHANGE_WAGES - 1
     assert engine.smart_work_bonus(character) == 0
 
-    character["intelligence"] = 50 + engine.SMART_WORK_THRESHOLD + 15
+    character["intelligence"] = 50 + engine.INTELLIGENCE_GAP_TO_CHANGE_WAGES + 15
     assert engine.smart_work_bonus(character) > 0
 
-    character["intelligence"] = 50 - engine.SMART_WORK_THRESHOLD - 15
+    character["intelligence"] = 50 - engine.INTELLIGENCE_GAP_TO_CHANGE_WAGES - 15
     assert engine.smart_work_bonus(character) < 0
 
 
@@ -153,8 +153,8 @@ def test_drift_pulls_towards_normal_without_overshooting() -> None:
 
 
 def test_drift_is_gentle_close_to_normal() -> None:
-    far = engine.drift_change(50 - engine.DRIFT_DISTANCE * 2, 50, 0.5)
-    near = engine.drift_change(50 - engine.DRIFT_DISTANCE // 5, 50, 0.5)
+    far = engine.drift_change(50 - engine.DISTANCE_TO_DRIFT_AT_FULL_RATE * 2, 50, 0.5)
+    near = engine.drift_change(50 - engine.DISTANCE_TO_DRIFT_AT_FULL_RATE // 5, 50, 0.5)
     assert far > near >= 0
 
 
@@ -168,12 +168,14 @@ def test_owing_money_shows_in_the_daily_upkeep(character: Character) -> None:
 
 
 def test_no_old_age_deaths_when_young_or_ageless() -> None:
-    assert engine.old_age_death_chance(engine.OLD_AGE_FROM - 1) == 0
-    assert engine.old_age_death_chance(engine.OLD_AGE_FROM + 10, "vampire") == 0
+    assert engine.old_age_death_chance(engine.AGE_TO_RISK_OLD_AGE_DEATH - 1) == 0
+    assert engine.old_age_death_chance(engine.AGE_TO_RISK_OLD_AGE_DEATH + 10, "vampire") == 0
 
 
 def test_old_age_gets_likelier_every_year() -> None:
-    chances = [engine.old_age_death_chance(age) for age in range(engine.OLD_AGE_FROM, 95)]
+    chances = [
+        engine.old_age_death_chance(age) for age in range(engine.AGE_TO_RISK_OLD_AGE_DEATH, 95)
+    ]
 
     assert chances[0] > 0
     assert chances == sorted(chances)
@@ -184,7 +186,9 @@ def test_old_age_gets_likelier_every_year() -> None:
 
 
 def _depressed_good_day(character: Character) -> None:
-    character.update(flags=["depressed"], gloom=6, happiness=engine.RECOVERY_HAPPINESS, stress=0)
+    character.update(
+        flags=["depressed"], gloom=6, happiness=engine.HAPPINESS_FOR_GOOD_DAY, stress=0
+    )
 
 
 def _meet_the_bunny_man() -> None:
@@ -198,7 +202,7 @@ def test_good_days_lift_less_gloom_with_the_bunny_man(character: Character) -> N
     _meet_the_bunny_man()
     with_him = engine.next_gloom(character)
 
-    assert without == 6 - engine.GOOD_DAY_RELIEF
+    assert without == 6 - engine.GLOOM_LIFTED_ON_GOOD_DAY
     assert with_him == without + engine.BUNNY_RELIEF_CUT
 
 
@@ -207,7 +211,7 @@ def test_the_bunny_man_stops_taunting_once_gone(character: Character) -> None:
     _meet_the_bunny_man()
     engine.apply_cast_changes({engine.BUNNY: "gone"})
 
-    assert engine.next_gloom(character) == 6 - engine.GOOD_DAY_RELIEF
+    assert engine.next_gloom(character) == 6 - engine.GLOOM_LIFTED_ON_GOOD_DAY
 
 
 def test_the_bunny_man_makes_the_way_out_harder(character: Character) -> None:

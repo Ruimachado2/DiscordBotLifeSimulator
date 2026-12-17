@@ -2,7 +2,7 @@
 Personal tokens (engine/tokens.py): each player's own tokens and how
 the character feels about them (favour), for the current life only.
 
-Players earn a token for every INTERACTIONS_PER_TOKEN things they do in
+Players earn a token for every INTERACTIONS_TO_GET_TOKEN things they do in
 the game (a poll vote, a vote in the shop or an activity, opening one),
 holding at most PERSONAL_TOKENS_MAX. They spend them with /token: one
 action a day each, always announced with their name.
@@ -27,53 +27,53 @@ few days:
 
 from ..types import Spell
 
-INTERACTIONS_PER_TOKEN = 10
+INTERACTIONS_TO_GET_TOKEN = 10
 PERSONAL_TOKENS_MAX = 3
 
 FAVOUR_MIN = -5
 FAVOUR_MAX = 5
 
-# At DISLIKED_AT favour or less a player's vote counts DISLIKED_VOTE, and
-# they are POSSESSION_DISLIKED times as likely to be possessed. At
-# FAVOURED_AT or more they win ties.
-DISLIKED_AT = -3
-DISLIKED_VOTE = 0.5
-POSSESSION_DISLIKED = 3
-FAVOURED_AT = 3
+# At FAVOUR_TO_BE_DISLIKED favour or less a player's vote counts DISLIKED_VOTE_WEIGHT, and
+# they are DISLIKED_POSSESSION_FACTOR times as likely to be possessed. At
+# FAVOUR_TO_BE_FAVOURED or more they win ties.
+FAVOUR_TO_BE_DISLIKED = -3
+DISLIKED_VOTE_WEIGHT = 0.5
+DISLIKED_POSSESSION_FACTOR = 3
+FAVOUR_TO_BE_FAVOURED = 3
 
-# Loud voice: the player's vote counts LOUD_WEIGHT times in today's poll.
+# Loud voice: the player's vote counts LOUD_VOTE_WEIGHT times in today's poll.
 # If what they shouted for wins and then fails, the character blames
 # them (LOUD_BLAMED_FAVOUR).
-LOUD_WEIGHT = 2
+LOUD_VOTE_WEIGHT = 2
 LOUD_BLAMED_FAVOUR = -1
 
 # Sponsor an option: SPONSOR_BONUS to its roll if it wins, at most
-# SPONSOR_MAX from every sponsor together. If it then succeeds the
+# SPONSOR_BONUS_MAX from every sponsor together. If it then succeeds the
 # sponsor gains SPONSOR_FAVOUR, and if it fails they lose it.
 SPONSOR_BONUS = 1
-SPONSOR_MAX = 2
+SPONSOR_BONUS_MAX = 2
 SPONSOR_FAVOUR = 1
 
 # Name it: a player picks the name of the next partner, baby or pet
 # (NAMEABLE: {names key: what players call it}). When the name is used
-# the character loves it: NAMED_FAVOUR. Names are NAME_LENGTH at most.
+# the character loves it: NAMED_FAVOUR. Names are NAME_MAX_LENGTH at most.
 NAMEABLE = {"partner": "partner", "children": "baby", "pets": "pet"}
 NAMED_FAVOUR = 1
-NAME_LENGTH = 24
+NAME_MAX_LENGTH = 24
 
 # Exorcise: the player can't be possessed today, and the newest curse on
 # the character is lifted (EXORCISE_FAVOUR if there was one).
 EXORCISE_FAVOUR = 1
 
-# Donate: DONATE_COST personal tokens become one community token (if the
-# community has fewer than TOKENS_MAX). Generous: DONATE_FAVOUR.
-DONATE_COST = 3
+# Donate: PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN personal tokens become one community token (if the
+# community has fewer than COMMUNITY_TOKENS_MAX). Generous: DONATE_FAVOUR.
+PERSONAL_TOKENS_TO_GET_COMMUNITY_TOKEN = 3
 DONATE_FAVOUR = 2
 
 # Hexes: tokens spent on another player instead of the character
 # (engine/hexes.py). Each player can be hexed once a day. Whoever is
 # hexed gets a free revenge hex on whoever did it, for REVENGE_DAYS.
-# Steal works on a D20 of STEAL_ROLL or more; otherwise the thief is
+# Steal works on a D20 of ROLL_TO_STEAL or more; otherwise the thief is
 # caught and the token goes to their target.
 HEXES = {
     "possess": ("👻", "Possess", "their vote is turned round in today's poll"),
@@ -82,15 +82,15 @@ HEXES = {
     "steal": ("🦝", "Steal", "try to take one of their tokens"),
 }
 REVENGE_DAYS = 2
-STEAL_ROLL = 11
+ROLL_TO_STEAL = 11
 
 # How spells change the caster's favour.
 BLESS_FAVOUR = 1
 CURSE_FAVOUR = -2
 
-# A natural CURSE_BREAKS_ON on the day's roll breaks every curse and
+# A natural ROLL_TO_BREAK_CURSES on the day's roll breaks every curse and
 # sends it back: each caster loses all their tokens and BACKFIRE_FAVOUR.
-CURSE_BREAKS_ON = 20
+ROLL_TO_BREAK_CURSES = 20
 BACKFIRE_FAVOUR = -1
 
 # What each favour is called, from the lowest up: the first entry whose

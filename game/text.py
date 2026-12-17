@@ -27,7 +27,7 @@ def describe_changes(changes):
 def status_text(character):
     """The character sheet, shared by the results and /status."""
 
-    living, rent = engine.LIVING.get(character["living"], (character["living"], 0))
+    living, rent = engine.HOUSING.get(character["living"], (character["living"], 0))
 
     lines = [f"{STAT_LABELS[stat]}: {character[stat]}/100" for stat in engine.BOUNDED_STATS]
 

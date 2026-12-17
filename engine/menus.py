@@ -18,7 +18,7 @@ import database
 from events import EVENTS, get_event
 
 from .cast import apply_cast_changes
-from .data.constants import MENU_MAJORITY, MENUS
+from .data.constants import MENUS, VOTE_SHARE_TO_PICK_MENU_CHOICE
 from .effects import apply_flag_changes
 from .experiences import apply_experience_changes
 from .factions import apply_rep_changes, rep_changes
@@ -115,14 +115,14 @@ def menu_options(kind: str, character: Character, keys: list[str] | None = None)
 
 def menu_winner(votes: VoteCounts) -> int | None:
     """
-    The option more than MENU_MAJORITY of the votes picked, or None when
+    The option more than VOTE_SHARE_TO_PICK_MENU_CHOICE of the votes picked, or None when
     nothing has a majority (or nobody voted).
     """
 
     total = sum(votes.values())
 
     for index, count in votes.items():
-        if total and count > total * MENU_MAJORITY:
+        if total and count > total * VOTE_SHARE_TO_PICK_MENU_CHOICE:
             return index
 
     return None
@@ -145,14 +145,14 @@ def take_choice(
     nothing changes then.
     """
 
-    before = database.get_character()
+    character_before = database.get_character()
 
     report: MenuReport = {
         "kind": kind,
         "choice": choice,
-        "character_before": before,
-        "character_after": before,  # the character after the choice, filled in below
-        "blocked": option_blockers(choice, before),
+        "character_before": character_before,
+        "character_after": character_before,  # the character after the choice, filled in below
+        "blocked": option_blockers(choice, character_before),
         "result": None,
         "flag_changes": [],
         "combos": [],
@@ -164,11 +164,11 @@ def take_choice(
     }
 
     if report["blocked"]:
-        report["character_after"] = before
+        report["character_after"] = character_before
         return report
 
-    extra = vote_modifiers(votes, winner, before["vote_streak"]) if votes else []
-    result = resolve_option(choice, before, roll=roll, extra_modifiers=extra)
+    extra = vote_modifiers(votes, winner, character_before["vote_streak"]) if votes else []
+    result = resolve_option(choice, character_before, roll=roll, extra_modifiers=extra)
 
     database.update_character(result["effects"])
 
@@ -182,7 +182,7 @@ def take_choice(
 
     apply_cast_changes(result["cast_changes"])
     report["experience_changes"] = apply_experience_changes(
-        result["experience_changes"], before["day"]
+        result["experience_changes"], character_before["day"]
     )
 
     # Standing with the factions: the choice's own "rep", and its card's
@@ -193,15 +193,15 @@ def take_choice(
         report["rep_changes"] = apply_rep_changes(rep_changes(card, result))
 
     sync_henchperson(database.get_character())  # a henchperson just hired gets a name
-    report["combos"] = sync_moodlets(result["flag_changes"], starts=before["day"])
+    report["combos"] = sync_moodlets(result["flag_changes"], starts=character_before["day"])
 
     if result["followup"]:
-        day = before["day"] + result["followup"]["in_days"]
+        day = character_before["day"] + result["followup"]["in_days"]
         database.schedule_event(result["followup"]["event"], day)
         report["scheduled"].append((result["followup"]["event"], day))
 
     database.save_history(
-        before["day"],
+        character_before["day"],
         choice["event_id"],
         MENUS[kind]["title"],
         choice["label"],
@@ -209,7 +209,7 @@ def take_choice(
         result["roll"],
         result["outcome"],
         voters=report["voter_count"],
-        age=before["age"],
+        age=character_before["age"],
     )
 
     report["result"] = result

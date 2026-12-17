@@ -13,7 +13,7 @@ import database
 import engine
 from engine.types import Character, Option
 
-SUCCESSES = (engine.MIXED_SUCCESS, engine.SUCCESS, engine.CRITICAL_SUCCESS)
+SUCCESSES = (engine.MILD_SUCCESS, engine.HIGH_SUCCESS, engine.CRITICAL_SUCCESS)
 
 
 def make_option(**extra: object) -> Option:
@@ -52,14 +52,14 @@ def test_natural_twenty_is_always_an_extreme_success() -> None:
 @pytest.mark.parametrize(
     ("total", "level"),
     [
-        (2, engine.FAILURE),
-        (5, engine.FAILURE),
-        (6, engine.PARTIAL_FAILURE),
-        (9, engine.PARTIAL_FAILURE),
-        (10, engine.MIXED_SUCCESS),
-        (14, engine.MIXED_SUCCESS),
-        (15, engine.SUCCESS),
-        (19, engine.SUCCESS),
+        (2, engine.HIGH_FAILURE),
+        (5, engine.HIGH_FAILURE),
+        (6, engine.MILD_FAILURE),
+        (9, engine.MILD_FAILURE),
+        (10, engine.MILD_SUCCESS),
+        (14, engine.MILD_SUCCESS),
+        (15, engine.HIGH_SUCCESS),
+        (19, engine.HIGH_SUCCESS),
     ],
 )
 def test_outcome_level_boundaries(total: int, level: int) -> None:
@@ -166,13 +166,13 @@ def test_follow_up_depends_on_success(character: Character) -> None:
 
 
 def test_unanimous_vote_gets_the_bonus() -> None:
-    voters = engine.UNANIMOUS_MIN_VOTERS
+    voters = engine.VOTERS_TO_GET_UNANIMOUS_BONUS
     modifiers = engine.vote_modifiers({0: voters, 1: 0}, winner=0, streak=0)
     assert ("The community agrees", engine.UNANIMOUS_BONUS) in modifiers
 
 
 def test_too_few_voters_for_the_unanimous_bonus() -> None:
-    voters = engine.UNANIMOUS_MIN_VOTERS - 1
+    voters = engine.VOTERS_TO_GET_UNANIMOUS_BONUS - 1
     modifiers = engine.vote_modifiers({0: voters}, winner=0, streak=0)
     assert not any(amount == engine.UNANIMOUS_BONUS and "agrees" in r for r, amount in modifiers)
 
@@ -188,11 +188,15 @@ def test_clear_majority_is_not_torn() -> None:
 
 
 def test_turnout_streak_bonus_starts_at_streak_days() -> None:
-    before = engine.vote_modifiers({0: 10, 1: 1}, winner=0, streak=engine.STREAK_DAYS - 1)
-    after = engine.vote_modifiers({0: 10, 1: 1}, winner=0, streak=engine.STREAK_DAYS)
+    before = engine.vote_modifiers(
+        {0: 10, 1: 1}, winner=0, streak=engine.STREAK_DAYS_TO_GET_BONUS - 1
+    )
+    after = engine.vote_modifiers({0: 10, 1: 1}, winner=0, streak=engine.STREAK_DAYS_TO_GET_BONUS)
 
     assert before == []
-    assert after == [(f"Turnout streak ({engine.STREAK_DAYS} days)", engine.STREAK_BONUS)]
+    assert after == [
+        (f"Turnout streak ({engine.STREAK_DAYS_TO_GET_BONUS} days)", engine.STREAK_BONUS)
+    ]
 
 
 def test_most_votes_wins() -> None:
@@ -208,7 +212,7 @@ def test_ties_are_settled_at_random() -> None:
 
 
 def test_disliked_players_count_for_less(game: None) -> None:
-    database.set_player(11, favour=engine.DISLIKED_AT)
+    database.set_player(11, favour=engine.FAVOUR_TO_BE_DISLIKED)
 
     # One disliked vote against one ordinary vote: no tie, the ordinary one wins.
     winner, tied = engine.pick_poll_winner({11: 0, 13: 1})
@@ -216,7 +220,7 @@ def test_disliked_players_count_for_less(game: None) -> None:
 
 
 def test_favoured_player_wins_a_tie(game: None) -> None:
-    database.set_player(21, favour=engine.FAVOURED_AT)
+    database.set_player(21, favour=engine.FAVOUR_TO_BE_FAVOURED)
 
     random.seed(5)
     for _ in range(30):

@@ -1,7 +1,7 @@
 """
 Health scares: what can happen overnight in old age (engine/twilight.py).
 Each is (what players read, what it does). One is picked at random when
-a scare happens; the chance is set in constants.py (SCARE_CHANCE...).
+a scare happens; the chance is set in constants.py (SCARE_BASE_CHANCE...).
 """
 
 from ..types import Changes

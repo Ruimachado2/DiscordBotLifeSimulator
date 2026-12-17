@@ -18,13 +18,13 @@ import database
 
 from .data.constants import MAX_OPTIONS, MENUS
 from .data.demon import (
+    DAYS_WITHOUT_CHANGE_TO_SUMMON_DEMON,
     DEMON_EMOJI,
     DEMON_FLAG,
     DEMON_LOSS_MULTIPLIER,
     DEMON_NAME,
     DEMON_OPTION,
     DEMON_OPTION_CHANCE,
-    DEMON_RUT_DAYS,
     DEMON_WIN_MULTIPLIER,
     PRANKS,
 )
@@ -98,40 +98,42 @@ def demon_pranks(character: Character) -> list[Upkeep]:
     return [(f"{DEMON_EMOJI} {text}", dict(changes))]
 
 
-def big_change(report: DayReport, after: Character, triggers: list[str]) -> bool:
+def big_change(report: DayReport, character_after: Character, triggers: list[str]) -> bool:
     """
     Did the character's life change in a big way today? triggers is the
     day's reaction triggers (crossovers.reaction_triggers): a mutation, a
     meltdown, a new lover... plus any change in BIG_CHANGE_FIELDS.
     """
 
-    before = report["character_before"]
+    character_before = report["character_before"]
     return bool(triggers) or any(
-        before[field] != after[field]  # type: ignore[literal-required]
+        character_before[field] != character_after[field]  # type: ignore[literal-required]
         for field in BIG_CHANGE_FIELDS
     )
 
 
-def update_demon(report: DayReport, after: Character, triggers: list[str]) -> list[str]:
+def update_demon(report: DayReport, character_after: Character, triggers: list[str]) -> list[str]:
     """
     On the new day: a big change resets the rut and sends Pib away; a
-    card may have got rid of him; or, after DEMON_RUT_DAYS days in a
+    card may have got rid of him; or, after DAYS_WITHOUT_CHANGE_TO_SUMMON_DEMON in a
     rut, he moves in. Returns what happened, for the day's news.
     """
 
     was_here = demon_here(report["character_before"])
-    here = demon_here(after)
+    here = demon_here(character_after)
 
     if was_here and not here:
         # A card got rid of him.
-        database.set_last_change(after["day"])
+        database.set_last_change(character_after["day"])
         return [f"{DEMON_EMOJI} {DEMON_NAME} is gone. The house feels very quiet."]
 
-    if big_change(report, after, triggers):
-        database.set_last_change(after["day"])
+    if big_change(report, character_after, triggers):
+        database.set_last_change(character_after["day"])
 
         if here:
-            database.set_character(flags=apply_flag_changes(after["flags"], [f"-{DEMON_FLAG}"]))
+            database.set_character(
+                flags=apply_flag_changes(character_after["flags"], [f"-{DEMON_FLAG}"])
+            )
             return [
                 f"{DEMON_EMOJI} Life got interesting again, and {DEMON_NAME} got bored. "
                 "He packs his tiny suitcase and leaves."
@@ -139,10 +141,12 @@ def update_demon(report: DayReport, after: Character, triggers: list[str]) -> li
 
         return []
 
-    if not here and days_in_rut(after) >= DEMON_RUT_DAYS:
-        database.set_character(flags=apply_flag_changes(after["flags"], [DEMON_FLAG, "met_pib"]))
+    if not here and days_in_rut(character_after) >= DAYS_WITHOUT_CHANGE_TO_SUMMON_DEMON:
+        database.set_character(
+            flags=apply_flag_changes(character_after["flags"], [DEMON_FLAG, "met_pib"])
+        )
         return [
-            f"{DEMON_EMOJI} After {days_in_rut(after)} days of the same old life, "
+            f"{DEMON_EMOJI} After {days_in_rut(character_after)} days of the same old life, "
             f"{DEMON_NAME}, a minor demon of mild inconvenience, has moved in. "
             "He'll stay until something big changes."
         ]

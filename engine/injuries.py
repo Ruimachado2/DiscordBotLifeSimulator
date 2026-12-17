@@ -7,9 +7,9 @@ until a physio (or a lucky card) heals them with "-inj_any".
 import random
 
 from .data.constants import (
-    HEAL_INJURY,
+    HEAL_ANY_INJURY_FLAG,
+    HEALTH_LOSS_TO_RISK_INJURY,
     INJURY_CHANCES,
-    INJURY_HEALTH_LOSS,
     INJURY_PREFIX,
 )
 from .data.traits import TRAITS
@@ -27,7 +27,7 @@ def injuries_of(character: Character) -> list[str]:
 def injury_chance(level: int, effects: Changes) -> float:
     """The chance a roll leaves an injury: a bad failure that hurt."""
 
-    if effects.get("health", 0) > -INJURY_HEALTH_LOSS:
+    if effects.get("health", 0) > -HEALTH_LOSS_TO_RISK_INJURY:
         return 0
 
     return INJURY_CHANCES.get(level, 0)
@@ -43,7 +43,7 @@ def resolve_injuries(
     """
 
     owned = injuries_of(character)
-    result = [change for change in changes if change != f"-{HEAL_INJURY}"]
+    result = [change for change in changes if change != f"-{HEAL_ANY_INJURY_FLAG}"]
 
     if len(result) != len(changes) and owned:
         result.append(f"-{random.choice(owned)}")

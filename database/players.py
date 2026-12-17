@@ -87,7 +87,7 @@ def get_token_actions(action=None, day=None):
     query = """
         SELECT token_actions.rowid AS id, token_actions.day, token_actions.user_id,
                token_actions.action, token_actions.target, token_actions.until_day,
-               voters.name
+               voters.name AS player_name
         FROM token_actions LEFT JOIN voters USING (user_id)
         WHERE token_actions.game_id = ?
     """

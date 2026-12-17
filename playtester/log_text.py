@@ -44,7 +44,7 @@ def stats_line(before: Character, after: Character) -> str:
 
 
 def living_text(character: Character) -> str:
-    living, rent = engine.LIVING.get(character["living"], ("?", 0))
+    living, rent = engine.HOUSING.get(character["living"], ("?", 0))
     family = engine.family_text(character)
     form = engine.form_of(character)
     creature = f"{form['emoji']} {form['name']}, " if character["form"] != "human" else ""

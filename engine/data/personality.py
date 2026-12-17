@@ -8,7 +8,7 @@ Every number in a scale is per point of score, so a score of -2 applies
 it twice in the other direction:
 
     checks       added to rolls that check these stats (like traits)
-    normals      moves where a stat settles each day (engine DRIFT)
+    normals      moves where a stat settles each day (engine STAT_DRIFT)
     categories   how much likelier events of these categories are
                  (+0.25 per point; never less than a quarter as likely)
 
@@ -128,9 +128,9 @@ PERSONALITY: dict[str, PersonalityScale] = {
 # -----------------------------------
 # The community's choices, and how the character lives, slowly change the
 # personality. Every day adds "leaning" points to some scales; once a
-# scale leans GROWTH_THRESHOLD points one way, its score moves one step
+# scale leans LEANING_TO_CHANGE_PERSONALITY points one way, its score moves one step
 # that way (within -2..2) and the leaning starts again from 0.
-GROWTH_THRESHOLD = 20
+LEANING_TO_CHANGE_PERSONALITY = 20
 
 # Choices: what the picked option is like, compared with the other options
 # on the poll (so picking at random leans nowhere on average).
@@ -147,7 +147,7 @@ CHOICE_CHECKS = {
 }
 
 # How the character lives: a day at or above "high" leans the scale up by
-# STAT_LEANING, a day at or below "low" leans it down.
+# STAT_LEANING_PER_DAY, a day at or below "low" leans it down.
 STAT_LEANINGS: dict[str, tuple[str, int | None, int | None]] = {
     "social": ("outgoing", 85, 25),
     "happiness": ("cheerful", 90, 25),
@@ -156,7 +156,7 @@ STAT_LEANINGS: dict[str, tuple[str, int | None, int | None]] = {
     "fitness": ("active", 80, 20),
     "stress": ("driven", 75, None),
 }
-STAT_LEANING = 0.05
+STAT_LEANING_PER_DAY = 0.05
 
 
 # -----------------------------------

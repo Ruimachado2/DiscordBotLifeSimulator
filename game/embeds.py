@@ -41,7 +41,9 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
 
     if omen:
         embed.add_field(
-            name=(f"{engine.WILD} WILD OMEN: " if omen.get("wild") else f"{omen['emoji']} Omen: ")
+            name=(
+                f"{engine.WILD_MARK} WILD OMEN: " if omen.get("wild") else f"{omen['emoji']} Omen: "
+            )
             + omen["name"],
             value=f"{omen['text']} Every roll today: "
             f"**{format_modifier(omen['modifier'])}**"
@@ -148,13 +150,13 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
         footer += f" • Turnout streak: {streak} day(s)"
 
     footer += (
-        f"\nAll agree ({engine.UNANIMOUS_MIN_VOTERS}+ voters): "
+        f"\nAll agree ({engine.VOTERS_TO_GET_UNANIMOUS_BONUS}+ voters): "
         f"+{engine.UNANIMOUS_BONUS} • Close split: {engine.TORN_PENALTY} • "
-        f"{engine.STREAK_DAYS}+ days with {engine.STREAK_MIN_VOTERS}+ "
+        f"{engine.STREAK_DAYS_TO_GET_BONUS}+ days with {engine.VOTERS_TO_KEEP_STREAK}+ "
         f"voters: +{engine.STREAK_BONUS} • every "
-        f"{engine.TOKEN_EVERY} streak days: a token\n"
+        f"{engine.STREAK_DAYS_TO_GET_TOKEN} streak days: a token\n"
         "Chances are before these voting bonuses.\n"
-        f"{EMOJI.POSSESSION} With {engine.POSSESS_MIN_VOTERS}+ voters, someone's vote may be secretly reversed."
+        f"{EMOJI.POSSESSION} With {engine.VOTERS_TO_ALLOW_POSSESSION}+ voters, someone's vote may be secretly reversed."
     )
 
     embed.set_footer(text=footer)
@@ -204,7 +206,7 @@ def results_embed(report, votes):
             f"**Outcome:** {result['outcome']}\n\n"
             f"**What happened:**\n{result['narrative']}"
         ),
-        color=(discord.Color.green() if level >= engine.SUCCESS else discord.Color.orange()),
+        color=(discord.Color.green() if level >= engine.HIGH_SUCCESS else discord.Color.orange()),
     )
 
     # Explain where the modifier came from.

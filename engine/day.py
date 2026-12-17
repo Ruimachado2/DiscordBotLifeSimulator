@@ -37,15 +37,15 @@ from .cast import apply_cast_changes, sync_cast
 from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
+    COMMUNITY_TOKENS_MAX,
     DEATH_HEALTH,
     DEATH_OLD_AGE,
     DEATH_STRESS,
     FATE_BONUS,
     FOLLOWUP_GRACE_DAYS,
-    PARTIAL_FAILURE,
-    STREAK_MIN_VOTERS,
-    TOKEN_EVERY,
-    TOKENS_MAX,
+    MILD_FAILURE,
+    STREAK_DAYS_TO_GET_TOKEN,
+    VOTERS_TO_KEEP_STREAK,
 )
 from .data.demon import DEMON_EMOJI, DEMON_NAME
 from .dates import omen_for, omen_modifiers
@@ -239,18 +239,22 @@ def _veto(report: DayReport) -> DayReport:
 def _count_turnout(report: DayReport, votes: VoteCounts) -> None:
     """
     The turnout streak counts days with enough voters, and every
-    TOKEN_EVERY days of it earn the community a token. Returns the new
+    STREAK_DAYS_TO_GET_TOKEN days of it earn the community a token. Returns the new
     streak.
     """
 
     character_before = report["character_before"]
     voter_count = sum(votes.values())
-    streak = character_before["vote_streak"] + 1 if voter_count >= STREAK_MIN_VOTERS else 0
+    streak = character_before["vote_streak"] + 1 if voter_count >= VOTERS_TO_KEEP_STREAK else 0
     database.set_character(vote_streak=streak)
     report["voter_count"] = voter_count
     report["streak"] = streak
 
-    if streak and streak % TOKEN_EVERY == 0 and character_before["tokens"] < TOKENS_MAX:
+    if (
+        streak
+        and streak % STREAK_DAYS_TO_GET_TOKEN == 0
+        and character_before["tokens"] < COMMUNITY_TOKENS_MAX
+    ):
         database.set_character(tokens=character_before["tokens"] + 1)
         report["token_earned"] = True
 
@@ -346,7 +350,7 @@ def _roll(
         lucky
         and character_before["tokens"]
         and not report["event"].get("no_tokens")
-        and result["level"] <= PARTIAL_FAILURE
+        and result["level"] <= MILD_FAILURE
     ):
         second_result = resolve_option(option, character_before, extra_modifiers=modifiers)
         database.set_character(tokens=tokens - 1)
@@ -542,25 +546,27 @@ def _new_day(report: DayReport) -> None:
         database.advance_day(days_per_year(character["age"]), ages=time_passes(character))
         report["wishes"] += refresh_wishes(report["wishes"])
         report["moods_ended"] = expire_moodlets()
-        after = database.get_character()
-        report["birthday"] = after["age"] != character_before["age"]
+        character_after = database.get_character()
+        report["birthday"] = character_after["age"] != character_before["age"]
         # Someone may react tomorrow to a big change today (crossovers.py).
-        book_reaction(report, after)
+        book_reaction(report, character_after)
         # A rut brings the demon; a big change sends him away (demon.py).
-        report["demon_news"] += update_demon(report, after, reaction_triggers(report, after))
-        after = database.get_character()
+        report["demon_news"] += update_demon(
+            report, character_after, reaction_triggers(report, character_after)
+        )
+        character_after = database.get_character()
     else:
-        after = character
+        character_after = character
         report["died"] = True
         report["cause"] = character["cause_of_death"]
 
-    report["character_after"] = after
-    report["personality_changes"] = personality_changes(character_before, after)
+    report["character_after"] = character_after
+    report["personality_changes"] = personality_changes(character_before, character_after)
 
-    if character_before["partner"] == "single" and after["partner"] != "single":
-        report["new_partner"] = partner_text(after)
+    if character_before["partner"] == "single" and character_after["partner"] != "single":
+        report["new_partner"] = partner_text(character_after)
 
-    database.save_daily_stats(after, character_before["day"])
+    database.save_daily_stats(character_after, character_before["day"])
 
 
 # 4. Achievements and the end of a life
@@ -569,10 +575,10 @@ def _new_day(report: DayReport) -> None:
 def _unlock_achievements(report: DayReport) -> None:
     """Unlock achievements, and when the life ended, add it to the hall of past lives."""
 
-    after = report["character_after"]
-    report["achievements"] = check_achievements(after, report["died"])
+    character_after = report["character_after"]
+    report["achievements"] = check_achievements(character_after, report["died"])
 
     if report["died"]:
-        life = record_life(after)
+        life = record_life(character_after)
         report["life"] = life
-        report["epitaphs"] = epitaph_options(after, life)
+        report["epitaphs"] = epitaph_options(character_after, life)

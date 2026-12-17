@@ -40,7 +40,7 @@ def show_status(character: Character) -> None:
         value = engine.stat_value(character, stat)
         print(f"  {stat:<13}{value:>4}  {bar(value)}")
 
-    living, rent = engine.LIVING.get(character["living"], (character["living"], 0))
+    living, rent = engine.HOUSING.get(character["living"], (character["living"], 0))
     print(f"  {'money':<13}{character['money']:>4}")
     print(f"  {'home':<13}{living}, income {character['income']}/day, rent {rent}/day")
     print(f"  {'personality':<13}{engine.personality_text(character)}")
@@ -218,7 +218,7 @@ def show_results(report: DayReport, votes_text: str | None = None) -> None:
             f"{bold(result['total'])}/20"
         )
 
-        colour = green if result["level"] >= engine.SUCCESS else yellow
+        colour = green if result["level"] >= engine.HIGH_SUCCESS else yellow
         print(f"  Outcome:  {colour(bold(result['outcome']))}")
         print()
         wrap(result["narrative"])

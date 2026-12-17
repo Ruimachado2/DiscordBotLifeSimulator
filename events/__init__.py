@@ -182,7 +182,7 @@ sets         (optional) Fields changed on a success:
                                   partner are an affair, unless the
                                   "open_relationship" flag is set.
                                   Juggling partners makes romance rolls
-                                  harder (JUGGLING_PENALTY in
+                                  harder (JUGGLING_PENALTY_PER_LOVER in
                                   engine/data/constants.py).
              {"children": "+1"}   a new baby ("+2" for twins)
              {"pets": "+1"}       a new pet ("-1" when one leaves)

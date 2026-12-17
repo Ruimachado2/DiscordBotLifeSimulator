@@ -11,20 +11,20 @@ from .data.constants import (
     CRITICAL_FAILURE,
     CRITICAL_SUCCESS,
     DEFAULT_FAILURE_MULTIPLIERS,
-    FAILURE,
     FAILURE_EFFECT_MULTIPLIERS,
-    MIXED_SUCCESS,
+    HIGH_FAILURE,
+    HIGH_SUCCESS,
+    MILD_FAILURE,
+    MILD_SUCCESS,
     OUTCOME_NAMES,
     OUTCOME_TEXTS,
-    PARTIAL_FAILURE,
     REWARD_MULTIPLIERS,
+    RUNNER_UP_SHARE_TO_BE_TORN,
     STREAK_BONUS,
-    STREAK_DAYS,
-    SUCCESS,
+    STREAK_DAYS_TO_GET_BONUS,
     TORN_PENALTY,
-    TORN_RATIO,
     UNANIMOUS_BONUS,
-    UNANIMOUS_MIN_VOTERS,
+    VOTERS_TO_GET_UNANIMOUS_BONUS,
 )
 from .data.emojis import EMOJI
 from .effects import difficulty_of, resolve_effects, resolve_sets
@@ -49,15 +49,19 @@ def vote_modifiers(votes: VoteCounts | None, winner: int | None, streak: int) ->
     counts = sorted(votes.values(), reverse=True)
 
     if (
-        voter_count >= UNANIMOUS_MIN_VOTERS
+        voter_count >= VOTERS_TO_GET_UNANIMOUS_BONUS
         and winner is not None
         and votes.get(winner) == voter_count
     ):
         modifiers.append(("The community agrees", UNANIMOUS_BONUS))
-    elif len(counts) >= 2 and voter_count >= 2 and counts[1] >= counts[0] * TORN_RATIO:
+    elif (
+        len(counts) >= 2
+        and voter_count >= 2
+        and counts[1] >= counts[0] * RUNNER_UP_SHARE_TO_BE_TORN
+    ):
         modifiers.append(("The community is torn", TORN_PENALTY))
 
-    if streak >= STREAK_DAYS:
+    if streak >= STREAK_DAYS_TO_GET_BONUS:
         modifiers.append((f"Turnout streak ({streak} days)", STREAK_BONUS))
 
     return modifiers
@@ -98,13 +102,13 @@ def calculate_outcome(roll: int, total: int) -> tuple[str, int]:
     else:
         total = max(2, min(19, total))
         level = (
-            FAILURE
+            HIGH_FAILURE
             if total <= 5
-            else PARTIAL_FAILURE
+            else MILD_FAILURE
             if total <= 9
-            else MIXED_SUCCESS
+            else MILD_SUCCESS
             if total <= 14
-            else SUCCESS
+            else HIGH_SUCCESS
         )
 
     return OUTCOME_NAMES[level], level
@@ -145,7 +149,7 @@ def resolve_option(
     effects = resolve_effects(option["effects"], character)
     rewards = {s: v for s, v in effects.items() if is_good(s, v)}
     costs = {s: v for s, v in effects.items() if not is_good(s, v)}
-    succeeded = level >= MIXED_SUCCESS
+    succeeded = level >= MILD_SUCCESS
 
     # The difficulty scales what's at stake on the reward side.
     if succeeded:
@@ -213,7 +217,7 @@ def resolve_option(
         "outcome": outcome,
         "level": level,
         "multiplier": multiplier,
-        "uses_failure_effects": level < MIXED_SUCCESS and "failure_effects" in option,
+        "uses_failure_effects": level < MILD_SUCCESS and "failure_effects" in option,
         "costs": costs,
         "roll_changes": roll_changes,
         "effects": merge(costs, roll_changes),

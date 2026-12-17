@@ -7,7 +7,13 @@ from collections.abc import Iterable
 
 from .cast import opinion_modifiers
 from .crossovers import crossover_modifiers
-from .data.constants import FIT_FROM, FITNESS_ROLL_BONUS, MAX_MODIFIER, UNFIT_BELOW, WILD
+from .data.constants import (
+    FITNESS_ROLL_BONUS,
+    FITNESS_TO_BE_FIT,
+    FITNESS_TO_BE_UNFIT,
+    MAX_MODIFIER,
+    WILD_MARK,
+)
 from .depression import depression_modifiers, is_depressed
 from .effects import difficulty_of, traits_of
 from .growth import momentum_modifiers
@@ -101,9 +107,9 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
 
     # Fitness helps anything physical (options that check health).
     if "health" in stat_checks and "fitness" not in stat_checks:
-        if character["fitness"] >= FIT_FROM:
+        if character["fitness"] >= FITNESS_TO_BE_FIT:
             modifiers.append(("In great shape", FITNESS_ROLL_BONUS))
-        elif character["fitness"] <= UNFIT_BELOW:
+        elif character["fitness"] <= FITNESS_TO_BE_UNFIT:
             modifiers.append(("Out of shape", -FITNESS_ROLL_BONUS))
 
     # General state that affects everything you do.
@@ -127,10 +133,10 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
 def total_modifier(modifiers: Iterable[Modifier]) -> int:
     """
     The modifiers added up and kept within MAX_MODIFIER, except wild ones
-    (their reason starts with WILD), which are added after the cap.
+    (their reason starts with WILD_MARK), which are added after the cap.
     """
 
-    wild = sum(amount for reason, amount in modifiers if reason.startswith(WILD))
+    wild = sum(amount for reason, amount in modifiers if reason.startswith(WILD_MARK))
     total = sum(amount for _, amount in modifiers) - wild
 
     return max(-MAX_MODIFIER, min(MAX_MODIFIER, total)) + wild

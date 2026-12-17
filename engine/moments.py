@@ -11,7 +11,7 @@ import database
 
 from .data.constants import (
     HIGH_STAKES_WEEKDAY,
-    MIXED_SUCCESS,
+    MILD_SUCCESS,
     PREDICTION_INTERACTIONS,
     PREDICTION_JACKPOT_TOKENS,
     PREDICTIONS,
@@ -53,9 +53,9 @@ def prediction_came_true(guess: str, result: RollResult) -> bool:
     if guess == "natural_1":
         return result["roll"] == 1
     if guess == "success":
-        return result["level"] >= MIXED_SUCCESS
+        return result["level"] >= MILD_SUCCESS
     if guess == "failure":
-        return result["level"] < MIXED_SUCCESS
+        return result["level"] < MILD_SUCCESS
 
     return False
 

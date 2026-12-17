@@ -39,7 +39,7 @@ def test_modifiers_under_the_cap_add_up() -> None:
 def test_wild_modifiers_ignore_the_cap() -> None:
     modifiers = [
         ("Lucky", engine.MAX_MODIFIER + 3),
-        (f"{engine.WILD} Chaos", 4),
+        (f"{engine.WILD_MARK} Chaos", 4),
     ]
     assert engine.total_modifier(modifiers) == engine.MAX_MODIFIER + 4
 
@@ -120,7 +120,7 @@ def test_heavy_stress_hurts_every_roll(character: Character) -> None:
 
 
 def test_fitness_only_counts_when_health_is_checked(character: Character) -> None:
-    character["fitness"] = engine.FIT_FROM
+    character["fitness"] = engine.FITNESS_TO_BE_FIT
 
     physical = engine.roll_modifiers(make_option({"health": 1}), character)
     clever = engine.roll_modifiers(make_option({"intelligence": 1}), character)
