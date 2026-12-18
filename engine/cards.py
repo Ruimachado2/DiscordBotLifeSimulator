@@ -3,6 +3,7 @@ Card checks: mistakes in event cards (and omens) are found when the
 engine loads, so a broken card stops the bot instead of breaking a poll.
 """
 
+import re
 from typing import Any, cast
 
 from events import EVENTS, get_event
@@ -38,6 +39,7 @@ from .data.wanted import HUNTERS
 from .experiences import experience_rule_problems
 from .factions import rep_condition_problems
 from .injuries import INJURIES
+from .past import past_rule_problems
 from .types import Event, Option
 
 # The fields a card may use: the ones in types.py, less the special
@@ -299,6 +301,19 @@ def card_problems(event: Event) -> list[str]:
     if "experiences" in event.get("conditions", {}):
         problems += experience_rule_problems("conditions", event["conditions"]["experiences"])
 
+    for field in ("happened", "not_happened"):
+        if field in event.get("conditions", {}):
+            problems += past_rule_problems(f"conditions {field}", event["conditions"][field])
+
+    keys = [option["key"] for option in event["options"] if "key" in option]
+    for key in sorted({key for key in keys if keys.count(key) > 1}):
+        problems.append(f"two options have the key '{key}'")
+    for key in keys:
+        if not re.fullmatch(r"[a-z0-9_]+", key):
+            problems.append(
+                f"option key '{key}' must be lower case letters, digits and underscores"
+            )
+
     # A card that names someone from the cast must make sure they're
     # around (or, for an introduction, not met yet).
     cast_rule = event.get("conditions", {}).get("cast", {})
@@ -347,6 +362,12 @@ def card_problems(event: Event) -> list[str]:
             problems += experience_rule_problems(
                 where + " conditions", option["conditions"]["experiences"]
             )
+
+        for field in ("happened", "not_happened"):
+            if field in option.get("conditions", {}):
+                problems += past_rule_problems(
+                    f"{where} conditions {field}", option["conditions"][field]
+                )
 
         if "rep" in option.get("conditions", {}):
             problems += [

@@ -136,6 +136,10 @@ class Option(TypedDict):
     description: str
     effects: Effects
     """Stat changes: costs always happen, rewards depend on the roll."""
+    key: NotRequired[str]
+    """A short name for this option that later cards use to ask what was
+    picked (letters, digits and underscores). Left out, it's made from the
+    label when the card loads (events/__init__.py)."""
 
     # The six outcome texts. Every card option has all six (cards.py checks);
     # the special options below only have success and failure.

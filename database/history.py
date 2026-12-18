@@ -16,15 +16,25 @@ def without_game(row):
 
 
 def save_history(
-    day, event_id, title, option, votes, dice, outcome, voters=None, fate=False, age=None
+    day,
+    event_id,
+    title,
+    option,
+    votes,
+    dice,
+    outcome,
+    voters=None,
+    fate=False,
+    age=None,
+    option_key=None,
 ):
     with connect() as db:
         db.execute(
             """
             INSERT INTO history
             (game_id, day, event_id, event_title, chosen_option, votes, dice,
-             outcome, voters, fate, age)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+             outcome, voters, fate, age, option_key)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """,
             (
                 current_game(),
@@ -38,6 +48,7 @@ def save_history(
                 voters,
                 int(fate),
                 age,
+                option_key,
             ),
         )
 
@@ -52,6 +63,32 @@ def get_recent_days(since_day):
             (current_game(), since_day),
         ).fetchall()
         return dict(rows)
+
+
+def has_happened(event_id, option_key=None, outcomes=None, since_day=None):
+    """
+    Whether this event happened in the current life: with this option
+    picked (its key), with one of these outcomes (names as saved, like
+    "High success"), and on or after since_day. Leave a part out to not mind.
+    """
+
+    query = "SELECT 1 FROM history WHERE game_id = ? AND event_id = ?"
+    values = [current_game(), event_id]
+
+    if option_key is not None:
+        query += " AND option_key = ?"
+        values.append(option_key)
+
+    if outcomes:
+        query += f" AND outcome IN ({', '.join('?' * len(outcomes))})"
+        values.extend(outcomes)
+
+    if since_day is not None:
+        query += " AND day >= ?"
+        values.append(since_day)
+
+    with connect() as db:
+        return db.execute(query + " LIMIT 1", values).fetchone() is not None
 
 
 def get_life_history():

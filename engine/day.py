@@ -454,6 +454,7 @@ def _save_history(report: DayReport, option: Option, result: RollResult, votes_f
         voters=report["voter_count"],
         fate=report["fate"],
         age=character_before["age"],
+        option_key=option.get("key"),
     )
 
 

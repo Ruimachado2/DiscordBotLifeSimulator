@@ -10,7 +10,7 @@ from .connection import connect
 # Raise this when the tables change. A file one step behind is brought
 # up to date by UPGRADES; anything older is refused instead of half
 # working.
-SCHEMA_VERSION = 7
+SCHEMA_VERSION = 8
 
 
 # How to bring a file from each old version to the next one.
@@ -49,6 +49,9 @@ UPGRADES = {
             for table in ("history", "scheduled")
         ),
     ],
+    # 7 -> 8: the history remembers which option was picked by its key,
+    # so later cards can ask what happened (engine/past.py).
+    7: ["ALTER TABLE history ADD COLUMN option_key TEXT"],
 }
 
 
@@ -125,7 +128,8 @@ def initialize():
                 outcome TEXT,
                 voters INTEGER,
                 fate INTEGER DEFAULT 0,
-                age INTEGER
+                age INTEGER,
+                option_key TEXT
             )
         """)
         db.execute("CREATE INDEX IF NOT EXISTS history_game ON history (game_id, day)")

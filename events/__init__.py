@@ -58,6 +58,16 @@ conditions   (optional) Character state needed for the event to appear:
                       these life experiences (engine/data/experiences.py).
                       Use it on an option that needs a skill ("Drive to a
                       hotel") or on a card that teaches it (["-driving"])
+             happened {"happened": [{"event": "heist_the_crew",
+                      "option": "recruit_dennis", "outcome": "win"}]}
+                      this earlier event happened in this life, with this
+                      option picked and this outcome. Only "event" is
+                      needed. "outcome" is win (any success), big_win,
+                      loss, big_loss, any, or one of the six texts
+                      ("success", "critical_failure"...), or a list.
+                      "within_days": 3 limits it to the last 3 days.
+                      {"not_happened": [...]} is the same, reversed
+                      (engine/past.py)
              Fields: happiness, health, fitness, intelligence, social,
              money, stress, income, living, partner, lovers, children,
              pets, form, place, days_away, mutations, injuries, age, flags,
@@ -133,6 +143,12 @@ season       (optional) Only drawn during this season of the real-world
 Option fields
 -------------
 label, description
+key          (optional) A short name for the option (lower case letters,
+             digits, underscores) that "happened" conditions use to ask
+             "did they pick this?". Left out, it's the label in lower
+             case with underscores ("Sign up!" is "sign_up"). Give one
+             when you may reword the label later, or two labels would
+             make the same key.
 Outcome texts, one for each result of the roll (total = D20 + modifier):
   critical_failure  extreme failure, a natural 1
   failure           high failure, total 5 or less
@@ -241,6 +257,7 @@ checks       (optional) Stats that help or hurt the dice roll. 1 means a
 """
 
 import importlib
+import re
 from pathlib import Path
 from typing import TYPE_CHECKING
 
@@ -250,6 +267,19 @@ if TYPE_CHECKING:
     from engine.types import Event
 
 REQUIRED_KEYS = {"id", "title", "description", "options"}
+
+
+def _free_key(label: str, used_keys: set[str]) -> str:
+    """A key made from an option's label ("Sign up!" -> "sign_up"), not yet used on its card."""
+
+    base = re.sub(r"[^a-z0-9]+", "_", label.lower()).strip("_") or "option"
+    key, number = base, 2
+
+    while key in used_keys:
+        key, number = f"{base}_{number}", number + 1
+
+    used_keys.add(key)
+    return key
 
 
 def _load_events() -> list["Event"]:
@@ -290,9 +320,14 @@ def _load_events() -> list["Event"]:
 
             # Options know their event and category too (some roll
             # bonuses and personality changes use them).
+            used_keys = {option["key"] for option in event["options"] if "key" in option}
+
             for option in event["options"]:
                 option["category"] = folder.name
                 option["event_id"] = event["id"]
+
+                if "key" not in option:
+                    option["key"] = _free_key(option.get("label", ""), used_keys)
             events.append(event)
 
     return events

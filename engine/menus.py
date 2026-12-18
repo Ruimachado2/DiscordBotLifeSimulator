@@ -210,6 +210,7 @@ def take_choice(
         result["outcome"],
         voters=report["voter_count"],
         age=character_before["age"],
+        option_key=choice.get("key"),
     )
 
     report["result"] = result
