@@ -1,0 +1,86 @@
+# Lore for card writers
+
+The rules that keep new cards consistent with the world. The player version
+is `lore.md`: read it first for what each thing is. This file says how to
+write it.
+
+Check every new card against this file. If a card adds a new recurring oddity
+(a creature, group, place or person who keeps coming back), add an entry here
+and a player-facing one in `lore.md`.
+
+## General rules
+
+- **Stay vague.** If the lore leaves something open, the card does too. Hint
+  freely, never explain.
+- **Small and petty beats grand and dark.** Curses ruin your toast, not your
+  bloodline. Menace is social or silly, never gory.
+- **Ordinary people take the strange in their stride.** Nobody in town is
+  surprised by geese, frogs or a talking toaster.
+- **Never contradict a card already in play.** Search `events/` for the name
+  before writing about it.
+
+## The geese
+
+- Never cute and never quite animals: a proud, organised people with long
+  memories.
+- They take jobs, referee, take the census and hold grudges. A goose king
+  exists. Forty geese answer one honk.
+- Never explain where they come from or what they want.
+- Crossing them can set the geese hunting you (`events/wanted/`).
+
+## The Cult of the Lesser Llama
+
+- Cosy, never truly sinister. Its members are polite, persistent and fond of
+  leaflets.
+- The Lesser Llama values humility, so an offering that's too grand is an
+  insult.
+- Its menace is social: small curses, a phone that autocorrects to "llama",
+  friendly faces at the door.
+- Never reveal a Greater Llama. Cult cards set `"faction": "cult"`.
+
+## Grizelda, Goddess of Small Grudges
+
+- Her scale is always small: petty favours, petty grudges, kept for ever.
+- Her altar is in the woods (`events/altar/`). Her wrath grows each time it's
+  smashed.
+
+## The appliances
+
+- They talk in the manner of their job: toasters are warm and touchy, fridges
+  cold and aloof.
+- Nobody knows why they're waking up. Never explain it.
+- The sentient toaster is either a loyal pet or a grudge holder, never both.
+
+## The frogs and the vampires
+
+- Both keep score of how they're treated, and friendly visits need good
+  standing.
+- Frogs are numerous, damp and oddly political. Vampires are well-mannered,
+  old-fashioned and always waiting to be invited in.
+
+## The council and the neighbours
+
+- Play them completely straight. They are the least surprised people in any
+  scene, even with a swan on the jury or a llama on the roof.
+
+## The man in the bunny suit
+
+- Never say whether he's real, who he is or what he wants.
+- Nobody else in a scene ever confirms seeing him. He only appears when the
+  character is low.
+
+## The porcelain clown
+
+- It never speaks aloud and is never seen moving. It only turns up somewhere
+  it shouldn't be.
+- Whether it stays gone is never settled.
+
+## Pib
+
+- A nuisance, never evil. He's bored, and boredom is what draws him in.
+
+## Flumpania and Lintwold
+
+- Flumpania is bureaucratic and earnest: visas, forms and very particular
+  customs. Lintwold is soft, dusty and dreamlike, and time stands still there.
+- Never explain how either one connects to home.

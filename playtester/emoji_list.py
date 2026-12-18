@@ -1,5 +1,5 @@
 """
-Writes emoji_list.md: every emoji the game shows, where it comes from and
+Writes docs/emoji_list.md: every emoji the game shows, where it comes from and
 what it's next to, so they can all be looked over in one place and
 repeats spotted.
 
@@ -26,7 +26,7 @@ from engine.data.emoji_alternatives import EMOJI_ALTERNATIVES
 from engine.data.emojis import EMOJI_CHARACTERS, EMOJI_MARKS
 
 ROOT = Path(__file__).resolve().parent.parent
-LIST_FILE = ROOT / "emoji_list.md"
+LIST_FILE = ROOT / "docs" / "emoji_list.md"
 SCANNED = ["engine", "events", "game"]
 # Not shown in the game: its emojis appear as alternatives instead.
 NOT_SCANNED = ROOT / "engine" / "data" / "emoji_alternatives.py"
@@ -158,7 +158,7 @@ def _cell(text: str) -> str:
 
 
 def build_list() -> str:
-    """The whole of emoji_list.md."""
+    """The whole of docs/emoji_list.md."""
     uses = find_emojis()
     by_emoji: dict[str, list[EmojiUse]] = defaultdict(list)
     for use in uses:
