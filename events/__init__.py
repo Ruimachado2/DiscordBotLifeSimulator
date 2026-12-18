@@ -6,6 +6,10 @@ it holds one event as a dictionary named EVENT. To add an event, drop a new
 file in the right folder; it is picked up automatically. To add a category,
 create a new folder with an empty __init__.py.
 
+Writers who don't code write stories as YAML files in stories/ instead
+(story_files.py reads them into the same cards; docs/story_writing_guide.md
+explains them). Everything below applies to both.
+
 engine/types.py lists the same fields as type hints. A new field goes in
 both places: the card checker refuses fields types.py doesn't know.
 
@@ -271,7 +275,9 @@ checks       (optional) Stats that help or hurt the dice roll. 1 means a
 import importlib
 import re
 from pathlib import Path
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, cast
+
+from .story_files import load_story_cards
 
 if TYPE_CHECKING:
     # Only for type checks: the engine imports this package, so a real
@@ -292,6 +298,31 @@ def _free_key(label: str, used_keys: set[str]) -> str:
 
     used_keys.add(key)
     return key
+
+
+def _prepare(event: "Event", category: str) -> None:
+    """What every card gets when it loads, whether it's a Python file or a story file."""
+
+    event["category"] = category
+
+    # A card that follows on from something only happens when booked.
+    if "after" in event:
+        event["followup_only"] = True
+
+    # Options know their event and category too (some roll
+    # bonuses and personality changes use them).
+    used_keys = {option["key"] for option in event["options"] if "key" in option}
+
+    for option in event["options"]:
+        option["category"] = category
+        option["event_id"] = event["id"]
+
+        if "key" not in option:
+            option["key"] = _free_key(option.get("label", ""), used_keys)
+
+
+# The story file each YAML card came from, by card id (for error messages).
+SOURCES: dict[str, str] = {}
 
 
 def _load_events() -> list["Event"]:
@@ -328,23 +359,23 @@ def _load_events() -> list["Event"]:
                 )
 
             seen[event["id"]] = file
-            event["category"] = folder.name
-
-            # A card that follows on from something only happens when booked.
-            if "after" in event:
-                event["followup_only"] = True
-
-            # Options know their event and category too (some roll
-            # bonuses and personality changes use them).
-            used_keys = {option["key"] for option in event["options"] if "key" in option}
-
-            for option in event["options"]:
-                option["category"] = folder.name
-                option["event_id"] = event["id"]
-
-                if "key" not in option:
-                    option["key"] = _free_key(option.get("label", ""), used_keys)
+            _prepare(event, folder.name)
             events.append(event)
+
+    # Cards writers wrote as YAML story files (stories/, events/story_files.py).
+    for card, category, source in load_story_cards():
+        # Written by hand, so only the card checker (engine/cards.py) knows if it's valid.
+        event = cast("Event", card)
+
+        if event["id"] in seen:
+            raise ValueError(
+                f"Event id '{event['id']}' is used by both {seen[event['id']]} and {source}"
+            )
+
+        seen[event["id"]] = Path(source)
+        SOURCES[event["id"]] = source
+        _prepare(event, category)
+        events.append(event)
 
     return events
 

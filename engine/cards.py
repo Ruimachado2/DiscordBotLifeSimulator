@@ -6,7 +6,7 @@ engine loads, so a broken card stops the bot instead of breaking a poll.
 import re
 from typing import Any, cast
 
-from events import EVENTS, get_event
+from events import EVENTS, SOURCES, get_event
 
 from .cast import featured_cast
 from .chains import chain_problems
@@ -509,7 +509,11 @@ def omen_problems() -> list[str]:
 
 
 def _check_cards() -> None:
-    problems = [f"{event['id']}: {problem}" for event in EVENTS for problem in card_problems(event)]
+    problems = [
+        f"{event['id']}{f' ({SOURCES[event["id"]]})' if event['id'] in SOURCES else ''}: {problem}"
+        for event in EVENTS
+        for problem in card_problems(event)
+    ]
     problems += mutation_problems()
     problems += demon_problems()
     problems += crossover_problems()

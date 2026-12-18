@@ -40,12 +40,20 @@ def triggers_of(event: Event) -> list[Trigger]:
     return [after] if isinstance(after, dict) else list(after)
 
 
-# The cards that follow on from each event, found once: {event id: [(card, trigger)]}.
-_FOLLOWERS: dict[str, list[tuple[Event, Trigger]]] = {}
+def _index(cards: list[Event]) -> dict[str, list[tuple[Event, Trigger]]]:
+    """The cards that follow on from each event: {event id: [(card, trigger)]}."""
 
-for _card in EVENTS:
-    for _trigger in triggers_of(_card):
-        _FOLLOWERS.setdefault(_trigger["event"], []).append((_card, _trigger))
+    followers: dict[str, list[tuple[Event, Trigger]]] = {}
+
+    for card in cards:
+        for trigger in triggers_of(card):
+            followers.setdefault(trigger["event"], []).append((card, trigger))
+
+    return followers
+
+
+# Found once, when the cards load.
+_FOLLOWERS = _index(EVENTS)
 
 
 def _matches(trigger: Trigger, option_key: str | None, outcome: str) -> bool:
