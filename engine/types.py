@@ -89,6 +89,9 @@ Modifier = tuple[str, int]
 VoteCounts = dict[int, int]
 """How many votes each option got: {option_index: vote_count}."""
 
+Leanings = dict[str, float]
+"""How far a choice or a day leans each personality scale: {scale: points}."""
+
 UserVotes = dict[int, int]
 """Who voted for what: {user_id: option_index}."""
 
@@ -447,6 +450,7 @@ class DayReport(TypedDict):
     momentum: tuple[int, int] | None
     """(old momentum, new momentum)."""
     depression: Literal["started", "lifted"] | None
+    """Depression set in or lifted today."""
     place_news: list[str]
     """Arriving somewhere, coming home, a job lost while away (places.py)."""
     demon_news: list[str]
@@ -457,7 +461,6 @@ class DayReport(TypedDict):
     """The henchperson taking the fall today (henchperson.py)."""
     disaster_news: list[str]
     """Disasters spreading, ending or putting each other out (disasters.py)."""
-    """Depression set in or lifted today."""
     personality_changes: list[tuple[str, int, int]]
     """(scale, old score, new score)."""
     new_partner: str | None
