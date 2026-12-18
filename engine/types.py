@@ -455,8 +455,8 @@ class DayReport(TypedDict):
     """Arriving somewhere, coming home, a job lost while away (places.py)."""
     demon_news: list[str]
     """The demon moving in or out, and money he doubled (demon.py)."""
-    ankh: str | None
-    """How the Ankh brought the character back from the dead today (ankh.py)."""
+    phoenix: str | None
+    """How the Phoenix Amulet brought the character back from the dead today (phoenix_amulet.py)."""
     hench: str | None
     """The henchperson taking the fall today (henchperson.py)."""
     disaster_news: list[str]

@@ -308,7 +308,7 @@ def life_change_lines(report: DayReport) -> list[str]:
     """Places, momentum, depression, personality and a new partner, as plain lines."""
 
     lines = (
-        [text for text in (report.get("ankh"), report.get("hench")) if text]
+        [text for text in (report.get("phoenix"), report.get("hench")) if text]
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))
         + list(report.get("disaster_news", []))

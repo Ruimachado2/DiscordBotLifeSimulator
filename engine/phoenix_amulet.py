@@ -1,17 +1,17 @@
 """
-The Ankh (data/ankh.py): when a character who owns it dies, it
-crumbles and brings them back, a little wrong. day.py calls
-cheat_death() after the day's death checks, before the death is
-recorded.
+The Phoenix Amulet (data/phoenix_amulet.py): when a character who owns
+it dies, it bursts into flame and they rise from the ashes, a little
+wrong. day.py calls cheat_death() after the day's death checks, before
+the death is recorded.
 """
 
 import random
 
 import database
 
-from .data.ankh import ANKH_FLAG, ANKH_HEALTH, COMEBACKS
 from .data.emojis import EMOJI
 from .data.forms import FORMS
+from .data.phoenix_amulet import DEATH_COMEBACK, PHOENIX_FLAG, PHOENIX_HEALTH
 from .data.places import HOME
 from .effects import apply_flag_changes
 from .mutations import resolve_random_mutations
@@ -32,24 +32,24 @@ def fits(changes: Sets, character: Character) -> bool:
 
 def cheat_death(character: Character) -> str | None:
     """
-    If the dead character owns the Ankh, bring them back: the Ankh is
-    used up, health goes to ANKH_HEALTH, and a random comeback changes
-    them. Returns what happened, for the day's news (None if the Ankh
-    didn't save them).
+    If the dead character owns the Phoenix Amulet, bring them back: the
+    amulet is used up, health goes to PHOENIX_HEALTH, and a random
+    comeback changes them. Returns what happened, for the day's news
+    (None if the amulet didn't save them).
     """
 
-    if character["alive"] or ANKH_FLAG not in character["flags"]:
+    if character["alive"] or PHOENIX_FLAG not in character["flags"]:
         return None
 
-    text, changes = random.choice([c for c in COMEBACKS if fits(c[1], character)])
+    text, changes = random.choice([c for c in DEATH_COMEBACK if fits(c[1], character)])
     flags = resolve_random_mutations(
-        [f"-{ANKH_FLAG}", "cheated_death", *changes.get("flags", [])], character
+        [f"-{PHOENIX_FLAG}", "cheated_death", *changes.get("flags", [])], character
     )
 
     database.set_character(
         alive=1,
         cause_of_death=None,
-        health=ANKH_HEALTH,
+        health=PHOENIX_HEALTH,
         flags=apply_flag_changes(character["flags"], flags),
     )
 
@@ -60,6 +60,6 @@ def cheat_death(character: Character) -> str | None:
         )
 
     return (
-        f"{EMOJI.ANKH} {(character['cause_of_death'] or 'Died').rstrip('.')}... nearly. The Ankh crumbles to dust, "
-        f"and they come back {text}."
+        f"{EMOJI.PHOENIX_AMULET} {(character['cause_of_death'] or 'Died').rstrip('.')}... nearly. The Phoenix Amulet bursts into flame, "
+        f"and they rise from the ashes {text}."
     )

@@ -323,17 +323,17 @@ TRAITS: dict[str, Trait] = {
         "description": "A minor demon of mild inconvenience lives here now. A prank a night, winnings doubled, losses up by a quarter, chaos offered",
         "categories": {"demon": 2.0},
     },
-    # The Ankh (data/ankh.py), and how it can leave you after it's used.
-    "item_ankh": {
-        "name": "The Ankh",
-        "description": "Cheats death once. Crumbles to dust when it does. Nobody comes back quite the same",
+    # The Phoenix Amulet (data/phoenix_amulet.py), and how it can leave you after it's used.
+    "item_phoenix_amulet": {
+        "name": "The Phoenix Amulet",
+        "description": "Cheats death once. Bursts into flame when it does. Nobody rises from the ashes quite the same",
     },
-    "ankh_glow": {
+    "phoenix_glow": {
         "name": "Faint glow",
-        "description": "Came back from the dead glowing. Handy in a power cut, awkward on a date",
+        "description": "Rose from the ashes still glowing like embers. Handy in a power cut, awkward on a date",
         "checks": {"intelligence": 1, "social": -1},
     },
-    "ankh_whispers": {
+    "phoenix_whispers": {
         "name": "A voice from the other side",
         "description": "Someone on the other side keeps giving advice. Some of it is good",
         "checks": {"intelligence": 2, "happiness": -1},

@@ -102,7 +102,7 @@ class EMOJI:
     DEPRESSED: Final = "🌫️"
     DEPRESSION_LIFTS: Final = "🌤️"
     HENCHPERSON: Final = "🫡"
-    ANKH: Final = "☥"
+    PHOENIX_AMULET: Final = "🐦‍🔥"
 
     # --- Shop and activities (/shop, /activity) ---
     SHOP: Final = "🛒"

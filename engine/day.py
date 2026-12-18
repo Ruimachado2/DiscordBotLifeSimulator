@@ -32,7 +32,6 @@ from typing import Literal
 
 import database
 
-from .ankh import cheat_death
 from .cast import apply_cast_changes, sync_cast
 from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
@@ -56,7 +55,6 @@ from .effects import apply_flag_changes, resolve_sets
 from .experiences import apply_experience_changes
 from .factions import apply_rep_changes, rep_changes
 from .growth import (
-    Leanings,
     choice_leanings,
     grow_personality,
     next_momentum,
@@ -73,13 +71,24 @@ from .mutations import resolve_random_mutations
 from .names import names_of, personalise, sync_names
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
+from .phoenix_amulet import cheat_death
 from .places import moved, time_passes, update_place
 from .portraits import note_appearances
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
 from .tokens import settle_sponsors, sponsor_modifiers, update_spells
 from .twilight import old_age_factor
-from .types import Character, DayReport, Event, Modifier, Omen, Option, RollResult, VoteCounts
+from .types import (
+    Character,
+    DayReport,
+    Event,
+    Leanings,
+    Modifier,
+    Omen,
+    Option,
+    RollResult,
+    VoteCounts,
+)
 from .wishes import check_wishes, refresh_wishes
 
 
@@ -134,12 +143,10 @@ def play_day(
         _count_turnout(report, votes)
 
     # 1. The community's decision.
-    leanings: Leanings = {}
-
     if option_index is not None:
         modifiers += vote_modifiers(votes, option_index, report["streak"])
         modifiers += sponsor_modifiers(curr_character["day"], event, option_index)
-        leanings = _play_choice(report, option_index, votes, roll, modifiers, lucky)
+        _play_choice(report, option_index, votes, roll, modifiers, lucky)
 
         if report["result"]:
             report["sponsors"] = settle_sponsors(
@@ -156,10 +163,10 @@ def play_day(
 
     # 2. Daily upkeep, 3. a new day, 4. achievements and the end of a life.
     if report["character_after_event"]["alive"]:
-        _end_of_day(report, leanings)
+        _end_of_day(report)
 
-    # The Ankh may undo a death (ankh.py).
-    report["ankh"] = cheat_death(database.get_character())
+    # The Phoenix Amulet may undo a death (phoenix_amulet.py).
+    report["phoenix"] = cheat_death(database.get_character())
 
     _new_day(report)
 
@@ -218,7 +225,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
         "depression": None,
         "place_news": [],
         "demon_news": [],
-        "ankh": None,
+        "phoenix": None,
         "hench": None,
         "disaster_news": [],
         "personality_changes": [],
@@ -269,18 +276,14 @@ def _play_choice(
     roll: int | None,
     modifiers: list[Modifier],
     lucky: bool,
-) -> Leanings:
+) -> None:
     """
     Play the winning option: roll for it, apply what happens and save it
-    to the history. Returns what the pick says about the character's
-    personality, for the end of the day.
+    to the history.
     """
 
-    event, character_before = report["event"], report["character_before"]
-
-    # chosen is what the community picked and option is what is actually
-    # played: they differ when the community lets fate decide.
-    chosen, option = _pick_option(report, option_index, modifiers)
+    character_before = report["character_before"]
+    option = _pick_option(report, option_index, modifiers)
     result = raise_stakes(_roll(report, option, roll, modifiers, lucky), report["stakes"])
 
     # A henchperson may take the fall for a failure (henchperson.py).
@@ -291,13 +294,6 @@ def _play_choice(
     database.set_character(momentum=momentum)
     report["momentum"] = (character_before["momentum"], momentum)
 
-    # What the community's pick says about who the character is
-    # (not for random picks: fate or no-vote nights).
-    leanings: Leanings = {}
-
-    if not report["fate"] and not report["no_vote"]:
-        leanings = choice_leanings(chosen, real_options(event, character_before), character_before)
-
     _apply_result(report, result)
     _book_followups(report, result)
     _save_history(report, option, result, (votes or {}).get(option_index, 1))
@@ -305,15 +301,12 @@ def _play_choice(
     report["option"] = option
     report["result"] = result
     _check_event_death(report, option, result)
-    return leanings
 
 
-def _pick_option(
-    report: DayReport, option_index: int, modifiers: list[Modifier]
-) -> tuple[Option, Option]:
+def _pick_option(report: DayReport, option_index: int, modifiers: list[Modifier]) -> Option:
     """
-    The option the community chose, and the one that is played. They're
-    the same unless the community let fate decide: then fate picks a
+    The option that is played. It's the one the community chose
+    (report["chosen"]) unless they let fate decide: then fate picks a
     real option at random and adds its blessing to the modifiers.
     """
 
@@ -327,7 +320,7 @@ def _pick_option(
         report["fate"] = True
 
     report["chosen"] = chosen
-    return chosen, option
+    return option
 
 
 def _roll(
@@ -475,7 +468,7 @@ def _check_event_death(report: DayReport, option: Option, result: RollResult) ->
 # 2. Daily upkeep
 
 
-def _end_of_day(report: DayReport, leanings: Leanings) -> None:
+def _end_of_day(report: DayReport) -> None:
     """
     The daily upkeep (wages, rent, recovery, stats settling), the deaths
     it can bring, and a little personality growth for the living.
@@ -521,8 +514,26 @@ def _end_of_day(report: DayReport, leanings: Leanings) -> None:
     character = database.get_character()
 
     if character["alive"]:
-        personality, leaning, _ = grow_personality(character, leanings, stat_leanings(character))
+        personality, leaning, _ = grow_personality(
+            character, _leanings_from_vote(report), stat_leanings(character)
+        )
         database.set_character(personality=personality, leanings=leaning)
+
+
+def _leanings_from_vote(report: DayReport) -> Leanings:
+    """
+    What the community's pick says about who the character is. Nothing
+    when nobody voted or the pick was random (fate or a no-vote night).
+    """
+
+    chosen, character_before = report["chosen"], report["character_before"]
+
+    if chosen is None or report["fate"] or report["no_vote"]:
+        return {}
+
+    return choice_leanings(
+        chosen, real_options(report["event"], character_before), character_before
+    )
 
 
 # 3. A new day

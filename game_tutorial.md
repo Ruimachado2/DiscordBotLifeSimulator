@@ -1068,33 +1068,34 @@ money shown below in the bank, so a character in debt can't buy more.
 | Gym membership | 10 money | +1 health rolls | −1 money | sport |
 | Season ticket | 15 money | | −1 money, +1 happiness | sport |
 | Fancy kitchen | 50 money | +1 happiness rolls | | food disasters, family chaos |
-| The Ankh | 300 money | Cheats death once (see below) | | |
+| The Phoenix Amulet | 300 money | Cheats death once (see below) | | |
 
 Owing more than 20, items stop their direct debits: no running costs,
 but none of their daily joys either (the hot tub goes cold, the season
 ticket lapses) until the debt is 20 or less again. Their roll bonuses
 stay.
 
-### The Ankh ☥
+### The Phoenix Amulet 🐦‍🔥
 
-A gold cross with a loop that **cheats death once**. Buy it in `/shop`
+A gold bird wrapped in flames that **cheats death once**, the way the
+phoenix of legend rises from its own ashes. Buy it in `/shop`
 ("Burning a Hole": only offered once you have 300 money, and it costs
 150 of it), or get it from a
 rare market stall that wasn't there yesterday (haggle, do the old woman
 a favour, or try to steal it).
 
-When a character who owns the Ankh dies, from anything at all, it
-crumbles to dust and they come back with **40 health**. But nobody comes
-back quite the same. One of these happens at random:
+When a character who owns the amulet dies, from anything at all, it
+bursts into flame and they rise from the ashes with **40 health**. But
+nobody comes back quite the same. One of these happens at random:
 
 - a new **mutation**
 - they come back as a **frog**
 - they come back as a **zombie**
-- a **faint glow** for ever (+1 on intelligence rolls, −1 on social)
+- a **faint glow**, like embers, for ever (+1 on intelligence rolls, −1 on social)
 - **a voice from the other side** (+2 on intelligence rolls, −1 on
   happiness, +1 stress a day)
 
-The Ankh is used up, and they can buy another. Cheating death earns
+The amulet is used up, and they can buy another. Cheating death earns
 **Not Today**.
 
 ### Spreading disasters 🔥🌊🐌🗣️
@@ -1596,8 +1597,8 @@ The character can die from:
   stress or more, and **half as likely** when fit (fitness 70+). Not even
   careful voting is completely safe
 
-...unless they own **the Ankh**, which undoes one death of any kind
-(see [The Ankh](#the-ankh-)).
+...unless they own **the Phoenix Amulet**, which undoes one death of any
+kind (see [The Phoenix Amulet](#the-phoenix-amulet-)).
 
 When they die:
 
@@ -1707,7 +1708,7 @@ need finding.
 | Goose King | Win single combat with the geese |
 | A Demon Moved In | Get stuck in a rut long enough for Pib to move in |
 | Exorcist | Get rid of Pib yourself |
-| Not Today | Cheat death with the Ankh |
+| Not Today | Cheat death with the Phoenix Amulet |
 | Took a Bullet for You | Have your henchperson die in your place |
 | Everything Is Fine | Have two spreading disasters at once |
 | Snail Kingdom | Let the snails take over |
