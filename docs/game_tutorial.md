@@ -890,6 +890,7 @@ each goes from −10 to 10 and starts at 0 every life.
 | 🐸 The Frogs | frog events |
 | 📋 The Council | bureaucracy events |
 | 🏡 The Neighbours | neighbour events |
+| 💪 The Gym Chads | gym events (only once you have a gym membership), and training with your membership |
 | 🍞 The Appliances | sentient toaster and invention events |
 | 🦙 The Cult of the Lesser Llama | cult events |
 | 🗿 Grizelda, Goddess of Small Grudges | offerings at her altar (see below) |
@@ -908,6 +909,13 @@ standing on purpose.
 | 1 to 3 | Liked |
 | 4 to 9 | Trusted |
 | 10 | Honoured |
+
+**The Gym Chads** are the bodybuilders at your gym: huge, whacky and
+kind to a fault. They only turn up once you have a gym membership, and
+their events are about spotting, shakes, posing lessons, flex-offs and
+gentle interventions about leg day. Training with your membership
+earns you a point of standing on a success. Even at their most upset,
+they're more sad than angry: expect tissues and flapjacks.
 
 At **4 or more**, a faction pays friendly visits; at **−4 or less**, it
 makes trouble. Being Honoured earns **Pillar of the Community**; being
@@ -1065,7 +1073,7 @@ money shown below in the bank, so a character in debt can't buy more.
 | Second-hand car | 50 money | +1 social rolls | −2 money | travel, dating |
 | Garden hot tub | 50 money | | −1 money, −1 stress | neighbours |
 | Gaming PC | 25 money | +1 intelligence rolls | −1 social | internet fame |
-| Gym membership | 10 money | +1 health rolls | −1 money | sport |
+| Gym membership | 10 money | +1 health rolls | −1 money | sport, and the gym chads (see [Factions](#17-factions)) |
 | Season ticket | 15 money | | −1 money, +1 happiness | sport |
 | Fancy kitchen | 50 money | +1 happiness rolls | | food disasters, family chaos |
 | The Phoenix Amulet | 300 money | Cheats death once (see below) | | |

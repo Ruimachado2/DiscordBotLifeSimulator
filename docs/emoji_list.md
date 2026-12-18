@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-305 uses of 171 different emojis, 73 of them used in more than one place.
+306 uses of 171 different emojis, 73 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -39,6 +39,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📈 | 3 | EMOJI › STANDING_UP (engine/data/emojis.py)<br>EMOJI › STATUS_UPDATE (engine/data/emojis.py)<br>EMOJI › RECAP_STATS (engine/data/emojis.py) |
 | 💥 | 3 | EMOJI › MOOD_COMBO (engine/data/emojis.py)<br>EMOJI › WORST_MOMENT (engine/data/emojis.py)<br>OMENS › every_mirror "Every mirror in town broke at once" (engine/data/omens.py) |
 | 🏆 | 3 | EMOJI › ACHIEVEMENT (engine/data/emojis.py)<br>EMOJI › LIFE_SCORE (engine/data/emojis.py)<br>WANTS › trophy "Wants to win something" (engine/data/wishes.py) |
+| 💪 | 3 | EMOJI › FITNESS (engine/data/emojis.py)<br>FACTIONS › gym_chads "The Gym Chads" (engine/data/factions.py)<br>MOODLETS › mood_pumped "Pumped" (engine/data/moodlets.py) |
 | 🏠 | 3 | EMOJI › HOME (engine/data/emojis.py)<br>PLACES "Home" (engine/data/places.py)<br>WANTS › own_place "Wants a place of their own" (engine/data/wishes.py) |
 | 💼 | 3 | EMOJI › JOB (engine/data/emojis.py)<br>PERSONALITY › driven (engine/data/personality.py)<br>WANTS › job "Wants a better job" (engine/data/wishes.py) |
 | 🌧️ | 3 | EMOJI › SLUMP (engine/data/emojis.py)<br>EMOJI › GLOOM (engine/data/emojis.py)<br>CURSES › curse_raincloud "Curse of the Personal Raincloud" (engine/data/tokens.py) |
@@ -64,7 +65,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🤝 | 2 | EMOJI › STANDING (engine/data/emojis.py)<br>PORTRAITS › friend "your best friend" (engine/data/portraits.py) |
 | 🏛️ | 2 | EMOJI › STANDING_AFTER_MENU (engine/data/emojis.py)<br>EMOJI › HALL_OF_LIVES (engine/data/emojis.py) |
 | 🧾 | 2 | EMOJI › DAILY_LIFE (engine/data/emojis.py)<br>EMOJI › RENT (engine/data/emojis.py) |
-| 💪 | 2 | EMOJI › FITNESS (engine/data/emojis.py)<br>MOODLETS › mood_pumped "Pumped" (engine/data/moodlets.py) |
 | 👪 | 2 | EMOJI › FAMILY (engine/data/emojis.py)<br>FEARS › family "Dreads family gatherings" (engine/data/wishes.py) |
 | 💞 | 2 | EMOJI › PARTNER (engine/data/emojis.py)<br>PORTRAITS › partner "your partner" (engine/data/portraits.py) |
 | 🏃 | 2 | EMOJI › ACTIVITY (engine/data/emojis.py)<br>PERSONALITY › active (engine/data/personality.py) |
@@ -216,7 +216,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📊 | EMOJI › CHARACTER_STATUS |  |  | ×2 |
 | 😊 | EMOJI › HAPPINESS |  |  |  |
 | ❤️ | EMOJI › HEALTH |  |  | ×2 |
-| 💪 | EMOJI › FITNESS |  |  | ×2 |
+| 💪 | EMOJI › FITNESS |  |  | ×3 |
 | 🧠 | EMOJI › INTELLIGENCE |  |  | ×5 |
 | 👥 | EMOJI › SOCIAL |  |  |  |
 | 💰 | EMOJI › MONEY |  |  | ×4 |
@@ -292,6 +292,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📋 | FACTIONS › council | The Council |  | ×2 |
 | 🏡 | FACTIONS › neighbours | The Neighbours |  |  |
 | 🍞 | FACTIONS › appliances | The Appliances |  | ×2 |
+| 💪 | FACTIONS › gym_chads | The Gym Chads |  | ×3 |
 | 🦙 | FACTIONS › cult | The Cult of the Lesser Llama |  | ×2 |
 | 🗿 | FACTIONS › goddess | Grizelda, Goddess of Small Grudges |  | ×2 |
 
@@ -319,7 +320,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💡 | MOODLETS › mood_inspired | Inspired |  | ×2 |
 | 💔 | MOODLETS › mood_heartbroken | Heartbroken |  | ×3 |
 | 😍 | MOODLETS › mood_in_love | In love |  |  |
-| 💪 | MOODLETS › mood_pumped | Pumped |  | ×2 |
+| 💪 | MOODLETS › mood_pumped | Pumped |  | ×3 |
 | 👀 | MOODLETS › mood_paranoid | Paranoid |  | ×2 |
 | 📱 | MOODLETS › mood_viral | Going viral |  | ×2 |
 | 🤡 | MOODLETS › mood_meme | Living meme |  | ×4 |

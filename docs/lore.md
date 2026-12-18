@@ -9,6 +9,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The Cult of the Lesser Llama](#the-cult-of-the-lesser-llama)
 - [Grizelda, Goddess of Small Grudges](#grizelda-goddess-of-small-grudges)
 - [The appliances](#the-appliances)
+- [The Gym Chads](#the-gym-chads)
 - [The frogs and the vampires](#the-frogs-and-the-vampires)
 - [The council and the neighbours](#the-council-and-the-neighbours)
 - [The man in the bunny suit](#the-man-in-the-bunny-suit)
@@ -46,6 +47,13 @@ each time.
 
 The household machines are waking up. The sentient toaster is the best known.
 Treat it well and it becomes a loyal pet. Wrong it and it holds a grudge.
+
+## The Gym Chads
+
+The bodybuilders at the gym: enormous, oiled and endlessly kind. They cry at
+personal bests, spot you before you ask and bake cakes shaped like kettlebells.
+Nobody knows how many of them there are, only that there are always one or two
+more than yesterday. They never seem to leave.
 
 ## The frogs and the vampires
 
