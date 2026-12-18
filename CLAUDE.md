@@ -43,6 +43,7 @@ rename a file.
 |---|---|
 | `main.py` | Starts the bot. The token is `DISCORD_TOKEN` in `.env` |
 | `game_tutorial.md` | The player guide: every rule explained for players. Update it with every player-facing change |
+| `emoji_list.md` | Every emoji in the game, where it's used, repeats and alternatives not picked. Written by `python -m playtester.emoji_list`, never by hand; a test fails when it's out of date |
 | `admin_guide.md` | The server admin guide: invite, permissions, the game channel, admin commands. Update it when admin commands, the bot's Discord permissions or intents, or poll times change |
 | `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
 | `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, omens, crazy days, seasons, names, epitaphs, `emojis.py` (every emoji the code prints) |
@@ -139,6 +140,7 @@ seeded playtester runs.
 .venv/Scripts/python.exe playtest.py --balance 500 --seed 1         # balance report: % of lives where X happens (~25 min, 4 cores)
 .venv/Scripts/python.exe playtest.py --date 2026-10-31 ...          # test a season
 .venv/Scripts/python.exe -m playtester.games_check                  # games can't see each other (<1s)
+.venv/Scripts/python.exe -m playtester.emoji_list                   # rewrite emoji_list.md after changing an emoji
 ```
 
 - Unit tests (`tests/`) test rules, not code details: outcome levels,
@@ -230,7 +232,9 @@ playtest, so it must stay green.
   (`EMOJI.ROLL`); never type one into the code (`tests/test_emojis.py`
   fails). A data-table entry (mood, form, faction, cast member...) keeps
   its own `emoji` field. A new meaning gets its own name, even when it
-  shares an emoji today.
+  shares an emoji today. After changing or adding any emoji, run
+  `python -m playtester.emoji_list`; emojis considered and not picked go
+  in `engine/data/emoji_alternatives.py`.
 - Commit messages: a short title, then a `-` bullet list of what changed
   in player terms. **No `Co-Authored-By: Claude` line.**
 - Branch names start with the kind of change: `feat/` (new features or

@@ -138,7 +138,7 @@ WANTS: dict[str, Wish] = {
     },
     "adventure": {
         "text": "Wants an adventure abroad",
-        "emoji": "✈️",
+        "emoji": "🗺️",
         "categories": ["travel_mishaps"],
         "came_true": succeeded_at("travel_mishaps"),
     },
@@ -173,7 +173,7 @@ WANTS: dict[str, Wish] = {
     },
     "good_night_out": {
         "text": "Wants a brilliant night with friends",
-        "emoji": "🎉",
+        "emoji": "🍷",
         "categories": ["friends"],
         "came_true": succeeded_at("friends"),
     },
@@ -234,7 +234,7 @@ FEARS: dict[str, Wish] = {
     },
     "neighbours": {
         "text": "Afraid of the neighbours",
-        "emoji": "🏡",
+        "emoji": "🏘️",
         "categories": ["neighbours"],
         "came_true": failed_at("neighbours"),
         "conquered": beat("neighbours"),
@@ -277,7 +277,7 @@ FEARS: dict[str, Wish] = {
     },
     "family": {
         "text": "Dreads family gatherings",
-        "emoji": "🦃",
+        "emoji": "👪",
         "categories": ["family_chaos"],
         "came_true": failed_at("family_chaos"),
         "conquered": beat("family_chaos"),

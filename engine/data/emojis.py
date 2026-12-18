@@ -14,9 +14,20 @@ engine/data/.
 Emojis that belong to one thing in a data table (a mood, a form, a
 faction, a cast member, an omen...) stay in that thing's entry in its own
 table: that entry is already the one place to change it.
+
+To see every emoji in the game at once, here and in the tables, with the
+repeats, read emoji_list.md (written by python -m playtester.emoji_list).
 """
 
 from typing import Final
+
+# The characters counted as emojis, for a regex [...] class. Used by
+# tests/test_emojis.py (no emojis typed into the code) and
+# playtester/emoji_list.py (the list of every emoji in the game).
+EMOJI_CHARACTERS: Final = "\U0001f000-\U0001faff☀-➿⬀-⯿⌀-⏿⤴⤵〰〽"
+# What can follow an emoji and belongs to it: a skin tone, or the "show
+# as emoji" mark (❄ becomes ❄️).
+EMOJI_MARKS: Final = "\U0001f3fb-\U0001f3ff\ufe0f"
 
 
 class EMOJI:
