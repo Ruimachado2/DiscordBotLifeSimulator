@@ -44,6 +44,7 @@ rename a file.
 | `main.py` | Starts the bot. The token is `DISCORD_TOKEN` in `.env` |
 | `game_tutorial.md` | The player guide: every rule explained for players. Update it with every player-facing change |
 | `emoji_list.md` | Every emoji in the game, where it's used, repeats and alternatives not picked. Written by `python -m playtester.emoji_list`, never by hand; a test fails when it's out of date |
+| `lore.md` | The story behind the world (geese, the llama cult, Grizelda...) for players and card writers. Deliberately vague: cards shouldn't explain what it leaves open. Add an entry for a new recurring oddity |
 | `admin_guide.md` | The server admin guide: invite, permissions, the game channel, admin commands. Update it when admin commands, the bot's Discord permissions or intents, or poll times change |
 | `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
 | `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, omens, crazy days, seasons, names, epitaphs, `emojis.py` (every emoji the code prints) |
