@@ -12,6 +12,7 @@ import argparse
 import sys
 
 from .analysis import FlagUse, engine_flag, flag_index, game_cards
+from .flags_doc import concept_of
 
 
 def line(label: str, cards: list[str]) -> str | None:
@@ -24,6 +25,7 @@ def describe(flag: str, use: FlagUse) -> list[str]:
     note = " (also given by the game itself)" if engine_flag(flag) else ""
     rows = [
         f"  {flag}{note}",
+        f"    listed in: docs/flags/{concept_of(flag, use)[0]}.md",
         line("given by", use.sets),
         line("taken away by", use.clears),
         line("needed by", use.needs),
