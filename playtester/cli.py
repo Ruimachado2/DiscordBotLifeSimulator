@@ -19,6 +19,7 @@ from .balance import balance_report
 from .interactive import interactive
 from .lives import simulate_lives
 from .output import Colour
+from .story_run import play_story
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
@@ -86,6 +87,25 @@ def main() -> None:
         action="store_true",
         help="play it like the Discord game: no event draw, ids or testing commands",
     )
+    parser.add_argument(
+        "--story",
+        metavar="NAME",
+        help="play one story card by card (a story's name, or a card id); see --path and --set",
+    )
+    parser.add_argument(
+        "--path",
+        default="",
+        metavar="STEPS",
+        help='with --story: what to pick at each card, like "1:win, 2:loss, 3" (option, then win, loss or 1-20)',
+    )
+    parser.add_argument(
+        "--set",
+        action="append",
+        default=[],
+        metavar="FIELD=VALUE",
+        dest="sets",
+        help="with --story: change the character first, e.g. --set partner=dating (repeatable)",
+    )
     parser.add_argument("--no-log", action="store_true", help="don't write a log file in logs/")
     parser.add_argument(
         "--db", default=str(DEFAULT_DB), help="database file (default: data/playtest.db)"
@@ -95,6 +115,14 @@ def main() -> None:
 
     if args.play and (args.auto or args.lives or args.balance):
         parser.error("--play is for playing by hand, not with --auto, --lives or --balance")
+
+    if (args.path or args.sets) and not args.story:
+        parser.error("--path and --set are for --story")
+
+    if args.story and (args.auto or args.lives or args.balance or args.play):
+        parser.error(
+            "--story plays one story by itself: leave out --auto, --lives, --balance and --play"
+        )
 
     # Never touch the real game's database by accident.
     if Path(args.db).resolve() == (PROJECT_ROOT / "data" / "life.db").resolve():
@@ -117,8 +145,8 @@ def main() -> None:
         seed = random.SystemRandom().randrange(1, 1_000_000)
     random.seed(seed)
 
-    if args.lives or args.balance:
-        # Simulations use a throwaway in-memory database: much faster,
+    if args.lives or args.balance or args.story:
+        # Simulations and story runs use a throwaway in-memory database: much faster,
         # and the test character in data/playtest.db is left alone.
         # (The memory DB lives as long as the database's shared connection.)
         database.use("file:lifesim?mode=memory&cache=shared", uri=True)
@@ -142,7 +170,12 @@ def main() -> None:
     stamp = runlog.timestamp()
     log_dir = runlog.LOG_DIR
 
-    if args.balance:
+    if args.story:
+        try:
+            play_story(args.story, args.path, args.sets)
+        except ValueError as error:
+            parser.error(str(error))
+    elif args.balance:
         balance_report(
             args.balance,
             args.max_days,

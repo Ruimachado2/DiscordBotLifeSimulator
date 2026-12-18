@@ -11,6 +11,8 @@ It uses the real game rules (engine/) and a separate database
     python playtest.py --auto 30       play 30 days on autopilot
     python playtest.py --auto 30 -v    ...showing every detail
     python playtest.py --lives 200     simulate 200 whole lives (balance check)
+    python playtest.py --story the_lost_dog --path "1:win, 2"
+                                       play one story card by card (for writers)
 
 Every run writes a readable log in logs/ (see logs/README.md), with the
 seed needed to replay it. Pass --no-log to skip it.

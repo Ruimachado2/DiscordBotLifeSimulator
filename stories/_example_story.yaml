@@ -51,6 +51,7 @@ cards:
         effects: { happiness: +S }
         failure_effects: { social: -S }
         sets: { flags: [has_green_umbrella] } # happens on any success. A flag is a note the game remembers.
+        failure_sets: { flags: [has_green_umbrella] } # happens on any failure. You kept it either way, so both.
         outcomes:
           critical_failure: It opens on its own in the middle of the high street. People point.
           failure: It turns out to belong to someone who recognises it. They are not gracious about it.

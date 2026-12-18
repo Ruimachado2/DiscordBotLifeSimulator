@@ -9,11 +9,14 @@ follows which, and the game does the rest. Before you start, read
 
 1. Open `stories/_example_story.yaml`. It is a whole three-card story with
    notes in every part.
-2. Copy it into `stories/` with a new name, such as `the_lost_dog.yaml`.
-   Files whose names start with `_` are never loaded into the game.
-3. Change the story's name on the first line, then change the cards.
-4. Save. The automatic checks read every file and tell you what is wrong,
-   with the file name and the card, and a story with mistakes is not accepted.
+2. Make your own copy of it with the new-story tool:
+   `python -m writer_tools.new_story the_lost_dog`. That creates
+   `stories/_the_lost_dog.yaml`. The underscore makes it a **draft**: the game
+   ignores it, so half-finished work can never be played by accident.
+3. Change the cards. Check as you go (see "The tools" below).
+4. When it's ready, rename the file to remove the underscore
+   (`stories/the_lost_dog.yaml`). From then on the automatic checks read it
+   and a story with mistakes is not accepted.
 
 ## The shape of a file
 
@@ -43,6 +46,8 @@ Things to know about the format:
 - **Indent with spaces, never tabs.** Items in a list start with `- `.
 - **A colon followed by a space starts a new field.** If a sentence has
   `: ` in it, put the whole text in quotes, or use a `|` block like `text` does.
+- **Text that starts with `{`, `[`, `'`, `"` or `*` needs double quotes round
+  it**: `description: "{partner} laughs."`
 - **Every option has all six outcome texts.** The dice decide which one
   players read: a natural 1 is `critical_failure`, a natural 20 is
   `critical_success`, and the rest depend on the roll and the character.
@@ -147,6 +152,41 @@ the game reads "your partner", "your pet"...
 British English, short and friendly, funny without being cruel. Small and
 petty beats grand and dark. Never explain the strange things.
 
+## The tools
+
+Run these from the project folder (the one with `stories` in it). They work on
+drafts too.
+
+| What you want | Type |
+|---|---|
+| Start a new story | `python -m writer_tools.new_story the_lost_dog` |
+| Check your file | `python -m writer_tools.check_story stories/_the_lost_dog.yaml` |
+| See your story as a diagram | `python -m writer_tools.story_map stories/_the_lost_dog.yaml --out map.md` |
+| Look for a flag | `python -m writer_tools.flags umbrella` |
+| Play your story, card by card | `python playtest.py --story the_lost_dog --path "1:win, 2:loss"` |
+
+**The checker** says what's wrong in plain words and suggests fixes for typos
+("unknown stat 'socail'. Did you mean 'social'?"). It reports three kinds of
+thing: *errors* (fix these), *warnings* (probably a mistake: a card nothing
+leads to, a flag nobody gives, a card that needs a flag its branch never
+sets) and *notes* (a branch where the story ends, which may be what you want).
+
+**The diagram** is Mermaid. Open `map.md` on GitHub, or paste its contents into
+a GitHub comment, and it shows as a picture. Under it, a table lists what
+follows each option on a win and on a loss, so gaps are easy to see.
+
+**The flag search** shows, for any flag, which cards give it, take it away, need
+it or refuse it. Look before inventing a new flag.
+
+**Playing your story** runs just your cards, one after another, so you can read
+each branch as players will. `--path` picks an option at each card: the
+option's number, then after a colon `win`, `loss` or a dice number from 1 to 20.
+`"1:win, 2:loss"` means "pick option 1 and win, then pick option 2 and lose".
+Add `--set` to change the character first, because a card can only happen to
+someone it fits: `--set age=25 --set partner=dating --set flags=has_dog`.
+If a card can't happen to the character, it says why. Add `--seed 5` to get
+the same dice every time.
+
 ## When the checks complain
 
 Each problem names the file, the card and what to fix:
@@ -158,3 +198,5 @@ Each problem names the file, the card and what to fix:
 - `unknown event 'poster'`: `after` or `happened` names a card that
   doesn't exist. Check the id.
 - `needs a text for success`: an option is missing one of its six outcomes.
+- `can't be read as YAML`: usually indentation, or text that needs quotes.
+  The message gives the line number.

@@ -107,9 +107,7 @@ def past_rule_problems(where: str, rule: Any) -> list[str]:
 
         if card is None:
             problems.append(f"{where}: unknown event '{entry.get('event')}'")
-            continue
-
-        if "option" in entry and entry["option"] not in [o["key"] for o in card["options"]]:
+        elif "option" in entry and entry["option"] not in [o["key"] for o in card["options"]]:
             problems.append(
                 f"{where}: '{entry['option']}' is not an option of {card['id']} "
                 f"(use {', '.join(o['key'] for o in card['options'])})"

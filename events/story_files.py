@@ -39,13 +39,17 @@ Files starting with "_" are ignored (templates, drafts). Every mistake in
 every file is reported at once, with the file and the card.
 """
 
+import os
 import re
 from pathlib import Path
 from typing import Any
 
 import yaml
 
-STORIES_DIR = Path(__file__).resolve().parent.parent / "stories"
+# The folder of story files. LIFE_SIMULATOR_STORIES points somewhere else (the tests use it).
+STORIES_DIR = Path(
+    os.environ.get("LIFE_SIMULATOR_STORIES") or Path(__file__).resolve().parent.parent / "stories"
+)
 
 # The six outcome texts of an option (the same as OUTCOME_TEXTS in
 # engine/data/constants.py: tests/test_story_files.py checks they match).
@@ -255,7 +259,7 @@ def _card(
     return card
 
 
-def _read_story(path: Path, root: Path, problems: list[str]) -> list[StoryCard]:
+def read_story(path: Path, root: Path, problems: list[str]) -> list[StoryCard]:
     """The cards of one story file; mistakes are added to problems."""
 
     name = path.relative_to(root).as_posix()
@@ -263,7 +267,10 @@ def _read_story(path: Path, root: Path, problems: list[str]) -> list[StoryCard]:
     try:
         data = yaml.load(path.read_text(encoding="utf-8"), Loader=_StoryLoader)
     except yaml.YAMLError as error:
-        problems.append(f"{name}: can't be read as YAML: {error}")
+        problems.append(
+            f"{name}: can't be read as YAML: {error}\n    Tip: text that starts with {{ [ ' \" * & ! % @ "
+            "or has a colon and a space inside needs double quotes around it."
+        )
         return []
 
     if not isinstance(data, dict):
@@ -309,19 +316,38 @@ def _read_story(path: Path, root: Path, problems: list[str]) -> list[StoryCard]:
     return cards
 
 
+def story_files(directory: Path = STORIES_DIR, drafts: bool = False) -> list[Path]:
+    """The story files in the folder (and its subfolders); drafts are the ones starting with _."""
+
+    if not directory.is_dir():
+        return []
+
+    return [
+        path
+        for path in sorted(directory.rglob("*"))
+        if path.suffix in (".yaml", ".yml") and (drafts or not path.name.startswith("_"))
+    ]
+
+
+def read_story_cards(directory: Path = STORIES_DIR) -> tuple[list[StoryCard], list[str]]:
+    """Every card of every story file in the folder, and the mistakes found along the way."""
+
+    problems: list[str] = []
+    cards: list[StoryCard] = []
+
+    for path in story_files(directory):
+        cards += read_story(path, directory.parent, problems)
+
+    return cards, problems
+
+
 def load_story_cards(directory: Path = STORIES_DIR) -> list[StoryCard]:
     """
     Every card of every story file in the folder (and its subfolders), as
     (card, category, file). Raises one ValueError listing every mistake.
     """
 
-    problems: list[str] = []
-    cards: list[StoryCard] = []
-
-    if directory.is_dir():
-        for path in sorted(directory.rglob("*")):
-            if path.suffix in (".yaml", ".yml") and not path.name.startswith("_"):
-                cards += _read_story(path, directory.parent, problems)
+    cards, problems = read_story_cards(directory)
 
     if problems:
         raise ValueError("Problems in story files:\n" + "\n".join(problems))

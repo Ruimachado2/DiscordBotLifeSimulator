@@ -223,3 +223,69 @@ def test_the_engine_checker_still_catches_what_the_loader_leaves_to_it(tmp_path:
 
 def test_story_cards_say_which_file_they_came_from() -> None:
     assert all(source.startswith("stories/") for source in events.SOURCES.values())
+
+
+def _strict_env(folder: Path) -> dict[str, str]:
+    """The environment for a fresh game start-up that reads this stories folder, not lenient."""
+
+    import os
+
+    env = {**os.environ, "LIFE_SIMULATOR_STORIES": str(folder)}
+    env.pop("LIFE_SIMULATOR_LENIENT", None)  # importing writer_tools elsewhere sets it
+    return env
+
+
+def test_story_files_load_into_the_game_at_start_up(tmp_path: Path) -> None:
+    """The whole path, in a fresh process: files in the stories folder become cards."""
+
+    import subprocess
+    import sys
+
+    _example_folder(tmp_path)
+    code = (
+        "import engine, events; "
+        "ids = sorted(e['id'] for e in events.EVENTS if e['category'] == 'example_umbrella'); "
+        "print(ids); print(sorted(events.SOURCES.values())[0]); "
+        "print(len(engine.chains._FOLLOWERS['example_umbrella_found']))"
+    )
+    env = _strict_env(tmp_path / "stories")
+    done = subprocess.run(
+        [sys.executable, "-c", code],
+        capture_output=True,
+        text=True,
+        cwd=Path(__file__).resolve().parent.parent,
+        env=env,
+    )
+
+    assert done.returncode == 0, done.stderr
+    assert "example_umbrella_thank_you" in done.stdout
+    assert done.stdout.strip().endswith("2")
+
+
+def test_a_broken_story_stops_the_game_loading_unless_a_writers_tool_asks_otherwise(
+    tmp_path: Path,
+) -> None:
+    import subprocess
+    import sys
+
+    folder = tmp_path / "stories"
+    folder.mkdir()
+    (folder / "bad.yaml").write_text("story: tale\ncards: nope\n", encoding="utf-8")
+    root = Path(__file__).resolve().parent.parent
+    env = _strict_env(folder)
+
+    strict = subprocess.run(
+        [sys.executable, "-c", "import engine"], capture_output=True, text=True, cwd=root, env=env
+    )
+    lenient = subprocess.run(
+        [sys.executable, "-c", "import engine, events; print(events.STORY_PROBLEMS)"],
+        capture_output=True,
+        text=True,
+        cwd=root,
+        env={**env, "LIFE_SIMULATOR_LENIENT": "1"},
+    )
+
+    assert strict.returncode != 0
+    assert "needs 'cards:'" in strict.stderr
+    assert lenient.returncode == 0, lenient.stderr
+    assert "needs 'cards:'" in lenient.stdout

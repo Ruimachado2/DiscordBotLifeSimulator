@@ -273,11 +273,13 @@ checks       (optional) Stats that help or hurt the dice roll. 1 means a
 """
 
 import importlib
+import os
 import re
 from pathlib import Path
-from typing import TYPE_CHECKING, cast
+from typing import TYPE_CHECKING
+from typing import cast as typing_cast  # not "cast": events/cast/ is a category folder
 
-from .story_files import load_story_cards
+from .story_files import StoryCard, load_story_cards, read_story_cards
 
 if TYPE_CHECKING:
     # Only for type checks: the engine imports this package, so a real
@@ -324,6 +326,13 @@ def _prepare(event: "Event", category: str) -> None:
 # The story file each YAML card came from, by card id (for error messages).
 SOURCES: dict[str, str] = {}
 
+# Only the writers' tools (writer_tools/) set this: carry on past mistakes
+# in story files and report them, instead of stopping the game from loading.
+LENIENT = os.environ.get("LIFE_SIMULATOR_LENIENT") == "1"
+
+# The mistakes in story files found while loading, when LENIENT.
+STORY_PROBLEMS: list[str] = []
+
 
 def _load_events() -> list["Event"]:
     events: list[Event] = []
@@ -363,14 +372,26 @@ def _load_events() -> list["Event"]:
             events.append(event)
 
     # Cards writers wrote as YAML story files (stories/, events/story_files.py).
-    for card, category, source in load_story_cards():
+    # The writers' tools ask to carry on past mistakes so they can report them.
+    story_cards: list[StoryCard]
+
+    if LENIENT:
+        story_cards, STORY_PROBLEMS[:] = read_story_cards()
+    else:
+        story_cards = load_story_cards()
+
+    for card, category, source in story_cards:
         # Written by hand, so only the card checker (engine/cards.py) knows if it's valid.
-        event = cast("Event", card)
+        event = typing_cast("Event", card)
 
         if event["id"] in seen:
-            raise ValueError(
-                f"Event id '{event['id']}' is used by both {seen[event['id']]} and {source}"
-            )
+            message = f"Event id '{event['id']}' is used by both {seen[event['id']]} and {source}"
+
+            if not LENIENT:
+                raise ValueError(message)
+
+            STORY_PROBLEMS.append(message)
+            continue
 
         seen[event["id"]] = Path(source)
         SOURCES[event["id"]] = source

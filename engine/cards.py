@@ -6,7 +6,7 @@ engine loads, so a broken card stops the bot instead of breaking a poll.
 import re
 from typing import Any, cast
 
-from events import EVENTS, SOURCES, get_event
+from events import EVENTS, LENIENT, SOURCES, get_event
 
 from .cast import featured_cast
 from .chains import chain_problems
@@ -523,4 +523,7 @@ def _check_cards() -> None:
         raise ValueError("Problems in event cards:\n" + "\n".join(problems))
 
 
-_check_cards()
+# The writers' tools load the game with mistakes in it so they can report
+# them (events.LENIENT); everything else stops here.
+if not LENIENT:
+    _check_cards()
