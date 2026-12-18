@@ -20,4 +20,6 @@ The offline tester's code. Run it with: python playtest.py
     session.py      state shared during one run (lucky, vetoes...)
     games_check.py  checks that games in one database stay apart
                     (python -m playtester.games_check)
+    emoji_list.py   writes emoji_list.md: every emoji in the game, with
+                    repeats and alternatives (python -m playtester.emoji_list)
 """
