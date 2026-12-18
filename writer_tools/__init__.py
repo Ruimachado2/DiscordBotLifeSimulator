@@ -6,14 +6,14 @@ docs/story_writing_guide.md). Run them from the project folder:
     python -m writer_tools.check_story [file...]    check story files, in plain words
     python -m writer_tools.story_map [file...]      draw a story as a diagram, and list gaps
     python -m writer_tools.flags [word]             which cards set and need each flag
-    python -m writer_tools.flags_doc                rewrite docs/flags.md, every flag in one page
+    python -m writer_tools.flags_doc                rewrite docs/flags/, every flag, one file per concept
 
     analysis.py     what the tools share: flags, chains, "did you mean" hints
     new_story.py    copies the template into a draft that the game ignores
     check_story.py  reads story files and reports mistakes and warnings
     story_map.py    a Mermaid diagram and branch table for each story
     flags.py        searches the flags used by every card
-    flags_doc.py    writes docs/flags.md: every flag, what it is, who gives and needs it
+    flags_doc.py    writes docs/flags/: every flag, grouped by concept, with who gives and needs it
 
 The tools load the game "leniently" (events.LENIENT): a mistake in a story
 file is reported here instead of stopping the game from loading. Only

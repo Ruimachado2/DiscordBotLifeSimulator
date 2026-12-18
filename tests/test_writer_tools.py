@@ -21,6 +21,7 @@ from writer_tools.analysis import (
     game_cards,
     path_findings,
     read_file,
+    registered,
     vocabulary,
 )
 from writer_tools.check_story import check_file
@@ -257,15 +258,68 @@ def test_an_unknown_story_is_an_error() -> None:
         story_run.find_cards("no_such_story")
 
 
-def test_the_flags_page_lists_every_flag_with_its_meaning_and_cards() -> None:
+def test_flags_are_grouped_into_files_by_concept() -> None:
     from writer_tools import flags_doc
 
-    page = flags_doc.render()
+    pages = flags_doc.render()
+    heist = pages["heist.md"]
 
-    # A flag only cards use, one the game's traits explain, and one only the game gives.
-    assert "| `heist_inside_man` |  | `heist_the_crew` |" in page
-    assert "| `pet_toaster` | " in page
-    assert "Bad knee: Clicks on the stairs" in page
-    assert "| `inj_bad_knee` |" in page
-    assert "| the game |" in page
-    assert page.count("\n| `") == len(set(flag_index(game_cards())) | set(flags_doc.meanings()))
+    # A card's flags go with its category; each family goes with its own file.
+    assert "| `heist_inside_man` |  | `heist_the_crew` |" in heist
+    assert "`pet_toaster`" in pages["sentient_toaster.md"]
+    assert "Humiliated" in pages["moods.md"] and "`mood_humiliated`" in pages["moods.md"]
+    assert "Bad knee: Clicks on the stairs" in pages["injuries.md"]
+    assert "| the game |" in pages["set_by_the_game.md"]
+    assert "heist_inside_man" not in pages["moods.md"]
+
+
+def test_every_flag_is_in_exactly_one_file_and_the_index_lists_the_files() -> None:
+    from writer_tools import flags_doc
+
+    pages = flags_doc.render()
+    wanted = set(flag_index(game_cards())) | set(flags_doc.meanings())
+    listed = [
+        line.split("`")[1]
+        for name, text in pages.items()
+        if name != "README.md"
+        for line in text.splitlines()
+        if line.startswith("| `")
+    ]
+
+    assert sorted(listed) == sorted(wanted)
+    assert "[Heist](heist.md)" in pages["README.md"]
+    assert f"{len(wanted)} flags in {len(pages) - 1} files" in pages["README.md"]
+
+
+def test_writing_the_pages_replaces_old_files(tmp_path: Path) -> None:
+    from writer_tools import flags_doc
+
+    folder = tmp_path / "flags"
+    folder.mkdir()
+    (folder / "gone_concept.md").write_text("old", encoding="utf-8")
+
+    names = flags_doc.write_pages(folder)
+
+    assert "heist.md" in names and "README.md" in names
+    assert not (folder / "gone_concept.md").exists()
+    assert (folder / "heist.md").read_text(encoding="utf-8").startswith("# Heist flags")
+
+
+def test_a_story_file_gets_a_flags_file_of_its_own(tmp_path: Path) -> None:
+    from writer_tools import flags_doc
+
+    story = read_file(example(tmp_path))
+
+    with registered(story.cards):
+        flags_in = {
+            flags_doc.concept_of(flag, use)[0]: flag
+            for flag, use in flag_index(story.cards).items()
+            if use.sets
+        }
+
+    assert flags_in == {"example_umbrella": "has_green_umbrella"}
+
+
+def test_the_flag_search_says_which_file_a_flag_is_in(capsys: pytest.CaptureFixture[str]) -> None:
+    assert flags.main(["inside_man"]) == 0
+    assert "listed in: docs/flags/heist.md" in capsys.readouterr().out
