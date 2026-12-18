@@ -245,7 +245,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🌫️ | EMOJI › DEPRESSED |  |  |  |
 | 🌤️ | EMOJI › DEPRESSION_LIFTS |  |  |  |
 | 🫡 | EMOJI › HENCHPERSON |  |  |  |
-| ☥ | EMOJI › ANKH |  |  |  |
+| 🐦‍🔥 | EMOJI › PHOENIX_AMULET |  |  |  |
 | 🛒 | EMOJI › SHOP |  |  | ×3 |
 | 🛍️ | EMOJI › BOUGHT |  |  |  |
 | 🏃 | EMOJI › ACTIVITY |  |  | ×2 |

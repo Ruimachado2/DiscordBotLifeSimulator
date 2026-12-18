@@ -26,10 +26,7 @@ from .data.personality import (
 from .effects import resolve_effects
 from .helpers import stat_value
 from .personality import personality_of, trait_label
-from .types import Character, Modifier, Option, StatChecks
-
-# How far a choice or a day leans each personality scale, {scale: points}.
-Leanings = dict[str, float]
+from .types import Character, Leanings, Modifier, Option, StatChecks
 
 # -----------------------------------
 # MOMENTUM

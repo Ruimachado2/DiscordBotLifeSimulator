@@ -419,7 +419,7 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
     {
         "id": "not_today",
         "name": "Not Today",
-        "description": "Cheat death with the Ankh",
+        "description": "Cheat death with the Phoenix Amulet",
         "check": lambda life: "cheated_death" in life["character"]["flags"],
     },
     {

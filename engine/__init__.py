@@ -18,7 +18,8 @@ Where things are:
     effects.py     card effects, "sets", flags and traits
     daily.py       daily costs, stat drift, health, old age, death
     injuries.py    lasting injuries from failures that hurt, and healing
-    ankh.py        the Ankh: cheating death once, and coming back wrong
+    phoenix_amulet.py
+                   the Phoenix Amulet: cheating death once, and coming back wrong
     disasters.py   fires, floods, snails and rumours that spread every night
     depression.py  gloom building up from low days, and depression
     stages.py      life stages and forms
@@ -65,7 +66,6 @@ Where things are:
 """
 
 from . import dates
-from .ankh import *
 from .cards import *
 from .cast import *
 from .crossovers import *
@@ -127,6 +127,7 @@ from .names import *
 from .options import *
 from .partner import *
 from .personality import *
+from .phoenix_amulet import *
 from .places import *
 from .portraits import *
 from .possession import *

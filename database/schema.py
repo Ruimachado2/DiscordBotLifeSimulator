@@ -10,7 +10,7 @@ from .connection import connect
 # Raise this when the tables change. A file one step behind is brought
 # up to date by UPGRADES; anything older is refused instead of half
 # working.
-SCHEMA_VERSION = 6
+SCHEMA_VERSION = 7
 
 
 # How to bring a file from each old version to the next one.
@@ -32,6 +32,22 @@ UPGRADES = {
     5: [
         "ALTER TABLE character ADD COLUMN place TEXT DEFAULT 'home'",
         "ALTER TABLE character ADD COLUMN place_day INTEGER DEFAULT 1",
+    ],
+    # 6 -> 7: the Ankh became the Phoenix Amulet (engine/phoenix_amulet.py):
+    # owners keep it, and its cards keep their history and follow-ups.
+    6: [
+        *(
+            f"UPDATE character SET flags = REPLACE(flags, '{old}', '{new}')"
+            for old, new in (
+                ("item_ankh", "item_phoenix_amulet"),
+                ("ankh_glow", "phoenix_glow"),
+                ("ankh_whispers", "phoenix_whispers"),
+            )
+        ),
+        *(
+            f"UPDATE {table} SET event_id = 'phoenix_' || SUBSTR(event_id, 6) WHERE event_id LIKE 'ankh^_%' ESCAPE '^'"
+            for table in ("history", "scheduled")
+        ),
     ],
 }
 

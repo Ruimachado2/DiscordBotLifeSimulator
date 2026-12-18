@@ -33,19 +33,33 @@ def injury_chance(level: int, effects: Changes) -> float:
     return INJURY_CHANCES.get(level, 0)
 
 
+def is_injury_change(change: str) -> bool:
+    """Does this flag change give or heal an injury ("inj_...", "-inj_...", "-inj_any")?"""
+
+    return change.lstrip("-").startswith(INJURY_PREFIX)
+
+
+def split_injury_changes(flag_changes: list[str]) -> tuple[list[str], list[str]]:
+    """A card's flag changes as (injury changes, everything else)."""
+
+    injury_changes = [change for change in flag_changes if is_injury_change(change)]
+    other_changes = [change for change in flag_changes if not is_injury_change(change)]
+    return injury_changes, other_changes
+
+
 def resolve_injuries(
-    changes: list[str], character: Character, level: int, effects: Changes
+    injury_changes: list[str], character: Character, level: int, effects: Changes
 ) -> list[str]:
     """
-    Flag changes with "-inj_any" swapped for one injury the character
-    has (or dropped, if they have none), and maybe a new injury added
-    after a bad failure that hurt.
+    The injury changes a roll makes, ready to apply: "-inj_any" swapped
+    for one injury the character has (or dropped, if they have none),
+    and maybe a new injury added after a bad failure that hurt.
     """
 
     owned = injuries_of(character)
-    result = [change for change in changes if change != f"-{HEAL_ANY_INJURY_FLAG}"]
+    result = [change for change in injury_changes if change != f"-{HEAL_ANY_INJURY_FLAG}"]
 
-    if len(result) != len(changes) and owned:
+    if len(result) != len(injury_changes) and owned:
         result.append(f"-{random.choice(owned)}")
 
     if random.random() < injury_chance(level, effects):
