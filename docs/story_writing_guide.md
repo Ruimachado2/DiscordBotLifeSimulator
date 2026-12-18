@@ -162,7 +162,7 @@ drafts too.
 | Start a new story | `python -m writer_tools.new_story the_lost_dog` |
 | Check your file | `python -m writer_tools.check_story stories/_the_lost_dog.yaml` |
 | See your story as a diagram | `python -m writer_tools.story_map stories/_the_lost_dog.yaml --out map.md` |
-| Look for a flag | `python -m writer_tools.flags umbrella` |
+| Look for a flag | `python -m writer_tools.flags umbrella`, or read the whole list in `docs/flags.md` |
 | Play your story, card by card | `python playtest.py --story the_lost_dog --path "1:win, 2:loss"` |
 
 **The checker** says what's wrong in plain words and suggests fixes for typos
@@ -176,7 +176,9 @@ a GitHub comment, and it shows as a picture. Under it, a table lists what
 follows each option on a win and on a loss, so gaps are easy to see.
 
 **The flag search** shows, for any flag, which cards give it, take it away, need
-it or refuse it. Look before inventing a new flag.
+it or refuse it. Look before inventing a new flag. `docs/flags.md` is the same
+information for every flag at once; it is rewritten by
+`python -m writer_tools.flags_doc`, so rerun that after adding a flag.
 
 **Playing your story** runs just your cards, one after another, so you can read
 each branch as players will. `--path` picks an option at each card: the

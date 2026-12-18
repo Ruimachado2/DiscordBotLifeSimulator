@@ -255,3 +255,17 @@ def test_a_card_that_cant_happen_says_why(game: None, capsys: pytest.CaptureFixt
 def test_an_unknown_story_is_an_error() -> None:
     with pytest.raises(ValueError, match="no story or card called"):
         story_run.find_cards("no_such_story")
+
+
+def test_the_flags_page_lists_every_flag_with_its_meaning_and_cards() -> None:
+    from writer_tools import flags_doc
+
+    page = flags_doc.render()
+
+    # A flag only cards use, one the game's traits explain, and one only the game gives.
+    assert "| `heist_inside_man` |  | `heist_the_crew` |" in page
+    assert "| `pet_toaster` | " in page
+    assert "Bad knee: Clicks on the stairs" in page
+    assert "| `inj_bad_knee` |" in page
+    assert "| the game |" in page
+    assert page.count("\n| `") == len(set(flag_index(game_cards())) | set(flags_doc.meanings()))
