@@ -24,7 +24,7 @@ leave the file alone. Mention the CLAUDE.md change in your summary.
 
 ## Keeping the player guide current (do this every update)
 
-`game_tutorial.md` explains every rule to **players**, not coders. Any
+`docs/game_tutorial.md` explains every rule to **players**, not coders. Any
 change players can notice must update it in the same commit: a new or
 changed mechanic, balance number, stat, form, trait or item, shop or
 activity choice, achievement, omen, season, command, or event category.
@@ -42,10 +42,12 @@ rename a file.
 | Path | What it is |
 |---|---|
 | `main.py` | Starts the bot. The token is `DISCORD_TOKEN` in `.env` |
-| `game_tutorial.md` | The player guide: every rule explained for players. Update it with every player-facing change |
-| `emoji_list.md` | Every emoji in the game, where it's used, repeats and alternatives not picked. Written by `python -m playtester.emoji_list`, never by hand; a test fails when it's out of date |
-| `lore.md` | The story behind the world (geese, the llama cult, Grizelda...) for players and card writers. Deliberately vague: cards shouldn't explain what it leaves open. Add an entry for a new recurring oddity |
-| `admin_guide.md` | The server admin guide: invite, permissions, the game channel, admin commands. Update it when admin commands, the bot's Discord permissions or intents, or poll times change |
+| `docs/game_tutorial.md` | The player guide: every rule explained for players. Update it with every player-facing change |
+| `docs/emoji_list.md` | Every emoji in the game, where it's used, repeats and alternatives not picked. Written by `python -m playtester.emoji_list`, never by hand; a test fails when it's out of date |
+| `docs/` | Every doc but this file and the README: the player guide, admin guide, emoji list and lore |
+| `docs/lore.md` | The story behind the world (geese, the llama cult, Grizelda...) for players. Deliberately vague |
+| `docs/lore_for_card_writers.md` | How to write each part of the world so cards stay consistent. **Read it before writing any card**; a new recurring oddity gets an entry here and in `docs/lore.md` |
+| `docs/admin_guide.md` | The server admin guide: invite, permissions, the game channel, admin commands. Update it when admin commands, the bot's Discord permissions or intents, or poll times change |
 | `engine/` | The game rules, with no Discord code. Used as one module (`engine.play_day()`, `engine.STATS`): every public name is re-exported in `engine/__init__.py` |
 | `engine/data/` | Numbers and lists to tune: `constants.py` (stats, sizes, stages, difficulty), achievements, forms, traits, personality, omens, crazy days, seasons, names, epitaphs, `emojis.py` (every emoji the code prints) |
 | `events/` | Event cards: one file per event, one folder per category. **`events/__init__.py` is the full card format reference** |
@@ -107,6 +109,10 @@ rename a file.
 
 ## Adding an event card
 
+Before writing any card, read `docs/lore_for_card_writers.md` and check
+the card against it (tone, what stays unexplained, who appears). Give a
+new recurring oddity an entry there and in `docs/lore.md`.
+
 1. Copy a similar card in the right `events/<category>/` folder. A new
    category is a new folder with an empty `__init__.py`. Cards load
    automatically: there's no registry to edit.
@@ -141,7 +147,7 @@ seeded playtester runs.
 .venv/Scripts/python.exe playtest.py --balance 500 --seed 1         # balance report: % of lives where X happens (~25 min, 4 cores)
 .venv/Scripts/python.exe playtest.py --date 2026-10-31 ...          # test a season
 .venv/Scripts/python.exe -m playtester.games_check                  # games can't see each other (<1s)
-.venv/Scripts/python.exe -m playtester.emoji_list                   # rewrite emoji_list.md after changing an emoji
+.venv/Scripts/python.exe -m playtester.emoji_list                   # rewrite docs/emoji_list.md after changing an emoji
 ```
 
 - Unit tests (`tests/`) test rules, not code details: outcome levels,

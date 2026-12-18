@@ -16,7 +16,7 @@ faction, a cast member, an omen...) stay in that thing's entry in its own
 table: that entry is already the one place to change it.
 
 To see every emoji in the game at once, here and in the tables, with the
-repeats, read emoji_list.md (written by python -m playtester.emoji_list).
+repeats, read docs/emoji_list.md (written by python -m playtester.emoji_list).
 """
 
 from typing import Final

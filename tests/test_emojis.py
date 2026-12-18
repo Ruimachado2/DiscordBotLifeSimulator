@@ -69,12 +69,12 @@ def test_every_emoji_constant_is_used():
 
 
 def test_emoji_list_is_current():
-    """emoji_list.md shows every emoji in the game, so it must match the code."""
+    """docs/emoji_list.md shows every emoji in the game, so it must match the code."""
     from playtester.emoji_list import LIST_FILE, build_list
 
     written = LIST_FILE.read_text(encoding="utf-8").replace("\r\n", "\n")
     assert written == build_list(), (
-        "emoji_list.md is out of date: run python -m playtester.emoji_list"
+        "docs/emoji_list.md is out of date: run python -m playtester.emoji_list"
     )
 
 

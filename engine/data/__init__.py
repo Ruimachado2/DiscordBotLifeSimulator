@@ -32,7 +32,7 @@ with no rules in them.
     epitaphs.py      epitaphs the community chooses from when a life ends
     emojis.py        every emoji the code prints, by what it means
     emoji_alternatives.py  emojis considered and not picked, shown in
-                     emoji_list.md (the game never reads it)
+                     docs/emoji_list.md (the game never reads it)
 
 The event cards themselves are in the events/ folder.
 """
