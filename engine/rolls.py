@@ -29,7 +29,7 @@ from .data.constants import (
 from .data.emojis import EMOJI
 from .effects import difficulty_of, resolve_effects, resolve_sets
 from .helpers import is_good, merge, scale, stat_value
-from .injuries import resolve_injuries
+from .injuries import resolve_injuries, split_injury_changes
 from .modifiers import roll_modifiers, total_modifier
 from .mutations import resolve_random_mutations, split_new_mutations
 from .options import available_options
@@ -184,12 +184,12 @@ def resolve_option(
                 )
 
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
-    new_mutations, other_flag_changes = split_new_mutations(sets.pop("flags", []))
-    flag_changes = resolve_injuries(
-        other_flag_changes + resolve_random_mutations(new_mutations, character),
-        character,
-        level,
-        merge(costs, roll_changes),
+    new_mutations, not_mutations = split_new_mutations(sets.pop("flags", []))
+    injury_changes, other_flag_changes = split_injury_changes(not_mutations)
+    flag_changes = (
+        other_flag_changes
+        + resolve_random_mutations(new_mutations, character)
+        + resolve_injuries(injury_changes, character, level, merge(costs, roll_changes))
     )
     rep_changes = sets.pop("rep", {})
     cast_changes = sets.pop("cast", {})
