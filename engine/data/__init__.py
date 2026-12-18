@@ -29,6 +29,8 @@ with no rules in them.
     names.py         names for people and pets, and placeholder fallbacks
     epitaphs.py      epitaphs the community chooses from when a life ends
     emojis.py        every emoji the code prints, by what it means
+    emoji_alternatives.py  emojis considered and not picked, shown in
+                     emoji_list.md (the game never reads it)
 
 The event cards themselves are in the events/ folder.
 """

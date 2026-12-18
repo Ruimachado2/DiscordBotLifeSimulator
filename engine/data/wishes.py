@@ -5,7 +5,7 @@ community has something to aim for (and to dodge).
 
     "wish_id": {
         "text": "Wants a pet",               shown to players
-        "emoji": EMOJI.WANT_PET,             named in emojis.py
+        "emoji": "🐶",
         "categories": ["pets_and_animals"],  events that may make it
                                              happen (drawn more often)
         "came_true": ...,   a want: True on the day it comes true
@@ -31,7 +31,6 @@ from typing import Any, cast
 
 from ..types import DayReport, Wish
 from .constants import HIGH_SUCCESS, MILD_FAILURE, MILD_SUCCESS
-from .emojis import EMOJI
 
 
 def succeeded_at(*categories: str, level: int = MILD_SUCCESS) -> Callable[[DayReport], bool]:
@@ -85,14 +84,14 @@ def went_up(field: str) -> Callable[[DayReport], bool]:
 WANTS: dict[str, Wish] = {
     "pet": {
         "text": "Wants a pet",
-        "emoji": EMOJI.WANT_PET,
+        "emoji": "🐶",
         "categories": ["pets_and_animals"],
         "came_true": went_up("pets"),
         "conditions": {"pets": {"max": 2}},
     },
     "love": {
         "text": "Wants to fall in love",
-        "emoji": EMOJI.WANT_LOVE,
+        "emoji": "💘",
         "categories": ["relationships", "dating_disasters"],
         "came_true": lambda r: (
             r["character_before"]["partner"] == "single"
@@ -102,7 +101,7 @@ WANTS: dict[str, Wish] = {
     },
     "marriage": {
         "text": "Wants to get married",
-        "emoji": EMOJI.WANT_MARRIAGE,
+        "emoji": "💍",
         "categories": ["relationships"],
         "came_true": lambda r: (
             r["character_after_event"]["partner"] == "married"
@@ -112,26 +111,26 @@ WANTS: dict[str, Wish] = {
     },
     "baby": {
         "text": "Wants a baby",
-        "emoji": EMOJI.WANT_BABY,
+        "emoji": "👶",
         "categories": ["relationships"],
         "came_true": went_up("children"),
         "conditions": {"partner": "married", "age": {"max": 50}},
     },
     "fame": {
         "text": "Wants to be internet famous",
-        "emoji": EMOJI.WANT_FAME,
+        "emoji": "📱",
         "categories": ["internet_fame"],
         "came_true": succeeded_at("internet_fame"),
     },
     "trophy": {
         "text": "Wants to win something",
-        "emoji": EMOJI.WANT_TROPHY,
+        "emoji": "🏆",
         "categories": ["sports_and_competitions"],
         "came_true": lambda r: r["result"] is not None and r["result"]["roll"] == 20,
     },
     "fortune": {
         "text": "Wants to strike it rich",
-        "emoji": EMOJI.WANT_FORTUNE,
+        "emoji": "💰",
         "categories": ["money_madness"],
         "came_true": lambda r: (
             r["character_after_event"]["money"] - r["character_before"]["money"] >= 50
@@ -139,20 +138,20 @@ WANTS: dict[str, Wish] = {
     },
     "adventure": {
         "text": "Wants an adventure abroad",
-        "emoji": EMOJI.WANT_ADVENTURE,
+        "emoji": "🗺️",
         "categories": ["travel_mishaps"],
         "came_true": succeeded_at("travel_mishaps"),
     },
     "job": {
         "text": "Wants a better job",
-        "emoji": EMOJI.WANT_JOB,
+        "emoji": "💼",
         "categories": ["work", "weird_jobs"],
         "came_true": went_up("income"),
         "conditions": {"age": {"max": 70}},
     },
     "own_place": {
         "text": "Wants a place of their own",
-        "emoji": EMOJI.WANT_OWN_PLACE,
+        "emoji": "🏠",
         "categories": ["home_life"],
         "came_true": lambda r: (
             r["character_before"]["living"] == "parents"
@@ -162,25 +161,25 @@ WANTS: dict[str, Wish] = {
     },
     "genius": {
         "text": "Wants to invent something brilliant",
-        "emoji": EMOJI.WANT_GENIUS,
+        "emoji": "💡",
         "categories": ["inventions"],
         "came_true": succeeded_at("inventions"),
     },
     "celebrity": {
         "text": "Wants to meet a celebrity",
-        "emoji": EMOJI.WANT_CELEBRITY,
+        "emoji": "🌟",
         "categories": ["celebrity_encounters"],
         "came_true": lambda r: r["event"].get("category") == "celebrity_encounters",
     },
     "good_night_out": {
         "text": "Wants a brilliant night with friends",
-        "emoji": EMOJI.WANT_GOOD_NIGHT_OUT,
+        "emoji": "🍷",
         "categories": ["friends"],
         "came_true": succeeded_at("friends"),
     },
     "weird": {
         "text": "Wants something truly strange to happen",
-        "emoji": EMOJI.WANT_WEIRD,
+        "emoji": "🛸",
         "categories": ["alien_abduction", "time_travel", "supernatural"],
         "came_true": lambda r: (
             r["event"].get("category")
@@ -192,42 +191,42 @@ WANTS: dict[str, Wish] = {
 FEARS: dict[str, Wish] = {
     "animals": {
         "text": "Afraid of animals (especially geese)",
-        "emoji": EMOJI.FEAR_ANIMALS,
+        "emoji": "🪿",
         "categories": ["pets_and_animals"],
         "came_true": failed_at("pets_and_animals"),
         "conquered": beat("pets_and_animals"),
     },
     "ghosts": {
         "text": "Afraid of ghosts",
-        "emoji": EMOJI.FEAR_GHOSTS,
+        "emoji": "👻",
         "categories": ["supernatural"],
         "came_true": failed_at("supernatural"),
         "conquered": beat("supernatural"),
     },
     "embarrassment": {
         "text": "Terrified of being embarrassed online",
-        "emoji": EMOJI.FEAR_EMBARRASSMENT,
+        "emoji": "😳",
         "categories": ["internet_fame"],
         "came_true": failed_at("internet_fame"),
         "conquered": beat("internet_fame"),
     },
     "flying": {
         "text": "Afraid of flying",
-        "emoji": EMOJI.FEAR_FLYING,
+        "emoji": "🛫",
         "categories": ["travel_mishaps"],
         "came_true": failed_at("travel_mishaps"),
         "conquered": beat("travel_mishaps"),
     },
     "aliens": {
         "text": "Convinced the aliens are coming",
-        "emoji": EMOJI.FEAR_ALIENS,
+        "emoji": "👽",
         "categories": ["alien_abduction"],
         "came_true": failed_at("alien_abduction"),
         "conquered": beat("alien_abduction"),
     },
     "the_boss": {
         "text": "Afraid of the boss",
-        "emoji": EMOJI.FEAR_BOSS,
+        "emoji": "👔",
         "categories": ["work"],
         "came_true": failed_at("work"),
         "conquered": beat("work"),
@@ -235,21 +234,21 @@ FEARS: dict[str, Wish] = {
     },
     "neighbours": {
         "text": "Afraid of the neighbours",
-        "emoji": EMOJI.FEAR_NEIGHBOURS,
+        "emoji": "🏘️",
         "categories": ["neighbours"],
         "came_true": failed_at("neighbours"),
         "conquered": beat("neighbours"),
     },
     "food": {
         "text": "Afraid of trying new food",
-        "emoji": EMOJI.FEAR_FOOD,
+        "emoji": "🌶️",
         "categories": ["food_disasters"],
         "came_true": failed_at("food_disasters"),
         "conquered": beat("food_disasters"),
     },
     "poverty": {
         "text": "Afraid of going broke",
-        "emoji": EMOJI.FEAR_POVERTY,
+        "emoji": "💸",
         "categories": ["money_madness"],
         "came_true": lambda r: (
             r["character_before"]["money"] >= 0 > r["character_after_event"]["money"]
@@ -258,7 +257,7 @@ FEARS: dict[str, Wish] = {
     },
     "heartbreak": {
         "text": "Afraid of being dumped",
-        "emoji": EMOJI.FEAR_HEARTBREAK,
+        "emoji": "💔",
         "categories": ["relationships", "dating_disasters"],
         "came_true": lambda r: (
             r["character_before"]["partner"] != "single"
@@ -269,7 +268,7 @@ FEARS: dict[str, Wish] = {
     },
     "hospitals": {
         "text": "Afraid of hospitals",
-        "emoji": EMOJI.FEAR_HOSPITALS,
+        "emoji": "🏥",
         "categories": ["sports_and_competitions", "fitness"],
         "came_true": lambda r: (
             r["character_before"]["health"] > 30 >= r["character_after_event"]["health"]
@@ -278,7 +277,7 @@ FEARS: dict[str, Wish] = {
     },
     "family": {
         "text": "Dreads family gatherings",
-        "emoji": EMOJI.FEAR_FAMILY,
+        "emoji": "👪",
         "categories": ["family_chaos"],
         "came_true": failed_at("family_chaos"),
         "conquered": beat("family_chaos"),

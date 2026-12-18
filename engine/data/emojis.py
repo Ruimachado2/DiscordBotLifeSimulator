@@ -13,12 +13,21 @@ engine/data/.
 
 Emojis that belong to one thing in a data table (a mood, a form, a
 faction, a cast member, an omen...) stay in that thing's entry in its own
-table: that entry is already the one place to change it. Wants and fears
-are the exception: their emojis are named here (WANT_..., FEAR_...) and
-data/wishes.py uses those names.
+table: that entry is already the one place to change it.
+
+To see every emoji in the game at once, here and in the tables, with the
+repeats, read emoji_list.md (written by python -m playtester.emoji_list).
 """
 
 from typing import Final
+
+# The characters counted as emojis, for a regex [...] class. Used by
+# tests/test_emojis.py (no emojis typed into the code) and
+# playtester/emoji_list.py (the list of every emoji in the game).
+EMOJI_CHARACTERS: Final = "\U0001f000-\U0001faff☀-➿⬀-⯿⌀-⏿⤴⤵〰〽"
+# What can follow an emoji and belongs to it: a skin tone, or the "show
+# as emoji" mark (❄ becomes ❄️).
+EMOJI_MARKS: Final = "\U0001f3fb-\U0001f3ff\ufe0f"
 
 
 class EMOJI:
@@ -145,32 +154,3 @@ class EMOJI:
     # --- The playtester only ---
     TESTER_COMMAND: Final = "🛠️"
     BALANCE_WARNING: Final = "⚠"  # no colour variant: old Windows consoles show it
-
-    # --- Wants and fears ---
-    WANT_PET: Final = "🐶"
-    WANT_LOVE: Final = "💘"
-    WANT_MARRIAGE: Final = "💍"
-    WANT_BABY: Final = "👶"
-    WANT_FAME: Final = "📱"
-    WANT_TROPHY: Final = "🏆"
-    WANT_FORTUNE: Final = "💰"
-    WANT_ADVENTURE: Final = "🗺️"
-    WANT_JOB: Final = "💼"
-    WANT_OWN_PLACE: Final = "🏠"
-    WANT_GENIUS: Final = "💡"
-    WANT_CELEBRITY: Final = "🌟"
-    WANT_GOOD_NIGHT_OUT: Final = "🍷"
-    WANT_WEIRD: Final = "🛸"
-
-    FEAR_ANIMALS: Final = "🪿"
-    FEAR_GHOSTS: Final = "👻"
-    FEAR_EMBARRASSMENT: Final = "😳"
-    FEAR_FLYING: Final = "🛫"
-    FEAR_ALIENS: Final = "👽"
-    FEAR_BOSS: Final = "👔"
-    FEAR_NEIGHBOURS: Final = "🏘️"
-    FEAR_FOOD: Final = "🌶️"
-    FEAR_POVERTY: Final = "💸"
-    FEAR_HEARTBREAK: Final = "💔"
-    FEAR_HOSPITALS: Final = "🏥"
-    FEAR_FAMILY: Final = "👪"
