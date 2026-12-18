@@ -67,7 +67,7 @@ from .lives import check_achievements, epitaph_options, record_life
 from .mishaps import freak_mishap
 from .moments import raise_stakes
 from .moodlets import expire_moodlets, sync_moodlets
-from .mutations import resolve_random_mutations
+from .mutations import resolve_random_mutations, split_new_mutations
 from .names import names_of, personalise, sync_names
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
@@ -377,8 +377,10 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
         database.set_character(**result["sets"])
 
     event_sets = resolve_sets(event.get("sets"), character_before)
+    new_mutations, other_flag_changes = split_new_mutations(event_sets.pop("flags", []))
     flag_changes = (
-        resolve_random_mutations(event_sets.pop("flags", []), character_before)
+        other_flag_changes
+        + resolve_random_mutations(new_mutations, character_before)
         + result["flag_changes"]
     )
     event_rep = event_sets.pop("rep", {})

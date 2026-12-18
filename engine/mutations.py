@@ -5,6 +5,7 @@ event's own options.
 """
 
 import random
+from collections.abc import Iterable
 from typing import cast
 
 from .data.constants import MAX_OPTIONS, MENUS
@@ -25,25 +26,49 @@ def can_mutate(character: Character) -> bool:
     return not form_of(character).get("no_mutations")
 
 
-def resolve_random_mutations(changes: list[str], character: Character) -> list[str]:
+def mutations_not_owned(character: Character, adding: Iterable[str] = ()) -> list[str]:
     """
-    Flag changes with "mut_random" swapped for a mutation the character
-    doesn't have yet (or dropped, if they have them all). A form that
-    can't mutate drops every new mutation.
+    The mutations the character could still get: none for a form that
+    can't mutate, and none they have already or are getting in adding.
     """
 
     if not can_mutate(character):
-        return [change for change in changes if not change.startswith("mut_")]
+        return []
 
-    if RANDOM_MUTATION not in changes:
-        return changes
+    owned_flags = set(character["flags"]) | set(adding)
+    return [flag for flag in MUTATIONS if flag not in owned_flags]
 
-    owned = set(character["flags"]) | set(changes)
-    free = [flag for flag in MUTATIONS if flag not in owned]
-    result = [change for change in changes if change != RANDOM_MUTATION]
 
-    if free:
-        result.append(random.choice(free))
+def split_new_mutations(flag_changes: list[str]) -> tuple[list[str], list[str]]:
+    """
+    A card's flag changes as (new mutations, everything else). A new
+    mutation is "mut_..." or "mut_random"; taking one away ("-mut_...")
+    is an ordinary flag change and needs no resolving.
+    """
+
+    new_mutations = [change for change in flag_changes if change.startswith("mut_")]
+    other_changes = [change for change in flag_changes if not change.startswith("mut_")]
+    return new_mutations, other_changes
+
+
+def resolve_random_mutations(new_mutations: list[str], character: Character) -> list[str]:
+    """
+    The mutations a card adds, ready to apply: "mut_random" swapped for
+    a mutation the character doesn't have yet (or dropped, if they have
+    them all). A form that can't mutate gets none.
+    """
+
+    if not can_mutate(character):
+        return []
+
+    if RANDOM_MUTATION not in new_mutations:
+        return new_mutations
+
+    free_mutations = mutations_not_owned(character, adding=new_mutations)
+    result = [mutation for mutation in new_mutations if mutation != RANDOM_MUTATION]
+
+    if free_mutations:
+        result.append(random.choice(free_mutations))
 
     return result
 

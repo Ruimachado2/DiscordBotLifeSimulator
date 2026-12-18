@@ -11,23 +11,41 @@ import database
 
 from .data.emojis import EMOJI
 from .data.forms import FORMS
+from .data.mutations import RANDOM_MUTATION
 from .data.phoenix_amulet import DEATH_COMEBACK, PHOENIX_FLAG, PHOENIX_HEALTH
 from .data.places import HOME
 from .effects import apply_flag_changes
-from .mutations import resolve_random_mutations
+from .mutations import mutations_not_owned
 from .types import Character, Sets
 
 
 def fits(changes: Sets, character: Character) -> bool:
     """
     Can this comeback happen to the character? Not a form they already
-    are, and no new form away from home: places have no cards for a frog.
+    are, no new form away from home (places have no cards for a frog),
+    and no new mutation for a form that can't mutate or a character who
+    has them all.
     """
+
+    if RANDOM_MUTATION in changes.get("flags", []) and not mutations_not_owned(character):
+        return False
 
     form = changes.get("form")
     return form is None or (
         form in FORMS and form != character["form"] and character.get("place", HOME) == HOME
     )
+
+
+def comeback_flags(changes: Sets, character: Character) -> list[str]:
+    """
+    The comeback's flags, with "mut_random" swapped for a mutation the
+    character doesn't have yet (fits() made sure there is one).
+    """
+
+    return [
+        random.choice(mutations_not_owned(character)) if flag == RANDOM_MUTATION else flag
+        for flag in changes.get("flags", [])
+    ]
 
 
 def cheat_death(character: Character) -> str | None:
@@ -42,9 +60,8 @@ def cheat_death(character: Character) -> str | None:
         return None
 
     text, changes = random.choice([c for c in DEATH_COMEBACK if fits(c[1], character)])
-    flags = resolve_random_mutations(
-        [f"-{PHOENIX_FLAG}", "cheated_death", *changes.get("flags", [])], character
-    )
+    amulet_flags = [f"-{PHOENIX_FLAG}", "cheated_death"]
+    flags = amulet_flags + comeback_flags(changes, character)
 
     database.set_character(
         alive=1,
