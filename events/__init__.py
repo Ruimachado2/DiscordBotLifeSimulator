@@ -6,6 +6,10 @@ it holds one event as a dictionary named EVENT. To add an event, drop a new
 file in the right folder; it is picked up automatically. To add a category,
 create a new folder with an empty __init__.py.
 
+Writers who don't code write stories as YAML files in stories/ instead
+(story_files.py reads them into the same cards; docs/story_writing_guide.md
+explains them). Everything below applies to both.
+
 engine/types.py lists the same fields as type hints. A new field goes in
 both places: the card checker refuses fields types.py doesn't know.
 
@@ -58,6 +62,16 @@ conditions   (optional) Character state needed for the event to appear:
                       these life experiences (engine/data/experiences.py).
                       Use it on an option that needs a skill ("Drive to a
                       hotel") or on a card that teaches it (["-driving"])
+             happened {"happened": [{"event": "heist_the_crew",
+                      "option": "recruit_dennis", "outcome": "win"}]}
+                      this earlier event happened in this life, with this
+                      option picked and this outcome. Only "event" is
+                      needed. "outcome" is win (any success), big_win,
+                      loss, big_loss, any, or one of the six texts
+                      ("success", "critical_failure"...), or a list.
+                      "within_days": 3 limits it to the last 3 days.
+                      {"not_happened": [...]} is the same, reversed
+                      (engine/past.py)
              Fields: happiness, health, fitness, intelligence, social,
              money, stress, income, living, partner, lovers, children,
              pets, form, place, days_away, mutations, injuries, age, flags,
@@ -84,6 +98,18 @@ sets         (optional) Changes made whenever the event happens, whatever
 followup     (optional) An event that happens a number of days after this
              one, whatever is picked: {"event": "pet_raccoon_returns",
              "in_days": 10}.
+after        (optional) What this card follows on from, so it can be
+             added without touching the card before it:
+             {"event": "heist_the_crew", "option": "recruit_dennis",
+              "outcome": "win", "in_days": 1}
+             "option" (a key) and "outcome" (win, big_win, loss,
+             big_loss, any or one of the six texts) are optional: left
+             out, it follows any option or outcome. "in_days" is a number
+             or [least, most] (default 1). A list of these follows on
+             from any of them. The card is booked when that happens and
+             is never drawn at random; its own conditions still apply on
+             the day (engine/chains.py). Several cards can follow the same
+             event with different outcomes: that's how a story branches.
 followup_only (optional, default False) The event is never drawn at
              random; it only happens as someone's follow-up.
 meltdown     (optional, default False) The event is never drawn at
@@ -133,6 +159,12 @@ season       (optional) Only drawn during this season of the real-world
 Option fields
 -------------
 label, description
+key          (optional) A short name for the option (lower case letters,
+             digits, underscores) that "happened" conditions use to ask
+             "did they pick this?". Left out, it's the label in lower
+             case with underscores ("Sign up!" is "sign_up"). Give one
+             when you may reword the label later, or two labels would
+             make the same key.
 Outcome texts, one for each result of the roll (total = D20 + modifier):
   critical_failure  extreme failure, a natural 1
   failure           high failure, total 5 or less
@@ -241,8 +273,13 @@ checks       (optional) Stats that help or hurt the dice roll. 1 means a
 """
 
 import importlib
+import os
+import re
 from pathlib import Path
 from typing import TYPE_CHECKING
+from typing import cast as typing_cast  # not "cast": events/cast/ is a category folder
+
+from .story_files import StoryCard, load_story_cards, read_story_cards
 
 if TYPE_CHECKING:
     # Only for type checks: the engine imports this package, so a real
@@ -250,6 +287,51 @@ if TYPE_CHECKING:
     from engine.types import Event
 
 REQUIRED_KEYS = {"id", "title", "description", "options"}
+
+
+def _free_key(label: str, used_keys: set[str]) -> str:
+    """A key made from an option's label ("Sign up!" -> "sign_up"), not yet used on its card."""
+
+    base = re.sub(r"[^a-z0-9]+", "_", label.lower()).strip("_") or "option"
+    key, number = base, 2
+
+    while key in used_keys:
+        key, number = f"{base}_{number}", number + 1
+
+    used_keys.add(key)
+    return key
+
+
+def _prepare(event: "Event", category: str) -> None:
+    """What every card gets when it loads, whether it's a Python file or a story file."""
+
+    event["category"] = category
+
+    # A card that follows on from something only happens when booked.
+    if "after" in event:
+        event["followup_only"] = True
+
+    # Options know their event and category too (some roll
+    # bonuses and personality changes use them).
+    used_keys = {option["key"] for option in event["options"] if "key" in option}
+
+    for option in event["options"]:
+        option["category"] = category
+        option["event_id"] = event["id"]
+
+        if "key" not in option:
+            option["key"] = _free_key(option.get("label", ""), used_keys)
+
+
+# The story file each YAML card came from, by card id (for error messages).
+SOURCES: dict[str, str] = {}
+
+# Only the writers' tools (writer_tools/) set this: carry on past mistakes
+# in story files and report them, instead of stopping the game from loading.
+LENIENT = os.environ.get("LIFE_SIMULATOR_LENIENT") == "1"
+
+# The mistakes in story files found while loading, when LENIENT.
+STORY_PROBLEMS: list[str] = []
 
 
 def _load_events() -> list["Event"]:
@@ -286,14 +368,35 @@ def _load_events() -> list["Event"]:
                 )
 
             seen[event["id"]] = file
-            event["category"] = folder.name
-
-            # Options know their event and category too (some roll
-            # bonuses and personality changes use them).
-            for option in event["options"]:
-                option["category"] = folder.name
-                option["event_id"] = event["id"]
+            _prepare(event, folder.name)
             events.append(event)
+
+    # Cards writers wrote as YAML story files (stories/, events/story_files.py).
+    # The writers' tools ask to carry on past mistakes so they can report them.
+    story_cards: list[StoryCard]
+
+    if LENIENT:
+        story_cards, STORY_PROBLEMS[:] = read_story_cards()
+    else:
+        story_cards = load_story_cards()
+
+    for card, category, source in story_cards:
+        # Written by hand, so only the card checker (engine/cards.py) knows if it's valid.
+        event = typing_cast("Event", card)
+
+        if event["id"] in seen:
+            message = f"Event id '{event['id']}' is used by both {seen[event['id']]} and {source}"
+
+            if not LENIENT:
+                raise ValueError(message)
+
+            STORY_PROBLEMS.append(message)
+            continue
+
+        seen[event["id"]] = Path(source)
+        SOURCES[event["id"]] = source
+        _prepare(event, category)
+        events.append(event)
 
     return events
 

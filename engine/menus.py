@@ -18,6 +18,7 @@ import database
 from events import EVENTS, get_event
 
 from .cast import apply_cast_changes
+from .chains import book_chain_events
 from .data.constants import MENUS, VOTE_SHARE_TO_PICK_MENU_CHOICE
 from .effects import apply_flag_changes
 from .experiences import apply_experience_changes
@@ -200,6 +201,10 @@ def take_choice(
         database.schedule_event(result["followup"]["event"], day)
         report["scheduled"].append((result["followup"]["event"], day))
 
+    report["scheduled"] += book_chain_events(
+        choice["event_id"], choice, result["outcome"], character_before["day"]
+    )
+
     database.save_history(
         character_before["day"],
         choice["event_id"],
@@ -210,6 +215,7 @@ def take_choice(
         result["outcome"],
         voters=report["voter_count"],
         age=character_before["age"],
+        option_key=choice.get("key"),
     )
 
     report["result"] = result

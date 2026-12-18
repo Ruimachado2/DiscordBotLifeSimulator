@@ -12,6 +12,8 @@ with no rules in them.
     moodlets.py      moods (mood_ flags) that wear off after a few days
     experiences.py   life experiences: things that happened (learning to
                      drive...), a record cards can check
+    past.py          the words cards use to ask how an earlier event went
+                     (win, big_win, loss...)
     mutations.py     mut_ flags: traits that stack and add their own option
     personality.py   the personality scales each life rolls
     cast.py          the recurring cast: a rival, a neighbour, a mentor, an ex

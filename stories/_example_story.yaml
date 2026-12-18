@@ -1,0 +1,158 @@
+# A TEMPLATE STORY. Copy this file, rename it (for example the_lost_dog.yaml),
+# and change it. Files whose names start with _ are never loaded into the game,
+# so this one is safe to leave as it is.
+#
+# A story is a handful of cards that belong together. The first card turns
+# up on its own, like any other event. The cards after it are booked
+# automatically when their "after" happens, and the poll for each one comes
+# a day or two later.
+#
+# Text can use the player's names: {name}, {partner}, {child}, {pet},
+# {friend}, {rival}, {neighbour}, {mentor}, {ex}. If a card mentions one of
+# them, add a "when" so the person exists (for example: partner: dating).
+# Never explain the strange things; see docs/lore_for_card_writers.md.
+
+story: example_umbrella # the story's name: lower case, no spaces. Every card id starts with it.
+# category: work        # optional: which group of events the cards count as. Leave it out and
+#                         the story is its own group.
+
+cards:
+  # ------------------------------------------------------------------
+  # CARD 1: turns up by itself.
+  # ------------------------------------------------------------------
+  - id: found # short name; the game calls it example_umbrella_found
+    title: A Stray Umbrella
+    text: |
+      Someone has left a large green umbrella leaning against the bus shelter.
+      It has been there since Tuesday. It has started to look at you.
+
+      A paragraph break is a blank line, like the one above.
+    stages: [young_adult, adult] # optional; leave out for every age. teen, young_adult, adult, senior
+    once: true # optional: can only happen once a life
+    weight: 1 # optional: bigger means it comes up more often
+    options:
+      # Every option needs all six outcomes. Mild ones are half a win or half a loss.
+      - label: Hand it in
+        description: Lost property will know what to do. Probably.
+        key: hand_in # optional: later cards use this to ask "did they pick this?"
+        checks: { social: 1 } # stats that help the roll. 1 = higher is better, -1 = lower is better
+        effects: { happiness: +S } # rewards. Sizes: XS, S, M, L, XL, XXL.
+        failure_effects: { stress: +S } # what a failure does instead
+        outcomes:
+          critical_failure: The lost property clerk accuses you of stealing it, then of returning it. You leave with a form.
+          failure: The clerk sighs and slides a form across the desk. There are a lot of boxes on it.
+          mild_failure: The clerk takes it, but loudly doubts anyone will ever want it.
+          mild_success: The clerk takes it and writes you a receipt. It is the most official thing you own.
+          success: The clerk is delighted. 'Nobody ever hands things in,' she says, and gives you a biscuit.
+          critical_success: The clerk weeps a little, shakes your hand and puts your name on the board in the office.
+      - label: Keep it
+        description: It is clearly a good umbrella. It is clearly staring.
+        key: keep_it
+        effects: { happiness: +S }
+        failure_effects: { social: -S }
+        sets: { flags: [has_green_umbrella] } # happens on any success. A flag is a note the game remembers.
+        failure_sets: { flags: [has_green_umbrella] } # happens on any failure. You kept it either way, so both.
+        outcomes:
+          critical_failure: It opens on its own in the middle of the high street. People point.
+          failure: It turns out to belong to someone who recognises it. They are not gracious about it.
+          mild_failure: It is slightly broken, and you only find out in the rain.
+          mild_success: It keeps you dry, and you feel faintly watched.
+          success: It is a very good umbrella. You walk taller.
+          critical_success: It is the best umbrella in the county, and you walk like it knows.
+      - label: Ask around
+        description: Somebody must be missing it.
+        checks: { social: 1 }
+        effects: { social: +S }
+        outcomes:
+          critical_failure: Everyone claims it. A queue forms. Nobody is telling the truth.
+          failure: Nobody knows, and several people look at you oddly for asking.
+          mild_failure: You ask three people and get four opinions.
+          mild_success: A woman in a hat says it might be her sister's.
+          success: The owner is found within the hour, and they are very grateful.
+          critical_success: The owner is found, and turns out to be someone worth knowing.
+      - label: Leave it
+        description: Not your umbrella. Not your problem.
+        effects: { stress: -S }
+        outcomes:
+          critical_failure: It follows you home in your head for days.
+          failure: You feel guilty about it all the way to work.
+          mild_failure: You glance back twice.
+          mild_success: You walk on and feel fine about it.
+          success: You walk on feeling clean and untroubled.
+          critical_success: You feel lighter than you have in weeks.
+
+  # ------------------------------------------------------------------
+  # CARD 2: only after you handed it in and it went well (a win).
+  # Several cards can follow the same card: that is how a story branches.
+  # ------------------------------------------------------------------
+  - id: thank_you
+    title: A Thank You Note
+    text: |
+      A card arrives, in neat handwriting. 'Thank you for the umbrella,' it says.
+      'It was my father's. He would have liked you.'
+    after:
+      event: found # a card of this story by its short id
+      option: hand_in # which option (its key, or its label in lower case with _)
+      outcome: win # win = any success. Also: big_win, loss, big_loss, any, or success, mild_failure...
+      in_days: 2 # how many days later. [1, 3] means a random wait of one to three days.
+    options:
+      - label: Write back
+        description: It seems polite.
+        effects: { happiness: +S }
+        outcomes:
+          critical_failure: You write 'you're welcome' on a postcard of a goat. It goes badly.
+          failure: Your reply is shorter than it should be, and you know it.
+          mild_failure: You write back, but cannot think what to say after the first line.
+          mild_success: You write a nice reply. It is posted. Done.
+          success: You write a lovely reply, and they write back again.
+          critical_success: You write a lovely reply, and gain a pen friend for life.
+      - label: Pin it to the fridge
+        description: You have earned this.
+        effects: { happiness: +S }
+        outcomes:
+          critical_failure: The fridge has opinions about being pinned to.
+          failure: The magnet gives up and it ends up behind the cooker.
+          mild_failure: It sits on the fridge, slightly crooked, for a week.
+          mild_success: It sits on the fridge and makes you smile when you pass.
+          success: It sits on the fridge and visitors comment on it.
+          critical_success: It sits on the fridge and becomes the best thing in the kitchen.
+
+  # ------------------------------------------------------------------
+  # CARD 3: only after you kept it and it went badly (a loss).
+  # "when" says who this card can happen to: here, only if you kept it.
+  # ------------------------------------------------------------------
+  - id: rightful_owner
+    title: The Rightful Owner
+    text: |
+      A man stands at your door, soaked, holding a sad little handle.
+      'That's my umbrella,' he says, looking over your shoulder.
+    after:
+      event: found
+      option: keep_it
+      outcome: loss
+      in_days: [1, 3]
+    when:
+      flags: [has_green_umbrella] # needs this flag. Write -name to need NOT having it.
+    options:
+      - label: Give it back
+        description: It was never really yours.
+        effects: { happiness: +S }
+        sets: { flags: [-has_green_umbrella] } # the minus loses the flag
+        outcomes:
+          critical_failure: He takes it and the door frame with it. You are somehow also the villain.
+          failure: He snatches it without a word. The umbrella seems to look back at you.
+          mild_failure: He takes it with a long look. Neither of you speaks.
+          mild_success: He takes it with a nod, and the street goes back to normal.
+          success: He thanks you, and you feel decent about it.
+          critical_success: He thanks you so warmly that you are sorry to see it go.
+      - label: Pretend you are out
+        description: There is nobody here. Only you, holding your breath.
+        checks: { intelligence: 1 }
+        effects: { stress: +S }
+        outcomes:
+          critical_failure: He sees you through the letterbox. You both wave. It is awful.
+          failure: He waits on the step for a very long time.
+          mild_failure: He leaves, and then comes back twice.
+          mild_success: He goes away. You are fairly sure he will be back.
+          success: He goes away, and you keep the umbrella and your nerves.
+          critical_success: He gives up and goes home. The umbrella opens, once, in what feels like approval.

@@ -14,6 +14,7 @@ from .experiences import experience_problems
 from .factions import reputation
 from .injuries import injuries_of
 from .mutations import mutation_option, mutations_of
+from .past import past_problems
 from .personality import personality_of
 from .places import days_away
 from .types import Character, Conditions, Event, Option
@@ -36,6 +37,9 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
     {"injuries": {"min": 1}}             how many injuries they have
     {"experiences": ["driving", "-x"]}  has / hasn't these life
                                          experiences (experiences.py)
+    {"happened": [{"event": "id", "option": "key", "outcome": "win"}]}
+                                         what did / didn't happen earlier
+    {"not_happened": [...]}              in this life (past.py)
     """
 
     reasons: list[str] = []
@@ -68,6 +72,10 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
         if field == "cast":
             # {"cast": {"rival": "met"}}: the recurring cast (cast.py).
             reasons += cast_problems(rule)
+            continue
+
+        if field in ("happened", "not_happened"):
+            # Read once below, with the other one, so skip it here.
             continue
 
         if field == "experiences":
@@ -112,6 +120,13 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
 
         elif value != rule:
             reasons.append(f"{field} is {value}, needs {rule}")
+
+    # {"happened": [...]} and {"not_happened": [...]}: what happened earlier
+    # in this life (past.py).
+    if conditions and ("happened" in conditions or "not_happened" in conditions):
+        reasons += past_problems(
+            conditions.get("happened"), conditions.get("not_happened"), character
+        )
 
     return reasons
 

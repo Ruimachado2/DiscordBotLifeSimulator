@@ -38,20 +38,22 @@ repos:
         types_or: [python, pyi]
         require_serial: true
 
-      # Loads every event card: engine/cards.py fails loudly on mistakes.
-      # The engine uses only the standard library, so no packages needed.
+      # Loads every event card, Python and YAML story files: engine/cards.py
+      # fails loudly on mistakes. The only package it needs is PyYAML.
       - id: card-checker
         name: event cards load and pass the checker
         language: python
+        additional_dependencies: [pyyaml>=6.0]
         entry: python -c "import engine"
         pass_filenames: false
-        files: ^(engine|events)/
+        files: ^(engine|events|stories|writer_tools)/
 
       # Two games in one database must not see or change each other's
       # rows. Standard library only, like the card checker.
       - id: games-check
         name: games are kept apart in the database
         language: python
+        additional_dependencies: [pyyaml>=6.0]
         entry: python -m playtester.games_check
         pass_filenames: false
         files: ^(database|engine|events|playtester)/
@@ -61,10 +63,10 @@ repos:
       - id: pytest
         name: unit tests (pytest)
         language: python
-        additional_dependencies: [pytest==9.2.0]
+        additional_dependencies: [pytest==9.2.0, pyyaml>=6.0]
         entry: python -m pytest -q
         pass_filenames: false
-        files: ^(database|engine|events|tests)/|^pyproject\.toml$
+        files: ^(database|engine|events|stories|writer_tools|playtester|tests)/|^pyproject\.toml$
 
       # The playtester relies on engine/ never touching Discord or game/.
       - id: engine-no-discord

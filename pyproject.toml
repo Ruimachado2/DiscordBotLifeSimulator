@@ -31,7 +31,7 @@ ignore = [
 
 [tool.mypy]
 python_version = "3.12"
-files = ["engine", "database", "game", "playtester", "main.py", "playtest.py"]
+files = ["engine", "database", "game", "playtester", "writer_tools", "main.py", "playtest.py"]
 exclude = ["^data/", "^logs/"]
 ignore_missing_imports = true
 # Lenient to start with: most of the code has no type hints yet. Tighten
@@ -44,7 +44,7 @@ warn_redundant_casts = true
 # hints, and their bodies are checked. Add game/, database/... here once
 # they are typed too.
 [[tool.mypy.overrides]]
-module = ["engine", "engine.*", "events", "playtester", "playtester.*"]
+module = ["engine", "engine.*", "events", "playtester", "playtester.*", "writer_tools", "writer_tools.*"]
 check_untyped_defs = true
 disallow_untyped_defs = true
 disallow_incomplete_defs = true

@@ -55,6 +55,7 @@ __all__ = [
     "StatChecks",
     "TokenAction",
     "Trait",
+    "Trigger",
     "Upkeep",
     "UserVotes",
     "VoteCounts",
@@ -70,6 +71,9 @@ __all__ = [
 # -----------------------------------
 # SMALL SHAPES
 # -----------------------------------
+
+Trigger = dict[str, Any]
+"""What a card follows on from: {"event": "id", "option": "key", "outcome": "win", "in_days": 1}."""
 
 Conditions = dict[str, Any]
 """What the character needs: {"money": {"min": 10}}, {"flags": ["-famous"]}..."""
@@ -136,6 +140,10 @@ class Option(TypedDict):
     description: str
     effects: Effects
     """Stat changes: costs always happen, rewards depend on the roll."""
+    key: NotRequired[str]
+    """A short name for this option that later cards use to ask what was
+    picked (letters, digits and underscores). Left out, it's made from the
+    label when the card loads (events/__init__.py)."""
 
     # The six outcome texts. Every card option has all six (cards.py checks);
     # the special options below only have success and failure.
@@ -223,6 +231,9 @@ class Event(TypedDict):
     """Changes made whatever is picked, usually story flags."""
     followup: NotRequired[Followup]
     """An event some days later, whatever is picked."""
+    after: NotRequired[Trigger | list[Trigger]]
+    """What this card follows on from: it's booked when that happens
+    (engine/chains.py). Such a card is only drawn when booked."""
     followup_only: NotRequired[bool]
     meltdown: NotRequired[bool]
     """Only happens as a stress meltdown (meltdowns.py), never drawn as usual."""

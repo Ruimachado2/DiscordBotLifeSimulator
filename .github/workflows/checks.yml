@@ -56,8 +56,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      # The engine and playtester use only the standard library, so
-      # nothing needs installing.
+      # The engine and playtester need only PyYAML (story files), not Discord.
+      - name: Install PyYAML
+        run: python -m pip install "PyYAML>=6.0"
+
       - name: Play 60 days
         run: python playtest.py --auto 60 --seed 1 --no-log --db "$RUNNER_TEMP/playtest.db"
 

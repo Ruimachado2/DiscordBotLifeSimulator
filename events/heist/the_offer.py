@@ -30,8 +30,6 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["heist_crew"]},
             "failure_sets": {"flags": ["heist_crew", "heist_suspected"]},
-            "followup": {"event": "heist_the_crew", "in_days": 1},
-            "failure_followup": {"event": "heist_the_crew", "in_days": 1},
         },
         {
             "label": "Demand a bigger cut",
@@ -48,7 +46,6 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "critical_failure_effects": {"money": "-S"},
             "sets": {"flags": ["heist_crew", "heist_big_cut"]},
-            "followup": {"event": "heist_the_crew", "in_days": 1},
         },
         {
             "label": "Politely say no",

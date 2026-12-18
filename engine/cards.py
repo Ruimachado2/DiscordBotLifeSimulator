@@ -3,11 +3,13 @@ Card checks: mistakes in event cards (and omens) are found when the
 engine loads, so a broken card stops the bot instead of breaking a poll.
 """
 
+import re
 from typing import Any, cast
 
-from events import EVENTS, get_event
+from events import EVENTS, LENIENT, SOURCES, get_event
 
 from .cast import featured_cast
+from .chains import chain_problems
 from .data import names, omens, seasons
 from .data.cast import CAST
 from .data.constants import (
@@ -38,6 +40,7 @@ from .data.wanted import HUNTERS
 from .experiences import experience_rule_problems
 from .factions import rep_condition_problems
 from .injuries import INJURIES
+from .past import past_rule_problems
 from .types import Event, Option
 
 # The fields a card may use: the ones in types.py, less the special
@@ -288,6 +291,11 @@ def card_problems(event: Event) -> list[str]:
 
     check_followup("followup", event.get("followup"))
 
+    problems += chain_problems(event)
+
+    if "after" in event and (menu or event.get("meltdown") or event.get("ambush")):
+        problems.append("a card that follows on from another can't be a menu, meltdown or ambush")
+
     check_sets("sets", event.get("sets"))
 
     if "personality" in event.get("conditions", {}):
@@ -298,6 +306,19 @@ def card_problems(event: Event) -> list[str]:
 
     if "experiences" in event.get("conditions", {}):
         problems += experience_rule_problems("conditions", event["conditions"]["experiences"])
+
+    for field in ("happened", "not_happened"):
+        if field in event.get("conditions", {}):
+            problems += past_rule_problems(f"conditions {field}", event["conditions"][field])
+
+    keys = [option["key"] for option in event["options"] if "key" in option]
+    for key in sorted({key for key in keys if keys.count(key) > 1}):
+        problems.append(f"two options have the key '{key}'")
+    for key in keys:
+        if not re.fullmatch(r"[a-z0-9_]+", key):
+            problems.append(
+                f"option key '{key}' must be lower case letters, digits and underscores"
+            )
 
     # A card that names someone from the cast must make sure they're
     # around (or, for an introduction, not met yet).
@@ -347,6 +368,12 @@ def card_problems(event: Event) -> list[str]:
             problems += experience_rule_problems(
                 where + " conditions", option["conditions"]["experiences"]
             )
+
+        for field in ("happened", "not_happened"):
+            if field in option.get("conditions", {}):
+                problems += past_rule_problems(
+                    f"{where} conditions {field}", option["conditions"][field]
+                )
 
         if "rep" in option.get("conditions", {}):
             problems += [
@@ -482,7 +509,11 @@ def omen_problems() -> list[str]:
 
 
 def _check_cards() -> None:
-    problems = [f"{event['id']}: {problem}" for event in EVENTS for problem in card_problems(event)]
+    problems = [
+        f"{event['id']}{f' ({SOURCES[event["id"]]})' if event['id'] in SOURCES else ''}: {problem}"
+        for event in EVENTS
+        for problem in card_problems(event)
+    ]
     problems += mutation_problems()
     problems += demon_problems()
     problems += crossover_problems()
@@ -492,4 +523,7 @@ def _check_cards() -> None:
         raise ValueError("Problems in event cards:\n" + "\n".join(problems))
 
 
-_check_cards()
+# The writers' tools load the game with mistakes in it so they can report
+# them (events.LENIENT); everything else stops here.
+if not LENIENT:
+    _check_cards()

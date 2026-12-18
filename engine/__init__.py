@@ -45,6 +45,10 @@ Where things are:
     moodlets.py    moods that wear off after a few days, and fuse
     experiences.py life experiences: a record of things that happened
                    (learning to drive...) that cards can check
+    chains.py      cards that say what they follow on from ("after"),
+                   booked for a later day when it happens
+    past.py        conditions that look back at what happened earlier in
+                   the life ("happened", "not_happened")
     recap.py       the weekly recap of how the life is going
     dates.py       seasons, omens and crazy days (engine.dates.TODAY sets
                    the date)
@@ -68,6 +72,7 @@ Where things are:
 from . import dates
 from .cards import *
 from .cast import *
+from .chains import *
 from .crossovers import *
 from .daily import *
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
@@ -126,6 +131,7 @@ from .mutations import *
 from .names import *
 from .options import *
 from .partner import *
+from .past import *
 from .personality import *
 from .phoenix_amulet import *
 from .places import *

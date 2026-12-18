@@ -4,6 +4,7 @@ The offline tester's code. Run it with: python playtest.py
     cli.py          the command line: options, then the right mode
     interactive.py  you pick the options; the prompt's commands
     autopilot.py    --auto: simulated voters play day after day
+    story_run.py    --story: play one story card by card, picking each branch
     lives.py        --lives: many whole lives, summarised
     balance.py      --balance: many lives in parallel, and a report of
                     how often everything happens (with targets)

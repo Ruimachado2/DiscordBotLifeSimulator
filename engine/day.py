@@ -33,6 +33,7 @@ from typing import Literal
 import database
 
 from .cast import apply_cast_changes, sync_cast
+from .chains import book_chain_events
 from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
@@ -296,6 +297,9 @@ def _play_choice(
 
     _apply_result(report, result)
     _book_followups(report, result)
+    report["scheduled"] += book_chain_events(
+        report["event"]["id"], option, result["outcome"], character_before["day"]
+    )
     _save_history(report, option, result, (votes or {}).get(option_index, 1))
 
     report["option"] = option
@@ -454,6 +458,7 @@ def _save_history(report: DayReport, option: Option, result: RollResult, votes_f
         voters=report["voter_count"],
         fate=report["fate"],
         age=character_before["age"],
+        option_key=option.get("key"),
     )
 
 
