@@ -11,7 +11,16 @@ EVENT = {
         "goes.\n\n"
         "'Every great heist needs a crew,' he says. 'Currently it's you, me and the string.'"
     ),
-    "followup_only": True,
+    # Signing up (however it goes) or winning a bigger cut brings the crew.
+    "after": [
+        {"event": "heist_the_offer", "option": "sign_up", "in_days": 1},
+        {
+            "event": "heist_the_offer",
+            "option": "demand_a_bigger_cut",
+            "outcome": "win",
+            "in_days": 1,
+        },
+    ],
     "options": [
         {
             "label": "Recruit the judge's nephew",

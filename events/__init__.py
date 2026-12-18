@@ -94,6 +94,18 @@ sets         (optional) Changes made whenever the event happens, whatever
 followup     (optional) An event that happens a number of days after this
              one, whatever is picked: {"event": "pet_raccoon_returns",
              "in_days": 10}.
+after        (optional) What this card follows on from, so it can be
+             added without touching the card before it:
+             {"event": "heist_the_crew", "option": "recruit_dennis",
+              "outcome": "win", "in_days": 1}
+             "option" (a key) and "outcome" (win, big_win, loss,
+             big_loss, any or one of the six texts) are optional: left
+             out, it follows any option or outcome. "in_days" is a number
+             or [least, most] (default 1). A list of these follows on
+             from any of them. The card is booked when that happens and
+             is never drawn at random; its own conditions still apply on
+             the day (engine/chains.py). Several cards can follow the same
+             event with different outcomes: that's how a story branches.
 followup_only (optional, default False) The event is never drawn at
              random; it only happens as someone's follow-up.
 meltdown     (optional, default False) The event is never drawn at
@@ -317,6 +329,10 @@ def _load_events() -> list["Event"]:
 
             seen[event["id"]] = file
             event["category"] = folder.name
+
+            # A card that follows on from something only happens when booked.
+            if "after" in event:
+                event["followup_only"] = True
 
             # Options know their event and category too (some roll
             # bonuses and personality changes use them).

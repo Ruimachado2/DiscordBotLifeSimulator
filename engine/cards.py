@@ -9,6 +9,7 @@ from typing import Any, cast
 from events import EVENTS, get_event
 
 from .cast import featured_cast
+from .chains import chain_problems
 from .data import names, omens, seasons
 from .data.cast import CAST
 from .data.constants import (
@@ -289,6 +290,11 @@ def card_problems(event: Event) -> list[str]:
             problems.append("ambush cards happen at home, and aren't menus or meltdowns")
 
     check_followup("followup", event.get("followup"))
+
+    problems += chain_problems(event)
+
+    if "after" in event and (menu or event.get("meltdown") or event.get("ambush")):
+        problems.append("a card that follows on from another can't be a menu, meltdown or ambush")
 
     check_sets("sets", event.get("sets"))
 
