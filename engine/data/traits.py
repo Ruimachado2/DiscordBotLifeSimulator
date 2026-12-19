@@ -339,6 +339,11 @@ TRAITS: dict[str, Trait] = {
         "checks": {"intelligence": 2, "happiness": -1},
         "daily": {"stress": 1},
     },
+    # Cupid's Charm (CUPIDS_CHARM_FLAG in constants.py): rare, never in the shop.
+    "item_cupids_charm": {
+        "name": "Cupid's Charm",
+        "description": "A tiny, slightly chewed golden arrow. Every romance, affair and date goes your way: you always roll a natural 20",
+    },
     # The henchperson (data/henchperson.py): hired help who takes the fall.
     "has_henchperson": {
         "name": "Henchperson",

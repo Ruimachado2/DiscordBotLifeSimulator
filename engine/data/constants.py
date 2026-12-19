@@ -116,6 +116,14 @@ JUGGLING_PENALTY_PER_LOVER = 3
 JUGGLING_CATEGORIES = ("affairs", "relationships", "dating_disasters")
 
 
+# Cupid's Charm (a rare item): whoever owns it (CUPIDS_CHARM_FLAG, a trait)
+# rolls a natural 20 on every option in these categories, so love always works.
+CUPIDS_CHARM_FLAG = "item_cupids_charm"
+
+
+CUPIDS_CHARM_CATEGORIES = JUGGLING_CATEGORIES
+
+
 # Children cost money and stress (per child, stress at most
 # CHILD_STRESS_PER_DAY_MAX a day) and bring joy, until the character reaches
 # AGE_WHEN_CHILDREN_LEAVE_HOME; after that the grown-up kids just visit.
