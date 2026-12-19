@@ -3,3 +3,6 @@
 __pycache__/
 /data/
 logs/
+
+dist/
+build_exe/work/

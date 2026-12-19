@@ -21,7 +21,12 @@ from .lives import simulate_lives
 from .output import Colour
 from .story_run import play_story
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+# In the packaged exe, saves and logs sit beside the exe, not in its temporary folder.
+PROJECT_ROOT = (
+    Path(sys.executable).resolve().parent
+    if getattr(sys, "frozen", False)
+    else Path(__file__).resolve().parent.parent
+)
 
 
 DEFAULT_DB = PROJECT_ROOT / "data" / "playtest.db"
