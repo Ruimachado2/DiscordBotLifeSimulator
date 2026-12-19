@@ -1106,6 +1106,18 @@ nobody comes back quite the same. One of these happens at random:
 The amulet is used up, and they can buy another. Cheating death earns
 **Not Today**.
 
+### Cupid's Charm 💘
+
+A tiny, slightly chewed golden arrow that Cupid left behind. It is **never
+sold in the shop**. The only way to get it is a rare card at the church fete
+(buy lots of tombola tickets, charm the lady running it, or quietly pocket
+the arrow).
+
+While you own it, every love option you play (romance, dates, affairs and
+dating disasters) **rolls a natural 20**: always an extreme success, whatever
+the modifiers. It never runs out. It doesn't help with anything outside love,
+and more than one partner still costs you in other ways (stress, affairs).
+
 ### Spreading disasters 🔥🌊🐌🗣️
 
 Some events can go badly enough to start a **disaster** that grows every

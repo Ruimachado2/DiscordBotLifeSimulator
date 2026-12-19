@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-147 flags in 28 files.
+148 flags in 28 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -35,7 +35,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
-| [Items](items.md) | 17 | Things the character owns, mostly bought in the shop |
+| [Items](items.md) | 18 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
 | [Moods](moods.md) | 17 | Moods that wear off after a few days |
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |

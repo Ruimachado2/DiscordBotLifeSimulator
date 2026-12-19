@@ -10,6 +10,8 @@ from typing import cast
 from .data.constants import (
     CRITICAL_FAILURE,
     CRITICAL_SUCCESS,
+    CUPIDS_CHARM_CATEGORIES,
+    CUPIDS_CHARM_FLAG,
     DEFAULT_FAILURE_MULTIPLIERS,
     FAILURE_EFFECT_MULTIPLIERS,
     HIGH_FAILURE,
@@ -124,6 +126,7 @@ def resolve_option(
     Roll the dice for an option and work out what happens, without
     changing anything. Pass roll to force a dice result, and
     extra_modifiers for bonuses from outside the option (votes, fate).
+    An owner of Cupid's Charm always rolls 20 on love options.
 
     An option's effects are split in two:
     - costs (bad for you: money spent, stress, injuries) always happen;
@@ -141,7 +144,12 @@ def resolve_option(
         modifiers = [*modifiers, (f"{difficulty} option", difficulty_bonus)]
 
     if roll is None:
-        roll = random.randint(1, 20)
+        roll = (
+            20
+            if option.get("category") in CUPIDS_CHARM_CATEGORIES
+            and CUPIDS_CHARM_FLAG in character["flags"]
+            else random.randint(1, 20)
+        )
 
     total = roll + modifier
     outcome, level = calculate_outcome(roll, total)
