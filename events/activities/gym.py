@@ -36,7 +36,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
-            "sets": {"flags": ["gym_regular", "mood_pumped"]},
+            "sets": {"flags": ["gym_regular", "mood_pumped"], "rep": {"gym_chads": "+1"}},
             "failure_sets": {"flags": ["gym_regular"]},
         },
         {

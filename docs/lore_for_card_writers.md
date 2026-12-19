@@ -51,6 +51,17 @@ and a player-facing one in `lore.md`.
 - Nobody knows why they're waking up. Never explain it.
 - The sentient toaster is either a loyal pet or a grudge holder, never both.
 
+## The Gym Chads
+
+- Bodybuilders: huge, whacky and unfailingly nice. They weep at good lifts, hug
+  too hard and take everything to heart. Their menace, if any, is being
+  gently, thoroughly sad about you.
+- Regulars: Big Winston (softest of them all), Tiny Desmond (not tiny) and
+  Bernadette, seventy-one, who could crush a melon with her elbows.
+- Cards are in `events/gym_chads/` and need the `item_gym` flag: only gym
+  members meet them. Never make them cruel, vain or sneering.
+- Never explain how many there are or where they go at night.
+
 ## The frogs and the vampires
 
 - Both keep score of how they're treated, and friendly visits need good
