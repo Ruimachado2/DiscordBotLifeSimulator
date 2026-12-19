@@ -1,6 +1,6 @@
 """
 Factions and reputation (data/factions.py): how the character stands
-with the vampires, the frogs, the council, the neighbours, the
+with the vampires, the frogs, the council, the neighbours, the gym chads, the
 appliances and the cult, and how card outcomes change it.
 """
 
