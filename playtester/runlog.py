@@ -9,6 +9,7 @@ any editor, or in a Markdown preview for nicer formatting.
 import collections
 import functools
 import subprocess
+import sys
 from datetime import datetime
 from pathlib import Path
 
@@ -21,7 +22,12 @@ from .life_stats import LifeStats
 from .log_text import changes_text, living_text, signed, stats_line
 from .view_event import life_change_lines
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+# In the packaged exe, saves and logs sit beside the exe, not in its temporary folder.
+PROJECT_ROOT = (
+    Path(sys.executable).resolve().parent
+    if getattr(sys, "frozen", False)
+    else Path(__file__).resolve().parent.parent
+)
 LOG_DIR = PROJECT_ROOT / "logs"
 
 
