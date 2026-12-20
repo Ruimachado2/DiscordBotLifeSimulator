@@ -78,7 +78,17 @@ def recap(after_day: int) -> Recap | None:
 
     stats: dict[str, tuple[int, int, str]] = {}
 
-    for stat in ("happiness", "health", "fitness", "intelligence", "social", "stress", "money"):
+    for stat in (
+        "happiness",
+        "health",
+        "fitness",
+        "intelligence",
+        "academics",
+        "job_performance",
+        "social",
+        "stress",
+        "money",
+    ):
         # Days saved before a stat existed have no value for it.
         series = [day[stat] for day in days if day.get(stat) is not None]
 

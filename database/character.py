@@ -12,7 +12,16 @@ if TYPE_CHECKING:
     from engine.types import Character
 
 # Stats kept between 0 and 100. Money has no limit (and can go into debt).
-BOUNDED_STATS = ("happiness", "health", "fitness", "intelligence", "social", "stress")
+BOUNDED_STATS = (
+    "happiness",
+    "health",
+    "fitness",
+    "intelligence",
+    "academics",
+    "job_performance",
+    "social",
+    "stress",
+)
 
 
 def get_character() -> "Character":
@@ -87,6 +96,8 @@ def set_character(**values):
         "health",
         "fitness",
         "intelligence",
+        "academics",
+        "job_performance",
         "social",
         "money",
         "stress",

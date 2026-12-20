@@ -52,6 +52,8 @@ def character(game: None) -> Character:
         health=80,
         fitness=50,
         intelligence=50,
+        academics=50,
+        job_performance=50,
         social=50,
         stress=20,
         money=100,

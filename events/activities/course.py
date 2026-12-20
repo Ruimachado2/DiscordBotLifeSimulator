@@ -17,7 +17,7 @@ EVENT = {
             "failure": "You pay, then realise the course is in a language you don't speak. Which is the language it's teaching. You drop out.",
             "critical_failure": "You set fire to the pottery wheel on day one. Nobody knew that was possible. You are politely asked not to come back.",
             "checks": {"intelligence": 1},
-            "effects": {"money": "-M", "stress": "+S", "intelligence": "+M"},
+            "effects": {"money": "-M", "stress": "+S", "intelligence": "+M", "academics": "+M"},
             "failure_effects": {"happiness": "-S"},
             "followup": {"event": "course_exam", "in_days": 4},
         },
@@ -32,7 +32,7 @@ EVENT = {
             "failure": "You spend three hours reading the same paragraph. You still don't know what it said. It was about cheese.",
             "critical_failure": "You knock over an entire bookshelf, which knocks over the next one. The librarian's silence is the loudest thing you've ever heard.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+S", "stress": "-XS"},
+            "effects": {"intelligence": "+S", "academics": "+S", "stress": "-XS"},
         },
     ],
 }

@@ -6,6 +6,7 @@ checks add to the D20, and the success chance shown on polls.
 from collections.abc import Iterable
 
 from .cast import opinion_modifiers
+from .conditional_stats import stat_counts
 from .crossovers import crossover_modifiers
 from .data.constants import (
     FITNESS_ROLL_BONUS,
@@ -59,7 +60,11 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     modifiers: list[Modifier] = []
 
     # Stats relevant to this option, averaged.
-    stat_checks: StatChecks = option.get("checks", {})
+    stat_checks: StatChecks = {
+        stat: direction
+        for stat, direction in option.get("checks", {}).items()
+        if stat_counts(stat, character)
+    }
 
     if stat_checks:
         total = sum(

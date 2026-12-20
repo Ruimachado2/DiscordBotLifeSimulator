@@ -133,13 +133,13 @@ def test_no_job_no_clever_bonus(character: Character) -> None:
 def test_brains_pay_only_past_the_threshold(character: Character) -> None:
     character["income"] = 100
 
-    character["intelligence"] = 50 + engine.INTELLIGENCE_GAP_TO_CHANGE_WAGES - 1
+    character["intelligence"] = 50 + engine.STAT_GAP_TO_CHANGE_WAGES - 1
     assert engine.smart_work_bonus(character) == 0
 
-    character["intelligence"] = 50 + engine.INTELLIGENCE_GAP_TO_CHANGE_WAGES + 15
+    character["intelligence"] = 50 + engine.STAT_GAP_TO_CHANGE_WAGES + 15
     assert engine.smart_work_bonus(character) > 0
 
-    character["intelligence"] = 50 - engine.INTELLIGENCE_GAP_TO_CHANGE_WAGES - 15
+    character["intelligence"] = 50 - engine.STAT_GAP_TO_CHANGE_WAGES - 15
     assert engine.smart_work_bonus(character) < 0
 
 

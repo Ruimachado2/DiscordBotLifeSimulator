@@ -22,7 +22,7 @@ EVENT = {
             "failure": "Norman's answers are from 1974. You confidently write that the Moon is 'still being looked into'.",
             "critical_failure": "Norman gets so excited he possesses your calculator. It only shows 'AUDIT' now, and the teacher confiscates it as evidence.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "happiness": "+S"},
+            "effects": {"academics": "+M", "intelligence": "+S", "happiness": "+S"},
         },
         {
             "label": "Send him back with a bigger ghost",
@@ -51,6 +51,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "intelligence": "+S"},
+            "critical_success_effects": {"money": "+L"},
         },
         {
             "label": "Blow out every candle and scream",

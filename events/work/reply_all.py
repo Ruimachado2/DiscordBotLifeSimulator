@@ -22,7 +22,7 @@ EVENT = {
             "failure": "The recall request fails, then fails again, and each failure sends another copy. The CEO now has nine.",
             "critical_failure": "The recall glitches and sends the email to every customer the company has ever had. A tangerine farm writes in to complain.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-M"},
+            "effects": {"stress": "-M", "job_performance": "+S"},
             "failure_effects": {"stress": "+M"},
         },
         {

@@ -7,7 +7,7 @@ from typing import cast
 
 import engine
 from engine import EMOJI
-from engine.types import Changes, Character, DayReport, Event, MenuReport, Option
+from engine.types import Changes, Character, DayReport, Event, MenuReport, Modifier, Option
 
 from .output import bar, bold, cyan, dim, green, heading, red, signed, wrap, yellow
 
@@ -36,7 +36,7 @@ def show_status(character: Character) -> None:
     if character["form"] != "human":
         print(f"  {form['emoji']} {bold(form['name'])}: {form['description']}")
 
-    for stat in engine.BOUNDED_STATS:
+    for stat in engine.shown_stats(character, engine.BOUNDED_STATS):
         value = engine.stat_value(character, stat)
         print(f"  {stat:<13}{value:>4}  {bar(value)}")
 
@@ -82,6 +82,27 @@ def show_status(character: Character) -> None:
 
     if experiences:
         print(f"  {'experiences':<13}{experiences}")
+
+
+def modifier_breakdown(
+    option: Option, character: Character, extra: list[Modifier], total: int
+) -> str:
+    """How an option's roll modifier adds up: each reason, the cap, the difficulty."""
+
+    parts = engine.roll_modifiers(option, character) + extra
+    bonus = engine.difficulty_of(option)[1]
+    sections = [f"{reason} {signed(amount)}" for reason, amount in parts]
+
+    if bonus:
+        sections.append(f"{engine.difficulty_of(option)[0].lower()} {signed(bonus)}")
+
+    if not sections:
+        return "roll: no modifiers (+0)"
+
+    capped = engine.total_modifier(parts) != sum(amount for _, amount in parts)
+    note = f" (capped at ±{engine.MAX_MODIFIER} before difficulty)" if capped else ""
+
+    return f"roll: {', '.join(sections)} = {signed(total)}{note}"
 
 
 def show_poll(event: Event, character: Character) -> list[Option]:
@@ -135,7 +156,8 @@ def show_poll(event: Event, character: Character) -> list[Option]:
             print(dim(f"     {option['description']}"))
             continue
 
-        modifier = engine.option_modifier(option, character, engine.omen_modifiers(omen))
+        omen_mods = engine.omen_modifiers(omen)
+        modifier = engine.option_modifier(option, character, omen_mods)
         difficulty = engine.difficulty_of(option)[0]
         extras = ""
 
@@ -151,6 +173,7 @@ def show_poll(event: Event, character: Character) -> list[Option]:
             + (red(f"   {EMOJI.DEADLY} deadly on a natural 1") if option.get("deadly") else "")
         )
         print(dim(f"     {option['description']}"))
+        print(dim(f"     {modifier_breakdown(option, character, omen_mods, modifier)}"))
 
     if event.get("no_vote"):
         print(cyan(f"\n  {EMOJI.FULL_MOON} No vote tonight: the full moon decides."))

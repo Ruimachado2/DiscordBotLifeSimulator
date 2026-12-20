@@ -34,6 +34,7 @@ import database
 
 from .cast import apply_cast_changes, sync_cast
 from .chains import book_chain_events
+from .conditional_stats import inactive_stats
 from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
@@ -584,7 +585,9 @@ def _new_day(report: DayReport) -> None:
     if character_before["partner"] == "single" and character_after["partner"] != "single":
         report["new_partner"] = partner_text(character_after)
 
-    database.save_daily_stats(character_after, character_before["day"])
+    database.save_daily_stats(
+        character_after, character_before["day"], inactive_stats(character_after)
+    )
 
 
 # 4. Achievements and the end of a life

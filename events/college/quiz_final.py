@@ -22,7 +22,7 @@ EVENT = {
             "failure": "You get every music question wrong, including one about 'Happy Birthday'.",
             "critical_failure": "You write your team name wrong and are disqualified. The Professors win by default and don't even look up.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+S", "happiness": "+M", "money": "+S"},
+            "effects": {"intelligence": "+S", "academics": "+S", "happiness": "+M", "money": "+S"},
             "failure_effects": {"happiness": "-S"},
         },
         {

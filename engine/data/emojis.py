@@ -80,6 +80,8 @@ class EMOJI:
     HEALTH: Final = "❤️"
     FITNESS: Final = "💪"
     INTELLIGENCE: Final = "🧠"
+    ACADEMICS: Final = "🎓"
+    JOB_PERFORMANCE: Final = "💼"
     SOCIAL: Final = "👥"
     MONEY: Final = "💰"
     STRESS: Final = "😰"

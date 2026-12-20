@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "On can eleven, you vibrate gently out of this dimension. Your essay is handed in for you, a week late, by a confused version of you from elsewhere.",
             "checks": {"health": 1},
             "difficulty": "hard",
-            "effects": {"intelligence": "+L", "happiness": "+M", "stress": "+M"},
+            "effects": {"intelligence": "+L", "academics": "+M", "happiness": "+M", "stress": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Drank eleven energy drinks and vibrated into another dimension",
         },
@@ -37,7 +37,7 @@ EVENT = {
             "failure": "You fall asleep at four and wake up at ten, face down in a custard cream.",
             "critical_failure": "You spill tea on the laptop at 8:58. The essay is now a mug-shaped puddle.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": "+M", "stress": "+S"},
+            "effects": {"intelligence": "+M", "academics": "+M", "stress": "+S"},
             "failure_effects": {"intelligence": "-S"},
         },
         {
