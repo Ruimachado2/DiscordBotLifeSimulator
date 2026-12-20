@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-149 flags in 28 files.
+150 flags in 28 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -41,7 +41,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
-| [Set by the game](set_by_the_game.md) | 10 | Flags the game itself gives: no card does |
+| [Set by the game](set_by_the_game.md) | 11 | Flags the game itself gives: no card does |
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |
 | [Time travel](time_travel.md) | 2 | Flags used by the cards in the time travel category |
 | [Travel mishaps](travel_mishaps.md) | 1 | Flags used by the cards in the travel mishaps category |

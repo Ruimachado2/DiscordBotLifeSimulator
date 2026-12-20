@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-309 uses of 173 different emojis, 73 of them used in more than one place.
+310 uses of 174 different emojis, 73 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -157,6 +157,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🧙 | CROSSOVERS › depressed_mentor › name | 🧙 {mentor} checks in on you |  | ×3 |
 | 🧙 | CROSSOVERS › mad_mentor › name | 🧙 {mentor} talks you down |  | ×3 |
 | 😈 | CROSSOVERS › mad_rival › name | 😈 {rival} smells weakness |  | ×7 |
+| 🎸 | CROSSOVERS › rockstar_flirting › name | 🎸 Signed rock star |  |  |
 | ✈️ | CROSSOVERS › abroad_affair › name | ✈️ What happens in Flumpania... |  |  |
 
 ### engine/data/demon.py
