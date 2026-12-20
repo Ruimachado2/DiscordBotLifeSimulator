@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+L"},
             "failure_effects": {"health": "-L"},
             "deadly": "Blown off a stage by their own amplifier",
+            "critical_success_sets": {"flags": ["signed_rockstar"], "income": "+8"},
         },
         {
             "label": "Play an acoustic set",
@@ -39,6 +40,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Hire proper speakers",

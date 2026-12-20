@@ -1380,6 +1380,7 @@ make a kind of event turn up more often.
 | 🧙 Gone mad, and the mentor doesn't dislike you | +2 on strange mood events |
 | 😈 Gone mad, and you've met the rival | −2 on events with the rival, and cast events are 1.5× as likely |
 | ✈️ In Flumpania, with a partner back home | +1 on affair events |
+| 🎸 Signed to a record label (a perfect, loudest-ever garage gig) | +1 on relationship, dating and affair events, plus a daily wage |
 
 Frogs and zombies **can't get new mutations** (too small, and too
 dead): mutation events don't turn up for them, and any mutation an
