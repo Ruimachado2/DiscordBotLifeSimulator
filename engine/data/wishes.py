@@ -32,38 +32,48 @@ from typing import Any, cast
 from ..types import DayReport, Wish
 from .constants import HIGH_SUCCESS, MILD_FAILURE, MILD_SUCCESS
 
+# Cards in other categories that still count as animal events (Bertha the hen).
+ANIMAL_CHASE_EVENTS = ("chase_egg_hen_1", "chase_egg_hen_2")
 
-def succeeded_at(*categories: str, level: int = MILD_SUCCESS) -> Callable[[DayReport], bool]:
+
+def _is_in(report: DayReport, categories: tuple[str, ...], events: tuple[str, ...]) -> bool:
+    """True when the day's event is in one of these categories or is one of these cards."""
+    event = report["event"]
+    return event.get("category") in categories or event.get("id") in events
+
+
+def succeeded_at(
+    *categories: str, level: int = MILD_SUCCESS, events: tuple[str, ...] = ()
+) -> Callable[[DayReport], bool]:
     """
-    True when the day's event was in one of these categories and went
-    well: any success, or at least the given level (beat() below).
+    True when the day's event was in one of these categories (or is one
+    of these cards) and went well: any success, or at least the given
+    level (beat() below).
     """
 
     def check(report: DayReport) -> bool:
         result = report["result"]
         return (
-            result is not None
-            and report["event"].get("category") in categories
-            and result["level"] >= level
+            result is not None and _is_in(report, categories, events) and result["level"] >= level
         )
 
     return check
 
 
-def beat(*categories: str) -> Callable[[DayReport], bool]:
-    """A fear beaten: a high success in one of these categories."""
+def beat(*categories: str, events: tuple[str, ...] = ()) -> Callable[[DayReport], bool]:
+    """A fear beaten: a high success in one of these categories (or cards)."""
 
-    return succeeded_at(*categories, level=HIGH_SUCCESS)
+    return succeeded_at(*categories, level=HIGH_SUCCESS, events=events)
 
 
-def failed_at(*categories: str) -> Callable[[DayReport], bool]:
-    """True when the day's event was in one of these categories and went badly."""
+def failed_at(*categories: str, events: tuple[str, ...] = ()) -> Callable[[DayReport], bool]:
+    """True when the day's event was in one of these categories (or is one of these cards) and went badly."""
 
     def check(report: DayReport) -> bool:
         result = report["result"]
         return (
             result is not None
-            and report["event"].get("category") in categories
+            and _is_in(report, categories, events)
             and result["level"] < MILD_FAILURE
         )
 
@@ -193,8 +203,8 @@ FEARS: dict[str, Wish] = {
         "text": "Afraid of animals (especially geese)",
         "emoji": "🪿",
         "categories": ["pets_and_animals"],
-        "came_true": failed_at("pets_and_animals"),
-        "conquered": beat("pets_and_animals"),
+        "came_true": failed_at("pets_and_animals", events=ANIMAL_CHASE_EVENTS),
+        "conquered": beat("pets_and_animals", events=ANIMAL_CHASE_EVENTS),
     },
     "ghosts": {
         "text": "Afraid of ghosts",
