@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Play to win",
             "description": "Learn all 400 rules. Show no mercy.",
-            "critical_success": "You become the first person ever to finish the game. Uncle Desmond weeps, hands you the crown and retires the board for ever.",
+            "critical_success": "You become the first person ever to finish the game. Uncle Desmond weeps, hands you his foil crown and retires the board for ever.",
             "success": "You win the round and gain the title 'Lord of the Gravy Square'. It means nothing, and everything.",
             "mild_success": "You get to square 72 before teatime. A family record, apart from Desmond.",
             "mild_failure": "You land on 'THE PIT'. You must now speak only in rhymes until somebody rolls a six.",
@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "intelligence": "+M"},
             "failure_effects": {"stress": "+M"},
+            "critical_success_sets": {"flags": ["item_crown_of_uncle_desmond"]},
         },
         {
             "label": "Make up your own rules",

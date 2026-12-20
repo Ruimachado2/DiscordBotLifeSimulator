@@ -192,6 +192,15 @@ def resolve_option(
                 )
 
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
+
+    # Extra sets on a natural 20 only (a keepsake from a perfect result).
+    if level == CRITICAL_SUCCESS and option.get("critical_success_sets"):
+        extra_sets = resolve_sets(option["critical_success_sets"], character)
+        extra_flags = extra_sets.pop("flags", [])
+        sets.update(extra_sets)
+        if extra_flags:
+            sets["flags"] = [*sets.get("flags", []), *extra_flags]
+
     new_mutations, not_mutations = split_new_mutations(sets.pop("flags", []))
     injury_changes, other_flag_changes = split_injury_changes(not_mutations)
     flag_changes = (

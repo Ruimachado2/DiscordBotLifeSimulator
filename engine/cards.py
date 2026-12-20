@@ -355,7 +355,7 @@ def card_problems(event: Event) -> list[str]:
         if option.get("difficulty", "normal") not in DIFFICULTY:
             problems.append(f"{where}: difficulty must be one of {', '.join(DIFFICULTY)}")
 
-        for key in ("sets", "failure_sets"):
+        for key in ("sets", "failure_sets", "critical_success_sets"):
             check_sets(f"{where} {key}", option.get(key))
 
         if "personality" in option.get("conditions", {}):

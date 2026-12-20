@@ -317,6 +317,13 @@ TRAITS: dict[str, Trait] = {
         "checks": {"happiness": 1},
         "categories": {"pets_and_animals": 0.5},
     },
+    # Won by finishing Uncle Desmond's board game (events/family_chaos/board_game.py).
+    "item_crown_of_uncle_desmond": {
+        "name": "Crown of Uncle Desmond",
+        "description": "A foil-and-cardboard crown from a game nobody else has finished. Relatives listen when you speak, and you know all 400 rules",
+        "checks": {"intelligence": 1, "social": 1},
+        "categories": {"family_chaos": 0.5},
+    },
     # The mischievous demon (data/demon.py): Pib, while he's living there.
     "demon_haunting": {
         "name": "Haunted by Pib",
