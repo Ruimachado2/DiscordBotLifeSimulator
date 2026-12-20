@@ -53,14 +53,15 @@ EVENT = {
         {
             "label": "Hire the goat as a guide",
             "description": "It clearly knows its way around.",
-            "critical_success": "The goat leads you on the trip of a lifetime: secret waterfalls, hidden villages, and finally to your passport, safe in a cave.",
-            "success": "The goat is an excellent guide. You see things no tourist has ever seen.",
-            "mild_success": "The goat mostly leads you to fields of tasty grass, but the views are amazing.",
+            "critical_success": "The goat leads you on the trip of a lifetime: secret waterfalls, hidden villages, and finally to your passport, safe in a cave. The goat follows you home.",
+            "success": "The goat is an excellent guide. You see things no tourist has ever seen, and the goat follows you home.",
+            "mild_success": "The goat mostly leads you to fields of tasty grass, but the views are amazing. It follows you home anyway.",
             "mild_failure": "The goat walks you in circles and eats your map.",
             "failure": "The goat abandons you on a mountain at sunset. You find your way back at dawn.",
             "critical_failure": "The goat leads you to a cliff, looks at you meaningfully and leaves.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
+            "sets": {"pets": "+1"},
         },
     ],
 }

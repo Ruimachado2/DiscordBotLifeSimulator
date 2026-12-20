@@ -47,11 +47,12 @@ EVENT = {
             "mild_success": "Malcolm hears you out, then gives you a yellow card. It's a leaf. You keep it.",
             "mild_failure": "You lose the argument to a goose in front of a crowd of two hundred. It's in the club newsletter.",
             "failure": "Malcolm bites you on the bottom and sends you off. The crowd agrees with Malcolm.",
-            "critical_failure": "Malcolm summons the rest of the flock from the duck pond. You're chased into the clubhouse and barricade yourself in the kitchen.",
+            "critical_failure": "Malcolm summons the rest of the flock from the duck pond. You're chased into the clubhouse and barricade yourself in the kitchen. The flock will remember this.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "critical_failure_sets": {"flags": ["wanted_geese"]},
         },
         {
             "label": "Run the tea urn",

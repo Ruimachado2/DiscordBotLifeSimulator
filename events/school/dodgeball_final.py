@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-L"},
             "deadly": "Struck by a regulation dodgeball at the speed of sound",
+            "sets": {"personality": {"daring": "+1"}},
         },
         {
             "label": "Hide behind the boy who is mostly elbows",

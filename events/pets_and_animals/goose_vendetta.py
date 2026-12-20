@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "The goose takes the loaf as an insult, hisses for a full minute and summons the rest of the pond. They eat your windscreen wipers.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
+            "sets": {"flags": ["-wanted_geese"]},
         },
         {
             "label": "Challenge it to a duel",

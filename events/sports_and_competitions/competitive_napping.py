@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Go for the deep sleep title",
             "description": "Total unconsciousness, under pressure.",
-            "critical_success": "You fall asleep before the starting whistle and don't wake for eleven hours. They have to give you the trophy while you're still snoring.",
+            "critical_success": "You fall asleep before the starting whistle and don't wake for eleven hours. They have to give you the trophy while you're still snoring, and it stays on your shelf.",
             "success": "You drop off in seconds and sleep like a felled tree. Gold medal and a cheque you collect in your pyjamas.",
             "mild_success": "You nap respectably and take bronze, though you dribbled slightly, which costs points.",
             "mild_failure": "You can't sleep with judges watching you. You lie there for four hours pretending. They can tell.",
@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"money": "+S", "happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+S", "health": "-S"},
+            "critical_success_sets": {"flags": ["item_napping_trophy"]},
         },
         {
             "label": "Enter artistic snoring",

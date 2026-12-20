@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M", "stress": "+M"},
             "failure_sets": {"personality": {"outgoing": "-1"}},
+            "sets": {"personality": {"outgoing": "+1"}},
         },
         {
             "label": "Join the stage crew",

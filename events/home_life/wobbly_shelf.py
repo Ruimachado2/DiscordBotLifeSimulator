@@ -46,7 +46,7 @@ EVENT = {
             "label": "Embrace the holes as art",
             "description": "It's a statement piece now.",
             "critical_success": "A visiting gallery owner sees your wall and buys it. Not a picture of it. The actual wall. You're an artist now.",
-            "success": "Your friends think the holes are a deliberate design choice. One of them asks where you got it done.",
+            "success": "Your friends think the holes are a deliberate design choice. One of them asks where you got it done. You feel quite the artist.",
             "mild_success": "You hang little pictures on the holes. It's sort of charming.",
             "mild_failure": "Your landlord sees the holes and doesn't think they're art.",
             "failure": "The holes start whistling when the wind blows. All night. A different note each.",
@@ -54,6 +54,7 @@ EVENT = {
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"money": "-S"},
+            "sets": {"flags": ["mood_inspired"]},
         },
         {
             "label": "Call your dad",

@@ -26,6 +26,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "+S"},
             "failure_effects": {"health": "-M", "happiness": "-S"},
+            "sets": {"rep": {"neighbours": "+1"}},
         },
         {
             "label": "Get up by yourself",

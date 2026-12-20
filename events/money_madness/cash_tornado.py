@@ -49,6 +49,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "social": "+M"},
             "failure_effects": {"health": "-S", "social": "-S"},
+            "sets": {"rep": {"neighbours": "+1"}},
         },
         {
             "label": "Run into the middle of it",

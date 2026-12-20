@@ -37,6 +37,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "sets": {"rep": {"neighbours": "+1"}},
         },
         {
             "label": "Live inside the freezer aisle",
