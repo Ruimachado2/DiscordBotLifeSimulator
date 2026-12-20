@@ -1031,6 +1031,7 @@ kinds of event more likely.
 | Depression | See [Depression](#12-depression) | |
 | Gym regular | Going to the gym | Fitness events much likelier, sport a bit likelier |
 | Course certificate | Passing a course | +1 on intelligence rolls |
+| Crown of Uncle Desmond | Finishing Uncle Desmond's board game (a natural 20 on "Play to win") | +1 on intelligence and social rolls; family chaos events a bit likelier |
 
 ### Life experiences 📖
 

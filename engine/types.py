@@ -168,6 +168,8 @@ class Option(TypedDict):
     """Fields changed on a success."""
     failure_sets: NotRequired[Sets]
     """Fields changed on a failure."""
+    critical_success_sets: NotRequired[Sets]
+    """Extra fields changed on a natural 20 only (on top of "sets")."""
     followup: NotRequired[Followup]
     """An event some days after a success."""
     failure_followup: NotRequired[Followup]

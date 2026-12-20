@@ -203,6 +203,9 @@ critical_success_effects (optional) Extra effects on a natural 20 only,
              {"money": 5000}.
 critical_failure_effects (optional) The same on a natural 1:
              {"stress": "=100"}.
+critical_success_sets (optional) Extra "sets" (same format as below) on a
+             natural 20 only, on top of "sets": a keepsake item, say,
+             {"flags": ["item_something"]}.
 sets         (optional) Fields changed on a success:
              {"income": 10}       a new daily wage (0 = unemployed)
              {"income": "+5"}     a raise (or "-3" for a pay cut)
