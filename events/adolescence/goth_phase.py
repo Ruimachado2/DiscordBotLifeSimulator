@@ -40,6 +40,7 @@ EVENT = {
             "checks": {"stress": -1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "critical_success_sets": {"pets": "+1"},
         },
         {
             "label": "Go back to pastel colours",
@@ -65,8 +66,8 @@ EVENT = {
             "failure": "The poem is so sad the bat leaves you.",
             "critical_failure": "The poem is so gloomy it gets you sent to the school counsellor, who also cries.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+S", "happiness": "+S"},
-            "failure_effects": {"happiness": "-S"},
+            "effects": {"intelligence": "+S", "happiness": "+S", "academics": "+S"},
+            "failure_effects": {"happiness": "-S", "academics": "-S"},
         },
     ],
 }
