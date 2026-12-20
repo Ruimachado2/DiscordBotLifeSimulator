@@ -23,6 +23,8 @@ EVENT = {
             "critical_failure": "Gerald escapes, then comes back with three friends and a lawyer. They want the whole cage.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            # Gerald remembers who opened the door: he joins the cast.
+            "sets": {"cast": {"hamster": "+2"}},
         },
         {
             "label": "Tell your brother",
@@ -46,7 +48,8 @@ EVENT = {
             "failure": "The blueprints are confiscated. Gerald will never forgive you.",
             "critical_failure": "The blueprints include your own bedroom and a list of your secrets. The whole class reads them.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+M", "social": "+S"},
+            "effects": {"intelligence": "+M", "academics": "+M", "social": "+S"},
+            "failure_effects": {"academics": "-S"},
         },
     ],
 }

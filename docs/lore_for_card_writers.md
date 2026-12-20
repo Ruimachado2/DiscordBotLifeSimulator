@@ -86,6 +86,12 @@ and a player-facing one in `lore.md`.
   it shouldn't be.
 - Whether it stays gone is never settled.
 
+## Gerald the hamster
+
+- Always Gerald, never another hamster. Small, dignified and scheming; he
+  keeps his word and holds a grudge.
+- Never say what's in the rucksack or where the airport arrow leads.
+
 ## Pib
 
 - A nuisance, never evil. He's bored, and boredom is what draws him in.

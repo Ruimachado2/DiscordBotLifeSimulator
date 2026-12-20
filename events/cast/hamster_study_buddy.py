@@ -1,0 +1,73 @@
+# Gerald helps with the studying. Only for teens and young adults.
+
+EVENT = {
+    "id": "cast_hamster_study_buddy",
+    "title": "Gerald the Study Buddy",
+    "description": (
+        "You are surrounded by books and revision notes when {hamster} appears on the desk "
+        "wearing tiny glasses. He has, somehow, a highlighter.\n\n"
+        "'Engineering,' he says. 'Trust me.' You are fairly sure he didn't say that."
+    ),
+    "stages": ["teen", "young_adult"],
+    "conditions": {"cast": {"hamster": {"min": 1}}},
+    "weight": 3,
+    "options": [
+        {
+            "label": "Let him quiz you",
+            "description": "He has flashcards. He made them himself.",
+            "critical_success": "{hamster} quizzes you until midnight, never once wrong. The next test feels like a gift. Your teacher asks what your secret is.",
+            "success": "{hamster}'s flashcards are weirdly good. You remember all of it the next morning.",
+            "mild_success": "You get through half the cards before {hamster} falls asleep on the pile.",
+            "mild_failure": "Half the cards are about sunflower seeds. You learn a lot about sunflower seeds.",
+            "failure": "{hamster} marks you wrong on everything out of spite. You can't remember why.",
+            "critical_failure": "{hamster} has swapped the cards for his escape plans. You revise the wrong things entirely.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+M", "academics": "+M"},
+            "failure_effects": {"academics": "-S", "stress": "+S"},
+            "sets": {"cast": {"hamster": "+1"}},
+            "failure_sets": {"cast": {"hamster": "-1"}},
+        },
+        {
+            "label": "Let him run on the wheel while you think",
+            "description": "Rhythm helps the brain. Allegedly.",
+            "critical_success": "The squeak of the wheel puts you into a trance. You solve a problem you'd been stuck on for weeks.",
+            "success": "The steady whirring helps you focus. You get a lot done.",
+            "mild_success": "You find it soothing, and stop for a snack at some point.",
+            "mild_failure": "The wheel squeaks. It really, really squeaks. You can't think.",
+            "failure": "{hamster} runs the wheel at three in the morning. You get no sleep, and no revision.",
+            "critical_failure": "The wheel falls off, and so does {hamster}, into your notes. They are unreadable.",
+            "checks": {"health": 1},
+            "effects": {"stress": "-M", "academics": "+S"},
+            "failure_effects": {"academics": "-S"},
+            "sets": {"cast": {"hamster": "+1"}},
+        },
+        {
+            "label": "Ask him to be quiet",
+            "description": "You need to focus.",
+            "critical_success": "{hamster} mimes zipping his mouth shut and sits quietly all evening. You've never been so productive.",
+            "success": "{hamster} sits quietly. You work. It's a peaceful, tiny evening.",
+            "mild_success": "{hamster} mostly keeps quiet. He sighs a lot, though.",
+            "mild_failure": "{hamster} is quiet for ten minutes, then starts squeaking about escape routes.",
+            "failure": "{hamster} is offended and drops a pen cap into your tea.",
+            "critical_failure": "{hamster} stages a very small protest outside your door. You can't work through the chanting.",
+            "checks": {"social": 1},
+            "effects": {"academics": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "failure_sets": {"cast": {"hamster": "-1"}},
+        },
+        {
+            "label": "Take a break and play with him",
+            "description": "The notes will keep.",
+            "critical_success": "You build a tiny obstacle course out of textbooks. {hamster} sets a record. You feel brilliant.",
+            "success": "You play for an hour. You feel better, and so does {hamster}.",
+            "mild_success": "A pleasant hour. The notes can wait. They do.",
+            "mild_failure": "You lose track of time and the evening is gone.",
+            "failure": "The obstacle course collapses on your notes. Some of them are never found.",
+            "critical_failure": "{hamster} escapes into the vents. You spend the whole night coaxing him out with a seed.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"academics": "-S"},
+            "sets": {"cast": {"hamster": "+1"}},
+        },
+    ],
+}

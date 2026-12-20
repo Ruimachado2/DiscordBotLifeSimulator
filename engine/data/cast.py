@@ -6,7 +6,7 @@ own names for them when it starts, but the character only knows them
 once a card has introduced them.
 
 Cards use them with placeholders ({rival}, {neighbour}, {mentor}, {ex},
-{bunny}, {clown})
+{bunny}, {clown}, {hamster})
 and need a "cast" condition on that person:
     {"cast": {"rival": "unmet"}}          not met yet (an introduction)
     {"cast": {"rival": "met"}}            met (and not gone)
@@ -37,6 +37,10 @@ The clown ("clown") is only met at the cursed car boot sale
 whether it's a friend (befriended) or a foe (sold on, or a botched
 exorcism), or gone for good (a curse properly broken). Its own cards
 are events/cast/clown_*.py.
+
+Gerald the hamster ("hamster") is only met by helping him escape. Once
+he's a friend (opinion 1 or more) his cards in events/cast/hamster_*.py
+bring help.
 
 The ex is special: whenever a partner leaves, they become the ex (and
 already met, with a grudge of EX_STARTING_OPINION).
@@ -105,6 +109,13 @@ CAST: dict[str, CastRole] = {
             "Bobo the Unforgiving",
             "Auntie Custard",
         ],
+    },
+    # Met only by helping him escape (events/pets_and_animals/hamster_escape.py).
+    # Always Gerald. Small, scheming and loyal to whoever opened the door.
+    "hamster": {
+        "title": "escaped hamster",
+        "emoji": "🐹",
+        "names": ["Gerald"],
     },
 }
 
