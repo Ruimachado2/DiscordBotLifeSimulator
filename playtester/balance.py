@@ -210,6 +210,7 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
             ),
             ("Met the creepy man in the bunny suit", lambda f: "bunny" in f["cast_met"], (5, 40)),
             ("Met the porcelain clown", lambda f: "clown" in f["cast_met"], None),
+            ("Met Gerald the hamster", lambda f: "hamster" in f["cast_met"], None),
             ("Someone reacted to a big change", lambda f: bool(f["reactions"]), (30, 90)),
         ],
     ),

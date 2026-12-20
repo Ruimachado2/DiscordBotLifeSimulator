@@ -78,6 +78,11 @@ anything, yet nothing feels better while he's around.
 It came from a car boot sale. It can become a friend or an enemy, or it can be
 got rid of. Whether it stays gone is another matter.
 
+## Gerald the hamster
+
+A little brother's hamster with a rucksack and a very detailed escape plan.
+Help him out and he doesn't forget it.
+
 ## Pib
 
 A small, mischievous demon who moves in when life has stood still for too

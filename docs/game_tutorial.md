@@ -850,6 +850,7 @@ Some people keep coming back. Every life has its own:
 | 💔 Ex | Whoever the character's last partner was |
 | 🐰 Creepy man in the bunny suit | Mr Flopsy, Sir Hopsalot, Big Gary Carrot... Only met on a gloomy day (see [Depression](#12-depression)) |
 | 🤡 Cursed porcelain clown | Mr Biscuits, Coco Wobbles, Bobo the Unforgiving... Only met at the cursed car boot sale (see below) |
+| 🐹 Gerald the hamster | Always Gerald. Only met by helping him escape his cage (see below) |
 
 They get their names when the life starts, but the character only
 knows them once an event has introduced them. After that they turn up
@@ -880,6 +881,14 @@ ask to be the character's best friend. A clown with a grudge comes
 back for revenge, and at −4 or worse it takes over the house, which is
 the channel's chance to smash it, sign a peace treaty or hand it back
 to the old woman who sold it. Its birthday can turn it either way.
+
+**Gerald the hamster**: when a teenager helps Gerald escape (a
+success or better), he remembers it. Once he's "warming up" (1 or
+more) he turns up to repay the favour: scouting for loose change,
+guarding your back, or quizzing you before a test (which can raise
+academics). Treat him badly and he sulks. Handing his blueprints in as
+a science project is a gamble too: it can raise your academics, or lower
+them if it goes wrong.
 
 ### Pictures and the gallery 🖼️
 

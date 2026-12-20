@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-308 uses of 172 different emojis, 73 of them used in more than one place.
+309 uses of 173 different emojis, 73 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -96,6 +96,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💔 | CAST › ex | ex |  | ×3 |
 | 🐰 | CAST › bunny | creepy man in the bunny suit |  |  |
 | 🤡 | CAST › clown | cursed porcelain clown |  | ×4 |
+| 🐹 | CAST › hamster | escaped hamster |  |  |
 
 ### engine/data/constants.py
 
