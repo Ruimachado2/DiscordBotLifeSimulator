@@ -206,8 +206,12 @@ critical_failure_effects (optional) The same on a natural 1:
 critical_success_sets (optional) Extra "sets" (same format as below) on a
              natural 20 only, on top of "sets": a keepsake item, say,
              {"flags": ["item_something"]}.
+critical_failure_sets (optional) Extra "sets" (same format as below) on a
+             natural 1 only, on top of "failure_sets": a lasting
+             consequence, like {"rep": {"appliances": "-3"}}.
 sets         (optional) Fields changed on a success:
              {"income": 10}       a new daily wage (0 = unemployed)
+             {"age": 30}          jump to an exact age (years skipped)
              {"income": "+5"}     a raise (or "-3" for a pay cut)
              {"living": "shared"} parents (free), shared or own_place
              {"partner": "dating"} single, dating or married
