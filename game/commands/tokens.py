@@ -138,7 +138,7 @@ async def token_sponsor(interaction: discord.Interaction, option: str):
     letter = option.strip().upper()[:1]
     index = ord(letter) - ord("A") if letter.isalpha() else -1
     character = database.get_character()
-    event = engine.personalise(event, character)
+    event = engine.personalise_event(event, character)
 
     database.remember_player_name(interaction.user.id, interaction.user.name)
     problem = engine.sponsor_option(interaction.user.id, event, index)

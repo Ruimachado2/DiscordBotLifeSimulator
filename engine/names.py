@@ -22,8 +22,8 @@ from .types import Character, Event, Option
 Names = dict[str, Any]
 
 
-def names_of(character: Character) -> Names:
-    return json.loads(character.get("names") or "{}")
+def cast_names_of(character: Character) -> Names:
+    return json.loads(character.get("cast_names") or "{}")
 
 
 def _new_name(pool: list[str], taken: set[str | None]) -> str:
@@ -60,7 +60,7 @@ def sync_names(character: Character | None = None) -> Names:
     if character is None:
         character = database.get_character()
 
-    names = names_of(character)
+    names = cast_names_of(character)
     old = json.dumps(names, sort_keys=True)
     taken = {
         names.get("self"),
@@ -108,7 +108,7 @@ def sync_names(character: Character | None = None) -> Names:
         names[key] = group
 
     if json.dumps(names, sort_keys=True) != old:
-        database.set_character(names=json.dumps(names))
+        database.set_character(cast_names=json.dumps(names))
 
     return names
 
@@ -116,7 +116,7 @@ def sync_names(character: Character | None = None) -> Names:
 def name_values(character: Character) -> dict[str, str]:
     """What each placeholder becomes for this character right now."""
 
-    names = names_of(character)
+    names = cast_names_of(character)
     values = {
         "name": character.get("life_name") or names.get("self"),
         "partner": names.get("partner") if character["partner"] != "single" else None,
@@ -140,17 +140,17 @@ def fill_text(text: str, values: Mapping[str, object]) -> str:
     return PLACEHOLDER_PATTERN.sub(lambda m: str(values.get(m.group(1), m.group(0))), text)
 
 
-def personalise(event: Event, character: Character) -> Event:
+def personalise_event(event: Event, character: Character) -> Event:
     """
     A copy of the event with {partner}, {pet}... filled in with this
     character's names. Safe to call more than once.
     """
 
-    values = name_values(character)
-    copy = event.copy()
-    copy["title"] = fill_text(event["title"], values)
-    copy["description"] = fill_text(event["description"], values)
-    copy["options"] = []
+    cast_names = name_values(character)
+    event_copy = event.copy()
+    event_copy["title"] = fill_text(event["title"], cast_names)
+    event_copy["description"] = fill_text(event["description"], cast_names)
+    event_copy["options"] = []
 
     for option in event["options"]:
         # The text fields are named by a variable, so mypy sees a plain dict.
@@ -158,8 +158,8 @@ def personalise(event: Event, character: Character) -> Event:
 
         for field in TEXT_FIELDS:
             if isinstance(shown.get(field), str):
-                shown[field] = fill_text(shown[field], values)
+                shown[field] = fill_text(shown[field], cast_names)
 
-        copy["options"].append(cast(Option, shown))
+        event_copy["options"].append(cast(Option, shown))
 
-    return copy
+    return event_copy

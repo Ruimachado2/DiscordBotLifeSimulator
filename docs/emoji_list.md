@@ -421,12 +421,12 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | Emoji | Where | Text | Alternatives | Repeats |
 |---|---|---|---|---|
 | ❄️ | SEASONS › winter | Deep winter |  |  |
-| 🌷 | SEASONS › spring | Spring fever |  |  |
-| 🎃 | SEASONS › spooky | Spooky season |  | ×3 |
 | 💘 | SEASONS › valentines | Valentine's week |  | ×3 |
-| 🎄 | SEASONS › festive | Festive season |  | ×2 |
+| 🌷 | SEASONS › spring | Spring fever |  |  |
 | ☀️ | SEASONS › summer | Summer holidays |  |  |
 | 🎒 | SEASONS › back_to_school | Back to school |  |  |
+| 🎃 | SEASONS › spooky | Spooky season |  | ×3 |
+| 🎄 | SEASONS › festive | Festive season |  | ×2 |
 
 ### engine/data/tokens.py
 

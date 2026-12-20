@@ -186,7 +186,7 @@ async def restore_active_poll():
         # Re-register persistent buttons (no-vote events have none).
         if not event.get("no_vote"):
             bot.add_view(
-                VotingView(engine.personalise(event, character), day, character),
+                VotingView(engine.personalise_event(event, character), day, character),
                 message_id=state["message_id"],
             )
 

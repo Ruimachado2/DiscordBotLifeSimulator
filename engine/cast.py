@@ -141,9 +141,9 @@ def apply_cast_changes(changes: dict[str, Any]) -> list[tuple[str, int | None, i
             # They become the best friend (the card also gives the
             # best_friend flag), keeping their name.
             if change == "friend":
-                names = json.loads(database.get_character()["names"] or "{}")
+                names = json.loads(database.get_character()["cast_names"] or "{}")
                 names["friend"] = person["name"]
-                database.set_character(names=json.dumps(names))
+                database.set_character(cast_names=json.dumps(names))
 
             continue
 
@@ -190,7 +190,7 @@ def cast_change_text(role: str, old: int | None, new: int | None) -> str:
     who = f"{info['emoji']} {person['name']} ({info['title']})"
 
     if new is None:
-        friend = json.loads(database.get_character()["names"] or "{}").get("friend")
+        friend = json.loads(database.get_character()["cast_names"] or "{}").get("friend")
 
         if friend == person["name"]:
             return f"{who} is now your best friend"

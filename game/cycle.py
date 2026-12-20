@@ -80,7 +80,7 @@ async def start_day(bot, channel):
 
     vetoed = [e for e in (state["vetoed"] or "").split(",") if e]
     event = choose_event(character, exclude=vetoed)
-    shown = engine.personalise(event, character)
+    shown = engine.personalise_event(event, character)
     day = character["day"]
     omen = engine.omen_for(character)
 
@@ -180,7 +180,7 @@ async def finish_day(bot):
     if event is None:
         return
 
-    event = engine.personalise(event, character)
+    event = engine.personalise_event(event, character)
     options = available_options(event, character)
     omen = engine.omen_by_id(state["omen"])
 

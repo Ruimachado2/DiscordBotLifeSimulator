@@ -107,7 +107,7 @@ def set_character(**values):
         "life_name",
         "life_image",
         "tokens",
-        "names",
+        "cast_names",
         "personality",
         "momentum",
         "leanings",

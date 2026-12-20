@@ -20,7 +20,7 @@ from .data.personality import (
     COMPATIBILITY_CATEGORIES,
     COMPATIBILITY_MAX,
 )
-from .names import names_of
+from .names import cast_names_of
 from .personality import personality_of, read_scores, roll_personality, trait_label
 from .types import Character, Modifier, Option, Scores, Upkeep
 
@@ -187,6 +187,6 @@ def partner_text(character: Character) -> str:
 
     theirs = partner_personality_of(character)
     traits = ", ".join(trait_label(s, v) for s, v in theirs.items()) or "Perfectly balanced"
-    name = names_of(character).get("partner") or "Your partner"
+    name = cast_names_of(character).get("partner") or "Your partner"
 
     return f"{name}: {traits} · {compatibility_label(character)}"
