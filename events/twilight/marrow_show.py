@@ -1,0 +1,69 @@
+# The Village Show Marrow
+
+EVENT = {
+    "id": "twilight_marrow_show",
+    "stages": ["senior"],
+    "weight": 1,
+    "title": "The Village Show Marrow",
+    "description": (
+        "You have grown a marrow. It is the size of a small dog and has "
+        "reached a state of calm you rarely see in vegetables.\n\n"
+        "The village show is on Saturday. Dennis from number nine has "
+        "entered a marrow too. His has been seen coming out of the shed at "
+        "night with a tiny blanket."
+    ),
+    "options": [
+        {
+            "label": "Enter your marrow",
+            "description": "Let it speak for itself.",
+            "critical_success": "Your marrow takes the gold rosette and a standing ovation. The vicar calls it 'a triumph of patience'.",
+            "success": "It wins second place, behind a marrow that looks suspiciously like a large courgette in a wig.",
+            "mild_success": "You are given a Highly Commended card and a slice of cake. A good day.",
+            "mild_failure": "Your marrow is judged 'a bit much' and sits in the corner looking hurt.",
+            "failure": "It rolls off the table in the middle of the speeches and flattens a trestle.",
+            "critical_failure": "The marrow splits live in front of the whole village. Dennis offers condolences with a very straight face.",
+            "checks": {"intelligence": 1, "fitness": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Spy on Dennis's marrow",
+            "description": "Know your rival.",
+            "critical_success": "You see Dennis's secret and use it kindly. You win, and Dennis asks if you'd like to share a shed.",
+            "success": "You learn that Dennis feeds his marrow tea and soft jazz. You try it. It helps.",
+            "mild_success": "You get a good look at his marrow, which glares back.",
+            "mild_failure": "You are spotted in the hedge and have to pretend you are birdwatching.",
+            "failure": "A passing child asks loudly why you are in a hedge.",
+            "critical_failure": "You fall out of the hedge into Dennis's cold frame. He gives you a tea towel and a long, quiet look.",
+            "checks": {"fitness": 1, "social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Make marrow chutney instead",
+            "description": "Waste not, want not.",
+            "critical_success": "The chutney is so good that the whole village queues at your gate with jars. You sell out in an hour.",
+            "success": "You make twelve jars and every one is delicious. A few go to the show stall.",
+            "mild_success": "It is perfectly nice chutney, though there is a lot of it.",
+            "mild_failure": "You make so much chutney the kitchen smells like a vinegar factory for a week.",
+            "failure": "The chutney does not set. You have a sort of marrow soup in jars.",
+            "critical_failure": "The pan boils over and takes the shine off the cooker and a fair amount of your mood.",
+            "checks": {"intelligence": 1, "health": 1},
+            "effects": {"happiness": "+S", "money": "+XS"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Give it to the vicar",
+            "description": "A gift for the harvest table.",
+            "critical_success": "The vicar blesses the marrow, the harvest table and you. The warmth lasts for weeks.",
+            "success": "The vicar is thrilled and puts the marrow in pride of place. You get a nod during the hymns.",
+            "mild_success": "The marrow goes on the table, with a note that says 'donated by a nice person'.",
+            "mild_failure": "The vicar thanks you and asks politely what he's supposed to do with it.",
+            "failure": "The marrow is mistaken for a bomb and removed by a very flustered churchwarden.",
+            "critical_failure": "The marrow is accidentally auctioned for charity at one pound and Dennis buys it.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
+    ],
+}

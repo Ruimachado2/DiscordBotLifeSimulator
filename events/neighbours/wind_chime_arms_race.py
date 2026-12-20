@@ -1,0 +1,65 @@
+# The Wind Chime Arms Race
+
+EVENT = {
+    "id": "neighbour_wind_chime_arms_race",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "The Wind Chime Arms Race",
+    "description": (
+        "The neighbours on your left have hung a wind chime. It's pretty. "
+        "A day later the neighbours on your right hang a bigger one, "
+        "pitched slightly flat. By Friday there are nine chimes, a gong and "
+        "something that sounds like a cowbell in a bucket.\n\n"
+        "Both sides are looking at your porch. It is, they've noticed, "
+        "conspicuously bare."
+    ),
+    "options": [
+        {
+            "label": "Hang the biggest chime of all",
+            "description": "If you can't beat them, out-clang them.",
+            "critical_success": "Your chime is a deep, golden note that settles the whole street. Both neighbours bow their heads and take theirs down. A local choir asks to use it.",
+            "success": "Your chime is lovely and, somehow, in tune with the wind. The street goes quiet with respect.",
+            "mild_success": "It's loud, a bit tuneless, but at least it drowns out the cowbell.",
+            "mild_failure": "Your chime is stuck on one note. The note is B flat. It is always B flat.",
+            "failure": "A storm arrives, and your chime sings for three nights. Nobody sleeps, including you.",
+            "critical_failure": "Your chime joins the others and forms a perfect, terrible chord that sets off every car alarm on the street.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"happiness": "+M", "money": "-S"},
+        },
+        {
+            "label": "Organise a street concert",
+            "description": "If it's music, let's make it music.",
+            "critical_success": "The chimes are tuned, the street plays along and a surprisingly good tune emerges. A local radio person hears it and asks for a recording.",
+            "success": "A tipsy afternoon of chiming and clapping. It's almost a tune, and everyone claims it was their idea.",
+            "mild_success": "It's more noise than music, but everyone has a nice time and a sausage roll.",
+            "mild_failure": "Half the street turns up with kazoos. This helps nobody.",
+            "failure": "The concert has no tune, only a long argument about who started it.",
+            "critical_failure": "Two neighbours come to blows over a triangle. The concert ends with a hosepipe.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "stress": "+S"},
+        },
+        {
+            "label": "Buy a pair of earplugs",
+            "description": "Peace has a price. It's two pounds.",
+            "critical_success": "The earplugs are astonishing. You sleep like a baby, and for once the world is soft and quiet.",
+            "success": "Earplugs in, chimes gone. You float through the day in a happy hush.",
+            "mild_success": "You can still hear the cowbell, faintly. It's become a sort of friend.",
+            "mild_failure": "The earplugs are the wrong size and fall out in the night. The cowbell wins.",
+            "failure": "You can't hear the doorbell, the kettle or the smoke alarm. Mostly the smoke alarm.",
+            "critical_failure": "You wear them so long you miss a courier, a parcel and a fire practice. Everyone has been shouting at you for an hour.",
+            "checks": {"health": 1},
+            "effects": {"money": "-XS", "stress": "-M"},
+        },
+        {
+            "label": "Stay neutral and hang a spoon",
+            "description": "One small spoon on a string. Nobody can complain.",
+            "critical_success": "The spoon has a perfect little 'tink'. Both neighbours say it's the only good chime on the street. Peace breaks out.",
+            "success": "The spoon chimes gently. Nobody feels outdone and everyone feels a bit calmer.",
+            "mild_success": "It makes a modest tink. Nobody notices, which is the point.",
+            "mild_failure": "The spoon is taken by a magpie. You are back to a bare porch.",
+            "failure": "Both neighbours call the spoon a 'statement'. They each hang a spoon the next day.",
+            "critical_failure": "The spoon whacks you in the head every time you go out. You start to think it's the chime's revenge.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+        },
+    ],
+}
