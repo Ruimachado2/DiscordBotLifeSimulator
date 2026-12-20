@@ -32,8 +32,9 @@ from typing import Any, cast
 from ..types import DayReport, Wish
 from .constants import HIGH_SUCCESS, MILD_FAILURE, MILD_SUCCESS
 
-# Cards in other categories that still count as animal events (Bertha the hen).
-ANIMAL_CHASE_EVENTS = ("chase_egg_hen_1", "chase_egg_hen_2")
+# Cards in other categories that still count as animal events (Bertha the
+# hen, the loft pigeons).
+ANIMAL_CHASE_EVENTS = ("chase_egg_hen_1", "chase_egg_hen_2", "home_pigeon_union")
 
 
 def _is_in(report: DayReport, categories: tuple[str, ...], events: tuple[str, ...]) -> bool:
