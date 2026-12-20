@@ -11,8 +11,8 @@ EVENT = {
         {
             "label": "Accept the ring",
             "description": "It would be rude not to.",
-            "critical_success": "The ring is real gold and very old. You sell it for a fortune, and the frogs think that's hilarious.",
-            "success": "It's a lovely ring. It fits perfectly. It smells a bit of pond, but you don't care.",
+            "critical_success": "The ring is real gold and very old. You could sell it for a fortune, but you keep it, and the frogs think that's hilarious.",
+            "success": "It's a lovely ring. It fits perfectly. It smells a bit of pond, but you don't care, and you keep it on.",
             "mild_success": "It's a curtain ring. But it's the thought that counts, and the frogs look so proud.",
             "mild_failure": "The ring is cursed, mildly. Things are slightly damp for a week.",
             "failure": "The ring belongs to a man in the next street who's very cross about it.",
@@ -20,6 +20,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "money": "+M"},
             "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["item_frog_ring"]},
         },
         {
             "label": "Ask the frogs for advice",

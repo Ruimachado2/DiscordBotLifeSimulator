@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Wade out and touch the nest",
             "description": "Quickly. Quietly. Gerald might be napping.",
-            "critical_success": "You touch the nest and wade back before Gerald notices. You're a legend for the rest of school.",
+            "critical_success": "You touch the nest and wade back before Gerald notices. You're a legend for the rest of school, and one fluffy cygnet follows you home.",
             "success": "You touch it! Gerald chases you back across the river, but you're faster.",
             "mild_success": "You touch it, and Gerald gives you one hard peck on the way back. Worth it.",
             "mild_failure": "Gerald meets you halfway. You retreat with a swan-shaped bruise.",
@@ -25,6 +25,8 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Picked a fight with a swan called Gerald and lost on points",
+            "sets": {"personality": {"daring": "+1"}},
+            "critical_success_sets": {"pets": "+1"},
         },
         {
             "label": "Distract Gerald with bread",

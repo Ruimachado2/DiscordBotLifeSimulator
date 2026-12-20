@@ -29,7 +29,7 @@ EVENT = {
         {
             "label": "Wrestle the peacock",
             "description": "The rings are in there. Somewhere.",
-            "critical_success": "You and the peacock have an epic, graceful struggle. It drops the rings and bows. The photographer gets the shot of the century.",
+            "critical_success": "You and the peacock have an epic, graceful struggle. It drops the rings and bows. The photographer gets the shot of the century, and the peacock goes home with you.",
             "success": "You tackle the peacock and it spits out the rings. You're covered in feathers but {friend} is thrilled.",
             "mild_success": "You get one ring back. The couple share it. It's quite romantic, really.",
             "mild_failure": "The peacock outruns you through the rose garden. You are scratched in a lot of places.",
@@ -40,6 +40,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Lost a fight with a peacock at a best friend's wedding",
+            "critical_success_sets": {"pets": "+1"},
         },
         {
             "label": "Confess to {friend}",

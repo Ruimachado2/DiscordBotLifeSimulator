@@ -28,7 +28,7 @@ EVENT = {
             "label": "Start a bigger, sillier rumour about someone else",
             "description": "Fight fire with more fire.",
             "critical_success": "Your rumour about the mayor and the hot-air balloon is so good that everyone forgets about the goat. Genius.",
-            "success": "Your counter-rumour works. Nobody's talking about goats any more.",
+            "success": "Your counter-rumour works. Nobody's talking about goats any more, but the neighbours haven't forgotten who started it.",
             "mild_success": "It half works. People now think there's a goat AND a hot-air balloon, but neither are yours.",
             "mild_failure": "Your rumour gets traced back to you, and so does the goat one. Spreading.",
             "failure": "Now there are two rumours, and both are about you.",
@@ -37,6 +37,7 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"social": "-M"},
             "failure_sets": {"flags": ["disaster_rumour"]},
+            "sets": {"rep": {"neighbours": "-1"}},
         },
         {
             "label": "Rise above it",

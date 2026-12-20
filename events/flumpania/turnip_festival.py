@@ -20,6 +20,7 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "critical_failure_effects": {"health": "-S"},
+            "critical_success_sets": {"flags": ["item_golden_turnip"]},
         },
         {
             "label": "Eat the ceremonial turnip",

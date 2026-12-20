@@ -23,6 +23,7 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Crushed by a vending machine over a packet of crisps",
+            "sets": {"rep": {"appliances": "-1"}},
         },
         {
             "label": "Reach up inside it",
@@ -50,6 +51,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S"},
+            "sets": {"rep": {"appliances": "+1"}},
         },
         {
             "label": "Walk away with dignity",

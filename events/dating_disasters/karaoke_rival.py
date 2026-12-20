@@ -30,7 +30,7 @@ EVENT = {
             "label": "Crush them in a solo",
             "description": "They want competition? Give them competition.",
             "critical_success": "Your power ballad is so good your date drops to their knees in respect. They ask to be your manager, and also your partner. You start dating.",
-            "success": "You win. Your date is furious for about a minute, then deeply impressed. You start dating.",
+            "success": "You win. Your date is furious for about a minute, then deeply impressed. You start dating, and you are insufferably pleased with yourself.",
             "mild_success": "You narrowly beat your date. They demand a rematch next Friday, which is basically a second date.",
             "mild_failure": "You lose by half a point. Your date does a victory lap of the pub and forgets you're there.",
             "failure": "Your date wins and makes you hold their trophy while they do an encore. And another.",
@@ -39,7 +39,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"happiness": "-M", "social": "-S"},
-            "sets": {"partner": "dating"},
+            "sets": {"partner": "dating", "flags": ["mood_smug"]},
             "failure_sets": {"flags": ["mood_humiliated"]},
         },
         {

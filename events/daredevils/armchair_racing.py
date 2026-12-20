@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Crashed a racing armchair on the ring road at midnight",
+            "sets": {"personality": {"daring": "+1"}},
         },
         {
             "label": "Drive steady and cautious",

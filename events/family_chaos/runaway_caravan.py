@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Chase it down the hill",
             "description": "Run. Faster than you've ever run.",
-            "critical_success": "You catch it, leap on the tow bar and stop it with the handbrake inches from the pier. Uncle Ron wakes up and asks if we're there yet.",
+            "critical_success": "You catch it, leap on the tow bar and stop it with the handbrake inches from the pier. Uncle Ron wakes up, asks if we're there yet and signs the caravan over to you out of gratitude.",
             "success": "You catch it at the bottom and steer it gently into a hedge. Everyone's safe and you're a hero.",
             "mild_success": "You catch it just as it stops on its own in a field of cows. You still take the credit.",
             "mild_failure": "You run out of breath halfway. The caravan stops at the beach, where Ron has a lovely swim.",
@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"happiness": "+L", "fitness": "+M", "social": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Chased a runaway caravan into the sea. Uncle Ron slept through it",
+            "critical_success_sets": {"flags": ["item_uncle_rons_caravan"]},
         },
         {
             "label": "Phone Uncle Ron",

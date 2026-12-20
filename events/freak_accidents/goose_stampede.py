@@ -18,11 +18,12 @@ EVENT = {
             "mild_success": "Most of them go for the bread. One doesn't, and it follows you home, but you make it.",
             "mild_failure": "The bread falls at your feet. So does the stampede.",
             "failure": "You trip over a goose, then another, then the whole flock walks over you in an orderly line.",
-            "critical_failure": "The bread lands on your head.",
+            "critical_failure": "The bread lands on your head. The geese take it as a personal insult, and they never forget.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"stress": "-S", "fitness": "+S"},
             "failure_effects": {"health": "-L"},
             "deadly": "Trampled by four hundred geese over half a loaf",
+            "critical_failure_sets": {"flags": ["wanted_geese"]},
         },
         {
             "label": "Climb the nearest tree",

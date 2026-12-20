@@ -25,6 +25,8 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Took a dare to hold an electric fence with both hands",
+            "sets": {"personality": {"daring": "+1"}},
+            "failure_sets": {"personality": {"daring": "-1"}},
         },
         {
             "label": "Tap it with a blade of grass",

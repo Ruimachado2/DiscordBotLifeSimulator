@@ -61,6 +61,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "sets": {"rep": {"council": "+1"}},
         },
     ],
 }

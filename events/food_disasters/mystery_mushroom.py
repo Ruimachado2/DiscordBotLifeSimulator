@@ -36,13 +36,14 @@ EVENT = {
             "critical_failure": (
                 "The mushroom bites back. You spend a week in hospital, "
                 "greener than a pea, while doctors take turns looking at "
-                "your tongue. You live, but only just."
+                "your tongue. You live, but only just, and you leave the hospital a little different."
             ),
             "checks": {"health": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "critical_success_effects": {"intelligence": "=100"},
             "critical_failure_effects": {"health": "=15"},
+            "critical_failure_sets": {"flags": ["mut_random"]},
         },
         {
             "label": "Just give it a little lick",

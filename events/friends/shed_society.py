@@ -15,7 +15,7 @@ EVENT = {
             "label": "Take the oath",
             "description": "Swear loyalty to the gnome.",
             "critical_success": "The gnome blinks. Nobody can prove it, but you're made Grand High Gardener on the spot.",
-            "success": "You swear the oath with real feeling. You get a bin-bag robe and a secret handshake that takes eleven minutes.",
+            "success": "You swear the oath with real feeling. You get a bin-bag robe and a secret handshake that takes eleven minutes. 'We will call upon you,' says the gnome. It does not say when.",
             "mild_success": "You're in, but only as a 'trainee shedling'. Your job is guarding the door from the cat.",
             "mild_failure": "You giggle during the oath. The society lets you join, on probation, with a smaller bin bag.",
             "failure": "You call the gnome 'Gary' by mistake. The gnome's name is clearly Lord Thistlewick. You're banished.",
@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"social": "+M", "happiness": "+S"},
+            "followup": {"event": "friend_shed_society_summons", "in_days": 12},
         },
         {
             "label": "Start a rival society",

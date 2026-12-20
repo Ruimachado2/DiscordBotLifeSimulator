@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-310 uses of 174 different emojis, 73 of them used in more than one place.
+312 uses of 175 different emojis, 74 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -68,6 +68,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 👪 | 2 | EMOJI › FAMILY (engine/data/emojis.py)<br>FEARS › family "Dreads family gatherings" (engine/data/wishes.py) |
 | 💞 | 2 | EMOJI › PARTNER (engine/data/emojis.py)<br>PORTRAITS › partner "your partner" (engine/data/portraits.py) |
 | 🏃 | 2 | EMOJI › ACTIVITY (engine/data/emojis.py)<br>PERSONALITY › active (engine/data/personality.py) |
+| 🏅 | 2 | EMOJI › VOTER_AWARDS (engine/data/emojis.py)<br>EXPERIENCES › ran_a_10k "Has run a 10K" (engine/data/experiences.py) |
 | 👶 | 2 | EMOJI › NEW_LIFE (engine/data/emojis.py)<br>WANTS › baby "Wants a baby" (engine/data/wishes.py) |
 | 🌟 | 2 | EMOJI › BEST_MOMENT (engine/data/emojis.py)<br>WANTS › celebrity "Wants to meet a celebrity" (engine/data/wishes.py) |
 | 📋 | 2 | FACTIONS › council "The Council" (engine/data/factions.py)<br>HUNTERS › bailiffs "The Bailiffs" (engine/data/wanted.py) |
@@ -261,7 +262,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💀 | EMOJI › DEATH_SEEN |  |  | ×3 |
 | 🏆 | EMOJI › LIFE_SCORE |  |  | ×3 |
 | 🎁 | EMOJI › INHERITANCE |  |  | ×3 |
-| 🏅 | EMOJI › VOTER_AWARDS |  |  |  |
+| 🏅 | EMOJI › VOTER_AWARDS |  |  | ×2 |
 | 👶 | EMOJI › NEW_LIFE |  |  | ×2 |
 | 🏛️ | EMOJI › HALL_OF_LIVES |  |  | ×2 |
 | 📖 | EMOJI › LIFE_STORY |  |  | ×3 |
@@ -287,6 +288,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | Emoji | Where | Text | Alternatives | Repeats |
 |---|---|---|---|---|
 | 🚗 | EXPERIENCES › driving | Can drive |  |  |
+| 🏅 | EXPERIENCES › ran_a_10k | Has run a 10K |  | ×2 |
 
 ### engine/data/factions.py
 

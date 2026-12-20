@@ -15,7 +15,7 @@ EVENT = {
             "label": "Sign without reading it",
             "description": "Life's too short for small print.",
             "critical_success": "The deal is wonderful. You get a bag of gold and Pib gets 'one sock, to be chosen later'. He chooses an old one.",
-            "success": "You get a pile of money. Pib gets 'your third-favourite memory'. You can't remember what it was, so it's fine.",
+            "success": "You get a pile of money. Pib gets 'your third-favourite memory'. You can't remember what it was, so it's fine. For now. He's kept the contract in a very safe drawer.",
             "mild_success": "You get some money. Pib gets naming rights to your next sneeze. It's 'Gerald'.",
             "mild_failure": "The money turns to leaves at midnight. You're still bound to the contract, whatever it says.",
             "failure": "You signed up for Pib's newsletter. It comes every hour. It's mostly about him.",
@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"money": "+L"},
             "failure_effects": {"stress": "+M", "social": "-S"},
+            "followup": {"event": "demon_small_print", "in_days": 6},
         },
         {
             "label": "Read the small print, all of it",

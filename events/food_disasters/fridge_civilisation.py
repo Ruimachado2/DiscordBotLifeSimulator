@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The fridge civilisation invades the kitchen, annexes the toaster and taxes your crisps.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "sets": {"rep": {"appliances": "+1"}},
         },
         {
             "label": "Clean it out",

@@ -25,6 +25,8 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Dived off the pier without checking the tide",
+            "sets": {"personality": {"daring": "+1"}},
+            "failure_sets": {"personality": {"daring": "-1"}},
         },
         {
             "label": "Cannonball",
