@@ -25,7 +25,7 @@ from .experiences import apply_experience_changes
 from .factions import apply_rep_changes, rep_changes
 from .henchperson import sync_henchperson
 from .moodlets import sync_moodlets
-from .names import personalise
+from .names import personalise_event
 from .options import option_blockers, unmet_conditions
 from .places import fits_place
 from .rolls import resolve_option, vote_modifiers
@@ -78,7 +78,7 @@ def menu_entries(kind: str, character: Character) -> list[Option]:
         ):
             continue
 
-        shown = personalise(card, character)
+        shown = personalise_event(card, character)
 
         for index, option in enumerate(shown["options"]):
             entry = option.copy()

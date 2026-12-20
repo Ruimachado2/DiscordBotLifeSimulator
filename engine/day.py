@@ -69,7 +69,7 @@ from .mishaps import freak_mishap
 from .moments import raise_stakes
 from .moodlets import expire_moodlets, sync_moodlets
 from .mutations import resolve_random_mutations, split_new_mutations
-from .names import names_of, personalise, sync_names
+from .names import cast_names_of, personalise_event, sync_names
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
 from .phoenix_amulet import cheat_death
@@ -121,7 +121,7 @@ def play_day(
     """
 
     curr_character = database.get_character()
-    event = personalise(event, curr_character)
+    event = personalise_event(event, curr_character)
 
     if omen == "auto":
         omen = omen_for(curr_character)
@@ -238,7 +238,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
 def _veto(report: DayReport) -> DayReport:
     """A veto throws the event away: a token is spent and nothing else happens today."""
 
-    database.set_character(tokens=report["character_before"]["tokens"] - 1)
+    database.set_character(tokens=max(0, database.get_character()["tokens"] - 1))
     report["vetoed"] = True
     report["character_after_event"] = report["character_after"] = database.get_character()
     return report
@@ -247,20 +247,20 @@ def _veto(report: DayReport) -> DayReport:
 def _count_turnout(report: DayReport, votes: VoteCounts) -> None:
     """
     The turnout streak counts days with enough voters, and every
-    STREAK_DAYS_TO_GET_TOKEN days of it earn the community a token. Returns the new
-    streak.
+    STREAK_DAYS_TO_GET_TOKEN days of it earn the community a token. The new streak
+    and the token are saved and put in the report.
     """
 
     character_before = report["character_before"]
     voter_count = sum(votes.values())
-    streak = character_before["vote_streak"] + 1 if voter_count >= VOTERS_TO_KEEP_STREAK else 0
-    database.set_character(vote_streak=streak)
+    vote_streak = character_before["vote_streak"] + 1 if voter_count >= VOTERS_TO_KEEP_STREAK else 0
+    database.set_character(vote_streak=vote_streak)
     report["voter_count"] = voter_count
-    report["streak"] = streak
+    report["streak"] = vote_streak
 
     if (
-        streak
-        and streak % STREAK_DAYS_TO_GET_TOKEN == 0
+        vote_streak
+        and vote_streak % STREAK_DAYS_TO_GET_TOKEN == 0
         and character_before["tokens"] < COMMUNITY_TOKENS_MAX
     ):
         database.set_character(tokens=character_before["tokens"] + 1)
@@ -554,7 +554,7 @@ def _new_day(report: DayReport) -> None:
     """
 
     character_before = report["character_before"]
-    sync_cast(names_of(report["character_after_event"]))  # a partner who left becomes the ex
+    sync_cast(cast_names_of(report["character_after_event"]))  # a partner who left becomes the ex
     sync_names()
     sync_partner()
     sync_henchperson(database.get_character())

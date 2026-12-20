@@ -87,7 +87,7 @@ def show_status(character: Character) -> None:
 def show_poll(event: Event, character: Character) -> list[Option]:
     """The day's poll, as the Discord poll shows it. Returns the options."""
 
-    event = engine.personalise(event, character)
+    event = engine.personalise_event(event, character)
     omen = engine.omen_for(character)
 
     heading(f"{EMOJI.EVENT} {event['title']}")

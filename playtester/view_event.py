@@ -29,7 +29,7 @@ from .output import (
 def show_event(event: Event, character: Character) -> list[Option]:
     """Print the event card with every option's odds and details, and return the options."""
 
-    event = engine.personalise(event, character)
+    event = engine.personalise_event(event, character)
     omen = engine.omen_for(character)
     heading(f"{event['title']}")
     meta = [

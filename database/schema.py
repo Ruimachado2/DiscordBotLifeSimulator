@@ -10,7 +10,7 @@ from .connection import connect
 # Raise this when the tables change. A file one step behind is brought
 # up to date by UPGRADES; anything older is refused instead of half
 # working.
-SCHEMA_VERSION = 8
+SCHEMA_VERSION = 9
 
 
 # How to bring a file from each old version to the next one.
@@ -52,6 +52,8 @@ UPGRADES = {
     # 7 -> 8: the history remembers which option was picked by its key,
     # so later cards can ask what happened (engine/past.py).
     7: ["ALTER TABLE history ADD COLUMN option_key TEXT"],
+    # 8 -> 9: the character's `names` column became `cast_names`.
+    8: ["ALTER TABLE character RENAME COLUMN names TO cast_names"],
 }
 
 
@@ -103,7 +105,7 @@ def initialize():
                 life_name TEXT,
                 life_image TEXT,
                 tokens INTEGER DEFAULT 0,
-                names TEXT DEFAULT '{}',
+                cast_names TEXT DEFAULT '{}',
                 personality TEXT DEFAULT '{}',
                 momentum INTEGER DEFAULT 0,
                 leanings TEXT DEFAULT '{}',

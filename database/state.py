@@ -114,7 +114,7 @@ def reset_game():
                 life_name=NULL,
                 life_image=NULL,
                 tokens=0,
-                names='{}',
+                cast_names='{}',
                 personality='{}',
                 momentum=0,
                 leanings='{}',

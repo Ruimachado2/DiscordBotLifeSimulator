@@ -45,7 +45,7 @@ from .depression import depression_normals, depression_upkeep
 from .effects import living_cost, max_health, traits_of
 from .helpers import merge, stat_value
 from .injuries import injuries_of
-from .names import names_of
+from .names import cast_names_of
 from .partner import compatibility_upkeep, has_affair, lover_upkeep
 from .personality import personality_amount, personality_normals
 from .places import away_upkeep, time_passes, wages_paid
@@ -127,7 +127,7 @@ def family_text(character: Character) -> str:
     1 pet (Toast)" (empty for a single with no lovers, kids or pets).
     """
 
-    names = names_of(character)
+    names = cast_names_of(character)
     parts = []
 
     if character["partner"] != "single":

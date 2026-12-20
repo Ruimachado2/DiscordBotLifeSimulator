@@ -319,7 +319,7 @@ class Character(TypedDict):
     """Low days building up towards depression (depression.py)."""
 
     # Stored as JSON text; personality.py, growth.py and names.py read them.
-    names: str
+    cast_names: str
     """The names of the partner, lovers, children, pets and friend."""
     personality: str
     """Scores, {scale: score}."""

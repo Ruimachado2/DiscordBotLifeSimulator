@@ -16,11 +16,32 @@ SEASONS: list[Season] = [
         "categories": {"home_life": 1.5, "crisis": 1.25},
     },
     {
+        "id": "valentines",
+        "emoji": "💘",
+        "name": "Valentine's week",
+        "when": lambda d: d.month == 2 and 8 <= d.day <= 15,
+        "categories": {"dating_disasters": 3, "relationships": 2},
+    },
+    {
         "id": "spring",
         "emoji": "🌷",
         "name": "Spring fever",
         "when": lambda d: d.month in (3, 4, 5),
         "categories": {"dating_disasters": 1.5, "pets_and_animals": 1.5, "neighbours": 1.5},
+    },
+    {
+        "id": "summer",
+        "emoji": "☀️",
+        "name": "Summer holidays",
+        "when": lambda d: d.month in (7, 8),
+        "categories": {"travel_mishaps": 2, "sports_and_competitions": 1.5},
+    },
+    {
+        "id": "back_to_school",
+        "emoji": "🎒",
+        "name": "Back to school",
+        "when": lambda d: d.month == 9,
+        "categories": {"school": 2, "college": 2},
     },
     {
         "id": "spooky",
@@ -37,13 +58,6 @@ SEASONS: list[Season] = [
         },
     },
     {
-        "id": "valentines",
-        "emoji": "💘",
-        "name": "Valentine's week",
-        "when": lambda d: d.month == 2 and 8 <= d.day <= 15,
-        "categories": {"dating_disasters": 3, "relationships": 2},
-    },
-    {
         "id": "festive",
         "emoji": "🎄",
         "name": "Festive season",
@@ -54,19 +68,5 @@ SEASONS: list[Season] = [
             "home_life": 1.5,
             "food_disasters": 1.5,
         },
-    },
-    {
-        "id": "summer",
-        "emoji": "☀️",
-        "name": "Summer holidays",
-        "when": lambda d: d.month in (7, 8),
-        "categories": {"travel_mishaps": 2, "sports_and_competitions": 1.5},
-    },
-    {
-        "id": "back_to_school",
-        "emoji": "🎒",
-        "name": "Back to school",
-        "when": lambda d: d.month == 9,
-        "categories": {"school": 2, "college": 2},
     },
 ]

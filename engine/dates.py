@@ -34,16 +34,18 @@ def omen_for(character: Character, day: date | None = None) -> Omen | None:
     every time it's asked (and in a replay).
     """
 
-    day = day or today()
+    # Check for date omens first
+    game_day = day or today()
 
-    for (month, date_day, weekday), omen in omens.DATE_OMENS:
+    for (omen_month, omen_date_day, omen_weekday), omen in omens.DATE_OMENS:
         if (
-            (month is None or day.month == month)
-            and (date_day is None or day.day == date_day)
-            and (weekday is None or day.weekday() == weekday)
+            (omen_month is None or game_day.month == omen_month)
+            and (omen_date_day is None or game_day.day == omen_date_day)
+            and (omen_weekday is None or game_day.weekday() == omen_weekday)
         ):
             return omen
 
+    # If no date omen, draw one from the fate seed and the day.
     draw = random.Random(f"{character.get('fate_seed', 0)}:omen:{character['day']}")
 
     if draw.random() < omens.OMEN_CHANCE:
@@ -60,17 +62,17 @@ def crazy_day(day: date | None = None, seed: object = "") -> CrazyDay | None:
     seed (the bot uses its channel), so the answer never changes.
     """
 
-    day = day or today()
+    game_day = day or today()
 
-    for (month, date_day, weekday), crazy in crazy_days.CRAZY_DATES:
+    for (crazy_month, crazy_date_day, crazy_weekday), crazy in crazy_days.CRAZY_DATES:
         if (
-            (month is None or day.month == month)
-            and (date_day is None or day.day == date_day)
-            and (weekday is None or day.weekday() == weekday)
+            (crazy_month is None or game_day.month == crazy_month)
+            and (crazy_date_day is None or game_day.day == crazy_date_day)
+            and (crazy_weekday is None or game_day.weekday() == crazy_weekday)
         ):
             return crazy
 
-    if random.Random(f"{seed}:crazy:{day.isoformat()}").random() < crazy_days.CRAZY_DAY_CHANCE:
+    if random.Random(f"{seed}:crazy:{game_day.isoformat()}").random() < crazy_days.CRAZY_DAY_CHANCE:
         return crazy_days.CRAZY_DAY
 
     return None
