@@ -5,7 +5,7 @@ the time. The engine uses these (engine/dates.py); edit the lists here
 to add more.
 """
 
-from ..types import DateRule, Omen
+from ..types import DateRule, EarnedOmen, Omen
 
 # Each omen has an id, an emoji, a name, a line of text and a modifier.
 # The id is saved while a poll is open, so every id must be different
@@ -124,6 +124,20 @@ OMENS: list[Omen] = [
         "modifier": 4,
         "wild": True,
         "weight": 0.25,
+    },
+]
+
+# Omens earned by what happened the day before: the next poll always has
+# this omen (it beats a random one, not a special date). "after" is a
+# "happened" entry as on cards (engine/past.py); "omen" is an id from OMENS.
+EARNED_OMENS: list[EarnedOmen] = [
+    {
+        "after": {
+            "event": "rebel_storm_poetry",
+            "option": "write_a_happy_poem",
+            "outcome": "critical_success",
+        },
+        "omen": "rainbow",
     },
 ]
 

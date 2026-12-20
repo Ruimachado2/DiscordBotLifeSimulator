@@ -53,6 +53,12 @@ def _entry_happened(entry: dict[str, Any], character: Character) -> bool:
     )
 
 
+def happened_in_last_days(entry: dict[str, Any], character: Character, days: int) -> bool:
+    """Whether an entry happened in the last this many days (an entry's own "within_days" is ignored)."""
+
+    return _entry_happened({**entry, "within_days": days}, character)
+
+
 def describe_entry(entry: dict[str, Any]) -> str:
     """An entry in plain words, for messages: "heist_the_crew > recruit_dennis (win)"."""
 

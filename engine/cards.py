@@ -505,6 +505,12 @@ def omen_problems() -> list[str]:
             problems.append(f'omen "{omen["id"]}" ({omen["name"]}): another omen has this id')
         seen.add(omen["id"])
 
+    for earned in omens.EARNED_OMENS:
+        if earned["omen"] not in seen:
+            problems.append(f'earned omen: unknown omen id "{earned["omen"]}"')
+
+        problems += past_rule_problems("earned omen", earned["after"])
+
     return problems
 
 

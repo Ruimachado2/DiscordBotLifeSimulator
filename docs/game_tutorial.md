@@ -1467,6 +1467,10 @@ lucky socks +1, a broken mirror −2...). Rare **wild** omens (⚡) are
 huge and ignore the ±5 cap: a cursed doll −5, every mirror in town
 breaking −4, the pigeons bowing +4, a shooting star +5.
 
+A few events earn the next day an omen. A natural 20 on "Write a happy
+poem" in The Poetry That Brought the Rain gives the next poll a double
+rainbow (+1).
+
 Special dates always have their own omen:
 
 | Date | Omen |
