@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Juggle on the unicycle",
             "description": "Eggs, cabbage, balance. Wisdom.",
-            "critical_success": "You ride the unicycle in a perfect circle juggling eggs and a cabbage. {mentor} weeps with pride. 'There is nothing more I can teach you. Until Tuesday.'",
+            "critical_success": "You ride the unicycle in a perfect circle juggling eggs and a cabbage. {mentor} weeps with pride. 'There is nothing more I can teach you. Until Tuesday.' You can now juggle on a unicycle for life.",
             "success": "After an hour you can do it, sort of. {mentor} nods. 'Good. Now you understand everything.' You don't, but you feel great.",
             "mild_success": "You manage two eggs and a wobble. {mentor} says it's 'a start'. You have yolk in your hair.",
             "mild_failure": "You fall off the unicycle eleven times. The cabbage survives. The eggs do not.",
@@ -26,6 +26,7 @@ EVENT = {
             "failure_effects": {"health": "-S"},
             "sets": {"cast": {"mentor": "+2"}},
             "failure_sets": {"cast": {"mentor": "-1"}},
+            "critical_success_sets": {"experiences": ["juggling"]},
         },
         {
             "label": "Ask what the point is",

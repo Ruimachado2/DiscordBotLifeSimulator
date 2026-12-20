@@ -56,7 +56,7 @@ EVENT = {
             "label": "Become his best mate",
             "description": "He looks lonely up on that roof.",
             "critical_success": "You become inseparable. Grizzle leaves you his vintage leather trousers in his will and teaches you to ride a motorbike badly.",
-            "success": "You spend a lovely afternoon hearing stories about a tour bus, a llama and a duchess. He gives you a free ticket to everything.",
+            "success": "You spend a lovely afternoon hearing stories about a tour bus, a llama and a duchess. He gives you a free ticket to everything, and mentions a gig on Saturday.",
             "mild_success": "He's lovely, but he tells the same llama story four times.",
             "mild_failure": "He takes you to his 'quiet local' and you're not home until Wednesday.",
             "failure": "He adopts you as his touring 'roadie' and you're made to carry amps up a ladder at 4am.",
@@ -64,6 +64,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "followup": {"event": "celeb_rock_legend_gig", "in_days": 5},
         },
     ],
 }

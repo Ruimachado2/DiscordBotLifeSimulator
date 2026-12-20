@@ -15,15 +15,17 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-150 flags in 28 files.
+159 flags in 30 files.
 
 | File | Flags | What's in it |
 |---|---|---|
-| [Affairs](affairs.md) | 1 | Flags used by the cards in the affairs category |
+| [Affairs](affairs.md) | 2 | Flags used by the cards in the affairs category |
 | [Alien abduction](alien_abduction.md) | 2 | Flags used by the cards in the alien abduction category |
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
+| [Bureaucracy](bureaucracy.md) | 1 | Flags used by the cards in the bureaucracy category |
 | [Chases](chases.md) | 1 | Flags used by the cards in the chases category |
-| [College](college.md) | 1 | Flags used by the cards in the college category |
+| [College](college.md) | 3 | Flags used by the cards in the college category |
+| [Crisis](crisis.md) | 1 | Flags used by the cards in the crisis category |
 | [Demon](demon.md) | 1 | Flags used by the cards in the demon category |
 | [Disasters](disasters.md) | 8 | Flags used by the cards in the disasters category |
 | [Election](election.md) | 5 | Flags used by the cards in the election category |
@@ -35,7 +37,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
-| [Items](items.md) | 19 | Things the character owns, mostly bought in the shop |
+| [Items](items.md) | 23 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
 | [Moods](moods.md) | 17 | Moods that wear off after a few days |
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |

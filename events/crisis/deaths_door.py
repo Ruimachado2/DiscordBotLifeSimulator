@@ -58,7 +58,7 @@ EVENT = {
             "label": "Walk it off",
             "description": "It's probably nothing. Probably.",
             "critical_success": "You walk it off so thoroughly that you accidentally finish a half marathon. The crow gives up and flies away for good.",
-            "success": "Somehow, against all medical advice, you walk it off. The crow looks disappointed.",
+            "success": "Somehow, against all medical advice, you walk it off. The crow looks disappointed. You feel a bit invincible, which is the worst thing to feel.",
             "mild_success": "You walk it off, slowly, with a lot of sitting on benches. The crow follows you the whole way.",
             "mild_failure": "You make it to the end of the road and have to sit on a wall for an hour. You get home worse, but in one piece.",
             "failure": "You do not walk it off. You walk into a lamp post.",
@@ -69,6 +69,7 @@ EVENT = {
             "failure_effects": {"health": "-L"},
             "failure_sets": {"personality": {"daring": "-1"}},
             "deadly": "Tried to walk it off. It did not walk off",
+            "sets": {"personality": {"daring": "+1"}},
         },
     ],
 }

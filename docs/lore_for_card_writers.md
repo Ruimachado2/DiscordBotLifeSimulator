@@ -74,6 +74,16 @@ and a player-facing one in `lore.md`.
 - Play them completely straight. They are the least surprised people in any
   scene, even with a swan on the jury or a llama on the roof.
 
+## The librarians
+
+- Quiet, courteous and relentless. They whisper, they never shout, and they
+  never run (soft shoes). Menace is a laminated card with your name on it.
+- Their grudge is the moss book and a fine from 1994. Never say what the book
+  is really about or why moss.
+- They hunt the character after a successful run from the library fine
+  (`events/wanted/ambush_librarians.py`); paying, returning the book or
+  hiding ends or delays it.
+
 ## The man in the bunny suit
 
 - Never say whether he's real, who he is or what he wants.

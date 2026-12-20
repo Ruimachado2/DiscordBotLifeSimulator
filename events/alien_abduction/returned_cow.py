@@ -31,6 +31,8 @@ EVENT = {
             "critical_failure": "The aliens come back for Daisy and take your car instead, by mistake. Daisy stays.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+M", "health": "+S"},
+            "sets": {"pets": "+1"},
+            "critical_failure_sets": {"pets": "+1"},
         },
         {
             "label": "Hold on to her as the beam comes back",

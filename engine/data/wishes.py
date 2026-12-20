@@ -284,7 +284,7 @@ FEARS: dict[str, Wish] = {
         "came_true": lambda r: (
             r["character_before"]["health"] > 30 >= r["character_after_event"]["health"]
         ),
-        "conquered": beat("sports_and_competitions", "fitness"),
+        "conquered": beat("sports_and_competitions", "fitness", events=("deaths_door",)),
     },
     "family": {
         "text": "Dreads family gatherings",

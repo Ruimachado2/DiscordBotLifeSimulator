@@ -48,11 +48,12 @@ EVENT = {
             "mild_success": "You escape with the trophy, but it's only gold paint over a plastic dolphin.",
             "mild_failure": "You get as far as the red carpet before slipping on it. Very publicly.",
             "failure": "You're rugby-tackled by a famous action star who has always wanted to do that in real life. Your ribs hurt.",
-            "critical_failure": "You run straight into a fountain, then through a window. The trophy is fine. You are not.",
+            "critical_failure": "You run straight into a fountain, then through a window, live on the red carpet. The trophy is fine. You are not.",
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "+M"},
             "failure_effects": {"health": "-M", "stress": "+M"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Pretend you really were in the film",

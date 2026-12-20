@@ -299,6 +299,12 @@ TRAITS: dict[str, Trait] = {
         "checks": {"happiness": -1},
         "daily": {"stress": 1},
     },
+    "wanted_librarians": {
+        "name": "Wanted by the librarians",
+        "description": "Soft shoes behind every bookshelf. They want the moss book back, and a very large sum for the fine",
+        "checks": {"intelligence": -1},
+        "daily": {"stress": 1},
+    },
     "wanted_geese": {
         "name": "Wanted by the geese",
         "description": "Every pond, every park, every honk. They remember",
@@ -323,6 +329,30 @@ TRAITS: dict[str, Trait] = {
         "description": "A foil-and-cardboard crown from a game nobody else has finished. Relatives listen when you speak, and you know all 400 rules",
         "checks": {"intelligence": 1, "social": 1},
         "categories": {"family_chaos": 0.5},
+    },
+    # Keepsakes from a natural 20 or a great result (one trait per card).
+    "item_golden_idol": {
+        "name": "The golden idol",
+        "description": "Kept after a very polite chat with a boulder. It makes you feel lucky, and it keeps tempting you towards bad ideas",
+        "checks": {"happiness": 1},
+        "categories": {"chases": 0.5},
+    },
+    "item_signed_helmet": {
+        "name": "Penelope's signed helmet",
+        "description": "A space helmet signed 'thanks for the maths'. Sums come easier with it on",
+        "checks": {"intelligence": 1},
+    },
+    "item_florian_apron": {
+        "name": "Chef Florian's apron",
+        "description": "Scorched, signed and slightly lobster-scented. Kitchen events come knocking, and you feel brave at the hob",
+        "checks": {"happiness": 1},
+        "categories": {"food_disasters": 0.5},
+    },
+    "item_alien_loyalty_card": {
+        "name": "Abduction loyalty card",
+        "description": "Nine more abductions and the tenth is free. The aliens now know exactly where to find you",
+        "checks": {"social": 1},
+        "categories": {"alien_abduction": 0.5},
     },
     # The mischievous demon (data/demon.py): Pib, while he's living there.
     "demon_haunting": {

@@ -11,14 +11,15 @@ EVENT = {
         {
             "label": "Go for dinner",
             "description": "Somewhere public. With a good menu.",
-            "critical_success": "It's the best date of your life. They're funny, kind and pay the bill with a gold coin the size of a plate.",
-            "success": "A lovely evening. They order everything on the menu and eat the menu too. You laugh all night.",
-            "mild_success": "Nice date, but they keep asking the waiter what he'd taste like.",
+            "critical_success": "It's the best date of your life. They're funny, kind and pay the bill with a gold coin the size of a plate. By the end of the night you're dating.",
+            "success": "A lovely evening. They order everything on the menu and eat the menu too. You laugh all night, and by dessert you're officially dating.",
+            "mild_success": "Nice date, but they keep asking the waiter what he'd taste like. They text afterwards: 'Same time next lunar cycle?' and, somehow, you say yes.",
             "mild_failure": "They eat the candle and set off the fire alarm. You split the bill and the blame.",
             "failure": "They spend the whole evening scanning you with a little light. You go home feeling studied.",
             "critical_failure": "They eat the waiter. Only briefly. He's fine. The restaurant bans you both.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
+            "sets": {"partner": "dating"},
         },
         {
             "label": "Go back to their place",

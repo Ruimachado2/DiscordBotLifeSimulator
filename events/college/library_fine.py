@@ -35,8 +35,8 @@ EVENT = {
             "failure": "You spend a week searching and find only moss, which is ironic.",
             "critical_failure": "You find it in the library's own basement, where it attacks you. It has teeth now.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"stress": "-M", "intelligence": "+S", "academics": "+S"},
+            "failure_effects": {"stress": "+M", "academics": "-S"},
         },
         {
             "label": "Pay the fine",
@@ -55,8 +55,8 @@ EVENT = {
         {
             "label": "Go on the run",
             "description": "Grow a beard. Change your name. Never read again.",
-            "critical_success": "You escape so cleverly that the librarians give up and put up a 'Wanted' poster that makes you look rather dashing.",
-            "success": "You lie low for a week. The librarians lose interest and go after someone with a DVD.",
+            "critical_success": "You escape so cleverly that the librarians put up a 'Wanted' poster that makes you look rather dashing. They never stop looking, though.",
+            "success": "You lie low for a week. The librarians lose interest and go after someone with a DVD. They write your name in the little book, in pencil, for later.",
             "mild_success": "They lose your trail, but now you're nervous every time someone says 'shh'.",
             "mild_failure": "They find you in the canteen. They're very quiet about it, which is worse.",
             "failure": "They catch you with the date stamp. You now have 'OVERDUE' on your forehead.",
@@ -66,6 +66,7 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Hunted down by librarians over a book about moss",
+            "sets": {"flags": ["wanted_librarians"]},
         },
     ],
 }

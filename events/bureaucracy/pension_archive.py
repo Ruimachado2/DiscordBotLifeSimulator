@@ -15,9 +15,9 @@ EVENT = {
         {
             "label": "Go down into the archive",
             "description": "Bring your own file back. Bring the sandwich.",
-            "critical_success": "You find your file, plus a missing payment from 1974 with interest. You come up rich and with a great story.",
-            "success": "Floor seven, cabinet M. You find your file, dust it off and bring it back. The clerk claps.",
-            "mild_success": "You find your file, but it's half eaten by an archive moth. Half a pension is better than none.",
+            "critical_success": "You find your file, plus a missing payment from 1974 with interest. You come up rich, with a great story and a pension that starts arriving the following week.",
+            "success": "Floor seven, cabinet M. You find your file, dust it off and bring it back. The clerk claps, and a small pension starts arriving the following week.",
+            "mild_success": "You find your file, but it's half eaten by an archive moth. Half a pension is better than none, and it starts arriving the following week.",
             "mild_failure": "The string runs out on floor four. You find your way back by following the smell of the canteen.",
             "failure": "You meet the archive's long-lost clerk, who's been down there since decimalisation. He won't let you leave without a chat.",
             "critical_failure": "You go down to floor eleven and are never seen again. Your file is found next week, filed under 'M' for 'Missing'.",
@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"money": "+L", "happiness": "+M", "stress": "+S"},
             "failure_effects": {"health": "-L"},
             "deadly": "Lost in the pension archive, filed under 'M' for 'Missing'",
+            "sets": {"income": "+2"},
         },
         {
             "label": "Write a very stern letter",

@@ -7,7 +7,7 @@ Flags used by the cards in the wanted category. 4 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `wanted_bailiffs` | Wanted by the bailiffs: Clipboards at dawn. Every knock at the door could be them | `wanted_rude_mural` | `ambush_bailiffs` |  |  |
+| `wanted_bailiffs` | Wanted by the bailiffs: Clipboards at dawn. Every knock at the door could be them | `debt_advice`, `eviction`, `wanted_rude_mural` | `ambush_bailiffs`, `ambush_bailiffs_rent` |  |  |
 | `wanted_cult` | Wanted by the llama cult: Hooded figures hum outside the window at night | `wanted_sacred_llama` | `ambush_cult` |  |  |
 | `wanted_geese` | Wanted by the geese: Every pond, every park, every honk. They remember | `wanted_bread_of_the_geese` | `ambush_geese` |  |  |
 | `wanted_shopkeeper` | Wanted by the shopkeeper: Banned from the shop, and the shopkeeper knows where you live | `wanted_self_checkout` | `ambush_shopkeeper` |  |  |

@@ -23,8 +23,8 @@ EVENT = {
             "critical_failure": "The university decides the duck should get the degree instead. It does. You don't.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
-            "effects": {"intelligence": "+L", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"intelligence": "+L", "happiness": "+M", "academics": "+L"},
+            "failure_effects": {"stress": "+M", "academics": "-M"},
         },
         {
             "label": "Delete it and start again",
@@ -36,8 +36,8 @@ EVENT = {
             "failure": "The laptop refuses to delete it. It's grown attached.",
             "critical_failure": "The laptop deletes everything else instead: your photos, your music and your will to live.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": "+M", "stress": "+M"},
-            "failure_effects": {"happiness": "-S"},
+            "effects": {"intelligence": "+M", "stress": "+M", "academics": "+M"},
+            "failure_effects": {"happiness": "-S", "academics": "-S"},
         },
         {
             "label": "Ask the laptop what it wants",

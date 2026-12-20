@@ -11,6 +11,7 @@ EVENT = {
     ),
     "ambush": "bailiffs",
     "no_tokens": True,
+    "conditions": {"happened": [{"event": "wanted_rude_mural"}]},
     "options": [
         {
             "label": "Pay the fine",

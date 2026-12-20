@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "You fall asleep in the first exam, sleepwalk through the second and answer the third in a language you made up.",
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"intelligence": "+L", "academics": "+L", "health": "-M", "stress": "+M"},
+            "failure_effects": {"academics": "-M", "stress": "+S"},
         },
         {
             "label": "Make a study schedule",
@@ -34,6 +35,7 @@ EVENT = {
             "critical_failure": "You spend the whole week laminating the schedule and colour-coding the lamination. You revise for none of it.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "academics": "+M", "stress": "+XS"},
+            "failure_effects": {"academics": "-M", "stress": "+S"},
         },
         {
             "label": "Join a study group",
@@ -47,6 +49,7 @@ EVENT = {
             "conditions": {"social": {"min": 35}},
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"intelligence": "+M", "academics": "+S", "social": "+S"},
+            "failure_effects": {"academics": "-M", "stress": "+S"},
         },
         {
             "label": "Drop the hardest class",
