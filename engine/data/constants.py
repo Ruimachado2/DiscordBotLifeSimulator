@@ -11,7 +11,17 @@ import database
 
 from ..types import Changes, MenuInfo, Option, Stage
 
-STATS = ("happiness", "health", "fitness", "intelligence", "social", "money", "stress")
+STATS = (
+    "happiness",
+    "health",
+    "fitness",
+    "intelligence",
+    "academics",
+    "job_performance",
+    "social",
+    "money",
+    "stress",
+)
 
 
 # Stats kept between 0 and 100. Money has no limit and can go negative.
@@ -201,22 +211,51 @@ STAT_DRIFT: dict[str, tuple[int, float]] = {
     "happiness": (50, 0.15),
     "social": (50, 0.12),
     "intelligence": (50, 0.06),
+    "academics": (50, 0.04),
+    "job_performance": (50, 0.04),
     "stress": (30, 0.10),
     "fitness": (50, 0.05),
 }
+
+
+# Stats that only apply some of the time (engine/conditional_stats.py):
+# academics at school or college, job performance with a job. While off
+# they are hidden and, unless in STATS_KEPT_WHEN_OFF, sit at
+# STAT_ON_ARRIVAL_VALUE, ready for the next one.
+CONDITIONAL_STATS = ("academics", "job_performance")
+
+
+STAT_ON_ARRIVAL_VALUE = 50
+
+
+# Conditional stats that keep their value while off, because they are
+# worth something afterwards: grades become qualifications.
+STATS_KEPT_WHEN_OFF = ("academics",)
 
 
 # From this distance on, a stat drifts at its full rate; closer, slower.
 DISTANCE_TO_DRIFT_AT_FULL_RATE = 25
 
 
-# Intelligence at work: wages go up (or down) by this share for every
-# point of intelligence away from 50, once it's at least
-# INTELLIGENCE_GAP_TO_CHANGE_WAGES away. Intelligence 80 earns 30% more.
-WAGE_SHARE_PER_INTELLIGENCE_POINT = 0.01
+# Stats at work: wages go up (or down) by this share for every point of
+# the stat away from 50, once it's at least STAT_GAP_TO_CHANGE_WAGES
+# away. Intelligence 80 earns 30% more. Academics counts as
+# qualifications (it keeps its value after school), job performance as
+# how well the job is going.
+WAGE_SHARE_PER_POINT: dict[str, float] = {
+    "intelligence": 0.01,
+    "academics": 0.005,
+    "job_performance": 0.008,
+}
 
 
-INTELLIGENCE_GAP_TO_CHANGE_WAGES = 15
+STAT_GAP_TO_CHANGE_WAGES = 15
+
+
+# A new job's pay (a card that sets the income) is better or worse by
+# this share for every academics point away from 50, with the same gap.
+# Academics 80 gets offers 24% higher.
+OFFER_SHARE_PER_ACADEMICS_POINT = 0.008
 
 
 # Social: good friends soften bad days, and loneliness wears you down.

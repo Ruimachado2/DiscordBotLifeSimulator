@@ -5,6 +5,7 @@ drifting back to normal, health, old age and death.
 
 import database
 
+from .conditional_stats import stat_is_active
 from .data.constants import (
     AGE_TO_RISK_OLD_AGE_DEATH,
     AGE_WHEN_CHILDREN_LEAVE_HOME,
@@ -23,7 +24,6 @@ from .data.constants import (
     GROWN_UP_CHILDREN_JOY_PER_DAY,
     HEALTH_RECOVERY_PER_DAY,
     HOUSING,
-    INTELLIGENCE_GAP_TO_CHANGE_WAGES,
     LIFESTYLE_SPENDING_SHARE_PER_DAY,
     LONELY_PER_DAY,
     MONEY_TO_START_LIFESTYLE_SPENDING,
@@ -37,7 +37,10 @@ from .data.constants import (
     SOCIAL_TO_BE_LONELY,
     SOCIAL_TO_HAVE_FRIENDS,
     STAT_DRIFT,
-    WAGE_SHARE_PER_INTELLIGENCE_POINT,
+    STAT_GAP_TO_CHANGE_WAGES,
+    STAT_ON_ARRIVAL_VALUE,
+    STATS_KEPT_WHEN_OFF,
+    WAGE_SHARE_PER_POINT,
     WORK_STRESS_PER_DAY,
 )
 from .data.forms import FORMS
@@ -64,15 +67,21 @@ def drift_change(value: int, normal: int, rate: float) -> int:
     return int(distance * rate * gentleness)
 
 
+def stat_wage_bonus(character: Character, stat: str) -> int:
+    """Extra (or lost) wages from one stat (WAGE_SHARE_PER_POINT); 0 without a job."""
+
+    away = stat_value(character, stat) - 50
+
+    if not character["income"] or abs(away) < STAT_GAP_TO_CHANGE_WAGES:
+        return 0
+
+    return round(character["income"] * away * WAGE_SHARE_PER_POINT[stat])
+
+
 def smart_work_bonus(character: Character) -> int:
     """Extra (or lost) wages from intelligence; 0 without a job."""
 
-    away = character["intelligence"] - 50
-
-    if not character["income"] or abs(away) < INTELLIGENCE_GAP_TO_CHANGE_WAGES:
-        return 0
-
-    return round(character["income"] * away * WAGE_SHARE_PER_INTELLIGENCE_POINT)
+    return stat_wage_bonus(character, "intelligence")
 
 
 def drive_wages(character: Character) -> int:
@@ -198,6 +207,22 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
         lines.append(("Clever at work", {"money": work_bonus}))
     elif work_bonus < 0:
         lines.append(("Struggling at work", {"money": work_bonus}))
+
+    qualified_bonus = stat_wage_bonus(character, "academics")
+
+    if qualified_bonus > 0:
+        lines.append(("Well qualified", {"money": qualified_bonus}))
+    elif qualified_bonus < 0:
+        lines.append(("Under-qualified", {"money": qualified_bonus}))
+
+    performance_bonus = stat_wage_bonus(character, "job_performance")
+
+    if performance_bonus > 0:
+        lines.append(("Star performer", {"money": performance_bonus}))
+    elif performance_bonus < 0:
+        lines.append(("Underperforming", {"money": performance_bonus}))
+
+    work_bonus += qualified_bonus + performance_bonus
 
     drive_bonus = drive_wages(character)
 
@@ -340,7 +365,13 @@ def health_upkeep(character: Character) -> list[Upkeep]:
 
     for stat, (normal, rate) in STAT_DRIFT.items():
         normal = max(0, min(100, normal + shifts.get(stat, 0)))
-        change = drift_change(stat_value(character, stat), normal, rate)
+
+        if stat_is_active(stat, character):
+            change = drift_change(stat_value(character, stat), normal, rate)
+        elif stat in STATS_KEPT_WHEN_OFF:
+            change = 0
+        else:
+            change = STAT_ON_ARRIVAL_VALUE - stat_value(character, stat)
 
         if change:
             drift[stat] = change

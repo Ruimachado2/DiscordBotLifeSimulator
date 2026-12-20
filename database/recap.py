@@ -8,15 +8,31 @@ import sqlite3
 from .connection import connect, current_game
 from .history import without_game
 
-STAT_COLUMNS = ("happiness", "health", "fitness", "intelligence", "social", "money", "stress")
+STAT_COLUMNS = (
+    "happiness",
+    "health",
+    "fitness",
+    "intelligence",
+    "academics",
+    "job_performance",
+    "social",
+    "money",
+    "stress",
+)
 
 
-def save_daily_stats(character, day):
+def save_daily_stats(character, day, unused_stats=()):
+    """Save the day's stats; ones that don't apply (no job) are saved empty."""
+
     with connect() as db:
         db.execute(
             f"INSERT OR REPLACE INTO daily_stats (game_id, day, {', '.join(STAT_COLUMNS)})"
             f" VALUES (?, ?, {', '.join('?' * len(STAT_COLUMNS))})",
-            (current_game(), day, *(character[stat] for stat in STAT_COLUMNS)),
+            (
+                current_game(),
+                day,
+                *(None if stat in unused_stats else character[stat] for stat in STAT_COLUMNS),
+            ),
         )
 
 

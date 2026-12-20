@@ -36,7 +36,7 @@ def show_stats(character: Character) -> None:
         status += "  |  DECEASED"
     heading(status)
 
-    for stat in engine.BOUNDED_STATS:
+    for stat in engine.shown_stats(character, engine.BOUNDED_STATS):
         value = engine.stat_value(character, stat)
         note = ""
         if stat == "stress" and value >= 80:

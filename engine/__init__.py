@@ -41,6 +41,7 @@ Where things are:
     menus.py       the shop and activities: votes players start themselves
     meltdowns.py   stress meltdowns and the spiral that follows
     wanted.py      hunters after a wronged character, and their ambushes
+    conditional_stats.py  stats that only apply at school or with a job
     demon.py       the mischievous demon who moves in when life is in a rut
     moodlets.py    moods that wear off after a few days, and fuse
     experiences.py life experiences: a record of things that happened
@@ -73,6 +74,7 @@ from . import dates
 from .cards import *
 from .cast import *
 from .chains import *
+from .conditional_stats import *
 from .crossovers import *
 from .daily import *
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID

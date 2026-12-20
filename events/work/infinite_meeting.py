@@ -47,7 +47,7 @@ EVENT = {
             "critical_failure": "You are written into the agenda as a permanent item. Item 7: 'You'. Every meeting now discusses you for an hour.",
             "checks": {"stress": -1},
             "difficulty": "easy",
-            "effects": {"money": "+S", "stress": "-XS"},
+            "effects": {"money": "+S", "stress": "-XS", "job_performance": "+S"},
             "failure_effects": {"stress": "+M"},
         },
         {

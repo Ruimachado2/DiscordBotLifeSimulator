@@ -11,6 +11,8 @@ STAT_LABELS = {
     "health": f"{EMOJI.HEALTH} Health",
     "fitness": f"{EMOJI.FITNESS} Fitness",
     "intelligence": f"{EMOJI.INTELLIGENCE} Intelligence",
+    "academics": f"{EMOJI.ACADEMICS} Academics",
+    "job_performance": f"{EMOJI.JOB_PERFORMANCE} Job performance",
     "social": f"{EMOJI.SOCIAL} Social",
     "money": f"{EMOJI.MONEY} Money",
     "stress": f"{EMOJI.STRESS} Stress",
@@ -29,7 +31,10 @@ def status_text(character):
 
     living, rent = engine.HOUSING.get(character["living"], (character["living"], 0))
 
-    lines = [f"{STAT_LABELS[stat]}: {character[stat]}/100" for stat in engine.BOUNDED_STATS]
+    lines = [
+        f"{STAT_LABELS[stat]}: {character[stat]}/100"
+        for stat in engine.shown_stats(character, engine.BOUNDED_STATS)
+    ]
 
     form = engine.form_of(character)
 

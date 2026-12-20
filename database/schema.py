@@ -10,7 +10,7 @@ from .connection import connect
 # Raise this when the tables change. A file one step behind is brought
 # up to date by UPGRADES; anything older is refused instead of half
 # working.
-SCHEMA_VERSION = 9
+SCHEMA_VERSION = 10
 
 
 # How to bring a file from each old version to the next one.
@@ -54,6 +54,13 @@ UPGRADES = {
     7: ["ALTER TABLE history ADD COLUMN option_key TEXT"],
     # 8 -> 9: the character's `names` column became `cast_names`.
     8: ["ALTER TABLE character RENAME COLUMN names TO cast_names"],
+    # 9 -> 10: the academics and job performance stats.
+    9: [
+        "ALTER TABLE character ADD COLUMN academics INTEGER DEFAULT 50",
+        "ALTER TABLE character ADD COLUMN job_performance INTEGER DEFAULT 50",
+        "ALTER TABLE daily_stats ADD COLUMN academics INTEGER",
+        "ALTER TABLE daily_stats ADD COLUMN job_performance INTEGER",
+    ],
 }
 
 
@@ -85,6 +92,8 @@ def initialize():
                 health INTEGER DEFAULT 100,
                 fitness INTEGER DEFAULT 50,
                 intelligence INTEGER DEFAULT 50,
+                academics INTEGER DEFAULT 50,
+                job_performance INTEGER DEFAULT 50,
                 social INTEGER DEFAULT 50,
                 money INTEGER DEFAULT 50,
                 stress INTEGER DEFAULT 20,
@@ -297,6 +306,8 @@ def initialize():
                 health INTEGER,
                 fitness INTEGER,
                 intelligence INTEGER,
+                academics INTEGER,
+                job_performance INTEGER,
                 social INTEGER,
                 money INTEGER,
                 stress INTEGER,

@@ -96,6 +96,8 @@ def reset_game():
                 health=100,
                 fitness=50,
                 intelligence=50,
+                academics=50,
+                job_performance=50,
                 social=50,
                 money=50,
                 stress=20,

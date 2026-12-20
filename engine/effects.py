@@ -5,6 +5,7 @@ and flags, traits, costs and the character's maximum health.
 
 from collections.abc import Iterable
 
+from .conditional_stats import stat_counts
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
@@ -12,6 +13,8 @@ from .data.constants import (
     LOWEST_MAX_HEALTH,
     MAX_HEALTH_LOST_PER_INJURY,
     MONEY_SIZES,
+    OFFER_SHARE_PER_ACADEMICS_POINT,
+    STAT_GAP_TO_CHANGE_WAGES,
 )
 from .data.forms import FORMS
 from .data.moodlets import MOODLETS
@@ -49,7 +52,11 @@ def effect_amount(stat: str, value: str | int, character: Character) -> int:
 def resolve_effects(effects: Effects | None, character: Character) -> Changes:
     """A card's effects dict with every size turned into a number."""
 
-    return {stat: effect_amount(stat, value, character) for stat, value in (effects or {}).items()}
+    return {
+        stat: effect_amount(stat, value, character)
+        for stat, value in (effects or {}).items()
+        if stat_counts(stat, character)
+    }
 
 
 def apply_flag_changes(flags: Iterable[str], changes: Iterable[str]) -> list[str]:
@@ -67,6 +74,17 @@ def apply_flag_changes(flags: Iterable[str], changes: Iterable[str]) -> list[str
             result.add(change)
 
     return sorted(result)
+
+
+def income_offer(income: int, character: Character) -> int:
+    """A new job's pay, better for the well qualified and worse for the rest."""
+
+    away = character["academics"] - 50
+
+    if abs(away) < STAT_GAP_TO_CHANGE_WAGES:
+        return income
+
+    return max(1, round(income * (1 + away * OFFER_SHARE_PER_ACADEMICS_POINT)))
 
 
 def resolve_sets(sets: Sets | None, character: Character) -> Sets:
@@ -105,6 +123,9 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
 
         if isinstance(value, str) and value[:1] in "+-":
             value = max(0, stat_value(character, field) + int(value))
+
+        if field == "income" and isinstance(value, int) and value > 0:
+            value = income_offer(value, character)
 
         final[field] = value
 

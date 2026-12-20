@@ -11,6 +11,8 @@ SHORT = {
     "health": "Health",
     "fitness": "Fitness",
     "intelligence": "Intelligence",
+    "academics": "Academics",
+    "job_performance": "Job performance",
     "social": "Social",
     "stress": "Stress",
     "money": "Money",
@@ -33,7 +35,7 @@ def stats_line(before: Character, after: Character) -> str:
 
     parts = []
 
-    for stat in (*engine.BOUNDED_STATS, "money"):
+    for stat in (*engine.shown_stats(after, engine.BOUNDED_STATS), "money"):
         value = engine.stat_value(after, stat)
         delta = value - engine.stat_value(before, stat)
         parts.append(

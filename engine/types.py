@@ -270,6 +270,8 @@ class Character(TypedDict):
     health: int
     fitness: int
     intelligence: int
+    academics: int
+    job_performance: int
     social: int
     stress: int
     money: int

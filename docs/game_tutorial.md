@@ -57,6 +57,7 @@ posts polls by itself. Your character starts as:
 |---|---|
 | Age | 16 (a teen) |
 | Happiness, fitness, intelligence, social | 50 |
+| Academics, job performance | 50 when they apply (see below) |
 | Health | 100 |
 | Stress | 20 |
 | Money | 50, no job, living with their parents |
@@ -345,9 +346,20 @@ you get a big pile of money, and someone comes after you. Grab it and
 | ❤️ Health | 0–100 | At 0 the character dies. Recovers a little each night |
 | 💪 Fitness | 0–100 | Bonus on physical rolls and faster healing when high; fades without training |
 | 🧠 Intelligence | 0–100 | Clever choices, and better wages |
+| 🎓 Academics | 0–100 | How school or college is going. Only there for teens and for young adults without a job; exams and homework move it |
+| 💼 Job performance | 0–100 | How the character is doing at work. Only there while they have a job |
 | 👥 Social | 0–100 | Friends soften bad days; low social means loneliness |
 | 💰 Money | no limit | Pays for things; can go negative (debt) |
 | 😰 Stress | 0–100 | Lower is better. 80+ hurts rolls and health, and can kill |
+
+**Academics and job performance come and go.** Academics is there for
+teens, and for young adults until they take a job (college). After
+school it stays as the character's **qualifications**: it stops
+drifting, you only see it if it's not 50, courses can still raise it,
+and it still counts in job interviews and on pay (below). Job
+performance is there whenever the character has a job. Without a job you
+don't see it, cards can't change it and it doesn't count on rolls; a new
+job starts it again at 50.
 
 Effects on cards come in sizes. For most stats: XS 3, S 5, M 7, L 10,
 XL 15, XXL 25. For money: XS 5, S 10, M 15, L 25, XL 50, XXL 100, and
@@ -362,8 +374,8 @@ results post:
 
 **Work and home**
 
-- Wages, if they have a job, plus or minus the intelligence and
-  personality bonuses (see [Money](#8-money-work-home-and-debt))
+- Wages, if they have a job, plus or minus the intelligence, academics,
+  job performance and personality bonuses (see [Money](#8-money-work-home-and-debt))
 - Rent and bills: nothing with parents, 5 a day in a shared flat, 9 a
   day in their own place
 - Treats and lifestyle: money above 100 is slowly spent (2% of
@@ -400,7 +412,7 @@ results post:
 - Social under 25: "lonely", −1 happiness (shy people feel it less,
   outgoing people more)
 
-**Stats settle back.** Happiness, social, intelligence and fitness drift
+**Stats settle back.** Happiness, social, intelligence, academics, job performance and fitness drift
 towards 50, and stress towards 30. The pull is gentle when a stat is
 close to normal (so good choices last) and stronger when it's far away
 (so nothing stays extreme for ever). Personality and depression move
@@ -446,6 +458,13 @@ a daily wage, and events can bring raises, promotions or the sack.
 
 - **Intelligence**: from 15 points away from 50, wages go up (or down)
   by 1% per point. Intelligence 80 earns 30% more; 20 earns 30% less.
+- **Academics** (qualifications): the same, at 0.5% per point. Academics
+  80 earns 15% more. It also makes **new jobs pay better**: whenever an
+  event gives the character a new wage, it's 0.8% higher per academics
+  point above 50 (80 gets offers 24% better), or lower if grades were
+  poor. Job hunts and interviews also check it.
+- **Job performance**: the same, at 0.8% per point (80 earns 24% more).
+  It also helps with promotions. Good work events raise it.
 - **Personality**: driven people earn up to 20% more, laid-back people
   up to 20% less.
 - Every job adds +1 stress a day.
