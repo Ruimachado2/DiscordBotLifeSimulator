@@ -50,6 +50,8 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            # The little tree that recites Year 9 poetry joins the cast.
+            "critical_failure_sets": {"cast": {"tree": "+2"}},
         },
         {
             "label": "Own it",

@@ -851,6 +851,7 @@ Some people keep coming back. Every life has its own:
 | 🐰 Creepy man in the bunny suit | Mr Flopsy, Sir Hopsalot, Big Gary Carrot... Only met on a gloomy day (see [Depression](#12-depression)) |
 | 🤡 Cursed porcelain clown | Mr Biscuits, Coco Wobbles, Bobo the Unforgiving... Only met at the cursed car boot sale (see below) |
 | 🐹 Gerald the hamster | Always Gerald. Only met by helping him escape his cage (see below) |
+| 🌳 Talking tree | Sir Oakley, Madam Elmira, Old Rootsy... Only met when burying the gossiping diary goes terribly wrong (see below) |
 
 They get their names when the life starts, but the character only
 knows them once an event has introduced them. After that they turn up
@@ -889,6 +890,13 @@ guarding your back, or quizzing you before a test (which can raise
 academics). Treat him badly and he sulks. Handing his blueprints in as
 a science project is a gamble too: it can raise your academics, or lower
 them if it goes wrong.
+
+**The talking tree**: a teenager who buries the gossiping diary in the
+garden and rolls a natural 1 wakes up to a small tree reciting their
+Year 9 poetry. It joins the cast. Once it likes you (1 or more) it turns up
+to hold poetry nights in the garden or to run for mayor, and it takes it
+personally if you're unkind. Separately, a natural 1 on writing fake secrets
+in the diary brings reporters to the lawn the next day.
 
 ### Pictures and the gallery 🖼️
 

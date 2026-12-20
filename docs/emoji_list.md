@@ -97,6 +97,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🐰 | CAST › bunny | creepy man in the bunny suit |  |  |
 | 🤡 | CAST › clown | cursed porcelain clown |  | ×4 |
 | 🐹 | CAST › hamster | escaped hamster |  |  |
+| 🌳 | CAST › tree | talking tree |  |  |
 
 ### engine/data/constants.py
 
