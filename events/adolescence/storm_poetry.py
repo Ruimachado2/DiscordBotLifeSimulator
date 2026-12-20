@@ -28,7 +28,7 @@ EVENT = {
         {
             "label": "Write a happy poem",
             "description": "About kittens. And sunshine. Ugh.",
-            "critical_success": "The sun comes out, a small rainbow follows you around, and your nan asks for a framed copy.",
+            "critical_success": "The sun comes out, a double rainbow follows you around, and your nan asks for a framed copy. Tomorrow is going to be a good day.",
             "success": "A lovely sunny afternoon. You're a bit embarrassed by how good it feels.",
             "mild_success": "It goes partly cloudy. Progress.",
             "mild_failure": "The poem is so forced that it produces sleet.",

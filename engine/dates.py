@@ -9,6 +9,7 @@ from datetime import date
 
 from .data import crazy_days, omens, seasons
 from .data.constants import WILD_MARK
+from .past import happened_in_last_days
 from .types import Character, CrazyDay, Modifier, Omen, Season
 
 # The real date, for seasons and date omens. The offline tester sets it
@@ -29,9 +30,10 @@ def current_season(day: date | None = None) -> Season | None:
 
 def omen_for(character: Character, day: date | None = None) -> Omen | None:
     """
-    Today's omen, or None. Special dates always have theirs; otherwise
-    it's drawn from the life's fate seed and the day, so it's the same
-    every time it's asked (and in a replay).
+    Today's omen, or None. Special dates always have theirs, then one
+    earned by yesterday's event (EARNED_OMENS); otherwise it's drawn from
+    the life's fate seed and the day, so it's the same every time it's
+    asked (and in a replay).
     """
 
     # Check for date omens first
@@ -44,6 +46,11 @@ def omen_for(character: Character, day: date | None = None) -> Omen | None:
             and (omen_weekday is None or game_day.weekday() == omen_weekday)
         ):
             return omen
+
+    # An omen earned yesterday (a natural 20 that made a rainbow...).
+    for earned in omens.EARNED_OMENS:
+        if happened_in_last_days(earned["after"], character, 1):
+            return omen_by_id(earned["omen"])
 
     # If no date omen, draw one from the fate seed and the day.
     draw = random.Random(f"{character.get('fate_seed', 0)}:omen:{character['day']}")

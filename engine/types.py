@@ -27,6 +27,7 @@ __all__ = [
     "Crossover",
     "DateRule",
     "DayReport",
+    "EarnedOmen",
     "Effects",
     "Event",
     "Experience",
@@ -828,6 +829,15 @@ class Omen(TypedDict):
     weight: NotRequired[float]
     wild: NotRequired[bool]
     """True: added after MAX_MODIFIER caps the rest."""
+
+
+class EarnedOmen(TypedDict):
+    """An omen the next poll always has after something happened (data/omens.py)."""
+
+    after: dict[str, Any]
+    """A "happened" entry (engine/past.py): event, option and outcome."""
+    omen: str
+    """The id of the omen it gives."""
 
 
 class MenuInfo(TypedDict):
