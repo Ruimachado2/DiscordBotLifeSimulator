@@ -191,7 +191,7 @@ def card_problems(event: Event) -> list[str]:
                 problems.append(f"{where}: place must be one of {', '.join(PLACES)}")
             elif field == "partner" and value not in PARTNER_STATUSES:
                 problems.append(f"{where}: partner must be one of {', '.join(PARTNER_STATUSES)}")
-            elif field in ("income", "children", "pets", "lovers", "gloom"):
+            elif field in ("income", "children", "pets", "lovers", "gloom", "age"):
                 if not (
                     isinstance(value, int)
                     or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
@@ -355,7 +355,7 @@ def card_problems(event: Event) -> list[str]:
         if option.get("difficulty", "normal") not in DIFFICULTY:
             problems.append(f"{where}: difficulty must be one of {', '.join(DIFFICULTY)}")
 
-        for key in ("sets", "failure_sets", "critical_success_sets"):
+        for key in ("sets", "failure_sets", "critical_success_sets", "critical_failure_sets"):
             check_sets(f"{where} {key}", option.get(key))
 
         if "personality" in option.get("conditions", {}):

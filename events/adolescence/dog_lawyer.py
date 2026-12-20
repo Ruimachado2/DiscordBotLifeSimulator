@@ -33,11 +33,16 @@ EVENT = {
             "mild_success": "Your parents agree to 'think about it', which is the same as a no but kinder.",
             "mild_failure": "The slideshow crashes. You spend twenty minutes trying to restart the laptop while everyone watches.",
             "failure": "Slide nine is a photo you did not mean to include. The tribunal is over.",
-            "critical_failure": "You accidentally present your browser history. You're grounded until you're thirty.",
+            "critical_failure": "You accidentally present your browser history. You're grounded until you're thirty. Your parents are very serious about it. The years go by in your bedroom, one sigh at a time.",
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
+            # Grounded until thirty: no events for the missing years, and
+            # nothing left in the tank (the next card, dog_lawyer_thirty.py,
+            # is the day it ends).
+            "critical_failure_effects": {"happiness": "=0", "social": "=0", "fitness": "=0"},
+            "critical_failure_sets": {"age": 30},
         },
         {
             "label": "Call your nan as a surprise witness",
@@ -60,10 +65,11 @@ EVENT = {
             "mild_success": "You get the extra hour, but also the bins.",
             "mild_failure": "You do the washing up for a week, and they forget what it was for.",
             "failure": "You break the good gravy boat on the first night. Deal off.",
-            "critical_failure": "You do the dishes for a week, the dishwasher feels replaced and floods the kitchen in protest.",
+            "critical_failure": "You do the dishes for a week, the dishwasher feels replaced and floods the kitchen in protest. Word spreads through every appliance in the house. The kettle will not look at you.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "critical_failure_sets": {"rep": {"appliances": "-3"}},
         },
     ],
 }
