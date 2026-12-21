@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "The machine adopts you as its servant. You're made to restock it every Friday and polish its buttons.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "-M"},
+            "sets": {"rep": {"appliances": "+1"}},
         },
         {
             "label": "Organise an office boycott",

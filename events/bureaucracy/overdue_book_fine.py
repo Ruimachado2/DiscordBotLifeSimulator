@@ -1,0 +1,68 @@
+# The Book from 1994
+
+EVENT = {
+    "id": "admin_overdue_book_fine",
+    "title": "The Book from 1994",
+    "description": (
+        "A letter from the library arrives, printed on paper so old it "
+        "crackles. You have an overdue book, 'Advanced Hedge Law', due "
+        "back on the third of March 1994.\n\n"
+        "The fine, with compound interest, is the price of a small car. "
+        "The librarian says you can speak to a 'fines panel'. There are "
+        "no windows in the room where it sits."
+    ),
+    "options": [
+        {
+            "label": "Plead your case",
+            "description": "It was a very long time ago.",
+            "critical_success": "The panel is moved to tears by your honesty and not only wipes the fine but gives you a lifetime of free borrowing.",
+            "success": "The panel forgives most of the fine, with a stern warning about hedges.",
+            "mild_success": "They halve the fine and give you a bookmark as a sign of goodwill.",
+            "mild_failure": "The panel pretends to think about it and then adds a late fee for the hearing.",
+            "failure": "The panel finds it 'hard to believe' that the book was borrowed in good faith.",
+            "critical_failure": "Your plea is read aloud as an example of what not to do, and a poster is made.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+            "failure_effects": {"money": "-S"},
+        },
+        {
+            "label": "Pay the fine",
+            "description": "Get it over with.",
+            "critical_success": "The cashier is so impressed that she knocks off a zero and thanks you for your honesty.",
+            "success": "You hand over a lot of money. The librarian stamps your hand with a flourish. It feels almost joyful.",
+            "mild_success": "You pay a large sum and are given a receipt the length of your arm.",
+            "mild_failure": "You pay up and discover you owe a second fine for a different book called 'Moderate Hedge Law'.",
+            "failure": "The card machine charges you twice and refuses to say why.",
+            "critical_failure": "You pay and then the librarian finds a missing page and adds a new fee.",
+            "checks": {"money": 1},
+            "effects": {"stress": "-M", "money": "-M"},
+            "failure_effects": {"money": "-S"},
+        },
+        {
+            "label": "Find the book",
+            "description": "It's got to be in the loft.",
+            "critical_success": "You find the book in a box of old cassettes and it turns out to be rather good. You also find a tenner.",
+            "success": "It's under the spare bed. You return it with a shy smile and the fine is waived.",
+            "mild_success": "You find it behind the wardrobe, with a page missing. You pay a small fee.",
+            "mild_failure": "You find a different overdue book. It is called 'Advanced Hedge Law, Part Two'.",
+            "failure": "You search for hours and find nothing but cobwebs and a sock you thought was gone.",
+            "critical_failure": "You fall through the loft hatch with a box of old VHS tapes and a bruised pride.",
+            "checks": {"fitness": 1, "intelligence": 1},
+            "effects": {"happiness": "+S", "money": "+XS"},
+            "failure_effects": {"health": "-XS"},
+        },
+        {
+            "label": "Ignore the letter",
+            "description": "It has waited this long.",
+            "critical_success": "Nothing happens. Nothing ever happens. The library quietly closes your file and the letters stop.",
+            "success": "The letters stop coming after a month. You feel oddly free.",
+            "mild_success": "The letters keep coming, though they get shorter.",
+            "mild_failure": "The letters keep coming and now include a photo of the book's cover.",
+            "failure": "A tiny, polite librarian turns up at your door and waits in the garden.",
+            "critical_failure": "The librarian turns up with a clipboard and a van and stays for tea. Awkward is a word.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "+XS", "happiness": "+XS"},
+            "failure_effects": {"stress": "+S"},
+        },
+    ],
+}

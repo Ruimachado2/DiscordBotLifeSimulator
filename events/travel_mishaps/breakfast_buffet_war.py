@@ -1,0 +1,61 @@
+# The Breakfast Buffet
+
+EVENT = {
+    "id": "travel_breakfast_buffet_war",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "The Breakfast Buffet",
+    "description": (
+        "The hotel says breakfast ends at ten. At 9:58 you are standing in front of the last sausage in the building. A man in a dressing gown is standing on the other side, holding the other tongs.\n\n"
+        "Neither of you speaks. A toaster pings somewhere. This is it."
+    ),
+    "options": [
+        {
+            "label": "Snatch the sausage",
+            "description": "Fast hands win breakfast.",
+            "critical_success": "You take the sausage, a hash brown and the last croissant in one move. The hotel claps and the manager gives you a voucher.",
+            "success": "The sausage is yours. The man in the dressing gown nods with grudging respect.",
+            "mild_success": "You split the sausage with a butter knife. It is awkward, but you both leave with half a breakfast.",
+            "mild_failure": "You grab the sausage but it slips off the tongs and lands in the beans. Neither of you wants it now.",
+            "failure": "The man is faster. You have a plate of cold toast and a quiet sense of shame.",
+            "critical_failure": "You knock the tongs into the scrambled eggs and a waiter has to close the buffet while you apologise.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "health": "+XS", "stress": "+XS"},
+        },
+        {
+            "label": "Offer to share",
+            "description": "Civilised, if hungry.",
+            "critical_success": "The man turns out to be a retired chef. He cooks you both a proper breakfast in the hotel kitchen and you both cry a little.",
+            "success": "You halve the sausage and the man gives you his jam. You sit together and talk about the weather.",
+            "mild_success": "You share, though you suspect his half is larger. You eat in polite silence.",
+            "mild_failure": "He accepts the sausage and leaves without a word. You eat the garnish.",
+            "failure": "He says 'no thanks' and eats the whole sausage in front of you, slowly.",
+            "critical_failure": "He shares his half with the whole table and you end up with the parsley.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+        },
+        {
+            "label": "Order a cooked breakfast",
+            "description": "It is eleven pounds. It is also a plate.",
+            "critical_success": "The cooked breakfast is the best of your life, and the waiter brings extra toast for the road.",
+            "success": "The breakfast is hot, the egg is runny and you leave feeling like a king.",
+            "mild_success": "The breakfast is fine, but you wait twenty minutes. Still, it's warm.",
+            "mild_failure": "The egg is raw, the bacon is burnt and the waiter looks at you like it is your fault.",
+            "failure": "They are out of sausages, so you pay eleven pounds for beans and mushrooms.",
+            "critical_failure": "They bring you the bill for the whole table behind you and you are too polite to argue.",
+            "checks": {"money": 1},
+            "effects": {"happiness": "+M", "health": "+XS", "money": "-S"},
+        },
+        {
+            "label": "Pocket three bread rolls",
+            "description": "For later. Wrapped in a napkin.",
+            "critical_success": "The rolls are fresh, the napkin is clean and nobody sees a thing. You have lunch, tea and a quiet smile.",
+            "success": "The rolls are in your coat and you are away. A little smug, a lot fed.",
+            "mild_success": "One roll falls out in the lift but two make it. A fair haul.",
+            "mild_failure": "The rolls crumble in your pocket and you have a coat full of crumbs.",
+            "failure": "A member of staff notices and says 'enjoy your rolls' in a voice that suggests otherwise.",
+            "critical_failure": "The rolls are still hot and your pocket has a grease stain the size of a dinner plate.",
+            "checks": {"intelligence": 1},
+            "effects": {"money": "+XS", "happiness": "+S", "stress": "+XS"},
+        },
+    ],
+}

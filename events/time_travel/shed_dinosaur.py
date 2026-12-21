@@ -33,6 +33,7 @@ EVENT = {
             "critical_failure": "It invites the rest of its herd through. Your garden is now the Cretaceous.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "stress": "-S"},
+            "sets": {"pets": "+1"},
         },
         {
             "label": "Call the museum",

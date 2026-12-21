@@ -53,6 +53,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"social": "+S", "stress": "-S"},
+            "sets": {"rep": {"council": "+1"}},
         },
         {
             "label": "Order a normal coffee",

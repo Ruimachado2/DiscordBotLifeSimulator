@@ -661,8 +661,10 @@ and just visit (+1 happiness a day).
 
 Each pet costs 1 money a day; having any pets is −1 stress a day.
 Some come from events: a cygnet from the swan's nest, Gordon the snail,
-a goat (from the rumour, the surprise party or a goat negotiation),
-Doughreen the sourdough and a wedding peacock.
+a goat (from the rumour, the surprise party, a goat negotiation or a wedding), the Admiral the parrot (from winning his
+friendship), Lady Whiskers the gerbil, a goat that
+guides you round the world, Doughreen the sourdough, a wedding peacock, a pet dinosaur and, on a perfect day, Kevin
+the pie.
 
 ---
 
@@ -1005,14 +1007,14 @@ Some crimes don't stay quiet. Walk out with the shopping when the
 self-checkout breaks, paint a rude mural of the mayor, ride off on the
 cult's sacred llama or steal the geese's bread, and if you get away
 with it, you get the loot **and** become **wanted**. The hunter
-remembers for the rest of the life.
+remembers for the rest of the life, unless an event calms them down: a peace loaf for the goose, or earning Margaret's respect as a goose herder lifts the geese's grudge.
 
 | Hunter | Wanted for | While you're wanted |
 |---|---|---|
 | 🛒 The Shopkeeper | The self-checkout trolley | +1 stress a day; **`/shop` is closed** |
 | 📋 The Bailiffs | The rude mural | −1 on social rolls, +1 stress a day |
 | 🦙 The Llama Cultists | Borrowing the sacred llama | −1 on happiness rolls, +1 stress a day |
-| 🪿 The Geese | The bread, a lost goose duel on a date, or a natural 1 throwing bread at the stampede | −1 on health rolls, +1 stress a day |
+| 🪿 The Geese | The bread, a lost goose duel on a date, a natural 1 throwing bread at the stampede, or a terrible day with the goose referee or the goose intern | −1 on health rolls, +1 stress a day |
 
 **Ambushes**: every day you're wanted, each hunter has a **15%** chance
 to catch up with you, and the day's event is their ambush instead. You
@@ -1057,6 +1059,11 @@ kinds of event more likely.
 | The fridge-lifter's belt | A natural 20 on the fridge lift in Strongest Person in Little Grumbling | +1 on fitness and health rolls |
 | The golden turnip | A natural 20 on the Flumpanian turnip-carving contest | +1 on happiness rolls |
 | Uncle Ron's caravan | A natural 20 on chasing the runaway caravan | −1 money and +1 happiness a day; travel mishaps a bit likelier |
+| Nan's knitted costume | A natural 20 on letting Nan knit your spider costume | +1 on social rolls; spider events a bit likelier |
+| Best in Show rosette | A natural 20 training for Best in Show, or a natural 20 on the agility course as a werewolf | +1 on happiness rolls; pet events a bit likelier |
+| Turbo mobility scooter | A natural 20 winning the village fête race on it | +1 on fitness rolls; sports and travel events a bit likelier |
+| Death's silver token | A natural 20 giving the Reaper directions | +1 on health rolls |
+| County Napping Open trophy | A natural 20 on the deep sleep title | +1 on happiness rolls |
 | Crown of Uncle Desmond | Finishing Uncle Desmond's board game (a natural 20 on "Play to win") | +1 on intelligence and social rolls; family chaos events a bit likelier |
 
 ### Life experiences 📖

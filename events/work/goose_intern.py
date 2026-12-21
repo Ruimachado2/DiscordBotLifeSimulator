@@ -47,10 +47,11 @@ EVENT = {
             "mild_success": "HR agrees he's a goose but says there's 'no policy on geese'. They write one. It takes months.",
             "mild_failure": "HR says it's discriminatory to call him a goose. You have to do a training course.",
             "failure": "Turns out the goose is the CEO's nephew. You're moved to the desk next to him, permanently.",
-            "critical_failure": "The goose is promoted to Head of HR the same afternoon. His first act is to open a file on you.",
+            "critical_failure": "The goose is promoted to Head of HR the same afternoon. His first act is to open a file on you, and word reaches the rest of the flock.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            "critical_failure_sets": {"flags": ["wanted_geese"]},
         },
         {
             "label": "Challenge him for the corner desk",

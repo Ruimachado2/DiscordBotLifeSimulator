@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Train hard for weeks",
             "description": "Agility course in the back garden.",
-            "critical_success": "{pet} does the course backwards, blindfolded, in record time. Duchess retires on the spot. You win the rosette, the food and a mention in the national press.",
+            "critical_success": "{pet} does the course backwards, blindfolded, in record time. Duchess retires on the spot. You win the rosette, the food and a mention in the national press. The rosette goes on the wall for good.",
             "success": "{pet} clears every jump and bows at the end. Duchess's owner faints. You win.",
             "mild_success": "{pet} wins, but only after stopping mid-course to sniff a judge for a full minute. The rosette is yours. The judge's dignity is not.",
             "mild_failure": "{pet} does a flawless round, then lies down on the finish line and refuses to cross it. You come second to Duchess by a whisker.",
@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "+S", "stress": "+S"},
+            "critical_success_sets": {"flags": ["item_show_rosette"]},
         },
         {
             "label": "Fancy costume",

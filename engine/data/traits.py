@@ -318,6 +318,34 @@ TRAITS: dict[str, Trait] = {
         "categories": {"pets_and_animals": 0.5},
     },
     # Won by finishing Uncle Desmond's board game (events/family_chaos/board_game.py).
+    "item_nans_costume": {
+        "name": "Nan's knitted costume",
+        "description": "Warm, stretchy and fabulous, with your initial on the front. Children knit their own",
+        "checks": {"social": 1},
+        "categories": {"mutant_spider": 0.5},
+    },
+    "item_show_rosette": {
+        "name": "Best in Show rosette",
+        "description": "Pinned to the wall where everyone can see it. Duchess has never forgiven you",
+        "checks": {"happiness": 1},
+        "categories": {"pets_and_animals": 0.5},
+    },
+    "item_turbo_scooter": {
+        "name": "Turbo mobility scooter",
+        "description": "It still has opinions about where you should be going. You get there fast",
+        "checks": {"fitness": 1},
+        "categories": {"sports_and_competitions": 0.5, "travel_mishaps": 0.5},
+    },
+    "item_deaths_silver_token": {
+        "name": "Death's silver token",
+        "description": "A little silver token from a grateful Reaper. You do seem to be a bit luckier",
+        "checks": {"health": 1},
+    },
+    "item_napping_trophy": {
+        "name": "County Napping Open trophy",
+        "description": "Awarded while you were still snoring. You sleep better with it on the shelf",
+        "checks": {"happiness": 1},
+    },
     "item_crown_of_uncle_desmond": {
         "name": "Crown of Uncle Desmond",
         "description": "A foil-and-cardboard crown from a game nobody else has finished. Relatives listen when you speak, and you know all 400 rules",

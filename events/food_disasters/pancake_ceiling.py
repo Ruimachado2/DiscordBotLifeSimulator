@@ -1,0 +1,64 @@
+# The Pancake on the Ceiling
+
+EVENT = {
+    "id": "food_pancake_ceiling",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "The Pancake on the Ceiling",
+    "description": (
+        "It's Pancake Day, and you have flipped the first pancake with great "
+        "ceremony. It is now stuck to the kitchen ceiling, directly above "
+        "the light, and showing no sign of coming down.\n\n"
+        "It's a good pancake. Golden. Evenly cooked. Everyone is looking up "
+        "at it with a sort of quiet respect."
+    ),
+    "options": [
+        {
+            "label": "Fetch the broom and rescue it",
+            "description": "Gravity will be persuaded.",
+            "critical_success": "The pancake peels down in one perfect piece, lands on a plate and is declared the best pancake in history. There is applause.",
+            "success": "A gentle poke and down it comes, only a little bit crispy. Lemon, sugar, done.",
+            "mild_success": "It comes down in two halves. You eat one half and call the other half 'for the dog'.",
+            "mild_failure": "The broom leaves a long smear. The pancake falls, but into the sink.",
+            "failure": "You poke it and it slides along the ceiling, leaving a trail. It is now above the door.",
+            "critical_failure": "The pancake drops on your head with a damp slap. You wear it for a moment, like a hat.",
+            "checks": {"fitness": 1, "intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "+XS"},
+        },
+        {
+            "label": "Leave it up as a trophy",
+            "description": "Some things are meant to stay.",
+            "critical_success": "The pancake is admired by every visitor for weeks. It becomes a feature, like a chandelier you can eat. A local paper calls.",
+            "success": "It stays up, a golden moon on the ceiling. Guests look up and smile.",
+            "mild_success": "It stays, slowly drying into a very decent frisbee.",
+            "mild_failure": "After a week the pancake begins to smell. The family votes 'down'.",
+            "failure": "By day three it has attracted a very optimistic wasp.",
+            "critical_failure": "It chooses the middle of Sunday dinner to let go, falling into the gravy. Nobody speaks.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+        },
+        {
+            "label": "Make a second one to beat it",
+            "description": "Aim higher. Literally.",
+            "critical_success": "The second pancake flips beautifully and lands flat in the pan. The family cheers and the first one is forgotten.",
+            "success": "Your second pancake lands perfectly. You eat it with a satisfied smile.",
+            "mild_success": "The second one lands in the pan, though a bit folded. It tastes the same.",
+            "mild_failure": "The second pancake joins the first on the ceiling. They look like a pair of eyes.",
+            "failure": "Number two goes up too. Number three lands on the cat. The cat leaves.",
+            "critical_failure": "You flip six more pancakes, all upwards. The ceiling looks like a golden spotted dog, and the batter is gone.",
+            "checks": {"fitness": 1},
+            "effects": {"money": "-XS", "happiness": "+M"},
+        },
+        {
+            "label": "Have toast instead",
+            "description": "Toast stays where it's put.",
+            "critical_success": "The toast pops up golden and calm. You butter it and the day feels peaceful. You eat it under the pancake like a king.",
+            "success": "Toast. Reliable, warm and level. You eat it and say nothing.",
+            "mild_success": "A bit of toast, a bit of jam. The pancake watches quietly.",
+            "mild_failure": "The toaster is under the pancake. A crumb drops on your eye.",
+            "failure": "The toast pops up so hard it joins the pancake on the ceiling.",
+            "critical_failure": "The toast sticks, the smoke rises, and the alarm goes off, which loosens the pancake onto your head.",
+            "checks": {"health": 1},
+            "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+    ],
+}

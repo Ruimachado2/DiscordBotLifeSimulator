@@ -30,7 +30,7 @@ EVENT = {
         {
             "label": "Enter it in the village fête race",
             "description": "The other pensioners won't know what hit them.",
-            "critical_success": "You win by a lap, set a county record and the vicar asks if he can have a go. You're a celebrity at bingo.",
+            "critical_success": "You win by a lap, set a county record and the vicar asks if he can have a go. You're a celebrity at bingo, and the scooter is yours to keep.",
             "success": "You win the race and a jar of jam. Your rivals are speechless and slightly singed.",
             "mild_success": "You come second to a man on a turbo stairlift. Fair play to him.",
             "mild_failure": "You lose control and drive through the tombola. Nobody wins anything.",
@@ -40,6 +40,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-M"},
             "sets": {"flags": ["mood_smug"]},
+            "critical_success_sets": {"flags": ["item_turbo_scooter"]},
         },
         {
             "label": "Teach it some manners",

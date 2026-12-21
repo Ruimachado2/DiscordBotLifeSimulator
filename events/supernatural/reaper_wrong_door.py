@@ -32,6 +32,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-S"},
+            "critical_success_sets": {"flags": ["item_deaths_silver_token"]},
         },
         {
             "label": "Invite him in for a cuppa",

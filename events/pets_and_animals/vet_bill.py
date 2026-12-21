@@ -64,6 +64,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+M", "social": "+M"},
             "failure_effects": {"money": "-M", "social": "-S"},
+            "sets": {"flags": ["mood_viral"]},
         },
     ],
 }

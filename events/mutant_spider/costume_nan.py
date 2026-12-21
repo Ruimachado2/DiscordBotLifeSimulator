@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Let nan knit the costume",
             "description": "It's made with love. And a lot of wool.",
-            "critical_success": "Nan's costume is warm, stretchy and fabulous. The papers call you 'the Woolly Wonder' and children knit their own.",
+            "critical_success": "Nan's costume is warm, stretchy and fabulous. The papers call you 'the Woolly Wonder' and children knit their own. You keep the costume for ever.",
             "success": "A lovely knitted suit with your initial on the front. It's surprisingly good for crime-fighting.",
             "mild_success": "It fits, mostly. One arm is longer than the other. You swing slightly to the left now.",
             "mild_failure": "It's itchy, baggy and has a bobble on top. A burglar laughs at you on your first patrol.",
@@ -26,6 +26,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"social": "-M"},
+            "critical_success_sets": {"flags": ["item_nans_costume"]},
         },
         {
             "label": "Buy a fancy costume online",
