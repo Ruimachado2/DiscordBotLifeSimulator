@@ -1,0 +1,61 @@
+# The Wrong Exam Hall
+
+EVENT = {
+    "id": "school_wrong_exam_room",
+    "stages": ["teen"],
+    "title": "The Wrong Exam Hall",
+    "description": (
+        "You sit down for your exam, open the paper and discover it is about Spanish verbs. You are doing Geography.\n\n"
+        "Fifty other students are scribbling. The invigilator is eating a very quiet apple."
+    ),
+    "options": [
+        {
+            "label": "Put up your hand and own up",
+            "description": "Honesty. Awkward honesty.",
+            "critical_success": "The invigilator rushes you to the right hall with a police-style escort and you finish with time to spare. You write the best coastal erosion essay of your life.",
+            "success": "You are led to the right room with ten minutes to spare. You write fast and feel very alive.",
+            "mild_success": "You get to the right hall, a little late, and scribble what you can. It is a decent attempt.",
+            "mild_failure": "You are moved but the paper is missing. They find it in a bag of sandwiches.",
+            "failure": "The right hall has started without you. You get twenty minutes and one pen.",
+            "critical_failure": "You find the right room only for it to be locked. A caretaker is sent to find a key. Nobody knows where it is.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"stress": "+S", "intelligence": "+S"},
+        },
+        {
+            "label": "Do the Spanish paper anyway",
+            "description": "How hard can it be?",
+            "critical_success": "You somehow answer everything in Spanish-sounding English and the marker gives you a pity pass for creativity. You can now order a coffee in Madrid.",
+            "success": "You recognise a few words from songs and holidays. The paper is scribbled in confidence.",
+            "mild_success": "You get three questions right. All three were about food.",
+            "mild_failure": "You write 'gracias' in every answer. It is a polite paper.",
+            "failure": "You fill four pages with confident nonsense. A marker writes 'interesting' next to it.",
+            "critical_failure": "Your answers are all about a llama called Pedro. They are circulated in the staff room for years.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+S", "intelligence": "-S"},
+        },
+        {
+            "label": "Draw a map and call it Geography",
+            "description": "Fake it. Colour it.",
+            "critical_success": "Your hand-drawn map of the Iberian Peninsula is so lovely the invigilator takes a photo. It earns a certificate and a hello.",
+            "success": "You draw Spain in beautiful detail and label it all. A teacher says 'That is a bold approach'.",
+            "mild_success": "Your map is a bit lopsided but there are some nice mountains. You keep drawing.",
+            "mild_failure": "Spain looks a bit like a boot. You add a sock.",
+            "failure": "The map looks like a potato. A labelled potato.",
+            "critical_failure": "You accidentally draw your own street in a very bold pen. It is on the front of the paper for ever.",
+            "checks": {"intelligence": 1, "happiness": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+        },
+        {
+            "label": "Quietly leave and hide in the toilets",
+            "description": "Plan B: avoid everything.",
+            "critical_success": "You hide for an hour, work out the whole thing and rejoin the right exam with a bit of fresh air. It is a good plan, and nobody asks.",
+            "success": "The toilets are quiet and cool. You take a deep breath and a long look in the mirror.",
+            "mild_success": "You hide for a while and come out calmer. Still the wrong exam, but calmer.",
+            "mild_failure": "Someone else is hiding in the next cubicle. You both stay silent. A long and awkward hour.",
+            "failure": "A teacher finds you and walks you straight back to the wrong exam. The apple is still being eaten.",
+            "critical_failure": "The toilets are locked from the outside. You are rescued at lunch by a very surprised cleaner.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S", "happiness": "-S"},
+        },
+    ],
+}

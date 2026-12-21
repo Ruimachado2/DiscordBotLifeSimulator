@@ -1,0 +1,62 @@
+# The Shared Playlist
+
+EVENT = {
+    "id": "friend_shared_playlist",
+    "stages": ["teen", "young_adult", "adult"],
+    "title": "The Shared Playlist",
+    "description": (
+        "Your friends have made a playlist for the weekend and given everyone editing rights. "
+        "It is four hours long, begins with a sea shanty and ends with someone's nan singing hymns.\n\n"
+        "Nobody will admit to adding the nan."
+    ),
+    "options": [
+        {
+            "label": "Add your own banger",
+            "description": "Fight fire with fire.",
+            "critical_success": "Your song starts a spontaneous dance in the kitchen. Someone asks for it at their wedding.",
+            "success": "Your banger lands perfectly between the shanty and the hymns. Everyone cheers and asks who added it.",
+            "mild_success": "Your song gets a nod and a couple of shoulders. It is quietly deleted by midnight, but you saw the shoulders.",
+            "mild_failure": "Your song plays to silence. Somebody says 'is this the one with the whistling?' and moves on.",
+            "failure": "Your song gets skipped after eleven seconds by three different people. It becomes a running joke.",
+            "critical_failure": "You accidentally add it to everyone's personal libraries. Your friends' morning jogs are now ruined by your choice.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
+        },
+        {
+            "label": "Delete the sea shanty",
+            "description": "Somebody has to be the editor.",
+            "critical_success": "The shanty vanishes and the playlist suddenly flows. You are named editor-in-chief, an honour with no duties.",
+            "success": "The playlist improves instantly. Nobody notices, which is the mark of a good edit.",
+            "mild_success": "You delete the shanty. It is back within the hour, but now with a bonus verse.",
+            "mild_failure": "You delete the wrong track and lose the one song everyone actually liked.",
+            "failure": "You are caught mid-delete by the shanty's owner. They stare at you for a very long time.",
+            "critical_failure": "The shanty owner starts a counter-playlist called 'Songs Without Mercy'. It is three times longer and you are the villain of it.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-S", "social": "-S"},
+        },
+        {
+            "label": "Find out who added the nan",
+            "description": "A proper investigation.",
+            "critical_success": "You crack the case: it was your oldest friend, who was recording her at Christmas. The whole group gets sentimental and swaps stories.",
+            "success": "The culprit is found and quietly admires the attention. The nan stays, with honours.",
+            "mild_success": "You narrow it down to two suspects and a very suspicious cousin. Everybody enjoys the drama.",
+            "mild_failure": "You accuse the wrong friend, who sulks until dessert.",
+            "failure": "Your investigation is mocked in the group chat. A detective emoji becomes your nickname.",
+            "critical_failure": "You accuse the nan's own grandchild, who is not amused. Somebody makes a poster of your face captioned 'WRONG'.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"happiness": "+S", "stress": "+XS"},
+        },
+        {
+            "label": "Leave it alone",
+            "description": "Let the chaos play.",
+            "critical_success": "The weekend soundtrack becomes the best you have ever had. Everyone swears the nan is lucky.",
+            "success": "Nobody complains, and the hymns turn out to be perfect for the washing-up.",
+            "mild_success": "It is a strange weekend with a strange soundtrack, and oddly pleasant.",
+            "mild_failure": "The shanty comes on three times in a row. You start humming it in the shops.",
+            "failure": "You are stuck with the nan on repeat all weekend. You can now recite the second verse.",
+            "critical_failure": "The shanty gets stuck in your head for a fortnight. You hum it at a funeral.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+S", "stress": "-S"},
+        },
+    ],
+}

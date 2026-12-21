@@ -1,0 +1,64 @@
+# The Toothbrush Swap
+
+EVENT = {
+    "id": "rel_toothbrush_swap",
+    "stages": ["young_adult", "adult"],
+    "conditions": {"partner": ["dating", "married"]},
+    "title": "The Toothbrush Swap",
+    "description": (
+        "Two identical green toothbrushes sit in the same pot. This morning "
+        "you realised you have no idea which is yours.\n\n"
+        "{partner} says it is obviously the left one. {partner} also said the "
+        "left one was theirs last week."
+    ),
+    "options": [
+        {
+            "label": "Mark yours with a little sticker",
+            "description": "Small, tidy and long overdue.",
+            "critical_success": "You use a tiny star sticker, and {partner} makes a matching moon one. It becomes your sweetest private joke.",
+            "success": "The sticker works. {partner} adds their own initials, and the matter is closed for ever.",
+            "mild_success": "The sticker peels off in the shower. You swap to a nail-varnish dot that works well enough.",
+            "mild_failure": "The sticker sticks, but to the wrong brush. {partner} is not apologetic.",
+            "failure": "You both stick a sticker on the same brush and have a long argument about whose was first.",
+            "critical_failure": "The stickers fall off and are found on the bathroom floor, stuck to a very upset hamster. Nobody asks.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+        },
+        {
+            "label": "Buy a different colour",
+            "description": "Radical, but effective.",
+            "critical_success": "You buy a set of six in rainbow colours. {partner} picks purple and you pick orange. You have never felt so organised.",
+            "success": "A blue brush for you, a green one for {partner}. Simple, and somehow thrilling.",
+            "mild_success": "You buy a red one. {partner} says it looks like a lipstick and uses it anyway.",
+            "mild_failure": "The new brush is far too hard. Your gums complain all week.",
+            "failure": "The new brush is the same green as the old two. You are now in a three-way tangle.",
+            "critical_failure": "The new brush has a built-in song. {partner} hears it at 6am, and not kindly.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "stress": "-XS"},
+        },
+        {
+            "label": "Say nothing and carry on",
+            "description": "Whatever happens, happens.",
+            "critical_success": "You discover that you have always shared one happily, and nothing terrible has come of it. You decide never to bring it up again.",
+            "success": "You use the left one. {partner} uses the right. Life goes on much as before.",
+            "mild_success": "You are fairly sure you used the right one. You feel a bit odd about it all day.",
+            "mild_failure": "You wonder about it all morning, and a small cloud settles over the day.",
+            "failure": "{partner} announces at breakfast that they have found your brush in the wrong pot. The silence is thick.",
+            "critical_failure": "You find out in front of the dentist that you have used {partner}'s brush for a year. The hygienist faints.",
+            "checks": {"health": 1},
+            "effects": {"happiness": "+XS", "health": "+XS"},
+        },
+        {
+            "label": "Hold a formal hearing",
+            "description": "Two witnesses: the toothpaste and the mirror.",
+            "critical_success": "The hearing is a joint triumph. You both end up in fits of giggles and brush your teeth together with matching chairs.",
+            "success": "{partner} wins on a technicality, but you both get new brushes, which is what you wanted.",
+            "mild_success": "You agree to alternate days. It takes a week to remember which day is which.",
+            "mild_failure": "The hearing runs long and the mirror is declared biased.",
+            "failure": "{partner} appeals and the case runs for a month with no end in sight.",
+            "critical_failure": "The case collapses when someone finds a third brush in the cupboard. It is no one's and it is hairy.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"social": "+S", "stress": "-XS"},
+        },
+    ],
+}
