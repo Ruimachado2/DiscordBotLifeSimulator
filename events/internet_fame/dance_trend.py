@@ -15,7 +15,7 @@ EVENT = {
             "label": "Reveal yourself as the creator",
             "description": "Claim your crown. And your lobster.",
             "critical_success": "You prove it with the original video. The bishop does the dance in your honour. The lobster advert pays a fortune.",
-            "success": "You're credited as the inventor. The lobster restaurant signs you up and the cheque clears.",
+            "success": "You're credited as the inventor. The lobster restaurant signs you up and the cheque clears, and for a while you're the talk of the town.",
             "mild_success": "Most people believe you. A few claim their cousin made it up. You still get a free lobster.",
             "mild_failure": "Six other people also claim to have invented it. One of them is very convincing and has a better lobster.",
             "failure": "Nobody believes you. A footballer is officially credited and does a lap of honour.",
@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "social": "+M", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
+            "sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Do the dance on the roof of the school",

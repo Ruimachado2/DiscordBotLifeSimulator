@@ -31,7 +31,7 @@ EVENT = {
         {
             "label": "Do the agility course",
             "description": "Tunnels. Seesaws. Hoops.",
-            "critical_success": "You fly round the course in record time. The crowd chants. A sheepdog salutes you.",
+            "critical_success": "You fly round the course in record time. The crowd chants. A sheepdog salutes you, and you take home the rosette.",
             "success": "A clear round. The crowd goes wild. You have never felt more alive.",
             "mild_success": "You finish, but you get stuck in the tunnel for a bit. The crowd is very supportive.",
             "mild_failure": "You go round the course backwards. Nobody is sure if that counts.",
@@ -40,6 +40,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "health": "+S"},
             "failure_effects": {"health": "-M"},
+            "critical_success_sets": {"flags": ["item_show_rosette"]},
         },
         {
             "label": "Sit and stay",

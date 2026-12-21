@@ -15,14 +15,15 @@ EVENT = {
         {
             "label": "Make the goat a guest",
             "description": "It's here now. Give it a bow tie.",
-            "critical_success": "The goat carries the rings, eats only the weeds and poses for every photo. The photographer wins an award. The goat takes the credit.",
-            "success": "The goat walks down the aisle with the rings. Everybody agrees it's the best wedding they've ever been to.",
-            "mild_success": "The goat carries the rings down the aisle, then eats the bouquet. Nobody catches it, because the goat already has.",
+            "critical_success": "The goat carries the rings, eats only the weeds and poses for every photo. The photographer wins an award. The goat takes the credit, and the taxi home.",
+            "success": "The goat walks down the aisle with the rings. Everybody agrees it's the best wedding they've ever been to. The goat goes home with you, in the taxi.",
+            "mild_success": "The goat carries the rings down the aisle, then eats the bouquet. Nobody catches it, because the goat already has. It follows you home afterwards.",
             "mild_failure": "The goat eats the order of service and headbutts the best man. You get married anyway, with some improvised hymns.",
             "failure": "The goat eats the rings, the vows and the vicar's notes. You get married anyway, off by heart.",
             "critical_failure": "The goat eats the rings, the vows, the vicar's robe and most of the marquee. You get married in a field, in the rain, with the goat as witness.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
+            "sets": {"pets": "+1"},
         },
         {
             "label": "Buy a new cake in an hour",

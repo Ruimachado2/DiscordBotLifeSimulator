@@ -46,7 +46,7 @@ EVENT = {
             "label": "Report them to the council",
             "description": "There must be a form for this.",
             "critical_success": "The council sends a falconer. The pigeons sign a peace treaty, in triplicate, and leave forever.",
-            "success": "The council puts up spikes on every roof. The pigeons move to the next town.",
+            "success": "The council puts up spikes on every roof. The pigeons move to the next town and the council remembers your civic spirit.",
             "mild_success": "The council sends a leaflet called 'Living With Pigeons'. Oddly, the pigeons read it and calm down.",
             "mild_failure": "The council asks you to fill in Form P1-GEON. You run out of ink on page nine.",
             "failure": "The council says the pigeons have a valid licence. You are now paying them officially.",
@@ -54,6 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+            "sets": {"rep": {"council": "+1"}},
         },
         {
             "label": "Ignore them",

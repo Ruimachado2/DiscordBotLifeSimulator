@@ -7,20 +7,20 @@ Moods that wear off after a few days. 17 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `mood_electrified` | Electrified: Hair on end, thoughts at the speed of light | `moods_kite_in_a_storm` |  |  |  |
+| `mood_electrified` | Electrified: Hair on end, thoughts at the speed of light | `lintwold_static_storm`, `moods_kite_in_a_storm` |  |  |  |
 | `mood_heartbroken` | Heartbroken: Sad songs hit different | the game |  |  |  |
 | `mood_humiliated` | Humiliated: Everyone saw. Everyone | `admin_licensed_as_dog`, `celeb_cliff_top_influencer`, `celeb_famous_dog`, `celeb_island_of_mild_peril`, `celeb_magician_volunteer`, `celeb_opera_diva_high_note`, `celeb_weather_presenter_storm`, `celeb_wrong_award_winner`, `date_double_booked`, `date_karaoke_rival`, `family_mum_viral`, `fitness_endless_rope`, `fitness_goat_yoga`, `net_cat_deepfake`, `net_clocktower_selfie`, `net_famous_reply`, `net_influencer_nan`, `invent_dream_recorder`, `invent_homework_robot`, `moods_every_cat_in_town`, `moods_the_meme`, `neighbour_shed_nightclub`, `neighbour_trampoline`, `rel_roller_disco_vows`, `sport_goose_refereed_rugby`, `sport_sentient_egg_race`, `sport_tea_tray_luge` |  |  |  |
 | `mood_hungover` | Hungover: Light is the enemy | `activity_night_out`, `roommate`, `friend_book_club`, `night_out_morning_after` |  |  |  |
 | `mood_in_love` | In love: Floating slightly above the pavement | `rel_love_in_aisle_five` |  |  |  |
-| `mood_inspired` | Inspired: Ideas everywhere, some of them good | `activity_course`, `celeb_astronaut_night_bus`, `invent_dream_recorder`, `invent_homework_robot`, `moods_hearing_the_wifi` |  |  |  |
+| `mood_inspired` | Inspired: Ideas everywhere, some of them good | `activity_course`, `celeb_astronaut_night_bus`, `home_wobbly_shelf`, `invent_dream_recorder`, `invent_homework_robot`, `moods_hearing_the_wifi` |  |  |  |
 | `mood_insufferable` | Insufferable: Pumped and smug. Talks about protein a lot | the game |  |  |  |
 | `mood_mad_genius` | Mad genius: Hungover and inspired: the dangerous kind of clever | the game |  |  |  |
 | `mood_meme` | Living meme: Your worst moment, now with a caption | `net_famous_reply` | `moods_the_meme` | `moods_the_meme` |  |
 | `mood_paranoid` | Paranoid: Something is watching. Probably | `moods_hearing_the_wifi` |  |  |  |
-| `mood_pumped` | Pumped: Could fight a goose. Might | `activity_gym`, `fitness_rooftop_parkour`, `fitness_sentient_shake`, `sport_tea_tray_luge` |  |  |  |
+| `mood_pumped` | Pumped: Could fight a goose. Might | `activity_gym`, `fitness_rooftop_parkour`, `fitness_sentient_shake`, `gym_chads_posing_lesson`, `sport_tea_tray_luge` |  |  |  |
 | `mood_sad_karaoke` | Sad karaoke: Heartbroken and hungover: ballads at 3am | the game |  |  |  |
 | `mood_short_circuited` | Short-circuited: Soggy and electrified at once. You can hear the Wi-Fi | the game | `moods_hearing_the_wifi` | `moods_hearing_the_wifi` |  |
 | `mood_smells_of_fish` | Smells of fish: Cats follow you. People don't | `moods_fish_market_flood` | `moods_every_cat_in_town` | `moods_every_cat_in_town` |  |
 | `mood_smug` | Smug: Unbearably pleased with yourself | `admin_badger_driving_examiner`, `cast_arch_nemesis`, `celeb_magician_volunteer`, `celeb_weather_presenter_storm`, `fitness_endless_rope`, `food_chilli_contest`, `invent_ten_minute_time_machine`, `invent_turbo_mobility_scooter`, `moods_the_meme`, `sport_custard_crossing`, `sport_queueing_championship` |  |  |  |
 | `mood_soggy` | Soggy: Damp in places that shouldn't be damp | `friend_dare_escalation`, `invent_soup_weather_machine`, `moods_fish_market_flood`, `moods_kite_in_a_storm`, `sport_custard_crossing`, `sport_tug_of_war_tide` |  |  |  |
-| `mood_viral` | Going viral: Your phone hasn't stopped buzzing | `celeb_cliff_top_influencer`, `celeb_famous_dog`, `celeb_weather_presenter_storm`, `celeb_wrong_award_winner`, `family_mum_viral`, `net_viral_sneeze`, `net_cactus_challenge`, `net_clocktower_selfie`, `net_dance_trend`, `net_mystery_unboxing`, `invent_jet_trolley`, `invent_rocket_boots`, `moods_every_cat_in_town` |  |  |  |
+| `mood_viral` | Going viral: Your phone hasn't stopped buzzing | `celeb_cliff_top_influencer`, `celeb_famous_dog`, `celeb_weather_presenter_storm`, `celeb_wrong_award_winner`, `family_mum_viral`, `net_viral_sneeze`, `net_cactus_challenge`, `net_clocktower_selfie`, `net_dance_trend`, `net_mystery_unboxing`, `invent_jet_trolley`, `invent_rocket_boots`, `moods_every_cat_in_town`, `pet_cow_on_the_bus`, `pet_vet_bill` |  |  |  |

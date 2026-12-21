@@ -29,7 +29,7 @@ EVENT = {
             "label": "Become Nan's manager",
             "description": "That other manager is clearly a crook.",
             "critical_success": "You negotiate Nan a deal with a biscuit company. She calls you the 'clever one' in front of the whole family. Bliss.",
-            "success": "You sort out her contracts and take a fair cut. Nan's happy. You're rich-ish.",
+            "success": "You sort out her contracts and take a fair cut. Nan's happy. You're rich-ish, and it turns into a regular gig.",
             "mild_success": "Some money comes in, but Nan insists on paying you in boiled sweets as well.",
             "mild_failure": "Nan fires you after you suggest she post less about her bunions.",
             "failure": "The old manager sues. Nan sides with him. Christmas will be awkward.",
@@ -37,6 +37,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+M", "stress": "+XS"},
             "failure_effects": {"stress": "+S"},
+            "sets": {"income": "+1"},
         },
         {
             "label": "Start a rival account",

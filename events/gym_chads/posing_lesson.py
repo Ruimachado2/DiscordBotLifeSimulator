@@ -17,7 +17,7 @@ EVENT = {
             "label": "Pose with full confidence",
             "description": "Chest out, chin up, no regrets.",
             "critical_success": "Your pose is so magnificent that the whole gym stops to applaud. Someone is crying and someone has fainted, gently.",
-            "success": "A proud, powerful pose. The chads roar approval and Winston throws a towel at you in admiration.",
+            "success": "A proud, powerful pose. The chads roar approval and Winston throws a towel at you in admiration. You feel ten feet tall.",
             "mild_success": "A decent pose. Bernadette says 'nice, but think of a lion', and you think of a mildly annoyed cat.",
             "mild_failure": "Your pose is described as 'a man opening a stiff jar'. You are encouraged.",
             "failure": "You hold the pose too long. A cramp joins in. The chads lower you gently into a seated position.",
@@ -25,6 +25,7 @@ EVENT = {
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S", "happiness": "-XS"},
+            "sets": {"flags": ["mood_pumped"]},
         },
         {
             "label": "Let them oil you up",

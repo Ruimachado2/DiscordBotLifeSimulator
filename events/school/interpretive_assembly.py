@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"social": 1, "fitness": 1},
             "effects": {"social": "+L", "happiness": "+M", "stress": "+S"},
             "failure_effects": {"social": "-M"},
+            "sets": {"personality": {"outgoing": "+1"}},
         },
         {
             "label": "Dance about lateness instead",

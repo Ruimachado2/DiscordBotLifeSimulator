@@ -53,6 +53,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "sets": {"rep": {"council": "+1"}},
         },
         {
             "label": "Walk away very fast",

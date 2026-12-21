@@ -54,7 +54,7 @@ EVENT = {
             "label": "Start a raccoon business",
             "description": "That marching band is very good.",
             "critical_success": "The raccoon band tours the country and lands a record deal. Your 20 percent of a number one single is very welcome. They wear matching sequins.",
-            "success": "You book the raccoon band for weddings and birthdays. They are a sensation. You take a modest 20 percent.",
+            "success": "You book the raccoon band for weddings and birthdays. They are a sensation. You take a modest 20 percent, and it becomes a steady little earner.",
             "mild_success": "The band is a hit at weddings but eats the buffet at every one. After paying for the damage, you make a small profit.",
             "mild_failure": "The band's first gig is a children's party. They play beautifully and leave with all the presents. You refund the parents.",
             "failure": "The band goes on strike before their first gig, demanding better snacks. You end up paying for a buffet nobody else eats.",
@@ -62,6 +62,7 @@ EVENT = {
             "conditions": {"money": {"min": 30}},
             "checks": {"money": 1, "social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
+            "sets": {"income": "+1"},
         },
     ],
 }

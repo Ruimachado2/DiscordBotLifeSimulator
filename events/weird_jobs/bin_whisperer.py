@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "The bin develops a dependency on you. It rolls itself to your house every night and waits outside.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S", "money": "+XS"},
+            "sets": {"rep": {"council": "+1"}},
         },
         {
             "label": "Group therapy for bins",

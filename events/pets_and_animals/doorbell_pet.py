@@ -1,0 +1,65 @@
+# The Doorbell Dilemma
+
+EVENT = {
+    "id": "pet_doorbell",
+    "stages": ["teen", "young_adult", "adult"],
+    "conditions": {"pets": {"min": 1}},
+    "title": "The Doorbell Dilemma",
+    "description": (
+        "Somebody keeps ringing the doorbell. Every time you answer there's nobody there, except {pet}, looking very innocent in the hallway.\n\n"
+        "It happens eleven times before breakfast. The postman has started waving from the lane."
+    ),
+    "options": [
+        {
+            "label": "Stake out the hallway",
+            "description": "Catch {pet} in the act.",
+            "critical_success": "You catch {pet} red-pawed on the bell and the surprise on its face is so funny that you laugh for a full minute and forgive everything.",
+            "success": "You spot {pet} ringing the bell with a very smug nose. You feel like a detective.",
+            "mild_success": "You see {pet} do it, but then it looks at you and you forget what you were cross about.",
+            "mild_failure": "You fall asleep at the stakeout. {pet} rings the bell above your head to wake you.",
+            "failure": "You hide behind the door and are discovered by the postman, who is surprised, and then mildly alarmed.",
+            "critical_failure": "You hide in the cupboard for six hours. {pet} rings the bell once, as a finale, and goes to bed.",
+            "checks": {"intelligence": 1, "stress": -1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+        },
+        {
+            "label": "Reward the ringing",
+            "description": "If {pet} wants attention, give it attention.",
+            "critical_success": "{pet} rings the bell and you give it a treat. It learns to ring for dinner and the whole house loves the system.",
+            "success": "The new system works nicely. {pet} rings the bell once, gets a snack and is content.",
+            "mild_success": "{pet} understands about half of it. There are fewer rings, but louder ones.",
+            "mild_failure": "{pet} rings the bell forty times in one hour. You have trained a very effective butler.",
+            "failure": "{pet} rings, you reward, and a neighbour's cat has learnt the same trick. There are now two of them.",
+            "critical_failure": "{pet} rings constantly and the treats are gone by noon. You owe the shop an apology.",
+            "checks": {"intelligence": 1, "social": 1},
+            "failure_effects": {"money": "-XS"},
+            "effects": {"happiness": "+M", "stress": "-S"},
+        },
+        {
+            "label": "Disconnect the doorbell",
+            "description": "Peace and quiet.",
+            "critical_success": "You disconnect the bell and find a note from the postman: 'Thank you.' Your hallway is calm. Your soul is calm.",
+            "success": "The silence is bliss. {pet} sulks a bit and then finds a hobby.",
+            "mild_success": "The doorbell stops, but now {pet} knocks. Politely.",
+            "mild_failure": "You cut the wrong wire and the porch light starts flashing on and off like a disco.",
+            "failure": "You disconnect the bell but not the chime, which now rings at random from inside the wall.",
+            "critical_failure": "You disconnect the whole fuse box. {pet} is unbothered. You are in the dark holding a screwdriver.",
+            "checks": {"intelligence": 1, "fitness": 1},
+            "failure_effects": {"money": "-S"},
+            "effects": {"stress": "-M", "happiness": "+S"},
+        },
+        {
+            "label": "Answer the door with flair",
+            "description": "If it's going to be a game, make it a good one.",
+            "critical_success": "Your performance as a head butler gets a round of applause from three neighbours and {pet} gets a treat for the entertainment.",
+            "success": "You answer in a different voice each time. {pet} is delighted and the postman starts joining in.",
+            "mild_success": "You answer eleven times and on the eleventh a neighbour is there with a casserole. That's not what you expected.",
+            "mild_failure": "You get a bit carried away and greet the postman as 'your grace'. He looks at his feet.",
+            "failure": "You answer so often you stop noticing real guests. An important parcel goes unsigned.",
+            "critical_failure": "You answer in your pyjamas every time. By lunchtime half the street has seen more of you than they wanted.",
+            "checks": {"social": 1, "happiness": 1},
+            "failure_effects": {"stress": "+S"},
+            "effects": {"happiness": "+L", "social": "+S"},
+        },
+    ],
+}

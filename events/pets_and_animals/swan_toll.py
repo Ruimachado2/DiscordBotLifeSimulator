@@ -61,6 +61,7 @@ EVENT = {
             "critical_failure": "The council fine YOU for 'disrespecting a toll official'. The swan testifies.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S"},
+            "sets": {"rep": {"council": "+1"}},
         },
     ],
 }

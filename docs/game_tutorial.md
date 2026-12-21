@@ -668,7 +668,10 @@ and just visit (+1 happiness a day).
 
 Each pet costs 1 money a day; having any pets is −1 stress a day.
 A few events can bring one home: a chick from Bertha the hen, Daisy the
-cow, Sir Waffles the famous dog, the bat from a goth phase.
+cow, Sir Waffles the famous dog, the bat from a goth phase. Others: the Admiral the parrot (from winning his
+friendship), Lady Whiskers the gerbil, a wedding goat, a goat that
+guides you round the world, a pet dinosaur and, on a perfect day, Kevin
+the pie.
 
 ---
 
@@ -1011,7 +1014,7 @@ Some crimes don't stay quiet. Walk out with the shopping when the
 self-checkout breaks, paint a rude mural of the mayor, ride off on the
 cult's sacred llama, steal the geese's bread or run from the librarians, and if you get away
 with it, you get the loot **and** become **wanted**. The hunter
-remembers for the rest of the life.
+remembers for the rest of the life, unless an event calms them down: a peace loaf for the goose, or earning Margaret's respect as a goose herder lifts the geese's grudge.
 
 | Hunter | Wanted for | While you're wanted |
 |---|---|---|
@@ -1019,7 +1022,7 @@ remembers for the rest of the life.
 | 📋 The Bailiffs | The rude mural, or ignored debt letters and eviction notices | −1 on social rolls, +1 stress a day |
 | 📚 The Librarians | Running from a library fine of 1994 (and winning) | −1 on intelligence rolls, +1 stress a day |
 | 🦙 The Llama Cultists | Borrowing the sacred llama | −1 on happiness rolls, +1 stress a day |
-| 🪿 The Geese | The bread | −1 on health rolls, +1 stress a day |
+| 🪿 The Geese | The bread, or a terrible day with the goose referee or the goose intern | −1 on health rolls, +1 stress a day |
 
 **Ambushes**: every day you're wanted, each hunter has a **15%** chance
 to catch up with you, and the day's event is their ambush instead. You
@@ -1063,6 +1066,11 @@ kinds of event more likely.
 | Penelope's signed helmet | A natural 20 on helping the astronaut with her maths | +1 on intelligence rolls |
 | Chef Florian's apron | A natural 20 on cooking something incredible for the chef | +1 on happiness rolls; food disasters a bit likelier |
 | The golden idol | A natural 20 on talking to the boulder | +1 on happiness rolls; chase temptations a bit likelier |
+| Nan's knitted costume | A natural 20 on letting Nan knit your spider costume | +1 on social rolls; spider events a bit likelier |
+| Best in Show rosette | A natural 20 training for Best in Show, or a natural 20 on the agility course as a werewolf | +1 on happiness rolls; pet events a bit likelier |
+| Turbo mobility scooter | A natural 20 winning the village fête race on it | +1 on fitness rolls; sports and travel events a bit likelier |
+| Death's silver token | A natural 20 giving the Reaper directions | +1 on health rolls |
+| County Napping Open trophy | A natural 20 on the deep sleep title | +1 on happiness rolls |
 | Crown of Uncle Desmond | Finishing Uncle Desmond's board game (a natural 20 on "Play to win") | +1 on intelligence and social rolls; family chaos events a bit likelier |
 
 ### Life experiences 📖

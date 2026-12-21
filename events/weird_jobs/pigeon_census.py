@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"money": "+S", "intelligence": "+S"},
+            "sets": {"rep": {"council": "+1"}},
         },
         {
             "label": "Bribe them with bread",

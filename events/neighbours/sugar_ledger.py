@@ -1,0 +1,64 @@
+# The Sugar Ledger
+
+EVENT = {
+    "id": "neighbour_sugar_ledger",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "The Sugar Ledger",
+    "description": (
+        "Mrs Pettifer from number nine knocks and holds up a small leather "
+        "notebook. 'Eleven years ago,' she says, 'you borrowed a cup of "
+        "sugar.' She turns the page. 'There has been interest.'\n\n"
+        "The notebook lists every spoonful, in neat green ink. She has "
+        "brought a cup. It is a very small cup."
+    ),
+    "options": [
+        {
+            "label": "Pay it back in full",
+            "description": "A cup of sugar. And the interest.",
+            "critical_success": "You hand over a bag of fancy sugar and a lemon drizzle cake. Mrs Pettifer tears up, tears out the page and burns it on the doorstep.",
+            "success": "You repay the sugar and a little extra. She accepts, ticks the book and bakes you a flapjack.",
+            "mild_success": "She counts every grain, then declares the matter 'broadly settled'. You are still not allowed in her garden.",
+            "mild_failure": "She says the interest has compounded, and produces a second page. You pay a bit more.",
+            "failure": "You hand over a bag. She sniffs it and says it's 'not the same sugar'. The debt stays on the books.",
+            "critical_failure": "The sugar is the wrong kind, and so is the cake. She adds your name to the Book of Grievances, which you didn't know existed.",
+            "checks": {"money": 1, "social": 1},
+            "effects": {"money": "-S", "stress": "-M"},
+        },
+        {
+            "label": "Counter with your own ledger",
+            "description": "You've kept notes too.",
+            "critical_success": "Your ledger shows she owes you a ladder, three tea bags and a lawnmower. She laughs for the first time in years and calls it quits.",
+            "success": "Your records are thorough. After a long, polite glare, you both agree it cancels out.",
+            "mild_success": "You find two things she owes you. She finds three you owe her. You stalemate over tea.",
+            "mild_failure": "Your ledger is a back of an envelope. She takes it as an insult.",
+            "failure": "She reads your notes and finds a mistake in your sums. The debt goes up.",
+            "critical_failure": "She pulls out a second, older ledger. It goes back to 1987 and includes a spade. You are doomed.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "stress": "+XS"},
+        },
+        {
+            "label": "Invite her in for tea",
+            "description": "With sugar. Obviously.",
+            "critical_success": "Two hours later, the ledger is forgotten and she is telling stories about the street in the seventies. You've made a friend for life.",
+            "success": "Tea, a biscuit, and a surprisingly good gossip. She leaves with a smile and the ledger closed.",
+            "mild_success": "She drinks two cups and says nothing about the debt. You count that as a win.",
+            "mild_failure": "She spends the visit looking at your kitchen and writing things in her notebook.",
+            "failure": "She stirs in exactly one cup of sugar, and writes it down. 'For the record,' she says.",
+            "critical_failure": "She finds the sugar bowl is empty and adds a new line. You are now in debt to her for sugar you don't own.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+        },
+        {
+            "label": "Pretend you're not in",
+            "description": "Lie down below the window.",
+            "critical_success": "She leaves a note, 'Out of date, forget it', and a plate of scones. You are free and fed.",
+            "success": "Her footsteps fade. You emerge from behind the sofa, victorious and slightly dusty.",
+            "mild_success": "She tries the door twice, then goes away. You miss a call and feel a bit silly.",
+            "mild_failure": "You can see her face at the letterbox. She is writing in the notebook.",
+            "failure": "She knows you're in because your shoes are by the door. She leaves a loud note.",
+            "critical_failure": "She walks round to the back and taps on the kitchen window. You are lying on the floor eating crisps. She writes it down.",
+            "checks": {"fitness": 1},
+            "effects": {"stress": "-S", "social": "-S"},
+        },
+    ],
+}

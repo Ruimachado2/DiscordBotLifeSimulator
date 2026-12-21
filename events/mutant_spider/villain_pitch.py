@@ -49,7 +49,7 @@ EVENT = {
             "label": "Join him, just for the dental plan",
             "description": "Villainy has excellent benefits.",
             "critical_success": "The Beige Menace makes you his second in command, with a company car. You quietly spend the pay on a children's hospital.",
-            "success": "The money is good and the work is mostly painting things. You feel only a little guilty.",
+            "success": "The money is good and the work is mostly painting things, and it turns into a steady job. You feel only a little guilty.",
             "mild_success": "You get paid, but the uniform is itchy and the meetings go on for hours.",
             "mild_failure": "Your first job is to beige a library. You can't do it. He docks your wages.",
             "failure": "The Menace fires you on day one for wearing a red sock. You keep the guilt and none of the money.",
@@ -57,6 +57,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+L", "stress": "+M"},
             "failure_effects": {"social": "-M", "money": "-S"},
+            "sets": {"income": "+2"},
         },
         {
             "label": "Offer him a cup of tea and a chat",

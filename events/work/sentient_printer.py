@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The printer falls in love with you. It now refuses to print for anyone else, and HR wants a word about the 'relationship'.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "social": "+S"},
+            "sets": {"rep": {"appliances": "+1"}},
         },
         {
             "label": "Handwrite the whole report",
@@ -49,6 +50,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "stress": "-M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "sets": {"rep": {"appliances": "-1"}},
         },
         {
             "label": "Crawl inside to fix the jam",

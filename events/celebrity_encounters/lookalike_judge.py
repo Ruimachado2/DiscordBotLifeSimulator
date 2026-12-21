@@ -1,0 +1,70 @@
+# Judging the Lookalike Contest
+
+EVENT = {
+    "id": "celeb_lookalike_judge",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "Judging the Lookalike Contest",
+    "description": (
+        "A friend of a friend has roped you in to judge the pub's celebrity lookalike contest. "
+        "There are fourteen Elvises, one Gandalf and a man in a very good beard who insists "
+        "he's a famous actor's lookalike. The famous actor has just walked in and is looking "
+        "at him.\n\n"
+        "There is a rosette and a voucher for the winner. The actor is holding a pint and "
+        "making a worrying face."
+    ),
+    "options": [
+        {
+            "label": "Crown the actor's lookalike",
+            "description": "He looks the part. The real one can handle it.",
+            "critical_success": "The actor loves it. He takes a photo with his twin, buys you a pint and signs the rosette.",
+            "success": "The actor laughs and says 'he's better at it than I am'. The room cheers and you get a free pie.",
+            "mild_success": "The actor smiles politely but looks a bit sad about the beard. The room likes it, mostly.",
+            "mild_failure": "The lookalike is so pleased he cries. The actor says he has 'never looked that damp'.",
+            "failure": "The actor asks for a recount. The Elvises back him up and it turns into a rather tense sing-off.",
+            "critical_failure": "The actor says he's never seen this man before and demands to see his ID. The lookalike has none. Security arrives.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Pick the Gandalf",
+            "description": "Nobody can argue with a wizard.",
+            "critical_success": "Gandalf wins, bows and conjures a bunch of flowers from his sleeve. The room claps for five minutes and you feel quite magical.",
+            "success": "A popular choice. Gandalf says 'you shall not pass' to the bouncer and everyone cheers.",
+            "mild_success": "Gandalf wins, but several Elvises mutter. 'He's not even a person,' says one.",
+            "mild_failure": "Gandalf makes a speech that runs for twenty minutes and mentions hobbits more than once.",
+            "failure": "The Elvises call it a fix. There is a lot of hip-swivelling aggression that ends with a spilt pint.",
+            "critical_failure": "Gandalf takes the win seriously and declines to leave. He is still in the pub on Tuesday.",
+            "checks": {"intelligence": 1, "happiness": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Declare a fourteen-way tie",
+            "description": "All the Elvises are winners.",
+            "critical_success": "All fourteen sing 'Hound Dog' with you in the middle. It is the greatest night the pub has had since the flood.",
+            "success": "Fourteen Elvises each take home a tiny share of the voucher and love you for it.",
+            "mild_success": "The Elvises are pleased. Gandalf is not, and the beard man takes his rosette personally.",
+            "mild_failure": "Fourteen Elvises split a voucher for one pie. Nobody gets any pie.",
+            "failure": "The Elvises insist on a tiebreak. It lasts three hours and involves karaoke.",
+            "critical_failure": "The tie sets off a feud among the Elvises, who split into 'Young' and 'Vegas' factions. The pub takes sides.",
+            "checks": {"social": 1, "stress": -1},
+            "effects": {"social": "+S", "stress": "-S", "happiness": "+S"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Quietly slip out the back",
+            "description": "Not your contest. Not your Elvises.",
+            "critical_success": "You get home in time for a quiet cup of tea. You hear later that the night went without you, and very well.",
+            "success": "You leave unseen and the contest sorts itself out. You find a chip shop open and have a lovely supper.",
+            "mild_success": "You get out, mostly. Gandalf sees you leave and nods, the way wizards do.",
+            "mild_failure": "The back door is locked. You're stuck in the kitchen with the pie warmer for twenty minutes.",
+            "failure": "You leave the rosette in your pocket. The contest has no winner, and you receive a stern text.",
+            "critical_failure": "You leave through the wrong door and come out on stage. The Elvises take it as a cue.",
+            "checks": {"stress": -1},
+            "difficulty": "easy",
+            "effects": {"stress": "-S", "happiness": "+XS"},
+            "failure_effects": {"social": "-S"},
+        },
+    ],
+}
