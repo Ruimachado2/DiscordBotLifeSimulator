@@ -45,6 +45,7 @@ EVENT = {
             ),
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "happiness": "+S", "money": "-L"},
+            "sets": {"rep": {"council": "+1"}},
         },
         {
             "label": "Take it to the United Councils",
@@ -80,6 +81,7 @@ EVENT = {
             ),
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+L", "intelligence": "+M", "happiness": "+M"},
+            "sets": {"rep": {"council": "+1"}},
         },
         {
             "label": "Declare your car independent",
@@ -112,6 +114,7 @@ EVENT = {
             ),
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},
+            "sets": {"rep": {"appliances": "+1"}},
         },
         {
             "label": "Hide in the bakery",

@@ -36,6 +36,7 @@ EVENT = {
             "critical_failure": "Clive gets a girlfriend, a mortgage statement called Sandra. They're very loud.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "sets": {"flags": ["clive_friend"]},
         },
         {
             "label": "Feed him to the shredder",

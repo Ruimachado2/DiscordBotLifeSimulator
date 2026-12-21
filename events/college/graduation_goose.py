@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_graduation_goose",
     "stages": ["young_adult"],
+    "sets": {"experiences": ["degree"]},
     "title": "The Graduation Goose",
     "description": (
         "It's graduation day. You're in a gown and a silly hat, your family "

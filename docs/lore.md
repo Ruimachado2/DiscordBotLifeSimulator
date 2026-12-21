@@ -12,6 +12,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The Gym Chads](#the-gym-chads)
 - [The frogs and the vampires](#the-frogs-and-the-vampires)
 - [The council and the neighbours](#the-council-and-the-neighbours)
+- [The librarians](#the-librarians)
 - [The man in the bunny suit](#the-man-in-the-bunny-suit)
 - [The porcelain clown](#the-porcelain-clown)
 - [Pib](#pib)
@@ -67,6 +68,12 @@ The ordinary powers in town, and no less strange for it. The council runs on
 forms, fines and jury duty, sometimes with a swan on the jury. The neighbours
 see everything: there's a llama on one roof, and a nosy neighbour who always
 knows.
+
+## The librarians
+
+Soft shoes, laminated cards and a very long memory. They want one book back,
+and it's about moss. Nobody has ever heard them raise their voices, and nobody
+wants to be the first.
 
 ## The man in the bunny suit
 

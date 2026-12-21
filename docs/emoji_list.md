@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-312 uses of 175 different emojis, 74 of them used in more than one place.
+318 uses of 178 different emojis, 77 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -65,12 +65,15 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🤝 | 2 | EMOJI › STANDING (engine/data/emojis.py)<br>PORTRAITS › friend "your best friend" (engine/data/portraits.py) |
 | 🏛️ | 2 | EMOJI › STANDING_AFTER_MENU (engine/data/emojis.py)<br>EMOJI › HALL_OF_LIVES (engine/data/emojis.py) |
 | 🧾 | 2 | EMOJI › DAILY_LIFE (engine/data/emojis.py)<br>EMOJI › RENT (engine/data/emojis.py) |
+| 🎓 | 2 | EMOJI › ACADEMICS (engine/data/emojis.py)<br>EXPERIENCES › degree "Has a degree" (engine/data/experiences.py) |
 | 👪 | 2 | EMOJI › FAMILY (engine/data/emojis.py)<br>FEARS › family "Dreads family gatherings" (engine/data/wishes.py) |
 | 💞 | 2 | EMOJI › PARTNER (engine/data/emojis.py)<br>PORTRAITS › partner "your partner" (engine/data/portraits.py) |
 | 🏃 | 2 | EMOJI › ACTIVITY (engine/data/emojis.py)<br>PERSONALITY › active (engine/data/personality.py) |
+| 🪦 | 2 | EMOJI › GRAVE (engine/data/emojis.py)<br>EXPERIENCES › declared_dead "Was officially dead" (engine/data/experiences.py) |
 | 🏅 | 2 | EMOJI › VOTER_AWARDS (engine/data/emojis.py)<br>EXPERIENCES › ran_a_10k "Has run a 10K" (engine/data/experiences.py) |
 | 👶 | 2 | EMOJI › NEW_LIFE (engine/data/emojis.py)<br>WANTS › baby "Wants a baby" (engine/data/wishes.py) |
 | 🌟 | 2 | EMOJI › BEST_MOMENT (engine/data/emojis.py)<br>WANTS › celebrity "Wants to meet a celebrity" (engine/data/wishes.py) |
+| 🛸 | 2 | EXPERIENCES › saucer_pilot "Can fly a saucer" (engine/data/experiences.py)<br>WANTS › weird "Wants something truly strange to happen" (engine/data/wishes.py) |
 | 📋 | 2 | FACTIONS › council "The Council" (engine/data/factions.py)<br>HUNTERS › bailiffs "The Bailiffs" (engine/data/wanted.py) |
 | 🍞 | 2 | FACTIONS › appliances "The Appliances" (engine/data/factions.py)<br>PORTRAITS › crumbles "Crumbles" (engine/data/portraits.py) |
 | 🦙 | 2 | FACTIONS › cult "The Cult of the Lesser Llama" (engine/data/factions.py)<br>HUNTERS › cult "The Llama Cultists" (engine/data/wanted.py) |
@@ -222,7 +225,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | ❤️ | EMOJI › HEALTH |  |  | ×2 |
 | 💪 | EMOJI › FITNESS |  |  | ×3 |
 | 🧠 | EMOJI › INTELLIGENCE |  |  | ×5 |
-| 🎓 | EMOJI › ACADEMICS |  |  |  |
+| 🎓 | EMOJI › ACADEMICS |  |  | ×2 |
 | 💼 | EMOJI › JOB_PERFORMANCE |  |  | ×4 |
 | 👥 | EMOJI › SOCIAL |  |  |  |
 | 💰 | EMOJI › MONEY |  |  | ×4 |
@@ -257,7 +260,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🏃 | EMOJI › ACTIVITY |  |  | ×2 |
 | 🚪 | EMOJI › MENU_LEAVE |  |  |  |
 | ⚠️ | EMOJI › ALWAYS_COSTS |  |  | ×4 |
-| 🪦 | EMOJI › GRAVE |  |  |  |
+| 🪦 | EMOJI › GRAVE |  |  | ×2 |
 | 🆕 | EMOJI › DEATH_NEW |  |  |  |
 | 💀 | EMOJI › DEATH_SEEN |  |  | ×3 |
 | 🏆 | EMOJI › LIFE_SCORE |  |  | ×3 |
@@ -289,6 +292,11 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 |---|---|---|---|---|
 | 🚗 | EXPERIENCES › driving | Can drive |  |  |
 | 🏅 | EXPERIENCES › ran_a_10k | Has run a 10K |  | ×2 |
+| 🎓 | EXPERIENCES › degree | Has a degree |  | ×2 |
+| 🧳 | EXPERIENCES › travelled | Has seen the world |  |  |
+| 🪦 | EXPERIENCES › declared_dead | Was officially dead |  | ×2 |
+| 🛸 | EXPERIENCES › saucer_pilot | Can fly a saucer |  | ×2 |
+| 🤹 | EXPERIENCES › juggling | Can juggle on a unicycle |  |  |
 
 ### engine/data/factions.py
 
@@ -464,6 +472,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🛒 | HUNTERS › shopkeeper › closed_text | 🛒 The shopkeeper is waiting behind the till with a very large stick. No shopping until you're no longer wanted. |  | ×3 |
 | 📋 | HUNTERS › bailiffs | The Bailiffs |  | ×2 |
 | 🦙 | HUNTERS › cult | The Llama Cultists |  | ×2 |
+| 📚 | HUNTERS › librarians | The Librarians |  |  |
 | 🪿 | HUNTERS › geese | The Geese |  | ×2 |
 
 ### engine/data/wishes.py
@@ -483,7 +492,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💡 | WANTS › genius | Wants to invent something brilliant |  | ×2 |
 | 🌟 | WANTS › celebrity | Wants to meet a celebrity | 🎬 | ×2 |
 | 🍷 | WANTS › good_night_out | Wants a brilliant night with friends | 🎉 |  |
-| 🛸 | WANTS › weird | Wants something truly strange to happen |  |  |
+| 🛸 | WANTS › weird | Wants something truly strange to happen |  | ×2 |
 | 🪿 | FEARS › animals | Afraid of animals (especially geese) |  | ×2 |
 | 👻 | FEARS › ghosts | Afraid of ghosts |  | ×3 |
 | 😳 | FEARS › embarrassment | Terrified of being embarrassed online |  | ×2 |

@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Try to steal him",
             "description": "He's sitting on your feet. Technically he stole you.",
-            "critical_success": "He jumps into your bag willingly. Then he tells his followers (somehow) that he's 'living my best life'. Nobody presses charges.",
+            "critical_success": "He jumps into your bag willingly. Then he tells his followers (somehow) that he's 'living my best life'. Nobody presses charges, and Sir Waffles moves in.",
             "success": "You get to the bus stop before they catch you. Sir Waffles looks proud of you.",
             "mild_success": "You make it as far as the ice cream van. It was a lovely ninety seconds.",
             "mild_failure": "His assistants rugby-tackle you into a flowerbed. Sir Waffles films it, somehow.",
@@ -53,6 +53,7 @@ EVENT = {
             "effects": {"happiness": "+L"},
             "failure_effects": {"money": "-M", "stress": "+M"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "critical_success_sets": {"pets": "+1"},
         },
         {
             "label": "Give him back politely",

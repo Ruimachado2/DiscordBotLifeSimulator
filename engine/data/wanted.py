@@ -29,7 +29,7 @@ HUNTERS: dict[str, Hunter] = {
         "closes": "shop",
         "closed_text": "🛒 The shopkeeper is waiting behind the till with a very large stick. No shopping until you're no longer wanted.",
     },
-    # The council's own heavies, after the rude mural.
+    # The council's own heavies, after the rude mural or an ignored eviction notice.
     "bailiffs": {
         "name": "The Bailiffs",
         "emoji": "📋",
@@ -38,6 +38,12 @@ HUNTERS: dict[str, Hunter] = {
     "cult": {
         "name": "The Llama Cultists",
         "emoji": "🦙",
+    },
+    # The college librarians, after the 1994 library fine
+    # (events/college/library_fine.py).
+    "librarians": {
+        "name": "The Librarians",
+        "emoji": "📚",
     },
     # The geese, after the bread.
     "geese": {

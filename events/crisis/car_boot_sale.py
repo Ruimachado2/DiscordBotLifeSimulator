@@ -65,7 +65,7 @@ EVENT = {
             "label": "Cancel the gym and the season ticket",
             "description": "Ring the call centres. Be strong.",
             "critical_success": "Both call centres say yes at once, and the gym even refunds last month. The monthly payments stop.",
-            "success": "After forty minutes of hold music, both are cancelled. The money stops leaving every day.",
+            "success": "After forty minutes of hold music, both are cancelled. The money stops leaving every day. Big Winston sends a very sad, very kind text.",
             "mild_success": "You get through, eventually, and cancel everything. The hold music will haunt you, but it's done.",
             "mild_failure": "The gym says you can only cancel in person, on the third Tuesday, by pigeon. You keep paying.",
             "failure": "The season ticket office talks you into staying 'for the team'. You keep paying for both.",
@@ -74,7 +74,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
-            "sets": {"flags": ["-item_gym", "-item_season_ticket"]},
+            "sets": {"flags": ["-item_gym", "-item_season_ticket"], "rep": {"gym_chads": "-2"}},
         },
         {
             "label": "Sell some old bits and bobs",

@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Cook something incredible",
             "description": "Wing it with total confidence.",
-            "critical_success": "Your cheese on toast earns three stars, a book deal and a standing ovation from the lobster. Florian asks to be your apprentice.",
+            "critical_success": "Your cheese on toast earns three stars, a book deal and a standing ovation from the lobster. Florian asks to be your apprentice and gives you his scorched apron.",
             "success": "You make cheese on toast with a garnish of one leaf. The judges call it 'brave, honest, revolutionary'. Florian weeps and offers you a restaurant.",
             "mild_success": "The judges like it, but say it 'tastes faintly of blowtorch'. Florian offers you a market stall, not a restaurant.",
             "mild_failure": "Your toast is burnt on one side and frozen on the other. The judges are polite. Florian sighs into a tea towel.",
@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "You blowtorch the judges' table, the lobster tank and Florian's eyebrows. The episode is banned in three countries.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"money": "+S", "happiness": "+M", "social": "+M"},
+            "critical_success_sets": {"flags": ["item_florian_apron"]},
         },
         {
             "label": "Free the lobster",

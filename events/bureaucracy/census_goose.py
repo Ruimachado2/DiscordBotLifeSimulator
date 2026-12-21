@@ -52,6 +52,7 @@ EVENT = {
             "critical_failure": "It eats your passport, your bank card and the only photo of your nan. Then it leaves without filling anything in.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "sets": {"rep": {"council": "+1"}},
         },
         {
             "label": "Pretend nobody lives here",
@@ -64,6 +65,7 @@ EVENT = {
             "critical_failure": "It reports your house as empty. The council moves a new family in while you're still in it.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "money": "+XS"},
+            "sets": {"rep": {"council": "-1"}},
         },
     ],
 }

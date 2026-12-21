@@ -23,8 +23,8 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-M"},
-            "sets": {"cast": {"neighbour": "+1"}},
-            "failure_sets": {"cast": {"neighbour": "-1"}},
+            "sets": {"cast": {"neighbour": "+1"}, "rep": {"neighbours": "+1"}},
+            "failure_sets": {"cast": {"neighbour": "-1"}, "rep": {"neighbours": "-1"}},
         },
         {
             "label": "Feed them juicy gossip",
@@ -38,8 +38,8 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"social": "-M", "stress": "+S"},
-            "sets": {"cast": {"neighbour": "+2"}},
-            "failure_sets": {"cast": {"neighbour": "-2"}},
+            "sets": {"cast": {"neighbour": "+2"}, "rep": {"neighbours": "+1"}},
+            "failure_sets": {"cast": {"neighbour": "-2"}, "rep": {"neighbours": "-1"}},
         },
         {
             "label": "Start a rival newsletter",
@@ -53,7 +53,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "money": "-S"},
             "failure_effects": {"stress": "+S"},
-            "sets": {"cast": {"neighbour": "-2"}},
+            "sets": {"cast": {"neighbour": "-2"}, "rep": {"neighbours": "-1"}},
             "failure_sets": {"cast": {"neighbour": "-1"}},
         },
         {

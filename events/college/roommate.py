@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "They hear 'ground rules' as a party theme and throw a Rules Party in your honour. It goes on until Tuesday.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-M"},
+            "sets": {"flags": ["best_friend"]},
         },
         {
             "label": "Complain to the housing office",
@@ -42,10 +43,12 @@ EVENT = {
             "success": "You become the most popular person in the building.",
             "mild_success": "You're popular now, but someone new sleeps in your bed every night and they all call you 'mate'.",
             "mild_failure": "You last until midnight, then spend the rest of the night trying to sleep in the bath.",
-            "failure": "You fall behind on coursework and feel terrible every morning.",
+            "failure": "You fall behind on coursework, your report card suffers and you feel terrible every morning.",
             "critical_failure": "You wake up on the roof in someone else's shoes, ten minutes before a lecture, with no idea which building you're on.",
             "checks": {"social": 1, "health": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "failure_effects": {"academics": "-S", "stress": "+S"},
+            "failure_sets": {"flags": ["mood_hungover"]},
         },
         {
             "label": "Move out",

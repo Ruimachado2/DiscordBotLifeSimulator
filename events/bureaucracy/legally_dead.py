@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "admin_legally_dead",
+    "sets": {"experiences": ["declared_dead"]},
     "title": "Officially Deceased",
     "description": (
         "A letter arrives from the Department of Records offering its "

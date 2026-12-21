@@ -18,6 +18,7 @@ EVENT = {
             "critical_failure": "You go the wrong way round the Moon roundabout into oncoming traffic. Everybody beeps. You fail.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "happiness": "+M"},
+            "sets": {"experiences": ["saucer_pilot"]},
         },
         {
             "label": "Try the loop-the-loop",
