@@ -1,0 +1,69 @@
+# The Heat Level
+
+EVENT = {
+    "id": "date_curry_heat_level",
+    "stages": ["teen", "young_adult", "adult"],
+    "conditions": {"partner": "single"},
+    "title": "The Heat Level",
+    "description": (
+        "Your date wants to share a curry. At the counter, the waiter asks how "
+        "spicy you would like it, on a scale of one to 'ask the chef'.\n\n"
+        "Your date says 'medium' very quickly, and glances at you. You have a "
+        "sense this is a test, and that you have not been given the syllabus."
+    ),
+    "options": [
+        {
+            "label": "Say 'medium' with confidence",
+            "description": "Match them. Look chilled.",
+            "critical_success": "It is exactly right. You both go back for seconds and agree this is a sign.",
+            "success": "A pleasant glow and a good conversation, with only a little sweat.",
+            "mild_success": "It's a bit hotter than expected, but you smile through it.",
+            "mild_failure": "It is not medium. Whoever decided that was an optimist.",
+            "failure": "Your nose runs, your eyes stream and you say 'lovely' in a very high voice.",
+            "critical_failure": "You choke so hard on a chilli that the waiter brings a jug of milk and a cushion.",
+            "checks": {"health": 1, "social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"health": "-XS", "social": "-S"},
+        },
+        {
+            "label": "Go for the hottest on the menu",
+            "description": "Show them who you are.",
+            "critical_success": "You finish it without a flinch. Your date is stunned, and so are you.",
+            "success": "You sweat through it heroically, and your date slow-claps.",
+            "mild_success": "You finish about half, and call that a draw.",
+            "mild_failure": "You tap out after four forkfuls, and make a face you will remember.",
+            "failure": "You weep openly, and the waiter pats your shoulder.",
+            "critical_failure": "You need to lie on the floor of the toilets for a bit, and your date comes to check on you.",
+            "checks": {"health": 1, "stress": -1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"health": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Admit you have a weak tongue",
+            "description": "Ask for the mildest, and a lot of rice.",
+            "critical_success": "Your date admits they hate spice too, and you both order a korma and laugh until the poppadoms arrive.",
+            "success": "They are relieved. You share a mild curry and a cheerful moment.",
+            "mild_success": "They nod politely, and quietly add a little chilli to their half.",
+            "mild_failure": "They look disappointed for a flicker, then recover.",
+            "failure": "They tell a long story about a man who ate a Carolina Reaper, and it's clearly aimed at you.",
+            "critical_failure": "The waiter announces 'one mild korma for the baby' to the whole restaurant.",
+            "checks": {"social": 1, "stress": -1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+            "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Order four dishes and share them all",
+            "description": "Heat levels are just a suggestion.",
+            "critical_success": "The table groans, everyone loves everything and your date says it's the nicest meal in months.",
+            "success": "It is a feast. You each find a favourite, and you split the leftovers.",
+            "mild_success": "Too much food, but a lovely mess.",
+            "mild_failure": "Two of the dishes arrive nuclear, and the table smells of a battle.",
+            "failure": "The bill is longer than the menu, and the conversation is shorter.",
+            "critical_failure": "You order a fifth dish by pointing at a stranger's plate, and a stranger is angry.",
+            "checks": {"social": 1, "money": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"money": "-S", "stress": "+S"},
+        },
+    ],
+}
