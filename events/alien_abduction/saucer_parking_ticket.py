@@ -1,0 +1,63 @@
+# A saucer parked across the drive gets a parking ticket
+
+EVENT = {
+    "id": "alien_saucer_parking_ticket",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "Double Yellow Lines, Triple Yellow Moons",
+    "description": (
+        "A saucer is hovering across the end of your drive, right over the dropped "
+        "kerb, so your car can't get out. It's very quiet and very shiny. "
+        "Somebody has already tucked a parking ticket under one of its landing legs.\n\n"
+        "You're running late, and the ticket is in your handwriting. You didn't write it."
+    ),
+    "options": [
+        {
+            "label": "Knock on the hull and ask politely",
+            "description": "People respond to good manners.",
+            "critical_success": "A hatch opens and an embarrassed alien, tray of tea in hand, apologises, moves the saucer and gives you a free fortnight of tailwinds on your commute.",
+            "success": "A small hatch opens, an apology floats out, and the saucer lifts away with a cheerful wobble. You get to work on time.",
+            "mild_success": "Someone inside says 'two minutes', and it's eleven. But it does go, and you only get a little cross.",
+            "mild_failure": "The hatch opens, someone looks at you, closes it again, and the saucer stays exactly where it is for a bit longer.",
+            "failure": "A voice says 'blue badge' very firmly. You haven't got one and you aren't sure what theirs looks like.",
+            "critical_failure": "The saucer hums back at you in a rude register. A traffic warden turns up and gives you a ticket, too.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-S", "social": "+S"},
+        },
+        {
+            "label": "Take the bus",
+            "description": "Not worth the argument.",
+            "critical_success": "The bus is empty, warm and on time, and you sit at the front and read the whole way. It's the nicest commute in months.",
+            "success": "The bus comes right away and you actually enjoy the ride. By the time you're back, the saucer has gone.",
+            "mild_success": "The bus is a bit packed but it gets you there. You're only a few minutes late.",
+            "mild_failure": "The bus is delayed, and the driver blames 'something shiny on Maple Road'. You are very late indeed.",
+            "failure": "You're stuck behind the same saucer's other saucer on the bus route. It is a long morning.",
+            "critical_failure": "The bus is cancelled and you stand at the stop for an hour. A saucer hovers overhead, almost looking sorry.",
+            "checks": {"stress": -1, "happiness": 1},
+            "effects": {"stress": "+XS", "fitness": "+XS"},
+        },
+        {
+            "label": "Add a second ticket",
+            "description": "Fight bureaucracy with bureaucracy.",
+            "critical_success": "Your ticket is so official that the saucer pays it on the spot, in coins that turn out to be real. You get a refund of your own, plus a bit extra.",
+            "success": "The saucer pays up and leaves, and your stern note sits on the windscreen for a week. You feel powerful.",
+            "mild_success": "The saucer shuffles off with your ticket stuck to its side. A fair compromise, and you're only slightly late.",
+            "mild_failure": "Your ticket is the wrong form. A small arm reaches out, takes it, and returns it marked 'try again'.",
+            "failure": "The saucer issues you a counter-ticket for 'obstructing a landing zone'. It is more official than yours.",
+            "critical_failure": "A swarm of tiny forms descends on you from the saucer. You spend the whole day filling them in, with a pen that runs out.",
+            "checks": {"intelligence": 1},
+            "effects": {"money": "+S", "stress": "+XS"},
+        },
+        {
+            "label": "Wait it out with a cuppa",
+            "description": "It'll move eventually.",
+            "critical_success": "While you wait, an alien comes out and shares a flask of something warm and unnameable. It's the best tea you've ever had, and you've both agreed on all the football.",
+            "success": "You finish a brew and half a biscuit. The saucer drifts off quietly, as if embarrassed.",
+            "mild_success": "It takes the whole morning, but you read half a book and eat two biscuits. It's quite calming, really.",
+            "mild_failure": "The saucer doesn't move for hours, so you take a sick day. The tea goes cold and you get bored.",
+            "failure": "The saucer finally leaves at dusk. You've missed the whole day, and your boss doesn't buy 'a UFO'.",
+            "critical_failure": "The saucer stays overnight. In the morning it has a parking ticket again, and so do you.",
+            "checks": {"stress": -1, "happiness": 1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+        },
+    ],
+}

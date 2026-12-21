@@ -1,0 +1,62 @@
+# The Fun Run in a Banana Suit
+
+EVENT = {
+    "id": "sport_fun_run_banana",
+    "stages": ["teen", "young_adult", "adult"],
+    "title": "The Fun Run in a Banana Suit",
+    "description": (
+        "You signed up for the charity fun run. You did not realise the fancy dress was compulsory, or that the only suit left was a six-foot banana.\n\n"
+        "It is warm, you cannot see your feet, and three runners dressed as strawberries have started calling you 'Boss'."
+    ),
+    "options": [
+        {
+            "label": "Run the whole thing",
+            "description": "Five kilometres of fruit.",
+            "critical_success": "You cross the line first in the fancy dress category and are carried round the field on the shoulders of three strawberries.",
+            "success": "You finish with a respectable time and a sticky sort of pride. A child asks for your autograph.",
+            "mild_success": "You finish well down the field, sweating inside your fruit. The medal is made of chocolate.",
+            "mild_failure": "You finish, but the suit sticks to you so thoroughly that it takes two marshals to peel it off.",
+            "failure": "You overheat at the three-kilometre mark and have to be fanned by a man dressed as a satsuma.",
+            "critical_failure": "You collapse at the finish line into a very soft heap. A man films it, and it is on the radio by teatime.",
+            "checks": {"fitness": 1, "health": 1},
+            "effects": {"happiness": "+M", "health": "-XS", "fitness": "+S"},
+        },
+        {
+            "label": "Walk with the strawberries",
+            "description": "No rush. Plenty of chat.",
+            "critical_success": "You and the strawberries chat the whole way round and form a firm friendship, a group chat and a plan for next year.",
+            "success": "A pleasant stroll in good company. The strawberries share their jelly babies.",
+            "mild_success": "You walk and talk, though one strawberry keeps going on about their bunions.",
+            "mild_failure": "The strawberries speed up and leave you behind with a man dressed as a carrot.",
+            "failure": "You walk the wrong way round the course and meet the leaders head-on.",
+            "critical_failure": "You wander off the course and end up at a garden centre, where a woman asks if the banana is for sale.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"social": "+M", "stress": "-XS"},
+        },
+        {
+            "label": "Ask the crowd for sponsorship as you go",
+            "description": "A banana with a bucket.",
+            "critical_success": "The crowd loves you. By the finish your bucket is so full that the charity sends a van.",
+            "success": "A good number of people put coins in your bucket. The charity thanks you with a pen.",
+            "mild_success": "You collect a modest sum, mostly in copper, plus one button.",
+            "mild_failure": "The bucket has a hole in it and leaves a trail of coins behind you like a very slow slot machine.",
+            "failure": "A seagull steals the bucket, the coins and a fair part of your dignity.",
+            "critical_failure": "You are mistaken for an official collector for a different charity. The real one files a complaint.",
+            "checks": {"social": 1, "happiness": 1},
+            "effects": {"social": "+S", "happiness": "+S", "money": "+XS"},
+        },
+        {
+            "label": "Take the suit off and go home",
+            "description": "Enough bananas for one day.",
+            "critical_success": "You slip away to a cafe, order a large breakfast and are given a round of applause by a table of cyclists.",
+            "success": "You take the suit off in a bush, put it back on the hook and go home a free person.",
+            "mild_success": "You get out of the suit, but the zip jams halfway and you go home looking like a half-peeled fruit.",
+            "mild_failure": "The suit is returned late and you pay a pound for the privilege.",
+            "failure": "The charity phones to ask where its banana is. It is, in fact, in your hallway.",
+            "critical_failure": "You leave the suit on a bench. It is found by a local paper, which prints a call for the 'missing banana hero'.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-S", "money": "-XS"},
+        },
+    ],
+}

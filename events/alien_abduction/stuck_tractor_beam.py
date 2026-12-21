@@ -1,0 +1,64 @@
+# A tractor beam gets stuck on over the garden
+
+EVENT = {
+    "id": "alien_stuck_tractor_beam",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "Beam Me Out of This Garden",
+    "description": (
+        "A pale shaft of light has been shining on your back garden since breakfast. "
+        "It has lifted the washing line, two gnomes and a very surprised hen. "
+        "Everything is slowly rotating about a foot off the ground.\n\n"
+        "High above, an apologetic voice says: 'Sorry, it's jammed. Have you tried "
+        "turning it off and on again?'"
+    ),
+    "options": [
+        {
+            "label": "Stand in it and enjoy the float",
+            "description": "It's weirdly relaxing.",
+            "critical_success": "You hover for an hour, utterly at peace. You come down with your back cured, your mind clear and a feeling that you finally understand ducks.",
+            "success": "You drift gently for a while and come down feeling lighter than you have in years. The gnomes are jealous.",
+            "mild_success": "It's pleasant for ten minutes. Then you realise you're rotating, and the gnomes have more control than you.",
+            "mild_failure": "You float up nicely, then the beam flickers and drops you in the compost bin, still very relaxed.",
+            "failure": "The beam sets you down on the hen's side of the garden. The hen has views about this and pecks you for ten minutes.",
+            "critical_failure": "You float in the beam until you feel sick, then stay floating for two more hours because nobody can reach the switch. You miss your dinner and most of your dignity.",
+            "checks": {"health": 1},
+            "effects": {"happiness": "+M", "health": "+XS"},
+        },
+        {
+            "label": "Shout up some troubleshooting tips",
+            "description": "You've fixed the router before. How different can it be?",
+            "critical_success": "Your advice works at once and the beam clicks off. The voice sends down a small gift basket and the washing line sets itself neatly back up.",
+            "success": "After a few attempts at 'have you tried the little button' the beam switches off. Your washing lands neatly in the hydrangea.",
+            "mild_success": "The beam goes off. Your washing comes down unevenly, one sock still missing, but nothing is broken.",
+            "mild_failure": "You shout for twenty minutes. The voice says 'Right. Right. Yes. Mm.' then puts you on hold. Music plays out of the sky.",
+            "failure": "Your advice makes the beam turn pink and drop the gnomes from some height. Both are fine, which is more than you can say for the lawn.",
+            "critical_failure": "The beam reverses, pulls the hen up to the ship and returns her wearing a tiny hat. Everyone is calm about it, except the hen.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-M", "social": "+XS"},
+        },
+        {
+            "label": "Hang the rest of the washing in the beam",
+            "description": "Free tumble dryer.",
+            "critical_success": "The beam dries everything in minutes and presses it, folded, into a neat pile. Even your socks match. You take this as a sign.",
+            "success": "Everything comes out dry, soft and smelling faintly of ozone. You save a lot on the energy bill this month.",
+            "mild_success": "Most of it comes out dry. One shirt now glows slightly in the dark, but it's a nice glow.",
+            "mild_failure": "Half the washing dries and half goes up out of sight. You never find out where. It's the better half.",
+            "failure": "The beam dries your clothes so hard they're stiff as cardboard. Your jeans can now stand up on their own.",
+            "critical_failure": "The whole lot vanishes into the sky. A single sock comes back that evening with a polite note and a burn mark.",
+            "checks": {"intelligence": 1, "happiness": 1},
+            "effects": {"money": "+S", "stress": "-S"},
+        },
+        {
+            "label": "Ring the council",
+            "description": "There must be a form.",
+            "critical_success": "A very efficient officer arrives within the hour with a clipboard and a long stick, and the beam is gone. You are given a certificate and a hi-vis vest.",
+            "success": "The council says it's 'a matter for environmental health' and sends someone. They switch it off with a stern look.",
+            "mild_success": "You are put through to six departments. In the end the beam runs out of power by itself and you have all the paperwork.",
+            "mild_failure": "The council says it's 'not their beam'. They give you a reference number for it all the same.",
+            "failure": "The call handler asks whether you've considered not having a garden. You hang up and sit down in the shed.",
+            "critical_failure": "The council sends a letter saying the beam is a 'structure' needing planning permission, with a fine of fourteen pounds. It's backdated.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+    ],
+}

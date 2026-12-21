@@ -1,0 +1,61 @@
+# Split the Bill
+
+EVENT = {
+    "id": "money_split_the_bill",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "Split the Bill",
+    "description": (
+        "The dinner is over, the plates are cleared and a friend called Marguerite has produced a calculator. She has highlighted every single item.\n\n"
+        "'You had the olives,' she says, 'and the second bread basket. I did not have the second bread basket.'"
+    ),
+    "options": [
+        {
+            "label": "Argue the bread",
+            "description": "The bread was a communal bread. It is in the spirit of dinner.",
+            "critical_success": "Your speech on communal bread is so moving that Marguerite pays for the whole table and thanks you for the perspective.",
+            "success": "You win the bread debate and the bill is split evenly. Marguerite says she will 'let it go' for now.",
+            "mild_success": "The bread goes to a vote and ends in a draw. You pay a bit less, and so does everyone else.",
+            "mild_failure": "The bread is split by weight, and a waiter has to fetch the scales. It takes twenty minutes.",
+            "failure": "You lose the argument, pay the full bread and are told the olives were also 'extra'.",
+            "critical_failure": "The bread argument escalates and the restaurant asks you to leave. You are charged for the basket on your way out.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"money": "+S", "social": "+S"},
+        },
+        {
+            "label": "Pay the lot and be done",
+            "description": "Peace is worth more than a pound or two.",
+            "critical_success": "Your generosity is noticed. A friend slips you the money in secret later, and Marguerite sends a card with an apology and a cheque.",
+            "success": "You pay the whole bill with a flourish. Everyone is delighted, and you get a lot of hugs and some vague promises.",
+            "mild_success": "You pay the lot and somebody promises to pay you back. It is mostly sincerity.",
+            "mild_failure": "You pay the lot, then notice you paid for a dessert nobody ate. A waiter is sympathetic.",
+            "failure": "You pay the lot and no one mentions it again. Marguerite orders a second pudding on your way out.",
+            "critical_failure": "You pay the lot, tip generously, then realise the card machine charged you twice. The refund will take six to eight weeks.",
+            "checks": {"money": 1},
+            "effects": {"social": "+M", "stress": "-S", "money": "-S"},
+        },
+        {
+            "label": "Pay for your own and not a penny more",
+            "description": "You had a soup. You will pay for the soup.",
+            "critical_success": "The waiter says yours is the first honest bill in a year and gives you a small free mint. Marguerite pays your part for a laugh.",
+            "success": "You pay precisely for the soup and leave a small, fair tip. It all feels clean and lovely.",
+            "mild_success": "Your soup is counted, plus half of the bread, as a compromise. You can live with it.",
+            "mild_failure": "The waiter adds the table's service charge to your soup. It is a very expensive soup.",
+            "failure": "Your soup is somehow more than the steak. You pay, with an air of confusion.",
+            "critical_failure": "The till rounds your soup up to an unreasonable amount. You are given a lecture on 'rounding' by management.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+        },
+        {
+            "label": "Go to the loo and never return",
+            "description": "A classic. Rarely a good one.",
+            "critical_success": "You slip out of a side door and find a tenner on the pavement. By the time you get home Marguerite has already paid.",
+            "success": "You hide for ten minutes, and the bill gets settled without you. Marguerite never raises it.",
+            "mild_success": "You hide in the toilet until the bill is paid. Everyone politely pretends not to know.",
+            "mild_failure": "You are spotted climbing out of the window. Marguerite is eating a pudding and looks disappointed.",
+            "failure": "The door is locked from outside. You are found by the cleaner an hour later, and the bill is waiting.",
+            "critical_failure": "You hide so well that the restaurant closes with you inside. The bill grows with an overnight charge you never agreed to.",
+            "checks": {"fitness": 1, "stress": -1},
+            "effects": {"money": "+S", "stress": "+XS"},
+        },
+    ],
+}

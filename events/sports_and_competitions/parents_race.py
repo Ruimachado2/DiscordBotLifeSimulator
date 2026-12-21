@@ -1,0 +1,62 @@
+# The Parents' Race
+
+EVENT = {
+    "id": "sport_parents_race",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "The Parents' Race",
+    "description": (
+        "It is sports day at the primary school, and the headteacher has announced a parents' race on a whim. You were only here for the cake.\n\n"
+        "A man in proper running shoes is stretching next to you. He is doing lunges. He has a stopwatch."
+    ),
+    "options": [
+        {
+            "label": "Run it properly",
+            "description": "Sprint. Elbows out.",
+            "critical_success": "You cross the line first by a full body length. The children chant your name and the man with the stopwatch asks if you have ever considered coaching.",
+            "success": "You win by a nose, a shoe and a bit of pride. You are given a sticker and a very small medal.",
+            "mild_success": "You come third and nobody is injured. You are given a sticker that says 'Well Done Grown-Up'.",
+            "mild_failure": "You pull a muscle in the first ten metres and finish the race limping and smiling.",
+            "failure": "Your shoelace comes undone at full speed. You finish last, on your hands, to a round of polite clapping.",
+            "critical_failure": "You trip over the egg-and-spoon lane and flatten the whole reception class's eggs. A very small child gives you a very long stare.",
+            "checks": {"fitness": 1, "health": 1},
+            "effects": {"happiness": "+M", "health": "-XS", "fitness": "+XS"},
+        },
+        {
+            "label": "Jog at the back",
+            "description": "Taking part is what counts.",
+            "critical_success": "You and the last runner cross the line hand in hand. The school photographer catches it and it goes on the prospectus.",
+            "success": "You finish last, and the cheering is so kind that you almost enjoy it.",
+            "mild_success": "You finish near the back, with a stitch, a smile and a free orange segment.",
+            "mild_failure": "You jog so slowly that the egg-and-spoon children overtake you on the way back.",
+            "failure": "A grandmother overtakes you on the final bend and does not look back.",
+            "critical_failure": "You stop to tie your shoe, and the sports day moves on to the next event without you. Nobody comes to find you for twenty minutes.",
+            "checks": {"health": 1},
+            "difficulty": "easy",
+            "effects": {"happiness": "+S", "stress": "-XS"},
+        },
+        {
+            "label": "Trip the man with the stopwatch",
+            "description": "Purely by accident, you understand.",
+            "critical_success": "He goes down in a graceful roll, you stride on to victory, and the parents agree he had it coming.",
+            "success": "He stumbles, you win, and he mutters about 'sportsmanship' for the rest of the afternoon.",
+            "mild_success": "He wobbles but stays upright. You still beat him, mostly out of nerves.",
+            "mild_failure": "You mean to trip him but trip yourself. He steps over you with a polite nod.",
+            "failure": "He stays up, you go down, and your own child shouts 'that's my mum or dad' at the top of their voice.",
+            "critical_failure": "He falls, you fall, and the pair of you take out the finishing tape and the headteacher. You are both disqualified.",
+            "checks": {"social": 1, "fitness": 1},
+            "effects": {"happiness": "+M", "social": "-S"},
+        },
+        {
+            "label": "Stay on the picnic blanket",
+            "description": "Cake first, glory later.",
+            "critical_success": "While everyone else runs, you win the cake raffle, the tombola and the bag of marbles. It is a good afternoon.",
+            "success": "You eat two slices of Victoria sponge in peace and clap at the right moments.",
+            "mild_success": "You have a lovely sit down, but a parent says you 'could at least have tried'.",
+            "mild_failure": "The cake runs out before you reach the table. You eat a rice cake in shame.",
+            "failure": "A passing ball takes your slice out of your hand and a dog finishes it.",
+            "critical_failure": "The picnic blanket is, it turns out, the finishing line. You are trampled by twelve parents at once.",
+            "checks": {"stress": -1},
+            "effects": {"happiness": "+S", "stress": "-S", "money": "-XS"},
+        },
+    ],
+}
