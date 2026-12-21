@@ -49,6 +49,7 @@ EVENT = {
             ),
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+L"},
+            "sets": {"rep": {"neighbours": "+1"}},
         },
         {
             "label": "Fix the village finances",
@@ -83,6 +84,7 @@ EVENT = {
             ),
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "money": "+S", "stress": "+S"},
+            "sets": {"rep": {"council": "+2"}},
         },
         {
             "label": "Make peace with Bramble",
@@ -117,6 +119,7 @@ EVENT = {
             ),
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "stress": "-M", "happiness": "+S"},
+            "sets": {"rep": {"neighbours": "+1"}},
         },
         {
             "label": "Resign immediately",
@@ -151,6 +154,7 @@ EVENT = {
             ),
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"},
+            "sets": {"rep": {"council": "-1"}},
         },
     ],
 }

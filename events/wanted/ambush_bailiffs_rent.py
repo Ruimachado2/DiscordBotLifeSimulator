@@ -1,0 +1,61 @@
+# The bailiffs call about the rent (data/wanted.py). Drawn only after an
+# debts or an eviction notice were ignored; the mural ambush covers the other way in.
+
+EVENT = {
+    "id": "ambush_bailiffs_rent",
+    "title": "Arrears at Dawn",
+    "description": (
+        "AMBUSH. 6:04 in the morning. Two bailiffs in hi-vis jackets stand on your "
+        "doorstep with a clipboard. One of them is holding the pile of letters you "
+        "hid under the fruit bowl. Another is quietly measuring the telly.\n\n"
+        "'We did write,' says the tallest one, kindly."
+    ),
+    "ambush": "bailiffs",
+    "no_tokens": True,
+    "conditions": {"not_happened": [{"event": "wanted_rude_mural"}]},
+    "options": [
+        {
+            "label": "Pay what you can",
+            "description": "It's a lot. It has a schedule and a stern little graph.",
+            "critical_success": "You pay, and they admit they've seen far worse. They tear up the late fee and shake your hand. The case is closed.",
+            "success": "You pay the arrears and sign nine forms. The case is closed.",
+            "mild_success": "You pay most of it, and they take the telly as a deposit. The case is closed.",
+            "mild_failure": "You pay, but there's a 'doorstep visit fee' on top. At least the case is closed.",
+            "failure": "You pay the arrears, the fee and the cost of the clipboard. The case is closed.",
+            "critical_failure": "You pay, and they take the sofa 'for the paperwork'. The case is closed. So is your living room.",
+            "difficulty": "easy",
+            "checks": {"intelligence": 1},
+            "effects": {"money": "-L", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["-wanted_bailiffs"]},
+            "failure_sets": {"flags": ["-wanted_bailiffs"]},
+        },
+        {
+            "label": "Say the landlord promised more time",
+            "description": "He did, in a way. In his heart.",
+            "critical_success": "The bailiffs ring the landlord, who panics and agrees to anything. The case is closed for good.",
+            "success": "You sound so sure that they give up and close the case.",
+            "mild_success": "They don't believe you, but the paperwork would take all week. The case is closed.",
+            "mild_failure": "They write down everything you say. The file gets thicker.",
+            "failure": "The landlord, when rung, has never heard of you. They fine you for wasting their time.",
+            "critical_failure": "The landlord arrives on the doorstep, furious, with a second clipboard.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"stress": "-M", "social": "+S"},
+            "failure_effects": {"money": "-M", "stress": "+M"},
+            "sets": {"flags": ["-wanted_bailiffs"]},
+        },
+        {
+            "label": "Hide in the airing cupboard",
+            "description": "They can't repossess what they can't see.",
+            "critical_success": "They search every room except one. They leave, baffled. They'll be back.",
+            "success": "You hold your breath among the towels for twenty minutes. They go. They'll be back.",
+            "mild_success": "One of them sees your sock, but it's nearly lunch. They go. They'll be back.",
+            "mild_failure": "They take the telly while you hide. You hear it go.",
+            "failure": "You sneeze. They fine you for the arrears and for 'hiding from officials'.",
+            "critical_failure": "The door sticks. The fire brigade is called. The fire brigade also fines you.",
+            "checks": {"intelligence": 1, "stress": -1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"money": "-M", "stress": "+S"},
+        },
+    ],
+}

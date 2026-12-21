@@ -512,12 +512,20 @@ anything else to go wrong.
 - **Items stop costing**: owing more than 20, shop items stop their
   running costs (and their daily joys) until the debt is smaller.
 - **Debt advice**: when money is −60 or lower, a debt advice event can
-  turn up.
+  turn up. A debt relief order only works once a life.
 - **The car boot sale**: when money is −25 or lower, a car boot sale can
   turn up. Sell the car, the hot tub or the gaming PC, or cancel the gym
   and the season ticket, to stop their daily costs (if someone buys).
 - **Moving home**: an eviction can send them back to their parents.
 - And of course: a job.
+
+**Ignoring it makes it worse.** Hiding the debt letters in the drawer
+(at the clinic) or ignoring an eviction notice, and getting it wrong,
+makes the **bailiffs** come after you (see [Wanted](#wanted-)).
+Selling your belongings to stop an eviction takes the hot tub and the
+gaming PC with them, and cancelling the gym costs you standing with the
+Gym Chads. Asking your family for help in an eviction works, but a week
+later your mum sends a ledger of who owes what.
 
 Being in debt is also −3 on any roll that checks money.
 
@@ -659,7 +667,8 @@ and just visit (+1 happiness a day).
 ### Pets
 
 Each pet costs 1 money a day; having any pets is −1 stress a day.
-Some come from events: the Admiral the parrot (from winning his
+A few events can bring one home: a chick from Bertha the hen, Daisy the
+cow, Sir Waffles the famous dog, the bat from a goth phase. Others: the Admiral the parrot (from winning his
 friendship), Lady Whiskers the gerbil, a wedding goat, a goat that
 guides you round the world, a pet dinosaur and, on a perfect day, Kevin
 the pie.
@@ -833,7 +842,7 @@ better job, a place of their own, a brilliant invention, meeting a
 celebrity, a brilliant night with friends, or something truly strange.
 Fears include animals (especially geese), ghosts, embarrassment online,
 flying, aliens, the boss, the neighbours, new food, going broke, being
-dumped, hospitals and family gatherings. Some only make sense in some
+dumped, hospitals (conquer it by getting through Knocking on Death's Door too) and family gatherings. Some only make sense in some
 situations (a single character won't fear being dumped).
 
 Achievements: **Dreams Come True** (30 wants granted in one life),
@@ -928,8 +937,8 @@ each goes from −10 to 10 and starts at 0 every life.
 |---|---|
 | 🧛 The Vampires | vampire events |
 | 🐸 The Frogs | frog events |
-| 📋 The Council | bureaucracy events |
-| 🏡 The Neighbours | neighbour events |
+| 📋 The Council | bureaucracy events, and a few options such as fixing the village finances, paying a parking fine or resigning as accidental mayor |
+| 🏡 The Neighbours | neighbour events, and how you treat your nosy neighbour |
 | 💪 The Gym Chads | gym events (only once you have a gym membership), and training with your membership |
 | 🍞 The Appliances | sentient toaster and invention events |
 | 🦙 The Cult of the Lesser Llama | cult events |
@@ -1003,14 +1012,15 @@ Pet Go?**.
 
 Some crimes don't stay quiet. Walk out with the shopping when the
 self-checkout breaks, paint a rude mural of the mayor, ride off on the
-cult's sacred llama or steal the geese's bread, and if you get away
+cult's sacred llama, steal the geese's bread or run from the librarians, and if you get away
 with it, you get the loot **and** become **wanted**. The hunter
 remembers for the rest of the life, unless an event calms them down: a peace loaf for the goose, or earning Margaret's respect as a goose herder lifts the geese's grudge.
 
 | Hunter | Wanted for | While you're wanted |
 |---|---|---|
 | 🛒 The Shopkeeper | The self-checkout trolley | +1 stress a day; **`/shop` is closed** |
-| 📋 The Bailiffs | The rude mural | −1 on social rolls, +1 stress a day |
+| 📋 The Bailiffs | The rude mural, or ignored debt letters and eviction notices | −1 on social rolls, +1 stress a day |
+| 📚 The Librarians | Running from a library fine of 1994 (and winning) | −1 on intelligence rolls, +1 stress a day |
 | 🦙 The Llama Cultists | Borrowing the sacred llama | −1 on happiness rolls, +1 stress a day |
 | 🪿 The Geese | The bread, or a terrible day with the goose referee or the goose intern | −1 on health rolls, +1 stress a day |
 
@@ -1052,6 +1062,10 @@ kinds of event more likely.
 | Depression | See [Depression](#12-depression) | |
 | Gym regular | Going to the gym | Fitness events much likelier, sport a bit likelier |
 | Course certificate | Passing a course | +1 on intelligence rolls |
+| Abduction loyalty card | A good review of the abduction | +1 on social rolls; alien events a bit likelier |
+| Penelope's signed helmet | A natural 20 on helping the astronaut with her maths | +1 on intelligence rolls |
+| Chef Florian's apron | A natural 20 on cooking something incredible for the chef | +1 on happiness rolls; food disasters a bit likelier |
+| The golden idol | A natural 20 on talking to the boulder | +1 on happiness rolls; chase temptations a bit likelier |
 | Nan's knitted costume | A natural 20 on letting Nan knit your spider costume | +1 on social rolls; spider events a bit likelier |
 | Best in Show rosette | A natural 20 training for Best in Show, or a natural 20 on the agility course as a werewolf | +1 on happiness rolls; pet events a bit likelier |
 | Turbo mobility scooter | A natural 20 winning the village fête race on it | +1 on fitness rolls; sports and travel events a bit likelier |
@@ -1068,6 +1082,11 @@ turn up: they only decide which options (and the odd event) you get.
 
 | Experience | How you get it | What it opens up |
 |---|---|---|
+| 🎓 Has a degree | Graduating (the graduation goose) | A graduate-scheme job offer turns up |
+| 🧳 Has seen the world | A year of travelling, or turning down a graduate job to travel | Just a record |
+| 🛸 Can fly a saucer | Passing the saucer test | Just a record |
+| 🤹 Can juggle on a unicycle | A natural 20 on the mentor's unicycle lesson | Just a record |
+| 🪦 Was officially dead | The Department of Records declares you dead | Just a record |
 | 🚗 Can drive | Pass a driving lesson or test as a teen or young adult (Behind the Wheel, the hearse lesson, the badger examiner) | Options that need a driver: driving to a hotel in a gale, a senior road trip, driving the coach, buying a car, and more. The sat-nav that's fallen in love with you only turns up for drivers |
 
 Until the character can drive, those options simply aren't offered, and

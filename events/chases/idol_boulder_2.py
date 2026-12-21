@@ -30,7 +30,7 @@ EVENT = {
         {
             "label": "Talk to the boulder",
             "description": "Maybe it just wants to be understood.",
-            "critical_success": "You talk to the boulder for an hour. It stops. It listens. It rolls off to start a new life as a garden feature. You keep the idol. You keep your life.",
+            "critical_success": "You talk to the boulder for an hour. It stops. It listens. It rolls off to start a new life as a garden feature. You keep the idol and the lucky glow that comes with it. You keep your life.",
             "success": "You apologise to the boulder. It thinks about it and stops. Somehow, that works.",
             "mild_success": "The boulder stops, mostly out of confusion. It's over.",
             "mild_failure": "The boulder doesn't speak English. It flattens your shoes before rolling away bored.",
@@ -41,6 +41,7 @@ EVENT = {
             "failure_effects": {"health": "-L"},
             "sets": {"flags": ["escaped_a_chase"]},
             "deadly": "Tried to reason with a boulder",
+            "critical_success_sets": {"flags": ["item_golden_idol"]},
         },
         {
             "label": "Throw the idol into the quarry",

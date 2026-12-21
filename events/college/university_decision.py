@@ -48,7 +48,7 @@ EVENT = {
             "checks": {"money": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "money": "-M"},
-            "sets": {"personality": {"curious": "+1"}},
+            "sets": {"personality": {"curious": "+1"}, "experiences": ["travelled"]},
         },
         {
             "label": "Take a year off",

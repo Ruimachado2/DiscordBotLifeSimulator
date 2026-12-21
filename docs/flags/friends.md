@@ -7,4 +7,4 @@ Flags used by the cards in the friends category. 1 flag.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `best_friend` | Best friend: Someone who always has your back | `cast_clown_best_friend`, `cast_frenemies`, `friend_new_neighbour` | `friend_group_chat` | `friend_group_chat`, `friend_wedding_rings`, `reaction_friend_brings_soup`, `season_festive_secret_gift` | `cast_clown_best_friend`, `cast_frenemies`, `friend_new_neighbour` |
+| `best_friend` | Best friend: Someone who always has your back | `cast_clown_best_friend`, `cast_frenemies`, `roommate`, `friend_new_neighbour` | `friend_group_chat` | `friend_group_chat`, `friend_wedding_rings`, `reaction_friend_brings_soup`, `season_festive_secret_gift` | `cast_clown_best_friend`, `cast_frenemies`, `friend_new_neighbour` |

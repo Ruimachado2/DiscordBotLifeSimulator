@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "academics": "+M", "happiness": "+M", "stress": "+M"},
-            "failure_effects": {"health": "-XL"},
+            "failure_effects": {"health": "-XL", "academics": "-S"},
             "deadly": "Drank eleven energy drinks and vibrated into another dimension",
         },
         {
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You spill tea on the laptop at 8:58. The essay is now a mug-shaped puddle.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "academics": "+M", "stress": "+S"},
-            "failure_effects": {"intelligence": "-S"},
+            "failure_effects": {"intelligence": "-S", "academics": "-S"},
         },
         {
             "label": "Write about badgers",
@@ -50,8 +50,8 @@ EVENT = {
             "failure": "You fail and are referred to the badger support group, which is just one badger.",
             "critical_failure": "A badger reads your essay and moves into your flat to complain in person.",
             "checks": {"intelligence": 1, "happiness": 1},
-            "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"happiness": "+M", "intelligence": "+S", "academics": "+XS"},
+            "failure_effects": {"stress": "+M", "academics": "-S"},
         },
         {
             "label": "Email asking for an extension",

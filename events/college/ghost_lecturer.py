@@ -22,7 +22,7 @@ EVENT = {
             "failure": "The office is in the old wing. You get lost, and spend the night in a broom cupboard that hums.",
             "critical_failure": "He gets so excited he walks straight through you. You won't be warm again until March.",
             "checks": {"intelligence": 1, "stress": -1},
-            "effects": {"intelligence": "+L", "stress": "+S"},
+            "effects": {"intelligence": "+L", "stress": "+S", "academics": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
         },
         {
@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "He's so offended he haunts your flat for a week, marking your shopping lists in red.",
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
-            "effects": {"intelligence": "+L", "social": "+S"},
+            "effects": {"intelligence": "+L", "social": "+S", "academics": "+M"},
             "failure_effects": {"stress": "+M"},
         },
         {

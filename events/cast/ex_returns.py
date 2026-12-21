@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Clear the air",
             "description": "Grown-ups can be friends. Probably.",
-            "critical_success": "You talk in the car park for an hour. You laugh about the old days, apologise for the bad ones and part as real friends. It feels like a weight lifting.",
+            "critical_success": "You talk in the car park for an hour. You laugh about the old days, apologise for the bad ones and part as something a bit more than friends. It feels like a weight lifting, and also like a new problem.",
             "success": "You and {ex} have a proper chat. No drama, no tears. You wave goodbye and mean it.",
             "mild_success": "It's awkward, but kind. {ex} gives you the pineapple. You're not sure why, but you keep it.",
             "mild_failure": "You start to clear the air and end up arguing about who kept the good saucepan.",
@@ -25,6 +25,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"cast": {"ex": "+3"}},
             "failure_sets": {"cast": {"ex": "-2"}},
+            "critical_success_sets": {"lovers": "+1"},
         },
         {
             "label": "Hide in the freezer aisle",

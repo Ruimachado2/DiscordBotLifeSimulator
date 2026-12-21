@@ -21,4 +21,34 @@ EXPERIENCES: dict[str, Experience] = {
         "gained": "Learned to drive",
         "lost": "Lost their driving licence",
     },
+    "degree": {
+        "name": "Has a degree",
+        "emoji": "🎓",
+        "gained": "Graduated with a degree",
+        "lost": "Had their degree taken back",
+    },
+    "travelled": {
+        "name": "Has seen the world",
+        "emoji": "🧳",
+        "gained": "Came back from a year of travelling",
+        "lost": "Forgot every place they ever went",
+    },
+    "declared_dead": {
+        "name": "Was officially dead",
+        "emoji": "🪦",
+        "gained": "Was declared legally dead (the paperwork was very firm)",
+        "lost": "Was officially un-declared dead",
+    },
+    "saucer_pilot": {
+        "name": "Can fly a saucer",
+        "emoji": "🛸",
+        "gained": "Learned to fly a flying saucer",
+        "lost": "Had their saucer licence confiscated by the Moon",
+    },
+    "juggling": {
+        "name": "Can juggle on a unicycle",
+        "emoji": "🤹",
+        "gained": "Learned to juggle on a unicycle",
+        "lost": "Dropped everything for good",
+    },
 }

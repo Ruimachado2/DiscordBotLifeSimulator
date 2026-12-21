@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Help her check the maths",
             "description": "You did get a B in maths.",
-            "critical_success": "You spot a mistake that would have sent her to Belgium. She names a small crater after you as a thank-you.",
+            "critical_success": "You spot a mistake that would have sent her to Belgium. She names a small crater after you as a thank-you and gives you her signed helmet.",
             "success": "You go through her sums together on a napkin. She says you've got 'the right stuff'.",
             "mild_success": "You find one error and add two new ones. She thanks you anyway.",
             "mild_failure": "You realise the maths is in a language you've never seen. You nod a lot.",
@@ -52,6 +52,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "sets": {"flags": ["mood_inspired"]},
+            "critical_success_sets": {"flags": ["item_signed_helmet"]},
         },
         {
             "label": "Get off at the next stop",

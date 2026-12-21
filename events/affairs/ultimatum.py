@@ -35,7 +35,7 @@ EVENT = {
             "label": "Promise to leave 'soon'",
             "description": "Buy some time. A classic.",
             "critical_success": "{lover} believes you, kisses you, and says they'll wait as long as it takes. Somehow you've bought yourself years.",
-            "success": "{lover} agrees to wait. You've bought yourself a few months.",
+            "success": "{lover} agrees to wait. You've bought yourself a few months, though they've written the date in their diary.",
             "mild_success": "{lover} agrees to wait, but has started a countdown on their fridge.",
             "mild_failure": "{lover} has heard 'soon' before. They end it.",
             "failure": "{lover} laughs, ends it, and keeps the toothbrush.",
@@ -45,6 +45,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-M", "stress": "+S"},
             "failure_sets": {"lovers": "-1"},
+            "followup": {"event": "affair_ultimatum", "in_days": 5},
         },
         {
             "label": "End it with {lover}",
