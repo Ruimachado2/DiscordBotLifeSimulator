@@ -1,0 +1,64 @@
+# The Pigeon in the Lecture Hall
+
+EVENT = {
+    "id": "college_lecture_hall_pigeon",
+    "stages": ["young_adult"],
+    "title": "The Pigeon in the Lecture Hall",
+    "description": (
+        "Halfway through a lecture on the economics of tariffs, a pigeon "
+        "walks in through the side door. It takes a seat on the third row and "
+        "looks at the slides.\n\n"
+        "The lecturer carries on. A student next to you whispers that it "
+        "attended last week as well."
+    ),
+    "options": [
+        {
+            "label": "Take notes next to it",
+            "description": "It looks like it knows its stuff.",
+            "critical_success": "The pigeon nods at key points. You copy its timing and ace the next quiz. You never mention it to anyone.",
+            "success": "Sharing a bench with the pigeon sharpens your focus. Your notes are excellent.",
+            "mild_success": "You get most of the lecture down. The pigeon coos at the interesting bits.",
+            "mild_failure": "You spend more time watching the pigeon than the slides. It is very absorbing.",
+            "failure": "The pigeon pecks your biscuit and you lose the thread of tariffs altogether.",
+            "critical_failure": "The pigeon leaves a deposit on your notes. The ink runs, along with your hopes.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "happiness": "+S"},
+        },
+        {
+            "label": "Try to usher it out",
+            "description": "With a lanyard and good manners.",
+            "critical_success": "The pigeon leaves with dignity and a short bow. The room applauds you, and the lecturer thanks you by name.",
+            "success": "You steer it to the door. It goes, a little offended but gone.",
+            "mild_success": "It exits by the window instead, which is a fair compromise.",
+            "mild_failure": "It hops further in, and now two rows are chasing it.",
+            "failure": "The pigeon flaps across the room and knocks over a projector. You get the blame.",
+            "critical_failure": "The pigeon lands on the lecturer's head. You are asked to leave, and so is the pigeon.",
+            "checks": {"fitness": 1, "social": 1},
+            "effects": {"social": "+S", "stress": "+XS"},
+        },
+        {
+            "label": "Ask it a question in the Q and A",
+            "description": "Fair is fair.",
+            "critical_success": "The pigeon coos, and the lecturer solemnly says 'an astute point'. The whole hall decides it was a brilliant answer.",
+            "success": "The room laughs, but kindly. You become a minor celebrity of the economics block.",
+            "mild_success": "A few chuckle. The lecturer pretends not to hear and moves on.",
+            "mild_failure": "Nobody laughs. The pigeon looks away. You feel strange.",
+            "failure": "The lecturer says that questions should be 'relevant, and from students'. You go red.",
+            "critical_failure": "The lecturer asks you to explain yourself to the dean. The pigeon is not asked.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "+XS"},
+        },
+        {
+            "label": "Sneak out and leave them to it",
+            "description": "It is clearly handling things.",
+            "critical_success": "You slip out and find a sunny bench and a free coffee left by someone. It is the best lecture you ever skipped.",
+            "success": "You get a good nap on the quad. Missing the lecture costs you very little.",
+            "mild_success": "You leave unnoticed and catch up from a friend's notes.",
+            "mild_failure": "The door squeaks and the pigeon turns to look. Nobody else does.",
+            "failure": "A seminar leader catches you in the corridor and asks which lecture you were skipping.",
+            "critical_failure": "The attendance register reveals your absence. The pigeon was marked present.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-S", "intelligence": "-XS"},
+        },
+    ],
+}
