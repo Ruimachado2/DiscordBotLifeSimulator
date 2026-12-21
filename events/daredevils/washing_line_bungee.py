@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Bungee-jumped on knotted washing lines",
+            "sets": {"personality": {"daring": "+1"}},
         },
         {
             "label": "Check the knots first",

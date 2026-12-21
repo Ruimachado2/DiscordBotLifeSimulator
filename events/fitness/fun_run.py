@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
+            "sets": {"experiences": ["ran_a_10k"]},
         },
         {
             "label": "Walk it in fancy dress",

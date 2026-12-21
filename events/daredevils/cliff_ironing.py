@@ -24,6 +24,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-L"},
+            "sets": {"personality": {"daring": "+1"}},
         },
         {
             "label": "Iron while doing a handstand",

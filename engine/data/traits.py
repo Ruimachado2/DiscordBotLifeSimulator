@@ -358,6 +358,34 @@ TRAITS: dict[str, Trait] = {
         "checks": {"intelligence": 1, "social": 1},
         "categories": {"family_chaos": 0.5},
     },
+    # Keepsakes from a natural 20 or a great result in the daredevil, family, fitness and food cards.
+    "item_leaf_blower_jetpack": {
+        "name": "Leaf blower jetpack",
+        "description": "Still warm, still illegal, and it still smells of cut grass. It makes you fitter and dares you to try things",
+        "checks": {"fitness": 1},
+        "categories": {"daredevils": 0.5},
+    },
+    "item_frog_ring": {
+        "name": "The pond's ring",
+        "description": "A ring from the frogs, cold and slightly damp. People trust you a bit more with it on",
+        "checks": {"social": 1},
+    },
+    "item_fridge_lifters_belt": {
+        "name": "The fridge-lifter's belt",
+        "description": "Strongest in Little Grumbling, and the belt says so. Sturdier all round",
+        "checks": {"fitness": 1, "health": 1},
+    },
+    "item_golden_turnip": {
+        "name": "The golden turnip",
+        "description": "A carved turnip from Flumpania that never goes off. It sits on the mantelpiece and makes you smile",
+        "checks": {"happiness": 1},
+    },
+    "item_uncle_rons_caravan": {
+        "name": "Uncle Ron's caravan",
+        "description": "Washed up by the sea and now yours. It costs a little to keep and makes every journey a holiday",
+        "daily": {"money": -1, "happiness": 1},
+        "categories": {"travel_mishaps": 0.5},
+    },
     # Keepsakes from a natural 20 or a great result (one trait per card).
     "item_golden_idol": {
         "name": "The golden idol",

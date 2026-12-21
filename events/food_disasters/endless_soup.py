@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "Neighbours come round, the soup engulfs their shoes, and you get a letter from the residents' association.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "sets": {"rep": {"neighbours": "+1"}},
         },
         {
             "label": "Find the recipe's flaw",

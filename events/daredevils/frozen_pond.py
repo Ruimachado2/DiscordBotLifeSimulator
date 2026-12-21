@@ -25,6 +25,8 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Walked out to a smug duck on thin ice",
+            "sets": {"personality": {"daring": "+1"}},
+            "failure_sets": {"personality": {"daring": "-1"}},
         },
         {
             "label": "Slide across on your belly",

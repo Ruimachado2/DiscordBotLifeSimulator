@@ -23,6 +23,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Mown down by a robot lawnmower that took its job too seriously",
+            "sets": {"rep": {"appliances": "-1"}},
         },
         {
             "label": "Lure it into the pond",

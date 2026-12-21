@@ -43,9 +43,9 @@ EVENT = {
         {
             "label": "Become Mum's manager",
             "description": "There's money in turnips.",
-            "critical_success": "You land Mum a deal with a turnip farm, a breakfast show and a calendar. Your cut buys you a car.",
-            "success": "You get Mum some sponsorships and take a fair cut. She calls you 'my agent' at parties.",
-            "mild_success": "You get Mum a deal with a local greengrocer. Payment is in vegetables. So many vegetables.",
+            "critical_success": "You land Mum a deal with a turnip farm, a breakfast show and a calendar. Your cut buys you a car and a regular monthly income.",
+            "success": "You get Mum some sponsorships and take a fair cut, and it turns into a steady little income. She calls you 'my agent' at parties.",
+            "mild_success": "You get Mum a deal with a local greengrocer. Payment is in vegetables. So many vegetables, though a cheque turns up each month too.",
             "mild_failure": "Mum fires you for 'not understanding her art'. She hires the dog.",
             "failure": "You sign a contract you didn't read. Mum now has to dance at a turnip festival every year, for ever.",
             "critical_failure": "You accidentally sell the rights to Mum's dancing. She has to pay to dance in her own kitchen.",
@@ -53,6 +53,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+L", "social": "+S"},
             "failure_effects": {"stress": "+M"},
+            "sets": {"income": "+2"},
         },
         {
             "label": "Move to a remote island",

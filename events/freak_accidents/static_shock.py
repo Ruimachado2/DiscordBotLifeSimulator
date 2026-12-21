@@ -42,7 +42,7 @@ EVENT = {
             "label": "Use your power for good",
             "description": "Charge everyone's phone. Become a hero.",
             "critical_success": "You charge every phone in the street. A grateful neighbour names their baby after you.",
-            "success": "You charge a few phones and get paid in biscuits and gratitude.",
+            "success": "You charge a few phones and get paid in biscuits and gratitude. Your hair stays on end all week.",
             "mild_success": "You charge one phone, slightly. People are polite about it.",
             "mild_failure": "You fry someone's phone. They're less polite about it.",
             "failure": "You fry everyone's phones. The neighbours form a committee.",
@@ -52,6 +52,7 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-L", "social": "-M"},
             "deadly": "Tried to top up at the substation",
+            "sets": {"flags": ["mood_electrified"]},
         },
         {
             "label": "Sit very still until it fades",

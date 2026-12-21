@@ -28,7 +28,7 @@ EVENT = {
             "label": "Adopt the snail",
             "description": "His name is Gordon now.",
             "critical_success": "Gordon is a delight. He lives in a jar with a leaf and you love him. No other snails come. He's an only snail.",
-            "success": "Gordon settles into a jar on the windowsill. He seems happy. You're happy.",
+            "success": "Gordon settles into a jar on the windowsill. He seems happy. You're happy, and he's yours now.",
             "mild_success": "Gordon lives in a jar. He keeps escaping, but he always comes back.",
             "mild_failure": "Gordon has friends. Gordon invites his friends. The infestation begins.",
             "failure": "Gordon was not a he. Gordon has had babies. Hundreds of them.",
@@ -37,6 +37,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
             "failure_sets": {"flags": ["disaster_snails"]},
+            "sets": {"pets": "+1"},
         },
         {
             "label": "Ignore it",

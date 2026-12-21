@@ -26,6 +26,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"health": "-S", "fitness": "-S", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "sets": {"flags": ["-inj_any"]},
         },
         {
             "label": "Train through the pain",
@@ -52,6 +53,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"money": "-M", "health": "+S"},
             "failure_effects": {"health": "-S"},
+            "sets": {"flags": ["-inj_any"]},
         },
     ],
 }

@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "-M", "stress": "-L"},
             "failure_effects": {"stress": "+M"},
-            "sets": {"flags": ["-disaster_fire"]},
+            "sets": {"flags": ["-disaster_fire"], "rep": {"council": "+1"}},
             "failure_sets": {"flags": ["spread_fire"]},
         },
         {

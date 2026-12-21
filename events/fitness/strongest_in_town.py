@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Go for the fridge lift",
             "description": "Big fridge. Big glory. Big risk.",
-            "critical_success": "You lift the fridge over your head and the door swings open, showering the crowd with free yoghurts. You're crowned and carried off on a milk float.",
+            "critical_success": "You lift the fridge over your head and the door swings open, showering the crowd with free yoghurts. You're crowned, given the champion's belt and carried off on a milk float.",
             "success": "You hoist the fridge high and hold it for ten seconds. The crowd roars. The fridge hums proudly.",
             "mild_success": "You lift it to chest height and it counts. You're also now wearing a carton of milk.",
             "mild_failure": "You lift it six inches, put it down, and pull something in your back that pings.",
@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L", "fitness": "+S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Lifted a fridge for the crowd; the fridge won",
+            "critical_success_sets": {"flags": ["item_fridge_lifters_belt"]},
         },
         {
             "label": "Do the milk float pull",

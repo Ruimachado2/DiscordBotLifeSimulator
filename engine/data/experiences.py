@@ -21,6 +21,12 @@ EXPERIENCES: dict[str, Experience] = {
         "gained": "Learned to drive",
         "lost": "Lost their driving licence",
     },
+    "ran_a_10k": {
+        "name": "Has run a 10K",
+        "emoji": "🏅",
+        "gained": "Finished the charity 10K",
+        "lost": "Forgot how to run entirely",
+    },
     "degree": {
         "name": "Has a degree",
         "emoji": "🎓",

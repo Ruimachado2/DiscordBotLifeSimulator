@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Leapt from the chippy roof to the post office and came up short",
+            "sets": {"personality": {"daring": "+1"}},
         },
         {
             "label": "Wall run up the bus shelter",

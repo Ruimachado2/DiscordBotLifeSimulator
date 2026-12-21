@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Overshot the trampoline from the shed roof",
+            "sets": {"personality": {"daring": "+1"}},
         },
         {
             "label": "Just a straight jump",

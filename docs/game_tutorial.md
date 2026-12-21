@@ -441,7 +441,8 @@ While Pib lives with you:
 - **Money gambles**: whatever money the day's event wins is doubled, and
   whatever it loses goes up by a quarter. He loves a gamble.
 - His own events turn up much more often (a deal, a dare, a party),
-  and some of them can get rid of him.
+  and some of them can get rid of him. Sign his deal without reading it
+  and, six days later, he invokes the clause he told you to ignore.
 
 He leaves on his own the moment life changes in a big way again: he
 gets bored. Having him move in earns **A Demon Moved In**; getting rid
@@ -588,7 +589,7 @@ goes from −2 to +2: 0 is balanced (not shown), ±1 is mild, ±2 is strong
 | 🔍 | Easily bored | Curious | ±1 on intelligence rolls; intelligence settles higher. More school, college, invention, time travel and alien events |
 | 🏃 | Couch potato | Sporty | ±1 on health rolls; a little more stress. More sport and travel, less home life |
 | 💼 | Laid-back | Driven | ±10% wages per point; more stress. More work, weird jobs and money events |
-| 🎢 | Cautious | Daring | ±1 per point on **hard** options, ∓1 on **easy** ones. More supernatural and spider events |
+| 🎢 | Cautious | Daring | ±1 per point on **hard** options, ∓1 on **easy** ones. More supernatural and spider events. Pulling off a daredevil stunt makes you more daring; some failures scare you off |
 | 💸 | Thrifty | Big spender | Worse at money rolls; spends more on treats and enjoys them. More money and food events |
 
 "More events" means those kinds of event are drawn more often (or less
@@ -668,9 +669,12 @@ and just visit (+1 happiness a day).
 
 Each pet costs 1 money a day; having any pets is −1 stress a day.
 A few events can bring one home: a chick from Bertha the hen, Daisy the
-cow, Sir Waffles the famous dog, the bat from a goth phase. Others: the Admiral the parrot (from winning his
-friendship), Lady Whiskers the gerbil, a wedding goat, a goat that
-guides you round the world, a pet dinosaur and, on a perfect day, Kevin
+cow, Sir Waffles the famous dog, the bat from a goth phase, a cygnet from
+the swan's nest, Gordon the snail, a goat (from the rumour, the surprise
+party, a goat negotiation or a wedding), the Admiral the parrot (from
+winning his friendship), Lady Whiskers the gerbil, a goat that guides you
+round the world, Doughreen the sourdough, a wedding peacock, a pet
+dinosaur and, on a perfect day, Kevin
 the pie.
 
 ---
@@ -1022,7 +1026,7 @@ remembers for the rest of the life, unless an event calms them down: a peace loa
 | 📋 The Bailiffs | The rude mural, or ignored debt letters and eviction notices | −1 on social rolls, +1 stress a day |
 | 📚 The Librarians | Running from a library fine of 1994 (and winning) | −1 on intelligence rolls, +1 stress a day |
 | 🦙 The Llama Cultists | Borrowing the sacred llama | −1 on happiness rolls, +1 stress a day |
-| 🪿 The Geese | The bread, or a terrible day with the goose referee or the goose intern | −1 on health rolls, +1 stress a day |
+| 🪿 The Geese | The bread, a lost goose duel on a date, a natural 1 throwing bread at the stampede, or a terrible day with the goose referee or the goose intern | −1 on health rolls, +1 stress a day |
 
 **Ambushes**: every day you're wanted, each hunter has a **15%** chance
 to catch up with you, and the day's event is their ambush instead. You
@@ -1062,6 +1066,11 @@ kinds of event more likely.
 | Depression | See [Depression](#12-depression) | |
 | Gym regular | Going to the gym | Fitness events much likelier, sport a bit likelier |
 | Course certificate | Passing a course | +1 on intelligence rolls |
+| Leaf blower jetpack | A natural 20 on "Full throttle" in The Leaf Blower Jetpack | +1 on fitness rolls; daredevil events a bit likelier |
+| The pond's ring | Accepting the frogs' gift when they like you | +1 on social rolls |
+| The fridge-lifter's belt | A natural 20 on the fridge lift in Strongest Person in Little Grumbling | +1 on fitness and health rolls |
+| The golden turnip | A natural 20 on the Flumpanian turnip-carving contest | +1 on happiness rolls |
+| Uncle Ron's caravan | A natural 20 on chasing the runaway caravan | −1 money and +1 happiness a day; travel mishaps a bit likelier |
 | Abduction loyalty card | A good review of the abduction | +1 on social rolls; alien events a bit likelier |
 | Penelope's signed helmet | A natural 20 on helping the astronaut with her maths | +1 on intelligence rolls |
 | Chef Florian's apron | A natural 20 on cooking something incredible for the chef | +1 on happiness rolls; food disasters a bit likelier |
@@ -1082,6 +1091,7 @@ turn up: they only decide which options (and the odd event) you get.
 
 | Experience | How you get it | What it opens up |
 |---|---|---|
+| 🏅 Has run a 10K | Finishing the charity fun run | Just a record |
 | 🎓 Has a degree | Graduating (the graduation goose) | A graduate-scheme job offer turns up |
 | 🧳 Has seen the world | A year of travelling, or turning down a graduate job to travel | Just a record |
 | 🛸 Can fly a saucer | Passing the saucer test | Just a record |
@@ -1113,7 +1123,8 @@ takes **5 off the most health** the character can have (never below
 
 To heal one, use `/activity` while injured: book a physio (costs
 money), go gentle swimming (free but hard) or try the miracle cream from
-the market (cheap). Each heals one injury on a success. Three injuries
+the market (cheap). Each heals one injury on a success, and so does
+resting properly or seeing the physio when "Something Went Ping" turns up. Three injuries
 at once earns Held Together with Tape.
 
 ### Heirlooms

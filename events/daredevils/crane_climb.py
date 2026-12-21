@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Put a traffic cone on top of a crane and the wind took them both",
+            "sets": {"personality": {"daring": "+1"}},
         },
         {
             "label": "Climb just to the cab",

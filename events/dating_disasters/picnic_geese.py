@@ -32,8 +32,8 @@ EVENT = {
             "critical_success": "You stare down the goose king. He bows. The whole flock bows. Your date is speechless, then asks you out properly. You start dating.",
             "success": "You win the honk-off. The geese retreat. Your date has never seen anything so heroic. You start dating.",
             "mild_success": "You and the goose king call it a draw. He keeps the scones. Your date is impressed enough to see you again.",
-            "mild_failure": "The goose king hits you with one wing and you fall into the lake. Your date helps you out, then goes home.",
-            "failure": "The goose king chases you three times round the lake while your date films it. It gets a million views.",
+            "mild_failure": "The goose king hits you with one wing and you fall into the lake. Your date helps you out, then goes home. The geese take note.",
+            "failure": "The goose king chases you three times round the lake while your date films it. It gets a million views. The geese now know your name.",
             "critical_failure": "You lose a duel of honour to a goose. It's the last thing you ever lose.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
@@ -41,6 +41,7 @@ EVENT = {
             "failure_effects": {"health": "-L", "happiness": "-M"},
             "sets": {"partner": "dating"},
             "deadly": "Lost a duel of honour to a goose",
+            "failure_sets": {"flags": ["wanted_geese"]},
         },
         {
             "label": "Move the picnic indoors",

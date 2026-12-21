@@ -25,6 +25,8 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Ran out of petrol at the top of a leaf blower jetpack flight",
+            "sets": {"personality": {"daring": "+1"}},
+            "critical_success_sets": {"flags": ["item_leaf_blower_jetpack"]},
         },
         {
             "label": "Test it on half power",
