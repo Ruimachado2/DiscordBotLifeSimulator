@@ -1,0 +1,62 @@
+# The Cake Rota
+
+EVENT = {
+    "id": "food_cake_rota",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "The Cake Rota",
+    "description": (
+        "Your turn to bring in cake for the office has come around, and it has been noted in writing. "
+        "Last week Denise brought in a lemon drizzle with a hand-piped slogan. The week before, Alan made a croquembouche.\n\n"
+        "A supermarket sponge will be seen as an act of war."
+    ),
+    "options": [
+        {
+            "label": "Bake something ambitious",
+            "description": "Raise the bar. Raise a sponge.",
+            "critical_success": "Your three-tier chocolate stunner gets a round of applause. Someone suggests you should go on television and you are slightly tempted.",
+            "success": "The cake is a hit. Denise asks for the recipe in a tone that suggests she'll be offering a trade.",
+            "mild_success": "It is lopsided but delicious. People are kind about the lean and wolf down every crumb.",
+            "mild_failure": "The middle is a bit raw. People eat around it in silent, respectful rings.",
+            "failure": "The cake collapses in the lift. You serve it with spoons and say it is a trifle. Nobody is fooled.",
+            "critical_failure": "You drop the whole thing in the car park. A seagull eats it in front of everyone and the rota is revised to exclude you.",
+            "checks": {"intelligence": 1, "fitness": 1},
+            "effects": {"social": "+M", "stress": "+S", "money": "-XS"},
+        },
+        {
+            "label": "Buy one and decant it",
+            "description": "Put it on a nice plate. Nobody will know.",
+            "critical_success": "The plate does the trick. Denise says it is 'very rustic' and nobody ever suspects a thing.",
+            "success": "The decanting goes smoothly and the cake is praised. You nod humbly and accept credit for a bakery.",
+            "mild_success": "You get away with it, except someone mutters that it tastes 'a bit professional'. You say you are very good.",
+            "mild_failure": "You leave the price sticker on the bottom. Alan finds it and says nothing, quite loudly.",
+            "failure": "The bakery box is in the recycling bin by the kettle. The whole office saw it.",
+            "critical_failure": "The shop's cardboard cake board slips out when you cut it. Someone reads the shop's name aloud, slowly and with joy.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-S", "social": "+XS", "money": "-S"},
+        },
+        {
+            "label": "Swap with someone",
+            "description": "Do a deal. Take their bin duty.",
+            "critical_success": "Alan agrees to do your turn for a month in exchange for one Friday of bin duty. Everyone gets a better deal than they deserve.",
+            "success": "You trade your cake turn for a stapler hunt and everyone is happy. Nobody asks what happened to the stapler.",
+            "mild_success": "You find someone willing to swap, but they ask for a favour later. You write it on the back of your hand.",
+            "mild_failure": "The swap goes ahead, but they bring in a very good cake and you are now behind on the rota and in debt.",
+            "failure": "Your deal is overheard and the rota is formally revised. Everyone's turn comes round faster.",
+            "critical_failure": "Your swap partner takes the deal, forgets, brings no cake, and you are blamed in the minutes.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"social": "+S", "stress": "-XS"},
+        },
+        {
+            "label": "Bring biscuits and a confident smile",
+            "description": "Cake? That was an interpretation.",
+            "critical_success": "You say the word 'biscuits' with such calm that everyone agrees biscuits are the new cake. Denise is quietly impressed.",
+            "success": "The biscuits go down fine. A few people nod at the choice. One asks if they are posh.",
+            "mild_success": "There are mutters, but the biscuits vanish. A polite comment is made about the rota being 'flexible'.",
+            "mild_failure": "Someone says 'oh, biscuits' in the voice of a person at a funeral. They eat three, mind.",
+            "failure": "The biscuits are soft because you left the tin open. The silence is long and crisp, which the biscuits are not.",
+            "critical_failure": "A formal complaint is filed about the biscuits. It is read out at the next meeting with the minutes of the cake rota.",
+            "checks": {"happiness": 1},
+            "effects": {"stress": "-XS", "happiness": "+XS", "social": "-XS"},
+        },
+    ],
+}

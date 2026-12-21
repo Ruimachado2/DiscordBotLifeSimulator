@@ -1,0 +1,65 @@
+# A relaxing hammock afternoon goes wrong in slow motion.
+
+EVENT = {
+    "id": "freak_hammock_flip",
+    "title": "The Hammock Situation",
+    "description": (
+        "You have, at last, put up the hammock. It has two trees, one cushion and a "
+        "small table for a cold drink. It is the only calm afternoon of your year.\n\n"
+        "You climb in. The hammock does a very slow, very elegant roll. You are now "
+        "hanging upside down with a sandwich."
+    ),
+    "options": [
+        {
+            "label": "Stay calm and wriggle out",
+            "description": "Dignity is optional.",
+            "critical_success": "You somersault out on to the lawn and land perfectly on your feet. The neighbour, watching, claps, and the sandwich is untouched.",
+            "success": "A long, careful wriggle and you are out. The hammock is righted and the sandwich is eaten, as planned.",
+            "mild_success": "You come out in a heap, but everything is still on the table. Mostly.",
+            "mild_failure": "You wriggle for ten minutes and end up on your back on the grass, a bit tired and somewhat cross.",
+            "failure": "The hammock gives a final twist and drops you on the table. The drink is on your lap and the sandwich is in the hedge.",
+            "critical_failure": "You fall out head first into the rhubarb. The rhubarb wins by a distance.",
+            "checks": {"fitness": 1, "health": 1},
+            "effects": {"stress": "-S", "happiness": "+M"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Call for help",
+            "description": "Somebody must be home.",
+            "critical_success": "Your neighbour arrives with a ladder, a flask and a lot of gentle advice. You make friends over tea, still upside down.",
+            "success": "Someone hears and helps you out. They are very kind and say it happens all the time. It does not.",
+            "mild_success": "A passing jogger helps, with a lot of giggles. You pretend you meant to be there.",
+            "mild_failure": "Nobody comes. The wind starts to pick up. You eat the sandwich upside down, to pass the time.",
+            "failure": "Your call is answered by a delivery driver who takes a photo and leaves a card.",
+            "critical_failure": "You shout so loudly a wasp takes offence. The wasp and the hammock are now your whole afternoon.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "stress": "+XS"},
+        },
+        {
+            "label": "Turn it into a stretch",
+            "description": "This is basically yoga.",
+            "critical_success": "You hang there, breathe deeply and feel a deep release. Every worry slips off and you rise, refreshed, to a golden evening.",
+            "success": "You hang, you stretch and, after a while, you feel better than you have in weeks.",
+            "mild_success": "Your back clicks twice, a lot of blood goes to your head and it feels like progress.",
+            "mild_failure": "You discover a muscle you had never met. It does not enjoy the introduction.",
+            "failure": "You stretch the wrong way and the hammock folds shut like a taco. You stay put for a while, mortified.",
+            "critical_failure": "A branch gives a gentle crack and you come down with the whole tree swing. The tree takes this personally.",
+            "checks": {"fitness": 1, "stress": -1},
+            "effects": {"stress": "-L", "happiness": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Cut the rope with the bread knife",
+            "description": "Decisive. Maybe too decisive.",
+            "critical_success": "The rope parts neatly, you drop onto a soft heap of cushions and the afternoon is saved. A very good aim.",
+            "success": "A quick cut and you flop to the ground, uninjured. A new hammock is ordered the same day.",
+            "mild_success": "The rope goes, and so does the sandwich. A small price to pay.",
+            "mild_failure": "The knife is blunt and the rope is stubborn. It takes four minutes and a lot of language.",
+            "failure": "You cut the wrong rope. The hammock swings, and your table, drink and dignity all crash together.",
+            "critical_failure": "You cut both ropes, drop through the hammock and land on the barbecue. It is cold, thankfully, and a bit rude.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+            "failure_effects": {"money": "-S"},
+        },
+    ],
+}

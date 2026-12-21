@@ -1,0 +1,62 @@
+# The Sofa That Will Not Fit
+
+EVENT = {
+    "id": "home_sofa_door",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "The Sofa That Will Not Fit",
+    "description": (
+        "The new sofa has arrived. It is a lovely sofa. It is also precisely two centimetres wider than your front door.\n\n"
+        "The delivery men are standing on the pavement in the way people stand when they have seen this before. "
+        "One of them has lit a cigarette and the other has begun to hum."
+    ),
+    "options": [
+        {
+            "label": "Take the door off its hinges",
+            "description": "Doors are only suggestions with hinges.",
+            "critical_success": "The door comes off with a single pop. The sofa glides in as if it had always lived here and the delivery men give you a round of applause.",
+            "success": "The door off, the sofa in, the door back on. It takes an hour, but it is done. You make everyone tea.",
+            "mild_success": "The sofa goes in with a scrape. The doorframe bears a mark you will tell a story about.",
+            "mild_failure": "The door gets off, but will not go back on. You prop it in place with a chair and a prayer.",
+            "failure": "The sofa gets stuck in the open doorway. You live through the afternoon by climbing over it.",
+            "critical_failure": "The door comes off, the sofa goes in, and the door goes through the window. Nobody has a good word to say.",
+            "checks": {"fitness": 1, "intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "+S", "money": "-XS"},
+        },
+        {
+            "label": "Try the window",
+            "description": "Lift it up. Over the top. Through the gap.",
+            "critical_success": "The sofa slides through the window like a very large, very soft letter. The neighbours watch with respect.",
+            "success": "After much lifting and much shouting, the sofa goes in through the window. Somewhere a curtain twitches in admiration.",
+            "mild_success": "The sofa goes in, but with a loud noise and a lost cushion. You find the cushion in the hedge later.",
+            "mild_failure": "The sofa catches on the sill and dangles for a while. The delivery men give advice from below.",
+            "failure": "The window frame cracks and the sofa stays half in and half out. It looks like a very comfortable bit of modern art.",
+            "critical_failure": "The window breaks with a very loud sound. Somebody next door calls out 'Are you all right?' and then, 'Is that a sofa?'",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+S", "stress": "+M", "money": "-S"},
+        },
+        {
+            "label": "Send it back",
+            "description": "Take the refund. Keep your doorframe.",
+            "critical_success": "The shop is so apologetic that they refund you in full and send a smaller, even nicer sofa with a free footstool.",
+            "success": "The refund goes through without fuss. You sit on a dining chair and feel strangely at peace.",
+            "mild_success": "You get the money back, minus a 'collection fee' of an unclear nature. You sigh at it.",
+            "mild_failure": "The shop says it will take three weeks to collect. The sofa sits on your pavement like a sulking whale.",
+            "failure": "The shop claims the measurements were your fault. You spend the evening on hold, listening to a very bad version of a very good song.",
+            "critical_failure": "It rains overnight, the sofa is on the pavement, and the shop says that damage is 'not covered'. You owe them money.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"money": "-XS", "stress": "+S", "happiness": "-S"},
+        },
+        {
+            "label": "Keep it on the pavement",
+            "description": "It's your sofa and you'll sit on it.",
+            "critical_success": "The street adores it. People bring tea and a small crowd gathers for an impromptu sunset picnic on your sofa.",
+            "success": "You sit on your sofa outdoors and watch the world go by. It is, you admit, a lovely evening.",
+            "mild_success": "You sit on it for a while, then the weather turns, and you cover it with a bin bag.",
+            "mild_failure": "A passer-by sits down on it, falls asleep, and does not leave for two hours.",
+            "failure": "It rains for three days. The sofa is not so much a sofa as a sponge in the shape of one.",
+            "critical_failure": "The council labels it 'abandoned furniture' and sends someone to take it away. They are very polite about it.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+S", "social": "+XS", "stress": "+S"},
+        },
+    ],
+}
