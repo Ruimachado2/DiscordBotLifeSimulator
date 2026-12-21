@@ -1,0 +1,63 @@
+# The Tea Tasting
+
+EVENT = {
+    "id": "alien_tea_tasting",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "The Tea Tasting",
+    "description": (
+        "A beam of light drops a very polite alien into your kitchen. It "
+        "has read about 'a nice cup of tea' and is deeply suspicious that "
+        "anything this simple could cure so many things.\n\n"
+        "It has set up a tiny notebook and is waiting for you to make one."
+    ),
+    "options": [
+        {
+            "label": "Make it a proper brew",
+            "description": "Warm the pot, wait, do it right.",
+            "critical_success": "The alien sips, weeps quietly and declares tea the best invention of any planet. It leaves you a glowing teapot that always stays warm.",
+            "success": "The alien sips, nods slowly and writes 'correct' in its notebook three times. You feel very proud of the pot.",
+            "mild_success": "The alien finds it 'warm, brown and unexpectedly fine'. It asks for another and you both sit in friendly silence.",
+            "mild_failure": "You forget to warm the pot and the alien writes 'tepid' in its notebook. It underlines the word twice.",
+            "failure": "The tea is stewed black and the alien's tongue turns briefly blue. It is very polite about it, which is somehow worse.",
+            "critical_failure": "You use salt instead of sugar and the alien documents your whole species as 'cruel, but hospitable'. The review goes up on its home planet.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+        },
+        {
+            "label": "Argue about milk first or last",
+            "description": "The only real question.",
+            "critical_success": "Your argument is so clear the alien changes sides, writes a paper and starts a lively, friendly milk debate across three star systems.",
+            "success": "You make a strong case. The alien is convinced, thanks you and leaves, still muttering about milk.",
+            "mild_success": "You trade points for an hour. Neither of you moves, but it is the best chat you've had all week.",
+            "mild_failure": "The alien asks if there is a third option and you spend forty minutes realising you do not know.",
+            "failure": "You lose the argument to a being who has had tea for eleven minutes. Your pride takes a small knock.",
+            "critical_failure": "The alien takes the milk-last side, tells the nosy neighbour and you are loudly corrected across the garden fence for a week.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"social": "+M", "stress": "+S"},
+        },
+        {
+            "label": "Serve it a biscuit with the tea",
+            "description": "Dunking is the real test.",
+            "critical_success": "The alien dunks perfectly on the first go, then declares the biscuit the 'second greatest thing in the universe'. It leaves behind a thank-you gift of fifty pounds.",
+            "success": "The alien dunks, the biscuit holds and a small gasp fills the room. It is a very good moment.",
+            "mild_success": "The biscuit gets a bit soggy but the alien is delighted all the same and eats the crumbs from the cup.",
+            "mild_failure": "The biscuit drops into the tea. The alien looks at you, then at the cup, and slowly writes 'tragedy'.",
+            "failure": "The alien dunks for twelve seconds and the biscuit dissolves into a sad beige cloud. You wash up in silence.",
+            "critical_failure": "The alien eats the whole packet, the packaging and a corner of the table. You have to buy more biscuits and a new tablecloth.",
+            "checks": {"happiness": 1, "social": 1},
+            "effects": {"happiness": "+S", "money": "-S"},
+        },
+        {
+            "label": "Tell it tea isn't a cure for everything",
+            "description": "Honest, which is rare for a kitchen.",
+            "critical_success": "The alien thanks you for honesty and says no one has ever told it that. It leaves a hearty reference letter for your kindness, to be used with local authorities.",
+            "success": "The alien is relieved to hear it and writes it down. Over a second cup you both agree that tea is only a very good start.",
+            "mild_success": "The alien looks a bit let down but takes it well and finishes its cup anyway.",
+            "mild_failure": "The alien insists you are wrong and quotes a textbook. You do not have the energy to fight a textbook.",
+            "failure": "The alien is crushed. It spends an hour looking sadly out of the window and you feel you have ruined a nice day.",
+            "critical_failure": "The alien tells you it has decided to rebuild its whole culture around your honesty. A very large delegation arrives by tea time.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+        },
+    ],
+}
