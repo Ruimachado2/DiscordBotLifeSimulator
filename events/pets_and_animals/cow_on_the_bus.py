@@ -62,6 +62,7 @@ EVENT = {
             "critical_failure": "The cow's video of YOU goes viral instead, titled 'Rude Teenager On Bus'.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "sets": {"flags": ["mood_viral"]},
         },
     ],
 }

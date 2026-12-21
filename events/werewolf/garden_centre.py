@@ -52,6 +52,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"social": "+M", "happiness": "+S"},
+            "sets": {"rep": {"neighbours": "+1"}},
         },
         {
             "label": "Howl at the water feature",

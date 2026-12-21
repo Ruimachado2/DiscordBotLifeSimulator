@@ -16,7 +16,7 @@ EVENT = {
             "label": "Fight the machine",
             "description": "Man versus machine. Person versus till.",
             "critical_success": "You shout 'THERE IS NO ITEM' so powerfully that the machine reboots and pays you £5. The queue cheers. You feel incredible.",
-            "success": "You wrestle the bagging area into submission. It lets you pay. The shop gives you a free coffee to calm down, and it works.",
+            "success": "You wrestle the bagging area into submission. It lets you pay. The shop gives you a free coffee to calm down, and it works. The machines will remember this.",
             "mild_success": "You win, sort of. The machine accepts your shopping but keeps your receipt as a hostage.",
             "mild_failure": "You argue with the machine until a member of staff gently leads you away from it by the elbow.",
             "failure": "You kick the machine. It doesn't notice. Your toe does. You leave without your shopping, limping and furious.",
@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "social": "-M"},
+            "sets": {"rep": {"appliances": "-1"}},
         },
         {
             "label": "Scream into the frozen peas",

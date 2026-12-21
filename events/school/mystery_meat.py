@@ -29,7 +29,7 @@ EVENT = {
         {
             "label": "Adopt the pie",
             "description": "It looks lonely. Give it a name.",
-            "critical_success": "You name it Kevin. Kevin becomes the school mascot and you get a free lunch every day as his official keeper.",
+            "critical_success": "You name it Kevin. Kevin becomes the school mascot and you get a free lunch every day as his official keeper. At the end of term Kevin comes home with you.",
             "success": "The pie follows you around like a small, steaming dog. People think you're cool.",
             "mild_success": "The pie likes you, but it also likes the radiator, and you lose it after double maths.",
             "mild_failure": "The pie goes cold in your bag overnight. You're not sure if it's sulking or dead.",
@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "critical_success_sets": {"pets": "+1"},
         },
         {
             "label": "Report it to the head teacher",

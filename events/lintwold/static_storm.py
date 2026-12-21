@@ -41,7 +41,7 @@ EVENT = {
             "label": "Bottle some of the static",
             "description": "There must be a use for this much electricity.",
             "critical_success": "You fill a jar with pure static and invent a way to power a torch with it. The moths hail you as a genius.",
-            "success": "You catch a jarful of crackling blue static. It glows nicely at night and keeps the moths away.",
+            "success": "You catch a jarful of crackling blue static. It glows nicely at night and keeps the moths away. Some of it gets into your hair as well.",
             "mild_success": "You catch some static. It escapes by morning, but you learnt a lot.",
             "mild_failure": "The jar fills, then pops, then sticks to your face. It takes an hour to peel off.",
             "failure": "You rub the jar on your jumper to charge it and give yourself a terrible shock.",
@@ -49,6 +49,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
+            "sets": {"flags": ["mood_electrified"]},
         },
     ],
 }

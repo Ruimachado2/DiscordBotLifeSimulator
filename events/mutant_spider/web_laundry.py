@@ -30,7 +30,7 @@ EVENT = {
             "label": "Web the neighbour's curtain shut",
             "description": "Nosy people get what they deserve.",
             "critical_success": "The curtain stays shut for a month. Next door decides their house is haunted and moves to the coast. You get a much quieter street.",
-            "success": "The curtain won't budge. You hang your washing in peace.",
+            "success": "The curtain won't budge. You hang your washing in peace. Next door is not amused.",
             "mild_success": "The curtain stays shut, but next door just watches you through the letterbox instead.",
             "mild_failure": "You miss and web their cat to the windowsill. The cat is fine but furious, and so is the neighbour.",
             "failure": "The neighbour sees the whole thing and reports you to the residents' committee for 'sticky behaviour'.",
@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-M", "stress": "+S"},
+            "sets": {"rep": {"neighbours": "-1"}},
         },
         {
             "label": "Take it all to the launderette",

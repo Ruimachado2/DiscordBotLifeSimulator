@@ -44,6 +44,7 @@ EVENT = {
             "critical_failure": 'He says "Would you like to find out?" and you leave so fast you forget a shoe.',
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
+            "sets": {"rep": {"vampires": "+1"}},
         },
         {
             "label": "Just brush more",
