@@ -37,7 +37,8 @@ def partner_personality_of(character: Character) -> Scores:
 def sync_partner() -> None:
     """
     Give a new partner a personality; forget it when single. An open
-    relationship ends with the partner who agreed to it.
+    relationship, and the one forgiveness after an affair, end with the
+    partner they belonged to.
     """
 
     character = database.get_character()
@@ -46,14 +47,21 @@ def sync_partner() -> None:
     if character["partner"] == "single":
         if stored != "{}":
             database.set_character(partner_personality="{}")
-        if OPEN_RELATIONSHIP in character["flags"]:
-            database.set_character(flags=[f for f in character["flags"] if f != OPEN_RELATIONSHIP])
+        flags = [f for f in character["flags"] if f not in PARTNER_FLAGS]
+        if flags != character["flags"]:
+            database.set_character(flags=flags)
     elif stored == "{}":
         database.set_character(partner_personality=roll_personality())
 
 
 # The flag saying the main partner knows about (and agreed to) lovers.
 OPEN_RELATIONSHIP = "open_relationship"
+
+# The flag saying the main partner has already forgiven an affair once.
+PARTNER_FORGAVE = "partner_forgave"
+
+# Flags that belong to one partner: dropped when they leave.
+PARTNER_FLAGS = (OPEN_RELATIONSHIP, PARTNER_FORGAVE)
 
 
 def partner_count(character: Character) -> int:

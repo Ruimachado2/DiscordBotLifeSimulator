@@ -654,6 +654,9 @@ The character can have lovers alongside (or instead of) a main partner.
   +1 stress a day per lover (at most +3).
 - If the partner has agreed to an **open relationship**, there's no
   affair stress. The arrangement ends when that partner leaves.
+- A partner will forgive an affair once: after "Confess and beg" works,
+  that option is gone if you're caught again. A new partner starts with
+  a clean slate, so forgiveness doesn't carry over to them.
 - **Juggling**: every partner beyond the first is **−3** on romance
   rolls (relationship, dating and affair events) and on any option that
   would add another partner. This ignores the ±5 cap, so a big harem
