@@ -1,0 +1,73 @@
+# The reporters on the lawn (after rebel_gossiping_diary, "Write fake secrets in it",
+# natural 1): somebody believed the royalty lie.
+
+EVENT = {
+    "id": "rebel_diary_reporters",
+    "title": "Reporters on the Lawn",
+    "description": (
+        "They're still there. Three reporters, a van with a dish on top, and a man in a "
+        "very small crown who says he is 'your cousin, the Duke'. He is not.\n\n"
+        "Your mum has put the good biscuits out. Someone is shouting your name, "
+        "followed by 'Your Highness?'."
+    ),
+    "after": {
+        "event": "rebel_gossiping_diary",
+        "option": "write_fake_secrets_in_it",
+        "outcome": "critical_failure",
+        "in_days": 1,
+    },
+    "options": [
+        {
+            "label": "Admit it was a lie",
+            "description": "Honesty. Loudly, on the lawn.",
+            "critical_success": "Your apology is so charming it runs on the evening news. The nation forgives you, and the Duke is quietly escorted home.",
+            "success": "You come clean. The reporters sigh, pack up and file a story about 'a very honest teenager'.",
+            "mild_success": "Most of them leave. One stays, convinced the denial is part of the cover-up.",
+            "mild_failure": "Nobody believes you. 'Exactly what a royal would say,' says a reporter, writing it down.",
+            "failure": "You admit it was a lie. They print that you are 'in hiding from the throne'.",
+            "critical_failure": "The truth comes out, and so does your Year 9 diary. The reporters read it aloud, with voices.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-M", "social": "+S"},
+            "failure_effects": {"social": "-M", "stress": "+S"},
+        },
+        {
+            "label": "Play the part",
+            "description": "Wave. Say something regal. Commit.",
+            "critical_success": "You wave from the doorstep and say 'Thank you, my people.' The street cheers. A baker sends a cake shaped like a crown.",
+            "success": "A gracious nod, a vague mention of 'duties abroad' and the reporters are charmed.",
+            "mild_success": "You get through it, though you promise to open a hospital you don't have.",
+            "mild_failure": "You curtsey the wrong way and a reporter asks about your 'unusual court manners'.",
+            "failure": "A reporter asks the name of your kingdom. You say 'Peru', and it is in the paper by teatime.",
+            "critical_failure": "You declare war on the neighbouring street by accident. Old Ron takes it very seriously.",
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"happiness": "+M", "social": "+M", "money": "+XS"},
+            "failure_effects": {"social": "-M", "stress": "+M"},
+        },
+        {
+            "label": "Sneak out the back",
+            "description": "Over the fence, past the bins.",
+            "critical_success": "You slip away so smoothly that the reporters spend the day interviewing a very surprised cat in your place.",
+            "success": "Over the fence, down the alley, gone. You spend the day at a friend's, in peace.",
+            "mild_success": "You get away, but they photograph your bins and make them look suspicious.",
+            "mild_failure": "The fence breaks. You are photographed upside down, in a hedge.",
+            "failure": "The back garden has a reporter in it too. He was waiting in the hedge.",
+            "critical_failure": "You land in the neighbour's pond. The headline is 'ROYAL IN POND'. It is the front page.",
+            "checks": {"fitness": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+            "failure_effects": {"stress": "+M", "social": "-S"},
+        },
+        {
+            "label": "Let your mum handle it",
+            "description": "She has been waiting for this her whole life.",
+            "critical_success": "Your mum gives a flawless interview as the royal mother. The reporters leave with biscuits and her recipe for flapjacks.",
+            "success": "Your mum shuts the door with great dignity and the reporters respect it.",
+            "mild_success": "Your mum enjoys it far too much, but the lawn is clear by dinner.",
+            "mild_failure": "Your mum tells them about your fear of geese. It is exclusive.",
+            "failure": "Your mum is delighted to be a royal mother and tells everyone, for a fee.",
+            "critical_failure": "Your mum announces that you are engaged to a prince. Several princes write in.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"social": "-M", "stress": "+S"},
+        },
+    ],
+}

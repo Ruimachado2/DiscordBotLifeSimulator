@@ -1,0 +1,75 @@
+# The talking tree recites. A lot.
+
+EVENT = {
+    "id": "cast_tree_poetry_night",
+    "title": "Poetry Night in the Garden",
+    "description": (
+        "It's gone ten and {tree} is still reciting. It has done the whole of Year 9, "
+        "the sad bit about the geese, and now it is on to 'new material'.\n\n"
+        "The neighbours have started to take notes. {tree} asks if you would like to "
+        "join in the second half."
+    ),
+    "conditions": {"cast": {"tree": {"min": 1}}},
+    "weight": 3,
+    "options": [
+        {
+            "label": "Join in with a verse",
+            "description": "Rhyme 'geese' with something.",
+            "critical_success": "Your verse is so good that {tree} drops a leaf in respect. A neighbour asks for a copy.",
+            "success": "A fine couplet. {tree} says it has 'a certain raw quality'.",
+            "mild_success": "It scans badly, but the effort is felt.",
+            "mild_failure": "You rhyme 'geese' with 'geese'. {tree} sighs in the dark.",
+            "failure": "Your verse is about the neighbours. They hear it.",
+            "critical_failure": "You improvise a rhyme about Old Ron. He is in the hedge. He has been in the hedge for hours.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"social": "-S"},
+            "sets": {"cast": {"tree": "+1"}},
+            "failure_sets": {"cast": {"tree": "-1"}},
+        },
+        {
+            "label": "Sit and listen",
+            "description": "It's strangely calming.",
+            "critical_success": "Under the stars, a poem about patience makes you feel truly heard. You sleep like a log. A very happy log.",
+            "success": "It's long, but it's lovely. You fall asleep in the deckchair.",
+            "mild_success": "The first hour is lovely. The second hour is the same poem.",
+            "mild_failure": "You nod off, and {tree} takes it as a review.",
+            "failure": "You laugh at the wrong moment. It was the sad bit.",
+            "critical_failure": "You are asked to give feedback. You give it. The tree takes notes.",
+            "checks": {"happiness": 1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"cast": {"tree": "+1"}},
+            "failure_sets": {"cast": {"tree": "-1"}},
+        },
+        {
+            "label": "Ask it to keep it down",
+            "description": "Some of us have school in the morning.",
+            "critical_success": "{tree} lowers its voice to a rustle. The neighbours are grateful, and one leaves a card.",
+            "success": "{tree} agrees to a whisper. It is, if anything, creepier.",
+            "mild_success": "It is quieter for ten minutes, then the encore starts.",
+            "mild_failure": "{tree} takes offence, and its limericks get a lot ruder.",
+            "failure": "{tree} says art cannot be silenced, and starts a poem about you.",
+            "critical_failure": "{tree} performs a ten-minute epic on your lack of artistic vision. The whole street is listening.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_sets": {"cast": {"tree": "-1"}},
+        },
+        {
+            "label": "Sell tickets",
+            "description": "Garden poetry. Five pounds a head.",
+            "critical_success": "It sells out. Three locals cry and a man buys a signed leaf. You make a small fortune.",
+            "success": "A handful of the curious pay up, and {tree} is thrilled by the applause.",
+            "mild_success": "A few tickets sell, mostly to people who thought it was a talking tree. It is a talking tree.",
+            "mild_failure": "Half the audience demands a refund after the geese poem.",
+            "failure": "Nobody comes. {tree} performs to a row of empty deckchairs, magnificently.",
+            "critical_failure": "The council shuts you down for running an unlicensed theatre. {tree} calls it censorship.",
+            "checks": {"social": 1},
+            "effects": {"money": "+M", "happiness": "+S"},
+            "failure_effects": {"money": "-XS", "stress": "+S"},
+            "sets": {"cast": {"tree": "+1"}},
+            "failure_sets": {"cast": {"tree": "-1"}},
+        },
+    ],
+}

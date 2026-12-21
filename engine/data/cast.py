@@ -6,7 +6,7 @@ own names for them when it starts, but the character only knows them
 once a card has introduced them.
 
 Cards use them with placeholders ({rival}, {neighbour}, {mentor}, {ex},
-{bunny}, {clown}, {hamster})
+{bunny}, {clown}, {hamster}, {tree})
 and need a "cast" condition on that person:
     {"cast": {"rival": "unmet"}}          not met yet (an introduction)
     {"cast": {"rival": "met"}}            met (and not gone)
@@ -41,6 +41,10 @@ are events/cast/clown_*.py.
 Gerald the hamster ("hamster") is only met by helping him escape. Once
 he's a friend (opinion 1 or more) his cards in events/cast/hamster_*.py
 bring help.
+
+The talking tree ("tree") is only met when burying the gossiping diary
+goes terribly wrong. It grows from the diary and knows far too much
+poetry. Its cards are events/cast/tree_*.py.
 
 The ex is special: whenever a partner leaves, they become the ex (and
 already met, with a grudge of EX_STARTING_OPINION).
@@ -116,6 +120,20 @@ CAST: dict[str, CastRole] = {
         "title": "escaped hamster",
         "emoji": "🐹",
         "names": ["Gerald"],
+    },
+    # Met only when a buried diary grows (events/adolescence/gossiping_diary.py,
+    # "Bury it in the garden", natural 1). Dignified, wordy and very rooted.
+    "tree": {
+        "title": "talking tree",
+        "emoji": "🌳",
+        "names": [
+            "Sir Oakley",
+            "Madam Elmira",
+            "Old Rootsy",
+            "Brian the Beech",
+            "Lady Willowby",
+            "Reginald Ash",
+        ],
     },
 }
 

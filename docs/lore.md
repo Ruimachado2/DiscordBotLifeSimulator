@@ -83,6 +83,11 @@ got rid of. Whether it stays gone is another matter.
 A little brother's hamster with a rucksack and a very detailed escape plan.
 Help him out and he doesn't forget it.
 
+## The talking tree
+
+It grew from a diary that was buried too deep. It recites poetry, has
+political ambitions and knows all your secrets.
+
 ## Pib
 
 A small, mischievous demon who moves in when life has stood still for too

@@ -351,6 +351,10 @@ TRAITS: dict[str, Trait] = {
         "name": "Cupid's Charm",
         "description": "A tiny, slightly chewed golden arrow. Every romance, affair and date goes your way: you always roll a natural 20",
     },
+    "signed_rockstar": {
+        "name": "Signed rock star",
+        "description": "A record label pays you a wage. Flirting goes your way: +1 on romance, dating and affair events",
+    },
     # The henchperson (data/henchperson.py): hired help who takes the fall.
     "has_henchperson": {
         "name": "Henchperson",

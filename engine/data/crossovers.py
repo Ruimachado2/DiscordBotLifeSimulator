@@ -156,6 +156,13 @@ CROSSOVERS: dict[str, Crossover] = {
         "bonus": -2,
         "weights": {"cast": 1.5},
     },
+    # Signed to a label (events/adolescence/garage_band.py): love comes easier.
+    "rockstar_flirting": {
+        "name": "🎸 Signed rock star",
+        "when": {"flags": ["signed_rockstar"]},
+        "categories": ["affairs", "relationships", "dating_disasters"],
+        "bonus": 1,
+    },
     # Away from home.
     "abroad_affair": {
         "name": "✈️ What happens in Flumpania...",

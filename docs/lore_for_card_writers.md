@@ -92,6 +92,13 @@ and a player-facing one in `lore.md`.
   keeps his word and holds a grudge.
 - Never say what's in the rucksack or where the airport arrow leads.
 
+## The talking tree
+
+- Grew from the buried diary, so it knows every secret and all of Year 9's
+  poetry. Pompous, earnest and wordy; it takes itself very seriously.
+- It never explains how a diary became a tree, and never moves from the garden
+  (though it somehow reaches the town hall).
+
 ## Pib
 
 - A nuisance, never evil. He's bored, and boredom is what draws him in.
