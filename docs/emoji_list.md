@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-310 uses of 174 different emojis, 73 of them used in more than one place.
+311 uses of 175 different emojis, 73 of them used in more than one place.
 
 ## Used in more than one place
 
