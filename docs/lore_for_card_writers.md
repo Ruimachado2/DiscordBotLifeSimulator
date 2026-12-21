@@ -109,6 +109,20 @@ and a player-facing one in `lore.md`.
 - It never explains how a diary became a tree, and never moves from the garden
   (though it somehow reaches the town hall).
 
+## The aliens of Cherry Close
+
+- Polite, bureaucratic and customer-service cheerful: clipboards, surveys,
+  casseroles, forms. Znarf is the one with the clipboard. They are never
+  cruel; their weapons are inconveniences (the Mild Inconvenience Ray makes
+  things take slightly longer).
+- The street (Mr Pemberton, his ceremonial hat, the topiary swan, Doreen at
+  number 14, the fête's gnome cannon) takes the war completely seriously.
+  Play both sides straight; the joke is the scale, not the people.
+- The saga is `events/street_war/`; it only starts from the glowing review
+  going spectacularly wrong. Its flags are cleared at each ending.
+- Burger Kraken on Neptune (`events/alien_abduction/neptune_burger.py`) is a
+  one-off follow-up to a prize draw win. Never name a real chain.
+
 ## Pib
 
 - A nuisance, never evil. He's bored, and boredom is what draws him in.

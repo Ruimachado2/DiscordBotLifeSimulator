@@ -458,6 +458,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Settle the inherited manor and its ghost",
         "check": lambda life: "manor_settled" in life["character"]["flags"],
     },
+    {
+        "id": "galactic_diplomat",
+        "name": "Galactic Diplomat",
+        "description": "End the war between the street and the aliens in peace",
+        "check": lambda life: "war_peace" in life["character"]["flags"],
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}
@@ -518,6 +524,7 @@ HINTS: dict[str, str] = {
     "master_thief": "Somebody's always got a ridiculous plan. Say yes to the next one",
     "councillor": "The council seat has been held by the same candidate for a very long time",
     "lord_of_the_manor": "Watch the post for a letter from a solicitor",
+    "galactic_diplomat": "Be too enthusiastic about Earth to an alien with a clipboard, then keep the peace",
     "own_front_door": "Leave your parents' house, then keep an eye out for a flat of your own",
     "peak_fitness": "Train with /activity and keep at it: fitness fades without the gym",
     "with_great_power": "Some spiders are worth getting bitten by",

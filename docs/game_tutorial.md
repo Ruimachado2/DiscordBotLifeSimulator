@@ -1498,6 +1498,16 @@ secrets). What you pick early on (an inside man, a slogan, a ghost made
 friendly) opens better options later, and a failure can send the story
 somewhere worse instead of ending it. Each has its own achievement.
 
+A fourth story only starts by accident: give the aliens a glowing review of
+your abduction and roll a natural 1, and they all move into your street.
+**The street war** is about a dozen polls long. The street and the aliens
+fall out over a topiary swan, and you pick a side (the street, the aliens, a
+peace summit or neither). Someone eventually finds your five-star review, and
+if you're blamed for it, the blame follows you to the ending. Both sides
+take hostages, there is a battle, and then the morning after decides how it
+ends: a street party (peace), the aliens leaving, the street becoming an alien
+embassy, or an uneasy standoff. Peace earns an achievement.
+
 What makes an event **more likely**: its own weight, the character's
 personality, traits, items, moods, spells and mutations, the season,
 and the current [want and fear](#15-wants-and-fears) (events that could
@@ -1816,6 +1826,7 @@ need finding.
 | Master Thief | Pull off the heist |
 | Councillor | Win a seat on the council |
 | Lord of the Manor | Settle the inherited manor and its ghost |
+| Galactic Diplomat | End the war between the street and the aliens in peace |
 
 ---
 
