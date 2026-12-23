@@ -100,6 +100,13 @@ Help him out and he doesn't forget it.
 It grew from a diary that was buried too deep. It recites poetry, has
 political ambitions and knows all your secrets.
 
+## The aliens
+
+Small, grey, polite and fond of a clipboard. They abduct people the way other
+people send customer surveys, and they are very hurt by one-star reviews. Once
+in a while they move in next door, and then the street has to decide what to
+do about the swan.
+
 ## The ghost with a patch
 
 Someone was haunting the Department of Records long before you tried it.
