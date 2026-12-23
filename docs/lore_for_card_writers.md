@@ -27,6 +27,8 @@ and a player-facing one in `lore.md`.
   exists. Forty geese answer one honk.
 - Never explain where they come from or what they want.
 - Crossing them can set the geese hunting you (`events/wanted/`).
+- The goose lodger (`goose_lodger` flag, `events/goose_lodger/`) is a rude
+  housemate, never a pet: it takes, spends and pays for nothing. Keep it petty.
 
 ## The Cult of the Lesser Llama
 

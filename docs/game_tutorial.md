@@ -1064,6 +1064,7 @@ kinds of event more likely.
 | Online cult following | Internet fame | +1 on social rolls |
 | Best friend | Friend events | +1 on social and stress rolls |
 | Crumbles the pet toaster | Adopting the sentient toaster | +1 on intelligence rolls; toaster events twice as likely |
+| A goose lodger | Failing to have the census goose in for tea | −2 money every day; goose lodger events twice as likely, and some can get rid of it |
 | Crumbles' grudge | Offending the sentient toaster | −1 on rolls that check stress; the toaster plots against you, its events twice as likely |
 | Depression | See [Depression](#12-depression) | |
 | Gym regular | Going to the gym | Fitness events much likelier, sport a bit likelier |
@@ -1228,6 +1229,14 @@ fire goes kitchen, living room, stairs, bedrooms, roof).
 - **A fire and a flood at the same time put each other out.**
 - Disasters are at home: while you're away they wait, and don't spread
   or cost anything.
+
+### The goose lodger
+
+If the census goose comes in for tea and the roll fails, it **moves in**.
+It isn't a pet and it pays for nothing: **−2 money every day**. It hogs the
+bath, runs up bills, throws parties and eats your leftovers. It stays until
+you get it out: the **Notice to Quit** card gives you three ways to try, and
+a natural 20 on the right choice on some other goose cards also sees it off.
 
 ### The sentient toaster
 

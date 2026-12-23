@@ -194,6 +194,14 @@ TRAITS: dict[str, Trait] = {
         "checks": {"stress": -1},
         "categories": {"sentient_toaster": 1},
     },
+    # The census goose, once it has moved in (events/goose_lodger/). Not a
+    # pet: a lodger who pays for nothing, until a card gets rid of it.
+    "goose_lodger": {
+        "name": "A goose lodger",
+        "description": "Eats your food, pays no bills and isn't leaving",
+        "daily": {"money": -2},
+        "categories": {"goose_lodger": 1},
+    },
     # Depression (engine/depression.py): set and lifted by the engine as
     # gloom builds up and wears off. Its roll penalty and daily toll are
     # in constants.py; here it just brings on its own events.
