@@ -3,6 +3,7 @@
 EVENT = {
     "id": "admin_census_goose",
     "title": "The Census Goose",
+    "conditions": {"flags": ["-goose_lodger"]},
     "description": (
         "There's a knock at the door. On your step is a large grey goose "
         "wearing a lanyard that says 'OFFICIAL CENSUS COLLECTOR'. It is "
@@ -47,12 +48,13 @@ EVENT = {
             "critical_success": "You and the goose have a wonderful afternoon. It comes back every Christmas with a card signed with a footprint.",
             "success": "The goose drinks its tea delicately from a saucer and seems to soften. It honks warmly on the way out.",
             "mild_success": "The goose is a polite guest, apart from eating a coaster.",
-            "mild_failure": "It refuses the tea and takes a biscuit tin instead. You don't argue.",
-            "failure": "It gets into the kitchen and decides it lives there now. You have a goose.",
-            "critical_failure": "It eats your passport, your bank card and the only photo of your nan. Then it leaves without filling anything in.",
+            "mild_failure": "It refuses the tea, takes the biscuit tin and takes the spare room too. You have a lodger.",
+            "failure": "It gets into the kitchen and decides it lives there now. It isn't your pet, it won't pay a penny and you're buying its bread.",
+            "critical_failure": "It eats your passport, your bank card and the only photo of your nan. Then it unpacks a suitcase. It's staying.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "sets": {"rep": {"council": "+1"}},
+            "failure_sets": {"flags": ["goose_lodger"]},
         },
         {
             "label": "Pretend nobody lives here",

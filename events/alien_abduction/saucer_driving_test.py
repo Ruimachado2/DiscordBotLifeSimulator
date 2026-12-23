@@ -25,7 +25,7 @@ EVENT = {
             "description": "You've seen it done in films.",
             "critical_success": "A perfect loop-the-loop past Saturn. The instructor cries with pride and passes you on the spot.",
             "success": "A lovely loop. You're dizzy, but you pass.",
-            "mild_success": "Half a loop. You fly upside down for a while before getting the hang of it.",
+            "mild_success": "Half a loop. You fly upside down for a while, get the hang of it and scrape a pass.",
             "mild_failure": "You loop the loop and throw up in zero gravity. It goes everywhere. It stays everywhere.",
             "failure": "You spin out of control and crash-land in a field. You walk home very slowly.",
             "critical_failure": "You loop straight into the Moon roundabout's central island. The aliens put up a little memorial.",
@@ -34,6 +34,7 @@ EVENT = {
             "effects": {"happiness": "+XL", "social": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Failed a flying-saucer driving test at the Moon roundabout",
+            "sets": {"experiences": ["saucer_pilot"]},
         },
         {
             "label": "Tell your parents first",

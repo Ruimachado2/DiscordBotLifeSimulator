@@ -464,6 +464,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "End the war between the street and the aliens in peace",
         "check": lambda life: "war_peace" in life["character"]["flags"],
     },
+    {
+        "id": "last_exit",
+        "name": "Last Exit",
+        "description": "Find your way home from Galactic Services",
+        "check": lambda life: "escaped_galactic_services" in life["character"]["flags"],
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}
@@ -525,6 +531,7 @@ HINTS: dict[str, str] = {
     "councillor": "The council seat has been held by the same candidate for a very long time",
     "lord_of_the_manor": "Watch the post for a letter from a solicitor",
     "galactic_diplomat": "Be too enthusiastic about Earth to an alien with a clipboard, then keep the peace",
+    "last_exit": "Never ask an alien where it's really from. Or accept a lift home. Then wait for the shuttle",
     "own_front_door": "Leave your parents' house, then keep an eye out for a flat of your own",
     "peak_fitness": "Train with /activity and keep at it: fitness fades without the gym",
     "with_great_power": "Some spiders are worth getting bitten by",

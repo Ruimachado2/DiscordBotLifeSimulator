@@ -52,6 +52,9 @@ HUNTERS: dict[str, Hunter] = {
     },
 }
 
+# "-wanted_any" in a card's sets calls every hunter off at once.
+CLEAR_ANY_WANTED_FLAG = "wanted_any"
+
 # The chance (0 to 1) that a hunter ambushes on a given day: AMBUSH_BASE_CHANCE,
 # plus AMBUSH_CHANCE_PER_ESCAPE for every ambush by them already survived in this
 # life, up to AMBUSH_MAX_CHANCE. With several hunters, each rolls in turn.
