@@ -35,7 +35,7 @@ choices.
 19. [Mutations](#19-mutations)
 20. [The shop and activities](#20-the-shop-and-activities)
 21. [Forms: werewolves, vampires, frogs and zombies](#21-forms-werewolves-vampires-frogs-and-zombies)
-22. [Away from home: Flumpania and Lintwold](#22-away-from-home-flumpania-and-lintwold)
+22. [Away from home: Flumpania, Lintwold and Galactic Services](#22-away-from-home-flumpania-lintwold-and-galactic-services)
 23. [When things collide: crossovers and reactions](#23-when-things-collide-crossovers-and-reactions)
 24. [Which events turn up](#24-which-events-turn-up)
 25. [Omens, seasons and crazy days](#25-omens-seasons-and-crazy-days)
@@ -1039,7 +1039,9 @@ bring friends.
 
 Every ambush has a way out. Paying up always works (it costs money, and
 can still go badly); talking, tricking or fighting your way out can
-end it too, if it succeeds. Running away only buys time. Win a fight
+end it too, if it succeeds. Running away only buys time. If you're
+declared dead and choose to **Enjoy being dead** (Officially Deceased), any success
+calls off **every** hunter at once. Win a fight
 and you keep a trophy: **the shopkeeper's big stick** (+1 on social
 and health rolls) or **the crown of the Goose King** (+1 on happiness
 rolls, animal events likelier). Lose a fight on a natural 1 and you
@@ -1065,6 +1067,7 @@ kinds of event more likely.
 | Online cult following | Internet fame | +1 on social rolls |
 | Best friend | Friend events | +1 on social and stress rolls |
 | Crumbles the pet toaster | Adopting the sentient toaster | +1 on intelligence rolls; toaster events twice as likely |
+| A goose lodger | Failing to have the census goose in for tea | −2 money every day; goose lodger events twice as likely, and some can get rid of it |
 | Crumbles' grudge | Offending the sentient toaster | −1 on rolls that check stress; the toaster plots against you, its events twice as likely |
 | Depression | See [Depression](#12-depression) | |
 | Gym regular | Going to the gym | Fitness events much likelier, sport a bit likelier |
@@ -1075,6 +1078,7 @@ kinds of event more likely.
 | The golden turnip | A natural 20 on the Flumpanian turnip-carving contest | +1 on happiness rolls |
 | Uncle Ron's caravan | A natural 20 on chasing the runaway caravan | −1 money and +1 happiness a day; travel mishaps a bit likelier |
 | Abduction loyalty card | A good review of the abduction | +1 on social rolls; alien events a bit likelier |
+| The forever-warm pebble | A natural 20 on keeping out of the exchange student Glorp's way | +1 on health rolls; cold-weather events (the power cut, being snowed in, icy pavements, the New Year dip, the frozen pond) each get an extra option that uses it |
 | Penelope's signed helmet | A natural 20 on helping the astronaut with her maths | +1 on intelligence rolls |
 | Chef Florian's apron | A natural 20 on cooking something incredible for the chef | +1 on happiness rolls; food disasters a bit likelier |
 | The golden idol | A natural 20 on talking to the boulder | +1 on happiness rolls; chase temptations a bit likelier |
@@ -1083,6 +1087,8 @@ kinds of event more likely.
 | Turbo mobility scooter | A natural 20 winning the village fête race on it | +1 on fitness rolls; sports and travel events a bit likelier |
 | Death's silver token | A natural 20 giving the Reaper directions | +1 on health rolls |
 | County Napping Open trophy | A natural 20 on the deep sleep title | +1 on happiness rolls |
+| Office ghost | A natural 20 haunting the clerk (Officially Deceased) | Pays 3 money a day |
+| Haunted | A natural 1 haunting the clerk | −1 on happiness and intelligence rolls, +1 stress a day, supernatural events twice as likely. Lasts until an exorcism succeeds: while haunted, `/activity` offers four ways to shift the ghost (`/token exorcise` doesn't) |
 | Crown of Uncle Desmond | Finishing Uncle Desmond's board game (a natural 20 on "Play to win") | +1 on intelligence and social rolls; family chaos events a bit likelier |
 
 ### Life experiences 📖
@@ -1097,15 +1103,21 @@ turn up: they only decide which options (and the odd event) you get.
 | 🏅 Has run a 10K | Finishing the charity fun run | Just a record |
 | 🎓 Has a degree | Graduating (the graduation goose) | A graduate-scheme job offer turns up |
 | 🧳 Has seen the world | A year of travelling, or turning down a graduate job to travel | Just a record |
-| 🛸 Can fly a saucer | Passing the saucer test | Just a record |
+| 🛸 Can fly a saucer | Passing the saucer test (the careful way or the loop-the-loop) | Ways to fly yourself home from Galactic Services |
 | 🤹 Can juggle on a unicycle | A natural 20 on the mentor's unicycle lesson | Just a record |
 | 🪦 Was officially dead | The Department of Records declares you dead | Just a record |
+| 🥖 Master baker | A natural 20 hiding in the bakery during The Parking Ticket Incident | Baking your way out of trouble: a new cake when the wedding cake runs away, kneading the talking sourdough starter into line, or a peace loaf when the geese come for you |
 | 🚗 Can drive | Pass a driving lesson or test as a teen or young adult (Behind the Wheel, the hearse lesson, the badger examiner) | Options that need a driver: driving to a hotel in a gale, a senior road trip, driving the coach, buying a car, and more. The sat-nav that's fallen in love with you only turns up for drivers |
 
 Until the character can drive, those options simply aren't offered, and
 the driving-lesson events turn up often and keep coming back for another go (while they're
 still a teen or young adult). Once they can drive, the lessons stop.
 Each new life starts without any.
+
+**The Parking Ticket Incident** only happens to car owners. Declaring
+your car independent is a gamble: **any** failed roll, even a mild one,
+loses you the car. An extreme failure while hiding in the bakery leaves
+the character **Humiliated**.
 
 ### Injuries
 
@@ -1161,6 +1173,12 @@ Owing more than 20, items stop their direct debits: no running costs,
 but none of their daily joys either (the hot tub goes cold, the season
 ticket lapses) until the debt is 20 or less again. Their roll bonuses
 stay.
+
+**Losing items.** A few unlucky events (a natural 1 when you keep Daisy
+the cow, or bribing the tax dragon badly, say) take something from you. When they do, it's always the
+**least valuable item you own**: the cheap trophies and keepsakes go
+first, and the car or the Phoenix Amulet last. If you own nothing, you
+lose nothing.
 
 ### The Phoenix Amulet 🐦‍🔥
 
@@ -1221,6 +1239,14 @@ fire goes kitchen, living room, stairs, bedrooms, roof).
 - Disasters are at home: while you're away they wait, and don't spread
   or cost anything.
 
+### The goose lodger
+
+If the census goose comes in for tea and the roll fails, it **moves in**.
+It isn't a pet and it pays for nothing: **−2 money every day**. It hogs the
+bath, runs up bills, throws parties and eats your leftovers. It stays until
+you get it out: the **Notice to Quit** card gives you three ways to try, and
+a natural 20 on the right choice on some other goose cards also sees it off.
+
 ### The sentient toaster
 
 One invention event can create Crumbles, a toaster with opinions. Adopt
@@ -1272,7 +1298,9 @@ day**.
   library), a night out (a big one, or quiet drinks), a walk in the
   woods to Grizelda's altar (see [The altar of Grizelda](#the-altar-of-grizelda-)),
   hiring a henchperson (see [Henchpeople](#henchpeople-)), or, while
-  injured, seeing to an injury (see [Injuries](#injuries)).
+  injured, seeing to an injury (see [Injuries](#injuries)), or, while
+  haunted, an exorcism (a professional for money, table salt,
+  out-haunting the ghost or asking it to leave).
 
 Rules:
 
@@ -1330,7 +1358,7 @@ Being two different creatures in one life earns **Shapeshifter**.
 
 ---
 
-## 22. Away from home: Flumpania and Lintwold
+## 22. Away from home: Flumpania, Lintwold and Galactic Services
 
 Most of a life happens at home, but a couple of rare events (a few lives in
 every ten) can whisk the character off somewhere else for a while. While they're away:
@@ -1394,6 +1422,32 @@ first only does if it goes wrong.
   an easy way out when the light appears.
 - Finding the way home earns **Back Through the Coats**.
 
+### Galactic Services, the service station at the end of the universe ⛽
+
+Some alien events can go very wrong and leave you behind at **Galactic
+Services**: a motorway service station the size of a moon, with a mall,
+a food court of four hundred cuisines, toilets with optional gravity and
+a mascot called Pump-Pump. It happens on a natural 1 when you ask the
+exchange student where they're really from, ask the little saucer for a
+lift home, or stand in the stuck tractor beam.
+
+- **Life at home carries on without you**, as in Flumpania: your job at
+  home pays nothing and is given away after **5 days**, and a partner or
+  children at home are missed (**+2 stress and −1 happiness** a night).
+- Being a stranded stranger: **−1 on social rolls** and **+1 stress**
+  every night.
+- The **shuttle home** doesn't run until you've been there **3 days**.
+  After that it turns up often, and you can queue, sneak on, wait for the
+  next one or hand in an abduction loyalty card for a free ride (a good
+  card helps there, and at the rewards desk).
+- You can earn a little money doing odd jobs for the moth who runs the
+  place, and the freezer aisle and the lost property office have things
+  for people who came prepared.
+- If you **can fly a saucer**, you needn't wait: the freezer aisle, the
+  food court and the odd jobs card each offer a saucer to fly home, from
+  the first day. A bad roll leaves you where you are.
+- Getting home either way earns **Last Exit**.
+
 ---
 
 ## 23. When things collide: crossovers and reactions
@@ -1451,7 +1505,7 @@ day, as a follow-up event:
 | A stress meltdown | Your partner or your rival |
 | Losing your job | Your parents, if you live with them |
 | Taking a lover on the side | Your partner (unless it's an open relationship) |
-| Coming home from Flumpania or Lintwold | Your partner |
+| Coming home from Flumpania, Lintwold or Galactic Services | Your partner |
 
 Only people the character actually has (and has met) can react. If
 several big things happen on one day, the first one in this list wins.
@@ -1482,7 +1536,7 @@ an event at random from the ones that **can** happen:
   home or a past event (you can't get divorced if you're single).
 - **Form**: creature events only happen to that creature.
 - **Place**: away from home, only that place's events happen (see
-  [Away from home](#22-away-from-home-flumpania-and-lintwold)).
+  [Away from home](#22-away-from-home-flumpania-lintwold-and-galactic-services)).
 - **Season**: a few events only happen at a certain time of year.
 - **Once-only** events never come back.
 - An option is only offered if the character can take it (enough money,
@@ -1819,6 +1873,7 @@ need finding.
 | Master Thief | Pull off the heist |
 | Councillor | Win a seat on the council |
 | Lord of the Manor | Settle the inherited manor and its ghost |
+| Last Exit | Find your way home from Galactic Services |
 
 ---
 

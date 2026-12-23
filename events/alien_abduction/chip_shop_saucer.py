@@ -40,10 +40,11 @@ EVENT = {
             "mild_success": "It gives you a lift, but to the house next door. Your neighbour is surprised.",
             "mild_failure": "It drops you off in a field three counties away. You have chips, at least.",
             "failure": "It drops you off from quite high up. You land in a hedge. You lose your chips.",
-            "critical_failure": "It drops you off on the Moon, then comes back for you, eventually, after its tea break.",
+            "critical_failure": "It stops for fuel at a service station the size of a small moon, goes in for 'a quick tea break' and doesn't come back. You're left with your chips, which are cold.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "critical_failure_sets": {"place": "galactic_services"},
         },
         {
             "label": "Film it for social media",
