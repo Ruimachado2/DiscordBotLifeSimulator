@@ -51,6 +51,12 @@ EXPERIENCES: dict[str, Experience] = {
         "gained": "Learned to fly a flying saucer",
         "lost": "Had their saucer licence confiscated by the Moon",
     },
+    "master_baker": {
+        "name": "Master baker",
+        "emoji": "🥖",
+        "gained": "Became a master baker",
+        "lost": "Forgot how bread works",
+    },
     "juggling": {
         "name": "Can juggle on a unicycle",
         "emoji": "🤹",

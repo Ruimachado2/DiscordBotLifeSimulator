@@ -11,6 +11,7 @@ EVENT = {
         "has issued a formal statement about your hatchback, and there is "
         "a news helicopter circling your house."
     ),
+    "conditions": {"flags": ["item_car"]},
     "options": [
         {
             "label": "Pay the fine and apologise",
@@ -100,8 +101,9 @@ EVENT = {
                 "but you still have to pay to park at the supermarket."
             ),
             "mild_failure": (
-                "Hatchbackia survives, but its borders are only valid on "
-                "Sundays. The traffic warden returns every Monday."
+                "Hatchbackia survives as a country, but not as a car. The "
+                "traffic warden tows it on Monday and you rule an empty "
+                "parking space."
             ),
             "failure": (
                 "Hatchbackia is immediately invaded by a traffic warden. "
@@ -115,6 +117,7 @@ EVENT = {
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},
             "sets": {"rep": {"appliances": "+1"}},
+            "failure_sets": {"flags": ["-item_car"]},
         },
         {
             "label": "Hide in the bakery",
@@ -149,6 +152,8 @@ EVENT = {
             ),
             "checks": {"stress": -1, "health": 1},
             "effects": {"stress": "-M", "health": "+S", "happiness": "+S"},
+            "critical_success_sets": {"experiences": ["master_baker"]},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
     ],
 }
