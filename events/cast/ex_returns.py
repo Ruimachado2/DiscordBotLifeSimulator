@@ -68,7 +68,8 @@ EVENT = {
             "checks": {"stress": -1, "happiness": 1},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
-            "sets": {"cast": {"ex": "gone"}},
+            "sets": {"cast": {"ex": "gone"}, "flags": ["-ex_neighbour"]},
+            "critical_failure_sets": {"flags": ["ex_neighbour"]},
         },
     ],
 }

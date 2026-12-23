@@ -892,6 +892,22 @@ also send someone away for good, or turn them into the character's
 best friend. A partner who leaves becomes the ex, starting as "not a
 fan".
 
+**Moving away from your rival**: once a rival is your arch-nemesis,
+moving house can go wrong. On a plain failure they move in next door,
+and on a natural 1 they turn out to be your new **landlord**. Either way
+a first spot of trouble arrives within three days (a hedge war, or a
+letter full of new charges), and more can follow until the channel
+settles it: by making peace, getting away or a perfect result.
+
+Putting up a bigger billboard instead has its own risk: a plain failure
+gets you fined, and costs you 2 standing with the Council.
+
+**The ex next door**: saying goodbye to the ex for good can go badly
+wrong. On a natural 1 they have just moved in next door. A first spot of
+trouble (their washing line) arrives within three days, and more can
+follow until the channel settles it. If somebody new becomes the ex,
+the trouble ends.
+
 **The porcelain clown**: once a life, the character may buy a cursed
 clown at a car boot sale, and the channel's choice decides what it
 becomes. Befriending it (or reading the small print politely) makes it
