@@ -16,7 +16,7 @@ Things the character owns, mostly bought in the shop. 33 flags.
 | `item_artefact_lute` | The Silver Lute of Polite Applause: Made of the good cutlery. Everyone claps | `strange_mood_creation` |  |  |  |
 | `item_artefact_orrery` | The Orrery of Small Tuesdays: A brass clockwork model of a week that never ends | `strange_mood_creation` |  |  |  |
 | `item_artefact_tooth_throne` | The Throne of Lost Teeth: Sit on it and nothing can hurt you. Nobody visits | `strange_mood_fell_creation` |  |  |  |
-| `item_car` | Second-hand car: Always has a lift to offer; petrol isn't free | `shop_big_purchase` | `crisis_car_boot_sale` | `crisis_car_boot_sale` | `shop_big_purchase` |
+| `item_car` | Second-hand car: Always has a lift to offer; petrol isn't free | `shop_big_purchase` | `admin_parking_ticket_incident`, `crisis_car_boot_sale` | `admin_parking_ticket_incident`, `crisis_car_boot_sale` | `shop_big_purchase` |
 | `item_crown_of_uncle_desmond` | Crown of Uncle Desmond: A foil-and-cardboard crown from a game nobody else has finished. Relatives listen when you speak, and you know all 400 rules | the game |  |  |  |
 | `item_cupids_charm` | Cupid's Charm: A tiny, slightly chewed golden arrow. Every romance, affair and date goes your way: you always roll a natural 20 | `rel_cupids_charm_stall` |  |  | `rel_cupids_charm_stall` |
 | `item_deaths_silver_token` | Death's silver token: A little silver token from a grateful Reaper. You do seem to be a bit luckier | the game |  |  |  |

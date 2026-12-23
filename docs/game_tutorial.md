@@ -1097,12 +1097,18 @@ turn up: they only decide which options (and the odd event) you get.
 | 🛸 Can fly a saucer | Passing the saucer test | Just a record |
 | 🤹 Can juggle on a unicycle | A natural 20 on the mentor's unicycle lesson | Just a record |
 | 🪦 Was officially dead | The Department of Records declares you dead | Just a record |
+| 🥖 Master baker | A natural 20 hiding in the bakery during The Parking Ticket Incident | Baking your way out of trouble: a new cake when the wedding cake runs away, kneading the talking sourdough starter into line, or a peace loaf when the geese come for you |
 | 🚗 Can drive | Pass a driving lesson or test as a teen or young adult (Behind the Wheel, the hearse lesson, the badger examiner) | Options that need a driver: driving to a hotel in a gale, a senior road trip, driving the coach, buying a car, and more. The sat-nav that's fallen in love with you only turns up for drivers |
 
 Until the character can drive, those options simply aren't offered, and
 the driving-lesson events turn up often and keep coming back for another go (while they're
 still a teen or young adult). Once they can drive, the lessons stop.
 Each new life starts without any.
+
+**The Parking Ticket Incident** only happens to car owners. Declaring
+your car independent is a gamble: **any** failed roll, even a mild one,
+loses you the car. An extreme failure while hiding in the bakery leaves
+the character **Humiliated**.
 
 ### Injuries
 

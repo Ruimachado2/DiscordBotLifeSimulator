@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-318 uses of 178 different emojis, 77 of them used in more than one place.
+319 uses of 179 different emojis, 77 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -296,6 +296,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🧳 | EXPERIENCES › travelled | Has seen the world |  |  |
 | 🪦 | EXPERIENCES › declared_dead | Was officially dead |  | ×2 |
 | 🛸 | EXPERIENCES › saucer_pilot | Can fly a saucer |  | ×2 |
+| 🥖 | EXPERIENCES › master_baker | Master baker |  |  |
 | 🤹 | EXPERIENCES › juggling | Can juggle on a unicycle |  |  |
 
 ### engine/data/factions.py
