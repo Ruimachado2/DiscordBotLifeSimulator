@@ -57,6 +57,20 @@ TRAITS: dict[str, Trait] = {
         "description": "Hurts when it rains. Great at parties",
         "checks": {"health": -1, "social": 1},
     },
+    # Officially Deceased (events/bureaucracy/legally_dead.py): haunting
+    # the clerk can get you a job, or a ghost.
+    "office_ghost": {
+        "name": "Office ghost",
+        "description": "Paid to rattle chains at the Department of Records",
+        "daily": {"money": 3},
+    },
+    "haunted": {
+        "name": "Haunted",
+        "description": "A real ghost wants their patch back, and followed you home",
+        "checks": {"happiness": -1, "intelligence": -1},
+        "daily": {"stress": 1},
+        "categories": {"supernatural": 1.0},
+    },
     # Strange moods (events/strange_moods/): the mood itself, how the
     # materials went, the madness when it fails, and the artefacts.
     "in_strange_mood": {

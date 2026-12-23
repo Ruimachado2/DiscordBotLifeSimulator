@@ -1036,7 +1036,9 @@ bring friends.
 
 Every ambush has a way out. Paying up always works (it costs money, and
 can still go badly); talking, tricking or fighting your way out can
-end it too, if it succeeds. Running away only buys time. Win a fight
+end it too, if it succeeds. Running away only buys time. If you're
+declared dead and choose to **Enjoy being dead** (Officially Deceased), any success
+calls off **every** hunter at once. Win a fight
 and you keep a trophy: **the shopkeeper's big stick** (+1 on social
 and health rolls) or **the crown of the Goose King** (+1 on happiness
 rolls, animal events likelier). Lose a fight on a natural 1 and you
@@ -1081,6 +1083,8 @@ kinds of event more likely.
 | Turbo mobility scooter | A natural 20 winning the village fête race on it | +1 on fitness rolls; sports and travel events a bit likelier |
 | Death's silver token | A natural 20 giving the Reaper directions | +1 on health rolls |
 | County Napping Open trophy | A natural 20 on the deep sleep title | +1 on happiness rolls |
+| Office ghost | A natural 20 haunting the clerk (Officially Deceased) | Pays 3 money a day |
+| Haunted | A natural 1 haunting the clerk | −1 on happiness and intelligence rolls, +1 stress a day, supernatural events twice as likely. Lasts until an exorcism succeeds: while haunted, `/activity` offers four ways to shift the ghost (`/token exorcise` doesn't) |
 | Crown of Uncle Desmond | Finishing Uncle Desmond's board game (a natural 20 on "Play to win") | +1 on intelligence and social rolls; family chaos events a bit likelier |
 
 ### Life experiences 📖
@@ -1276,7 +1280,9 @@ day**.
   library), a night out (a big one, or quiet drinks), a walk in the
   woods to Grizelda's altar (see [The altar of Grizelda](#the-altar-of-grizelda-)),
   hiring a henchperson (see [Henchpeople](#henchpeople-)), or, while
-  injured, seeing to an injury (see [Injuries](#injuries)).
+  injured, seeing to an injury (see [Injuries](#injuries)), or, while
+  haunted, an exorcism (a professional for money, table salt,
+  out-haunting the ghost or asking it to leave).
 
 Rules:
 

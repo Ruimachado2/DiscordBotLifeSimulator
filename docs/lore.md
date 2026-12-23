@@ -15,6 +15,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The librarians](#the-librarians)
 - [The man in the bunny suit](#the-man-in-the-bunny-suit)
 - [The porcelain clown](#the-porcelain-clown)
+- [The ghost with a patch](#the-ghost-with-a-patch)
 - [Pib](#pib)
 - [Flumpania and Lintwold](#flumpania-and-lintwold)
 - [Galactic Services](#galactic-services)
@@ -95,6 +96,12 @@ Help him out and he doesn't forget it.
 
 It grew from a diary that was buried too deep. It recites poetry, has
 political ambitions and knows all your secrets.
+
+## The ghost with a patch
+
+Someone was haunting the Department of Records long before you tried it.
+They take it very personally, they have long evenings free, and they know
+where you live. An exorcism may change their mind.
 
 ## Pib
 

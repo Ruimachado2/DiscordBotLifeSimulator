@@ -109,6 +109,12 @@ and a player-facing one in `lore.md`.
 - It never explains how a diary became a tree, and never moves from the garden
   (though it somehow reaches the town hall).
 
+## The ghost with a patch
+
+- The Department of Records' own ghost: territorial, petty and sarcastic.
+  It follows anyone who out-haunts its office (the `haunted` flag).
+- It has no name and cares only about its patch.
+
 ## Pib
 
 - A nuisance, never evil. He's bored, and boredom is what draws him in.

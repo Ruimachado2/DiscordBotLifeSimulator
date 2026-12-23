@@ -178,6 +178,11 @@ Outcome texts, one for each result of the roll (total = D20 + modifier):
              and "failure_sets" and "failure_followup" on any failure, so
              the text has to agree with them: if a failure ends the
              relationship, the mild failure does too.
+text_variants (optional) Other outcome texts for some characters:
+             [{"conditions": {"partner": ["dating", "married"]},
+               "failure": "{partner} reads the eulogy."}]
+             The first entry whose conditions fit and has a text for
+             the result replaces the usual one. Only the words change.
 effects      Stat changes, written as sizes: "+M" happiness, "-S" money.
              Sizes are XS, S, M, L, XL, XXL; EFFECT_SIZES and MONEY_SIZES
              in engine/data/constants.py say what they are worth (money also grows
@@ -258,6 +263,7 @@ sets         (optional) Fields changed on a success:
              "-inj_any" heals one the character has.
              "-item_any" takes away the least valuable item the character
              owns (ranking in engine/data/items.py); nothing if none.
+             "-wanted_any" calls off every hunter (engine/data/wanted.py).
     "experiences" life experiences gained: {"experiences": ["driving"]}
                  ("-driving" takes one away). A plain record of what
                  happened, kept for the life: it never changes rolls or

@@ -160,6 +160,15 @@ def personalise_event(event: Event, character: Character) -> Event:
             if isinstance(shown.get(field), str):
                 shown[field] = fill_text(shown[field], cast_names)
 
+        if "text_variants" in shown:
+            shown["text_variants"] = [
+                {
+                    key: fill_text(value, cast_names) if isinstance(value, str) else value
+                    for key, value in variant.items()
+                }
+                for variant in shown["text_variants"]
+            ]
+
         event_copy["options"].append(cast(Option, shown))
 
     return event_copy

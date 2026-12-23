@@ -13,7 +13,7 @@ Mutations: lasting changes that add their own option to polls. 11 flags.
 | `mut_photosynthesis` | Photosynthesis: Slightly green; lunch is sunshine | the game |  |  |  |
 | `mut_precognition` | Precognition: Sees the future, wrong half the time | the game |  |  |  |
 | `mut_quills` | Quills: Nobody messes with you. Nobody hugs you either | the game | `mutation_quills_wedding_hugs` | `mutation_quills_wedding_hugs` |  |
-| `mut_random` |  | `altar_boons`, `mutation_clinical_trial`, `mutation_glowing_puddle` |  |  |  |
+| `mut_random` |  | `altar_boons`, `food_mystery_mushroom`, `mutation_clinical_trial`, `mutation_glowing_puddle` |  |  |  |
 | `mut_rubber_bones` | Rubber bones: Bounces instead of breaking | the game |  |  |  |
 | `mut_second_head` | A second head: It's called Gary. Gary has opinions | the game |  | `mutation_gary_wants_a_holiday` |  |
 | `mut_telepathy` | Telepathy: Hears thoughts. Everyone's. All the time | `mutation_clinical_trial` |  |  |  |

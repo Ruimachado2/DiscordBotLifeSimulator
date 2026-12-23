@@ -175,7 +175,12 @@ def flag_index(cards: list[Event]) -> dict[str, FlagUse]:
 
     for card in cards:
         for _, part in _each_part(card):
-            for sets in ("sets", "failure_sets"):
+            for sets in (
+                "sets",
+                "failure_sets",
+                "critical_success_sets",
+                "critical_failure_sets",
+            ):
                 for flag in _flag_lists(part.get(sets)):
                     use = index[flag.lstrip("-")]
                     target = use.clears if flag.startswith("-") else use.sets
