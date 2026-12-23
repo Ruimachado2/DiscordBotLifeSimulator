@@ -92,7 +92,7 @@ def take_the_fall(option: Option, result: RollResult, character: Character) -> s
 
     if result["deadly"]:
         result["deadly"] = None
-        result["narrative"] = narrative(option, result["level"])
+        result["narrative"] = narrative(option, result["level"], character=character)
         _leave(["hench_died_for_you"])
         return f"{EMOJI.HENCHPERSON} {name} threw themselves in the way. They didn't get up. You live, because of them."
 

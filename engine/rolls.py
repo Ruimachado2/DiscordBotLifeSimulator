@@ -34,8 +34,9 @@ from .helpers import is_good, merge, scale, stat_value
 from .injuries import resolve_injuries, split_injury_changes
 from .modifiers import roll_modifiers, total_modifier
 from .mutations import resolve_random_mutations, split_new_mutations
-from .options import available_options
+from .options import available_options, meets_conditions
 from .types import Character, Event, Modifier, Option, RollResult, VoteCounts
+from .wanted import resolve_wanted
 
 
 def vote_modifiers(votes: VoteCounts | None, winner: int | None, streak: int) -> list[Modifier]:
@@ -220,6 +221,7 @@ def resolve_option(
         + resolve_random_mutations(new_mutations, character)
         + resolve_injuries(injury_changes, character, level, merge(costs, roll_changes))
     )
+    flag_changes = resolve_wanted(flag_changes, character)
     rep_changes = sets.pop("rep", {})
     cast_changes = sets.pop("cast", {})
     experience_changes = sets.pop("experiences", [])
@@ -258,16 +260,30 @@ def resolve_option(
         "experience_changes": experience_changes,
         "followup": followup,
         "deadly": deadly,
-        "narrative": narrative(option, level, deadly),
+        "narrative": narrative(option, level, deadly, character),
     }
 
 
-def narrative(option: Option, level: int, deadly: str | None = None) -> str:
-    """What happened: the card's text for the outcome."""
+def narrative(
+    option: Option, level: int, deadly: str | None = None, character: Character | None = None
+) -> str:
+    """
+    What happened: the card's text for the outcome, or the first of its
+    "text_variants" that fits the character and has a text for it.
+    """
 
     if deadly:
         return f"{EMOJI.DEADLY} {deadly}."
 
     # The text field is named by a variable, so mypy sees a plain dict.
+    field = OUTCOME_TEXTS[level]
+
+    if character is not None:
+        for variant in option.get("text_variants", []):
+            words = cast(dict[str, str], variant)
+
+            if field in words and meets_conditions(variant["conditions"], character):
+                return words[field]
+
     texts = cast(dict[str, str], option)
-    return texts[OUTCOME_TEXTS[level]]
+    return texts[field]

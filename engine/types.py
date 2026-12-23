@@ -134,6 +134,18 @@ class Followup(TypedDict):
     in_days: int
 
 
+class TextVariant(TypedDict):
+    """Other outcome texts for a character who meets the conditions."""
+
+    conditions: Conditions
+    critical_failure: NotRequired[str]
+    failure: NotRequired[str]
+    mild_failure: NotRequired[str]
+    mild_success: NotRequired[str]
+    success: NotRequired[str]
+    critical_success: NotRequired[str]
+
+
 class Option(TypedDict):
     """One choice on an event card, or a special poll option (fate, veto, leave)."""
 
@@ -154,6 +166,8 @@ class Option(TypedDict):
     mild_success: NotRequired[str]
     success: NotRequired[str]
     critical_success: NotRequired[str]
+    text_variants: NotRequired[list[TextVariant]]
+    """Outcome texts that replace those above when their conditions fit."""
 
     checks: NotRequired[StatChecks]
     """Stats that help (1) or hurt (-1) the roll: {"intelligence": 1}."""

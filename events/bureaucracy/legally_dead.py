@@ -69,10 +69,29 @@ EVENT = {
                 "vents."
             ),
             "failure": (
-                "Your aunt faints, your uncle calls an exorcist, and your "
-                "ex reads a eulogy listing every one of your flaws "
-                "alphabetically. It takes 40 minutes."
+                "Your aunt faints, your uncle calls an exorcist, and a man "
+                "nobody recognises reads a eulogy for somebody called "
+                "Keith. It takes 40 minutes."
             ),
+            # The first one that fits replaces the text above.
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"ex": "met"}},
+                    "failure": (
+                        "Your aunt faints, your uncle calls an exorcist, and "
+                        "{ex} reads a eulogy listing every one of your flaws "
+                        "alphabetically. It takes 40 minutes."
+                    ),
+                },
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "failure": (
+                        "Your aunt faints, your uncle calls an exorcist, and "
+                        "{partner} reads a eulogy listing every one of your "
+                        "flaws alphabetically. It takes 40 minutes."
+                    ),
+                },
+            ],
             "critical_failure": (
                 "You're shut in the coffin during the readings by mistake, "
                 "and nobody notices until the third hymn. The vicar still "
@@ -86,8 +105,8 @@ EVENT = {
             "description": "If they want a ghost, give them one.",
             "critical_success": (
                 "The clerk restores your status, fixes your bank account and "
-                "offers you a job as the office ghost. The chains really suit "
-                "you."
+                "offers you a paid job as the office ghost. The chains really "
+                "suit you."
             ),
             "success": (
                 "After three days of rattling chains outside his window, the "
@@ -111,26 +130,32 @@ EVENT = {
             "critical_failure": (
                 "A real ghost turns up and complains that you're on their "
                 "patch. You are now haunted, still dead and still in the "
-                "queue."
+                "queue. The neighbours, who can hear you both, are not "
+                "pleased."
             ),
             "checks": {"happiness": 1, "health": 1},
             "effects": {"happiness": "+L", "stress": "-S"},
+            "critical_success_sets": {"flags": ["office_ghost"]},
+            "failure_sets": {"rep": {"neighbours": "-2"}},
+            "critical_failure_sets": {"flags": ["haunted"]},
         },
         {
             "label": "Enjoy being dead",
             "description": "No bills. No taxes. No emails.",
             "critical_success": (
                 "Being dead suits you. Your paintings sell brilliantly as "
-                "'late works' and the gallery doubles the prices."
+                "'late works' and the gallery doubles the prices. Anyone who "
+                "was after you gives up: you can't chase the dead."
             ),
             "success": (
                 "Being dead is great. Nobody chases you for anything. You "
-                "take up painting. The tax office sends a sympathy card."
+                "take up painting. Anyone who was after you sends a sympathy "
+                "card and stops looking."
             ),
             "mild_success": (
                 "Being dead is lovely, apart from the neighbours leaving "
                 "flowers on your doorstep and gasping when you take the bins "
-                "out."
+                "out. At least anyone hunting you has crossed you off."
             ),
             "mild_failure": (
                 "Being dead is fine until your gym membership refuses to "
@@ -147,6 +172,7 @@ EVENT = {
             ),
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "happiness": "+M", "money": "+XS"},
+            "sets": {"flags": ["-wanted_any"]},
         },
     ],
 }
