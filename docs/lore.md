@@ -25,6 +25,9 @@ at graduations, take the census, referee matches, get hired as interns and
 remember every slight. Somewhere there is a goose king, and forty geese will
 answer a single honk.
 
+The census goose has been known to move into the spare room and pay nothing
+towards anything.
+
 Why so many? Nobody knows, and the geese aren't telling. People say they were
 here first and simply never left. Cross one and the geese will hunt you
 down.

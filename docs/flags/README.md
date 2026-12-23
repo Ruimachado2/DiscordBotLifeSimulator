@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-169 flags in 30 files.
+170 flags in 31 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -32,6 +32,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Fitness](fitness.md) | 1 | Flags used by the cards in the fitness category |
 | [Flumpania](flumpania.md) | 3 | Flags used by the cards in the flumpania category |
 | [Friends](friends.md) | 1 | Flags used by the cards in the friends category |
+| [Goose lodger](goose_lodger.md) | 1 | Flags used by the cards in the goose lodger category |
 | [Haunted manor](haunted_manor.md) | 8 | Flags used by the cards in the haunted manor category |
 | [Heist](heist.md) | 9 | Flags used by the cards in the heist category |
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
