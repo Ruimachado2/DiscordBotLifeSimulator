@@ -323,7 +323,7 @@ class Character(TypedDict):
     form_day: int
     """The day the current form began."""
     place: str
-    """Where the character is: "home", "flumpania", "lintwold" (data/places.py)."""
+    """Where the character is: "home", "flumpania", "lintwold"... (data/places.py)."""
     place_day: int
     """The day they got there."""
     flags: list[str]

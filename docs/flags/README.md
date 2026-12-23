@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-172 flags in 32 files.
+175 flags in 34 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -34,16 +34,18 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Fitness](fitness.md) | 1 | Flags used by the cards in the fitness category |
 | [Flumpania](flumpania.md) | 3 | Flags used by the cards in the flumpania category |
 | [Friends](friends.md) | 1 | Flags used by the cards in the friends category |
+| [Galactic services](galactic_services.md) | 1 | Flags used by the cards in the galactic services category |
 | [Haunted manor](haunted_manor.md) | 8 | Flags used by the cards in the haunted manor category |
 | [Heist](heist.md) | 9 | Flags used by the cards in the heist category |
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
-| [Items](items.md) | 33 | Things the character owns, mostly bought in the shop |
+| [Items](items.md) | 34 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
 | [Moods](moods.md) | 17 | Moods that wear off after a few days |
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |
+| [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
 | [Set by the game](set_by_the_game.md) | 11 | Flags the game itself gives: no card does |
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |

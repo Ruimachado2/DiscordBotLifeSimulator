@@ -51,10 +51,11 @@ EVENT = {
             "mild_success": "He takes the teapot and only audits half your accounts.",
             "mild_failure": "He takes the teapot, then audits you anyway.",
             "failure": "Bribing a tax inspector is a crime. He adds the teapot to the evidence and the fine to your bill.",
-            "critical_failure": "He wants more shiny things. He takes your car, your watch and the kitchen tap.",
+            "critical_failure": "He wants more shiny things. He helps himself to the least valuable thing you own, just to get started, if you own anything worth taking.",
             "checks": {"social": 1},
             "effects": {"stress": "-L"},
             "failure_effects": {"money": "-M"},
+            "critical_failure_sets": {"flags": ["-item_any"]},
         },
         {
             "label": "Hire an accountant",

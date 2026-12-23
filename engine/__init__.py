@@ -18,6 +18,7 @@ Where things are:
     effects.py     card effects, "sets", flags and traits
     daily.py       daily costs, stat drift, health, old age, death
     injuries.py    lasting injuries from failures that hurt, and healing
+    items.py       taking the least valuable item away ("-item_any")
     phoenix_amulet.py
                    the Phoenix Amulet: cheating death once, and coming back wrong
     disasters.py   fires, floods, snails and rumours that spread every night
@@ -122,6 +123,7 @@ from .helpers import *
 from .henchperson import *
 from .hexes import *
 from .injuries import *
+from .items import *
 from .lives import *
 from .meltdowns import *
 from .menus import *

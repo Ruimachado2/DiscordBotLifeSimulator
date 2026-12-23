@@ -188,7 +188,8 @@ effects      Stat changes, written as sizes: "+M" happiness, "-S" money.
              in engine/data/constants.py say what they are worth (money also grows
              with the life stage). A plain number is used exactly as
              written, for special cases. "=N" sets the stat to exactly
-             N ("stress": "=100", "money": "=0").
+             N ("stress": "=100", "money": "=0"). "=80:100" is 80 if the
+             stat is below 80, otherwise 100.
              Most cards should stay within the sizes so the game stays
              balanced; going wild on a few cards keeps it chaotic.
              Values that are BAD for the character (money spent, stress
@@ -260,6 +261,8 @@ sets         (optional) Fields changed on a success:
              Flags starting with "inj_" are injuries (engine/injuries.py):
              bad failures that hurt can give one by themselves, and
              "-inj_any" heals one the character has.
+             "-item_any" takes away the least valuable item the character
+             owns (ranking in engine/data/items.py); nothing if none.
              "-wanted_any" calls off every hunter (engine/data/wanted.py).
     "experiences" life experiences gained: {"experiences": ["driving"]}
                  ("-driving" takes one away). A plain record of what
