@@ -160,6 +160,9 @@ OPINION_TO_GET_ROLL_POINT = 2
 # How an ex feels on the day the partner leaves.
 EX_STARTING_OPINION = -1
 
+# Flags about one particular ex: dropped when somebody new becomes the ex.
+EX_FLAGS = ("ex_neighbour",)
+
 # The bunny-suit man taunts a depressed character while he's in their
 # life (met and not gone): good days take this much less gloom away
 # (engine/depression.py), and the depression's own events (the way out)

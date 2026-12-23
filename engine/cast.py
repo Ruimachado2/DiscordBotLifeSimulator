@@ -16,6 +16,7 @@ from events import EVENTS
 
 from .data.cast import (
     CAST,
+    EX_FLAGS,
     EX_STARTING_OPINION,
     GONE,
     MET,
@@ -84,6 +85,9 @@ def sync_cast(names_before: dict[str, Any] | None = None) -> None:
 
     if partner and character["partner"] == "single":
         database.save_person("ex", partner, EX_STARTING_OPINION, MET)
+        flags = [f for f in character["flags"] if f not in EX_FLAGS]
+        if flags != character["flags"]:
+            database.set_character(flags=flags)
 
 
 def cast_names() -> dict[str, str]:
