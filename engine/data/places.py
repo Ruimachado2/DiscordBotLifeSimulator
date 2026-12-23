@@ -60,4 +60,16 @@ PLACES: dict[str, Place] = {
         "daily": {"stress": 1},
         "time_stands_still": True,
     },
+    # Galactic Services (events/galactic_services/), the alien motorway
+    # services and mall, reached by being left behind there (a natural 1 in
+    # some alien cards). Life at home carries on without the character, and
+    # the way out is a shuttle that only runs after a few days.
+    "galactic_services": {
+        "name": "Stranded at Galactic Services",
+        "emoji": "⛽",
+        "description": "A service station the size of a moon, with a mall, no windows and no clear way home: -1 on social rolls, a little stress every day",
+        "checks": {"social": -1},
+        "daily": {"stress": 1},
+        "abroad": True,
+    },
 }

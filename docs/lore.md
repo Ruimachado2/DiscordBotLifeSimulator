@@ -15,8 +15,10 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The librarians](#the-librarians)
 - [The man in the bunny suit](#the-man-in-the-bunny-suit)
 - [The porcelain clown](#the-porcelain-clown)
+- [The ghost with a patch](#the-ghost-with-a-patch)
 - [Pib](#pib)
 - [Flumpania and Lintwold](#flumpania-and-lintwold)
+- [Galactic Services](#galactic-services)
 
 ## The geese
 
@@ -24,6 +26,9 @@ There are a lot of geese. Nobody in town finds this odd any more. They turn up
 at graduations, take the census, referee matches, get hired as interns and
 remember every slight. Somewhere there is a goose king, and forty geese will
 answer a single honk.
+
+The census goose has been known to move into the spare room and pay nothing
+towards anything.
 
 Why so many? Nobody knows, and the geese aren't telling. People say they were
 here first and simply never left. Cross one and the geese will hunt you
@@ -95,11 +100,22 @@ Help him out and he doesn't forget it.
 It grew from a diary that was buried too deep. It recites poetry, has
 political ambitions and knows all your secrets.
 
+## The ghost with a patch
+
+Someone was haunting the Department of Records long before you tried it.
+They take it very personally, they have long evenings free, and they know
+where you live. An exorcism may change their mind.
+
 ## Pib
 
 A small, mischievous demon who moves in when life has stood still for too
 long. He plays pranks every night, doubles your wins and losses, and leaves
 once something big changes.
+
+## Mr Smouldersby
+
+The tax office's most senior inspector, who happens to be a dragon. He is very
+thorough, rather fond of shiny things and not someone to feed a briefcase.
 
 ## Flumpania and Lintwold
 
@@ -107,3 +123,7 @@ Two places that aren't on any map you'd trust. You reach Flumpania by catching
 the wrong flight: it's a real country with visas, jobs and very particular
 customs. You reach Lintwold through the back of the wardrobe, and time stands
 still while you're there.
+
+## Galactic Services
+
+A motorway service station the size of a small moon, somewhere on the way to everywhere. It has a mall, a food court of four hundred cuisines and a mascot called Pump-Pump. Aliens stop there for a quick coffee. People who get left behind find the shuttle home only runs from the third day, and it's always polite, always delayed and never quite where the sign says. Anyone who can fly a saucer tends to find one with the keys in.

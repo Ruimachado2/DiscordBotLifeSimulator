@@ -28,17 +28,32 @@ from .stages import stage_of
 from .types import Changes, Character, Effects, Option, Sets, Trait
 
 
+def exact_target(value: str, current: int) -> int:
+    """
+    Where an "=N" effect leaves the stat: N. "=80:100" is a two-step
+    version: 80 if the stat is below 80, otherwise 100.
+    """
+
+    low, _, high = value[1:].partition(":")
+
+    if high and current >= int(low):
+        return int(high)
+
+    return int(low)
+
+
 def effect_amount(stat: str, value: str | int, character: Character) -> int:
     """
     One card effect as a change: "+M" or "-S" (a size), a plain number
-    (exactly that much), or "=100" (whatever it takes to reach 100).
+    (exactly that much), "=100" (whatever it takes to reach 100) or
+    "=80:100" (reach 80 if below it, else 100).
     """
 
     if not isinstance(value, str):
         return int(value)
 
     if value.startswith("="):
-        return int(value[1:]) - stat_value(character, stat)
+        return exact_target(value, stat_value(character, stat)) - stat_value(character, stat)
 
     sign = -1 if value.startswith("-") else 1
     size = value.lstrip("+-")

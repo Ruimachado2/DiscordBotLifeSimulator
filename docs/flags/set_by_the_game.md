@@ -17,4 +17,4 @@ Flags the game itself gives: no card does. 11 flags.
 | `phoenix_glow` | Faint glow: Rose from the ashes still glowing like embers. Handy in a power cut, awkward on a date | the game |  |  |  |
 | `phoenix_whispers` | A voice from the other side: Someone on the other side keeps giving advice. Some of it is good | the game |  |  |  |
 | `ruled_by_snails` | Ruled by snails: The snails won. They let you stay | the game |  |  |  |
-| `signed_rockstar` | Signed rock star: A record label pays you a wage. Flirting goes your way: +1 on romance, dating and affair events | the game |  |  |  |
+| `wanted_any` |  | the game | `admin_legally_dead` |  |  |
