@@ -15,14 +15,16 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-169 flags in 30 files.
+172 flags in 32 files.
 
 | File | Flags | What's in it |
 |---|---|---|
+| [Activities](activities.md) | 1 | Flags used by the cards in the activities category |
+| [Adolescence](adolescence.md) | 1 | Flags used by the cards in the adolescence category |
 | [Affairs](affairs.md) | 2 | Flags used by the cards in the affairs category |
 | [Alien abduction](alien_abduction.md) | 2 | Flags used by the cards in the alien abduction category |
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
-| [Bureaucracy](bureaucracy.md) | 1 | Flags used by the cards in the bureaucracy category |
+| [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
 | [Chases](chases.md) | 1 | Flags used by the cards in the chases category |
 | [College](college.md) | 3 | Flags used by the cards in the college category |
 | [Crisis](crisis.md) | 1 | Flags used by the cards in the crisis category |
