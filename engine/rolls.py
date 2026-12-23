@@ -29,13 +29,15 @@ from .data.constants import (
     VOTERS_TO_GET_UNANIMOUS_BONUS,
 )
 from .data.emojis import EMOJI
-from .effects import difficulty_of, resolve_effects, resolve_sets
+from .effects import difficulty_of, exact_target, resolve_effects, resolve_sets
 from .helpers import is_good, merge, scale, stat_value
 from .injuries import resolve_injuries, split_injury_changes
+from .items import resolve_item_losses
 from .modifiers import roll_modifiers, total_modifier
 from .mutations import resolve_random_mutations, split_new_mutations
-from .options import available_options
+from .options import available_options, meets_conditions
 from .types import Character, Event, Modifier, Option, RollResult, VoteCounts
+from .wanted import resolve_wanted
 
 
 def vote_modifiers(votes: VoteCounts | None, winner: int | None, streak: int) -> list[Modifier]:
@@ -188,7 +190,9 @@ def resolve_option(
         for stat, value in extreme.items():
             if isinstance(value, str) and value.startswith("="):
                 roll_changes[stat] = (
-                    int(value[1:]) - stat_value(character, stat) - costs.get(stat, 0)
+                    exact_target(value, stat_value(character, stat))
+                    - stat_value(character, stat)
+                    - costs.get(stat, 0)
                 )
 
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
@@ -216,10 +220,11 @@ def resolve_option(
     new_mutations, not_mutations = split_new_mutations(sets.pop("flags", []))
     injury_changes, other_flag_changes = split_injury_changes(not_mutations)
     flag_changes = (
-        other_flag_changes
+        resolve_item_losses(other_flag_changes, character)
         + resolve_random_mutations(new_mutations, character)
         + resolve_injuries(injury_changes, character, level, merge(costs, roll_changes))
     )
+    flag_changes = resolve_wanted(flag_changes, character)
     rep_changes = sets.pop("rep", {})
     cast_changes = sets.pop("cast", {})
     experience_changes = sets.pop("experiences", [])
@@ -258,16 +263,30 @@ def resolve_option(
         "experience_changes": experience_changes,
         "followup": followup,
         "deadly": deadly,
-        "narrative": narrative(option, level, deadly),
+        "narrative": narrative(option, level, deadly, character),
     }
 
 
-def narrative(option: Option, level: int, deadly: str | None = None) -> str:
-    """What happened: the card's text for the outcome."""
+def narrative(
+    option: Option, level: int, deadly: str | None = None, character: Character | None = None
+) -> str:
+    """
+    What happened: the card's text for the outcome, or the first of its
+    "text_variants" that fits the character and has a text for it.
+    """
 
     if deadly:
         return f"{EMOJI.DEADLY} {deadly}."
 
     # The text field is named by a variable, so mypy sees a plain dict.
+    field = OUTCOME_TEXTS[level]
+
+    if character is not None:
+        for variant in option.get("text_variants", []):
+            words = cast(dict[str, str], variant)
+
+            if field in words and meets_conditions(variant["conditions"], character):
+                return words[field]
+
     texts = cast(dict[str, str], option)
-    return texts[OUTCOME_TEXTS[level]]
+    return texts[field]

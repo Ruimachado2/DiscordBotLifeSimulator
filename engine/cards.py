@@ -32,11 +32,12 @@ from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS
 from .data.demon import DEMON_NAME, DEMON_OPTION
 from .data.factions import FACTIONS
 from .data.forms import FORMS
+from .data.items import TAKE_ANY_ITEM_FLAG
 from .data.moodlets import MOODLETS
 from .data.mutations import MUTATIONS, RANDOM_MUTATION
 from .data.personality import PERSONALITY
 from .data.places import HOME, PLACES
-from .data.wanted import HUNTERS
+from .data.wanted import CLEAR_ANY_WANTED_FLAG, HUNTERS
 from .experiences import experience_rule_problems
 from .factions import rep_condition_problems
 from .injuries import INJURIES
@@ -70,11 +71,16 @@ def card_problems(event: Event) -> list[str]:
             if stat not in STATS:
                 problems.append(f"{where}: unknown stat '{stat}'")
             elif isinstance(value, str) and value.startswith("="):
-                if not value[1:].lstrip("-").isdigit() or (
-                    stat != "money" and not 0 <= int(value[1:]) <= 100
+                numbers = value[1:].split(":")
+
+                if (
+                    len(numbers) > 2
+                    or not all(n.lstrip("-").isdigit() for n in numbers)
+                    or (stat != "money" and not all(0 <= int(n) <= 100 for n in numbers))
                 ):
                     problems.append(
-                        f"{where}: '{value}' should be = and a number (0-100 for {stat})"
+                        f"{where}: '{value}' should be = and a number, or =low:high "
+                        f"(0-100 for {stat})"
                     )
             elif isinstance(value, str):
                 sizes = MONEY_SIZES if stat == "money" else EFFECT_SIZES
@@ -128,6 +134,15 @@ def card_problems(event: Event) -> list[str]:
             if name == HEAL_ANY_INJURY_FLAG and not flag.startswith("-"):
                 problems.append(
                     f"{where}: '{HEAL_ANY_INJURY_FLAG}' only heals: write '-{HEAL_ANY_INJURY_FLAG}'"
+                )
+            if name == TAKE_ANY_ITEM_FLAG and not flag.startswith("-"):
+                problems.append(
+                    f"{where}: '{TAKE_ANY_ITEM_FLAG}' only takes away: write '-{TAKE_ANY_ITEM_FLAG}'"
+                )
+            if flag == CLEAR_ANY_WANTED_FLAG:
+                problems.append(
+                    f"{where}: '{CLEAR_ANY_WANTED_FLAG}' only clears: "
+                    f"write '-{CLEAR_ANY_WANTED_FLAG}'"
                 )
             if flag.lstrip("-").startswith("mood_") and flag.lstrip("-") not in MOODLETS:
                 problems.append(f"{where}: unknown mood '{flag}' (see engine/data/moodlets.py)")
@@ -352,6 +367,9 @@ def card_problems(event: Event) -> list[str]:
         if missing:
             problems.append(f"{where}: needs a text for {', '.join(missing)}")
 
+        for variant in option.get("text_variants", []):
+            problems += check_variant(f"{where} text_variants", variant, cast_rule)
+
         if option.get("difficulty", "normal") not in DIFFICULTY:
             problems.append(f"{where}: difficulty must be one of {', '.join(DIFFICULTY)}")
 
@@ -386,6 +404,33 @@ def card_problems(event: Event) -> list[str]:
 
         if menu:
             problems += check_menu_choice(menu, where, option)
+
+    return problems
+
+
+def check_variant(where: str, variant: Any, card_cast: Any) -> list[str]:
+    """
+    Mistakes in one "text_variants" entry: it needs conditions and at
+    least one outcome text, and may only name cast members that its own
+    (or the card's) conditions make sure are around.
+    """
+
+    texts = [variant[field] for field in OUTCOME_TEXTS.values() if field in variant]
+    problems = []
+
+    for field in sorted(variant.keys() - {"conditions", *OUTCOME_TEXTS.values()}):
+        problems.append(f"{where}: unknown field '{field}'")
+
+    if not variant.get("conditions") or not texts:
+        problems.append(f"{where}: needs conditions and at least one outcome text")
+
+    have = {*card_cast, *variant.get("conditions", {}).get("cast", {})}
+
+    for name in sorted({name for text in texts for name in PLACEHOLDER_PATTERN.findall(text)}):
+        if name not in names.NAME_FALLBACKS:
+            problems.append(f"{where}: unknown name {{{name}}}")
+        elif name in CAST and name not in have:
+            problems.append(f'{where}: names {{{name}}} but has no "cast" condition on {name}')
 
     return problems
 

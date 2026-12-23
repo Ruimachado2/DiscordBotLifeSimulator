@@ -7,4 +7,4 @@ Flags used by the cards in the goose lodger category. 1 flag.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `goose_lodger` | A goose lodger: Eats your food, pays no bills and isn't leaving | `admin_census_goose` | `goose_lodger_notice` | `goose_lodger_bathroom`, `goose_lodger_bills`, `goose_lodger_fridge`, `goose_lodger_notice`, `goose_lodger_party` | `admin_census_goose` |
+| `goose_lodger` | A goose lodger: Eats your food, pays no bills and isn't leaving | `admin_census_goose` | `goose_lodger_bathroom`, `goose_lodger_notice`, `goose_lodger_party` | `goose_lodger_bathroom`, `goose_lodger_bills`, `goose_lodger_fridge`, `goose_lodger_notice`, `goose_lodger_party` | `admin_census_goose` |

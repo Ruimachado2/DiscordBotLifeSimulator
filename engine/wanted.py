@@ -13,7 +13,13 @@ import database
 from events import EVENTS
 
 from .data.emojis import EMOJI
-from .data.wanted import AMBUSH_BASE_CHANCE, AMBUSH_CHANCE_PER_ESCAPE, AMBUSH_MAX_CHANCE, HUNTERS
+from .data.wanted import (
+    AMBUSH_BASE_CHANCE,
+    AMBUSH_CHANCE_PER_ESCAPE,
+    AMBUSH_MAX_CHANCE,
+    CLEAR_ANY_WANTED_FLAG,
+    HUNTERS,
+)
 from .options import meets_conditions, real_options
 from .stages import fits_age, fits_form
 from .types import Character, Event
@@ -30,6 +36,18 @@ def hunters_after(character: Character) -> list[str]:
 
     flags = set(character.get("flags", []))
     return [hunter for hunter in HUNTERS if wanted_flag(hunter) in flags]
+
+
+def resolve_wanted(flag_changes: list[str], character: Character) -> list[str]:
+    """A card's flag changes, with "-wanted_any" swapped for one per hunter after them."""
+
+    clear_any = f"-{CLEAR_ANY_WANTED_FLAG}"
+
+    if clear_any not in flag_changes:
+        return flag_changes
+
+    others = [change for change in flag_changes if change != clear_any]
+    return others + [f"-{wanted_flag(hunter)}" for hunter in hunters_after(character)]
 
 
 def ambush_cards(hunter: str) -> list[Event]:

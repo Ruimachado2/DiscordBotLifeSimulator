@@ -20,9 +20,10 @@ EVENT = {
             "mild_success": "It's pleasant for ten minutes. Then you realise you're rotating, and the gnomes have more control than you.",
             "mild_failure": "You float up nicely, then the beam flickers and drops you in the compost bin, still very relaxed.",
             "failure": "The beam sets you down on the hen's side of the garden. The hen has views about this and pecks you for ten minutes.",
-            "critical_failure": "You float in the beam until you feel sick, then stay floating for two more hours because nobody can reach the switch. You miss your dinner and most of your dignity.",
+            "critical_failure": "You float in the beam until you feel sick, then the beam flickers, stops and starts again, pointing the other way. It drops you at the nearest drop-off point, a service station the size of a small moon, where nobody speaks your language.",
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "health": "+XS"},
+            "critical_failure_sets": {"place": "galactic_services"},
         },
         {
             "label": "Shout up some troubleshooting tips",

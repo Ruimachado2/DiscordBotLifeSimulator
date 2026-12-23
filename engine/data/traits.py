@@ -57,6 +57,20 @@ TRAITS: dict[str, Trait] = {
         "description": "Hurts when it rains. Great at parties",
         "checks": {"health": -1, "social": 1},
     },
+    # Officially Deceased (events/bureaucracy/legally_dead.py): haunting
+    # the clerk can get you a job, or a ghost.
+    "office_ghost": {
+        "name": "Office ghost",
+        "description": "Paid to rattle chains at the Department of Records",
+        "daily": {"money": 3},
+    },
+    "haunted": {
+        "name": "Haunted",
+        "description": "A real ghost wants their patch back, and followed you home",
+        "checks": {"happiness": -1, "intelligence": -1},
+        "daily": {"stress": 1},
+        "categories": {"supernatural": 1.0},
+    },
     # Strange moods (events/strange_moods/): the mood itself, how the
     # materials went, the madness when it fails, and the artefacts.
     "in_strange_mood": {
@@ -417,6 +431,13 @@ TRAITS: dict[str, Trait] = {
         "description": "Nine more abductions and the tenth is free. The aliens now know exactly where to find you",
         "checks": {"social": 1},
         "categories": {"alien_abduction": 0.5},
+    },
+    # Glorp's farewell gift (a natural 20 on "Keep out of Glorp's way" in
+    # alien_exchange_student). Cold-weather cards have an extra option for it.
+    "forever_warm_pebble": {
+        "name": "The forever-warm pebble",
+        "description": "A gift from Glorp. It stays warm whatever the weather, and cold-weather events have an extra option for it",
+        "checks": {"health": 1},
     },
     # The mischievous demon (data/demon.py): Pib, while he's living there.
     "demon_haunting": {
