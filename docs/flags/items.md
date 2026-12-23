@@ -7,7 +7,7 @@ Things the character owns, mostly bought in the shop. 33 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `item_alien_loyalty_card` | Abduction loyalty card: Nine more abductions and the tenth is free. The aliens now know exactly where to find you | `alien_customer_survey` |  |  |  |
+| `item_alien_loyalty_card` | Abduction loyalty card: Nine more abductions and the tenth is free. The aliens now know exactly where to find you | `alien_customer_survey` |  | `services_loyalty_desk`, `services_shuttle_home` |  |
 | `item_artefact_armour` | Bottle-Top Armour of the Last Orders: Ten thousand bottle tops. Clinks. Protects | `strange_mood_creation` |  |  |  |
 | `item_artefact_baffling` | A Baffling Artefact: Nobody knows what it is, but it hums nicely | `strange_mood_creation` |  |  |  |
 | `item_artefact_bone_flute` | The Sunday Roast Bone Flute: Plays one haunting note. People listen | `strange_mood_fell_creation` |  |  |  |

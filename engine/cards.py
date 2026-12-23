@@ -32,6 +32,7 @@ from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS
 from .data.demon import DEMON_NAME, DEMON_OPTION
 from .data.factions import FACTIONS
 from .data.forms import FORMS
+from .data.items import TAKE_ANY_ITEM_FLAG
 from .data.moodlets import MOODLETS
 from .data.mutations import MUTATIONS, RANDOM_MUTATION
 from .data.personality import PERSONALITY
@@ -70,11 +71,16 @@ def card_problems(event: Event) -> list[str]:
             if stat not in STATS:
                 problems.append(f"{where}: unknown stat '{stat}'")
             elif isinstance(value, str) and value.startswith("="):
-                if not value[1:].lstrip("-").isdigit() or (
-                    stat != "money" and not 0 <= int(value[1:]) <= 100
+                numbers = value[1:].split(":")
+
+                if (
+                    len(numbers) > 2
+                    or not all(n.lstrip("-").isdigit() for n in numbers)
+                    or (stat != "money" and not all(0 <= int(n) <= 100 for n in numbers))
                 ):
                     problems.append(
-                        f"{where}: '{value}' should be = and a number (0-100 for {stat})"
+                        f"{where}: '{value}' should be = and a number, or =low:high "
+                        f"(0-100 for {stat})"
                     )
             elif isinstance(value, str):
                 sizes = MONEY_SIZES if stat == "money" else EFFECT_SIZES
@@ -128,6 +134,10 @@ def card_problems(event: Event) -> list[str]:
             if name == HEAL_ANY_INJURY_FLAG and not flag.startswith("-"):
                 problems.append(
                     f"{where}: '{HEAL_ANY_INJURY_FLAG}' only heals: write '-{HEAL_ANY_INJURY_FLAG}'"
+                )
+            if name == TAKE_ANY_ITEM_FLAG and not flag.startswith("-"):
+                problems.append(
+                    f"{where}: '{TAKE_ANY_ITEM_FLAG}' only takes away: write '-{TAKE_ANY_ITEM_FLAG}'"
                 )
             if flag.lstrip("-").startswith("mood_") and flag.lstrip("-") not in MOODLETS:
                 problems.append(f"{where}: unknown mood '{flag}' (see engine/data/moodlets.py)")

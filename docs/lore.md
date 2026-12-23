@@ -17,6 +17,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The porcelain clown](#the-porcelain-clown)
 - [Pib](#pib)
 - [Flumpania and Lintwold](#flumpania-and-lintwold)
+- [Galactic Services](#galactic-services)
 
 ## The geese
 
@@ -101,9 +102,18 @@ A small, mischievous demon who moves in when life has stood still for too
 long. He plays pranks every night, doubles your wins and losses, and leaves
 once something big changes.
 
+## Mr Smouldersby
+
+The tax office's most senior inspector, who happens to be a dragon. He is very
+thorough, rather fond of shiny things and not someone to feed a briefcase.
+
 ## Flumpania and Lintwold
 
 Two places that aren't on any map you'd trust. You reach Flumpania by catching
 the wrong flight: it's a real country with visas, jobs and very particular
 customs. You reach Lintwold through the back of the wardrobe, and time stands
 still while you're there.
+
+## Galactic Services
+
+A motorway service station the size of a small moon, somewhere on the way to everywhere. It has a mall, a food court of four hundred cuisines and a mascot called Pump-Pump. Aliens stop there for a quick coffee. People who get left behind find the shuttle home only runs from the third day, and it's always polite, always delayed and never quite where the sign says. Anyone who can fly a saucer tends to find one with the keys in.

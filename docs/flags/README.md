@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-169 flags in 30 files.
+171 flags in 31 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -32,6 +32,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Fitness](fitness.md) | 1 | Flags used by the cards in the fitness category |
 | [Flumpania](flumpania.md) | 3 | Flags used by the cards in the flumpania category |
 | [Friends](friends.md) | 1 | Flags used by the cards in the friends category |
+| [Galactic services](galactic_services.md) | 1 | Flags used by the cards in the galactic services category |
 | [Haunted manor](haunted_manor.md) | 8 | Flags used by the cards in the haunted manor category |
 | [Heist](heist.md) | 9 | Flags used by the cards in the heist category |
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
@@ -43,7 +44,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
-| [Set by the game](set_by_the_game.md) | 11 | Flags the game itself gives: no card does |
+| [Set by the game](set_by_the_game.md) | 12 | Flags the game itself gives: no card does |
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |
 | [Time travel](time_travel.md) | 2 | Flags used by the cards in the time travel category |
 | [Travel mishaps](travel_mishaps.md) | 1 | Flags used by the cards in the travel mishaps category |

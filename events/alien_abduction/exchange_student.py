@@ -30,7 +30,8 @@ EVENT = {
             "failure": "Glorp eats both sets of homework. The teacher does not believe you.",
             "critical_failure": "Glorp solves a maths problem that has never been solved. The government wants a word, with you.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+L"},
+            "effects": {"intelligence": "+L", "academics": "+M"},
+            "failure_effects": {"academics": "-S"},
         },
         {
             "label": "Ask where they're really from",
@@ -40,9 +41,10 @@ EVENT = {
             "mild_success": "Glorp says \"near Belgium\" and won't say any more. It's a start.",
             "mild_failure": "Glorp panics and wipes your memory a little. You've forgotten your PIN number.",
             "failure": "Glorp's parents arrive to collect them, in a saucer, in the middle of PE.",
-            "critical_failure": "Glorp tells you, then tells you that now they have to take you home with them. They give you a packed lunch.",
+            "critical_failure": "Glorp tells you, then tells you that now they have to take you home with them. The saucer stops for fuel halfway, at a service station the size of a small moon. Glorp's parents go in for 'one quick coffee' and don't come out. You're left with a packed lunch.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
+            "critical_failure_sets": {"place": "galactic_services"},
         },
         {
             "label": "Keep out of Glorp's way",
@@ -56,6 +58,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M"},
+            "critical_success_sets": {"flags": ["forever_warm_pebble"]},
         },
     ],
 }

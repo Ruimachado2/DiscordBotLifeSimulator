@@ -410,6 +410,13 @@ TRAITS: dict[str, Trait] = {
         "checks": {"social": 1},
         "categories": {"alien_abduction": 0.5},
     },
+    # Glorp's farewell gift (a natural 20 on "Keep out of Glorp's way" in
+    # alien_exchange_student). Cold-weather cards have an extra option for it.
+    "forever_warm_pebble": {
+        "name": "The forever-warm pebble",
+        "description": "A gift from Glorp. It stays warm whatever the weather, and cold-weather events have an extra option for it",
+        "checks": {"health": 1},
+    },
     # The mischievous demon (data/demon.py): Pib, while he's living there.
     "demon_haunting": {
         "name": "Haunted by Pib",

@@ -113,8 +113,30 @@ and a player-facing one in `lore.md`.
 
 - A nuisance, never evil. He's bored, and boredom is what draws him in.
 
+## Mr Smouldersby
+
+- The tax office's most senior inspector, a dragon. Pompous, thorough and
+  fond of shiny things. Everyone treats him as an ordinary official.
+
 ## Flumpania and Lintwold
 
 - Flumpania is bureaucratic and earnest: visas, forms and very particular
   customs. Lintwold is soft, dusty and dreamlike, and time stands still there.
 - Never explain how either one connects to home.
+
+## Galactic Services
+
+- An alien motorway service station and mall: bright, polite, bureaucratic and
+  never cruel. Staff are tired and kind (Kevin at information, a gentle moth
+  who manages, a clerk at lost property). The mascot is Pump-Pump.
+- It's a place you're left behind in, never taken to: a natural 1 on an alien
+  card that involves a lift, a beam or a journey. Nobody ever explains how
+  the shuttle works or where it really goes.
+- Cards are in `events/galactic_services/` with `"place": "galactic_services"`.
+  Keep the jokes about service stations (queues, meal deals, loyalty
+  schemes), not about space.
+- A saucer pilot (`saucer_pilot` experience) may get an option to fly home:
+  give it a reason for a saucer to be there (a delivery, a takeaway run, one
+  blocking a pump).
+- Glorp's forever-warm pebble (`forever_warm_pebble`) is a gift, never a
+  weapon: cold-weather cards give it one extra option each.

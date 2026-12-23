@@ -29,9 +29,10 @@ from .data.constants import (
     VOTERS_TO_GET_UNANIMOUS_BONUS,
 )
 from .data.emojis import EMOJI
-from .effects import difficulty_of, resolve_effects, resolve_sets
+from .effects import difficulty_of, exact_target, resolve_effects, resolve_sets
 from .helpers import is_good, merge, scale, stat_value
 from .injuries import resolve_injuries, split_injury_changes
+from .items import resolve_item_losses
 from .modifiers import roll_modifiers, total_modifier
 from .mutations import resolve_random_mutations, split_new_mutations
 from .options import available_options
@@ -188,7 +189,9 @@ def resolve_option(
         for stat, value in extreme.items():
             if isinstance(value, str) and value.startswith("="):
                 roll_changes[stat] = (
-                    int(value[1:]) - stat_value(character, stat) - costs.get(stat, 0)
+                    exact_target(value, stat_value(character, stat))
+                    - stat_value(character, stat)
+                    - costs.get(stat, 0)
                 )
 
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
@@ -216,7 +219,7 @@ def resolve_option(
     new_mutations, not_mutations = split_new_mutations(sets.pop("flags", []))
     injury_changes, other_flag_changes = split_injury_changes(not_mutations)
     flag_changes = (
-        other_flag_changes
+        resolve_item_losses(other_flag_changes, character)
         + resolve_random_mutations(new_mutations, character)
         + resolve_injuries(injury_changes, character, level, merge(costs, roll_changes))
     )
