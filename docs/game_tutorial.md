@@ -1104,7 +1104,7 @@ turn up: they only decide which options (and the odd event) you get.
 | 🎓 Has a degree | Graduating (the graduation goose) | A graduate-scheme job offer turns up |
 | 🧳 Has seen the world | A year of travelling, or turning down a graduate job to travel | Just a record |
 | 🛸 Can fly a saucer | Passing the saucer test (the careful way or the loop-the-loop) | Ways to fly yourself home from Galactic Services |
-| 🤹 Can juggle on a unicycle | A natural 20 on the mentor's unicycle lesson | Just a record |
+| 🤹 Can juggle on a unicycle | A natural 20 on the mentor's unicycle lesson | A busking card of its own (The Empty Pitch), and a juggling option at a job interview, the bunting row, the clown's birthday and your election launch |
 | 🪦 Was officially dead | The Department of Records declares you dead | Just a record |
 | 🥖 Master baker | A natural 20 hiding in the bakery during The Parking Ticket Incident | Baking your way out of trouble: a new cake when the wedding cake runs away, kneading the talking sourdough starter into line, or a peace loaf when the geese come for you |
 | 🚗 Can drive | Pass a driving lesson or test as a teen or young adult (Behind the Wheel, the hearse lesson, the badger examiner) | Options that need a driver: driving to a hotel in a gale, a senior road trip, driving the coach, buying a car, and more. The sat-nav that's fallen in love with you only turns up for drivers |
