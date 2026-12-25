@@ -68,6 +68,7 @@ EVENT = {
             "failure": "You spend a week looking at their holiday photos. All of them.",
             "critical_failure": "The tea urn floods the hall. You're blamed.",
             "checks": {"stress": -1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
         },

@@ -20,6 +20,7 @@ EVENT = {
             "failure": "You blow until you are faint and the pool has a cheerful, leaking slump on one side.",
             "critical_failure": "You faint on the lawn. The children fan you with a sunhat and one of them takes a photo.",
             "checks": {"health": 1, "fitness": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "+XS"},
         },
         {
@@ -44,6 +45,7 @@ EVENT = {
             "failure": "The grass underneath is lumpy, and you sit on a daisy for forty minutes.",
             "critical_failure": "The hose bursts and the pool collapses. The whole garden is now a pond and the ducks arrive by teatime.",
             "checks": {"happiness": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"happiness": "+M", "health": "+XS"},
         },
         {

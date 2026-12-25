@@ -38,6 +38,7 @@ EVENT = {
             "failure": "The official doesn't eat biscuits. Biscuits haven't been invented in her time zone yet. She fines you for introducing illegal snacks to the timeline and confiscates your kettle.",
             "critical_failure": "The official arrests you for smuggling biscuits across time zones. You spend the night in temporal custody with the knight, who snores in Latin.",
             "checks": {"social": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"social": "+L", "stress": "-M"},
         },
         {

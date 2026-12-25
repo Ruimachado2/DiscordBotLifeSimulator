@@ -50,6 +50,7 @@ EVENT = {
             "critical_failure": "Norman moves in permanently, sends your parents an itemised bill for the haunting and wins the argument.",
             "checks": {"social": 1, "stress": -1},
             "difficulty": "easy",
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S", "intelligence": "+S"},
             "critical_success_effects": {"money": "+L"},
         },

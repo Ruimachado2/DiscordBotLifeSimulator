@@ -22,6 +22,13 @@ EVENT = {
             "mild_failure": "You laugh, then realise you told Morgan your PIN on a Tuesday. You stop laughing.",
             "failure": "You laugh too long. {partner} asks if you knew all along. You didn't. Now they're suspicious.",
             "critical_failure": "You laugh, then admit you did know, then admit you preferred Tuesdays. The room goes very quiet.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Morgan"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "You laugh so hard that everyone joins in. Morgan becomes one of your favourite people and Tuesdays become family dinner night.",
+                }
+            ],
             "checks": {"happiness": 1, "social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "social": "+S"},

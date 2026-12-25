@@ -27,7 +27,7 @@ EVENT = {
             "label": "Challenge them to a soup-off",
             "description": "Settle it in person. Bowls at dawn.",
             "critical_success": "You eat the soup flawlessly with a spoon in each hand. The crowd chants your name, SoupLord bows and a soup company names a bowl after you.",
-            "success": "You meet in a car park with 300 spectators. You eat the soup flawlessly. SoupLord turns out to be a lovely retired teacher and you become best friends.",
+            "success": "You meet in a car park with 300 spectators. You eat the soup flawlessly. SoupLord turns out to be a lovely retired teacher and you become good friends.",
             "mild_success": "You win on a split decision, but there's soup in your eyebrow. SoupLord points this out every year on your birthday.",
             "mild_failure": "You spill a single drop at the very end. The judges call it a draw, the internet calls it a loss, and you're a meme for a week.",
             "failure": "You spill minestrone on your shirt within four seconds. The video is titled 'Peasant Confirmed'. It is shown at your cousin's wedding.",

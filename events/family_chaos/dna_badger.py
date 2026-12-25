@@ -62,6 +62,7 @@ EVENT = {
             "critical_failure": "Your laugh-it-off post goes viral, and you're now the 'Badger Person' of the internet. Forever.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "critical_failure_sets": {"flags": ["mood_humiliated", "mood_viral"]},
         },
     ],
 }

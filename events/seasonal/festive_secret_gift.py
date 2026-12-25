@@ -23,6 +23,13 @@ EVENT = {
             "mild_failure": "You spend weeks researching and buy them a book about trains. They're terrified of trains. They smile bravely.",
             "failure": "You get so carried away you go well over the spending limit. The organiser gives you a lecture about fairness in front of everyone.",
             "critical_failure": "Your research is so thorough that they spot you going through their bins. You give them a lovely scarf. They give you a restraining look.",
+            "critical_success_sets": {"flags": ["best_friend"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "You discover they secretly collect tiny ceramic owls and find a rare one in a charity shop. They open it, gasp and hug you for a full minute. {friend} is only slightly jealous.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "-S", "social": "+L", "happiness": "+M"},
             "failure_effects": {"social": "-S"},

@@ -21,6 +21,7 @@ EVENT = {
             "failure": "You get so stuck on the wall clock that you lose the better part of the morning.",
             "critical_failure": "You fall off the chair, bang your shin and break the wall clock, which stops at exactly the wrong time.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-XS"},
         },

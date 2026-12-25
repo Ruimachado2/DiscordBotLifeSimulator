@@ -37,6 +37,7 @@ EVENT = {
             "failure": "A rival busker, also singing the anthem, challenges you to a sing-off. You lose. To a goat.",
             "critical_failure": "You get the word wrong and are fined for 'crimes against the anthem'. The fine is paid in soup, which you have to buy.",
             "checks": {"social": 1, "happiness": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "critical_failure_effects": {"money": "-S"},

@@ -69,9 +69,13 @@ Effects use sizes, not numbers: `XS`, `S`, `M`, `L`, `XL`, `XXL`.
 success, and a failure takes some away. For a one-off wild amount use a plain
 number (`money: 5000`).
 
+If an outcome says the character gets a bill or a fine, or has something
+broken or taken, give it `money_lost` for that result.
+
 ```yaml
 effects: { happiness: +M, stress: -S }
 failure_effects: { health: -L }     # what a failure does instead of the reward
+money_lost: { critical_failure: -S }  # a bill or breakage, on that result only
 checks: { intelligence: 1 }         # 1: a high stat helps; -1: a low one helps
 difficulty: hard                    # easy, normal or hard
 ```

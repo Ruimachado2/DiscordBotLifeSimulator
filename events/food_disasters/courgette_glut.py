@@ -20,6 +20,7 @@ EVENT = {
             "failure": "Your courgette cake collapses in the middle. It tastes of sweet grass and you eat a third of it out of pride.",
             "critical_failure": "The cricket bat one goes in the oven and comes out as a sort of marrow brick. You break a tooth-shaped hole in your pride and a bit of your actual tooth.",
             "checks": {"intelligence": 1, "health": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"health": "+S", "happiness": "+S", "stress": "+XS"},
         },
         {

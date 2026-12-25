@@ -42,6 +42,13 @@ EVENT = {
             "mild_failure": "There is no seat, so you stand next to the toilet for an hour.",
             "failure": "A child plays a recorder next to your ear until your stop. You arrive with a headache.",
             "critical_failure": "The hen party mistakes you for the stripper. It takes forty minutes and an announcement to clear up.",
+            "critical_success_sets": {"flags": ["best_friend"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "The hen party adopts you, gives you a sash and a glass of fizz, and you end the journey as the bride's favourite stranger.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+M", "stress": "+XS"},
         },

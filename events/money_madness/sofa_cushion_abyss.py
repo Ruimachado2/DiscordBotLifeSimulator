@@ -47,6 +47,7 @@ EVENT = {
             "failure": "Your flatmate goes in instead and comes out rich. They buy a new sofa. You're sitting on the old one.",
             "critical_failure": "The sofa gets impatient and eats your phone, your keys and a slipper while you sleep.",
             "checks": {"stress": -1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "happiness": "+S"},
         },
         {

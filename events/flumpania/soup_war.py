@@ -44,6 +44,7 @@ EVENT = {
             "failure": "Both sides find out you're selling to the enemy. Your pot is confiscated and your stall is soup now.",
             "critical_failure": "Accused of treason by both villages at once, you're fined twice and made to wash every cauldron on the hill.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"money": "+M", "happiness": "+XS"},
             "failure_effects": {"stress": "+M"},
             "critical_failure_effects": {"money": "-M"},

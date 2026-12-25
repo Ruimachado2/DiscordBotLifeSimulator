@@ -55,6 +55,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+L", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Bribe the goose with bread",

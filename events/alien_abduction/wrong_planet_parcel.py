@@ -45,6 +45,7 @@ EVENT = {
             "failure": "The parcel is returned three times. By the third, it has your name on it and a sticker saying 'Final Notice'.",
             "critical_failure": "The parcel returns with a bill for 'return handling, interplanetary'. You spend the evening on hold to a planet that plays the same eleven seconds of music.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
         {

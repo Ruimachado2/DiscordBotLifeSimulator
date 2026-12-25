@@ -35,6 +35,7 @@ EVENT = {
             "failure": "You wake up inside the butcher's freezer, wearing a string of sausages like a scarf. The butcher is very understanding, for a price.",
             "critical_failure": "You eat the butcher's prize-winning competition sausage and fall asleep in the window display. The whole high street sees you when the shutters go up.",
             "checks": {"health": 1, "intelligence": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"happiness": "+M", "health": "+S"},
             "failure_effects": {"money": "-M", "health": "-S"},
         },

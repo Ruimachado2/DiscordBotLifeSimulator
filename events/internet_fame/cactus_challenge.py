@@ -51,6 +51,7 @@ EVENT = {
             "critical_failure": "Your video is remixed into a new challenge: hugging a cactus while telling people to stop. It's worse.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "happiness": "+S", "stress": "-S"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Ignore it",

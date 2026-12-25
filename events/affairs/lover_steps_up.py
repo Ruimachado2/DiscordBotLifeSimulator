@@ -53,6 +53,7 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "sets": {"lovers": "-1"},
             "failure_sets": {"lovers": "-1"},
+            "critical_failure_sets": {"rep": {"neighbours": "-1"}},
         },
     ],
 }

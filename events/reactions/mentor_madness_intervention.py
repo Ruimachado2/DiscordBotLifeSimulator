@@ -41,6 +41,7 @@ EVENT = {
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
             "failure_sets": {"cast": {"mentor": "-1"}},
+            "critical_success_sets": {"flags": ["mood_inspired"]},
         },
         {
             "label": "Hide in the cupboard until they leave",

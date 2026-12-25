@@ -51,6 +51,7 @@ EVENT = {
             "critical_failure": "You run straight into a fountain, then through a window, live on the red carpet. The trophy is fine. You are not.",
             "checks": {"fitness": 1},
             "difficulty": "hard",
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"happiness": "+L", "money": "+M"},
             "failure_effects": {"health": "-M", "stress": "+M"},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},

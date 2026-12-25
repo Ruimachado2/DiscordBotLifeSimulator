@@ -61,6 +61,7 @@ EVENT = {
             "failure": "The barbecue fails the written test, flares up in shame and singes your eyebrows off.",
             "critical_failure": "The barbecue gets in, tells the space agency it was your idea, and you are sent the bill for the training.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "intelligence": "+S"},
         },
     ],

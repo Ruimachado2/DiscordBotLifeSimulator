@@ -36,6 +36,7 @@ EVENT = {
             "critical_failure": "You cry so loudly the actual council turns up and fines everyone, mostly you.",
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "easy",
+            "money_lost": {"critical_failure": "-S", "failure": "-XS"},
             "effects": {"social": "+S", "stress": "-S"},
         },
         {

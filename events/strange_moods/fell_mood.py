@@ -35,6 +35,7 @@ EVENT = {
             "failure": "They pull too hard and flood the bathroom. They're left with a soggy sock.",
             "critical_failure": "The drain fights back. Something in it grabs the plunger and keeps it.",
             "checks": {"fitness": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["fell_hair"]},

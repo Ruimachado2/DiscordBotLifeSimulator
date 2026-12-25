@@ -47,6 +47,7 @@ EVENT = {
             "failure": "You set off every alarm in the shop. Everyone stares at you while you pay.",
             "critical_failure": "The machine sparks, the lights go out and a small fire starts in the crisps aisle. You pay for the crisps.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"intelligence": "+S", "social": "+S"},
             "failure_effects": {"stress": "+M"},
         },

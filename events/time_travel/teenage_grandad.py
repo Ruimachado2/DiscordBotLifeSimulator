@@ -11,7 +11,7 @@ EVENT = {
             "label": "Help him fit in",
             "description": "Teach him modern slang.",
             "critical_success": "Your grandad becomes the coolest kid in school. He goes back to 1971 and invents three dances. You remember him teaching you them.",
-            "success": "He fits in well and has a great time. You have a new best friend who happens to be your grandad.",
+            "success": "He fits in well and has a great time. You have a new friend who happens to be your grandad.",
             "mild_success": 'He fits in mostly, but keeps saying "far out" at the wrong moments.',
             "mild_failure": "He tries modern slang on the headteacher. It doesn't go well.",
             "failure": "He starts a band. It's terrible. Everyone knows you're related.",

@@ -48,6 +48,7 @@ EVENT = {
             "failure": "The pigeons turn on you. You're the one with the bread.",
             "critical_failure": "The pigeons take your phone and post that crusts are terrible. From your account. It gets more likes than anything you've ever posted.",
             "checks": {"social": 1, "happiness": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-S"},
         },

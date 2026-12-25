@@ -46,6 +46,7 @@ EVENT = {
             "failure": "{pet} discovers they can open the door handle. You wake to a deeply smug face at 4:01.",
             "critical_failure": "{pet} leaves you alone, then wakes the entire house at 4:00 with a personal tour of the pans cupboard.",
             "checks": {"health": 1, "stress": -1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"health": "+S", "stress": "+XS"},
         },
         {

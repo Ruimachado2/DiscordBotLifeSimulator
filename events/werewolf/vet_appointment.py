@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"money": "-XS", "health": "+M", "stress": "+S"},
             "failure_effects": {"happiness": "-M", "social": "-S"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Phone and cancel",

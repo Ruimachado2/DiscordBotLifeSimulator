@@ -33,6 +33,7 @@ EVENT = {
             "failure": "Doughreen hits its teenage phase overnight, slams the fridge door and eats your entire cupboard out of spite.",
             "critical_failure": "Doughreen runs away, joins a gang of feral baguettes and comes back at 2 a.m. to eat your toaster. It doesn't even like toast.",
             "checks": {"happiness": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-XS", "failure": "-S"},
             "effects": {"happiness": "+L", "stress": "-M"},
             "sets": {"pets": "+1"},
         },
@@ -58,6 +59,7 @@ EVENT = {
             "failure": "It slides under the door. You wake up at 3 a.m. with the starter sitting on your chest, whispering about gluten.",
             "critical_failure": "The starter follows you out and eats the takeaway, the menu and the delivery driver's helmet. It now sleeps in your bed. You sleep in the shed.",
             "checks": {"stress": -1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "happiness": "+XS"},
         },
         {

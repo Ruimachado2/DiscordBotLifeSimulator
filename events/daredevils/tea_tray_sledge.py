@@ -35,6 +35,7 @@ EVENT = {
             "failure": "The tray is so slippery you cannot sit on it at all. You fall off six times and give up with grace.",
             "critical_failure": "The tray is so fast it leaves the hill, crosses the road and ends up in the bakery's window. The baker is pleased with the snow display.",
             "checks": {"intelligence": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"happiness": "+M", "social": "+S"},
         },
         {

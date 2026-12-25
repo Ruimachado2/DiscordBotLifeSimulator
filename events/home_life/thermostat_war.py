@@ -16,6 +16,7 @@ EVENT = {
             "success": "You lock the thermostat at the perfect temperature. The peace is eerie but welcome.",
             "critical_success": "The lock works so well the whole household treats you as a wise elder. Someone brings you a cup of tea without being asked.",
             "checks": {"intelligence": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
         },
         {

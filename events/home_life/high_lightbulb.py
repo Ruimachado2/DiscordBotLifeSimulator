@@ -21,6 +21,7 @@ EVENT = {
             "failure": "The tower folds slowly and you land on the sofa cushions you had very wisely arranged.",
             "critical_failure": "The tower folds fast. You land badly and the old bulb lands on you.",
             "checks": {"fitness": 1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-M"},
         },
@@ -62,6 +63,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
+            "critical_success_sets": {"flags": ["mood_smug"]},
         },
     ],
 }

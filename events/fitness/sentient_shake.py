@@ -36,6 +36,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "effects": {"fitness": "+S", "happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-S"},
+            "critical_success_sets": {"flags": ["mood_pumped"]},
         },
         {
             "label": "Pour it down the sink",

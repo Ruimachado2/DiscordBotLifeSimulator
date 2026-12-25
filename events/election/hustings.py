@@ -46,6 +46,7 @@ EVENT = {
             "failure_sets": {"flags": ["election_scandal"]},
             "followup": {"event": "election_scandal", "in_days": 1},
             "failure_followup": {"event": "election_scandal", "in_days": 1},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Lead the hall in your slogan",

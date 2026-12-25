@@ -57,6 +57,7 @@ EVENT = {
             "failure": "A visitor says 'is that you?' on the doorstep. You laugh it off and hide for the rest of the evening.",
             "critical_failure": "The smell is a gas leak in the polite sense of the word. The engineer finds the cause in four minutes and charges for the hour.",
             "checks": {"health": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+S", "stress": "-S"},
         },
     ],

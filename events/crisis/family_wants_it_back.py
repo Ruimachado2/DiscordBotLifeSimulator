@@ -34,6 +34,7 @@ EVENT = {
             "failure": "You lose a cousin for forty minutes. Everyone is very understanding in a way that feels like a punishment.",
             "critical_failure": "You flood the utility room and the repair bill goes into a new, bigger ledger.",
             "checks": {"social": 1, "health": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+S", "stress": "-S", "fitness": "+XS"},
             "failure_effects": {"health": "-S", "stress": "+M"},
         },

@@ -27,6 +27,7 @@ EVENT = {
             "effects": {"happiness": "+XL", "social": "+M", "money": "-L"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
             "failure_sets": {"lovers": "-1"},
+            "critical_failure_sets": {"flags": ["mood_heartbroken"]},
         },
         {
             "label": "Back-to-back holidays",
@@ -67,6 +68,7 @@ EVENT = {
             "failure": "The pool bursts. Everyone goes home wet and grumpy.",
             "critical_failure": "The pool bursts, floods the neighbour's garden, and the neighbour is your boss.",
             "difficulty": "easy",
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+S", "stress": "-XS"},
         },
     ],

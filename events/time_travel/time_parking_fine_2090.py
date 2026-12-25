@@ -29,6 +29,7 @@ EVENT = {
             "failure": "The appeal is rejected on the grounds that you 'definitely will do it'.",
             "critical_failure": "The appeal is rejected and you receive a second, larger fine for 'wasting the time of Trevor-9'.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"critical_failure": "-M", "mild_success": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
         {
@@ -53,6 +54,7 @@ EVENT = {
             "failure": "The ticket appears every morning on your toast. The butter is the worst bit.",
             "critical_failure": "A warden in a silver coat shows up and clamps your shoes. It takes a week to get them off.",
             "checks": {"stress": -1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "+XS", "happiness": "+S"},
         },
     ],
