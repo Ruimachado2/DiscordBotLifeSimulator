@@ -39,6 +39,7 @@ EVENT = {
             "failure": "They eat the ring. The proposal moves to the hospital. They say 'ask me again when this is over'.",
             "critical_failure": "They swallow the ring, then you swallow the spare you brought as backup. You share an X-ray. 'Not yet,' they say, from the next bed.",
             "checks": {"social": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"stress": "+M", "money": "-S"},
             "sets": {"partner": "married"},

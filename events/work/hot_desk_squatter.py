@@ -20,6 +20,7 @@ EVENT = {
             "failure": "The squatter turns up and takes the desk back in silence. They stare at you for a long while.",
             "critical_failure": "The squatter is the managing director. You are told, very kindly, to find another desk and a new attitude.",
             "checks": {"fitness": 1, "social": 1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-S", "job_performance": "+S"},
         },
         {

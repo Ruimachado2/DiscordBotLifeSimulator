@@ -22,6 +22,7 @@ EVENT = {
             "failure": "The gulls take the chips, the bag and your hat. One of them steals your phone.",
             "critical_failure": "Sharing was taken as weakness. The gulls follow you home and live on your roof for a month.",
             "checks": {"social": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"happiness": "+M", "stress": "-S"},
         },
         {

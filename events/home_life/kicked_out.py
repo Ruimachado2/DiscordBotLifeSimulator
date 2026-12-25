@@ -70,6 +70,7 @@ EVENT = {
             "failure": "The treehouse collapses in the first breeze. You're homeless AND covered in splinters.",
             "critical_failure": "The treehouse collapses with you in it, then the tree falls on the treehouse. You crawl out full of splinters, and the squirrels take everything.",
             "checks": {"intelligence": 1, "health": 1},
+            "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+L", "stress": "+XS"},
             "failure_effects": {"health": "-M", "happiness": "-S"},
             "sets": {"living": "shared"},

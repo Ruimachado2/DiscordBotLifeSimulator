@@ -61,6 +61,7 @@ EVENT = {
             "failure": "The claw machine eats a pocketful of coins and your date's patience too.",
             "critical_failure": "You lose every token in ten minutes. Your date uses theirs to win a plastic ring and gives it to a stranger instead.",
             "checks": {"happiness": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-XS"},
             "sets": {"partner": "dating"},
         },

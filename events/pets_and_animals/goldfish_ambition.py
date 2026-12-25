@@ -58,6 +58,7 @@ EVENT = {
             "failure": "{pet} watches you do it and never fully trusts you again.",
             "critical_failure": "The goldfish comes back up the toilet three days later, larger and angrier.",
             "checks": {"stress": -1},
+            "money_lost": {"mild_failure": "-S"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
     ],

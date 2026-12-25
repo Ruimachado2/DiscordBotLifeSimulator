@@ -21,6 +21,7 @@ EVENT = {
             "failure": "The mop gets stuck in the gravy and you fall face-first into a brown swamp.",
             "critical_failure": "The gravy rises to your knees. The fire brigade have to pump it out. It makes the news.",
             "checks": {"health": 1, "stress": -1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
         },
         {

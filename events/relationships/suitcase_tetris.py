@@ -22,6 +22,7 @@ EVENT = {
             "failure": "The zip bursts and a shower of socks hits the ceiling fan. {partner} says it is your fault, which is fair.",
             "critical_failure": "The suitcase explodes and a bottle of shampoo hits the ceiling. The bathroom gets a new look, and so do the cats.",
             "checks": {"fitness": 1, "social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+S"},
         },
         {

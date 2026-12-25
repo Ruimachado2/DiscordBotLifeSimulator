@@ -32,7 +32,7 @@ EVENT = {
             "mild_success": "A good wall, a bit patchy. You tell everyone the patches are texture.",
             "mild_failure": "You start on the wrong wall, the one with the wardrobe. You have to paint the wardrobe too.",
             "failure": "It looks like a mistake that has been given a lot of care and attention.",
-            "critical_failure": "The wall is a pretty black. Unfortunately it is also on your sister's side of the room and she is furious.",
+            "critical_failure": "The wall is a pretty black. So, it turns out, is the other side of it. Mum finds the stain coming through behind the wedding photo, and she is furious.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"social": "-XS"},

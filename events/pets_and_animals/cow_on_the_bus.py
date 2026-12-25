@@ -34,6 +34,7 @@ EVENT = {
             "failure": "The cow eats your sandwich, then your homework, then your bus pass.",
             "critical_failure": "The cow headbutts you down the aisle. The driver says 'that's Daisy, she's always like that'.",
             "checks": {"stress": -1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "-S"},
         },
         {
@@ -61,6 +62,7 @@ EVENT = {
             "failure": "The cow sees you filming and eats your phone.",
             "critical_failure": "The cow's video of YOU goes viral instead, titled 'Rude Teenager On Bus'.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"social": "+M", "happiness": "+S"},
             "sets": {"flags": ["mood_viral"]},
         },

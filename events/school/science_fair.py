@@ -21,6 +21,7 @@ EVENT = {
             "failure": "The volcano becomes dormant, then very suddenly active. The sports hall is evacuated.",
             "critical_failure": "You added too much of everything. The volcano achieves a geological event. The school now has a crater.",
             "checks": {"intelligence": 1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"intelligence": "+M", "academics": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Out-erupted by their own science fair volcano",

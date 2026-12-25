@@ -23,6 +23,7 @@ EVENT = {
             "failure": "You spend the last ten minutes arguing about the whiteboard. The door stays locked.",
             "critical_failure": "You write the solution on the wall in marker. It was a permanent marker. You pay for the wall.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+M", "stress": "+S"},
         },
         {

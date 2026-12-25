@@ -51,6 +51,7 @@ EVENT = {
             "critical_failure": "You lunge at a fly, miss, fall over the fence and land in next door's pond. The fly watches you sink.",
             "checks": {"health": 1},
             "difficulty": "hard",
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"happiness": "+L", "health": "+S"},
             "failure_effects": {"social": "-L", "health": "-S"},
         },

@@ -44,6 +44,7 @@ EVENT = {
             "critical_failure": "The goose works out what you did and hides your left shoes. All of them.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
+            "money_lost": {"failure": "-S"},
             "effects": {"happiness": "+M"},
             "critical_success_sets": {"flags": ["-goose_lodger"]},
             "failure_effects": {"stress": "+M"},

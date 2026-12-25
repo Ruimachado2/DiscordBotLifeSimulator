@@ -59,6 +59,7 @@ EVENT = {
             "failure": "Half an hour passes and the lolly is still there. Your jaw aches.",
             "critical_failure": "The postman knocks, sees you, and tries not to laugh. You can't tell him to stop.",
             "checks": {"stress": -1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"happiness": "-S"},
         },

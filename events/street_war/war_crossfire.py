@@ -72,6 +72,7 @@ EVENT = {
             "failure": "Neither side recognises a tea towel as a flag. It's burnt, and the lemon pattern is lost.",
             "critical_failure": "Someone says the lemons are a secret signal. Now both sides think you're a spy for the other.",
             "checks": {"intelligence": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "social": "-S"},
             "followup": {"event": "war_leak", "in_days": 1},

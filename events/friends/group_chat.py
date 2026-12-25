@@ -6,7 +6,7 @@ EVENT = {
     "title": "The Group Chat Incident",
     "description": (
         "You meant to send a message about {friend}'s terrible "
-        "new haircut to your sibling. You sent it to the group chat. The "
+        "new haircut to your little brother. You sent it to the group chat. The "
         "group chat {friend} is in.\n\n"
         "The message has been read. By everyone. The three little dots "
         "are appearing and disappearing."

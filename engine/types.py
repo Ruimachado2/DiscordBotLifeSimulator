@@ -179,6 +179,8 @@ class Option(TypedDict):
     """Extra effects on a natural 20 only."""
     critical_failure_effects: NotRequired[Effects]
     """Extra effects on a natural 1 only."""
+    money_lost: NotRequired[dict[str, str]]
+    """A bill or breakage: money taken on the results named ("failure": "-S")."""
     sets: NotRequired[Sets]
     """Fields changed on a success."""
     failure_sets: NotRequired[Sets]
@@ -390,6 +392,8 @@ class RollResult(TypedDict):
     """The option's own standing changes ("rep" in sets), e.g. {"frogs": "+2"}."""
     cast_changes: dict[str, Any]
     """Changes to how the cast feels ({"rival": "+1"}), from the option's sets."""
+    friend_name: str | None
+    """The name for a best friend made just now, if the card gives them one."""
     experience_changes: list[str]
     """Life experiences gained or lost ("driving", "-driving"), from the option's sets."""
     followup: Followup | None

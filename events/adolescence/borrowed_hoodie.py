@@ -20,6 +20,13 @@ EVENT = {
             "mild_failure": "It comes out of the wash a different colour. You hand it over anyway, and say nothing.",
             "failure": "You fold it so tightly it creases for ever, and they hold it up like evidence.",
             "critical_failure": "You hand over the wrong bag. It contains your PE socks, and everyone saw.",
+            "critical_success_sets": {"flags": ["best_friend"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "You hand it over in a ribbon-tied bag. They are so touched they lend you another one. {friend} eyes it and asks if this is a new best friend. It isn't, but it's close.",
+                }
+            ],
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+S", "social": "+M"},
             "failure_effects": {"social": "-S", "stress": "+S"},
@@ -61,6 +68,7 @@ EVENT = {
             "failure": "They gently point out it's the same hoodie, and that you are wearing it.",
             "critical_failure": "You deny it so hard that you end up buying them a new one, just to end the scene.",
             "checks": {"intelligence": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"social": "-S", "stress": "+S"},
         },

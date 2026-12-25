@@ -38,6 +38,7 @@ EVENT = {
             "critical_failure": "It steals the biscuits, your keys and your phone, and texts your ex at 3am.",
             "checks": {"intelligence": 1},
             "difficulty": "easy",
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"health": "+S", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
         },

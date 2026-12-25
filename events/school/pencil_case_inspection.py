@@ -33,6 +33,7 @@ EVENT = {
             "failure": "The neighbour tells on you. You are penalised for 'borrowed equipment'.",
             "critical_failure": "The pen explodes ink down your shirt and the neighbour's. Two of you are marked down.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"social": "+S", "stress": "-S"},
         },
         {

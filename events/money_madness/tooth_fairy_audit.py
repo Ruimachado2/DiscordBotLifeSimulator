@@ -46,6 +46,7 @@ EVENT = {
             "failure": "A tiny bailiff appears on your windowsill and stands there with arms folded.",
             "critical_failure": "Your pillow is quietly emptied of every tooth-shaped thing. You find a small invoice where your head should be.",
             "checks": {"stress": -1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "+S", "happiness": "-XS"},
         },
         {

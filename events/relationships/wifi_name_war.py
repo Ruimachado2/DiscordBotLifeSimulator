@@ -35,6 +35,7 @@ EVENT = {
             "failure": "You do the washing up, but {partner} points out a mug you missed. The Wi-Fi is now 'The Mug'.",
             "critical_failure": "You flood the kitchen, and {partner} renames the Wi-Fi to 'Call A Plumber'. It doesn't even work for the plumber.",
             "checks": {"fitness": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-S", "mild_failure": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
         },

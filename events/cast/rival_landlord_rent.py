@@ -41,6 +41,7 @@ EVENT = {
             "failure": "You find a charge {rival} forgot about and, by pointing at it, remind them.",
             "critical_failure": "It turns out you signed up to call {rival} 'Your Excellency'. It's binding.",
             "checks": {"intelligence": 1},
+            "money_lost": {"failure": "-S", "mild_success": "-S"},
             "effects": {"stress": "-M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"cast": {"rival": "-1"}},

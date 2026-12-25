@@ -38,6 +38,7 @@ EVENT = {
             "critical_failure": "She hits a note of pure fury and your car windscreen shatters. It was parked three streets away.",
             "checks": {"stress": -1},
             "difficulty": "easy",
+            "money_lost": {"critical_failure": "-M"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
         {

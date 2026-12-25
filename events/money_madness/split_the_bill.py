@@ -43,6 +43,7 @@ EVENT = {
             "failure": "Your soup is somehow more than the steak. You pay, with an air of confusion.",
             "critical_failure": "The till rounds your soup up to an unreasonable amount. You are given a lecture on 'rounding' by management.",
             "checks": {"intelligence": 1},
+            "money_lost": {"failure": "-S", "mild_failure": "-XS", "success": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
         {

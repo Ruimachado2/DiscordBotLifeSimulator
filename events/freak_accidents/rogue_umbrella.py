@@ -62,6 +62,7 @@ EVENT = {
             "failure": "You miss the lamp post and hit the bus stop sign, which is less friendly.",
             "critical_failure": "You hang on so hard the lamp post bends, and the council sends you a bill.",
             "checks": {"fitness": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S", "social": "-S"},
         },

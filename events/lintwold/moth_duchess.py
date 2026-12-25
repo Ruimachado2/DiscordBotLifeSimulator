@@ -37,6 +37,7 @@ EVENT = {
             "failure": "She eats the jumper, says thank you, and gives you nothing. Moths are like that. You're cold now too.",
             "critical_failure": "She eats the jumper, your socks and one shoelace before the guards can stop her. You leave shivering and mapless.",
             "checks": {"happiness": 1},
+            "money_lost": {"critical_failure": "-XS", "failure": "-XS"},
             "effects": {"social": "+S", "happiness": "+M"},
             "failure_effects": {"health": "-XS", "stress": "+S"},
             "sets": {"flags": ["lintwold_map"]},

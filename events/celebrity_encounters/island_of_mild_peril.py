@@ -38,6 +38,7 @@ EVENT = {
             "failure": "The goat eats your bed, your clothes and your contract. You're sent home in a towel.",
             "critical_failure": "The goat wins the public vote to choose which contestant goes home. It chooses you, live, with a look.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"social": "+M", "happiness": "+M"},
         },
         {

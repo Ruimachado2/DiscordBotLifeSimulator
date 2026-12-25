@@ -44,6 +44,7 @@ EVENT = {
             "failure": "The popcorn bag is still in the bin with your name on a sticky note you forgot about.",
             "critical_failure": "The machine is replaced at great expense and you are asked to sign the paperwork. You do it in a small, shaky hand.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S", "social": "-S"},
         },
         {
@@ -56,6 +57,7 @@ EVENT = {
             "failure": "Your mouth tastes of ash for the rest of the day. Everybody can smell it on you.",
             "critical_failure": "A kernel the size of a pebble breaks a filling. You spend the afternoon on the phone to a dentist.",
             "checks": {"health": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+XS", "health": "-XS", "stress": "+XS"},
         },
     ],

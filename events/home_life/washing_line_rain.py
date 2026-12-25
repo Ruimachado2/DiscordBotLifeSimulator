@@ -35,6 +35,7 @@ EVENT = {
             "failure": "It rains for three days. The washing starts to smell, and then to look at you.",
             "critical_failure": "The rain comes with a gust and sends your favourite shirt into next door's pond. You see it float, majestic, then sink.",
             "checks": {"happiness": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
         },

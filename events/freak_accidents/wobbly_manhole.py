@@ -60,6 +60,7 @@ EVENT = {
             "failure": "The council fines you for stepping on it without a permit.",
             "critical_failure": "The council puts your name on the manhole cover as the person responsible.",
             "checks": {"intelligence": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"council": "+1"}},

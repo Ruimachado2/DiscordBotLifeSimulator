@@ -52,6 +52,13 @@ EVENT = {
             "mild_failure": "Tracey thinks you're joking and books you a double session.",
             "failure": "Tracey thinks you're mocking her present and storms off. She un-follows you everywhere.",
             "critical_failure": "Tracey believes you and tells the whole salon, who tell the local paper. There are hunters in the car park.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Tracey"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "Tracey thinks it's the coolest thing she's ever heard and starts bringing you blood oranges. She says you're her favourite mortal.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"social": "-M", "stress": "+M"},

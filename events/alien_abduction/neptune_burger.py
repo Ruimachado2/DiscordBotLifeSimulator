@@ -37,6 +37,7 @@ EVENT = {
             "critical_failure": "The shake is exactly as cold as the warning said. The warning was right. The staff apologise, and then the cup falls over and a manager says 'oh no' very gently.",
             "checks": {"health": 1},
             "difficulty": "hard",
+            "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Drank a Methane Shake on Neptune at its proper temperature",

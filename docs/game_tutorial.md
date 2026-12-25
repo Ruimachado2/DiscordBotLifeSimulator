@@ -277,6 +277,10 @@ Each option has **costs** and **rewards**.
 - **Costs** (money spent, stress, injuries) always happen, whatever the
   dice says. You pay for the concert ticket even if the night is a
   disaster.
+- **Bills and breakages**: when the story of a result says you are
+  charged, fined or billed, or something of yours is broken or taken, you
+  lose money on that result, from 5 to 50 (1.5 times that from age 25).
+  It doesn't matter whether you could afford it.
 - **Rewards** (the good bits) depend on the roll:
 
 | Result | Rewards |
@@ -936,6 +940,13 @@ to hold poetry nights in the garden or to run for mayor, and it takes it
 personally if you're unkind. Separately, a natural 1 on writing fake secrets
 in the diary brings reporters to the lawn the next day.
 
+**Best friends**: the character can have only one best friend at a time.
+Some events give one however well they go, and many others give one on a
+natural 20, often the very person or creature you were dealing with
+(Glorp, Brainbox, Derek and so on). The first best friend keeps the spot:
+later chances still go well, but change nothing about who it is. Lose your
+best friend and the place is free again.
+
 ### Pictures and the gallery 🖼️
 
 Your server's admins can give the game's characters a picture: Pib,
@@ -1083,7 +1094,7 @@ kinds of event more likely.
 | Spider powers | A mutant spider bite | +2 on health rolls |
 | Alien implant | The aliens | +2 on intelligence rolls |
 | Online cult following | Internet fame | +1 on social rolls |
-| Best friend | Friend events | +1 on social and stress rolls |
+| Best friend | Friend events, or a natural 20 on many others | +1 on social and stress rolls |
 | Crumbles the pet toaster | Adopting the sentient toaster | +1 on intelligence rolls; toaster events twice as likely |
 | A goose lodger | Failing to have the census goose in for tea | −2 money every day; goose lodger events twice as likely, and some can get rid of it |
 | Crumbles' grudge | Offending the sentient toaster | −1 on rolls that check stress; the toaster plots against you, its events twice as likely |

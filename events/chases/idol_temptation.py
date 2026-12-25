@@ -51,6 +51,7 @@ EVENT = {
             "failure": "The guard wakes in a fright and falls onto the pressure plate. You both have to leave very quickly.",
             "critical_failure": "The guard wakes, blames you for everything, and sends you a bill for 'emotional damage'.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
         },

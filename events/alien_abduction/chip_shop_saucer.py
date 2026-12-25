@@ -56,6 +56,7 @@ EVENT = {
             "failure": "The alien sees you filming, takes your phone and flies off with it.",
             "critical_failure": "The alien posts your video first, and somehow you look like the alien in it.",
             "checks": {"social": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"social": "+M", "happiness": "+S"},
             "critical_success_sets": {"flags": ["mood_viral"]},
         },
