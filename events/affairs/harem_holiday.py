@@ -27,6 +27,7 @@ EVENT = {
             "effects": {"happiness": "+XL", "social": "+M", "money": "-L"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
             "failure_sets": {"lovers": "-1"},
+            "critical_failure_sets": {"flags": ["mood_heartbroken"]},
         },
         {
             "label": "Back-to-back holidays",

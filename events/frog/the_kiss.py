@@ -26,6 +26,7 @@ EVENT = {
             "conditions": {"partner": ["dating", "married"]},
             "effects": {"happiness": "+L", "social": "+M"},
             "sets": {"form": "human"},
+            "critical_success_sets": {"flags": ["mood_in_love"]},
         },
         {
             "label": "Wait by the castle for royalty",

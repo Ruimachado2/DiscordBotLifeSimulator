@@ -58,6 +58,7 @@ EVENT = {
             "critical_failure": "You bet more than you meant to on a loop that had already reset. It costs you dearly, and the housemate is still laughing.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "stress": "+XS"},
+            "critical_success_sets": {"flags": ["mood_smug"]},
         },
     ],
 }

@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "A bus drives through the puddle at the exact moment you leap. You are soaked to the neck and the bus driver waves.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "health": "-XS"},
+            "critical_failure_sets": {"flags": ["mood_soggy"]},
         },
         {
             "label": "Write 'fine' and go home",

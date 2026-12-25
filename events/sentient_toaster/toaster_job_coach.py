@@ -54,6 +54,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"health": "+S", "stress": "-M"},
+            "critical_success_sets": {"flags": ["mood_pumped"]},
         },
         {
             "label": "Thank it, but go it alone",

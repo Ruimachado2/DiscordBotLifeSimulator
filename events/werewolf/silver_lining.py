@@ -51,6 +51,7 @@ EVENT = {
             "difficulty": "easy",
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"happiness": "+M", "social": "+S"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Ask your vet",

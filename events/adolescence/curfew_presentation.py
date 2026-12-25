@@ -36,6 +36,7 @@ EVENT = {
             "critical_failure": "You cry and your little brother films it. It is still on the family group chat.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Bribe them with washing up",

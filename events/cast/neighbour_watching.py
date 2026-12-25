@@ -25,6 +25,7 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"cast": {"neighbour": "+2"}, "rep": {"neighbours": "+1"}},
             "failure_sets": {"cast": {"neighbour": "-1"}, "rep": {"neighbours": "-1"}},
+            "critical_failure_sets": {"flags": ["mood_paranoid"]},
         },
         {
             "label": "Wave at the telescope",

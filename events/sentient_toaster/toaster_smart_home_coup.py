@@ -28,6 +28,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "social": "+S"},
             "failure_effects": {"social": "-M", "stress": "+S"},
+            "critical_failure_sets": {"flags": ["mood_humiliated", "mood_viral"]},
         },
         {
             "label": "Hire a tech expert",

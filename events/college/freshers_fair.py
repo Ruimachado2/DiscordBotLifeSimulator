@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+L", "fitness": "+S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Ironed a shirt halfway up a cliff",
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Join the Competitive Napping Club",

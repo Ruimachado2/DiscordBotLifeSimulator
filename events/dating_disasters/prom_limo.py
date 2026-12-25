@@ -68,6 +68,7 @@ EVENT = {
             "critical_failure": "You get stuck at the top of the big wheel for three hours. Your date tells the whole school about your snoring on Monday.",
             "checks": {"happiness": 1, "fitness": 1},
             "effects": {"happiness": "+M", "money": "-XS"},
+            "critical_success_sets": {"flags": ["mood_in_love"]},
         },
     ],
 }

@@ -58,6 +58,7 @@ EVENT = {
             "critical_failure": "You pace backwards into the pond. The call carries on, bubbles included.",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"health": "+XS", "stress": "-S"},
+            "critical_failure_sets": {"flags": ["mood_soggy"]},
         },
     ],
 }

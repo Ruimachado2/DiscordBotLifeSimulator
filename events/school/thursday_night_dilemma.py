@@ -35,6 +35,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"social": "+M", "happiness": "+M", "intelligence": "-S", "stress": "+S"},
+            "critical_failure_sets": {"flags": ["mood_soggy"]},
         },
         {
             "label": "Study and go to the party",

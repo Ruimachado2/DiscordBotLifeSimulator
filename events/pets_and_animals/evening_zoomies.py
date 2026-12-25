@@ -45,6 +45,7 @@ EVENT = {
             "critical_failure": "You step back to get a shot and walk into the door. The video is entirely of your own groan.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Ignore it and drink your tea",

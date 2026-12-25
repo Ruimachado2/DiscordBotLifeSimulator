@@ -58,6 +58,7 @@ EVENT = {
             "checks": {"social": 1},
             "money_lost": {"failure": "-S"},
             "effects": {"social": "+M", "happiness": "+S"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
     ],
 }

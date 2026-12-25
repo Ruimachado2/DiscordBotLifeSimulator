@@ -39,6 +39,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Wake the guard and point out the boulder",

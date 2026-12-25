@@ -63,6 +63,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
+            "critical_success_sets": {"flags": ["mood_smug"]},
         },
     ],
 }
