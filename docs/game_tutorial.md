@@ -872,6 +872,7 @@ Some people keep coming back. Every life has its own:
 | 🤡 Cursed porcelain clown | Mr Biscuits, Coco Wobbles, Bobo the Unforgiving... Only met at the cursed car boot sale (see below) |
 | 🐹 Gerald the hamster | Always Gerald. Only met by helping him escape his cage (see below) |
 | 🌳 Talking tree | Sir Oakley, Madam Elmira, Old Rootsy... Only met when burying the gossiping diary goes terribly wrong (see below) |
+| 📰 Gary the reporter | Always Gary. Only met when he won't leave your lawn (see below) |
 
 They get their names when the life starts, but the character only
 knows them once an event has introduced them. After that they turn up
@@ -933,6 +934,17 @@ Year 9 poetry. It joins the cast. Once it likes you (1 or more) it turns up
 to hold poetry nights in the garden or to run for mayor, and it takes it
 personally if you're unkind. Separately, a natural 1 on writing fake secrets
 in the diary brings reporters to the lawn the next day.
+
+**Gary the reporter**: if the character admits the lie to the reporters
+and only just succeeds, one of them stays. Gary joins the cast, is sure
+there's an enormous cover-up and keeps trying to trick you into admitting
+"the truth": as a window cleaner, with a suspicious award, or with a shed
+full of red string. Once he's "not a fan" or worse, he may offer one last
+chance to be rid of him.
+
+**What the neighbours make of the reporters**: admitting the lie on a
+natural 1 costs 2 standing with the Neighbours. Playing the part gains 2
+on a natural 20 and loses 2 on a natural 1.
 
 ### Pictures and the gallery 🖼️
 

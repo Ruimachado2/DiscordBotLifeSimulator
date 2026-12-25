@@ -212,6 +212,9 @@ critical_failure_effects (optional) The same on a natural 1:
 critical_success_sets (optional) Extra "sets" (same format as below) on a
              natural 20 only, on top of "sets": a keepsake item, say,
              {"flags": ["item_something"]}.
+mild_success_sets (optional) Extra "sets" (same format as below) on a
+             "mild_success" only, on top of "sets": someone who won't quite
+             go away.
 high_failure_sets (optional) Extra "sets" (same format as below) on a
              plain "failure" only (not a mild one or a natural 1), on top
              of "failure_sets".

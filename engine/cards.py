@@ -377,6 +377,7 @@ def card_problems(event: Event) -> list[str]:
             "sets",
             "failure_sets",
             "critical_success_sets",
+            "mild_success_sets",
             "high_failure_sets",
             "critical_failure_sets",
         ):

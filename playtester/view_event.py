@@ -118,6 +118,8 @@ def show_event(event: Event, character: Character) -> list[Option]:
             detail.append(f"success sets: {option['sets']}")
         if option.get("failure_sets"):
             detail.append(f"failure sets: {option['failure_sets']}")
+        if option.get("mild_success_sets"):
+            detail.append(f"mild success sets: {option['mild_success_sets']}")
         if option.get("high_failure_sets"):
             detail.append(f"plain failure sets: {option['high_failure_sets']}")
         for key in ("followup", "failure_followup"):

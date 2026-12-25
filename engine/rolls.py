@@ -197,11 +197,13 @@ def resolve_option(
 
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
 
-    # Extra sets for one outcome alone: a natural 20 (a keepsake), a plain
-    # failure, or a natural 1 (a lasting consequence of a disaster).
+    # Extra sets for one outcome alone: a natural 20 (a keepsake), a mild
+    # success, a plain failure, or a natural 1 (a lasting consequence of a disaster).
     extreme_sets = (
         option.get("critical_success_sets")
         if level == CRITICAL_SUCCESS
+        else option.get("mild_success_sets")
+        if level == MILD_SUCCESS
         else option.get("high_failure_sets")
         if level == HIGH_FAILURE
         else option.get("critical_failure_sets")

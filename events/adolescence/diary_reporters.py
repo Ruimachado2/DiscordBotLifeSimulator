@@ -1,5 +1,6 @@
 # The reporters on the lawn (after rebel_gossiping_diary, "Write fake secrets in it",
-# natural 1): somebody believed the royalty lie.
+# natural 1): somebody believed the royalty lie. One reporter, Gary, may
+# stay for good (events/cast/reporter_*.py).
 
 EVENT = {
     "id": "rebel_diary_reporters",
@@ -22,26 +23,30 @@ EVENT = {
             "description": "Honesty. Loudly, on the lawn.",
             "critical_success": "Your apology is so charming it runs on the evening news. The nation forgives you, and the Duke is quietly escorted home.",
             "success": "You come clean. The reporters sigh, pack up and file a story about 'a very honest teenager'.",
-            "mild_success": "Most of them leave. One stays, convinced the denial is part of the cover-up.",
+            "mild_success": "Most of them leave. One stays: Gary the reporter. He is sure your denial is part of the cover-up, and he has already bought a second notebook.",
             "mild_failure": "Nobody believes you. 'Exactly what a royal would say,' says a reporter, writing it down.",
             "failure": "You admit it was a lie. They print that you are 'in hiding from the throne'.",
-            "critical_failure": "The truth comes out, and so does your Year 9 diary. The reporters read it aloud, with voices.",
+            "critical_failure": "The truth comes out, and so does your Year 9 diary. The reporters read it aloud, with voices. The neighbours, who had vans on their drives all day over a lie, are not impressed.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "social": "+S"},
             "failure_effects": {"social": "-M", "stress": "+S"},
+            "mild_success_sets": {"cast": {"reporter": "+0"}},
+            "critical_failure_sets": {"rep": {"neighbours": "-2"}},
         },
         {
             "label": "Play the part",
             "description": "Wave. Say something regal. Commit.",
-            "critical_success": "You wave from the doorstep and say 'Thank you, my people.' The street cheers. A baker sends a cake shaped like a crown.",
+            "critical_success": "You wave from the doorstep and say 'Thank you, my people.' The whole street cheers, the neighbours loudest of all. A baker sends a cake shaped like a crown.",
             "success": "A gracious nod, a vague mention of 'duties abroad' and the reporters are charmed.",
             "mild_success": "You get through it, though you promise to open a hospital you don't have.",
             "mild_failure": "You curtsey the wrong way and a reporter asks about your 'unusual court manners'.",
             "failure": "A reporter asks the name of your kingdom. You say 'Peru', and it is in the paper by teatime.",
-            "critical_failure": "You declare war on the neighbouring street by accident. Old Ron takes it very seriously.",
+            "critical_failure": "You declare war on the neighbouring street by accident. Old Ron takes it very seriously, and so do the rest of the neighbours.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M", "money": "+XS"},
             "failure_effects": {"social": "-M", "stress": "+M"},
+            "critical_success_sets": {"rep": {"neighbours": "+2"}},
+            "critical_failure_sets": {"rep": {"neighbours": "-2"}},
         },
         {
             "label": "Sneak out the back",
