@@ -18,6 +18,7 @@ EVENT = {
             "critical_failure": "You assume it will reset. It does not.",
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
+            "money_lost": {"mild_failure": "-S"},
             "effects": {"happiness": "+XL", "stress": "-L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Assumed the time loop would reset. It did not.",

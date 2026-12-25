@@ -48,6 +48,7 @@ EVENT = {
             "failure": "The lid is stuck. You pull, it pops loose, and a lot of leaves land on your face.",
             "critical_failure": "You slip off the bumper, the car alarm goes off and the owner opens an upstairs window.",
             "checks": {"fitness": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"social": "+M", "fitness": "+XS"},
             "failure_effects": {"health": "-S", "social": "-S"},
         },

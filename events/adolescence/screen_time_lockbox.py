@@ -20,10 +20,10 @@ EVENT = {
             "mild_success": "You get through it with only a little sighing.",
             "mild_failure": "You lie awake listening to the box blink.",
             "failure": "You read a whole chapter and remember nothing at all.",
-            "critical_failure": "The book is your sister's diary. You read three pages before you realise.",
+            "critical_failure": "The book is your little brother's diary. You read three pages before you realise.",
             "checks": {"stress": -1, "intelligence": 1},
-            "effects": {"stress": "-S", "intelligence": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"stress": "-S", "intelligence": "+S", "academics": "+S"},
+            "failure_effects": {"stress": "+S", "academics": "-XS"},
         },
         {
             "label": "Try to pick the lock",

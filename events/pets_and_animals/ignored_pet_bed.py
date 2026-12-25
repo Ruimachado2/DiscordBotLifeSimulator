@@ -44,6 +44,7 @@ EVENT = {
             "failure": "The bed is not designed for humans. Your back lets you know.",
             "critical_failure": "The cover rips down the middle. {pet} gets a perfect view of the whole event.",
             "checks": {"fitness": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"health": "+S", "stress": "-S"},
         },
         {

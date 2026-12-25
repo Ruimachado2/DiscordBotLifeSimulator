@@ -19,6 +19,12 @@ and a player-facing one in `lore.md`.
 - **Never contradict a card already in play.** Search `events/` for the name
   before writing about it.
 
+## The family
+
+- The character has **one younger brother**, and no other brothers or sisters.
+  Write "your little brother". Never give them a sister, an older brother or a
+  shared bedroom. (Other people's brothers and sisters are fine.)
+
 ## The geese
 
 - Never cute and never quite animals: a proud, organised people with long

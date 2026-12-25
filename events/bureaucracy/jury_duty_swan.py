@@ -51,6 +51,7 @@ EVENT = {
             "critical_failure": "The swan's lawyer argues the toffees were a bribe. You're now on trial. The swan is on your jury.",
             "checks": {"social": 1},
             "difficulty": "easy",
+            "money_lost": {"failure": "-XS"},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
         },

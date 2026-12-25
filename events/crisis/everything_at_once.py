@@ -119,6 +119,7 @@ EVENT = {
                 "completely, totally stressed."
             ),
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-L"},
             "effects": {"money": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+L", "happiness": "-S"},
             "critical_success_effects": {"money": 500},

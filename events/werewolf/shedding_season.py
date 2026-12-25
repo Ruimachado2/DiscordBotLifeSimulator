@@ -24,6 +24,7 @@ EVENT = {
             "failure": "You hoover too close and the hoover takes a chunk of your tail. Ouch.",
             "critical_failure": "The landlord arrives to find you hoovering your own back, naked and furious. He leaves quietly.",
             "checks": {"health": 1, "intelligence": 1},
+            "money_lost": {"mild_failure": "-S"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-M", "stress": "+S"},
         },

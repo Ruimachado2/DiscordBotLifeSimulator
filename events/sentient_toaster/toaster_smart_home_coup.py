@@ -65,6 +65,7 @@ EVENT = {
             "failure": "Crumbles records the whole negotiation and posts the bit where you begged. You did beg. A bit.",
             "critical_failure": "Crumbles agrees to everything, then does the opposite. The heating stays on full for a week. Your bill doubles.",
             "checks": {"social": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-L", "happiness": "+M"},
             "sets": {"flags": ["-toaster_grudge"]},
         },

@@ -48,6 +48,7 @@ EVENT = {
             "failure": "While you're napping, an unnamed cloud slips past. You're docked a day's pay.",
             "critical_failure": "An unnamed cloud parks over the Ministry in protest. The building is fogbound until you apologise.",
             "checks": {"stress": -1},
+            "money_lost": {"failure": "-S"},
             "effects": {"happiness": "+S", "stress": "-M"},
         },
         {

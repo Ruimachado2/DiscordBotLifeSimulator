@@ -20,6 +20,12 @@ EVENT = {
             "mild_failure": "They agree, and the next party is 'only a small one'. There are forty people and a goat.",
             "failure": "They nod along and change absolutely nothing.",
             "critical_failure": "They hear 'ground rules' as a party theme and throw a Rules Party in your honour. It goes on until Tuesday.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "Your roommate apologises, cleans the whole flat and starts cooking dinner for you both. {friend} is invited round to see it, because nobody would believe it.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-M"},
             "sets": {"flags": ["best_friend"]},

@@ -48,6 +48,7 @@ EVENT = {
             "failure": "The burglar eats, says 'cheers', then nicks your wallet on the way out. Crumbles fires a crust after them, too late.",
             "critical_failure": "The burglar comes back the next night with friends, expecting breakfast. And the night after. You're running a café now.",
             "checks": {"social": 1, "stress": -1},
+            "money_lost": {"failure": "-S"},
             "effects": {"happiness": "+M", "social": "+S"},
         },
         {
@@ -60,6 +61,7 @@ EVENT = {
             "failure": "The burglar talks their way past Crumbles and takes your bike. Crumbles is embarrassed for days.",
             "critical_failure": "You wake to find the burglar asleep on your sofa and Crumbles making them pancakes. They've moved in.",
             "checks": {"stress": -1},
+            "money_lost": {"failure": "-S"},
             "effects": {"stress": "-M", "health": "+S"},
         },
     ],

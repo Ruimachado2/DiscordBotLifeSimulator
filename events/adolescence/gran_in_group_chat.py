@@ -58,6 +58,7 @@ EVENT = {
             "critical_failure": "You miss the news that Gran has entered you into a talent show. Tonight.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "failure_effects": {"social": "-M", "happiness": "-S", "stress": "+S"},
         },
     ],
 }

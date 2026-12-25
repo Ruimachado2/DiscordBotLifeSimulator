@@ -16,6 +16,7 @@ EVENT = {
             "failure": "She wails so loudly every window on the street cracks. Your recycling is fine. Your windows are not.",
             "critical_failure": "She wails a prophecy: your recycling will never be good enough. It turns out to be true.",
             "checks": {"intelligence": 1},
+            "money_lost": {"failure": "-M"},
             "effects": {"stress": "-M", "happiness": "+S"},
         },
         {

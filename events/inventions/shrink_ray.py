@@ -37,6 +37,7 @@ EVENT = {
             "failure": "You miss and shrink the kettle. No tea for a week.",
             "critical_failure": "You shrink your bank card. It falls down a crack in the floorboards. Gone forever.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-S", "mild_failure": "-XS"},
             "effects": {"money": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
         },

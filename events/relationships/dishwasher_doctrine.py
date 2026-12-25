@@ -32,6 +32,7 @@ EVENT = {
             "failure": "A glass breaks in the machine. {partner} says nothing, which is much worse than saying something.",
             "critical_failure": "You flood the kitchen. {partner} says nothing, mops it up in total silence and sleeps with the door shut.",
             "checks": {"happiness": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-S", "failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "+XS"},
         },
         {

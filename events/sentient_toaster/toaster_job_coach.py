@@ -52,6 +52,7 @@ EVENT = {
             "failure": "Crumbles burns the toast in nerves on your behalf. You go in hungry, grumpy and smelling of smoke.",
             "critical_failure": "Crumbles melts a slice of cheese onto your only good shirt. You do the interview in a hoodie with 'TOAST' on it.",
             "checks": {"health": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"health": "+S", "stress": "-M"},
         },
         {

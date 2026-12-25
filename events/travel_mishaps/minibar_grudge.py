@@ -22,6 +22,7 @@ EVENT = {
             "failure": "The minibar calls the hotel manager, who sides with the minibar.",
             "critical_failure": "The minibar contacts every other minibar in the world. You're banned from every hotel in Europe.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"stress": "-M", "intelligence": "+S"},
         },
         {
@@ -34,6 +35,7 @@ EVENT = {
             "failure": "The minibar is insulted by your offer and locks the windows too.",
             "critical_failure": "It takes the snacks, the bed and your suitcase as payment.",
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "stress": "-S"},
         },
         {
@@ -61,6 +63,7 @@ EVENT = {
             "failure": "The minibar charges your card on the way out. You can't stop it.",
             "critical_failure": "The minibar appears in the boot of your car. It's still counting.",
             "checks": {"stress": -1},
+            "money_lost": {"failure": "-S", "mild_failure": "-S", "mild_success": "-XS"},
             "effects": {"stress": "-M"},
         },
     ],

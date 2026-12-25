@@ -53,11 +53,18 @@ EVENT = {
             "label": "Hide in the sauna",
             "description": "The captain seems to have the right idea.",
             "critical_success": "You and the captain become best friends. Your skin glows, your stress melts away, and you're offered a free cruise next year.",
-            "success": "You and the captain bond over sweaty small talk. By the time the ship docks you are best friends and extremely well moisturised.",
+            "success": "You and the captain bond over sweaty small talk. By the time the ship docks you are firm friends and extremely well moisturised.",
             "mild_success": "You and the captain have a nice chat, but it's very hot. You come out relaxed and the colour of a tomato.",
             "mild_failure": "The captain spends the whole time talking about knots. Nautical knots. You leave a bit pink and very bored.",
             "failure": "The pensioners turn the sauna up 'to keep the hostages docile'. You emerge three days later the texture of a raisin.",
             "critical_failure": "The pensioners lock the sauna and turn it up to full. You emerge a week later as a raisin, and the captain only speaks in steam.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Captain"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "You and the captain become firm friends. Your skin glows, your stress melts away, and you're offered a free cruise next year.",
+                }
+            ],
             "checks": {"health": 1},
             "effects": {"stress": "-L", "health": "+S"},
         },

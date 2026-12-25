@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "The machine launches you through the garage roof with the laundry. You land in next door's pond, singed, bruised and wrapped in a fitted sheet.",
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
+            "money_lost": {"failure": "-M"},
             "effects": {"happiness": "+L", "intelligence": "+S", "stress": "+S"},
             "failure_effects": {"health": "-XL", "happiness": "-S"},
             "deadly": "Taken out by the Automatic Everything Machine",
@@ -36,6 +37,7 @@ EVENT = {
             "failure": "The machine takes one look at the sock and unravels it into a single thread four kilometres long. You are still finding bits of it in the hedge.",
             "critical_failure": "The machine eats the sock, then every sock in the house, then your shoes. It is now wearing all of them on its six new legs.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"intelligence": "+M", "happiness": "+S"},
         },
         {

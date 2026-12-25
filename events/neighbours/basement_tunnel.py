@@ -63,6 +63,7 @@ EVENT = {
             "critical_failure": "The cat goes into the tunnel and returns a week later in charge of the moles. It no longer respects you.",
             "checks": {"stress": -1},
             "difficulty": "easy",
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-S"},
         },
     ],

@@ -43,6 +43,7 @@ EVENT = {
             "failure": "The gnome is returned to you by security in a see-through bag. You pay for the bag.",
             "critical_failure": "The airport broadcasts 'Would the owner of the gnome please return to the desk?' three times. You do.",
             "checks": {"stress": -1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+XS"},
         },
         {

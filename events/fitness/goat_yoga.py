@@ -20,6 +20,7 @@ EVENT = {
             "failure": "Sandra headbutts you in the bottom for poor form. The class pretends not to see.",
             "critical_failure": "You do a backbend and get stuck. Sandra eats your shoelaces while you wait for help.",
             "checks": {"fitness": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"fitness": "+S", "stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
         },

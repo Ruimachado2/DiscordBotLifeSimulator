@@ -24,6 +24,7 @@ EVENT = {
             "failure": "The finished wardrobe is a bookcase. The instructions were for a bookcase. They have always been for a bookcase.",
             "critical_failure": "The wardrobe collapses as you step back to admire it. Inside it is the cat, who is unharmed and furious.",
             "checks": {"intelligence": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
         },

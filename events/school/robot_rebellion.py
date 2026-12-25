@@ -65,6 +65,7 @@ EVENT = {
             "critical_failure": "You run straight into the robot, which had been expecting this.",
             "checks": {"stress": -1},
             "difficulty": "easy",
+            "money_lost": {"failure": "-S"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
         },

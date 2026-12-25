@@ -21,6 +21,13 @@ EVENT = {
             "mild_failure": "You arrive just as it sets off on a cruise. It waves from the deck.",
             "failure": "You spend all your money chasing it round three countries. It sends you a postcard.",
             "critical_failure": "You catch it, but it's joined a gang of luggage who rob you and leave you on a carousel.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Suitcase"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "You find the suitcase on a beautiful island, join the party and have the holiday of your life. You go home together, on excellent terms.",
+                }
+            ],
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+L", "money": "-M"},
         },

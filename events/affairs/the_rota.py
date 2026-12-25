@@ -69,6 +69,7 @@ EVENT = {
             "failure": "{lover} goes, after telling the group chat everything you've ever said about them.",
             "critical_failure": "{lover} goes, and takes your bike, your telly and your dignity.",
             "difficulty": "easy",
+            "money_lost": {"critical_failure": "-M"},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S", "happiness": "-S"},
             "sets": {"lovers": "-1"},

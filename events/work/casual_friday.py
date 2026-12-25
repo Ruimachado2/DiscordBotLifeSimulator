@@ -46,6 +46,7 @@ EVENT = {
             "failure": "Your visor jams shut. You spend the day walking into walls while colleagues guide you by shouting.",
             "critical_failure": "You fall over in the car park and can't get up. A man with a crowbar charges you £60 to help.",
             "checks": {"health": 1, "fitness": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-M"},
         },

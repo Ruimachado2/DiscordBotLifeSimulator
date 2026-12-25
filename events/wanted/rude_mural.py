@@ -34,6 +34,7 @@ EVENT = {
             "failure": "The council paints over it by lunchtime and sends you a polite letter.",
             "critical_failure": "The council fines you for 'unauthorised optimism'. The letter is very long.",
             "checks": {"intelligence": 1, "happiness": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
         },

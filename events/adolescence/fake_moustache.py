@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "You topple into the pick-and-mix stand. You're banned, and you're paying for the jelly snakes.",
             "checks": {"fitness": 1, "social": 1},
             "difficulty": "hard",
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-M"},
         },

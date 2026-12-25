@@ -23,6 +23,7 @@ EVENT = {
             "failure": "The rolling pin bounces off {clown} and hits you in the face. It's made of something much harder than porcelain.",
             "critical_failure": "The rolling pin bounces off {clown}, then off the wall, then off your head. You wake up on the floor in a party hat.",
             "checks": {"fitness": 1, "health": 1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"health": "-M", "stress": "+M"},
             "sets": {"cast": {"clown": "gone"}},

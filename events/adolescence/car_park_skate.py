@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "You miss the turn on the top floor completely. The view, briefly, is incredible.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"social": "+L", "happiness": "+L", "fitness": "+S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Skateboarded off the top of the multi-storey",

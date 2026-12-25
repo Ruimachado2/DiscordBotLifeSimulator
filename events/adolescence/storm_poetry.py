@@ -36,6 +36,7 @@ EVENT = {
             "critical_failure": "You try so hard to be cheerful that a very confused tornado forms and steals your trampoline.",
             "checks": {"happiness": 1},
             "difficulty": "easy",
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"social": "-S"},
         },

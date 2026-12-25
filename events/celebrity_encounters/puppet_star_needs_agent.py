@@ -48,6 +48,7 @@ EVENT = {
             "critical_failure": "He gets into a fight with a ventriloquist's dummy at the next table. The café bans you both for life.",
             "checks": {"social": 1},
             "difficulty": "easy",
+            "money_lost": {"failure": "-S"},
             "effects": {"happiness": "+M", "stress": "-S"},
         },
         {

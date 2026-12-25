@@ -22,6 +22,7 @@ EVENT = {
             "failure": "The cats lead you, not the other way round, straight into the fishmonger's. You are asked to pay for a lot of salmon.",
             "critical_failure": "The cats turn on you the moment they realise you don't actually have any fish. You are chased into a hedge by a furious ginger general.",
             "checks": {"social": 1, "happiness": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"social": "-S", "stress": "+S"},
             "sets": {"flags": ["mood_viral"]},

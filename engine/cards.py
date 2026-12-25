@@ -212,6 +212,13 @@ def card_problems(event: Event) -> list[str]:
                     or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
                 ):
                     problems.append(f'{where}: {field} must be a number or a change like "+1"')
+            elif field == "friend_name":
+                if where == "sets":
+                    problems.append(f"{where}: friend_name goes in an option's sets")
+                elif not (isinstance(value, str) and value.strip()):
+                    problems.append(f"{where}: friend_name must be a name")
+                elif "best_friend" not in sets.get("flags", []):
+                    problems.append(f"{where}: friend_name needs the best_friend flag beside it")
             elif field not in (
                 "living",
                 "partner",
@@ -357,6 +364,12 @@ def card_problems(event: Event) -> list[str]:
         check_effects(where + " failure_effects", option.get("failure_effects"))
         for key in ("critical_success_effects", "critical_failure_effects"):
             check_effects(f"{where} {key}", option.get(key))
+        for result, amount in option.get("money_lost", {}).items():
+            if result not in OUTCOME_TEXTS.values():
+                problems.append(f"{where} money_lost: unknown result '{result}'")
+            if not str(amount).startswith("-"):
+                problems.append(f"{where} money_lost: use a loss like \"-S\", not '{amount}'")
+            check_effects(f"{where} money_lost", {"money": amount})
         check_stat_checks(where, option.get("checks"))
         check_followup(where + " followup", option.get("followup"))
         check_followup(where + " failure_followup", option.get("failure_followup"))

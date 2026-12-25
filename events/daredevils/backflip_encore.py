@@ -50,6 +50,7 @@ EVENT = {
             "failure": "The crowd boos and throws their programmes.",
             "critical_failure": "The crowd demands a refund. You hadn't charged anything, but you pay anyway.",
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-M"},
         },

@@ -53,6 +53,7 @@ EVENT = {
             "failure": "The back garden has a reporter in it too. He was waiting in the hedge.",
             "critical_failure": "You land in the neighbour's pond. The headline is 'ROYAL IN POND'. It is the front page.",
             "checks": {"fitness": 1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "social": "-S"},
         },

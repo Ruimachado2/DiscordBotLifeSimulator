@@ -49,6 +49,7 @@ EVENT = {
             "critical_failure": "You embrace the wolf a little too much and chase the postie down the street. The post office stops delivering to you. You're on a list.",
             "checks": {"happiness": 1},
             "difficulty": "easy",
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"happiness": "+M", "social": "+S"},
         },
         {

@@ -61,6 +61,7 @@ EVENT = {
             "critical_failure": "He bakes with his bare hands out of spite. The smoke alarm goes off all night and so does he.",
             "difficulty": "easy",
             "checks": {"intelligence": 1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
         },

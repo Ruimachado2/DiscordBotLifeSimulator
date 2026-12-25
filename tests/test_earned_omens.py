@@ -1,11 +1,23 @@
 """Omens earned by what happened the day before (EARNED_OMENS in engine/data/omens.py)."""
 
+from datetime import date
+
+import pytest
+
 import database
 import engine
 from engine.data import omens
 from engine.types import Character
 
 HAPPY_POEM = omens.EARNED_OMENS[0]["after"]
+
+# A day with no omen of its own: special dates beat earned omens.
+ORDINARY_DAY = date(2026, 3, 10)
+
+
+@pytest.fixture(autouse=True)
+def ordinary_day(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(engine.dates, "TODAY", ORDINARY_DAY)
 
 
 def play_poem(roll: int) -> None:

@@ -46,6 +46,7 @@ EVENT = {
             "failure": "The ghost has fifty years of practice being rude about clothes. It devastates you with a single comment about your favourite jumper. You'll never wear it again.",
             "critical_failure": "The ghost destroys your arguments, then your jumper, then your confidence. You now dress out of the laundry basket.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"intelligence": "+M", "happiness": "+S", "stress": "-S"},
         },
         {

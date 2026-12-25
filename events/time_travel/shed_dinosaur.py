@@ -58,6 +58,7 @@ EVENT = {
             "critical_failure": "You come back to find the shed is now 65 million years old and covered in ferns.",
             "checks": {"stress": -1},
             "difficulty": "easy",
+            "money_lost": {"failure": "-S"},
             "effects": {"stress": "-M"},
         },
     ],

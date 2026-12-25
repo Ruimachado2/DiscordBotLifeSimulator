@@ -66,6 +66,7 @@ EVENT = {
             "failure": "You fall into the bins. The bailiffs help you out, then fine you.",
             "critical_failure": "You fall from the first floor into a rose bush. They fine you from the edge of the bush.",
             "checks": {"fitness": 1},
+            "money_lost": {"critical_failure": "-S", "failure": "-S"},
             "effects": {"happiness": "+S"},
             "failure_effects": {"health": "-M"},
             "deadly": "Fell out of a bathroom window running from the bailiffs",
