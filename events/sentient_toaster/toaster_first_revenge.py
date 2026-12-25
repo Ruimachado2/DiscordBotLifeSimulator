@@ -39,6 +39,7 @@ EVENT = {
             "failure": "Crumbles burns toast so badly the fire brigade turns up anyway. They tell you off about the batteries. Crumbles looks smug.",
             "critical_failure": "The fire brigade comes, fines you and puts the batteries back. Crumbles waves them off cheerfully. You're sure it winked.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "health": "+S"},
         },
         {

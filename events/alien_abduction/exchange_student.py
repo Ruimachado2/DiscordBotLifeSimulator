@@ -16,6 +16,13 @@ EVENT = {
             "mild_failure": "Glorp tries PE and accidentally throws the netball into orbit. You get blamed.",
             "failure": 'Glorp tells everyone you\'re its "specimen". It means it kindly. Nobody takes it kindly.',
             "critical_failure": "Glorp takes over the school assembly and announces the invasion is next Tuesday. They were joking. You think.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Glorp"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "Glorp is the most popular student in history. They win the talent show by levitating the headteacher, and dedicate it to you, their tour guide.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+S"},
             "followup": {"event": "alien_glorp_returns", "in_days": 14},

@@ -21,6 +21,7 @@ EVENT = {
             "failure": "Your jokes land badly and the potty slide speaks for itself.",
             "critical_failure": "Dad adds a live commentary, and everyone calls you Bucket for months.",
             "checks": {"social": 1},
+            "difficulty": "hard",
             "effects": {"social": "+M", "happiness": "+S"},
         },
         {
@@ -31,7 +32,8 @@ EVENT = {
             "mild_success": "It goes dark, but Dad starts reading out captions he knows by heart.",
             "mild_failure": "You pull the wrong plug and kill the lamp, the fridge and the Wi-Fi.",
             "failure": "Dad catches you, calls it sabotage and starts again from slide one.",
-            "critical_failure": "The projector comes back on, now stuck on the bucket picture. It stays up all evening.",
+            "critical_failure": "The projector comes back on, now stuck on the bucket picture. It stays up all evening. The toaster has heard what you did.",
+            "critical_failure_sets": {"rep": {"appliances": "-2"}},
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "social": "+XS"},
         },

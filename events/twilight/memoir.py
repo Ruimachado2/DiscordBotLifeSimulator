@@ -34,7 +34,7 @@ EVENT = {
             "description": "A spy plot here, a dragon there.",
             "critical_success": "Half of it is made up and it's a bestseller. A film company wants the dragon chapter.",
             "success": "The book is thrilling and almost a quarter true. The publisher calls it 'brave'.",
-            "mild_success": "The book is fun, but your sister writes to the paper to say you were never in the SAS.",
+            "mild_success": "The book is fun, but your little brother writes to the paper to say you were never in the SAS.",
             "mild_failure": "The publisher files it under fiction. You're quietly furious about the dragon.",
             "failure": "Nobody believes a word of it, including the true parts.",
             "critical_failure": "A real spy agency writes asking how you know about chapter nine. You don't. Nobody believes that either.",

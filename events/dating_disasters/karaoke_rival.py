@@ -23,6 +23,7 @@ EVENT = {
             "failure": "You sing the wrong song. Different song, same time, very loud. The judges are crying, and not in a good way.",
             "critical_failure": "You hit a note so high that every glass in the pub shatters. The bill is in your name. The date is over.",
             "checks": {"happiness": 1, "social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+M"},
             "sets": {"partner": "dating"},
         },

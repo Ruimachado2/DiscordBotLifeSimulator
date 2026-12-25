@@ -46,6 +46,7 @@ EVENT = {
             "failure": "The visitor tries to eat the clippings. You spend the afternoon explaining what grass is for and what it is not for.",
             "critical_failure": "The visitor gets very attached to the scissors, takes them home and, three days later, a very strange bill for 'trauma' arrives from a faraway planet.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+M", "stress": "-S"},
         },
         {

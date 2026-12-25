@@ -19,6 +19,7 @@ EVENT = {
             "failure": "The crowbar slips and removes a penny so hard it pings off a window. The manager makes you pay for the window.",
             "critical_failure": "You pry up one penny, and the floor shifts. A whole panel collapses into a bucket, and you owe for the bucket.",
             "checks": {"fitness": 1, "intelligence": 1},
+            "money_lost": {"critical_failure": "-XS", "failure": "-S"},
             "effects": {"money": "+M", "stress": "+XS"},
             "failure_effects": {"health": "-XS"},
         },

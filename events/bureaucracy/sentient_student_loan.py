@@ -35,6 +35,7 @@ EVENT = {
             "failure": "He tells all your friends exactly how much you owe. In detail. At your birthday party.",
             "critical_failure": "Clive gets a girlfriend, a mortgage statement called Sandra. They're very loud.",
             "checks": {"social": 1},
+            "money_lost": {"success": "-XS"},
             "effects": {"social": "+M", "happiness": "+M"},
             "sets": {"flags": ["clive_friend"]},
         },

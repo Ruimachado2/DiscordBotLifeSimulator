@@ -46,7 +46,7 @@ EVENT = {
         {
             "label": "Hide in the kitchen",
             "description": "He can have the living room.",
-            "critical_success": "You and your two best friends end up in the kitchen having the best chat of the year. The bunny never comes in.",
+            "critical_success": "You and your two good friends end up in the kitchen having the best chat of the year. The bunny never comes in.",
             "success": "The kitchen is where the real party is anyway. You forget all about {bunny} until you find the trifle bowl, licked clean.",
             "mild_success": "You hide in the kitchen. So does {bunny}. But he stays quiet and does the washing up.",
             "mild_failure": "You hide in the kitchen all night. Your guests think you've gone off them.",

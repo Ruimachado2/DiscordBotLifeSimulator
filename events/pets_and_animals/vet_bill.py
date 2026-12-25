@@ -34,6 +34,7 @@ EVENT = {
             "failure": "{pet}, offended by your lack of concern, moves in with the neighbours. It waves at you through their window.",
             "critical_failure": "{pet} packs up its bed and moves in with the vet, who apparently cared more all along. You get a postcard. It squeaks.",
             "checks": {"health": 1, "stress": -1},
+            "money_lost": {"success": "-XS"},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"happiness": "-L", "stress": "+S"},
             "failure_sets": {"pets": "-1"},

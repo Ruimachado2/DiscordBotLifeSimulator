@@ -60,6 +60,7 @@ EVENT = {
             "failure": "It collapses at the worst moment and the flying one watches from the window, smugly.",
             "critical_failure": "A gust takes it, you chase it down the street and the neighbour's dog takes charge.",
             "checks": {"stress": -1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
         },

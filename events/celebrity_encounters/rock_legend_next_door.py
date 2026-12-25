@@ -22,6 +22,7 @@ EVENT = {
             "failure": "You knock over the greenhouse fireworks. The whole street gets an unplanned light show and you lose your eyebrows.",
             "critical_failure": "The bagpipe-guitar's feedback loop shatters every window on the road. The neighbours' association bills you, not him.",
             "checks": {"social": 1, "happiness": 1},
+            "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
             "failure_effects": {"health": "-S"},
         },

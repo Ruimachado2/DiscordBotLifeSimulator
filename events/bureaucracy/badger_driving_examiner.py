@@ -67,6 +67,7 @@ EVENT = {
             "critical_failure": "The bus driver is also three badgers. They're the same badgers. They fail you anyway.",
             "checks": {"stress": -1},
             "difficulty": "easy",
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-M"},
         },
     ],

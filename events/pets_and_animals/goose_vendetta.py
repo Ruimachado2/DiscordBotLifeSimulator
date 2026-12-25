@@ -21,6 +21,7 @@ EVENT = {
             "failure": "The goose takes the loaf AND the keys and waddles into the pond. You watch your car keys sink while it eats your bread in front of you.",
             "critical_failure": "The goose takes the loaf as an insult, hisses for a full minute and summons the rest of the pond. They eat your windscreen wipers.",
             "checks": {"social": 1, "happiness": 1},
+            "money_lost": {"critical_failure": "-S", "failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-M"},
             "sets": {"flags": ["-wanted_geese"]},
         },

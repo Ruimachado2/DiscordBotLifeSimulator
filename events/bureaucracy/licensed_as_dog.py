@@ -48,6 +48,13 @@ EVENT = {
             "mild_failure": "He's very good at it. Too good. Neighbours start calling him your owner.",
             "failure": "He takes you to the vet for the booster jabs. You get them. Your arm hurts for days.",
             "critical_failure": "The council sends a whole team, a van and a muzzle. You're the lead story in the local paper.",
+            "critical_success_sets": {"flags": ["best_friend"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "A council officer walks you every day for a month. You get on famously, though {friend} is still your best friend, and he gets you a job in the planning office.",
+                }
+            ],
             "checks": {"social": 1, "fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-S"},
@@ -63,6 +70,7 @@ EVENT = {
             "critical_failure": "You come home to find a large kennel built on your bed. It has your name on it.",
             "checks": {"stress": -1},
             "difficulty": "easy",
+            "money_lost": {"failure": "-S"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
     ],

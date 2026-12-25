@@ -28,6 +28,7 @@ EVENT = {
             "failure": "A note on page 112 says 'honestly, why'. You think about it all week.",
             "critical_failure": "The last page has a note that says 'you owe me four pounds'. It is dated, and the date has passed.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "+XS", "intelligence": "+XS"},
         },
         {

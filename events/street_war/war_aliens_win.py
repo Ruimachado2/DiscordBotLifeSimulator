@@ -59,6 +59,7 @@ EVENT = {
             "failure": "Znarf thanks you, then gives your desk to a plant. The plant is better at it.",
             "critical_failure": "Znarf thanks you, then sends you the bill. It's for the use of the desk, for the whole war.",
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "money": "+S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["war_aliens_won", *CLEAR], "rep": {"neighbours": "-1"}},

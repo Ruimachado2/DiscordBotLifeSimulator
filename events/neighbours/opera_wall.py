@@ -21,6 +21,7 @@ EVENT = {
             "failure": "You sing back and the neighbour starts singing about you. It's not flattering.",
             "critical_failure": "Your high note cracks a window across the street. The owner is a lawyer.",
             "checks": {"happiness": 1, "social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"stress": "+M"},
         },

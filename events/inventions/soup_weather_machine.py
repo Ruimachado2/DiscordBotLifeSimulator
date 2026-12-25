@@ -35,6 +35,7 @@ EVENT = {
             "failure": "Too much sun. Your shed melts. Your gnomes have a bad time.",
             "critical_failure": "The machine overheats and you get the worst sunburn of your life, at night, in December.",
             "checks": {"intelligence": 1, "happiness": 1},
+            "money_lost": {"failure": "-M"},
             "effects": {"happiness": "+L", "stress": "-S"},
             "failure_effects": {"health": "-M"},
         },

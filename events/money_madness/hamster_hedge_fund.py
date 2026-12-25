@@ -49,6 +49,7 @@ EVENT = {
             "failure": "Lady Whiskers bites the investors. All of them. You're sued for gerbil damages.",
             "critical_failure": "Lady Whiskers and Sir Nibbles merge their funds and cut you out. Rodents look after their own.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"money": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"pets": "+1"},

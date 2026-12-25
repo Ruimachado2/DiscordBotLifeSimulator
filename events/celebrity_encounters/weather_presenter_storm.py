@@ -63,6 +63,7 @@ EVENT = {
             "failure": "Mid-argument, the tornado arrives behind you and takes your shed. Gale points at it without a word.",
             "critical_failure": "A bolt of lightning hits the spot you were pointing at, which was your own car. Gale replays it every night that week.",
             "checks": {"intelligence": 1},
+            "money_lost": {"failure": "-M"},
             "effects": {"intelligence": "+S", "happiness": "+M"},
             "sets": {"flags": ["mood_smug"]},
         },

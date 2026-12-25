@@ -57,6 +57,7 @@ EVENT = {
             "failure": "Derek goes quiet over his drink and then says he feels uneasy about the whole thing. The claim is rejected.",
             "critical_failure": "Derek bursts into tears over his cappuccino about the state of Finance. You pay, and you listen for ninety minutes.",
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"social": "+M", "happiness": "+S"},
         },
     ],

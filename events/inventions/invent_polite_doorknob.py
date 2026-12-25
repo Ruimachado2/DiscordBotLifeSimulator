@@ -22,6 +22,7 @@ EVENT = {
             "failure": "The postman drops a parcel in fright and a small, fragile thing inside makes a worrying noise.",
             "critical_failure": "The postman is so startled he runs off with your letters. You get none for a month and pay to chase them.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"social": "+M", "happiness": "+S"},
         },
         {

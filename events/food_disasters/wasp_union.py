@@ -49,6 +49,7 @@ EVENT = {
             "failure": "Now they know you'll give in. They're back every day with new demands.",
             "critical_failure": "The wasps move into your kitchen and start charging you rent.",
             "checks": {"stress": -1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "happiness": "+S"},
         },
         {

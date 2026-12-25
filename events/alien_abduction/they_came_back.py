@@ -38,6 +38,7 @@ EVENT = {
             "critical_failure": "The visitor catches the lamp and hands it back, harder. You wake up in hospital three days later, bandaged from head to foot.",
             "checks": {"health": 1},
             "difficulty": "hard",
+            "money_lost": {"mild_success": "-S"},
             "effects": {"happiness": "+M", "stress": "-S", "health": "-S"},
             "failure_effects": {"health": "-XXL"},
             "deadly": "Challenged a spaceship to a fistfight",

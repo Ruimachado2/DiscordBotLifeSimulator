@@ -34,6 +34,13 @@ EVENT = {
             "mild_failure": "The chip shop only takes cards. You come home with a sad pack of crisps from the corner shop.",
             "failure": "A seagull takes the chips out of your hands on the walk home. The jar laughs for an hour.",
             "critical_failure": "Every seagull in the town follows you home. They now live on your roof and expect chips daily.",
+            "critical_success_sets": {"flags": ["best_friend"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "The chip shop is doing a deal. You come home with a feast, a free pickled egg and a firm friend behind the counter.",
+                }
+            ],
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "social": "+S"},

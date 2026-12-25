@@ -33,6 +33,7 @@ EVENT = {
             "failure": "The marker was permanent and so was the poster. You are asked to pay for a new one.",
             "critical_failure": "It turns out the poster was a signed original, sent by head office as a personal gift. You will be hearing about this.",
             "checks": {"happiness": 1, "social": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+M", "social": "+S"},
         },
         {

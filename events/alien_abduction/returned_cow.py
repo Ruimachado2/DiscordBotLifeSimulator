@@ -30,6 +30,7 @@ EVENT = {
             "failure": "Daisy kicks you in the shin, then looks at the sky as if asking for a lift home.",
             "critical_failure": "The aliens come back for Daisy, scan your house for anything of equal weight and take the least valuable thing you own by mistake, if you own anything worth taking. Daisy stays. She looks smug.",
             "checks": {"health": 1, "happiness": 1},
+            "money_lost": {"mild_failure": "-S"},
             "effects": {"happiness": "+M", "health": "+S"},
             "sets": {"pets": "+1"},
             "critical_failure_sets": {"pets": "+1", "flags": ["-item_any"]},

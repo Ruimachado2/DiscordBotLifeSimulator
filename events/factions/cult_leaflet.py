@@ -62,6 +62,7 @@ EVENT = {
             "failure": "The council official in charge of cults is a member of the cult.",
             "critical_failure": "The council fines YOU for not having a permit to report a cult. The cult laughs.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"council": "+1", "cult": "-2"}},

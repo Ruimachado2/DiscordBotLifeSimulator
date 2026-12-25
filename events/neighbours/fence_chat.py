@@ -46,6 +46,7 @@ EVENT = {
             "failure": "The chair collapses at the word 'sewage'. Margaret keeps going while you lie in the flower bed.",
             "critical_failure": "You fall asleep in the chair. You wake up at dusk, and Margaret is still there, mid-sentence.",
             "checks": {"happiness": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+S", "social": "+S"},
         },
         {

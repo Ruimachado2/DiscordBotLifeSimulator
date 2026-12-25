@@ -47,6 +47,13 @@ EVENT = {
             "mild_failure": "The badger keeps you up all night digging. You get no sleep and a lot of dirt.",
             "failure": "The neighbours see you sleeping in a shed with a badger. They call your family.",
             "critical_failure": "The badger locks you out of the shed AND the house. It has your keys now.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Badger"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "You and the badger become firm friends and housemates. You've never been so relaxed. The house is rented out for a fortune.",
+                }
+            ],
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+M"},
         },

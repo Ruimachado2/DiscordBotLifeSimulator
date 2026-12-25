@@ -21,6 +21,7 @@ EVENT = {
             "failure": "The cat listens to your problems, sighs heavily, and knocks your phone off the table. Somehow you feel worse than if it had actually said something.",
             "critical_failure": "The cat's advice is to sleep in a sunbeam and ignore everyone. You try it for a day and lose your keys, your phone and most of your dignity.",
             "checks": {"intelligence": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"intelligence": "+L", "happiness": "+S"},
         },
         {
@@ -45,6 +46,7 @@ EVENT = {
             "failure": "The cat calmly changes the Wi-Fi password. You do not know the new one. Nobody knows the new one. Except the cat.",
             "critical_failure": "The cat locks you out and orders itself a sushi platter on your account. You watch it eat through the window, slowly, with eye contact.",
             "checks": {"happiness": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "stress": "-S"},
         },
         {

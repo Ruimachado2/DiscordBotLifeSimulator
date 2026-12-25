@@ -51,6 +51,14 @@ def _claim_name(key: str) -> str | None:
     return None
 
 
+def name_best_friend(name: str) -> None:
+    """Give the new best friend the name their card asks for."""
+
+    names = cast_names_of(database.get_character())
+    names["friend"] = name
+    database.set_character(cast_names=json.dumps(names))
+
+
 def sync_names(character: Character | None = None) -> Names:
     """
     Give names to people and pets who just joined the character's life,

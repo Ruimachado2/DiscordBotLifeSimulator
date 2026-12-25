@@ -4,6 +4,7 @@ EVENT = {
     "id": "first_love",
     "stages": ["teen", "young_adult"],
     "title": "First Love",
+    "conditions": {"partner": "single"},
     "description": (
         "You've been texting someone for weeks. Late-night messages, "
         "inside jokes, the works. Tonight they finally ask: "
@@ -22,6 +23,7 @@ EVENT = {
             "critical_failure": "You spill a milkshake on them, laugh at the wrong moment and get hiccups for an hour. They change their number.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+S", "stress": "+XS"},
+            "sets": {"partner": "dating"},
         },
         {
             "label": "Play it cool",
@@ -34,6 +36,7 @@ EVENT = {
             "critical_failure": "You wait an hour, then send 'sure, why not' to your maths teacher by mistake. Your crush goes out with someone else.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "sets": {"partner": "dating"},
         },
         {
             "label": "Ask your friends for advice",
@@ -47,6 +50,7 @@ EVENT = {
             "conditions": {"social": {"min": 40}},
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+M", "stress": "-XS"},
+            "sets": {"partner": "dating"},
         },
         {
             "label": "Say no",
@@ -57,6 +61,13 @@ EVENT = {
             "mild_failure": "They say they understand, then go quiet for a month. Things are polite, but not quite the same.",
             "failure": "Things get weird between you and you lose a friend.",
             "critical_failure": "They post a long, sad song about you online. Everyone you know takes their side, including your own cousin.",
+            "critical_success_sets": {"flags": ["best_friend"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "They take it so well that you become firm friends. {friend} stays your best friend, and takes some convincing.",
+                }
+            ],
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "intelligence": "+XS"},
         },

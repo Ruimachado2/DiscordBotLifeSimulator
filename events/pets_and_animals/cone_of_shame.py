@@ -20,6 +20,7 @@ EVENT = {
             "failure": "{pet} looks at you with great dignity, then quietly rolls over to remove everything.",
             "critical_failure": "The glue is not pet-safe. You spend the night at an emergency vet explaining that it was 'a craft thing'.",
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+M", "social": "+S"},
         },
         {

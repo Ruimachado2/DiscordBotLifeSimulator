@@ -47,6 +47,13 @@ EVENT = {
             "mild_failure": "Brainbox decides friendship is 'inefficient' and goes back to reading your diary.",
             "failure": "Brainbox makes friends with your mum instead. They gang up on you about your room.",
             "critical_failure": "Brainbox makes friends with the toaster. They form a band. They're better than you at everything.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Brainbox"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "Brainbox turns out to be a wonderful friend. It remembers your birthday, laughs at your jokes and does a little dance.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
         },

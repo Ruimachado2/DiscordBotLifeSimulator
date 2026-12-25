@@ -57,6 +57,7 @@ EVENT = {
             "failure": "You cheer at the wrong moment and put a rider off. The bath shoots off sideways and you get the blame, and the flask is cracked.",
             "critical_failure": "Your cheer sets off a nearby cockerel, which sets off the dog, which sets off the whole allotment. Everyone goes home early and very cross.",
             "checks": {"social": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
     ],

@@ -60,6 +60,7 @@ EVENT = {
             "failure": "The council give the swan a grant to build a bigger booth.",
             "critical_failure": "The council fine YOU for 'disrespecting a toll official'. The swan testifies.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "intelligence": "+S"},
             "sets": {"rep": {"council": "+1"}},
         },

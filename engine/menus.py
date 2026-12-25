@@ -25,7 +25,7 @@ from .experiences import apply_experience_changes
 from .factions import apply_rep_changes, rep_changes
 from .henchperson import sync_henchperson
 from .moodlets import sync_moodlets
-from .names import personalise_event
+from .names import name_best_friend, personalise_event
 from .options import option_blockers, unmet_conditions
 from .places import fits_place
 from .rolls import resolve_option, vote_modifiers
@@ -182,6 +182,10 @@ def take_choice(
         )
 
     apply_cast_changes(result["cast_changes"])
+
+    if result["friend_name"]:
+        name_best_friend(result["friend_name"])
+
     report["experience_changes"] = apply_experience_changes(
         result["experience_changes"], character_before["day"]
     )

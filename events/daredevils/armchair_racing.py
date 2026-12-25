@@ -63,6 +63,7 @@ EVENT = {
             "mild_failure": "Your mates say you've gone soft. You might have.",
             "failure": "Your armchair breaks as you sit in it. Even it wanted to go racing.",
             "critical_failure": "Your armchair has been stolen. You see it on the ring road the following week.",
+            "money_lost": {"critical_failure": "-S", "failure": "-S"},
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
         },

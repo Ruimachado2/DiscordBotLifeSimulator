@@ -47,6 +47,7 @@ EVENT = {
             "mild_failure": "Everyone calls you a coward and eats the rest themselves.",
             "failure": "You have to pay the tenner for 'wasting cereal'.",
             "critical_failure": "The person who set the bet eats all thirteen others and wins your respect forever.",
+            "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"social": "-S"},
         },

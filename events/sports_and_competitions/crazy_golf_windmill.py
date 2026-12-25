@@ -33,6 +33,7 @@ EVENT = {
             "critical_failure": "The ball goes through the windmill's front, cracks the old paint and the whole sail falls off. You are asked to leave.",
             "checks": {"fitness": 1},
             "difficulty": "hard",
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+L"},
             "failure_effects": {"stress": "+S", "social": "-XS"},
         },

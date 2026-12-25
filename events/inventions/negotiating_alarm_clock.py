@@ -61,6 +61,7 @@ EVENT = {
             "failure": "It reads the small print, finds the small print and charges a small fee for the reading.",
             "critical_failure": "The clock sues over a typo. The cat has to give evidence. It does so very badly.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"intelligence": "+XS", "stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
         },

@@ -49,6 +49,7 @@ EVENT = {
             "failure": "A seagull steals your sandwich and your good mood.",
             "critical_failure": "The tide comes in and takes your flip-flops, your towel and a nice hat.",
             "checks": {"fitness": 1, "health": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"happiness": "+M", "health": "+XS"},
             "failure_effects": {"stress": "+S"},
         },
