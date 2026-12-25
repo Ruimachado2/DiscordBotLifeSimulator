@@ -10,6 +10,7 @@ import random
 
 from .data.constants import (
     FITNESS_TO_BE_FIT,
+    FLASK_FLAG,
     HEALTH_TO_BE_RUN_DOWN,
     MISHAP_CHANCE,
     MISHAP_FIT_FACTOR,
@@ -21,7 +22,10 @@ from .types import Character
 
 
 def mishap_chance(character: Character) -> float:
-    """Tonight's chance of a fatal freak mishap."""
+    """Tonight's chance of a fatal freak mishap (none with the flask)."""
+
+    if FLASK_FLAG in character["flags"]:
+        return 0
 
     chance = MISHAP_CHANCE
 

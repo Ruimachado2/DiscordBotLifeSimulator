@@ -22,7 +22,15 @@ EVENT = {
         {
             "label": "Wait for the owner",
             "description": "Someone will come looking.",
-            "critical_success": "A very polite visitor arrives at dusk, thanks you with a tiny bow and leaves behind a shimmering gift.",
+            "critical_success": "A very polite visitor arrives at dusk, thanks you with a tiny bow and leaves behind a shimmering gift: the Sad Moon's Second Thought.",
+            # A new gift always arrives with all its rerolls.
+            "critical_success_sets": {
+                "flags": [
+                    "item_sad_moons_second_thought",
+                    "-second_thought_used_1",
+                    "-second_thought_used_2",
+                ]
+            },
             "success": "A tall figure collects the glove at sunset and shakes your hand with its other, normal, hand.",
             "mild_success": "Nobody comes, but you meet three people who also wanted to wait. You start a small bus-stop club.",
             "mild_failure": "It rains for two hours. Nobody comes. The glove gets slightly warmer and smells of cinnamon.",

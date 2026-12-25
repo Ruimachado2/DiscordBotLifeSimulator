@@ -41,5 +41,8 @@ ITEMS_LEAST_VALUABLE_FIRST: list[str] = [
     "item_golden_idol",
     "item_uncle_rons_caravan",
     "item_car",
+    "item_never_quite_dark_star",
+    "item_flask_of_hindsight",
+    "item_sad_moons_second_thought",
     "item_phoenix_amulet",
 ]

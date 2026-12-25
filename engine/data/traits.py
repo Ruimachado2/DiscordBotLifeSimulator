@@ -461,6 +461,23 @@ TRAITS: dict[str, Trait] = {
         "checks": {"intelligence": 2, "happiness": -1},
         "daily": {"stress": 1},
     },
+    # The Sad Moon's Second Thought (SECOND_THOUGHT_FLAG in constants.py): a
+    # natural 20 on "Wait for the owner" in alien_lost_property_glove.
+    "item_sad_moons_second_thought": {
+        "name": "Sad Moon's Second Thought",
+        "description": "A shimmering gift. Rerolls a natural 1, three times, then fades",
+    },
+    # The Flask of Hindsight and the Never-Quite-Dark Star (FLASK_FLAG and STAR_FLAG in
+    # constants.py): a natural 20 on "Send them home" (time_older_self_visit)
+    # and on "Unmatch politely" (alien_dating_match).
+    "item_flask_of_hindsight": {
+        "name": "The Flask of Hindsight",
+        "description": "They know what nearly got you. No freak mishaps and no new injuries",
+    },
+    "item_never_quite_dark_star": {
+        "name": "The Never-Quite-Dark Star",
+        "description": "A real one, outside the window. Happiness never sinks too low and gloom builds half as fast",
+    },
     # Cupid's Charm (CUPIDS_CHARM_FLAG in constants.py): rare, never in the shop.
     "item_cupids_charm": {
         "name": "Cupid's Charm",

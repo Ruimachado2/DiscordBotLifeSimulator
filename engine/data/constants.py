@@ -134,6 +134,36 @@ CUPIDS_CHARM_FLAG = "item_cupids_charm"
 CUPIDS_CHARM_CATEGORIES = JUGGLING_CATEGORIES
 
 
+# The Sad Moon's Second Thought (a rare item): when its owner
+# (SECOND_THOUGHT_FLAG, a trait) rolls a natural 1, the die is rolled once
+# more and the better roll counts. After SECOND_THOUGHT_USES rerolls it
+# fades away. Each use but the last is remembered as a flag.
+SECOND_THOUGHT_FLAG = "item_sad_moons_second_thought"
+
+
+SECOND_THOUGHT_USES = 3
+
+
+SECOND_THOUGHT_USED_FLAGS = tuple(
+    f"second_thought_used_{use}" for use in range(1, SECOND_THOUGHT_USES)
+)
+
+
+# The Flask of Hindsight (a rare item): whoever owns it (FLASK_FLAG, a trait)
+# can't die of a freak mishap and never picks up a new injury.
+FLASK_FLAG = "item_flask_of_hindsight"
+
+
+# The Never-Quite-Dark Star (a rare item): for its owner (STAR_FLAG, a trait) happiness
+# never ends a day below STAR_HAPPINESS_MIN, and gloom builds half as fast.
+# The minimum is under HAPPINESS_TO_ADD_GLOOM on purpose: depression is much
+# harder to get, not impossible.
+STAR_FLAG = "item_never_quite_dark_star"
+
+
+STAR_HAPPINESS_MIN = 20
+
+
 # Children cost money and stress (per child, stress at most
 # CHILD_STRESS_PER_DAY_MAX a day) and bring joy, until the character reaches
 # AGE_WHEN_CHILDREN_LEAVE_HOME; after that the grown-up kids just visit.

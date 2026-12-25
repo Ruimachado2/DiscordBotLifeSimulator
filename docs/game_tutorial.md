@@ -1244,6 +1244,30 @@ nobody comes back quite the same. One of these happens at random:
 The amulet is used up, and they can buy another. Cheating death earns
 **Not Today**.
 
+### The Sad Moon's Second Thought 🌙
+
+A shimmering gift from someone who came back for their glove. It is **never
+sold in the shop**. The only way to get it is a natural 20 when you choose to
+wait for the owner on the **One Glove** card.
+
+While you own it, a **natural 1 is rolled again** and the better roll counts.
+The new roll can be anything, including another 1, which then stands. It
+works **three times**, then fades away. It is an item, so unlucky events that
+take things from you can take it (the Phoenix Amulet goes after it).
+
+### The Flask of Hindsight and the Never-Quite-Dark Star
+
+Two more rare gifts that are **never sold in the shop**. Each needs a natural
+20 on one particular choice, and both are items, so they can be taken from you.
+
+- **The Flask of Hindsight**: send your visitor home on **An Even Older You Pops
+  Round**. While you own it you **can't die in a freak mishap** and you
+  **never pick up a new injury**. Old age and everything else can still get
+  you.
+- **The Never-Quite-Dark Star**: unmatch politely on **Not From Round Here**. While you
+  own it your happiness **never ends a day below 20**, and gloom builds **half
+  as fast**, so depression is much harder to get.
+
 ### Cupid's Charm 💘
 
 A tiny, slightly chewed golden arrow that Cupid left behind. It is **never
