@@ -53,6 +53,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"form": "werewolf"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Zip up the tent and hide",

@@ -25,6 +25,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Ask for the recordings to be deleted",

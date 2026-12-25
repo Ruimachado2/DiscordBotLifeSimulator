@@ -25,6 +25,7 @@ EVENT = {
             "failure_effects": {"social": "-M"},
             "sets": {"cast": {"neighbour": "+1"}, "rep": {"neighbours": "+1"}},
             "failure_sets": {"cast": {"neighbour": "-1"}, "rep": {"neighbours": "-1"}},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Feed them juicy gossip",

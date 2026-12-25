@@ -57,6 +57,7 @@ EVENT = {
             "critical_failure": "The alien posts your video first, and somehow you look like the alien in it.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
     ],
 }

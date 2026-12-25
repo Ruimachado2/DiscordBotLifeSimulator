@@ -65,6 +65,7 @@ EVENT = {
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-M"},
+            "critical_success_sets": {"flags": ["mood_in_love"]},
         },
     ],
 }

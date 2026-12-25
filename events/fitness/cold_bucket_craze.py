@@ -22,6 +22,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "effects": {"fitness": "+S", "happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "critical_success_sets": {"flags": ["mood_pumped"]},
         },
         {
             "label": "Start with a cup",

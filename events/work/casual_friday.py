@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "You're photographed for the company website in your pyjamas. The photo is used for six years.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Full medieval armour",

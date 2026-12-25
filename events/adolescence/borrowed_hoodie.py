@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+S", "social": "+M"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Keep wearing it and say nothing",

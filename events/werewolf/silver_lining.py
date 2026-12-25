@@ -50,6 +50,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "social": "+S"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Ask your vet",

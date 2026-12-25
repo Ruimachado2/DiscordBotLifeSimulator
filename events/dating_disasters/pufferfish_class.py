@@ -28,6 +28,7 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "sets": {"partner": "dating"},
             "deadly": "Ate their own homework at a pufferfish cookery class",
+            "critical_success_sets": {"flags": ["mood_in_love"]},
         },
         {
             "label": "Let your cooking partner do the cutting",

@@ -66,6 +66,7 @@ EVENT = {
             "critical_failure": "Gerald takes your sandwich. He's watching you now. Always.",
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
+            "critical_failure_sets": {"flags": ["mood_paranoid"]},
         },
     ],
 }

@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-XS", "stress": "+M"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Let it rain",

@@ -48,6 +48,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
+            "critical_failure_sets": {"flags": ["mood_paranoid"]},
         },
         {
             "label": "Unmatch politely",

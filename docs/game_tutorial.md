@@ -749,7 +749,9 @@ Moods are short-lived feelings that events give the character. They
 work like traits while they last (bonuses or penalties to rolls, small
 daily effects, some kinds of event likelier) and then wear off by
 themselves. `/status` shows them with the days left. Getting the same
-mood again starts its days afresh.
+mood again starts its days afresh. Some moods only come from a perfect
+roll or a disaster (a natural 20 or a natural 1): going viral after a
+brilliant speech, say, or turning soggy after falling in the pond.
 
 | Mood | Lasts | What it does |
 |---|---|---|

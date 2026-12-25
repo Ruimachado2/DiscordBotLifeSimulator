@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "Your voice cracks halfway and you accidentally address your boss as 'Your Majesty'. The team will never forget it. Neither will your boss.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M", "social": "+XS"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Keep your head down",

@@ -52,6 +52,7 @@ EVENT = {
             "critical_failure": "Your phone films nothing but your own screaming face. It goes viral anyway, for all the wrong reasons.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S", "stress": "+S"},
+            "critical_failure_sets": {"flags": ["mood_humiliated", "mood_viral"]},
         },
         {
             "label": "Pretend it isn't happening",

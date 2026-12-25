@@ -37,6 +37,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
             "sets": {"partner": "dating"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Ask to swap for a smaller pair",

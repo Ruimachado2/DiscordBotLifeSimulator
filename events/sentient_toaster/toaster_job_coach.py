@@ -53,6 +53,7 @@ EVENT = {
             "critical_failure": "Crumbles melts a slice of cheese onto your only good shirt. You do the interview in a hoodie with 'TOAST' on it.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"health": "+S", "stress": "-M"},
+            "critical_success_sets": {"flags": ["mood_pumped"]},
         },
         {
             "label": "Thank it, but go it alone",

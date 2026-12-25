@@ -35,6 +35,7 @@ EVENT = {
             "checks": {"social": 1, "fitness": 1},
             "effects": {"money": "+S", "social": "+M"},
             "failure_effects": {"health": "-L"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Stand perfectly still",

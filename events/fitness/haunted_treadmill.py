@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "critical_failure_sets": {"flags": ["mood_electrified"]},
         },
         {
             "label": "Hold a séance on it",

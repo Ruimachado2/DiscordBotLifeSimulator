@@ -50,6 +50,7 @@ EVENT = {
             "critical_failure": "You run straight into the sea. The gulls float next to you, eating chips, laughing.",
             "checks": {"fitness": 1},
             "effects": {"stress": "-M"},
+            "critical_failure_sets": {"flags": ["mood_soggy"]},
         },
         {
             "label": "Hire the gulls",
