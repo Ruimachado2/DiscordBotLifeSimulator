@@ -27,6 +27,7 @@ EVENT = {
             "failure": "You confidently order 'the usual' and receive a goat. The goat follows you everywhere. Customs charges you for the goat. Twice.",
             "critical_failure": "You order 'the usual' and are arrested. The usual, it turns out, is treason. You're released after singing the one-word national anthem.",
             "checks": {"social": 1, "stress": -1},
+            "money_lost": {"failure": "-S"},
             "effects": {"social": "+L", "happiness": "+M"},
             "sets": {"place": "flumpania"},
             "failure_sets": {"place": "flumpania"},

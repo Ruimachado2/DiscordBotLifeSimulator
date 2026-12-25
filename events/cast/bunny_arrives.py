@@ -44,6 +44,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"cast": {"bunny": "+1"}},
             "failure_sets": {"cast": {"bunny": "-2"}, "gloom": "+1"},
+            "critical_failure_sets": {"flags": ["mood_paranoid"]},
         },
         {
             "label": "Run back inside",

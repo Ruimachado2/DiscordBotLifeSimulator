@@ -21,6 +21,7 @@ EVENT = {
             "failure": "They hit back with something about your haircut so accurate that you have to lie down.",
             "critical_failure": "You accidentally name your Wi-Fi after your own password. Next door now streams films on your bill.",
             "checks": {"intelligence": 1, "happiness": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
         },

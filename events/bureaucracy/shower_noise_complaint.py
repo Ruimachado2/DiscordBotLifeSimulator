@@ -19,6 +19,7 @@ EVENT = {
             "failure": "You crack on the big note and the whole street hears it. The meter records a new local record and a formal warning is posted.",
             "critical_failure": "Your voice shatters a glass on the windowsill. The officer files the incident under 'destruction of property' and photographs the glass.",
             "checks": {"social": 1, "happiness": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"happiness": "+L", "social": "+S"},
         },
         {
@@ -43,6 +44,7 @@ EVENT = {
             "failure": "He listens, sighs and says the complaint is, regrettably, 'founded'. He gives you a guide to sound insulation.",
             "critical_failure": "He listens to one chorus, then asks, with real concern, whether you are all right. The visit lasts three hours.",
             "checks": {"social": 1},
+            "money_lost": {"critical_success": "-XS"},
             "effects": {"social": "+M", "happiness": "+S"},
         },
         {

@@ -19,6 +19,12 @@ and a player-facing one in `lore.md`.
 - **Never contradict a card already in play.** Search `events/` for the name
   before writing about it.
 
+## The family
+
+- The character has **one younger brother**, and no other brothers or sisters.
+  Write "your little brother". Never give them a sister, an older brother or a
+  shared bedroom. (Other people's brothers and sisters are fine.)
+
 ## The geese
 
 - Never cute and never quite animals: a proud, organised people with long
@@ -110,6 +116,14 @@ and a player-facing one in `lore.md`.
   poetry. Pompous, earnest and wordy; it takes itself very seriously.
 - It never explains how a diary became a tree, and never moves from the garden
   (though it somehow reaches the town hall).
+
+## Gary the reporter
+
+- Always Gary, written "{reporter} the reporter". Cheerful, sleepless and
+  completely sure: the character is a lost royal heir and everything
+  (gnomes, the moon, flapjacks) is part of the cover-up.
+- His traps are daft (disguises, fake awards), never frightening. He is
+  never proved right.
 
 ## The aliens of Cherry Close
 

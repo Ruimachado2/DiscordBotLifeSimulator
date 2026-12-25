@@ -33,6 +33,7 @@ EVENT = {
             "failure": "The pigeons sell you out to the squirrels. Both gangs now want paying.",
             "critical_failure": "A full-scale bird and rodent war breaks out on your roof. You have to move out until it's over.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"social": "+M", "happiness": "+S"},
         },
         {
@@ -60,6 +61,7 @@ EVENT = {
             "failure": "The squirrels start charging you for the hedge instead.",
             "critical_failure": "The squirrels take your feeder down for you and put it up in their tree, with a sign saying 'ours'.",
             "checks": {"stress": -1},
+            "money_lost": {"failure": "-XS", "mild_failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
     ],

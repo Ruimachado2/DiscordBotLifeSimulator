@@ -34,6 +34,7 @@ EVENT = {
             "failure": "Derek is a qualified dentist. He inspects your teeth right there on the conference table. The meeting continues around you.",
             "critical_failure": "You lie so well you start to believe it. You turn up at a dentist, get a tooth out and return to find the meeting still going.",
             "checks": {"intelligence": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-S", "mild_success": "-S"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
         {

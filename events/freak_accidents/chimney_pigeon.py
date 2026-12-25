@@ -59,6 +59,7 @@ EVENT = {
             "failure": "Kevin starts nesting. Twigs begin to appear in the hearth.",
             "critical_failure": "Kevin is not alone. By morning there are four more pigeons and a pair of bickering sparrows.",
             "checks": {"happiness": 1},
+            "money_lost": {"mild_success": "-S"},
             "effects": {"happiness": "+M", "stress": "+XS"},
             "failure_effects": {"stress": "+S"},
         },

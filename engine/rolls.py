@@ -195,13 +195,22 @@ def resolve_option(
                     - costs.get(stat, 0)
                 )
 
+    # A bill or a breakage the outcome text describes: taken on exactly
+    # that result, never scaled, and it never locks the option.
+    lost = option.get("money_lost", {}).get(OUTCOME_TEXTS[level])
+
+    if lost is not None:
+        roll_changes = merge(roll_changes, resolve_effects({"money": lost}, character))
+
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
 
-    # Extra sets for one outcome alone: a natural 20 (a keepsake), a plain
-    # failure, or a natural 1 (a lasting consequence of a disaster).
+    # Extra sets for one outcome alone: a natural 20 (a keepsake), a mild
+    # success, a plain failure, or a natural 1 (a lasting consequence of a disaster).
     extreme_sets = (
         option.get("critical_success_sets")
         if level == CRITICAL_SUCCESS
+        else option.get("mild_success_sets")
+        if level == MILD_SUCCESS
         else option.get("high_failure_sets")
         if level == HIGH_FAILURE
         else option.get("critical_failure_sets")
@@ -229,6 +238,11 @@ def resolve_option(
     flag_changes = resolve_wanted(flag_changes, character)
     rep_changes = sets.pop("rep", {})
     cast_changes = sets.pop("cast", {})
+    # Only one best friend: the first one keeps the spot, so a name for a
+    # second one is dropped.
+    friend_name = sets.pop("friend_name", None)
+    if "best_friend" in character["flags"]:
+        friend_name = None
     experience_changes = sets.pop("experiences", [])
 
     # A card changes the personality only once per life, however often
@@ -262,6 +276,7 @@ def resolve_option(
         "flag_changes": flag_changes,
         "rep_changes": rep_changes,
         "cast_changes": cast_changes,
+        "friend_name": friend_name,
         "experience_changes": experience_changes,
         "followup": followup,
         "deadly": deadly,

@@ -49,6 +49,7 @@ EVENT = {
             "failure": "The machine prints out a reply. It's ruder than yours.",
             "critical_failure": "The machine has reported you to the building manager for harassment.",
             "checks": {"intelligence": 1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"appliances": "+1"}},

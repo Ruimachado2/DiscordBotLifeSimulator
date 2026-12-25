@@ -277,6 +277,10 @@ Each option has **costs** and **rewards**.
 - **Costs** (money spent, stress, injuries) always happen, whatever the
   dice says. You pay for the concert ticket even if the night is a
   disaster.
+- **Bills and breakages**: when the story of a result says you are
+  charged, fined or billed, or something of yours is broken or taken, you
+  lose money on that result, from 5 to 50 (1.5 times that from age 25).
+  It doesn't matter whether you could afford it.
 - **Rewards** (the good bits) depend on the roll:
 
 | Result | Rewards |
@@ -749,7 +753,9 @@ Moods are short-lived feelings that events give the character. They
 work like traits while they last (bonuses or penalties to rolls, small
 daily effects, some kinds of event likelier) and then wear off by
 themselves. `/status` shows them with the days left. Getting the same
-mood again starts its days afresh.
+mood again starts its days afresh. Some moods only come from a perfect
+roll or a disaster (a natural 20 or a natural 1): going viral after a
+brilliant speech, say, or turning soggy after falling in the pond.
 
 | Mood | Lasts | What it does |
 |---|---|---|
@@ -872,6 +878,7 @@ Some people keep coming back. Every life has its own:
 | 🤡 Cursed porcelain clown | Mr Biscuits, Coco Wobbles, Bobo the Unforgiving... Only met at the cursed car boot sale (see below) |
 | 🐹 Gerald the hamster | Always Gerald. Only met by helping him escape his cage (see below) |
 | 🌳 Talking tree | Sir Oakley, Madam Elmira, Old Rootsy... Only met when burying the gossiping diary goes terribly wrong (see below) |
+| 📰 Gary the reporter | Always Gary. Only met when he won't leave your lawn (see below) |
 
 They get their names when the life starts, but the character only
 knows them once an event has introduced them. After that they turn up
@@ -933,6 +940,24 @@ Year 9 poetry. It joins the cast. Once it likes you (1 or more) it turns up
 to hold poetry nights in the garden or to run for mayor, and it takes it
 personally if you're unkind. Separately, a natural 1 on writing fake secrets
 in the diary brings reporters to the lawn the next day.
+
+**Gary the reporter**: if the character admits the lie to the reporters
+and only just succeeds, one of them stays. Gary joins the cast, is sure
+there's an enormous cover-up and keeps trying to trick you into admitting
+"the truth": as a window cleaner, with a suspicious award, or with a shed
+full of red string. Once he's "not a fan" or worse, he may offer one last
+chance to be rid of him.
+
+**What the neighbours make of the reporters**: admitting the lie on a
+natural 1 costs 2 standing with the Neighbours. Playing the part gains 2
+on a natural 20 and loses 2 on a natural 1.
+
+**Best friends**: the character can have only one best friend at a time.
+Some events give one however well they go, and many others give one on a
+natural 20, often the very person or creature you were dealing with
+(Glorp, Brainbox, Derek and so on). The first best friend keeps the spot:
+later chances still go well, but change nothing about who it is. Lose your
+best friend and the place is free again.
 
 ### Pictures and the gallery 🖼️
 
@@ -1081,7 +1106,7 @@ kinds of event more likely.
 | Spider powers | A mutant spider bite | +2 on health rolls |
 | Alien implant | The aliens | +2 on intelligence rolls |
 | Online cult following | Internet fame | +1 on social rolls |
-| Best friend | Friend events | +1 on social and stress rolls |
+| Best friend | Friend events, or a natural 20 on many others | +1 on social and stress rolls |
 | Crumbles the pet toaster | Adopting the sentient toaster | +1 on intelligence rolls; toaster events twice as likely |
 | A goose lodger | Failing to have the census goose in for tea | −2 money every day; goose lodger events twice as likely, and some can get rid of it |
 | Crumbles' grudge | Offending the sentient toaster | −1 on rolls that check stress; the toaster plots against you, its events twice as likely |

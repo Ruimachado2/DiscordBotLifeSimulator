@@ -53,6 +53,7 @@ EVENT = {
             "failure": "They take the wrong window. It's from the bus shelter. It's not stained, just dirty.",
             "critical_failure": "The church alarm goes off and they run home with a bit of the guttering. The mood frowns.",
             "checks": {"intelligence": 1},
+            "money_lost": {"mild_failure": "-S"},
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["fey_glass"]},

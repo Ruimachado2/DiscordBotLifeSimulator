@@ -19,6 +19,7 @@ EVENT = {
             "failure": "He shows you the form, which says 'no damage'. It is in your handwriting.",
             "critical_failure": "He finds a second dent that you really did make, and a third you didn't know about. Your credit card is out before you can speak.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"money": "-S"},
         },

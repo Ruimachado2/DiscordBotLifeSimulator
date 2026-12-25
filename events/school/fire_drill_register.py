@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "critical_failure_sets": {"flags": ["mood_soggy"]},
         },
         {
             "label": "Answer the register in a silly voice",

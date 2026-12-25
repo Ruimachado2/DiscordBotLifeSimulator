@@ -44,6 +44,7 @@ EVENT = {
             "critical_success_effects": {"intelligence": "=100"},
             "critical_failure_effects": {"health": "=15"},
             "critical_failure_sets": {"flags": ["mut_random"]},
+            "critical_success_sets": {"flags": ["mood_inspired"]},
         },
         {
             "label": "Just give it a little lick",

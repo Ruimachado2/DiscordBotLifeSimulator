@@ -45,6 +45,7 @@ EVENT = {
             "failure": "It's a very small, very rude badger. It eats your passport, your boarding pass, and your faith in airlines.",
             "critical_failure": "It's a badger that eats your passport, your boarding pass and your shoes. You go through customs barefoot, carrying it.",
             "checks": {"health": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-S", "failure": "-S"},
             "effects": {"happiness": "+L", "stress": "-M"},
         },
         {

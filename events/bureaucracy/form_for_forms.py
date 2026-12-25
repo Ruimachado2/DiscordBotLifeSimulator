@@ -21,6 +21,7 @@ EVENT = {
             "failure": "You're told you've now created Form 9b, which must be filed in triplicate before you leave the building.",
             "critical_failure": "The forms fold themselves into a paper crane and fly out of the window. You're fined for releasing documents into the wild.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"intelligence": "+M", "stress": "+S"},
             "failure_effects": {"stress": "+M"},
         },

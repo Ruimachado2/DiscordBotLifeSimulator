@@ -64,6 +64,7 @@ EVENT = {
             "failure": "You trip over the kite string and fall in the mud. Twice. Then it rains.",
             "critical_failure": "You lose your keys mid-sprint and spend the storm locked out, shouting at the letterbox.",
             "checks": {"health": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-S", "fitness": "+S"},
         },
     ],

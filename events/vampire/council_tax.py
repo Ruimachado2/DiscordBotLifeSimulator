@@ -23,6 +23,7 @@ EVENT = {
             "failure": "Your signature on the form matches the one from 1612. Exactly.",
             "critical_failure": "The council sends an inspector, who turns out to be a hunter with a clipboard. You pay just to get rid of him.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"mild_success": "-S"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"money": "-M", "stress": "+M"},
         },

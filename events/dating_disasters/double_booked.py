@@ -38,6 +38,7 @@ EVENT = {
             "failure": "Your dates compare notes. They know everything. They make you pay for all three meals.",
             "critical_failure": "Your two dates discover they're siblings, call their mum on speaker and put her in charge of shouting at you.",
             "checks": {"social": 1},
+            "money_lost": {"failure": "-S", "mild_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+L"},
             "sets": {"partner": "dating"},
         },

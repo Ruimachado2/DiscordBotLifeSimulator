@@ -35,6 +35,7 @@ EVENT = {
             "failure": "The fern is heavier than it looks. You get stuck in the revolving door with it for ten minutes. Your department comes last.",
             "critical_failure": "The plant is a cactus. You carry it hugged to your chest for four flights. Your department comes last and you come out spiky.",
             "checks": {"health": 1, "happiness": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-S"},
         },

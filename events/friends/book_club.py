@@ -65,6 +65,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M"},
+            "critical_success_sets": {"flags": ["mood_smug"]},
         },
     ],
 }

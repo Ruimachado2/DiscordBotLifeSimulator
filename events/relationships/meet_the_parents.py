@@ -28,6 +28,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M", "stress": "+S"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "critical_failure_sets": {"flags": ["mood_soggy"]},
         },
         {
             "label": "Bring an impressive gift",
@@ -67,6 +68,7 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-M", "happiness": "-S"},
             "failure_sets": {"partner": "single"},
+            "critical_failure_sets": {"flags": ["mood_heartbroken"]},
         },
     ],
 }

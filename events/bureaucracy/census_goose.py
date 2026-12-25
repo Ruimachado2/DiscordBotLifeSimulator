@@ -52,6 +52,7 @@ EVENT = {
             "failure": "It gets into the kitchen and decides it lives there now. It isn't your pet, it won't pay a penny and you're buying its bread.",
             "critical_failure": "It eats your passport, your bank card and the only photo of your nan. Then it unpacks a suitcase. It's staying.",
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+S"},
             "sets": {"rep": {"council": "+1"}},
             "failure_sets": {"flags": ["goose_lodger"]},

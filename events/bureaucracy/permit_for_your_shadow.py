@@ -31,6 +31,7 @@ EVENT = {
             "failure": "The clerk says the sun is not a resident, and so you are liable. He gives you a long form on liability.",
             "critical_failure": "The clerk says blaming the sun is a separate offence. You leave with two forms and a complicated mood.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"happiness": "+M", "stress": "-S"},
         },
         {

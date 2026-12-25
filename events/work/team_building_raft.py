@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The raft unfolds into a deckchair halfway across and slowly reclines you into the lake. Accounts take photos for the newsletter.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+M"},
+            "critical_failure_sets": {"flags": ["mood_soggy"]},
         },
         {
             "label": "Sabotage Accounts",

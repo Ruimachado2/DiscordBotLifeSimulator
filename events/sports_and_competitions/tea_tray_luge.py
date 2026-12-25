@@ -63,6 +63,7 @@ EVENT = {
             "mild_failure": "You forget to press record for the best crash of the night. Nobody forgives you.",
             "failure": "Somebody's tray hits you mid-shot. You have the best footage of a tray coming straight at your face.",
             "critical_failure": "Your phone falls down the stairs on its own, faster than anyone, and smashes into the armour. New record.",
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+S", "happiness": "+S"},
         },
     ],

@@ -48,7 +48,7 @@ EVENT = {
             "mild_success": "You move back home. No rent, but your dad wants a weekly 'budget meeting' with a whiteboard.",
             "mild_failure": "You move back home and your old room is a craft studio now. No rent, at least, but you sleep under a loom.",
             "failure": "You move back home and it feels like failing. No rent, but you avoid your old friends for a while.",
-            "critical_failure": "You move back home on the day of your sister's engagement party. Every relative you have asks how the flat is going.",
+            "critical_failure": "You move back home on the day of your little brother's engagement party. Every relative you have asks how the flat is going.",
             "conditions": {"living": ["shared", "own_place"]},
             "checks": {"social": 1},
             "effects": {"stress": "-M"},

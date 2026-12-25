@@ -82,6 +82,7 @@ EVENT = {
             "failure": "Gary is heartbroken and texts you sad poems for a week. You're out.",
             "critical_failure": "You back out, trip over the red string and pull the whole wall down. You're out, and you owe the Ferret a wall.",
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["-heist_crew", "-heist_big_cut", "-heist_suspected"]},

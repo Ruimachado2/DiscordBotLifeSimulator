@@ -22,6 +22,7 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["gym_regular", "mood_pumped"]},
             "failure_sets": {"flags": ["gym_regular"]},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Train with your membership",

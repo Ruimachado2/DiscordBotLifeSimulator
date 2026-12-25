@@ -57,6 +57,7 @@ EVENT = {
             "critical_failure": "Your trousers split during a sprint start. You finish the lesson wearing the Lost Box shorts, over the top.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+XS", "happiness": "+S"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
     ],
 }

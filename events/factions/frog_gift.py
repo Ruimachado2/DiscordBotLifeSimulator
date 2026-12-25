@@ -44,6 +44,13 @@ EVENT = {
             "mild_failure": "Your neighbours complain about the croaking. And the frogs. And you.",
             "failure": "The paddling pool bursts. The frogs think it's the best thing ever. Your lounge does not.",
             "critical_failure": "A heron gatecrashes the party. It's carnage. The frogs blame the host.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "King Ribbit"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "The pond party is legendary. Frogs come from three towns over. The frog king calls you a true friend of the pond.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+S", "money": "-S"},
             "failure_effects": {"stress": "+M"},

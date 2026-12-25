@@ -31,6 +31,7 @@ EVENT = {
             "critical_failure": "You count so long you hear numbers in your sleep. The numbers have started calling each other names.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+XS"},
+            "critical_success_sets": {"flags": ["mood_smug"]},
         },
         {
             "label": "Sleep downstairs",

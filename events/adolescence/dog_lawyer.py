@@ -67,6 +67,7 @@ EVENT = {
             "failure": "You break the good gravy boat on the first night. Deal off.",
             "critical_failure": "You do the dishes for a week, the dishwasher feels replaced and floods the kitchen in protest. Word spreads through every appliance in the house. The kettle will not look at you.",
             "checks": {"stress": -1},
+            "money_lost": {"critical_failure": "-S", "failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "critical_failure_sets": {"rep": {"appliances": "-3"}},

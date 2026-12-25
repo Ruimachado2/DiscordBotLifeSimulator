@@ -45,6 +45,7 @@ EVENT = {
             "failure": 'The post office loses it. You\'re told your appendix is "somewhere in the system".',
             "critical_failure": "The aliens send back a polite refusal and someone else's appendix as well.",
             "checks": {"stress": -1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-M", "happiness": "+XS"},
         },
         {

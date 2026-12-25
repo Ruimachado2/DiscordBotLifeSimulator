@@ -209,9 +209,18 @@ critical_success_effects (optional) Extra effects on a natural 20 only,
              {"money": 5000}.
 critical_failure_effects (optional) The same on a natural 1:
              {"stress": "=100"}.
+money_lost   (optional) Money taken on particular results, for a bill,
+             a fine or something broken: {"critical_failure": "-S",
+             "mild_failure": "-XS"}, keyed by the outcome text names.
+             Only those results pay it, never scaled, and it doesn't
+             lock the option when money is short. Any outcome text that
+             says the character pays or loses something should have one.
 critical_success_sets (optional) Extra "sets" (same format as below) on a
              natural 20 only, on top of "sets": a keepsake item, say,
              {"flags": ["item_something"]}.
+mild_success_sets (optional) Extra "sets" (same format as below) on a
+             "mild_success" only, on top of "sets": someone who won't quite
+             go away.
 high_failure_sets (optional) Extra "sets" (same format as below) on a
              plain "failure" only (not a mild one or a natural 1), on top
              of "failure_sets".
@@ -272,6 +281,10 @@ sets         (optional) Fields changed on a success:
                  happened, kept for the life: it never changes rolls or
                  stats, only which options and cards conditions allow.
                  New ones go in engine/data/experiences.py
+    "friend_name" the new best friend's name, beside the "best_friend"
+                 flag: {"flags": ["best_friend"], "friend_name": "Glorp"}.
+                 Ignored if they already have one (the first one stays),
+                 so give such a card a "text_variants" line for that
     "rep"        faction standing changes: {"frogs": "+2", "cult": "-1"}
                  (engine/data/factions.py). Also a condition:
                  "conditions": {"rep": {"frogs": {"min": 4}}}

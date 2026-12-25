@@ -41,6 +41,7 @@ EVENT = {
             "failure": "The car dies in a lay-by. You spend the trip in a lay-by café that only does beans.",
             "critical_failure": "The car is stolen at the first services, with your teeth in the glovebox.",
             "checks": {"happiness": 1, "social": 1},
+            "money_lost": {"critical_failure": "-M", "mild_success": "-S"},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["bucket_road_trip"]},

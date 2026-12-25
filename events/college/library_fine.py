@@ -22,6 +22,7 @@ EVENT = {
             "failure": "They add a fine for arguing. In the library. Even though you're outside.",
             "critical_failure": "They decide you're a time traveller and fine you for every book borrowed in the future too.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
         },

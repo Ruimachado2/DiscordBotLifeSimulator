@@ -64,6 +64,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+M", "social": "-S"},
+            "critical_failure_sets": {"flags": ["mood_paranoid"]},
         },
     ],
 }

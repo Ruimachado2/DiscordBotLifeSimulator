@@ -22,6 +22,7 @@ EVENT = {
             "failure": "Your parents ask follow-up questions you have not planned for. You say 'because' a lot.",
             "critical_failure": "The projector breaks, the laptop crashes and your browser history appears on the big screen. The curfew is now 8pm.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "stress": "+XS"},
         },
         {
@@ -35,6 +36,7 @@ EVENT = {
             "critical_failure": "You cry and your little brother films it. It is still on the family group chat.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Bribe them with washing up",
@@ -46,6 +48,7 @@ EVENT = {
             "failure": "You flood the kitchen with suds. The curfew stays at nine and the floor is wet.",
             "critical_failure": "You break the good teapot. The curfew is now eight and you are doing washing up until summer.",
             "checks": {"fitness": 1, "social": 1},
+            "money_lost": {"critical_failure": "-XS", "mild_failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "-S"},
         },
         {

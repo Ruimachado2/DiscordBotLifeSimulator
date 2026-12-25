@@ -28,6 +28,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"happiness": "-M", "health": "-XS"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Give them space",

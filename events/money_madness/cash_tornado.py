@@ -34,6 +34,7 @@ EVENT = {
             "failure": "The bank accuses you of stealing the rest. It takes a week of interviews to clear your name.",
             "critical_failure": "The bank charges you a handling fee for returning their money.",
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"money": "+S", "social": "+M"},
             "failure_effects": {"stress": "+M"},
         },

@@ -23,6 +23,7 @@ EVENT = {
             "failure": "It collapses the moment you lie down. You spend the day under the bed.",
             "critical_failure": "You build it around yourself by accident and can't get out. The postman hears knocking at noon.",
             "checks": {"intelligence": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-M", "stress": "+M"},
         },

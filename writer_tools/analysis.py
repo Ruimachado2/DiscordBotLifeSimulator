@@ -179,6 +179,7 @@ def flag_index(cards: list[Event]) -> dict[str, FlagUse]:
                 "sets",
                 "failure_sets",
                 "critical_success_sets",
+                "mild_success_sets",
                 "high_failure_sets",
                 "critical_failure_sets",
             ):
@@ -371,7 +372,9 @@ def path_findings(cards: list[Event], everything: list[Event]) -> list[Finding]:
                         # A card that follows one outcome alone may get its
                         # flag from that outcome's own sets.
                         word = trigger.get("outcome")
-                        if word == "failure":
+                        if word == "mild_success":
+                            given += _flag_lists(option.get("mild_success_sets"))
+                        elif word == "failure":
                             given += _flag_lists(option.get("high_failure_sets"))
                         elif word == "critical_failure":
                             given += _flag_lists(option.get("critical_failure_sets"))

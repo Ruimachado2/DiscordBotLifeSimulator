@@ -43,6 +43,7 @@ EVENT = {
             "critical_failure": "The wardrobe ages a thousand years overnight and collapses into dust. The book is fine.",
             "checks": {"stress": -1},
             "difficulty": "easy",
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M"},
         },
         {

@@ -36,6 +36,7 @@ EVENT = {
             "critical_failure": "You fall off the treadmill, take out the rowing machine and land in the smoothie bar. Two weeks on crutches.",
             "checks": {"health": 1},
             "effects": {"stress": "-L", "health": "+M"},
+            "critical_success_sets": {"flags": ["mood_pumped"]},
         },
         {
             "label": "Spend time with friends",

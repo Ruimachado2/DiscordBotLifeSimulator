@@ -22,6 +22,7 @@ EVENT = {
             "failure": "The goat eats the rings, the vows and the vicar's notes. You get married anyway, off by heart.",
             "critical_failure": "The goat eats the rings, the vows, the vicar's robe and most of the marquee. You get married in a field, in the rain, with the goat as witness.",
             "checks": {"social": 1, "happiness": 1},
+            "money_lost": {"critical_failure": "-M", "failure": "-S"},
             "effects": {"happiness": "+L", "social": "+M"},
             "sets": {"pets": "+1"},
         },

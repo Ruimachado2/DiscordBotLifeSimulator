@@ -59,6 +59,7 @@ EVENT = {
             "failure": "The call handler asks whether you've considered not having a garden. You hang up and sit down in the shed.",
             "critical_failure": "The council sends a letter saying the beam is a 'structure' needing planning permission, with a fine of fourteen pounds. It's backdated.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S", "happiness": "+XS"},
         },
     ],

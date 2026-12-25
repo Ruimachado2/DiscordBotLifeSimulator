@@ -54,9 +54,10 @@ EVENT = {
             "mild_success": "It's a little long, but it has charm and nobody complains.",
             "mild_failure": "The new step knocks a plant over. The plant forgives you slowly.",
             "failure": "The extra step ends with someone's elbow in someone's eye. Plasters are used.",
-            "critical_failure": "The handshake now takes ninety seconds. You are late for three lessons in a row.",
+            "critical_failure": "The handshake now takes ninety seconds. You are late for three lessons in a row, and your marks show it.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
+            "critical_failure_effects": {"academics": "-M"},
         },
     ],
 }

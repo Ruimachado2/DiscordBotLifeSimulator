@@ -63,6 +63,13 @@ EVENT = {
             "mild_failure": "It's like hanging out with yourself on a bad day.",
             "failure": "You fall out over who gets the last biscuit. It turns out you're very stubborn.",
             "critical_failure": "It tells you every single thing that's wrong with you. It's right about all of it.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Clone"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "You and your clone get on better than you dared hope. You finish each other's sentences and win every pub quiz.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"social": "+M", "happiness": "+M"},

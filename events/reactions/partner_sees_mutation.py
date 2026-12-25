@@ -35,6 +35,7 @@ EVENT = {
             "failure": "It bursts out of the jumper at dinner. The jumper is ruined and so is the lasagne.",
             "critical_failure": "You overheat in the jumper and faint. {partner} undresses you to cool you down and finds out everything at once.",
             "checks": {"intelligence": 1, "stress": -1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
         },

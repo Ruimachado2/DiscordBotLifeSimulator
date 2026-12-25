@@ -17,6 +17,7 @@ EVENT = {
             "failure": "He gets on a bus and has to be talked down by the driver.",
             "critical_failure": "He discovers online shopping and buys 400 kippers on your account before you can stop him.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+M"},
         },
         {
@@ -30,6 +31,7 @@ EVENT = {
             "critical_failure": "He goes back, and your entire airing cupboard is now in 1887. So are your pants.",
             "checks": {"health": 1},
             "difficulty": "easy",
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-M"},
         },
         {
