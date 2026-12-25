@@ -22,6 +22,9 @@ from .data.constants import (
     OUTCOME_TEXTS,
     REWARD_MULTIPLIERS,
     RUNNER_UP_SHARE_TO_BE_TORN,
+    SECOND_THOUGHT_FLAG,
+    SECOND_THOUGHT_USED_FLAGS,
+    SECOND_THOUGHT_USES,
     STREAK_BONUS,
     STREAK_DAYS_TO_GET_BONUS,
     TORN_PENALTY,
@@ -118,6 +121,30 @@ def calculate_outcome(roll: int, total: int) -> tuple[str, int]:
     return OUTCOME_NAMES[level], level
 
 
+def second_thought(character: Character) -> tuple[int, list[str], str]:
+    """
+    The Sad Moon's Second Thought at work on a natural 1: the new roll, the
+    flag changes that use up one of its rerolls, and what players are told.
+    """
+
+    roll = random.randint(1, 20)
+    used = sum(flag in character["flags"] for flag in SECOND_THOUGHT_USED_FLAGS)
+    left = SECOND_THOUGHT_USES - used - 1
+
+    if left > 0:
+        changes = [SECOND_THOUGHT_USED_FLAGS[used]]
+        remaining = f"{left} left"
+    else:
+        changes = [f"-{flag}" for flag in (SECOND_THOUGHT_FLAG, *SECOND_THOUGHT_USED_FLAGS)]
+        remaining = "that was the last one, and it fades away"
+
+    news = (
+        f"{EMOJI.SECOND_THOUGHT} The Sad Moon's Second Thought: a natural 1 became "
+        f"a {roll} ({remaining})."
+    )
+    return roll, changes, news
+
+
 def resolve_option(
     option: Option,
     character: Character,
@@ -128,7 +155,8 @@ def resolve_option(
     Roll the dice for an option and work out what happens, without
     changing anything. Pass roll to force a dice result, and
     extra_modifiers for bonuses from outside the option (votes, fate).
-    An owner of Cupid's Charm always rolls 20 on love options.
+    An owner of Cupid's Charm always rolls 20 on love options, and an owner
+    of the Sad Moon's Second Thought gets another go at a natural 1.
 
     An option's effects are split in two:
     - costs (bad for you: money spent, stress, injuries) always happen;
@@ -152,6 +180,12 @@ def resolve_option(
             and CUPIDS_CHARM_FLAG in character["flags"]
             else random.randint(1, 20)
         )
+
+    thought_changes: list[str] = []
+    thought_news = ""
+
+    if roll == 1 and SECOND_THOUGHT_FLAG in character["flags"]:
+        roll, thought_changes, thought_news = second_thought(character)
 
     total = roll + modifier
     outcome, level = calculate_outcome(roll, total)
@@ -226,7 +260,7 @@ def resolve_option(
         + resolve_random_mutations(new_mutations, character)
         + resolve_injuries(injury_changes, character, level, merge(costs, roll_changes))
     )
-    flag_changes = resolve_wanted(flag_changes, character)
+    flag_changes = resolve_wanted(flag_changes, character) + thought_changes
     rep_changes = sets.pop("rep", {})
     cast_changes = sets.pop("cast", {})
     experience_changes = sets.pop("experiences", [])
@@ -265,7 +299,10 @@ def resolve_option(
         "experience_changes": experience_changes,
         "followup": followup,
         "deadly": deadly,
-        "narrative": narrative(option, level, deadly, character),
+        "second_thought": thought_news,
+        "narrative": "\n\n".join(
+            text for text in (thought_news, narrative(option, level, deadly, character)) if text
+        ),
     }
 
 

@@ -396,7 +396,9 @@ class RollResult(TypedDict):
     deadly: str | None
     """The cause of death, if the option killed the character."""
     narrative: str
-    """The card's text for this outcome."""
+    """The card's text for this outcome (after second_thought's line, if any)."""
+    second_thought: str
+    """What the Sad Moon's Second Thought did to a natural 1, or ""."""
 
 
 class LifeRecord(TypedDict):

@@ -48,6 +48,7 @@ EVENT = {
             "label": "Send them home",
             "description": "There's only room for one of you in this house.",
             "critical_success": "Older-you understands, leaves their flask as a gift, and it turns out to be the best tea you've ever tasted.",
+            "critical_success_sets": {"flags": ["item_flask_of_hindsight"]},
             "success": "Older-you leaves with a wink. You feel oddly comforted.",
             "mild_success": "Older-you leaves, grumbling, and takes the good biscuits.",
             "mild_failure": "Older-you refuses and moves into the spare room. They snore exactly like you.",

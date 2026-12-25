@@ -53,6 +53,7 @@ EVENT = {
             "label": "Unmatch politely",
             "description": "You're just not ready for long distance.",
             "critical_success": "They take it graciously and send you a star as a farewell gift. A real one. You can see it from your window.",
+            "critical_success_sets": {"flags": ["item_never_quite_dark_star"]},
             "success": "They say they understand and wish you luck. Lovely, really.",
             "mild_success": "They say they understand, then like all your old photos.",
             "mild_failure": 'They don\'t understand "unmatch" and keep sending you pictures of nebulas.',

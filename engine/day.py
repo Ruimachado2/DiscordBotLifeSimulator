@@ -45,6 +45,8 @@ from .data.constants import (
     FATE_BONUS,
     FOLLOWUP_GRACE_DAYS,
     MILD_FAILURE,
+    STAR_FLAG,
+    STAR_HAPPINESS_MIN,
     STREAK_DAYS_TO_GET_TOKEN,
     VOTERS_TO_KEEP_STREAK,
 )
@@ -493,6 +495,11 @@ def _end_of_day(report: DayReport) -> None:
     database.update_character(merge(*(changes for _, changes in upkeep)))
 
     character = database.get_character()
+
+    # Under their own star, no day ends too low.
+    if STAR_FLAG in character["flags"] and character["happiness"] < STAR_HAPPINESS_MIN:
+        database.update_character({"happiness": STAR_HAPPINESS_MIN - character["happiness"]})
+        character = database.get_character()
 
     if character["health"] <= 0:
         if form_of(character).get("worn_out"):

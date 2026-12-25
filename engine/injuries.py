@@ -7,6 +7,7 @@ until a physio (or a lucky card) heals them with "-inj_any".
 import random
 
 from .data.constants import (
+    FLASK_FLAG,
     HEAL_ANY_INJURY_FLAG,
     HEALTH_LOSS_TO_RISK_INJURY,
     INJURY_CHANCES,
@@ -53,7 +54,8 @@ def resolve_injuries(
     """
     The injury changes a roll makes, ready to apply: "-inj_any" swapped
     for one injury the character has (or dropped, if they have none),
-    and maybe a new injury added after a bad failure that hurt.
+    and maybe a new injury added after a bad failure that hurt. The
+    flask's owner can be healed but never gets a new one.
     """
 
     owned = injuries_of(character)
@@ -67,5 +69,8 @@ def resolve_injuries(
 
         if free:
             result.append(random.choice(free))
+
+    if FLASK_FLAG in character.get("flags", []):
+        return [change for change in result if change.startswith("-")]
 
     return result

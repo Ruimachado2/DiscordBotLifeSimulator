@@ -27,6 +27,7 @@ from .data.constants import (
     GLOOM_TO_BE_DEPRESSED,
     HAPPINESS_FOR_GOOD_DAY,
     HAPPINESS_TO_ADD_GLOOM,
+    STAR_FLAG,
     STRESS_TO_ADD_MORE_GLOOM,
 )
 from .data.emojis import EMOJI
@@ -78,6 +79,11 @@ def next_gloom(character: Character) -> int:
     points = gloom_points(character)
 
     if points:
+        # Under their own star gloom builds half as fast: a one-point day
+        # only counts every other day, a two-point day counts as one.
+        if STAR_FLAG in character["flags"]:
+            points = (points + character["day"] % 2) // 2
+
         gloom += points
     elif is_depressed(character) and is_good_day(character):
         gloom -= GLOOM_LIFTED_ON_GOOD_DAY - (BUNNY_RELIEF_CUT if taunter() else 0)

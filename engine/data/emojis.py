@@ -116,6 +116,7 @@ class EMOJI:
     DEPRESSION_LIFTS: Final = "🌤️"
     HENCHPERSON: Final = "🫡"
     PHOENIX_AMULET: Final = "🐦‍🔥"
+    SECOND_THOUGHT: Final = "🌙"  # the Sad Moon's reroll of a natural 1
 
     # --- Shop and activities (/shop, /activity) ---
     SHOP: Final = "🛒"

@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-320 uses of 180 different emojis, 77 of them used in more than one place.
+321 uses of 180 different emojis, 78 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -64,6 +64,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📊 | 2 | EMOJI › EFFECTS (engine/data/emojis.py)<br>EMOJI › CHARACTER_STATUS (engine/data/emojis.py) |
 | 🤝 | 2 | EMOJI › STANDING (engine/data/emojis.py)<br>PORTRAITS › friend "your best friend" (engine/data/portraits.py) |
 | 🏛️ | 2 | EMOJI › STANDING_AFTER_MENU (engine/data/emojis.py)<br>EMOJI › HALL_OF_LIVES (engine/data/emojis.py) |
+| 🌙 | 2 | EMOJI › END_OF_DAY (engine/data/emojis.py)<br>EMOJI › SECOND_THOUGHT (engine/data/emojis.py) |
 | 🧾 | 2 | EMOJI › DAILY_LIFE (engine/data/emojis.py)<br>EMOJI › RENT (engine/data/emojis.py) |
 | 🎓 | 2 | EMOJI › ACADEMICS (engine/data/emojis.py)<br>EXPERIENCES › degree "Has a degree" (engine/data/experiences.py) |
 | 👪 | 2 | EMOJI › FAMILY (engine/data/emojis.py)<br>FEARS › family "Dreads family gatherings" (engine/data/wishes.py) |
@@ -215,7 +216,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🔁 | EMOJI › CURSE_BACKFIRE |  |  | ×2 |
 | 🏆 | EMOJI › ACHIEVEMENT |  |  | ×3 |
 | 🔮 | EMOJI › PREDICTION |  |  | ×5 |
-| 🌙 | EMOJI › END_OF_DAY |  |  |  |
+| 🌙 | EMOJI › END_OF_DAY |  |  | ×2 |
 | 🧾 | EMOJI › DAILY_LIFE |  |  | ×2 |
 | 🔮 | EMOJI › SPELLS |  |  | ×5 |
 | 🎂 | EMOJI › BIRTHDAY |  |  |  |
@@ -255,6 +256,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🌤️ | EMOJI › DEPRESSION_LIFTS |  |  |  |
 | 🫡 | EMOJI › HENCHPERSON |  |  |  |
 | 🐦‍🔥 | EMOJI › PHOENIX_AMULET |  |  |  |
+| 🌙 | EMOJI › SECOND_THOUGHT |  |  | ×2 |
 | 🛒 | EMOJI › SHOP |  |  | ×3 |
 | 🛍️ | EMOJI › BOUGHT |  |  |  |
 | 🏃 | EMOJI › ACTIVITY |  |  | ×2 |
