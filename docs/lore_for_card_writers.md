@@ -117,6 +117,14 @@ and a player-facing one in `lore.md`.
 - It never explains how a diary became a tree, and never moves from the garden
   (though it somehow reaches the town hall).
 
+## Gary the reporter
+
+- Always Gary, written "{reporter} the reporter". Cheerful, sleepless and
+  completely sure: the character is a lost royal heir and everything
+  (gnomes, the moon, flapjacks) is part of the cover-up.
+- His traps are daft (disguises, fake awards), never frightening. He is
+  never proved right.
+
 ## The aliens of Cherry Close
 
 - Polite, bureaucratic and customer-service cheerful: clipboards, surveys,

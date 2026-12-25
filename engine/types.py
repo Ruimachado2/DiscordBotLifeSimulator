@@ -187,6 +187,8 @@ class Option(TypedDict):
     """Fields changed on a failure."""
     critical_success_sets: NotRequired[Sets]
     """Extra fields changed on a natural 20 only (on top of "sets")."""
+    mild_success_sets: NotRequired[Sets]
+    """Extra fields changed on a mild success only (on top of "sets")."""
     high_failure_sets: NotRequired[Sets]
     """Extra fields changed on a plain failure only (on top of "failure_sets")."""
     critical_failure_sets: NotRequired[Sets]
