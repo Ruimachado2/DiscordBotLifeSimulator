@@ -29,6 +29,7 @@ EVENT = {
             "failure": "Your phone bill arrives with a charge for texting the year 2066. It's massive.",
             "critical_failure": "Future-you texts back: \"oh no. you already did\". That's all. That's all you ever get.",
             "checks": {"intelligence": 1},
+            "money_lost": {"failure": "-M"},
             "effects": {"intelligence": "+M", "happiness": "+S"},
         },
         {

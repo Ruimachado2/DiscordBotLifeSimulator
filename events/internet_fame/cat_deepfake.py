@@ -23,6 +23,7 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"social": "-S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Track down who's behind it",

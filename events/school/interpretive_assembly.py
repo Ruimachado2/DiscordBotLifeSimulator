@@ -24,6 +24,7 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M", "stress": "+S"},
             "failure_effects": {"social": "-M"},
             "sets": {"personality": {"outgoing": "+1"}},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Dance about lateness instead",

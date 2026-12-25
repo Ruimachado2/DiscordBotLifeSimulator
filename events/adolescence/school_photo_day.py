@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["teen"],
     "title": "School Photo Day",
     "description": (
-        "It's School Photo Day. Your mum has done your hair with a wet comb and a worrying look. A chap with a camera and a fake bookcase is calling you forward.\n\n"
+        "It's School Photo Day. Your mum has done your hair with a wet comb and a worrying look. The photographer is a goose, with a camera and a fake bookcase, and it is honking you forward.\n\n"
         "The photograph will be on the mantelpiece for the next thirty years. No pressure."
     ),
     "options": [
@@ -17,7 +17,7 @@ EVENT = {
             "mild_success": "A decent photo, with only one eyebrow higher than the other.",
             "mild_failure": "You blink at the wrong moment. You look like you've just heard something shocking.",
             "failure": "The flash catches you mid-sneeze, which becomes the family photo for ever.",
-            "critical_failure": "The photographer mixes you up with another child, and a stranger's face is on your mantelpiece for thirty years.",
+            "critical_failure": "The goose mixes you up with another child, and a stranger's face is on your mantelpiece for thirty years.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "social": "+S", "stress": "-S"},
         },
@@ -25,7 +25,7 @@ EVENT = {
             "label": "Pull a daring pose",
             "description": "Chin up. Eyes sideways. Be iconic.",
             "critical_success": "Your pose is so cool the photographer drops the camera. The picture is on the cover of the school prospectus for years.",
-            "success": "You look like a magazine model. Your friends cheer and the photographer asks if you're 'with an agency'.",
+            "success": "You look like a magazine model. Your friends cheer and the photographer honks what is clearly 'Are you with an agency?'.",
             "mild_success": "You look more or less cool, apart from the ear. The ear looks nervous.",
             "mild_failure": "You look like you're doing a bad impression of someone doing an impression.",
             "failure": "You pose so hard you pull a muscle in your neck. The picture shows a pupil in pain, but looking dramatic.",
@@ -59,6 +59,21 @@ EVENT = {
             "critical_failure": "You hide in the toilets and get locked in. You miss the photo, lunch and a PE lesson.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
+        },
+        {
+            "label": "Honk at the photographer",
+            "description": "Look a goose in the eye and say it first.",
+            "critical_success": "Your honk is flawless. The goose weeps, bows and takes the finest portrait this school has ever seen. The whole playground wants to know you.",
+            "success": "The goose is deeply impressed. It honks back, gives you the best light and lets you keep the fake bookcase for an afternoon.",
+            "mild_success": "The goose accepts your honk, though not your accent. The photo is good, if a little stern.",
+            "mild_failure": "You honk something rude by accident. The goose pecks your ankle and takes the picture mid-hop.",
+            "failure": "The goose takes it personally and chases you round the hall with the tripod. You are bitten in several places.",
+            "critical_failure": "Your honk is the gravest insult known to goosekind. The photographer honks once. Forty geese answer.",
+            "checks": {"social": 1, "stress": -1},
+            "difficulty": "hard",
+            "effects": {"social": "+L", "happiness": "+M"},
+            "failure_effects": {"health": "-L", "stress": "+S"},
+            "deadly": "Insulted a goose on School Photo Day",
         },
     ],
 }

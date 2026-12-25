@@ -49,6 +49,7 @@ EVENT = {
             "failure": "{partner} decides it's from your ex and sulks magnificently. Dinner is eaten in silence.",
             "critical_failure": "{partner} hires an actual private investigator. The investigator sends you both a bill and, worse, a Valentine.",
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-M", "stress": "+S"},
         },

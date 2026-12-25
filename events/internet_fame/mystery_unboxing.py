@@ -48,6 +48,7 @@ EVENT = {
             "mild_failure": "The post office won't take it. They've seen this box before.",
             "failure": "It comes back the next day with your name on it in bigger capitals.",
             "critical_failure": "The post office explodes slightly. Everyone's fine. It was the box.",
+            "money_lost": {"mild_success": "-S"},
             "effects": {"stress": "-S"},
         },
         {

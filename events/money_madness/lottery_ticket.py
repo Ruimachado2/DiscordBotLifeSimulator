@@ -149,6 +149,7 @@ EVENT = {
             "effects": {"stress": "-S"},
             "critical_success_effects": {"money": 500},
             "critical_failure_effects": {"stress": 30},
+            "critical_success_sets": {"flags": ["mood_smug"]},
         },
     ],
 }

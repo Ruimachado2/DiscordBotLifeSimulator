@@ -28,7 +28,7 @@ EVENT = {
             "label": "Invite Clive round for tea",
             "description": "Kill him with kindness.",
             "critical_success": "Clive turns out to be wonderful company. By the third pot you've planned a joint hedge exhibition, and Clive cries happy tears into a custard cream.",
-            "success": "Over biscuits, you discover Clive just wanted someone to admire his hedge work. You become best friends. He trims the topiary into a nicer version of you.",
+            "success": "Over biscuits, you discover Clive just wanted someone to admire his hedge work. You become good friends. He trims the topiary into a nicer version of you.",
             "mild_success": "Clive enjoys the tea and agrees to soften the topiary. Hedge you is still picking its nose, but now it's also holding a lovely bouquet.",
             "mild_failure": "Clive stays for six hours, talks only about mulch and leaves without apologising. The topiary stays exactly as it was.",
             "failure": "Clive accepts, eats every biscuit you own, and leaves without a word. The next morning the hedge you is also wearing a clown nose.",
@@ -46,6 +46,7 @@ EVENT = {
             "failure": "The committee is just Clive in four different hats. The motion is rejected, and you are fined for 'excessive complaining'.",
             "critical_failure": "The committee rules against you and orders a second topiary, of you losing the hearing. Clive volunteers to sculpt it personally.",
             "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"stress": "-M", "happiness": "+M"},
         },
         {

@@ -37,6 +37,7 @@ EVENT = {
             "critical_failure": "You trip on the dropped tongs mid-lunge and take down the whole bread aisle. You are banned from the supermarket, and possibly from bread.",
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
+            "money_lost": {"mild_failure": "-XS", "mild_success": "-XS"},
             "effects": {"happiness": "+M", "social": "+M", "stress": "+S"},
             "sets": {"partner": "dating", "flags": ["mood_in_love"]},
         },

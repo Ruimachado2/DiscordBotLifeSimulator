@@ -29,6 +29,7 @@ EVENT = {
             "failure": "He eats the beer mat to understand fruit better. You spend the evening reassuring the landlord.",
             "critical_failure": "He decides lemons are the enemy and challenges the bar's entire stock to a duel. You pay for the damage.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+M", "stress": "+XS"},
         },
         {

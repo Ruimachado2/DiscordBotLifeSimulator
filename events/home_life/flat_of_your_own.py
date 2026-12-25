@@ -69,6 +69,13 @@ EVENT = {
             "mild_failure": "Derek still hisses. You shower at the gym now.",
             "failure": "Derek bites your toe. Your flatmate takes Derek's side.",
             "critical_failure": "Derek has babies. Derek is apparently Doris. There are now nine lizards in the bath.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Derek"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "You and Derek are thick as thieves. He sits on your shoulder while you cook. The flatshare has never been happier.",
+                }
+            ],
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "social": "+XS"},
             "failure_effects": {"stress": "+S"},

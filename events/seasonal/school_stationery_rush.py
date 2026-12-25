@@ -49,6 +49,7 @@ EVENT = {
             "failure": "The chewed pen explodes in your pocket. You spend the first week of September with one blue leg.",
             "critical_failure": "The old pen leaks, then snaps, then somehow the ink gets in your hair. Everyone calls you 'the Smurf' until October.",
             "checks": {"stress": -1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
         },

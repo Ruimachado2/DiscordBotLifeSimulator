@@ -21,7 +21,15 @@ EVENT = {
             "failure": "Glorp has forgotten your name, then remembered it as 'Specimen' and used that all evening.",
             "critical_failure": "Glorp arrives early, in a ship the size of a house, and parks it on the neighbour's greenhouse. The tomatoes are gone, the street is awake and the whole road knows whose friend it is.",
             "critical_failure_sets": {"rep": {"neighbours": "-3"}},
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Glorp"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "Glorp arrives with a cake the size of a moon, the tea is perfect, and you two talk until sunrise. Some friendships are good across any number of stars.",
+                }
+            ],
             "checks": {"social": 1},
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"stress": "+M", "social": "-S"},
         },
@@ -48,6 +56,7 @@ EVENT = {
             "failure": "You get space-sick into Glorp's lap. It's the most Earth-ish thing that's happened there in years.",
             "critical_failure": "Glorp's ship hits the Moon roundabout going the wrong way. You get a ticket and a dent.",
             "checks": {"health": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+XL", "intelligence": "+S"},
             "failure_effects": {"health": "-L", "job_performance": "-M"},
             "deadly": "Went for a quick lap of the Moon with an old school friend",

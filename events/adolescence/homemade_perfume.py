@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Bottle it and wear it to school",
             "description": "Confidence is the main ingredient.",
-            "critical_success": "Half the year group asks what the scent is. You say 'Pond Roast' with a straight face and by Friday three shops want a bottle.",
+            "critical_success": "Half the year group asks what the scent is. You say 'Pond Roast' with a straight face and by Friday three shops want a bottle. You sell them the lot.",
             "success": "People do notice you, and a few say it is surprisingly nice. You keep a stern face and call it vintage.",
             "mild_success": "Nobody says anything, which you decide counts as approval.",
             "mild_failure": "A wasp follows you from Maths to Geography. You make a very quiet new friend in the sick bay.",
@@ -21,6 +21,7 @@ EVENT = {
             "critical_failure": "Every dog within a mile of the school gathers at the gates and howls. You are sent home for the sake of the dogs.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
+            "critical_success_effects": {"money": "+XL"},
         },
         {
             "label": "Add more mint sauce",
@@ -30,9 +31,10 @@ EVENT = {
             "mild_success": "It is slightly better, though the lamb is still very present.",
             "mild_failure": "It is now mostly mint sauce. You smell strongly of Sunday lunch.",
             "failure": "The bottle fizzes, the lid pops and the landing carpet smells of mint for a month.",
-            "critical_failure": "The bottle bursts in your bag. Your books are now mint scented and so is your reputation.",
+            "critical_failure": "The bottle bursts in your bag. Your books are now mint scented and so is your reputation. Nobody will sit within three desks of you.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "critical_failure_effects": {"social": "-M"},
         },
         {
             "label": "Sell it to your cousins",
@@ -52,11 +54,14 @@ EVENT = {
             "critical_success": "The drain gurgles, then somehow gives off a lovely smell. The whole street thinks the council has done something nice.",
             "success": "It's gone, the kitchen smells of normal things again and you feel lighter.",
             "mild_success": "Gone, though the sink is still faintly roasty.",
-            "mild_failure": "It gurgles back up in the bath that evening. The bath smells of Sunday.",
+            "mild_failure": "It gurgles back up in the bath that evening. The bath smells of Sunday, and the drain cleaner comes out of your money.",
             "failure": "The plumber asks why the pipes smell of lamb. You say it is a long story. It costs a fortune.",
-            "critical_failure": "The whole street's drains start to smell of roast dinner. Neighbours knock on doors with questions you don't want to answer.",
+            "critical_failure": "The whole street's drains start to smell of roast dinner. You pay for an emergency drain man, and across the road a curtain twitches. Someone wants to know who did this.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},
+            "failure_effects": {"stress": "+S", "happiness": "-XS", "money": "-M"},
+            # Meets the nosy neighbour, for neighbours/roast_drain_inquiry.py.
+            "critical_failure_sets": {"cast": {"neighbour": "+0"}},
         },
     ],
 }

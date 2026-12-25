@@ -55,6 +55,7 @@ EVENT = {
             "failure": "He coughs up a ball of ash and charges you for the wait.",
             "critical_failure": "He sneezes fire all over the sofa, with you on it. No briefcase appears.",
             "checks": {"health": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"health": "-M", "stress": "+M"},
         },

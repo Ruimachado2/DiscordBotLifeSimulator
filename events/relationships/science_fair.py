@@ -38,6 +38,7 @@ EVENT = {
             "critical_failure": "Their volcano erupts at 2am all over the kitchen ceiling. They hand in a photo of the stain instead. It is not well received.",
             "checks": {"stress": -1, "social": 1},
             "difficulty": "easy",
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "stress": "-S"},
         },
         {

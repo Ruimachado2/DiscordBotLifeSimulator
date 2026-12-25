@@ -6,7 +6,7 @@ own names for them when it starts, but the character only knows them
 once a card has introduced them.
 
 Cards use them with placeholders ({rival}, {neighbour}, {mentor}, {ex},
-{bunny}, {clown}, {hamster}, {tree})
+{bunny}, {clown}, {hamster}, {tree}, {reporter})
 and need a "cast" condition on that person:
     {"cast": {"rival": "unmet"}}          not met yet (an introduction)
     {"cast": {"rival": "met"}}            met (and not gone)
@@ -45,6 +45,10 @@ bring help.
 The talking tree ("tree") is only met when burying the gossiping diary
 goes terribly wrong. It grows from the diary and knows far too much
 poetry. Its cards are events/cast/tree_*.py.
+
+Gary the reporter ("reporter") stays behind when the diary reporters
+leave. He has a big conspiracy about the character and keeps trying to
+trick them into admitting it. His cards are events/cast/reporter_*.py.
 
 The ex is special: whenever a partner leaves, they become the ex (and
 already met, with a grudge of EX_STARTING_OPINION).
@@ -134,6 +138,14 @@ CAST: dict[str, CastRole] = {
             "Lady Willowby",
             "Reginald Ash",
         ],
+    },
+    # Met only when one reporter refuses to leave the lawn
+    # (events/adolescence/diary_reporters.py, "Admit it was a lie", mild
+    # success). Always Gary. Certain that the truth is being hidden.
+    "reporter": {
+        "title": "conspiracy reporter",
+        "emoji": "📰",
+        "names": ["Gary"],
     },
 }
 

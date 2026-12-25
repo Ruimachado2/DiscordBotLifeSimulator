@@ -34,6 +34,7 @@ EVENT = {
             "failure": "You drop Colin on the patio and he breaks into three pieces. The solicitor will have words.",
             "critical_failure": "Colin shatters, and a long-dead hornet's nest falls out. Nothing happens, but you feel terrible for weeks.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-XS", "failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "+XS"},
         },
         {

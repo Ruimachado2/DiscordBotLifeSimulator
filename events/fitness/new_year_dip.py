@@ -36,6 +36,7 @@ EVENT = {
             "failure": "You slip on seaweed and go fully under. You come up yelling words that make the Bobbles blush.",
             "critical_failure": "A seagull steals your towel while you're in. You walk home wet in December.",
             "checks": {"health": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
         },
@@ -60,6 +61,7 @@ EVENT = {
             "mild_failure": "The Bobbles knock on your door at dawn to collect you. You pretend you're not in.",
             "failure": "Your heating breaks while you're in bed. It's colder than the sea.",
             "critical_failure": "The Bobbles hold their after-swim breakfast in your front garden, very loudly, to make a point.",
+            "money_lost": {"failure": "-S"},
             "effects": {"stress": "-S", "health": "+XS"},
         },
         {

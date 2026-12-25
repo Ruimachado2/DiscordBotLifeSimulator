@@ -50,6 +50,7 @@ EVENT = {
             "failure": "The council fines you for running an unlicensed queue. You must queue to pay it.",
             "critical_failure": "The two queues collide and a terrible queue war begins. It's mentioned in the national news. You're named.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
         },

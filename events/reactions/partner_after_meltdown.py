@@ -48,6 +48,7 @@ EVENT = {
             "failure": "Pretending is exhausting. You're more wound up by evening than you were yesterday.",
             "critical_failure": "{partner} has printed out a photo of yesterday and stuck it to the fridge. 'Just in case you forget,' it says.",
             "checks": {"stress": -1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
         },

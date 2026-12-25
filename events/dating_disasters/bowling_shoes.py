@@ -37,6 +37,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
             "sets": {"partner": "dating"},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Ask to swap for a smaller pair",
@@ -60,6 +61,7 @@ EVENT = {
             "failure": "The claw machine eats a pocketful of coins and your date's patience too.",
             "critical_failure": "You lose every token in ten minutes. Your date uses theirs to win a plastic ring and gives it to a stranger instead.",
             "checks": {"happiness": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-XS"},
             "sets": {"partner": "dating"},
         },

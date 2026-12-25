@@ -21,6 +21,7 @@ EVENT = {
             "failure": "It spits the cheese back at you, molten. Your eyebrows will grow back. Probably.",
             "critical_failure": "The toastie maker rejects the cheese, slams shut on your sleeve and drags you round the kitchen until the fuse box gives up.",
             "checks": {"happiness": 1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-S"},
         },
         {

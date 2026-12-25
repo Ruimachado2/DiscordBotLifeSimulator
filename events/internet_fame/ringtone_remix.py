@@ -21,6 +21,7 @@ EVENT = {
             "failure": "You get an email from the actual phone company asking for fees. You did not write the ringtone.",
             "critical_failure": "Fifty copycats record themselves as the 'real' ringtone person. A comment thread decides you are the fake.",
             "checks": {"social": 1, "intelligence": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"happiness": "+L", "money": "+S"},
             "failure_effects": {"stress": "+S"},
         },

@@ -76,6 +76,7 @@ EVENT = {
             "failure": "You say sorry, but you start with 'to be fair', and it goes downhill. You get a cold shoulder and a warm sandwich.",
             "critical_failure": "You say sorry, and the microphone squeals. Every window on the street cracks. You're forgiven, but you'll never be forgotten.",
             "checks": {"social": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-L", "happiness": "+M"},
             "failure_effects": {"stress": "+S", "social": "-S"},
             "sets": {"flags": ["war_peace", *CLEAR], "rep": {"neighbours": "+3"}},

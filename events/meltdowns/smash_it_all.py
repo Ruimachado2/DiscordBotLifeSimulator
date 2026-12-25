@@ -51,6 +51,7 @@ EVENT = {
             "failure": "You hoover up an important letter, a sock and a hamster's worth of fluff. The hoover dies. So does your calm.",
             "critical_failure": "You hoover so angrily the hoover explodes in a cloud of dust. The house is dirtier than when you started.",
             "checks": {"stress": -1, "health": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
         },

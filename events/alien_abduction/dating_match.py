@@ -18,6 +18,7 @@ EVENT = {
             "failure": "They spend the whole evening scanning you with a little light. You go home feeling studied.",
             "critical_failure": "They eat the waiter. Only briefly. He's fine. The restaurant bans you both.",
             "checks": {"social": 1},
+            "money_lost": {"mild_failure": "-XS"},
             "effects": {"happiness": "+L", "social": "+M"},
             "sets": {"partner": "dating"},
         },
@@ -48,6 +49,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
+            "critical_failure_sets": {"flags": ["mood_paranoid"]},
         },
         {
             "label": "Unmatch politely",

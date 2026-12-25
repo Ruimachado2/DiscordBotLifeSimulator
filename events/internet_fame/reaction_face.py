@@ -48,6 +48,7 @@ EVENT = {
             "critical_failure": "Someone posts that you've vanished, and a hashtag demands to know where you are. Neighbours start knocking.",
             "checks": {"stress": -1},
             "difficulty": "easy",
+            "money_lost": {"failure": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
         },

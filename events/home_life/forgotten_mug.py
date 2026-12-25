@@ -34,6 +34,7 @@ EVENT = {
             "failure": "The bin bag splits and the mug's contents make a run for it.",
             "critical_failure": "You miss the bin and the mug smashes on the floor. Now there is mould and china everywhere.",
             "checks": {"stress": -1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S"},
         },

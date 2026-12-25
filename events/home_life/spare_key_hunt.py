@@ -21,6 +21,7 @@ EVENT = {
             "failure": "You knock the pot over and the plant lies on the doorstep like a small tragedy.",
             "critical_failure": "The pot cracks, soil goes everywhere and a passing cat adopts the mess as a bed.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
         },

@@ -60,6 +60,7 @@ EVENT = {
             "failure": "The kettle breaks, and you are the person who broke it.",
             "critical_failure": "You spill the tea on the planking contestants. Dave says it was fine. Dave is not fine.",
             "checks": {"social": 1},
+            "money_lost": {"failure": "-XS"},
             "effects": {"stress": "-S", "social": "+S"},
             "failure_effects": {"social": "-S"},
         },

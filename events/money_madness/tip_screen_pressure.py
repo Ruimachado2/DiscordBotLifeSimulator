@@ -57,6 +57,7 @@ EVENT = {
             "critical_failure": "The speech goes viral in the worst way: a bystander films it. You are now the Man Who Spoke About Tips.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+S", "stress": "+S"},
+            "critical_failure_sets": {"flags": ["mood_humiliated", "mood_viral"]},
         },
     ],
 }

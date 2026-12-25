@@ -21,6 +21,7 @@ EVENT = {
             "critical_failure": "You go for the key change, the boat lurches and you stumble backwards out of the bar door and over the railing.",
             "checks": {"happiness": 1, "health": 1},
             "difficulty": "hard",
+            "money_lost": {"failure": "-S"},
             "effects": {"social": "+L", "happiness": "+L"},
             "failure_effects": {"health": "-L"},
             "deadly": "Went overboard during the key change",

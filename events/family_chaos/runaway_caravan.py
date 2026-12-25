@@ -52,6 +52,7 @@ EVENT = {
             "critical_failure": "The caravan rolls straight into the town's carnival and gets a prize for 'best float'. It costs a fortune to get back.",
             "checks": {"happiness": 1},
             "difficulty": "easy",
+            "money_lost": {"mild_success": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"money": "-M"},
         },

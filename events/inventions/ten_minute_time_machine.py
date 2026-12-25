@@ -49,6 +49,7 @@ EVENT = {
             "critical_failure": "It sends you back to Tuesday, and you have to live through Tuesday again. It was a bad Tuesday.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
+            "money_lost": {"failure": "-S"},
             "effects": {"intelligence": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-M", "stress": "+M"},
             "critical_success_effects": {"money": 2000},

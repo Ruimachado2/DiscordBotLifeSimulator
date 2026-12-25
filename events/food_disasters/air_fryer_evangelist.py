@@ -33,6 +33,13 @@ EVENT = {
             "mild_failure": "They start with chips and drift to air-fried ice cream. You lose the thread.",
             "failure": "You try the recipe at home. The chips are rubbery and the kitchen smells of hot plastic.",
             "critical_failure": "The chips catch fire, politely. The fryer survives, but the fire brigade comes anyway.",
+            "critical_success_sets": {"flags": ["best_friend"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "Their chips are golden perfection and they give you the recipe. You have a new favourite tea, and you save a plate for {friend}.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
         },

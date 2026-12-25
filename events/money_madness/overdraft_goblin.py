@@ -22,6 +22,7 @@ EVENT = {
             "failure": "The goblin's budget says to sell your fridge. He's already arranged a buyer. It's his cousin.",
             "critical_failure": "The goblin's budget is mostly charges for his time. Your overdraft is now deeper and has a goblin in it.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"money": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+S"},
         },
@@ -34,7 +35,15 @@ EVENT = {
             "mild_failure": "The goblin takes your friendship as a sign of weakness and asks for the good biscuits.",
             "failure": "The goblin brings his family round to stay. All eleven of them.",
             "critical_failure": "The goblin moves in permanently and starts charging you rent on your own sofa.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Goblin"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "You and the goblin bond over a love of crosswords. He 'loses' your file at the bank. You're firm friends now.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+M", "stress": "-S"},
             "sets": {"gloom": "-1"},
         },

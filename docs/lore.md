@@ -100,6 +100,11 @@ Help him out and he doesn't forget it.
 It grew from a diary that was buried too deep. It recites poetry, has
 political ambitions and knows all your secrets.
 
+## Gary the reporter
+
+He came for one story and never left. He has a shed, a great deal of red
+string and no doubt at all that you are hiding something.
+
 ## The aliens
 
 Small, grey, polite and fond of a clipboard. They abduct people the way other

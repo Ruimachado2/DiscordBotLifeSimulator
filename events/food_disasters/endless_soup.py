@@ -22,6 +22,7 @@ EVENT = {
             "failure": "The soup spills into the street and the council fine you for 'unlicensed leeks'.",
             "critical_failure": "Neighbours come round, the soup engulfs their shoes, and you get a letter from the residents' association.",
             "checks": {"social": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"social": "+L", "happiness": "+M"},
             "sets": {"rep": {"neighbours": "+1"}},
         },

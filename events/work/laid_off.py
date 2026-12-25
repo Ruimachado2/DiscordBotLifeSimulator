@@ -23,6 +23,7 @@ EVENT = {
             "failure": "The goat wins. It also eats your contract.",
             "critical_failure": "The goat beats you, eats your laptop and is promoted to your manager's job. Bartleby personally escorts you out of the building.",
             "checks": {"intelligence": 1, "health": 1},
+            "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+M", "stress": "+M"},
             "failure_effects": {"happiness": "-M"},
             "failure_sets": {"income": 0},

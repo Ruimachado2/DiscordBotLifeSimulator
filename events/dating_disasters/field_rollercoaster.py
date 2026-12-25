@@ -28,6 +28,7 @@ EVENT = {
             "failure_effects": {"health": "-L", "stress": "+M"},
             "sets": {"partner": "dating"},
             "deadly": "Went round Farmer Gill's loop-the-loop and just kept going",
+            "critical_success_sets": {"flags": ["mood_in_love"]},
         },
         {
             "label": "Hold their hand in the back car",

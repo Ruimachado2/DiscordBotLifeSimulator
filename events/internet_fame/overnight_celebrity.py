@@ -47,6 +47,7 @@ EVENT = {
             "failure_effects": {"stress": "+M", "happiness": "-M"},
             "critical_success_effects": {"social": "=100", "money": 1000},
             "critical_failure_effects": {"social": "=0"},
+            "critical_success_sets": {"flags": ["mood_viral"]},
         },
         {
             "label": "Delete every app",

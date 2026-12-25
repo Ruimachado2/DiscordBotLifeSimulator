@@ -25,6 +25,7 @@ EVENT = {
             "failure": "Crumbles gets ambitious and attempts a soufflé. The smoke alarm goes off for an hour. Crumbles is fine. The ceiling is not.",
             "critical_failure": "Crumbles tries to toast a whole loaf at once and fires it through the window. It lands on the neighbour's car. They are not amused.",
             "checks": {"intelligence": 1},
+            "money_lost": {"failure": "-S"},
             "effects": {"health": "+S", "happiness": "+M"},
         },
         {
@@ -49,6 +50,7 @@ EVENT = {
             "failure": "Crumbles locks you out of your own house because you 'smelled suspicious'. You sleep in the shed while it guards the sofa.",
             "critical_failure": "Crumbles fires burning toast at the window cleaner, who falls off the ladder into the hedge. You pay for a new ladder and a big box of chocolates.",
             "checks": {"social": 1, "health": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "happiness": "+S"},
         },
         {

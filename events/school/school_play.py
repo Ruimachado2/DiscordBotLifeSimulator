@@ -24,6 +24,7 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M", "stress": "+M"},
             "failure_sets": {"personality": {"outgoing": "-1"}},
             "sets": {"personality": {"outgoing": "+1"}},
+            "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
             "label": "Join the stage crew",

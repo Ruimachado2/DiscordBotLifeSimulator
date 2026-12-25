@@ -23,6 +23,7 @@ EVENT = {
             "failure": "You eat the buffet and discover that your plate was a signing sheet. You are now on a mailing list for life.",
             "critical_failure": "You nod during the slides and Brad announces you've bought a week in March. Uncle Gordon cheers, and you do not.",
             "checks": {"health": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S", "social": "-S"},
         },
