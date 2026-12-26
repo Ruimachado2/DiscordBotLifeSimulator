@@ -43,6 +43,7 @@ EVENT = {
         {
             "label": "Move back in with your parents",
             "description": "Your old room is still there. So are the rules.",
+            "conditions": {"age": {"max": 64}},
             "critical_success": "Your parents have kept your room exactly as you left it, the fridge is full and nobody mentions the debt. No rent, and room to breathe.",
             "success": "You pack up and move back home. No rent while you get back on your feet, and a hot dinner every night.",
             "mild_success": "You move back home. No rent, but there's a curfew again and your mum has questions about your sleep schedule.",
@@ -66,8 +67,8 @@ EVENT = {
             "critical_failure": "You get the job and take so many shifts you nap in the stockroom, and you still come up short. The landlord sends a card saying 'nearly'.",
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"money": "+M", "health": "-S", "stress": "+L"},
-            "sets": {"income": 5},
-            "failure_sets": {"income": 5},
+            "sets": {"flags": ["has_job"], "income": 5},
+            "failure_sets": {"flags": ["has_job"], "income": 5},
         },
         {
             "label": "Sell your belongings",

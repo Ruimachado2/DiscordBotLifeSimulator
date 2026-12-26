@@ -26,6 +26,7 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "conditions": {"flags": ["-debt_relief_order"]},
             "sets": {"flags": ["debt_relief_order"]},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Agree a repayment plan",
@@ -49,7 +50,7 @@ EVENT = {
             "mild_failure": "You move back home and your old room is a craft studio now. No rent, at least, but you sleep under a loom.",
             "failure": "You move back home and it feels like failing. No rent, but you avoid your old friends for a while.",
             "critical_failure": "You move back home on the day of your little brother's engagement party. Every relative you have asks how the flat is going.",
-            "conditions": {"living": ["shared", "own_place"]},
+            "conditions": {"living": ["shared", "own_place"], "age": {"max": 64}},
             "checks": {"social": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S", "social": "-XS"},
@@ -68,6 +69,7 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "failure_sets": {"flags": ["wanted_bailiffs"]},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

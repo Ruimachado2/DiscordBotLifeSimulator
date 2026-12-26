@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "The bath bounces off the shed, loops the greenhouse and drops you in the water butt. Norman writes it up as a new event.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "health": "-S", "social": "+S"},
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Add a sail",

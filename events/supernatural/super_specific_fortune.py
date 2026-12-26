@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "You refuse, and the sandwich lands face down on your shoe. Seagulls follow you home and wait outside every morning.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M"},
+            "money_lost": {"mild_success": "-XS"},
         },
         {
             "label": "Ask Zelda for more details",

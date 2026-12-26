@@ -33,6 +33,7 @@ EVENT = {
             "difficulty": "easy",
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-M"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Rent him the spare room",
@@ -46,6 +47,7 @@ EVENT = {
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "sets": {"income": "+1"},
+            "money_gained": {"mild_failure": 5},
         },
         {
             "label": "Make him kippers",

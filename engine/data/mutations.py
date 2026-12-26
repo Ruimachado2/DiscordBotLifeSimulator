@@ -142,6 +142,7 @@ MUTATIONS: dict[str, Mutation] = {
             "checks": {"health": 1},
             "effects": {"happiness": "+L", "fitness": "+S"},
             "failure_effects": {"stress": "+M", "money": "-S"},
+            "money_gained": {"critical_success": "+XS"},
         },
     },
     "mut_back_eye": {
@@ -162,6 +163,7 @@ MUTATIONS: dict[str, Mutation] = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "stress": "-M"},
             "failure_effects": {"social": "-M"},
+            "money_gained": {"critical_success": 20},
         },
     },
     "mut_glowing": {
@@ -202,6 +204,7 @@ MUTATIONS: dict[str, Mutation] = {
             "checks": {"stress": -1},
             "effects": {"stress": "-L"},
             "failure_effects": {"social": "-M", "money": "-S"},
+            "money_lost": {"failure": "-XS", "mild_success": "-XS"},
         },
     },
     "mut_second_head": {

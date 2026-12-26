@@ -154,6 +154,7 @@ EVENT = {
             "effects": {"stress": "-M", "health": "+S", "happiness": "+S"},
             "critical_success_sets": {"experiences": ["master_baker"]},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
+            "money_lost": {"mild_failure": "-XS"},
         },
     ],
 }

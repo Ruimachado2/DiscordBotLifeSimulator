@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Parents' Race",
     "description": (
-        "It is sports day at the primary school, and the headteacher has announced a parents' race on a whim. You were only here for the cake.\n\n"
+        "It is sports day at the primary school, and the headteacher has announced a parents' race on a whim, and says any grown-up will do. You were only here for the cake.\n\n"
         "A man in proper running shoes is stretching next to you. He is doing lunges. He has a stopwatch."
     ),
     "options": [
@@ -41,7 +41,7 @@ EVENT = {
             "success": "He stumbles, you win, and he mutters about 'sportsmanship' for the rest of the afternoon.",
             "mild_success": "He wobbles but stays upright. You still beat him, mostly out of nerves.",
             "mild_failure": "You mean to trip him but trip yourself. He steps over you with a polite nod.",
-            "failure": "He stays up, you go down, and your own child shouts 'that's my mum or dad' at the top of their voice.",
+            "failure": "He stays up, you go down, and a child you have never seen before shouts 'that's not anybody's parent' at the top of their voice.",
             "critical_failure": "He falls, you fall, and the pair of you take out the finishing tape and the headteacher. You are both disqualified.",
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+M", "social": "-S"},

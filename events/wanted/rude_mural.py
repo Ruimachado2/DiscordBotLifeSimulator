@@ -37,6 +37,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Write a stern letter instead",

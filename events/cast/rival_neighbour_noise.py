@@ -24,6 +24,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M", "health": "-S"},
             "sets": {"cast": {"rival": "-1"}},
+            "money_lost": {"critical_failure": "-S", "failure": "-XS"},
         },
         {
             "label": "Learn a louder instrument",

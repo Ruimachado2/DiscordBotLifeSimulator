@@ -42,6 +42,7 @@ EVENT = {
             "critical_failure": "He asks you who wins the 1974 World Cup, places a big bet, and in 2026 you're now rich and also never existed.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
+            "money_gained": {"critical_failure": "+L", "critical_success": "+XL"},
         },
         {
             "label": "Pretend you've never met",

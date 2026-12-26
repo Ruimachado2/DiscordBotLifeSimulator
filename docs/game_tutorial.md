@@ -35,7 +35,7 @@ choices.
 19. [Mutations](#19-mutations)
 20. [The shop and activities](#20-the-shop-and-activities)
 21. [Forms: werewolves, vampires, frogs, zombies and the miniature](#21-forms-werewolves-vampires-frogs-zombies-and-the-miniature)
-22. [Away from home: Flumpania, Lintwold, Galactic Services and Thimbledown](#22-away-from-home-flumpania-lintwold-galactic-services-and-thimbledown)
+22. [Away from home: Flumpania, Lintwold, Galactic Services, Thimbledown and the mushrooms](#22-away-from-home-flumpania-lintwold-galactic-services-thimbledown-and-the-mushrooms)
 23. [When things collide: crossovers and reactions](#23-when-things-collide-crossovers-and-reactions)
 24. [Which events turn up](#24-which-events-turn-up)
 25. [Omens, seasons and crazy days](#25-omens-seasons-and-crazy-days)
@@ -281,6 +281,8 @@ Each option has **costs** and **rewards**.
   charged, fined or billed, or something of yours is broken or taken, you
   lose money on that result, from 5 to 50 (1.5 times that from age 25).
   It doesn't matter whether you could afford it.
+- **Tips, prizes and sales**: when the story of a result says you are
+  paid, tipped, refunded or find money, you get it on that result.
 - **Rewards** (the good bits) depend on the roll:
 
 | Result | Rewards |
@@ -364,6 +366,12 @@ and it still counts in job interviews and on pay (below). Job
 performance is there whenever the character has a job. Without a job you
 don't see it, cards can't change it and it doesn't count on rolls; a new
 job starts it again at 50.
+
+**Trouble at work only happens to people with jobs.** Money coming in
+isn't enough: a side business or a lodger pays, but isn't a job. Cards set at work
+only turn up if the character has one, and a story that brings in a boss
+tells it differently to someone without. Oversleeping, being shamed in
+front of colleagues and the like also costs **job performance**.
 
 Effects on cards come in sizes. For most stats: XS 3, S 5, M 7, L 10,
 XL 15, XXL 25. For money: XS 5, S 10, M 15, L 25, XL 50, XXL 100, and
@@ -551,6 +559,14 @@ of life:
 A whole life is roughly 430 days: about seven months at two polls a
 day. Each stage has its own events (school for teens, college for young
 adults, and so on).
+
+**University.** A young adult gets **The University Decision** while they
+have no job and no degree. College cards only turn up if they get in, and
+graduating ends student life and gives them a degree.
+
+**Cards fit the character.** Cards and choices that talk about a car,
+children, a pet, a partner or living with parents only turn up when that's
+true, or are worded so it doesn't matter.
 
 **Getting older**
 
@@ -771,6 +787,8 @@ brilliant speech, say, or turning soggy after falling in the pond.
 | Pumped | 2 days | +1 health rolls |
 | Paranoid | 3 days | −1 stress rolls; +1 stress a day |
 | Going viral | 3 days | +2 social rolls |
+| Golden | 3 days | +1 happiness and social rolls |
+| Wired | 2 days | +1 intelligence rolls, −1 health rolls; +2 stress a day |
 
 ### Moods that fuse
 
@@ -880,6 +898,7 @@ Some people keep coming back. Every life has its own:
 | 🌳 Talking tree | Sir Oakley, Madam Elmira, Old Rootsy... Only met when burying the gossiping diary goes terribly wrong (see below) |
 | 📰 Gary the reporter | Always Gary. Only met when he won't leave your lawn (see below) |
 | 🧪 Crazy scientist | Doctor Fizzwick, Professor Sprocket, Professor Zapp... Lives down the road (see below) |
+| 🧹 Witch | Agnes Nettle, Old Mother Gristle, Mad Mabel... Met in her parking space or on the allotment (see below) |
 
 They get their names when the life starts, but the character only
 knows them once an event has introduced them. After that they turn up
@@ -952,6 +971,31 @@ chance to be rid of him.
 **What the neighbours make of the reporters**: admitting the lie on a
 natural 1 costs 2 standing with the Neighbours. Playing the part gains 2
 on a natural 20 and loses 2 on a natural 1.
+
+**The witch**: the character meets her by parking in her space or by
+being challenged on the allotment. Upset her there and she may turn them
+into a frog. Afterwards she pops round to borrow newts, offers broom
+rides if she likes you (2 or more) and arrives with a list if she doesn't
+(−2 or worse).
+
+**Stealing her powers** 🐸: very rarely, you find the witch asleep. Read
+her spell book, borrow her wand or try on her hat, and a **natural 20**
+takes her powers for the rest of the life. From then on polls have an
+extra option: **turn someone into a frog**. It picks someone from the
+cast (whoever the event is about, if it's about one of them), or a
+passing stranger.
+
+| Result | What happens |
+|---|---|
+| Success | They're a frog. A cast member is gone for good |
+| Mild failure | The spell fizzles |
+| Plain failure | It bounces back: **you** are the frog |
+| Natural 1 | You're a frog **and** the witch gets her powers back |
+
+Using it costs a little social, win or lose. There's no frog option on
+no-vote nights, in `/shop` and `/activity`, while you're a frog or while
+you're away from home. Sooner or later the witch comes to ask for her
+magic back, and you can hand it over or try to keep it.
 
 **Best friends**: the character can have only one best friend at a time.
 Some events give one however well they go, and many others give one on a
@@ -1131,6 +1175,7 @@ kinds of event more likely.
 | The golden turnip | A natural 20 on the Flumpanian turnip-carving contest | +1 on happiness rolls |
 | Uncle Ron's caravan | A natural 20 on chasing the runaway caravan | −1 money and +1 happiness a day; travel mishaps a bit likelier |
 | Abduction loyalty card | A good review of the abduction | +1 on social rolls; alien events a bit likelier |
+| The Ever-Glowing Teapot | A natural 20 on making the alien a proper brew in The Tea Tasting | −1 stress every day; +1 on social rolls; alien events a bit likelier |
 | The forever-warm pebble | A natural 20 on keeping out of the exchange student Glorp's way | +1 on health rolls; cold-weather events (the power cut, being snowed in, icy pavements, the New Year dip, the frozen pond) each get an extra option that uses it |
 | Penelope's signed helmet | A natural 20 on helping the astronaut with her maths | +1 on intelligence rolls |
 | Chef Florian's apron | A natural 20 on cooking something incredible for the chef | +1 on happiness rolls; food disasters a bit likelier |
@@ -1335,7 +1380,7 @@ chance to make peace.
 
 ## 19. Mutations
 
-A few rare events mutate the character (most lives never meet one). Unlike [forms](#21-forms-werewolves-vampires-frogs-and-zombies),
+A few rare events mutate the character (most lives never meet one). Unlike [forms](#21-forms-werewolves-vampires-frogs-zombies-and-the-miniature),
 mutations **stack**: a character can have gills, a third arm and a
 second head all at once. Each works like a trait, with a good side and
 a bad side, and each brings its **own option**: on about half of polls,
@@ -1372,7 +1417,7 @@ day**.
 - `/activity`: vote on what to do: the gym (pay for a session, train
   with your membership, go for a run), look for a job (or ask for a
   raise, or hunt for a better one), a course (evening classes or the
-  library), a night out (a big one, or quiet drinks), a walk in the
+  library), a night out (18 and over: a big one, or quiet drinks), a walk in the
   woods to Grizelda's altar (see [The altar of Grizelda](#the-altar-of-grizelda-)),
   hiring a henchperson (see [Henchpeople](#henchpeople-)), or, while
   injured, seeing to an injury (see [Injuries](#injuries)), or, while
@@ -1428,7 +1473,7 @@ own events, and can usually be undone by the right event.
 | 🧑 Human | | | Perfectly ordinary |
 | 🐺 Werewolf | +1 stress | +2 on health rolls | On full moon nights nobody votes: the wolf decides |
 | 🧛 Vampire | −1 happiness | +2 on social rolls | Never ages or dies of old age; heals slowly (1 a day); vampire hunters get closer the longer it lasts |
-| 🐸 Frog | −1 social, −1 stress | | Lives in a pond: no wages, rent or spending, and only frog events happen. Can't get new mutations. Needs a kiss |
+| 🐸 Frog | −1 social, −1 stress | | Lives in a pond: no wages, rent or spending, and only frog events happen. Can't get new mutations. Needs a kiss. The [witch](#16-the-recurring-cast) is one way to end up here |
 | 🧟 Zombie | −1 health, −1 intelligence, −3 stress | +1 on health rolls | Never heals by itself; slowly falls apart. Can't get new mutations |
 | 🐜 Miniature | +1 stress | −2 on social rolls | Thimble-sized: no wages, rent or spending, and only miniature events happen |
 
@@ -1445,7 +1490,7 @@ Being two different creatures in one life earns **Shapeshifter**.
 
 ---
 
-## 22. Away from home: Flumpania, Lintwold, Galactic Services and Thimbledown
+## 22. Away from home: Flumpania, Lintwold, Galactic Services, Thimbledown and the mushrooms
 
 Most of a life happens at home, but a couple of rare events (a few lives in
 every ten) can whisk the character off somewhere else for a while. While they're away:
@@ -1453,7 +1498,7 @@ every ten) can whisk the character off somewhere else for a while. While they're
 - **Only that place's events happen.** Everything at home waits: no
   home events, no meltdowns, and `/shop` and `/activity` have nothing
   to offer. Follow-ups due at home may run out while you're gone
-  (except in Lintwold, where they wait for you).
+  (except in Lintwold and the mushroom dream, where they wait for you).
 - **The place works like a trait**, shown in the status: it changes
   some rolls and does something every night.
 - The status and the day's results say where the character is, and
@@ -1553,6 +1598,37 @@ use **buttons** as money.
 - After **3 days** the scientist comes looking. You can grow again and go
   home, go home still small, or hide and stay.
 
+### Away with the mushrooms 🍄
+
+Once in a life, a grown-up (18 or over) may come across **The Ring of
+Four Mushrooms** in the woods. The channel picks one to eat:
+
+| Mushroom | A good roll | A bad roll |
+|---|---|---|
+| Red with white spots | Fitter and healthier, and **Pumped** | Loses health. ☠️ A natural 1 kills |
+| Blue | Much cleverer, and **Inspired** | Stress, and **Paranoid** |
+| Yellow | Happier, less stressed, and **Golden** | Less sociable, and **Smells of fish** |
+| Purple | A little happier, and off into the dream | Stressed, and off into the dream anyway |
+
+The **purple** one always starts a trip, whatever the roll. It is one
+story told over the next polls: **Auntie Spore**, then either **Mr
+Teaspoon's ferry** (if that went well) or **the Court of Odd Socks** (if
+it didn't), then **the Duke of Elbows' wedding**, and at last **His
+Dampness, the Grand Cap**, who can send you home.
+
+- **It's all one afternoon**: no ageing, no wages, rent or family costs,
+  and follow-ups at home wait for you. Nobody welcomes you back, because
+  you never left.
+- Help from earlier in the dream pays off at the end: a good turn for Mr
+  Teaspoon, or a success at the wedding, each adds an **easy** choice
+  with the Grand Cap.
+- Every choice with the Grand Cap gets you home. A success also leaves a
+  **slightly open third eye**: +1 on intelligence rolls and more
+  supernatural events, for life.
+- If the story is ever lost (nobody votes for a week), **Adrift in the
+  Purple** turns up and any choice wakes you.
+- Meeting the Grand Cap earns **Tripped the Light Fantastic**.
+
 ---
 
 ## 23. When things collide: crossovers and reactions
@@ -1642,7 +1718,7 @@ an event at random from the ones that **can** happen:
   home or a past event (you can't get divorced if you're single).
 - **Form**: creature events only happen to that creature.
 - **Place**: away from home, only that place's events happen (see
-  [Away from home](#22-away-from-home-flumpania-lintwold-and-galactic-services)).
+  [Away from home](#22-away-from-home-flumpania-lintwold-galactic-services-thimbledown-and-the-mushrooms)).
 - **Season**: a few events only happen at a certain time of year.
 - **Once-only** events never come back.
 - An option is only offered if the character can take it (enough money,
@@ -1992,6 +2068,7 @@ need finding.
 | Galactic Diplomat | End the war between the street and the aliens in peace |
 | Last Exit | Find your way home from Galactic Services |
 | Small Hero | Stand up for Thimbledown against the wasps |
+| Tripped the Light Fantastic | Meet the Grand Cap and find the way back |
 
 ---
 

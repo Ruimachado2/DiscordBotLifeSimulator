@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_reply_all_lecturer",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Reply-All",
     "description": (
         "You have just written a long, honest email about Dr Pemberton's "

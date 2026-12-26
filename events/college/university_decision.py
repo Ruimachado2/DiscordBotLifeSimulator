@@ -3,10 +3,11 @@
 EVENT = {
     "id": "university",
     "stages": ["young_adult"],
+    "conditions": {"experiences": ["-degree"], "flags": ["-student", "-has_job"]},
+    "weight": 3,
     "title": "The University Decision",
     "description": (
-        "You've finished high school. Your future is uncertain. "
-        "It's time to decide what comes next."
+        "School is behind you. Your future is uncertain. It's time to decide what comes next."
     ),
     "options": [
         {
@@ -20,6 +21,7 @@ EVENT = {
             "critical_failure": "You send every application with your shopping list attached instead of your personal statement. Nobody writes back.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+L", "money": "-S", "stress": "+S"},
+            "sets": {"flags": ["student"]},
         },
         {
             "label": "Get a full-time job",
@@ -32,8 +34,8 @@ EVENT = {
             "critical_failure": "The only job you can find is standing outside a phone shop dressed as a giant phone. Your battery icon is always low.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "intelligence": "-XS"},
-            "sets": {"income": 7},
-            "failure_sets": {"income": 4},
+            "sets": {"flags": ["has_job"], "income": 7},
+            "failure_sets": {"flags": ["has_job"], "income": 4},
         },
         {
             "label": "Travel for a year",
@@ -56,7 +58,7 @@ EVENT = {
             "critical_success": "You discover pottery, astronomy and sailing, in that order, and somehow all three come together in your future plans.",
             "success": "You discover a passion that changes your plans.",
             "mild_success": "You discover a passion, but it's competitive yo-yo. Your plans change, a little.",
-            "mild_failure": "You try twelve hobbies in twelve months and stick with none of them. At least you can juggle now.",
+            "mild_failure": "You try twelve hobbies in twelve months and stick with none of them. At least your sourdough is coming on.",
             "failure": "You spend most of the year feeling directionless.",
             "critical_failure": "You spend the whole year on the sofa and leave it once, to answer the door to a parcel that wasn't yours.",
             "checks": {"happiness": 1},

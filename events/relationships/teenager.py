@@ -42,6 +42,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_lost": {"mild_success": "-XS"},
         },
         {
             "label": "Embarrass them on purpose",

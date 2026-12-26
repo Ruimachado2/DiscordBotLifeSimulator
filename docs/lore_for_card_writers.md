@@ -125,6 +125,18 @@ and a player-facing one in `lore.md`.
 - His traps are daft (disguises, fake awards), never frightening. He is
   never proved right.
 
+## The witch
+
+- Written `{witch}` (she/her), with a `"cast"` condition. One per life.
+- Proud, petty and practical: parking, newts, marrows, manners. Never
+  wicked, and her worst is turning people into frogs.
+- She only turns a human into a frog, so cards that can do it need
+  `"form": "human"`.
+- Once her powers are stolen (`witch_powers` flag) she has no magic: her
+  other cards need `"flags": ["-witch_powers"]`.
+- Only `cast_witch_grimoire` gives the powers, and only on a natural 20.
+  Keep it that rare. Never explain how magic moves from one person to another.
+
 ## The aliens of Cherry Close
 
 - Polite, bureaucratic and customer-service cheerful: clipboards, surveys,
@@ -159,6 +171,18 @@ and a player-facing one in `lore.md`.
 - Flumpania is bureaucratic and earnest: visas, forms and very particular
   customs. Lintwold is soft, dusty and dreamlike, and time stands still there.
 - Never explain how either one connects to home.
+
+## The toadstool dream
+
+- Never say whether it's a dream or a real place. Whoever set out the sign
+  by the mushroom ring is never seen.
+- Dream logic, played with good manners: a teaspoon ferryman (Mr Teaspoon,
+  proud and touchy), a mushroom aunt (Auntie Spore), a court of single
+  socks, the Duke of Elbows and the Grand Cap (ancient, damp, SPEAKS IN
+  CAPITALS). Silly and warm, never frightening or gory.
+- Only grown-ups meet the ring. Cards are in `events/mushrooms/` with
+  `"place": "toadstool_dream"`; no money changes hands and nothing costs
+  health, as the character is only lying in the woods.
 
 ## Galactic Services
 

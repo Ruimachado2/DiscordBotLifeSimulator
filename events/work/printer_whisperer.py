@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_printer_whisperer",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Printer Whisperer",
     "description": (
         "The office printer has jammed on page one of your forty-page report. It is flashing a small orange triangle and making a noise like a sad walrus.\n\n"

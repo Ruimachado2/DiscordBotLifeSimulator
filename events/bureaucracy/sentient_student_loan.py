@@ -10,7 +10,8 @@ EVENT = {
         "self-aware. He has brought a suitcase. He intends to follow you "
         "around 'until we're square', which by his own maths is never."
     ),
-    "stages": ["teen", "young_adult"],
+    "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "options": [
         {
             "label": "Pay Clive off a bit",
@@ -28,10 +29,10 @@ EVENT = {
         {
             "label": "Make friends with Clive",
             "description": "If he's here for decades, you might as well get along.",
-            "critical_success": "Clive becomes your best mate. He's great at quizzes and has an amazing memory for numbers. You win the pub quiz every week.",
-            "success": "Clive turns out to be good company. He helps with your maths homework, at a small fee.",
+            "critical_success": "Clive turns out to be brilliant company. He's great at quizzes and has an amazing memory for numbers. You win the pub quiz every week.",
+            "success": "Clive turns out to be good company. He helps with your coursework, at a small fee.",
             "mild_success": "You get along all right, though he insists on compounding the washing-up rota.",
-            "mild_failure": "Clive is a terrible flatmate. He leaves paperwork everywhere.",
+            "mild_failure": "Clive is a terrible lodger. He leaves paperwork everywhere.",
             "failure": "He tells all your friends exactly how much you owe. In detail. At your birthday party.",
             "critical_failure": "Clive gets a girlfriend, a mortgage statement called Sandra. They're very loud.",
             "checks": {"social": 1},
@@ -43,7 +44,7 @@ EVENT = {
             "label": "Feed him to the shredder",
             "description": "The nuclear option.",
             "critical_success": "Clive is shredded into confetti. The loan company loses all your records and sends a letter saying 'never mind'.",
-            "success": "Clive goes through the shredder screaming. You use the strips for the hamster's bedding.",
+            "success": "Clive goes through the shredder screaming. You use the strips for a neighbour's hamster bedding.",
             "mild_success": "He's shredded, but reassembles himself at night, slightly taped together.",
             "mild_failure": "Clive jams the shredder and threatens legal action through a mouthful of paper.",
             "failure": "The loan company sends Clive's big brother, Clive Senior, who has bailiffs.",
@@ -60,7 +61,7 @@ EVENT = {
             "success": "Clive sulks in the corner. You get on with your life.",
             "mild_success": "He mostly stays quiet, apart from the odd cough when you buy a coffee.",
             "mild_failure": "He follows you into the shower. He's soggy now, and furious.",
-            "failure": "He writes to your parents. Then your school. Then your favourite band.",
+            "failure": "He writes to your parents. Then your university. Then your favourite band.",
             "critical_failure": "He gets into your phone and sets your ringtone to a recording of interest being added.",
             "checks": {"stress": -1},
             "difficulty": "easy",

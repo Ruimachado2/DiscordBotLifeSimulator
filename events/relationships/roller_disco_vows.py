@@ -10,13 +10,13 @@ EVENT = {
         "Your parents are renewing their wedding vows. At a roller disco. "
         "In matching sequinned tracksuits.\n\n"
         "Your mum wants you to be 'best skater'. Your dad has hired a "
-        "smoke machine. Your whole school has somehow been invited."
+        "smoke machine. Everyone you know has somehow been invited."
     ),
     "options": [
         {
             "label": "Embrace it and skate",
             "description": "If you can't beat them, roll with them.",
-            "critical_success": "You skate like a dream and lead the whole school in a conga on wheels. You're the coolest person in your year by Monday.",
+            "critical_success": "You skate like a dream and lead the whole room in a conga on wheels. You're the coolest person in town by Monday.",
             "success": "You glide around the rink with your parents. It's surprisingly lovely. Your friends think it's brilliant.",
             "mild_success": "You stay upright most of the time. Your mum cries happy tears. Your mates only laugh a little.",
             "mild_failure": "You fall over during the first dance and take your dad's toupee with you.",

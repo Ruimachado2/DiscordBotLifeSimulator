@@ -5,7 +5,7 @@ EVENT = {
     "title": "Grizelda Hasn't Forgotten",
     "description": (
         "Your shoelaces untie themselves. All of them. At once. Your tea goes cold the "
-        "second you pour it. Every traffic light on the way to work turns red as you "
+        "second you pour it. Every traffic light on the way to town turns red as you "
         "reach it.\n\n"
         "Somewhere in the woods, a stone goddess with folded arms is having a lovely day."
     ),

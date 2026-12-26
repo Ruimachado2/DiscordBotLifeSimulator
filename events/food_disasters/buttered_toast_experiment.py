@@ -28,6 +28,7 @@ EVENT = {
             "critical_success": "A passing scientist spots your work and offers you a small grant, enough for several loaves and a nice jar of jam.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Leave the toast hovering",

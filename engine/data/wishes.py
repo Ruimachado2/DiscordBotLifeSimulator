@@ -241,7 +241,7 @@ FEARS: dict[str, Wish] = {
         "categories": ["work"],
         "came_true": failed_at("work"),
         "conquered": beat("work"),
-        "conditions": {"income": {"min": 1}},
+        "conditions": {"flags": ["has_job"]},
     },
     "neighbours": {
         "text": "Afraid of the neighbours",

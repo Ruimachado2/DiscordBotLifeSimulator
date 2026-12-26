@@ -40,6 +40,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+M", "social": "+S"},
             "critical_success_effects": {"money": 500},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Do a better trick than him",

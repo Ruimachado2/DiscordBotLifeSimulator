@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "The bed springs open, folds back and swallows you, cushions and all. The guest has to pull you out by the ankles.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"stress": "+S", "health": "-S", "social": "+XS"},
+            "money_gained": {"critical_success": 5},
         },
         {
             "label": "Read the instructions",

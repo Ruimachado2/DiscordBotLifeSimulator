@@ -59,6 +59,7 @@ EVENT = {
             "critical_failure": "Somebody films it. By teatime the video has a thousand views. The comments are mostly about the smell.",
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "-S"},
+            "money_lost": {"mild_failure": "-XS"},
         },
     ],
 }

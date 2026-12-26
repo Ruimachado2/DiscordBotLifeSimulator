@@ -476,6 +476,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "description": "Stand up for Thimbledown against the wasps",
         "check": lambda life: "thimbledown_hero" in life["character"]["flags"],
     },
+    {
+        "id": "light_fantastic",
+        "name": "Tripped the Light Fantastic",
+        "description": "Meet the Grand Cap and find the way back",
+        "check": lambda life: "met_the_grand_cap" in life["character"]["flags"],
+    },
 ]
 
 ACHIEVEMENTS_BY_ID = {a["id"]: a for a in ACHIEVEMENTS}
@@ -534,6 +540,7 @@ PROGRESS: dict[str, Callable[[dict[str, Any]], tuple[int, int]]] = {
 # until they're earned. Nudges for players, not spoilers.
 HINTS: dict[str, str] = {
     "small_hero": "Get to know the scientist down the road, and mind the ray",
+    "light_fantastic": "Four mushrooms in a ring. One of them hums",
     "master_thief": "Somebody's always got a ridiculous plan. Say yes to the next one",
     "councillor": "The council seat has been held by the same candidate for a very long time",
     "lord_of_the_manor": "Watch the post for a letter from a solicitor",

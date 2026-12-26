@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-M", "stress": "-M"},
             "failure_effects": {"stress": "+M", "social": "-XS"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Do chores and babysit instead",

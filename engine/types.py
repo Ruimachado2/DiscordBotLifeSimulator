@@ -179,8 +179,12 @@ class Option(TypedDict):
     """Extra effects on a natural 20 only."""
     critical_failure_effects: NotRequired[Effects]
     """Extra effects on a natural 1 only."""
-    money_lost: NotRequired[dict[str, str]]
+    money_lost: NotRequired[dict[str, str | int]]
     """A bill or breakage: money taken on the results named ("failure": "-S")."""
+    money_gained: NotRequired[dict[str, str | int]]
+    """A tip, prize or sale: money paid on the results named ("success": "+S")."""
+    performance_lost: NotRequired[dict[str, str]]
+    """Trouble at work: job performance lost on the results named, if they have a job."""
     sets: NotRequired[Sets]
     """Fields changed on a success."""
     failure_sets: NotRequired[Sets]
@@ -618,6 +622,8 @@ class Place(Trait):
     time_stands_still: NotRequired[bool]
     """No time passes at home: no ageing, no wages, rent or family costs, and
     follow-ups at home wait."""
+    in_their_head: NotRequired[bool]
+    """A dream or a vision: they never really left, so nobody welcomes them home."""
 
 
 class Mutation(Trait):

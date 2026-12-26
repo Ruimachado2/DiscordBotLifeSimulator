@@ -17,6 +17,7 @@ EVENT = {
             "critical_failure": "The goat arrives at the wrong house and eats a wedding cake that was not yours. You get the bill.",
             "checks": {"social": 1},
             "effects": {"money": "-M", "social": "+M", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Buy the bucket",

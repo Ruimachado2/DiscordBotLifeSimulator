@@ -3,7 +3,7 @@
 EVENT = {
     "id": "toxic_boss",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Boss From Hell",
     "description": (
         "Your boss takes credit for your work, emails you at midnight "
@@ -55,7 +55,7 @@ EVENT = {
             "label": "Quit on the spot",
             "description": "Walk out and don't look back.",
             "critical_success": "You walk out to a slow clap from your colleagues. Three recruiters call before you reach the car park.",
-            "success": "The feeling of freedom is incredible. You find a better job within weeks.",
+            "success": "The feeling of freedom is incredible. You're sure something better is coming.",
             "mild_success": "You walk out feeling free, then realise you've left your coat, your lunch and your phone charger behind. Worth it, mostly.",
             "mild_failure": "You walk out with your head high, but the job hunt is slow. You eat a lot of beans while you look.",
             "failure": "The job market is tough. Your savings drain faster than expected.",

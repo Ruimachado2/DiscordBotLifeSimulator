@@ -69,7 +69,7 @@ EVENT = {
             "mild_failure": "The removal van is booked by {rival}, who has your sofa 'lost'. You move anyway, without it.",
             "failure": "You move. The next day, {rival} moves in next door. 'What a coincidence,' they say.",
             "critical_failure": "You move into a new house, then discover {rival} is your new landlord.",
-            "conditions": {"money": {"min": 60}},
+            "conditions": {"money": {"min": 60}, "living": ["shared", "own_place"]},
             "checks": {"money": 1},
             "effects": {"stress": "-L", "money": "-L"},
             "failure_effects": {"stress": "+M"},

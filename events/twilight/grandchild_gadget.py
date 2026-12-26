@@ -1,12 +1,12 @@
-# The Gadget from the Grandchildren
+# The Gadget from Next Door
 
 EVENT = {
     "id": "twilight_grandchild_gadget",
     "stages": ["senior"],
     "weight": 1,
-    "title": "The Gadget from the Grandchildren",
+    "title": "The Gadget from Next Door",
     "description": (
-        "The grandchildren have bought you a smart speaker for your birthday. "
+        "The children next door have bought you a smart speaker for your birthday. "
         "It is a small, glowing tube and it keeps saying it didn't quite "
         "catch that.\n\n"
         '"Just ask it anything," they say, and leave very quickly for a '
@@ -29,25 +29,26 @@ EVENT = {
         {
             "label": "Shout at it until it works",
             "description": "It's how you fixed the old telly.",
-            "critical_success": "It is so startled by your tone that it works perfectly from then on. The family call you the speaker whisperer.",
+            "critical_success": "It is so startled by your tone that it works perfectly from then on. The whole street calls you the speaker whisperer.",
             "success": "After three shouts it plays your favourite tune. It sounds slightly nervous.",
             "mild_success": "It plays a tune, though not the one you asked for. You hum along.",
             "mild_failure": "It says it's sorry you feel that way and offers a breathing exercise.",
             "failure": "It begins a calming meditation for you at full volume.",
-            "critical_failure": "It calls the grandchildren to report an 'upset person'. They are back in ten minutes with worried faces.",
+            "critical_failure": "It calls next door to report an 'upset person'. The children are back in ten minutes with worried faces.",
             "checks": {"social": 1, "health": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
         },
         {
-            "label": "Ask the grandchildren to explain",
+            "label": "Ask the children to explain",
+            "key": "ask_the_grandchildren_to_explain",
             "description": "They love being useful.",
             "critical_success": "They spend a golden afternoon showing you everything. You learn a lot and it turns into a lovely day.",
             "success": "They show you how to play the radio and set a timer for the tea. You feel quite clever.",
             "mild_success": "They show you a few commands and then get distracted by the biscuits.",
             "mild_failure": "They explain it all very fast, using words you have to look up.",
             "failure": "They tap at it for a while, give up and tell you it's 'probably the Wi-Fi'.",
-            "critical_failure": "They teach you a command that sets off every alarm in the house. The dog is deeply hurt.",
+            "critical_failure": "They teach you a command that sets off every alarm in the house. A nearby dog is deeply hurt.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -58,12 +59,13 @@ EVENT = {
             "critical_success": "You put it in the drawer and forget about it. Months later it plays a surprise birthday song you can't remember asking for.",
             "success": "The drawer is quiet and so is the house. A good arrangement.",
             "mild_success": "It stays in the drawer, though you hear it mumble sometimes.",
-            "mild_failure": "The grandchildren spot an empty shelf and ask pointed questions.",
+            "mild_failure": "The children spot an empty shelf and ask pointed questions.",
             "failure": "It starts playing from the drawer at three in the morning and you have to get up.",
             "critical_failure": "It orders a surprise delivery from inside the drawer. A man arrives with a very large parcel.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

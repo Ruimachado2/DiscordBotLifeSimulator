@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Reply to the famous chef",

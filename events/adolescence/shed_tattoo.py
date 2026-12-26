@@ -47,6 +47,12 @@ EVENT = {
             "mild_failure": "It comes off on your bedsheets. Your mum thinks you've been bitten by something.",
             "failure": "Your art teacher sees it, gives you a C and tells every other teacher. Your whole report card takes the hit.",
             "critical_failure": "You use permanent marker by mistake. Your pigeon will be with you until spring.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["has_job"]},
+                    "failure": "Your old art teacher spots it at the bus stop, gives it a C and writes to everyone who ever gave you a certificate. Your qualifications take the hit.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S"},
@@ -59,7 +65,7 @@ EVENT = {
             "success": "You go home with clean, ordinary skin and a funny story.",
             "mild_success": "You leave, though Dez shouts 'You'll be back' and you have a feeling you might be.",
             "mild_failure": "Dez follows you halfway down the road, describing pigeons.",
-            "failure": "Everyone at school hears you bottled it. You become known as 'Pigeon'. Ironically.",
+            "failure": "Everyone you know hears you bottled it. You become known as 'Pigeon'. Ironically.",
             "critical_failure": "You trip over his garden gnome on the way out and get a gnome-shaped bruise, which is basically a tattoo.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "intelligence": "+XS"},

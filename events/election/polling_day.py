@@ -85,6 +85,7 @@ EVENT = {
             "failure_effects": {"happiness": "-M", "stress": "+L"},
             "sets": {"flags": ["elected_councillor"], "income": "+3", "rep": {"council": "+2"}},
             "deadly": "Run over by a parade float shaped like their own face",
+            "money_lost": {"mild_success": "-M"},
         },
         {
             "label": "Concede to the goat early",

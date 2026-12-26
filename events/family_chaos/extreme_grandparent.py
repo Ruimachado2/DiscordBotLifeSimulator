@@ -36,6 +36,7 @@ EVENT = {
             "critical_failure": "You trip over a cable on a lap of honour and unplug Nana mid-final. She loses, the crowd boos you by name, and the whistle company drops you by text.",
             "checks": {"social": 1, "health": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "money_gained": {"success": "+M"},
         },
         {
             "label": "Stage an intervention",

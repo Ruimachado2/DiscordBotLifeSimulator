@@ -36,6 +36,7 @@ EVENT = {
             "effects": {"stress": "-M", "money": "-L"},
             "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"council": "+1"}},
+            "money_lost": {"failure": "-L"},
         },
         {
             "label": "Hide behind the sofa",

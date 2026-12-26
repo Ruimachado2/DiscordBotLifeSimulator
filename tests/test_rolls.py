@@ -134,6 +134,14 @@ def test_money_lost_is_taken_on_its_own_result_only(character: Character) -> Non
     assert engine.money_cost(option, character) == 0
 
 
+def test_money_gained_is_paid_on_its_own_result_only(character: Character) -> None:
+    option = make_option(money_gained={"critical_success": "+S"})
+    triumph = engine.resolve_option(option, character, roll=20)
+
+    assert triumph["effects"]["money"] == engine.effect_amount("money", "+S", character)
+    assert "money" not in engine.resolve_option(option, character, roll=1)["effects"]
+
+
 def test_hard_options_are_harder_and_pay_more(character: Character) -> None:
     normal = engine.resolve_option(make_option(), character, roll=15)
     hard = engine.resolve_option(make_option(difficulty="hard"), character, roll=15)

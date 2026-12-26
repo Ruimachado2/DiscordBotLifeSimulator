@@ -65,6 +65,13 @@ EVENT = {
             "mild_failure": "You can't sleep for the humming. You lie there until dawn.",
             "failure": "They hum all night. You go to work with eyes like a raccoon.",
             "critical_failure": "They come back every night for a week. You start humming in your sleep.",
+            "performance_lost": {"failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "They hum all night. You get up with eyes like a raccoon.",
+                }
+            ],
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "health": "-XS"},

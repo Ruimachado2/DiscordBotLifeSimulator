@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The follow-up accidentally insults a bus company, which responds with a 40-line rhyming statement and a lawyer.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Give a quiet interview to a local paper",
@@ -45,6 +46,12 @@ EVENT = {
             "mild_failure": "The new route is longer and rainier. You miss the bus anyway and get recognised by a pigeon.",
             "failure": "You get lost on the new route and end up at a bus stop you have never seen, where a tiny crowd chants your poem.",
             "critical_failure": "Your absence is noted online and a hashtag asks #WhereIsTheBusPoet. You are accidentally in the news again.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "You discover a lovely route through a park and a bakery. You are calmer, fitter and totally forgotten by next week.",
+                }
+            ],
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+S", "stress": "-S"},
         },

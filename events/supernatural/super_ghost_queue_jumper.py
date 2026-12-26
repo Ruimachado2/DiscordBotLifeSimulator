@@ -30,6 +30,7 @@ EVENT = {
             "critical_failure": "The ghost takes the last stamp. There are no more stamps. You walk home in despair.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "+XS"},
+            "money_gained": {"critical_success": 20},
         },
         {
             "label": "Leave and come back later",
@@ -54,6 +55,7 @@ EVENT = {
             "critical_failure": "The ghost asks to come home with you. You say no. It follows you halfway before giving up.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "money_gained": {"critical_success": 10},
         },
     ],
 }

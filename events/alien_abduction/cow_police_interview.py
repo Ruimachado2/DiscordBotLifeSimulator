@@ -40,6 +40,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+L", "money": "-S"},
+            "critical_success_sets": {"pets": "+1"},
         },
         {
             "label": "Take them to see Daisy",

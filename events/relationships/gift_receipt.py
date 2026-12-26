@@ -51,6 +51,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
             "failure_effects": {"stress": "+S", "social": "-XS"},
+            "money_gained": {"mild_failure": "+XS"},
         },
         {
             "label": "Return the favour with a worse gift",

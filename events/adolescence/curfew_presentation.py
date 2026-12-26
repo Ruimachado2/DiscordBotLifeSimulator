@@ -3,6 +3,7 @@
 EVENT = {
     "id": "rebel_curfew_presentation",
     "stages": ["teen"],
+    "conditions": {"living": "parents"},
     "title": "The Curfew Presentation",
     "description": (
         "Your curfew is 9pm and your friends' are all 11. You have made a "
@@ -50,6 +51,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "money_lost": {"critical_failure": "-XS", "mild_failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Accept nine o'clock",

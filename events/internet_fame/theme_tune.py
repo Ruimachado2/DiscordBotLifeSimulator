@@ -20,6 +20,12 @@ EVENT = {
             "mild_failure": "You try a dramatic turn and trip over a kerb. It is, annoyingly, also in the next episode.",
             "failure": "You try a slow-motion walk and a bus honks at you. The honk is added to the theme.",
             "critical_failure": "You do a dramatic leap over a puddle and land in it. Episode three is a smash hit.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "You become the unofficial star of your own street. A real composer writes you a proper theme and the neighbours line up to see you leave the house.",
+                }
+            ],
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"stress": "+S"},

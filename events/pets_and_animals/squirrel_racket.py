@@ -61,7 +61,7 @@ EVENT = {
             "failure": "The squirrels start charging you for the hedge instead.",
             "critical_failure": "The squirrels take your feeder down for you and put it up in their tree, with a sign saying 'ours'.",
             "checks": {"stress": -1},
-            "money_lost": {"failure": "-XS", "mild_failure": "-XS"},
+            "money_lost": {"critical_failure": "-XS", "failure": "-XS", "mild_failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
     ],

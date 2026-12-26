@@ -35,6 +35,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "-XS", "stress": "-S"},
             "failure_effects": {"stress": "+M", "money": "-XS"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Run for it",

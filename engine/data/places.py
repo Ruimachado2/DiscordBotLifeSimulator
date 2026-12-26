@@ -20,6 +20,8 @@ happen every day.
         "time_stands_still": True,  # (optional) no time passes at home: no
                                     # ageing, wages, rent or family costs,
                                     # and follow-ups at home wait
+        "in_their_head": True,      # (optional) they never really left, so
+                                    # nobody welcomes them home
     }
 
 Cards send the character with "sets": {"place": "flumpania"} and bring
@@ -82,5 +84,15 @@ PLACES: dict[str, Place] = {
         "description": "A village in the long grass where buttons are money: +1 on fitness rolls",
         "checks": {"fitness": 1},
         "abroad": True,
+    },
+    # The toadstool dream (events/mushrooms/), from eating the purple
+    # mushroom. It's all one afternoon, so no time passes at home, and
+    # nobody reacts to them "coming home" as they never left.
+    "toadstool_dream": {
+        "name": "Away with the mushrooms",
+        "emoji": "🍄",
+        "description": "Flat on their back in the woods while their mind is somewhere purple",
+        "time_stands_still": True,
+        "in_their_head": True,
     },
 }

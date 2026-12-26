@@ -46,6 +46,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"cast": {"rival": "-1"}},
             "critical_success_sets": {"flags": ["-rival_landlord"]},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Refuse to pay a penny",
@@ -76,6 +77,7 @@ EVENT = {
             "effects": {"stress": "-L", "money": "-L"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-rival_landlord"]},
+            "money_gained": {"critical_success": "+M"},
         },
     ],
 }

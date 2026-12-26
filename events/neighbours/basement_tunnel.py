@@ -39,6 +39,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"money": "-S"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Turn it into a wine cellar",

@@ -56,7 +56,7 @@ DISASTERS: dict[str, Disaster] = {
             "the whole street",
         ],
         "daily": {"stress": 1, "health": -1, "money": -1},
-        "finale": "The whole street is under water. You row to work for a month, and the insurance company stops answering",
+        "finale": "The whole street is under water. You row to the shops for a month, and the insurance company stops answering",
         "finale_changes": {"money": -50, "health": -10, "stress": 10},
     },
     "snails": {

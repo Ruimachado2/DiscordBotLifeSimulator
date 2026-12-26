@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_face_scanner",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Face Scanner",
     "description": (
         "The office has installed a facial recognition door. It cheerfully recognises everyone but you, and keeps calling you 'Gerald from Accounts'.\n\n"

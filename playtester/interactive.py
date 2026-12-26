@@ -65,7 +65,7 @@ Commands
   draw            show today's event draw again (odds of each event)
 
   set <field> <v> change a field, e.g. "set money 5", "set age 40",
-                  "set income 8", "set living own_place",
+                  "set income 8", "set flags has_job", "set living own_place",
                   "set partner married", "set lovers 2", "set children 2",
                   "set pets 1", "set gloom 8" (8+ makes the character
                   depressed at the end of the day),

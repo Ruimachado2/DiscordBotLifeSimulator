@@ -18,6 +18,7 @@ from .past import past_problems
 from .personality import personality_of
 from .places import days_away
 from .types import Character, Conditions, Event, Option
+from .witch import frog_option
 
 
 def unmet_conditions(conditions: Conditions | None, character: Character) -> list[str]:
@@ -170,7 +171,7 @@ def fate_offered(event: Event, character: Character) -> bool:
 def available_options(event: Event, character: Character) -> list[Option]:
     """
     The options offered in the poll: the event's own options the
-    character can pick, sometimes a mutation's option (mutations.py) or
+    character can pick, the witch's frog option (witch.py), sometimes a mutation's option (mutations.py) or
     the demon's (demon.py),
     and sometimes "Let fate decide" at the end.
 
@@ -179,6 +180,12 @@ def available_options(event: Event, character: Character) -> list[Option]:
     """
 
     options = real_options(event, character)
+
+    # With the witch's stolen powers, somebody can always be made a frog.
+    hex_option = frog_option(event, character, len(options))
+
+    if hex_option and options:
+        options.append(hex_option)
 
     # A mutant sometimes gets one of their mutations' options too.
     mutant_options = mutation_option(event, character, len(options))

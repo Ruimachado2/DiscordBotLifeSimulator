@@ -15,6 +15,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The librarians](#the-librarians)
 - [The man in the bunny suit](#the-man-in-the-bunny-suit)
 - [The porcelain clown](#the-porcelain-clown)
+- [The witch](#the-witch)
 - [The ghost with a patch](#the-ghost-with-a-patch)
 - [Pib](#pib)
 - [Flumpania and Lintwold](#flumpania-and-lintwold)
@@ -107,6 +108,20 @@ political ambitions and knows all your secrets.
 He came for one story and never left. He has a shed, a great deal of red
 string and no doubt at all that you are hiding something.
 
+## The witch
+
+Every life has one, with a broomstick, a reserved parking space and very
+firm views about newts. She is not wicked, exactly. She just keeps a list.
+They say a witch's magic belongs to whoever can take it while she naps.
+Nobody who has tried will say much, except 'ribbit'.
+
+## The witch
+
+Every life has one, with a broomstick, a reserved parking space and very
+firm views about newts. She is not wicked, exactly. She just keeps a list.
+They say a witch's magic belongs to whoever can take it while she naps.
+Nobody who has tried will say much, except 'ribbit'.
+
 ## The aliens
 
 Small, grey, polite and fond of a clipboard. They abduct people the way other
@@ -137,6 +152,14 @@ Two places that aren't on any map you'd trust. You reach Flumpania by catching
 the wrong flight: it's a real country with visas, jobs and very particular
 customs. You reach Lintwold through the back of the wardrobe, and time stands
 still while you're there.
+
+## The ring of four mushrooms
+
+A red one, a blue one, a yellow one and a purple one, growing in a perfect
+circle with a handwritten sign. Nobody knows who writes the signs. The purple
+one hums, and those who eat it tend to meet an aunt they haven't got, a very
+formal teaspoon and somebody called the Grand Cap, then wake up with leaves in
+their hair and the same afternoon still going.
 
 ## Galactic Services
 
