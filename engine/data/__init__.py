@@ -26,6 +26,11 @@ with no rules in them.
     wishes.py        the wants and fears a character can have
     twilight.py      health scares in old age
     mishaps.py       freak mishaps: sudden silly deaths on any night
+    disasters.py     spreading disasters: fire, flood, snails and rumours
+    wanted.py        who can be hunting the character
+    demon.py         Pib the mischievous demon: his pranks and odds
+    henchperson.py   the hired help: names, loyalty and costs
+    items.py         shop items ranked, for when one is lost
     phoenix_amulet.py
                      the Phoenix Amulet, and how its owner comes back
     omens.py         omens: random ones and the dates that always have one
