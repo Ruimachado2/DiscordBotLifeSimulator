@@ -15,6 +15,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The librarians](#the-librarians)
 - [The man in the bunny suit](#the-man-in-the-bunny-suit)
 - [The porcelain clown](#the-porcelain-clown)
+- [The witch](#the-witch)
 - [The ghost with a patch](#the-ghost-with-a-patch)
 - [Pib](#pib)
 - [Flumpania and Lintwold](#flumpania-and-lintwold)
@@ -104,6 +105,20 @@ political ambitions and knows all your secrets.
 
 He came for one story and never left. He has a shed, a great deal of red
 string and no doubt at all that you are hiding something.
+
+## The witch
+
+Every life has one, with a broomstick, a reserved parking space and very
+firm views about newts. She is not wicked, exactly. She just keeps a list.
+They say a witch's magic belongs to whoever can take it while she naps.
+Nobody who has tried will say much, except 'ribbit'.
+
+## The witch
+
+Every life has one, with a broomstick, a reserved parking space and very
+firm views about newts. She is not wicked, exactly. She just keeps a list.
+They say a witch's magic belongs to whoever can take it while she naps.
+Nobody who has tried will say much, except 'ribbit'.
 
 ## The aliens
 

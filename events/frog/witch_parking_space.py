@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "frog_witch_parking",
-    "conditions": {"form": "human"},
+    "conditions": {"form": "human", "cast": {"witch": "unmet"}},
     "stages": ["young_adult", "adult", "senior"],
     "weight": 0.12,
     "once": True,
@@ -10,8 +10,9 @@ EVENT = {
     "description": (
         "You've just parked in the last space at the supermarket. As you "
         "get out, an old woman on a broomstick lands right next to you.\n\n"
-        "'That,' she says, pointing a gnarled finger, 'is MY space.' There "
-        "is a small sign that says 'RESERVED: WITCH'. You hadn't noticed it."
+        "'That,' she says, pointing a gnarled finger, 'is MY space. Ask anyone "
+        "about {witch}.' There is a small sign that says 'RESERVED: WITCH'. You "
+        "hadn't noticed it."
     ),
     "options": [
         {
@@ -26,7 +27,8 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "health": "+XS"},
-            "failure_sets": {"form": "frog"},
+            "sets": {"cast": {"witch": "+1"}},
+            "failure_sets": {"form": "frog", "cast": {"witch": "-1"}},
         },
         {
             "label": "Argue about the signage",
@@ -40,7 +42,8 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "money": "+M"},
-            "failure_sets": {"form": "frog"},
+            "sets": {"cast": {"witch": "+1"}},
+            "failure_sets": {"form": "frog", "cast": {"witch": "-1"}},
         },
         {
             "label": "Offer to carry her shopping",
@@ -53,7 +56,8 @@ EVENT = {
             "critical_failure": "You drop the whole bag. Toads escape, a potion explodes and you're turned into a frog, then popped in the shopping bag with the toads.",
             "checks": {"social": 1, "health": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_sets": {"form": "frog"},
+            "sets": {"cast": {"witch": "+1"}},
+            "failure_sets": {"form": "frog", "cast": {"witch": "-1"}},
         },
         {
             "label": "Drive off immediately",
@@ -68,6 +72,8 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"money": "-M", "happiness": "+S"},
+            "sets": {"cast": {"witch": "-1"}},
+            "failure_sets": {"cast": {"witch": "-1"}},
         },
     ],
 }

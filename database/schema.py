@@ -387,6 +387,18 @@ def initialize():
             )
         """)
 
+        # The witch's stolen powers (engine/witch.py): who the frog option
+        # was aimed at. A new table needs no new schema version.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS frog_targets (
+                game_id INTEGER,
+                day INTEGER,
+                event_id TEXT,
+                role TEXT,
+                PRIMARY KEY (game_id, day, event_id)
+            )
+        """)
+
         # The henchperson (engine/henchperson.py): their name and loyalty.
         # A new table needs no new schema version.
         db.execute("""
