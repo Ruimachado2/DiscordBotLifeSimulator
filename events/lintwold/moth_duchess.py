@@ -52,8 +52,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "She devours the jumper, finds the pinched button in the pocket, laughs like a rustling curtain and draws you the way out anyway.",
-                    "failure": "She eats the jumper, finds the stolen button, keeps it, and gives you nothing.",
+                    "success": "She devours the jumper, says she has heard about you and a certain button at the market, laughs like a rustling curtain and draws you the way out anyway.",
+                    "failure": "She eats the jumper, says she has heard about you and that button, and gives you nothing.",
                 }
             ],
         },

@@ -52,6 +52,20 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "travel_ferry_karaoke", "option": "sing_a_power_ballad"},
+                            {"event": "travel_ferry_karaoke", "option": "do_a_duet_with_the_host"},
+                            {"event": "travel_ferry_karaoke", "option": "sing_a_sea_shanty"},
+                        ]
+                    },
+                    "success": "After the night ferry, a bus is nothing. You give them the whole number, key change and all, and your date joins in.",
+                    "mild_success": "You sing the ferry song. The driver knows it, and has opinions.",
+                    "failure": "You try the ferry song. The driver was on that ferry. He stops the bus.",
+                }
+            ],
         },
         {
             "label": "Hop off and walk",

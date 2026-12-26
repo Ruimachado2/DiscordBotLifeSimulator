@@ -38,6 +38,21 @@ EVENT = {
             "mild_failure": "{clown} reads the treaty, laughs, and uses it to make a new hat.",
             "failure": "{clown} adds a clause in the small print that gives it your car. You signed it before you noticed.",
             "critical_failure": "You signed the treaty. You did not read the treaty. You now legally have to wear a red nose on Tuesdays.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_clown_birthday",
+                                "option": "throw_it_a_proper_party",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You remind {clown} about the jelly and the very small cake. It goes quiet, takes off the crown, and settles for one hat a month.",
+                    "failure": "You mention the party. 'One party,' says {clown}, 'in two hundred years,' and adds your car to the small print.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-M", "happiness": "+M"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},

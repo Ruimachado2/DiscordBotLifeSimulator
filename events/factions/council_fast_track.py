@@ -33,6 +33,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "stress": "-S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_parking_fine_appeal"}]},
+                    "success": "It's the parking fine you once fought. The Gold Card wipes it out and a small refund arrives too.",
+                    "failure": "It's that parking fine again. Asking about it wakes it up, and it doubles.",
+                },
+            ],
         },
         {
             "label": "Volunteer for a council committee",

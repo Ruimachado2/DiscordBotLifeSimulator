@@ -53,6 +53,13 @@ EVENT = {
         },
         {
             "label": "Just enjoy the day",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_show_rosette"]},
+                    "success": "You've already got a rosette at home. {pet} makes a dozen friends and you eat a lot of cake.",
+                    "failure": "Duchess wins it back and spends forty minutes mentioning your rosette.",
+                }
+            ],
             "description": "It's about the taking part.",
             "critical_success": "{pet} wins 'Friendliest Entrant', you win the raffle and the cake stall gives you leftovers for a week. The best day out in years.",
             "success": "You don't win, but {pet} makes a dozen friends and you eat a lot of cake. A lovely day.",
@@ -63,6 +70,22 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
+        },
+        {
+            "label": "Enter Tripod",
+            "description": "Three legs, all heart.",
+            "conditions": {
+                "happened": [{"event": "pet_rescue_centre", "option": "adopt_the_wobbly_dog"}]
+            },
+            "critical_success": "Tripod falls over twice, gets up twice and brings the whole tent to its feet. Best in Show, and Duchess's owner claps.",
+            "success": "Tripod wins the judges, the crowd and a year's supply of food.",
+            "mild_success": "Tripod takes a ribbon for Most Determined and eats it.",
+            "mild_failure": "Tripod spots the postman in the crowd. The judging is abandoned.",
+            "failure": "Tripod wees on the judging table with tremendous balance.",
+            "critical_failure": "Tripod and Duchess elope through the cake tent. You are banned.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+L", "social": "+M"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

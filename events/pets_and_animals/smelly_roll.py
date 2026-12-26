@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Bath time, right now",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "pet_bath_day"}]},
+                    "success": "You've done bath day before. Sausage, towel, door shut. {pet} sulks in a towel but is clean.",
+                    "failure": "{pet} has also done bath day before, and has a plan. You are now the wettest member of the household.",
+                }
+            ],
             "description": "In the garden, with a hose and courage.",
             "critical_success": "{pet} is bathed in record time, smells of lavender and sits in front of the mirror looking at themselves. The street applauds.",
             "success": "You scrub away the worst of it. {pet} sulks in a towel but is clean, and so are you, mostly.",

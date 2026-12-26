@@ -22,6 +22,13 @@ EVENT = {
             "money_lost": {"critical_failure": "-XS", "failure": "-S"},
             "effects": {"money": "+M", "stress": "+XS"},
             "failure_effects": {"health": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_coin_jar_investor"}]},
+                    "success": "The coin jar coaches you from your bag. Three hours later you have a solid pile, and it takes a management fee.",
+                    "failure": "The coin jar shouts advice from your bag. The crowbar slips and a penny pings off a window.",
+                }
+            ],
         },
         {
             "label": "Persuade the manager",

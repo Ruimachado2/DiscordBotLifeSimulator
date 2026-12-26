@@ -11,6 +11,15 @@ EVENT = {
     "options": [
         {
             "label": "Build them a proper hotel",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "pet_badger_tenant", "option": "sign_the_agreement"}]
+                    },
+                    "success": "The badger in the shed looks over your plans and suggests a porch. The hedgehogs leave glowing reviews.",
+                    "failure": "You build it next to the badger. The hedgehogs send back a very curt note.",
+                }
+            ],
             "description": "Bricks, straw, a nice little sign.",
             "critical_success": "Your hedgehog hotel gets five stars from the whole garden and a feature in the local newsletter. The staff of one hedgehog is delighted.",
             "success": "The hotel is a success. The hedgehogs leave glowing reviews, in the form of snoring.",
@@ -23,6 +32,13 @@ EVENT = {
         },
         {
             "label": "Leave them a snack",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["hedgehog_friends"]},
+                    "success": "The hedgehogs, your old hotel guests, have been expecting you. A nod, one professional to another.",
+                    "failure": "After the hotel, they expected better than this. The soggy snack is taken as a gesture of disrespect.",
+                }
+            ],
             "description": "Strictly the right kind. No milk.",
             "critical_success": "You leave a perfect plate of cat food. The hedgehogs gather and leave a neat pile of leaves in thanks. It's a wonderful moment.",
             "success": "You leave a snack and they approve. A hedgehog nods at you, as one professional to another.",

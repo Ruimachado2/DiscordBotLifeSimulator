@@ -51,6 +51,13 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"cult": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wanted_sacred_llama"}]},
+                    "success": "A good flapjack. The man watches you closely. 'Bartholomew speaks of you,' he says, and you leave a bit quickly.",
+                    "failure": "'Are you the llama person?' he shouts after you. The raisins watch too.",
+                },
+            ],
         },
         {
             "label": "Report them to the council",

@@ -27,6 +27,13 @@ EVENT = {
         },
         {
             "label": "Introduce him to your friends",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} pours an extra drink for the empty chair without being asked. It's oddly lovely.",
+                    "failure": "{friend} leads the gentle intervention. Captain Wobbles asks who the new favourite is.",
+                }
+            ],
             "description": "Maybe they can see him if they squint.",
             "critical_success": "Your friends play along so well that Captain Wobbles becomes part of the group. He's the funniest one, somehow.",
             "success": "Your mates are confused but warm. They pour an extra drink for the empty chair. It's oddly lovely.",

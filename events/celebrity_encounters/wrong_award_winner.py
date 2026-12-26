@@ -50,7 +50,7 @@ EVENT = {
                 },
                 {
                     "conditions": {"flags": ["heist_caught"]},
-                    "success": "Second time lucky. No duck pond, no whistle, no deckchair. It looks magnificent on your mantelpiece.",
+                    "success": "Second time lucky. No alarm, no whistle, no deckchair. It looks magnificent on your mantelpiece.",
                     "failure": "Security look you up. 'Marrow,' one says to the other, and they both tackle you.",
                 },
             ],

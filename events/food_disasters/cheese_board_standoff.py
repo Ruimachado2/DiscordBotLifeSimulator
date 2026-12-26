@@ -40,6 +40,13 @@ EVENT = {
             "critical_success": "The split is so perfect that onlookers applaud. A cheese-lover at the party offers you a job as a judge at the county fair.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "college_cheese_society_treasurer"}]},
+                    "success": "You cut it with a treasurer's eye, to the penny. The man in corduroy salutes the Cheddar Appreciation Society.",
+                    "failure": "A former cheese treasurer, and you cut it in three. Somewhere, Gary feels a disturbance.",
+                },
+            ],
         },
         {
             "label": "Distract the stranger and take it",

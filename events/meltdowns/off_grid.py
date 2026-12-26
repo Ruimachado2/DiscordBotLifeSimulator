@@ -38,6 +38,13 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"stress": "-L", "fitness": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "You shout everything into the wind. When you've done, {partner} is at the bottom with the car and a flask.",
+                    "failure": "You roll back down, shouting. {partner}, who followed the bus, watches all of it.",
+                }
+            ],
         },
         {
             "label": "Turn your phone back on",
@@ -51,6 +58,14 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-M", "social": "+M"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} has rung eleven times. They talk you down gently and stay on the line until the bus comes.",
+                    "mild_success": "{friend}'s messages are waiting, mostly pictures of their lunch. It's enough to get you home.",
+                    "failure": "One message from {friend} loads, 'where are y', and then the battery dies.",
+                }
+            ],
         },
         {
             "label": "Get straight back on the bus",
@@ -64,6 +79,20 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M", "money": "-S"},
+        },
+        {
+            "label": "Turn up on your old mentor's doorstep",
+            "description": "They did say any time.",
+            "critical_failure": "Your mentor has moved. The new people let you shout in their garden for a while, then ring someone.",
+            "failure": "Your mentor is out. You wait on the step in the drizzle and get worse.",
+            "mild_failure": "Your mentor listens, then talks about their knees for an hour. You're calmer, out of boredom.",
+            "mild_success": "Your mentor makes you toast and doesn't ask anything. It helps.",
+            "success": "Your mentor says they did exactly this once, further up the same hill. You go home lighter.",
+            "critical_success": "Your mentor tells you the one thing they never told anyone, and suddenly your whole week looks small and fixable.",
+            "conditions": {"cast": {"mentor": "met"}},
+            "checks": {"social": 1},
+            "effects": {"stress": "-L", "intelligence": "+XS"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

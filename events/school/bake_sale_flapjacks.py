@@ -22,6 +22,14 @@ EVENT = {
             "critical_failure": "The syrup sets like concrete. The tin has to be returned to the kitchen by a team of teachers.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rebel_homemade_perfume"}]},
+                    "success": "You've learned a lot since the perfume. No petals, no mint sauce. They sell out in ten minutes.",
+                    "mild_success": "They're good, with just a faint hint of the bucket you once made scent in.",
+                    "failure": "You use the bowl from the homemade perfume. The flapjacks taste of roast dinner and pond.",
+                }
+            ],
         },
         {
             "label": "Buy a packet and decant it",

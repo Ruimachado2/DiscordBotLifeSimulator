@@ -46,8 +46,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The fluff comes with a familiar shiny button. 'A fellow professional!' The bandits tip their hats and let you go.",
-                    "failure": "They recognise the pinched button and take it, your fluff, your coins and your dignity.",
+                    "success": "'We heard about the button,' says the biggest, with real respect. 'A fellow professional!' They tip their hats and let you go.",
+                    "failure": "'You're the button pincher,' they say. They take your fluff, your coins and your dignity, to be fair to the market.",
                 }
             ],
         },

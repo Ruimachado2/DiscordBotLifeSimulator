@@ -14,7 +14,7 @@ EVENT = {
         {
             "event": "sport_mistaken_athlete",
             "option": "sign_the_contract_quickly",
-            "outcome": "any",
+            "outcome": "win",
             "in_days": [8, 25],
         },
         {

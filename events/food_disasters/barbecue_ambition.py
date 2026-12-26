@@ -38,6 +38,13 @@ EVENT = {
             "critical_failure": "The barbecue sulks so hard it rusts on the spot. Your guests leave early to get chips.",
             "checks": {"stress": -1},
             "effects": {"social": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["toaster_grudge"]},
+                    "success": "A nice, normal barbecue, though you keep the toaster indoors so it can't give it ideas.",
+                    "failure": "The toaster has been talking to the barbecue through the kitchen window. Every sausage is charcoal.",
+                },
+            ],
         },
         {
             "label": "Order pizza instead",

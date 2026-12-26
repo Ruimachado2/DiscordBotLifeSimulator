@@ -69,6 +69,13 @@ EVENT = {
             "mild_failure": "You're on hold for a long time. {bunny} hums along to the hold music. He knows all the words. It has no words.",
             "failure": "You get through, but can't find the words. {bunny} finds plenty of words, and says them all in your ear.",
             "critical_failure": "The line goes dead, and the next voice on it is {bunny}'s. 'Hello, you're through to me,' he says. 'You're always through to me.'",
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} wakes, puts the kettle on and holds your hand while you ring. {bunny} can't get a word in, and leaves.",
+                    "failure": "You ring, but can't find the words, and don't want to wake {partner}. {bunny} finds plenty of words for you.",
+                }
+            ],
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},

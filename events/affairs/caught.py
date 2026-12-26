@@ -28,7 +28,7 @@ EVENT = {
             "critical_failure": "Your phone buzzes mid-denial: 'Miss you already 😘'. {partner} leaves, and takes the kettle.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "affair_caught"}]},
+                    "conditions": {"flags": ["partner_forgave"]},
                     "critical_success": "'Not again,' says {partner}. You produce such a complete and innocent explanation that they apologise for still thinking about last time.",
                     "success": "You've been in this kitchen before, and you've had practice. {partner} believes you, just. You change {lover}'s name in your phone to 'Plumber'.",
                     "mild_failure": "'That's what you said last time,' says {partner}, and leaves you that night.",

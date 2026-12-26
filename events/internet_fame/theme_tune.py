@@ -23,6 +23,13 @@ EVENT = {
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "fame_bus_stop_poet"}]},
+                    "success": "The Bus Stop Poet now has a soundtrack. You recite a line in slow motion, sunglasses on, and the whole queue applauds.",
+                    "failure": "You try a slow-motion rhyme. The number 14 honks, turns up on time and ruins the poem and the walk.",
+                },
+            ],
         },
         {
             "label": "Find the composer",

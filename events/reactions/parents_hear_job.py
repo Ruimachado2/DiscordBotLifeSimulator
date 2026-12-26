@@ -51,6 +51,13 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_get_rich_scheme"}]},
+                    "success": "Your parents have heard of your earlier ventures, and are impressed that this one has a plan. They agree to help a bit.",
+                    "failure": "Your mum fetches the glitter-pen business card. Your dad adds a tab: 'Business (No, Again)'.",
+                }
+            ],
         },
     ],
 }

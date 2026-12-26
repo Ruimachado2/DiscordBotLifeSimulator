@@ -40,6 +40,13 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_nans_costume"]},
+                    "success": "Nan's knitted costume is the hit of the regatta. The bucket fills up with money.",
+                    "failure": "Wool, it turns out, soaks up most of a river. The tub tips over at the start.",
+                },
+            ],
         },
         {
             "label": "Sponsor a team instead",
@@ -66,6 +73,20 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Steer it like you passed your test",
+            "description": "Mirror, signal, paddle.",
+            "conditions": {"experiences": ["driving"]},
+            "critical_success": "You take the racing line, indicate, and win by three lengths. The local paper calls you a natural.",
+            "success": "Smooth steering, no weir, first tub home.",
+            "mild_success": "You stall, somehow, but finish second.",
+            "mild_failure": "You look for the handbrake at the crucial moment.",
+            "failure": "You reverse into the umpire.",
+            "critical_failure": "Your examiner was right about your spatial awareness. Over you go.",
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"health": "-S"},
+            "checks": {"intelligence": 1},
         },
     ],
 }

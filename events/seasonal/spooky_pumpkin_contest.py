@@ -51,6 +51,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"social": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"rival": "met"}},
+                    "success": "The judge is so charmed that {rival}'s pumpkin isn't even looked at. Best part of the whole October.",
+                    "failure": "{rival} points out, loudly, that your melting potato is meant to be the judge.",
+                }
+            ],
         },
         {
             "label": "Make pumpkin soup instead",
@@ -64,6 +71,35 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "effects": {"health": "+S", "stress": "-M"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_kitchen"]},
+                    "success": "In your fancy kitchen it practically makes itself. Friends queue round the island. Bliss.",
+                    "failure": "The soup boils over your fancy kitchen. The drawer that closes itself closes on some.",
+                }
+            ],
+        },
+        {
+            "label": "Use the witch's growing words",
+            "description": "Lesson one still counts.",
+            "critical_success": "You mutter to it in Latin and by Saturday it needs a tractor. First prize, and a chutney arrives from plot 14 with no note.",
+            "success": "It swells nicely overnight and wins by a clear yard.",
+            "mild_success": "It grows, lopsidedly, and gets a highly commended.",
+            "mild_failure": "It hums during the judging.",
+            "failure": "It grows legs and leaves before the judges arrive.",
+            "critical_failure": "Every pumpkin in the hall starts growing. There's no hall now.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "super_allotment_witch",
+                        "option": "become_her_apprentice",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+L", "money": "+S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

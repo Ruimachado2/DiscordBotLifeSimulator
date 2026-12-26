@@ -14,6 +14,21 @@ EVENT = {
     "options": [
         {
             "label": "Pick an actual book",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "friend_lent_book",
+                                "option": "read_it_start_to_end_notes_and_all",
+                            }
+                        ]
+                    },
+                    "success": "You bring the novel with your friend's notes in the margins. Nobody reads the book, but everybody reads the notes aloud. A record night and the good biscuits.",
+                    "failure": "You bring the novel with the notes in the margins. The group finds the one about them on page 112.",
+                    "critical_success": "The margin notes are such a hit that the club votes to only ever read other people's scribbles. You are made president.",
+                }
+            ],
             "description": "A real one, with words in it.",
             "critical_success": "Everyone reads it. Everyone loves it. The discussion goes on till 2am and the stone is quietly put in the garden.",
             "success": "Two people read it, which is a club record. You get a round of applause and the good biscuits.",
@@ -26,6 +41,13 @@ EVENT = {
         },
         {
             "label": "Choose the stone's favourite",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_frog_ring"]},
+                    "success": "Your frog ring goes warm and the stone seems to hum back. Everyone agrees the two of them have met. You are hailed as the chosen one.",
+                    "failure": "The stone takes a dislike to your frog ring. Members leave tiny offerings on your doorstep, mostly flies.",
+                }
+            ],
             "description": "Ask it. Quietly.",
             "critical_success": "The stone 'picks' a book of poems, everyone feels strangely moved, and you find a tenner under the stone afterwards.",
             "success": "Everyone agrees the stone has excellent taste. You're hailed as the stone's chosen one.",
@@ -55,6 +77,17 @@ EVENT = {
         },
         {
             "label": "Skip it this month",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "friend_book_club", "option": "choose_the_stone_s_favourite"}
+                        ]
+                    },
+                    "success": "A peaceful evening at home. A card arrives: 'The stone understands.' It is restful, mostly.",
+                    "failure": "They gossip about you all night. The stone, they say, has not been the same since you left it.",
+                }
+            ],
             "description": "Say you've got a cold.",
             "critical_success": "You have a quiet night in and actually read a book. It's wonderful. You feel smug for days.",
             "success": "A peaceful evening at home. The club barely notices, which is restful.",

@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "super_ghost_queue_jumper"}]},
+                    "success": "It beeps you past a faint grey coat at the front of queue four. You've met. It nods.",
+                    "failure": "Queue four is the ghost. It has been paying with the same 1962 coins for twenty minutes.",
+                    "critical_success": "The ghost from the post office waves you in ahead of it. 'Friends,' it says. You're out in seconds.",
+                }
+            ],
         },
         {
             "label": "Sell it to the supermarket",
@@ -50,6 +58,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "You choose well, and glide past {neighbour}, stuck in queue four.",
+                    "failure": "You pick the queue with {neighbour} in it and hear about their hernia, then their hedge.",
+                }
+            ],
         },
         {
             "label": "Lend it to a stranger",

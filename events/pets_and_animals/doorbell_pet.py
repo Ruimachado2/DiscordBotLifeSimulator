@@ -12,6 +12,13 @@ EVENT = {
     "options": [
         {
             "label": "Stake out the hallway",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "toaster_night_watch"}]},
+                    "success": "You've had a night-time intruder before, so you do this properly. You catch {pet} mid-ring with a very smug nose.",
+                    "failure": "You creep out expecting a burglar and flatten the postman.",
+                }
+            ],
             "description": "Catch {pet} in the act.",
             "critical_success": "You catch {pet} red-pawed on the bell and the surprise on its face is so funny that you laugh for a full minute and forgive everything.",
             "success": "You spot {pet} ringing the bell with a very smug nose. You feel like a detective.",
@@ -60,6 +67,20 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "failure_effects": {"stress": "+S"},
             "effects": {"happiness": "+L", "social": "+S"},
+        },
+        {
+            "label": "Put Crumbles on the door",
+            "description": "It never sleeps and it can pop.",
+            "conditions": {"flags": ["pet_toaster"]},
+            "critical_success": "Crumbles greets each ring with warm crumpets. {pet} stops ringing and starts queuing. So does the postman.",
+            "success": "One loud pop and the ringing stops for good.",
+            "mild_success": "Crumbles and {pet} come to terms involving crusts.",
+            "mild_failure": "Crumbles joins in. The bell now rings and pops.",
+            "failure": "Crumbles accuses the postman, at length.",
+            "critical_failure": "Crumbles and {pet} go into business ringing other people's bells.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

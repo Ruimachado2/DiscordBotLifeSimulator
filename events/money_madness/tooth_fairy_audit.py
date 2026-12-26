@@ -35,6 +35,13 @@ EVENT = {
             "critical_failure": "The tribunal finds you guilty of 'suspected pea fraud'. You are asked to submit a longer statement.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "+S", "happiness": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_dragon_tax_return"}]},
+                    "success": "Anyone who has argued expenses with a dragon can handle a fairy. The debt is wiped and somebody scribbles 'sorry'.",
+                    "failure": "The fairy auditor trained under your Tax Dragon. She has photographic evidence, and a small carbon copy.",
+                }
+            ],
         },
         {
             "label": "Ignore the letter",

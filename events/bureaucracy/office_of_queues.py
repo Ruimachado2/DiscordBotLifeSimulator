@@ -23,6 +23,14 @@ EVENT = {
             "critical_failure": "The queue absorbs you. You're given a tent and a number. Your mum visits on Sundays.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "happiness": "+S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "sport_queueing_championship"}]},
+                    "success": "You queue with championship posture. Geoffrey with the tent recognises the technique and waves you ahead.",
+                    "failure": "You've competed in this, and you still fall asleep. Somebody draws a moustache on a former medallist.",
+                    "mild_success": "Your tutting gets you a polite nod and, eventually, a ticket.",
+                },
+            ],
         },
         {
             "label": "Queue-jump through the roof",

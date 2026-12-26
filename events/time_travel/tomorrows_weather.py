@@ -23,6 +23,13 @@ EVENT = {
             "critical_failure": "The forecast turned out to be for the next-but-one Thursday and a dozen other places too. You get drenched twice.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "time_stale_newspaper"}]},
+                    "success": "You check it against what you remember of next week's newspaper. They agree. You feel like a prophet with a mac.",
+                    "failure": "The newspaper said one thing and the radio another. You trusted the radio and got soaked.",
+                },
+            ],
         },
         {
             "label": "Ring the radio station",

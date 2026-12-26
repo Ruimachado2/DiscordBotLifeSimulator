@@ -50,6 +50,13 @@ EVENT = {
             "checks": {"social": 1, "money": 1},
             "effects": {"happiness": "+M", "money": "-S", "social": "+S"},
             "failure_effects": {"stress": "+M", "money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_split_the_bill"}]},
+                    "success": "You've learnt from Marguerite: you pay before anyone finds a calculator. The ledger is forgotten under a gravy boat.",
+                    "failure": "Your brother has brought a highlighter. He did not have the second bread basket, and it's going in the ledger.",
+                }
+            ],
         },
         {
             "label": "Pretend you never got the envelope",

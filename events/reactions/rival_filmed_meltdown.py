@@ -24,6 +24,13 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "stress": "-M"},
             "failure_effects": {"social": "-M", "stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "reaction_rival_filmed_meltdown"}]},
+                    "success": "You've got a series now. You post a trailer for the sequel, and {rival} looks very small beside it.",
+                    "failure": "It's the second video. Viewers have subscribed to {rival} for more.",
+                }
+            ],
         },
         {
             "label": "Report the video",
@@ -53,6 +60,20 @@ EVENT = {
             "failure_effects": {"stress": "+L"},
             "sets": {"cast": {"rival": "-1"}},
             "failure_sets": {"cast": {"rival": "-1"}},
+        },
+        {
+            "label": "Give Gary the reporter your side",
+            "description": "An exclusive. What could go wrong?",
+            "critical_failure": "The headline reads 'MELTDOWN MONSTER SPEAKS'. There is a drawing.",
+            "failure": "Gary quotes one word of yours, and it's the worst one.",
+            "mild_failure": "The piece runs on page nineteen, under a sofa advert.",
+            "mild_success": "A fair write-up, for once. People nod at you in the shop.",
+            "success": "Gary finds a longer clip showing who started it. It was {rival}. The town turns.",
+            "critical_success": "Gary wins a local award for it, {rival} issues a public apology and you get a hamper.",
+            "conditions": {"cast": {"reporter": "met"}},
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+M", "social": "-S"},
         },
     ],
 }

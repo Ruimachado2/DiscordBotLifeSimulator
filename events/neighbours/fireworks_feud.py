@@ -28,6 +28,13 @@ EVENT = {
         },
         {
             "label": "Join the party",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "disaster_snail_treaty"}]},
+                    "success": "The tortoise and you discover a shared respect for slow monarchs. The party is lovely and no more rockets come your way.",
+                    "failure": "You mention you know a snail king. The tortoise takes it badly and the whole party sees.",
+                }
+            ],
             "description": "Bring a card for the tortoise.",
             "critical_success": "You and the neighbours become firm friends. The tortoise sits on your lap all evening. You're invited to its 61st.",
             "success": "The party is lovely, the cake is shaped like a tortoise and nobody points rockets at you any more.",
@@ -64,6 +71,28 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-M"},
+        },
+        {
+            "label": "Run their mission control",
+            "description": "You have the clipboard for it.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "neighbour_garden_rocket",
+                        "option": "run_mission_control",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "You count every rocket up and away from your house, in order. The tortoise's family hire you for his hundredth.",
+            "success": "A flawless display, all pointed at the sky. Dolores watches and gives you a nod.",
+            "mild_success": "Most go up. One takes the scenic route past your shed.",
+            "mild_failure": "You say 'we have liftoff' and they light them all at once.",
+            "failure": "You've got the running order upside down. So are some of the rockets.",
+            "critical_failure": "The finale goes off indoors. Theirs, happily, and then yours.",
+            "checks": {"intelligence": 1},
+            "effects": {"social": "+M", "happiness": "+M"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

@@ -38,6 +38,14 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "You've eaten hotter things from a cart at a bus station abroad. You barely blink, and your date slow-claps.",
+                    "mild_success": "You say it's 'not as hot as the one abroad' twice. It's true, and slightly annoying.",
+                    "failure": "You tell your date this is nothing compared to abroad, and then you weep openly into the rice.",
+                }
+            ],
         },
         {
             "label": "Admit you have a weak tongue",
@@ -64,6 +72,20 @@ EVENT = {
             "checks": {"social": 1, "money": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Order like a local",
+            "description": "You've been places. Ask for it the way they make it at home.",
+            "critical_success": "The waiter's face lights up. The chef comes out, you swap stories, and the table is covered in dishes nobody else is offered.",
+            "success": "You order something you learnt abroad. It is perfect, and your date asks to hear about every trip.",
+            "mild_success": "The kitchen has run out, but the waiter is touched that you asked.",
+            "mild_failure": "You mispronounce it and get a plate of pickles.",
+            "failure": "What you ordered turns out to be a type of bus. The waiter is very patient.",
+            "critical_failure": "You have insulted the chef's home village. Your curry arrives at 'ask the chef' and he watches you eat it.",
+            "conditions": {"experiences": ["travelled"]},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

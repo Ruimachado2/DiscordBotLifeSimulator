@@ -52,6 +52,14 @@ EVENT = {
             "critical_failure": "You describe a mattress as 'haunted'. It sells out to ghost hunters, who all return it, furious that it isn't haunted enough.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "money": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "job_sofa_crash_tester"}]},
+                    "success": "Clive at Plumpington taught you a good report. 'Should be fine,' you write of the Cloud Emperor, and Nigel calls it the best line in the trade.",
+                    "mild_success": "You review the mattress as if fired at it from a cannon. Nigel cuts that part.",
+                    "failure": "You review the mattress by sofa standards. Nigel will not have sofa talk in his window.",
+                }
+            ],
         },
         {
             "label": "Bounce on every bed",

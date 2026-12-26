@@ -124,6 +124,14 @@ EVENT = {
             "failure_effects": {"stress": "+L", "happiness": "-S"},
             "critical_success_effects": {"money": 500},
             "critical_failure_effects": {"money": "=0", "stress": "=100"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_dragon_tax_return"}]},
+                    "success": "Your lookalike has been briefed about the Tax Dragon: agree, offer tea. A small refund. You make the wedding and the removals.",
+                    "mild_failure": "Your lookalike learns the auditor is a friend of the Tax Dragon and loses their nerve.",
+                    "failure": "Your cousin hears the word 'dragon', confesses everything in four seconds and keeps going.",
+                }
+            ],
         },
         {
             "label": "Hide in a removal box",
@@ -157,6 +165,28 @@ EVENT = {
             "effects": {"stress": "-L", "happiness": "+S"},
             "critical_success_effects": {"stress": "=0"},
             "critical_failure_effects": {"happiness": -20, "social": -10},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "home_sofa_door"}]},
+                    "success": "You hide until the chaos passes. The crew, who remember your sofa, don't even try to get the box through the door.",
+                    "failure": "The crew remember your sofa and take no chances: your box goes in by the window, and then into the van.",
+                }
+            ],
+        },
+        {
+            "label": "Send {hench} to the audit",
+            "description": "They're paid to take the hit.",
+            "critical_failure": "{hench} confesses to everything, including several things that happened before they were born.",
+            "failure": "{hench} takes the wrong box of receipts, mostly yours from the chip shop.",
+            "mild_failure": "{hench} gets through it, but agrees to a second audit on your behalf.",
+            "mild_success": "{hench} holds the line by saying 'I only work here'. It's true.",
+            "success": "{hench} takes the audit on the chin and you get to the wedding with minutes to spare.",
+            "critical_success": "{hench} charms the auditor, wins you a refund and catches the bouquet on the way past.",
+            "conditions": {"flags": ["has_henchperson"]},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["hench_loyalty_up"]},
         },
     ],
 }

@@ -22,6 +22,14 @@ EVENT = {
             "critical_failure": "You roll into the pay machine, which beeps, prints a ticket and refuses to let you leave until you have paid for the evening.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "health": "-S", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "fitness_rooftop_parkour"}]},
+                    "success": "The same multi-storey where the parkour crew meet, and you know every corner. A long, giddy ride to the trolley bay.",
+                    "mild_success": "The baggy-trousered parkour crew watch you wobble down and politely look elsewhere.",
+                    "failure": "The parkour crew have left chalk marks all over level two. You follow the wrong one and skid the last two floors on your bottom.",
+                },
+            ],
         },
         {
             "label": "Go down by lift, carrying the board",

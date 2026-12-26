@@ -37,6 +37,20 @@ EVENT = {
             "checks": {"money": 1},
             "effects": {"stress": "-L", "happiness": "+M", "money": "-M"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "reaction_partner_after_meltdown",
+                                "option": "book_a_weekend_away",
+                            }
+                        ]
+                    },
+                    "success": "Same pub, same walk. {partner} booked your table before you'd finished suggesting it. The stress drains out of you.",
+                    "failure": "It's the same pub as after the last one. You both notice. Neither of you says.",
+                }
+            ],
         },
         {
             "label": "Pretend it never happened",

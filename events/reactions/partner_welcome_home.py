@@ -37,6 +37,13 @@ EVENT = {
             "checks": {"money": 1},
             "effects": {"happiness": "+M", "money": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "home_back_of_the_wardrobe"}]},
+                    "success": "{partner} loves the fist of finest Lintwold lint, and keeps it in a jar by the bed.",
+                    "failure": "The souvenir is a Lintwold moth. It goes straight for {partner}'s best jumper.",
+                }
+            ],
         },
         {
             "label": "Just hug them",

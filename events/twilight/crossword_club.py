@@ -73,6 +73,13 @@ EVENT = {
             "mild_failure": "You dream about crosswords all night and wake up exhausted.",
             "failure": "You sleep badly and wake up with a clue in your head that is wrong.",
             "critical_failure": "You wake up with the wrong answer and tell the whole club. It is very wrong.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "twilight_grandchild_gadget"}]},
+                    "success": "At breakfast the grandchildren's smart speaker says the answer, unprompted. You take full credit at the library.",
+                    "failure": "The smart speaker didn't quite catch the clue, and tells you about sheep all night.",
+                }
+            ],
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
             "failure_effects": {"stress": "+S"},

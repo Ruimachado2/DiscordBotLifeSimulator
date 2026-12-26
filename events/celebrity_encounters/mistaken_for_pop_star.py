@@ -22,6 +22,14 @@ EVENT = {
             "critical_failure": "You fall off the stage into the crowd and are crowd-surfed out of the stadium, into a taxi and home. Nobody notices you've gone.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+L", "money": "+XS", "stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "celeb_rock_legend_gig"}]},
+                    "success": "You've played a Grizzle Thornbury gig. You stride out, invent 'Baked Beans of Love' and the stadium goes wild. It tops the charts by Tuesday.",
+                    "mild_success": "Grizzle always said one song is enough if you mean it. You sing yours eleven times.",
+                    "failure": "Grizzle never mentioned trapdoors. You vanish mid-chorus and reappear in the catering tent, holding a sausage roll.",
+                },
+            ],
         },
         {
             "label": "Mime and let backup do it",

@@ -34,6 +34,13 @@ EVENT = {
             "effects": {"happiness": "+M", "money": "-S"},
             "failure_effects": {"money": "-M"},
             "sets": {"rep": {"appliances": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "Crumbles gives the toast, in both senses. Everything in the house hums for a week.",
+                    "failure": "The blender tells Crumbles what it really thinks of crumpets. Nobody can take it back.",
+                },
+            ],
         },
         {
             "label": "Unplug them all and do it yourself",

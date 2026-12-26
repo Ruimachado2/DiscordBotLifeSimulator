@@ -24,6 +24,13 @@ EVENT = {
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+M", "money": "+XS"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["haunted"]},
+                    "success": "You and the ghost that follows you split it. The barista gives you two stamps without being asked.",
+                    "failure": "The ghost that follows you gets there first and drinks the lot. The cup lifts itself.",
+                }
+            ],
         },
         {
             "label": "Leave a note on the card",
@@ -50,6 +57,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S", "money": "-XS"},
             "failure_effects": {"social": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["demon_haunting"]},
+                    "success": "Pib and whoever it is share the biscuit. They get on, which is a worry for another day.",
+                    "failure": "Pib eats the biscuit. The cold stare you feel in your neck is meant for him, but he's ducked.",
+                }
+            ],
         },
         {
             "label": "Cut up the card",

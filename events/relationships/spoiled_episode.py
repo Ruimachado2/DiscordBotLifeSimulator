@@ -35,6 +35,21 @@ EVENT = {
             "mild_failure": "You fall asleep in the middle of the big twist and have to rewatch the next day.",
             "failure": "You watch the finale and it's rubbish. You feel cheated, and {partner} gloats from behind a cushion.",
             "critical_failure": "The finale is the worst episode ever made, and you now both have to live with it separately.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rel_remote_hoarder",
+                                "option": "search_the_cardigan",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The remote is exactly where it was last time: the cardigan. You watch the finale alone, in the cardigan. Victory is complete.",
+                    "failure": "{partner} has moved the remote out of the cardigan to somewhere new. You watch the finale at midnight on your phone, and it's rubbish.",
+                }
+            ],
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},

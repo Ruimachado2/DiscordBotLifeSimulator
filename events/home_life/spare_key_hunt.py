@@ -50,6 +50,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} is round in ten minutes with the key, already laughing.",
+                    "failure": "{friend} has lost the key, but stays on the step with you in the drizzle. That's something.",
+                }
+            ],
         },
         {
             "label": "Pay a locksmith",

@@ -22,6 +22,13 @@ EVENT = {
             "mild_failure": "{partner} says the recording is 'obviously your own breathing'. You both go quiet and then sulk.",
             "failure": "{partner} asks you to turn it off after thirty seconds, deeply wounded, and doesn't speak at breakfast.",
             "critical_failure": "The recording also captures you talking in your sleep, and it is worse. {partner} plays it at dinner with friends.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rel_sleepwalking_partner"}]},
+                    "success": "Halfway through, the recording switches from snoring to {partner} explaining their plans for the extension. You both listen, amazed, and agree to a nasal strip.",
+                    "failure": "{partner} hears their own sleeping voice ordering twelve tonnes of gravel and doesn't speak to you for the morning.",
+                }
+            ],
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-S", "social": "+S"},
         },

@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "You press the button while {neighbour} is on gutter number three. Wonderful.",
+                    "failure": "You fog yourself in and walk straight into {neighbour}, who simply starts again from the beginning.",
+                    "critical_failure": "{neighbour} has a torch ready. They've seen this sort of thing before.",
+                }
+            ],
         },
         {
             "label": "Spook the neighbours",
@@ -37,6 +45,14 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["demon_haunting"]},
+                    "success": "Pib stands in the fog in his full horns. Next door screams beautifully and he has never been so happy.",
+                    "failure": "Pib adds smoke of his own. The fire brigade arrive and he waves at them from your chimney.",
+                    "mild_success": "One small scream, mostly at Pib's apron.",
+                }
+            ],
         },
         {
             "label": "Use it at the dentist",

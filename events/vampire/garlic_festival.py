@@ -40,6 +40,13 @@ EVENT = {
             "mild_failure": "You swap half the bulbs before your fingers start to smoke. The festival goes ahead, slightly oniony, and you spend the weekend in oven gloves.",
             "failure": "You're caught carrying four sacks of shallots at 3am. The organiser takes your photo. It doesn't come out.",
             "critical_failure": "You mix up the sacks in the dark and personally carry in four extra sacks of garlic. The festival is a record success. Your arms are not.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You use your powers as a councillor to declare it Onion Day. The minutes are very short and nobody can tell the difference.",
+                    "failure": "You're caught with four sacks of shallots. 'COUNCILLOR IN ONION SCANDAL' runs for a fortnight.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "effects": {"health": "-S", "stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-L", "stress": "+M"},
@@ -72,6 +79,20 @@ EVENT = {
             "effects": {"health": "-S", "social": "+L", "happiness": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Crowned Garlic Queen, then dissolved on stage during the acceptance speech",
+        },
+        {
+            "label": "Send {hench} with a clipboard",
+            "description": "Official. Very official.",
+            "conditions": {"flags": ["has_henchperson"]},
+            "critical_success": "{hench} returns having moved the whole festival to the next county, with the organiser's written thanks.",
+            "success": "{hench} shuts it down on a health and safety matter they made up in the car.",
+            "mild_success": "{hench} gets it moved three doors along.",
+            "mild_failure": "{hench} comes back with a free garlic loaf and breathes on you.",
+            "failure": "{hench} enters the eating contest and forgets why they went.",
+            "critical_failure": "{hench} is crowned Garlic Queen and parades past your window all afternoon.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-S", "stress": "+S"},
         },
     ],
 }

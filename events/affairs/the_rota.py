@@ -38,7 +38,14 @@ EVENT = {
             "critical_failure": "The florist sends all the bouquets to one address with all the cards. {lover} leaves and the group chat is renamed 'never again'. You are mortified.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "affair_harem_holiday"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "affair_harem_holiday",
+                                "option": "one_big_villa_for_everyone",
+                            }
+                        ]
+                    },
                     "success": "Flowers, handwritten notes and a framed photo each from the holiday. The group chat calms right down.",
                     "mild_success": "The notes help, though somebody brings up the last pain au chocolat.",
                     "failure": "The flowers are identical, and after that holiday everyone's counting. {lover} leaves, saying they feel like a bulk order.",

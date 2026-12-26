@@ -79,5 +79,27 @@ EVENT = {
             "effects": {"money": "-L", "stress": "-S"},
             "failure_effects": {"health": "-M", "stress": "+M"},
         },
+        {
+            "label": "Say you're seeing Morwenna",
+            "description": "Name-drop. Carefully.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "vamp_morwenna_calls",
+                        "option": "cook_her_dinner_at_yours",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "The crossbow man goes pale, apologises and leaves the garlic with the neighbour. Nobody crosses Morwenna.",
+            "success": "'Morwenna's one?' They put you down as 'spoken for' and go.",
+            "mild_success": "They ring her to check. She takes a long time to answer, on purpose.",
+            "mild_failure": "Morwenna turns out to owe the clipboard man a fiver. He wants it from you.",
+            "failure": "'She said that about the last one,' says the clipboard, and shows you the last one's entry.",
+            "critical_failure": "Morwenna is in the van. You had forgotten her birthday. She lets them in.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"health": "-M", "stress": "+M"},
+        },
     ],
 }

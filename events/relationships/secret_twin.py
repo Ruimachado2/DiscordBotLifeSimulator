@@ -25,9 +25,13 @@ EVENT = {
             "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Morgan"},
             "text_variants": [
                 {
+                    "conditions": {"flags": ["open_relationship"]},
+                    "success": "Given how you two run things, this is hardly the oddest arrangement. The three of you go to the pub and draw up a rota.",
+                },
+                {
                     "conditions": {"flags": ["best_friend"]},
                     "critical_success": "You laugh so hard that everyone joins in. Morgan becomes one of your favourite people and Tuesdays become family dinner night.",
-                }
+                },
             ],
             "checks": {"happiness": 1, "social": 1},
             "difficulty": "easy",

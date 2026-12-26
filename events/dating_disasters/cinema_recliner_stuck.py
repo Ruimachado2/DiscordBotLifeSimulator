@@ -51,6 +51,14 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-M", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "The woman behind is {neighbour}, who swaps with a sniff and clearly plans to tell the whole street. Your date says you're brave.",
+                    "mild_success": "{neighbour} swaps seats, but only after hearing how long you've been seeing each other.",
+                    "failure": "The woman behind is {neighbour}. 'Shh,' says {neighbour}, and then 'does your mother know you're out?'",
+                }
+            ],
         },
         {
             "label": "Fetch a member of staff",

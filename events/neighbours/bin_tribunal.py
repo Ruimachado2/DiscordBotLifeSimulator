@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Plead not guilty",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "home_bin_day"}]},
+                    "success": "You bring your history with bin day as evidence. The tribunal finds that nobody could be expected to get it right, and frees you.",
+                    "failure": "The prosecution also brings your history with bin day. Guilty, within seconds.",
+                }
+            ],
             "description": "The bins put themselves out. Probably foxes.",
             "critical_success": "Your defence is so brilliant that Mrs Pemberton takes off her wig and weeps. The bins are cleared and given an apology.",
             "success": "You produce a calendar with a misprint. The tribunal finds you innocent and blames the printers.",

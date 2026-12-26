@@ -57,6 +57,13 @@ EVENT = {
             "mild_failure": "The cards go missing too. {partner} says that is not suspicious.",
             "failure": "The silence is awkward and a game of snap turns surprisingly nasty.",
             "critical_failure": "The cards, tea and conversation end with a row about who ate the last biscuit in 2019. Both of you retire to separate rooms with a book.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rel_spoiled_episode"}]},
+                    "success": "An evening of cards and tea. Nobody mentions the finale watched on the bus until the very last hand, and you both laugh.",
+                    "failure": "Without the telly, the finale {partner} watched on the bus comes up again. It takes all evening to put it down.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+S", "happiness": "+S"},
         },

@@ -23,6 +23,20 @@ EVENT = {
             "money_lost": {"mild_success": "-XS"},
             "effects": {"fitness": "+S", "stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "celeb_island_of_mild_peril",
+                                "option": "form_an_alliance_with_the_goat",
+                            }
+                        ]
+                    },
+                    "success": "Sandra sniffs you, detects that you've shared a sandbank with a goat, and nods once. You feel wonderful.",
+                    "failure": "Sandra smells another goat on you and headbutts you in the bottom. The class pretends not to see.",
+                },
+            ],
         },
         {
             "label": "Challenge Sandra to a balance-off",

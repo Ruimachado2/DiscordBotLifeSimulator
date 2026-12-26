@@ -23,6 +23,14 @@ EVENT = {
             "effects": {"stress": "+S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"income": 6},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "You land a job on the spot. The manager spots the degree on your form, says 'ooh' and gives you the chair with arms. You start tomorrow.",
+                    "mild_success": "You get a job. Nobody asks about the degree, and you decide not to bring up the goose.",
+                    "failure": "Every interview asks for five years' experience. You have a degree and a very good story about a goose. No job.",
+                },
+            ],
         },
         {
             "label": "Ask for a pay rise",
@@ -38,6 +46,14 @@ EVENT = {
             "effects": {"stress": "+S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"income": "+2"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["course_certificate"]},
+                    "success": "You slide your evening course certificate across the desk, gold sticker up. Your boss says 'fair enough' and gives you a raise.",
+                    "mild_success": "The certificate gets you a small raise and a long look at the gold sticker.",
+                    "failure": "Your boss reads your certificate, peels the gold sticker off to see if it's real, and laughs. No raise.",
+                },
+            ],
         },
         {
             "label": "Hunt for a better job",
@@ -54,6 +70,14 @@ EVENT = {
             "effects": {"stress": "+M", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"income": "+4"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["has_henchperson"]},
+                    "success": "{hench} drives you to the secret interview and waits with the engine running. You ace it and land a better-paid job.",
+                    "mild_success": "You get the better job. {hench} has already tried the new office chairs and reports back that they're fine.",
+                    "failure": "{hench} offers to 'have a word' with the interview panel, within their hearing. No new job.",
+                },
+            ],
         },
     ],
 }

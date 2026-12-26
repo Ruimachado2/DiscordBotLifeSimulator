@@ -24,6 +24,13 @@ EVENT = {
             "effects": {"social": "+M", "money": "+S", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_nans_costume"]},
+                    "success": "You wear the costume Nan knitted. Three million people ask for the pattern. You get a cut of that too.",
+                    "failure": "The leaf blower takes off with you and unravels Nan's costume, live. Nan never stops filming.",
+                },
+            ],
         },
         {
             "label": "Become Nan's manager",

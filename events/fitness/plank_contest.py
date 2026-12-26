@@ -23,6 +23,13 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"fitness": "+M", "social": "+M"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["gym_regular"]},
+                    "success": "All those sessions were for this. You beat Dave by ten seconds and the office loses its mind.",
+                    "failure": "Your gym routine has been mostly arms. You give out at ninety seconds and study a ceiling tile.",
+                },
+            ],
         },
         {
             "label": "Do it with a clever technique",

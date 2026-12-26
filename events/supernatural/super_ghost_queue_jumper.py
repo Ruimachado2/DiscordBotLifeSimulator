@@ -18,6 +18,13 @@ EVENT = {
             "critical_failure": "The clerk, who is clearly in on it, bans you from the post office for rudeness to a regular.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["manor_ghost_friend"]},
+                    "success": "You mention your friends at the manor. The ghost goes pink, so to speak, and goes to the back.",
+                    "failure": "The ghost knows the one at your manor and says it'll be telling on you.",
+                }
+            ],
         },
         {
             "label": "Let it go ahead",
@@ -30,6 +37,13 @@ EVENT = {
             "critical_failure": "The ghost takes the last stamp. There are no more stamps. You walk home in despair.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["haunted"]},
+                    "success": "Your own ghost gets off your shoulder and goes with it. You have a whole quiet afternoon, and feel generous.",
+                    "failure": "Your ghost queue-jumps as well. Now it's your fault twice.",
+                }
+            ],
         },
         {
             "label": "Leave and come back later",
@@ -54,6 +68,28 @@ EVENT = {
             "critical_failure": "The ghost asks to come home with you. You say no. It follows you halfway before giving up.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+        },
+        {
+            "label": "Say you're a friend of Death",
+            "description": "He did have tea at yours.",
+            "critical_success": "The ghost blanches, which takes doing. It gives you its place, its change and a promise never to push in again.",
+            "success": "'Two sugars,' you say. The ghost knows you really have met him, and goes to the back.",
+            "mild_success": "It moves back one place. It's something.",
+            "mild_failure": "It says everybody's met him.",
+            "failure": "It says he's the one it's been avoiding since 1962, and screams.",
+            "critical_failure": "Death comes in to post a parcel and says he's never seen you in his life. Then he winks. Nobody else finds it funny.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "super_reaper_wrong_door",
+                        "option": "invite_him_in_for_a_cuppa",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

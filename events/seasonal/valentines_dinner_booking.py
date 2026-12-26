@@ -40,6 +40,14 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"money": "-S", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"ex": "met"}},
+                    "success": "{ex} is at the next table, on a bad date. Your meal for one has never tasted better.",
+                    "failure": "{ex} is at the next table, proposing to someone, and asks if you'd take the photo.",
+                    "critical_failure": "The swan sits you with {ex}, who has also booked for one.",
+                }
+            ],
         },
         {
             "label": "Host an anti-Valentine's party",

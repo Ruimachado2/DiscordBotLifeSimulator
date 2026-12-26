@@ -38,6 +38,10 @@ EVENT = {
             "critical_failure": "You read your own address out during a competition. The prize is 'meet the host'. Three people with crossbows enter. The show survives. Your nerves don't.",
             "text_variants": [
                 {
+                    "conditions": {"happened": [{"event": "vamp_hunters_door"}]},
+                    "success": "Your show is a cult hit. The Vampire Hunters' Guild phone in every week to request songs and pretend they aren't them.",
+                },
+                {
                     "conditions": {"experiences": ["degree"]},
                     "success": "Your degree turns out to be in exactly nothing useful, which is perfect for 3am radio. 'Midnight with the Count' is a cult hit.",
                     "critical_success": "You discuss your dissertation, four hundred years out of date, and insomniacs across the country take notes.",

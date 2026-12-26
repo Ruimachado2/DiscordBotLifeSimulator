@@ -23,6 +23,13 @@ EVENT = {
             "critical_failure": "You ask a market stall holder for a discount on a single grape. The stall holder remembers you for years.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["declared_dead"]},
+                    "success": "You try the funeral directors again, as a returning customer. They give you ten per cent off, for next time.",
+                    "failure": "The funeral directors check your records and ask what you're doing walking about. No discount.",
+                },
+            ],
         },
         {
             "label": "Research the best deals first",

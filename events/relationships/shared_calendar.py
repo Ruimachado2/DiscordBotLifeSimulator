@@ -55,6 +55,13 @@ EVENT = {
             "mild_failure": "There is a lengthy argument about whether 'dinner' is orange or yellow.",
             "failure": "{partner} secretly adds a new colour called 'Whatever'. It is used for everything.",
             "critical_failure": "The calendar crashes and both of you are now marked as 'unavailable' until March.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rel_forgotten_anniversary"}]},
+                    "success": "Your anniversary goes in first, in three colours, with alarms. Nobody is ever caught with only a banana again.",
+                    "failure": "{partner} adds a colour called 'Things You Forgot' and puts the anniversary in it, every year, until 2090.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-S", "social": "+S"},
         },

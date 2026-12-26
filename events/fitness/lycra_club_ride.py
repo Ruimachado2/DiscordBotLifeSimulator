@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+L", "social": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "Your 10K lungs turn out to work sitting down. You stay with the pack and earn an enormous breakfast.",
+                    "mild_success": "'He runs,' someone says of you, which explains it. You're dropped at mile twenty but get home.",
+                    "failure": "Running never needed a chain. Yours comes off and you stand in a lay-by, covered in oil.",
+                },
+            ],
         },
         {
             "label": "Ride with the slow group",

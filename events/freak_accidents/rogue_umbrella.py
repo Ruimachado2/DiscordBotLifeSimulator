@@ -66,5 +66,18 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S", "social": "-S"},
         },
+        {
+            "label": "Web yourself to the church steeple",
+            "conditions": {"flags": ["spider_powers"]},
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"health": "-M"},
+            "critical_failure": "You web the weathercock. It comes with you, and now you're steering by it.",
+            "failure": "The line catches the steeple, swings you round it twice and introduces you to the clock.",
+            "mild_failure": "Your web misses and sticks to a passing van. You come down the hard way, a mile out of town.",
+            "mild_success": "You swing to a stop against the vestry roof, a bit bumped. The umbrella goes on without you.",
+            "success": "One flick of the wrist and you're anchored. You wind yourself down like a bucket in a well, umbrella and all.",
+            "critical_success": "You swing down in a perfect arc and land on the pavement still holding the umbrella, bone dry. The vicar crosses himself.",
+        },
     ],
 }

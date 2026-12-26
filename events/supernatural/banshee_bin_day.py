@@ -30,6 +30,13 @@ EVENT = {
             "critical_failure": "You wail so hard you summon three more banshees. They're all very keen on the recycling.",
             "checks": {"health": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "season_festive_secret_gift"}]},
+                    "success": "You warmed up carolling all December. You hold the note longer than her, and she bows.",
+                    "failure": "You still have your December throat. It comes out as a squeak, and she records it.",
+                }
+            ],
         },
         {
             "label": "Invite her in for tea",
@@ -42,6 +49,21 @@ EVENT = {
             "critical_failure": "She moves in. Not into your house exactly, more into your walls.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_reaper_wrong_door",
+                                "option": "invite_him_in_for_a_cuppa",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'You've had Himself round,' she says, sniffing the cup. 'We're in the same line.' She only wails once, politely.",
+                    "failure": "She finds Death's biscuit crumbs and wails for nine hours about how HE never calls her.",
+                }
+            ],
         },
         {
             "label": "Buy earplugs",
@@ -55,6 +77,28 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "health": "+XS", "money": "-XS"},
+        },
+        {
+            "label": "Have Gerald moan back",
+            "description": "He's had lessons.",
+            "critical_success": "Gerald lets rip. The banshee drops her bin lid, asks who trained him, and they start a choir that only rehearses somewhere else.",
+            "success": "Gerald moans in a lower key. She's charmed and takes it indoors.",
+            "mild_success": "He manages one 'woo' and she's too surprised to carry on.",
+            "mild_failure": "He apologises halfway through.",
+            "failure": "They do a duet, at six, under your window.",
+            "critical_failure": "She recruits him. He wails about your recycling now too.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "ghost_bad_haunter",
+                        "option": "give_him_haunting_lessons",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

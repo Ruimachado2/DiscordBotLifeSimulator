@@ -63,5 +63,18 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
         },
+        {
+            "label": "Read his mind",
+            "conditions": {"flags": ["mut_telepathy"]},
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"stress": "+M"},
+            "critical_failure": "Marcel's mind is one long silent scream about batter. You can't get it out of your head for a week.",
+            "failure": "Inside his head is another, smaller mime, also gesturing. You order a lighthouse.",
+            "mild_failure": "You pick up the thoughts of the man behind him instead, and order Marcel a saveloy.",
+            "mild_success": "You catch the word 'sausage' and most of 'curry'. Close enough.",
+            "success": "You order his whole supper, down to the exact amount of vinegar. Marcel stares at you and slowly mimes a locked door.",
+            "critical_success": "He thinks 'thank you, nobody ever gets the vinegar right' and you say 'you're welcome'. He nearly speaks.",
+        },
     ],
 }

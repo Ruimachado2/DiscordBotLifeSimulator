@@ -68,6 +68,18 @@ EVENT = {
             "failure_effects": {"happiness": "-S", "social": "-XS"},
             "sets": {"living": "parents"},
             "failure_sets": {"living": "parents"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "home_kicked_out"}]},
+                    "success": "The people who once asked you to pack a bag help you unpack it. No rent, and a hot dinner every night.",
+                    "failure": "Your mum points out that the last time you lived here, the car ended up on a bus shelter. No rent, but you're watched.",
+                },
+                {
+                    "conditions": {"happened": [{"event": "home_parents_patience"}]},
+                    "success": "The mariachi band is on the step to welcome you home. No rent, and a hot dinner every night.",
+                    "failure": "The mariachi band is on the step, playing something slow and pointed. No rent, at least.",
+                },
+            ],
         },
         {
             "label": "Take any job you can find",
@@ -111,6 +123,22 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+XS", "stress": "-XS", "happiness": "+XS"},
             "failure_sets": {"flags": ["wanted_bailiffs"]},
+        },
+        {
+            "label": "Offer the landlord the golden idol",
+            "description": "Rent, in statue form.",
+            "critical_failure": "The idol winks at him. He calls the police, a priest and a second landlord.",
+            "failure": "He says he doesn't take idols, then takes it anyway and still wants the rent.",
+            "mild_failure": "He accepts it for one month only.",
+            "mild_success": "He weighs it, grunts and calls you square.",
+            "success": "His eyes go enormous. The arrears are wiped and he fixes the window as a bonus.",
+            "critical_success": "He retires on the spot, hands you the keys and asks only that you never give it back.",
+            "conditions": {"flags": ["item_golden_idol"]},
+            "checks": {"social": 1},
+            "effects": {"stress": "-L"},
+            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "sets": {"flags": ["-item_golden_idol"]},
+            "failure_sets": {"flags": ["-item_golden_idol"]},
         },
     ],
 }

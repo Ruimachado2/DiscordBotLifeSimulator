@@ -21,6 +21,14 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M"},
             "critical_failure_effects": {"health": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_lintwold"]},
+                    "critical_success": "The hermit has kept your mug. 'Back again,' she says. 'Nothing that's lost stays gone.' You talk for what would be hours anywhere else.",
+                    "success": "The hermit recognises you and pours the cocoa without asking how you take it. She carries on the story exactly where she stopped.",
+                    "failure": "You remember the way wrong. The humming comes from the moths.",
+                }
+            ],
         },
         {
             "label": "Climb the tallest hanger",

@@ -25,6 +25,14 @@ EVENT = {
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+M", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_reunion_cookoff"}]},
+                    "success": "After the reunion cook-off, one barbecue is a holiday. You flip the burgers while Dad supervises, and he gets the credit.",
+                    "mild_success": "You start judging your own burgers out loud. Dad asks you to leave that at the reunion.",
+                    "failure": "Dad says he saw what you did at the reunion and will not have you near his sausages.",
+                }
+            ],
         },
         {
             "label": "Salute the Grill Sergeant",
@@ -65,6 +73,20 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "social": "-S"},
+        },
+        {
+            "label": "Bring out your own buns",
+            "description": "A master baker does not serve a burger on shop bread.",
+            "critical_success": "Dad takes one bite of the bun, removes the medal from his apron and pins it on you. The family cheers.",
+            "success": "The buns are a triumph. Dad says the burgers have never tasted better and takes all the credit, happily.",
+            "mild_success": "The buns are lovely and slightly too big for the burgers. People manage.",
+            "mild_failure": "Dad toasts the buns. You watch them turn black without blinking.",
+            "failure": "Dad takes it as a comment on his cooking and refuses to fill them.",
+            "critical_failure": "A bun catches light and rolls under the shed. The shed takes an interest.",
+            "conditions": {"experiences": ["master_baker"]},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

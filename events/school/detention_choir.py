@@ -38,6 +38,14 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rebel_garage_band"}]},
+                    "success": "Grievous Toast training pays off. The whole detention locks onto your beat.",
+                    "mild_success": "It's a bit loud for detention. You learned your volume in a garage.",
+                    "failure": "You beatbox at Grievous Toast volume. The windows buzz and the boy in front takes it personally.",
+                }
+            ],
         },
         {
             "label": "Do your homework",

@@ -19,6 +19,14 @@ EVENT = {
             "mild_failure": "The rules are 'obvious', and also change depending on the day. You nod through twenty minutes of it.",
             "failure": "There are rules about the rules. You leave the kitchen with a headache and a strong feeling you are on probation.",
             "critical_failure": "{partner} has a ten-year-old notebook of dishwasher grievances and starts reading from page one.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rel_thermostat_war", "outcome": "win"}]},
+                    "success": "The doctrine turns out to be an appendix to the peace terms from the Great Thermostat War. You honour them, and the plates have never been cleaner.",
+                    "failure": "There are rules about the rules, and clause four reopens the thermostat question. You leave the kitchen very cold.",
+                    "mild_failure": "You agree a treaty. It's shorter than the thermostat one, but only just.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "stress": "-XS"},
         },

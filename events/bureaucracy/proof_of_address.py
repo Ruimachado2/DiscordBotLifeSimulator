@@ -17,6 +17,13 @@ EVENT = {
             "critical_failure": "The menu is filed as evidence in a case about a different pizza. You are asked not to leave town for a fortnight.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "college_library_fine"}]},
+                    "success": "The clerk asks for the library fine instead, sees it's about a moss book from 1994, and stamps everything very quickly.",
+                    "failure": "She spots the library fine in your hand and quietly telephones somebody in soft shoes.",
+                },
+            ],
         },
         {
             "label": "Argue the seagull postcard is official",

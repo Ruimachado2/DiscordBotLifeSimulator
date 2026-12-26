@@ -22,6 +22,18 @@ EVENT = {
             "critical_failure": "The sandwich has developed a personality. It escapes, and the whole class sees it leave.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_eraser_economy", "option": "corner_the_market"}
+                        ]
+                    },
+                    "success": "Mrs Pettigrew finds one strawberry eraser, left from your time as a tycoon, and quietly pockets it. Pass.",
+                    "mild_success": "She sniffs, says it smells of old money and strawberries, and moves on.",
+                    "failure": "A forgotten stash of erasers tumbles out. Mrs Pettigrew asks where a person gets so much currency.",
+                }
+            ],
         },
         {
             "label": "Borrow a pen from a neighbour",

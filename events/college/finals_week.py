@@ -50,6 +50,14 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"intelligence": "+M", "academics": "+S", "social": "+S"},
             "failure_effects": {"academics": "-M", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} turns up with flashcards and snacks and explains the hard bit until it clicks.",
+                    "failure": "It's mostly you and {friend}, talking about anything else until the exam.",
+                    "mild_success": "{friend} gets you through the parts you'd both heard of.",
+                },
+            ],
         },
         {
             "label": "Drop the hardest class",

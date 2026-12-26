@@ -14,6 +14,21 @@ EVENT = {
     "options": [
         {
             "label": "Take the chair back",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_union_renewal",
+                                "option": "hold_firm_this_time",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "{pet} remembers you can hold a line. They give up the chair with a sigh and take your lap.",
+                    "failure": "This is industrial action. {pet} knocks every cushion on the floor, holding eye contact.",
+                }
+            ],
             "description": "It's your chair. You paid for it.",
             "critical_success": "You sit down with such calm authority that {pet} bows and fetches your slippers. The armchair has never been so comfortable.",
             "success": "You lift {pet} out gently and sit down first. After a long stare, {pet} settles on your lap, which is arguably better.",
@@ -26,6 +41,13 @@ EVENT = {
         },
         {
             "label": "Buy a second armchair",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "Crumbles negotiates the seating. You take the good one, {pet} takes the new one, and Crumbles takes credit.",
+                    "failure": "Crumbles moves into the new chair on a long extension lead. You have paid for the privilege.",
+                }
+            ],
             "description": "Peace costs money. Not much, hopefully.",
             "critical_success": "You find a second armchair for free outside a charity shop. {pet} inspects it, approves it and takes it over too.",
             "success": "The new chair is a hit. You take the good one and {pet} takes the new one. Everyone claims they won.",

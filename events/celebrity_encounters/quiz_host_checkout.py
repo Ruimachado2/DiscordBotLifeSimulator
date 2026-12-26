@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "sport_pub_quiz_final"}]},
+                    "success": "You've sat a Tuesday League final. A supermarket queue holds no terrors. Correct, and Rex pays for your shopping with a wink.",
+                    "mild_success": "'Weren't you in the league final?' says Rex. You're so pleased you only half-get it, and take the biscuits.",
+                    "failure": "'League finalist, this one!' Rex tells two hundred shoppers, just before you get it wrong.",
+                },
+            ],
         },
         {
             "label": "Phone a friend",

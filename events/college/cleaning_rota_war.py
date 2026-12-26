@@ -35,6 +35,13 @@ EVENT = {
             "critical_failure": "Your rota gives you no jobs at all. A tribunal is held in the hallway.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "college_flat_group_chat_name"}]},
+                    "success": "You post it in the group chat, under its hard-won name. Peace is declared in seventy-one messages, mostly thumbs.",
+                    "failure": "The rota war spills into the group chat, which is renamed twice before lunch.",
+                },
+            ],
         },
         {
             "label": "Hold a flat meeting",

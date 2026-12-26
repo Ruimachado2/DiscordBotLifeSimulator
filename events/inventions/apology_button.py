@@ -23,6 +23,14 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} hears 'I am terribly sorry' in a plummy voice, snorts, and the row is over. You're a genius.",
+                    "failure": "It apologises over the top of {partner}. {partner} now wants one from you, personally, at length.",
+                    "critical_failure": "{partner} takes the box, presses 'Mum' and holds it to your ear until you give in.",
+                }
+            ],
         },
         {
             "label": "Sell it at the market",
@@ -36,6 +44,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "social": "+XS"},
             "failure_effects": {"money": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "invent_apology_button"}]},
+                    "success": "Your regulars are back for the new model. One man buys three, one for each sister.",
+                    "failure": "Last time's customers queue up for refunds. The box apologises to them all, which helps less than you'd think.",
+                }
+            ],
         },
         {
             "label": "Add a new setting",
@@ -63,6 +78,29 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"living": "parents"},
+                    "success": "She hears it through the kitchen wall, comes in laughing and says you can still do the washing up.",
+                    "failure": "She presses the 'Mum' setting. You live here, so the silence lasts until Thursday.",
+                }
+            ],
+        },
+        {
+            "label": "Try it on Grizelda",
+            "description": "Grovelling setting, pointed at the woods.",
+            "critical_success": "The box grovels in seven accents. A stone voice says 'oh, stop it' and you can hear her smiling. Your laces tie themselves in bows.",
+            "success": "'I am terribly sorry.' A long pause in the woods, then a grudging 'Fine.'",
+            "mild_success": "She accepts, pending a real one.",
+            "mild_failure": "'Is that a MACHINE?' says the sky.",
+            "failure": "She presses 'Mum' from a distance. You feel awful for the rest of the day.",
+            "critical_failure": "She keeps the box, and now it only says 'you started it', outside your window.",
+            "conditions": {"rep": {"goddess": {"max": -4}}},
+            "checks": {"social": 1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"happiness": "-M"},
+            "sets": {"rep": {"goddess": "+3"}},
+            "failure_sets": {"rep": {"goddess": "-1"}},
         },
     ],
 }

@@ -69,6 +69,21 @@ EVENT = {
             "mild_failure": "The talk turns into a list of old complaints. The Wi-Fi is renamed 'Further Discussion Required'.",
             "failure": "The talk goes round in circles and ends with {partner} going to bed early. The Wi-Fi is renamed 'Goodnight'.",
             "critical_failure": "The talk goes so badly that {partner} sleeps at their sister's. The Wi-Fi is now called 'Gone Out', with a full stop.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rel_thermostat_war",
+                                "option": "couples_counselling",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You use the counsellor's trick and say how the washing up makes you feel. The Wi-Fi goes back to 'Home' before the kettle boils.",
+                    "failure": "You try the counsellor's trick. {partner} remembers it too, and does it better. The Wi-Fi is renamed 'I Feel Unheard'.",
+                }
+            ],
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+M"},

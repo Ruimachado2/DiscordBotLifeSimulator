@@ -32,6 +32,13 @@ EVENT = {
             "critical_failure": "The reply is filed as a formal complaint against yourself. You are invited to a hearing about it, in an office with no windows.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_postal_redirect_mix_up"}]},
+                    "success": "You suggest they write to Dennis of Hull, who reads all your post and has time. They drop the case.",
+                    "failure": "They reply that according to their records the occupier is now a Mr Pocock. You argue this for weeks.",
+                },
+            ],
         },
         {
             "label": "Stand on the doorstep",

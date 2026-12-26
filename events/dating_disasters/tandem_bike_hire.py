@@ -38,6 +38,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "success": "You call the turns like a proper driver, with good notice and no panic. Your date finds it oddly charming.",
+                    "mild_success": "You keep saying 'mirror, signal' on a bicycle with neither. It mostly works.",
+                    "failure": "You shout 'indicate' and your date takes both hands off to do it.",
+                }
+            ],
         },
         {
             "label": "Stop pedalling and enjoy the view",

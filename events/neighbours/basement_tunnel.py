@@ -29,6 +29,13 @@ EVENT = {
         },
         {
             "label": "Demand they fill it in",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "home_creeping_extension"}]},
+                    "success": "You've had enough of things growing into your house. They fill it in and apologise with a bottle of wine.",
+                    "failure": "They fill in their side. Your house, which has form for this, begins to extend down into the hole.",
+                }
+            ],
             "description": "It's your kitchen.",
             "critical_success": "The neighbour fills it in, retiles your kitchen and throws in a dishwasher out of guilt.",
             "success": "They fill it in and apologise with a bottle of wine. Your floor is better than before.",

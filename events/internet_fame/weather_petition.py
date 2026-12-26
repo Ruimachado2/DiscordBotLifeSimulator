@@ -49,6 +49,14 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-M", "social": "+XS"},
             "failure_effects": {"money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You hand it to yourself, in your capacity as councillor, and accept it with a formal frown. It's the best meeting you've ever had.",
+                    "failure": "As a councillor you are obliged to send yourself a form for the petition. You do. You reject it.",
+                    "mild_success": "The council, which is partly you, agrees to 'note' the sky.",
+                },
+            ],
         },
         {
             "label": "Delete it",
@@ -62,6 +70,20 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Ask the Llama people to hum for sun",
+            "description": "They owe you a favour.",
+            "conditions": {"rep": {"cult": {"min": 2}}},
+            "critical_success": "Thirty beige robes hum on your lawn and the sun comes out for a week. The paper credits you, and so does an ice cream company.",
+            "success": "The humming goes well. It brightens up by teatime.",
+            "mild_success": "It stops raining on your house only.",
+            "mild_failure": "They hum for rain by mistake.",
+            "failure": "The neighbours complain about the humming, and it's still wet.",
+            "critical_failure": "A very small thundercloud follows you home.",
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"rep": {"cult": "+1"}},
         },
     ],
 }

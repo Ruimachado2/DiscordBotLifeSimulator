@@ -48,6 +48,14 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_galactic_services"]},
+                    "success": "'Oh, you again,' says Kevin, pleased, and hands you the same leaflet, which he has saved. He skips the rules you broke least.",
+                    "mild_success": "Kevin remembers you, and remembers that you never said goodbye.",
+                    "failure": "Kevin says people who get out do not normally come back, and goes to lunch to think about it.",
+                }
+            ],
         },
         {
             "label": "Find a seat and have a good think",

@@ -25,6 +25,21 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-L"},
             "sets": {"personality": {"daring": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_freshers_fair",
+                                "option": "join_the_extreme_ironing_society",
+                            }
+                        ]
+                    },
+                    "success": "It comes back to you from the Extreme Ironing Society: collar first, don't look down. The club cheers.",
+                    "mild_success": "A bit rusty since your student Society days, but a respectable shirt.",
+                    "failure": "At the freshers' fair they made it look easy. You slide down a muddy slope with the board on top of you.",
+                },
+            ],
         },
         {
             "label": "Iron while doing a handstand",

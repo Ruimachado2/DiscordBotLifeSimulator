@@ -36,6 +36,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-XS"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "food_air_fryer_evangelist"}]},
+                    "success": "It's the air fryer evangelist, who is thrilled anyone came looking. You swap boxes and escape with only one grape.",
+                    "failure": "You accuse the air fryer evangelist. They are innocent and wounded, and bring you eggs for a week.",
+                },
+            ],
         },
         {
             "label": "Leave a note and starve nobly",

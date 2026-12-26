@@ -60,6 +60,13 @@ EVENT = {
             "critical_failure": "The kiosk is closed and so is the next one. You pay a parking fine finding both.",
             "checks": {"money": 1, "social": 1},
             "effects": {"money": "-S", "stress": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_jury_duty_swan"}]},
+                    "success": "She was in the public gallery for the swan trial and is honoured to sign for anyone so mixed up in it. The form sails through.",
+                    "failure": "Her kiosk has been taken over by the swan. You still pay.",
+                },
+            ],
         },
     ],
 }

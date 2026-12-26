@@ -101,6 +101,13 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "followup": {"event": "election_hustings", "in_days": 1},
             "failure_followup": {"event": "election_hustings", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"mentor": "met"}},
+                    "success": "{mentor} shows you a laminating trick from the old days. The leaflets survive the goat, the rain and a toddler.",
+                    "failure": "{mentor} insists on a coating that turns out to be very flammable and very against the rules.",
+                },
+            ],
         },
     ],
 }

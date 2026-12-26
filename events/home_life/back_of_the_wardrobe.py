@@ -37,6 +37,18 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "home_back_of_the_wardrobe",
+                                "option": "keep_walking_through_the_coats",
+                            },
+                        ],
+                    },
+                    "success": "You know exactly where those coats go, and you have things to do. You lean until the clinking stops.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_back_of_the_wardrobe",
+                                "option": "go_in_with_a_torch_and_a_sandwich",
                             },
                         ],
                     },

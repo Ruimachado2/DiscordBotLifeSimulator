@@ -65,5 +65,18 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
         },
+        {
+            "label": "Whistle for the chads",
+            "conditions": {"flags": ["item_gym"], "rep": {"gym_chads": {"min": 2}}},
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+L"},
+            "failure_effects": {"happiness": "-S"},
+            "critical_failure": "The chads arrive, see the cheese and think it's a new event. It gets much faster.",
+            "failure": "Winston catches the first wheel, names it, and won't give it back. The rest carry on.",
+            "mild_failure": "Only Desmond hears you. He saves one wheel and is very proud of it.",
+            "mild_success": "The chads catch about half, calling each one 'champ'.",
+            "success": "A wall of vests steps into the road and catches every wheel like a baby. The cheese man weeps, and so does Winston.",
+            "critical_success": "Forty wheels, forty catches, and a lap of honour down the high street with you on Bernadette's shoulders.",
+        },
     ],
 }

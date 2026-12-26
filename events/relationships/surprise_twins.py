@@ -49,6 +49,13 @@ EVENT = {
             "mild_failure": "The grandparents argue for three weeks about how to fold a nappy. You spend more time refereeing than sleeping.",
             "failure": "The grandparents move in for a month and reorganise everything. You can't find a single spoon.",
             "critical_failure": "The grandparents bring in a strict 1950s routine. The twins thrive. You are sent to bed at 7pm and lose the remote.",
+            "text_variants": [
+                {
+                    "conditions": {"children": {"min": 1}},
+                    "success": "The grandparents move in for a month. Your eldest, {child}, runs the whole household from the sofa and frankly does it best.",
+                    "failure": "The grandparents move in and reorganise everything, including {child}, who has started asking when they're all going home.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "social": "+S"},

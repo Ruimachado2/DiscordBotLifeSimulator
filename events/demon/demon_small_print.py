@@ -10,6 +10,7 @@ EVENT = {
         "I did ignore it, for six whole days. Now it's due.'"
     ),
     "followup_only": True,
+    "conditions": {"flags": ["demon_haunting"]},
     "options": [
         {
             "label": "Honour the clause",

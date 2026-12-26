@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You've approved worse forms on the council. The hand reads your title and a space opens up by tea time.",
+                    "failure": "The hand recognises the councillor who never fixed the well's little roof. 'Insufficient detail.'",
+                    "critical_failure": "The hand passes up a petition about parking. It has your name at the top.",
+                }
+            ],
         },
         {
             "label": "Wish for something smaller",

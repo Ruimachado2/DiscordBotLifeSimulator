@@ -52,6 +52,13 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["haunted"]},
+                    "success": "Your own ghost from the Department of Records joins in as translator. The display spells MORE STRETCHING. Everyone feels better.",
+                    "failure": "The treadmill ghost and your ghost get on far too well. Both of them follow you home to do star jumps.",
+                },
+            ],
         },
         {
             "label": "Use the exercise bike instead",

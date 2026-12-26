@@ -35,6 +35,20 @@ EVENT = {
             "critical_failure": "Your singing wakes the teacher, who gives you detention for the rest of term.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "travel_ferry_karaoke", "option": "sing_a_power_ballad"},
+                            {"event": "travel_ferry_karaoke", "option": "do_a_duet_with_the_host"},
+                            {"event": "travel_ferry_karaoke", "option": "sing_a_sea_shanty"},
+                        ]
+                    },
+                    "success": "You bring out the ferry number. The whole coach joins in, and even the teacher wakes up to do the high part.",
+                    "mild_success": "Half the coach knows your ferry song. The other half learns it, against their will.",
+                    "failure": "The key change sends Clive into a hedge. It went better at sea.",
+                }
+            ],
         },
         {
             "label": "Climb onto the roof for signal",
@@ -62,6 +76,20 @@ EVENT = {
             "critical_failure": "You sleep through the whole trip and get left behind at a motorway service station overnight.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+        },
+        {
+            "label": "Offer Clive your dad's short cut",
+            "description": "You heard it argued over all the way to your cousin's.",
+            "critical_success": "The short cut is real. You arrive before you set off, roughly, and Clive asks for your dad's autograph.",
+            "success": "It mostly works, as it did last time. You reach the museum and tell everyone about it for a month.",
+            "mild_success": "It works in the end, with a detour past a very small boy on a bike.",
+            "mild_failure": "It is the same dead end. The same boy is there.",
+            "failure": "The sat nav from home was right all along. You are in a quarry.",
+            "critical_failure": "Clive takes the short cut with such feeling that the coach is now part of a hedge.",
+            "conditions": {"happened": [{"event": "family_sat_nav_row"}]},
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

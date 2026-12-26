@@ -52,6 +52,21 @@ EVENT = {
         },
         {
             "label": "Accuse them of being spies",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_pigeon_spoons",
+                                "option": "take_your_cleanest_teaspoon",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You lay a teaspoon on their table. All four go white, concede the quiz and leave by separate doors.",
+                    "critical_success": "One of them sees the teaspoon, stands to attention and hands you the meat raffle unasked.",
+                }
+            ],
             "description": "Loudly, in front of everyone.",
             "critical_success": "They confess, take a bow and hand you the meat raffle out of respect. The whole pub stands to applaud.",
             "success": "They are disqualified for 'excessive mystery'. You win by default.",

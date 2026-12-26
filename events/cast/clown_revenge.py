@@ -22,6 +22,21 @@ EVENT = {
             "mild_failure": "{clown} listens to the whole apology, then pours the milk down the sink, slowly.",
             "failure": "You say sorry, but you laugh at the balaclava halfway through. {clown} will never forgive you for that.",
             "critical_failure": "You apologise for the wrong thing entirely. {clown} hadn't known about that. Now it does.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_clown_birthday",
+                                "option": "pretend_you_didn_t_see_the_invitation",
+                            }
+                        ]
+                    },
+                    "success": "You say sorry for the birthday, properly this time, with a late cake and a candle. {clown} releases the milk.",
+                    "critical_success": "You apologise for missing number 213 and promise never to miss another. {clown} takes off the balaclava and cries one tiny porcelain tear.",
+                    "failure": "You apologise for the wrong thing. It was never about the milk. It was about the party hat, and midnight.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

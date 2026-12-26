@@ -49,6 +49,21 @@ EVENT = {
             "mild_failure": "There's an awkward silence, then someone throws a bread roll at you. You leave with a bruise and a takeaway box.",
             "failure": "Everyone screams. Someone hits you with a garlic baguette, which doesn't work on zombies but still hurts.",
             "critical_failure": "Everyone screams, flees and comes back with garlic, holy water and a cricket bat. Only the cricket bat works. It works a lot.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "zombie_horde_ramble",
+                                "option": "join_the_ramble",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Half the party are from the Sunday ramble. Someone waves a clipboard at you fondly and you swap ear tips all night.",
+                    "failure": "Everyone screams. The man from the Sunday ramble with the clipboard pretends he's never met you.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},

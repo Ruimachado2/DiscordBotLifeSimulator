@@ -29,6 +29,13 @@ EVENT = {
             "critical_failure": "The book is so good you do not notice the shop opening. The lady in the good coat finds you at the back.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_library_book_club"}]},
+                    "success": "It's the herring book, again. You've still got eight hundred and ninety-eight readings to go, and the lady pays you a bonus.",
+                    "failure": "You doze off over the herring book and lose your place to a tall grey man who has read it nine hundred times.",
+                }
+            ],
         },
         {
             "label": "Sell your spot at the front",
@@ -55,6 +62,20 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S", "money": "-XS", "fitness": "+XS"},
+        },
+        {
+            "label": "Juggle for the queue",
+            "description": "Nine hours is a long time, and you can do the thing.",
+            "critical_success": "The queue throws you coins, a sausage roll and a job offer. The lady returns to find herself at the front of an audience.",
+            "success": "The queue is delighted and passes a hat along. The hours fly by.",
+            "mild_success": "A few people watch. One asks you to stop near the flask.",
+            "mild_failure": "You drop the flask. It was the lady's.",
+            "failure": "The queue closes up to watch you, and nobody can remember who was where.",
+            "critical_failure": "You knock the man with the trolley out of the queue with a tin of beans. He is the manager.",
+            "conditions": {"experiences": ["juggling"]},
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "money": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

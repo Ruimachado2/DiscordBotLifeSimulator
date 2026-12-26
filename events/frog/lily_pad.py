@@ -47,6 +47,21 @@ EVENT = {
             "mild_failure": "You doze off and wake up a little dry and sticky. You have to sit in a puddle for an hour to feel like yourself again.",
             "failure": "You fall asleep and dry out a bit. You're slightly crispy at the edges.",
             "critical_failure": "You fall asleep, dry out completely and get blown off the stone like a crisp packet. You land, crackling, in the duck's nest.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "frog_pond_choir",
+                                "option": "sing_your_heart_out",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Young frogs bring you a damp leaf for a parasol, you being the soloist everyone's still talking about.",
+                    "failure": "Fans from last night's solo wake you every few minutes for an encore, and you dry out waiting for them to leave.",
+                }
+            ],
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},

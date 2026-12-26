@@ -12,6 +12,21 @@ EVENT = {
     "options": [
         {
             "label": "Paint from life",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_best_in_show",
+                                "option": "train_hard_for_weeks",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You paint the champion, pose and all. {pet} looks heroic, and you hang it above the telly, next to the glory.",
+                    "failure": "The champion will only sit if judged. The portrait looks three stone lighter and a bit Italian.",
+                }
+            ],
             "description": "Capture the spirit.",
             "critical_success": "The painting is a masterpiece. A gallery owner who happens to pass the window offers to hang it, next to a small bowl for {pet}.",
             "success": "The portrait is genuinely good. {pet} looks noble, even slightly heroic, and you hang it above the telly.",

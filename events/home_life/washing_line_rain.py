@@ -51,6 +51,16 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": {"min": 2}}},
+                    "success": "{neighbour} is over the fence before the second drop. You owe them a cup of tea and a long chat, and you don't mind.",
+                },
+                {
+                    "conditions": {"cast": {"neighbour": {"max": -2}}},
+                    "failure": "{neighbour} opens an upstairs window, says 'shame', and closes it again.",
+                },
+            ],
         },
         {
             "label": "Run a quick dry in the tumble dryer",

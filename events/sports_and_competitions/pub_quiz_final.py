@@ -68,5 +68,18 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+XS"},
         },
+        {
+            "label": "Read the question master's mind",
+            "conditions": {"flags": ["mut_telepathy"]},
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "critical_failure": "You announce the landlord's thought instead of the answer. It was about Mrs Pemberton. The final is abandoned.",
+            "failure": "He is thinking about his tea. You confidently answer 'shepherd's pie'.",
+            "mild_failure": "All you get from him is the theme tune to an old soap. You guess, wrongly.",
+            "mild_success": "The answer is in there somewhere under a worry about the barrels. You dig it out.",
+            "success": "'Fourteen,' he thinks, and 'fourteen,' you say. The gravy boat is yours.",
+            "critical_success": "You answer before he has finished asking. Dennis-on-his-own starts a slow clap, and watches you very closely.",
+        },
     ],
 }

@@ -25,6 +25,15 @@ EVENT = {
         },
         {
             "label": "Go to the pigeons for protection",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "pet_pigeon_post", "option": "write_back"}]
+                    },
+                    "success": "The pigeons know you: you write back. They take your side at once and the squirrels fold.",
+                    "failure": "The pigeons have read your letters and sell you out. Both gangs want paying, and they quote your own handwriting.",
+                }
+            ],
             "description": "Fight fire with feathers.",
             "critical_success": "The pigeons drive out the squirrel gang and appoint you their honorary godparent. Every bird in town now bows when you pass.",
             "success": "The pigeons take your side. The squirrels back down. You owe the pigeons a favour, but it's worth it.",

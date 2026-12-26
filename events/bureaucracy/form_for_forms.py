@@ -38,6 +38,13 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "sets": {"rep": {"council": "+1"}},
             "failure_sets": {"rep": {"council": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_office_of_queues"}]},
+                    "success": "You met in the next town, at the back of a queue. She remembers you fondly and slides your library card under the glass.",
+                    "failure": "She remembers you from the Office of Queues. There's a form for people who come back, and you have to fill it in.",
+                },
+            ],
         },
         {
             "label": "Forge Form 9 on a napkin",

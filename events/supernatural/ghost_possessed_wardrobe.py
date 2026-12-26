@@ -23,6 +23,13 @@ EVENT = {
             "critical_failure": "The ghost dresses you as Elizabeth I, ruff and all. You get stuck in the bus doors and end up in the local paper.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "The velvet suit and cape. {partner} goes very quiet, then asks if the wardrobe does requests.",
+                    "failure": "A ruffled shirt from 1963. {partner} walks several paces behind you all day.",
+                }
+            ],
         },
         {
             "label": "Go out in your pyjamas",
@@ -48,6 +55,13 @@ EVENT = {
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"intelligence": "+M", "happiness": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "season_spooky_matching_costume"}]},
+                    "success": "You bring up the skeleton chef costume. It was very well made. The ghost concedes you have range.",
+                    "failure": "'And that SKELETON CHEF,' says the wardrobe. It has been saving this since the party.",
+                }
+            ],
         },
         {
             "label": "Buy a new, unhaunted wardrobe",

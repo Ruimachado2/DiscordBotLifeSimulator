@@ -50,6 +50,16 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"money": "+S", "stress": "-XS", "job_performance": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "work_floor_thirteen", "option": "press_the_button"}]
+                    },
+                    "success": "You recognise the beige stillness from Floor 13 and settle in like a local. Your manager is amazed.",
+                    "mild_success": "Someone passes round posh biscuits you've only seen upstairs. You ask nothing.",
+                    "failure": "The minutes are being taken by someone in a Floor 13 lanyard. There may be no end to this.",
+                }
+            ],
         },
         {
             "label": "Break the clock",

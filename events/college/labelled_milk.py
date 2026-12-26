@@ -37,6 +37,13 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "social": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "college_cleaning_rota_war"}]},
+                    "success": "The flat has survived the Cleaning Rota War and nobody wants another. The meeting is over in four minutes, with hugs.",
+                    "failure": "Within a minute someone brings up the sponge. Veterans of the rota war take their old positions.",
+                },
+            ],
         },
         {
             "label": "Drink the milk on purpose",
@@ -50,6 +57,21 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-XS"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_fridge_civilisation",
+                                "option": "become_their_god",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The yoghurts see you do it and say nothing. You have an understanding.",
+                    "failure": "Something from the fridge civilisation has been in that milk. It would like a word.",
+                },
+            ],
         },
         {
             "label": "Leave a counter-label",

@@ -52,6 +52,14 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "intelligence": "+S", "academics": "+XS"},
             "failure_effects": {"stress": "+M", "academics": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_badger_driving_examiner"}]},
+                    "success": "You write from experience: three of them, one mac, your driving test. The lecturer calls it 'harrowing primary research'.",
+                    "failure": "You describe the examiner in detail. The lecturer, who failed their own test that way, fails you out of spite.",
+                    "mild_success": "The badger in the passenger seat gets you a bare pass.",
+                },
+            ],
         },
         {
             "label": "Email asking for an extension",

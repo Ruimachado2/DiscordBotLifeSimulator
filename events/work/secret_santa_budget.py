@@ -46,6 +46,22 @@ EVENT = {
             "critical_failure": "The reindeer falls apart in the box and Brenda opens a small bag of felt dust.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "work_biscuit_rota",
+                                "option": "bake_your_own",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You bake, as you did for the rota. Brenda eats one, closes her eyes and says nothing for a full minute.",
+                    "mild_success": "Brenda says she had your biscuits last time. She takes the tin anyway.",
+                    "failure": "The biscuits have set hard. Brenda uses one to prop her door.",
+                }
+            ],
         },
         {
             "label": "Swap names with someone",

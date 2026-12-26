@@ -22,6 +22,23 @@ EVENT = {
             "critical_failure": "The accordion plays itself, the lighthouse lamp spins you round the room and the Fish Council repossess your sofa. A herring now lives in your bath.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"money": "+S", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "date_lighthouse_match",
+                                "option": "climb_up_for_a_candlelit_dinner",
+                            },
+                            {"event": "date_lighthouse_match", "option": "reply_in_morse_code"},
+                            {"event": "date_lighthouse_match", "option": "let_her_down_gently"},
+                        ]
+                    },
+                    "success": "The lighthouse winks at you in Morse. It's Beryl's aunt, and she has heard all about you. The Fish Council waive the debt.",
+                    "mild_success": "The lighthouse turns out to be related to Beryl and keeps asking why you never climbed up again.",
+                    "failure": "The lighthouse is Beryl's aunt. She shines into your bedroom all night on family principle.",
+                }
+            ],
         },
         {
             "label": "Ask for a death certificate",
@@ -59,6 +76,14 @@ EVENT = {
             "critical_failure": "You serve decaf. Great-Uncle Bartholomew howls, rattles every cup you own and leaves the fortune to your cat, who now charges you rent for the kitchen.",
             "checks": {"social": 1},
             "effects": {"money": "+XS", "stress": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_tea_tasting"}]},
+                    "success": "You've made tea for harsher judges than a dead man. He weeps, adds a sum of money to the will and leaves humming.",
+                    "mild_success": "He says the last person to praise your tea had a notebook and no lungs. He likes it anyway.",
+                    "failure": "You make it the way the alien liked it. Great-Uncle Bartholomew is not an alien.",
+                }
+            ],
         },
     ],
 }

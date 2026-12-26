@@ -27,6 +27,13 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "sets": {"income": "+3", "flags": ["graduate_offer_seen"]},
             "failure_sets": {"flags": ["graduate_offer_seen"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "college_reply_all_lecturer"}]},
+                    "success": "Your interviewer is a Pemberton, and has heard about 'the sedative with a lanyard'. He hates his cousin. You're hired.",
+                    "failure": "Your interviewer is a Pemberton, and the family has all read your email. They stop replying.",
+                },
+            ],
         },
         {
             "label": "Negotiate for more",

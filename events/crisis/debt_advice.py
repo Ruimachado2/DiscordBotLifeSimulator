@@ -39,6 +39,27 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"money": "+M", "stress": "-L"},
             "sets": {"gloom": "-3"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_overdraft_goblin",
+                                "option": "make_friends_with_him",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The overdraft goblin comes too, in a tie, and vouches for you as 'a good egg'. The lenders agree to one small payment a month.",
+                    "mild_success": "The goblin argues your case over the lenders' biscuits. You get a plan, and he gets the biscuits.",
+                    "failure": "The goblin means well, but eats the lenders' biscuits. They won't budge, and the list feels much bigger out loud.",
+                },
+                {
+                    "conditions": {"happened": [{"event": "crisis_family_wants_it_back"}]},
+                    "success": "Your mum's ledger turns out to be the best-kept record the adviser has ever seen. One small payment a month, and an end date.",
+                    "failure": "The adviser adds the Family Ledger to the list. Seen in one column, it all feels much bigger.",
+                },
+            ],
         },
         {
             "label": "Move back in with your parents",
@@ -68,6 +89,36 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "failure_sets": {"flags": ["wanted_bailiffs"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "debt_advice"}]},
+                    "success": "You've done this before. You put them back in order, newest on top, and go to the park. So is the sun.",
+                    "failure": "The adviser said this would happen. The next envelope has the bailiffs' crest on it.",
+                }
+            ],
+        },
+        {
+            "label": "Ask the overdraft goblin to negotiate",
+            "description": "He knows how they think. He is one of them.",
+            "critical_failure": "He negotiates a fee for himself out of your next three months and eats the leaflet.",
+            "failure": "He and the lender turn out to be cousins. They have a lovely catch-up. Nothing changes.",
+            "mild_failure": "He gets them down by a biscuit's worth.",
+            "mild_success": "He bangs his tiny fist and gets the late charges frozen.",
+            "success": "He talks for two hours in pure small print. The lenders surrender a chunk of the debt and you can breathe.",
+            "critical_success": "He finds a clause nobody has read since 1704. The lenders end up paying you for your trouble.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "money_overdraft_goblin",
+                        "option": "make_friends_with_him",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"money": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"gloom": "-2"},
         },
     ],
 }

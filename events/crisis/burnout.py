@@ -50,6 +50,14 @@ EVENT = {
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
             "effects": {"stress": "-L", "happiness": "+M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} turns up with chips, takes your phone off you and talks nonsense until midnight. You remember what matters.",
+                    "mild_success": "{friend} does most of the talking. That's about all you can manage, and it's enough.",
+                    "failure": "You're too drained for company, even {friend}'s. You leave early and they text to check you got in.",
+                }
+            ],
         },
         {
             "label": "Power through",
@@ -66,6 +74,28 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "deadly": "Worked themselves to death. Their boss sent a fruit basket",
             "failure_sets": {"gloom": "+2"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "burnout"}]},
+                    "success": "Somehow, you make it through the crunch. Again. You know exactly which day your legs will go, and you dodge it.",
+                    "mild_success": "You scrape through, the same way you scraped through last time. That isn't a plan.",
+                    "failure": "You have been here before, and you said never again. You collapse and see the same doctor, who has kept your file out.",
+                }
+            ],
+        },
+        {
+            "label": "Let {friend} take over for a day",
+            "description": "You've been told to lie down.",
+            "critical_failure": "{friend} tries to do your whole week and breaks most of it. You spend the evening apologising for them.",
+            "failure": "{friend} rings you with a question every ten minutes. You may as well have done it yourself.",
+            "mild_failure": "{friend} manages half. You spend the other half worrying about which half.",
+            "mild_success": "{friend} keeps the world off you until teatime. You nap.",
+            "success": "{friend} answers your messages in your name, politely. You sleep for eleven hours and nothing falls over.",
+            "critical_success": "{friend} turns out to be better at your life than you are, hands it back tidied and won't take a penny.",
+            "conditions": {"flags": ["best_friend"]},
+            "checks": {"social": 1},
+            "effects": {"stress": "-L", "health": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

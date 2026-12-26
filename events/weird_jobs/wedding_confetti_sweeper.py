@@ -57,6 +57,35 @@ EVENT = {
             "critical_failure": "You are asked to give a toast. You say something very odd and the whole room goes silent.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "date_fake_plus_one",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Great-Aunt Dilys is a guest. 'My favourite fiance!' she cries, and gets you the biggest slice and a glass of something fizzy.",
+                    "mild_success": "Dilys spots you and asks where the ring went. You eat your cake quickly.",
+                    "failure": "Great-Aunt Dilys spots you with a fork and tells the whole marquee you're engaged again. You're docked an hour's pay.",
+                }
+            ],
+        },
+        {
+            "label": "Let {pet} help",
+            "description": "{pet} has never met confetti. This should be quick.",
+            "critical_success": "{pet} herds every last scrap into one perfect heap. The manager offers {pet} a contract and you a small fee for transport.",
+            "success": "{pet} thinks it's a game and somehow clears the lawn. The staff are charmed.",
+            "mild_success": "{pet} clears a corner and then sleeps in the bin liner.",
+            "mild_failure": "{pet} spreads it further, with great enthusiasm.",
+            "failure": "{pet} finds the swan. There is a discussion.",
+            "critical_failure": "{pet} rolls in the confetti and then in the wedding cake, which is for the next wedding.",
+            "conditions": {"pets": {"min": 1}},
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+M", "money": "+S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

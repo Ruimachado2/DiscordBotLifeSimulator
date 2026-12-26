@@ -24,6 +24,14 @@ EVENT = {
             "critical_failure": "Biscuit's real owner appears and shouts 'there he is!' across the whole park. Your date watches you hand him over like a stolen handbag.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "Living with {pet} has taught you which end is which. Biscuit trots beside you like a gentleman and your date suspects nothing.",
+                    "mild_success": "Biscuit sniffs you, smells {pet} and is offended, but keeps up appearances.",
+                    "failure": "Biscuit smells {pet} on your coat and hauls you into a flowerbed to discuss it.",
+                }
+            ],
         },
         {
             "label": "Confess immediately",

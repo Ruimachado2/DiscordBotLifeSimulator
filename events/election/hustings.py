@@ -28,6 +28,13 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "followup": {"event": "election_scandal", "in_days": 1},
             "failure_followup": {"event": "election_scandal", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "time_reginald_at_large"}]},
+                    "success": "You quote your Victorian lodger on potholes. 'A disgrace to the Empire,' you thunder, and the hall rises.",
+                    "failure": "Sir Reginald stands up at the back to help, at length, about hats.",
+                },
+            ],
         },
         {
             "label": "Debate the goat head-on",

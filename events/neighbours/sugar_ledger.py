@@ -26,6 +26,13 @@ EVENT = {
         },
         {
             "label": "Counter with your own ledger",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["spoon_keeper"]},
+                    "success": "Your ledger is measured in teaspoons, and certified by a Keeper. She cannot argue with a Keeper.",
+                    "failure": "She recognises your teaspoon measures and calls them 'a secret society trick'. The debt goes up.",
+                }
+            ],
             "description": "You've kept notes too.",
             "critical_success": "Your ledger shows she owes you a ladder, three tea bags and a lawnmower. She laughs for the first time in years and calls it quits.",
             "success": "Your records are thorough. After a long, polite glare, you both agree it cancels out.",

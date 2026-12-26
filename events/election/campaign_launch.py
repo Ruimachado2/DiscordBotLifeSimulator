@@ -29,6 +29,13 @@ EVENT = {
             "sets": {"flags": ["election_slogan"]},
             "followup": {"event": "election_leaflet_war", "in_days": 1},
             "failure_followup": {"event": "election_leaflet_war", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_accidental_mayor"}]},
+                    "success": "'Experienced. Human. Once Mayor of 38.' Two hundred badges, and the hall claps.",
+                    "failure": "The reporter has rung Little Puddlecombe. The headline is about the goat you used to work beside.",
+                },
+            ],
         },
         {
             "label": "Win over the knitting circle",

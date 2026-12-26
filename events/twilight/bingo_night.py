@@ -60,6 +60,21 @@ EVENT = {
             "mild_failure": "She says no and holds her card to her chest like a hymn book.",
             "failure": "You swap and her old card wins. She says very little and you feel it.",
             "critical_failure": "The swap is seen by Maureen, who reads out a short sermon on bingo ethics, with you in it.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "twilight_last_voyage",
+                                "option": "climb_the_big_hill",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your neighbour swaps without a murmur. 'Anyone who got up that hill can have my card,' she says, and you split the hamper.",
+                    "failure": "She swaps, you lose, and she says the hill has gone to your head.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
         },

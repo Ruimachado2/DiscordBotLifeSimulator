@@ -23,6 +23,14 @@ EVENT = {
             "effects": {"fitness": "+S", "happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
             "critical_success_sets": {"flags": ["mood_pumped"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "fitness_new_year_dip"}]},
+                    "success": "You've been in the sea at dawn with the Grey Bobbles. A bucket is practically a warm bath. You feel fantastic.",
+                    "mild_success": "'Call that cold?' you say, in a Grey Bobble voice, and then find that it is.",
+                    "failure": "The sea never made you drop it. The bucket slips, and the office floor and your pride are both soaked.",
+                },
+            ],
         },
         {
             "label": "Start with a cup",

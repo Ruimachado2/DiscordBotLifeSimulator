@@ -36,6 +36,13 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"money": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_cash_tornado"}]},
+                    "success": "The officer remembers the week of the banknote tornado and is delighted to meet money that stays still. A small reward.",
+                    "failure": "The officer has seen quite enough loose notes since the tornado. He counts every Groat twice.",
+                }
+            ],
         },
         {
             "label": "Wallpaper the lounge with them",
@@ -49,6 +56,13 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "home_wobbly_shelf"}]},
+                    "success": "The turnips cover every one of the shelf holes. The lounge looks fabulous, and you feel very rich, in spirit.",
+                    "failure": "On Thursday, every Groat fades to blank paper, and all the holes from the shelf show through.",
+                }
+            ],
         },
     ],
 }

@@ -44,7 +44,7 @@ EVENT = {
                             {"event": "gym_chads_flex_off", "option": "enter_the_flex_off"}
                         ]
                     },
-                    "success": "You mention the flex-off and the night the trophy was shared. Every chad is in tears and Desmond has to sit down.",
+                    "success": "You mention the flex-off and all that oil and courage. Every chad is in tears and Desmond has to sit down.",
                     "mild_success": "Your flex-off story goes on a bit, but Winston mouths every word along with you.",
                     "failure": "You call the flex-off 'the one I lost'. The room goes silent. Then Winston starts crying.",
                 }

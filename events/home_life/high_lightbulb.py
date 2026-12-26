@@ -24,6 +24,20 @@ EVENT = {
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_smoke_alarm_chirp",
+                                "option": "stack_chairs_to_reach_the_ceiling",
+                            }
+                        ]
+                    },
+                    "success": "You've stacked chairs in worse conditions, at 3 a.m., for a chirp. The bulb is in first go.",
+                    "failure": "The tower folds, exactly as you remember. You knew which way to fall this time.",
+                }
+            ],
         },
         {
             "label": "Borrow a ladder from a neighbour",

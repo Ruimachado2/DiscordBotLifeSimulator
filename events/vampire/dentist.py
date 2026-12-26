@@ -56,6 +56,21 @@ EVENT = {
             "mild_failure": "Your date asks why your mouth is ticking. You have no good answer.",
             "failure": "The fang falls out into someone's drink at a party. They drink it. Nobody notices but you.",
             "critical_failure": "The fang falls out during a dramatic hiss at a hunter. He laughs so hard he forgets to stake you.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "vamp_morwenna_calls",
+                                "option": "cook_her_dinner_at_yours",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Morwenna says she likes the click. It's how she knows where you are. You choose to hear that as affection.",
+                    "failure": "The fang falls out into Morwenna's soup. She keeps it, labelled, with the Guild's other exhibits.",
+                }
+            ],
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},

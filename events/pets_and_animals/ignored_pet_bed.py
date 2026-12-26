@@ -36,6 +36,13 @@ EVENT = {
         },
         {
             "label": "Sit in the bed yourself",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "pet_armchair_claim"}]},
+                    "success": "{pet} took your chair, so you take their bed. A delicious hour's nap. {pet} watches from the box with open scorn.",
+                    "failure": "Revenge for the armchair backfires. The bed is not designed for humans, and your back lets you know.",
+                }
+            ],
             "description": "It looks very comfy.",
             "critical_success": "The bed is wonderful. Your back has not felt this good in years, and {pet} sits next to you out of jealousy.",
             "success": "You nap in the bed for an hour. {pet} watches from the box with open scorn.",

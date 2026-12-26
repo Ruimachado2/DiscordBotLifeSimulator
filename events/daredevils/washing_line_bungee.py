@@ -40,6 +40,17 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Checked every knot but the one that mattered",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "dare_garden_zipline", "option": "retie_the_knots_properly"}
+                        ]
+                    },
+                    "success": "You've retied one of Dez's ropes, so you know a bad knot by sight. You fix three and make a safe little jump.",
+                    "failure": "Just like with Dez's zipline, you pull the wrong end of something. It was the important knot.",
+                },
+            ],
         },
         {
             "label": "Untie yourself and walk away",

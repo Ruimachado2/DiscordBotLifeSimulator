@@ -26,6 +26,21 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Did the worm off a bungalow roof",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_interpretive_assembly",
+                                "option": "give_it_everything",
+                            }
+                        ]
+                    },
+                    "success": "The same worm that once explained punctuality, now on roof tiles. The crowd knows art when it sees it.",
+                    "mild_success": "Somebody shouts 'do the assembly one!' halfway along, and you nearly oblige.",
+                    "failure": "You add a flourish from the assembly dance, which was not designed for a slope. Into the hedge.",
+                }
+            ],
         },
         {
             "label": "Do the worm on the lawn",

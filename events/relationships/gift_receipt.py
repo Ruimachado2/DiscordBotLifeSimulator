@@ -35,6 +35,22 @@ EVENT = {
             "mild_failure": "{partner} is a little hurt that you went through a drawer.",
             "failure": "You hadn't realised it was a small matter, and now it's a medium one.",
             "critical_failure": "{partner} sulks for an hour and then asks why you were in the drawer anyway.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rel_forgotten_anniversary",
+                                "option": "present_the_banana_with_confidence",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'You gave me a banana,' says {partner}, 'and I framed it. I can't complain about a jumper.' You laugh until you both need a sit down.",
+                    "critical_success": "{partner} takes the framed banana off the wall and tapes the gift receipt to the back. 'Now we're even,' they say. It's perfect.",
+                    "failure": "'I framed your banana,' says {partner}, very quietly. 'I framed it.' The jumper suddenly matters a great deal.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},

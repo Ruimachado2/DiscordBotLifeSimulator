@@ -59,6 +59,13 @@ EVENT = {
         },
         {
             "label": "Live with them",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["hedgehog_friends"]},
+                    "success": "The hedgehog night shift has a quiet word. By morning the snails have simply left.",
+                    "failure": "The hedgehogs say snails in the house are outside their contract. More keep coming.",
+                }
+            ],
             "description": "They're quiet. Mostly.",
             "critical_success": "The snails turn out to be excellent housemates. They clean the windows by crawling on them. You make your peace, and they slowly move on.",
             "success": "You learn to share. One morning, they've simply left. Snails are like that.",

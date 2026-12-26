@@ -22,6 +22,16 @@ EVENT = {
             "critical_failure": "You get the date wrong and turn up to the exam a day early. On Friday you sleep through your alarm and miss the real one.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "happiness": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "answer_key", "option": "use_the_answer_key"}]
+                    },
+                    "success": "No answer key this time, just you and the books. It turns out you can do it, and it feels better.",
+                    "mild_success": "You pass honestly, which after last time feels like a new sport.",
+                    "failure": "It's much harder without an answer key. You find yourself looking at the teacher's desk, and stop.",
+                }
+            ],
         },
         {
             "label": "Go to the party",

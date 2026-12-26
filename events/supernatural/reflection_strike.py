@@ -17,6 +17,14 @@ EVENT = {
             "critical_failure": "It brings in the other mirrors. Every reflective surface in your house is on strike, including the kettle.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} sits in as your advisor. Two biscuits a week and Sundays off, signed on the bathroom glass.",
+                    "failure": "Talks break down. It now copies {friend}, and does them better than you do.",
+                    "critical_failure": "Your reflection asks {friend} to be ITS friend instead. {friend} says they'll think about it.",
+                }
+            ],
         },
         {
             "label": "Let it take your place",

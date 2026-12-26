@@ -35,6 +35,13 @@ EVENT = {
             "critical_failure": "The new umbrella opens itself indoors as well. Both umbrellas now do it together, like a very damp chorus.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-XS", "happiness": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "invent_follow_me_umbrella"}]},
+                    "success": "A plain one, no personality, no propellers. After the flying one you never knew how much you wanted that.",
+                    "failure": "The hall umbrella and your flying one gang up on the newcomer. It doesn't last the hour.",
+                }
+            ],
         },
         {
             "label": "Walk out in the rain, no umbrella",

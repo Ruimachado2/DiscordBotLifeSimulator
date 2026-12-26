@@ -24,6 +24,22 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+S", "social": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-L"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "dare_ghost_pepper_challenge",
+                                "option": "eat_it_in_one_go",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After that pepper, fourteen bowls of cold milk feel like medical care. You finish with seconds to spare.",
+                    "mild_success": "Twelve bowls. Your stomach has been through worse, and it was very small and red.",
+                    "failure": "Bowl eleven. Somewhere deep down, the pepper wakes up. You spend the evening very unwell.",
+                },
+            ],
         },
         {
             "label": "Pace yourself",

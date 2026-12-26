@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Swim the canal at midnight",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "The stamina from that 10K carries you across. Your mates carry you home on their shoulders.",
+                    "mild_failure": "Halfway over you discover running and swimming are different. A barge gives you a lift, to jeers.",
+                }
+            ],
             "description": "Something lives in there. Everyone knows.",
             "critical_success": "You swim it in record time and come out holding a lost trophy from 1983. The town gives you a little parade.",
             "success": "You make it across, soaked and triumphant. Your mates carry you home on their shoulders.",
@@ -30,6 +37,13 @@ EVENT = {
         },
         {
             "label": "Pick truth instead",
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "Your truth is that you're daft about {partner}. Everyone says 'aww', then pretends they didn't. The dares calm down.",
+                    "failure": "Your truth is about {partner}'s snoring, and it gets back to {partner} before you do.",
+                }
+            ],
             "description": "Coward's choice. Or is it?",
             "critical_success": "Your truth is so funny that everyone forgets about dares. It becomes the group's favourite story for ever.",
             "success": "Your truth is sweet and a bit surprising. Everyone hugs. The dares calm down.",
@@ -56,6 +70,21 @@ EVENT = {
         },
         {
             "label": "Go home",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "friend_dare_escalation",
+                                "option": "swim_the_canal_at_midnight",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "You've met the canal pike once. You go home. Your mates text you photos of their disasters and you feel very wise.",
+                    "failure": "On the walk home you take the towpath out of habit. Something large splashes at you, personally.",
+                }
+            ],
             "description": "You have a curfew. And sense.",
             "critical_success": "You get home, have toast and sleep like a baby. Next day, everyone else is in trouble and you're not.",
             "success": "A calm night at home. Your mates text you photos of their disasters. You feel very wise.",
@@ -66,6 +95,20 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "health": "+S"},
+        },
+        {
+            "label": "Do the dare on a unicycle, juggling",
+            "description": "Raise it before they can.",
+            "conditions": {"experiences": ["juggling"]},
+            "critical_success": "You juggle three traffic cones round the car park and nobody ever dares you again. There is no higher dare.",
+            "success": "You wobble round in triumph. The napkin is put away, unread.",
+            "mild_success": "You drop one club and keep the dignity. Mostly.",
+            "mild_failure": "The unicycle has other ideas and takes you into a hedge.",
+            "failure": "You drop a cone on the dare-master's foot. He invents a harsher napkin.",
+            "critical_failure": "You pedal straight into the canal, still juggling. The pike applauds.",
+            "checks": {"fitness": 1},
+            "effects": {"social": "+L", "happiness": "+M"},
+            "failure_effects": {"health": "-S"},
         },
     ],
 }

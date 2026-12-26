@@ -38,6 +38,13 @@ EVENT = {
             "money_lost": {"failure": "-M"},
             "effects": {"happiness": "+L", "stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "The sun comes out. You and {pet} lie in the garden like two minor gods.",
+                    "failure": "Too much sun. {pet} gets in the fridge and won't come out.",
+                }
+            ],
         },
         {
             "label": "Rent it out for weddings",
@@ -51,6 +58,13 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+L", "stress": "+S"},
             "failure_effects": {"money": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["married"]},
+                    "success": "You remember your own day, and set it to perfect for every couple. {partner} carries the dustbin.",
+                    "failure": "The bride's mother asks what the weather was at your wedding. {partner} says 'soup', and you're sued.",
+                }
+            ],
         },
         {
             "label": "Unplug it and leave the weather alone",
@@ -65,6 +79,13 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-M"},
             "failure_sets": {"flags": ["mood_soggy"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "super_wishing_well_returns"}]},
+                    "success": "The cloud drifts off towards the village well. Not your problem. You have a nice bowl of soup.",
+                    "failure": "The cloud lodges a form at the wishing well's returns desk, and is sent back to you.",
+                }
+            ],
         },
     ],
 }

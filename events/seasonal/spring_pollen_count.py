@@ -46,6 +46,13 @@ EVENT = {
             "critical_failure": "It was the neighbour's lilac. You are standing in their flowerbed, covered in yellow, holding shears.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"stress": "-S", "happiness": "+S", "health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "super_allotment_witch"}]},
+                    "success": "You mention you know the witch on plot 14. The lilac shuts its own flowers at once.",
+                    "failure": "The lilac also knows the witch on plot 14, and has been in touch.",
+                }
+            ],
         },
         {
             "label": "Make a game of the sneezing",

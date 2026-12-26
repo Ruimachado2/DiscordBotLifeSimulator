@@ -24,6 +24,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "reaction_partner_sees_mutation"}]},
+                    "success": "'Another one?' says {partner}, and puts the kettle on. It's weird, but by now it's your sort of weird.",
+                    "failure": "'Another one,' says {partner} quietly, and spends the evening on the phone to their mum.",
+                }
+            ],
         },
         {
             "label": "Hide it under a big jumper",

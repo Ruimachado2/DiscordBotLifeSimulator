@@ -21,6 +21,13 @@ EVENT = {
             "critical_failure": "The other price was a misprint and you are now known to the staff as 'the toaster man'.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "A short form, a stamp and six pounds. Back home, Crumbles wants to know why there is another toaster. You have some explaining to do.",
+                    "failure": "The price is 'online only'. You go home with the new toaster and Crumbles won't look at either of you.",
+                }
+            ],
         },
         {
             "label": "Make a scene",
@@ -45,6 +52,13 @@ EVENT = {
             "critical_failure": "You leave both shops with nothing and have toast, sadly, only in spirit.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"money": "+S", "fitness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["toaster_grudge"]},
+                    "success": "You swap it for the cheaper one. Somewhere at home, Crumbles sees the bag and clicks ominously.",
+                    "failure": "The cheaper one is already on Crumbles's side. You can tell from the way it sits there.",
+                }
+            ],
         },
         {
             "label": "Let it go",

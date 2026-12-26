@@ -22,6 +22,13 @@ EVENT = {
             "mild_failure": "Not this time. You agree to keep trying, and {partner} quietly puts the tiny socks back in the drawer.",
             "failure": "It doesn't happen this time. You spend a lot of money on baby books you're now keeping 'just in case'.",
             "critical_failure": "It doesn't happen, but the barbecue uncle has told everyone it did. You receive forty congratulations cards and a hand-knitted blanket.",
+            "text_variants": [
+                {
+                    "conditions": {"children": {"min": 1}},
+                    "success": "Nine months later, a tiny, furious person arrives. {child} inspects them, asks for a receipt and then refuses to put them down.",
+                    "mild_failure": "Not this time. {child}, who has been campaigning for a sibling with posters, takes it badly.",
+                }
+            ],
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+L", "stress": "+M"},
             "failure_effects": {"happiness": "-S"},
@@ -65,6 +72,13 @@ EVENT = {
             "mild_failure": "{partner} says it's fine in the voice that means it isn't. The barbecue uncle sighs loudly.",
             "failure": "{partner} is disappointed. The barbecue uncle gives you a thumbs down.",
             "critical_failure": "You say 'not right now' into the barbecue's karaoke microphone by accident. {partner} is crushed and the whole garden boos.",
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "You have an honest chat and agree to wait. {pet} climbs into your lap as if to say the position of baby is taken.",
+                    "mild_failure": "{partner} says it's fine, and then spends the evening cradling {pet} and looking at you over its head.",
+                }
+            ],
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S", "social": "-XS"},

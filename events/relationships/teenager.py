@@ -39,6 +39,13 @@ EVENT = {
             "mild_failure": "You give them space, and they fill it with a drum kit. You hear more from them than ever, just not in words.",
             "failure": "You give them so much space they forget you live there.",
             "critical_failure": "You give them so much space they rent your spare room to a friend. You find out at breakfast.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rel_kid_science_fair"}]},
+                    "success": "Two weeks later {child} asks, in a tiny voice, if you remember the science fair. You talk about it for an hour. It's a miracle.",
+                    "critical_success": "{child} leaves a photo from the science fair on your pillow with 'ok you're not that bad' on the back.",
+                }
+            ],
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
@@ -65,8 +72,29 @@ EVENT = {
             "mild_failure": "It drizzles all weekend and the tent leaks a little. {child} sulks, but you catch them toasting marshmallows with a grin.",
             "failure": "It rains for four days. The tent floats away. {child} says 'I told you so' 312 times.",
             "critical_failure": "A goose steals the car keys. You're stranded two extra nights, and {child} spends them writing you a very detailed complaint.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_uncle_rons_caravan"]},
+                    "success": "Uncle Ron's caravan is so embarrassing that {child} has to laugh. By the second day you're playing cards in it and they don't want to go home.",
+                    "failure": "It rains for four days in Uncle Ron's caravan. {child} learns every smell it has and names them.",
+                }
+            ],
             "checks": {"health": 1, "social": 1},
             "effects": {"money": "-S", "happiness": "+M", "social": "+M"},
+        },
+        {
+            "label": "Take them up in a saucer",
+            "description": "Licensed and everything.",
+            "conditions": {"experiences": ["saucer_pilot"]},
+            "critical_success": "{child} is silent all the way round the Moon, then says 'ok, you're cool' and denies it for ever after. You both know.",
+            "success": "For one whole flight, {child} forgets to be unimpressed.",
+            "mild_success": "{child} is impressed, but films the ground so nobody sees you.",
+            "mild_failure": "You stall over the school. {child} puts a coat over their head.",
+            "failure": "You clip the gym roof. {child} has never met you.",
+            "critical_failure": "The autopilot takes you both to see a very dull moon rock for nine hours. {child} will mention it at your funeral.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+L"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

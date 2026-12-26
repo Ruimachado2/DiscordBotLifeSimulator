@@ -73,6 +73,21 @@ EVENT = {
             "mild_failure": "A neighbour says 'Isn't that your teapot?' loudly.",
             "failure": "A neighbour says 'Isn't that your teapot?' even more loudly.",
             "critical_failure": "The whole hall learns it is your teapot. You are given a round of applause out of pity.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "twilight_the_will",
+                                "option": "spend_it_all_first",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You did say you'd spend it all first. You walk past in the very nice coat and let the teapot go to a good home.",
+                    "failure": "'Isn't that your teapot?' says a neighbour. 'Sold up, have we, after the cruise?' The whole hall turns.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"stress": "-XS", "happiness": "+XS"},
             "failure_effects": {"social": "-S"},

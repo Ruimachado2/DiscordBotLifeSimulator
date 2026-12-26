@@ -44,6 +44,14 @@ EVENT = {
             "critical_failure": "You join, and are voted club treasurer. Nobody has paid their subs since 1897.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"fitness": "+M", "social": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "You've done ten kilometres for a medal, so they put you up front. You've never run so happily.",
+                    "critical_success": "You out-run the lot of them. They vote you captain, on a show of hands and one show of neck.",
+                    "failure": "Even with your 10K medal you can't keep up with people who don't need to breathe.",
+                }
+            ],
         },
         {
             "label": "Take a different route",

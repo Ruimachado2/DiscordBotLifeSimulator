@@ -33,12 +33,26 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "invent_cat_translator",
+                                "option": "switch_it_off_and_pretend_it_never_happened",
+                                "outcome": "win",
                             },
                         ],
                     },
                     "success": "You try the cat collar on Derek. Fair terms, clearly put, crumbs on Fridays. Why has nobody done this before?",
                     "failure": "You try the cat collar on Derek. It translates everything into Cat. He calls a general strike.",
                     "critical_failure": "The collar translates your offer as 'I am going to eat you'. Derek escalates.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_get_rich_scheme",
+                                "option": "train_pigeons_as_couriers",
+                            }
+                        ]
+                    },
+                    "mild_success": "These are your old courier pigeons. They haven't forgotten the hours. You get half a deal.",
+                    "failure": "These are your old courier pigeons, and they still want their bread-based pensions. General strike.",
                 },
             ],
             "description": "Sit down with Derek. Hear him out.",
