@@ -21,7 +21,13 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "happened": [{"event": "travel_ferry_karaoke", "outcome": "win"}]
+                        "happened": [
+                            {
+                                "event": "travel_ferry_karaoke",
+                                "option": "sing_a_power_ballad",
+                                "outcome": "win",
+                            }
+                        ]
                     },
                     "success": "You did it on the night ferry in a gale, you can do it for a mothership. The aliens flash their lights and the pub gives you free drinks for a month.",
                     "failure": "Your voice goes completely, just when the ferry crowd said it never would. The aliens send down a throat lozenge the size of a melon.",

@@ -60,7 +60,11 @@ EVENT = {
             "label": "Delete every app",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "net_viral_sneeze"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "net_viral_sneeze", "option": "delete_everything_and_hide"}
+                        ]
+                    },
                     "success": "You've deleted fame before. You know the drill: apps off, bath on. The journalists give up by teatime.",
                     "failure": "'Sneeze Person Vanishes AGAIN,' says the headline. The mystery keeps them on your lawn for three days.",
                 }

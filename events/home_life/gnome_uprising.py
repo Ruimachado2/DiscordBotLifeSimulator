@@ -53,7 +53,7 @@ EVENT = {
                     },
                     "mild_success": "The leader recognises the hero of Cherry Close, and only takes half the lawn.",
                     "success": "The leader recognises you from the battle. Sixty gnomes remove their hats, accept a little pond and go.",
-                    "critical_success": "'You fired on us with honour,' says the megaphone, or possibly 'near us'. They swear to guard your lawn for ever.",
+                    "critical_success": "'Some of us served in that war,' says the megaphone. 'Mostly as ammunition.' They swear to guard your lawn for ever.",
                 },
                 {
                     "conditions": {

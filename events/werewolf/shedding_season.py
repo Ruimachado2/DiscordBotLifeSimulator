@@ -40,7 +40,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_show_rosette"]},
-                    "success": "You make a beautiful jumper in best-in-show fur and pin the rosette on it. The landlord sneezes, then asks where you got it.",
+                    "success": "You make a beautiful jumper and pin your show rosette on it. The landlord sneezes, then asks where you got it.",
                 }
             ],
             "checks": {"intelligence": 1},

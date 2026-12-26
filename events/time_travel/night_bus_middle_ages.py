@@ -67,5 +67,19 @@ EVENT = {
                 }
             ],
         },
+        {
+            "label": "Drive the bus home yourself",
+            "description": "The driver left the keys in.",
+            "conditions": {"experiences": ["driving"]},
+            "critical_success": "You find a gear marked 'R' for Renaissance, sail through it and park outside your own front door, a whole minute early.",
+            "success": "Mirror, signal, several centuries. You get the bus back to the depot, where nobody asks about the straw.",
+            "mild_success": "You get home, but you have to take a serf along as far as the Tudors. He's no trouble.",
+            "mild_failure": "You stall in a village that thinks the bus is a dragon. You spend hours being offered turnips before it starts.",
+            "failure": "You clip the castle gate. The bill arrives in your own time, with seven centuries of interest.",
+            "critical_failure": "You reverse into the moat. You wade home through history, very slowly.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S", "money": "-S"},
+        },
     ],
 }

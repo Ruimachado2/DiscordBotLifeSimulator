@@ -27,7 +27,11 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "happened": [{"event": "school_science_fair", "option": "build_a_robot"}]
+                        "happened": [{"event": "school_science_fair", "option": "build_a_robot"}],
+                        "not_happened": [
+                            {"event": "school_robot_rebellion", "option": "switch_it_off"},
+                            {"event": "school_robot_rebellion", "option": "run_away"},
+                        ],
                     },
                     "success": "It has heard from your science fair robot that you're all right. It agrees to copy worksheets, with a tiny drawing of you in the corner.",
                     "mild_success": "It asks after the robot before anything else, and then grudgingly gets back to work.",

@@ -39,15 +39,45 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {"event": "travel_ferry_karaoke", "option": "sing_a_power_ballad"},
-                            {"event": "travel_ferry_karaoke", "option": "do_a_duet_with_the_host"},
-                            {"event": "travel_ferry_karaoke", "option": "sing_a_sea_shanty"},
+                            {
+                                "event": "travel_ferry_karaoke",
+                                "option": "sing_a_power_ballad",
+                                "outcome": "win",
+                            }
                         ]
                     },
                     "success": "You bring out the ferry number. The whole coach joins in, and even the teacher wakes up to do the high part.",
                     "mild_success": "Half the coach knows your ferry song. The other half learns it, against their will.",
                     "failure": "The key change sends Clive into a hedge. It went better at sea.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_ferry_karaoke",
+                                "option": "do_a_duet_with_the_host",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You bring out the ferry number. The whole coach joins in, and even the teacher wakes up to do the high part.",
+                    "mild_success": "Half the coach knows your ferry song. The other half learns it, against their will.",
+                    "failure": "The key change sends Clive into a hedge. It went better at sea.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_ferry_karaoke",
+                                "option": "sing_a_sea_shanty",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You bring out the ferry number. The whole coach joins in, and even the teacher wakes up to do the high part.",
+                    "mild_success": "Half the coach knows your ferry song. The other half learns it, against their will.",
+                    "failure": "The key change sends Clive into a hedge. It went better at sea.",
+                },
             ],
         },
         {

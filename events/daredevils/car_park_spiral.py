@@ -24,7 +24,15 @@ EVENT = {
             "effects": {"happiness": "+L", "health": "-S", "social": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "fitness_rooftop_parkour"}]},
+                    "conditions": {
+                        "happened": [{"event": "fitness_rooftop_parkour"}],
+                        "not_happened": [
+                            {
+                                "event": "fitness_rooftop_parkour",
+                                "option": "go_home_and_do_push_ups",
+                            }
+                        ],
+                    },
                     "success": "The same multi-storey where the parkour crew meet, and you know every corner. A long, giddy ride to the trolley bay.",
                     "mild_success": "The baggy-trousered parkour crew watch you wobble down and politely look elsewhere.",
                     "failure": "The parkour crew have left chalk marks all over level two. You follow the wrong one and skid the last two floors on your bottom.",

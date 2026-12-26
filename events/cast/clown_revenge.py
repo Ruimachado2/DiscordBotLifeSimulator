@@ -34,7 +34,7 @@ EVENT = {
                     },
                     "success": "You say sorry for the birthday, properly this time, with a late cake and a candle. {clown} releases the milk.",
                     "critical_success": "You apologise for missing number 213 and promise never to miss another. {clown} takes off the balaclava and cries one tiny porcelain tear.",
-                    "failure": "You apologise for the wrong thing. It was never about the milk. It was about the party hat, and midnight.",
+                    "failure": "You apologise for the wrong thing. It was never about the milk. It was about the birthday.",
                 }
             ],
             "checks": {"social": 1},

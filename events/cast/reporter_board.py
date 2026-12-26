@@ -38,7 +38,7 @@ EVENT = {
                             "reporter": "met",
                         },
                     },
-                    "success": "You explain that the only thing you ever inherited was a haunted house from an aunt. He has no answer about the receipt, and much too much interest in the aunt.",
+                    "success": "You explain that a great-aunt you'd never heard of did leave you a haunted house, and that's all. He has no answer about the receipt, and much too much interest in the aunt.",
                     "failure": "'Mallowmere Hall,' says {reporter}, and pins a photo of it in the middle of the wall. You've made it far worse.",
                 },
             ],

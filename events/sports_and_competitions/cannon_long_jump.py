@@ -29,8 +29,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "freak_rogue_umbrella"}]},
-                    "success": "You've crossed town under a golf umbrella. You tuck in your elbows like a veteran and hit the sponges dead centre.",
-                    "failure": "The umbrella at least let you steer. You overshoot by forty metres into a field of surprised cows.",
+                    "success": "You've been airborne under a golf umbrella. You tuck in your elbows like a veteran and hit the sponges dead centre.",
+                    "failure": "The golf umbrella was far gentler. You overshoot by forty metres into a field of surprised cows.",
                 },
             ],
         },

@@ -33,7 +33,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "admin_accidental_mayor"}]},
                     "success": "'Experienced. Human. Once Mayor of 38.' Two hundred badges, and the hall claps.",
-                    "failure": "The reporter has rung Little Puddlecombe. The headline is about the goat you used to work beside.",
+                    "failure": "The reporter has rung Little Puddlecombe. The headline is about the goat you took the job from.",
                 },
             ],
         },

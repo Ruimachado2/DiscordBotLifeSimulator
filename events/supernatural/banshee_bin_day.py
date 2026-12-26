@@ -32,9 +32,17 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S", "stress": "-S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "season_festive_secret_gift"}]},
-                    "success": "You warmed up carolling all December. You hold the note longer than her, and she bows.",
-                    "failure": "You still have your December throat. It comes out as a squeak, and she records it.",
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_ferry_karaoke",
+                                "option": "sing_a_power_ballad",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You held a power ballad through a gale on the night ferry. You hold the note longer than her, and she bows.",
+                    "failure": "You try your night ferry voice. It comes out as a squeak, and she records it.",
                 }
             ],
         },
@@ -61,7 +69,7 @@ EVENT = {
                         ]
                     },
                     "success": "'You've had Himself round,' she says, sniffing the cup. 'We're in the same line.' She only wails once, politely.",
-                    "failure": "She finds Death's biscuit crumbs and wails for nine hours about how HE never calls her.",
+                    "failure": "She spots the cup Death used and wails for nine hours about how HE never calls her.",
                 }
             ],
         },

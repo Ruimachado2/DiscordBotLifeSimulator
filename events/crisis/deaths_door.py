@@ -42,7 +42,9 @@ EVENT = {
             "failure_effects": {"health": "+M", "stress": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "deaths_door"}]},
+                    "conditions": {
+                        "happened": [{"event": "deaths_door", "option": "public_hospital"}]
+                    },
                     "success": "The same nurse as last time takes one look, says 'you again' and sorts you out in four minutes flat.",
                     "critical_success": "The nurse kept your notes. She spots the real problem at once, and you leave better than you have been in years.",
                     "mild_failure": "The nurse from last time is on holiday. You wait, and wait, and are recognised by the vending machine.",
@@ -63,7 +65,9 @@ EVENT = {
             "failure_effects": {"health": "+S", "happiness": "-XS"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "deaths_door"}]},
+                    "conditions": {
+                        "happened": [{"event": "deaths_door", "option": "grandma_s_healing_soup"}]
+                    },
                     "success": "One spoonful and colour floods back. Grandma made a double batch after your last scare. She's been waiting.",
                     "failure": "Grandma has strengthened the recipe since last time. It is now entirely garlic. You feel slightly better, alone.",
                 }

@@ -46,7 +46,15 @@ EVENT = {
             "failure_effects": {"money": "-XS"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "invent_apology_button"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_apology_button",
+                                "option": "sell_it_at_the_market",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "Your regulars are back for the new model. One man buys three, one for each sister.",
                     "failure": "Last time's customers queue up for refunds. The box apologises to them all, which helps less than you'd think.",
                 }

@@ -25,6 +25,13 @@ EVENT = {
         },
         {
             "label": "Call for help",
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} comes out, looks at you upside down with a sandwich and helps, after taking your order for later.",
+                    "failure": "{partner} takes a photo first and says it's going on the fridge.",
+                }
+            ],
             "description": "Somebody must be home.",
             "critical_success": "Your neighbour arrives with a ladder, a flask and a lot of gentle advice. You make friends over tea, still upside down.",
             "success": "Someone hears and helps you out. They are very kind and say it happens all the time. It does not.",
@@ -37,6 +44,13 @@ EVENT = {
         },
         {
             "label": "Turn it into a stretch",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["gym_regular"]},
+                    "success": "All that training pays off. You do a set of upside-down sit-ups and feel better than you have in weeks.",
+                    "failure": "You try the move you do at the gym. There are no mats here. The hammock folds you like a taco.",
+                }
+            ],
             "description": "This is basically yoga.",
             "critical_success": "You hang there, breathe deeply and feel a deep release. Every worry slips off and you rise, refreshed, to a golden evening.",
             "success": "You hang, you stretch and, after a while, you feel better than you have in weeks.",
@@ -60,6 +74,20 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"money": "-S"},
+        },
+        {
+            "label": "Web yourself the right way up",
+            "description": "One thread to the branch.",
+            "conditions": {"flags": ["spider_powers"]},
+            "critical_success": "You right yourself, spin a second hammock above the first and finish the sandwich in the penthouse.",
+            "success": "A flick of the wrist and you swing gently upright. Not a crumb lost.",
+            "mild_success": "You get upright, attached to the branch by your jumper.",
+            "mild_failure": "The thread sticks to the drink. You are still upside down, but now with a drink.",
+            "failure": "You web yourself to the hammock. It is a parcel now, and you are in it.",
+            "critical_failure": "You web both trees, the table and your own face.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

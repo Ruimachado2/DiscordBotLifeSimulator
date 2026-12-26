@@ -39,7 +39,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "invent_follow_me_umbrella"}]},
                     "success": "A plain one, no personality, no propellers. After the flying one you never knew how much you wanted that.",
-                    "failure": "The hall umbrella and your flying one gang up on the newcomer. It doesn't last the hour.",
+                    "failure": "The hall umbrella opens itself at the newcomer, who has no propellers and no answer. It doesn't last the hour.",
                 }
             ],
         },

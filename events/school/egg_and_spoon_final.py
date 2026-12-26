@@ -69,9 +69,9 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You check first that this one can't talk, after smuggling the last one into the hedge. Priya looks impressed and slightly worried.",
-                    "mild_success": "From the hedge, a small voice says 'traitor'. You eat it anyway, slowly.",
-                    "failure": "The hedge egg reports you to the judges. You are disqualified and given a strongly worded sheet of paper.",
+                    "success": "You check first that this one can't talk, after helping the last one escape. Priya looks impressed and slightly worried.",
+                    "mild_success": "Somewhere outside, a small voice says 'traitor'. You eat it anyway, slowly.",
+                    "failure": "The egg you freed reports you to the judges. You are disqualified and given a strongly worded sheet of paper.",
                 }
             ],
         },

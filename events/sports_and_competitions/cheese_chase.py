@@ -27,11 +27,35 @@ EVENT = {
             "deadly": "Flattened by a runaway wheel of cheese",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "school_cheese_trip"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_cheese_trip", "option": "lean_over_for_a_better_look"}
+                        ]
+                    },
                     "success": "Clive from the school trip is at the top, shouting about curds. You fly down like a gazelle, catch the cheese and are carried through the village.",
                     "mild_success": "You catch it second. Clive tells you afterwards, at length, what a fine rind you let go.",
-                    "failure": "You remember Clive saying a wheel like this weighs more than you. He was right. You are run over by the cheese.",
-                }
+                    "failure": "You remember, too late, that a wheel like this weighs about as much as a Year 11. You are run over by the cheese.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_cheese_trip", "option": "ask_clive_lots_of_questions"}
+                        ]
+                    },
+                    "success": "Clive from the school trip is at the top, shouting about curds. You fly down like a gazelle, catch the cheese and are carried through the village.",
+                    "mild_success": "You catch it second. Clive tells you afterwards, at length, what a fine rind you let go.",
+                    "failure": "You remember, too late, that a wheel like this weighs about as much as a Year 11. You are run over by the cheese.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_cheese_trip", "option": "raid_the_free_samples"}
+                        ]
+                    },
+                    "success": "Clive from the school trip is at the top, shouting about curds. You fly down like a gazelle, catch the cheese and are carried through the village.",
+                    "mild_success": "You catch it second. Clive tells you afterwards, at length, what a fine rind you let go.",
+                    "failure": "You remember, too late, that a wheel like this weighs about as much as a Year 11. You are run over by the cheese.",
+                },
             ],
         },
         {

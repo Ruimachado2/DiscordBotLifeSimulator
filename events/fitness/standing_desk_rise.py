@@ -49,6 +49,14 @@ EVENT = {
         },
         {
             "label": "Make a game of it",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "work_swivel_chair_derby"}]},
+                    "success": "Derek from Accounts, veteran organiser of the chair derby, chalks a scoreboard. Within the hour half the floor is bobbing for points.",
+                    "mild_success": "Only Derek joins in, and he takes it far too seriously.",
+                    "failure": "Derek shouts 'Go!' just as you set your coffee down. It goes up with the desk, and then comes down on Derek.",
+                }
+            ],
             "description": "Pretend you are in a lift.",
             "critical_success": "You turn the desk's rising into a daily ritual and the whole office starts doing it. Morale is at a ten-year high.",
             "success": "Your colleagues join in and soon half the floor is bobbing up and down. It is oddly nice.",
@@ -58,6 +66,19 @@ EVENT = {
             "critical_failure": "The desk reaches the ceiling tile, which falls out and lands on your head. The office claps, kindly.",
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S", "stress": "+XS"},
+        },
+        {
+            "label": "Have a word, appliance to friend of appliances",
+            "conditions": {"rep": {"appliances": {"min": 3}}},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "critical_failure": "The desk says it has been asked to rise by the appliances' committee and takes your chair up with it.",
+            "failure": "The desk listens politely and carries on rising.",
+            "mild_failure": "It agrees to stop, at a height of its own choosing.",
+            "mild_success": "It comes down to a sensible level and hums at you.",
+            "success": "The desk has heard you're all right. It settles at exactly your elbow height.",
+            "critical_success": "The desk adjusts itself to you all day, unasked, and tells the kettle you're a good one.",
         },
     ],
 }

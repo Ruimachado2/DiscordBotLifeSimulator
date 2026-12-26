@@ -53,7 +53,11 @@ EVENT = {
             "sets": {"rep": {"cult": "-1"}},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "wanted_sacred_llama"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "wanted_sacred_llama", "option": "give_him_a_nice_scratch"}
+                        ]
+                    },
                     "success": "A good flapjack. The man watches you closely. 'Bartholomew speaks of you,' he says, and you leave a bit quickly.",
                     "failure": "'Are you the llama person?' he shouts after you. The raisins watch too.",
                 },
@@ -74,6 +78,24 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"council": "+1", "cult": "-2"}},
             "failure_sets": {"rep": {"cult": "-1"}},
+        },
+        {
+            "label": "Mention you're a High Acolyte",
+            "description": "Modestly, of course.",
+            "critical_success": "He drops every leaflet, bows low and gives you the whole tray of flapjacks. The Lesser Llama's favour is yours.",
+            "success": "He goes quite pink, asks for your blessing and gives you an extra flapjack.",
+            "mild_success": "He believes you, eventually, after you describe the robes.",
+            "mild_failure": "He asks for the secret handshake. You invent one. He looks doubtful.",
+            "failure": "'A High Acolyte would never boast,' he says, very sadly.",
+            "critical_failure": "He fetches the others to meet you. You are there until dark, blessing leaflets.",
+            "conditions": {
+                "happened": [
+                    {"event": "faction_cult_ritual", "option": "volunteer", "outcome": "big_win"}
+                ]
+            },
+            "effects": {"social": "+S", "happiness": "+S"},
+            "failure_effects": {"social": "-S"},
+            "sets": {"rep": {"cult": "+1"}},
         },
     ],
 }

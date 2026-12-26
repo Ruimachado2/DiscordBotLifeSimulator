@@ -40,14 +40,8 @@ EVENT = {
                     "success": "One of them brings the cat collar back to life. 'About time,' says a voice from the drawer. You feel clever.",
                 },
                 {
-                    "conditions": {
-                        "happened": [
-                            {
-                                "event": "home_missing_remote",
-                            },
-                        ],
-                    },
-                    "success": "A dozen still hold a charge, and two of them are the ones you lost in the great remote hunt.",
+                    "conditions": {"happened": [{"event": "home_missing_remote"}]},
+                    "success": "A dozen still hold a charge. Enough to see the telly remote through the next great hunt, wherever it hides.",
                 },
             ],
             "description": "One of them has to work.",

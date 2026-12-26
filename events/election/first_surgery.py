@@ -127,11 +127,26 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {"event": "election_hustings", "option": "debate_the_goat_head_on"}
+                            {
+                                "event": "election_hustings",
+                                "option": "debate_the_goat_head_on",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "failure": "He remembers what you called him at the hustings. 'Jumped-up lawnmower', says his whole face.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "election_hustings",
+                                "option": "debate_the_goat_head_on",
+                                "outcome": "win",
+                            }
                         ]
                     },
                     "success": "He remembers the debate. After a long, pointed stare he decides you fought fairly enough, and you understand everything.",
-                    "failure": "He remembers what you called him at the hustings. 'Jumped-up lawnmower', says his whole face, though you may only have thought it.",
                 },
             ],
         },

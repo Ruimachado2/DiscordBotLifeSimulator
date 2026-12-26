@@ -50,7 +50,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["demon_haunting"]},
-                    "success": "The culprit is Pib, who says she is his nan too. The nan stays, with honours.",
+                    "success": "The culprit is Pib, who says that's his nan too. The nan stays, with honours.",
                     "failure": "Pib swears it wasn't him, so loudly that everyone assumes it was you.",
                 }
             ],

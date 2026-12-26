@@ -30,7 +30,11 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {"event": "gp_waiting_room", "option": "tell_the_doctor_everything"}
+                            {
+                                "event": "gp_waiting_room",
+                                "option": "tell_the_doctor_everything",
+                                "outcome": "win",
+                            }
                         ]
                     },
                     "success": "You've already told a doctor the whole thing, so this time you don't have to start from nothing. Slowly, the fog lifts.",

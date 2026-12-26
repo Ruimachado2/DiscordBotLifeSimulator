@@ -36,7 +36,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The same worm that once explained punctuality, now on roof tiles. The crowd knows art when it sees it.",
+                    "success": "Your punctuality dance, now with added worm, on roof tiles. The crowd knows art when it sees it.",
                     "mild_success": "Somebody shouts 'do the assembly one!' halfway along, and you nearly oblige.",
                     "failure": "You add a flourish from the assembly dance, which was not designed for a slope. Into the hedge.",
                 }

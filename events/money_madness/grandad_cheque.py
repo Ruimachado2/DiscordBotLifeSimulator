@@ -24,7 +24,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "money_great_aunt_will"}]},
                     "success": "It hangs next to the Hortensia paperwork in your wall of family money. Grandad rings, cries a little and sends another one.",
-                    "failure": "You forget it and it goes out of date. Grandad, who heard what you'd do for Great-Aunt Hortensia, pretends very hard not to mind.",
+                    "failure": "You forget it and it goes out of date. Grandad, who has heard all about Great-Aunt Hortensia's parrot, pretends very hard not to mind.",
                 }
             ],
             "description": "It's a sentimental thing.",

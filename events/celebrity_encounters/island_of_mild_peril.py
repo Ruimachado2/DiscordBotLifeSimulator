@@ -42,7 +42,11 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+M"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "fitness_goat_yoga"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "fitness_goat_yoga", "option": "follow_sandra_s_lead"}
+                        ]
+                    },
                     "success": "You use what Sandra taught you: say nothing and stare until it does the right thing. The goat is yours, and you make the final.",
                     "mild_success": "The goat can tell you've done goat yoga. It tolerates you, and only eats one sock.",
                     "failure": "You try your Sandra pose to win its trust. The goat takes it as a challenge, and you're sent home in a towel.",

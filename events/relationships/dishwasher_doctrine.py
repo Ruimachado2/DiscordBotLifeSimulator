@@ -21,7 +21,11 @@ EVENT = {
             "critical_failure": "{partner} has a ten-year-old notebook of dishwasher grievances and starts reading from page one.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "rel_thermostat_war", "outcome": "win"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "rel_thermostat_war", "outcome": "win", "within_days": 20}
+                        ]
+                    },
                     "success": "The doctrine turns out to be an appendix to the peace terms from the Great Thermostat War. You honour them, and the plates have never been cleaner.",
                     "failure": "There are rules about the rules, and clause four reopens the thermostat question. You leave the kitchen very cold.",
                     "mild_failure": "You agree a treaty. It's shorter than the thermostat one, but only just.",

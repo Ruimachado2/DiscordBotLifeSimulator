@@ -65,5 +65,18 @@ EVENT = {
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
         },
+        {
+            "label": "Juggle to pass the time",
+            "description": "No unicycle. The lift is small enough.",
+            "critical_success": "Three balls of snooker chalk and his sausage roll, all aloft. Dennis says it is the finest break he has ever seen.",
+            "success": "You juggle until the lift moves. Dennis applauds with real feeling.",
+            "mild_success": "You drop the sausage roll once and he forgives you.",
+            "mild_failure": "The ceiling is lower than you thought.",
+            "failure": "You drop his trophy. It dents.",
+            "critical_failure": "The sausage roll goes through the hatch in the roof and is never seen again.",
+            "conditions": {"experiences": ["juggling"]},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
     ],
 }

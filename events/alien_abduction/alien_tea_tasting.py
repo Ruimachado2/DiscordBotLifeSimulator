@@ -24,11 +24,33 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "alien_noise_sugar"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_noise_sugar",
+                                "option": "invite_it_in_for_a_brew",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "critical_success": "The alien sips, weeps a single tear and says the neighbour in the slippers was right about you. It awards the pot a medal.",
                     "success": "The alien nods. 'The one with the slippers said you were good with a mug,' it says, and writes 'correct' three times.",
                     "failure": "The tea is stewed. The alien makes a note to have words with the one in the slippers, who recommended you.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_noise_sugar",
+                                "option": "lend_it_what_you_ve_got",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "critical_success": "The alien sips, weeps a single tear and says the neighbour in the slippers was right about you. It awards the pot a medal.",
+                    "success": "The alien nods. 'The one with the slippers said you were good with a mug,' it says, and writes 'correct' three times.",
+                    "failure": "The tea is stewed. The alien makes a note to have words with the one in the slippers, who recommended you.",
+                },
             ],
         },
         {

@@ -32,7 +32,7 @@ EVENT = {
                             {
                                 "event": "school_cheese_trip",
                                 "option": "lean_over_for_a_better_look",
-                                "outcome": "loss",
+                                "outcome": "big_loss",
                             }
                         ]
                     },

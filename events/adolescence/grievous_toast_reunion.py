@@ -7,7 +7,7 @@ EVENT = {
     "once": True,
     "after": {"event": "rebel_garage_band", "outcome": "any", "in_days": [50, 120]},
     "title": "Grievous Toast: The Reunion",
-    "description": "The drummer has been in touch. The village hall wants Grievous Toast back for one night.\n\nThe British Geological Survey has been informed, and has asked for the date in writing.",
+    "description": "The drummer has been in touch. The village hall has a free Saturday, and has been thinking about Grievous Toast.\n\nThe British Geological Survey has been informed, and has asked for the date in writing.",
     "options": [
         {
             "label": "Play the old songs",
@@ -32,6 +32,8 @@ EVENT = {
                     "conditions": {
                         "happened": {"event": "rebel_garage_band", "option": "cancel_the_gig"}
                     },
+                    "critical_success": "The gig you cancelled finally happens, and the queue goes round the war memorial. The encore registers on two continents.",
+                    "mild_success": "Late, but played. You all need a sit down after the second song.",
                     "success": "The first gig you never played is finally played. 'Worth the wait,' says a man who has had the ticket in his wallet ever since.",
                     "failure": "You all remember why you cancelled the first time.",
                 },

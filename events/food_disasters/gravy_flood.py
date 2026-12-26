@@ -52,7 +52,15 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "food_endless_soup"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "food_endless_soup",
+                                "option": "feed_the_whole_street",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "The street has eaten your bottomless soup and will eat anything. They bring their own bowls.",
                     "failure": "Someone asks if this one stops. You hesitate. Everyone goes home.",
                 },

@@ -71,7 +71,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "The librarians love them. It's nearly enough to make them forget the book. Nearly.",
+                    "success": "The librarians love them. One of them recognises your name from a very old book about moss, and kindly says nothing. Silently.",
                 },
             ],
             "description": "A very small gift, but a lovely one.",

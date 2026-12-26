@@ -52,6 +52,14 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"appliances": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "Your toaster puts in a word. The laptop agrees to write about your actual subject, as a favour between appliances.",
+                    "mild_success": "The toaster negotiates. You get your subject, plus one duck per chapter.",
+                    "failure": "The toaster and the laptop fall out about crumbs, and you are locked out as a warning.",
+                }
+            ],
         },
         {
             "label": "Sell the duck chapters to a publisher",

@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "once": True,
     "title": "The Goose King Requests",
-    "description": "A goose is at your door holding a strawberry stalk in its beak. It puts it on your mat and waits.\n\nYou beat the goose king by the lake. The geese have had time to think about that, and they would like to discuss it.",
+    "description": "A goose is at your door holding a strawberry stalk in its beak. It puts it on your mat and waits.\n\nYou stood up to the goose king by the lake. The geese have had time to think about that, and they would like to discuss it.",
     "after": {
         "event": "date_picnic_geese",
         "option": "challenge_the_goose_king",
@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Accept a rematch",
             "description": "One honk at dawn.",
-            "critical_success": "You win again. The goose king retires from honking in your presence and the flock escorts you everywhere, like bodyguards.",
+            "critical_success": "You win outright. The goose king retires from honking in your presence and the flock escorts you everywhere, like bodyguards.",
             "success": "You hold your own and the king calls it, with dignity. You're respected on the lake.",
             "mild_success": "A draw. You will both be thinking about it.",
             "mild_failure": "You lose on points and have to bow in front of dog walkers.",

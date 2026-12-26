@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Garlic sauce",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"ex": "met"}},
+                    "mild_success": "The sauce swirls into {ex} eating chips alone. You feel better than you should.",
+                    "failure": "The sauce swirls into {ex}, looking extremely well. You eat the kebab anyway, bitterly.",
+                }
+            ],
             "description": "The classic. The prophecy of the people.",
             "critical_success": "The garlic sauce shows you exactly what to do with your life. You wake up with a plan, a spring in your step and very strong breath.",
             "success": "The sauce swirls into a picture of you, happy and successful. You feel oddly confident for days.",
@@ -26,6 +33,21 @@ EVENT = {
         },
         {
             "label": "Chilli sauce",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "food_chilli_contest",
+                                "option": "eat_all_twelve_wings",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After twelve volcano wings this is ketchup. The vision is crisp, brave and clearly of you.",
+                    "failure": "Even a volcano wing champion has a limit. You lie on the pavement, steaming gently, as the van drives off.",
+                }
+            ],
             "description": "Extra hot. For the bold of destiny.",
             "critical_success": "Through the tears, you see a blazing future of adventure and glory. You also see God. He says hi.",
             "success": "A vision of courage and success. Your mouth is on fire but your soul is ready.",

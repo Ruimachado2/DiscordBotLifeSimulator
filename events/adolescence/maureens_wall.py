@@ -7,7 +7,7 @@ EVENT = {
     "after": {
         "event": "rebel_fake_moustache",
         "option": "try_the_moustache",
-        "outcome": "loss",
+        "outcome": "failure",
         "in_days": [40, 110],
     },
     "title": "Maureen's Last Shift",

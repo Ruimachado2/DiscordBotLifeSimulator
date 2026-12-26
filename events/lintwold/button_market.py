@@ -36,7 +36,16 @@ EVENT = {
             "failure_effects": {"happiness": "-S", "stress": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "travel_stranger_suitcase"}]},
+                    "conditions": {
+                        "happened": [{"event": "travel_stranger_suitcase"}],
+                        "not_happened": [
+                            {
+                                "event": "travel_stranger_suitcase",
+                                "option": "return_it_to_lost_property",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
                     "success": "There's a stall of lost luggage. Yours, the real one, is on it, after all this time. The stallholder lets you have your TV remote too.",
                     "failure": "Your real suitcase is there, but it pretends not to know you. You leave in a sad, nostalgic fog.",
                 }

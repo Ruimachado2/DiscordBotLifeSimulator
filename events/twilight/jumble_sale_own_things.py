@@ -84,8 +84,8 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You did say you'd spend it all first. You walk past in the very nice coat and let the teapot go to a good home.",
-                    "failure": "'Isn't that your teapot?' says a neighbour. 'Sold up, have we, after the cruise?' The whole hall turns.",
+                    "success": "You did say you'd spend it all first. You walk past without a backward glance and let the teapot go to a good home.",
+                    "failure": "'Isn't that your teapot?' says a neighbour. 'Sold up, have we, after all that splashing out?' The whole hall turns.",
                 }
             ],
             "checks": {"social": 1},

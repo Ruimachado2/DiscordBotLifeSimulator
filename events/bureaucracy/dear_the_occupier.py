@@ -35,7 +35,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "admin_postal_redirect_mix_up"}]},
-                    "success": "You suggest they write to Dennis of Hull, who reads all your post and has time. They drop the case.",
+                    "success": "You suggest they write to Dennis of Hull, who has handled your post before and has time. They drop the case.",
                     "failure": "They reply that according to their records the occupier is now a Mr Pocock. You argue this for weeks.",
                 },
             ],

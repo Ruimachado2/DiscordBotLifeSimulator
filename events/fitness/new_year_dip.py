@@ -38,7 +38,7 @@ EVENT = {
                     },
                     "success": "The sea knows you since the tug of war, and keeps the worst of the waves off. You swim to the buoy and back, glowing.",
                     "mild_success": "The sea is polite to you, though no warmer. You make the buoy.",
-                    "failure": "The sea has not forgiven you for winning that sash. You float like a cork and the coastguard is called.",
+                    "failure": "The sea has not forgiven you for talking it out of its rope. You float like a cork and the coastguard is called.",
                 }
             ],
         },

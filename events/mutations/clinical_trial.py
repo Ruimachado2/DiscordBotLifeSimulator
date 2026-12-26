@@ -71,7 +71,7 @@ EVENT = {
                 {
                     "conditions": {"mutations": {"min": 1}},
                     "success": "The scientist looks at your current arrangement and says 'clearly you know'. You leave unchanged with a free biro.",
-                    "failure": "The scientist says 'you should have asked that last time', and adds you to a second list.",
+                    "failure": "'Bit late for questions, by the look of you,' says the scientist, and adds you to a list.",
                 }
             ],
         },

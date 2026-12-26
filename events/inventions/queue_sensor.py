@@ -29,7 +29,7 @@ EVENT = {
                     "conditions": {"happened": [{"event": "super_ghost_queue_jumper"}]},
                     "success": "It beeps you past a faint grey coat at the front of queue four. You've met. It nods.",
                     "failure": "Queue four is the ghost. It has been paying with the same 1962 coins for twenty minutes.",
-                    "critical_success": "The ghost from the post office waves you in ahead of it. 'Friends,' it says. You're out in seconds.",
+                    "critical_success": "The ghost from the post office waves you in ahead of it. 'No hard feelings,' it says. You're out in seconds.",
                 }
             ],
         },

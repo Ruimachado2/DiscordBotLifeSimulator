@@ -67,6 +67,7 @@ EVENT = {
                                 "event": "rel_shared_calendar",
                                 "option": "make_a_colour_coded_system",
                                 "outcome": "win",
+                                "within_days": 30,
                             }
                         ]
                     },

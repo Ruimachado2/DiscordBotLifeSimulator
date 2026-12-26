@@ -61,11 +61,9 @@ EVENT = {
             "label": "Become her apprentice",
             "text_variants": [
                 {
-                    "conditions": {
-                        "flags": ["was_frog"],
-                    },
-                    "success": "She squints at you. 'I've had you as a frog, haven't I? You'll do.' Your plot has never looked better.",
-                    "failure": "You get the spell wrong and your watering can pours gravy. 'I should've left you on the lily pad,' she says.",
+                    "conditions": {"flags": ["was_frog"]},
+                    "success": "She sniffs. 'You've been a frog, haven't you? I can smell the pond. You'll do.' Your plot has never looked better.",
+                    "failure": "You get the spell wrong and your watering can pours gravy. 'You were handier as a frog,' she says.",
                 },
             ],
             "description": "If you can't beat them...",

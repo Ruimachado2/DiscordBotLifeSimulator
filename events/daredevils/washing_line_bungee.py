@@ -48,7 +48,7 @@ EVENT = {
                         ]
                     },
                     "success": "You've retied one of Dez's ropes, so you know a bad knot by sight. You fix three and make a safe little jump.",
-                    "failure": "Just like with Dez's zipline, you pull the wrong end of something. It was the important knot.",
+                    "failure": "Knowing Dez's knots has not prepared you for these. You pull the wrong end of something. It was the important one.",
                 },
             ],
         },

@@ -32,8 +32,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "alien_library_book_club"}]},
-                    "success": "It's the herring book, again. You've still got eight hundred and ninety-eight readings to go, and the lady pays you a bonus.",
-                    "failure": "You doze off over the herring book and lose your place to a tall grey man who has read it nine hundred times.",
+                    "success": "It's the bleak Scandinavian novel from book club, again. You've still got eight hundred and ninety-eight readings to go, and the lady pays you a bonus.",
+                    "failure": "You doze off over the book club novel and lose your place to a tall grey man who has read it nine hundred times.",
                 }
             ],
         },

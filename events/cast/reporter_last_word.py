@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "The lollipop lady sends you the bill for harassment.",
             "text_variants": [
                 {
-                    "conditions": {"flags": ["war_hero"]},
+                    "conditions": {"happened": [{"event": "war_arrival"}]},
                     "success": "You tell him what really happened in the street war. He reads his notes, goes pale and takes a job on a gardening magazine.",
                     "failure": "You tell him about the street war. He decides the whole thing was a cover-up for your royal birth.",
                 }

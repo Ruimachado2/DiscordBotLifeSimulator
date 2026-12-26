@@ -33,7 +33,11 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {"event": "net_post_cult", "option": "reveal_what_the_sandwich_did"}
+                            {
+                                "event": "net_post_cult",
+                                "option": "reveal_what_the_sandwich_did",
+                                "outcome": "win",
+                            }
                         ]
                     },
                     "success": "You sell 4,000 'Justice For The King' tote bags, the king your tuna sandwich betrayed, and sign crusts for a queue that loops the building.",

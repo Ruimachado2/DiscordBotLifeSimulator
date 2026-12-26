@@ -46,7 +46,16 @@ EVENT = {
             "failure_effects": {"social": "-S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "super_kettle_lullaby"}]},
+                    "conditions": {
+                        "happened": [{"event": "super_kettle_lullaby"}],
+                        "not_happened": [
+                            {
+                                "event": "super_kettle_lullaby",
+                                "option": "unplug_it_properly_from_the_wall",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
                     "success": "You mention your kettle that sings at 3am. The owner orders a dozen rings and asks to hear it.",
                     "failure": "The ring glows green at the sound of a kettle humming. Yours. It has followed you.",
                 }

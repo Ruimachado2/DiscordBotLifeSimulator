@@ -42,15 +42,9 @@ EVENT = {
             "label": "Video call his mum",
             "text_variants": [
                 {
-                    "conditions": {
-                        "happened": [
-                            {
-                                "event": "demon_party",
-                            }
-                        ],
-                    },
+                    "conditions": {"happened": [{"event": "demon_party"}]},
                     "success": "His mum saw the party photos. She tells him off for an hour and he comes away oddly cheerful at being missed.",
-                    "failure": "His mum has seen the party photos, with you in them. She has a lot of questions.",
+                    "failure": "His mum has seen the party photos. She has a lot of questions about what sort of house this is.",
                 },
             ],
             "description": "Surely demons have mums.",

@@ -27,6 +27,14 @@ EVENT = {
             "failure_effects": {"money": "-M"},
             "sets": {"flags": ["-wanted_cult"], "rep": {"cult": "+2"}},
             "failure_sets": {"flags": ["-wanted_cult"], "rep": {"cult": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "faction_cult_ritual", "option": "volunteer"}]
+                    },
+                    "success": "They recognise you as last ritual's volunteer and are more hurt than angry. You carry hay, say sorry to the llama, and you're no longer wanted.",
+                },
+            ],
         },
         {
             "label": "Hum louder than them",
@@ -55,6 +63,17 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
             "sets": {"flags": ["-wanted_cult"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "wanted_sacred_llama", "option": "give_him_a_nice_scratch"}
+                        ]
+                    },
+                    "success": "Bartholomew sniffs the carrot, then your scratching hand, and remembers. The cult argues for an hour, then leaves. You're no longer wanted.",
+                    "failure": "Bartholomew remembers your scratching hand, takes the carrot and then takes the hand as well, briefly.",
+                },
+            ],
         },
         {
             "label": "Turn off the lights and go back to bed",
@@ -68,6 +87,25 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "health": "-XS"},
+        },
+        {
+            "label": "Pull rank as High Acolyte",
+            "description": "You still have the hood somewhere.",
+            "critical_success": "You step out in the hood and thirty cultists drop to their knees. Bartholomew pretends he was only passing.",
+            "success": "One look at the hood and they shuffle about, apologise and go home. You're no longer wanted.",
+            "mild_success": "They check the rota, find your name and grudgingly call it even. You're no longer wanted.",
+            "mild_failure": "The hood is on back to front. They let you off out of pity, which stings.",
+            "failure": "They point out that even a High Acolyte must answer to the llama.",
+            "critical_failure": "The hood shrank in the wash. Nobody is impressed, least of all Bartholomew.",
+            "conditions": {
+                "happened": [
+                    {"event": "faction_cult_ritual", "option": "volunteer", "outcome": "big_win"}
+                ]
+            },
+            "difficulty": "easy",
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["-wanted_cult"]},
         },
     ],
 }

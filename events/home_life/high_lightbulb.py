@@ -31,12 +31,23 @@ EVENT = {
                             {
                                 "event": "home_smoke_alarm_chirp",
                                 "option": "stack_chairs_to_reach_the_ceiling",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "failure": "The tower folds, exactly as you remember. You knew which way to fall this time.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_smoke_alarm_chirp",
+                                "option": "stack_chairs_to_reach_the_ceiling",
                             }
                         ]
                     },
                     "success": "You've stacked chairs in worse conditions, at 3 a.m., for a chirp. The bulb is in first go.",
-                    "failure": "The tower folds, exactly as you remember. You knew which way to fall this time.",
-                }
+                },
             ],
         },
         {
@@ -50,10 +61,10 @@ EVENT = {
                             },
                         ],
                     },
-                    "mild_success": "Brenda lends you a ladder. It is not Kevin. It introduces itself to nobody. The bulb goes in.",
-                    "success": "Brenda lends you Kevin. Kevin has been waiting for this. The bulb is in before you've reached the top.",
-                    "failure": "Brenda says Kevin is 'on holiday' and offers a stool called Sandra. You hear nothing for three days.",
-                    "critical_success": "Brenda sends Kevin round with a biscuit tin and a box of spare bulbs strapped to him.",
+                    "mild_success": "Brenda lends you a ladder with no name plate at all. The bulb goes in. Neither of you mentions Kevin.",
+                    "success": "Brenda lends you a ladder with a tiny brass plaque reading 'Sandra'. You don't ask. The bulb is in before you've reached the top.",
+                    "failure": "Brenda says her ladder is 'on holiday'. You hear nothing for three days.",
+                    "critical_success": "Brenda sends round a ladder called Trevor, with a biscuit tin and a box of spare bulbs strapped to him.",
                 },
             ],
             "description": "They have one. You know they do.",

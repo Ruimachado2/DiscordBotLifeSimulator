@@ -42,6 +42,9 @@ EVENT = {
                                 "event": "work_reply_all",
                             },
                         ],
+                        "not_happened": [
+                            {"event": "work_reply_all", "option": "double_down", "outcome": "loss"}
+                        ],
                     },
                     "success": "After the tangerine business, people expect this sort of thing from you. A few quiet thumbs up.",
                     "mild_success": "Somebody says 'at least it wasn't to the radio station this time'.",

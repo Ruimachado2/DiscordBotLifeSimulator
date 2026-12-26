@@ -27,6 +27,17 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["item_car"]},
             "failure_sets": {"flags": ["item_car"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "behind_the_wheel", "option": "teach_yourself_in_a_car_park"}
+                        ]
+                    },
+                    "success": "The car is clean, reliable and smells faintly of crisps. You take it round a supermarket car park first, for old times.",
+                    "mild_success": "It's yours. The salesman asks who taught you to park like that. You say 'me'.",
+                }
+            ],
         },
         {
             "label": "Buy a garden hot tub",

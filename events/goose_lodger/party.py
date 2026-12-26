@@ -39,11 +39,7 @@ EVENT = {
                     "failure": "One of them hears you march with pigeons. The game where you're the bread starts at once.",
                 },
                 {
-                    "conditions": {
-                        "flags": [
-                            "war_hero",
-                        ],
-                    },
+                    "conditions": {"happened": [{"event": "war_battle"}]},
                     "success": "The geese have heard about Cherry Close. They let the veteran lead the goose dance.",
                 },
             ],

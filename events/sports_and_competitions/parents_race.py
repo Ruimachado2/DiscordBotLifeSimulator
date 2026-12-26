@@ -48,6 +48,39 @@ EVENT = {
         },
         {
             "label": "Stay on the picnic blanket",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "sport_pancake_race", "option": "run_flat_out"}]
+                    },
+                    "success": "You ran with a frying pan. You have done your bit. You eat sponge in peace.",
+                    "mild_success": "Somebody remembers you from the pancake race and tries to get you up. You point at the cake.",
+                    "failure": "Somebody shouts that you did the pancake race, so surely you'll run. A dog finishes your sponge while you argue.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "sport_pancake_race", "option": "jog_and_flip_with_care"}
+                        ]
+                    },
+                    "success": "You ran with a frying pan. You have done your bit. You eat sponge in peace.",
+                    "mild_success": "Somebody remembers you from the pancake race and tries to get you up. You point at the cake.",
+                    "failure": "Somebody shouts that you did the pancake race, so surely you'll run. A dog finishes your sponge while you argue.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_pancake_race",
+                                "option": "bring_your_own_sugar_and_lemon",
+                            }
+                        ]
+                    },
+                    "success": "You ran with a frying pan. You have done your bit. You eat sponge in peace.",
+                    "mild_success": "Somebody remembers you from the pancake race and tries to get you up. You point at the cake.",
+                    "failure": "Somebody shouts that you did the pancake race, so surely you'll run. A dog finishes your sponge while you argue.",
+                },
+            ],
             "description": "Cake first, glory later.",
             "critical_success": "While everyone else runs, you win the cake raffle, the tombola and the bag of marbles. It is a good afternoon.",
             "success": "You eat two slices of Victoria sponge in peace and clap at the right moments.",

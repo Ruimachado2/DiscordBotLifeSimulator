@@ -25,14 +25,22 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {
-                                "event": "job_pigeon_census",
-                            },
-                        ],
+                            {"event": "job_pigeon_census", "option": "count_them_one_by_one"}
+                        ]
                     },
-                    "success": "You explain that you know this pigeon personally, from the census. Derek checks, approves it and sends his regards.",
+                    "success": "You explain that you may well know this pigeon personally, from your census days. Derek checks, approves it and sends his regards.",
                     "mild_success": "Your pigeon census background gets most of the claim through.",
-                    "failure": "Derek has read the pigeon census. He knows the pigeon never signed anything. Claim refused.",
+                    "failure": "Derek has read the pigeon census. He knows how reliable those census figures were. Claim refused.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "job_pigeon_census", "option": "bribe_them_with_bread"}
+                        ]
+                    },
+                    "success": "You explain that you may well know this pigeon personally, from your census days. Derek checks, approves it and sends his regards.",
+                    "mild_success": "Your pigeon census background gets most of the claim through.",
+                    "failure": "Derek has read the pigeon census. He knows how reliable those census figures were. Claim refused.",
                 },
             ],
         },

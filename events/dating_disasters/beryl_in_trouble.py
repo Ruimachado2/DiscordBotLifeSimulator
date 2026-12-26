@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
     "title": "Beryl Has Gone Dark",
-    "description": "Beryl, 34 metres, has stopped flashing. A message arrives one dot at a time, taking all evening: 'bulb gone. feel silly. u free?'\n\nYou did stay friends, more or less, and there's a ferry due tonight.",
+    "description": "Beryl, 34 metres, has stopped flashing. A message arrives one dot at a time, taking all evening: 'bulb gone. feel silly. u free?'\n\nYou two have history, of a sort, and there's a ferry due tonight.",
     "after": [
         {
             "event": "date_lighthouse_match",

@@ -44,6 +44,13 @@ EVENT = {
         },
         {
             "label": "Teach the kids tricks",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["juggling"]},
+                    "success": "A forward roll, then juggling in mid-air. You are not just a hero but a legend with the under-tens.",
+                    "failure": "You try juggling mid-bounce and end up stuck in the springs under a shower of satsumas. The kids film it for ages.",
+                }
+            ],
             "description": "You did gymnastics. Once. For a week.",
             "critical_success": "The kids pick up backflips in an hour and the parents ask you to coach their trampoline team. Paid!",
             "success": "You teach the kids a forward roll and become their hero. They tell everyone about you.",

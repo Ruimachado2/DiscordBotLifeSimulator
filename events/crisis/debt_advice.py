@@ -91,7 +91,11 @@ EVENT = {
             "failure_sets": {"flags": ["wanted_bailiffs"]},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "debt_advice"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "debt_advice", "option": "put_the_letters_back_in_the_drawer"}
+                        ]
+                    },
                     "success": "You've done this before. You put them back in order, newest on top, and go to the park. So is the sun.",
                     "failure": "The adviser said this would happen. The next envelope has the bailiffs' crest on it.",
                 }

@@ -40,7 +40,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "manor_fork_lesson"}]},
-                    "success": "You explain that a ghost tried to teach you all eleven forks and you have chosen none. The host is deeply impressed.",
+                    "success": "You explain that a ghost has taken you through all eleven forks, and you have freely chosen none. The host is deeply impressed.",
                     "failure": "Somewhere a long way off, a butler feels it. A cold voice in your ear says 'navvy' just as you lick the duchess's plate.",
                 }
             ],

@@ -33,15 +33,16 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "The final round is cheese. As a Treasurer of the Cheddar Appreciation Society you sweep it. The Professors are stunned.",
+                    "success": "The final round is cheese. Having once been Treasurer of the Cheddar Appreciation Society, you sweep it. The Professors are stunned.",
                     "mild_success": "A cheese question saves you. Gary would be proud.",
-                    "failure": "The one cheese question comes up and you, a society Treasurer, say 'yellow'.",
+                    "failure": "The one cheese question comes up and you, once a society Treasurer, say 'yellow'.",
                 },
                 {
                     "conditions": {
                         "happened": [
                             {
                                 "event": "college_lecture_hall_pigeon",
+                                "option": "take_notes_next_to_it",
                             },
                         ],
                     },
@@ -90,6 +91,20 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-M"},
+        },
+        {
+            "label": "Phone Clive for the cheese round",
+            "description": "He did say any time.",
+            "conditions": {"flags": ["clive_friend"]},
+            "critical_success": "Clive answers on the first ring and stays on for all nine rounds. The Professors ask for his number.",
+            "success": "Clive gets every cheese question and, unexpectedly, the one on opera. You win.",
+            "mild_success": "Clive knows one answer and tells you about his week. It's enough for a draw.",
+            "mild_failure": "Clive's phone goes to a very long message.",
+            "failure": "The quizmaster hears Clive's voice from your pocket. Disqualified.",
+            "critical_failure": "Clive joins the Professors. They had a better offer.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "money": "+S"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

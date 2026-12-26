@@ -18,6 +18,21 @@ EVENT = {
     ),
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "services_loyalty_desk",
+                                "option": "chat_to_the_man_with_the_trolley",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You queue and board. The man with the tiny trolley waves you off with his long beard. He isn't ready yet. A few hours later, you're home.",
+                    "failure": "You queue for hours, and the driver closes the door. The man with the trolley pats your arm. 'First time I tried, too,' he says.",
+                }
+            ],
             "label": "Join the queue and board politely",
             "description": "It's the right thing to do. It's also the only thing.",
             "critical_success": "The driver recognises a fellow queuer, and gives you the front seat. You see every star on the way, and the shuttle sets you down in your own street. It's morning, and nothing has changed.",

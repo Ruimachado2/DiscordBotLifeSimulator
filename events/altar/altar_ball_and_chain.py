@@ -56,6 +56,13 @@ EVENT = {
             "sets": {"flags": ["-ball_and_chain"], "rep": {"goddess": "+2"}},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"hamster": "met"}},
+                    "success": "Gerald is taken, so you name the ball Other Gerald. Gerald the hamster inspects it and allows it. Your legs are getting really strong.",
+                    "failure": "Other Gerald rolls down a hill and takes you with him. Gerald the hamster watches, unsurprised.",
+                }
+            ],
             "label": "Learn to love it",
             "description": "It's a lifestyle now. Great for the calves.",
             "critical_success": "You start lifting it every morning. You've never been fitter. People ask where you got it.",

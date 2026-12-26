@@ -168,8 +168,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "home_sofa_door"}]},
-                    "success": "You hide until the chaos passes. The crew, who remember your sofa, don't even try to get the box through the door.",
-                    "failure": "The crew remember your sofa and take no chances: your box goes in by the window, and then into the van.",
+                    "success": "You hide until the chaos passes. The crew, who have heard about your sofa, don't even try to get the box through the door.",
+                    "failure": "The crew have heard about your sofa and take no chances: your box goes out by the window and into the van.",
                 }
             ],
         },
@@ -187,6 +187,20 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["hench_loyalty_up"]},
+        },
+        {
+            "label": "Drive somewhere quiet and sit in the car",
+            "description": "You can drive. Nobody can post things through a moving car.",
+            "critical_success": "You find a lay-by with a view and, by the time you head home, a plan for every single thing.",
+            "success": "An hour of rain on the roof and a bag of crisps. The list looks shorter on the way back.",
+            "mild_success": "It helps a bit. The list comes too.",
+            "mild_failure": "You sit in a traffic jam, which is not quiet.",
+            "failure": "You doze off and wake with a parking ticket stuck to the window.",
+            "critical_failure": "You run out of petrol in the quiet place, which stays very quiet for hours.",
+            "conditions": {"experiences": ["driving"]},
+            "effects": {"stress": "-M"},
+            "money_lost": {"failure": "-XS", "critical_failure": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

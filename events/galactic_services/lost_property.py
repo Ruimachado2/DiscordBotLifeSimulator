@@ -42,7 +42,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "alien_lost_property_glove"}]},
-                    "success": "The drawer is full of seven-fingered left gloves. One of them is that glove, and it waves. You find a warm, soft pair in your own size beneath it.",
+                    "success": "The drawer is full of seven-fingered left gloves. One looks very like the one from the bus stop, and it waves. You find a warm, soft pair in your own size beneath it.",
                     "failure": "A seven-fingered glove recognises you from the bus stop, takes your hand and won't let go.",
                 }
             ],

@@ -30,6 +30,13 @@ EVENT = {
         },
         {
             "label": "Argue about the signage",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You know the parking bylaws; you voted on them. She's so impressed she offers you a job as her lawyer.",
+                    "failure": "'Councillor, are you?' she says. 'Then you should have known.' Ribbit.",
+                }
+            ],
             "description": "That sign is far too small. Legally.",
             "critical_success": "You argue so brilliantly that the witch hires you as legal counsel for the whole coven, with a generous retainer and a cloak.",
             "success": "You win the argument on a technicality. She's so impressed she offers you a job as her lawyer.",

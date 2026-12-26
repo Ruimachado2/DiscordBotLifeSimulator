@@ -17,6 +17,13 @@ EVENT = {
     "options": [
         {
             "label": "Run for it",
+            "text_variants": [
+                {
+                    "conditions": {"fitness": {"min": 70}},
+                    "success": "All that training pays off. You make it home with seconds to spare and barely out of breath, which you don't have anyway.",
+                    "mild_success": "Your legs are superb. Your ears are not. They're crispy for a week.",
+                }
+            ],
             "description": "Every second counts.",
             "critical_success": "You sprint home faster than you've ever moved and dive into your coffin as the first ray hits the doormat. Personal best.",
             "success": "You make it home with seconds to spare, a little steamy round the edges.",
@@ -32,6 +39,13 @@ EVENT = {
         },
         {
             "label": "Hide in a wheelie bin",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "neighbour_bin_tribunal"}]},
+                    "success": "A long, smelly day in a wheelie bin, put out on the correct day. You've faced the tribunal; you know the calendar. You survive.",
+                    "mild_failure": "It's bin day, and Mrs Pemberton has noticed a bin put out early. You're wheeled off as evidence and nearly into the lorry.",
+                }
+            ],
             "description": "Dark, close and slightly smelly.",
             "critical_success": "The bin is the cosiest, darkest place you've ever slept. Nobody bothers you all day. You wake up refreshed.",
             "success": "A long, smelly day in a wheelie bin. You survive. That's what matters.",
@@ -70,6 +84,28 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-M", "happiness": "-S"},
+        },
+        {
+            "label": "Ring Morwenna",
+            "description": "She has a car with blacked-out windows. She says it's for work.",
+            "critical_success": "She's there in three minutes with a flask of something warm. You spend the day in her spare coffin and stay up chatting.",
+            "success": "She picks you up, tuts and drives you home under a tartan blanket.",
+            "mild_success": "She gets you home, via a Guild coffee morning where you hide under the blanket for an hour.",
+            "mild_failure": "She stops to tell you about her week, at length, as the sun comes through the sunroof.",
+            "failure": "She's on a job on the other side of town, and sends a kind text. You end up under a hedge.",
+            "critical_failure": "She answers on speaker, in the Guild minibus. Everyone says hello.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "vamp_morwenna_calls",
+                        "option": "cook_her_dinner_at_yours",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"health": "-M", "stress": "+M"},
         },
     ],
 }

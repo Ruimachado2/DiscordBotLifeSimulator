@@ -17,11 +17,9 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "flags": [
-                            "war_hero",
-                        ],
+                        "happened": [{"event": "war_battle", "option": "charge_in_with_a_bin_lid"}]
                     },
-                    "mild_success": "The man who charged the saucer with a bin lid runs a lid amnesty. People comply, warily.",
+                    "mild_success": "Whoever charged a saucer with a bin lid is now running a lid amnesty. People comply, warily.",
                     "success": "Nobody argues with someone who once held a bin lid at the Battle of Cherry Close. Every lid goes home.",
                     "critical_success": "Somebody starts clapping. The street presents you with your own battle lid, polished.",
                     "failure": "Somebody says you only want the lids back for another war, and it turns into a debate about that.",

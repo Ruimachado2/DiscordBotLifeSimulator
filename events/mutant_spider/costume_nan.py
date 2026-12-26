@@ -57,7 +57,11 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {"event": "spider_hero", "option": "become_a_masked_vigilante"}
+                            {
+                                "event": "spider_hero",
+                                "option": "become_a_masked_vigilante",
+                                "outcome": "win",
+                            }
                         ]
                     },
                     "success": "The local news has spent weeks on the masked hero. Nobody dreams it's the person in those pyjamas. Perfect disguise.",

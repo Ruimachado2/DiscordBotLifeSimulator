@@ -66,5 +66,27 @@ EVENT = {
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "+S", "stress": "-S"},
         },
+        {
+            "label": "Let Sir Reginald have a word",
+            "description": "One Victorian to another.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "time_victorian_lodger",
+                        "option": "rent_him_the_spare_room",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Sir Reginald and Mr Pembleton turn out to share a club. Between them you get a scenic route with no traffic, ever.",
+            "success": "Sir Reginald explains the bypass over kippers. Mr Pembleton accepts it from a gentleman, and the directions are perfect.",
+            "mild_success": "They agree on the route after a long talk about hats. You're only a bit late.",
+            "mild_failure": "They fall to discussing Gladstone and you miss three turnings.",
+            "failure": "Sir Reginald takes Mr Pembleton's side. You are directed to the tannery by both of them.",
+            "critical_failure": "They declare a duel. Sir Reginald throws his glove at the dashboard and breaks the screen.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+        },
     ],
 }

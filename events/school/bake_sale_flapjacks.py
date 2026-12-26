@@ -54,6 +54,21 @@ EVENT = {
             "critical_failure": "You accidentally give the whole till to a toddler who gave you a sticker.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "money": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_tuck_shop_bank",
+                                "option": "invest_in_sherbet",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You run it with the nerve that made your sherbet fortune. The stall takes more money than ever before.",
+                    "mild_success": "Someone tries to pay in pastilles and, from habit, you almost take them.",
+                }
+            ],
         },
         {
             "label": "Bring oats in a bowl",

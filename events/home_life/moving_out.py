@@ -55,20 +55,19 @@ EVENT = {
                             },
                         ],
                     },
-                    "mild_success": "The shed still smells of shrink ray. You keep finding very small tools. It'll do.",
-                    "success": "You already know this shed: you built a shrink ray in it. You shrink the clutter, hang fairy lights and live like royalty.",
+                    "mild_success": "A shed is a shed. You keep expecting to find a very small lawnmower. It'll do.",
+                    "success": "You've done your best work in a shed before. You hang fairy lights and live like royalty.",
                 },
                 {
                     "conditions": {
-                        "happened": [
-                            {
-                                "event": "invent_garage_disaster",
-                            },
+                        "happened": [{"event": "invent_garage_disaster"}],
+                        "not_happened": [
+                            {"event": "invent_garage_disaster", "option": "sell_it_to_a_neighbour"}
                         ],
                     },
-                    "mild_success": "You move in among the remains of the Automatic Everything Machine. It hums at night.",
-                    "success": "The leftovers of the Automatic Everything Machine make your bed every morning. Your parents are jealous.",
-                    "failure": "The remains of your machine object to a lodger. So do the hedgehogs. They've formed an alliance.",
+                    "mild_success": "You move in with the spare parts from your Automatic Everything Machine. They hum at night.",
+                    "success": "You rig the spare parts from your Automatic Everything Machine to make your bed every morning. Your parents are jealous.",
+                    "failure": "The spare parts from your machine object to a lodger. So do the hedgehogs. They've formed an alliance.",
                 },
             ],
             "description": "Technically you've moved out.",

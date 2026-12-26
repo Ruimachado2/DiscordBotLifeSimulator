@@ -3,7 +3,7 @@
 EVENT = {
     "id": "net_next_week_arrives",
     "title": "It's Next Week Now",
-    "description": "It's been exactly a week. You're logged in, reading last week's posts, and there's a fresh one from you, asking a question you remember typing. You appear to be 'later' now. Past you is waiting for a reply.",
+    "description": "It's been exactly a week. You're logged in, reading last week's posts, and there's a fresh one from you, saying something you remember typing. You appear to be 'later' now. Past you is waiting for a reply.",
     "once": True,
     "after": [
         {"event": "net_future_comments", "option": "ask_them_for_lottery_numbers", "in_days": 7},

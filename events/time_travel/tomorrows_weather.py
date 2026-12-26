@@ -25,7 +25,11 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "time_stale_newspaper"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "time_stale_newspaper", "option": "read_the_whole_thing"}
+                        ]
+                    },
                     "success": "You check it against what you remember of next week's newspaper. They agree. You feel like a prophet with a mac.",
                     "failure": "The newspaper said one thing and the radio another. You trusted the radio and got soaked.",
                 },

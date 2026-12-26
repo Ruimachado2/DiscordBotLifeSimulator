@@ -41,6 +41,13 @@ EVENT = {
         },
         {
             "label": "Go out the back door",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "season_winter_icy_pavement"}]},
+                    "success": "You've done ice before. Small steps, arms out, out of the back door. Easy.",
+                    "failure": "You've done ice before, and it has done you. You slip on the back step, under a second icicle.",
+                }
+            ],
             "description": "Let it melt in its own time.",
             "critical_success": "You go out the back and find a tenner frozen into the garden path. A good day.",
             "success": "You go out the back. Simple. Why do people overthink things?",
@@ -63,6 +70,20 @@ EVENT = {
             "critical_failure": "The icicle falls at teatime and takes the porch with it.",
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Melt it with the forever-warm pebble",
+            "description": "Warmth always wins.",
+            "conditions": {"flags": ["forever_warm_pebble"]},
+            "critical_success": "The icicle turns to a gentle warm rain. A small plant by the step flowers in January.",
+            "success": "You hold the pebble up on a long spoon and the icicle drips politely away. You stroll out underneath.",
+            "mild_success": "It melts, mostly. The last bit goes down your collar.",
+            "mild_failure": "You drop the pebble in the porch gutter and spend ages fishing it out.",
+            "failure": "The pebble melts the top first. The rest arrives all at once.",
+            "critical_failure": "The pebble melts the icicle, the doormat and a neat hole in the step.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-S", "stress": "+S"},
         },
     ],
 }

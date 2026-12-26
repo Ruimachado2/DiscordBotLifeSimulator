@@ -27,6 +27,13 @@ EVENT = {
             "failure_effects": {"health": "-S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "success": "You unwrap bread you baked yourself. Three chefs from three galaxies stop to ask for the recipe.",
+                    "failure": "A seagull from another galaxy takes your own good loaf, then comes back to ask if there's more.",
+                }
+            ],
             "label": "Eat your packed lunch",
             "description": "It's safe, it's familiar and it's from home. It's a bit squashed.",
             "critical_success": "You open your packed lunch to find it's been warmed by the mall, and it's the best sandwich of your life. A passing tentacle gives you a thumbs up.",
@@ -55,7 +62,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "alien_neptune_burger"}]},
                     "success": "The long queue is for Burger Kraken. They remember your order from Neptune. The queue claps.",
-                    "failure": "You queue for two hours for the Kraken counter and get the 'Sea Surprise' again, to go. You miss the bus carrying it.",
+                    "failure": "You queue for two hours at the Kraken counter and get extra 'Sea Surprise' sauce, to go. You miss the bus carrying it.",
                 }
             ],
         },

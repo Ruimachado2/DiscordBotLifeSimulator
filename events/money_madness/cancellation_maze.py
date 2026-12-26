@@ -22,9 +22,17 @@ EVENT = {
             "effects": {"money": "+S", "stress": "+XS"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "money_cancellation_maze"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_cancellation_maze",
+                                "option": "call_the_number",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "You know the drill: 'cancel please', four times, no eye contact. It's over in a minute.",
-                    "failure": "'Welcome back,' says the voice, warmly. They remember you, and you say yes by accident again.",
+                    "failure": "'Welcome back,' says the voice, warmly. They remember you, and you say yes by accident.",
                 }
             ],
         },

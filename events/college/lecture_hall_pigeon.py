@@ -85,6 +85,7 @@ EVENT = {
                         "event": "job_pigeon_census",
                     },
                 ],
+                "not_happened": [{"event": "job_pigeon_census", "option": "make_the_numbers_up"}],
             },
         },
     ],

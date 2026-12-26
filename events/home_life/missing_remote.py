@@ -30,6 +30,13 @@ EVENT = {
             "effects": {"happiness": "+S", "stress": "-S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "{pet} is moved off the sofa and there it is, warm. Applause. Biscuits. {pet} is unrepentant.",
+                    "failure": "The search party finds nothing. {pet} watches the whole thing without getting up, which is suspicious.",
+                }
+            ],
             "label": "Ask the household to help",
             "description": "Many hands. Much blame.",
             "critical_failure": "Everyone blames everyone else, a long-buried argument is dug up and the remote is still missing. The mop continues to sell.",
@@ -46,11 +53,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "happened": [
-                            {
-                                "event": "home_missing_remote",
-                            },
-                        ],
+                        "happened": [{"event": "home_missing_remote", "option": "buy_the_mop"}]
                     },
                     "success": "Another mop. The first one seemed lonely. You now tell visitors about both.",
                     "mild_success": "You buy the mop again. It's the same mop. You have two, and they won't stand near each other.",

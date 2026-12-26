@@ -69,7 +69,9 @@ EVENT = {
             "failure": "It has shrunk, or you have grown. Something rips during registration.",
             "critical_failure": "The drama teacher spots it and wants to know why it was never returned. You owe a term of scene painting.",
             "conditions": {
-                "happened": [{"event": "school_play", "option": "audition_for_the_lead"}]
+                "happened": [
+                    {"event": "school_play", "option": "audition_for_the_lead", "outcome": "win"}
+                ]
             },
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},

@@ -48,7 +48,7 @@ EVENT = {
                         ]
                     },
                     "success": "Same pub, same walk. {partner} booked your table before you'd finished suggesting it. The stress drains out of you.",
-                    "failure": "It's the same pub as after the last one. You both notice. Neither of you says.",
+                    "failure": "It's the same pub as last time. Being back only reminds you why you went.",
                 }
             ],
         },

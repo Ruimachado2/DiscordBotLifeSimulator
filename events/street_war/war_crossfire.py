@@ -38,8 +38,10 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "invent_perpetual_motion",
-                            },
-                        ],
+                                "option": "switch_it_on_properly",
+                                "outcome": "win",
+                            }
+                        ]
                     },
                     "mild_success": "The shed holds. The machine in the corner keeps spinning and attracts a beam or two.",
                 },

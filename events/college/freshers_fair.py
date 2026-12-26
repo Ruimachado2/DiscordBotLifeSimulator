@@ -41,6 +41,22 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-M", "health": "+S"},
             "failure_effects": {"intelligence": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rebel_sleepover_dare",
+                                "option": "fall_asleep_suddenly",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You drop off at the trial as convincingly as you did to dodge that sleepover dare. The captain signs you on the spot.",
+                    "mild_success": "A decent trial nap. You were better under threat of a dare.",
+                    "failure": "You wake expecting a cup of water on your head, and can't settle all term. Three lectures slip by.",
+                }
+            ],
         },
         {
             "label": "Sign up for everything",

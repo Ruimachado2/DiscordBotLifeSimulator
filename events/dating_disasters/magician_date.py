@@ -65,7 +65,7 @@ EVENT = {
         },
         {
             "label": "Juggle at them",
-            "description": "On your unicycle. It's in the car.",
+            "description": "You brought the unicycle, just in case.",
             "conditions": {"experiences": ["juggling"]},
             "critical_success": "You juggle the bread rolls, the dove and Marvello's own wand from a unicycle. Marvello weeps into their cape and asks you out. You start dating, and the restaurant books you both for Sundays.",
             "success": "Three rolls, one unicycle, no casualties. Marvello stops doing magic for the first time all night just to watch. You start dating.",

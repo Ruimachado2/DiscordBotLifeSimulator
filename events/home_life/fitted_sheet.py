@@ -42,10 +42,12 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "happened": [
+                        "happened": [{"event": "invent_laundry_folder"}],
+                        "not_happened": [
                             {
                                 "event": "invent_laundry_folder",
-                            },
+                                "option": "give_it_to_your_most_chaotic_friend",
+                            }
                         ],
                     },
                     "mild_success": "Nobody can, but your folding basket has a go and produces an owl.",

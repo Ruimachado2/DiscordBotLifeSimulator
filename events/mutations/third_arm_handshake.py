@@ -65,8 +65,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "mutation_support_group"}]},
-                    "success": "You use the one you tried out at Mutants Anonymous. It went well there and it goes better here.",
-                    "failure": "It only worked at Mutants Anonymous, where they had antlers.",
+                    "success": "You open with the man with antlers from Mutants Anonymous. Everyone relaxes, and the arm stops being the only thing they look at.",
+                    "failure": "It turns out antler stories only work at Mutants Anonymous, where they have antlers.",
                 }
             ],
         },

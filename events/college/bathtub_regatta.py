@@ -73,6 +73,22 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_bake_sale_flapjacks",
+                                "option": "make_flapjacks",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You bring the flapjacks that sold out at the school bake sale. They sell out again before the first tub sinks.",
+                    "mild_success": "The old flapjack recipe holds up. Mostly.",
+                    "failure": "The ducks have clearly heard about your flapjacks. They come in formation.",
+                }
+            ],
         },
         {
             "label": "Steer it like you passed your test",
@@ -83,7 +99,7 @@ EVENT = {
             "mild_success": "You stall, somehow, but finish second.",
             "mild_failure": "You look for the handbrake at the crucial moment.",
             "failure": "You reverse into the umpire.",
-            "critical_failure": "Your examiner was right about your spatial awareness. Over you go.",
+            "critical_failure": "Whoever taught you to drive never covered weirs. Over you go.",
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": "-S"},
             "checks": {"intelligence": 1},

@@ -31,6 +31,7 @@ EVENT = {
                             {
                                 "event": "school_dodgeball_final",
                                 "option": "face_mr_brackley_head_on",
+                                "outcome": "win",
                             }
                         ]
                     },

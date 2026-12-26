@@ -61,6 +61,21 @@ EVENT = {
             "sets": {"place": "home", "flags": ["escaped_lintwold", "-lintwold_map"]},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "lintwold_hanger_woods",
+                                "option": "follow_the_humming",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You go back to the hermit for one more chapter, with the light left on. She says it'll come round again. A strange, soft calm settles on you.",
+                    "failure": "You set off for the hermit's hut and the lint-storm gets there first. You spend a grey, sneezy night under a coat-hanger tree.",
+                }
+            ],
             "label": "Stay in Lintwold a little longer",
             "description": "It's peaceful here. Home can wait. It's not going anywhere.",
             "critical_success": "You watch the lint fall all night with the moths, perfectly at peace. You feel more rested than you've been in years.",

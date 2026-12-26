@@ -28,9 +28,17 @@ EVENT = {
                     "critical_success": "You find the suitcase on a beautiful island, join the party and have the holiday of your life. You go home together, on excellent terms.",
                 },
                 {
-                    "conditions": {"happened": [{"event": "travel_stranger_suitcase"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_stranger_suitcase",
+                                "option": "return_it_to_lost_property",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "The purple suitcase's owner, a magician, does one card trick and there it is, in a hotel lobby. Your clothes smell of adventure.",
-                    "failure": "You chase it round three countries. You did hand a suitcase full of waistcoats your trust once; luggage talks.",
+                    "failure": "You chase it round three countries. The magician did warn you, with a card trick, that luggage talks.",
                 },
             ],
             "checks": {"intelligence": 1, "fitness": 1},

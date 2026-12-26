@@ -58,9 +58,13 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "flags": [
-                            "war_hero",
-                        ],
+                        "happened": [
+                            {
+                                "event": "war_hostage",
+                                "option": "mount_a_daring_rescue",
+                                "outcome": "win",
+                            }
+                        ]
                     },
                     "mild_success": "You mention you've done hostage rescues. The parcel is back, a bit squashed.",
                     "success": "Number 9 remembers who got the hostage out of that shed. The parcel is back in ten minutes with an apology.",

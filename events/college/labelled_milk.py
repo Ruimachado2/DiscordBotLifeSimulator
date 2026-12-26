@@ -86,5 +86,27 @@ EVENT = {
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+M"},
         },
+        {
+            "label": "Put the matter to your yoghurts",
+            "description": "They see everything in that fridge.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "college_fridge_civilisation",
+                        "option": "become_their_god",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "The yoghurts name Dave, produce a diary of every theft and ask only for a blessing. The flat is at peace.",
+            "success": "A small pot points to the top shelf. Mystery solved, quietly.",
+            "mild_success": "Their evidence is mostly prophecy, but it narrows things down.",
+            "mild_failure": "They say Dave is a test of faith.",
+            "failure": "They want a sacrifice first. It's your own yoghurt.",
+            "critical_failure": "They declare that you are Dave. The flat hears.",
+            "checks": {"intelligence": 1},
+            "effects": {"social": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+        },
     ],
 }

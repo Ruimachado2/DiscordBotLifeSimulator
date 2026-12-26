@@ -75,7 +75,11 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {"event": "spider_costume_nan", "option": "let_nan_knit_the_costume"}
+                            {
+                                "event": "spider_costume_nan",
+                                "option": "let_nan_knit_the_costume",
+                                "outcome": "win",
+                            }
                         ]
                     },
                     "success": "Nan pops round with her needles and offers to knit him something with a bit of colour in. He has a good cry and agrees to mustard.",

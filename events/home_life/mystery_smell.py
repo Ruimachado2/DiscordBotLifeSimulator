@@ -20,8 +20,9 @@ EVENT = {
                             {
                                 "event": "home_forgotten_mug",
                                 "option": "pretend_you_never_saw_it",
-                            },
-                        ],
+                                "outcome": "win",
+                            }
+                        ]
                     },
                     "mild_success": "You know, deep down, about the mug. You clear the hallway and leave the mug out of it.",
                     "success": "It's the mug. The one you pretended not to see. You face it at last, and the house can breathe.",
@@ -71,6 +72,13 @@ EVENT = {
             "effects": {"social": "+S", "stress": "-S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "After a few days you stop noticing it. {pet} never does, and goes to sit in the hallway to enjoy it.",
+                    "failure": "A visitor says 'is that you?' on the doorstep. You blame {pet}, who hears, and remembers.",
+                }
+            ],
             "label": "Learn to live with it",
             "description": "It is a part of the house now. Give it a name.",
             "critical_success": "You name the smell Gordon and grow so fond of it that the house feels empty without him. You sleep very well.",

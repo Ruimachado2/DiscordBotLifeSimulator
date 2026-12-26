@@ -77,11 +77,12 @@ EVENT = {
                                 "event": "rel_thermostat_war",
                                 "option": "couples_counselling",
                                 "outcome": "win",
+                                "within_days": 20,
                             }
                         ]
                     },
                     "success": "You use the counsellor's trick and say how the washing up makes you feel. The Wi-Fi goes back to 'Home' before the kettle boils.",
-                    "failure": "You try the counsellor's trick. {partner} remembers it too, and does it better. The Wi-Fi is renamed 'I Feel Unheard'.",
+                    "failure": "You try the counsellor's trick. {partner} has a better one. The Wi-Fi is renamed 'I Feel Unheard'.",
                 }
             ],
             "checks": {"social": 1, "stress": -1},

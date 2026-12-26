@@ -46,7 +46,12 @@ EVENT = {
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "work_reply_all"}]},
+                    "conditions": {
+                        "happened": [{"event": "work_reply_all"}],
+                        "not_happened": [
+                            {"event": "work_reply_all", "option": "double_down", "outcome": "loss"}
+                        ],
+                    },
                     "success": "After the tangerine email, pyjamas are nothing. Somebody calls you fearless and means it.",
                     "mild_success": "The CEO passes, clocks your pyjamas and your name, and keeps walking. Probably fine.",
                     "failure": "The CEO visits your floor. They remember the email. Now they have the ducks as well.",

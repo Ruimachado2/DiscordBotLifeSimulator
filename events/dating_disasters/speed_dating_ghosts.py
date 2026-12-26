@@ -23,11 +23,24 @@ EVENT = {
             "critical_failure": "You accidentally propose to the widow in 18th-century etiquette. She accepts. You are now haunted by your fiancée.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "friend_haunted_sleepover"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "friend_haunted_sleepover",
+                                "option": "let_norman_talk",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "The widow knows Norman, the accountant from your sleepover, and he's given you a glowing reference. She sets you up with a living descendant of hers. You start dating.",
                     "mild_failure": "The widow has heard about the séance from Norman. She has 'concerns about your candles'.",
+                    "failure": "She asks after Norman. You can't remember a word he said. She wails until the pub's lights blow.",
+                },
+                {
+                    "conditions": {"happened": [{"event": "friend_haunted_sleepover"}]},
+                    "mild_failure": "The widow has heard about your séance. She has 'concerns about your candles'.",
                     "failure": "She asks what you did to poor Norman. You guess wrong. She wails until the pub's lights blow.",
-                }
+                },
             ],
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},

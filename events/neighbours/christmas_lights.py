@@ -43,9 +43,9 @@ EVENT = {
                             {
                                 "event": "invent_perpetual_motion",
                                 "option": "switch_it_on_properly",
-                                "outcome": "win",
-                            },
-                        ],
+                                "outcome": "big_win",
+                            }
+                        ]
                     },
                     "mild_success": "Powered by the machine in the shed, your display never goes off. Neither does anybody's patience.",
                     "success": "Your display runs off the perpetual motion machine. It outshines the reindeer and costs nothing. The road queues up.",

@@ -17,11 +17,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "happened": [
-                            {
-                                "event": "heist_the_crew",
-                            },
-                        ],
+                        "happened": [{"event": "heist_the_crew"}],
+                        "not_happened": [{"event": "heist_the_crew", "option": "back_out_now"}],
                     },
                     "success": "Not one creak. A person who has planned a marrow heist can manage a biscuit.",
                 },

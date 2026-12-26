@@ -50,6 +50,13 @@ EVENT = {
         },
         {
             "label": "Chase cars down the high street",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "success": "You catch the bin lorry, and some part of you checks its tax disc. The bin men give you a biscuit.",
+                    "failure": "The bin lorry wins. Even as a wolf you know it had right of way. You spend the next day picking tea bags out of your fur.",
+                }
+            ],
             "description": "Every one of them. Especially the bin lorry.",
             "critical_success": "You overtake the bin lorry, a taxi and a speed camera. The police pin your photo on the station wall, out of sheer admiration.",
             "success": "You catch the bin lorry. You have no idea what to do with it. The bin men give you a biscuit.",

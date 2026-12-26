@@ -15,6 +15,15 @@ EVENT = {
     "options": [
         {
             "label": "Let {mentor} talk you down",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "cast_mentor_reading_list", "outcome": "win"}]
+                    },
+                    "success": "{mentor} reads you a page from the reading list, partly in runes, until the world makes sense again. The toaster is just a toaster.",
+                    "failure": "You correct {mentor}'s runes, and the two of you agree the toaster has a point.",
+                }
+            ],
             "description": "Breathe. Listen. Stop arguing with the toaster.",
             "critical_success": "{mentor} talks with you all night about failure, art and toasters. By dawn the madness has drained away like bathwater. You feel like yourself again, and wiser.",
             "success": "{mentor} is patient and kind, and slowly the world makes sense again. The toaster is just a toaster.",
@@ -30,6 +39,17 @@ EVENT = {
         },
         {
             "label": "Show {mentor} your plans for the next masterpiece",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "cast_mentor_training", "option": "juggle_on_the_unicycle"}
+                        ]
+                    },
+                    "success": "'On the allotment I taught you balance,' says {mentor}, and finds the one wobbly part of the plan. Being taken seriously calms you down.",
+                    "failure": "The plans involve eggs and a cabbage. {mentor} recognises their own lesson, badly learnt, and takes your pencils.",
+                }
+            ],
             "description": "It's going to be made of teeth this time.",
             "critical_success": "{mentor} studies the plans and finds a real idea hidden in the madness. 'Make THIS,' they say, circling one small corner. You feel inspired, and only a little mad.",
             "success": "{mentor} is impressed despite themselves. Being taken seriously calms you down a lot.",

@@ -62,7 +62,14 @@ EVENT = {
                                 "option": "challenge_brenda_to_be_alpha",
                                 "outcome": "win",
                             }
-                        ]
+                        ],
+                        "not_happened": [
+                            {
+                                "event": "wolf_brenda_rematch",
+                                "option": "give_her_the_title_back",
+                                "outcome": "win",
+                            }
+                        ],
                     },
                     "success": "You give him a frank interview as pack alpha, with Brenda sitting in, holding her binder. He is too frightened of her to come back.",
                     "failure": "He gives your address out in the episode. Brenda hears it, and arrives with minutes of complaint.",

@@ -3,7 +3,7 @@
 EVENT = {
     "id": "cast_mentor_reading_list",
     "title": "Have You Done the Reading?",
-    "description": "{mentor} is sitting on your doorstep. 'The list,' they say. 'The one I gave you when you accepted your destiny. Partly in runes. There will now be a short quiz.' They have brought their own chair.",
+    "description": "{mentor} is sitting on your doorstep. 'You accepted your destiny,' they say. 'Destinies come with a reading list. Partly in runes. There will now be a short quiz.' They have brought their own chair.",
     "once": True,
     "conditions": {
         "cast": {

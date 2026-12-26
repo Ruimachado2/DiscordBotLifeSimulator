@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Become co-pilot",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["saucer_pilot"]},
+                    "success": "You've flown a saucer, so bin lids hold no fear. You orbit the town twice and land gently in the park.",
+                    "failure": "You reach for controls that a saucer would have. The rocket has a mangle handle. It spins like a washing machine and drops.",
+                }
+            ],
             "description": "One small step for your street.",
             "critical_success": "The rocket reaches the Moon. You plant a bin lid with your street's name on it, eat the snacks in zero gravity and are home in time for tea.",
             "success": "The rocket actually works. You orbit the town twice, wave at your old school and land gently in the park. Dolores lets you keep the helmet.",
@@ -53,6 +60,13 @@ EVENT = {
         },
         {
             "label": "Report it to the council",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "As a councillor you report it to yourself, hold a short meeting and sign yourself up as a passenger. You get a thank-you badge.",
+                    "failure": "The council finds that a councillor has a rocket registered at their address. It is you. There's an inquiry and a fine.",
+                }
+            ],
             "description": "There must be a form for this.",
             "critical_success": "The council grants Dolores a launch licence and names you the town's official Space Safety Officer, with a hi-vis jacket and a small fee.",
             "success": "A council inspector arrives, examines the rocket and is so impressed he signs up as a passenger. You get a thank-you letter.",
@@ -62,6 +76,20 @@ EVENT = {
             "critical_failure": "The council declares your house the official launch site and orders you to evacuate it. You watch the countdown from a camping chair in the rain.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "money": "+XS"},
+        },
+        {
+            "label": "Give her some flying tips",
+            "description": "You've actually flown something. Admittedly a saucer.",
+            "critical_success": "She moves the washing drums, adds a rudder and the thing flies like a dream. The Moon suddenly looks possible.",
+            "success": "She takes notes on the back of a bin lid and the launch is smooth.",
+            "mild_success": "She takes half the advice. It flies, in a half-advised sort of way.",
+            "mild_failure": "Saucer advice does not suit bin lids. It goes sideways into the washing line.",
+            "failure": "She says a saucer is cheating, and takes it personally.",
+            "critical_failure": "You demonstrate with the big lever. It was the launch lever.",
+            "conditions": {"experiences": ["saucer_pilot"]},
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "intelligence": "+S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

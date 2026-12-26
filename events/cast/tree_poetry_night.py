@@ -14,6 +14,15 @@ EVENT = {
     "options": [
         {
             "label": "Join in with a verse",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "cast_tree_for_mayor", "option": "run_the_campaign"}]
+                    },
+                    "success": "You work in a line from the election leaflets. {tree} goes all rustly and says it was a very good campaign.",
+                    "failure": "Your verse rhymes 'ballot' with 'shallot'. {tree} says this is why it lost confidence in you on polling day.",
+                }
+            ],
             "description": "Rhyme 'geese' with something.",
             "critical_success": "Your verse is so good that {tree} drops a leaf in respect. A neighbour asks for a copy.",
             "success": "A fine couplet. {tree} says it has 'a certain raw quality'.",
@@ -29,6 +38,13 @@ EVENT = {
         },
         {
             "label": "Sit and listen",
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} brings out a blanket and the two of you listen under it. You fall asleep before the geese.",
+                    "failure": "{partner} asks, loudly, who wrote this rubbish. It was you, in Year 9.",
+                }
+            ],
             "description": "It's strangely calming.",
             "critical_success": "Under the stars, a poem about patience makes you feel truly heard. You sleep like a log. A very happy log.",
             "success": "It's long, but it's lovely. You fall asleep in the deckchair.",
@@ -68,6 +84,22 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"money": "-XS", "stress": "+S"},
+            "sets": {"cast": {"tree": "+1"}},
+            "failure_sets": {"cast": {"tree": "-1"}},
+        },
+        {
+            "label": "Give it a proper critique",
+            "description": "You have a degree. It has a second half.",
+            "critical_success": "You discuss metre until dawn. {tree} rewrites the whole Year 9 section, and it is genuinely, alarmingly good.",
+            "success": "{tree} takes your notes well and cuts the geese down to a single stanza.",
+            "mild_success": "It accepts one of your points, about a comma.",
+            "mild_failure": "It says you've used the word 'juxtaposition' and it won't be spoken to like that.",
+            "failure": "{tree} reminds you that it has read your diary, and you have no standing.",
+            "critical_failure": "{tree} recites your own first essay back at you, slowly, to the neighbours.",
+            "conditions": {"experiences": ["degree"]},
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
             "sets": {"cast": {"tree": "+1"}},
             "failure_sets": {"cast": {"tree": "-1"}},
         },

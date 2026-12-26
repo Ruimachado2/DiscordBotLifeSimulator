@@ -43,11 +43,12 @@ EVENT = {
                             {
                                 "event": "affair_harem_holiday",
                                 "option": "one_big_villa_for_everyone",
+                                "outcome": "win",
                             }
                         ]
                     },
                     "success": "Flowers, handwritten notes and a framed photo each from the holiday. The group chat calms right down.",
-                    "mild_success": "The notes help, though somebody brings up the last pain au chocolat.",
+                    "mild_success": "The notes help, though somebody brings up the sun loungers.",
                     "failure": "The flowers are identical, and after that holiday everyone's counting. {lover} leaves, saying they feel like a bulk order.",
                 }
             ],

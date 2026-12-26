@@ -13,6 +13,13 @@ EVENT = {
     ),
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["time_traveller"]},
+                    "success": "You know better than to ask what year it's from. The till beeps, and you walk out with crisps and four pounds in change.",
+                    "failure": "The shopkeeper says you're the third time traveller this week and he's had enough of their fivers.",
+                }
+            ],
             "label": "Spend it at the corner shop",
             "description": "Cash is cash.",
             "critical_success": "The shopkeeper takes it without blinking, says 'ah, one of these', and gives you full change. It's the best bag of crisps you've ever eaten.",
@@ -25,6 +32,13 @@ EVENT = {
             "effects": {"money": "+S", "stress": "+XS"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} asks who's in the portrait. You make up a story, and now {partner} tells it better than you do.",
+                    "failure": "The frame warms up at six every evening. {partner} has started drying socks on it.",
+                }
+            ],
             "label": "Frame it and hang it on the wall",
             "description": "A conversation piece. A very worrying one.",
             "critical_success": "Visitors adore it. One says it's the most interesting thing they've ever seen in a hallway, and a gallery asks about it. You say no, but you feel flattered.",

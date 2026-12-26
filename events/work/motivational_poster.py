@@ -37,11 +37,25 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "rebel_fake_moustache"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "rebel_fake_moustache", "option": "try_the_moustache"}
+                        ]
+                    },
                     "success": "You know moustaches. This one would have got past Maureen. Half the floor joins in.",
                     "mild_success": "It's a fine moustache, though the lighthouse still looks under eighteen.",
                     "failure": "The marker is permanent. Like Maureen, your manager keeps the evidence on the wall.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "rebel_fake_moustache", "option": "two_in_a_trench_coat"}
+                        ]
+                    },
+                    "success": "You know moustaches. This one would have got past Maureen. Half the floor joins in.",
+                    "mild_success": "It's a fine moustache, though the lighthouse still looks under eighteen.",
+                    "failure": "The marker is permanent. Like Maureen, your manager keeps the evidence on the wall.",
+                },
             ],
         },
         {

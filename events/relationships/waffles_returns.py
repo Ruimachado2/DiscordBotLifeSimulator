@@ -13,7 +13,7 @@ EVENT = {
         "event": "rel_baby_question",
         "option": "get_a_dog_first",
         "outcome": "any",
-        "in_days": [6, 16],
+        "in_days": [3, 8],
     },
     "title": "Waffles Has Been Practising",
     "description": "You got a dog as a practice baby. {partner} would like to review the results. Waffles has arrived for the review wearing a nappy of unknown origin and carrying one of your socks, very gently, in a cradle made of your other socks.",

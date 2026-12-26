@@ -77,7 +77,7 @@ EVENT = {
                             {
                                 "event": "friend_dare_escalation",
                                 "option": "swim_the_canal_at_midnight",
-                                "outcome": "loss",
+                                "outcome": ["failure", "critical_failure"],
                             }
                         ]
                     },

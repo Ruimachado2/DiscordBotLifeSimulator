@@ -22,7 +22,7 @@ EVENT = {
                     "conditions": {"flags": ["gym_regular"]},
                     "success": "You're a regular, so the January crowd parts for you. You show a stranger how the treadmill works and leave glowing.",
                     "critical_success": "The newcomers think you work there. You run an accidental class and get a round of sweaty applause.",
-                    "failure": "Years of being a regular, and you show off in front of the January lot. The machine launches you gently onto the floor.",
+                    "failure": "You're a regular, so you show off in front of the January lot. The machine launches you gently onto the floor.",
                 },
             ],
             "difficulty": "hard",

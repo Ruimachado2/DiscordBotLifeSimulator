@@ -25,7 +25,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "cast_reporter_wheelie_bin"}]},
                     "success": "You talk about bin collection days for half an hour. {reporter}, who has been hurt by bins before, has to step outside.",
-                    "failure": "Halfway through, you admit the bin voice was you. He writes it down with a shaking hand.",
+                    "failure": "Halfway through, you admit you have feelings about your own bin. He writes it down with a shaking hand.",
                 }
             ],
             "checks": {"intelligence": 1},

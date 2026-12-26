@@ -49,6 +49,21 @@ EVENT = {
         },
         {
             "label": "Join the strike",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_pigeon_union",
+                                "option": "join_the_union",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've done this with pigeons. You teach {pet} a proper chant and share the biscuits. United.",
+                    "failure": "Your boss sees you with a sign saying 'MORE TREATS' and asks which union this one is.",
+                }
+            ],
             "description": "You're underpaid too, frankly.",
             "critical_success": "You join {pet} on the picket line. Your boss sees it on the news and gives you a pay rise out of shame.",
             "success": "A lovely day on the lawn with {pet}, holding signs and eating biscuits. You feel united.",

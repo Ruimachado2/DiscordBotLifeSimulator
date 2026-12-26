@@ -4,7 +4,7 @@ EVENT = {
     "id": "cast_neighbour_telescope",
     "conditions": {
         "cast": {
-            "neighbour": "met",
+            "neighbour": {"min": 0},
         },
     },
     "once": True,

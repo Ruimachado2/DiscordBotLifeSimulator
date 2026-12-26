@@ -58,7 +58,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "rel_forgotten_anniversary"}]},
-                    "success": "Your anniversary goes in first, in three colours, with alarms. Nobody is ever caught with only a banana again.",
+                    "success": "Your anniversary goes in first, in three colours, with alarms. Nobody is ever caught empty-handed again.",
                     "failure": "{partner} adds a colour called 'Things You Forgot' and puts the anniversary in it, every year, until 2090.",
                 }
             ],

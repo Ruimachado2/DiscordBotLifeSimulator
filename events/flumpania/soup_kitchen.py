@@ -50,6 +50,13 @@ EVENT = {
             "critical_failure_effects": {"money": "-S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["flumpanian_citizen"]},
+                    "success": "Citizens get the bowl with the handle. You sit on a sunny bench beside a goat and feel you belong.",
+                    "failure": "You burn your tongue so badly you can only say two of the three words, which for a citizen is a serious matter.",
+                }
+            ],
             "label": "Just have a bowl of soup",
             "description": "You came for the soup. You'll leave with the soup.",
             "critical_success": "It's the best soup you've ever had. The cook tells you the secret ingredient. It's more soup. You feel deeply at peace.",

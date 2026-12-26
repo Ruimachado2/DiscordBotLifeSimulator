@@ -37,6 +37,13 @@ EVENT = {
         },
         {
             "label": "Offer the guest the floor",
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "{pet} sleeps beside the guest all night, and they declare it the best bed they've ever had.",
+                    "failure": "{pet} claims the best cushion and the guest sleeps in a coat with {pet} on their head.",
+                }
+            ],
             "description": "With a lot of cushions. Lots.",
             "critical_success": "The guest loves the cushion nest, calls it a fort and sleeps like a king. You are praised as a host of rare imagination.",
             "success": "The floor is warm, the cushions are plentiful and the guest is perfectly happy.",
@@ -49,6 +56,13 @@ EVENT = {
         },
         {
             "label": "Give up your own bed",
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} agrees to the sofa too, and you whisper and giggle all night. The guest sleeps like a queen.",
+                    "failure": "{partner} did not agree to this, and says so from your end of the sofa until three.",
+                }
+            ],
             "description": "A noble sacrifice.",
             "critical_success": "The guest is so touched they leave a card, a bottle of something nice and a promise to take you out to dinner.",
             "success": "You take the sofa and wake up with only a mild ache. The guest thanks you at length.",

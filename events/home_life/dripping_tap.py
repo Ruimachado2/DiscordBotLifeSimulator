@@ -32,9 +32,10 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "disaster_start_dripping_pipe",
+                                "option": "fix_it_yourself",
                                 "outcome": "loss",
-                            },
-                        ],
+                            }
+                        ]
                     },
                     "mild_failure": "You remember the flood. Your hands shake, and the drip only slows.",
                     "failure": "The handle comes off in your hand, just like the pipe did. You know this feeling. You hate this feeling.",

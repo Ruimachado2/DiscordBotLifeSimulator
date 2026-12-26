@@ -74,6 +74,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} posts first, with the full story and photos. People read it and are kind.",
+                    "mild_success": "{friend} defends you in the comments, with more passion than accuracy.",
+                    "failure": "{friend} adds 'context' of their own, from several other occasions.",
+                }
+            ],
         },
     ],
 }

@@ -25,7 +25,7 @@ EVENT = {
                         ]
                     },
                     "success": "You bring the novel with your friend's notes in the margins. Nobody reads the book, but everybody reads the notes aloud. A record night and the good biscuits.",
-                    "failure": "You bring the novel with the notes in the margins. The group finds the one about them on page 112.",
+                    "failure": "You bring the novel with the notes in the margins. The group finds the one about you on page 112.",
                     "critical_success": "The margin notes are such a hit that the club votes to only ever read other people's scribbles. You are made president.",
                 }
             ],

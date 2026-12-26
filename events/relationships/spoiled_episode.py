@@ -43,6 +43,7 @@ EVENT = {
                                 "event": "rel_remote_hoarder",
                                 "option": "search_the_cardigan",
                                 "outcome": "win",
+                                "within_days": 30,
                             }
                         ]
                     },

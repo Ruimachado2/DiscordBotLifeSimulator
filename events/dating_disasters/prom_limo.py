@@ -54,7 +54,15 @@ EVENT = {
             "critical_failure": "The bus breaks down. Your uncle rescues you both in the harvester. Everyone sees.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "family_hearse_lesson"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "family_hearse_lesson",
+                                "option": "take_the_dual_carriageway",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "A quiet bus ride, sharing headphones. You tell them about learning to drive in a hearse, and they laugh until the next stop. You start dating.",
                     "mild_success": "The bus is fine. You find yourself taking your hat off as a hearse goes by, and have to explain.",
                     "failure": "Your uncle follows the bus in the harvester. Your dad follows your uncle in the hearse. It looks like a very cheerful funeral.",

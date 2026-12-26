@@ -47,8 +47,9 @@ EVENT = {
                             {
                                 "event": "disaster_start_dripping_pipe",
                                 "option": "put_a_bucket_under_it_and_forget_about_it",
-                            },
-                        ],
+                                "outcome": "loss",
+                            }
+                        ]
                     },
                     "success": "The same bucket, older and wiser, with you actually holding it this time. The flood is over.",
                     "failure": "The same bucket. It failed you once. The water rises faster.",

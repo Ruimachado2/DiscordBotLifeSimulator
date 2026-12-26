@@ -1,4 +1,4 @@
-# Weeks after the last croissant started something.
+# Days after the last croissant started something.
 
 EVENT = {
     "id": "rel_croissant_anniversary",
@@ -12,19 +12,19 @@ EVENT = {
             "event": "rel_love_in_aisle_five",
             "option": "offer_to_share_it",
             "outcome": "win",
-            "in_days": [10, 20],
+            "in_days": [3, 6],
         },
         {
             "event": "rel_love_in_aisle_five",
             "option": "challenge_them_to_a_duel",
             "outcome": "win",
-            "in_days": [10, 20],
+            "in_days": [3, 6],
         },
         {
             "event": "rel_love_in_aisle_five",
             "option": "write_a_poem_on_the_receipt",
             "outcome": "win",
-            "in_days": [10, 20],
+            "in_days": [3, 6],
         },
     ],
     "title": "The Croissant Run",
@@ -34,7 +34,7 @@ EVENT = {
             "label": "Sprint to the bakery together",
             "description": "Same tongs, same spot.",
             "critical_success": "You reach the tongs together, exactly as before. The shop's radio finds its violin. The baker gives you the croissant free, for romance.",
-            "success": "You get there first and split it on the same bench. It tastes even better.",
+            "success": "You get there first and split it on a bench outside. It tastes even better.",
             "mild_success": "You get the croissant, slightly trodden on. Still counts.",
             "mild_failure": "You're second in the queue. You share a sausage roll and pretend.",
             "failure": "A stranger reaches it at the same moment as {partner}. Their hands touch. You do not care for this.",

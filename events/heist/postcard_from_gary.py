@@ -3,7 +3,7 @@
 EVENT = {
     "id": "heist_postcard_from_gary",
     "title": "A Postcard from Gary",
-    "description": "A postcard arrives with a picture of a very large beach. 'Weather lovely. Nobody here has heard of marrows. Have spent my half on a pedalo and a business idea. P.S. A man in a deckchair was asking after you. Burn this. Love, The Other Badger.'",
+    "description": "A postcard arrives with a picture of a very large beach. 'Weather lovely. Nobody here has heard of marrows. Have spent my bit on a pedalo and a business idea. P.S. A man in a deckchair was asking after you. Burn this. Love, The Other Badger.'",
     "stages": ["young_adult", "adult"],
     "once": True,
     "conditions": {"flags": ["heist_pulled_off"]},

@@ -38,7 +38,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "zombie_spare_arm"}]},
-                    "success": "They check your stitches and confirm both arms are the ones you started with. A relief to all.",
+                    "success": "They check your stitches and ask whether anything else is still on loan from the Sunday ramble. Nothing is. A relief to all.",
                     "failure": "They find one stitch from a borrowed arm, pull it, and you unravel a bit on the table.",
                 }
             ],

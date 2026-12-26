@@ -36,7 +36,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "net_weather_petition"}]},
-                    "success": "You produce your petition to the sky, with forty thousand signatures. The clerk agrees the sun has previous.",
+                    "success": "You mention your petition to the sky, which got forty thousand signatures. The clerk agrees the sun has previous.",
                     "failure": "The clerk has read your weather petition and says you've clearly been antagonising the sun. Liable.",
                 },
             ],

@@ -59,7 +59,7 @@ EVENT = {
                         ]
                     },
                     "success": "Young frogs bring you a damp leaf for a parasol, you being the soloist everyone's still talking about.",
-                    "failure": "Fans from last night's solo wake you every few minutes for an encore, and you dry out waiting for them to leave.",
+                    "failure": "Fans of your solo wake you every few minutes for an encore, and you dry out waiting for them to leave.",
                 }
             ],
             "checks": {"stress": -1},

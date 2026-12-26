@@ -70,7 +70,11 @@ EVENT = {
             "effects": {"academics": "+S", "stress": "-S"},
             "difficulty": "hard",
             "failure_effects": {"stress": "+M", "academics": "-S"},
-            "conditions": {"happened": [{"event": "answer_key", "option": "use_the_answer_key"}]},
+            "conditions": {
+                "happened": [
+                    {"event": "answer_key", "option": "use_the_answer_key", "outcome": "win"}
+                ]
+            },
         },
     ],
 }

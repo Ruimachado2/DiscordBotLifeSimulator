@@ -25,9 +25,17 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S", "stress": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "sport_queueing_championship"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_queueing_championship",
+                                "option": "enter_the_main_queue",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "You queue with championship posture. Geoffrey with the tent recognises the technique and waves you ahead.",
-                    "failure": "You've competed in this, and you still fall asleep. Somebody draws a moustache on a former medallist.",
+                    "failure": "You've competed in this, and you still fall asleep. Somebody draws a moustache on a former silver medallist.",
                     "mild_success": "Your tutting gets you a polite nod and, eventually, a ticket.",
                 },
             ],

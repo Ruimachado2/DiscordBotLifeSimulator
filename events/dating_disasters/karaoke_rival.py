@@ -25,7 +25,13 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "happened": [{"event": "friend_karaoke_slot", "outcome": "win"}]
+                        "happened": [
+                            {
+                                "event": "friend_karaoke_slot",
+                                "option": "give_it_everything",
+                                "outcome": "win",
+                            }
+                        ]
                     },
                     "critical_success": "Your date saw the clip of you and the power ballad. 'That was YOU?' Together you win the regional final and they ask you out on the winners' podium. You start dating.",
                     "success": "You've survived a key change before, in front of your friends and a phone camera. Your voices blend beautifully. You start dating.",

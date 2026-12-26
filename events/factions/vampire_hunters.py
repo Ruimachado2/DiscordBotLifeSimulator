@@ -20,6 +20,12 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-L"},
             "failure_effects": {"health": "-M", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "faction_vampire_invitation"}]},
+                    "mild_success": "The garlic works, mostly. The vampires, who remember inviting you round, are personally hurt.",
+                },
+            ],
         },
         {
             "label": "Go to the castle and apologise",
@@ -36,6 +42,21 @@ EVENT = {
             "difficulty": "hard",
             "deadly": "Went to apologise to the vampires, at night, alone",
             "sets": {"rep": {"vampires": "+4"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "faction_vampire_night_bus",
+                                "option": "help_him_find_his_stop",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You remind them about the night bus. There is a long pause, some muttering about timetables, and the shadow stops following you.",
+                    "failure": "You bring up the night bus. It turns out that is one of the complaints.",
+                },
+            ],
         },
         {
             "label": "Hire a vampire hunter",
@@ -49,6 +70,28 @@ EVENT = {
             "checks": {"money": 1},
             "effects": {"stress": "-L", "money": "-M"},
             "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Ask your bus pupil to put in a word",
+            "description": "He owes you for the diagrams.",
+            "critical_success": "He stands up in front of the whole castle with your diagram. The Count is moved, forgives everything and asks about the number 9.",
+            "success": "He has a quiet word. The shadow stops following you and leaves a polite note.",
+            "mild_success": "He has a word. They will stop, mostly, except on Tuesdays.",
+            "mild_failure": "He misses the bus to the meeting.",
+            "failure": "He argues your case using a timetable from 1958 and loses.",
+            "critical_failure": "He gets muddled and tells them you sent him to the wrong stop on purpose.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "faction_castle_thank_you",
+                        "option": "give_him_a_proper_bus_lesson",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"rep": {"vampires": "+3"}},
         },
     ],
 }

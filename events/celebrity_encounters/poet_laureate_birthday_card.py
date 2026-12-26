@@ -26,7 +26,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "rebel_storm_poetry"}]},
-                    "success": "The girl who wrote poems in a storm comes back to you. You offer 'Gary, you're not scary'. She cries with joy and credits you.",
+                    "success": "The teenager who wrote poems under a private raincloud comes back to you. You offer 'Gary, you're not scary'. She cries with joy and credits you.",
                     "mild_success": "You reach for your teenage storm poetry and use only the mildest bit. She says it has 'honest bones'.",
                     "failure": "Your old storm poetry comes pouring out, mostly about the sea and nobody understanding you. She is quiet for a very long minute.",
                 },

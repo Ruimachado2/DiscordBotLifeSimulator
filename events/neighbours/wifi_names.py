@@ -16,12 +16,12 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "flags": [
-                            "war_side_aliens",
-                        ],
+                        "happened": [
+                            {"event": "war_first_strike", "option": "stand_with_the_aliens"}
+                        ]
                     },
                     "mild_success": "'GRZLX SAYS HELLO' goes down badly, since they remember whose side you took.",
-                    "success": "'WE STILL HAVE THE RAY' settles it. Their Wi-Fi becomes 'fair enough' overnight.",
+                    "success": "'REMEMBER THE RAY?' settles it. Their Wi-Fi becomes 'fair enough' overnight.",
                     "failure": "Their new name is 'ASK THEM WHOSE SIDE THEY WERE ON', and you have to lie down.",
                 },
                 {
@@ -30,8 +30,9 @@ EVENT = {
                             {
                                 "event": "invent_cat_translator",
                                 "option": "listen_to_his_gossip",
-                            },
-                        ],
+                                "outcome": "win",
+                            }
+                        ]
                     },
                     "success": "Armed with Lord Whiskerton's gossip, you pick 'WE KNOW ABOUT THE MILK'. Their router goes silent for a week.",
                     "critical_success": "'WE KNOW ABOUT THE MILK' is so devastating that they bring round a crate of it.",

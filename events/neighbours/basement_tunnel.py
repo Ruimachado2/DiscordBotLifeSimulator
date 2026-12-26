@@ -33,7 +33,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "home_creeping_extension"}]},
                     "success": "You've had enough of things growing into your house. They fill it in and apologise with a bottle of wine.",
-                    "failure": "They fill in their side. Your house, which has form for this, begins to extend down into the hole.",
+                    "failure": "They fill in their side. The extensions round here have form for this, and one starts growing down into the hole.",
                 }
             ],
             "description": "It's your kitchen.",

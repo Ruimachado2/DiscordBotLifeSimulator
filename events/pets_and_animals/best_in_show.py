@@ -57,7 +57,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["item_show_rosette"]},
                     "success": "You've already got a rosette at home. {pet} makes a dozen friends and you eat a lot of cake.",
-                    "failure": "Duchess wins it back and spends forty minutes mentioning your rosette.",
+                    "failure": "Duchess wins, and spends forty minutes mentioning your rosette.",
                 }
             ],
             "description": "It's about the taking part.",

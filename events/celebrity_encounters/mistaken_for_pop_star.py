@@ -24,7 +24,11 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L", "money": "+XS", "stress": "+M"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "celeb_rock_legend_gig"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "celeb_rock_legend_gig", "option": "play_the_tambourine"}
+                        ]
+                    },
                     "success": "You've played a Grizzle Thornbury gig. You stride out, invent 'Baked Beans of Love' and the stadium goes wild. It tops the charts by Tuesday.",
                     "mild_success": "Grizzle always said one song is enough if you mean it. You sing yours eleven times.",
                     "failure": "Grizzle never mentioned trapdoors. You vanish mid-chorus and reappear in the catering tent, holding a sausage roll.",

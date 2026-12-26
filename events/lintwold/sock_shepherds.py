@@ -24,7 +24,10 @@ EVENT = {
             "critical_failure_effects": {"health": "-S"},
             "text_variants": [
                 {
-                    "conditions": {"flags": ["escaped_lintwold"]},
+                    "conditions": {
+                        "flags": ["escaped_lintwold"],
+                        "happened": [{"event": "lintwold_sock_shepherds"}],
+                    },
                     "success": "The shepherd looks up. 'You again.' He hands you the spare hanger, and the socks fall in behind you as if you never left.",
                     "mild_success": "The socks remember you, mostly the one that thought you'd abandoned it.",
                     "failure": "The flock hasn't forgiven you for going home. Half of them walk into a lint drift on purpose.",
@@ -50,7 +53,7 @@ EVENT = {
                             {
                                 "event": "spider_web_laundry",
                                 "option": "take_it_all_to_the_launderette",
-                                "outcome": "loss",
+                                "outcome": "failure",
                             }
                         ]
                     },

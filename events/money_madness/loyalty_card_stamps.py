@@ -23,9 +23,17 @@ EVENT = {
             "effects": {"happiness": "+S", "money": "-S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "money_loyalty_card_stamps"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_loyalty_card_stamps",
+                                "option": "buy_one_coffee_and_claim_the_prize",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "Your second completed card. The barista rings a small bell, and you feel you have a whole second personality.",
-                    "failure": "The machine is broken. It was broken last time you tried something like this. You think it knows you.",
+                    "failure": "The machine is broken. After how well it went last time, you take this personally.",
                 }
             ],
         },

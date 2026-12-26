@@ -36,7 +36,7 @@ EVENT = {
                     },
                     "success": "Pigeon number one went to your tariff lectures. He organises the rest into a queue and you're done by noon.",
                     "mild_success": "The pigeon from your economics lectures helps, when he isn't correcting you.",
-                    "failure": "The pigeon from your lectures tells the others you once tried to usher him out. They leave as one.",
+                    "failure": "The pigeon from your lectures tells the others all about tariffs. They leave as one.",
                 },
             ],
         },

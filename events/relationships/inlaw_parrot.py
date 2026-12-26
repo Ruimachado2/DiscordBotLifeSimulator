@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "He eats so many grapes that he becomes ill. The vet bill is huge. He blames you, loudly, to the vet.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "rel_pet_name_leak"}]},
+                    "conditions": {"happened": [{"event": "rel_pet_name_leak", "within_days": 30}]},
                     "success": "Grapes work. The Admiral says nice things about you, chiefly 'Snugglebum Pie'. Your mother-in-law will have questions.",
                     "mild_failure": "He takes the grapes, then announces 'MISSING YOU, SNUGGLEBUM PIE' to the window cleaner.",
                     "failure": "The Admiral has been reading your messages. He bites you, takes the grapes and says 'Snugglebum' in your mother-in-law's voice.",

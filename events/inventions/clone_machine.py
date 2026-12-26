@@ -49,6 +49,8 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "invent_clone_machine",
+                                "option": "fight_the_clone_for_your_identity",
+                                "outcome": "win",
                             },
                         ],
                     },

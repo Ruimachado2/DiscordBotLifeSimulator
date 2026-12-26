@@ -51,6 +51,13 @@ EVENT = {
             "effects": {"happiness": "+S", "fitness": "+XS"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} backs you at once. The group settles into a long, easy lunch and the photo is forgotten.",
+                    "failure": "{friend} stays quiet, which is how you learn {friend} had been looking forward to it. Mel is hurt too.",
+                }
+            ],
             "label": "Suggest the photo is not needed",
             "description": "Be in the moment.",
             "critical_success": "Everyone agrees and the afternoon turns into one of the best you have ever had. Nobody remembers to check a phone for hours.",

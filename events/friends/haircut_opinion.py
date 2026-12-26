@@ -59,7 +59,17 @@ EVENT = {
             "critical_failure": "You come out with a bald patch the size of a tea plate. You wear a hat for a fortnight.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "friend_group_chat"}]},
+                    "conditions": {
+                        "happened": [{"event": "friend_group_chat"}],
+                        "not_happened": [
+                            {"event": "friend_group_chat", "option": "throw_your_phone_in_a_lake"},
+                            {
+                                "event": "friend_group_chat",
+                                "option": "claim_you_were_hacked",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
                     "success": "After the business with the group chat, this is the bravest apology there is. Your friend is delighted to have a twin.",
                     "mild_success": "It's a penance haircut and everyone knows it. It sort of works.",
                     "failure": "You got it to make up for the hedge remark. It's much more of a hedge than theirs.",

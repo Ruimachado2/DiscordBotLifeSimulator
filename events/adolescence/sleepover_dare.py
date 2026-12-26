@@ -26,7 +26,12 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "rebel_garage_band"}]},
+                    "conditions": {
+                        "happened": [{"event": "rebel_garage_band"}],
+                        "not_happened": [
+                            {"event": "rebel_garage_band", "option": "cancel_the_gig"}
+                        ],
+                    },
                     "success": "Grievous Toast training pays off. The pizza man cheerfully joins in on the last line and asks when you're next playing.",
                     "mild_success": "You sing it at garage-band volume. The pizza man holds the phone away and applauds from a distance.",
                     "failure": "The pizza man says he was at your village hall gig. He puts you on loudspeaker for the whole kitchen.",

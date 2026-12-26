@@ -14,11 +14,7 @@ EVENT = {
             "label": "Write a reply to the editor",
             "text_variants": [
                 {
-                    "conditions": {
-                        "flags": [
-                            "war_culprit",
-                        ],
-                    },
+                    "conditions": {"happened": [{"event": "war_leak", "outcome": "loss"}]},
                     "mild_success": "It's printed under the headline 'SURVEY CULPRIT SPEAKS'.",
                     "success": "You write so humbly about the five-star review that the committee prints it, and forgives page three.",
                     "failure": "The next issue reprints your survey, ten out of ten, with a whole column about 'tone'.",

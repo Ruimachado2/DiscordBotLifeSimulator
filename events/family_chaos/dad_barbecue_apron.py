@@ -27,11 +27,22 @@ EVENT = {
             "failure_effects": {"stress": "+M", "social": "-S"},
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "family_reunion_cookoff",
+                                "option": "sabotage_the_competition",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "failure": "Dad says he saw what you did at the reunion and will not have you near his sausages.",
+                },
+                {
                     "conditions": {"happened": [{"event": "family_reunion_cookoff"}]},
                     "success": "After the reunion cook-off, one barbecue is a holiday. You flip the burgers while Dad supervises, and he gets the credit.",
                     "mild_success": "You start judging your own burgers out loud. Dad asks you to leave that at the reunion.",
-                    "failure": "Dad says he saw what you did at the reunion and will not have you near his sausages.",
-                }
+                },
             ],
         },
         {

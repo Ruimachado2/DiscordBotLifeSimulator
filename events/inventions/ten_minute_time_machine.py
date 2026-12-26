@@ -75,7 +75,15 @@ EVENT = {
             "effects": {"stress": "-M"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "invent_clone_machine"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_clone_machine",
+                                "option": "fight_the_clone_for_your_identity",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "You've had enough spare yous to last a lifetime. It's a fridge again, and nobody has a firmer handshake than you.",
                     "failure": "The extra you has heard about Wales and asks for the train times.",
                     "critical_failure": "The extra you and the old clone have been writing to each other.",

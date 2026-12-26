@@ -38,6 +38,13 @@ EVENT = {
         },
         {
             "label": "Phone a friend",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} comes straight round with warm water, laughs only for a minute and stays for tea.",
+                    "failure": "{friend} takes a photo for the group chat before helping. {friend} calls this friendship.",
+                }
+            ],
             "description": "Face to face, at a distance.",
             "critical_success": "Your friend arrives with a flask of warm water, a camera and a very kind heart. You're free and have a story.",
             "success": "A friend helps, laughs and hands you a mug of tea. Not a bad afternoon.",
@@ -62,6 +69,19 @@ EVENT = {
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Ask the toaster to warm it",
+            "description": "Gently. On its lowest setting.",
+            "conditions": {"flags": ["pet_toaster"]},
+            "critical_success": "The toaster breathes a soft warm breath. The lolly lets go, and there is a crumpet afterwards.",
+            "success": "The toaster glows gently beside your face and the lolly slides off.",
+            "mild_success": "It works, though your eyebrows are lightly toasted.",
+            "mild_failure": "The toaster gets carried away with the crumpets and forgets you.",
+            "failure": "The toaster goes to setting six. The lolly lets go and so, nearly, does your nose.",
+            "critical_failure": "You now have a lolly stuck to your tongue and a crumpet stuck to the lolly.",
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"health": "-XS", "stress": "+S"},
         },
     ],
 }

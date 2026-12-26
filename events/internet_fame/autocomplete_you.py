@@ -26,7 +26,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["declared_dead"]},
-                    "success": "You've proved you're alive to a government department. This is nothing. The top suggestion changes to '{name} is very real, again'.",
+                    "success": "You've been officially dead, with paperwork. This is nothing. The top suggestion changes to '{name} is very real, again'.",
                     "failure": "Somebody digs up the letter announcing your death. The theory gains a second season.",
                 },
             ],

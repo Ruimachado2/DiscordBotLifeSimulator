@@ -36,6 +36,13 @@ EVENT = {
         },
         {
             "label": "Blame the vending machine",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "freak_vending_machine_grudge"}]},
+                    "success": "Nobody can disprove it, and you speak with real feeling. You and vending machines have history.",
+                    "failure": "The bag is still in the bin with your name on it. Somewhere, a vending machine you once knew is delighted.",
+                }
+            ],
             "description": "It looks guilty enough.",
             "critical_success": "The vending machine is formally accused and a technician is called. You are thanked for flagging it. You do not feel good about this, but you do feel safe.",
             "success": "Nobody can disprove it. The machine gets a little sign taped on that says 'DO NOT TRUST'.",

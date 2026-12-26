@@ -48,8 +48,10 @@ EVENT = {
                             {
                                 "event": "home_flat_of_your_own",
                                 "option": "make_peace_with_derek",
-                            },
-                        ],
+                                "outcome": "win",
+                                "within_days": 30,
+                            }
+                        ]
                     },
                     "success": "You hide it under Derek. Your flatmate would never disturb Derek. Peace returns.",
                     "failure": "Derek gives it up for a new hat. Your flatmate labels you 'THIEF'.",

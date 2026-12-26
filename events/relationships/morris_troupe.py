@@ -29,6 +29,7 @@ EVENT = {
                                 "event": "rel_meet_the_parents",
                                 "option": "join_the_dance_off",
                                 "outcome": "win",
+                                "within_days": 40,
                             }
                         ]
                     },

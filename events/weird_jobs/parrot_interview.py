@@ -34,6 +34,22 @@ EVENT = {
         },
         {
             "label": "Squawk back at him",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "job_duck_crossing_guard",
+                                "option": "quack_at_the_ducks",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your fluent Duck gives your squawk a lovely accent. Mr Pickles is charmed, and hires you.",
+                    "mild_success": "Mr Pickles says your squawk has 'a touch of pond' about it, but hires you on trial.",
+                    "failure": "You slip into Duck halfway through. Mr Pickles has strong views on ducks. Security is called.",
+                }
+            ],
             "description": "Speak his language. Fluently.",
             "critical_success": "Your squawk is so eloquent that Mr Pickles weeps. You're made Head of Bird Relations, with your own perch in the boardroom.",
             "success": (

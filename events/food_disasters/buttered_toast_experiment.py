@@ -7,6 +7,13 @@ EVENT = {
     "options": [
         {
             "label": "Try to catch it",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["toaster_grudge"]},
+                    "success": "You snatch it out of the air before it can report back to the toaster.",
+                    "failure": "The toast twists and slaps you with a smack of butter. Across the kitchen, the toaster's light glows.",
+                }
+            ],
             "description": "Fast hands. Faster breakfast.",
             "critical_failure": "You dive for the toast and land in the butter dish. You and the floor are now both greasy, and the toast has gone.",
             "failure": "You grab the toast, but it twists in your hand and slaps you across the face with a smack of butter.",
@@ -31,6 +38,13 @@ EVENT = {
         },
         {
             "label": "Leave the toast hovering",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "Your toaster calls up to it, proudly. The toast floats home, lands butter-side up and waits to be praised.",
+                    "failure": "The toaster tries to call it back. The toast drifts off into the garden like a child leaving home.",
+                }
+            ],
             "description": "If it wants to float, let it float.",
             "critical_failure": "The toast floats up to the ceiling and attaches itself there with butter. It is still there. It can see you.",
             "failure": "The toast drifts off into the garden. A seagull takes it. A rival toast hovers in its place.",

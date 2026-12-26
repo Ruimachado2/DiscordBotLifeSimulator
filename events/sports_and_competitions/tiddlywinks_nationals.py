@@ -23,6 +23,22 @@ EVENT = {
         },
         {
             "label": "Psych out Pamela",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "job_human_scarecrow",
+                                "option": "stand_perfectly_still",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You once stood in a cornfield from dawn to dusk without moving. Pamela lasts four minutes.",
+                    "mild_success": "You go full scarecrow. Pamela looks away first, possibly to check for crows.",
+                    "failure": "You go so still that the referee rules you've retired and gives Pamela the match.",
+                }
+            ],
             "description": "Stare back. Do not blink first.",
             "critical_success": "Pamela blinks after ten minutes, whispers 'well played' and hands you her lucky counter. The crowd goes quiet with awe.",
             "success": "You hold the stare until Pamela's eye twitches. She misses her shot and you take the match.",
@@ -56,6 +72,19 @@ EVENT = {
             "critical_failure": "The first-aider bandages the wrong thumb and then the vicar says a short prayer for you. You are the village's brave little thumb for weeks.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
+        },
+        {
+            "label": "Flick with a juggler's fingers",
+            "conditions": {"experiences": ["juggling"]},
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+L", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
+            "critical_failure": "You flick three at once, from habit. All three hit Pamela.",
+            "failure": "You try to catch your own winker in mid-air. This is, it turns out, not allowed.",
+            "mild_failure": "Your fingers want to throw, not flick. A counter goes in the tea urn.",
+            "mild_success": "A tidy, clever shot takes the match by one.",
+            "success": "Your fingers have handled worse than plastic discs. Pamela watches three counters drop in and nods.",
+            "critical_success": "You pot every counter in one turn. The man in the front row stops stretching his thumbs for ever.",
         },
     ],
 }

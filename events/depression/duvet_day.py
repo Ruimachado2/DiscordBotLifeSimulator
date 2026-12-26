@@ -72,7 +72,7 @@ EVENT = {
                     "conditions": {"pets": {"min": 1}},
                     "success": "{pet} insists, with a long, hard stare. Outside, it helps more than you expected.",
                     "mild_success": "{pet} gets you as far as the corner, and the corner counts.",
-                    "failure": "{pet} drags you out and you spend the walk running on empty.",
+                    "failure": "{pet} nags you out of the door and you spend the day running on empty.",
                 }
             ],
         },

@@ -48,6 +48,13 @@ EVENT = {
         },
         {
             "label": "Buy one and lie",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "food_salt_for_sugar"}]},
+                    "success": "After the salt cake, nobody expected you to manage anything this edible. 'Family recipe,' you say, and they are so relieved.",
+                    "failure": "Grandad finds the price sticker. 'Still,' he says, 'better than your salt cake.'",
+                }
+            ],
             "description": "Peel off the supermarket label. Nobody will know.",
             "critical_success": "Everyone raves. Gran declares it better than Mildred's, and a cousin asks you to make one for their wedding. You'll need to find a bigger supermarket.",
             "success": "Everyone compliments your 'family recipe'. You accept with a modest smile. Your secret is safe.",

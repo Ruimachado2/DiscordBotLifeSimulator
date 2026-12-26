@@ -32,7 +32,15 @@ EVENT = {
             "label": "Rock, paper, scissors",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "friend_last_slice"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "friend_last_slice",
+                                "option": "rock_paper_scissors",
+                                "outcome": "failure",
+                            }
+                        ]
+                    },
                     "success": "You remember exactly who always throws scissors. You win, and the slice is delicious.",
                     "failure": "Scissors again, six rounds, the same as last time. The same person storms off with the box.",
                 }

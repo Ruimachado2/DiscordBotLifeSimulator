@@ -32,7 +32,10 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "home_labelling_flatmate"}]},
+                    "conditions": {
+                        "living": "shared",
+                        "happened": [{"event": "home_labelling_flatmate"}],
+                    },
                     "success": "The summit produces a handsome rota. Somebody brings the label maker, and every degree is now accounted for.",
                     "failure": "Somebody brings the label maker. The meeting overruns by an hour and you leave labelled 'COLD'.",
                 }

@@ -72,7 +72,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["bucket_last_duel"]},
-                    "success": "The vicar is thrilled. He says it's nice to see you give something up without a contest, after the bowls green.",
+                    "success": "The vicar is thrilled. He says it's nice to see you give something up without a contest, after that last one with your old rival.",
                     "failure": "The marrow is mistaken for a bomb. After your last great contest, the village assumes you're up to something.",
                 },
             ],

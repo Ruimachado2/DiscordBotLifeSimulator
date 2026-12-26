@@ -61,6 +61,18 @@ EVENT = {
             "critical_failure": "You are so convincing that you are given crutches. You must use them for a week, and the ankle is, annoyingly, fine.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_dodgeball_final", "option": "fake_an_injury"}
+                        ]
+                    },
+                    "success": "You limp exactly as you did at the dodgeball final. It's a mature performance. Frozen peas are fetched.",
+                    "mild_success": "You get the bench, and a long look from Mr Hobbs, who has spoken to Mr Brackley.",
+                    "failure": "Mr Hobbs has heard from Mr Brackley. You're sent to the nurse, who calls your mum.",
+                }
+            ],
         },
         {
             "label": "Do PE in your uniform",

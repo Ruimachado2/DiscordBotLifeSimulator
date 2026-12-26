@@ -20,8 +20,9 @@ EVENT = {
                             {
                                 "event": "home_flat_of_your_own",
                                 "option": "make_peace_with_derek",
-                            },
-                        ],
+                                "outcome": "win",
+                            }
+                        ]
                     },
                     "mild_success": "Another Derek. You've handled a Derek before, though that one was a lizard. You get half a deal.",
                     "success": "Another Derek. You know how Dereks work: you offer a little hat. The strike is off.",
@@ -52,7 +53,7 @@ EVENT = {
                         ]
                     },
                     "mild_success": "These are your old courier pigeons. They haven't forgotten the hours. You get half a deal.",
-                    "failure": "These are your old courier pigeons, and they still want their bread-based pensions. General strike.",
+                    "failure": "These are your old courier pigeons, and they haven't forgiven the workload. General strike.",
                 },
             ],
             "description": "Sit down with Derek. Hear him out.",

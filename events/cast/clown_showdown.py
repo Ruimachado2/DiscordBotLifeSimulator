@@ -49,7 +49,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You remind {clown} about the jelly and the very small cake. It goes quiet, takes off the crown, and settles for one hat a month.",
+                    "success": "You remind {clown} about its birthday party. It goes quiet, takes off the crown, and settles for one hat a month.",
                     "failure": "You mention the party. 'One party,' says {clown}, 'in two hundred years,' and adds your car to the small print.",
                 }
             ],

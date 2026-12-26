@@ -16,7 +16,14 @@ EVENT = {
             "label": "Pay them in bread",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "wanted_bread_of_the_geese"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wanted_bread_of_the_geese",
+                                "option": "grab_the_bread_and_run",
+                            }
+                        ]
+                    },
                     "success": "Twelve loaves, seeded, the very same brand. The scarred goose inspects the seeds, nods, and calls it square. You're no longer wanted.",
                     "failure": "Seeded bread, to make amends. They take it, your sandwich and your hat, to make the point. You're no longer wanted, but you're cold.",
                 }

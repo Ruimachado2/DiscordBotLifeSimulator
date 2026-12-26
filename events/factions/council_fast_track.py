@@ -35,7 +35,28 @@ EVENT = {
             "failure_effects": {"money": "-S", "stress": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "money_parking_fine_appeal"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_parking_fine_appeal",
+                                "option": "appeal_it_in_writing",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "It's the parking fine you once fought. The Gold Card wipes it out and a small refund arrives too.",
+                    "failure": "It's that parking fine again. Asking about it wakes it up, and it doubles.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_parking_fine_appeal",
+                                "option": "go_to_the_council_in_person",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
                     "success": "It's the parking fine you once fought. The Gold Card wipes it out and a small refund arrives too.",
                     "failure": "It's that parking fine again. Asking about it wakes it up, and it doubles.",
                 },

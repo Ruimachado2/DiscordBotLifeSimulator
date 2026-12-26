@@ -42,7 +42,8 @@ EVENT = {
                             {
                                 "event": "rel_forgotten_anniversary",
                                 "option": "present_the_banana_with_confidence",
-                                "outcome": "win",
+                                "outcome": "success",
+                                "within_days": 40,
                             }
                         ]
                     },

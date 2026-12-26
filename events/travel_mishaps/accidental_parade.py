@@ -66,5 +66,27 @@ EVENT = {
             "checks": {"money": 1, "intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
         },
+        {
+            "label": "Judge the marrows like plot 14 taught you",
+            "description": "A long tap, a serious face.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "super_allotment_witch",
+                        "option": "become_her_apprentice",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "You whisper a little Latin to the float. The papier-mache marrow grows a foot. The city names a street after you.",
+            "success": "Your judging is so expert that the elders carry you to the prize table and feed you until dark.",
+            "mild_success": "You pick a winner. Only one family is upset, and they're upset politely.",
+            "mild_failure": "You use the Latin for beans on a marrow. The marrow is unmoved and so is the crowd.",
+            "failure": "You declare the sacred marrow 'a bit woody'. You are walked briskly out of the parade.",
+            "critical_failure": "The float sprouts, live, down the high street. The festival is cancelled and your name is taken.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"social": "+M", "happiness": "+M"},
+            "failure_effects": {"happiness": "-S"},
+        },
     ],
 }

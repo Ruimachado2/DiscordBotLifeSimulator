@@ -11,7 +11,7 @@ EVENT = {
         "event": "rel_bedroom_bees",
         "option": "move_the_hive_to_the_garden",
         "outcome": "win",
-        "in_days": [6, 15],
+        "in_days": [4, 8],
     },
     "options": [
         {

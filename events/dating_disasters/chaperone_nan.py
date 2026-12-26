@@ -61,7 +61,11 @@ EVENT = {
             "critical_failure": "Nan invites your date round, then your whole family, then the neighbours. It's a party. You're the theme.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "family_gravy_secret"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "family_gravy_secret", "option": "confront_nan_kindly"}
+                        ]
+                    },
                     "critical_success": "Nan says anyone who knows about the gravy tin deserves the good stories. She tells you about the sailor. You will never look at her the same way again.",
                     "success": "You have a cosy evening of cards and biscuits. 'Seeing as you know about the cow,' says Nan, and tells you something far worse.",
                     "mild_success": "Cards and biscuits. Nan keeps checking you haven't told anyone about the tin.",

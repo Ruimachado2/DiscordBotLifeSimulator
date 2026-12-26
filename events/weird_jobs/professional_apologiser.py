@@ -52,14 +52,30 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {"event": "travel_ferry_karaoke", "option": "sing_a_power_ballad"},
-                            {"event": "travel_ferry_karaoke", "option": "do_a_duet_with_the_host"},
-                            {"event": "travel_ferry_karaoke", "option": "sing_a_sea_shanty"},
+                            {"event": "travel_ferry_karaoke", "option": "sing_a_power_ballad"}
                         ]
                     },
                     "success": "The choir is one short, so you take the top line yourself, ferry style. Gwen laughs till she cries.",
                     "failure": "You insist on your ferry key change. The choir leaves, and Gwen has only you.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "travel_ferry_karaoke", "option": "do_a_duet_with_the_host"}
+                        ]
+                    },
+                    "success": "The choir is one short, so you take the top line yourself, ferry style. Gwen laughs till she cries.",
+                    "failure": "You insist on your ferry key change. The choir leaves, and Gwen has only you.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "travel_ferry_karaoke", "option": "sing_a_sea_shanty"}
+                        ]
+                    },
+                    "success": "The choir is one short, so you take the top line yourself, ferry style. Gwen laughs till she cries.",
+                    "failure": "You insist on your ferry key change. The choir leaves, and Gwen has only you.",
+                },
             ],
         },
         {

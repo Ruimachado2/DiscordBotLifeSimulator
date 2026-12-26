@@ -28,7 +28,19 @@ EVENT = {
             "critical_success_sets": {"flags": ["mood_viral"]},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "college_lecture_hall_pigeon"}]},
+                    "conditions": {
+                        "happened": [{"event": "college_lecture_hall_pigeon"}],
+                        "not_happened": [
+                            {
+                                "event": "college_lecture_hall_pigeon",
+                                "option": "try_to_usher_it_out",
+                            },
+                            {
+                                "event": "college_lecture_hall_pigeon",
+                                "option": "sneak_out_and_leave_them_to_it",
+                            },
+                        ],
+                    },
                     "success": "Your best clip is you whispering to a pigeon about tariffs. It is the most watched lecture the university has ever had.",
                     "failure": "The pigeon comes across far better than you. The comments want it to have your place.",
                 },

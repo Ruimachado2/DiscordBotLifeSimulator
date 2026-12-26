@@ -58,7 +58,7 @@ EVENT = {
                     "conditions": {"happened": [{"event": "moods_hearing_the_wifi"}]},
                     "success": "Having been through all that with the wiring, you keep well away from the sparks and share the old lady's tea.",
                     "mild_success": "You shelter, twitching a bit at every flash, but dry.",
-                    "failure": "The bandstand drips on the one spot you choose, and you can faintly hear the Wi-Fi laughing.",
+                    "failure": "The bandstand drips on the one spot you choose, and somewhere across the park a router laughs.",
                 }
             ],
         },

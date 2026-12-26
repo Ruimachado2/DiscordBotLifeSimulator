@@ -23,7 +23,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "A man who stole bread from geese is taken very seriously on crusts. The movement adopts you as their leader.",
+                    "success": "Someone who stole bread from geese is taken very seriously on crusts. The movement adopts you as their leader.",
                     "failure": "Someone posts footage of you legging it from the pond with a bag of seeded. The march past your house is enormous.",
                 }
             ],

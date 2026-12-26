@@ -25,6 +25,13 @@ EVENT = {
             "failure_effects": {"happiness": "-M", "stress": "+M"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"children": {"min": 1}},
+                    "success": "{child} is made chief architect. The fort is cosy and impressive, and you all fall asleep in it.",
+                    "failure": "{child} insists a fort needs a candle. It goes about as well as you'd think.",
+                }
+            ],
             "label": "Build the ultimate cushion fort",
             "description": "Every cushion. Every blanket. Every chair.",
             "critical_success": "Your fort is so magnificent that the neighbours come round to see it by torchlight. They bring biscuits and stories.",

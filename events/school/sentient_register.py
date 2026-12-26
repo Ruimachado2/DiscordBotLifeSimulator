@@ -78,7 +78,12 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
-            "conditions": {"happened": [{"event": "rebel_school_photo_day"}]},
+            "conditions": {
+                "happened": [{"event": "rebel_school_photo_day"}],
+                "not_happened": [
+                    {"event": "rebel_school_photo_day", "option": "hide_in_the_toilets"}
+                ],
+            },
         },
     ],
 }

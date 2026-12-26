@@ -64,5 +64,27 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
         },
+        {
+            "label": "Give the librarian as a reference",
+            "description": "She did say you'd been helpful.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "time_future_librarian",
+                        "option": "offer_to_volunteer",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "The reference is so glowing she hires you on the spot for one afternoon, paid in advance, in today's money.",
+            "success": "'You shelved for the Chrono-Library?' She stamps something and a small fee for your time appears in your pocket.",
+            "mild_success": "The reference mentions your filing was 'adequate'. That is very high praise in 3000.",
+            "mild_failure": "The reference is dated next year. She can't open it yet.",
+            "failure": "The librarian mentions a creased page. The interview ends quite quickly.",
+            "critical_failure": "The librarian arrives in person, shushing, and you are both asked to leave the century.",
+            "checks": {"social": 1},
+            "effects": {"money": "+M", "happiness": "+S"},
+            "failure_effects": {"happiness": "-S"},
+        },
     ],
 }

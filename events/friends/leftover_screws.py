@@ -32,7 +32,7 @@ EVENT = {
             "mild_success": "One friend comes, looks, and says 'hm' for a while.",
             "mild_failure": "They say it was fine when they left, very firmly.",
             "failure": "They spend the evening arguing about whose side panel it was.",
-            "critical_failure": "They remember you blaming the hinges. They have been waiting.",
+            "critical_failure": "They worked it out weeks ago. They have been waiting for you to say.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+XS"},
         },

@@ -39,7 +39,13 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "happened": [{"event": "answer_key", "option": "report_it_to_a_teacher"}]
+                        "happened": [
+                            {
+                                "event": "answer_key",
+                                "option": "report_it_to_a_teacher",
+                                "outcome": "loss",
+                            }
+                        ]
                     },
                     "success": "She finds the lesson, the register and her glasses, and the class mutters 'of course you did'. She gives you a sweet.",
                     "mild_success": "It's the right answer, and the word 'snitch' goes round again, quietly.",

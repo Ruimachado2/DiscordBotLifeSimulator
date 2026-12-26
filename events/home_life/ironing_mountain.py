@@ -15,10 +15,12 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "happened": [
+                        "happened": [{"event": "invent_laundry_folder"}],
+                        "not_happened": [
                             {
                                 "event": "invent_laundry_folder",
-                            },
+                                "option": "give_it_to_your_most_chaotic_friend",
+                            }
                         ],
                     },
                     "mild_success": "The folding basket watches, hurt. You iron most of it.",
@@ -64,6 +66,13 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["has_henchperson"]},
+                    "success": "{hench} says this is not what a henchperson is for, then does it beautifully, in neat, sharp squares.",
+                    "failure": "{hench} takes the job personally and loses one of your shirts. You end up comforting {hench}.",
+                }
+            ],
             "label": "Pay someone else to do it",
             "description": "Money for a clean shirt.",
             "critical_success": "The person you hire turns out to be a wizard of ironing. They also give you tips, a free tea towel and a long, interesting chat.",

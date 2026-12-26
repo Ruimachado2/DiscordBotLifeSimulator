@@ -55,6 +55,13 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "success": "You drive the lot to the tip and reverse up to the big skips first go. Oddly satisfying.",
+                    "failure": "You reverse up to the skip a bit firmly and a bag splits in the boot. You can never sell that car now.",
+                }
+            ],
             "label": "Take it to the tip yourself",
             "description": "Load the car. Hold your nose.",
             "critical_success": "The tip is wonderful. You find a free armchair, a perfectly good lamp and a new sense of purpose.",

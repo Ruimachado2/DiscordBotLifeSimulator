@@ -3,13 +3,13 @@
 EVENT = {
     "id": "net_kevin_brings_family",
     "title": "Kevin Has News",
-    "description": "Kevin is on the ledge. So is a tidy grey pigeon the comments will soon call Pauline, and two chicks who look like bits of felt. Kevin puffs out his chest. The fan page has not been told. You have your phone in your hand.",
+    "description": "Kevin is on the ledge. So is a tidy grey pigeon the comments will soon call Pauline, and two chicks who look like bits of felt. Kevin puffs out his chest. The internet has not been told. You have your phone in your hand.",
     "once": True,
     "after": [
         {
             "event": "net_kevin_is_missing",
             "option": "search_the_whole_town",
-            "outcome": "win",
+            "outcome": ["success", "mild_success"],
             "in_days": [6, 15],
         },
         {

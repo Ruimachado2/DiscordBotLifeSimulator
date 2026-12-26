@@ -13,6 +13,13 @@ EVENT = {
     "conditions": {"rep": {"goddess": {"max": -4}}},
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["offered_a_pet"]},
+                    "success": "The shoelaces stay tied. 'Only because someone in my garden keeps looking at the gate for you,' she says.",
+                    "failure": "She sends the flowers back, chewed. You recognise the tooth marks, and have to sit down.",
+                }
+            ],
             "label": "Take her a peace offering",
             "description": "Flowers, chocolates and a very long card.",
             "critical_success": "She reads the whole card, sniffs, and lets the traffic lights go green. You're forgiven a bit.",

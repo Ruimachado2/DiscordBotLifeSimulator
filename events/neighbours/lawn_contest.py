@@ -29,8 +29,10 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "home_creeping_extension",
-                            },
-                        ],
+                                "option": "make_friends_with_the_extension",
+                                "outcome": "big_win",
+                            }
+                        ]
                     },
                     "success": "The bench your neighbour's extension grew for you wins the judges over. Gerald shakes your hand and goes home to cry.",
                 },

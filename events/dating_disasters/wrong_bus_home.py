@@ -52,19 +52,15 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            # "happened" needs every entry, so there's one variant for each song
             "text_variants": [
                 {
-                    "conditions": {
-                        "happened": [
-                            {"event": "travel_ferry_karaoke", "option": "sing_a_power_ballad"},
-                            {"event": "travel_ferry_karaoke", "option": "do_a_duet_with_the_host"},
-                            {"event": "travel_ferry_karaoke", "option": "sing_a_sea_shanty"},
-                        ]
-                    },
-                    "success": "After the night ferry, a bus is nothing. You give them the whole number, key change and all, and your date joins in.",
+                    "conditions": {"happened": [{"event": "travel_ferry_karaoke", "option": song}]},
+                    "success": "After the night ferry, a bus is nothing. You give them the whole number, encore and all, and your date joins in.",
                     "mild_success": "You sing the ferry song. The driver knows it, and has opinions.",
                     "failure": "You try the ferry song. The driver was on that ferry. He stops the bus.",
                 }
+                for song in ("sing_a_power_ballad", "do_a_duet_with_the_host", "sing_a_sea_shanty")
             ],
         },
         {

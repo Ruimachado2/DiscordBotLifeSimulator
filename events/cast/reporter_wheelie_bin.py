@@ -15,7 +15,7 @@ EVENT = {
         "in_days": [3, 8],
     },
     "title": "The Bin Has Spoken",
-    "description": "You told {reporter} the truth was in the bins. He took you seriously. This morning's front page reads 'WHEELIE BIN TELLS ALL', and there's a photograph of your bin with a microphone taped to its lid.",
+    "description": "You sent {reporter} off after a load of nonsense, and he has ended up at the bins. This morning's front page reads 'WHEELIE BIN TELLS ALL', and there's a photograph of your bin with a microphone taped to its lid.",
     "options": [
         {
             "label": "Give a statement on the bin's behalf",
