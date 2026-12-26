@@ -1748,6 +1748,16 @@ different telling of what happened:
 | ⛽ Galactic Services, as a rock star or with a third arm | The aliens have notes on your single; work three tills at once |
 | 🪿 Afraid of animals, with a goose lodger | **+2 stress every night** |
 | 🐺 A werewolf's full moon | The change heals one injury |
+| 🌊 A flood, with a car | Catch it as it floats past |
+| 🔥 A fire, and the neighbours | If they like you (+4 or more), buckets; if they don't (−4 or less), deckchairs (their own events) |
+| 🤝 A best friend, when you're wanted | They try to hide you (its own event) |
+| 🤝 A best friend, in a self-checkout meltdown | They hand you the right cushion |
+| 🍞 A master baker, with a goose lodger | Bake it something worth moving for |
+| 🤹 Juggling, with a third arm | Seven balls at the clown's birthday |
+| 👵 Grown-up children, from age 68 | They argue about the thermostat (its own event) |
+| 🎃 A zombie in October | Best costume (its own event) |
+| 🎄 Pib in December | He has views on crackers (its own event) |
+| 🐸 Witch powers on Friday the 13th | **+8 on every roll** (see Omens) |
 | 🧩 The big stories | Rubber bones help in the heist; vampires, telepaths and rock stars campaign their own way; a zombie gets on with the manor's ghost; Pib can arm both sides in the street war |
 | 🎸 A signed rock star and the llama cult | Play them a humble song, sneak onto the leaflets or quit the band for the llama. Fans follow you to your duties, and if the cult is hunting you it finds you more easily (+10% ambush chance) |
 
@@ -1852,7 +1862,7 @@ Special dates always have their own omen:
 | Date | Omen |
 |---|---|
 | 1 January | New Year's Day, +3 |
-| Friday the 13th | −2 |
+| Friday the 13th | −2 (with witch powers, ⚡ **+8** instead, shop and activity rolls too) |
 | 14 February | Valentine's Day, +1 |
 | 29 February | Leap day, ⚡ +4 |
 | 17 March | St Patrick's Day, +2 |

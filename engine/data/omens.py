@@ -141,6 +141,24 @@ EARNED_OMENS: list[EarnedOmen] = [
     },
 ]
 
+# A date omen for characters with a flag, in place of the usual one for
+# that date: (rule, flag, omen). A witch has a very different Friday the
+# 13th from everybody else.
+FLAG_DATE_OMENS: list[tuple[DateRule, str, Omen]] = [
+    (
+        (None, 13, 4),
+        "witch_powers",
+        {
+            "id": "witching_friday",
+            "emoji": "🐸",
+            "name": "A witch's Friday the 13th",
+            "text": "The stolen powers have never been so lively.",
+            "modifier": 8,
+            "wild": True,
+        },
+    ),
+]
+
 # Dates that always have their own omen: (month, day or None, weekday or
 # None) -> omen. Friday the 13th is (None, 13, 4): any month, the 13th,
 # a Friday (Monday is 0). The first rule that matches wins, so put the

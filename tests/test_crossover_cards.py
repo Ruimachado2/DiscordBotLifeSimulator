@@ -1,5 +1,7 @@
 """Crossovers told through cards: options that need two systems to meet."""
 
+from datetime import date
+
 import database
 import engine
 from engine.daily import health_upkeep, item_upkeep
@@ -49,3 +51,15 @@ def test_the_full_moon_mends_an_injury(character: Character) -> None:
     engine.play_day(event, 0, roll=12)
 
     assert "inj_bad_knee" not in database.get_character()["flags"]
+
+
+def test_a_witch_gets_plus_eight_on_friday_the_13th(character: Character) -> None:
+    friday = date(2026, 11, 13)
+    omen = engine.omen_for(character, friday)
+    assert omen and omen["modifier"] < 0
+
+    database.set_character(flags=["witch_powers"])
+    omen = engine.omen_for(database.get_character(), friday)
+
+    assert omen and engine.total_modifier(engine.omen_modifiers(omen)) == 8
+    assert engine.omen_by_id(omen["id"]) == omen

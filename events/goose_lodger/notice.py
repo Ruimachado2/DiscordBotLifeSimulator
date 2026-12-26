@@ -80,5 +80,32 @@ EVENT = {
             "effects": {"social": "+S"},
             "failure_effects": {"stress": "+M"},
         },
+        {
+            "label": "Bake it something worth moving for",
+            "description": "A loaf it can't refuse, delivered to a very nice pond.",
+            "critical_failure": "It takes the loaf, and the oven.",
+            "failure": "It eats the loaf in your chair and asks what's for pudding.",
+            "mild_failure": "It likes it enough to stay for seconds.",
+            "mild_success": "It follows the loaf out of the door and you shut it.",
+            "success": "One sniff and it's packed. It moves to the pond with the bread.",
+            "critical_success": "The whole flock is so moved that they'll think well of you for life.",
+            "conditions": {
+                "experiences": ["master_baker"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "intelligence": 1,
+            },
+            "sets": {
+                "flags": ["-goose_lodger"],
+            },
+            "effects": {
+                "happiness": "+L",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

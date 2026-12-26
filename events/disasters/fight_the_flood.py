@@ -161,5 +161,35 @@ EVENT = {
                 "flags": ["spread_flood"],
             },
         },
+        {
+            "label": "Catch the car as it floats past",
+            "description": "It's coming by the window. Get in or wave goodbye.",
+            "critical_failure": "You get in as it sinks.",
+            "failure": "You wave goodbye from the window. The water keeps rising.",
+            "mild_failure": "You get in, and it takes you round the garden and back.",
+            "mild_success": "You paddle it to the drain and pull out whatever's blocking it.",
+            "success": "You start it, somehow, and its exhaust blows the water out of the hall.",
+            "critical_success": "The car makes a magnificent boat. You tow the flood clean out of the street.",
+            "conditions": {
+                "flags": ["item_car"],
+                "experiences": ["driving"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "sets": {
+                "flags": ["-disaster_flood"],
+            },
+            "failure_sets": {
+                "flags": ["spread_flood"],
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }
