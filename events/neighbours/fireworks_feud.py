@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"happiness": "+XL", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Lit the old rocket from the loft at a tortoise's birthday",
+            "money_lost": {"mild_failure": "-M"},
         },
         {
             "label": "Join the party",

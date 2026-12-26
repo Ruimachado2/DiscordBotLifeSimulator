@@ -23,6 +23,8 @@ EVENT = {
             "critical_failure": "Your letter reaches the wrong people. Three men in sunglasses search your kitchen and take all your spoons.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "intelligence": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
+            "money_gained": {"critical_success": "+L"},
         },
         {
             "label": "Follow the pigeon",
@@ -30,7 +32,7 @@ EVENT = {
             "critical_success": "The pigeon leads you to a secret society of bird-lovers who throw you a party and give you a lifetime membership.",
             "success": "You follow it across town to a lovely old man on a park bench who apologises for the mix-up and buys you tea.",
             "mild_success": "You lose the pigeon halfway, but find a brilliant café you'd never seen before.",
-            "mild_failure": "The pigeon leads you in circles for four hours and then sits on your car.",
+            "mild_failure": "The pigeon leads you in circles for four hours and then sits on your head.",
             "failure": "Following the pigeon, you walk straight into a canal.",
             "critical_failure": "You follow it onto a rooftop. The pigeon flies away. You do not.",
             "checks": {"fitness": 1, "health": 1},

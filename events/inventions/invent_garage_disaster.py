@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "The machine launches you through the garage roof with the laundry. You land in next door's pond, singed, bruised and wrapped in a fitted sheet.",
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
-            "money_lost": {"failure": "-M"},
+            "money_lost": {"critical_failure": "-M", "failure": "-M"},
             "effects": {"happiness": "+L", "intelligence": "+S", "stress": "+S"},
             "failure_effects": {"health": "-XL", "happiness": "-S"},
             "deadly": "Taken out by the Automatic Everything Machine",

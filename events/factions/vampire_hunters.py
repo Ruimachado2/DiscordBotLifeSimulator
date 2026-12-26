@@ -11,7 +11,7 @@ EVENT = {
         {
             "label": "Garlic everything",
             "description": "The classics are classics for a reason.",
-            "critical_success": "You turn your flat into a garlic fortress. The shadow gives up, and you have never eaten better.",
+            "critical_success": "You turn your home into a garlic fortress. The shadow gives up, and you have never eaten better.",
             "success": "Garlic on every window. The shadow stays outside. You stay inside. You smell incredible, in a bad way.",
             "mild_success": "The garlic works, mostly. Your neighbours complain, the vampires sulk.",
             "mild_failure": "You run out of garlic on the fourth night. The shadow waits.",
@@ -42,7 +42,7 @@ EVENT = {
             "description": "A professional. With a crossbow.",
             "critical_success": "The hunter is brilliant. The shadow is gone, the vampires sign a truce, and the hunter leaves you a discount card.",
             "success": "The hunter scares them off for good. It costs a fortune, but you sleep at night again.",
-            "mild_success": "The hunter mostly scares your cat, but the shadow does keep its distance.",
+            "mild_success": "The hunter mostly scares a neighbour's cat, but the shadow does keep its distance.",
             "mild_failure": "The hunter is a teenager with a water pistol full of holy water. It doesn't go well.",
             "failure": "The hunter turns out to be a vampire. A very good business model.",
             "critical_failure": "The hunter shoots your front door with a crossbow, sends you the bill and leaves.",

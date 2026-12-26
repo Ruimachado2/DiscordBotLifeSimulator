@@ -56,6 +56,7 @@ EVENT = {
             "critical_failure": "You walk out and the door leads to a broom cupboard in 1653. It takes a while to sort out.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+            "critical_success_sets": {"flags": ["has_job"], "income": "+5"},
         },
     ],
 }

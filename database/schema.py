@@ -10,7 +10,7 @@ from .connection import connect
 # Raise this when the tables change. A file one step behind is brought
 # up to date by UPGRADES; anything older is refused instead of half
 # working.
-SCHEMA_VERSION = 10
+SCHEMA_VERSION = 11
 
 
 # How to bring a file from each old version to the next one.
@@ -60,6 +60,12 @@ UPGRADES = {
         "ALTER TABLE character ADD COLUMN job_performance INTEGER DEFAULT 50",
         "ALTER TABLE daily_stats ADD COLUMN academics INTEGER",
         "ALTER TABLE daily_stats ADD COLUMN job_performance INTEGER",
+    ],
+    # 10 -> 11: a job is its own flag, no longer just having an income.
+    10: [
+        "UPDATE character SET flags = "
+        "CASE WHEN flags = '' THEN 'has_job' ELSE flags || ',has_job' END "
+        "WHERE income > 0"
     ],
 }
 

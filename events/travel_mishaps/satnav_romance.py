@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Play matchmaker",
             "description": "Love is love.",
-            "critical_success": "You set them up on a date. The sat-nav and the speed camera are blissfully happy. Your car never gets another ticket.",
+            "critical_success": "You set them up on a date. The sat-nav and the speed camera are blissfully happy. The car never gets another ticket.",
             "success": "You park in the lay-by for an hour each day. The sat-nav is overjoyed and gets you everywhere else on time.",
             "mild_success": "The sat-nav is happier, though it sighs heavily at every speed camera now.",
             "mild_failure": "The speed camera isn't interested. The sat-nav is heartbroken and plays sad songs all day.",
@@ -39,17 +39,24 @@ EVENT = {
         {
             "label": "Follow its heart",
             "description": "It's taking a different route today. Trust it.",
-            "critical_success": "The sat-nav drives you to the most beautiful spot in the country, then to an amazing new job. Love finds a way.",
+            "critical_success": "The sat-nav drives you to the most beautiful spot in the country, then to the best chip shop in it. Love finds a way.",
             "success": "A long, scenic drive with lovely views. You arrive late but very calm.",
             "mild_success": "A pleasant detour, though you're two hours late for work.",
             "mild_failure": "It takes you round the same roundabout forty times, singing.",
             "failure": "It drives you into a ford it says is 'romantic'. The car floats.",
             "critical_failure": "The sat-nav, heartbroken, leads you straight off the end of a pier.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_success": "A pleasant detour, though you're two hours late for everything.",
+                }
+            ],
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Followed a heartbroken sat-nav off the end of a pier",
+            "money_lost": {"critical_failure": "-L"},
         },
         {
             "label": "Buy a new sat-nav",
@@ -57,7 +64,7 @@ EVENT = {
             "critical_success": "The new sat-nav is perfect and efficient. The old one finds love with a parking meter. Everyone wins.",
             "success": "A new sat-nav, no drama. You get where you need to go.",
             "mild_success": "The new one works fine, but it seems a bit jealous of the old one.",
-            "mild_failure": "The new one falls in love too. With your car's radio.",
+            "mild_failure": "The new one falls in love too. With the car's radio.",
             "failure": "The old sat-nav breaks into the new one and they elope together.",
             "critical_failure": "The new sat-nav and the old one join forces and drive you to the lay-by every single day.",
             "checks": {"money": 1},

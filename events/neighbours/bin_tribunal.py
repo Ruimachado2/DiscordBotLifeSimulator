@@ -65,6 +65,7 @@ EVENT = {
             "critical_failure": "You drop the bin and spill everything. Mrs Pemberton reads your receipts aloud to the gallery.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+            "money_lost": {"success": -1},
         },
     ],
 }

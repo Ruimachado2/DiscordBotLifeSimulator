@@ -19,7 +19,7 @@ EVENT = {
             "success": "Your friend believes you. Somehow. They change their password in solidarity.",
             "mild_success": "{friend} believes you, mostly. They still look at your phone very suspiciously whenever you take it out.",
             "mild_failure": "{friend} notices the hacker used your favourite sign-off. They're not angry, just disappointed, and the friendship ends with a quiet return of borrowed jumpers.",
-            "failure": "Hackers don't usually call a haircut 'a crime against hedges'. Your friend knows your style.",
+            "failure": "Hackers don't usually call a haircut 'a crime against hedges'. {friend} knows your style, and that's the end of the friendship.",
             "critical_failure": "{friend} hires a real hacker to check, who finds every message you've ever sent about them. They read the best ones out at your birthday and never speak to you again.",
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",

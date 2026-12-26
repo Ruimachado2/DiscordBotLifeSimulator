@@ -52,6 +52,13 @@ EVENT = {
             "mild_failure": "The earplugs work, but you now hear your own heartbeat. That's worse.",
             "failure": "The hum gets through anyway, and you hear it as music, which is somehow ruder.",
             "critical_failure": "You sleep so well you miss a day of work. Your boss is not amused.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You sleep so well you miss a whole day, including the dentist and a parcel. Both are now cross with you.",
+                }
+            ],
             "checks": {"stress": -1},
             "effects": {"money": "-XS", "stress": "-S"},
         },

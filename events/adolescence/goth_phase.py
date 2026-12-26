@@ -7,7 +7,7 @@ EVENT = {
     "description": (
         "You've gone goth. Black clothes, black lipstick, black moods. You "
         "are very good at it. Possibly too good.\n\n"
-        "A bat has started following you to school. Last night, three pale "
+        "A bat has started following you everywhere. Last night, three pale "
         "strangers in long coats knocked on the door and asked, politely, "
         "whether you'd like to come to a 'gathering' in the old crypt."
     ),
@@ -60,11 +60,11 @@ EVENT = {
             "label": "Write an extremely long sad poem about it",
             "description": "Fourteen pages. In red ink.",
             "critical_success": "It's published in a real magazine. They spell your name right and everything.",
-            "success": "A dark masterpiece. Your English teacher gives you an A and looks a bit worried.",
+            "success": "A dark masterpiece. A librarian reads it, gives it an A and looks a bit worried.",
             "mild_success": "It's good in places. The rhyme 'sorrow' and 'tomorrow' appears eleven times.",
             "mild_failure": "Your little brother finds it and performs it at dinner.",
             "failure": "The poem is so sad the bat leaves you.",
-            "critical_failure": "The poem is so gloomy it gets you sent to the school counsellor, who also cries.",
+            "critical_failure": "The poem is so gloomy it gets you sent to a counsellor, who also cries.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+S", "academics": "+S"},
             "failure_effects": {"happiness": "-S", "academics": "-S"},

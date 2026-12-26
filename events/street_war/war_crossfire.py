@@ -60,6 +60,7 @@ EVENT = {
             "failure_sets": {"rep": {"council": "-1"}},
             "followup": {"event": "war_leak", "in_days": 1},
             "failure_followup": {"event": "war_leak", "in_days": 1},
+            "money_gained": {"critical_failure": "+S"},
         },
         {
             "label": "Fly a white flag (a tea towel)",

@@ -45,6 +45,7 @@ EVENT = {
             "critical_failure": "You cut the slice, the box and the table. The table is not yours.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+S", "happiness": "+M"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Eat it immediately",

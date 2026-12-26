@@ -3,6 +3,7 @@
 EVENT = {
     "id": "rebel_dog_lawyer",
     "stages": ["teen"],
+    "conditions": {"living": "parents"},
     "title": "The Curfew Tribunal",
     "description": (
         "You've had enough of your curfew. You've decided to fight it "
@@ -56,6 +57,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_gained": {"critical_success": 5},
         },
         {
             "label": "Settle out of court",

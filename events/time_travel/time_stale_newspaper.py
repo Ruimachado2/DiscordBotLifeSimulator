@@ -58,6 +58,7 @@ EVENT = {
             "critical_failure": "The bin eats the paper and disappears. A new bin has to be bought, and it will not say where the old one went.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-S", "money": "-S"},
+            "money_gained": {"critical_success": 5},
         },
     ],
 }

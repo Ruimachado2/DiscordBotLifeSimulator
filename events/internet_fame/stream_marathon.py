@@ -18,7 +18,7 @@ EVENT = {
             "success": "You do it. Glassy-eyed, smelly and triumphant. Your channel triples in size.",
             "mild_success": "You make it to 80 hours before falling asleep on camera. Chat watches you snore for six hours. Views are still good.",
             "mild_failure": "On hour 50 you start talking to your lamp. The lamp gets more popular than you.",
-            "failure": "On hour 70 you're found face-down in a bowl of cereal by your mum, who switches off the stream and the router.",
+            "failure": "On hour 70 you're found face-down in a bowl of cereal by a friend, who switches off the stream and the router.",
             "critical_failure": "Hour 90: you've forgotten your own name, chat has renamed you 'Steve', and you've answered to Steve ever since.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
@@ -62,6 +62,7 @@ EVENT = {
             "failure": "A rival does the 100 hours instead and takes all your viewers.",
             "critical_failure": "Chat collectively decides you're their enemy. They send you 300 energy drinks. You don't sleep for a week.",
             "effects": {"stress": "-M", "health": "+S"},
+            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

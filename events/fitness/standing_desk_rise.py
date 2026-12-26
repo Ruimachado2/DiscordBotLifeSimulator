@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "fitness_standing_desk_rise",
+    "conditions": {"flags": ["has_job"]},
     "stages": ["young_adult", "adult"],
     "title": "The Standing Desk",
     "description": (
@@ -20,6 +21,7 @@ EVENT = {
             "mild_failure": "Your feet hurt by eleven and you alternate legs like a flamingo. The report suffers.",
             "failure": "Your knees ache and you type three emails to the wrong person. You are tired by two.",
             "critical_failure": "You stand so long your legs wobble and you have to sit on the floor. A colleague takes a photo for the office newsletter.",
+            "performance_lost": {"failure": "-S", "mild_failure": "-XS"},
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+M", "happiness": "+S", "stress": "+XS"},
         },

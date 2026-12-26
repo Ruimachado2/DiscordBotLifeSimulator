@@ -51,7 +51,7 @@ EVENT = {
             "description": "A holiday souvenir. He did sort of come too.",
             "critical_success": "The framed photo hangs by the stairs and becomes a lovely talking point at every party. Everyone loves 'the cagoule one'.",
             "success": "The frame looks great. Guests ask about him and you tell the story with greater and greater detail.",
-            "mild_success": "It's a nice print, if a bit odd. Your mum thinks he is your new friend.",
+            "mild_success": "It's a nice print, if a bit odd. Your neighbour thinks he is your new friend.",
             "mild_failure": "The print comes out with his face much bigger than yours. It's a bit like a portrait of him, with you as scenery.",
             "failure": "The frame arrives broken and, when replaced, the new one has a tiny yellow smudge in the corner.",
             "critical_failure": "You hang it in the hall and spend a week thinking someone is standing in your house, wearing a cagoule.",

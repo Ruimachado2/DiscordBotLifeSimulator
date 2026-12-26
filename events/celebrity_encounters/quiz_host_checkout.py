@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"success": "+S"},
         },
         {
             "label": "Phone a friend",
@@ -34,6 +35,13 @@ EVENT = {
             "mild_failure": "Your friend picks up and asks why you are calling them from a supermarket. You never find out the answer.",
             "failure": "The phone goes to voicemail and Rex makes you leave a message, which gets played on the till speaker.",
             "critical_failure": "You call the wrong person by mistake and ask your boss about the capital of Peru. They have a lot to say.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You call the wrong person by mistake and ask your old headteacher about the capital of Peru. They have a lot to say.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},

@@ -48,6 +48,7 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"rep": {"appliances": "-2"}},
+            "money_lost": {"failure": "-S"},
         },
     ],
 }

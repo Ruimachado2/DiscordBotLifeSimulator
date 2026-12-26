@@ -25,6 +25,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "sets": {"partner": "dating"},
+            "money_lost": {"critical_failure": "-S", "failure": "-S"},
         },
         {
             "label": "Challenge the goose king",

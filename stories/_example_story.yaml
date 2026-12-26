@@ -75,7 +75,7 @@ cards:
         effects: { stress: -S }
         outcomes:
           critical_failure: It follows you home in your head for days.
-          failure: You feel guilty about it all the way to work.
+          failure: You feel guilty about it all day.
           mild_failure: You glance back twice.
           mild_success: You walk on and feel fine about it.
           success: You walk on feeling clean and untroubled.

@@ -45,7 +45,7 @@ EVENT = {
             "critical_success": "You turn the click into a rhythm and start a one-vampire percussion act. It's a hit at goth nights.",
             "success": "You get used to it. You even start to like it.",
             "mild_success": "It's fine, mostly. You just avoid toffee.",
-            "mild_failure": "Your date asks why your mouth is ticking. You have no good answer.",
+            "mild_failure": "The man at the bus stop asks why your mouth is ticking. You have no good answer.",
             "failure": "The fang falls out into someone's drink at a party. They drink it. Nobody notices but you.",
             "critical_failure": "The fang falls out during a dramatic hiss at a hunter. He laughs so hard he forgets to stake you.",
             "checks": {"stress": -1},

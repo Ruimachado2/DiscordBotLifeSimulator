@@ -7,7 +7,7 @@ EVENT = {
     "description": (
         "Your diary has started talking. Not to you, unfortunately. It has "
         "been telling your secrets to the fridge, the toaster and, last "
-        "night, the cat.\n\n"
+        "night, a neighbour's cat.\n\n"
         "This morning your mum asked, very casually, who 'the dreamy one "
         "from double chemistry' is."
     ),
@@ -30,7 +30,7 @@ EVENT = {
             "description": "Feed it lies. Rule the gossip.",
             "critical_success": "Your fake secrets spread so well that you're now rumoured to be a former child spy. People treat you with great respect.",
             "success": "Your mum now thinks you're secretly learning the harp. She's very proud.",
-            "mild_success": "Some of the lies stick. The cat is very confused about your plans to move to Peru.",
+            "mild_success": "Some of the lies stick. A neighbour's cat is very confused about your plans to move to Peru.",
             "mild_failure": "You write that you've joined a secret society. A secret society turns up for the meeting.",
             "failure": "The diary knows they're lies and is deeply hurt. It tells everything, out of spite.",
             "critical_failure": "You write that you're secretly royalty. Somebody believes it. There are reporters on the lawn.",
@@ -44,7 +44,7 @@ EVENT = {
             "critical_success": "Peace at last. The garden grows a lovely rose bush that smells faintly of secrets and never says a word.",
             "success": "Buried. Quiet. You start a new diary with a lock.",
             "mild_success": "Buried, but the worms seem to know an awful lot about your crush now.",
-            "mild_failure": "The dog digs it up and leaves it on the doormat for your dad to find.",
+            "mild_failure": "A neighbour's dog digs it up and leaves it on the doormat for your dad to find.",
             "failure": "It's still talking under the ground. The neighbours can hear it through the fence.",
             "critical_failure": "It grows. By spring, there's a small tree in the garden reciting your Year 9 poetry.",
             "checks": {"fitness": 1, "stress": -1},

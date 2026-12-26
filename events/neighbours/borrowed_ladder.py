@@ -41,6 +41,7 @@ EVENT = {
             "critical_success": "You lend her a bucket and get back a bucket full of money, with a note: 'Don't ask.' You don't ask.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+S", "happiness": "+M"},
+            "money_gained": {"critical_success": "+L"},
         },
         {
             "label": "Swap it for Kevin's rightful owner",

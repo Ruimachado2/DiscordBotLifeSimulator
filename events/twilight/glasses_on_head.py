@@ -20,6 +20,7 @@ EVENT = {
             "critical_failure": "You retrace your steps all the way to the shops, where nobody has seen them.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Ask a neighbour to look",

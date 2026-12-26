@@ -36,6 +36,7 @@ EVENT = {
             "critical_failure": "You leave everything you need behind, including the tickets. {partner} is a stern, long-suffering silence on the doorstep.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Buy a second suitcase",
@@ -48,6 +49,14 @@ EVENT = {
             "critical_failure": "The new case is somebody else's, with a stranger's holiday inside it. {partner} says you are a thief, and a nasty one.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_lost": {
+                "critical_failure": "-S",
+                "failure": "-S",
+                "mild_failure": "-S",
+                "mild_success": "-S",
+                "success": "-S",
+                "critical_success": "-S",
+            },
         },
         {
             "label": "Wear the bulky things",

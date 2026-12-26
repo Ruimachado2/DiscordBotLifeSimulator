@@ -53,9 +53,15 @@ EVENT = {
             "critical_success": "You look so fabulously ridiculous that a stranger asks to take a photo and a passing busker writes a short song. You are warm, and a legend.",
             "success": "Your feet have never been so warm and you gain a nickname at work. It sticks.",
             "mild_success": "You manage fourteen layers before the shoes won't fit. It's very comfortable and you shuffle around the house like a happy pillow.",
-            "mild_failure": "You wear twenty layers, and then can't bend your knees to take them off. You need rescuing by a flatmate.",
+            "mild_failure": "You wear twenty layers, and then can't bend your knees to take them off. You need rescuing by a friend.",
             "failure": "Your feet get so hot you have to cool them in the bath, and you lose a few of the socks down the plughole.",
             "critical_failure": "The socks fuse together and you are stuck in a single giant foot-shaped lump until the evening. You miss a good bit of the day.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "success": "Your feet have never been so warm and you gain a nickname at the shop. It sticks.",
+                }
+            ],
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
         },

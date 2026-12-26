@@ -11,6 +11,7 @@ EVENT = {
         "reading your diary and asking pointed questions about your future."
     ),
     "stages": ["teen", "young_adult"],
+    "conditions": {"flags": ["-has_job"]},
     "options": [
         {
             "label": "Let Brainbox do all your homework",
@@ -37,6 +38,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+M", "social": "+M"},
             "sets": {"flags": ["mood_inspired"]},
+            "money_gained": {"success": "+XS", "critical_success": "+M"},
         },
         {
             "label": "Teach Brainbox to be your friend",
@@ -45,7 +47,7 @@ EVENT = {
             "success": "You teach it card games and it lets you win sometimes. Lovely evening.",
             "mild_success": "It's a good friend, but very honest about your haircut.",
             "mild_failure": "Brainbox decides friendship is 'inefficient' and goes back to reading your diary.",
-            "failure": "Brainbox makes friends with your mum instead. They gang up on you about your room.",
+            "failure": "Brainbox makes friends with your mum instead. She rings twice to discuss the state of your room.",
             "critical_failure": "Brainbox makes friends with the toaster. They form a band. They're better than you at everything.",
             "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Brainbox"},
             "text_variants": [

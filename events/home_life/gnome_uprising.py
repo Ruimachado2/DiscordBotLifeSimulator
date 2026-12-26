@@ -27,6 +27,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Run over by their own ride-on mower during the gnome war",
+            "money_lost": {"mild_success": "-S"},
         },
         {
             "label": "Give them the bird bath",
@@ -35,12 +36,13 @@ EVENT = {
             "success": "The gnomes take the bird bath and leave peacefully. Your lawn is quiet. The birds are a bit annoyed.",
             "mild_success": "They take the bird bath, and also a plant pot. You let it go.",
             "mild_failure": "They take the bird bath, then come back for the shed.",
-            "failure": "Giving in only encourages them. By the weekend, they've taken the patio furniture and your car keys.",
+            "failure": "Giving in only encourages them. By the weekend, they've taken the patio furniture and your house keys.",
             "critical_failure": "They take the bird bath, crown a gnome king in it, and declare your garden an independent state. You need a passport to get to your bins.",
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"failure": "-L", "mild_failure": "-M", "mild_success": "-XS"},
         },
         {
             "label": "Negotiate through the megaphone",

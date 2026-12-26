@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "+M"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"children": "+1"},
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Adopt",

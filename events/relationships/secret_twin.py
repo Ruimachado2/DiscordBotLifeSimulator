@@ -56,6 +56,12 @@ EVENT = {
             "mild_failure": "Your lookalike is a foot taller than you. {partner} just stares.",
             "failure": "Your lookalike and Morgan fall in love on the first Tuesday. Now nobody shows up on Tuesdays.",
             "critical_failure": "Your lookalike is better at being you than you are. Your family prefers them. So does your boss.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "Your lookalike is better at being you than you are. Your family prefers them. So does your dentist.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},

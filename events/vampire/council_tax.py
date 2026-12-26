@@ -39,6 +39,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-M", "stress": "-L"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Hypnotise the council officer",

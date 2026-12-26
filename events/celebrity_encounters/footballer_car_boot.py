@@ -50,6 +50,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-XS"},
             "failure_effects": {"money": "-XS"},
+            "money_lost": {"mild_success": "-XS", "success": "-XS", "critical_success": "-XS"},
         },
         {
             "label": "Challenge him to keepie-uppies",

@@ -32,6 +32,7 @@ EVENT = {
             "critical_failure": "The reply is filed as a formal complaint against yourself. You are invited to a hearing about it, in an office with no windows.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Stand on the doorstep",
@@ -44,6 +45,7 @@ EVENT = {
             "critical_failure": "You stand there so long that the pigeons start treating you as part of the architecture. Someone leaves you a ten pence tip.",
             "checks": {"health": 1},
             "effects": {"stress": "-S", "social": "+XS"},
+            "money_gained": {"critical_failure": 1},
         },
         {
             "label": "Ignore it entirely",
@@ -56,6 +58,7 @@ EVENT = {
             "critical_failure": "The occupier is reassigned. The next day you find a stranger in your dressing gown, locking your own front door from the inside.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
+            "money_gained": {"critical_success": "+M"},
         },
     ],
 }

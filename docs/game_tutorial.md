@@ -281,6 +281,8 @@ Each option has **costs** and **rewards**.
   charged, fined or billed, or something of yours is broken or taken, you
   lose money on that result, from 5 to 50 (1.5 times that from age 25).
   It doesn't matter whether you could afford it.
+- **Tips, prizes and sales**: when the story of a result says you are
+  paid, tipped, refunded or find money, you get it on that result.
 - **Rewards** (the good bits) depend on the roll:
 
 | Result | Rewards |
@@ -364,6 +366,12 @@ and it still counts in job interviews and on pay (below). Job
 performance is there whenever the character has a job. Without a job you
 don't see it, cards can't change it and it doesn't count on rolls; a new
 job starts it again at 50.
+
+**Trouble at work only happens to people with jobs.** Money coming in
+isn't enough: a side business or a lodger pays, but isn't a job. Cards set at work
+only turn up if the character has one, and a story that brings in a boss
+tells it differently to someone without. Oversleeping, being shamed in
+front of colleagues and the like also costs **job performance**.
 
 Effects on cards come in sizes. For most stats: XS 3, S 5, M 7, L 10,
 XL 15, XXL 25. For money: XS 5, S 10, M 15, L 25, XL 50, XXL 100, and
@@ -551,6 +559,14 @@ of life:
 A whole life is roughly 430 days: about seven months at two polls a
 day. Each stage has its own events (school for teens, college for young
 adults, and so on).
+
+**University.** A young adult gets **The University Decision** while they
+have no job and no degree. College cards only turn up if they get in, and
+graduating ends student life and gives them a degree.
+
+**Cards fit the character.** Cards and choices that talk about a car,
+children, a pet, a partner or living with parents only turn up when that's
+true, or are worded so it doesn't matter.
 
 **Getting older**
 
@@ -1120,6 +1136,7 @@ kinds of event more likely.
 | The golden turnip | A natural 20 on the Flumpanian turnip-carving contest | +1 on happiness rolls |
 | Uncle Ron's caravan | A natural 20 on chasing the runaway caravan | −1 money and +1 happiness a day; travel mishaps a bit likelier |
 | Abduction loyalty card | A good review of the abduction | +1 on social rolls; alien events a bit likelier |
+| The Ever-Glowing Teapot | A natural 20 on making the alien a proper brew in The Tea Tasting | −1 stress every day; +1 on social rolls; alien events a bit likelier |
 | The forever-warm pebble | A natural 20 on keeping out of the exchange student Glorp's way | +1 on health rolls; cold-weather events (the power cut, being snowed in, icy pavements, the New Year dip, the frozen pond) each get an extra option that uses it |
 | Penelope's signed helmet | A natural 20 on helping the astronaut with her maths | +1 on intelligence rolls |
 | Chef Florian's apron | A natural 20 on cooking something incredible for the chef | +1 on happiness rolls; food disasters a bit likelier |
@@ -1361,7 +1378,7 @@ day**.
 - `/activity`: vote on what to do: the gym (pay for a session, train
   with your membership, go for a run), look for a job (or ask for a
   raise, or hunt for a better one), a course (evening classes or the
-  library), a night out (a big one, or quiet drinks), a walk in the
+  library), a night out (18 and over: a big one, or quiet drinks), a walk in the
   woods to Grizelda's altar (see [The altar of Grizelda](#the-altar-of-grizelda-)),
   hiring a henchperson (see [Henchpeople](#henchpeople-)), or, while
   injured, seeing to an injury (see [Injuries](#injuries)), or, while

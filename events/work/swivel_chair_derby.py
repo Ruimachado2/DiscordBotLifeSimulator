@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_swivel_chair_derby",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Swivel Chair Derby",
     "description": (
         "It's 4:55 on a Friday and Derek from Accounts has chalked a start line down the long "

@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Wade out and touch the nest",
             "description": "Quickly. Quietly. Gerald might be napping.",
-            "critical_success": "You touch the nest and wade back before Gerald notices. You're a legend for the rest of school, and one fluffy cygnet follows you home.",
+            "critical_success": "You touch the nest and wade back before Gerald notices. You're a legend for years, and one fluffy cygnet follows you home.",
             "success": "You touch it! Gerald chases you back across the river, but you're faster.",
             "mild_success": "You touch it, and Gerald gives you one hard peck on the way back. Worth it.",
             "mild_failure": "Gerald meets you halfway. You retreat with a swan-shaped bruise.",
@@ -31,7 +31,7 @@ EVENT = {
         {
             "label": "Distract Gerald with bread",
             "description": "Bread is a universal language.",
-            "critical_success": "Gerald eats the bread, then lets you pat him. Now he's your friend and follows you to school.",
+            "critical_success": "Gerald eats the bread, then lets you pat him. Now he's your friend and follows you everywhere.",
             "success": "Gerald goes for the bread and you dash to the nest and back. Clever.",
             "mild_success": "Gerald takes the bread and gives you a long, cold stare. You touch the nest anyway.",
             "mild_failure": "Gerald takes the bread and then takes a bite out of you.",
@@ -41,11 +41,12 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Offered a swan the wrong kind of bread",
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Dare someone else instead",
             "description": "Pass the dare on. That's allowed, right?",
-            "critical_success": "You pass the dare to the school bully, who runs off screaming from Gerald. Best day ever.",
+            "critical_success": "You pass the dare to the biggest show-off there, who runs off screaming from Gerald. Best day ever.",
             "success": "Someone else takes it. You watch from a safe distance, eating crisps.",
             "mild_success": "Nobody takes it, but nobody makes you either.",
             "mild_failure": "Everyone calls you chicken. Gerald seems to agree.",
