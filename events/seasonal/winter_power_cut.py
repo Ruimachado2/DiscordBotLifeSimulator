@@ -106,5 +106,27 @@ EVENT = {
                 "stress": "+S",
             },
         },
+        {
+            "label": "Comfort Crumbles",
+            "description": "No electricity. It's taking it very badly.",
+            "critical_failure": "Crumbles bites the candle and the curtains suffer.",
+            "failure": "It sobs crumbs until the lights come back.",
+            "mild_failure": "It wants you to make toaster noises all night.",
+            "mild_success": "You warm it on your lap and it settles.",
+            "success": "You toast bread over a candle so it can watch. It's deeply moved.",
+            "critical_success": "It finds a spark from somewhere and toasts for the whole street.",
+            "conditions": {
+                "flags": ["pet_toaster"],
+            },
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }
