@@ -40,6 +40,15 @@ EVENT = {
         },
         {
             "label": "Stay small a while longer",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["mut_gills"],
+                    },
+                    "success": "They shrug and fill a teacup for you. You spend the day in your private swimming pool, breathing happily at the bottom.",
+                    "mild_success": "You wave them off and doze underwater in a teacup.",
+                },
+            ],
             "description": "There are perks.",
             "critical_success": "{scientist} understands completely and builds you a doll's-house palace with running water.",
             "success": "They shrug and leave you some crumbs. A very restful day.",
@@ -50,6 +59,39 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Send Gerald to fetch {scientist}",
+            "description": "A hamster is very hard to overlook.",
+            "critical_failure": "Gerald fetches a sock instead and looks pleased. {scientist} goes home.",
+            "failure": "Gerald gets distracted by a sunflower seed for the whole visit.",
+            "mild_failure": "{scientist} admires Gerald at length and doesn't take the hint.",
+            "mild_success": "After some tugging at a trouser leg, they follow him to you. You're full size again.",
+            "success": "Gerald marches {scientist} straight to you. One zap and you're yourself.",
+            "critical_success": "Gerald arrives steering {scientist} by the shoelaces and operates the ray himself. A perfect job.",
+            "conditions": {
+                "cast": {
+                    "hamster": {
+                        "min": 1,
+                    },
+                },
+            },
+            "difficulty": "easy",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "sets": {
+                "form": "human",
+                "cast": {
+                    "hamster": "+1",
+                },
+            },
         },
     ],
 }

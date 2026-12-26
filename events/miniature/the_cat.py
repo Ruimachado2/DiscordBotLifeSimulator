@@ -23,6 +23,19 @@ EVENT = {
         },
         {
             "label": "Hide in a slipper",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "hamster": {
+                                "max": -1,
+                            },
+                        },
+                    },
+                    "failure": "Gerald, who hasn't forgotten, points straight at your slipper. In reaches a paw.",
+                    "mild_failure": "Gerald sells the cat your whereabouts, and it drags the slipper into the garden with you in it.",
+                },
+            ],
             "description": "Smelly, but safe.",
             "critical_success": "The cat gives up at once, and you find a lost ring and a very good nap in the toe.",
             "success": "You wait it out, warm and unseen.",
@@ -46,6 +59,59 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Let Gerald have a word",
+            "description": "He has dealt with cats before. He doesn't say how.",
+            "critical_failure": "Negotiations collapse. Gerald escapes through a gap and you don't fit.",
+            "failure": "Gerald speaks. The cat listens, then pounces on you instead.",
+            "mild_failure": "The talks drag on while the cat sits on you.",
+            "mild_success": "Gerald agrees a price, which is your biscuit, and the cat leaves.",
+            "success": "Gerald murmurs something from inside his rucksack flap. The cat backs out of the window.",
+            "critical_success": "By teatime the cat works for Gerald, and you have a bodyguard with whiskers.",
+            "conditions": {
+                "cast": {
+                    "hamster": {
+                        "min": 1,
+                    },
+                },
+            },
+            "difficulty": "easy",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+S",
+            },
+        },
+        {
+            "label": "Let the cat get a noseful",
+            "description": "Curl up and stick out.",
+            "critical_failure": "You curl up the wrong way out. The cat finds the soft side.",
+            "failure": "It learns to bat you about with a tea towel over its paw.",
+            "mild_failure": "It can't bite you, so it sits on the curtains and waits all day.",
+            "mild_success": "One sniff, one yelp, and it keeps its distance.",
+            "success": "The cat gets a noseful and leaves by the way it came.",
+            "critical_success": "The cat flees, and word gets round every cat on the street. You're never bothered again.",
+            "conditions": {
+                "flags": ["mut_quills"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "health": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
         },
     ],
 }

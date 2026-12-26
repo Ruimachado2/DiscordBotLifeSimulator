@@ -75,5 +75,99 @@ EVENT = {
                 },
             ],
         },
+        {
+            "label": "Play them a humble song",
+            "description": "Three chords, no lights, no hair.",
+            "critical_failure": "Out of habit you end with a stage dive onto Bartholomew.",
+            "failure": "You do a guitar solo. It lasts eleven minutes. It is not humble.",
+            "mild_failure": "Somebody at the back asks for your autograph, and the elders glare at you, not them.",
+            "mild_success": "A quiet little song. They allow that it was fairly modest.",
+            "success": "You play it so softly that the llama dozes off. There is no higher praise.",
+            "critical_success": "Bartholomew hums along. The cult has never seen it, and they weep into their beige sleeves.",
+            "conditions": {
+                "flags": ["signed_rockstar"],
+            },
+            "difficulty": "hard",
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "social": "-S",
+                "stress": "+S",
+            },
+            "sets": {
+                "rep": {
+                    "cult": "+2",
+                },
+            },
+            "failure_sets": {
+                "rep": {
+                    "cult": "-1",
+                },
+            },
+        },
+        {
+            "label": "Sneak your face onto the leaflets",
+            "description": "Good for membership. Great for record sales.",
+            "critical_failure": "The leaflet comes out with your face bigger than the llama's. The cult is appalled.",
+            "failure": "An elder catches you at the photocopier.",
+            "mild_failure": "The photo is of your bad side, and they notice anyway.",
+            "mild_success": "A small picture slips through. You pick up a few fans in beige.",
+            "success": "The leaflets fly off the doorsteps, and your gigs fill with hooded figures who buy shirts.",
+            "critical_success": "Nobody in the cult notices a thing, and half the town joins both the fan club and the flock.",
+            "conditions": {
+                "flags": ["signed_rockstar"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "social": "+L",
+                "money": "+M",
+            },
+            "failure_effects": {
+                "social": "-S",
+            },
+            "failure_sets": {
+                "rep": {
+                    "cult": "-2",
+                },
+            },
+        },
+        {
+            "label": "Give up the band for the llama",
+            "description": "No more stage. No more royalties. One small llama.",
+            "critical_failure": "Your farewell speech has a smoke machine. They refuse the offering, and you keep the band by default.",
+            "failure": "You announce it so grandly that they rule it too showy to count.",
+            "mild_failure": "You can't quite hand over the plectrum. They say to come back when you mean it.",
+            "mild_success": "You hang up the guitar with only a small sigh. The cult welcomes you properly.",
+            "success": "You quit without any fuss at all. It is the most modest thing they have ever seen.",
+            "critical_success": "You quit so quietly that nobody notices for a week. Bartholomew lays his head in your lap.",
+            "conditions": {
+                "flags": ["signed_rockstar"],
+            },
+            "difficulty": "hard",
+            "checks": {
+                "stress": -1,
+            },
+            "effects": {
+                "stress": "-XL",
+                "happiness": "+L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-signed_rockstar"],
+                "income": "-8",
+                "rep": {
+                    "cult": "+3",
+                },
+            },
+        },
     ],
 }

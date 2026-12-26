@@ -54,21 +54,28 @@ def ambush_cards(hunter: str) -> list[Event]:
     return [event for event in EVENTS if event.get("ambush") == hunter]
 
 
-def ambush_chance(hunter: str) -> float:
+def ambush_chance(hunter: str, character: Character) -> float:
     """
     The chance (0 to 1) that this hunter strikes today: more for every
-    ambush by them the character has already lived through.
+    ambush by them the character has already lived through, and more
+    for a character who is easy to spot.
     """
 
     survived = database.count_events(event["id"] for event in ambush_cards(hunter))
-    return min(AMBUSH_MAX_CHANCE, AMBUSH_BASE_CHANCE + survived * AMBUSH_CHANCE_PER_ESCAPE)
+    spotted = sum(
+        extra
+        for flag, extra in HUNTERS[hunter].get("easier_to_find", {}).items()
+        if flag in character.get("flags", [])
+    )
+    chance = AMBUSH_BASE_CHANCE + survived * AMBUSH_CHANCE_PER_ESCAPE + spotted
+    return min(AMBUSH_MAX_CHANCE, chance)
 
 
 def ambush_event(character: Character) -> Event | None:
     """Roll for an ambush today, hunter by hunter. Returns the card, or None."""
 
     for hunter in hunters_after(character):
-        if random.random() >= ambush_chance(hunter):
+        if random.random() >= ambush_chance(hunter, character):
             continue
 
         cards = [
@@ -105,6 +112,6 @@ def wanted_text(character: Character) -> str | None:
         return None
 
     return f"{EMOJI.WANTED} Wanted by " + ", ".join(
-        f"{HUNTERS[h]['emoji']} {HUNTERS[h]['name']} ({round(ambush_chance(h) * 100)}% ambush)"
+        f"{HUNTERS[h]['emoji']} {HUNTERS[h]['name']} ({round(ambush_chance(h, character) * 100)}% ambush)"
         for h in hunters
     )

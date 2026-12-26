@@ -16,6 +16,7 @@ ambush card always has a way to clear the flag ("-wanted_<id>").
         "emoji": "...",
         "closes": "shop",   # (optional) a menu they keep you out of
         "closed_text": "Why the menu is closed",
+        "easier_to_find": {"flag": 0.1},  # added to the ambush chance
     }
 """
 
@@ -38,6 +39,8 @@ HUNTERS: dict[str, Hunter] = {
     "cult": {
         "name": "The Llama Cultists",
         "emoji": "🦙",
+        # A famous face is hard to hide.
+        "easier_to_find": {"signed_rockstar": 0.1},
     },
     # The college librarians, after the 1994 library fine
     # (events/college/library_fine.py).

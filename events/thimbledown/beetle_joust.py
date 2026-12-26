@@ -48,5 +48,35 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-S"},
         },
+        {
+            "label": "Ride Gerald instead",
+            "description": "The rules say 'a steed'. They don't say which.",
+            "critical_failure": "Gerald sits down in the middle of the list and the beetles ride over you both.",
+            "failure": "Gerald goes for the refreshment stall, with you attached.",
+            "mild_failure": "The judges rule that a hamster isn't a beetle, after you've already lost.",
+            "mild_success": "You come second on a hamster, while the beetles lodge a complaint.",
+            "success": "Gerald flattens the field. The complaint is noted and the buttons are yours.",
+            "critical_success": "The champion's beetle takes one look at Gerald and lies down. You're legends.",
+            "conditions": {
+                "cast": {
+                    "hamster": {
+                        "min": 1,
+                    },
+                },
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+            "sets": {
+                "flags": ["pocket_buttons"],
+            },
+        },
     ],
 }

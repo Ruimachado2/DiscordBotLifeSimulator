@@ -12,6 +12,12 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
+                        "form": "vampire",
+                    },
+                    "mild_failure": "You remind it that it was never invited in. It reminds you that's your problem, not a goose's.",
+                },
+                {
+                    "conditions": {
                         "happened": [
                             {
                                 "event": "admin_census_goose",

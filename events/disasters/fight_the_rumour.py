@@ -119,5 +119,35 @@ EVENT = {
                 ],
             },
         },
+        {
+            "label": "Read the gossips' minds",
+            "description": "You already know who started it. Let's make sure.",
+            "critical_failure": "You answer a thought out loud in the post office. Now the rumour is that the goat tells you things.",
+            "failure": "Forty minds in one queue, all thinking 'goat'. You come home with a headache, and it spreads.",
+            "mild_failure": "You learn what everyone thinks of your coat and nothing about who started it. It spreads.",
+            "mild_success": "You pick out the guilty thought and have a quiet word. It fades.",
+            "success": "You walk up to the right person before they've opened their mouth. They're so rattled they take it all back. The rumour is dead.",
+            "critical_success": "You find the culprit and recite their own secrets, very politely. They spend the week telling everyone how wonderful you are. The rumour is dead.",
+            "conditions": {
+                "flags": ["mut_telepathy"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-disaster_rumour"],
+            },
+            "failure_sets": {
+                "flags": ["spread_rumour"],
+            },
+        },
     ],
 }

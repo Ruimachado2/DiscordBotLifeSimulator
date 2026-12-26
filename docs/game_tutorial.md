@@ -1150,7 +1150,8 @@ remembers for the rest of the life, unless an event calms them down: a peace loa
 to catch up with you, and the day's event is their ambush instead. You
 can't veto an ambush or use a lucky reroll. Every ambush you survive
 makes the next one from that hunter **10% likelier** (up to 60%): they
-bring friends.
+bring friends. A signed rock star is easy to spot, so the Llama Cultists
+are another 10% likelier to find one.
 
 Every ambush has a way out. Paying up always works (it costs money, and
 can still go badly); talking, tricking or fighting your way out can
@@ -1503,8 +1504,9 @@ neighbour's cat (which can be deadly). The lights in the long grass lead
 to [Thimbledown](#thimbledown-the-village-in-the-long-grass-). To grow
 again, the scientist has to find you: that event gets likelier the longer
 you've been small. If you have a partner, they may find you under a teacup
-the next day. If you're friends with Gerald the hamster, he gives you a
-ride: +2 on miniature and Thimbledown events.
+the next day. If you're friends with Gerald the hamster, he offers to
+help with extra choices: dealing with the cat, getting to the biscuit,
+fetching the scientist and riding in the beetle joust.
 
 Being two different creatures in one life earns **Shapeshifter**.
 
@@ -1679,7 +1681,6 @@ make a kind of event turn up more often.
 | 🧟 A zombie | −2 on relationship, dating and affair events |
 | 🧛 A vampire with a partner | +1 on relationship and affair events, and affairs are 1.5× as likely |
 | 🐸 A frog, with the Frogs at +4 or better | +2 on frog events |
-| 🐹 Miniature, and Gerald is a friend (opinion 1 or more) | +2 on miniature and Thimbledown events |
 | 🐾 Depressed, with a pet | +2 on depression events |
 | ❤️ Depressed, with a partner | +1 on depression events, and relationship events are 1.5× as likely |
 | 🧙 Depressed, and the mentor likes you (+2 or more) | +1 on depression events |
@@ -1687,10 +1688,34 @@ make a kind of event turn up more often.
 | 😈 Gone mad, and you've met the rival | −2 on events with the rival, and cast events are 1.5× as likely |
 | ✈️ In Flumpania, with a partner back home | +1 on affair events |
 | 🎸 Signed to a record label (a perfect, loudest-ever garage gig) | +1 on relationship, dating and affair events, plus a daily wage |
+| 🐸 Stolen witch powers, and you've met your rival | +2 on events with the rival |
 
 Frogs and zombies **can't get new mutations** (too small, and too
 dead): mutation events don't turn up for them, and any mutation an
 event would give is lost. Mutations they already had stay.
+
+### Extra choices and different words
+
+Not every meeting is a number. Some add a choice, a whole event or a
+different telling of what happened:
+
+| When | What happens |
+|---|---|
+| 🌊 A flood, with gills | Swim down and save your things |
+| 🌊 A flood, as a vampire | Running water gets in the way of bailing |
+| 🔥 A fire, with a third arm | Be a one-person bucket chain |
+| 🔥 A fire, with a henchperson | Send them in for the photo albums |
+| 🐌 Snails, with photosynthesis | They mistake you for a lettuce (its own event) |
+| 🗣️ A rumour, with telepathy | Read the gossips' minds |
+| 🗣️ A rumour, as a werewolf | The next rumour may be a true one (its own event) |
+| 🪿 A goose lodger, wanted by the geese | The lodger has been passing them notes (its own event) |
+| 🪿 A goose lodger, as a vampire | It was never invited in, and doesn't care |
+| 😈 Pib, and someone hunting you | Let Pib answer the door at an ambush |
+| 😈 Pib and a goose lodger | The two freeloaders team up |
+| 😈 Pib and a henchperson | A quarrel over whose job the mischief is |
+| 🩹 An injury, with rubber bones | The physio has a strange time |
+| 🐜 Miniature, with quills, a glow, rubber bones, a third arm or gills | New choices or words for life at thimble size |
+| 🎸 A signed rock star and the llama cult | Play them a humble song, sneak onto the leaflets or quit the band for the llama. Fans follow you to your duties, and if the cult is hunting you it finds you more easily (+10% ambush chance) |
 
 ### Reactions
 

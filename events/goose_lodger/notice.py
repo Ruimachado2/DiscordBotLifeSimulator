@@ -14,6 +14,15 @@ EVENT = {
     "options": [
         {
             "label": "Read the notice out loud",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "form": "vampire",
+                    },
+                    "mild_failure": "You point out that you're the one who needs inviting in, and nobody invited it. It doesn't see what that has to do with geese.",
+                    "failure": "Nobody ever invited it in, you explain. It has never once needed that, and it eats the notice.",
+                },
+            ],
             "description": "Firmly, standing up.",
             "critical_success": "The goose bows, hands back your slippers, leaves a month's rent and goes.",
             "success": "It listens to the end, packs its little suitcase and waddles off.",

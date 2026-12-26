@@ -32,6 +32,14 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
+                        "form": "vampire",
+                    },
+                    "critical_failure": "The water is running, so you can't cross it. You're marooned on the kitchen table with a bucket while it rises round you.",
+                    "failure": "Running water, in your own hallway. You can't cross it to reach the back door, so you bail from one side. It's spreading.",
+                    "success": "You can't cross running water, so you bail until it stops running and then stroll across. The flood is over.",
+                },
+                {
+                    "conditions": {
                         "happened": [
                             {
                                 "event": "home_washing_line_rain",
@@ -121,6 +129,36 @@ EVENT = {
                 "flags": [
                     "spread_flood",
                 ],
+            },
+        },
+        {
+            "label": "Swim down and save the good stuff",
+            "description": "Everyone else needs to breathe. You don't.",
+            "critical_failure": "You get your gills caught in the banister and watch your photo albums drift past. The water rises.",
+            "failure": "You find the stairs, the sofa and no sign of the plug. The water keeps rising.",
+            "mild_failure": "You save one wellington. Not a pair. The water keeps rising.",
+            "mild_success": "You bring up the photo albums and find the leak on the way. The flood is over.",
+            "success": "You swim from room to room, rescue everything you love and turn off the stopcock underwater. The flood is over.",
+            "critical_success": "You rescue the lot, fix the pipe and find an earring you lost years ago. You've never been so at home at home. The flood is over.",
+            "conditions": {
+                "flags": ["mut_gills"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-disaster_flood"],
+            },
+            "failure_sets": {
+                "flags": ["spread_flood"],
             },
         },
     ],

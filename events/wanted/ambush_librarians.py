@@ -85,5 +85,31 @@ EVENT = {
             "sets": {"flags": ["-wanted_librarians"]},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },
+        {
+            "label": "Let Pib get the door",
+            "description": "He's been longing for visitors.",
+            "critical_failure": "Pib tells the head librarian where you keep everything, then offers to hold the laminated card while they look.",
+            "failure": "Pib invites the head librarian in for tea and shows them your bedroom. They'll be back, and they know the way.",
+            "mild_failure": "Pib puts the kettle on. The head librarian stays for three hours and leaves a note of what's still owing.",
+            "mild_success": "Pib talks so long about his mum that the head librarian gives up, just to get away. You're no longer wanted.",
+            "success": "Pib serves tea so dreadful that the head librarian signs anything to be excused from a second cup. You're no longer wanted.",
+            "critical_success": "Pib and the head librarian get on famously and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
+            "conditions": {
+                "flags": ["demon_haunting"],
+            },
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-wanted_librarians"],
+            },
+        },
     ],
 }

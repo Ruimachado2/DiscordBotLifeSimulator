@@ -121,5 +121,63 @@ EVENT = {
                 ],
             },
         },
+        {
+            "label": "Run a one-person bucket chain",
+            "description": "Fill, pass, throw. You have the hands for it.",
+            "critical_failure": "Your hands pass the bucket to each other so fast that nobody remembers to fill it. The fire spreads.",
+            "failure": "The third hand throws the bucket at the other two. The fire spreads.",
+            "mild_failure": "You can't agree with yourself about the rhythm. The fire spreads while you sort it out.",
+            "mild_success": "Fill, pass, throw, repeat. It takes all night, but the fire is out.",
+            "success": "You are a whole fire brigade in one cardigan. The fire is out.",
+            "critical_success": "The neighbours gather to watch the finest bucket chain ever performed by one person. The fire is out, and they clap.",
+            "conditions": {
+                "flags": ["mut_third_arm"],
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-disaster_fire"],
+            },
+            "failure_sets": {
+                "flags": ["spread_fire"],
+            },
+        },
+        {
+            "label": "Send {hench} in for the photo albums",
+            "description": "It's in the job description. Somewhere near the bottom.",
+            "critical_failure": "{hench} comes out with a toaster manual and no eyebrows. The albums are still in there, and the fire spreads.",
+            "failure": "{hench} goes in, makes a sandwich out of habit and comes out again. The fire spreads.",
+            "mild_failure": "{hench} saves a photo frame with the shop's picture still in it. The fire spreads.",
+            "mild_success": "{hench} saves the albums and beats the flames out with the biggest one. The fire is out.",
+            "success": "{hench} strolls out with the albums under one arm, having put the fire out on the way. 'No bother,' they say.",
+            "critical_success": "{hench} saves the albums, puts out the fire and dusts. You may never deserve them.",
+            "conditions": {
+                "flags": ["has_henchperson"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-disaster_fire", "hench_loyalty_up"],
+            },
+            "failure_sets": {
+                "flags": ["spread_fire", "hench_loyalty_down"],
+            },
+        },
     ],
 }

@@ -691,6 +691,8 @@ class Hunter(TypedDict):
     """A menu ("shop") the character is kept out of while wanted."""
     closed_text: NotRequired[str]
     """What players are told when they try that menu."""
+    easier_to_find: NotRequired[dict[str, float]]
+    """Flags that add to this hunter's ambush chance (a famous face)."""
 
 
 class Henchperson(TypedDict):
