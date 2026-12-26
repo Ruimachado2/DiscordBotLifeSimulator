@@ -787,6 +787,7 @@ brilliant speech, say, or turning soggy after falling in the pond.
 | Pumped | 2 days | +1 health rolls |
 | Paranoid | 3 days | −1 stress rolls; +1 stress a day |
 | Going viral | 3 days | +2 social rolls |
+| Wired | 2 days | +1 intelligence rolls, −1 health rolls; +2 stress a day |
 
 ### Moods that fuse
 
