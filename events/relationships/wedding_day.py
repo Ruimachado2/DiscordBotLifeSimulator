@@ -94,5 +94,29 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+M"},
         },
+        {
+            "label": "Hand your best friend the microphone",
+            "description": "They've written a speech. It has chapters.",
+            "critical_failure": "They name three of your exes and one of theirs.",
+            "failure": "Chapter four is about your feet.",
+            "mild_failure": "It goes on until the food is cold.",
+            "mild_success": "A decent speech with one awkward bit.",
+            "success": "Not a dry eye in the marquee, the goat's included.",
+            "critical_success": "The finest best man speech ever given. People ask to book them.",
+            "conditions": {
+                "flags": ["best_friend"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "social": "+M",
+            },
+            "failure_effects": {
+                "social": "-S",
+                "stress": "+M",
+            },
+        },
     ],
 }

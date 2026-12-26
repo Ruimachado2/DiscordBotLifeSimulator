@@ -7,4 +7,4 @@ Flags used by the cards in the factions category. 1 flag.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `signed_rockstar` | Signed rock star: A record label pays you a wage. Flirting goes your way: +1 on romance, dating and affair events | `rebel_garage_band` | `faction_cult_ritual` | `election_campaign_launch`, `faction_cult_ritual`, `family_old_posters`, `services_alien_fans` |  |
+| `signed_rockstar` | Signed rock star: A record label pays you a wage. Flirting goes your way: +1 on romance, dating and affair events | `rebel_garage_band` | `faction_cult_ritual` | `celeb_comeback_tour`, `election_campaign_launch`, `faction_cult_ritual`, `family_old_posters`, `services_alien_fans` |  |

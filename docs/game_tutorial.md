@@ -1788,6 +1788,17 @@ different telling of what happened:
 | 🍰 A master baker in a strange mood | Give them the kitchen: **The Cake That Never Goes Stale** (+2 on happiness and social rolls) |
 | 🛸 A saucer pilot's bucket list | One more lap of the moon (counts as a dream) |
 | 🤝 A best friend, when you change form | They take it far too well (a reaction event) |
+| 🎸 A rock star in old age | The comeback tour (its own event) |
+| 🧪 A mutant who has met Doctor Sprocket | They want to study you (its own event) |
+| 🪿 A goose lodger in December | Nobody mentions what's usually for dinner (its own event) |
+| 🍰 The never-stale cake | You may finally cut it in a meltdown, and the Gym Chads want a cheat day (their own events) |
+| 🍞 A sentient toaster in a power cut | Comfort Crumbles |
+| 🐹 Gerald as your friend, in a flood | They have a very small boat (its own event) |
+| 🧛 A vampire with a car | Night drives (their own event) |
+| 🤝 A best friend at your wedding | The best man speech |
+| 🐸 A student with witch powers | A very tempting invigilator (its own event) |
+| 🪦 Once declared dead, at polling day | Call in the dead vote |
+| 🐸 Friendly frogs (+4), in a house fire | The pond turns up, spitting (its own event) |
 | 🧩 The big stories | Rubber bones help in the heist; vampires, telepaths and rock stars campaign their own way; a zombie gets on with the manor's ghost; Pib can arm both sides in the street war |
 | 🎸 A signed rock star and the llama cult | Play them a humble song, sneak onto the leaflets or quit the band for the llama. Fans follow you to your duties, and if the cult is hunting you it finds you more easily (+10% ambush chance) |
 

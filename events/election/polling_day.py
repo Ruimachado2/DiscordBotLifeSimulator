@@ -2,8 +2,8 @@
 # Follows:
 #   election_scandal [election/scandal.py]: any option (next day)
 # May book:
-#   election_first_surgery [election/first_surgery.py]: any option except concede_to_the_goat_early on a win (in 4 to 9 days), if its conditions hold
-#   election_goat_deputy [election/bramble_wants_a_deputy.py]: any option except concede_to_the_goat_early on a loss (in 4 to 10 days); concede_to_the_goat_early (in 4 to 10 days), if its conditions hold
+#   election_first_surgery [election/first_surgery.py]: any option except concede_to_the_goat_early, call_in_the_dead_vote on a win (in 4 to 9 days), if its conditions hold
+#   election_goat_deputy [election/bramble_wants_a_deputy.py]: any option except concede_to_the_goat_early, call_in_the_dead_vote on a loss (in 4 to 10 days); concede_to_the_goat_early (in 4 to 10 days), if its conditions hold
 # --- End of story links ---
 
 # Running for the Council, the end (after election_scandal): polling day
@@ -108,6 +108,38 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"happiness": "-M"},
             "sets": {"rep": {"council": "+1"}},
+        },
+        {
+            "label": "Call in the dead vote",
+            "description": "You were declared dead once. You know people.",
+            "critical_failure": "The returning officer remembers that you're dead too and strikes you off.",
+            "failure": "The dead turn up and vote for the goat.",
+            "mild_failure": "They're slow walkers and miss the deadline.",
+            "mild_success": "A few cold ballots arrive. It isn't quite enough.",
+            "success": "A surprising late surge. You win.",
+            "critical_success": "A landslide from beyond. Every one of them is entirely proud of you.",
+            "conditions": {
+                "experiences": ["declared_dead"],
+            },
+            "difficulty": "hard",
+            "checks": {
+                "social": 1,
+            },
+            "sets": {
+                "flags": ["elected_councillor"],
+                "income": "+3",
+                "rep": {
+                    "council": "+2",
+                },
+            },
+            "effects": {
+                "happiness": "+L",
+                "social": "+M",
+            },
+            "failure_effects": {
+                "happiness": "-M",
+                "stress": "+M",
+            },
         },
     ],
 }
