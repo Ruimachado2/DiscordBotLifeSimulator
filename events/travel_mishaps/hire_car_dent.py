@@ -3,6 +3,7 @@
 EVENT = {
     "id": "travel_hire_car_dent",
     "stages": ["young_adult", "adult", "senior"],
+    "conditions": {"experiences": ["driving"]},
     "title": "A Dent You Didn't Make",
     "description": (
         "You are returning the hire car. The man with the tablet walks around it slowly, like a vet. He stops at the back left wing and makes a small sound.\n\n"

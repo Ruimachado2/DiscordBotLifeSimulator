@@ -47,6 +47,7 @@ EVENT = {
                     "-heist_blueprints",
                 ]
             },
+            "money_lost": {"mild_success": "-XS"},
         },
         {
             "label": "Hide in the giant vegetable tent",

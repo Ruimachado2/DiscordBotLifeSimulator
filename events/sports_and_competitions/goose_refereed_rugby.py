@@ -43,7 +43,7 @@ EVENT = {
             "label": "Argue with the goose",
             "description": "Somebody has to challenge these decisions.",
             "critical_success": "You argue so persuasively that Malcolm resigns and appoints you referee. You rule fairly and are carried off as a hero.",
-            "success": "You win the argument. Malcolm reverses three decisions and waddles off in a huff. The team buys you a pint.",
+            "success": "You win the argument. Malcolm reverses three decisions and waddles off in a huff. The team buys you a hot chocolate.",
             "mild_success": "Malcolm hears you out, then gives you a yellow card. It's a leaf. You keep it.",
             "mild_failure": "You lose the argument to a goose in front of a crowd of two hundred. It's in the club newsletter.",
             "failure": "Malcolm bites you on the bottom and sends you off. The crowd agrees with Malcolm.",

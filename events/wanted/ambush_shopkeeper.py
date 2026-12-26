@@ -40,6 +40,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-M"},
+            "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Fight him for the stick",

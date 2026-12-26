@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "food_burnt_popcorn",
+    "conditions": {"flags": ["has_job"]},
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Burnt Popcorn",
     "description": (

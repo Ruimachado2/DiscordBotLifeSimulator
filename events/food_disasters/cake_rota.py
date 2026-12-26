@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "food_cake_rota",
+    "conditions": {"flags": ["has_job"]},
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Cake Rota",
     "description": (

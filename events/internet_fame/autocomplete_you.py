@@ -43,6 +43,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S", "money": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Answer the shoe question",
@@ -56,6 +57,7 @@ EVENT = {
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+S", "social": "+XS"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Never search your name again",

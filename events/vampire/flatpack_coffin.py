@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "It works, but it rocks like a boat. You get a bit seasick each morning.",
             "mild_failure": "You have one big piece left over. You don't know what it does. You're nervous about it.",
             "failure": "It looks like a coffin, but it's actually a very elaborate shoe rack.",
-            "critical_failure": "Dawn arrives and your coffin still has no lid. You sleep in the boot of your car.",
+            "critical_failure": "Dawn arrives and your coffin still has no lid. You sleep in a skip with an old door on top.",
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},

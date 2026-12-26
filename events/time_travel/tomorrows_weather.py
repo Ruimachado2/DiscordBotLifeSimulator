@@ -70,6 +70,7 @@ EVENT = {
             "critical_failure": "The recording shows a forecast of 'light fluff', which turns out to be your own hair. Nobody understands you.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-XS", "happiness": "+S", "social": "+XS"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

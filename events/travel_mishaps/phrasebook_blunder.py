@@ -63,6 +63,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-XS"},
+            "money_lost": {"critical_failure": "-XS", "failure": "-XS"},
         },
         {
             "label": "Try your Flumpanian, just in case",

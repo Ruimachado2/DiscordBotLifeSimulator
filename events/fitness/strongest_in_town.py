@@ -53,6 +53,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-S"},
+            "money_gained": {"success": 2},
         },
         {
             "label": "Commentate on the tannoy",

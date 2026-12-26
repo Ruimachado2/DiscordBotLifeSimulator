@@ -60,7 +60,7 @@ EVENT = {
             "mild_success": "You relax, mostly. A small voice in the back of your head tuts every ten minutes.",
             "mild_failure": "You discover you have nothing to wear on Monday and your bedroom smells of regret.",
             "failure": "The mountain grows by a duvet and two towels. It now has its own gravity.",
-            "critical_failure": "The mountain falls over in the night and buries a sleeping cat. The cat is fine but furious and now won't talk to you.",
+            "critical_failure": "The mountain falls over in the night and buries a neighbour's cat that had wandered in for a nap. The cat is fine but furious and now won't talk to you.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},

@@ -114,7 +114,7 @@ EVENT = {
             ),
             "failure": (
                 "You practise for 14 hours straight. The entire street signs "
-                "a petition. Your cat moves out. Your rhythm is still, "
+                "a petition. The neighbour's cat moves away. Your rhythm is still, "
                 "objectively, terrible."
             ),
             "critical_failure": (
@@ -124,6 +124,7 @@ EVENT = {
             ),
             "checks": {"happiness": 1, "social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "money_gained": {"success": "+S", "critical_success": "+M"},
         },
         {
             "label": "Demand they take them back",

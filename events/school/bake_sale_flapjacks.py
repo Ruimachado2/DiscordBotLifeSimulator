@@ -81,6 +81,7 @@ EVENT = {
             "critical_failure": "A dog gets in and eats your whole stall. Everyone cheers for the dog.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
+            "money_gained": {"mild_success": "+XS", "success": "+XS", "critical_success": "+S"},
         },
     ],
 }

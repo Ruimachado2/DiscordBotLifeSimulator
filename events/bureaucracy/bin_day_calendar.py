@@ -39,6 +39,7 @@ EVENT = {
             "critical_failure": "A fine arrives for 'bin enthusiasm'. It is twenty pounds and has a smiley face.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "money": "-XS"},
+            "money_lost": {"critical_failure": -20},
         },
         {
             "label": "Phone the council helpline",

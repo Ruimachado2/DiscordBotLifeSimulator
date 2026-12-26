@@ -36,6 +36,8 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "money_lost": {"mild_success": "-S"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Sprint downhill ahead of it",

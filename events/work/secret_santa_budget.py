@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_secret_santa_budget",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Secret Santa Budget",
     "description": (
         "The office Secret Santa has a strict limit of five pounds. You have drawn Brenda from accounts, "

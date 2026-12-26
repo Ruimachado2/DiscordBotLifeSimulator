@@ -19,7 +19,7 @@ EVENT = {
             "critical_success": "You eat three sausages and compliment your auntie so warmly she cries. The flies leave in disgust.",
             "success": "The sausage is charcoal, but you manage. Auntie is proud of you.",
             "mild_success": "You eat it, slowly, while staring at a bluebottle the whole time. Your cousin notices but says nothing.",
-            "mild_failure": "Halfway through the sausage, your tongue flicks out and gets a fly. Only your gran saw.",
+            "mild_failure": "Halfway through the sausage, your tongue flicks out and gets a fly. Only one very old guest saw.",
             "failure": "You spit the sausage out and catch three flies on the way. Everyone saw.",
             "critical_failure": "You eat the sausage, then a fly, then a wasp, then the wasp's friends. You spend the evening in A&E with a very puffy face.",
             "checks": {"stress": -1},

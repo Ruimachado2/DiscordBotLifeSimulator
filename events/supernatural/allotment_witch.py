@@ -3,8 +3,9 @@
 EVENT = {
     "id": "super_allotment_witch",
     "stages": ["adult", "senior"],
+    "conditions": {"cast": {"witch": "unmet"}},
     "title": "The Witch on Plot 14",
-    "description": 'The woman on the next allotment grows pumpkins the size of cars and talks to her runner beans in Latin. She\'s definitely a witch.\n\nThis morning she leans over the fence: "Biggest marrow at the village show, dearie. You and me. Loser leaves the allotment for ever."',
+    "description": 'The woman on the next allotment grows pumpkins the size of cars and talks to her runner beans in Latin. She\'s definitely a witch, and her name is {witch}.\n\nThis morning she leans over the fence: "Biggest marrow at the village show, dearie. You and me. Loser leaves the allotment for ever."',
     "options": [
         {
             "label": "Accept the challenge",
@@ -31,6 +32,8 @@ EVENT = {
             "critical_failure": "Your marrow explodes on the judging table. The vicar is still finding bits of it at Christmas.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
+            "sets": {"cast": {"witch": "+1"}},
+            "failure_sets": {"cast": {"witch": "-1"}},
         },
         {
             "label": "Buy her magic fertiliser",
@@ -43,6 +46,8 @@ EVENT = {
             "critical_failure": "The marrow becomes sentient, wins the show on its own, and takes your plot.",
             "checks": {"money": 1},
             "effects": {"happiness": "+L", "stress": "-S", "money": "-S"},
+            "sets": {"cast": {"witch": "+1"}},
+            "failure_sets": {"cast": {"witch": "+0"}},
         },
         {
             "label": "Sabotage her marrow",
@@ -56,6 +61,8 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "sets": {"cast": {"witch": "-1"}},
+            "failure_sets": {"cast": {"witch": "-2"}},
         },
         {
             "label": "Become her apprentice",
@@ -75,6 +82,8 @@ EVENT = {
             "critical_failure": "You get the spell wrong and swap bodies with a scarecrow for a day. The crows are merciless.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+M", "happiness": "+M"},
+            "sets": {"cast": {"witch": "+2"}},
+            "failure_sets": {"cast": {"witch": "+0"}},
         },
     ],
 }

@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"happiness": "+L", "intelligence": "+S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Fell into the vat on a school trip to the cheese factory",
+            "money_lost": {"mild_failure": "-S"},
             "text_variants": [
                 {
                     "conditions": {

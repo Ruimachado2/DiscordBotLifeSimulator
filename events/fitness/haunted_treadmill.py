@@ -29,7 +29,7 @@ EVENT = {
         {
             "label": "Jump off and unplug it",
             "description": "Ghost or not, it has a plug.",
-            "critical_success": "You yank the plug and the treadmill sighs with relief. The ghost moves on. The leisure centre gives you a free year's membership.",
+            "critical_success": "You yank the plug and the treadmill sighs with relief. The ghost moves on. The leisure centre gives you a free session and a mug.",
             "success": "Unplugged. Silence. You take the stairs to the exit, just in case.",
             "mild_success": "It stops, but the display stays lit for an hour reading RUDE.",
             "mild_failure": "You trip leaping off and land on the rowing machine, which wasn't haunted until now.",

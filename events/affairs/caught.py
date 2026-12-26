@@ -40,6 +40,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-L", "stress": "+L"},
             "failure_sets": {"partner": "single"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Confess and beg",

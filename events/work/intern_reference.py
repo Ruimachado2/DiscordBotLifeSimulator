@@ -9,7 +9,7 @@ EVENT = {
         "adult",
     ],
     "conditions": {
-        "income": {"min": 1},
+        "flags": ["has_job"],
     },
     "once": True,
     "after": {

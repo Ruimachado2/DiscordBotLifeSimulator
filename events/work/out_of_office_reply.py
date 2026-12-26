@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_out_of_office_reply",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Out of Office Reply",
     "description": (
         "You set up your automatic out-of-office message before a long weekend, and wrote it in a hurry. "

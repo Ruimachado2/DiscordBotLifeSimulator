@@ -19,6 +19,7 @@ EVENT = {
             "checks": {"money": 1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "money": "-S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Appeal to the council",

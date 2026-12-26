@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_freshers_fair",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Freshers' Fair",
     "description": (
         "The freshers' fair is a sports hall full of stalls and desperate "

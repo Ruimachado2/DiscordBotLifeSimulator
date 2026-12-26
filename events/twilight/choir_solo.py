@@ -59,6 +59,12 @@ EVENT = {
             "mild_failure": "You cough once too often and the conductor calls the doctor.",
             "failure": "A choir member sees you singing in the garden that afternoon. Word gets round.",
             "critical_failure": "You are caught humming along to the radio. The conductor hands you a very large, very loud score.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "You are so convincing that the conductor sends you home with honey and lemon and a tin of soup. It's the best day in bed you've had.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "social": "-XS"},

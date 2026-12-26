@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Ask Norman for exam answers",
+            "conditions": {"flags": ["-has_job"]},
             "description": "He's dead. He must know everything.",
             "critical_success": "Norman knows every answer and the marking scheme. You ace the lot, and he haunts the examiner for a bonus mark.",
             "success": "Norman turns out to be a maths genius. Your homework has never been so tidy, or so full of footnotes about capital gains.",
@@ -45,7 +46,7 @@ EVENT = {
             "critical_success": "Norman's tips on saving are genuinely brilliant. He also tells you where he buried a biscuit tin full of old banknotes.",
             "success": "Norman is surprisingly sweet. He leaves you with sensible money advice and a warm, slightly dusty feeling.",
             "mild_success": "Your friends fall asleep. You stay up with Norman and learn the word 'amortisation', which you will never use.",
-            "mild_failure": "Norman talks until sunrise. Your friends go home, and Norman follows you to school.",
+            "mild_failure": "Norman talks until sunrise. Your friends go home, and Norman follows you to the bus stop.",
             "failure": "Norman won't leave. He's in your bedroom now, quietly filing your socks by colour and tutting.",
             "critical_failure": "Norman moves in permanently, sends your parents an itemised bill for the haunting and wins the argument.",
             "checks": {"social": 1, "stress": -1},
@@ -59,7 +60,7 @@ EVENT = {
             "description": "The traditional ending.",
             "critical_success": "The scream is so perfectly timed that your mates still talk about it at their weddings. Norman thought it was a lovely touch.",
             "success": "Everyone screams, everyone laughs, and the sleepover becomes legend. Norman wanders off to bother somebody else.",
-            "mild_success": "The screaming works, but your mum comes down to check. Norman stays for a cup of tea with her.",
+            "mild_success": "The screaming works, but someone's mum comes down to check. Norman stays for a cup of tea with her.",
             "mild_failure": "You knock a candle into the crisps. Nobody's hurt, but the room smells of roast chicken flavour for a month.",
             "failure": "You scream alone. The others had already left. Norman pats your shoulder with a cold hand.",
             "critical_failure": "Your scream sets off every car alarm on the street. The neighbours call the police, who meet Norman, who files a complaint.",

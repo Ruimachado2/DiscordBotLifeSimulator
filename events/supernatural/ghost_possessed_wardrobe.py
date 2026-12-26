@@ -42,6 +42,8 @@ EVENT = {
             "critical_failure": "Your pyjama bottoms catch in the lift doors and stay on the fourth floor. You don't. The wardrobe sends the lift a thank-you note.",
             "checks": {"stress": -1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"failure": "-XS"},
+            "money_gained": {"mild_failure": 1},
         },
         {
             "label": "Argue with the wardrobe",

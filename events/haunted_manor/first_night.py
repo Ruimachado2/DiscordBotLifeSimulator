@@ -61,7 +61,7 @@ EVENT = {
             "success": "The ghost, a butler called Spindle, is so startled he drops his tray. You both apologise. It's a start.",
             "mild_success": "Your torch flickers, but you hold your nerve long enough to learn his name: Spindle. He'll be back tomorrow. So will you.",
             "mild_failure": "The torch dies. Something says 'ahem' right in your ear. You run to the village in your pyjamas and never go back.",
-            "failure": "You scream louder than any ghost ever could and drive home without stopping. The manor can rot.",
+            "failure": "You scream louder than any ghost ever could and run all the way home without stopping. The manor can rot.",
             "critical_failure": "You leave through a closed window and spend the night in a hedge. Somebody else can have the moat.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},

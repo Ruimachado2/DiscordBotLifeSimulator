@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_infinite_meeting",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Meeting That Never Ends",
     "description": (
         "The 'quick sync' started at 9 a.m. It is now dark outside. Nobody has left. The "
@@ -49,6 +49,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"money": "+S", "stress": "-XS", "job_performance": "+S"},
+            "critical_success_sets": {"income": "+2"},
             "failure_effects": {"stress": "+M"},
             "text_variants": [
                 {

@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_laid_off",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "weight": 0.4,
     "title": "Replaced by a Goat",
     "description": (
@@ -54,7 +54,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-S"},
-            "sets": {"income": "+2"},
+            "sets": {"flags": ["has_job"], "income": "+2"},
             "failure_sets": {"income": 0},
             "text_variants": [
                 {
@@ -76,13 +76,13 @@ EVENT = {
             "success": "Your goat agency is a hit. Every company in town wants one. You're the boss now.",
             "mild_success": "The business works and pays well, but your goats eat the office furniture. A lot of your wages go on chairs.",
             "mild_failure": "Your goats get one booking, eat the client's hedge and the business folds. You lose money and gain a lot of goats.",
-            "failure": "Your goats unionise on day one and demand better hay.",
-            "critical_failure": "Your goats escape on launch day and eat every contract in the business park. You're sued by three companies and one very small goat.",
+            "failure": "Your goats unionise on day one, demand better hay and the business folds.",
+            "critical_failure": "Your goats escape on launch day and eat every contract in the business park. The business folds, and you're sued by three companies and one very small goat.",
             "checks": {"intelligence": 1, "money": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "stress": "+M"},
             "failure_effects": {"money": "-L"},
-            "sets": {"income": 15},
+            "sets": {"flags": ["has_job"], "income": 15},
             "failure_sets": {"income": 0},
         },
     ],

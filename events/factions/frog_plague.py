@@ -22,6 +22,7 @@ EVENT = {
             "failure_effects": {"stress": "+L"},
             "difficulty": "hard",
             "sets": {"rep": {"frogs": "+4"}},
+            "money_lost": {"mild_success": "-XS"},
             "text_variants": [
                 {
                     "conditions": {

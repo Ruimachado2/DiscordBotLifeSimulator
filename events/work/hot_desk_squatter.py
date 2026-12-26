@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_hot_desk_squatter",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Hot Desk Squatter",
     "description": (
         "The office now has hot desks, and everyone must book one each morning. Somebody has built a small nest of lamps, mugs and a framed picture of a lake on the best desk by the window.\n\n"

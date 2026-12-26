@@ -38,10 +38,14 @@ EVENT = {
             "label": "Ask the group chat",
             "text_variants": [
                 {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "Your message goes to the wrong chat. Your old landlord replies with a thumbs up and 'bin it'.",
+                },
+                {
                     "conditions": {"flags": ["best_friend"]},
                     "success": "{friend} replies first: a photo of a bin. You bin it, eat toast and feel looked after.",
                     "failure": "{friend} dares you, and tells the chat you called yourself 'brave'.",
-                }
+                },
             ],
             "description": "Democracy decides what's edible.",
             "critical_success": "Forty-two replies in ten minutes, all of them useful, and one friend turns up with a fresh yoghurt and a hug.",

@@ -24,8 +24,8 @@ EVENT = {
             "checks": {"stress": -1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+M", "happiness": "+M"},
-            "sets": {"income": 14},
-            "failure_sets": {"income": 6},
+            "sets": {"flags": ["has_job"], "income": 14},
+            "failure_sets": {"flags": ["has_job"], "income": 6},
         },
         {
             "label": "Late-night radio host",
@@ -50,8 +50,8 @@ EVENT = {
             ],
             "checks": {"social": 1},
             "effects": {"social": "+M", "money": "+S"},
-            "sets": {"income": 10},
-            "failure_sets": {"income": 8},
+            "sets": {"flags": ["has_job"], "income": 10},
+            "failure_sets": {"flags": ["has_job"], "income": 8},
         },
         {
             "label": "Night security guard",
@@ -65,8 +65,8 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "money": "+S"},
-            "sets": {"income": 8},
-            "failure_sets": {"income": 8},
+            "sets": {"flags": ["has_job"], "income": 8},
+            "failure_sets": {"flags": ["has_job"], "income": 8},
         },
         {
             "label": "Live off your centuries of savings",
@@ -80,6 +80,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+L", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "money_gained": {"failure": 3},
         },
     ],
 }

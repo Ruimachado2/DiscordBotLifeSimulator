@@ -54,6 +54,7 @@ EVENT = {
             "effects": {"money": "-XS", "happiness": "+S"},
             "critical_success_effects": {"money": 5000, "happiness": 25},
             "critical_failure_effects": {"stress": 25},
+            "money_gained": {"mild_success": "+S", "success": "+L"},
         },
         {
             "label": "Buy a scratchcard instead",
@@ -88,6 +89,7 @@ EVENT = {
             "effects": {"money": "-XS", "happiness": "+S"},
             "critical_success_effects": {"money": 1000},
             "critical_failure_effects": {"stress": 20, "social": -10},
+            "money_gained": {"mild_success": "+XS", "success": "+S"},
         },
         {
             "label": "Hand the found ticket to the stranger",

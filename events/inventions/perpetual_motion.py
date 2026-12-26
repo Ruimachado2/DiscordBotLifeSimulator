@@ -155,6 +155,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "critical_success_effects": {"stress": "=0"},
             "critical_failure_effects": {"happiness": -20},
+            "money_lost": {"failure": "-M"},
         },
     ],
 }

@@ -68,6 +68,7 @@ EVENT = {
             "failure_effects": {"health": "-M"},
             "sets": {"flags": ["-disaster_flood"]},
             "failure_sets": {"flags": ["spread_flood"]},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Embrace the lake life",
@@ -83,6 +84,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-disaster_flood"]},
             "failure_sets": {"flags": ["spread_flood"]},
+            "money_lost": {"mild_failure": "-XS", "critical_success": "-S"},
         },
         {
             "label": "Ask the frogs for help",

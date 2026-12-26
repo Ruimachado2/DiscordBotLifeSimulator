@@ -34,6 +34,7 @@ EVENT = {
             "critical_failure": "A caramel one bursts across your good shirt. It is the colour of a crime scene and just as hard to get out.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Share the box and make it a game",

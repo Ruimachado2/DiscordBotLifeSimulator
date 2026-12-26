@@ -28,6 +28,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"place": "home"},
             "failure_sets": {"place": "home"},
+            "money_lost": {"mild_failure": "-S"},
         },
         {
             "label": "Take the citizenship test",

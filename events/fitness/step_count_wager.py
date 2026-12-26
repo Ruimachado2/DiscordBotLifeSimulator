@@ -23,9 +23,11 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"fitness": "+M", "money": "+S", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
+            "money_lost": {"failure": -10, "mild_failure": -10},
         },
         {
-            "label": "Tie the pedometer to the dog",
+            "label": "Tie the pedometer to a neighbour's dog",
+            "key": "tie_the_pedometer_to_the_dog",
             "description": "A creative solution.",
             "critical_success": "The dog is delighted, you are delighted and the pedometer reads fifty thousand. Gavin has to concede, and the dog gets a sausage.",
             "success": "The dog does a fantastic job and the number is huge. Gavin says it is cheating, but he pays.",

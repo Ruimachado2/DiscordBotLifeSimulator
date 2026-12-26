@@ -54,9 +54,10 @@ EVENT = {
             "failure": "You set off every alarm in the shop. Everyone stares at you while you pay.",
             "critical_failure": "The machine sparks, the lights go out and a small fire starts in the crisps aisle. You pay for the crisps.",
             "checks": {"intelligence": 1},
-            "money_lost": {"critical_failure": "-XS"},
+            "money_lost": {"critical_failure": "-XS", "failure": "-S"},
             "effects": {"intelligence": "+S", "social": "+S"},
             "failure_effects": {"stress": "+M"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Leave your shopping and walk away",
@@ -70,6 +71,8 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-XS", "happiness": "-S"},
+            "money_lost": {"critical_failure": "-XS", "success": "-XS"},
+            "money_gained": {"critical_success": 20},
         },
     ],
 }

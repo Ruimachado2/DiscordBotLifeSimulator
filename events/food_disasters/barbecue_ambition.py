@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Flipped one burger too close to the sun",
+            "money_lost": {"mild_failure": "-M"},
         },
         {
             "label": "Keep it on low",
@@ -38,6 +39,7 @@ EVENT = {
             "critical_failure": "The barbecue sulks so hard it rusts on the spot. Your guests leave early to get chips.",
             "checks": {"stress": -1},
             "effects": {"social": "+M", "stress": "-S"},
+            "money_lost": {"critical_failure": "-S"},
             "text_variants": [
                 {
                     "conditions": {"flags": ["toaster_grudge"]},

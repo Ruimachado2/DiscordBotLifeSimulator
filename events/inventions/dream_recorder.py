@@ -29,6 +29,10 @@ EVENT = {
             "label": "Watch it alone first",
             "text_variants": [
                 {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "It's the one where you go to the shops with no trousers. You relive it, in colour.",
+                },
+                {
                     "conditions": {
                         "flags": [
                             "war_peace",
@@ -85,6 +89,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+L"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["mood_inspired"]},
+            "money_gained": {"success": "+M"},
         },
     ],
 }

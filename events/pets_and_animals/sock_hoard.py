@@ -11,6 +11,10 @@ EVENT = {
             "label": "Reclaim your socks",
             "text_variants": [
                 {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "{pet} takes this as a declaration of war and hides every sock you own. You wear sandals to the shops.",
+                },
+                {
                     "conditions": {
                         "happened": [
                             {

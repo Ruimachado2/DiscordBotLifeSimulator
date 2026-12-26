@@ -62,6 +62,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+            "money_gained": {"mild_success": "+XS", "critical_success": "+S"},
         },
         {
             "label": "Go home without the milk",

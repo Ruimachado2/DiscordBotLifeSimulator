@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_motivational_poster",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Motivational Poster",
     "description": (
         "Head office has sent a poster to every desk. It shows a lighthouse in a storm, with the "

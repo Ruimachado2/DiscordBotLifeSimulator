@@ -50,6 +50,7 @@ EVENT = {
             ],
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_gained": {"success": "+S"},
         },
         {
             "label": "Swap cards with your neighbour",
@@ -77,6 +78,7 @@ EVENT = {
             ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
+            "money_gained": {"success": "+S", "critical_success": "+S"},
         },
         {
             "label": "Go and get tea instead",
@@ -98,6 +100,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S", "money": "-XS"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

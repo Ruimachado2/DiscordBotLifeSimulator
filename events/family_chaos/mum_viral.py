@@ -39,6 +39,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "money_gained": {"critical_success": "+XL"},
         },
         {
             "label": "Become Mum's manager",

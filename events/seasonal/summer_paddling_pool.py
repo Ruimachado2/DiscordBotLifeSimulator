@@ -34,6 +34,7 @@ EVENT = {
             "critical_failure": "The pump punctures the pool. Neighbours look on in silence while it exhales across the lawn.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-XS"},
+            "money_lost": {"critical_failure": "-XS"},
             "text_variants": [
                 {
                     "conditions": {"cast": {"neighbour": "met"}},

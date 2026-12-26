@@ -27,6 +27,7 @@ EVENT = {
             "effects": {"happiness": "+M", "money": "+S"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
             "critical_success_effects": {"money": "+XXL"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Become the hunt's referee",
@@ -72,6 +73,7 @@ EVENT = {
             "critical_failure": "A goose decides your bench is its bench. The goose is right. You lose the bench, your sandwich and your hat.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

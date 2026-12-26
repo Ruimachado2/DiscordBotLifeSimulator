@@ -64,7 +64,7 @@ EVENT = {
             "description": "Close the curtain. Breathe quietly.",
             "critical_success": "She waits ten minutes, shrugs and leaves. The bins score ten out of ten, because nobody was there to complain.",
             "success": "She knocks twice, sighs and leaves a card saying 'No Fault Found'. You celebrate quietly with a yoghurt.",
-            "mild_success": "She leaves without incident, but your cat in the window waves at her and she gives you a knowing look.",
+            "mild_success": "She leaves without incident, but a passing cat on your windowsill waves at her and she gives you a knowing look.",
             "mild_failure": "She spots your feet under the curtain. She knocks politely until you let her in, and she is not hurried.",
             "failure": "She takes the pizza box from the bin, writes your name on it and slides it through the letterbox with a note.",
             "critical_failure": "You are standing behind the curtain when it falls off the rail. She applauds slowly and gives you a zero for effort.",

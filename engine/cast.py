@@ -18,6 +18,7 @@ from .data.cast import (
     CAST,
     EX_FLAGS,
     EX_STARTING_OPINION,
+    FROGGED,
     GONE,
     MET,
     NOT_MET,
@@ -122,7 +123,8 @@ def cast_problems(rule: Any) -> list[str]:
 def apply_cast_changes(changes: dict[str, Any]) -> list[tuple[str, int | None, int | None]]:
     """
     Change how the cast feels: {"rival": "+1"} (meets them first if
-    needed), {"rival": "gone"}, or {"rival": "friend"} (they leave the
+    needed), {"rival": "gone"}, {"rival": "frog"} (gone, as a frog),
+    or {"rival": "friend"} (they leave the
     cast and become the best friend, with the best_friend flag). Returns (role, opinion before, opinion
     after), None meaning not met yet (before) or gone (after).
     """
@@ -133,13 +135,14 @@ def apply_cast_changes(changes: dict[str, Any]) -> list[tuple[str, int | None, i
     for role, change in changes.items():
         person = cast.get(role)
 
-        if person is None or person["met"] == GONE:
+        if person is None or person["met"] in (GONE, FROGGED):
             continue
 
         old = person["opinion"] if person["met"] == MET else None
 
-        if change in ("gone", "friend"):
-            database.save_person(role, person["name"], person["opinion"], GONE)
+        if change in ("gone", "friend", "frog"):
+            state = FROGGED if change == "frog" else GONE
+            database.save_person(role, person["name"], person["opinion"], state)
             happened.append((role, old, None))
 
             # They become the best friend (the card also gives the
@@ -194,6 +197,9 @@ def cast_change_text(role: str, old: int | None, new: int | None) -> str:
     who = f"{info['emoji']} {person['name']} ({info['title']})"
 
     if new is None:
+        if person.get("met") == FROGGED:
+            return f"{who} is now a frog"
+
         friend = json.loads(database.get_character()["cast_names"] or "{}").get("friend")
 
         if friend == person["name"]:

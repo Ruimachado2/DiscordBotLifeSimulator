@@ -43,6 +43,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-L", "happiness": "-S"},
             "deadly": "Morris danced too close to the flaming swords",
+            "money_lost": {"failure": "-XS"},
         },
         {
             "label": "Cheer from the front row",

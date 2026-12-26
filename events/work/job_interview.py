@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"intelligence": 1, "academics": 1, "stress": -1},
             "effects": {"intelligence": "+XS", "stress": "+S"},
             "failure_effects": {"happiness": "-S"},
-            "sets": {"income": 10},
+            "sets": {"flags": ["has_job"], "income": 10},
             "text_variants": [
                 {
                     "conditions": {
@@ -60,7 +60,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
             "failure_effects": {"happiness": "-S", "social": "-XS"},
-            "sets": {"income": 9},
+            "sets": {"flags": ["has_job"], "income": 9},
         },
         {
             "label": "Exaggerate your CV",
@@ -74,7 +74,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+XS", "stress": "+M"},
             "failure_effects": {"social": "-M"},
-            "sets": {"income": 12},
+            "sets": {"flags": ["has_job"], "income": 12},
             "text_variants": [
                 {
                     "conditions": {
@@ -101,7 +101,7 @@ EVENT = {
             "checks": {"intelligence": 1, "academics": 1, "social": 1},
             "effects": {"happiness": "+S", "stress": "+S"},
             "failure_effects": {"happiness": "-M"},
-            "sets": {"income": 14},
+            "sets": {"flags": ["has_job"], "income": 14},
         },
         {
             "label": "Juggle while you answer",
@@ -116,7 +116,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
-            "sets": {"income": 11},
+            "sets": {"flags": ["has_job"], "income": 11},
         },
     ],
 }

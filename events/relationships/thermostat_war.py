@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Storm out dramatically",
@@ -46,7 +47,7 @@ EVENT = {
             "success": "You walk around the block, cool down (literally) and come home with chips. All is forgiven.",
             "mild_success": "You calm down and come back with chips. All is forgiven, but you forgot the vinegar, and that is now a small new war.",
             "mild_failure": "You come back an hour later and they've packed your things very neatly. It's over, but at least everything is folded.",
-            "failure": "You storm out so dramatically that they change the locks. It's over.",
+            "failure": "You storm out so dramatically that they put your slippers on the doorstep. It's over.",
             "critical_failure": "You slam the door so hard the thermostat falls off the wall. {partner} keeps it, the padlock and the good duvet. It's over.",
             "text_variants": [
                 {
@@ -61,6 +62,7 @@ EVENT = {
             "effects": {"stress": "-L"},
             "failure_effects": {"happiness": "-L", "stress": "+M"},
             "failure_sets": {"partner": "single"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Apologise with interpretive dance",

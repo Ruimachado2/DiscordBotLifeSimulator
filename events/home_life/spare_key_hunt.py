@@ -50,6 +50,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": "-S"},
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},

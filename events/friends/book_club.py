@@ -58,6 +58,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+M"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Bring very strong homemade wine",

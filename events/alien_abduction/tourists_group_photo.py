@@ -75,6 +75,7 @@ EVENT = {
             "critical_failure": "They decide you're an exhibit and put a little plaque by you. It says 'Human, resting'. It's some time before anyone lets you leave.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},
+            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

@@ -58,6 +58,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Stay in until it thaws",
@@ -70,6 +71,7 @@ EVENT = {
             "critical_failure": "The icicle falls at teatime and takes the porch with it.",
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
+            "money_lost": {"critical_failure": "-L"},
         },
         {
             "label": "Melt it with the forever-warm pebble",

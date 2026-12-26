@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Sell umbrellas",

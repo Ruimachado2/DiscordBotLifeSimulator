@@ -53,10 +53,14 @@ EVENT = {
             "label": "Add a ludicrous tab",
             "text_variants": [
                 {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "Your tab accidentally gets sent to everyone's parents through the shared link. It includes a suggestion about karaoke.",
+                },
+                {
                     "conditions": {"happened": [{"event": "friend_left_turn_van"}]},
                     "success": "Your tab is called 'Routes Using Only Left Turns'. Anyone who was in that van cries laughing, and half of it ends up in the plan.",
                     "failure": "Your tab proposes the van. It is deleted with a single word: 'Never.'",
-                }
+                },
             ],
             "description": "Bring the fun.",
             "critical_success": "Your 'Activities' tab includes a crocodile-wrestling day. Everyone votes for it, and you are legends.",
@@ -65,6 +69,7 @@ EVENT = {
             "mild_failure": "Nobody notices the tab for three days. Then somebody asks if it is a virus.",
             "failure": "The organiser deletes your tab with a comment: 'Please be serious.' You are not serious.",
             "critical_failure": "Your tab accidentally gets sent to everyone's boss through the shared link. It includes a suggestion about karaoke.",
+            "performance_lost": {"critical_failure": "-M"},
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
         },

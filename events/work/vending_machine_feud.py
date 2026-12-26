@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_vending_machine_feud",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Vending Machine Took Your Coin",
     "description": (
         "The vending machine on the third floor ate your 40p. Again. The crisps are dangling "
@@ -34,7 +34,7 @@ EVENT = {
             "failure": "The machine accepts your offering, then demands more. You're now paying it a weekly tribute.",
             "critical_failure": "The machine adopts you as its servant. You're made to restock it every Friday and polish its buttons.",
             "checks": {"social": 1, "happiness": 1},
-            "money_lost": {"failure": "-XS"},
+            "money_lost": {"failure": "-XS", "mild_failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "-M"},
             "sets": {"rep": {"appliances": "+1"}},
             "text_variants": [
@@ -64,6 +64,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "money_gained": {"success": "+XS"},
         },
         {
             "label": "Shake it until it pays up",

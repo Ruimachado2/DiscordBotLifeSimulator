@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-L"},
             "sets": {"personality": {"daring": "+1"}},
+            "money_lost": {"mild_failure": "-S"},
             "text_variants": [
                 {
                     "conditions": {

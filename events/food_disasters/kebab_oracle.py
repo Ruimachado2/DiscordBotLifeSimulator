@@ -84,7 +84,8 @@ EVENT = {
             "critical_failure": "He gives you the job, then you realise you're stuck in the van until someone else asks. Nobody asks for weeks.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "intelligence": "+S", "stress": "+S"},
-            "sets": {"income": "+2"},
+            "sets": {"flags": ["has_job"], "income": "+2"},
+            "critical_failure_sets": {"flags": ["has_job"], "income": "+2"},
         },
         {
             "label": "Ask it about your future with {partner}",

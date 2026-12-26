@@ -60,6 +60,7 @@ EVENT = {
             "critical_failure": "The groomer refuses the job at the door, and you go home with a very smelly pet and a very small refund.",
             "checks": {"money": 1},
             "effects": {"money": "-S", "stress": "-M", "happiness": "+S"},
+            "money_gained": {"critical_failure": "+XS"},
         },
         {
             "label": "Open all the windows and wait",

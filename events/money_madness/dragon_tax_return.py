@@ -84,6 +84,7 @@ EVENT = {
             "effects": {"money": "+L", "happiness": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Toasted by a dragon over a disputed expense claim",
+            "money_lost": {"failure": "-M", "mild_failure": "-S"},
         },
         {
             "label": "Offer her the golden idol",

@@ -4,6 +4,8 @@ EVENT = {
     "id": "activity_night_out",
     # An activity: never the day's event, its options are picked with /activity.
     "activity": True,
+    # Drinks, clubs and hangovers: grown-ups only.
+    "min_age": 18,
     "title": "A Night Out",
     "description": "Your friends have sent forty messages and a lot of party emojis.",
     "options": [
@@ -21,6 +23,7 @@ EVENT = {
             "effects": {"money": "-S", "social": "+M", "happiness": "+S", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
             "failure_followup": {"event": "night_out_morning_after", "in_days": 1},
+            "money_lost": {"failure": "-M"},
         },
         {
             "label": "Quiet drinks with friends",

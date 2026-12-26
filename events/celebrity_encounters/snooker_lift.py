@@ -34,6 +34,12 @@ EVENT = {
             "mild_failure": "It turns out to be a sausage roll from last Tuesday. You're quiet for some time.",
             "failure": "Dennis explains the roll is a good-luck charm and you've eaten it. He is polite, which is worse.",
             "critical_failure": "The sausage roll disagrees with you completely. The lift is a poor place for it.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "success": "He gives you half. It is warm and oddly good. You swap stories about your worst days.",
+                }
+            ],
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"health": "-S"},

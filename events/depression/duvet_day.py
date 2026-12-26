@@ -48,7 +48,7 @@ EVENT = {
             "mild_failure": "Your manager asks for 'a quick call' about it. The day off is mostly spent dreading Monday.",
             "failure": "The call goes badly and you spend the day worrying about your job.",
             "critical_failure": "You call in sick, then bump into your boss at the corner shop in your pyjamas, holding three family-size bags of crisps.",
-            "conditions": {"income": {"min": 1}},
+            "conditions": {"flags": ["has_job"]},
             "checks": {"social": 1},
             "effects": {"stress": "-M", "money": "-XS"},
         },

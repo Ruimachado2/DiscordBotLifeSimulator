@@ -53,7 +53,7 @@ EVENT = {
             "description": "It'll blow over. It has to.",
             "critical_success": "You spend a week in a cottage with no signal. When you come back, the internet has moved on and you've learned to bake.",
             "success": "Away from the phone, the meme fades. By the time you check, it's yesterday's news.",
-            "mild_success": "It mostly blows over. Your nan still sends it to you once a day.",
+            "mild_success": "It mostly blows over. A distant cousin still sends it to you once a day.",
             "mild_failure": "You last a day. Then you check, and there's a remix.",
             "failure": "Your absence starts a 'where is the meme?' trend, which is worse than the meme.",
             "critical_failure": "A hiker finds your cottage and films you. The meme returns, stronger, with a new verse.",

@@ -13,12 +13,12 @@ EVENT = {
         {
             "label": "Unbox it live",
             "description": "Whatever's in there, the audience deserves to see it.",
-            "critical_success": "Inside is a tiny, polite dragon who waves at the camera. Twenty million views. The dragon gets a sponsorship deal and pays your rent.",
+            "critical_success": "Inside is a tiny, polite dragon who waves at the camera. Twenty million views. The dragon gets a sponsorship deal and insists on splitting it with you.",
             "success": "It's a box of singing teaspoons. Bizarre, delightful, enormously viral.",
             "mild_success": "It's a box of very angry glitter. Decent views, and glitter in your life forever.",
             "mild_failure": "It's a smaller box. Inside that is a smaller box. You're on box nine when your viewers leave.",
             "failure": "It's a wasps' nest. A big one. A very, very awake one. The stream ends in screaming.",
-            "critical_failure": "The box contained bees, and the bees had an agenda. They now own your flat. The stream is still running. They've learnt to use it.",
+            "critical_failure": "The box contained bees, and the bees had an agenda. They now own your home. The stream is still running. They've learnt to use it.",
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "money": "+S", "happiness": "+M"},
@@ -69,6 +69,7 @@ EVENT = {
             "critical_failure": "The box hums along to the background music of your video. Then it applauds. You leave the country briefly.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "money_gained": {"critical_success": "+M"},
         },
     ],
 }

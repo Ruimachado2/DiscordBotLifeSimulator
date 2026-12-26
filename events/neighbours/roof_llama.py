@@ -66,6 +66,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"money": "-M"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Charge the neighbour rent for the llama",

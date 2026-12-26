@@ -42,6 +42,7 @@ EVENT = {
             "sets": {"gloom": "-3"},
             "failure_sets": {"gloom": "+1"},
             "failure_effects": {"happiness": "-XS"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Ask someone to keep you company",

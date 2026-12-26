@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_double_booked_room",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Double-Booked Meeting Room",
     "description": (
         "You open the door to Meeting Room Three, which you booked six weeks ago. A team in matching fleeces "

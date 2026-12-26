@@ -40,6 +40,12 @@ EVENT = {
             "critical_failure": "You are banned from the shop, which is a bit extreme over a toaster.",
             "checks": {"social": 1, "stress": 1},
             "effects": {"stress": "+S", "social": "-S"},
+            "money_gained": {
+                "mild_failure": 6,
+                "mild_success": 6,
+                "success": 6,
+                "critical_success": 6,
+            },
         },
         {
             "label": "Return it and buy it cheaper",

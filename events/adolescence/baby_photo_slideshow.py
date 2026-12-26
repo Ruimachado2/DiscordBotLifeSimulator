@@ -3,6 +3,7 @@
 EVENT = {
     "id": "rebel_baby_photo_slideshow",
     "stages": ["teen"],
+    "conditions": {"living": "parents"},
     "title": "The Baby Photo Slideshow",
     "description": (
         "Your dad has found the old projector and is setting it up in the "

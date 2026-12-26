@@ -3,6 +3,7 @@
 EVENT = {
     "id": "rebel_phase",
     "stages": ["teen"],
+    "conditions": {"living": "parents"},
     "title": "The Rebel Phase",
     "description": (
         "Your parents just set a 10 p.m. curfew. Everyone else gets to "
@@ -22,6 +23,7 @@ EVENT = {
             "critical_failure": "You get stuck halfway through your bedroom window. Your parents find you there at 7 a.m. and take photos before helping.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "happiness": "+M", "stress": "+S"},
+            "money_lost": {"mild_success": "-XS"},
         },
         {
             "label": "Argue for more freedom",

@@ -52,6 +52,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Leave the unicycle at home",

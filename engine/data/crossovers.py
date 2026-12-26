@@ -73,6 +73,13 @@ CROSSOVERS: dict[str, Crossover] = {
         "bonus": 2,
         "weights": {"internet_fame": 2},
     },
+    # The miniature form meets the cast: Gerald is exactly the right size.
+    "miniature_hamster": {
+        "name": "🐹 Gerald gives you a ride",
+        "when": {"form": "miniature", "cast": {"hamster": {"min": 1}}},
+        "categories": ["miniature", "thimbledown"],
+        "bonus": 2,
+    },
     "vampire_photosynthesis": {
         "name": "🧛🌿 A vampire who needs sunshine",
         "when": {"form": "vampire", "flags": ["mut_photosynthesis"]},
@@ -116,6 +123,13 @@ CROSSOVERS: dict[str, Crossover] = {
         "categories": ["relationships", "affairs"],
         "bonus": 1,
         "weights": {"affairs": 1.5},
+    },
+    # The stolen powers (data/witch.py) meet the rest of the cast.
+    "feared_witch": {
+        "name": "🐸 {rival} has heard about the frogs",
+        "when": {"flags": ["witch_powers"], "cast": {"rival": "met"}},
+        "featuring": "rival",
+        "bonus": 2,
     },
     "frog_friends": {
         "name": "🐸 The pond has your back",

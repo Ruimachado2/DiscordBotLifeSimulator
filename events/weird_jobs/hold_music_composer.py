@@ -59,6 +59,7 @@ EVENT = {
             "critical_failure": "You hire a pan-pipe player who misreads the brief and brings a full band. The bill is enormous.",
             "checks": {"social": 1},
             "effects": {"money": "-S", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Hide a secret message in the melody",

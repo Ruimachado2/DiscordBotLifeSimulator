@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_bathtub_regatta",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Charity Bathtub Regatta",
     "description": (
         "It's charity week, and the big event is the bathtub regatta: teams "
@@ -73,6 +74,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
             "text_variants": [
                 {
                     "conditions": {

@@ -20,16 +20,20 @@ EVENT = {
             "mild_failure": "You try a dramatic turn and trip over a kerb. It is, annoyingly, also in the next episode.",
             "failure": "You try a slow-motion walk and a bus honks at you. The honk is added to the theme.",
             "critical_failure": "You do a dramatic leap over a puddle and land in it. Episode three is a smash hit.",
-            "checks": {"social": 1, "fitness": 1},
-            "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
             "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "You become the unofficial star of your own street. A real composer writes you a proper theme and the neighbours line up to see you leave the house.",
+                },
                 {
                     "conditions": {"happened": [{"event": "fame_bus_stop_poet"}]},
                     "success": "The Bus Stop Poet now has a soundtrack. You recite a line in slow motion, sunglasses on, and the whole queue applauds.",
                     "failure": "You try a slow-motion rhyme. The number 14 honks, turns up on time and ruins the poem and the walk.",
                 },
             ],
+            "checks": {"social": 1, "fitness": 1},
+            "effects": {"happiness": "+L", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Find the composer",

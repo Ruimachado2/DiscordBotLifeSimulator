@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_library_seat_coats",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Library Seat Coats",
     "description": (
         "It is exam week and the library is full. Every good desk has a coat on the chair and nobody sitting at it. One coat has been there since Tuesday. It has started to look like it lives there.\n\n"
@@ -32,6 +33,7 @@ EVENT = {
             "critical_failure": "Your coat is declared abandoned and is auctioned at the library's summer fair for forty pence.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
             "text_variants": [
                 {
                     "conditions": {

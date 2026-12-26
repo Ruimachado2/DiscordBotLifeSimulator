@@ -49,6 +49,7 @@ EVENT = {
             "checks": {"stress": -1, "intelligence": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Report it to the council",

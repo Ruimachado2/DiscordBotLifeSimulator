@@ -45,7 +45,7 @@ EVENT = {
             "label": "Film it",
             "description": "This is content.",
             "critical_success": "Your video goes round the internet. {pet} is briefly famous, and you get messages from strangers all week.",
-            "success": "The video is excellent and gets a lot of likes from your friends and one from your mum.",
+            "success": "The video is excellent and gets a lot of likes from your friends and one from your dentist.",
             "mild_success": "The video is mostly of the carpet but there is a good three seconds.",
             "mild_failure": "You film the whole thing sideways. {pet} looks like a streak of lightning.",
             "failure": "You forgot to press record. {pet} does it again, but it is not the same.",

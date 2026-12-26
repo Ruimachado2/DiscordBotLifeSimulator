@@ -73,6 +73,7 @@ EVENT = {
             "critical_failure": "You find another fiver in the coat tomorrow, then another, each from a stranger date. By Friday you are very nervous in the lift.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},
+            "money_gained": {"critical_failure": "+S", "critical_success": 10},
         },
     ],
 }

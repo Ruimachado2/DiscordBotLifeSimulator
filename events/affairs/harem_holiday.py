@@ -63,23 +63,24 @@ EVENT = {
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
         },
         {
-            "label": "Say work won't let you go",
+            "label": "Say you can't get away",
+            "key": "say_work_won_t_let_you_go",
+            "description": "Blame a busy week. Nobody can argue with a busy week.",
             "text_variants": [
                 {
-                    "conditions": {"income": {"max": 0}},
-                    "success": "You haven't got any work. They're all too polite to mention it. A peaceful summer at home.",
-                    "mild_failure": "Somebody asks what work, exactly. You say 'mainly admin' and the group chat discusses it until September.",
-                    "failure": "{lover} points out in the group chat that you haven't got a job. It is a long August.",
-                    "critical_failure": "{lover} turns up to 'surprise' you at the job you don't have, and waits at a stranger's reception desk all afternoon. Everyone hears about it.",
-                }
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "All of them turn up at your door to 'surprise' you. At the same time. The whole street asks for an explanation. You are mortified.",
+                    "failure": "{lover} turns up at your door to 'surprise' you and finds you in the middle of packing for someone else.",
+                    "mild_failure": "{lover} rings your mum to check. Awkward.",
+                },
             ],
-            "description": "Blame the boss. Everyone hates the boss.",
             "critical_success": "Everyone believes you, and they all send you care packages. You have a lovely, quiet August.",
             "success": "They grumble, but they believe you. A peaceful summer at home.",
             "mild_success": "They believe you, but {lover} keeps sending pictures from the beach. Pointedly.",
             "mild_failure": "{lover} rings your boss to check. Awkward.",
             "failure": "{lover} turns up at your work to 'surprise' you and finds it closed for the summer.",
             "critical_failure": "All of them turn up at your work to 'surprise' you. At the same time. Your boss asks for an explanation. You are mortified.",
+            "performance_lost": {"critical_failure": "-M", "failure": "-S", "mild_failure": "-XS"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
@@ -93,6 +94,12 @@ EVENT = {
             "mild_failure": "It rains. Everyone stands in the pool anyway, damp and quiet.",
             "failure": "The pool bursts. Everyone goes home wet and grumpy.",
             "critical_failure": "The pool bursts, floods the neighbour's garden, and the neighbour is your boss.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "The pool bursts and floods the neighbour's garden, and the neighbour is the sort who keeps receipts.",
+                }
+            ],
             "difficulty": "easy",
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+S", "stress": "-XS"},

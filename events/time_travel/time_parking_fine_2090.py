@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "weight": 0.6,
     "title": "A Fine From 2090",
-    "description": "A parking ticket is tucked under your wiper. It is dated 14 March 2090, signed by a warden called Trevor-9 and states you were parked 'in the wrong century'.\n\nYou don't own a car. You are standing at a bus stop. The ticket is somehow already crumpled.",
+    "description": "A parking ticket is tucked into your coat pocket. It is dated 14 March 2090, signed by a warden called Trevor-9 and states you were parked 'in the wrong century'.\n\nYou haven't parked anything all day. You are standing at a bus stop. The ticket is somehow already crumpled.",
     "options": [
         {
             "label": "Pay it",
@@ -18,6 +18,7 @@ EVENT = {
             "critical_failure": "You pay and are charged compound interest for the next seventy years. You can feel it.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "stress": "-S"},
+            "money_gained": {"mild_failure": "+XS", "critical_success": "+M"},
         },
         {
             "label": "Appeal it",

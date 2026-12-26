@@ -21,6 +21,12 @@ EVENT = {
             "mild_failure": "The calendar crashes and double-books everyone. {lover} leaves the group chat, and your life.",
             "failure": "Nobody likes their colour. {lover} decides it isn't worth it and ends things.",
             "critical_failure": "You share the wrong calendar: your work one. Everyone sees 'dentist' written seven times. {lover} leaves in disgust. You are mortified.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You share the wrong calendar: your private one. Everyone sees 'dentist' written seven times. {lover} leaves in disgust. You are mortified.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-M"},

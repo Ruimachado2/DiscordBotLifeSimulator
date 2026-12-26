@@ -21,10 +21,11 @@ EVENT = {
             "mild_success": "It cleans one rug beautifully and then politely refuses to do any more without a deposit.",
             "mild_failure": "It sucks up a sock, two coins and the afternoon. You still can't find the sock.",
             "failure": "The Hoovermatic eats the carpet fringe and sulks in the corner. The alien blames your carpet.",
-            "critical_failure": "It sucks up Thursday after all. You lose a whole day and the rent is somehow still due.",
+            "critical_failure": "It sucks up Thursday after all. You lose a whole day and the bills are somehow still due.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"mild_failure": -1},
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_alien_loyalty_card"]},

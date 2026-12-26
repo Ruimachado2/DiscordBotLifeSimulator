@@ -78,6 +78,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"happiness": "-S", "social": "-S"},
             "sets": {"partner": "dating"},
+            "money_gained": {"mild_failure": "+S"},
         },
     ],
 }

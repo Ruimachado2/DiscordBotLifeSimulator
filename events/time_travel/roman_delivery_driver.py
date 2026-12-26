@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The parcel is a full set of Latin homework addressed to someone else and marked 'urgent'. You get the blame.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "+XS", "social": "+S"},
+            "money_lost": {"critical_success": "-XS"},
         },
         {
             "label": "Offer him tea and directions",
@@ -47,6 +48,7 @@ EVENT = {
             "critical_failure": "He argues the point in Latin for an hour. It is, honestly, quite persuasive.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-XS", "happiness": "-XS"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Ask him about Rome",

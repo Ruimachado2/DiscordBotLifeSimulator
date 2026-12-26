@@ -46,7 +46,7 @@ EVENT = {
             "critical_success": "The family loves it. Grandma reveals she's kept Peg's rolling pin all along. A new family tradition is born.",
             "success": "Everyone's delighted. Your uncle orders T-shirts saying 'PIE THIEF AND PROUD'.",
             "mild_success": "Most of the family thinks it's funny. Aunt Sheila says she 'always knew'.",
-            "mild_failure": "Your gran is mortified and stops making pies 'until this blows over'.",
+            "mild_failure": "Your auntie, who makes the pies, is mortified and stops making them 'until this blows over'.",
             "failure": "The family argues all afternoon about whose side Peg came from. Nobody gets any pudding.",
             "critical_failure": "It turns out the other side of the family descends from the baker Peg robbed. Christmas is cancelled.",
             "checks": {"social": 1},

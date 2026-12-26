@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_quiz_final",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Pub Quiz Final",
     "description": (
         "Your team, The Quizzly Bears, has reached the final of the student "

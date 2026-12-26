@@ -45,6 +45,7 @@ EVENT = {
             "critical_failure": "You press the wrong button and launch your own kitchen table. It lands in the town square. The rocket stays exactly where it was.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+M"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Sell tickets to the launch",

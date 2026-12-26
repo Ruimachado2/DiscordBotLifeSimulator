@@ -58,6 +58,12 @@ EVENT = {
             "mild_failure": "You feel virtuous at 4:30 and dreadful by noon. {pet} naps all afternoon without a care.",
             "failure": "You are so tired by afternoon you put the milk in the cupboard and the kettle in the fridge.",
             "critical_failure": "You fall asleep in the middle of the day on a bench. {pet} stays on guard and then tells every passing dog.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_success": "You see a sunrise, enjoy a quiet hour and nod off on the sofa by lunchtime.",
+                }
+            ],
             "checks": {"health": 1, "fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+S", "stress": "+XS"},
         },

@@ -61,7 +61,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "text_variants": [
                 {
-                    "conditions": {"income": {"max": 0}},
+                    "conditions": {"flags": ["-has_job"]},
                     "success": "The woman at the newsagent is thrilled to know a real character. You sign a few pages on the counter.",
                 },
             ],

@@ -8,8 +8,8 @@ EVENT = {
     "description": (
         "A letter arrives: 'Reminder: annual check-up and worming tablet, "
         "Tuesday 10am.' It's from the vet. It's addressed to you.\n\n"
-        "Your mum swears she has no idea how that happened. She is not "
-        "making eye contact."
+        "Your mum, when rung, swears she has no idea how that happened. She "
+        "sounds very shifty."
     ),
     "options": [
         {
@@ -22,6 +22,10 @@ EVENT = {
             "failure": "The vet takes your temperature in the traditional way. You will never speak of it.",
             "critical_failure": "You leave in a cone of shame. You have to wear it for a week, including at work.",
             "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You leave in a cone of shame. You have to wear it for a week, including to your cousin's wedding.",
+                },
                 {
                     "conditions": {
                         "happened": [
@@ -56,16 +60,17 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S"},
             "failure_effects": {"money": "-XS", "stress": "+S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Have a stern word with mum",
             "description": "This is not acceptable, mother.",
-            "critical_success": "Mum apologises, makes your favourite dinner and agrees to stop buying squeaky toys. You hug it out.",
+            "critical_success": "Mum apologises, invites you round for your favourite dinner and agrees to stop buying squeaky toys. You hug it out.",
             "success": "Mum admits she was worried about you. You talk properly for the first time in months.",
             "mild_success": "She apologises, then asks if you'd like a walk later. You say no. You want to say yes.",
             "mild_failure": "She points out you chewed her slippers last week. It's hard to argue with that.",
-            "failure": "The argument ends with mum spraying you with the plant mister. It works, sadly.",
-            "critical_failure": "Mum has you microchipped while you nap. You only find out when the scanner at the library beeps.",
+            "failure": "You go round to have it out, and mum sprays you with the plant mister. It works, sadly.",
+            "critical_failure": "You nod off on mum's sofa and wake up microchipped. You only find out when the scanner at the library beeps.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},

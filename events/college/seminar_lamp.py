@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_seminar_lamp",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Seminar Room Lamp",
     "description": (
         "In the corner of your seminar room there is a standard lamp that has been switched on "

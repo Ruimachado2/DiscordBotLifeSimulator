@@ -2,10 +2,10 @@
 
 EVENT = {
     "id": "food_fridge_civilisation",
-    "title": "Life in the Shared Fridge",
+    "title": "Life in the Fridge",
     "description": (
-        "Nobody has cleaned the shared fridge since the last tenant moved "
-        "out. Today you open it and find a tiny walled city on the bottom "
+        "Nobody can remember the last time anyone cleaned the fridge. "
+        "Today you open it and find a tiny walled city on the bottom "
         "shelf. The yoghurts have formed a government. A coleslaw is "
         "writing laws.\n\n"
         "A small mouldy flag flies over the butter."
@@ -16,7 +16,7 @@ EVENT = {
             "label": "Open diplomatic relations",
             "description": "Send an envoy. Probably a cheese string.",
             "critical_success": "The fridge people make you honorary ambassador. They keep your milk fresh for a month as a gesture of peace.",
-            "success": "The yoghurts sign a treaty: they keep the bottom shelf, you get the rest. Your housemates are very confused but grateful.",
+            "success": "The yoghurts sign a treaty: they keep the bottom shelf, you get the rest. Your friends are very confused but impressed.",
             "mild_success": "Talks go well, but they insist on keeping the butter. It's their capital now.",
             "mild_failure": "The coleslaw takes offence at your envoy and declares a trade war. Your lunch goes missing every day.",
             "failure": "The fridge declares war. Every morning there is a new tiny mouldy flag on your toothbrush.",
@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Clean it out",
             "description": "Rubber gloves. Bin bags. No mercy.",
-            "critical_success": "The fridge sparkles. Your housemates throw you a party and finally start doing the washing up. A true hero.",
+            "critical_success": "The fridge sparkles. Your friends throw you a party and even do your washing up. A true hero.",
             "success": "The kingdom falls. The fridge is clean. It smells of nothing at all, which is wonderful.",
             "mild_success": "You get most of it, but a small resistance force of hummus escapes behind the cooker.",
             "mild_failure": "You open the yoghurt palace and the smell knocks you clean onto the floor.",
@@ -49,8 +49,9 @@ EVENT = {
         },
         {
             "label": "Write a dissertation on it",
+            "conditions": {"flags": ["student"]},
             "description": "This is science, surely.",
-            "critical_success": "Your paper 'Dairy Democracy' wins an award. A university offers to study your fridge. Your housemates charge admission.",
+            "critical_success": "Your paper 'Dairy Democracy' wins an award. A university offers to study your fridge. Your friends charge admission.",
             "success": "Your lecturer is amazed. You get a first and a free fridge thermometer.",
             "mild_success": "Good marks, though the examiner wants to know why your appendix smells.",
             "mild_failure": "Your lecturer thinks you made it up. The yoghurts refuse to be interviewed again.",
@@ -70,6 +71,7 @@ EVENT = {
             "critical_failure": "The mini fridge declares independence from both you and the big fridge, and starts its own tiny war.",
             "checks": {"money": 1},
             "effects": {"stress": "-M", "happiness": "+S", "money": "-S"},
+            "money_lost": {"failure": "-S"},
         },
     ],
 }

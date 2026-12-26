@@ -3,13 +3,14 @@
 EVENT = {
     "id": "college_library_fine",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Library Fine from 1994",
     "description": (
         "The university library has written to you about an overdue book: "
         "'Moss: A Very Long History', borrowed in 1994. You weren't born in "
         "1994. The library doesn't care.\n\n"
         "The fine is now in the thousands. Two librarians in long coats are "
-        "waiting outside your flat. One is holding a date stamp like a weapon."
+        "waiting outside your door. One is holding a date stamp like a weapon."
     ),
     "options": [
         {
@@ -46,7 +47,7 @@ EVENT = {
             "label": "Find the book",
             "description": "It must be somewhere.",
             "critical_success": "You find it in a charity shop, along with a fifty-pound note being used as a bookmark.",
-            "success": "You track it down in your landlord's loft. The librarians weep with relief.",
+            "success": "You track it down in a neighbour's loft. The librarians weep with relief.",
             "mild_success": "You find a different book about moss. They accept it, with suspicion.",
             "mild_failure": "You find it, but it's been used to prop up a wobbly table since 1996. It's now flat.",
             "failure": "You spend a week searching and find only moss, which is ironic.",
@@ -54,6 +55,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S", "academics": "+S"},
             "failure_effects": {"stress": "+M", "academics": "-S"},
+            "money_gained": {"critical_success": 50},
         },
         {
             "label": "Pay the fine",
@@ -68,6 +70,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-L", "money": "-M"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Go on the run",

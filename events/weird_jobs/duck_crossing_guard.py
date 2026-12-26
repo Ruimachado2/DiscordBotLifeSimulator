@@ -33,6 +33,7 @@ EVENT = {
             "critical_failure": "A passing driver films your quacking and posts it. You become 'the duck man' for the week.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "-S"},
+            "money_gained": {"critical_success": "+S"},
             "text_variants": [
                 {
                     "conditions": {

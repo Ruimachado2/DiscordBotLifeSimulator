@@ -38,6 +38,7 @@ EVENT = {
             "critical_failure": "{pet} claws a small, neat 'NO' into the upholstery. You lose the argument and the chair's resale value.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Buy a second armchair",
@@ -69,6 +70,7 @@ EVENT = {
             "critical_failure": "The beads are everywhere, even in the kettle. {pet} sits on the good armchair and looks serene while you vacuum for hours.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "fitness": "-XS"},
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Fight for it with a lasagne",
@@ -81,6 +83,7 @@ EVENT = {
             "critical_failure": "The armchair is now lasagne-scented for ever and {pet} sleeps on it more than ever. You smell it in your dreams.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
+            "money_lost": {"failure": "-S"},
         },
     ],
 }

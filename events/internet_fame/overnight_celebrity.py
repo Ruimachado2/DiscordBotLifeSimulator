@@ -33,7 +33,7 @@ EVENT = {
                 "You're the main character of the internet for a week."
             ),
             "mild_success": (
-                "The stream goes well until the cat walks across the "
+                "The stream goes well until a cat walks across the "
                 "keyboard. Half the viewers love it, half leave."
             ),
             "mild_failure": (
@@ -46,7 +46,7 @@ EVENT = {
             ),
             "critical_failure": (
                 "You sneeze, say the wrong word, and the entire internet "
-                "unfollows you at once. Even your nan blocks you. Socially, "
+                "unfollows you at once. Even your dentist blocks you. Socially, "
                 "you no longer exist."
             ),
             "checks": {"social": 1},

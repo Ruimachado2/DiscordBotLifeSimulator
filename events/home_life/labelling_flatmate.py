@@ -35,6 +35,12 @@ EVENT = {
             "mild_failure": "Your flatmate brings minutes, a laminated agenda and a gavel. It's their meeting now.",
             "failure": "The meeting goes on for five hours. Somebody labels you 'LATE FOR WORK'.",
             "critical_failure": "The meeting ends with your flatmate labelling the whole of the sofa 'NOT YOURS'. You sit on the floor.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "The meeting goes on for five hours. Somebody labels you 'LATE WITH THE BINS'.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "social": "+S"},
@@ -74,7 +80,7 @@ EVENT = {
             "critical_success": "Life is easier when everything is labelled. You find your keys every morning. You've never been so organised.",
             "success": "You get used to it. Actually, it's quite handy. Your flatmate is delighted.",
             "mild_success": "It's fine, though the label on your toothbrush is starting to taste of plastic.",
-            "mild_failure": "Your flatmate labels your date 'GUEST — 1 NIGHT ONLY'. Your date reads it.",
+            "mild_failure": "Your flatmate labels your visitor 'GUEST — 1 NIGHT ONLY'. Your visitor reads it.",
             "failure": "Your flatmate starts labelling your thoughts. Out loud. All day.",
             "critical_failure": "You stop being able to recognise anything without a label. Your mum comes round and you ask her name.",
             "checks": {"happiness": 1},

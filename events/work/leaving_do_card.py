@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_leaving_do_card",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Leaving Card",
     "description": (
         "Maureen from accounts is leaving after thirty-one years. There's a leaving do on "

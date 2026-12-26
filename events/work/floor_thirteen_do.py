@@ -4,7 +4,7 @@ EVENT = {
     "id": "work_floor_thirteen_do",
     "stages": ["young_adult", "adult"],
     "once": True,
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "after": {
         "event": "work_floor_thirteen",
         "option": "press_the_button",

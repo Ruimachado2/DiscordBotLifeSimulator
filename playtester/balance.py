@@ -104,6 +104,7 @@ def _play_life(life_seed: int, max_days: int, policy: str) -> Facts:
         "children": 0,
         "pets": 0,
         "mutations": 0,
+        "witch_powers": False,
         "meltdowns": 0,
         "depressions": 0,
         "depressed_days": 0,
@@ -156,6 +157,7 @@ def _play_life(life_seed: int, max_days: int, policy: str) -> Facts:
         facts["lovers"] = max(facts["lovers"], after["lovers"])
         facts["children"] = max(facts["children"], after["children"])
         facts["pets"] = max(facts["pets"], after["pets"])
+        facts["witch_powers"] |= "witch_powers" in after["flags"]
         facts["mutations"] = max(
             facts["mutations"], sum(flag.startswith("mut_") for flag in after["flags"])
         )
@@ -163,7 +165,7 @@ def _play_life(life_seed: int, max_days: int, policy: str) -> Facts:
         facts["depressed_days"] += engine.is_depressed(after)
         facts["debt_days"] += after["money"] < 0
         facts["lowest_money"] = min(facts["lowest_money"], after["money"])
-        facts["had_job"] |= after["income"] > 0
+        facts["had_job"] |= engine.has_job(after)
         facts["own_place"] |= after["living"] == "own_place"
 
         if report["died"]:
@@ -231,6 +233,7 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
     (
         "The weird stuff",
         [
+            ("Stole the witch's powers", lambda f: f["witch_powers"], (0, 3)),
             ("Got a mutation", lambda f: f["mutations"] >= 1, (10, 30)),
             ("Had 3 or more mutations at once", lambda f: f["mutations"] >= 3, (0, 8)),
             ("Stopped being human at some point", lambda f: len(f["forms"]) > 1, (15, 50)),
@@ -250,6 +253,7 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
             ),
             ("Became a Flumpanian citizen", has_flag("flumpanian_citizen"), None),
             ("Had a strange mood", has_flag("had_strange_mood"), (3, 25)),
+            ("Met the Grand Cap (the mushroom trip)", has_flag("met_the_grand_cap"), None),
             ("Made an artefact", has_flag("item_artefact_"), None),
             ("Adopted the sentient toaster", has_flag("pet_toaster"), None),
             ("Earned the toaster's grudge", has_flag("toaster_grudge"), None),

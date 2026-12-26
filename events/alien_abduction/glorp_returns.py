@@ -60,20 +60,24 @@ EVENT = {
             "mild_failure": "The lap takes three days. Anyone who was expecting you at work is not amused.",
             "failure": "You get space-sick into Glorp's lap. It's the most Earth-ish thing that's happened there in years.",
             "critical_failure": "Glorp's ship hits the Moon roundabout going the wrong way. You get a ticket and a dent.",
-            "checks": {"health": 1, "stress": -1},
-            "money_lost": {"critical_failure": "-M"},
-            "effects": {"happiness": "+XL", "intelligence": "+S"},
-            "failure_effects": {"health": "-L", "job_performance": "-M"},
-            "deadly": "Went for a quick lap of the Moon with an old school friend",
             "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "The lap takes three days. Anyone who was expecting you is not amused.",
+                },
                 {
                     "conditions": {"experiences": ["saucer_pilot"]},
                     "critical_success": "Glorp hands you the controls. You do the Moon roundabout perfectly, twice, and they give you a Moon-shaped souvenir spoon for it.",
                     "success": "Glorp lets you drive. You signal at the roundabout, wave at your old instructor and are home before the kettle clicks.",
                     "mild_success": "Glorp lets you drive until you stall it behind the Moon. It's still a nice evening.",
                     "critical_failure": "Glorp lets you drive. You take the Moon roundabout the wrong way, exactly as your instructor warned you. You get a ticket and a dent.",
-                }
+                },
             ],
+            "checks": {"health": 1, "stress": -1},
+            "money_lost": {"critical_failure": "-M"},
+            "effects": {"happiness": "+XL", "intelligence": "+S"},
+            "failure_effects": {"health": "-L", "job_performance": "-M"},
+            "deadly": "Went for a quick lap of the Moon with an old school friend",
         },
         {
             "label": "Pretend you're out",
@@ -87,6 +91,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "social": "-S"},
+            "money_lost": {"critical_failure": "-S"},
         },
     ],
 }

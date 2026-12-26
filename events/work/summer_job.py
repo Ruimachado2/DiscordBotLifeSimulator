@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "Your First Summer Job",
     "description": (
-        "Summer is approaching. Your parents suggest getting a "
+        "Summer is approaching. The family group chat suggests getting a "
         "summer job to earn some money. You have several options."
     ),
     "options": [
@@ -68,6 +68,7 @@ EVENT = {
             "critical_failure": "You spend the whole summer on the sofa watching other people's holiday photos online. Then the sofa breaks.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "money": "-XS"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Busk as Grievous Toast",

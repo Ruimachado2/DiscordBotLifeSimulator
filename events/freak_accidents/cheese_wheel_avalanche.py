@@ -64,6 +64,7 @@ EVENT = {
             "checks": {"social": 1, "fitness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "money_gained": {"success": "+S"},
         },
         {
             "label": "Whistle for the chads",

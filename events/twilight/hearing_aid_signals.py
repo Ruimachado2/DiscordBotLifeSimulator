@@ -60,6 +60,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"money": "-XS"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Turn it off for a quiet afternoon",

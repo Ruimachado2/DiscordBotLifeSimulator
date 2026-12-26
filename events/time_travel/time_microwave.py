@@ -47,7 +47,7 @@ EVENT = {
             "mild_success": "Past-you listens to half the advice. You now remember sort of following it, which is better than nothing.",
             "mild_failure": "Past-you is suspicious, takes your advice to 'stop eating that curry' and won't share. You go home hungry and confused.",
             "failure": "Past-you thinks you're an intruder and chases you out with a spatula. You now have a bruise you remember both giving and receiving.",
-            "critical_failure": "You're arrested for breaking into your own flat. Past-you gives a statement to the police. It is not flattering.",
+            "critical_failure": "You're arrested for breaking into your own home. Past-you gives a statement to the police. It is not flattering.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "intelligence": "+M", "happiness": "+S"},
         },

@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Join in and pretend to be a trainee",
             "description": "Grab a vest. Blend in.",
-            "critical_success": "You're top of the class. Clive gives you a certificate and a job as an instructor. Nobody ever suspects.",
+            "critical_success": "You're top of the class. Clive gives you a certificate and offers you a job as an instructor. Nobody ever suspects.",
             "success": "You spend the day hunting 'zombies' with them and nobody notices. You get a free sandwich.",
             "mild_success": "You blend in, but you keep groaning when you stand up. They think it's your back.",
             "mild_failure": "Your arm falls off during a practice swing. You say it's a prop. They half believe you.",

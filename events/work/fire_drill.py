@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_fire_drill",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Fire Drill",
     "description": (
         "The alarm goes off for the monthly fire drill. Gary from Facilities, in a hi-vis "

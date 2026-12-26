@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"mild_failure": "-XS"},
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "alien_lost_property_glove"}]},

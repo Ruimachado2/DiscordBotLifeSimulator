@@ -56,7 +56,7 @@ EVENT = {
             "mild_success": "The card is cancelled, but a new one is needed. It takes a week to arrive.",
             "mild_failure": "The bank warns of a fee for the new card. You pay it with a heavy sigh.",
             "failure": "Wobbleflix chases you with a debt collector. The collector turns out to be a very polite flute player.",
-            "critical_failure": "The card is cancelled but so is your rent payment, and a mildly embarrassing call to the landlord follows.",
+            "critical_failure": "The card is cancelled but so is your phone bill, and a mildly embarrassing call to the phone company follows.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "money": "+XS"},
         },

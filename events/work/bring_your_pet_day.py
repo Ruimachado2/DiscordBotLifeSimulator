@@ -3,13 +3,14 @@
 EVENT = {
     "id": "work_bring_pet_day",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "Bring Your Own Pet to Work",
     "description": "Bring Your Pet to Work Day has been announced and nobody has read the small print. The small print says 'any pet, any size, any number'.\n\nThe lift is already full of someone's ferret.",
     "options": [
         {
             "label": "Bring your own pet",
             "description": "What could possibly go wrong?",
+            "conditions": {"pets": {"min": 1}},
             "critical_success": "Your pet is promoted to Chief Morale Officer by the end of the day and gets a lanyard.",
             "success": "Your pet is a hit. People queue to pet it and bring snacks.",
             "mild_success": "Your pet is mostly good and only steals one sandwich.",

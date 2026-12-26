@@ -30,6 +30,7 @@ EVENT = {
         },
         {
             "label": "Book it for one. Proudly.",
+            "conditions": {"partner": "single"},
             "description": "A table, a candle and nobody to share the chips with.",
             "critical_success": "You dine alone with such style that the whole restaurant applauds. The chef sends out free dessert and the violinist plays you a solo. Iconic.",
             "success": "Best meal of the year. No small talk, no sharing, all the bread. You leave feeling like the main character.",
@@ -73,6 +74,7 @@ EVENT = {
             "critical_failure": "A delivery driver hands you a dozen roses meant for next door, the neighbours see, and by morning the whole street thinks you have a secret admirer who keeps getting the address wrong.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+            "money_lost": {"critical_success": "-XS"},
         },
     ],
 }

@@ -33,6 +33,7 @@ EVENT = {
             "critical_failure": "The duvet tears a seam. You look at the hole and the hole looks back.",
             "checks": {"fitness": 1},
             "effects": {"health": "+XS", "stress": "+XS", "happiness": "+XS"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Sleep under a blanket instead",

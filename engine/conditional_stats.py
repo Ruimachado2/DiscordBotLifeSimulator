@@ -9,14 +9,14 @@ ignored by effects and roll checks, and resets to STAT_ON_ARRIVAL_VALUE
 each night, so a new job starts fresh.
 """
 
-from .data.constants import CONDITIONAL_STATS, STAT_ON_ARRIVAL_VALUE, STATS_KEPT_WHEN_OFF
+from .data.constants import CONDITIONAL_STATS, JOB_FLAG, STAT_ON_ARRIVAL_VALUE, STATS_KEPT_WHEN_OFF
 from .helpers import stat_value
 from .stages import stage_of
 from .types import Character
 
 
 def has_job(character: Character) -> bool:
-    return bool(character["income"])
+    return JOB_FLAG in character["flags"]
 
 
 def in_education(character: Character) -> bool:

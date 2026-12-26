@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_self_assessment_form",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Self-Assessment Form",
     "description": (
         "It is review season, and HR has sent a form asking you to rate yourself from one to five on 'Synergy', "

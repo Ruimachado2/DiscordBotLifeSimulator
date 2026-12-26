@@ -46,6 +46,10 @@ EVENT = {
             "label": "Lean into it and go viral",
             "text_variants": [
                 {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "Your nan sees the stream. Your neighbours see the stream. Your mum sees the stream. Everyone sees the stream.",
+                },
+                {
                     "conditions": {
                         "flags": [
                             "mood_viral",
@@ -62,6 +66,7 @@ EVENT = {
             "mild_failure": "The stream gets some views, but only for your terrible haircut in 2014. You lose a bit of dignity.",
             "failure": "Your boss sees the stream. Your colleagues see the stream. Your mum sees the stream. Everyone sees the stream.",
             "critical_failure": "Your photos become a meme. A famous one. Strangers point at you in the street. Crumbles has printed T-shirts.",
+            "performance_lost": {"failure": "-S"},
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+S"},
             "failure_effects": {"social": "-M", "happiness": "-S"},

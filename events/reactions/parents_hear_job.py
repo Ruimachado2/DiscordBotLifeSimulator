@@ -4,6 +4,7 @@ EVENT = {
     "id": "reaction_parents_hear_job",
     "reaction": "lost_job",
     "followup_only": True,
+    "max_age": 64,
     "conditions": {"living": "parents"},
     "title": "Family Meeting",
     "description": (

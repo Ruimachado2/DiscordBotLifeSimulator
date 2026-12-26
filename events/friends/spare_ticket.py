@@ -52,6 +52,7 @@ EVENT = {
             "critical_failure": "The ticket turns out to be for the wrong date. You have sold a stranger a very expensive paperweight.",
             "checks": {"money": 1, "social": 1},
             "effects": {"money": "+S", "social": "-S"},
+            "money_gained": {"mild_failure": 5},
         },
         {
             "label": "Take all three and buy more",

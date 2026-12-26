@@ -12,9 +12,10 @@ EVENT = {
         "His exams are notoriously hard. His office hours are at midnight."
     ),
     "conditions": {
+        "flags": ["student"],
         "not_happened": [
             {"event": "college_ghost_lecturer", "option": "help_him_move_on", "outcome": "win"}
-        ]
+        ],
     },
     "options": [
         {
@@ -50,7 +51,7 @@ EVENT = {
             "mild_success": "He answers your question in Latin. You nod as if you understood.",
             "mild_failure": "He decides your question is 'impertinent' and rattles his chains at you.",
             "failure": "He sets the whole class extra homework, and they all know it was you.",
-            "critical_failure": "He's so offended he haunts your flat for a week, marking your shopping lists in red.",
+            "critical_failure": "He's so offended he haunts your room for a week, marking your shopping lists in red.",
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "social": "+S", "academics": "+M"},
@@ -68,6 +69,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Skip his lectures",

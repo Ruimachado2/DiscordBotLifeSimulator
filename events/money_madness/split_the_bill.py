@@ -39,6 +39,8 @@ EVENT = {
             "critical_failure": "You pay the lot, tip generously, then realise the card machine charged you twice. The refund will take six to eight weeks.",
             "checks": {"money": 1},
             "effects": {"social": "+M", "stress": "-S", "money": "-S"},
+            "money_lost": {"critical_failure": "-S"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Pay for your own and not a penny more",
@@ -50,7 +52,13 @@ EVENT = {
             "failure": "Your soup is somehow more than the steak. You pay, with an air of confusion.",
             "critical_failure": "The till rounds your soup up to an unreasonable amount. You are given a lecture on 'rounding' by management.",
             "checks": {"intelligence": 1},
-            "money_lost": {"failure": "-S", "mild_failure": "-XS", "success": "-XS"},
+            "money_lost": {
+                "critical_failure": "-S",
+                "failure": "-S",
+                "mild_failure": "-XS",
+                "mild_success": "-XS",
+                "success": "-XS",
+            },
             "effects": {"stress": "-S", "happiness": "+S"},
         },
         {

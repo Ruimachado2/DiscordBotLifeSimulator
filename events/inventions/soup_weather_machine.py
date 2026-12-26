@@ -75,17 +75,21 @@ EVENT = {
             "mild_failure": "The cloud stays. It follows you to work. It drizzles on you in meetings.",
             "failure": "The machine keeps going after you unplug it. It's now powered by spite.",
             "critical_failure": "The cloud takes offence and moves in permanently over your bed.",
-            "checks": {"stress": -1},
-            "difficulty": "easy",
-            "effects": {"stress": "-M"},
-            "failure_sets": {"flags": ["mood_soggy"]},
             "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "The cloud stays. It follows you everywhere. It drizzles on you in the bath.",
+                },
                 {
                     "conditions": {"happened": [{"event": "super_wishing_well_returns"}]},
                     "success": "The cloud drifts off towards the village well. Not your problem. You have a nice bowl of soup.",
                     "failure": "The cloud lodges a form at the wishing well's returns desk, and is sent back to you.",
-                }
+                },
             ],
+            "checks": {"stress": -1},
+            "difficulty": "easy",
+            "effects": {"stress": "-M"},
+            "failure_sets": {"flags": ["mood_soggy"]},
         },
     ],
 }

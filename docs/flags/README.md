@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-199 flags in 41 files.
+211 flags in 44 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -25,9 +25,9 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Alien abduction](alien_abduction.md) | 2 | Flags used by the cards in the alien abduction category |
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
 | [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
-| [Cast](cast.md) | 3 | Flags used by the cards in the cast category |
+| [Cast](cast.md) | 4 | Flags used by the cards in the cast category |
 | [Chases](chases.md) | 1 | Flags used by the cards in the chases category |
-| [College](college.md) | 3 | Flags used by the cards in the college category |
+| [College](college.md) | 4 | Flags used by the cards in the college category |
 | [Crisis](crisis.md) | 1 | Flags used by the cards in the crisis category |
 | [Dating disasters](dating_disasters.md) | 1 | Flags used by the cards in the dating disasters category |
 | [Demon](demon.md) | 1 | Flags used by the cards in the demon category |
@@ -44,9 +44,10 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
-| [Items](items.md) | 37 | Things the character owns, mostly bought in the shop |
+| [Items](items.md) | 38 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
-| [Moods](moods.md) | 17 | Moods that wear off after a few days |
+| [Moods](moods.md) | 19 | Moods that wear off after a few days |
+| [Mushrooms](mushrooms.md) | 4 | Flags used by the cards in the mushrooms category |
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |
 | [Neighbours](neighbours.md) | 5 | Flags used by the cards in the neighbours category |
@@ -57,6 +58,8 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Set by the game](set_by_the_game.md) | 13 | Flags the game itself gives: no card does |
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |
 | [Street war](street_war.md) | 5 | Flags used by the cards in the street war category |
+| [Thimbledown](thimbledown.md) | 2 | Flags used by the cards in the thimbledown category |
 | [Time travel](time_travel.md) | 2 | Flags used by the cards in the time travel category |
 | [Twilight](twilight.md) | 9 | Flags used by the cards in the twilight category |
 | [Wanted](wanted.md) | 3 | Flags used by the cards in the wanted category |
+| [Work](work.md) | 1 | Flags used by the cards in the work category |

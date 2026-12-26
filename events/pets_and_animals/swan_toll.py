@@ -53,6 +53,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Jumped a swan's toll barrier without paying",
+            "money_lost": {"mild_failure": "-S", "mild_success": "-XS"},
         },
         {
             "label": "Take the long way round",

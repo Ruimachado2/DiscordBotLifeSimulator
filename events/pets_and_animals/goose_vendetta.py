@@ -5,15 +5,19 @@ EVENT = {
     "title": "The Goose Remembers",
     "description": (
         "Last week you accidentally stepped on a bread roll at the park. "
-        "A large goose saw it happen. Since then it has followed you to "
-        "work, to the shops and, somehow, onto the bus.\n\n"
-        "This morning it was sitting on your car bonnet, holding your keys "
+        "A large goose saw it happen. Since then it has followed you to the "
+        "park gates, to the shops and, somehow, onto the bus.\n\n"
+        "This morning it was sitting on your front gate, holding your keys "
         "in its beak and staring directly into your soul."
     ),
     "options": [
         {
             "label": "Offer a peace loaf",
             "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "The goose accepts the loaf, returns your keys polished, and now escorts you everywhere, hissing at anyone who looks at you funny.",
+                },
                 {
                     "conditions": {
                         "flags": ["item_goose_crown"],
@@ -25,10 +29,10 @@ EVENT = {
             "description": "A full sourdough. Seeded. The good stuff.",
             "critical_success": "The goose accepts the loaf, returns your keys polished, and now escorts you to work every morning, hissing at anyone who looks at you funny.",
             "success": "The goose accepts the loaf, drops your keys and gives a single respectful honk. The feud is over. You are now on its Christmas card list.",
-            "mild_success": "The goose takes the loaf and drops most of your keys, but keeps the car key as 'collateral'. Peace, of a sort.",
-            "mild_failure": "The goose eats the loaf, honks once and stays on the bonnet. You only get your keys back when it falls asleep three hours later.",
-            "failure": "The goose takes the loaf AND the keys and waddles into the pond. You watch your car keys sink while it eats your bread in front of you.",
-            "critical_failure": "The goose takes the loaf as an insult, hisses for a full minute and summons the rest of the pond. They eat your windscreen wipers.",
+            "mild_success": "The goose takes the loaf and drops most of your keys, but keeps the shed key as 'collateral'. Peace, of a sort.",
+            "mild_failure": "The goose eats the loaf, honks once and stays on the gate. You only get your keys back when it falls asleep three hours later.",
+            "failure": "The goose takes the loaf AND the keys and waddles into the pond. You watch your keys sink while it eats your bread in front of you.",
+            "critical_failure": "The goose takes the loaf as an insult, hisses for a full minute and summons the rest of the pond. They eat your doormat.",
             "checks": {"social": 1, "happiness": 1},
             "money_lost": {"critical_failure": "-S", "failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-M"},
@@ -55,7 +59,7 @@ EVENT = {
             "critical_success": "Reginald wins a landmark case. The goose must return your keys, apologise publicly and wear a tiny sign saying 'I was wrong'.",
             "success": "Your lawyer, a very serious swan named Reginald, negotiates a settlement: you get your keys, the goose gets weekend visitation rights to your garden.",
             "mild_success": "Reginald gets your keys back, but the goose wins garden access on Sundays. And bank holidays. And whenever it fancies.",
-            "mild_failure": "The court rules a draw: you keep the car, the goose keeps the keys. Every morning you have to knock at the pond to borrow them.",
+            "mild_failure": "The court rules a draw: you keep your home, the goose keeps the keys. Every morning you have to knock at the pond to borrow them.",
             "failure": "Reginald switches sides mid-hearing. You now owe the goose damages, paid in crumpets, monthly, for life.",
             "critical_failure": "Reginald turns out to be married to the goose. The judge, also a goose, finds you guilty of bread-related crimes and confiscates your shoes.",
             "checks": {"money": 1, "intelligence": 1},

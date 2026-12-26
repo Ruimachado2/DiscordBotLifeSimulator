@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_forgotten_lanyard",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Forgotten Lanyard",
     "description": (
         "You have left your security pass at home, and the turnstile at work has gone red. "
@@ -46,6 +46,7 @@ EVENT = {
             "critical_failure": "You find the lanyard, lose it on the bus and have to go back for the third time.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+S", "money": "-S"},
+            "money_gained": {"critical_success": 1},
         },
         {
             "label": "Wait in the lobby for a friend",

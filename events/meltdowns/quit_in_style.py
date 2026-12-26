@@ -10,7 +10,7 @@ EVENT = {
     ),
     "meltdown": True,
     "no_tokens": True,
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "options": [
         {
             "label": "Quit in a blaze of glory",
@@ -39,7 +39,9 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"stress": "+L"},
-            "failure_sets": {"income": 0},
+            "high_failure_sets": {"income": 0},
+            "critical_failure_sets": {"income": 0},
+            "performance_lost": {"mild_failure": "-M"},
             "text_variants": [
                 {
                     "conditions": {"cast": {"rival": "met"}},

@@ -1,12 +1,12 @@
 """
 The recurring cast: people who keep coming back into a life, like a
 rival, a nosy neighbour, an odd mentor, an ex, a creepy man in a
-bunny suit and a cursed porcelain clown. Each life gets its
+bunny suit, a cursed porcelain clown and a crazy scientist. Each life gets its
 own names for them when it starts, but the character only knows them
 once a card has introduced them.
 
 Cards use them with placeholders ({rival}, {neighbour}, {mentor}, {ex},
-{bunny}, {clown}, {hamster}, {tree}, {reporter})
+{bunny}, {clown}, {hamster}, {tree}, {reporter}, {witch}, {scientist})
 and need a "cast" condition on that person:
     {"cast": {"rival": "unmet"}}          not met yet (an introduction)
     {"cast": {"rival": "met"}}            met (and not gone)
@@ -16,6 +16,7 @@ and change how the person feels with "sets":
     {"cast": {"rival": "+1"}}   likes the character more (meets them first
                                 if needed); "-2" likes them less
     {"cast": {"rival": "gone"}} leaves the character's life for good
+    {"cast": {"rival": "frog"}} is turned into a frog, also for good
     {"cast": {"rival": "friend"}} becomes the best friend (give the
                                 "best_friend" flag too), keeping their name
 
@@ -49,6 +50,13 @@ poetry. Its cards are events/cast/tree_*.py.
 Gary the reporter ("reporter") stays behind when the diary reporters
 leave. He has a big conspiracy about the character and keeps trying to
 trick them into admitting it. His cards are events/cast/reporter_*.py.
+
+The crazy scientist ("scientist") turns up at every age with a new
+invention. Their cards are events/cast/scientist_*.py.
+
+The witch ("witch") is usually met in her parking space or on the
+allotment. Her cards are events/cast/witch_*.py, and one of them can
+steal her powers (data/witch.py).
 
 The ex is special: whenever a partner leaves, they become the ex (and
 already met, with a grudge of EX_STARTING_OPINION).
@@ -147,10 +155,40 @@ CAST: dict[str, CastRole] = {
         "emoji": "📰",
         "names": ["Gary"],
     },
+    # Lives down the road and never stops inventing (events/cast/scientist_*.py).
+    # Their shrink ray is the way into the miniature form.
+    "scientist": {
+        "title": "crazy scientist",
+        "emoji": "🧪",
+        "names": [
+            "Doctor Fizzwick",
+            "Professor Boggle",
+            "Doctor Kettering",
+            "Professor Sprocket",
+            "Doctor Nettlecombe",
+            "Professor Zapp",
+        ],
+    },
+    # Met in her parking space or on the allotment. Proud, petty and
+    # practical. Her powers can be stolen (data/witch.py).
+    "witch": {
+        "title": "witch",
+        "emoji": "🧹",
+        "names": [
+            "Agnes Nettle",
+            "Old Mother Gristle",
+            "Hazel Bramble",
+            "Mad Mabel",
+            "Widow Thistlewood",
+            "Morgana Pugh",
+        ],
+    },
 }
 
 # Whether the character knows someone: not yet, yes, or gone for good.
 NOT_MET, MET, GONE = 0, 1, -1
+# Gone because they were turned into a frog (engine/witch.py).
+FROGGED = -2
 
 # How someone feels about the character goes from -5 (sworn enemy) to 5
 # (would die for you). The words for each feeling, from the worst up.

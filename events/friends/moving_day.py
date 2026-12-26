@@ -59,6 +59,7 @@ EVENT = {
             "critical_failure": "You cut through a spring that launches the saw down the stairwell. It narrowly misses the landlord, who is now very much involved.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "money": "-XS"},
+            "money_gained": {"mild_success": 3},
         },
         {
             "label": "Sneak off with the pizza",

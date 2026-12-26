@@ -56,6 +56,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Order a takeaway",

@@ -3,6 +3,7 @@
 EVENT = {
     "id": "adolescence_screen_time_lockbox",
     "stages": ["teen"],
+    "conditions": {"living": "parents"},
     "title": "The Screen-Time Lockbox",
     "description": (
         "Your parents have bought a small plastic box with a timer and a lid. At "

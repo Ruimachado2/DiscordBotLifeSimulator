@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Take {clown} to work as a lucky charm",
+            "conditions": {"flags": ["has_job"]},
             "description": "In your bag. Nobody needs to know.",
             "critical_success": "Your boss opens your bag by mistake, sees {clown} and says it reminds her of her nan. You get a pay rise and a hug. {clown} beams.",
             "success": "Everything goes your way all day. The printer works. The meeting is cancelled. You find £10 in the lift. {clown} winks at you on the bus home.",
@@ -21,10 +22,12 @@ EVENT = {
             "mild_failure": "{clown} gets bored and rearranges your colleague's desk. Everyone blames the new intern, but {clown} looks a bit guilty.",
             "failure": "{clown} climbs out during a video call and waves at the whole company. HR would like a word about 'the doll'. {clown} is offended by 'doll'.",
             "critical_failure": "{clown} gets locked in the office overnight and sets off every alarm in the building. You have to collect it from security. It is not speaking to you.",
+            "performance_lost": {"critical_failure": "-M", "failure": "-S", "mild_failure": "-XS"},
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"cast": {"clown": "+1"}},
+            "critical_success_sets": {"income": "+1"},
             "failure_sets": {"cast": {"clown": "-1"}},
         },
         {
@@ -41,7 +44,7 @@ EVENT = {
             "success": "You come home to a spotless house and a hoovered carpet. {clown} is back on the mantelpiece, pretending it didn't do anything.",
             "mild_success": "The house is fine. The postman now leaves parcels at the end of the drive and won't say why.",
             "mild_failure": "{clown} takes guarding too seriously and won't let you back in until you give the password. There is no password.",
-            "failure": "{clown} scares off the burglars, and the window cleaner, and the gas man, and your mum. Your mum is very upset.",
+            "failure": "{clown} scares off the burglars, and the window cleaner, and the gas man, and the lady from next door, who is very upset.",
             "critical_failure": "{clown} barricades the house so well that you have to call a locksmith to get into your own home. It says you should have phoned ahead.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},

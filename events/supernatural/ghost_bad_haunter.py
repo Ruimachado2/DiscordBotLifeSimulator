@@ -58,6 +58,7 @@ EVENT = {
             "critical_failure": "Gerald panics and possesses the tour coach. It drives itself to Scarborough with forty tourists inside. All forty sue you.",
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "+S", "social": "+S"},
+            "money_gained": {"mild_failure": "+XS"},
         },
         {
             "label": "Introduce him to a dating app",

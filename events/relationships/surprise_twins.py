@@ -39,6 +39,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Call in the grandparents",

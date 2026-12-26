@@ -64,6 +64,7 @@ EVENT = {
             "critical_success": "The house is the right temperature, the cat takes the blame, and the cardigan, for reasons unknown, is delivered to your door in a gift box.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "+XS"},
+            "money_lost": {"critical_failure": "-S"},
         },
     ],
 }

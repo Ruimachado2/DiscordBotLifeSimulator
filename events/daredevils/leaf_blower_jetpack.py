@@ -41,6 +41,7 @@ EVENT = {
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"health": "-L"},
             "deadly": "Found out half power was plenty",
+            "money_lost": {"mild_failure": "-S"},
         },
         {
             "label": "Strap it to a garden gnome instead",

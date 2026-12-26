@@ -3,7 +3,7 @@
 EVENT = {
     "id": "rel_pet_name_leak",
     "stages": ["young_adult", "adult", "senior"],
-    "conditions": {"partner": ["dating", "married"], "income": {"min": 1}},
+    "conditions": {"flags": ["has_job"], "partner": ["dating", "married"]},
     "title": "The Pet Name Leak",
     "description": (
         "{partner} calls you 'Snugglebum Pie'. It is a private thing. "
@@ -36,6 +36,7 @@ EVENT = {
             "critical_failure": "The real Henderson account manager hears about it and reaches out, delighted to be called Snugglebum Pie. You can't shake him off.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "+S", "social": "+XS"},
+            "critical_success_sets": {"income": "+2"},
         },
         {
             "label": "Tell {partner} to stop",
@@ -58,6 +59,7 @@ EVENT = {
             "mild_failure": "The emoji is misread as a threat to somebody's lunch. You have to explain it to Facilities.",
             "failure": "You hit 'Reply All' with an entire paragraph about Snugglebum Pie by mistake. You can't recall it.",
             "critical_failure": "You are called to HR for 'unprofessional pastry communication'. The form has a tick box for pies.",
+            "performance_lost": {"critical_failure": "-M", "failure": "-S"},
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "+S"},
         },

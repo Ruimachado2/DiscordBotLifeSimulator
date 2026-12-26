@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_student_discount_hunt",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Student Discount Hunt",
     "description": (
         "You have discovered that you can get ten per cent off almost anywhere "
@@ -34,7 +35,7 @@ EVENT = {
         {
             "label": "Research the best deals first",
             "description": "A sensible plan, a spreadsheet and snacks.",
-            "critical_success": "Your spreadsheet finds a deal on everything and you save an enormous amount. The flat asks you to do their shop.",
+            "critical_success": "Your spreadsheet finds a deal on everything and you save an enormous amount. Your friends ask you to do their shopping.",
             "success": "You find three excellent offers and a free pizza night. A very good afternoon.",
             "mild_success": "Your plan is solid but the deals end on Tuesday. It saves a little.",
             "mild_failure": "The research takes so long that every deal is gone by the time you finish.",
@@ -56,14 +57,15 @@ EVENT = {
             "effects": {"money": "-XS", "happiness": "+M"},
         },
         {
-            "label": "Share the trick with your flatmates",
+            "label": "Share the trick with your friends",
+            "key": "share_the_trick_with_your_flatmates",
             "description": "Together, we save.",
-            "critical_success": "The flat starts a discount club and a shared kitty. Everyone eats well for a month.",
-            "success": "The flatmates are delighted. A few pizza nights are now much cheaper.",
-            "mild_success": "Two flatmates try it and one is told off for asking in a church.",
-            "mild_failure": "The flatmates take it too far and ask a barber for a student discount on a single hair.",
-            "failure": "One flatmate uses your card as theirs and runs up a hefty tab of 'discounted' items.",
-            "critical_failure": "A flatmate is barred from the local chippy for arguing about ten per cent of a single chip.",
+            "critical_success": "Your friends start a discount club and a shared kitty. Everyone eats well for a month.",
+            "success": "Your friends are delighted. A few pizza nights are now much cheaper.",
+            "mild_success": "Two friends try it and one is told off for asking in a church.",
+            "mild_failure": "Your friends take it too far and ask a barber for a student discount on a single hair.",
+            "failure": "One friend uses your card as theirs and runs up a hefty tab of 'discounted' items.",
+            "critical_failure": "A friend is barred from the local chippy for arguing about ten per cent of a single chip.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "money": "+XS"},
         },

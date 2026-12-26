@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "A candle sets fire to a tea towel. You put it out, but it is a smoky, sooty, damp evening and you have no light.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Go and chat to the neighbours",

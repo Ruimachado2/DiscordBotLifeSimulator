@@ -77,6 +77,7 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["-item_gym", "-item_season_ticket"], "rep": {"gym_chads": "-2"}},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Sell some old bits and bobs",
@@ -90,6 +91,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+S", "happiness": "+XS"},
             "failure_effects": {"stress": "+XS"},
+            "money_lost": {"mild_failure": "-XS"},
             "text_variants": [
                 {
                     "conditions": {
@@ -127,7 +129,7 @@ EVENT = {
             "mild_success": "You stay in bed and make a list of things to sell next time. It's a start.",
             "mild_failure": "You stay in bed, but you can't stop thinking about the letters.",
             "failure": "A third letter arrives. It's in capital letters.",
-            "critical_failure": "You hide under the duvet when the doorbell goes. It was someone wanting to buy your car.",
+            "critical_failure": "You hide under the duvet when the doorbell goes. It was someone wanting to pay good money for your old lamp.",
             "difficulty": "easy",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},

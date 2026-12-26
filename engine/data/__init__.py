@@ -5,7 +5,7 @@ with no rules in them.
     constants.py     every tuning number (stats, rewards, costs, stages,
                      voting, tokens, scores)
     achievements.py  achievements and how they are earned
-    forms.py         human, werewolf, vampire, frog, zombie
+    forms.py         human, werewolf, vampire, frog, zombie, miniature
     traits.py        flags that give a lasting bonus to some rolls
     tokens.py        personal tokens, favour, and the blessings and curses
     factions.py      the factions, and what their standings are called
@@ -17,6 +17,7 @@ with no rules in them.
     mutations.py     mut_ flags: traits that stack and add their own option
     personality.py   the personality scales each life rolls
     cast.py          the recurring cast: a rival, a neighbour, a mentor, an ex
+    witch.py         the witch's stolen powers: the frog option and strangers
     portraits.py     characters an admin can give a picture, and how a card
                      features them
     places.py        home, and the places cards send the character to

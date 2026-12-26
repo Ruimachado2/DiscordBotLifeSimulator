@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "Some people laugh with you, some at you. It's about even.",
             "mild_failure": "Your joke falls flat. People think you're having another meltdown, about the video.",
             "failure": "Your repost makes the original more popular. {rival} thanks you for the views.",
-            "critical_failure": "Someone remixes both videos into a song. It's catchy. It's everywhere. Your nan has heard it.",
+            "critical_failure": "Someone remixes both videos into a song. It's catchy. It's everywhere. Even the lollipop lady has heard it.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "stress": "-M"},
             "failure_effects": {"social": "-M", "stress": "+M"},

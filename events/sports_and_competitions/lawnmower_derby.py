@@ -65,6 +65,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Drive it like you passed your test",

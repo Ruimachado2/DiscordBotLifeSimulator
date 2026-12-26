@@ -4,9 +4,10 @@ EVENT = {
     "id": "pet_genius_cat",
     "title": "The Cat Has Opinions",
     "description": (
-        "You come home to find your cat, Professor Biscuits, sitting at your "
-        "laptop. It has finished your tax return, corrected three of your "
-        'emails and left a sticky note that just says "Do better."\n\n'
+        "You come home to find a cat sitting at your laptop. It has let itself "
+        "in, and its collar says Professor Biscuits. It has finished your tax "
+        "return, corrected three of your emails and left a sticky note that "
+        'just says "Do better."\n\n'
         "It is now looking at you the way a teacher looks at a student who "
         "has eaten the glue."
     ),

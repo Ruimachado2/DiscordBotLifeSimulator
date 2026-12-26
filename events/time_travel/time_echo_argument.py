@@ -41,6 +41,7 @@ EVENT = {
             "critical_failure": "You wash up so furiously you soak the carpet and yourself. The echo laughs, and so does tomorrow's you for most of the afternoon.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+S", "stress": "-S"},
+            "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Listen for the next bit",

@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_house_viewing_stampede",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The House Viewing Stampede",
     "description": (
         "You've found a student house for next year. It's cheap, it has a "
@@ -25,6 +26,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "money_gained": {"critical_success": 50},
         },
         {
             "label": "Sprint to the front",

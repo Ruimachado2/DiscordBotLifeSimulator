@@ -75,6 +75,7 @@ EVENT = {
             "critical_failure": "The gym's cancellation office turns out to be inside the gym, up four flights of stairs. You arrive gasping, and they're closed.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "money_lost": {"mild_failure": "-S"},
         },
     ],
 }

@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "You are spotted taking photographs at a junction at dawn. A local paper runs the headline 'Man Obsessed With Circles'.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+M", "stress": "+XS"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Meet the council man",

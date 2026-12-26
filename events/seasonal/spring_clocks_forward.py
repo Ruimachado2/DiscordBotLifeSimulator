@@ -8,7 +8,7 @@ EVENT = {
     "description": (
         "The clocks went forward in the night. You have one clock that did it by itself, "
         "one that did not, and one that now says a time it has clearly made up.\n\n"
-        "Nobody agrees what time it is. The cat is already demanding breakfast."
+        "Nobody agrees what time it is. Next door's cat is already demanding breakfast."
     ),
     "options": [
         {
@@ -66,7 +66,7 @@ EVENT = {
             "mild_success": "You doze on and off until noon. It's nice, but also a bit guilty.",
             "mild_failure": "You can't actually sleep, so you lie there worrying about the lost hour instead.",
             "failure": "You sleep too long and wake up grumpy and heavy, with a crease on your face.",
-            "critical_failure": "You wake up at dusk, in total confusion, with a headache and a very hungry cat.",
+            "critical_failure": "You wake up at dusk, in total confusion, with a headache and a very hungry cat at the window.",
             "checks": {"health": 1},
             "effects": {"stress": "-M", "health": "+XS"},
             "failure_effects": {"happiness": "-S"},

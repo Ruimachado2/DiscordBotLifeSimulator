@@ -85,6 +85,7 @@ EVENT = {
                 },
             ],
             "description": "Maybe she'll reverse it.",
+            "conditions": {"flags": ["-witch_powers"]},
             "critical_success": "The witch is so touched that you're turned back on the spot, with a lifetime parking pass and a broomstick ride home.",
             "success": "She accepts the apology and turns you back, then reminds you about the parking. You'll never forget the parking.",
             "mild_success": "The witch accepts the apology and turns you back, but leaves one bit of frog. You'll croak every time you sneeze for the rest of your life.",
@@ -93,7 +94,8 @@ EVENT = {
             "critical_failure": "The witch reads your slimy note as 'I hate you' and makes you an even smaller frog. You spend a week living in a jam jar.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+M"},
-            "sets": {"form": "human"},
+            "sets": {"form": "human", "cast": {"witch": "+1"}},
+            "failure_sets": {"cast": {"witch": "-1"}},
         },
         {
             "label": "Ask Maestro to call in a favour",

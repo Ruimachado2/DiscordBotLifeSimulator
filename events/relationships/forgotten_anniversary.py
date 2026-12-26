@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "{partner} is amused but not fooled. You promise a proper dinner. They keep the banana as evidence.",
             "mild_failure": "{partner} accepts the banana coldly and eats it in front of you, slowly, while making eye contact.",
             "failure": "{partner} takes the banana and throws it out of the window. It hits the postman. He wants an apology too.",
-            "critical_failure": "{partner} opens their present for you: a plaque that says 'Remember'. They take it back and give it to the cat.",
+            "critical_failure": "{partner} opens their present for you: a plaque that says 'Remember'. They take it back and give it to next door's cat.",
             "text_variants": [
                 {
                     "conditions": {
@@ -39,12 +39,12 @@ EVENT = {
         },
         {
             "label": "Pretend you've planned a surprise",
-            "description": "'Get in the car. Don't ask questions.'",
-            "critical_success": "You drive blindly and end up at a gorgeous seaside hotel with one room left. {partner} thinks you planned it for months.",
-            "success": "You drive aimlessly and stumble on a lovely pub with a view. {partner} is completely fooled and very happy.",
-            "mild_success": "You end up at a motorway café. {partner} plays along. The scone is surprisingly good.",
-            "mild_failure": "You drive around for three hours. The surprise turns out to be the tip. {partner} sees through everything.",
-            "failure": "You end up at your mum's. She also forgot. She makes beans on toast.",
+            "description": "'Get your shoes on. Don't ask questions.'",
+            "critical_success": "You hop on the first bus and end up at a gorgeous seaside hotel with one room left. {partner} thinks you planned it for months.",
+            "success": "You wander aimlessly and stumble on a lovely pub with a view. {partner} is completely fooled and very happy.",
+            "mild_success": "You end up at a bus station café. {partner} plays along. The scone is surprisingly good.",
+            "mild_failure": "You walk around for three hours. The surprise turns out to be the tip. {partner} sees through everything.",
+            "failure": "You end up at a friend's. They also forgot. They make beans on toast.",
             "critical_failure": "You end up at {partner}'s ex's house, by accident, on your anniversary. They answer the door in a dressing gown.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+L", "money": "-S"},
@@ -79,6 +79,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-M"},
+            "money_lost": {"mild_success": "-M"},
         },
         {
             "label": "Buy everything in the corner shop",

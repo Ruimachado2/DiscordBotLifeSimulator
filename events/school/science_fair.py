@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "academics": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Out-erupted by their own science fair volcano",
+            "money_gained": {"success": "+XS"},
         },
         {
             "label": "Build a robot",

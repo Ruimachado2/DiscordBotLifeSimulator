@@ -43,6 +43,7 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "+S"},
             "failure_effects": {"social": "-S"},
             "sets": {"flags": ["bucket_memoir"]},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Make it a bit more exciting",

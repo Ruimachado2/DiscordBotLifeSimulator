@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_mandatory_fun_hat",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "Mandatory Fun Hat Day",
     "description": "HR has announced Hat Day. Everyone must wear a fun hat for charity, and the charity is the hat budget. There is a scoring sheet.\n\nThe only hat you own is a very sad woolly one.",
     "options": [

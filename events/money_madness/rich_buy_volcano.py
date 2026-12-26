@@ -88,6 +88,9 @@ EVENT = {
             ),
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "health": "+M", "money": -120},
+            "sets": {"pets": "+1"},
+            "failure_sets": {"pets": "+1"},
+            "money_lost": {"critical_failure": "-M", "failure": "-M"},
             "text_variants": [
                 {
                     "conditions": {"cast": {"hamster": "met"}},
@@ -123,19 +126,20 @@ EVENT = {
                 "everywhere learn your disappointed expression."
             ),
             "critical_failure": (
-                "A storm reshapes your island into your nan's face. Your nan "
+                "A storm reshapes your island into your dentist's face. Your dentist "
                 "is thrilled. You have paid a fortune for a national monument "
                 "to someone else."
             ),
             "checks": {"money": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": -250},
+            "money_gained": {"success": "+L"},
         },
         {
             "label": "Give it all to a pigeon charity",
             "description": "Generosity, but make it weird.",
             "critical_success": (
                 "The pigeons name a city square after you and agree, by "
-                "unanimous coo, never to land on your car again. A true "
+                "unanimous coo, never to land on your head again. A true "
                 "legacy."
             ),
             "success": (

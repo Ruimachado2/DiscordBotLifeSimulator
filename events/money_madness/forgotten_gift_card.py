@@ -33,6 +33,7 @@ EVENT = {
             "critical_failure": "You spend the card and an extra twenty pounds of your own on a lava lamp that arrives already leaking. Warm wax is everywhere.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "money": "-S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Sell it online",

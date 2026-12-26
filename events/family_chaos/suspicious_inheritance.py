@@ -71,8 +71,8 @@ EVENT = {
             "success": "It's the best tea he's had in 80 years (alive or otherwise). He weeps, adds a sum of money to the will and leaves contentedly through the wall.",
             "mild_success": "The tea goes down well, though it needs more milk four times. The will gains a modest sum and a page of notes on your brewing technique.",
             "mild_failure": "You run out of milk. The tea is drunk black in grim silence, and the will now leaves you nothing but the cursed accordion.",
-            "failure": "You use the wrong mug. He is so offended that he writes you out of the will and leaves everything to your cat. Your cat is insufferable about it.",
-            "critical_failure": "You serve decaf. Great-Uncle Bartholomew howls, rattles every cup you own and leaves the fortune to your cat, who now charges you rent for the kitchen.",
+            "failure": "You use the wrong mug. He is so offended that he writes you out of the will and leaves everything to a passing cat. The cat is insufferable about it.",
+            "critical_failure": "You serve decaf. Great-Uncle Bartholomew howls, rattles every cup you own and leaves the fortune to a passing cat, who now charges you rent for the kitchen.",
             "checks": {"social": 1},
             "effects": {"money": "+XS", "stress": "-M"},
             "text_variants": [

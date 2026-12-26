@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "rebel_storm_poetry"}]},

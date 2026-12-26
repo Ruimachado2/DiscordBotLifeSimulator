@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_lecture_capture",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Lecture Capture",
     "description": (
         "The university has just emailed a link to the lecture recordings. "

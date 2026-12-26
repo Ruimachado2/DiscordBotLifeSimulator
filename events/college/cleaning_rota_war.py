@@ -3,9 +3,10 @@
 EVENT = {
     "id": "college_cleaning_rota_war",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Cleaning Rota War",
     "description": (
-        "The kitchen of your shared flat now has a laminated cleaning rota, "
+        "The kitchen of your shared flat in halls now has a laminated cleaning rota, "
         "colour-coded and signed in marker pen. Someone has underlined your "
         "name twice. The sink has not been touched since Thursday.\n\n"
         "A note on the fridge says 'WE NEED TO TALK'. It has a smiley face, "

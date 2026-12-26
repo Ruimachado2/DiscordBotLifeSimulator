@@ -31,6 +31,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-L"},
             "sets": {"flags": ["-toaster_grudge"]},
+            "money_lost": {"mild_failure": "-S"},
         },
         {
             "label": "Turn off the electricity",
@@ -71,6 +72,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "health": "+S"},
             "sets": {"flags": ["-toaster_grudge"]},
+            "money_lost": {"mild_success": "-XS"},
         },
         {
             "label": "Offer to adopt Crumbles, properly this time",
@@ -97,6 +99,7 @@ EVENT = {
             "critical_failure": "You lock yourself out without your keys or phone. You spend the night in the shed while the kitchen holds a party.",
             "checks": {"health": 1},
             "effects": {"stress": "-S", "health": "+S"},
+            "money_lost": {"mild_success": "-XS", "critical_success": "-XS"},
         },
         {
             "label": "Bribe the other appliances",
@@ -110,6 +113,7 @@ EVENT = {
             "checks": {"money": 1, "social": 1},
             "effects": {"money": "-S", "stress": "-M", "happiness": "+S"},
             "sets": {"flags": ["-toaster_grudge"]},
+            "money_lost": {"critical_failure": "-L"},
         },
     ],
 }

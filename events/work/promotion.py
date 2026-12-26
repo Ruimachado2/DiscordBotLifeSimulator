@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_promotion",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Big Promotion",
     "description": (
         "Your boss calls you into their office. There's a cake shaped "

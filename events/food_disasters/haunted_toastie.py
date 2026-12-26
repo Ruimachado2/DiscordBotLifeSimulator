@@ -57,6 +57,7 @@ EVENT = {
             "critical_failure": "It follows you home on the bus, pays its fare and sits next to you. The driver says it's a regular.",
             "checks": {"social": 1},
             "effects": {"stress": "-M"},
+            "money_gained": {"success": 1, "critical_success": 40},
         },
         {
             "label": "Start a toastie business",

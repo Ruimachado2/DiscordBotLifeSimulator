@@ -3,9 +3,10 @@
 EVENT = {
     "id": "college_labelled_milk",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Labelled Milk",
     "description": (
-        "Someone in the flat has started labelling their food. It began with the "
+        "Someone in your halls flat has started labelling their food. It began with the "
         "milk, 'DO NOT TOUCH - DAVE', and has spread to a single yoghurt, an "
         "onion and what appears to be a banana.\n\n"
         "Nobody in the flat is called Dave. The labels are getting more "

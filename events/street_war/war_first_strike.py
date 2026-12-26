@@ -99,11 +99,18 @@ EVENT = {
             "mild_failure": "You stay out of it, but someone lobs a gnome through your window as a 'warning'.",
             "failure": "Both sides call you a coward, one after the other, at the front door, in different voices.",
             "critical_failure": "Both sides call you a coward, then agree on it. It's their first deal, and it's about you.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "You pop to the shops, come home, eat toast and watch telly, and when you look up the whole thing has been forgotten. For one evening, you win.",
+                }
+            ],
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "social": "-S"},
             "followup": {"event": "war_crossfire", "in_days": 1},
             "failure_followup": {"event": "war_crossfire", "in_days": 1},
+            "money_lost": {"mild_failure": "-S"},
         },
     ],
 }

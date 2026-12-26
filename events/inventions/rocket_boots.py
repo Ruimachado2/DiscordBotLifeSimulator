@@ -4,7 +4,7 @@ EVENT = {
     "id": "invent_rocket_boots",
     "title": "Rocket Boots",
     "description": (
-        "You've glued two big fireworks and a bike bell to your school "
+        "You've glued two big fireworks and a bike bell to your best "
         "shoes. You call them Rocket Boots. Your mum calls them 'a "
         "conversation we're going to have later'.\n\n"
         "Your mates have gathered in the park to watch. Someone is "
@@ -42,6 +42,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_sets": {"rep": {"neighbours": "-1"}},
+            "money_lost": {"failure": "-M"},
         },
         {
             "label": "Sell tickets to watch",
@@ -61,12 +62,13 @@ EVENT = {
             "critical_success": "Your mum is so proud of your good sense that she buys you proper trainers and lets you stay up late.",
             "success": "You take them off safely. Your shoes are a bit charred, but you still have all your toes.",
             "mild_success": "One firework comes off. The other is stuck. You walk with a slight hiss.",
-            "mild_failure": "The glue won't budge. You have to wear them to school.",
+            "mild_failure": "The glue won't budge. You have to wear them everywhere.",
             "failure": "One goes off while you're unpicking it, and burns your hand. And your fringe.",
-            "critical_failure": "They go off just as you take them off, and the shoes fly into the sky without you. You're grounded and barefoot.",
+            "critical_failure": "They go off just as you take them off, and the shoes fly into the sky without you. You're barefoot, and in a lot of trouble.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"health": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

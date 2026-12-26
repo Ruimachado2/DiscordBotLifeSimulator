@@ -25,6 +25,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": "-XL"},
         },
         {
             "label": "Follow them onto the roof",
@@ -53,6 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "money_lost": {"critical_failure": "-L"},
         },
         {
             "label": "Take them to a sleep clinic",

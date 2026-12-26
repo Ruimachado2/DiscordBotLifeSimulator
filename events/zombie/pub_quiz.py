@@ -56,7 +56,7 @@ EVENT = {
             "critical_success": "Your phone autocorrects every answer to the right one, somehow. The team wins the jackpot rollover.",
             "success": "You type slowly but correctly. The team wins. Nobody suspects the zombie.",
             "mild_success": "You get some answers, but your finger falls off on the screen and keeps typing by itself.",
-            "mild_failure": "You type 'capital peru' and it phones your nan. Loudly. On speaker.",
+            "mild_failure": "You type 'capital peru' and it phones your old maths teacher. Loudly. On speaker.",
             "failure": "The quizmaster catches you. Your whole team is banned from The Wobbly Goose.",
             "critical_failure": "You get caught, your team disowns you and the quizmaster reads your search history out loud. It's mostly 'how to reattach ear'.",
             "checks": {"intelligence": 1, "stress": -1},

@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"happiness": "-M", "social": "-S"},
+            "money_lost": {"mild_success": "-S"},
         },
         {
             "label": "Argue that the clause is unenforceable",

@@ -252,6 +252,10 @@ STAT_DRIFT: dict[str, tuple[int, float]] = {
 # academics at school or college, job performance with a job. While off
 # they are hidden and, unless in STATS_KEPT_WHEN_OFF, sit at
 # STAT_ON_ARRIVAL_VALUE, ready for the next one.
+# The character has a job while they carry this flag. Money coming in isn't
+# enough: a side business pays without being a job.
+JOB_FLAG = "has_job"
+
 CONDITIONAL_STATS = ("academics", "job_performance")
 
 

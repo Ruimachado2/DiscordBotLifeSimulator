@@ -8,7 +8,7 @@ EVENT = {
         "school photo to a garden gnome, a supermarket receipt, the moon and a "
         "flapjack.\n\n"
         "'You are the lost heir,' he says. 'The gnomes are your guards. The moon has "
-        "been bribed. Your mum's flapjacks are the royal seal. Just nod if I'm right.'"
+        "been bribed. A tin of flapjacks is the royal seal. Just nod if I'm right.'"
     ),
     "conditions": {"cast": {"reporter": "met"}},
     "weight": 3,

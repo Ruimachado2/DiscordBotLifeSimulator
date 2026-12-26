@@ -33,10 +33,11 @@ EVENT = {
             ],
         },
         {
-            "label": "Do the dance on the roof of the school",
+            "label": "Do the dance on the roof of the local school",
+            "key": "do_the_dance_on_the_roof_of_the_school",
             "description": "The most extreme version. For the views.",
             "critical_success": "You nail the lobster on the roof at sunset. The video is the most-watched dance video of the year. You're legend.",
-            "success": "The rooftop version goes massive. You climb down to cheers and a detention you'll treasure.",
+            "success": "The rooftop version goes massive. You climb down to cheers and a telling-off you'll treasure.",
             "mild_success": "You do it, but the wind takes your hat. Still a lot of views.",
             "mild_failure": "You do the hop and land in the gutter. The video is just your legs, kicking.",
             "failure": "The lobster move takes you off the edge and into the bins. The caretaker arrives slowly.",

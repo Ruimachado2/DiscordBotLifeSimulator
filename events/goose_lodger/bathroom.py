@@ -32,6 +32,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"happiness": "-S", "social": "-S"},
+            "money_gained": {"critical_success": 1},
         },
         {
             "label": "Let the bath go cold on it",
@@ -44,7 +45,7 @@ EVENT = {
             "critical_failure": "The goose works out what you did and hides your left shoes. All of them.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
-            "money_lost": {"failure": "-S"},
+            "money_lost": {"critical_failure": "-XS", "failure": "-S"},
             "effects": {"happiness": "+M"},
             "critical_success_sets": {"flags": ["-goose_lodger"]},
             "failure_effects": {"stress": "+M"},

@@ -63,7 +63,7 @@ EVENT = {
             "mild_success": "{tree} finds out you voted against it. It says nothing, but drops one leaf, slowly.",
             "mild_failure": "Your candidate wins, then turns out to be much worse. {tree} says it told you so.",
             "failure": "{tree} sulks all week. The garden goes very quiet and very dark.",
-            "critical_failure": "{tree} drops every leaf on your car in one night, with a note.",
+            "critical_failure": "{tree} drops every leaf on your doorstep in one night, with a note.",
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S", "happiness": "-S"},

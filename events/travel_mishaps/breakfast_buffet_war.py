@@ -20,6 +20,7 @@ EVENT = {
             "critical_failure": "You knock the tongs into the scrambled eggs and a waiter has to close the buffet while you apologise.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "health": "+XS", "stress": "+XS"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Offer to share",

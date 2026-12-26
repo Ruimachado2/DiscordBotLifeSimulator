@@ -37,6 +37,7 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-M", "stress": "+M"},
             "failure_sets": {"flags": ["disaster_fire"]},
+            "money_lost": {"mild_success": "-M"},
         },
         {
             "label": "Turn it off and open a window",

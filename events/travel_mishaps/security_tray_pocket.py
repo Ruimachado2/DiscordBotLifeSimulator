@@ -14,7 +14,7 @@ EVENT = {
             "label": "Explain it calmly",
             "description": "It's a jar. It's breakfast. Nothing to see.",
             "critical_success": "The officer tastes it, closes their eyes and waves you through with the jar and a small wink. A colleague asks for the recipe.",
-            "success": "You explain that it is a gift from your gran. The officer nods and lets you through, but keeps the lid.",
+            "success": "You explain that it is a gift for your neighbour. The officer nods and lets you through, but keeps the lid.",
             "mild_success": "After a stern conversation about 'liquids', you give up half the jar and keep your dignity.",
             "mild_failure": "You are made to eat a spoonful in front of a camera to prove it is food. It is quite nice, which makes it worse.",
             "failure": "The jar is confiscated and you are taken aside for a second check, with a sniffer dog that is very excited by marmalade.",

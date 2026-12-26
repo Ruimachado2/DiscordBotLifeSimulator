@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Embrace being Gerald",

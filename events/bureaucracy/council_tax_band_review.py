@@ -60,7 +60,7 @@ EVENT = {
             "critical_success": "He leaves a card, gives up, and the review is quietly lost in a drawer for a year.",
             "success": "He knocks for a while and goes away. You enjoy a quiet afternoon on the carpet.",
             "mild_success": "He leaves a card and you are left with the faint feeling of being watched through the letterbox.",
-            "mild_failure": "He knocks, calls through the letterbox and mentions your cat by name.",
+            "mild_failure": "He knocks, calls through the letterbox and mentions your name, twice.",
             "failure": "He peers through the window and you make eye contact from the floor. This goes in the report.",
             "critical_failure": "He is still there at dusk, now with a second man holding a bigger clipboard.",
             "checks": {"stress": 1, "happiness": 1},

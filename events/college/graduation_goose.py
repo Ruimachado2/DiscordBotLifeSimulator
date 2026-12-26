@@ -3,7 +3,8 @@
 EVENT = {
     "id": "college_graduation_goose",
     "stages": ["young_adult"],
-    "sets": {"experiences": ["degree"]},
+    "conditions": {"flags": ["student"], "experiences": ["-degree"]},
+    "sets": {"experiences": ["degree"], "flags": ["-student"]},
     "title": "The Graduation Goose",
     "description": (
         "It's graduation day. You're in a gown and a silly hat, your family "
@@ -36,7 +37,7 @@ EVENT = {
             "success": "The university prints you a new one. The goose is seen reading yours by the lake.",
             "mild_success": "A replacement degree arrives by post in six weeks. It's spelt your name wrong.",
             "mild_failure": "Your mum is furious. She paid for those photos.",
-            "failure": "The university says the goose now officially holds your degree. You'll have to ask it for references.",
+            "failure": "The university says the goose now officially holds your scroll. You'll have to ask it for references.",
             "critical_failure": "The goose gets the job you were going to apply for. It's very good at it.",
             "checks": {"stress": -1},
             "difficulty": "easy",

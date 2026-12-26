@@ -56,6 +56,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+XL"},
             "text_variants": [
                 {
                     "conditions": {
