@@ -20,6 +20,8 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [Pib](#pib)
 - [Flumpania and Lintwold](#flumpania-and-lintwold)
 - [Galactic Services](#galactic-services)
+- [The crazy scientist](#the-crazy-scientist)
+- [Thimbledown](#thimbledown)
 
 ## The geese
 
@@ -162,3 +164,16 @@ their hair and the same afternoon still going.
 ## Galactic Services
 
 A motorway service station the size of a small moon, somewhere on the way to everywhere. It has a mall, a food court of four hundred cuisines and a mascot called Pump-Pump. Aliens stop there for a quick coffee. People who get left behind find the shuttle home only runs from the third day, and it's always polite, always delayed and never quite where the sign says. Anyone who can fly a saucer tends to find one with the keys in.
+
+## The crazy scientist
+
+Someone down the road who never stops inventing and has never once read the
+instructions. They mean well. Ask where they trained and there is a bang
+before they can answer.
+
+## Thimbledown
+
+A village in the long grass, where nobody mows. Its people are very small,
+very brave and pay for everything in buttons. They have been at war with the
+wasps for as long as anyone can remember, which for them is since Tuesday
+before last, or possibly for ever.

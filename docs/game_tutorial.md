@@ -34,8 +34,8 @@ choices.
 18. [Traits and items](#18-traits-and-items)
 19. [Mutations](#19-mutations)
 20. [The shop and activities](#20-the-shop-and-activities)
-21. [Forms: werewolves, vampires, frogs and zombies](#21-forms-werewolves-vampires-frogs-and-zombies)
-22. [Away from home: Flumpania, Lintwold, Galactic Services and the mushrooms](#22-away-from-home-flumpania-lintwold-galactic-services-and-the-mushrooms)
+21. [Forms: werewolves, vampires, frogs, zombies and the miniature](#21-forms-werewolves-vampires-frogs-zombies-and-the-miniature)
+22. [Away from home: Flumpania, Lintwold, Galactic Services, Thimbledown and the mushrooms](#22-away-from-home-flumpania-lintwold-galactic-services-thimbledown-and-the-mushrooms)
 23. [When things collide: crossovers and reactions](#23-when-things-collide-crossovers-and-reactions)
 24. [Which events turn up](#24-which-events-turn-up)
 25. [Omens, seasons and crazy days](#25-omens-seasons-and-crazy-days)
@@ -897,6 +897,7 @@ Some people keep coming back. Every life has its own:
 | 🐹 Gerald the hamster | Always Gerald. Only met by helping him escape his cage (see below) |
 | 🌳 Talking tree | Sir Oakley, Madam Elmira, Old Rootsy... Only met when burying the gossiping diary goes terribly wrong (see below) |
 | 📰 Gary the reporter | Always Gary. Only met when he won't leave your lawn (see below) |
+| 🧪 Crazy scientist | Doctor Fizzwick, Professor Sprocket, Professor Zapp... Lives down the road (see below) |
 | 🧹 Witch | Agnes Nettle, Old Mother Gristle, Mad Mabel... Met in her parking space or on the allotment (see below) |
 
 They get their names when the life starts, but the character only
@@ -1003,10 +1004,19 @@ natural 20, often the very person or creature you were dealing with
 later chances still go well, but change nothing about who it is. Lose your
 best friend and the place is free again.
 
+**The crazy scientist**: a bang and a flying shed roof introduce them,
+at any age. After that they turn up through the whole life: helping with
+a school science fair, asking you to drink a tonic (which can give you a
+mutation), accidentally making a second you, and offering old folk a
+youth machine. Once a life they may also turn on their **shrink ray**.
+Volunteer and you're shrunk for certain; pull the plug or run for it and
+a failed roll shrinks you anyway (see
+[Forms](#21-forms-werewolves-vampires-frogs-zombies-and-the-miniature)).
+
 ### Pictures and the gallery 🖼️
 
 Your server's admins can give the game's characters a picture: Pib,
-Grizelda, Crumbles the toaster, the rival, neighbour, mentor, ex and clown,
+Grizelda, Crumbles the toaster, the rival, neighbour, mentor, ex, clown and scientist,
 the partner, a lover, the children, the pets, the best friend, the
 henchperson and the hunters who come after a wanted character. When a
 poll's event features one of them, their picture shows on the poll.
@@ -1148,6 +1158,8 @@ kinds of event more likely.
 | Trait | How you get it | What it does |
 |---|---|---|
 | Spider powers | A mutant spider bite | +2 on health rolls |
+| A pocketful of buttons | Earning them in Thimbledown | Lets you buy the feast there |
+| Hero of Thimbledown | Standing up to the wasps | +1 on health rolls |
 | Alien implant | The aliens | +2 on intelligence rolls |
 | Online cult following | Internet fame | +1 on social rolls |
 | Best friend | Friend events, or a natural 20 on many others | +1 on social and stress rolls |
@@ -1368,7 +1380,7 @@ chance to make peace.
 
 ## 19. Mutations
 
-A few rare events mutate the character (most lives never meet one). Unlike [forms](#21-forms-werewolves-vampires-frogs-and-zombies),
+A few rare events mutate the character (most lives never meet one). Unlike [forms](#21-forms-werewolves-vampires-frogs-zombies-and-the-miniature),
 mutations **stack**: a character can have gills, a third arm and a
 second head all at once. Each works like a trait, with a good side and
 a bad side, and each brings its **own option**: on about half of polls,
@@ -1451,7 +1463,7 @@ Keep them sweet: give them a bonus through "Help Wanted" (+1 loyalty,
 up to 6), and handle their own events (a pay rise, a suspicious
 five-year plan) carefully. You can also let them go.
 
-## 21. Forms: werewolves, vampires, frogs and zombies
+## 21. Forms: werewolves, vampires, frogs, zombies and the miniature
 
 Everyone starts human, but some events change that. Each form has its
 own events, and can usually be undone by the right event.
@@ -1463,12 +1475,22 @@ own events, and can usually be undone by the right event.
 | 🧛 Vampire | −1 happiness | +2 on social rolls | Never ages or dies of old age; heals slowly (1 a day); vampire hunters get closer the longer it lasts |
 | 🐸 Frog | −1 social, −1 stress | | Lives in a pond: no wages, rent or spending, and only frog events happen. Can't get new mutations. Needs a kiss. The [witch](#16-the-recurring-cast) is one way to end up here |
 | 🧟 Zombie | −1 health, −1 intelligence, −3 stress | +1 on health rolls | Never heals by itself; slowly falls apart. Can't get new mutations |
+| 🐜 Miniature | +1 stress | −2 on social rolls | Thimble-sized: no wages, rent or spending, and only miniature events happen |
+
+**Being miniature** comes from the crazy scientist's shrink ray. Life
+becomes a matter of climbing tablecloths for biscuits and fending off a
+neighbour's cat (which can be deadly). The lights in the long grass lead
+to [Thimbledown](#thimbledown-the-village-in-the-long-grass-). To grow
+again, the scientist has to find you: that event gets likelier the longer
+you've been small. If you have a partner, they may find you under a teacup
+the next day. If you're friends with Gerald the hamster, he gives you a
+ride: +2 on miniature and Thimbledown events.
 
 Being two different creatures in one life earns **Shapeshifter**.
 
 ---
 
-## 22. Away from home: Flumpania, Lintwold, Galactic Services and the mushrooms
+## 22. Away from home: Flumpania, Lintwold, Galactic Services, Thimbledown and the mushrooms
 
 Most of a life happens at home, but a couple of rare events (a few lives in
 every ten) can whisk the character off somewhere else for a while. While they're away:
@@ -1558,6 +1580,24 @@ lift home, or stand in the stuck tractor beam.
   the first day. A bad roll leaves you where you are.
 - Getting home either way earns **Last Exit**.
 
+### Thimbledown, the village in the long grass 🪡
+
+A miniature character can follow the lights into the grass at the bottom
+of the garden. Little folk live there, fight wasps, ants and beetles, and
+use **buttons** as money.
+
+- Being there: **+1 on fitness rolls** (on top of being miniature).
+- **Life at home carries on**, as in Flumpania: a job at home is given
+  away after **5 days**, and a partner or children are missed.
+- Earn **a pocketful of buttons** by working, winning the beetle joust or
+  trapping wasps, then spend them on a feast for the whole square.
+- Charging the wasps with a darning needle is hard and can be **deadly**.
+  Do it and live, and you're a **Hero of Thimbledown** for life (+1 on
+  health rolls) with the **Small Hero** achievement. You only need to
+  succeed once.
+- After **3 days** the scientist comes looking. You can grow again and go
+  home, go home still small, or hide and stay.
+
 ### Away with the mushrooms 🍄
 
 Once in a life, a grown-up (18 or over) may come across **The Ring of
@@ -1619,6 +1659,7 @@ make a kind of event turn up more often.
 | 🧟 A zombie | −2 on relationship, dating and affair events |
 | 🧛 A vampire with a partner | +1 on relationship and affair events, and affairs are 1.5× as likely |
 | 🐸 A frog, with the Frogs at +4 or better | +2 on frog events |
+| 🐹 Miniature, and Gerald is a friend (opinion 1 or more) | +2 on miniature and Thimbledown events |
 | 🐾 Depressed, with a pet | +2 on depression events |
 | ❤️ Depressed, with a partner | +1 on depression events, and relationship events are 1.5× as likely |
 | 🧙 Depressed, and the mentor likes you (+2 or more) | +1 on depression events |
@@ -1677,7 +1718,7 @@ an event at random from the ones that **can** happen:
   home or a past event (you can't get divorced if you're single).
 - **Form**: creature events only happen to that creature.
 - **Place**: away from home, only that place's events happen (see
-  [Away from home](#22-away-from-home-flumpania-lintwold-galactic-services-and-the-mushrooms)).
+  [Away from home](#22-away-from-home-flumpania-lintwold-galactic-services-thimbledown-and-the-mushrooms)).
 - **Season**: a few events only happen at a certain time of year.
 - **Once-only** events never come back.
 - An option is only offered if the character can take it (enough money,
@@ -2026,6 +2067,7 @@ need finding.
 | Lord of the Manor | Settle the inherited manor and its ghost |
 | Galactic Diplomat | End the war between the street and the aliens in peace |
 | Last Exit | Find your way home from Galactic Services |
+| Small Hero | Stand up for Thimbledown against the wasps |
 | Tripped the Light Fantastic | Meet the Grand Cap and find the way back |
 
 ---

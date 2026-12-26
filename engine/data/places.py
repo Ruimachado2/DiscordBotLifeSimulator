@@ -74,6 +74,17 @@ PLACES: dict[str, Place] = {
         "daily": {"stress": 1},
         "abroad": True,
     },
+    # Thimbledown (events/thimbledown/), a village in the long grass, reached
+    # only while miniature. Little folk fight insects and pay in buttons (the
+    # "pocket_buttons" flag). A card that makes the character big again must
+    # send them home in the same sets.
+    "thimbledown": {
+        "name": "Down in Thimbledown",
+        "emoji": "🪡",
+        "description": "A village in the long grass where buttons are money: +1 on fitness rolls",
+        "checks": {"fitness": 1},
+        "abroad": True,
+    },
     # The toadstool dream (events/mushrooms/), from eating the purple
     # mushroom. It's all one afternoon, so no time passes at home, and
     # nobody reacts to them "coming home" as they never left.

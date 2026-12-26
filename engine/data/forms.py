@@ -62,4 +62,16 @@ FORMS: dict[str, Form] = {
         "worn_out": "Fell apart completely, one bit at a time",
         "no_mutations": True,
     },
+    # The crazy scientist's shrink ray (events/cast/scientist_shrink_ray.py).
+    # Its cards are events/miniature/, plus Thimbledown's (data/places.py).
+    "miniature": {
+        "name": "Miniature",
+        "emoji": "🐜",
+        "description": "No taller than a thimble. Everything is huge and nobody can hear you",
+        "daily": {"stress": 1},
+        "checks": {"social": -2},
+        "no_money": True,
+        "own_events_only": True,
+        "worn_out": "Too small to carry on, and too small to be found",
+    },
 }

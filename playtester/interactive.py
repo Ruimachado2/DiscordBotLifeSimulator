@@ -69,8 +69,9 @@ Commands
                   "set partner married", "set lovers 2", "set children 2",
                   "set pets 1", "set gloom 8" (8+ makes the character
                   depressed at the end of the day),
-                  "set form vampire" (human, werewolf, vampire, frog, zombie),
-                  "set place lintwold" (home, flumpania, lintwold),
+                  "set form vampire" (human, werewolf, vampire, frog, zombie,
+                  miniature),
+                  "set place lintwold" (home, flumpania, lintwold, thimbledown),
                   "set name Brenda" (the life's name), "set tokens 2"
                   "set flags spider_powers,abducted" ("set flags -" clears)
                   "set experiences driving" ("-driving" takes it away)

@@ -162,6 +162,16 @@ TRAITS: dict[str, Trait] = {
         "description": "Won an election against a swan. The swan disagrees",
         "checks": {"social": 1, "happiness": 1},
     },
+    # Thimbledown (events/thimbledown/): the tiny village in the long grass.
+    "pocket_buttons": {
+        "name": "A pocketful of buttons",
+        "description": "Money, in Thimbledown",
+    },
+    "thimbledown_hero": {
+        "name": "Hero of Thimbledown",
+        "description": "Stood up to wasps. Not much frightens them now",
+        "checks": {"health": 1},
+    },
     "job_abroad": {
         "name": "A job abroad",
         "description": "Pays while abroad; stays behind when they go home",

@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-329 uses of 184 different emojis, 79 of them used in more than one place.
+333 uses of 186 different emojis, 81 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -46,6 +46,8 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🛒 | 3 | EMOJI › SHOP (engine/data/emojis.py)<br>HUNTERS › shopkeeper "The Shopkeeper" (engine/data/wanted.py)<br>HUNTERS › shopkeeper › closed_text "🛒 The shopkeeper is waiting behind the …" (engine/data/wanted.py) |
 | 🌟 | 3 | EMOJI › BEST_MOMENT (engine/data/emojis.py)<br>MOODLETS › mood_golden "Golden" (engine/data/moodlets.py)<br>WANTS › celebrity "Wants to meet a celebrity" (engine/data/wishes.py) |
 | 💘 | 3 | DATE_OMENS › valentines_day "Valentine's Day" (engine/data/omens.py)<br>SEASONS › valentines "Valentine's week" (engine/data/seasons.py)<br>WANTS › love "Wants to fall in love" (engine/data/wishes.py) |
+| 🐹 | 2 | CAST › hamster "escaped hamster" (engine/data/cast.py)<br>CROSSOVERS › miniature_hamster › name "🐹 Gerald gives you a ride" (engine/data/crossovers.py) |
+| 🧪 | 2 | CAST › scientist "crazy scientist" (engine/data/cast.py)<br>MOODLETS › mood_mad_genius "Mad genius" (engine/data/moodlets.py) |
 | 🧹 | 2 | CAST › witch "witch" (engine/data/cast.py)<br>PORTRAITS › witch "the witch" (engine/data/portraits.py) |
 | ⚡ | 2 | WILD_MARK (engine/data/constants.py)<br>MOODLETS › mood_electrified "Electrified" (engine/data/moodlets.py) |
 | 🔁 | 2 | VOTER_AWARDS "🔁 Hoist by their own petard" (engine/data/constants.py)<br>EMOJI › CURSE_BACKFIRE (engine/data/emojis.py) |
@@ -102,9 +104,10 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💔 | CAST › ex | ex |  | ×3 |
 | 🐰 | CAST › bunny | creepy man in the bunny suit |  |  |
 | 🤡 | CAST › clown | cursed porcelain clown |  | ×4 |
-| 🐹 | CAST › hamster | escaped hamster |  |  |
+| 🐹 | CAST › hamster | escaped hamster |  | ×2 |
 | 🌳 | CAST › tree | talking tree |  |  |
 | 📰 | CAST › reporter | conspiracy reporter |  |  |
+| 🧪 | CAST › scientist | crazy scientist |  | ×2 |
 | 🧹 | CAST › witch | witch |  | ×2 |
 
 ### engine/data/constants.py
@@ -150,6 +153,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 👁️ | CROSSOVERS › back_eye_rival › name | 👁️ The eye in the back of your head is on {rival} |  | ×2 |
 | 👀 | CROSSOVERS › mutant_neighbour › name | 👀 {neighbour} keeps staring at your mutations |  | ×2 |
 | 📸 | CROSSOVERS › mutant_internet › name | 📸 Mutants go viral |  |  |
+| 🐹 | CROSSOVERS › miniature_hamster › name | 🐹 Gerald gives you a ride |  | ×2 |
 | 🧛 | CROSSOVERS › vampire_photosynthesis › name | 🧛🌿 A vampire who needs sunshine |  | ×5 |
 | 🌿 | CROSSOVERS › vampire_photosynthesis › name | 🧛🌿 A vampire who needs sunshine |  | ×2 |
 | 🐺 | CROSSOVERS › werewolf_quills › name | 🐺🦔 A werewolf covered in quills |  | ×3 |
@@ -327,6 +331,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🧛 | FORMS › vampire | Vampire |  | ×5 |
 | 🐸 | FORMS › frog | Frog |  | ×6 |
 | 🧟 | FORMS › zombie | Zombie |  | ×2 |
+| 🐜 | FORMS › miniature | Miniature |  |  |
 
 ### engine/data/moodlets.py
 
@@ -348,7 +353,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🌟 | MOODLETS › mood_golden | Golden |  | ×3 |
 | ☕ | MOODLETS › mood_wired | Wired |  |  |
 | 🤡 | MOODLETS › mood_meme | Living meme |  | ×4 |
-| 🧪 | MOODLETS › mood_mad_genius | Mad genius |  |  |
+| 🧪 | MOODLETS › mood_mad_genius | Mad genius |  | ×2 |
 | 🦚 | MOODLETS › mood_insufferable | Insufferable |  |  |
 | 🎤 | MOODLETS › mood_sad_karaoke | Sad karaoke |  |  |
 
@@ -427,6 +432,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🦢 | PLACES › flumpania | Abroad in Flumpania |  |  |
 | 🧥 | PLACES › lintwold | Lost in Lintwold |  |  |
 | ⛽ | PLACES › galactic_services | Stranded at Galactic Services |  |  |
+| 🪡 | PLACES › thimbledown | Down in Thimbledown |  |  |
 | 🍄 | PLACES › toadstool_dream | Away with the mushrooms |  |  |
 
 ### engine/data/portraits.py
