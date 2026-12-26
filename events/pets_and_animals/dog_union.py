@@ -50,12 +50,20 @@ EVENT = {
         {
             "label": "Join the strike",
             "description": "You're underpaid too, frankly.",
-            "critical_success": "You join {pet} on the picket line. Your boss sees it on the news and gives you a pay rise out of shame.",
+            "critical_success": "You join {pet} on the picket line. Someone important sees it on the news and sends you both a hamper out of shame.",
             "success": "A lovely day on the lawn with {pet}, holding signs and eating biscuits. You feel united.",
             "mild_success": "A nice afternoon of protest, though the neighbours stare.",
             "mild_failure": "You get a sunburn and a nasty look from your boss, who drives past.",
             "failure": "Your boss sees you holding a sign saying 'MORE TREATS' outside your house. Questions are asked.",
             "critical_failure": "You end up on the local news crawling on all fours with a sign. It follows you for years.",
+            "performance_lost": {"failure": "-S", "mild_failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "A passing neighbour sees you holding a sign saying 'MORE TREATS' outside your house. Questions are asked.",
+                    "mild_failure": "You get a sunburn and a nasty look from the neighbour, who drives past.",
+                }
+            ],
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
         },

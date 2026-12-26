@@ -48,7 +48,7 @@ EVENT = {
             "success": "They do your dare, and it's hilarious. You're the one doing the laughing now.",
             "mild_success": "They do a watered-down version. It's still quite funny.",
             "mild_failure": "They do it brilliantly, then dare you something worse. You're back where you started.",
-            "failure": "Your dare goes too far. They all leave, and it's your house, so now you're tidying up alone.",
+            "failure": "Your dare goes too far. They all leave, and you're left to tidy up alone.",
             "critical_failure": "Someone does your dare and gets the whole group banned from the town centre. They know whose idea it was.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
@@ -56,7 +56,7 @@ EVENT = {
         },
         {
             "label": "Go home",
-            "description": "You have a curfew. And sense.",
+            "description": "You have an early start. And sense.",
             "critical_success": "You get home, have toast and sleep like a baby. Next day, everyone else is in trouble and you're not.",
             "success": "A calm night at home. Your mates text you photos of their disasters. You feel very wise.",
             "mild_success": "You go home, but miss the funniest moment of the year. You hear about it for months.",

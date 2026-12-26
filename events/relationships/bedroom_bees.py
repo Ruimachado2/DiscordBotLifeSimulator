@@ -22,6 +22,12 @@ EVENT = {
             "mild_failure": "The bees tolerate {partner}. They do not tolerate you. You sleep in the bath.",
             "failure": "The bees take your side of the bed. They're very firm about it.",
             "critical_failure": "The queen bee takes a dislike to you. The whole hive follows you to work.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "The queen bee takes a dislike to you. The whole hive follows you everywhere.",
+                }
+            ],
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+M", "health": "+S", "money": "+S"},
             "failure_effects": {"health": "-S", "stress": "+M"},
@@ -48,8 +54,14 @@ EVENT = {
             "success": "The hive is in the garden. {partner} visits every morning in a dressing gown. Peace returns.",
             "mild_success": "Most of the bees move. A loyal few stay in the wardrobe. You've given them a sock each.",
             "mild_failure": "You drop the hive on the stairs. The bees take the stairs. You take the drainpipe.",
-            "failure": "The bees move into the car instead. You drive to work with them. They have opinions about your driving.",
+            "failure": "The bees follow you to work instead. They have opinions about your job.",
             "critical_failure": "The bees move into next door's house. Next door are now beekeepers, and furious.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "The bees move into your coat instead. You take them to the shops. They have opinions.",
+                }
+            ],
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-M", "stress": "+S"},
@@ -61,7 +73,7 @@ EVENT = {
             "success": "{partner} picks you, with only a small sigh. The bees move out. You win.",
             "mild_success": "{partner} picks you, but visits the bees every evening and talks about them a lot.",
             "mild_failure": "{partner} takes a very long time to decide, then picks the bees, sadly but firmly. It's over.",
-            "failure": "{partner} picks the bees. It's over. They keep the house and the wardrobe.",
+            "failure": "{partner} picks the bees. It's over. They keep the wardrobe and the good pillows.",
             "critical_failure": "{partner} picks the bees, and the bees pick your stuff to leave in the street.",
             "checks": {"social": 1},
             "difficulty": "hard",

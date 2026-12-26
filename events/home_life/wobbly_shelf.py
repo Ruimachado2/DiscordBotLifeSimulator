@@ -58,6 +58,7 @@ EVENT = {
         },
         {
             "label": "Call your dad",
+            "conditions": {"age": {"max": 59}},
             "description": "Every family has someone who owns a stud finder.",
             "critical_success": "Your dad arrives, puts the shelf up in four minutes, fixes your door and leaves you a casserole. You love your dad.",
             "success": "Your dad comes round, sighs once, and puts the shelf up perfectly. He doesn't even make a joke about it.",

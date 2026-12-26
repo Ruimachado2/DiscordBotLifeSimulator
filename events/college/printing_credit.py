@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_printing_credit",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "Four Pence of Printing Credit",
     "description": (
         "It is 3 a.m. and your essay is due at nine. The library printer is in a "

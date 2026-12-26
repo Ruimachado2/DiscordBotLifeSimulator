@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_all_nighter",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The All-Nighter",
     "description": (
         "Your essay is due at nine in the morning. It is currently eleven at "
@@ -48,7 +49,7 @@ EVENT = {
             "mild_success": "A pass, with the note 'Why badgers?' You don't know either.",
             "mild_failure": "The essay was meant to be about economics. You only mention money once, and it's a badger's.",
             "failure": "You fail and are referred to the badger support group, which is just one badger.",
-            "critical_failure": "A badger reads your essay and moves into your flat to complain in person.",
+            "critical_failure": "A badger reads your essay and moves into your room to complain in person.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "intelligence": "+S", "academics": "+XS"},
             "failure_effects": {"stress": "+M", "academics": "-S"},

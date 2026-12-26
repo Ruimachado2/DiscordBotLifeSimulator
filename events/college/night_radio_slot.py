@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_night_radio_slot",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Three A.M. Radio Slot",
     "description": (
         "The student radio station has given you the only slot nobody wanted: "
@@ -18,7 +19,7 @@ EVENT = {
             "success": "Dennis asks for a polka. You play it. Three more people ring in.",
             "mild_success": "Dennis asks for 'something calming'. You play whale noises, and he approves.",
             "mild_failure": "Nobody rings. Dennis has gone to bed.",
-            "failure": "The only request is for you to turn it down. It is from your own flat.",
+            "failure": "The only request is for you to turn it down. It is from your own halls.",
             "critical_failure": "You play the wrong track, a full forty minutes of ringtone, and no one tells you.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},

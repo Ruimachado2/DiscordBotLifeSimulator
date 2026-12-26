@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_biscuit_rota",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Biscuit Rota",
     "description": (
         "A new laminated sign has gone up in the kitchen. It says BISCUIT RESPONSIBILITY ROTA, and "

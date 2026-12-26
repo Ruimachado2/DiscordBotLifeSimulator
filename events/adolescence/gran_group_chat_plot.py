@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "You scrape a draw. Gran calls off most of the plot, but keeps the map.",
             "mild_failure": "Gran wins, narrowly. You are let back in on probation, and your name in the chat is now 'Loser'.",
             "failure": "Gran flattens your thumb without looking up from her tea. The plot carries on, with a new chapter about your defeat.",
-            "critical_failure": "Gran wins so fast that someone films it twice to be sure it happened. The video reaches the whole school by lunch.",
+            "critical_failure": "Gran wins so fast that someone films it twice to be sure it happened. The video reaches everyone you know by lunch.",
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},

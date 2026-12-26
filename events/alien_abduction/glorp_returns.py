@@ -55,6 +55,12 @@ EVENT = {
             "mild_failure": "The lap takes three days. Anyone who was expecting you at work is not amused.",
             "failure": "You get space-sick into Glorp's lap. It's the most Earth-ish thing that's happened there in years.",
             "critical_failure": "Glorp's ship hits the Moon roundabout going the wrong way. You get a ticket and a dent.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "The lap takes three days. Anyone who was expecting you is not amused.",
+                }
+            ],
             "checks": {"health": 1, "stress": -1},
             "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+XL", "intelligence": "+S"},

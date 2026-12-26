@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_expenses_claim",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Expenses Claim",
     "description": (
         "Finance has bounced your expenses claim. They want a receipt for every item, including the 'sundries', which you cannot remember. It was the best part of a day out of town.\n\n"

@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_forgotten_lanyard",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Forgotten Lanyard",
     "description": (
         "You have left your security pass at home, and the turnstile at work has gone red. "

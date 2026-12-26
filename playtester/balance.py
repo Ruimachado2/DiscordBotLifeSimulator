@@ -163,7 +163,7 @@ def _play_life(life_seed: int, max_days: int, policy: str) -> Facts:
         facts["depressed_days"] += engine.is_depressed(after)
         facts["debt_days"] += after["money"] < 0
         facts["lowest_money"] = min(facts["lowest_money"], after["money"])
-        facts["had_job"] |= after["income"] > 0
+        facts["had_job"] |= engine.has_job(after)
         facts["own_place"] |= after["living"] == "own_place"
 
         if report["died"]:

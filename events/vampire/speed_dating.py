@@ -4,6 +4,7 @@
 EVENT = {
     "id": "vamp_speed_dating",
     "forms": ["vampire"],
+    "conditions": {"partner": "single"},
     "weight_grows": 0.3,
     "no_tokens": True,
     "title": "Speed Dating",

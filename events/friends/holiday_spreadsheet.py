@@ -43,6 +43,13 @@ EVENT = {
             "mild_failure": "Nobody notices the tab for three days. Then somebody asks if it is a virus.",
             "failure": "The organiser deletes your tab with a comment: 'Please be serious.' You are not serious.",
             "critical_failure": "Your tab accidentally gets sent to everyone's boss through the shared link. It includes a suggestion about karaoke.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "Your tab accidentally gets sent to everyone's parents through the shared link. It includes a suggestion about karaoke.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
         },

@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "net_voice_note_leak",
+    "conditions": {"flags": ["has_job"]},
     "stages": ["young_adult", "adult"],
     "title": "The Wrong Voice Note",
     "description": (
@@ -21,6 +22,7 @@ EVENT = {
             "mild_failure": "You say 'that was me' and several people reply 'we know' with a sad face.",
             "failure": "Your boss's shirts are mentioned by name. Your boss has a very good memory.",
             "critical_failure": "Your boss, it turns out, is in the group chat. The shirt, it turns out, was a present from his late wife.",
+            "performance_lost": {"critical_failure": "-M", "failure": "-S"},
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+M", "social": "-S"},

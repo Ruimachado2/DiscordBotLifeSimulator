@@ -58,7 +58,7 @@ EVENT = {
         {
             "label": "Ask what the side effects are",
             "description": "Read the small print.",
-            "critical_success": "The scientist hands you the small print. You spot three mistakes, correct them, and are hired as a consultant on the spot.",
+            "critical_success": "The scientist hands you the small print. You spot three mistakes, correct them, and are named honorary consultant on the spot.",
             "success": "The small print is terrifying. You leave with your body unchanged and a free biro.",
             "mild_success": "The scientist explains for an hour. You understand nothing, but you get a cup of tea.",
             "mild_failure": "The list of side effects is so long it comes on a roll. You read the first metre and go home worried.",

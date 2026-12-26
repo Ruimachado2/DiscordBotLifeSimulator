@@ -35,7 +35,7 @@ EVENT = {
             "success": "The gnomes take the bird bath and leave peacefully. Your lawn is quiet. The birds are a bit annoyed.",
             "mild_success": "They take the bird bath, and also a plant pot. You let it go.",
             "mild_failure": "They take the bird bath, then come back for the shed.",
-            "failure": "Giving in only encourages them. By the weekend, they've taken the patio furniture and your car keys.",
+            "failure": "Giving in only encourages them. By the weekend, they've taken the patio furniture and your house keys.",
             "critical_failure": "They take the bird bath, crown a gnome king in it, and declare your garden an independent state. You need a passport to get to your bins.",
             "checks": {"social": 1},
             "difficulty": "easy",

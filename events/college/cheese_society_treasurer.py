@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_cheese_society_treasurer",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Cheese Society Treasurer",
     "description": (
         "At the freshers' fair you wandered past a stall, nodded at something, "

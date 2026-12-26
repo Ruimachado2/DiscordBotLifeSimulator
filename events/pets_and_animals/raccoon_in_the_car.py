@@ -6,6 +6,7 @@ EVENT = {
     "followup": {"event": "pet_raccoon_returns", "in_days": 10},
     "weight": 0.5,
     "once": True,
+    "conditions": {"flags": ["item_car"]},
     "title": "The Lodger in the Back Seat",
     "description": (
         "You open your car door and find a raccoon in the back seat. It has "
@@ -51,6 +52,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S", "stress": "-S"},
+            "critical_failure_sets": {"flags": ["-item_car"]},
         },
         {
             "label": "Sell the car, raccoon included",
@@ -63,6 +65,8 @@ EVENT = {
             "critical_failure": "The buyer turns out to be another raccoon in a trench coat. It drives off in your car and pays you in a bag of acorns.",
             "checks": {"social": 1},
             "effects": {"money": "+S", "stress": "-S"},
+            "sets": {"flags": ["-item_car"]},
+            "critical_failure_sets": {"flags": ["-item_car"]},
         },
     ],
 }

@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Drive the coach yourself",
             "conditions": {"experiences": ["driving"]},
-            "description": "You drove a milk float in 1968. How different can it be?",
+            "description": "You drove a milk float once, years ago. How different can it be?",
             "critical_success": "You drive like a professional. Everyone cheers. The coach company offers you a job.",
             "success": "A slightly bumpy ride, but you get everyone to a beautiful garden. Heroic.",
             "mild_success": "You get there, though you take a few hedges with you.",
@@ -38,7 +38,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Took the wheel of a mystery coach tour at seventy-three",
+            "deadly": "Took the wheel of a mystery coach tour with far too much confidence",
         },
         {
             "label": "Coax Brian out of the toilet",

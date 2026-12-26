@@ -4,8 +4,8 @@ EVENT = {
     "id": "ambush_geese",
     "title": "They Found You",
     "description": (
-        "AMBUSH. You step out of the front door and freeze. There are geese on the "
-        "car. Geese on the wall. Geese on the roof. A very large goose with a scar "
+        "AMBUSH. You step out of the front door and freeze. There are geese on every "
+        "parked car. Geese on the wall. Geese on the roof. A very large goose with a scar "
         "over one eye stands in the middle of the path.\n\n"
         "It honks once. Every goose turns to look at you."
     ),
@@ -47,6 +47,7 @@ EVENT = {
         {
             "label": "Run for the car",
             "description": "It's ten metres away. There's a goose on it.",
+            "conditions": {"flags": ["item_car"]},
             "critical_success": "You dive in, start the engine and drive off with a goose still on the roof, honking in defeat. They'll be back.",
             "success": "You make it to the car and lock the doors. They give up eventually. They'll be back.",
             "mild_success": "You get in with only a couple of bites. They'll be back.",

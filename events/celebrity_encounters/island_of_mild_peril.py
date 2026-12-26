@@ -62,7 +62,7 @@ EVENT = {
             "mild_success": "You're a bit of a villain. People boo, but in a fond way.",
             "mild_failure": "You try to be a villain but apologise to everyone straight after. The nation finds you confusing.",
             "failure": "The country hates you. Your mum writes to the papers to say she didn't raise you this way.",
-            "critical_failure": "You're booed off the island, booed at the airport and booed by your own parrot when you get home.",
+            "critical_failure": "You're booed off the island, booed at the airport and booed by a stranger's parrot on the way home.",
             "checks": {"social": 1},
             "effects": {"money": "+M", "social": "+M", "stress": "+S"},
             "failure_sets": {"flags": ["mood_humiliated"]},

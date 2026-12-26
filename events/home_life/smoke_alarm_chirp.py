@@ -54,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Sleep in the car",
+            "conditions": {"flags": ["item_car"]},
             "description": "No chirps in the car. Probably.",
             "critical_success": "The car is surprisingly comfy. You sleep eight perfect hours and wake to a beautiful sunrise over the bins.",
             "success": "You get a decent night's sleep in the car. A bit stiff in the morning, but rested.",

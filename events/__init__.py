@@ -215,6 +215,15 @@ money_lost   (optional) Money taken on particular results, for a bill,
              Only those results pay it, never scaled, and it doesn't
              lock the option when money is short. Any outcome text that
              says the character pays or loses something should have one.
+performance_lost (optional) Job performance lost on particular results,
+             like "money_lost": {"critical_failure": "-M"}. Nothing happens
+             without a job. Any outcome text where the character gets into
+             trouble at work should have one, and a text that talks about
+             their job or boss needs the card (or option) to require a job
+             ({"flags": ["has_job"]}) or a "text_variants" entry for
+             {"flags": ["-has_job"]}. An income alone isn't a job: a card
+             that gives one sets the "has_job" flag along with the wage,
+             and a wage set to 0 takes the flag away.
 critical_success_sets (optional) Extra "sets" (same format as below) on a
              natural 20 only, on top of "sets": a keepsake item, say,
              {"flags": ["item_something"]}.

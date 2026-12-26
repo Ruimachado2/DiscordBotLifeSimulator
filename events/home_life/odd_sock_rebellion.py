@@ -21,6 +21,12 @@ EVENT = {
             "label": "Wear them mismatched with pride",
             "description": "One blue, one stripey, one with a hole. Own it.",
             "critical_failure": "You wear a sock with a hole in a shoe shop. The assistant sees. Everyone in the shop sees. A child asks if you are poor.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "Someone at the shop notices and says 'brave'. You are not sure if that was a compliment.",
+                }
+            ],
             "failure": "Your mismatched socks get a few funny looks, and one of them keeps slipping down into your shoe like a deflating balloon.",
             "mild_failure": "Someone at work notices and says 'brave'. You are not sure if that was a compliment.",
             "mild_success": "People assume you did it on purpose. You let them. You are, briefly, interesting.",

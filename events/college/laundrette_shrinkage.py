@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_laundrette_shrinkage",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Laundrette Shrinkage",
     "description": (
         "You put your one good jumper on a boil wash because the dial was "

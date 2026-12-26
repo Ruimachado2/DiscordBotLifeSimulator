@@ -50,7 +50,7 @@ EVENT = {
             "mild_success": "The new toaster works fine, but Crumbles keeps whispering to it at night. You don't like the way it looks at you now.",
             "mild_failure": "Crumbles convinces the new toaster to join its cause within the hour. Now there are two of them.",
             "failure": "The new toaster mysteriously 'falls' off the counter on its first night. Crumbles says it saw nothing.",
-            "critical_failure": "Crumbles convinces the new toaster to run away with your car keys. You never see either of them again.",
+            "critical_failure": "Crumbles convinces the new toaster to run away with your house keys. You never see either of them again.",
             "checks": {"money": 1},
             "effects": {"money": "-S", "happiness": "+M"},
         },

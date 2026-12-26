@@ -3,9 +3,10 @@
 EVENT = {
     "id": "college_flat_group_chat_name",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Flat Group Chat Name",
     "description": (
-        "Your flat's group chat is called 'Flat 4B' and everyone agrees that "
+        "Your halls flat's group chat is called 'Flat 4B' and everyone agrees that "
         "is boring. Someone changed it to 'Flat 4B (Rats)' at 2am. Someone else "
         "changed it back.\n\n"
         "There are now seventy-one messages, mostly full stops. The name war "
@@ -32,7 +33,7 @@ EVENT = {
             "mild_success": "A couple of flatmates roll their eyes but leave it.",
             "mild_failure": "Someone changes it back within a minute. A war starts up again.",
             "failure": "You name it after a flatmate's ex by mistake. The chat goes quiet.",
-            "critical_failure": "The new name is seen by the landlord, who is also in the chat. You get a very long email.",
+            "critical_failure": "The new name is seen by the warden, who is also in the chat. You get a very long email.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
         },

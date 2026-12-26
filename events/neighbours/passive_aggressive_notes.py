@@ -3,7 +3,7 @@
 EVENT = {
     "id": "neighbour_passive_aggressive_notes",
     "title": "The Notes",
-    "description": "A note appears on your windscreen. 'Your bin was 4 inches over the line. Just FYI. :)'\n\nBy Wednesday there are notes on the door, notes on the bin and a note in the fridge, which is troubling because you live alone. The latest is a haiku. It is not a nice haiku.",
+    "description": "A note appears on your front door. 'Your bin was 4 inches over the line. Just FYI. :)'\n\nBy Wednesday there are notes on the gate, notes on the bin and a note in the fridge, which is troubling, because you are fairly sure the door was locked. The latest is a haiku. It is not a nice haiku.",
     "options": [
         {
             "label": "Reply with your own notes",
@@ -32,7 +32,7 @@ EVENT = {
         {
             "label": "Ignore the notes completely",
             "description": "Serenity now.",
-            "critical_failure": "You ignore the notes so hard you miss one that said 'Your car is on fire.' It was not on fire. But it could have been.",
+            "critical_failure": "You ignore the notes so hard you miss one that said 'Something of yours is on fire.' Nothing was on fire. But it could have been.",
             "failure": "The ignored notes pile up in the porch like autumn leaves. It starts to feel like an art installation, and a judgement.",
             "mild_failure": "You hold firm, but you find yourself reading each new note on the quiet. Resolve slipping.",
             "mild_success": "You ignore the notes and the notes get quieter. Peace slowly settles on the street.",

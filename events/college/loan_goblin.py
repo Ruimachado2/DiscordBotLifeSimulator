@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_loan_goblin",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Student Loan Goblin",
     "description": (
         "Your student loan hasn't arrived. The helpline sends you to an "
@@ -43,7 +44,7 @@ EVENT = {
             "description": "Bureaucracy can't beat beans.",
             "critical_success": "You become a bean wizard. You invent eleven bean recipes and start a popular bean cookbook.",
             "success": "A few weeks of beans. The loan arrives eventually and you're fine.",
-            "mild_success": "Beans for a month. Your flatmates open the windows a lot.",
+            "mild_success": "Beans for a month. Everyone in halls opens the windows a lot.",
             "mild_failure": "You run out of beans before the loan arrives.",
             "failure": "The loan arrives as a cheque made out to 'Bean Person'. The bank won't take it.",
             "critical_failure": "You eat so many beans you become, in a small way, legally a bean.",
