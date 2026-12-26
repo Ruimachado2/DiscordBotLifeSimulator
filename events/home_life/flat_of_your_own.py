@@ -6,7 +6,7 @@ EVENT = {
     "id": "home_flat_of_your_own",
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {"living": "shared"},
-    "weight": 2,
+    "weight": 7,
     "title": "A Flat of Your Own",
     "description": (
         "Your flatmate has started keeping a lizard in the bath. It's called "

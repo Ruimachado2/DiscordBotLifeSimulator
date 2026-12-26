@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "affair_wandering_eye",
+    "weight": 8,
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {"partner": ["dating", "married"], "flags": ["-open_relationship"]},
     "title": "A Wandering Eye",

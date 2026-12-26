@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "max_age": 45,
     "conditions": {"partner": ["dating", "married"], "children": {"max": 3}},
-    "weight": 0.25,
+    "weight": 1,
     "sets": {"children": "+2"},
     "title": "Surprise!",
     "description": (

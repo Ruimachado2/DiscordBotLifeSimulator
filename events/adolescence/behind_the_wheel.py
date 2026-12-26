@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "conditions": {"experiences": ["-driving"]},
     # Likelier than most: options elsewhere need a driver.
-    "weight": 8,
+    "weight": 18,
     "title": "Behind the Wheel",
     "description": (
         "You're finally old enough to learn to drive. Freedom is "
