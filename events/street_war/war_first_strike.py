@@ -28,7 +28,7 @@ EVENT = {
                             },
                         },
                     },
-                    "success": "{neighbour} vouches for you before you've opened your mouth. Mr Pemberton lends you the good hat.",
+                    "success": "{neighbour} vouches for you before you've opened your mouth, then lends you the good hat.",
                 },
                 {
                     "conditions": {

@@ -43,7 +43,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "neighbour_bin_tribunal"}]},
                     "success": "A long, smelly day in a wheelie bin, put out on the correct day. You've faced the tribunal; you know the calendar. You survive.",
-                    "mild_failure": "It's bin day, and Mrs Pemberton has noticed a bin put out early. You're wheeled off as evidence and nearly into the lorry.",
+                    "mild_failure": "It's bin day, and Mr Pemberton has noticed a bin put out early. You're wheeled off as evidence and nearly into the lorry.",
                 }
             ],
             "description": "Dark, close and slightly smelly.",

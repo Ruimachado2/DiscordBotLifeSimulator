@@ -16,7 +16,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🔮 | 5 | CROSSOVERS › precog_rival › name "🔮 Saw {rival}'s next move coming" (engine/data/crossovers.py)<br>CROSSOVERS › precog_crisis › name "🔮 Had a feeling this would happen" (engine/data/crossovers.py)<br>EMOJI › PREDICTION (engine/data/emojis.py)<br>EMOJI › SPELLS (engine/data/emojis.py)<br>MUTATIONS › mut_precognition "Precognition" (engine/data/mutations.py) |
 | 🧠 | 5 | CROSSOVERS › telepathy_affair › name "🧠 Hears {partner} coming up the stairs" (engine/data/crossovers.py)<br>CROSSOVERS › telepathy_partner › name "🧠 Knows what {partner} is really thinki…" (engine/data/crossovers.py)<br>EMOJI › INTELLIGENCE (engine/data/emojis.py)<br>MUTATIONS › mut_telepathy "Telepathy" (engine/data/mutations.py)<br>BLESSINGS › bless_big_brain "Big Brain Week" (engine/data/tokens.py) |
 | 🧛 | 5 | CROSSOVERS › vampire_photosynthesis › name "🧛🌿 A vampire who needs sunshine" (engine/data/crossovers.py)<br>CROSSOVERS › glowing_vampire › name "🧛✨ Hard to hunt a vampire who glows" (engine/data/crossovers.py)<br>CROSSOVERS › vampire_romance › name "🧛 Dark and mysterious, and up all night" (engine/data/crossovers.py)<br>FACTIONS › vampires "The Vampires" (engine/data/factions.py)<br>FORMS › vampire "Vampire" (engine/data/forms.py) |
-| 🤡 | 4 | CAST › clown "cursed porcelain clown" (engine/data/cast.py)<br>CRAZY_DATES › april_fools "April Fools' Day" (engine/data/crazy_days.py)<br>MOODLETS › mood_meme "Living meme" (engine/data/moodlets.py)<br>DATE_OMENS › april_fools "April Fools' Day" (engine/data/omens.py) |
+| 🤡 | 4 | CAST › clown "Bobo the Unforgiving" (engine/data/cast.py)<br>CRAZY_DATES › april_fools "April Fools' Day" (engine/data/crazy_days.py)<br>MOODLETS › mood_meme "Living meme" (engine/data/moodlets.py)<br>DATE_OMENS › april_fools "April Fools' Day" (engine/data/omens.py) |
 | 🍀 | 4 | VOTER_AWARDS "🍀 Lucky charm" (engine/data/constants.py)<br>EMOJI › LUCKY (engine/data/emojis.py)<br>EMOJI › VOTER_LUCKY (engine/data/emojis.py)<br>OMENS › four_leaf_clover "A four-leaf clover" (engine/data/omens.py) |
 | 🎲 | 4 | VOTER_AWARDS "🎲 Fate's favourite" (engine/data/constants.py)<br>EMOJI › ROLL (engine/data/emojis.py)<br>EMOJI › RESULTS (engine/data/emojis.py)<br>EMOJI › FATE (engine/data/emojis.py) |
 | 💰 | 4 | VOTER_AWARDS "💰 Patron" (engine/data/constants.py)<br>EMOJI › MONEY (engine/data/emojis.py)<br>EMOJI › SPONSOR (engine/data/emojis.py)<br>WANTS › fortune "Wants to strike it rich" (engine/data/wishes.py) |
@@ -24,7 +24,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💸 | 4 | EMOJI › COST (engine/data/emojis.py)<br>PERSONALITY › spender (engine/data/personality.py)<br>CURSES › curse_broke "Curse of the Leaky Wallet" (engine/data/tokens.py)<br>FEARS › poverty "Afraid of going broke" (engine/data/wishes.py) |
 | ⚠️ | 4 | EMOJI › STRESS_WARNING (engine/data/emojis.py)<br>EMOJI › ALWAYS_COSTS (engine/data/emojis.py)<br>EMOJI › ERROR (engine/data/emojis.py)<br>EMOJI › BALANCE_WARNING (engine/data/emojis.py) |
 | 💼 | 4 | EMOJI › JOB_PERFORMANCE (engine/data/emojis.py)<br>EMOJI › JOB (engine/data/emojis.py)<br>PERSONALITY › driven (engine/data/personality.py)<br>WANTS › job "Wants a better job" (engine/data/wishes.py) |
-| 🧙 | 3 | CAST › mentor "mysterious mentor" (engine/data/cast.py)<br>CROSSOVERS › depressed_mentor › name "🧙 {mentor} checks in on you" (engine/data/crossovers.py)<br>CROSSOVERS › mad_mentor › name "🧙 {mentor} talks you down" (engine/data/crossovers.py) |
+| 🧙 | 3 | CAST › mentor "Sensei Kevin" (engine/data/cast.py)<br>CROSSOVERS › depressed_mentor › name "🧙 {mentor} checks in on you" (engine/data/crossovers.py)<br>CROSSOVERS › mad_mentor › name "🧙 {mentor} talks you down" (engine/data/crossovers.py) |
 | 💔 | 3 | CAST › ex "ex" (engine/data/cast.py)<br>MOODLETS › mood_heartbroken "Heartbroken" (engine/data/moodlets.py)<br>FEARS › heartbreak "Afraid of being dumped" (engine/data/wishes.py) |
 | 🎯 | 3 | VOTER_AWARDS "🎯 Most influential" (engine/data/constants.py)<br>VOTER_AWARDS "🎯 Punching bag" (engine/data/constants.py)<br>EMOJI › MODIFIERS (engine/data/emojis.py) |
 | 🗳️ | 3 | VOTER_AWARDS "🗳️ Most dedicated" (engine/data/constants.py)<br>EMOJI › VOTING_RESULTS (engine/data/emojis.py)<br>EMOJI › VOTERS (engine/data/emojis.py) |
@@ -46,9 +46,9 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🛒 | 3 | EMOJI › SHOP (engine/data/emojis.py)<br>HUNTERS › shopkeeper "The Shopkeeper" (engine/data/wanted.py)<br>HUNTERS › shopkeeper › closed_text "🛒 The shopkeeper is waiting behind the …" (engine/data/wanted.py) |
 | 🌟 | 3 | EMOJI › BEST_MOMENT (engine/data/emojis.py)<br>MOODLETS › mood_golden "Golden" (engine/data/moodlets.py)<br>WANTS › celebrity "Wants to meet a celebrity" (engine/data/wishes.py) |
 | 💘 | 3 | DATE_OMENS › valentines_day "Valentine's Day" (engine/data/omens.py)<br>SEASONS › valentines "Valentine's week" (engine/data/seasons.py)<br>WANTS › love "Wants to fall in love" (engine/data/wishes.py) |
-| 🐹 | 2 | CAST › hamster "escaped hamster" (engine/data/cast.py)<br>CROSSOVERS › miniature_hamster › name "🐹 Gerald gives you a ride" (engine/data/crossovers.py) |
-| 🧪 | 2 | CAST › scientist "crazy scientist" (engine/data/cast.py)<br>MOODLETS › mood_mad_genius "Mad genius" (engine/data/moodlets.py) |
-| 🧹 | 2 | CAST › witch "witch" (engine/data/cast.py)<br>PORTRAITS › witch "the witch" (engine/data/portraits.py) |
+| 🐹 | 2 | CAST › hamster "Gerald" (engine/data/cast.py)<br>CROSSOVERS › miniature_hamster › name "🐹 Gerald gives you a ride" (engine/data/crossovers.py) |
+| 🧪 | 2 | CAST › scientist "Doctor Sprocket" (engine/data/cast.py)<br>MOODLETS › mood_mad_genius "Mad genius" (engine/data/moodlets.py) |
+| 🧹 | 2 | CAST › witch "Old Agnes Nettle" (engine/data/cast.py)<br>PORTRAITS › witch "the witch" (engine/data/portraits.py) |
 | ⚡ | 2 | WILD_MARK (engine/data/constants.py)<br>MOODLETS › mood_electrified "Electrified" (engine/data/moodlets.py) |
 | 🔁 | 2 | VOTER_AWARDS "🔁 Hoist by their own petard" (engine/data/constants.py)<br>EMOJI › CURSE_BACKFIRE (engine/data/emojis.py) |
 | 📣 | 2 | VOTER_AWARDS "📣 Kingmaker" (engine/data/constants.py)<br>EMOJI › LOUD_VOICE (engine/data/emojis.py) |
@@ -99,16 +99,16 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | Emoji | Where | Text | Alternatives | Repeats |
 |---|---|---|---|---|
 | 😈 | CAST › rival | rival |  | ×7 |
-| 🔭 | CAST › neighbour | nosy neighbour |  |  |
-| 🧙 | CAST › mentor | mysterious mentor |  | ×3 |
+| 🔭 | CAST › neighbour | Mr Pemberton |  |  |
+| 🧙 | CAST › mentor | Sensei Kevin |  | ×3 |
 | 💔 | CAST › ex | ex |  | ×3 |
-| 🐰 | CAST › bunny | creepy man in the bunny suit |  |  |
-| 🤡 | CAST › clown | cursed porcelain clown |  | ×4 |
-| 🐹 | CAST › hamster | escaped hamster |  | ×2 |
-| 🌳 | CAST › tree | talking tree |  |  |
-| 📰 | CAST › reporter | conspiracy reporter |  |  |
-| 🧪 | CAST › scientist | crazy scientist |  | ×2 |
-| 🧹 | CAST › witch | witch |  | ×2 |
+| 🐰 | CAST › bunny | Sir Hopsalot |  |  |
+| 🤡 | CAST › clown | Bobo the Unforgiving |  | ×4 |
+| 🐹 | CAST › hamster | Gerald |  | ×2 |
+| 🌳 | CAST › tree | Madam Elvira |  |  |
+| 📰 | CAST › reporter | Gary |  |  |
+| 🧪 | CAST › scientist | Doctor Sprocket |  | ×2 |
+| 🧹 | CAST › witch | Old Agnes Nettle |  | ×2 |
 
 ### engine/data/constants.py
 

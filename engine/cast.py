@@ -65,8 +65,9 @@ def opinion_word(opinion: int) -> str:
 
 def sync_cast(names_before: dict[str, Any] | None = None) -> None:
     """
-    Give every cast role a name (new lives, and games from before the
-    cast). When a partner has just left (names_before still has them and
+    Give every cast role a name: their fixed one (also for lives that
+    started under another name), or a random one for the rival and the
+    ex. When a partner has just left (names_before still has them and
     the character is single now), they become the ex.
     """
 
@@ -75,12 +76,15 @@ def sync_cast(names_before: dict[str, Any] | None = None) -> None:
     taken = {person["name"] for person in cast.values()}
 
     for role, info in CAST.items():
-        if role not in cast:
-            pool = info.get("names", PEOPLE_NAMES)
-            free = [name for name in pool if name not in taken] or pool
-            name = random.choice(free)
+        person = cast.get(role)
+        fixed = info.get("name")
+
+        if person is None:
+            name = fixed or random.choice([n for n in PEOPLE_NAMES if n not in taken])
             taken.add(name)
             database.save_person(role, name, 0, NOT_MET)
+        elif fixed and person["name"] != fixed:
+            database.save_person(role, fixed, person["opinion"], person["met"])
 
     partner = (names_before or {}).get("partner")
 

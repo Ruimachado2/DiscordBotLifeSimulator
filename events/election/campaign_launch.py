@@ -45,7 +45,7 @@ EVENT = {
             "mild_success": "The knitting circle endorses you, a bit grudgingly. One of them still has a goat tea cosy.",
             "mild_failure": "You drop a stitch. The room goes silent. The knitting circle stays neutral, coldly.",
             "failure": "You call it 'a bit of a hobby'. The knitting circle turns its back on you as one.",
-            "critical_failure": "You sit on Mrs Pemberton's needles. The knitting circle knits the goat a sash that says 'NOT THEM'.",
+            "critical_failure": "You sit on Mr Pemberton's needles. The knitting circle knits the goat a sash that says 'NOT THEM'.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

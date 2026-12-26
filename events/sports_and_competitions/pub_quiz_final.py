@@ -83,7 +83,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
-            "critical_failure": "You announce the landlord's thought instead of the answer. It was about Mrs Pemberton. The final is abandoned.",
+            "critical_failure": "You announce the landlord's thought instead of the answer. It was about Mr Pemberton. The final is abandoned.",
             "failure": "He is thinking about his tea. You confidently answer 'shepherd's pie'.",
             "mild_failure": "All you get from him is the theme tune to an old soap. You guess, wrongly.",
             "mild_success": "The answer is in there somewhere under a worry about the barrels. You dig it out.",
