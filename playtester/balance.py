@@ -2,7 +2,8 @@
 The balance report (--balance N): play N whole lives, spread over a few
 processes, and write one Markdown report of how often things happen:
 "62% of lives got a mutation", which forms, places and events show up,
-how lives end, which cards never came up.
+how lives end, which cards never came up, and the share of lives that had
+each flag in the game.
 
 Every life is independent and seeded (seed, seed + 1, ...), so the same
 seed gives the same report on the same code, whatever --jobs is, and any
@@ -13,13 +14,14 @@ outside its target is marked so it stands out. Change them freely.
 """
 
 import collections
+import contextlib
 import multiprocessing
 import os
 import random
 import statistics
 import sys
 import time
-from collections.abc import Callable
+from collections.abc import Callable, Iterator
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any
@@ -74,8 +76,31 @@ def play_life(job: tuple[int, int, str]) -> Facts:
     # A game of its own, so no earlier life (its achievements, the
     # death collection...) changes this one, whichever process plays it.
     database.open_game(life_seed)
-    with database.game(life_seed):
-        return _play_life(life_seed, max_days, policy)
+    with database.game(life_seed), watch_flags() as flags_seen:
+        facts = _play_life(life_seed, max_days, policy)
+    facts["flags"] |= flags_seen
+    return facts
+
+
+@contextlib.contextmanager
+def watch_flags() -> Iterator[set[str]]:
+    """
+    Every flag the character is saved with while this is open, so one
+    that is given and used up the same day still counts.
+    """
+
+    seen: set[str] = set()
+    save = database.update_character
+
+    def save_and_note(values: dict[str, Any]) -> None:
+        seen.update(values.get("flags", ()))
+        save(values)
+
+    database.update_character = save_and_note
+    try:
+        yield seen
+    finally:
+        database.update_character = save
 
 
 def _play_life(life_seed: int, max_days: int, policy: str) -> Facts:
@@ -456,15 +481,7 @@ def build_report(lives: list[Facts], settings: dict[str, object]) -> tuple[list[
     out.append("")
 
     # Flags
-    out.append("## Every flag and trait (share of lives that ever had it)\n")
-    flags: collections.Counter[str] = collections.Counter()
-    for f in lives:
-        flags.update(f["flags"])
-    out.append("| Flag | Lives |")
-    out.append("|---|---|")
-    for flag, count in sorted(flags.items(), key=lambda item: (-item[1], item[0])):
-        out.append(f"| {flag} | {pct(count, n)} |")
-    out.append("")
+    out.extend(flag_tables(lives))
 
     # Achievements
     out.append("## Achievements (share of lives)\n")
@@ -476,6 +493,45 @@ def build_report(lives: list[Facts], settings: dict[str, object]) -> tuple[list[
     out.append("")
 
     return out, warnings
+
+
+def flag_tables(lives: list[Facts]) -> list[str]:
+    """
+    The share of lives that ever had each flag, one table per concept as in
+    docs/flags/. Flags no life had are listed too, at 0%.
+    """
+
+    # Imported here: it's only needed once the lives have been played, and
+    # importing writer_tools makes later processes lenient about stories.
+    from writer_tools.analysis import FlagUse, flag_index, game_cards
+    from writer_tools.flags_doc import concept_of, meanings, title_of
+
+    n = len(lives)
+    held: collections.Counter[str] = collections.Counter()
+    for f in lives:
+        held.update(f["flags"])
+
+    index = flag_index(game_cards())
+    groups: dict[str, list[str]] = collections.defaultdict(list)
+    for flag in set(index) | set(meanings()) | set(held):
+        # "item_any", "mut_random"... are instructions to the game, not flags.
+        if not flag.endswith("_any") and flag != "mut_random":
+            groups[concept_of(flag, index.get(flag, FlagUse()))[0]].append(flag)
+
+    total = sum(len(flags) for flags in groups.values())
+    never = sum(not held[flag] for flags in groups.values() for flag in flags)
+    out = [
+        "## Every flag (share of lives that ever had it)\n",
+        f"{total} flags; {never} of them in no life.\n",
+    ]
+    for group, flags in sorted(groups.items()):
+        out.append(f"### {title_of(group)}\n")
+        out.append("| Flag | Lives |")
+        out.append("|---|---|")
+        for flag in sorted(flags, key=lambda flag: (-held[flag], flag)):
+            out.append(f"| {flag} | {pct(held[flag], n)} |")
+        out.append("")
+    return out
 
 
 # -----------------------------------

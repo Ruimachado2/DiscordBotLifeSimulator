@@ -58,7 +58,7 @@ rename a file.
 | `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file. One file holds many games: every call is for the current game (see Systems). Each thread reuses one open connection: always query through `with database.connect() as db:`, never `sqlite3.connect()` or `.close()` it |
 | `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot |
 | `exe_launcher.py` + `build_exe/` | The Windows exe of the offline game for friends without Python: `powershell -File build_exe/build.ps1` writes `dist/LifeSimulator.exe` (plays `--play` by default; saves in `data/` beside the exe). New card folders load on their own; a new data file read from disk needs adding to `datas` in `build_exe/LifeSimulator.spec`. When frozen, `PROJECT_ROOT` in `playtester/` is the exe's folder |
-| `tests/` | Unit tests (pytest) of the engine's rules: `test_rolls.py`, `test_modifiers.py`, `test_daily.py`, `test_portraits.py`, `test_experiences.py`, `test_phoenix_amulet.py`, `test_cupids_charm.py`, `test_second_thought.py`, `test_rare_gifts.py`, `test_mutations.py`, `test_injuries.py`, `test_past.py`, `test_chains.py`, `test_story_files.py`, `test_writer_tools.py`, `test_gym_chads.py`, `test_conditional_stats.py`, `test_critical_failure_sets.py`, `test_consequences.py`, `test_legally_dead.py`, `test_galactic_services.py`, `test_items.py`, `test_street_war.py`, `test_partner_flags.py`, `test_work_outcomes.py`, `test_student.py`, `test_high_failure_sets.py`, `test_witch.py`, `test_mushrooms.py`, `test_miniature.py`; fixtures in `conftest.py` |
+| `tests/` | Unit tests (pytest) of the engine's rules, one `test_<system>.py` each; fixtures in `conftest.py` |
 | `logs/` | Markdown logs written by the playtester (git-ignored for now; the few older logs already committed stay tracked) |
 | `data/` | Runtime databases and pictures (git-ignored; only the **root** `data/` is ignored, not `engine/data/`) |
 
@@ -97,7 +97,6 @@ rename a file.
 - Stress meltdowns: from `STRESS_TO_RISK_MELTDOWN` stress, the day's event may be a meltdown instead (`engine/meltdowns.py`, called first in `choose_event()`), likelier with every meltdown in the last `SPIRAL_WINDOW_DAYS` (the spiral). Meltdown cards have `"meltdown": True`, are never drawn normally, and live in `events/meltdowns/`; failures there add stress, so one leads to another
 - Factions and reputation: standing (−10 to 10, per life, `reputation` table) with the vampires, frogs, council, neighbours, appliances and the cult (`engine/data/factions.py`, `engine/factions.py`). A card in a faction's folder (or with `"faction": "cult"`) moves it by the outcome; options can also set `"rep": {"frogs": "+2"}`. Conditions `{"rep": {"frogs": {"min": 4}}}` gate the friendly visits and trouble in `events/factions/`. The goddess Grizelda is a faction whose standing is her favour: altar cards (`events/altar/`, `"faction": None`) raise it with offerings, spend it on boons and track smashes with `altar_smashed_1`/`_2` flags. The Gym Chads (kind, whacky bodybuilders) are a faction too: cards in `events/gym_chads/` all need the `item_gym` membership flag, and training with the membership in `events/activities/gym.py` adds standing
 - Wanted: a `wanted_<hunter>` flag (hunters in `engine/data/wanted.py`, traits in `traits.py`) makes the day's event sometimes an ambush (`engine/wanted.py`, checked after meltdowns in `choose_event()`), likelier with every ambush survived. Ambush cards have `"ambush": "<hunter>"`, are never drawn normally, live in `events/wanted/`, and need an option that clears the flag. A hunter can have several ambush cards that match why they're hunting with `conditions` (the bailiffs: `ambush_bailiffs.py` after the mural, `ambush_bailiffs_rent.py` otherwise, set by ignored debt letters and eviction notices). The librarians (`wanted_librarians`) come from running in `events/college/library_fine.py`. `"-wanted_any"` in sets calls off every hunter (Officially Deceased's "Enjoy being dead"). A hunter can close a menu (`closes`: the shopkeeper closes `/shop`)
-- Factions and reputation: standing (−10 to 10, per life, `reputation` table) with the vampires, frogs, council, neighbours, appliances and the cult (`engine/data/factions.py`, `engine/factions.py`). A card in a faction's folder (or with `"faction": "cult"`) moves it by the outcome; options can also set `"rep": {"frogs": "+2"}`. Conditions `{"rep": {"frogs": {"min": 4}}}` gate the friendly visits and trouble in `events/factions/`
 - Mutations: `mut_` flags that stack, work like traits and each bring their own option (`engine/data/mutations.py`, `engine/mutations.py`). On some polls (`MUTATION_OPTION_CHANCE`, fixed per poll from the fate seed) a mutant gets one of those options added to the event's own. `"mut_random"` on a card gives a new one. Mutations only come from events during a life: a new life never starts with one. The card checker checks the mutations' options too. Cards in `events/mutations/`
 - Chases: a temptation card's greedy option books a chase for the next day on success *and* failure (`followup` and `failure_followup`, `in_days: 1`); a chase card's run/hide failures book the last stand (`events/chases/`, `followup_only`, `no_tokens`). Content only: new chases copy that shape
 - Strange moods: a follow-up chain in `events/strange_moods/`, once a life (`had_strange_mood`). A fey mood (happy enough) or a fell mood (unhappy; depression makes it likelier) has the channel vote on materials over a poll or two (`fey_*`/`fell_*` flags, `fey_inspired` or `fey_wrong_material` traits), then the creation poll offers the option for the material gathered: success gives an `item_artefact_` trait, failure `gone_mad` (a trait with its own way back). Traits in `engine/data/traits.py`
@@ -208,7 +207,9 @@ seeded playtester runs.
   writes `logs/<time>_balance<N>_seed<S>.md`: how often each system,
   form, place, flag, card and death shows up, with targets
   (`HIGHLIGHTS` in `playtester/balance.py`) marking what's too common or
-  rare. Each life is its own game, so the report is the same for any
+  rare. It ends with every flag in the game (grouped as in
+  `docs/flags/`) and the share of lives that ever had it, 0% included.
+  Each life is its own game, so the report is the same for any
   `--jobs`. A new system should add its line to `HIGHLIGHTS`.
 - Pass `--db <scratch path>` or `--no-log` so test runs don't touch
   `data/playtest.db` or add files to `logs/` unless a log is wanted.
@@ -236,6 +237,8 @@ playtest, so it must stay green.
 
 - If a hook changes files, the commit stops: `git add` and commit again.
   Never skip hooks with `--no-verify`.
+- A field written twice in one card silently keeps only the last one
+  (git merges do this); `tests/test_cards.py` fails when it happens.
 - Long lines (E501) and "ambiguous" characters (× –) are allowed on
   purpose: card text stays on one line.
 - `engine/` (and `events/__init__.py`) and `playtester/` are fully typed

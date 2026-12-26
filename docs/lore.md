@@ -115,13 +115,6 @@ firm views about newts. She is not wicked, exactly. She just keeps a list.
 They say a witch's magic belongs to whoever can take it while she naps.
 Nobody who has tried will say much, except 'ribbit'.
 
-## The witch
-
-Every life has one, with a broomstick, a reserved parking space and very
-firm views about newts. She is not wicked, exactly. She just keeps a list.
-They say a witch's magic belongs to whoever can take it while she naps.
-Nobody who has tried will say much, except 'ribbit'.
-
 ## The aliens
 
 Small, grey, polite and fond of a clipboard. They abduct people the way other

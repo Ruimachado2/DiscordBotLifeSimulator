@@ -10,6 +10,13 @@ Discord Bot that implements a group game of life simulator with group voting to 
 | `docs/admin_guide.md` | Setting the bot up on a server: invite, permissions, the game channel |
 | `docs/game_tutorial.md` | The player guide: every rule, for players |
 | `docs/lore.md` | The story behind the world, for players |
+| `docs/lore_for_card_writers.md` | How to write each part of the world, for card writers |
+| `docs/story_writing_guide.md` | Writing stories in plain text, no code needed |
+| `docs/flags/` | Every flag and which cards use it (generated) |
+| `docs/emoji_list.md` | Every emoji in the game (generated) |
+| `stories/` | Stories written in YAML, loaded alongside the event cards |
+| `writer_tools/` | Command-line tools that check and map stories |
+| `tests/` | Unit tests (`python -m pytest`) |
 | `game/` | The Discord side: polls, buttons, embeds, the poll cycle; `game/commands/` has the slash commands |
 | `engine/` | The game rules, split by topic (see `engine/__init__.py` for the map) |
 | `engine/data/` | The numbers and lists to tune: `constants.py`, achievements, forms, traits, omens, crazy days, seasons, names, epitaphs |
@@ -17,5 +24,8 @@ Discord Bot that implements a group game of life simulator with group voting to 
 | `database/` | Everything saved, in SQLite, split by table |
 | `playtest.py` | The offline tester (`python playtest.py --help`); its code is in `playtester/` |
 | `logs/` | Logs written by the tester |
+
+`python playtest.py --balance 500` plays 500 whole lives and reports how
+often everything happens, including the share of lives that had each flag.
 
 Each package's `__init__.py` starts with a short map of its files.
