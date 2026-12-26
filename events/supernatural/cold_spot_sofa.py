@@ -7,7 +7,7 @@ EVENT = {
     "description": (
         "There's a cold patch on the left side of your sofa. It's about the size of "
         "a person, and it stays cold whether you put a blanket on it, a hot water "
-        "bottle or the cat. The cat leaves.\n\n"
+        "bottle or a visiting cat. The cat leaves.\n\n"
         "It isn't a draught. You've checked. Twice. With a lit candle, like a "
         "detective in a film."
     ),

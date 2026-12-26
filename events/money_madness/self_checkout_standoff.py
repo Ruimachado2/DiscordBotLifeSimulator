@@ -21,6 +21,7 @@ EVENT = {
             "critical_failure": "The machine begins to read out your whole basket in a loud voice, including the embarrassing bits.",
             "checks": {"intelligence": 1, "stress": 1},
             "effects": {"stress": "+S", "happiness": "+S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Scan it all again, slowly",

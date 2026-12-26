@@ -5,7 +5,7 @@ drifting back to normal, health, old age and death.
 
 import database
 
-from .conditional_stats import stat_is_active
+from .conditional_stats import has_job, stat_is_active
 from .data.constants import (
     AGE_TO_RISK_OLD_AGE_DEATH,
     AGE_WHEN_CHILDREN_LEAVE_HOME,
@@ -24,6 +24,7 @@ from .data.constants import (
     GROWN_UP_CHILDREN_JOY_PER_DAY,
     HEALTH_RECOVERY_PER_DAY,
     HOUSING,
+    JOB_FLAG,
     LIFESTYLE_SPENDING_SHARE_PER_DAY,
     LONELY_PER_DAY,
     MONEY_TO_START_LIFESTYLE_SPENDING,
@@ -184,6 +185,7 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
         # Away from the job at home: no wages, and no work to stress about.
         character = character.copy()
         character["income"] = 0
+        character["flags"] = [flag for flag in character["flags"] if flag != JOB_FLAG]
 
     if form.get("daily"):
         lines.append((f"Life as a {form['name'].lower()}", dict(form["daily"])))
@@ -260,7 +262,7 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
 
     lines += debt_upkeep(character, money_after)
 
-    if character["income"]:
+    if has_job(character):
         lines.append(("Work", {"stress": WORK_STRESS_PER_DAY}))
 
     lines += family_upkeep(character)

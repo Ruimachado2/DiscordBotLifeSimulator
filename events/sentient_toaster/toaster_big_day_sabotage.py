@@ -6,7 +6,7 @@ EVENT = {
     "once": True,
     "weight": 1.5,
     "stages": ["young_adult", "adult"],
-    "conditions": {"flags": ["toaster_grudge"], "income": {"min": 1}},
+    "conditions": {"flags": ["toaster_grudge", "has_job"]},
     "title": "Crumbles Ruins Your Big Day",
     "description": (
         "Today is the big presentation at work. You wake up to find your "

@@ -34,6 +34,12 @@ EVENT = {
             "mild_failure": "You catch it ten minutes early, which is just as bad. It's cold.",
             "failure": "You meet yourself on the bus and get into a row over the seat. Both of you are thrown off.",
             "critical_failure": "The bus driver is also you. You're not sure how. You're all late.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "You're never late again. The town paper praises your 'uncanny punctuality'.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"stress": "-L"},
@@ -53,6 +59,7 @@ EVENT = {
             "effects": {"intelligence": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-M", "stress": "+M"},
             "critical_success_effects": {"money": 2000},
+            "money_gained": {"success": "+S"},
         },
         {
             "label": "Turn it back into a fridge",
@@ -63,6 +70,12 @@ EVENT = {
             "mild_failure": "One extra you refuses to leave. They're sleeping on the sofa.",
             "failure": "The extra you takes over your job, your friends and your side of the bed.",
             "critical_failure": "Ten minutes ago, you decided not to switch it off. Now you've done it, and also haven't.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "The extra you takes over your hobbies, your friends and your side of the bed.",
+                }
+            ],
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
         },

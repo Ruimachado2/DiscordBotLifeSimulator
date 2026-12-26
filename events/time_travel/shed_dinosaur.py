@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["adult", "senior"],
     "weight": 0.6,
     "title": "The Dinosaur in the Shed",
-    "description": "There's a crack in time at the back of your garden shed. You know because a dinosaur came through it this morning. It's only the size of a chicken, but it's very confident.\n\nIt's eaten your seed potatoes and is now staring at the cat in a way you don't like.",
+    "description": "There's a crack in time at the back of your garden shed. You know because a dinosaur came through it this morning. It's only the size of a chicken, but it's very confident.\n\nIt's eaten your seed potatoes and is now staring at next door's cat in a way you don't like.",
     "options": [
         {
             "label": "Put it back through the crack",
@@ -21,6 +21,8 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Pecked to death by a very small dinosaur from the shed",
+            "money_lost": {"mild_failure": "-XS"},
+            "money_gained": {"critical_success": "+XL"},
         },
         {
             "label": "Keep it as a pet",
@@ -29,7 +31,7 @@ EVENT = {
             "success": "It settles in nicely and sleeps on the compost heap. It eats every snail in the garden.",
             "mild_success": "It's a good pet, but it eats the postman's trousers. Just the trousers.",
             "mild_failure": "It lays an egg in your shoe. The egg is hatching.",
-            "failure": "It and the cat go to war. The cat wins, but your living room loses.",
+            "failure": "It and next door's cat go to war. The cat wins, but your living room loses.",
             "critical_failure": "It invites the rest of its herd through. Your garden is now the Cretaceous.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "stress": "-S"},
@@ -54,7 +56,7 @@ EVENT = {
             "success": "You shut the door. The scratching stops after a day. You don't ask questions.",
             "mild_success": "You shut the door, but the dinosaur has a key. Nobody knows how.",
             "mild_failure": "The dinosaur reorganises the shed while you're not looking. You can't find anything.",
-            "failure": "The dinosaur eats through the shed wall and the cat's dinner, in that order.",
+            "failure": "The dinosaur eats through the shed wall and your dinner, in that order.",
             "critical_failure": "You come back to find the shed is now 65 million years old and covered in ferns.",
             "checks": {"stress": -1},
             "difficulty": "easy",

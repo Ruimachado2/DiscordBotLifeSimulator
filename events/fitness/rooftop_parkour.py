@@ -50,6 +50,7 @@ EVENT = {
             "critical_failure": "You drop your phone off level six. It lands on the security guard's car. He has your number now.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-L"},
         },
         {
             "label": "Go home and do push-ups",

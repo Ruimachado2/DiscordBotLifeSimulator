@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "food_wrong_lunchbox",
+    "conditions": {"flags": ["has_job"]},
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Wrong Lunchbox",
     "description": (

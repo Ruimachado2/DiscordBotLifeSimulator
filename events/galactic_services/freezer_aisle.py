@@ -54,6 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+            "money_lost": {"mild_success": "-S", "success": "-S", "critical_success": "-S"},
         },
         {
             "label": "Skip the hot meal",
@@ -67,6 +68,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "money_lost": {"success": "-XS"},
         },
         {
             "label": "Borrow the delivery saucer",

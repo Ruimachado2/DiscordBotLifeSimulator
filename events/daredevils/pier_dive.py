@@ -31,7 +31,7 @@ EVENT = {
         {
             "label": "Cannonball",
             "description": "Maximum splash. Minimum grace.",
-            "critical_success": "Your cannonball soaks a whole stag do on a pedalo. They cheer and buy you a pint.",
+            "critical_success": "Your cannonball soaks a whole stag do on a pedalo. They cheer and buy you a bag of chips.",
             "success": "Huge splash. The crowd roars. You climb the ladder a hero.",
             "mild_success": "A decent splash. Cold water, warm applause.",
             "mild_failure": "You land on a jellyfish. The jellyfish is also upset.",
@@ -54,6 +54,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Read the sign out loud",

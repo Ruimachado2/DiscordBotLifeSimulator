@@ -66,6 +66,7 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["-item_phoenix_amulet"]},
             "failure_sets": {"flags": ["-item_phoenix_amulet"]},
+            "money_lost": {"failure": "-XS"},
         },
     ],
 }

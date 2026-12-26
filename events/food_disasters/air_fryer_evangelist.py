@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "food_air_fryer_evangelist",
+    "conditions": {"flags": ["has_job"]},
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Air Fryer Evangelist",
     "description": (

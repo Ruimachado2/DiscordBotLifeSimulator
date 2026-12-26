@@ -25,6 +25,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
             "failure_effects": {"health": "-S"},
+            "money_gained": {"critical_success": "+L"},
         },
         {
             "label": "Complain to the council",

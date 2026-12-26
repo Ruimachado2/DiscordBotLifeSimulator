@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "The tent soars into the night sky with you clinging to the guy ropes, last seen heading north.",
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
-            "money_lost": {"mild_success": "-XS"},
+            "money_lost": {"critical_failure": "-S", "mild_success": "-XS"},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Went kite-surfing on a two-man tent in a force nine gale",
@@ -52,7 +52,7 @@ EVENT = {
             "failure": "Your stuff was still in the tent. Your phone, your wallet and your dignity have gone.",
             "critical_failure": "The tent lands in the campsite owner's garden. He sends you a bill for his greenhouse.",
             "checks": {"happiness": 1},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": "-S", "failure": "-M"},
             "effects": {"happiness": "+M", "stress": "-S"},
         },
         {

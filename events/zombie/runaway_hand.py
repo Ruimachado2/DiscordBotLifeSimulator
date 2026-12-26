@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"happiness": "+M", "health": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Chased their own runaway hand across the dual carriageway. The hand made it",
+            "money_lost": {"mild_success": "-XS"},
         },
         {
             "label": "Lure it back with a biscuit",

@@ -36,6 +36,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-XS", "failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "+XS"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Swap Colin with a cousin's gnome",

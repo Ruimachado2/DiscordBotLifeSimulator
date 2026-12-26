@@ -79,6 +79,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
             "sets": {"place": "home", "flags": ["escaped_galactic_services"]},
+            "money_gained": {"critical_success": "+L"},
         },
     ],
 }

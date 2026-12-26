@@ -46,6 +46,12 @@ EVENT = {
             "mild_failure": "You eat so many you feel a bit queasy. The lack of noise doesn't help you stop.",
             "failure": "You finish the lot and have a worrying dream about a very quiet field of potatoes.",
             "critical_failure": "You eat ten bags in the dark and wake up without remembering. The shed looks suspiciously empty.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "You discover you can eat them anywhere without detection. You are the calmest person for miles.",
+                }
+            ],
             "checks": {"health": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-XS"},

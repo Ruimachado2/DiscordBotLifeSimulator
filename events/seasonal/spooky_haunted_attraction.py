@@ -27,6 +27,7 @@ EVENT = {
             "effects": {"happiness": "+L"},
             "failure_effects": {"stress": "+L"},
             "critical_success_sets": {"flags": ["mood_pumped"]},
+            "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Make friends with the ghost",

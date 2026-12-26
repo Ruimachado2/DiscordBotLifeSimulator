@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"happiness": "+XL", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Taken on the motorway by a self-driving mobility scooter with ambitions",
+            "money_lost": {"mild_success": "-XS"},
         },
         {
             "label": "Enter it in the village fête race",
@@ -45,7 +46,7 @@ EVENT = {
         {
             "label": "Teach it some manners",
             "description": "It's still your scooter.",
-            "critical_success": "The scooter becomes a perfect gentleman. It holds doors open and carries your shopping. It even calls your grandchildren on their birthdays.",
+            "critical_success": "The scooter becomes a perfect gentleman. It holds doors open and carries your shopping. It even calls your friends on their birthdays.",
             "success": "It agrees to keep to forty and stop beeping at buses.",
             "mild_success": "It listens, mostly, though it still does wheelies when nobody's looking.",
             "mild_failure": "It sulks and refuses to go faster than a snail for a week.",

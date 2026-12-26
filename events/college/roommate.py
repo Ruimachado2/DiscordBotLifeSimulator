@@ -3,6 +3,7 @@
 EVENT = {
     "id": "roommate",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Roommate From Hell",
     "description": (
         "Your new roommate throws parties every night, eats your food "
@@ -16,7 +17,7 @@ EVENT = {
             "description": "Sit down and set some ground rules.",
             "critical_success": "Your roommate apologises, cleans the whole flat and starts cooking dinner for you both. Best friends, instantly.",
             "success": "Your roommate apologises. You even become friends.",
-            "mild_success": "Your roommate agrees to the rules but follows only one: no strangers in your bed. The dishes stay.",
+            "mild_success": "Your roommate says sorry with a bag of chips and you end up friends, though they only follow one rule: no strangers in your bed. The dishes stay.",
             "mild_failure": "They agree, and the next party is 'only a small one'. There are forty people and a goat.",
             "failure": "They nod along and change absolutely nothing.",
             "critical_failure": "They hear 'ground rules' as a party theme and throw a Rules Party in your honour. It goes on until Tuesday.",
@@ -58,11 +59,11 @@ EVENT = {
         },
         {
             "label": "Move out",
-            "description": "Find a place of your own.",
-            "critical_success": "Your new flat is quiet and sunny, and the neighbour bakes. You sleep like a log and finally have a fridge to yourself.",
-            "success": "Your new flat is small but quiet. You finally sleep.",
-            "mild_success": "The new flat is quiet, apart from a radiator that clanks at 4 a.m. like a ghost with a spanner. Still better.",
-            "mild_failure": "You lose half the deposit, and the new flat has a dripping tap that keeps you up at night.",
+            "description": "Find a room somewhere else.",
+            "critical_success": "Your new room is quiet and sunny, and the neighbour bakes. You sleep like a log and finally have a fridge shelf to yourself.",
+            "success": "Your new room is small but quiet. You finally sleep.",
+            "mild_success": "The new room is quiet, apart from a radiator that clanks at 4 a.m. like a ghost with a spanner. Still better.",
+            "mild_failure": "You lose half the deposit, and the new room has a dripping tap that keeps you up at night.",
             "failure": "You lose your deposit and the new place has mould.",
             "critical_failure": "You lose your deposit, and your new neighbour turns out to be your old roommate's cousin. The parties have followed you.",
             "conditions": {"money": {"min": 30}},

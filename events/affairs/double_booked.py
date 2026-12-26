@@ -54,6 +54,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+L", "happiness": "-S"},
+            "money_lost": {"mild_success": "-S"},
         },
         {
             "label": "Fake a cold and stay home",

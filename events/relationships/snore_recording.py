@@ -34,6 +34,13 @@ EVENT = {
             "mild_failure": "The beat is wrong. {partner} says it sounds like a washing machine in a cave.",
             "failure": "{partner} finds it insulting, and goes to the sofa. The sofa is quieter than you are.",
             "critical_failure": "The remix is accidentally sent to your boss. They reply with a single thumbs up and a very worrying question mark.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "The remix is accidentally sent to your nan. She replies with a single thumbs up and a very worrying question mark.",
+                }
+            ],
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
         },

@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "school_robot_rebellion",
-    "stages": ["teen", "young_adult"],
+    "stages": ["teen"],
     "followup_only": True,
     "title": "The Robot Wants Rights",
     "description": (
@@ -25,6 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Switch it off",

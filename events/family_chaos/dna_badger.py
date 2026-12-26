@@ -37,6 +37,7 @@ EVENT = {
             "critical_failure": "The retest says 40% badger. The lab would like you to come in. They're bringing a net.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "stress": "-M"},
+            "money_gained": {"success": "+S"},
         },
         {
             "label": "Hold a family meeting",

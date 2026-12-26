@@ -62,7 +62,7 @@ EVENT = {
             "mild_failure": "You find the stapler, but its new owner has labelled it with their name. A tense negotiation ends in a time-share agreement.",
             "failure": "You take the stapler back, only to learn it was never yours. Yours is in your drawer. An awkward meeting follows.",
             "critical_failure": "Your stapler raid sets off the fire alarm. The whole building is evacuated into the drizzle. You are still holding the stapler.",
-            "conditions": {"age": {"min": 18}},
+            "conditions": {"flags": ["has_job"], "age": {"min": 18}},
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"social": "-S"},

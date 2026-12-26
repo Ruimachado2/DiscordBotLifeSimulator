@@ -27,11 +27,12 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "sets": {"flags": ["mood_viral"]},
             "deadly": "Lost a drag race in a jet-powered shopping trolley",
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Use it to do the weekly shop",
             "description": "Practical. Terrifying. Very fast.",
-            "critical_success": "You do the whole shop in ninety seconds. The supermarket gives you a job as their 'express delivery service'.",
+            "critical_success": "You do the whole shop in ninety seconds. The supermarket offers you a job as their 'express delivery service'.",
             "success": "You get round the supermarket in three minutes, with a slight smell of burning but everything on the list.",
             "mild_success": "You get the shopping, but the eggs are now scrambled. On purpose, you say.",
             "mild_failure": "You knock over a tower of tinned peaches. The tins roll for a long time.",
@@ -66,6 +67,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"intelligence": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "money_lost": {"failure": "-S"},
         },
     ],
 }

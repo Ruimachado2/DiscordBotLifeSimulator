@@ -25,7 +25,7 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "critical_failure_effects": {"health": "-M"},
-            "sets": {"income": 6, "flags": ["job_abroad"]},
+            "sets": {"income": 6, "flags": ["has_job", "job_abroad"]},
         },
         {
             "label": "Busk in the square instead",

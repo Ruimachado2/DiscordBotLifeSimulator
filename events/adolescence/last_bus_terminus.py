@@ -58,6 +58,7 @@ EVENT = {
             "critical_failure": "He says he isn't allowed to drive anyone without a ticket and sells you one. For a different bus.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

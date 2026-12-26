@@ -371,6 +371,18 @@ def card_problems(event: Event) -> list[str]:
             if not str(amount).startswith("-"):
                 problems.append(f"{where} money_lost: use a loss like \"-S\", not '{amount}'")
             check_effects(f"{where} money_lost", {"money": amount})
+        for result, gain in option.get("money_gained", {}).items():
+            if result not in OUTCOME_TEXTS.values():
+                problems.append(f"{where} money_gained: unknown result '{result}'")
+            if str(gain).startswith(("-", "=")):
+                problems.append(f"{where} money_gained: use a gain like \"+S\", not '{gain}'")
+            check_effects(f"{where} money_gained", {"money": gain})
+        for result, amount in option.get("performance_lost", {}).items():
+            if result not in OUTCOME_TEXTS.values():
+                problems.append(f"{where} performance_lost: unknown result '{result}'")
+            if not str(amount).startswith("-"):
+                problems.append(f"{where} performance_lost: use a loss like \"-S\", not '{amount}'")
+            check_effects(f"{where} performance_lost", {"job_performance": amount})
         check_stat_checks(where, option.get("checks"))
         check_followup(where + " followup", option.get("followup"))
         check_followup(where + " failure_followup", option.get("failure_followup"))

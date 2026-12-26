@@ -7,7 +7,7 @@ EVENT = {
     "description": (
         "A new challenge is sweeping the internet: film yourself hugging a "
         "cactus for as long as you can while reciting the alphabet backwards. "
-        "Everyone at school has done it. Some of them are still in plasters.\n\n"
+        "Everyone you know has done it. Some of them are still in plasters.\n\n"
         "Your phone is propped on a cereal box. The cactus in the garden centre is enormous and, frankly, looks up for it."
     ),
     "options": [

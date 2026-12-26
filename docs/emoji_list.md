@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-326 uses of 182 different emojis, 79 of them used in more than one place.
+327 uses of 183 different emojis, 79 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -345,6 +345,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💪 | MOODLETS › mood_pumped | Pumped |  | ×3 |
 | 👀 | MOODLETS › mood_paranoid | Paranoid |  | ×2 |
 | 📱 | MOODLETS › mood_viral | Going viral |  | ×2 |
+| ☕ | MOODLETS › mood_wired | Wired |  |  |
 | 🤡 | MOODLETS › mood_meme | Living meme |  | ×4 |
 | 🧪 | MOODLETS › mood_mad_genius | Mad genius |  |  |
 | 🦚 | MOODLETS › mood_insufferable | Insufferable |  |  |

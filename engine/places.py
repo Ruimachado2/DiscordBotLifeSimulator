@@ -22,7 +22,8 @@ moved() when the place changes and update_place() at the end of the day.
 import database
 from events import get_event
 
-from .data.constants import DAYS_AWAY_TO_LOSE_JOB, HOMESICK_PER_DAY
+from .conditional_stats import has_job
+from .data.constants import DAYS_AWAY_TO_LOSE_JOB, HOMESICK_PER_DAY, JOB_FLAG
 from .data.emojis import EMOJI
 from .data.places import HOME, PLACES
 from .effects import apply_flag_changes
@@ -88,7 +89,8 @@ def moved(character_before: Character, character_now: Character) -> list[str]:
 
     if old.get("abroad") and JOB_ABROAD in character_now["flags"]:
         database.set_character(
-            income=0, flags=apply_flag_changes(character_now["flags"], [f"-{JOB_ABROAD}"])
+            income=0,
+            flags=apply_flag_changes(character_now["flags"], [f"-{JOB_ABROAD}", f"-{JOB_FLAG}"]),
         )
         news.append("The job abroad stays abroad: no wages until a new job is found.")
 
@@ -98,7 +100,7 @@ def moved(character_before: Character, character_now: Character) -> list[str]:
 
     news.insert(0, f"{new['emoji']} {new['name']}: {new['description']}.")
 
-    if new.get("abroad") and character_now["income"] and JOB_ABROAD not in character_now["flags"]:
+    if new.get("abroad") and has_job(character_now) and JOB_ABROAD not in character_now["flags"]:
         news.append(
             "The job at home pays nothing while you're away, "
             f"and it will be given to someone else after {DAYS_AWAY_TO_LOSE_JOB} days."
@@ -124,11 +126,13 @@ def update_place(character: Character) -> list[str]:
 
     if (
         place.get("abroad")
-        and character["income"]
+        and has_job(character)
         and JOB_ABROAD not in character["flags"]
         and days_away(character) >= DAYS_AWAY_TO_LOSE_JOB
     ):
-        database.set_character(income=0)
+        database.set_character(
+            income=0, flags=apply_flag_changes(character["flags"], [f"-{JOB_FLAG}"])
+        )
         news.append(
             f"{EMOJI.JOB} Your job at home has been given to someone else. You're unemployed."
         )

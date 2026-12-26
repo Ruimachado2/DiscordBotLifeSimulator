@@ -40,6 +40,7 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Sit on it and have a picnic",
@@ -66,6 +67,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"social": "-M"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

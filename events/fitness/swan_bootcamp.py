@@ -47,6 +47,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "-XS", "happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Walk away slowly",

@@ -62,7 +62,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+M"},
-            "sets": {"income": "+3"},
+            "sets": {"flags": ["has_job"], "income": "+3"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Fired from a cannon at a sofa that wasn't there",
         },

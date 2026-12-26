@@ -22,7 +22,14 @@ EVENT = {
         {
             "label": "Coach him on fruit",
             "description": "Apples. Pears. Bananas. Easy.",
-            "critical_success": "By the end of the night he can name forty fruits and has fallen in love with the satsuma. You've made a friend for life.",
+            "critical_success": "By the end of the night he can name forty fruits and has fallen in love with the satsuma. He says his name is Keith and you are now best friends.",
+            "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Keith"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "By the end of the night he can name forty fruits and has fallen in love with the satsuma. He names it after you.",
+                }
+            ],
             "success": "He gets the hang of fruit and keeps a pear in his pocket for later. The team is delighted.",
             "mild_success": "He learns 'banana' and uses it for everything. It's a start.",
             "mild_failure": "He nods solemnly and writes 'Fruit' for every answer. Technically correct. No points.",
@@ -43,6 +50,7 @@ EVENT = {
             "critical_failure": "He hears 'where are you from' as 'where are you going' and leaves mid-round, taking your coat and the team pen.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Report him to the quizmaster",

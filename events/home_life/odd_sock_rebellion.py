@@ -21,6 +21,12 @@ EVENT = {
             "label": "Wear them mismatched with pride",
             "description": "One blue, one stripey, one with a hole. Own it.",
             "critical_failure": "You wear a sock with a hole in a shoe shop. The assistant sees. Everyone in the shop sees. A child asks if you are poor.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "Someone at the shop notices and says 'brave'. You are not sure if that was a compliment.",
+                }
+            ],
             "failure": "Your mismatched socks get a few funny looks, and one of them keeps slipping down into your shoe like a deflating balloon.",
             "mild_failure": "Someone at work notices and says 'brave'. You are not sure if that was a compliment.",
             "mild_success": "People assume you did it on purpose. You let them. You are, briefly, interesting.",
@@ -40,6 +46,7 @@ EVENT = {
             "critical_success": "You find the lost socks and the missing TV remote, a ten pound note and a tin of sweets from 2009. The sweets are fine. Probably.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"fitness": "+S", "stress": "-S"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Buy a pack of identical black socks",
@@ -52,6 +59,14 @@ EVENT = {
             "critical_success": "The socks are so comfortable you float through your day. You also get a surprise refund for an earlier pack you forgot you bought.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_lost": {
+                "critical_failure": "-XS",
+                "failure": "-XS",
+                "mild_failure": "-XS",
+                "mild_success": "-XS",
+                "success": "-XS",
+            },
+            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

@@ -33,7 +33,7 @@ EVENT = {
             "mild_success": "It works, but now they're playing it cool too. You spend three days in a standoff over a single emoji.",
             "mild_failure": "They take just as long to reply to you, and the weekend plan quietly falls through.",
             "failure": "They take your reply as a lack of interest and ask someone else.",
-            "critical_failure": "You wait an hour, then send 'sure, why not' to your maths teacher by mistake. Your crush goes out with someone else.",
+            "critical_failure": "You wait an hour, then send 'sure, why not' to your dentist by mistake. Your crush goes out with someone else.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "sets": {"partner": "dating"},

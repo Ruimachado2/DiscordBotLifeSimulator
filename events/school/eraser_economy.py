@@ -25,6 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": "-XS", "failure": "-XS", "mild_failure": "-XS"},
         },
         {
             "label": "Print your own erasers",

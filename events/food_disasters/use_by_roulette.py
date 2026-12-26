@@ -43,6 +43,12 @@ EVENT = {
             "mild_failure": "Everyone has a different opinion and one friend sends a very long voice note about bacteria.",
             "failure": "The replies are unhelpful, and by the end you have been called 'brave' in a way that does not sound like a compliment.",
             "critical_failure": "Your message goes to the wrong chat. Your boss replies with a thumbs up and 'bin it'.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "Your message goes to the wrong chat. Your old landlord replies with a thumbs up and 'bin it'.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "+XS"},
         },

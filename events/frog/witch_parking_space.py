@@ -8,22 +8,24 @@ EVENT = {
     "once": True,
     "title": "The Witch's Parking Space",
     "description": (
-        "You've just parked in the last space at the supermarket. As you "
-        "get out, an old woman on a broomstick lands right next to you.\n\n"
+        "You're standing in the last space in the supermarket car park, "
+        "minding your own business, when an old woman on a broomstick "
+        "lands right next to you.\n\n"
         "'That,' she says, pointing a gnarled finger, 'is MY space. Ask anyone "
         "about {witch}.' There is a small sign that says 'RESERVED: WITCH'. You "
         "hadn't noticed it."
     ),
     "options": [
         {
-            "label": "Move the car straight away",
-            "description": "Grovel. Apologise. Move.",
+            "label": "Get out of the way at once",
+            "key": "move_the_car_straight_away",
+            "description": "Grovel. Apologise. Shift.",
             "critical_success": "The witch is so charmed by your grovelling that you get a cough sweet, a spell for perfect parking and a broom-shaped air freshener.",
             "success": "She softens and gives you a cough sweet. It cures a cold you didn't know you had.",
             "mild_success": "The witch accepts your apology but wants the space swept. You do it with the broomstick, which keeps trying to fly off with you.",
-            "mild_failure": "You move, but you clip the broomstick with your wing mirror. One flick of the wand later, you're a frog. A slightly apologetic frog.",
+            "mild_failure": "You move, but you trip over the broomstick on the way. One flick of the wand later, you're a frog. A slightly apologetic frog.",
             "failure": "You move too slowly. She waves her wand. You are now very small, very green and very moist.",
-            "critical_failure": "You reverse into the witch's trolley of potions. Several spells go off at once. You're a frog, a bit purple, and briefly able to see through time.",
+            "critical_failure": "You step back into the witch's trolley of potions. Several spells go off at once. You're a frog, a bit purple, and briefly able to see through time.",
             "checks": {"social": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "health": "+XS"},
@@ -61,8 +63,8 @@ EVENT = {
         },
         {
             "label": "Drive off immediately",
-            "conditions": {"experiences": ["driving"]},
-            "description": "Just leave. Right now.",
+            "conditions": {"flags": ["item_car"], "experiences": ["driving"]},
+            "description": "Jump in your car and go. Right now.",
             "critical_success": "You speed off as the spell hits a lamppost behind you. The lamppost is now a lovely oak tree, and you find a free space round the corner.",
             "success": "You screech out of the car park. In the mirror you see her shrug and park in the disabled bay instead.",
             "mild_success": "You get away, but the spell clips your aerial. It's now a small reed that only picks up one station: frog radio.",
@@ -72,6 +74,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"money": "-M", "happiness": "+S"},
+            "money_lost": {"mild_success": "-S"},
             "sets": {"cast": {"witch": "-1"}},
             "failure_sets": {"cast": {"witch": "-1"}},
         },

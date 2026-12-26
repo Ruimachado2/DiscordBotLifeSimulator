@@ -39,6 +39,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"money": "-M"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Help the pensioner with her begonias",

@@ -25,6 +25,12 @@ EVENT = {
             "mild_failure": "{partner} asks which bus. You give the number of a bus that doesn't exist.",
             "failure": "{partner} checks the bus timetable. You don't take the bus. You've never taken the bus.",
             "critical_failure": "{lover} is on the bus with you the next day. So is {partner}.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "success": "{partner} accepts the bus. They start driving you everywhere, though.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+L", "happiness": "-M"},

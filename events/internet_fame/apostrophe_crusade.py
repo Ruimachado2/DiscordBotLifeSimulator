@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "money_lost": {"mild_failure": "-XS", "success": "-XS"},
         },
         {
             "label": "Double down",

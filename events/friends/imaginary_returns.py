@@ -47,6 +47,12 @@ EVENT = {
             "mild_failure": "You blink at the wrong moment. He knows you can see him, and he's hurt.",
             "failure": "He follows you to work and whispers spoilers for everything you're watching.",
             "critical_failure": "He moves in, hires an imaginary lawyer and claims your bedroom under squatters' rights.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "He follows you everywhere and whispers spoilers for everything you're watching.",
+                }
+            ],
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},

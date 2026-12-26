@@ -45,6 +45,7 @@ EVENT = {
             "critical_failure": "The bag splits at the front desk of a very serious business. You are asked to leave.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "money": "-XS"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Quietly join the guests for cake",

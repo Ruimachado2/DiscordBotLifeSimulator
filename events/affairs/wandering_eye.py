@@ -21,6 +21,12 @@ EVENT = {
             "mild_failure": "They laugh, kindly, and point at your ring finger. Your coffee comes with no heart from now on.",
             "failure": "They turn you down in front of the whole queue. You start buying your coffee from a petrol station.",
             "critical_failure": "They turn you down, then screenshot your message for the café's social media page. It gets 4,000 likes and one very confused comment from your cousin.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_success": "It starts, awkwardly, behind the big recycling bins. You now have a secret lover and a very guilty face that you'll need to practise hiding.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "+S"},

@@ -17,7 +17,7 @@ EVENT = {
             "description": "Quick, a tea towel!",
             "critical_success": "Under the tea towel, Captain Nibbles falls asleep and sings a lovely old sea shanty instead. Everyone joins in. Lunch is a triumph.",
             "success": "Silence. The secret is safe. Captain Nibbles gives you a look but settles down.",
-            "mild_success": "He goes quiet, but mutters the word 'casserole' darkly. Your daughter-in-law glances at you.",
+            "mild_success": "He goes quiet, but mutters the word 'casserole' darkly. The woman next to you glances over.",
             "mild_failure": "The tea towel muffles him, but everyone still hears 'the will' and 'the money'.",
             "failure": "He shouts the whole secret through the tea towel. In perfect detail. With your exact laugh.",
             "critical_failure": "He shouts the secret, then four other people's secrets from the 1960s. The family haven't spoken since.",
@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "Every secret comes out at once. Three people storm off. One of them takes the trifle.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "money_gained": {"critical_success": "+L"},
         },
         {
             "label": "Teach him new phrases",
@@ -47,6 +48,7 @@ EVENT = {
             "critical_failure": "He learns to do your voice and calls your bank. You now own a timeshare in a bog.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+M"},
+            "money_lost": {"critical_failure": "-L", "failure": "-S"},
         },
         {
             "label": "Take him on a pub quiz tour",

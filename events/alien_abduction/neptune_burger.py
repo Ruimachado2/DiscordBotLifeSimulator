@@ -62,7 +62,7 @@ EVENT = {
             "success": "You get a toy, a small burger and a paper crown. The toy is a little moon with a face. It says 'hello' in your voice.",
             "mild_success": "You get a toy and a small burger. The toy is the one everybody gets. It is, nevertheless, a small working moon.",
             "mild_failure": "The toy is a recall. A man in a hat takes it back from you, very politely, and gives you a coupon.",
-            "failure": "The toy is a tiny black hole, and you lose your car keys, a shoe and a sense of direction. The staff say that happens a lot.",
+            "failure": "The toy is a tiny black hole, and you lose your house keys, a shoe and a sense of direction. The staff say that happens a lot.",
             "critical_failure": "The toy escapes and starts eating the napkin dispenser. The whole floor is evacuated. You are banned from the kids' menu, which is a first.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},

@@ -58,7 +58,7 @@ EVENT = {
             "label": "Film it for everyone",
             "description": "Someone has to capture the carnage.",
             "critical_success": "Your slow-motion edit of the night gets shown on regional news. You're asked to film the next town's Christmas lights switch-on.",
-            "success": "You film the best crashes and the video makes you a minor legend at school and beyond.",
+            "success": "You film the best crashes and the video makes you a minor legend all round town.",
             "mild_success": "Good footage, though your thumb is in half of it.",
             "mild_failure": "You forget to press record for the best crash of the night. Nobody forgives you.",
             "failure": "Somebody's tray hits you mid-shot. You have the best footage of a tray coming straight at your face.",

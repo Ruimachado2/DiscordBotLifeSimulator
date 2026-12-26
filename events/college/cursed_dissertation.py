@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_cursed_dissertation",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Dissertation Writes Itself",
     "description": (
         "You left your laptop open overnight and your dissertation has started "
