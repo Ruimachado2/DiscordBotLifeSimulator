@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_vending_machine_feud",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Vending Machine Took Your Coin",
     "description": (
         "The vending machine on the third floor ate your 40p. Again. The crisps are dangling "

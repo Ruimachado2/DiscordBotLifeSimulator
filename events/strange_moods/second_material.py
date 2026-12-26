@@ -38,6 +38,7 @@ EVENT = {
         },
         {
             "label": "Give them the office plant",
+            "conditions": {"flags": ["has_job"]},
             "description": "It's been growing for years, unloved.",
             "critical_success": "The office plant turns out to be a rare, ancient specimen. The mood is overjoyed. It may even be a little bit in love.",
             "success": "The plant goes into the shed. The character thanks it, personally.",

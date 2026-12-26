@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_sentient_printer",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Printer Has Opinions",
     "description": (
         "The office printer has become self-aware. It has not used this gift for good. "

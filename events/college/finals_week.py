@@ -3,6 +3,7 @@
 EVENT = {
     "id": "finals_week",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "Finals Week",
     "description": (
         "Three exams in two days. You've been to about half the "

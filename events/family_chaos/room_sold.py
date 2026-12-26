@@ -3,6 +3,7 @@
 EVENT = {
     "id": "family_room_sold",
     "stages": ["teen"],
+    "conditions": {"living": "parents"},
     "title": "Your Room Is for Sale",
     "description": (
         "You come home from school to find a stranger measuring your "

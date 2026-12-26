@@ -3,7 +3,7 @@
 
 EVENT = {
     "id": "spider_rooftop_commute",
-    "conditions": {"flags": ["spider_powers"]},
+    "conditions": {"flags": ["has_job", "spider_powers"]},
     "stages": ["young_adult", "adult"],
     "title": "The Rooftop Commute",
     "description": (
@@ -38,6 +38,7 @@ EVENT = {
             "mild_failure": "You get lost following a shortcut and end up at a goat farm. The goats are friendly. Your boss is not.",
             "failure": "You arrive two hours late, drenched, to find a meeting about punctuality.",
             "critical_failure": "You walk into the wrong office, sit at the wrong desk and work there all day. Your real boss reports you missing.",
+            "performance_lost": {"critical_failure": "-M", "failure": "-S", "mild_failure": "-XS"},
             "checks": {"health": 1},
             "difficulty": "easy",
             "effects": {"health": "+S", "stress": "-XS"},
@@ -53,6 +54,7 @@ EVENT = {
             "mild_failure": "You do your cough, then sneeze a little web down the phone. There is a long pause.",
             "failure": "Your boss spots your photo on the local news, dangling from the clock tower 'for fun'. You're on a warning.",
             "critical_failure": "You phone in sick, then bump into your boss in the park while web-swinging. He doesn't even look angry. He just looks tired.",
+            "performance_lost": {"critical_failure": "-M", "failure": "-S"},
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"money": "-S", "stress": "+M"},

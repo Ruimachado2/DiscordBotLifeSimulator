@@ -20,6 +20,13 @@ EVENT = {
             "mild_failure": "It rains every day. You come home damp, but your inbox is somehow worse.",
             "failure": "You get lost on the first night and spend the week trying to find the bus stop. Your job is not pleased.",
             "critical_failure": "You eat the wrong berries and spend the week talking to a badger. The badger is not impressed.",
+            "performance_lost": {"failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "You get lost on the first night and spend the week trying to find the bus stop. Your family are not pleased.",
+                }
+            ],
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"stress": "-XL", "health": "+S", "money": "-S"},
@@ -48,6 +55,12 @@ EVENT = {
             "mild_failure": "You turn it on and the first thing you see is a work email. You turn it off again, worse.",
             "failure": "Your phone has no signal and four per cent battery. You use it all trying to find signal.",
             "critical_failure": "You drop your phone into a stream while turning it on. It floats away, still buzzing.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "You turn it on and the first thing you see is a reminder from the dentist. You turn it off again, worse.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"stress": "-M", "social": "+M"},
             "failure_effects": {"stress": "+M"},

@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_goose_intern",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The New Intern Is a Goose",
     "description": (
         "The new intern started on Monday. He is a goose. Nobody knows who hired him. He "
@@ -17,7 +17,7 @@ EVENT = {
             "description": "Every goose deserves a fair start.",
             "critical_success": "The goose blossoms into the best employee the company has ever had, and credits you in his speech when he becomes Director.",
             "success": "The goose learns spreadsheets in a week. Your manager is impressed with your coaching and gives you a raise.",
-            "mild_success": "The goose learns to answer the phone. He just honks into it, but clients seem to like it.",
+            "mild_success": "The goose learns to answer the phone. He just honks into it, but clients seem to like it, and you get a small raise.",
             "mild_failure": "The goose eats the training manual. Then your notes. Then your pen.",
             "failure": "The goose does not take feedback well. You spend the afternoon on top of a filing cabinet.",
             "critical_failure": "The goose files a complaint about your mentoring. Somehow, the complaint is very well written.",

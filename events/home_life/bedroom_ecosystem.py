@@ -65,7 +65,7 @@ EVENT = {
             "mild_success": "You tidy most of it. Your mum calls it a 'good start' and doesn't mention the cloud.",
             "mild_failure": "You get distracted reading old diaries for three hours. The room is exactly the same, but you know more.",
             "failure": "You tidy it all into the hall. Your dad trips over it on his way to bed.",
-            "critical_failure": "You tidy so hard you throw out your homework, your passport and your brother's hamster's house. The hamster's fine. Everyone else isn't.",
+            "critical_failure": "You tidy so hard you throw out your birth certificate, your passport and your brother's hamster's house. The hamster's fine. Everyone else isn't.",
             "checks": {"stress": -1, "fitness": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "happiness": "+M"},

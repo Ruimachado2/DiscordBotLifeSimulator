@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "fitness_plank_contest",
+    "conditions": {"flags": ["has_job"]},
     "title": "The Friday Plank-Off",
     "description": (
         "Someone in the office has started a plank challenge, and it has spread through the "

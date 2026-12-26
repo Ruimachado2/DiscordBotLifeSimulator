@@ -4,6 +4,8 @@ EVENT = {
     "id": "activity_night_out",
     # An activity: never the day's event, its options are picked with /activity.
     "activity": True,
+    # Drinks, clubs and hangovers: grown-ups only.
+    "min_age": 18,
     "title": "A Night Out",
     "description": "Your friends have sent forty messages and a lot of party emojis.",
     "options": [

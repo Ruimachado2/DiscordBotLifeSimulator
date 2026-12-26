@@ -107,7 +107,7 @@ EVENT = {
             ),
             "failure": (
                 "You practise for 14 hours straight. The entire street signs "
-                "a petition. Your cat moves out. Your rhythm is still, "
+                "a petition. The neighbour's cat moves away. Your rhythm is still, "
                 "objectively, terrible."
             ),
             "critical_failure": (

@@ -6,8 +6,8 @@ EVENT = {
     "description": (
         "You made a big pot of leek and potato soup. That was four days ago. "
         "However much you eat, the pot is always full. This morning it was "
-        "fuller. It's now spilling down the hall and the cat has had to "
-        "move upstairs.\n\n"
+        "fuller. It's now spilling down the hall and next door's cat has "
+        "stopped popping round.\n\n"
         "The soup is delicious, which somehow makes it worse."
     ),
     "stages": ["adult", "senior"],

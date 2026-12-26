@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "school_robot_rebellion",
-    "stages": ["teen", "young_adult"],
+    "stages": ["teen"],
     "followup_only": True,
     "title": "The Robot Wants Rights",
     "description": (

@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_stolen_lunch",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Lunch Thief",
     "description": "Someone has eaten your lunch from the office fridge for the third time this week. The only clue is a Post-it on the empty tub that says 'Thanks x'.\n\nThe whole floor is pretending to be very busy.",
     "options": [

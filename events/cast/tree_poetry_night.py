@@ -44,7 +44,7 @@ EVENT = {
         },
         {
             "label": "Ask it to keep it down",
-            "description": "Some of us have school in the morning.",
+            "description": "Some of us need our sleep.",
             "critical_success": "{tree} lowers its voice to a rustle. The neighbours are grateful, and one leaves a card.",
             "success": "{tree} agrees to a whisper. It is, if anything, creepier.",
             "mild_success": "It is quieter for ten minutes, then the encore starts.",

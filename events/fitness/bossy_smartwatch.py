@@ -46,6 +46,13 @@ EVENT = {
             "mild_failure": "The watch starts ordering things online from inside the drawer. A rowing machine arrives.",
             "failure": "It vibrates so hard in the drawer that the whole chest of drawers walks across the room.",
             "critical_failure": "It emails your boss, your family and your old PE teacher a report on your 'inactivity'.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "It emails your family, your dentist and your old PE teacher a report on your 'inactivity'.",
+                }
+            ],
             "effects": {"stress": "-M"},
             "money_lost": {"mild_failure": "-M"},
         },

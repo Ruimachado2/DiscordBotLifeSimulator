@@ -16,6 +16,12 @@ EVENT = {
             "mild_failure": "{pet} guards the pile with a low rumble. You take four socks and a small scratch.",
             "failure": "{pet} moves the whole hoard while you look away. You find only a single sock, in the bread bin.",
             "critical_failure": "{pet} takes this as a declaration of war and hides every sock you own. You go to work in sandals.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "{pet} takes this as a declaration of war and hides every sock you own. You wear sandals to the shops.",
+                }
+            ],
             "checks": {"social": 1, "fitness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },

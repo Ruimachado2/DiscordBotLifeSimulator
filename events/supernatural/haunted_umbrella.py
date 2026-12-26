@@ -21,6 +21,13 @@ EVENT = {
             "mild_failure": "It opens halfway and leaves you in a half-umbrella state. One shoulder is dry and the other isn't.",
             "failure": "It opens and shuts every few steps, as if it's thinking about it. You get wet in installments.",
             "critical_failure": "It flips inside out and tries to leave without you. You walk to work holding a bare handle with great dignity.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "It flips inside out and tries to leave without you. You walk to the shops holding a bare handle with great dignity.",
+                    "critical_success": "The umbrella opens gently, and stays dry and sturdy in a gale all the way to town. A passing stranger says it's the nicest brolly they've ever seen.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
@@ -45,6 +52,12 @@ EVENT = {
             "mild_failure": "You squelch the whole way. A man at the bus stop says 'you've forgotten your umbrella'. You hadn't.",
             "failure": "You get properly drenched and start to sneeze. Back home, the umbrella is open in the hall as if to say it told you so.",
             "critical_failure": "You catch the worst rain of the year and a bus drives through a puddle beside you. At home, the umbrella is open and looks pleased.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "You get soaked but, halfway there, the rain turns into a short sparkle of sunshine and a rainbow. You feel alive, and the whole bus sees it.",
+                }
+            ],
             "checks": {"health": 1, "fitness": 1},
             "effects": {"fitness": "+XS", "stress": "+XS"},
         },

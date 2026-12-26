@@ -219,6 +219,15 @@ money_gained (optional) The same for money coming in: a tip, a prize, a
              refund or a sale: {"success": "+S"}. Only those results get
              it, never scaled. Any outcome text that says the character
              is paid or finds money should have this or a money reward.
+performance_lost (optional) Job performance lost on particular results,
+             like "money_lost": {"critical_failure": "-M"}. Nothing happens
+             without a job. Any outcome text where the character gets into
+             trouble at work should have one, and a text that talks about
+             their job or boss needs the card (or option) to require a job
+             ({"flags": ["has_job"]}) or a "text_variants" entry for
+             {"flags": ["-has_job"]}. An income alone isn't a job: a card
+             that gives one sets the "has_job" flag along with the wage,
+             and a wage set to 0 takes the flag away.
 critical_success_sets (optional) Extra "sets" (same format as below) on a
              natural 20 only, on top of "sets": a keepsake item, say,
              {"flags": ["item_something"]}.

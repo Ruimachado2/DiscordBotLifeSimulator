@@ -26,7 +26,7 @@ EVENT = {
             "critical_failure": "You accidentally answer the real interviewer the way you practised with Crumbles: by describing yourself as 'a crusty bloomer'. They show you out.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
-            "sets": {"income": "+3"},
+            "sets": {"flags": ["has_job"], "income": "+3"},
         },
         {
             "label": "Bring Crumbles along",
@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "Crumbles sets off the building's fire alarm. Six floors are evacuated into the rain. Your interviewer remembers your face. Forever.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "sets": {"income": "+5"},
+            "sets": {"flags": ["has_job"], "income": "+5"},
         },
         {
             "label": "Let it make a power breakfast",

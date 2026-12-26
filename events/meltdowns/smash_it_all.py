@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "You throw it. It's heavier than you thought and only gets as far as the windowsill. You push it the rest of the way.",
             "mild_failure": "You throw it, regret it mid-air and run downstairs to catch it. You don't catch it.",
             "failure": "The PC goes out of the window and through the neighbour's greenhouse. You pay for both.",
-            "critical_failure": "The PC goes out of the window and lands on your own car. Both are destroyed. A passing child applauds.",
+            "critical_failure": "The PC goes out of the window and lands on a neighbour's car. Both are destroyed. A passing child applauds.",
             "conditions": {"flags": ["item_gaming_pc"]},
             "checks": {"stress": -1},
             "effects": {"stress": "-XL"},
@@ -75,7 +75,7 @@ EVENT = {
         {
             "label": "Lie on the floor until it passes",
             "description": "The floor is cool and asks for nothing.",
-            "critical_success": "You lie on the floor and the cat lies on you. After an hour you both get up and everything is somehow fine.",
+            "critical_success": "You lie on the floor and a neighbour's cat wanders in and lies on you. After an hour you both get up and everything is somehow fine.",
             "success": "You lie on the floor and breathe. Slowly, the room stops being annoying.",
             "mild_success": "It helps, until the postman sees you through the letterbox and asks if you're all right.",
             "mild_failure": "You lie on the floor and find the thing you stubbed your toe on. It's a Lego brick. You lie on that too.",

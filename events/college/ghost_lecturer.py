@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_ghost_lecturer",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Lecturer Who Died in 1872",
     "description": (
         "Your nine o'clock lecture is given by Professor Ashworth-Pye, who "
@@ -33,7 +34,7 @@ EVENT = {
             "mild_success": "He answers your question in Latin. You nod as if you understood.",
             "mild_failure": "He decides your question is 'impertinent' and rattles his chains at you.",
             "failure": "He sets the whole class extra homework, and they all know it was you.",
-            "critical_failure": "He's so offended he haunts your flat for a week, marking your shopping lists in red.",
+            "critical_failure": "He's so offended he haunts your room for a week, marking your shopping lists in red.",
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "social": "+S", "academics": "+M"},

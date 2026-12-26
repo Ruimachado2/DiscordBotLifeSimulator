@@ -139,16 +139,16 @@ EVENT = {
             ),
             "mild_failure": (
                 "A publisher accepts the book, then asks you to turn it into "
-                "a colouring book. It sells badly, but your nan likes the "
+                "a colouring book. It sells badly, but your neighbour likes the "
                 "pictures."
             ),
             "failure": (
                 "The book is three pages long and the third page just says "
-                "'idk'. It sells one copy. To your nan. She wants a refund."
+                "'idk'. It sells one copy. To your neighbour. She wants a refund."
             ),
             "critical_failure": (
                 "A newspaper reveals the author of 'Rich Thoughts for Poor "
-                "People' has 4p in the bank. Your nan reviews the book on "
+                "People' has 4p in the bank. Your neighbour reviews the book on "
                 "national radio. Zero stars."
             ),
             "conditions": {"intelligence": {"min": 40}},

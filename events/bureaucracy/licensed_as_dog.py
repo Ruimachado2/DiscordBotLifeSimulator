@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Make the council walk you",
             "description": "It's the law. Read the letter.",
-            "critical_success": "A council officer walks you every day for a month. You become best friends and he gets you a job in the planning office.",
+            "critical_success": "A council officer walks you every day for a month. You become best friends and he tells you there's a job going in the planning office.",
             "success": "A grumpy man from the council arrives with a lead. You go for a lovely walk around the park.",
             "mild_success": "He walks you, but only round the block, and he won't throw the ball.",
             "mild_failure": "He's very good at it. Too good. Neighbours start calling him your owner.",
@@ -52,7 +52,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},
-                    "critical_success": "A council officer walks you every day for a month. You get on famously, though {friend} is still your best friend, and he gets you a job in the planning office.",
+                    "critical_success": "A council officer walks you every day for a month. You get on famously, though {friend} is still your best friend, and he tells you there's a job going in the planning office.",
                 }
             ],
             "checks": {"social": 1, "fitness": 1},

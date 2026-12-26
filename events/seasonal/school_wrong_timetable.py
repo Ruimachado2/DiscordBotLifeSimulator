@@ -4,7 +4,7 @@ EVENT = {
     "id": "season_school_wrong_timetable",
     "season": "back_to_school",
     "weight": 2,
-    "stages": ["teen", "young_adult"],
+    "stages": ["teen"],
     "title": "The Timetable Lottery",
     "description": (
         "The new timetable has arrived, and it is a work of fiction. You are apparently in two classrooms at once on Tuesday, and Thursday afternoon is just a picture of a sandwich.\n\n"

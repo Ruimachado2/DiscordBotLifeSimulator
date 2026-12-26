@@ -48,7 +48,7 @@ EVENT = {
             "success": "You browse the freezers for three hours, perfectly cool. You buy one ice lolly. Nobody can prove anything.",
             "mild_success": "It's lovely and cool until the manager starts walking past you every ten minutes. You buy some fish fingers to look legitimate.",
             "mild_failure": "You get politely asked to leave the freezer you were leaning into. Your head was inside it.",
-            "failure": "Security escorts you out into the blazing car park, where your car has reached the temperature of the sun.",
+            "failure": "Security escorts you out into the blazing car park, where the tarmac has reached the temperature of the sun.",
             "critical_failure": "You climb into the walk-in freezer for 'just a moment' and the door clicks shut. The staff find you an hour later, frosty, holding a frozen chicken for warmth.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},

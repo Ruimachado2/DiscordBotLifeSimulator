@@ -21,6 +21,13 @@ EVENT = {
             "mild_failure": "The more you find out, the worse it gets. You stop at the photo of you in a borrowed wig and decide not to know.",
             "failure": "You find a receipt for forty portions of chips. You have no chips. You will never know where the chips went.",
             "critical_failure": 'You call "DO NOT CALL". It\'s your boss. You were very honest with them last night, it turns out.',
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": 'You call "DO NOT CALL". It\'s the woman from the chip shop. You were very honest with her last night, it turns out.',
+                }
+            ],
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
@@ -32,9 +39,16 @@ EVENT = {
             "critical_success": "Everyone says you were the best part of the night and there's nothing to apologise for. Your friends love you more than ever.",
             "success": "Your friends laugh it off and send you the funniest photos. All is forgiven, and you have new nicknames.",
             "mild_success": "Most people forgive you. One friend wants their hat back. You don't have their hat.",
-            "mild_failure": "You apologise to the group chat and accidentally to your gran. She has questions.",
+            "mild_failure": "You apologise to the group chat and accidentally to your dentist. They have questions.",
             "failure": "It turns out you have a lot to apologise for. It takes all day. The list keeps growing.",
             "critical_failure": "Your apology is so long and so detailed that people who weren't there now know everything. It's being read aloud at work.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "Your apology is so long and so detailed that people who weren't there now know everything. It's being read aloud at the bus stop.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"social": "-S"},

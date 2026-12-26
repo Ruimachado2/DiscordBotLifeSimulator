@@ -3,6 +3,7 @@
 EVENT = {
     "id": "rebel_curfew_presentation",
     "stages": ["teen"],
+    "conditions": {"living": "parents"},
     "title": "The Curfew Presentation",
     "description": (
         "Your curfew is 9pm and your friends' are all 11. You have made a "

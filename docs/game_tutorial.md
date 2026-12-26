@@ -367,6 +367,12 @@ performance is there whenever the character has a job. Without a job you
 don't see it, cards can't change it and it doesn't count on rolls; a new
 job starts it again at 50.
 
+**Trouble at work only happens to people with jobs.** Money coming in
+isn't enough: a side business or a lodger pays, but isn't a job. Cards set at work
+only turn up if the character has one, and a story that brings in a boss
+tells it differently to someone without. Oversleeping, being shamed in
+front of colleagues and the like also costs **job performance**.
+
 Effects on cards come in sizes. For most stats: XS 3, S 5, M 7, L 10,
 XL 15, XXL 25. For money: XS 5, S 10, M 15, L 25, XL 50, XXL 100, and
 from age 25 money amounts are 1.5× bigger.
@@ -553,6 +559,14 @@ of life:
 A whole life is roughly 430 days: about seven months at two polls a
 day. Each stage has its own events (school for teens, college for young
 adults, and so on).
+
+**University.** A young adult gets **The University Decision** while they
+have no job and no degree. College cards only turn up if they get in, and
+graduating ends student life and gives them a degree.
+
+**Cards fit the character.** Cards and choices that talk about a car,
+children, a pet, a partner or living with parents only turn up when that's
+true, or are worded so it doesn't matter.
 
 **Getting older**
 
@@ -1362,7 +1376,7 @@ day**.
 - `/activity`: vote on what to do: the gym (pay for a session, train
   with your membership, go for a run), look for a job (or ask for a
   raise, or hunt for a better one), a course (evening classes or the
-  library), a night out (a big one, or quiet drinks), a walk in the
+  library), a night out (18 and over: a big one, or quiet drinks), a walk in the
   woods to Grizelda's altar (see [The altar of Grizelda](#the-altar-of-grizelda-)),
   hiring a henchperson (see [Henchpeople](#henchpeople-)), or, while
   injured, seeing to an injury (see [Injuries](#injuries)), or, while

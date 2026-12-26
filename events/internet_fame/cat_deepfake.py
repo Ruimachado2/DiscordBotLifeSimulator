@@ -19,6 +19,14 @@ EVENT = {
             "mild_failure": "Your boss sees you knocking cups off the office desk 'for content'. Awkward.",
             "failure": "You try to sleep in a box. It's too small. You're stuck. A child films you.",
             "critical_failure": "The real cat responds with a video of it doing your job better than you. Your boss watches it.",
+            "performance_lost": {"critical_failure": "-M", "mild_failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "The real cat responds with a video of it being you better than you are. Your mum watches it.",
+                    "mild_failure": "Your nan sees you knocking cups off the table 'for content'. Awkward.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"social": "-S"},

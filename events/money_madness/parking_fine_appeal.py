@@ -3,6 +3,7 @@
 EVENT = {
     "id": "money_parking_fine_appeal",
     "stages": ["young_adult", "adult"],
+    "conditions": {"flags": ["item_car"]},
     "title": "The Parking Fine Appeal",
     "description": "A parking fine for £60 has arrived. The photo shows your car, parked outside a house that is not yours, in a town you have never been to, at 3am.\n\nYour car is on the drive. You can see it from here.",
     "options": [
