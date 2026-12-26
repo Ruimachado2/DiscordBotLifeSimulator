@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"money": "-M", "happiness": "+M"},
             "critical_success_effects": {"money": "+XL"},
             "failure_effects": {"stress": "+M"},
+            "money_gained": {"mild_success": "+S", "success": "+L"},
         },
         {
             "label": "Politely decline",

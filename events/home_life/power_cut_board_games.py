@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Build the ultimate cushion fort",
@@ -59,7 +60,7 @@ EVENT = {
             "mild_success": "You sleep well, though everyone else is noisy downstairs till 2 a.m.",
             "mild_failure": "You can't sleep without the hum of the fridge. You lie awake listening to the silence.",
             "failure": "You trip on the stairs in the dark and spend the night on the landing.",
-            "critical_failure": "In the dark, you get into the wrong bed. It's the dog's bed. The dog is in it. The dog is not pleased.",
+            "critical_failure": "In the dark, you get into the wrong bed. It belongs to a visiting dog. The dog is in it. The dog is not pleased.",
             "checks": {"stress": -1, "health": 1},
             "difficulty": "easy",
             "effects": {"health": "+M", "stress": "-M"},

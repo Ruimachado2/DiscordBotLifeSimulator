@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Ask for a lift home",
             "description": "Saves on the bus fare.",
-            "critical_success": "It drops you home in four seconds flat. Your friends saw. You're a legend at school by Monday.",
+            "critical_success": "It drops you home in four seconds flat. Your friends saw. You're a legend all over town by Monday.",
             "success": "It gives you a lift. You're home in no time, slightly greener than when you left.",
             "mild_success": "It gives you a lift, but to the house next door. Your neighbour is surprised.",
             "mild_failure": "It drops you off in a field three counties away. You have chips, at least.",

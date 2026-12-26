@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "The starter rises through the ceiling, the roof and into the sky. It is now a small cloud over your street that rains crumbs and insults.",
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"health": "+M", "happiness": "+M"},
+            "money_lost": {"critical_failure": "-L", "failure": "-M"},
         },
         {
             "label": "Adopt it as family",
@@ -75,6 +76,7 @@ EVENT = {
             "difficulty": "easy",
             "checks": {"health": 1},
             "effects": {"stress": "-M", "happiness": "+M"},
+            "money_lost": {"mild_failure": "-S"},
         },
     ],
 }

@@ -40,8 +40,15 @@ EVENT = {
             "mild_failure": "It follows you back and comments 'miss me?' on every photo you post.",
             "failure": "It tags you in its photos. Everyone thinks you're on holiday and asks why you weren't at work.",
             "critical_failure": "It blocks YOU first and tells all your friends you were a terrible owner.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "It tags you in its photos. Everyone thinks you're on holiday and asks why you didn't send a postcard.",
+                }
+            ],
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+            "money_lost": {"success": "-S", "critical_success": "-S"},
         },
         {
             "label": "Become its manager",

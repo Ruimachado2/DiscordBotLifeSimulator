@@ -44,7 +44,7 @@ EVENT = {
             "failure": "He bans you from the practice. You have to go to the dentist two towns over, who is a werewolf.",
             "critical_failure": 'He says "Would you like to find out?" and you leave so fast you forget a shoe.',
             "checks": {"social": 1},
-            "money_lost": {"mild_failure": "-S"},
+            "money_lost": {"critical_failure": "-XS", "mild_failure": "-S"},
             "effects": {"social": "+S", "happiness": "+S"},
             "sets": {"rep": {"vampires": "+1"}},
         },

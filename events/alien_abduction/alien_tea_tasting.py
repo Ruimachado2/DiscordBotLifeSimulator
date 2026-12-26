@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "You use salt instead of sugar and the alien documents your whole species as 'cruel, but hospitable'. The review goes up on its home planet.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "critical_success_sets": {"flags": ["item_ever_glowing_teapot"]},
         },
         {
             "label": "Argue about milk first or last",
@@ -46,6 +47,7 @@ EVENT = {
             "critical_failure": "The alien eats the whole packet, the packaging and a corner of the table. You have to buy more biscuits and a new tablecloth.",
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+S", "money": "-S"},
+            "critical_success_effects": {"money": 50},
         },
         {
             "label": "Tell it tea isn't a cure for everything",

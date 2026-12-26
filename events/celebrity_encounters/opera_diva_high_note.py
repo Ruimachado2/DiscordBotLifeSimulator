@@ -35,7 +35,7 @@ EVENT = {
             "mild_success": "You escape, but with a ringing in your left ear for the rest of the day.",
             "mild_failure": "She follows you to the checkout, singing your name operatically. Everyone looks.",
             "failure": "She takes your backing away as a personal insult and sings a tragic aria about you in the car park.",
-            "critical_failure": "She hits a note of pure fury and your car windscreen shatters. It was parked three streets away.",
+            "critical_failure": "She hits a note of pure fury and your front window shatters. You live three streets away.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "money_lost": {"critical_failure": "-M"},

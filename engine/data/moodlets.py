@@ -134,6 +134,14 @@ MOODLETS: dict[str, Moodlet] = {
         "days": 3,
         "checks": {"happiness": 1, "social": 1},
     },
+    "mood_wired": {
+        "name": "Wired",
+        "emoji": "☕",
+        "description": "Can hear colours. Can't sit down",
+        "days": 2,
+        "checks": {"intelligence": 1, "health": -1},
+        "daily": {"stress": 2},
+    },
     # Moods that only come from two others fusing (see COMBOS).
     "mood_meme": {
         "name": "Living meme",

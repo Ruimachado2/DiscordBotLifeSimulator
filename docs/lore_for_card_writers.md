@@ -125,6 +125,18 @@ and a player-facing one in `lore.md`.
 - His traps are daft (disguises, fake awards), never frightening. He is
   never proved right.
 
+## The witch
+
+- Written `{witch}` (she/her), with a `"cast"` condition. One per life.
+- Proud, petty and practical: parking, newts, marrows, manners. Never
+  wicked, and her worst is turning people into frogs.
+- She only turns a human into a frog, so cards that can do it need
+  `"form": "human"`.
+- Once her powers are stolen (`witch_powers` flag) she has no magic: her
+  other cards need `"flags": ["-witch_powers"]`.
+- Only `cast_witch_grimoire` gives the powers, and only on a natural 20.
+  Keep it that rare. Never explain how magic moves from one person to another.
+
 ## The aliens of Cherry Close
 
 - Polite, bureaucratic and customer-service cheerful: clipboards, surveys,

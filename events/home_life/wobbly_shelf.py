@@ -27,6 +27,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Drilled into the one wire the house was hiding",
+            "money_lost": {"critical_failure": "-S", "failure": "-S", "mild_failure": "-S"},
         },
         {
             "label": "Fill the holes and pretend nothing happened",
@@ -55,9 +56,11 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"money": "-S"},
             "sets": {"flags": ["mood_inspired"]},
+            "money_gained": {"critical_success": "+L"},
         },
         {
             "label": "Call your dad",
+            "conditions": {"age": {"max": 59}},
             "description": "Every family has someone who owns a stud finder.",
             "critical_success": "Your dad arrives, puts the shelf up in four minutes, fixes your door and leaves you a casserole. You love your dad.",
             "success": "Your dad comes round, sighs once, and puts the shelf up perfectly. He doesn't even make a joke about it.",

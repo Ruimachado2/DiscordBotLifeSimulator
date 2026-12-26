@@ -4,7 +4,7 @@
 EVENT = {
     "id": "work_job_hunt",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"max": 0}},
+    "conditions": {"flags": ["-has_job"]},
     "weight": 3,
     "title": "The Job Centre",
     "description": (
@@ -25,8 +25,8 @@ EVENT = {
             "critical_failure": "You're hired as assistant to the stapler refiller. The stapler refiller is a very small, very bossy person called Clive. The pay is worse than Clive.",
             "checks": {"intelligence": 1, "academics": 1},
             "effects": {"intelligence": "+XS", "stress": "+M"},
-            "sets": {"income": 10},
-            "failure_sets": {"income": 5},
+            "sets": {"flags": ["has_job"], "income": 10},
+            "failure_sets": {"flags": ["has_job"], "income": 5},
         },
         {
             "label": "Kitchen porter at Burger Baron",
@@ -39,8 +39,8 @@ EVENT = {
             "critical_failure": "You get the job, then set the ice machine on fire on day one. Nobody knows how. You're demoted to the car park, waving a sign.",
             "checks": {"health": 1},
             "effects": {"social": "+S", "stress": "+S", "health": "-XS"},
-            "sets": {"income": 7},
-            "failure_sets": {"income": 5},
+            "sets": {"flags": ["has_job"], "income": 7},
+            "failure_sets": {"flags": ["has_job"], "income": 5},
         },
         {
             "label": "Professional queue stander",
@@ -53,8 +53,8 @@ EVENT = {
             "critical_failure": "You queue for eight hours, reach the front and discover it was the queue for the toilets. Your client halves your fee on the spot.",
             "checks": {"stress": -1},
             "effects": {"stress": "-XS", "happiness": "+XS"},
-            "sets": {"income": 6},
-            "failure_sets": {"income": 3},
+            "sets": {"flags": ["has_job"], "income": 6},
+            "failure_sets": {"flags": ["has_job"], "income": 3},
         },
         {
             "label": "The damp leaflet",
@@ -69,7 +69,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "stress": "+S"},
             "failure_effects": {"health": "-L"},
-            "sets": {"income": 13},
+            "sets": {"flags": ["has_job"], "income": 13},
         },
     ],
 }

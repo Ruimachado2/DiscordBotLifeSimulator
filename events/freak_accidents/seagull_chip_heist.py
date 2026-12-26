@@ -36,6 +36,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "money_lost": {"critical_failure": "-XS", "success": "-XS"},
         },
         {
             "label": "Out-scream the seagull",
@@ -62,6 +63,7 @@ EVENT = {
             "critical_failure": "It takes everything and tells its friends you're an easy mark.",
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"money": "-S"},
+            "money_gained": {"critical_success": 1},
         },
     ],
 }

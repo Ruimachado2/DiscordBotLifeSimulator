@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "The widow fixes you up with her great-great-grandchild. It's going well, though she haunts every date and comments on your posture.",
             "mild_failure": "You make the widow laugh so hard she drops her head. You spend the rest of the round finding it under the radiator.",
             "failure": "You ask how she died. That's the one thing you don't ask. She wails until the pub's lights explode.",
-            "critical_failure": "You accidentally propose to the widow in 18th-century etiquette. She accepts. You are now haunted by your fiancée.",
+            "critical_failure": "You accidentally propose to the widow in 18th-century etiquette. She starts planning a wedding. You run. She floats after you.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "sets": {"partner": "dating"},

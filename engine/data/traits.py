@@ -439,6 +439,13 @@ TRAITS: dict[str, Trait] = {
         "checks": {"social": 1},
         "categories": {"alien_abduction": 0.5},
     },
+    "item_ever_glowing_teapot": {
+        "name": "The Ever-Glowing Teapot",
+        "description": "Always warm, always a cup in it. Visitors from far away can smell it",
+        "checks": {"social": 1},
+        "daily": {"stress": -1},
+        "categories": {"alien_abduction": 0.5},
+    },
     # Glorp's farewell gift (a natural 20 on "Keep out of Glorp's way" in
     # alien_exchange_student). Cold-weather cards have an extra option for it.
     "forever_warm_pebble": {
@@ -451,6 +458,11 @@ TRAITS: dict[str, Trait] = {
         "name": "Haunted by Pib",
         "description": "A minor demon of mild inconvenience lives here now. A prank a night, winnings doubled, losses up by a quarter, chaos offered",
         "categories": {"demon": 2.0},
+    },
+    # Stolen from the witch (data/witch.py).
+    "witch_powers": {
+        "name": "Witch's powers",
+        "description": "Stolen fair and square. Any problem can be turned into a frog, if the spell doesn't bounce",
     },
     # The Phoenix Amulet (data/phoenix_amulet.py), and how it can leave you after it's used.
     "item_phoenix_amulet": {

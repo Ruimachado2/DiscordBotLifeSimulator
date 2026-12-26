@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_longest_notice_period",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Longest Notice Period",
     "description": "You handed in your notice. It has turned out to be three months, as per a clause on page 94 of your contract. Everyone has already planned your leaving drinks.\n\nThe cake has been bought twice.",
     "options": [

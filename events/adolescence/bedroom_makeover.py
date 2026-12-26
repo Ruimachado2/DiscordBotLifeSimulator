@@ -3,6 +3,7 @@
 EVENT = {
     "id": "rebel_bedroom_makeover",
     "stages": ["teen"],
+    "conditions": {"living": "parents"},
     "title": "The Black Bedroom",
     "description": (
         "You have decided your bedroom, currently a cheerful yellow, no longer "
@@ -23,6 +24,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+XS"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Do just one wall",

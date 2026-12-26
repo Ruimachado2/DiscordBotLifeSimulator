@@ -20,6 +20,13 @@ EVENT = {
             "mild_failure": "You reply a little too late and the world has moved on to a goat in a hat.",
             "failure": "Your thank-you contains a typo that turns it into something rude. Everyone claps even harder.",
             "critical_failure": "You reply from the wrong account, your work one. Your boss wades into the comments, applauding too.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You reply from the wrong account, your nan's. Her whole knitting circle wades into the comments, applauding too.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
         },
@@ -34,6 +41,7 @@ EVENT = {
             "critical_failure": "You scrape a parked car, a van and a very expensive bollard. The crowd stops clapping and starts filming differently.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+S", "money": "-S"},
+            "money_lost": {"critical_failure": "-L", "failure": "-S"},
         },
         {
             "label": "Ask them to stop clapping",

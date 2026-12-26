@@ -42,11 +42,12 @@ EVENT = {
             "mild_success": "The meetings are long, but the biscuits are good and you feel useful.",
             "mild_failure": "The committee meets at eight in the morning on Saturdays. Every Saturday.",
             "failure": "You accidentally vote to pave over the duck pond. The ducks find out.",
-            "critical_failure": "You're blamed for the new parking scheme. Your car gets a ticket from your own committee.",
+            "critical_failure": "You're blamed for the new parking scheme. Your wheelie bin gets a ticket from your own committee.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"rep": {"council": "+1"}},
+            "money_lost": {"critical_failure": "-S"},
         },
     ],
 }

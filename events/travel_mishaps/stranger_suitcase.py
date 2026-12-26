@@ -38,8 +38,8 @@ EVENT = {
         {
             "label": "Investigate the purring",
             "description": "Carefully. Very carefully.",
-            "critical_success": "It's a tiny, polite badger who turns out to be a professional cleaner. Your flat sparkles. It accepts payment only in worms.",
-            "success": "It's a very small, very polite badger. It moves in with you, pays rent in acorns and keeps the flat spotless.",
+            "critical_success": "It's a tiny, polite badger who turns out to be a professional cleaner. Your room sparkles. It accepts payment only in worms.",
+            "success": "It's a very small, very polite badger. It moves in with you, pays its way in acorns and keeps your room spotless.",
             "mild_success": "It's a polite badger, and it does the washing-up, but it snores. Loudly. All night. You love it anyway.",
             "mild_failure": "It's a grumpy badger. It doesn't attack you, but it follows you round the airport hissing at anyone who comes near.",
             "failure": "It's a very small, very rude badger. It eats your passport, your boarding pass, and your faith in airlines.",
@@ -47,6 +47,7 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "money_lost": {"critical_failure": "-S", "failure": "-S"},
             "effects": {"happiness": "+L", "stress": "-M"},
+            "sets": {"pets": "+1"},
         },
         {
             "label": "Return it to lost property",

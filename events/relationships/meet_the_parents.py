@@ -62,7 +62,7 @@ EVENT = {
             "success": "They fuss over you all evening with ice packs and cake. Honestly, it's lovely.",
             "mild_success": "They fuss over you with ice packs and cake, but now you have to limp on every visit. Possibly forever.",
             "mild_failure": "Their mum gently feels your ankle and says nothing, which is worse. {partner} ends things kindly in the car, but they do end it.",
-            "failure": "Their mum is a physiotherapist. She knows. She tells {partner}. The drive home is very quiet.",
+            "failure": "Their mum is a physiotherapist. She knows. She tells {partner}, who ends things on the very quiet drive home.",
             "critical_failure": "Their mum puts your perfectly healthy ankle in a cast as a lesson. {partner} dumps you in the car park. You hop home.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},

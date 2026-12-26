@@ -47,6 +47,7 @@ EVENT = {
             "failure_sets": {"lovers": "-1"},
             "followup": {"event": "affair_ultimatum", "in_days": 5},
             "critical_failure_sets": {"flags": ["mood_heartbroken"]},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "End it with {lover}",
@@ -72,6 +73,13 @@ EVENT = {
             "mild_failure": "{lover} doesn't take the hint, and turns up at your work. Now it's personal.",
             "failure": "{lover} doesn't take the hint and starts following {partner} on everything.",
             "critical_failure": "{lover} doesn't take the hint and joins {partner}'s book club.",
+            "performance_lost": {"mild_failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "{lover} doesn't take the hint, and turns up at your door. Now it's personal.",
+                }
+            ],
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"lovers": "-1"},

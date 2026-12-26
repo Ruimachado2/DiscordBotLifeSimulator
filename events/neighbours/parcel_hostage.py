@@ -52,6 +52,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Write a ransom note back",
@@ -64,6 +65,7 @@ EVENT = {
             "critical_failure": "You cut up the newspaper with your lottery ticket in it, and it was a winner.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "money_lost": {"critical_failure": "-M"},
         },
     ],
 }

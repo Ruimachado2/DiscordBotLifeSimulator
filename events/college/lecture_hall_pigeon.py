@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_lecture_hall_pigeon",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Pigeon in the Lecture Hall",
     "description": (
         "Halfway through a lecture on the economics of tariffs, a pigeon "

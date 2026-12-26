@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The tape measure springs out and snaps back across your knuckles. You sit on the floor with a drawer's worth of rubbish and a throbbing hand.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Test every battery",

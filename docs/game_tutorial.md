@@ -281,6 +281,8 @@ Each option has **costs** and **rewards**.
   charged, fined or billed, or something of yours is broken or taken, you
   lose money on that result, from 5 to 50 (1.5 times that from age 25).
   It doesn't matter whether you could afford it.
+- **Tips, prizes and sales**: when the story of a result says you are
+  paid, tipped, refunded or find money, you get it on that result.
 - **Rewards** (the good bits) depend on the roll:
 
 | Result | Rewards |
@@ -364,6 +366,12 @@ and it still counts in job interviews and on pay (below). Job
 performance is there whenever the character has a job. Without a job you
 don't see it, cards can't change it and it doesn't count on rolls; a new
 job starts it again at 50.
+
+**Trouble at work only happens to people with jobs.** Money coming in
+isn't enough: a side business or a lodger pays, but isn't a job. Cards set at work
+only turn up if the character has one, and a story that brings in a boss
+tells it differently to someone without. Oversleeping, being shamed in
+front of colleagues and the like also costs **job performance**.
 
 Effects on cards come in sizes. For most stats: XS 3, S 5, M 7, L 10,
 XL 15, XXL 25. For money: XS 5, S 10, M 15, L 25, XL 50, XXL 100, and
@@ -551,6 +559,14 @@ of life:
 A whole life is roughly 430 days: about seven months at two polls a
 day. Each stage has its own events (school for teens, college for young
 adults, and so on).
+
+**University.** A young adult gets **The University Decision** while they
+have no job and no degree. College cards only turn up if they get in, and
+graduating ends student life and gives them a degree.
+
+**Cards fit the character.** Cards and choices that talk about a car,
+children, a pet, a partner or living with parents only turn up when that's
+true, or are worded so it doesn't matter.
 
 **Getting older**
 
@@ -772,6 +788,7 @@ brilliant speech, say, or turning soggy after falling in the pond.
 | Paranoid | 3 days | −1 stress rolls; +1 stress a day |
 | Going viral | 3 days | +2 social rolls |
 | Golden | 3 days | +1 happiness and social rolls |
+| Wired | 2 days | +1 intelligence rolls, −1 health rolls; +2 stress a day |
 
 ### Moods that fuse
 
@@ -880,6 +897,7 @@ Some people keep coming back. Every life has its own:
 | 🐹 Gerald the hamster | Always Gerald. Only met by helping him escape his cage (see below) |
 | 🌳 Talking tree | Sir Oakley, Madam Elmira, Old Rootsy... Only met when burying the gossiping diary goes terribly wrong (see below) |
 | 📰 Gary the reporter | Always Gary. Only met when he won't leave your lawn (see below) |
+| 🧹 Witch | Agnes Nettle, Old Mother Gristle, Mad Mabel... Met in her parking space or on the allotment (see below) |
 
 They get their names when the life starts, but the character only
 knows them once an event has introduced them. After that they turn up
@@ -952,6 +970,31 @@ chance to be rid of him.
 **What the neighbours make of the reporters**: admitting the lie on a
 natural 1 costs 2 standing with the Neighbours. Playing the part gains 2
 on a natural 20 and loses 2 on a natural 1.
+
+**The witch**: the character meets her by parking in her space or by
+being challenged on the allotment. Upset her there and she may turn them
+into a frog. Afterwards she pops round to borrow newts, offers broom
+rides if she likes you (2 or more) and arrives with a list if she doesn't
+(−2 or worse).
+
+**Stealing her powers** 🐸: very rarely, you find the witch asleep. Read
+her spell book, borrow her wand or try on her hat, and a **natural 20**
+takes her powers for the rest of the life. From then on polls have an
+extra option: **turn someone into a frog**. It picks someone from the
+cast (whoever the event is about, if it's about one of them), or a
+passing stranger.
+
+| Result | What happens |
+|---|---|
+| Success | They're a frog. A cast member is gone for good |
+| Mild failure | The spell fizzles |
+| Plain failure | It bounces back: **you** are the frog |
+| Natural 1 | You're a frog **and** the witch gets her powers back |
+
+Using it costs a little social, win or lose. There's no frog option on
+no-vote nights, in `/shop` and `/activity`, while you're a frog or while
+you're away from home. Sooner or later the witch comes to ask for her
+magic back, and you can hand it over or try to keep it.
 
 **Best friends**: the character can have only one best friend at a time.
 Some events give one however well they go, and many others give one on a
@@ -1120,6 +1163,7 @@ kinds of event more likely.
 | The golden turnip | A natural 20 on the Flumpanian turnip-carving contest | +1 on happiness rolls |
 | Uncle Ron's caravan | A natural 20 on chasing the runaway caravan | −1 money and +1 happiness a day; travel mishaps a bit likelier |
 | Abduction loyalty card | A good review of the abduction | +1 on social rolls; alien events a bit likelier |
+| The Ever-Glowing Teapot | A natural 20 on making the alien a proper brew in The Tea Tasting | −1 stress every day; +1 on social rolls; alien events a bit likelier |
 | The forever-warm pebble | A natural 20 on keeping out of the exchange student Glorp's way | +1 on health rolls; cold-weather events (the power cut, being snowed in, icy pavements, the New Year dip, the frozen pond) each get an extra option that uses it |
 | Penelope's signed helmet | A natural 20 on helping the astronaut with her maths | +1 on intelligence rolls |
 | Chef Florian's apron | A natural 20 on cooking something incredible for the chef | +1 on happiness rolls; food disasters a bit likelier |
@@ -1361,7 +1405,7 @@ day**.
 - `/activity`: vote on what to do: the gym (pay for a session, train
   with your membership, go for a run), look for a job (or ask for a
   raise, or hunt for a better one), a course (evening classes or the
-  library), a night out (a big one, or quiet drinks), a walk in the
+  library), a night out (18 and over: a big one, or quiet drinks), a walk in the
   woods to Grizelda's altar (see [The altar of Grizelda](#the-altar-of-grizelda-)),
   hiring a henchperson (see [Henchpeople](#henchpeople-)), or, while
   injured, seeing to an injury (see [Injuries](#injuries)), or, while
@@ -1417,7 +1461,7 @@ own events, and can usually be undone by the right event.
 | 🧑 Human | | | Perfectly ordinary |
 | 🐺 Werewolf | +1 stress | +2 on health rolls | On full moon nights nobody votes: the wolf decides |
 | 🧛 Vampire | −1 happiness | +2 on social rolls | Never ages or dies of old age; heals slowly (1 a day); vampire hunters get closer the longer it lasts |
-| 🐸 Frog | −1 social, −1 stress | | Lives in a pond: no wages, rent or spending, and only frog events happen. Can't get new mutations. Needs a kiss |
+| 🐸 Frog | −1 social, −1 stress | | Lives in a pond: no wages, rent or spending, and only frog events happen. Can't get new mutations. Needs a kiss. The [witch](#16-the-recurring-cast) is one way to end up here |
 | 🧟 Zombie | −1 health, −1 intelligence, −3 stress | +1 on health rolls | Never heals by itself; slowly falls apart. Can't get new mutations |
 
 Being two different creatures in one life earns **Shapeshifter**.

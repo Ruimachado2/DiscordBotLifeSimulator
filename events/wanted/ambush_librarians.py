@@ -65,7 +65,7 @@ EVENT = {
             "failure": "You trip over a stool. They fine you for the stool, then for the shelf.",
             "critical_failure": "You land in the returns chute and arrive at the bottom wrapped in a map of the 1970s.",
             "checks": {"fitness": 1},
-            "money_lost": {"failure": "-S"},
+            "money_lost": {"failure": "-S", "mild_success": "-XS"},
             "effects": {"happiness": "+S"},
             "failure_effects": {"health": "-M"},
             "deadly": "Buried under the encyclopaedias while running from the librarians",

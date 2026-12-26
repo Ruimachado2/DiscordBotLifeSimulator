@@ -23,12 +23,19 @@ EVENT = {
             "success": "'Very well,' he hisses. 'You'll regret this.' He walks off, very slowly, to a beige car.",
             "mild_success": "He leaves, but not before posting a beige leaflet through every door in the street.",
             "mild_failure": "He takes it badly and paints your front door beige before he goes. It's a nice beige. You hate it.",
-            "failure": "He takes it very badly. Your car, your bins and your gnome are all beige by morning.",
+            "failure": "He takes it very badly. Your gate, your bins and your gnome are all beige by morning.",
             "critical_failure": "He zaps you with his Beige Ray. You're beige for a week. Nobody can see you against the walls at work.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "He zaps you with his Beige Ray. You're beige for a week. Nobody can see you against the walls at home.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "+S"},
             "failure_effects": {"happiness": "-M"},
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Fight him on the gasworks",
@@ -57,7 +64,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+L", "stress": "+M"},
             "failure_effects": {"social": "-M", "money": "-S"},
-            "sets": {"income": "+2"},
+            "sets": {"flags": ["has_job"], "income": "+2"},
         },
         {
             "label": "Offer him a cup of tea and a chat",

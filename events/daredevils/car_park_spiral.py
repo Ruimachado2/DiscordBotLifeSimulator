@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "You roll into the pay machine, which beeps, prints a ticket and refuses to let you leave until you have paid for the evening.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "health": "-S", "social": "+S"},
+            "money_lost": {"critical_failure": "-S", "failure": "-XS"},
         },
         {
             "label": "Go down by lift, carrying the board",
@@ -46,6 +47,7 @@ EVENT = {
             "critical_failure": "The board rolls off on its own, down the whole spiral, and you hear it going all the way. Someone assumes you did it.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "-XS"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Film someone else doing it",
@@ -58,6 +60,7 @@ EVENT = {
             "critical_failure": "You drop the phone down the stairwell. It lands in a puddle and a pigeon sits on it.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-M"},
         },
     ],
 }

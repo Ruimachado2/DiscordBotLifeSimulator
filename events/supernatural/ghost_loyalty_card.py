@@ -37,6 +37,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "money_gained": {"critical_success": 5},
         },
         {
             "label": "Buy it a biscuit",

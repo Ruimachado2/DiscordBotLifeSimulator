@@ -11,6 +11,7 @@ import database
 from events import EVENTS
 
 from .cast import FEATURED
+from .conditional_stats import has_job
 from .data.crossovers import CROSSOVERS, REACTION_CHANCE, REACTION_TRIGGERS
 from .data.places import HOME, PLACES
 from .names import fill_text, name_values
@@ -97,7 +98,7 @@ def reaction_triggers(report: DayReport, character_after: Character) -> list[str
         "gone_mad": "gone_mad" in gained,
         "depressed": report["depression"] == "started",
         "meltdown": bool(report["event"].get("meltdown")),
-        "lost_job": character_before["income"] > 0 and character_after["income"] == 0,
+        "lost_job": has_job(character_before) and not has_job(character_after),
         "lover": character_after["lovers"] > character_before["lovers"],
         "home": character_before["place"] != HOME
         and character_after["place"] == HOME

@@ -43,6 +43,7 @@ Where things are:
     meltdowns.py   stress meltdowns and the spiral that follows
     wanted.py      hunters after a wronged character, and their ambushes
     conditional_stats.py  stats that only apply at school or with a job
+    witch.py       the witch's stolen powers: an extra frog option on polls
     demon.py       the mischievous demon who moves in when life is in a rut
     moodlets.py    moods that wear off after a few days, and fuse
     experiences.py life experiences: a record of things that happened
@@ -108,6 +109,7 @@ from .data.tokens import (
 from .data.traits import TRAITS
 from .data.wanted import HUNTERS
 from .data.wishes import FEARS, WANTS
+from .data.witch import WITCH_FLAG
 from .dates import *
 from .day import *
 from .deaths import *
@@ -150,6 +152,7 @@ from .types import *
 from .voters import *
 from .wanted import *
 from .wishes import *
+from .witch import *
 
 # The date is changed with engine.dates.TODAY: a copy here would do
 # nothing, so don't offer one.

@@ -28,7 +28,7 @@ which the engine fills in (engine/data/names.py has the name lists):
   {partner}  the partner's name     {child}  the eldest child's name
   {lover}    the longest-standing lover (the one who leaves first)
   {pet}      the first pet's name   {friend} the best friend's name
-  {rival}, {neighbour}, {mentor}, {ex}, {bunny}  the recurring cast
+  {rival}, {neighbour}, {mentor}, {ex}, {bunny}, {witch}  the recurring cast
              (engine/data/cast.py); a card that names one needs a
              "cast" condition on them (see conditions)
 If nobody fits, they read "your partner", "your pet"... so a card that
@@ -215,6 +215,19 @@ money_lost   (optional) Money taken on particular results, for a bill,
              Only those results pay it, never scaled, and it doesn't
              lock the option when money is short. Any outcome text that
              says the character pays or loses something should have one.
+money_gained (optional) The same for money coming in: a tip, a prize, a
+             refund or a sale: {"success": "+S"}. Only those results get
+             it, never scaled. Any outcome text that says the character
+             is paid or finds money should have this or a money reward.
+performance_lost (optional) Job performance lost on particular results,
+             like "money_lost": {"critical_failure": "-M"}. Nothing happens
+             without a job. Any outcome text where the character gets into
+             trouble at work should have one, and a text that talks about
+             their job or boss needs the card (or option) to require a job
+             ({"flags": ["has_job"]}) or a "text_variants" entry for
+             {"flags": ["-has_job"]}. An income alone isn't a job: a card
+             that gives one sets the "has_job" flag along with the wage,
+             and a wage set to 0 takes the flag away.
 critical_success_sets (optional) Extra "sets" (same format as below) on a
              natural 20 only, on top of "sets": a keepsake item, say,
              {"flags": ["item_something"]}.
@@ -261,7 +274,8 @@ sets         (optional) Fields changed on a success:
                                   (or set it: {"daring": 2})
              {"cast": {"rival": "-1"}} how someone in the cast feels
                                   (meets them if needed); "gone" makes
-                                  them leave, "friend" makes them the
+                                  them leave, "frog" turns them into a
+                                  frog, also for good, "friend" makes them the
                                   best friend (with the best_friend flag)
              Flags listed in engine/data/traits.py are traits that help
              some rolls. Flags starting with "mood_" are moodlets
