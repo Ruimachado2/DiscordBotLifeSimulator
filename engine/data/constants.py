@@ -76,6 +76,14 @@ TOTAL_TO_GET_MILD_SUCCESS = 11
 TOTAL_TO_GET_HIGH_SUCCESS = 15
 
 
+# The University Decision (this event) is booked for the day the character
+# reaches this age, so every life gets to choose.
+AGE_TO_DECIDE_UNIVERSITY = 18
+
+
+UNIVERSITY_EVENT_ID = "university"
+
+
 # How much of an option's rewards (its positive effects) you get.
 REWARD_MULTIPLIERS = {5: 1.5, 4: 1, 3: 0.5}
 
