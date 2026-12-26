@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   wolf_night_supermarket [werewolf/night_supermarket.py]: help_the_night_cleaner on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # Days after helping the night cleaner in Aisle Seven.
 
 EVENT = {

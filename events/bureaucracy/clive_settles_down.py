@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   admin_sentient_student_loan [bureaucracy/sentient_student_loan.py]: make_friends_with_clive on a win (in 10 to 20 days)
+# --- End of story links ---
+
 # Follows making friends with the sentient student loan: Clive has news.
 
 EVENT = {

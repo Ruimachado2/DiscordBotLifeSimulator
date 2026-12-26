@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   school_egg_and_spoon_final [school/egg_and_spoon_final.py]: any option (in 50 to 110 days)
+# --- End of story links ---
+
 # The Engraved Spoon
 # Priya from the egg and spoon final turns up again.
 

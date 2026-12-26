@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   election_campaign_launch [election/campaign_launch.py]: any option except withdraw_quietly (next day)
+# Always books:
+#   election_hustings [election/hustings.py]: any option (next day)
+# --- End of story links ---
+
 # Running for the Council, part three (after election_campaign_launch):
 # the leaflet war. Leads to election_hustings.
 

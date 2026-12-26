@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_union_renewal [pets_and_animals/union_renewal.py]: give_in_to_every_demand on a win (in 7 to 18 days), if its conditions hold
+# --- End of story links ---
+
 # The Dog Wants a Pay Rise
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   invent_clone_postcard [inventions/clone_postcard.py]: fight_the_clone_for_your_identity on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # The Clone Machine
 
 EVENT = {

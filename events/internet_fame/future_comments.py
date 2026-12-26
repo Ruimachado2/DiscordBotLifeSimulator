@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   net_next_week_arrives [internet_fame/next_week_arrives.py]: any option except block_them (in 7 days)
+# --- End of story links ---
+
 # Comments From Next Week
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   money_get_rich_scheme [money_madness/broke_get_rich_scheme.py]: rent_out_your_shadow on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # Follows a good week of renting out your shadow: the shadow has worked out the sums.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   fitness_hula_hoop_record [fitness/hula_hoop_record.py]: enter_the_hoop_off on a win (in 6 to 16 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "fitness_pat_comes_calling",
     "title": "Pat Would Like a Word",

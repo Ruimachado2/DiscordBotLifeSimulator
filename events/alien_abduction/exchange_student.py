@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_glorp_returns [alien_abduction/glorp_returns.py]: show_glorp_around_school on a win (in 14 days)
+# --- End of story links ---
+
 # The Exchange Student From Very Far Away
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   family_gnome_inheritance [family_chaos/gnome_inheritance.py]: put_colin_in_pride_of_place, give_colin_a_little_ceremony on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Follows the gnome will: Colin has ideas of his own.
 
 EVENT = {

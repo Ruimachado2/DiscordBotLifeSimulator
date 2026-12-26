@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   celeb_rock_legend_gig [celebrity_encounters/rock_legend_gig.py]: become_his_best_mate on a win (in 5 days)
+# --- End of story links ---
+
 # The Rock Legend Next Door
 
 EVENT = {

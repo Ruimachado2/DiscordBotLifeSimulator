@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   time_fiver_manager [time_travel/fiver_manager.py]: take_it_to_the_bank on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # A banknote from the future turns up in your coat
 
 EVENT = {

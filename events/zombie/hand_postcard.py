@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   zombie_runaway_hand [zombie/runaway_hand.py]: let_it_go_and_live_its_life (in 5 to 14 days)
+# --- End of story links ---
+
 # Days after letting the runaway hand go: it writes home.
 
 EVENT = {

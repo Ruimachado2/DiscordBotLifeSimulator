@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   chase_bingo_jackpot [chases/bingo_jackpot.py]: grab_the_jar_and_leg_it (next day)
+# May book:
+#   chase_bingo_scooters_2 [chases/bingo_scooters_2.py]: any option except hand_back_the_money on a loss (next day)
+# --- End of story links ---
+
 # The bingo chase, part one (after chase_bingo_jackpot).
 
 EVENT = {

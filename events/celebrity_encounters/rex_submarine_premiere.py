@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   celeb_body_double [celebrity_encounters/action_star_body_double.py]: do_his_chat_show_interview on a win (in 8 to 20 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "celeb_rex_submarine_premiere",
     "title": "The Submarine Premiere",

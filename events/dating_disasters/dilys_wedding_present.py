@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   date_great_aunt_dilys [dating_disasters/great_aunt_dilys.py]: stay_in_character on mild success or high success (in 8 to 20 days)
+# --- End of story links ---
+
 # Great-Aunt Dilys still believes in the engagement.
 
 EVENT = {

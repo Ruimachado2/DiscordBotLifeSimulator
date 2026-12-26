@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   mutation_support_group [mutations/mutant_support_group.py]: start_a_mutant_five_a_side_team on a win (in 6 to 14 days)
+# --- End of story links ---
+
 # Follows starting the mutant five-a-side team (mutation_support_group): the cup final.
 
 EVENT = {

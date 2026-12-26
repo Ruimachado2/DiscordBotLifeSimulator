@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   super_allotment_witch [supernatural/allotment_witch.py]: become_her_apprentice on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # The allotment witch's second lesson, for her apprentice.
 
 EVENT = {

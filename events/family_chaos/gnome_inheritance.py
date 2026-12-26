@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   family_colin_on_the_move [family_chaos/colin_on_the_move.py]: put_colin_in_pride_of_place, give_colin_a_little_ceremony on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Gnome Will
 
 EVENT = {

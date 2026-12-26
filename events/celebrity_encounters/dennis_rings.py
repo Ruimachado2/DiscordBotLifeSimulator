@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   celeb_snooker_lift [celebrity_encounters/snooker_lift.py]: play_imaginary_snooker on a win (in 3 to 10 days)
+# --- End of story links ---
+
 # The snooker champion from the lift wants a proper frame.
 
 EVENT = {

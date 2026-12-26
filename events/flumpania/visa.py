@@ -1,3 +1,12 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   flumpania_visa [flumpania/visa.py]: any option except fly_home, take_the_citizenship_test on a win (in 8 days)
+#   travel_wrong_flight [travel_mishaps/wrong_flight.py]: any option (in 8 days)
+# May book:
+#   flumpania_parcel_home [flumpania/parcel_from_flumpania.py]: fly_home (in 4 to 12 days)
+#   flumpania_visa [flumpania/visa.py]: any option except fly_home, take_the_citizenship_test on a win (in 8 days), if its conditions hold
+# --- End of story links ---
+
 # The visa from the wrong flight runs out: go home, become a citizen
 # and stay for good, or overstay and hope nobody checks.
 

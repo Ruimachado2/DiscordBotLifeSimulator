@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   neighbour_roast_drain_inquiry [neighbours/roast_drain_inquiry.py]: pour_it_down_the_drain on extreme failure (next day), if its conditions hold
+# --- End of story links ---
+
 # The Homemade Perfume
 
 EVENT = {

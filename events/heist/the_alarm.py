@@ -1,3 +1,11 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   heist_the_night [heist/the_night.py]: any option on a loss (next day)
+# May book:
+#   heist_community_service [heist/community_service.py]: any option on a loss (in 3 to 8 days), if its conditions hold
+#   heist_the_getaway [heist/the_getaway.py]: join_the_search_party_and_grab_the_marrow on a win (next day)
+# --- End of story links ---
+
 # The Heist, gone wrong (after a failure in heist_the_night): the alarm is
 # ringing and there's no marrow. Escape, get caught (heist_caught), or grab
 # the marrow in the chaos and go on to heist_the_getaway.

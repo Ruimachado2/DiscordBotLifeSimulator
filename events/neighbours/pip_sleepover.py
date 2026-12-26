@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_peace_party [street_war/war_peace_party.py]: any option (in 6 to 16 days)
+# --- End of story links ---
+
 # After the peace: Pip, the one-time hostage, comes to stay the night.
 
 EVENT = {

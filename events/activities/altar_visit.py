@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   altar_offering [altar/altar_offering.py]: go_and_find_grizelda_s_altar (next day)
+# --- End of story links ---
+
 # Visiting Grizelda's altar (an activity: players pick it with /activity).
 # It leads to the altar the next day (events/altar/altar_offering.py).
 

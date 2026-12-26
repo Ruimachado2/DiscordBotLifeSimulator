@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wanted_bartholomew_drops_by [wanted/bartholomew_drops_by.py]: give_him_a_nice_scratch on a win (in 4 to 10 days), if its conditions hold
+# --- End of story links ---
+
 # Starts the cult's hunt (data/wanted.py): borrowing the sacred llama.
 
 EVENT = {

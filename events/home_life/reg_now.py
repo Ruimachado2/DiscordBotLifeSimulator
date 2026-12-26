@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   home_loft_box_reg [home_life/loft_box_reg.py]: put_it_back_and_respect_its_wishes (in 10 to 20 days)
+# --- End of story links ---
+
 # The box marked REG, some weeks after it was put back in the loft.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   rel_waffles_verdict [relationships/waffles_returns.py]: get_a_dog_first (in 3 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Baby Question
 
 EVENT = {

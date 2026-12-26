@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   season_spring_doll_returns [seasonal/spring_doll_returns.py]: any option (in 4 to 10 days)
+# --- End of story links ---
+
 # The Spring Clean
 
 EVENT = {

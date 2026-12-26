@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   home_forgotten_mug [home_life/forgotten_mug.py]: pretend_you_never_saw_it on a loss (in 5 to 12 days)
+# May book:
+#   home_mug_embassy [home_life/mug_embassy.py]: give_them_independence_and_a_windowsill on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # The forgotten mug that was ignored has been getting on with things.
 
 EVENT = {

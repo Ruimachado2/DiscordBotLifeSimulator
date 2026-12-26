@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   phoenix_raven_crush [phoenix_amulet/raven_crush.py]: write_their_love_letter_for_them on a win (in 20 to 60 days)
+# --- End of story links ---
+
 # The Raven marries the baker (phoenix_raven_crush).
 
 EVENT = {

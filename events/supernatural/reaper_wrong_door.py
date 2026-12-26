@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   super_reaper_returns [supernatural/reaper_returns.py]: invite_him_in_for_a_cuppa on a win (in 6 to 20 days)
+# --- End of story links ---
+
 # The Reaper Knocks at the Wrong Door
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   moods_ginger_tribute [moods/moods_ginger_tribute.py]: adopt_the_ginger_one on a win (in 5 to 14 days), if its conditions hold
+# --- End of story links ---
+
 # Every Cat in Town: only while the character smells of fish.
 
 EVENT = {

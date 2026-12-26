@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   faction_high_acolyte [factions/high_acolyte.py]: volunteer on a big win (in 5 to 14 days)
+# --- End of story links ---
+
 # Once the cult likes the character, it asks for help with a ritual.
 
 EVENT = {

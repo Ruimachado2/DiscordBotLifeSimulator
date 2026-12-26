@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   neighbour_shed_nightclub [neighbours/shed_nightclub.py]: become_the_dj on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # Follows a good DJ set at Mr Huxley's shed.
 
 EVENT = {

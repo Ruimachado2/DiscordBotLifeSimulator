@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   demon_bargain [demon/demon_bargain.py]: sign_without_reading_it on a win (in 6 days)
+# May book:
+#   demon_pib_postcard [demon/pib_postcard.py]: rip_up_the_contract on a win (in 10 to 30 days), if its conditions hold
+# --- End of story links ---
+
 # Follows "Sign without reading it" in demon_bargain.py: the clause he told you to ignore.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   affair_ultimatum [affairs/ultimatum.py]: leave_partner_for_lover on a win (in 3 days)
+# --- End of story links ---
+
 # Making It Official: with no main partner, a lover wants to be the one
 
 EVENT = {

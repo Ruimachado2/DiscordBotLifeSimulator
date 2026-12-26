@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_pigeon_spoons [pets_and_animals/pigeon_spoons.py]: write_back on mild success or high success (in 5 to 14 days)
+# --- End of story links ---
+
 # The Pigeon Post
 
 EVENT = {

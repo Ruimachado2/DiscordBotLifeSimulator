@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   neighbour_second_rocket [neighbours/second_rocket.py]: run_mission_control on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # Countdown Next Door
 
 EVENT = {

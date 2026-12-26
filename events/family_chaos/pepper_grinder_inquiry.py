@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   family_reunion_cookoff [family_chaos/reunion_cookoff.py]: sabotage_the_competition on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # Follows a sabotaged cook-off that nobody caught. Yet.
 
 EVENT = {

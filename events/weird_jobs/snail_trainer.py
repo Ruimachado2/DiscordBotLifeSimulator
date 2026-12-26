@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   job_thunderbolt_retires [weird_jobs/thunderbolt_retires.py]: any option on a win (in 8 to 18 days)
+# --- End of story links ---
+
 # Racing Snail Trainer
 
 EVENT = {

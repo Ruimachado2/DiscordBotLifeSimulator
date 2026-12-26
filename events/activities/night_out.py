@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   night_out_morning_after [friends/night_out_morning_after.py]: a_big_night_out on a loss (next day)
+# --- End of story links ---
+
 # A Night Out (an activity: players pick it with /activity)
 
 EVENT = {

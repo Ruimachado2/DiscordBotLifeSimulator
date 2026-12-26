@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   flumpania_visa [flumpania/visa.py]: any option (in 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Wrong Flight: the way into Flumpania (events/flumpania/). Most
 # outcomes leave the character there; only a successful demand for a
 # flight home (or losing the election) sends them straight back.

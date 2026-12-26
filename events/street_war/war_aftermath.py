@@ -1,3 +1,13 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_battle [street_war/war_battle.py]: any option (next day)
+# May book:
+#   war_aliens_win [street_war/war_aliens_win.py]: declare_victory_for_the_aliens on a win (next day)
+#   war_peace_party [street_war/war_peace_party.py]: propose_a_treaty, refer_it_all_to_council_mediation on a win (next day)
+#   war_standoff [street_war/war_standoff.py]: any option on a loss (next day)
+#   war_street_wins [street_war/war_street_wins.py]: declare_victory_for_the_street on a win (next day)
+# --- End of story links ---
+
 # The Street War, part eight (after war_battle): the morning after. A success
 # leads to the ending that fits the option (war_peace_party, war_street_wins,
 # war_aliens_win); a failure always ends in war_standoff.

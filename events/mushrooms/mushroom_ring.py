@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   shroom_arrival [mushrooms/arrival.py]: eat_the_purple_one (next day)
+# --- End of story links ---
+
 # Four mushrooms, four effects. The purple one starts the toadstool dream,
 # whatever the dice say (arrival.py, the next day).
 

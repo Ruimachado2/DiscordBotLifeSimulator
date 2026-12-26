@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   money_round_up_savings [money_madness/round_up_savings.py]: move_the_pot_to_a_better_savings_account on high failure (in 3 to 9 days)
+# --- End of story links ---
+
 # The Golden Pheasant account turns out to have a pheasant.
 
 EVENT = {

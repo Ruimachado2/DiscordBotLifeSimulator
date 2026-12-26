@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   school_robot_embassy [school/robot_embassy.py]: any option except send_a_polite_card on a win (in 25 to 70 days)
+# --- End of story links ---
+
 # Third part of the robot's story: the bike sheds are coming down (school_robot_embassy).
 
 EVENT = {

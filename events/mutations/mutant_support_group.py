@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   mutation_five_a_side_final [mutations/five_a_side_cup.py]: start_a_mutant_five_a_side_team on a win (in 6 to 14 days), if its conditions hold
+# --- End of story links ---
+
 # For any character with at least one mutation.
 
 EVENT = {

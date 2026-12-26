@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   cast_mentor_reading_list [cast/mentor_reading_list.py]: sit_the_quiz_honestly on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Part three of the mentor's story: the reading list was passed.
 
 EVENT = {

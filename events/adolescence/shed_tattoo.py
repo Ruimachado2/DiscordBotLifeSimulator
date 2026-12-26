@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   rebel_pigeon_tattoo_stirs [adolescence/pigeon_tattoo_stirs.py]: get_the_pigeon on a win (in 25 to 80 days)
+# --- End of story links ---
+
 # The Tattoo in the Shed
 
 EVENT = {

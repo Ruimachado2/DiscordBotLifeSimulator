@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   wolf_cure [werewolf/silver_lining.py]: any option except embrace_the_wolf on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # A while after the cure: the woodland pack hasn't forgotten you.
 
 EVENT = {

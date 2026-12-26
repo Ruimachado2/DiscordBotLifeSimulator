@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   job_wilf_returns [weird_jobs/wilf_returns.py]: help_him_build_a_better_one on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The Sandcastle Surveyor
 
 EVENT = {

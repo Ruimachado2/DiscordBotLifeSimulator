@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   time_grandad_remembers [time_travel/grandad_remembers.py]: make_sure_he_meets_gran on a win (in 2 to 7 days)
+# --- End of story links ---
+
 # Your Grandad Is in Your Class
 
 EVENT = {

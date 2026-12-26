@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   alien_customer_survey [alien_abduction/customer_survey.py]: ask_what_the_prize_draw_is on high success (in 2 to 4 days)
+# --- End of story links ---
+
 # A free meal on Neptune (after alien_customer_survey, "Ask what the prize draw
 # is", on a high success). A one-off trip: the lift home is already booked.
 

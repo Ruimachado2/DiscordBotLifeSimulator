@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   home_reg_now [home_life/reg_now.py]: put_it_back_and_respect_its_wishes (in 10 to 20 days)
+# --- End of story links ---
+
 # The Loft Box
 
 EVENT = {

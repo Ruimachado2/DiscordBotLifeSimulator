@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   family_turnip_festival [family_chaos/turnip_festival.py]: become_mum_s_manager on high failure or mild success or high success or extreme success (in 5 to 12 days)
+# --- End of story links ---
+
 # Mum Went Viral
 
 EVENT = {

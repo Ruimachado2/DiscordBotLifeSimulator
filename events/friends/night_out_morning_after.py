@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   activity_night_out [activities/night_out.py]: a_big_night_out on a loss (next day)
+# --- End of story links ---
+
 # The Morning After
 # Follows a night out from /activity that went wrong.
 

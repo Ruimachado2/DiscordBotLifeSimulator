@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   manor_last_night [haunted_manor/last_night.py]: offer_spindle_a_job_for_the_afterlife on a win (in 3 to 10 days)
+# --- End of story links ---
+
 # Spindle's lessons, for the new owner who kept him on.
 
 EVENT = {

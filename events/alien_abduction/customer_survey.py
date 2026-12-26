@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_neptune_burger [alien_abduction/neptune_burger.py]: ask_what_the_prize_draw_is on high success (in 2 to 4 days)
+#   war_arrival [street_war/war_arrival.py]: give_earth_a_glowing_review on extreme failure (next day), if its conditions hold
+# --- End of story links ---
+
 # Your Abduction Experience Matters to Us
 
 EVENT = {

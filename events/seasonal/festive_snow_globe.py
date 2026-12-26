@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   season_festive_snowman_postcard [seasonal/snowman_postcard.py]: befriend_the_tiny_snowman on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # Trapped in a Snow Globe
 
 EVENT = {

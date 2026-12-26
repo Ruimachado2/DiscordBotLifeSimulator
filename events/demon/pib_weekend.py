@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   demon_pib_postcard [demon/pib_postcard.py]: any option except put_it_in_the_bin on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # Pib comes back for a weekend, as a visitor this time.
 
 EVENT = {

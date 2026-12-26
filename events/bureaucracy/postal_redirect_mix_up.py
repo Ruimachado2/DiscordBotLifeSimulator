@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   admin_dennis_comes_to_stay [bureaucracy/dennis_comes_to_stay.py]: write_back_to_dennis, let_dennis_have_it on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The Postal Redirect
 
 EVENT = {

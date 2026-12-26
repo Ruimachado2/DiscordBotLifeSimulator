@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   chase_idol_boulder_1 [chases/idol_boulder_1.py]: any option except give_the_idol_back on a loss (next day)
+# --- End of story links ---
+
 # The idol chase, last chance (after chase_idol_boulder_1).
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   date_magician [dating_disasters/magician_date.py]: do_a_trick_back on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Follows out-tricking a magician on a date.
 
 EVENT = {

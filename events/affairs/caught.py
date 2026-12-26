@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   affair_ultimatum [affairs/ultimatum.py]: end_it_with_lover, ghost_them on a loss (in 2 days)
+# --- End of story links ---
+
 # Caught: the partner finds out about a secret lover
 
 EVENT = {

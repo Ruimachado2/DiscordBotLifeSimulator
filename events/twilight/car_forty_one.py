@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   twilight_hearing_aid_signals [twilight/hearing_aid_signals.py]: answer_the_taxi_call on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # Days after answering the taxi call: car forty-one wants to say thank you.
 
 EVENT = {

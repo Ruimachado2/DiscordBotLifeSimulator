@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_hedgehog_lodgers [pets_and_animals/hedgehog_lodgers.py]: build_them_a_proper_hotel on a win (in 6 to 16 days)
+# --- End of story links ---
+
 # The Hedgehog Hotel
 
 EVENT = {

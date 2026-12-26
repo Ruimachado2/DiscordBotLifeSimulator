@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_milk_request [alien_abduction/alien_milk_request.py]: argue_about_milk_first_or_last on extreme success (in 1 to 3 days)
+# --- End of story links ---
+
 # The Tea Tasting
 
 EVENT = {

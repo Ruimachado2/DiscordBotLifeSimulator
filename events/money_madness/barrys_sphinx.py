@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   money_actual_pyramid_scheme [money_madness/actual_pyramid_scheme.py]: invest_your_savings (in 8 to 16 days); offer_to_be_the_tour_guide, help_lay_the_capstone on a win (in 8 to 16 days)
+# May book:
+#   money_barrys_colossus [money_madness/barrys_colossus.py]: stage_an_intervention on a loss (in 6 to 14 days)
+# --- End of story links ---
+
 # Follows uncle Barry's literal pyramid scheme: he has learnt nothing and built a sphinx.
 
 EVENT = {

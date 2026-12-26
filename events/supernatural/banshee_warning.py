@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   super_banshee_bin_day [supernatural/banshee_bin_day.py]: invite_her_in_for_tea on a win (in 5 to 18 days)
+# --- End of story links ---
+
 # The banshee you gave tea to returns the favour.
 
 EVENT = {

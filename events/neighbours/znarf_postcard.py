@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_street_wins [street_war/war_street_wins.py]: any option (in 8 to 20 days)
+# --- End of story links ---
+
 # After the saucer leaves: the small print said they'd be back.
 
 EVENT = {

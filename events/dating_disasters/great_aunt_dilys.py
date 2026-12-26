@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   date_fake_plus_one [dating_disasters/fake_plus_one.py]: hide_in_the_cloakroom, make_a_run_for_it on a win (in 6 to 15 days)
+# May book:
+#   date_dilys_present [dating_disasters/dilys_wedding_present.py]: stay_in_character on mild success or high success (in 8 to 20 days)
+# --- End of story links ---
+
 # Follows running from the fake wedding (date_fake_plus_one).
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   family_badger_cousins [family_chaos/badger_cousins.py]: embrace_your_badger_side on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Twelve Per Cent Badger
 
 EVENT = {

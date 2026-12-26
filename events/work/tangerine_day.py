@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   work_reply_all [work/reply_all.py]: double_down on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The reply-all that became an office in-joke comes back (work_reply_all).
 
 EVENT = {

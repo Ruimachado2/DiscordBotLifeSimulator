@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   celeb_puppet_star_needs_agent [celebrity_encounters/puppet_star_needs_agent.py]: any option except walk_away_very_quickly on a win (in 7 to 15 days)
+# --- End of story links ---
+
 # Follows helping Mr Grumbleboots back into work: the comeback premieres.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   money_golden_pheasant [money_madness/golden_pheasant.py]: move_the_pot_to_a_better_savings_account on high failure (in 3 to 9 days)
+# --- End of story links ---
+
 # The Round-Up Savings Pot
 
 EVENT = {

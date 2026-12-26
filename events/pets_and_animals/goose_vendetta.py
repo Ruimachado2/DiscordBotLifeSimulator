@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_goose_peace_dinner [pets_and_animals/goose_peace_dinner.py]: offer_a_peace_loaf on a win (in 5 to 15 days), if its conditions hold
+# --- End of story links ---
+
 # The Goose Remembers
 
 EVENT = {

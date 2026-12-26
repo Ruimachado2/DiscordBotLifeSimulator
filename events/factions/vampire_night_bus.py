@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   faction_castle_thank_you [factions/castle_thank_you.py]: help_him_find_his_stop on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # How a human gets to know the vampires.
 
 EVENT = {

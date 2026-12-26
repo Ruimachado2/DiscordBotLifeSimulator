@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   date_great_aunt_dilys [dating_disasters/great_aunt_dilys.py]: hide_in_the_cloakroom, make_a_run_for_it on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # The Fake Plus-One
 
 EVENT = {

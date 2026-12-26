@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   phoenix_raven_crush [phoenix_amulet/raven_crush.py]: write_the_raven_a_letter_back on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # For owners of the Phoenix Amulet (engine/phoenix_amulet.py): someone else wants to live for ever.
 
 EVENT = {

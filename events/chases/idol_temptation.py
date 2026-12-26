@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   chase_idol_boulder_1 [chases/idol_boulder_1.py]: swap_it_for_a_bag_of_sand (next day)
+# --- End of story links ---
+
 # A chase (events/chases/): grab the idol and the boulder follows you
 # over the next polls (chase_idol_boulder_1, then _2).
 

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   job_goose_herder [weird_jobs/goose_herder.py]: earn_margaret_s_respect on a win (in 6 to 16 days)
+# --- End of story links ---
+
 # Margaret the lead goose remembers you fondly (job_goose_herder).
 
 EVENT = {

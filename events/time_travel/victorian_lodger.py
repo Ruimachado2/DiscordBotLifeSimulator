@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   time_reginald_at_large [time_travel/reginald_registers.py]: rent_him_the_spare_room on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # The Gentleman From 1887
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   work_old_boss_calls [work/old_boss_calls.py]: quit_in_a_blaze_of_glory (in 4 to 12 days)
+# --- End of story links ---
+
 # A meltdown at work.
 
 EVENT = {

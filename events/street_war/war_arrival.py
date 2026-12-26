@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   alien_customer_survey [alien_abduction/customer_survey.py]: give_earth_a_glowing_review on extreme failure (next day)
+# Always books:
+#   war_first_strike [street_war/war_first_strike.py]: any option (next day)
+# --- End of story links ---
+
 # The Street War, part one (after alien_customer_survey, "Give Earth a glowing
 # review", on a natural 1): the aliens move into Cherry Close. Every option
 # leads to war_first_strike the next day.

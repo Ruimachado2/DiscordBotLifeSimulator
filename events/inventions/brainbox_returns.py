@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   invent_homework_robot [inventions/homework_robot.py]: unplug_it_before_it_gets_ideas on high failure (in 8 to 20 days)
+# --- End of story links ---
+
 # Brainbox, who escaped to the library, comes home with qualifications.
 
 EVENT = {

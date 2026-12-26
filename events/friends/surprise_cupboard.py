@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   friend_goats_owner [friends/goats_owner.py]: negotiate_with_the_goat on a win (in 4 to 10 days), if its conditions hold
+# --- End of story links ---
+
 # The Surprise Party Cupboard
 
 EVENT = {

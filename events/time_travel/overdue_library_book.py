@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   time_future_librarian [time_travel/future_librarian.py]: return_it_to_the_future on a win (in 4 days)
+# --- End of story links ---
+
 # Due Back in 2193
 
 EVENT = {

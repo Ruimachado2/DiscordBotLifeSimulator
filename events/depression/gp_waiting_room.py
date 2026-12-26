@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   depression_support_group_biscuits [depression/support_group_biscuits.py]: ask_about_a_support_group on a win (in 10 to 30 days)
+# --- End of story links ---
+
 # The Doctor's Waiting Room
 
 EVENT = {

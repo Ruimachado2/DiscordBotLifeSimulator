@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   school_science_fair [school/science_fair.py]: build_a_robot on a win (in 3 days)
+# May book:
+#   school_robot_embassy [school/robot_embassy.py]: sign_the_treaty on a win (in 50 to 110 days)
+# --- End of story links ---
+
 # The Robot Wants Rights
 
 EVENT = {

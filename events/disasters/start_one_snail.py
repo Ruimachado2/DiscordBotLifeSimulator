@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   disaster_gordon_escapes [disasters/gordon_the_snail.py]: adopt_the_snail on a win (in 7 to 18 days), if its conditions hold
+# --- End of story links ---
+
 # Can start a spreading snail infestation (data/disasters.py).
 
 EVENT = {

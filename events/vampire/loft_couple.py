@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   vamp_clocks_forward [vampire/clocks_forward.py]: knock_on_a_stranger_s_door on high success (in 4 to 12 days)
+# --- End of story links ---
+
 # The couple who sheltered you when the clocks went forward.
 
 EVENT = {

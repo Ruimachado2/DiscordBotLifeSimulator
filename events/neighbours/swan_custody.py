@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_standoff [street_war/war_standoff.py]: any option (in 8 to 18 days)
+# --- End of story links ---
+
 # After the standoff: both sides still claim the topiary swan.
 
 EVENT = {

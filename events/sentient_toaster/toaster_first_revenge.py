@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   invent_sentient_toaster [inventions/invent_sentient_toaster.py]: adopt_it_as_a_pet on a loss (in 3 days)
+# --- End of story links ---
+
 # Crumbles Strikes Back
 # Follow-up to The Sentient Toaster, after offending Crumbles.
 

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   food_canteen_jelly [food_disasters/canteen_jelly.py]: become_its_campaign_manager on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The jelly you got elected wants a word about its first hundred days.
 
 EVENT = {

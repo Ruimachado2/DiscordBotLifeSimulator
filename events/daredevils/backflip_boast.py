@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   dare_backflip_encore [daredevils/backflip_encore.py]: do_the_backflip on a win (in 3 days)
+# --- End of story links ---
+
 # Claiming you can do a backflip. Now you have to prove it.
 
 EVENT = {

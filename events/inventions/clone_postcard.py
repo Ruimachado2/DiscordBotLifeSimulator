@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   invent_clone_machine [inventions/clone_machine.py]: fight_the_clone_for_your_identity on a win (in 10 to 25 days)
+# May book:
+#   invent_clone_choir [inventions/clone_choir.py]: visit_your_better_self on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # The defeated clone is doing irritatingly well in Wales.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fitness_rope_boy_comes_down [fitness/fitness_rope_boy_comes_down.py]: ask_the_1987_boy_to_come_down on a win (in 60 to 120 days)
+# --- End of story links ---
+
 # The Rope in the PE Hall
 
 EVENT = {

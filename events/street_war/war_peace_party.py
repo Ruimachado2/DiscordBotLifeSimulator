@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_aftermath [street_war/war_aftermath.py]: propose_a_treaty, refer_it_all_to_council_mediation on a win (next day)
+# Always books:
+#   neighbour_pip_sleepover [neighbours/pip_sleepover.py]: any option (in 6 to 16 days), if its conditions hold
+# --- End of story links ---
+
 # The Street War, an ending (after war_aftermath, a treaty or mediation that
 # worked): the Intergalactic Street Party. Sets war_peace (the Galactic
 # Diplomat achievement) however the options go, and tidies the saga's flags

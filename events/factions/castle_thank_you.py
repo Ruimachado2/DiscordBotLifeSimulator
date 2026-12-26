@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   faction_vampire_night_bus [factions/vampire_night_bus.py]: help_him_find_his_stop on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The lost vampire from the night bus says thank you.
 
 EVENT = {

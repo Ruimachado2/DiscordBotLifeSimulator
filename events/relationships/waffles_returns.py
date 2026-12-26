@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rel_baby_question [relationships/baby_question.py]: get_a_dog_first (in 3 to 8 days)
+# --- End of story links ---
+
 # Days after "Get a dog first": Waffles brings the baby question back.
 
 EVENT = {

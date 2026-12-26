@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   vamp_morwenna_calls [vampire/morwenna_calls.py]: flirt_with_the_hunters_anyway on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # Speed Dating
 # A singles night where every date seems to be carrying a stake.
 

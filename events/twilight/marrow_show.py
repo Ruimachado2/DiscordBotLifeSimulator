@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   twilight_marrow_rematch [twilight/marrow_rematch.py]: enter_your_marrow, spy_on_dennis_s_marrow on a loss (in 3 to 9 days)
+# --- End of story links ---
+
 # The Village Show Marrow
 
 EVENT = {

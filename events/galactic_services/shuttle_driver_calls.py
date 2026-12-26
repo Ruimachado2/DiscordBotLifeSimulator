@@ -1,3 +1,11 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   services_food_court [galactic_services/food_court.py]: take_a_takeaway_run_to_earth on a win (in 5 to 14 days)
+#   services_freezer_aisle [galactic_services/freezer_aisle.py]: borrow_the_delivery_saucer on a win (in 5 to 14 days)
+#   services_odd_job [galactic_services/night_shift.py]: offer_to_move_the_abandoned_saucer on a win (in 5 to 14 days)
+#   services_shuttle_home [galactic_services/shuttle_home.py]: any option on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Follows getting home from Galactic Services: somebody there still thinks of you.
 
 EVENT = {

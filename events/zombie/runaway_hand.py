@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   zombie_hand_postcard [zombie/hand_postcard.py]: let_it_go_and_live_its_life (in 5 to 14 days)
+# --- End of story links ---
+
 # The Runaway Hand
 # Your hand has fallen off. It seems to have plans of its own.
 

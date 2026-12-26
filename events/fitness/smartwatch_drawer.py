@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   fitness_bossy_smartwatch [fitness/bossy_smartwatch.py]: put_it_in_a_drawer on mild success or high success (in 8 to 20 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "fitness_smartwatch_drawer",
     "title": "It Has Been Counting",

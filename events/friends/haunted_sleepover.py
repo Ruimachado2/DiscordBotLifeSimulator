@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   friend_norman_matures [friends/norman_matures.py]: let_norman_talk on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # The Most Boring Ghost
 
 EVENT = {

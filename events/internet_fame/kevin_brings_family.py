@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   net_kevin_is_missing [internet_fame/kevin_is_missing.py]: close_the_page_and_wait_by_the_window on a win (in 6 to 15 days); search_the_whole_town on mild success or high success (in 6 to 15 days)
+# --- End of story links ---
+
 # Kevin came back. Days later, he brings company.
 
 EVENT = {

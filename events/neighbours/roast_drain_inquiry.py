@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rebel_homemade_perfume [adolescence/homemade_perfume.py]: pour_it_down_the_drain on extreme failure (next day)
+# --- End of story links ---
+
 # The nosy neighbour investigates the roast dinner drains (adolescence/homemade_perfume.py).
 
 EVENT = {

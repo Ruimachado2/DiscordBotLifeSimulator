@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   spider_villain_pitch [mutant_spider/villain_pitch.py]: any option (in 6 days)
+# May book:
+#   spider_beige_new_colour [mutant_spider/beige_new_colour.py]: any option except stay_in_bed on a win (in 8 to 20 days), if its conditions hold
+# --- End of story links ---
+
 # The Beige Menace Returns
 # Follow-up to spider_villain_pitch: he's back, and he's got the town clock.
 

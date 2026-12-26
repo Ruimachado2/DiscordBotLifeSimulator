@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   dare_backflip_boast [daredevils/backflip_boast.py]: do_the_backflip on a win (in 3 days)
+# --- End of story links ---
+
 # After the backflip at the party, everyone wants bigger and higher.
 
 EVENT = {

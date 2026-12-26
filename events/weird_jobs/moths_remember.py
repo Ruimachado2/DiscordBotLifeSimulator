@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   job_moth_lighthouse [weird_jobs/moth_lighthouse.py]: keep_the_light_burning_all_night, go_out_into_the_fog_to_guide_them on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Follows getting the moths home (job_moth_lighthouse).
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   net_kevin_is_missing [internet_fame/kevin_is_missing.py]: any option except shut_the_window_and_ignore_it on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Pigeon Fan Page
 
 EVENT = {

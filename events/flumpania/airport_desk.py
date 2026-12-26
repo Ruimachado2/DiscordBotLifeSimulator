@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   flumpania_parcel_home [flumpania/parcel_from_flumpania.py]: buy_a_ticket_home, stow_away_in_the_turnip_cargo on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The way home from Flumpania, on offer every so often while they're there.
 
 EVENT = {

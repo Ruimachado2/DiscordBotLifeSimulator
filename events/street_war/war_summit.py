@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_first_strike [street_war/war_first_strike.py]: call_a_peace_summit (next day)
+# Always books:
+#   war_leak [street_war/war_leak.py]: any option (next day)
+# --- End of story links ---
+
 # The Street War, part three, diplomat (after war_first_strike, "Call a peace
 # summit"): the talks happen in the character's front room. Leads to war_leak.
 

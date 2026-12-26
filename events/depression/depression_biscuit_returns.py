@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   depression_dog_next_door [depression/dog_next_door.py]: take_biscuit_to_the_park, sit_in_the_garden_with_biscuit on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Biscuit Remembers
 # The dog next door hasn't forgotten the walk.
 

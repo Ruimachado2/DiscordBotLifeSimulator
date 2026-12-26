@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   time_karaoke_1987 [time_travel/karaoke_1987.py]: start_a_very_early_karaoke_night on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The pub quiz is somehow in 1987
 
 EVENT = {

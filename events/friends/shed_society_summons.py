@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   friend_shed_society [friends/shed_society.py]: take_the_oath on a win (in 12 days)
+# --- End of story links ---
+
 # Follows "Take the oath" in shed_society.py: the Secret Society of the Shed calls you in.
 
 EVENT = {

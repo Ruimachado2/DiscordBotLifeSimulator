@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sport_golf_rematch [sports_and_competitions/golf_rematch.py]: time_the_windmill_perfectly, hit_it_as_hard_as_you_can on a win (in 7 to 18 days)
+# --- End of story links ---
+
 # Crazy Golf at the Windmill
 
 EVENT = {

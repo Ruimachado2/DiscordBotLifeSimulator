@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   lintwold_sock_shepherds [lintwold/sock_shepherds.py]: set_the_whole_flock_free on a win (in 1 to 2 days)
+# --- End of story links ---
+
 # Follows setting the sock flock free (lintwold_sock_shepherds): lost things come back.
 
 EVENT = {

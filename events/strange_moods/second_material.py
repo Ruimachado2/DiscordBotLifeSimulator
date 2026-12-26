@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   strange_mood_fey [strange_moods/fey_mood.py]: any option (next day)
+# Always books:
+#   strange_mood_creation [strange_moods/creation.py]: any option (next day)
+# --- End of story links ---
+
 # The strange mood demands a second material, something that once grew.
 
 EVENT = {

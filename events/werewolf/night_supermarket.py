@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wolf_cleaner_job_offer [werewolf/night_cleaner_returns.py]: help_the_night_cleaner on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # Aisle Seven
 # Nobody votes: the wolf wakes up locked inside a supermarket after closing.
 

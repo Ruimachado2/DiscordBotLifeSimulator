@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   school_robot_rebellion [school/robot_rebellion.py]: build_a_robot on a win (in 3 days)
+# --- End of story links ---
+
 # The Science Fair
 
 EVENT = {

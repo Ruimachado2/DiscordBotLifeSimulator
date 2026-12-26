@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   wanted_sacred_llama [wanted/sacred_llama.py]: give_him_a_nice_scratch on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # Follows being nice to the sacred llama: Bartholomew remembers a good scratch.
 
 EVENT = {

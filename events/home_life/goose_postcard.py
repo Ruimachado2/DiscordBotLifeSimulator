@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   goose_lodger_notice [goose_lodger/notice.py]: read_the_notice_out_loud, find_it_somewhere_better on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # The goose lodger writes after being got rid of.
 
 EVENT = {

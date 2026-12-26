@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   freak_kevin_has_news [freak_accidents/kevin_has_news.py]: name_the_pigeon_and_leave_it (in 6 to 14 days)
+# --- End of story links ---
+
 # A pigeon has moved into the chimney and is making itself heard.
 
 EVENT = {

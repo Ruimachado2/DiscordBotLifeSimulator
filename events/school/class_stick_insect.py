@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   school_kevin_returns [school/kevin_returns.py]: make_kevin_a_luxury_twig_palace, follow_the_care_sheet_to_the_letter on a win (in 6 to 20 days)
+# --- End of story links ---
+
 # The Class Stick Insect
 
 EVENT = {

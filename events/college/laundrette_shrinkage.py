@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   college_name_tape_owner [college/laundrette_name_tape.py]: buy_a_new_one_at_the_charity_shop on high failure (in 4 to 14 days)
+# --- End of story links ---
+
 # The Laundrette Shrinkage
 
 EVENT = {

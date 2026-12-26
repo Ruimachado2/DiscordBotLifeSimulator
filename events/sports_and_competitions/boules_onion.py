@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   sport_boules_missing_jack [sports_and_competitions/boules_missing_jack.py]: propose_a_replacement_jack on high success (in 6 to 18 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "sport_boules_onion",
     "title": "The Onion Has a Cabinet",

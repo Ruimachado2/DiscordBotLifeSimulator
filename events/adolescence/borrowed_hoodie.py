@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   adolescence_hoodie_owner [adolescence/adolescence_hoodie_owner.py]: keep_wearing_it_and_say_nothing (in 40 to 100 days)
+# --- End of story links ---
+
 # The Borrowed Hoodie
 
 EVENT = {

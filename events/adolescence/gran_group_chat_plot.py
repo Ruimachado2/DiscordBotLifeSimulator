@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rebel_gran_in_group_chat [adolescence/gran_in_group_chat.py]: leave_the_chat on extreme failure (next day)
+# --- End of story links ---
+
 # The plot (after rebel_gran_in_group_chat, "Leave the chat", natural 1): the
 # chat turns against the character, with Gran as its admin.
 

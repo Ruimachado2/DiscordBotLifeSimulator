@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   travel_gap_year_goat [travel_mishaps/gap_year_goat.py]: hire_the_goat_as_a_guide on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Follows the goat that ate your passport coming home with you (travel_gap_year_goat).
 
 EVENT = {

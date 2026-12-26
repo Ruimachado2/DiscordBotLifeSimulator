@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   altar_offering [altar/altar_offering.py]: offer_pet (in 7 to 20 days)
+# --- End of story links ---
+
 # News from the goddess's garden about an offered pet.
 
 EVENT = {

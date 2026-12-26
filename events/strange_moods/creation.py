@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   strange_mood_second_material [strange_moods/second_material.py]: any option (next day)
+# May book:
+#   strange_mood_pilgrim [strange_moods/pilgrim.py]: any option except break_down_the_door_and_stop_them on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The end of the strange mood: an artefact, or madness.
 
 EVENT = {

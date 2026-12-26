@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_rival_landlord_rent [cast/rival_landlord_rent.py]: move_house on extreme failure (in 1 to 3 days), if its conditions hold
+#   cast_rival_neighbour_hedge [cast/rival_neighbour_hedge.py]: move_house on high failure (in 1 to 3 days), if its conditions hold
+# --- End of story links ---
+
 # When the rival hates you enough, they become an arch-nemesis.
 
 EVENT = {

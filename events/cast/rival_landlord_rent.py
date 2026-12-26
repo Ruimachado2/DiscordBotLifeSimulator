@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   cast_arch_nemesis [cast/arch_nemesis.py]: move_house on extreme failure (in 1 to 3 days)
+# --- End of story links ---
+
 # The rival is the landlord, part one: the new rules.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   home_pigeon_strike [home_life/pigeon_strike.py]: join_the_union on a win (in 4 to 9 days)
+# --- End of story links ---
+
 # The Loft Pigeons' Union
 
 EVENT = {

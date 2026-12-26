@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   lintwold_socks_come_back [lintwold/sock_flock_returns.py]: set_the_whole_flock_free on a win (in 1 to 2 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "lintwold_sock_shepherds",
     "title": "The Sock Shepherds",

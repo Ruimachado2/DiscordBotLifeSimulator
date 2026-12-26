@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   strange_mood_fell_creation [strange_moods/fell_creation.py]: any option (next day)
+# --- End of story links ---
+
 # A dark, fell mood for an unhappy character: the channel picks the material.
 
 EVENT = {

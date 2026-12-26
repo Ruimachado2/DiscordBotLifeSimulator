@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   vamp_morwenna_calls [vampire/morwenna_calls.py]: cook_her_dinner_at_yours, take_her_on_a_night_flight on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # Part three of Morwenna: the toothbrush.
 
 EVENT = {

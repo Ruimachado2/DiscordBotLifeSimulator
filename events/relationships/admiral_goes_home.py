@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rel_inlaw_parrot [relationships/inlaw_parrot.py]: any option (in 7 to 14 days)
+# --- End of story links ---
+
 # Follows minding the mother-in-law's parrot.
 
 EVENT = {

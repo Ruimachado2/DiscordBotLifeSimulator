@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   time_dinosaur_egg [time_travel/dinosaur_egg.py]: keep_it_as_a_pet on a win (in 8 to 20 days), if its conditions hold
+# --- End of story links ---
+
 # The Dinosaur in the Shed
 
 EVENT = {

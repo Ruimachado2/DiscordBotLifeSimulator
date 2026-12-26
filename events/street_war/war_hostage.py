@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_arms_race [street_war/war_arms_race.py]: any option (next day)
+# Always books:
+#   war_battle [street_war/war_battle.py]: any option (next day)
+# --- End of story links ---
+
 # The Street War, part six (after war_arms_race): each side has taken someone.
 # A big win on the rescue sets war_hero, which the finale notices. Leads to
 # war_battle.

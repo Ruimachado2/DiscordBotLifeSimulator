@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   family_mum_viral [family_chaos/mum_viral.py]: become_mum_s_manager on high failure or mild success or high success or extreme success (in 5 to 12 days)
+# --- End of story links ---
+
 # Follows managing Mum after she went viral.
 
 EVENT = {

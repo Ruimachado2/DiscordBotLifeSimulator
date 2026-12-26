@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   manor_secret_room [haunted_manor/secret_room.py]: any option except leave_the_bookcase_well_alone (next day); leave_the_bookcase_well_alone on a win (next day)
+# May book:
+#   manor_last_night [haunted_manor/last_night.py]: any option except pack_your_bags_six_nights_is_plenty (next day); pack_your_bags_six_nights_is_plenty on a loss (next day)
+# --- End of story links ---
+
 # The Inherited Manor, part four (after manor_secret_room): Spindle's
 # unfinished business, the stolen ruby gravy boat. Leads to manor_last_night,
 # unless the character packs up and leaves in peace.

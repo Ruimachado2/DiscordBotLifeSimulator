@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   frog_old_habits [frog/frog_habits.py]: any option on a win (in 4 to 12 days), if its conditions hold
+# --- End of story links ---
+
 # True Love's Kiss
 
 EVENT = {

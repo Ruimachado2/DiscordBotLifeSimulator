@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   family_nana_rematch [family_chaos/nana_rematch.py]: join_her_team on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Grandma Goes Pro
 
 EVENT = {

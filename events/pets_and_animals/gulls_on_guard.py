@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_seagull_mugging [pets_and_animals/seagull_mugging.py]: hire_the_gulls on a big win (in 5 to 14 days)
+# --- End of story links ---
+
 # The gulls you hired to guard the house catch somebody.
 
 EVENT = {

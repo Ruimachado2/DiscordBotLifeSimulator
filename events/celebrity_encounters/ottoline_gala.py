@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   celeb_opera_diva_high_note [celebrity_encounters/opera_diva_high_note.py]: sing_the_duet on a win (in 5 to 14 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "celeb_ottoline_gala",
     "title": "Darling Thunder, You're On",

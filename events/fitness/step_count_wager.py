@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fitness_gavin_rematch [fitness/gavin_rematch.py]: take_the_wager, tie_the_pedometer_to_the_dog on a win (in 7 to 16 days)
+# --- End of story links ---
+
 # The Step Count Wager
 
 EVENT = {

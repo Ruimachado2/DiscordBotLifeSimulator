@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rel_proposal [relationships/the_proposal.py]: any option except not_yet on a win (in 5 days)
+# --- End of story links ---
+
 # The Wedding Day
 
 EVENT = {

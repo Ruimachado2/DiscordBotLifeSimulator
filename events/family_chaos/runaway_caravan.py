@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   family_rons_postcard [family_chaos/rons_postcard.py]: let_it_go on high failure (in 3 to 8 days)
+# --- End of story links ---
+
 # The Runaway Caravan
 
 EVENT = {

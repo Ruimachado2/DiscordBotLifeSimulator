@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   rel_croissant_anniversary [relationships/croissant_anniversary.py]: any option except let_them_have_it on a win (in 3 to 6 days), if its conditions hold
+# --- End of story links ---
+
 # Love in Aisle Five
 
 EVENT = {

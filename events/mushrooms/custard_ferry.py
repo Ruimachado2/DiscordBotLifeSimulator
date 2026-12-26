@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   shroom_arrival [mushrooms/arrival.py]: any option on a win (next day)
+# Always books:
+#   shroom_elbow_wedding [mushrooms/elbow_wedding.py]: any option (next day)
+# --- End of story links ---
+
 # The good road: Mr Teaspoon's ferry. A success leaves him owing a favour,
 # which helps with the Grand Cap (grand_cap.py).
 

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   invent_soup_seconds [inventions/soup_seconds.py]: make_it_rain_soup_on_the_town on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The Weather Machine
 
 EVENT = {

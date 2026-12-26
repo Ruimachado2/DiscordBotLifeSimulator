@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   invent_brainbox_returns [inventions/brainbox_returns.py]: unplug_it_before_it_gets_ideas on high failure (in 8 to 20 days)
+# --- End of story links ---
+
 # The Homework Robot
 
 EVENT = {

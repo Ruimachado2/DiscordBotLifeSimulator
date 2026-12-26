@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   job_margaret_visits [weird_jobs/margaret_visits.py]: earn_margaret_s_respect on a win (in 6 to 16 days), if its conditions hold
+# --- End of story links ---
+
 # The Town Goose Herder
 
 EVENT = {

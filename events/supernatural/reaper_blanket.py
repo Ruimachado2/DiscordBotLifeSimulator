@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   super_reaper_day_off [supernatural/reaper_day_off.py]: teach_him_a_hobby on high success (in 6 to 18 days)
+# --- End of story links ---
+
 # Death has been practising his crochet since his day off.
 
 EVENT = {

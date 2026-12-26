@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   food_jelly_first_hundred_days [food_disasters/jelly_first_hundred_days.py]: become_its_campaign_manager on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Canteen Jelly
 
 EVENT = {

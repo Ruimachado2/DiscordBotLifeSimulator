@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_mentor_reading_list [cast/mentor_reading_list.py]: accept_your_destiny on a win (in 5 to 14 days), if its conditions hold
+# --- End of story links ---
+
 # Meeting the mysterious mentor.
 
 EVENT = {

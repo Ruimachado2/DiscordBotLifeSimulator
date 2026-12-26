@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   family_tree_secrets [family_chaos/tree_secrets.py]: track_down_her_hidden_pie_hoard on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # Follows digging up Peg the pie thief's hoard (family_tree_secrets).
 
 EVENT = {

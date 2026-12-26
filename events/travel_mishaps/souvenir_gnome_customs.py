@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   travel_gnome_relatives [travel_mishaps/gnome_family.py]: declare_the_gnome on a win (in 7 to 18 days)
+# --- End of story links ---
+
 # The Souvenir at Customs
 
 EVENT = {

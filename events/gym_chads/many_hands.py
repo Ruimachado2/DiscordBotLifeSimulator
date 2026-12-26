@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   gym_chads_winston_moves_house [gym_chads/gym_chads_winston_moves_house.py]: any option (in 6 to 20 days), if its conditions hold
+# --- End of story links ---
+
 # Friendly visit: the gym chads like the character (standing 4+). Gym members only.
 
 EVENT = {

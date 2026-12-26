@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   work_goose_intern_reference [work/intern_reference.py]: mentor_him_properly on a win (in 8 to 20 days), if its conditions hold
+# --- End of story links ---
+
 # The New Intern Is a Goose
 
 EVENT = {

@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   flumpania_airport_desk [flumpania/airport_desk.py]: buy_a_ticket_home, stow_away_in_the_turnip_cargo on a win (in 4 to 12 days)
+#   flumpania_visa [flumpania/visa.py]: fly_home (in 4 to 12 days)
+# --- End of story links ---
+
 # Follows getting home from Flumpania (the airport desk or the visa): the Duchy hasn't forgotten.
 
 EVENT = {

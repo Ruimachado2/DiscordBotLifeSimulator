@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   neighbour_too_friendly [neighbours/too_friendly.py]: confront_him_directly, investigate_at_night on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Follows finding out what is under Barnaby's coat.
 
 EVENT = {

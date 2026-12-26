@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   school_hamster_coup [school/hamster_coup.py]: negotiate_with_nibbles on a win (in 30 to 80 days)
+# --- End of story links ---
+
 # Nibbles writes up the siege of Room 4B (school_hamster_coup).
 
 EVENT = {

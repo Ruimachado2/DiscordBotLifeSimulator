@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   money_rude_one_calls [money_madness/rude_one_calls.py]: sell_it_to_the_rude_one on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The Rare Tin of Beans
 
 EVENT = {

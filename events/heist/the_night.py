@@ -1,3 +1,11 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   heist_casing_the_joint [heist/casing_the_joint.py]: any option (next day)
+# May book:
+#   heist_the_alarm [heist/the_alarm.py]: any option on a loss (next day)
+#   heist_the_getaway [heist/the_getaway.py]: any option on a win (next day)
+# --- End of story links ---
+
 # The Heist, part four (after heist_casing_the_joint): the night itself.
 # Flags from earlier (inside man, safecracker, blueprints) unlock easier
 # ways in. Grabbing the marrow leads to heist_the_getaway; a failure sets

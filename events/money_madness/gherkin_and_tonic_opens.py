@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   money_pickle_crowdfund [money_madness/pickle_crowdfund.py]: any option except pretend_you_didn_t_see_it on a win (in 8 to 16 days)
+# --- End of story links ---
+
 # Follows helping cousin Trevor's crowdfunding: the pickle shop opens.
 
 EVENT = {

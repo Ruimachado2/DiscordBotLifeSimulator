@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fitness_pat_comes_calling [fitness/pat_comes_calling.py]: enter_the_hoop_off on a win (in 6 to 16 days)
+# --- End of story links ---
+
 # The Hula Hoop Record
 
 EVENT = {

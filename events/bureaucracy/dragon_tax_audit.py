@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   admin_dragon_tax_reaudit [bureaucracy/dragon_tax_reaudit.py]: hire_an_accountant on extreme failure (in 7 days)
+# --- End of story links ---
+
 # The Tax Dragon
 
 EVENT = {

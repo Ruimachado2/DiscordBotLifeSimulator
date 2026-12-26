@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_ex_neighbour_washing [cast/ex_neighbour_washing.py]: say_goodbye_for_good on extreme failure (in 1 to 3 days), if its conditions hold
+# --- End of story links ---
+
 # The ex comes back (a partner who left becomes the ex).
 
 EVENT = {

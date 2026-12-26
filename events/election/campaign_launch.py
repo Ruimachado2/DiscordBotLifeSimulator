@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   election_the_nomination [election/the_nomination.py]: stand_for_election (next day)
+# May book:
+#   election_leaflet_war [election/leaflet_war.py]: any option except withdraw_quietly (next day)
+# --- End of story links ---
+
 # Running for the Council, part two (after election_the_nomination): the
 # campaign launch. A slogan (election_slogan) or an endorsement
 # (election_endorsed) helps later; leads to election_leaflet_war.

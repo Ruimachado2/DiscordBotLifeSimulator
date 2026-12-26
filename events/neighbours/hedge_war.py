@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   neighbour_clive_masterpiece [neighbours/clive_masterpiece.py]: invite_clive_round_for_tea on a big win (in 6 to 15 days)
+# --- End of story links ---
+
 # The Hedge War
 
 EVENT = {

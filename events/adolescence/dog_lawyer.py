@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   rebel_dog_lawyer_thirty [adolescence/dog_lawyer_thirty.py]: represent_yourself on extreme failure (next day)
+# --- End of story links ---
+
 # The Curfew Tribunal
 
 EVENT = {

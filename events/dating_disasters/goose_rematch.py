@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   date_picnic_geese [dating_disasters/picnic_geese.py]: challenge_the_goose_king on a win (in 7 to 20 days)
+# --- End of story links ---
+
 # Follows beating the goose king on a picnic date.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   meltdown_quit_in_style [meltdowns/quit_in_style.py]: quit_in_a_blaze_of_glory (in 4 to 12 days)
+# --- End of story links ---
+
 # After the meltdown that ended a job in style (meltdown_quit_in_style).
 
 EVENT = {

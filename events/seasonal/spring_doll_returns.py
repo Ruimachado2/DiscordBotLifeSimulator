@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   season_spring_cursed_cleaning [seasonal/spring_cursed_cleaning.py]: any option (in 4 to 10 days)
+# --- End of story links ---
+
 # Days after the spring clean: the small wooden doll is not finished with you.
 
 EVENT = {

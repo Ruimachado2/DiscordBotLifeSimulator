@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_rescue_centre [pets_and_animals/rescue_centre.py]: adopt_the_tortoise (in 8 to 25 days)
+# --- End of story links ---
+
 # The tortoise from the rescue centre makes another break for it.
 
 EVENT = {

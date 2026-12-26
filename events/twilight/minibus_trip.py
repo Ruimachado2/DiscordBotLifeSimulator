@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   twilight_reunion_slides [twilight/reunion_slides.py]: plan_the_next_trip on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The trip planned at the slide show actually happens.
 
 EVENT = {

@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_cow_police_interview [alien_abduction/cow_police_interview.py]: return_her_to_the_farmer on extreme failure (next day)
+#   alien_daisy_stargazing [alien_abduction/daisy_stargazing.py]: keep_her on a win (in 6 to 15 days), if its conditions hold
+# --- End of story links ---
+
 # A Cow Falls From the Sky
 
 EVENT = {

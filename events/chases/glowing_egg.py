@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   chase_egg_hen_1 [chases/egg_hen_1.py]: pocket_the_golden_egg (next day)
+# --- End of story links ---
+
 # A chase (events/chases/): take the glowing egg and its mother comes
 # after you (chase_egg_hen_1, then _2).
 

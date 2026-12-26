@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   dare_bath_league [daredevils/bath_league.py]: ride_the_bath_lying_down, add_a_sail on a win (in 6 to 14 days)
+# --- End of story links ---
+
 # Bathtub Luge
 
 EVENT = {

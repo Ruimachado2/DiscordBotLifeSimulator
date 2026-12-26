@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   date_biscuit_again [dating_disasters/biscuit_again.py]: pretend_biscuit_is_yours on a win (in 3 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Borrowed Dog
 
 EVENT = {

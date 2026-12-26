@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   celeb_dennis_rings [celebrity_encounters/dennis_rings.py]: play_imaginary_snooker on a win (in 3 to 10 days)
+# --- End of story links ---
+
 # Stuck in the Lift with the Snooker Champion
 
 EVENT = {

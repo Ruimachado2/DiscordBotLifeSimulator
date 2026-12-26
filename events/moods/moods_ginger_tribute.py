@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   moods_every_cat_in_town [moods/every_cat_in_town.py]: adopt_the_ginger_one on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Ginger One's Tribute
 # The cat you adopted off the doorstep starts paying rent.
 

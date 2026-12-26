@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   super_reaper_wrong_door [supernatural/reaper_wrong_door.py]: invite_him_in_for_a_cuppa on a win (in 6 to 20 days)
+# May book:
+#   super_reaper_day_off [supernatural/reaper_day_off.py]: put_the_kettle_on on a win (in 8 to 22 days)
+# --- End of story links ---
+
 # Death comes back for another cuppa.
 
 EVENT = {

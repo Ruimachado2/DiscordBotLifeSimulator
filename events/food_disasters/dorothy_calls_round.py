@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   food_village_bake_off [food_disasters/village_bake_off.py]: bake_the_ultimate_sponge, try_her_baking_powder_method on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # After giving Dorothy a proper fight at the bake-off: she comes to the door.
 
 EVENT = {

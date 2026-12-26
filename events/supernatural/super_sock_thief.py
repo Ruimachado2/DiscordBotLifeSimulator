@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   super_socks_darned [supernatural/socks_darned.py]: leave_a_thank_you_note on a win (in 4 to 14 days)
+# --- End of story links ---
+
 # The Sock Collector
 
 EVENT = {

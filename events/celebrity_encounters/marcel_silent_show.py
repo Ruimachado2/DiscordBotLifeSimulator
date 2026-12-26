@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   celeb_mime_chip_shop [celebrity_encounters/mime_chip_shop.py]: translate_for_him, mime_back_at_him on a win (in 5 to 15 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "celeb_marcel_silent_show",
     "title": "An Invitation With No Words",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   date_borrowed_dog [dating_disasters/borrowed_dog.py]: pretend_biscuit_is_yours on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # Follows passing off a borrowed spaniel as your own (date_borrowed_dog).
 
 EVENT = {

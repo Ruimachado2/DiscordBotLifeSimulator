@@ -1,3 +1,13 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   demon_bargain [demon/demon_bargain.py]: rip_up_the_contract on a win (in 10 to 30 days)
+#   demon_dare [demon/demon_dare.py]: dare_him_back on a win (in 10 to 30 days)
+#   demon_homesick [demon/demon_homesick.py]: help_him_pack_and_wave_him_off on a win (in 8 to 25 days)
+#   demon_small_print [demon/demon_small_print.py]: rip_up_the_contract on a win (in 10 to 30 days)
+# May book:
+#   demon_pib_weekend [demon/pib_weekend.py]: any option except put_it_in_the_bin on a win (in 10 to 25 days), if its conditions hold
+# --- End of story links ---
+
 # A postcard from Pib, after he has gone home.
 
 EVENT = {

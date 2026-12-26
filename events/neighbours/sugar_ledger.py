@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   neighbour_sugar_interest [neighbours/sugar_interest.py]: pretend_you_re_not_in (in 7 to 16 days)
+# --- End of story links ---
+
 # The Sugar Ledger
 
 EVENT = {

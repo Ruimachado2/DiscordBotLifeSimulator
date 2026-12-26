@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   invent_clone_postcard [inventions/clone_postcard.py]: visit_your_better_self on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Third part of the clone story: the choir comes over from Wales.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rebel_fake_moustache [adolescence/fake_moustache.py]: try_the_moustache on high failure (in 40 to 110 days)
+# --- End of story links ---
+
 # Maureen the usher remembers the fake moustache (rebel_fake_moustache).
 
 EVENT = {

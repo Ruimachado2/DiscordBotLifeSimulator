@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   money_barrys_sphinx [money_madness/barrys_sphinx.py]: stage_an_intervention on a loss (in 6 to 14 days)
+# --- End of story links ---
+
 # Part three of uncle Barry's monuments: the intervention became a planning meeting.
 
 EVENT = {

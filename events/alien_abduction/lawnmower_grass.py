@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   alien_lawnmower_loan [alien_abduction/alien_lawnmower_loan.py]: lend_it_the_mower on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Follows a success on lending the mower (alien_lawnmower_loan): their grass had ideas of its own.
 
 EVENT = {

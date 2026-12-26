@@ -1,3 +1,11 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   election_scandal [election/scandal.py]: any option (next day)
+# May book:
+#   election_first_surgery [election/first_surgery.py]: any option except concede_to_the_goat_early on a win (in 4 to 9 days), if its conditions hold
+#   election_goat_deputy [election/bramble_wants_a_deputy.py]: any option except concede_to_the_goat_early on a loss (in 4 to 10 days); concede_to_the_goat_early (in 4 to 10 days), if its conditions hold
+# --- End of story links ---
+
 # Running for the Council, the end (after election_scandal): polling day
 # and the count. Winning sets elected_councillor, a small allowance and
 # council standing; losing ends the chain. Every election_ flag but the

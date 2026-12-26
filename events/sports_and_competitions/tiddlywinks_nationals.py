@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sport_pamela_rematch [sports_and_competitions/pamela_rematch.py]: flick_with_confidence, psych_out_pamela on a win (in 6 to 16 days)
+# --- End of story links ---
+
 # The Tiddlywinks Nationals
 
 EVENT = {

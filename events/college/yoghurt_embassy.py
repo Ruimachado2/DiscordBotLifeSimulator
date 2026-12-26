@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   college_fridge_civilisation [college/fridge_civilisation.py]: become_their_god on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # The fridge civilisation that made you its god (college_fridge_civilisation).
 
 EVENT = {

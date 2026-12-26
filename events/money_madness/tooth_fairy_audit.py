@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   money_tiny_bailiff [money_madness/tiny_bailiff.py]: ignore_the_letter on a loss (in 3 to 7 days)
+# --- End of story links ---
+
 # The Tooth Fairy Audit
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fitness_shake_in_the_pipes [fitness/shake_in_the_pipes.py]: pour_it_down_the_sink on a loss (in 5 to 14 days)
+# --- End of story links ---
+
 # The Protein Shake Is Talking
 
 EVENT = {

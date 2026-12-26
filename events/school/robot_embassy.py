@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   school_robot_rebellion [school/robot_rebellion.py]: sign_the_treaty on a win (in 50 to 110 days)
+# May book:
+#   school_bike_sheds_demolition [school/bike_sheds_demolition.py]: any option except send_a_polite_card on a win (in 25 to 70 days)
+# --- End of story links ---
+
 # The Robot's Embassy
 # Follows signing the science fair robot's treaty.
 

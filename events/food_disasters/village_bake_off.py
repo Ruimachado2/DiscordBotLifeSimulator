@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   food_dorothy_calls_round [food_disasters/dorothy_calls_round.py]: bake_the_ultimate_sponge, try_her_baking_powder_method on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The Village Bake-Off
 
 EVENT = {

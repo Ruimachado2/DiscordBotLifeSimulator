@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   food_mystery_mushroom [food_disasters/mystery_mushroom.py]: sell_it_to_a_fancy_restaurant on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The restaurant that bought the glowing mushroom wants another.
 
 EVENT = {

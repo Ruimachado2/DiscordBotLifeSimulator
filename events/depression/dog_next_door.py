@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   depression_biscuit_returns [depression/depression_biscuit_returns.py]: take_biscuit_to_the_park, sit_in_the_garden_with_biscuit on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # The Dog Next Door
 
 EVENT = {

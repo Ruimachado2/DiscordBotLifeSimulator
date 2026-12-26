@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   twilight_last_voyage [twilight/last_voyage.py]: sail_around_the_islands, climb_the_big_hill on a win (in 4 to 10 days)
+# May book:
+#   twilight_minibus_trip [twilight/minibus_trip.py]: plan_the_next_trip on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # A while after the over-seventies adventure: the club wants the holiday slides.
 
 EVENT = {

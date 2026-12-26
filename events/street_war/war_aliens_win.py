@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_aftermath [street_war/war_aftermath.py]: declare_victory_for_the_aliens on a win (next day)
+# Always books:
+#   neighbour_embassy_barbecue [neighbours/embassy_barbecue.py]: any option (in 6 to 15 days), if its conditions hold
+# --- End of story links ---
+
 # The Street War, an ending (after war_aftermath, "Declare victory for the
 # aliens"): the saucer stays and Cherry Close becomes an embassy. Sets
 # war_aliens_won however the options go.

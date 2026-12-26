@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_first_strike [street_war/war_first_strike.py]: stay_out_of_it (next day)
+# Always books:
+#   war_leak [street_war/war_leak.py]: any option (next day)
+# --- End of story links ---
+
 # The Street War, part three, neither side (after war_first_strike, "Stay out
 # of it"): the front line runs through the character's garden. Leads to
 # war_leak.

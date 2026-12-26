@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   election_campaign_launch [election/campaign_launch.py]: stand_for_election (next day)
+# --- End of story links ---
+
 # Running for the Council, part one: the seat is up for grabs. Standing
 # books election_campaign_launch the next day (the chain ends with
 # election_polling_day).

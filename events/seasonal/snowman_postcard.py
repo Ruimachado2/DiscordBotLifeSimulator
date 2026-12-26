@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   season_festive_snow_globe [seasonal/festive_snow_globe.py]: befriend_the_tiny_snowman on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # Days after leaving the snow globe: the tiny snowman keeps in touch.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   sport_table_football_rematch [sports_and_competitions/table_football_rematch.py]: accept_and_spin_like_a_maniac, play_dirty_with_a_tactical_cough on a win (in 6 to 15 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "sport_gaz_doubles",
     "title": "Gaz Wants It Settled",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   alien_lost_property_glove [alien_abduction/alien_lost_property_glove.py]: take_it_home on high failure (in 2 to 6 days)
+# --- End of story links ---
+
 # Follows the bad end of taking the glove home (alien_lost_property_glove): who wrote 'THEY SAW YOU'?
 
 EVENT = {

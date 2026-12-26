@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   chase_bingo_scooters_1 [chases/bingo_scooters_1.py]: any option except hand_back_the_money on a loss (next day)
+# --- End of story links ---
+
 # The bingo chase, last chance (after chase_bingo_scooters_1).
 
 EVENT = {

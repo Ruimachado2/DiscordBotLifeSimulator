@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   time_shed_dinosaur [time_travel/shed_dinosaur.py]: keep_it_as_a_pet on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Follows keeping the shed dinosaur (time_shed_dinosaur): some weeks later, an egg.
 
 EVENT = {

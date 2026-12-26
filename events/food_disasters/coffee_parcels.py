@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   food_one_coffee_too_many [food_disasters/one_coffee_too_many.py]: have_a_twelfth_for_science on a loss (next day)
+# --- End of story links ---
+
 # Follows a failed twelfth coffee (one_coffee_too_many).
 
 EVENT = {

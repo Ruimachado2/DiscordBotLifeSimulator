@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_tortoise_escape [pets_and_animals/tortoise_escape.py]: adopt_the_tortoise (in 8 to 25 days), if its conditions hold
+#   pet_tripod_hero [pets_and_animals/tripod_hero.py]: adopt_the_wobbly_dog (in 6 to 18 days), if its conditions hold
+# --- End of story links ---
+
 # The Rescue Centre
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   heist_the_crew [heist/the_crew.py]: demand_a_bigger_cut on a win (next day); sign_up (next day)
+# --- End of story links ---
+
 # The Heist, part one: Gary pitches stealing the Golden Marrow. Signing up
 # leads to heist_the_crew the next day.
 

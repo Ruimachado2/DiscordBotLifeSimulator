@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   job_snail_trainer [weird_jobs/snail_trainer.py]: any option on a win (in 8 to 18 days)
+# --- End of story links ---
+
 # Thunderbolt the racing snail, again (job_snail_trainer).
 
 EVENT = {
