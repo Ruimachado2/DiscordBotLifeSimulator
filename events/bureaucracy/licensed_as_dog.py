@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Appeal to the council",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_deed_poll_mix_up"}]},
+                    "success": "You bring your deed poll folder, because you've had the council's typing to deal with before. Three minutes later you're officially human.",
+                    "failure": "The panel finds a note about Gerald in your file and concludes that is very much a dog's name.",
+                }
+            ],
             "description": "Bring evidence you're a person. A passport. Thumbs.",
             "critical_success": "The appeal panel apologises, restores you as human and lets you keep the tag as a souvenir. You get a free dog biscuit anyway.",
             "success": "After showing your thumbs to a panel of three, you're officially human again.",

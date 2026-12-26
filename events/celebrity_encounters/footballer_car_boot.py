@@ -27,6 +27,13 @@ EVENT = {
         },
         {
             "label": "Ask about the knee goal",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_season_ticket"]},
+                    "success": "He spots the season ticket poking out of your pocket and tells you the version he only tells real fans. There's a slide tackle and everything.",
+                    "failure": "He spots your season ticket and asks which end you sit in. His knee goal was at the other one. It gets heated.",
+                }
+            ],
             "description": "Let him tell the story. All of it.",
             "critical_success": "Terry acts out the goal across the field, the whole sale joins in, and someone hands him a trophy made from a flowerpot.",
             "success": "He tells the story with passion and an unnecessary slide tackle. You leave full of tea and warm feelings.",

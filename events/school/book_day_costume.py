@@ -59,5 +59,23 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"stress": "-S", "happiness": "-XS"},
         },
+        {
+            "label": "Wear your costume from the school play",
+            "description": "It's still at the bottom of your locker.",
+            "critical_success": "You do one speech from the play in the corridor. The form tutor hands over the prize before you've finished.",
+            "success": "A proper costume among cardboard ones. You win 'most creative effort' with no effort at all.",
+            "mild_success": "It's crumpled and smells of locker, but it counts.",
+            "mild_failure": "Nobody can tell which book it is. Neither, any more, can you.",
+            "failure": "It has shrunk, or you have grown. Something rips during registration.",
+            "critical_failure": "The drama teacher spots it and wants to know why it was never returned. You owe a term of scene painting.",
+            "conditions": {
+                "happened": [
+                    {"event": "school_play", "option": "audition_for_the_lead", "outcome": "win"}
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
+        },
     ],
 }

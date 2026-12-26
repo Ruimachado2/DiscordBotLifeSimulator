@@ -52,6 +52,14 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-XS"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["depressed"]},
+                    "success": "You start to say you've been busy and it comes out as the truth instead. Winston just nods. 'Come and sit with us, champ. No lifting.'",
+                    "mild_success": "They can tell it isn't really busyness. They don't push, and someone slips a flapjack into your bag.",
+                    "failure": "They show you a chart of your visits. Then they look at your face, put it away, and don't know what to say.",
+                }
+            ],
         },
     ],
 }

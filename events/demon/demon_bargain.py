@@ -12,6 +12,13 @@ EVENT = {
     "conditions": {"flags": ["demon_haunting"]},
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "demon_small_print"}]},
+                    "success": "You sign again, even after clause fourteen. Pib is so touched he pays up first. It's a lot of money and he keeps only a small memory.",
+                    "failure": "You sign again, after clause fourteen and everything. You're back on the newsletter. There's a feature about you.",
+                }
+            ],
             "label": "Sign without reading it",
             "description": "Life's too short for small print.",
             "critical_success": "The deal is wonderful. You get a bag of gold and Pib gets 'one sock, to be chosen later'. He chooses an old one.",

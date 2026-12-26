@@ -23,6 +23,20 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S", "money": "+XS"},
             "sets": {"rep": {"council": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "rep": {
+                            "council": {
+                                "max": -3,
+                            },
+                        },
+                    },
+                    "success": "The bin has heard what the council thinks of you, and feels you're a fellow reject. It opens right up.",
+                    "mild_success": "The bin is wary of your file, but takes some cardboard.",
+                    "failure": "The bin has read your council file. So, now, has all of Elm Road.",
+                },
+            ],
         },
         {
             "label": "Group therapy for bins",

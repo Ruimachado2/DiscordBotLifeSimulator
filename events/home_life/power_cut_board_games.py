@@ -25,6 +25,13 @@ EVENT = {
             "failure_effects": {"happiness": "-M", "stress": "+M"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"children": {"min": 1}},
+                    "success": "{child} is made chief architect. The fort is cosy and impressive, and you all fall asleep in it.",
+                    "failure": "{child} insists a fort needs a candle. It goes about as well as you'd think.",
+                }
+            ],
             "label": "Build the ultimate cushion fort",
             "description": "Every cushion. Every blanket. Every chair.",
             "critical_success": "Your fort is so magnificent that the neighbours come round to see it by torchlight. They bring biscuits and stories.",
@@ -40,6 +47,30 @@ EVENT = {
         },
         {
             "label": "Tell ghost stories",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "manor_settled",
+                        ],
+                    },
+                    "mild_success": "You tell them about the manor. Nobody believes you, and you were there.",
+                    "success": "You tell them what really happened at the manor, in order. Nobody speaks for a long time. Best storyteller in the house.",
+                    "critical_success": "You tell the manor story so well that a candle goes out by itself, politely, on cue.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_loft_box_reg",
+                            },
+                        ],
+                    },
+                    "mild_success": "You tell the one about the box marked REG. Everyone looks at the ceiling.",
+                    "success": "You tell the one about the warm, ticking box in the loft. Then something ticks upstairs, and the screaming is superb.",
+                    "failure": "You tell the one about Reg. Then the loft hatch creaks, and everyone sleeps in the same bed, including you.",
+                },
+            ],
             "description": "Torch under your chin. Spooky voice.",
             "critical_success": "Your ghost story is so good that a real ghost turns up to listen and stays to tell its own. It's the best night of the year.",
             "success": "Your story is scary and brilliant. Everyone screams at the right bit. You're the storyteller now.",
@@ -63,6 +94,35 @@ EVENT = {
             "checks": {"stress": -1, "health": 1},
             "difficulty": "easy",
             "effects": {"health": "+M", "stress": "-M"},
+        },
+        {
+            "label": "Plug in the perpetual motion machine",
+            "description": "It's been spinning in the shed since you built it.",
+            "critical_failure": "It powers the whole street at once. Every bulb bursts and they all know whose shed it was.",
+            "failure": "It spins off into the night with the extension lead. The power stays off.",
+            "mild_failure": "It powers one lamp, loudly.",
+            "mild_success": "Enough for the kettle and a lamp. Very civilised.",
+            "success": "The lights come on. Yours is the only house with a telly, and it's full of happy neighbours.",
+            "critical_success": "You light the whole street for the night and there's a collection for you in a biscuit tin.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "invent_perpetual_motion",
+                        "option": "switch_it_on_properly",
+                        "outcome": "win",
+                    },
+                ],
+            },
         },
     ],
 }

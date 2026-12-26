@@ -8,6 +8,13 @@ EVENT = {
     "description": "You open your lunch and find a sandwich you ate yesterday. It is the same sandwich, same crumbs, same bite taken out of the corner. It's also, quite clearly, still warm.\n\nIt appears to have arrived in the wrong order.",
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["time_traveller"]},
+                    "success": "You've had a whole week twice before now. A second sandwich is nothing, and a very good one.",
+                    "failure": "It tastes faintly of microwaved curry, like everything that's been round the loop.",
+                }
+            ],
             "label": "Eat it again",
             "description": "Free lunch.",
             "critical_success": "It's the best sandwich you've ever had, and it tastes of the exact moment you first liked sandwiches.",
@@ -33,6 +40,13 @@ EVENT = {
             "effects": {"stress": "-S", "happiness": "+S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "time_lost_five_minutes"}]},
+                    "success": "Your colleague is delighted. You mention the day you got five minutes back, and they say they've always wondered where theirs went.",
+                    "failure": "Your colleague asks why it's warm. You start on the five minutes, the toast and the kettle, and they move desks.",
+                }
+            ],
             "label": "Share it with a colleague",
             "description": "Don't waste it.",
             "critical_success": "Your colleague loves it and returns the favour with a sandwich from tomorrow. You are now in sandwich credit.",

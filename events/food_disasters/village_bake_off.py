@@ -21,6 +21,14 @@ EVENT = {
             "mild_failure": "Your sponge sinks in the middle. The judges call it 'brave'.",
             "failure": "Your sponge collapses, folds in on itself and becomes a small dense brick. The vicar uses it as a doorstop.",
             "critical_failure": "Your sponge explodes in the oven, coating the village hall in jam. Dorothy laughs for a full hour.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "success": "Forty years of Dorothy meet one certified master baker. A light, perfect sponge, and the judges weep.",
+                    "mild_failure": "A very correct sponge. The judges say it lacks a welding mask.",
+                    "failure": "The certificate on your table does not stop the sponge folding into a small dense brick. Dorothy reads it aloud.",
+                },
+            ],
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+L", "social": "+M"},
         },

@@ -34,6 +34,18 @@ EVENT = {
         },
         {
             "label": "Stand between the two lines",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_bin_tribunal",
+                            },
+                        ],
+                    },
+                    "success": "You've faced a tribunal in this cul-de-sac. You give both sides the look Mrs Pemberton gave you, and they lower their weapons.",
+                },
+            ],
             "description": "Arms out, voice calm. It's the bravest thing you can do, and the daftest.",
             "difficulty": "hard",
             "critical_success": "You stand in the middle with your arms out. The whole battle slows, then stops. Nobody has ever been so brave and so ridiculous. You get a standing ovation from both sides.",

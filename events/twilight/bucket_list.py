@@ -23,6 +23,14 @@ EVENT = {
             "mild_failure": "You make it to the plane door, look down and politely decline. Brett jumps alone. You wave.",
             "failure": "The landing goes badly. Your knees will be telling this story for months.",
             "critical_failure": "The parachute opens late, the landing is a hedge, and the hedge wins.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["saucer_pilot"]},
+                    "success": "You've flown a saucer, so you keep giving Brett advice. The parachute opens and for four minutes you're sixteen again. Crossed off.",
+                    "mild_failure": "Without a saucer round you it feels very draughty. You politely decline at the door. Brett jumps alone.",
+                    "critical_success": "You steer the parachute like a saucer and land on the exact spot you took off from. Brett asks who taught you. 'An alien,' you say, and leave it there.",
+                },
+            ],
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "-M", "stress": "+S"},
@@ -69,6 +77,14 @@ EVENT = {
             "mild_failure": "You can't stop thinking about the list. Item one stares at you from the drawer.",
             "failure": "You dream about the list every night for a week. In the dream it's disappointed in you.",
             "critical_failure": "Your sixteen-year-old self's handwriting haunts you. You feel very, very old.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["bucket_memoir"]},
+                    "success": "You've already put your life in a book. The list can wait in the drawer with the typewriter ribbon. You're content.",
+                    "critical_success": "You realise the book you wrote beats anything on that list. You tuck the list inside the front cover as a bookmark.",
+                    "failure": "You dream about the list every night for a week. In the dream it has read your memoir and is disappointed in chapter four.",
+                },
+            ],
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"happiness": "-S"},

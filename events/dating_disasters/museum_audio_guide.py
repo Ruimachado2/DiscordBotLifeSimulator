@@ -35,6 +35,15 @@ EVENT = {
             "mild_failure": "A real historian overhears you and corrects the dates in a kind voice. Your date is trying very hard not to laugh.",
             "failure": "A guard takes your tour very seriously and asks to put it in the visitors' book. Your date says you are a very bad liar, fondly.",
             "critical_failure": "A curator hears your lecture and shows you to the door. You are escorted out past a vase you described as 'a bath for geese'.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_tree_secrets"}]},
+                    "critical_success": "You take your date to the Peg 'The Pie' Hargreaves room and tell them she's family. The curator confirms it. Your date has never been so impressed by a criminal.",
+                    "success": "You tell them about your ancestor, Peg the pie thief, adding only a few car chases. Your date is charmed and a little protective of their cake.",
+                    "mild_failure": "You mention your pie-thieving ancestor. Your date moves their bag to the other side.",
+                    "failure": "A guard recognises the Hargreaves chin and asks you both to stay away from the café.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S", "stress": "+S"},

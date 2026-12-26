@@ -26,6 +26,15 @@ EVENT = {
         },
         {
             "label": "Let him talk",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["offered_a_pet"],
+                    },
+                    "failure": "Captain Nibbles announces, in your voice, exactly what you left on that altar. Lunch goes very quiet.",
+                    "mild_failure": "He does a long impression of a delighted goddess. You have to explain.",
+                },
+            ],
             "description": "Honesty is the best policy. Probably.",
             "critical_success": "Captain Nibbles reveals that Grandad hid a fortune in the attic. You all find it together. Best Sunday ever.",
             "success": "The secrets come out, but they're mostly sweet. Everyone has a good laugh and a little cry.",
@@ -38,6 +47,15 @@ EVENT = {
         },
         {
             "label": "Teach him new phrases",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["banished_pib"],
+                    },
+                    "failure": "He has learnt one phrase already, in a small red voice: 'Did you miss me?' You didn't teach him that.",
+                    "success": "It takes weeks to stop him saying 'You're out of crisps' in Pib's voice, but he settles on 'good gravy'.",
+                },
+            ],
             "description": "Fill his head with compliments.",
             "critical_success": "Captain Nibbles learns to say lovely things about everyone. The family adores him. He becomes the family's favourite member.",
             "success": "After a few weeks he only says nice things. Mostly 'lovely hat' and 'good gravy'.",

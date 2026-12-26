@@ -40,6 +40,13 @@ EVENT = {
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"stress": "+L"},
             "failure_sets": {"income": 0},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"rival": "met"}},
+                    "success": "The email lands, including the paragraph about {rival}. The boss walks over and says 'fair point', on both counts.",
+                    "failure": "{rival} forwards your email to three other companies before you've stood up. You're fired.",
+                }
+            ],
         },
         {
             "label": "Hide in the stationery cupboard",

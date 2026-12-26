@@ -13,6 +13,14 @@ EVENT = {
     "options": [
         {
             "label": "Enter the main queue",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "job_queue_holder"}]},
+                    "success": "You've done nine hours on a folding stool for a woman in a good coat. You take silver without even using a stool.",
+                    "mild_success": "Your professional queueing shows, though a judge says it looks a bit paid-for.",
+                    "failure": "Out of professional habit, you try to sell your place. The judges have never seen anything like it.",
+                }
+            ],
             "description": "Nine hours. No snacks. No eye contact.",
             "critical_success": "You queue so perfectly that the queue behind you forms a second, smaller queue just to watch. Gold medal, standing ovation, standing in line to collect it.",
             "success": "You stand still for nine hours with flawless dignity. The judges award you silver and a commemorative ticket stub.",

@@ -21,6 +21,18 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"stress": "+M", "money": "-S"},
             "sets": {"rep": {"neighbours": "+4"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": [
+                            "master_baker",
+                        ],
+                    },
+                    "success": "No street can stay cross with a master baker. By teatime even number 12 has taken two.",
+                    "mild_success": "The bread does most of the apologising for you.",
+                    "failure": "They expected better from a master baker. A flat loaf is taken as an insult.",
+                },
+            ],
         },
         {
             "label": "Start a counter-petition",
@@ -48,6 +60,20 @@ EVENT = {
             "checks": {"money": 1},
             "effects": {"stress": "-M", "money": "-M"},
             "failure_effects": {"money": "-M", "stress": "+M"},
+        },
+        {
+            "label": "Send {pet} round to make friends",
+            "description": "Nobody can stay cross at {pet}.",
+            "conditions": {"pets": {"min": 1}},
+            "critical_success": "{pet} does the rounds and comes home with treats, a knitted coat and a full pardon for you.",
+            "success": "One visit from {pet} and the group chat starts talking to you again.",
+            "mild_success": "{pet} wins over the odd-numbered houses.",
+            "mild_failure": "{pet} comes home. The neighbours keep the grudge.",
+            "failure": "{pet} digs up number 12's prize bed.",
+            "critical_failure": "{pet} moves in with next door, who say it's for its own good.",
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"rep": {"neighbours": "+3"}},
         },
     ],
 }

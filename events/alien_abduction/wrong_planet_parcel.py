@@ -34,6 +34,34 @@ EVENT = {
             "critical_failure": "Your neighbour says that's a rude thing to post through someone's door and tells the whole street about it.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_noise_complaint",
+                                "option": "knock_and_ask_politely",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your neighbour passes it to the saucer on the waste ground, where it belonged all along. A bottle of something fizzy turns up for your trouble.",
+                    "failure": "Your neighbour says it's obviously yours: you're the one who was out there chatting to the humming saucer. You are now the person with the alien post.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_noise_complaint",
+                                "option": "hum_back",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your neighbour passes it to the saucer on the waste ground, where it belonged all along. A bottle of something fizzy turns up for your trouble.",
+                    "failure": "Your neighbour says it's obviously yours: you're the one who was out there chatting to the humming saucer. You are now the person with the alien post.",
+                },
+            ],
         },
         {
             "label": "Write 'not known at this address'",

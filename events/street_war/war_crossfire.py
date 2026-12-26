@@ -32,6 +32,20 @@ EVENT = {
         },
         {
             "label": "Retreat to the shed",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_perpetual_motion",
+                                "option": "switch_it_on_properly",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "mild_success": "The shed holds. The machine in the corner keeps spinning and attracts a beam or two.",
+                },
+            ],
             "description": "It has a lock, a deckchair and a radio. What more do you need?",
             "critical_success": "You spend a perfect day in the shed with a flask and a crossword. The war goes on outside, and you aren't in it.",
             "success": "The shed holds. Nothing hits you, and you finish a whole novel. A tiny gnome hits the roof once.",

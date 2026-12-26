@@ -23,6 +23,18 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+XS"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "rebel_goth_phase", "option": "go_to_the_crypt_gathering"}
+                        ]
+                    },
+                    "success": "A deep, moody black. The strangers from the crypt would approve, and your mum is worried that they might visit.",
+                    "mild_success": "It's black enough for the bat, who moves straight into the top corner.",
+                    "failure": "Still wet at bedtime. A man from the crypt taps at the window to say it's more of a charcoal.",
+                }
+            ],
         },
         {
             "label": "Do just one wall",

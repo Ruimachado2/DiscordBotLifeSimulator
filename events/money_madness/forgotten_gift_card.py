@@ -57,6 +57,13 @@ EVENT = {
             "critical_failure": "Your friend is deeply offended by the regift and tells the whole group chat, with screenshots.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "You give it to {friend}, who buys something for the two of you with it. A good afternoon.",
+                    "failure": "{friend} gave you that card. Three years ago. {friend} has not forgotten, even if you have.",
+                }
+            ],
         },
     ],
 }

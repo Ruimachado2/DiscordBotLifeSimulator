@@ -51,5 +51,27 @@ EVENT = {
             "failure_effects": {"health": "-S"},
             "sets": {"flags": ["mood_electrified"]},
         },
+        {
+            "label": "Run to the hermit's hut",
+            "description": "You remember where the cocoa was.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "lintwold_hanger_woods",
+                        "option": "follow_the_humming",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "The hermit has the kettle on already. She teaches you the storm song and sends you off with a flask that never gets cold.",
+            "success": "You sit out the storm over cocoa, hearing the next chapter of the story about the world before the coats.",
+            "mild_success": "The hut is full. You get half a mug and a corner.",
+            "mild_failure": "The hut has moved. Huts do, here.",
+            "failure": "You find the hut, but the storm finds you first.",
+            "critical_failure": "The humming you follow this time is not the hermit.",
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "checks": {"intelligence": 1},
+            "failure_effects": {"health": "-M", "stress": "+S"},
+        },
     ],
 }

@@ -12,6 +12,14 @@ EVENT = {
         {
             "label": "Answer with confidence",
             "description": "Fourteen. Say it like you mean it.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "twilight_marrow_show"}]},
+                    "success": "You say fourteen and it is right. Dennis, who you last saw fussing over a marrow, raises his glass a quarter of an inch.",
+                    "mild_success": "It is right, but only because the teachers said eleven. Dennis says your marrow had more sense.",
+                    "failure": "You say sixteen with enormous confidence. Across the pub, Dennis writes it down to bring up at the next village show.",
+                }
+            ],
             "critical_success": "Fourteen is correct. The pub erupts, the landlord pours you a free pint and the retired teachers shake your hand like true sportspeople.",
             "success": "You say fourteen and it is right. You are given a trophy that is clearly a gravy boat.",
             "mild_success": "It is right, but only because the teachers said eleven. You win by being slightly less wrong.",
@@ -44,6 +52,16 @@ EVENT = {
             "critical_failure": "You are banned from the Tuesday Night Quiz League for life. Dennis puts it in the newsletter.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "answer_key", "option": "use_the_answer_key"}]
+                    },
+                    "success": "You've had practice since school. You copy the answer without moving your head, and Dennis thanks you for the pen.",
+                    "mild_success": "The old answer key skills are rusty, but they'll do.",
+                    "failure": "One of the retired teachers is the one from the exam hall. She knew you'd do it. Yellow card.",
+                }
+            ],
         },
         {
             "label": "Go to the toilets and hide",
@@ -57,6 +75,19 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+        {
+            "label": "Read the question master's mind",
+            "conditions": {"flags": ["mut_telepathy"]},
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "critical_failure": "You announce the landlord's thought instead of the answer. It was about Mrs Pemberton. The final is abandoned.",
+            "failure": "He is thinking about his tea. You confidently answer 'shepherd's pie'.",
+            "mild_failure": "All you get from him is the theme tune to an old soap. You guess, wrongly.",
+            "mild_success": "The answer is in there somewhere under a worry about the barrels. You dig it out.",
+            "success": "'Fourteen,' he thinks, and 'fourteen,' you say. The gravy boat is yours.",
+            "critical_success": "You answer before he has finished asking. Dennis-on-his-own starts a slow clap, and watches you very closely.",
         },
     ],
 }

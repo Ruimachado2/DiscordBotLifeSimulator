@@ -11,6 +11,21 @@ EVENT = {
     "options": [
         {
             "label": "Fix it yourself",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_dripping_tap",
+                                "option": "fix_it_yourself",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You've beaten the tap. The pipe never stood a chance.",
+                    "failure": "Beating the tap went to your head. The pipe comes off in your hand and the bathroom floods.",
+                },
+            ],
             "description": "How hard can a pipe be?",
             "critical_success": "You fix it in five minutes with a spanner and a bit of tape. You feel like a god of pipes.",
             "success": "After an hour of swearing, the drip stops. You're a plumber now. You might put it on your CV.",

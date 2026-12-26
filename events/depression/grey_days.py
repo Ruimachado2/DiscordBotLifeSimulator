@@ -26,6 +26,22 @@ EVENT = {
             "effects": {"happiness": "+XL", "stress": "-L", "money": "-S"},
             "sets": {"personality": {"cheerful": "+1"}, "gloom": "-6"},
             "failure_effects": {"happiness": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "gp_waiting_room",
+                                "option": "tell_the_doctor_everything",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've already told a doctor the whole thing, so this time you don't have to start from nothing. Slowly, the fog lifts.",
+                    "mild_success": "It's the second time of telling, and it comes a bit easier.",
+                    "failure": "Going back over everything you told the doctor is hard, and you're not sure it's working yet.",
+                }
+            ],
         },
         {
             "label": "Open up to a friend",

@@ -24,6 +24,13 @@ EVENT = {
             "effects": {"money": "+M", "social": "+M", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["mood_viral"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_viral_sneeze"}]},
+                    "success": "'First the sneeze, now the lobster,' says the newsreader. You're a proven hitmaker and the restaurant signs at once.",
+                    "failure": "Nobody believes the Sneeze Person can also dance. A footballer does the lap of honour.",
+                },
+            ],
         },
         {
             "label": "Do the dance on the roof of the school",

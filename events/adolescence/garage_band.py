@@ -41,6 +41,18 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
             "critical_success_sets": {"flags": ["mood_viral"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "rebel_storm_poetry", "option": "read_it_at_the_open_mic"}
+                        ]
+                    },
+                    "success": "A sweet, quiet gig. The small black cloud from your open-mic days turns up and drizzles gently in time. The vicar calls it 'atmospheric'.",
+                    "mild_success": "It's pleasant enough, though the old poetry cloud follows you in and somebody puts an umbrella up.",
+                    "failure": "Halfway through, you sing a line from 'Nobody Understands Me (Part Nine)' and it rains on the drummer, who takes up the bin lids in revenge.",
+                }
+            ],
         },
         {
             "label": "Hire proper speakers",

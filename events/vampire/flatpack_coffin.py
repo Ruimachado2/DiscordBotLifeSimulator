@@ -22,6 +22,13 @@ EVENT = {
             "mild_failure": "You build a wardrobe somehow. You sleep standing up in it.",
             "failure": "It collapses the moment you lie down. You spend the day under the bed.",
             "critical_failure": "You build it around yourself by accident and can't get out. The postman hears knocking at noon.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rel_flatpack_wardrobe"}]},
+                    "success": "You've met the smiling cartoon person before, during the wardrobe. You know his tricks. Built with time to spare.",
+                    "failure": "The cartoon person recognises you from the wardrobe. It collapses the moment you lie down.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-M"},

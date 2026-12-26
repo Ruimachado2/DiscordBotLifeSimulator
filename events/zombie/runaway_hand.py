@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Chase it down the road",
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "{pet} gets there first and carries it home in their mouth, very proud. The hand is furious.",
+                    "failure": "{pet} thinks it's a game. You trip over them and lose a foot too. Now hand and foot are both off together.",
+                },
+            ],
             "description": "It's got your bus pass. This is war.",
             "critical_success": "You catch the hand at the bus stop, give it a firm talking-to and sew it back on. It's never been better behaved.",
             "success": "You catch it by the postbox and take it home in your pocket.",
@@ -29,6 +36,13 @@ EVENT = {
         },
         {
             "label": "Lure it back with a biscuit",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "zombie_hand_postcard"}]},
+                    "success": "You know this hand's taste in biscuits by now. It comes back, you grab it, and it sulks for an hour.",
+                    "failure": "It has been on holiday and come back with standards. It takes the whole packet and goes under the floorboards.",
+                }
+            ],
             "description": "Everyone loves a custard cream.",
             "critical_success": "The hand comes straight back, climbs onto your wrist and clicks into place. You share the biscuit.",
             "success": "It comes back for the biscuit. You grab it. It sulks for an hour.",
@@ -67,6 +81,20 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "-S", "health": "+M"},
             "failure_effects": {"health": "-M", "stress": "+S"},
+        },
+        {
+            "label": "Send {hench} after it",
+            "description": "It's what you pay them for. Probably.",
+            "critical_success": "{hench} returns with your hand, your bus pass and a second hand nobody can account for.",
+            "success": "{hench} catches it in a colander and brings it back, only slightly cross.",
+            "mild_success": "{hench} gets it back, then asks for danger money.",
+            "mild_failure": "{hench} comes back with the wrong hand. It's very nice, but it isn't yours.",
+            "failure": "{hench} gets on the bus after it and isn't seen until teatime.",
+            "critical_failure": "{hench} and the hand hit it off and go to the pub on your bus pass.",
+            "conditions": {"flags": ["has_henchperson"]},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S"},
+            "failure_effects": {"happiness": "-M", "stress": "+S"},
         },
     ],
 }

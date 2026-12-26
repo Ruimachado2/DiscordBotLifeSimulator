@@ -12,6 +12,13 @@ EVENT = {
     "weight": 3,
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "You've done your travelling, so you know to pack two hats and two sun creams. Gary is deeply impressed.",
+                    "failure": "All your travelling never covered sharing a neck pillow. You sulk in two directions all week.",
+                }
+            ],
             "label": "Go on Gary's holiday",
             "description": "Two heads, one sunbed.",
             "critical_success": "It's the best holiday of your life. Gary is a delight abroad, charms the waiters and even learns Spanish. You come back closer than ever.",

@@ -22,6 +22,27 @@ EVENT = {
             "mild_failure": "Mr Pellow faints at the sight of your fangs. You have to finish the job yourself with his mirror. You don't have a reflection.",
             "failure": "He pulls the wrong fang. Now you have one. You look like a very sad walrus.",
             "critical_failure": "He fills the fang with garlic paste 'for strength'. You run out of the ice-cream van screaming into the night.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_werewolf"]},
+                    "success": "Mr Pellow says he's seen these teeth before, last time at full moon. The fang is fixed.",
+                    "mild_failure": "He finds an old bit of sausage from your wolf days. The click remains.",
+                    "failure": "He pulls the wrong fang, saying it was easier when you had forty. Now you have one.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_night_dentist",
+                                "option": "have_the_full_check_up",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'Mournington's work,' says Mr Pellow, tapping a tooth, and tuts. He fixes the fang properly.",
+                    "failure": "'Mournington's work,' says Mr Pellow, and pulls the wrong one to make a point. Now you have one fang.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"money": "-S", "happiness": "+M", "health": "+S"},
             "failure_effects": {"health": "-M", "happiness": "-M"},
@@ -48,6 +69,21 @@ EVENT = {
             "mild_failure": "Your date asks why your mouth is ticking. You have no good answer.",
             "failure": "The fang falls out into someone's drink at a party. They drink it. Nobody notices but you.",
             "critical_failure": "The fang falls out during a dramatic hiss at a hunter. He laughs so hard he forgets to stake you.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "vamp_morwenna_calls",
+                                "option": "cook_her_dinner_at_yours",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Morwenna says she likes the click. It's how she knows where you are. You choose to hear that as affection.",
+                    "failure": "The fang falls out into Morwenna's soup. She keeps it, labelled, with the Guild's other exhibits.",
+                }
+            ],
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},

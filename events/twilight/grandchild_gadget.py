@@ -22,6 +22,15 @@ EVENT = {
             "mild_failure": "It plays a song called 'Rain' and refuses to say more.",
             "failure": "It tells you it's twenty-four degrees. It is, in fact, snowing.",
             "critical_failure": "It cheerfully orders you an umbrella, a second umbrella and a small tent.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "The toaster and the speaker have a quick word, then tell you rain by four. You take the washing in and feel looked after.",
+                    "critical_success": "The toaster tells the speaker everything about how you like things. It gives you the weather, the bus times and a warm crumpet reminder.",
+                    "mild_failure": "The toaster gets jealous and talks over it. You learn that it will be either rainy or crumpets.",
+                    "failure": "The toaster tells it you like surprises. It says twenty-four degrees. It is snowing.",
+                },
+            ],
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
             "failure_effects": {"money": "-XS"},
@@ -35,6 +44,14 @@ EVENT = {
             "mild_failure": "It says it's sorry you feel that way and offers a breathing exercise.",
             "failure": "It begins a calming meditation for you at full volume.",
             "critical_failure": "It calls the grandchildren to report an 'upset person'. They are back in ten minutes with worried faces.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["war_peace"]},
+                    "success": "After three shouts it replies in the voice of a very polite alien and plays your favourite tune, with compliments from Cherry Close.",
+                    "failure": "It announces that shouting breaches the peace treaty and begins a calming meditation at full volume.",
+                    "critical_failure": "It files a formal complaint with Znarf, who arrives with a clipboard to mediate between you and your own speaker.",
+                },
+            ],
             "checks": {"social": 1, "health": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
@@ -48,6 +65,14 @@ EVENT = {
             "mild_failure": "They explain it all very fast, using words you have to look up.",
             "failure": "They tap at it for a while, give up and tell you it's 'probably the Wi-Fi'.",
             "critical_failure": "They teach you a command that sets off every alarm in the house. The dog is deeply hurt.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["bucket_tattoo"]},
+                    "success": "They spot the tattoo, decide you're the coolest grandparent alive and happily set up everything, twice.",
+                    "mild_success": "They show you the radio, mostly while asking whether the tattoo hurt.",
+                    "failure": "They spend the whole visit photographing your tattoo and say the speaker is 'probably the Wi-Fi'.",
+                },
+            ],
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

@@ -64,5 +64,30 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "deadly": "Herded geese across the dual carriageway at rush hour",
         },
+        {
+            "label": "Put on the Crown of the Goose King",
+            "description": "Let's see Margaret argue with that.",
+            "critical_success": "Margaret bows. Forty geese march to market in step and the farmer pays you treble, speechless.",
+            "success": "They bow and follow you to market in perfect single file.",
+            "mild_success": "They follow, though Margaret walks very close and keeps looking up.",
+            "mild_failure": "The crown slips over your eyes on the high street.",
+            "failure": "Margaret says, with a look, that there are questions about where you got it.",
+            "critical_failure": "The whole flock sits down and refuses to move until you give it back. You do not.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+S",
+                "money": "+M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "flags": [
+                    "item_goose_crown",
+                ],
+            },
+        },
     ],
 }

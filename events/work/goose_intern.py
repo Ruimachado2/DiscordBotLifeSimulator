@@ -68,5 +68,30 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "deadly": "Pecked to death by an overachieving intern",
         },
+        {
+            "label": "Wear the Crown of the Goose King",
+            "description": "To the office. On a Tuesday.",
+            "critical_success": "The intern takes one look, bows to the floor and does all your work for a month, beautifully.",
+            "success": "The intern bows. You have never had such a polite colleague.",
+            "mild_success": "He bows, then eyes the crown. He files your paperwork meanwhile.",
+            "mild_failure": "He bows. So does the car park full of geese outside, loudly, all day.",
+            "failure": "He wants to know how you got it. So do his relatives.",
+            "critical_failure": "He honks once. Forty geese answer. The office is evacuated.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "money": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "flags": [
+                    "item_goose_crown",
+                ],
+            },
+        },
     ],
 }

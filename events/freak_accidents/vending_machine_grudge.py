@@ -48,6 +48,13 @@ EVENT = {
             "mild_failure": "The machine eats the letter and asks for 50p more.",
             "failure": "The machine prints out a reply. It's ruder than yours.",
             "critical_failure": "The machine has reported you to the building manager for harassment.",
+            "text_variants": [
+                {
+                    "conditions": {"rep": {"appliances": {"min": 3}}},
+                    "success": "The machine recognises a friend of the appliances. Your crisps fall out, with a second packet.",
+                    "failure": "It prints a reply saying it expected better from you, of all people.",
+                },
+            ],
             "checks": {"intelligence": 1},
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"stress": "-M"},

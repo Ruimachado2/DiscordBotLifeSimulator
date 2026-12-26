@@ -23,6 +23,14 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "invent_self_stirring_mug"}]},
+                    "success": "The self-stirring mug whirls, the ring glows green, and for once your two inventions agree. Perfect.",
+                    "failure": "The mug stirs it stone cold while you watch the ring. The ring blames the mug.",
+                    "critical_failure": "The mug and the ring fall out. You get the tea down your front.",
+                }
+            ],
         },
         {
             "label": "Pitch it at a tea shop",
@@ -36,6 +44,22 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "social": "+S"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "super_kettle_lullaby"}],
+                        "not_happened": [
+                            {
+                                "event": "super_kettle_lullaby",
+                                "option": "unplug_it_properly_from_the_wall",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "You mention your kettle that sings at 3am. The owner orders a dozen rings and asks to hear it.",
+                    "failure": "The ring glows green at the sound of a kettle humming. Yours. It has followed you.",
+                }
+            ],
         },
         {
             "label": "Test it on other drinks",

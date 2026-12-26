@@ -15,6 +15,13 @@ EVENT = {
     "options": [
         {
             "label": "Argue that you're a different person",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "'Councillor,' says the officer, standing up. Your 'ancestor' is found to owe the lot, and he's long dead.",
+                    "failure": "'Councillor,' says the officer, 'your signature on last week's minutes matches the one from 1612. Exactly.'",
+                },
+            ],
             "description": "That was your great-great-great-great... grandad.",
             "critical_success": "You produce a wonderful fake family tree with portraits. The council apologises and sends you a commemorative mug.",
             "success": "They believe you. Your 'ancestor' owes the money, and he's long dead.",
@@ -66,6 +73,20 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"money": "-M", "health": "-S"},
+        },
+        {
+            "label": "Show them your death certificate",
+            "description": "You've been declared dead before. It's still in the drawer.",
+            "conditions": {"experiences": ["declared_dead"]},
+            "critical_success": "The council apologises for troubling the deceased, cancels the debt and sends a small refund from 1698.",
+            "success": "A dead person owes nothing. The officer stamps the file and wishes you a restful eternity.",
+            "mild_success": "They cancel half. The other half was run up before you died.",
+            "mild_failure": "The officer points out the certificate has been un-declared. She is very thorough.",
+            "failure": "Waving it about only reminds them how long you've been at the address.",
+            "critical_failure": "They declare you officially alive since 1612 and add the interest.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+M", "money": "-S"},
         },
     ],
 }

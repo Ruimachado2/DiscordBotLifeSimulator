@@ -11,6 +11,14 @@ EVENT = {
     "options": [
         {
             "label": "Run flat out",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "Those 10K legs carry you past the man who's been practising since January. Your name goes on the chalkboard.",
+                    "mild_success": "You outrun most of them, but running and flipping turn out to be different sports.",
+                    "failure": "You set off at 10K pace. The pancake doesn't, and stays behind on a bus shelter.",
+                }
+            ],
             "description": "Speed beats technique.",
             "critical_success": "You cross the line first with the pancake still in the pan. The mayor presents you with a lemon on a ribbon.",
             "success": "A fast run and a clean flip. You finish in the top three and your name goes on the chalkboard.",
@@ -49,6 +57,14 @@ EVENT = {
         },
         {
             "label": "Cheer from the pavement",
+            "text_variants": [
+                {
+                    "conditions": {"children": {"min": 1}},
+                    "success": "You and {child} cheer every apron in the street. {child} backs the man from January and is very pleased with the choice.",
+                    "mild_success": "{child} asks why you aren't in it. You say knees.",
+                    "failure": "A flying pancake misses {child} by an inch and gets you instead. {child} has never been happier.",
+                }
+            ],
             "description": "Hold the coats. Watch the chaos.",
             "critical_success": "You are handed a free pancake from a stall for being the loudest cheerer. The race is won by someone you know.",
             "success": "Cheering is easy and the weather is nice. A lovely afternoon.",
@@ -58,6 +74,19 @@ EVENT = {
             "critical_failure": "A pancake lands on your head. The photographer, of course, is looking right at you.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+        {
+            "label": "Bring a master baker's batter",
+            "conditions": {"experiences": ["master_baker"]},
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+L", "social": "+M"},
+            "failure_effects": {"happiness": "-S"},
+            "critical_failure": "Your batter is so good that the whole field stops to smell it, and then eats it.",
+            "failure": "The batter is too rich to flip. It lands like a dropped slipper.",
+            "mild_failure": "It flips beautifully, straight into the hands of a man at the bus stop, who keeps it.",
+            "mild_success": "A lovely pancake, third place, and two requests for the recipe.",
+            "success": "It flips like a dream. The man who has practised since January asks what's in it.",
+            "critical_success": "It is so light it hangs in the air until you cross the line. The vicar calls it a sign.",
         },
     ],
 }

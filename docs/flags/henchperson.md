@@ -7,6 +7,6 @@ Flags used by the cards in the henchperson category. 3 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `has_henchperson` | Henchperson: Takes the fall when things go wrong, until their loyalty runs out. Needs paying | `activity_hire_help` | `hench_ambition`, `hench_clumsy`, `hench_poached`, `hench_wants_a_raise` | `activity_hire_help`, `hench_ambition`, `hench_clumsy`, `hench_nans_birthday`, `hench_poached`, `hench_wants_a_raise` | `activity_hire_help` |
-| `hench_loyalty_down` |  | `activity_hire_help`, `hench_ambition`, `hench_clumsy`, `hench_nans_birthday`, `hench_poached`, `hench_wants_a_raise` |  |  |  |
-| `hench_loyalty_up` |  | `activity_hire_help`, `hench_ambition`, `hench_clumsy`, `hench_nans_birthday`, `hench_poached`, `hench_wants_a_raise` |  |  |  |
+| `has_henchperson` | Henchperson: Takes the fall when things go wrong, until their loyalty runs out. Needs paying | `activity_hire_help` | `hench_ambition`, `hench_clumsy`, `hench_poached`, `hench_wants_a_raise` | `activity_hire_help`, `deaths_door`, `crisis_everything_at_once`, `food_stubborn_jar_lid`, `freak_deckchair_ambush`, `freak_runaway_wheelie_bin`, `hench_ambition`, `hench_clumsy`, `hench_nans_birthday`, `hench_nans_thank_you`, `hench_poached`, `hench_wants_a_raise`, `season_summer_paddling_pool`, `vamp_garlic_festival`, `zombie_runaway_hand` | `activity_hire_help` |
+| `hench_loyalty_down` |  | `activity_hire_help`, `food_stubborn_jar_lid`, `freak_deckchair_ambush`, `hench_ambition`, `hench_clumsy`, `hench_nans_birthday`, `hench_poached`, `hench_wants_a_raise`, `season_summer_paddling_pool` |  |  |  |
+| `hench_loyalty_up` |  | `activity_hire_help`, `deaths_door`, `crisis_everything_at_once`, `food_stubborn_jar_lid`, `freak_deckchair_ambush`, `hench_ambition`, `hench_clumsy`, `hench_nans_birthday`, `hench_nans_thank_you`, `hench_poached`, `hench_wants_a_raise`, `season_summer_paddling_pool` |  |  |  |

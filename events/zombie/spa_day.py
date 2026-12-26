@@ -35,6 +35,13 @@ EVENT = {
             "mild_failure": "They stitch your sleeve to your side. You walk out with one arm stuck in a permanent wave.",
             "failure": "They pull one thread too hard and you unravel a bit on the table.",
             "critical_failure": "They pull the wrong thread and your whole arm comes off in their hand. They give it back in a bag.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "zombie_spare_arm"}]},
+                    "success": "They check your stitches and ask whether anything else is still on loan from the Sunday ramble. Nothing is. A relief to all.",
+                    "failure": "They find one stitch from a borrowed arm, pull it, and you unravel a bit on the table.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"money": "-XS", "health": "+M"},

@@ -14,6 +14,18 @@ EVENT = {
     "options": [
         {
             "label": "Hop home to your partner",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "lovers": {
+                            "min": 1,
+                        },
+                        "partner": ["dating", "married"],
+                    },
+                    "failure": "{partner} is about to kiss you when a text from {lover} lights up beside your lily pad. You stay a frog.",
+                    "critical_failure": "{partner} reads your phone instead of kissing you. You stay very much a frog, and in the doghouse.",
+                },
+            ],
             "description": "They love you. Warts and all.",
             "critical_success": "Your partner kisses you, the smoke clears and you're human again, with better skin than ever and a lovely singing voice you never had before.",
             "success": "Your partner doesn't hesitate. One kiss, a puff of green smoke, and you're you again. They say you taste of pond.",
@@ -59,6 +71,19 @@ EVENT = {
         },
         {
             "label": "Find the witch and say sorry",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_allotment_witch",
+                            }
+                        ],
+                    },
+                    "success": "It's the witch from plot 14. She turns you back, then mentions both the parking and the marrows. You'll never forget the lecture.",
+                    "failure": "Plot 14 is empty but for marrows. You leave an apology note under one. Writing with your tongue is hard.",
+                },
+            ],
             "description": "Maybe she'll reverse it.",
             "critical_success": "The witch is so touched that you're turned back on the spot, with a lifetime parking pass and a broomstick ride home.",
             "success": "She accepts the apology and turns you back, then reminds you about the parking. You'll never forget the parking.",
@@ -69,6 +94,34 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+M"},
             "sets": {"form": "human"},
+        },
+        {
+            "label": "Ask Maestro to call in a favour",
+            "description": "He still talks about your solo.",
+            "critical_success": "Maestro croaks once across three counties. A duchess arrives in wellies, kisses you and asks for your autograph.",
+            "success": "The old bullfrog knows somebody who knows a kisser. A puff of green smoke, and you're you.",
+            "mild_success": "A kisser is found, but only for Thursday. You're hopeful.",
+            "mild_failure": "Maestro wants another solo first.",
+            "failure": "The kisser hears you were in the choir and only wants to record you.",
+            "critical_failure": "Maestro refuses to lose his best voice and hides you under a leaf.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "frog_pond_choir",
+                        "option": "sing_your_heart_out",
+                        "outcome": "win",
+                    }
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+            },
+            "sets": {
+                "form": "human",
+            },
         },
     ],
 }

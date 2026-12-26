@@ -8,7 +8,7 @@ Mutations: lasting changes that add their own option to polls. 11 flags.
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
 | `mut_back_eye` | Eye in the back of your head: Nothing sneaks up on you. Hats are hard | the game |  |  |  |
-| `mut_gills` | Gills: Breathes underwater, needs a damp towel | `mutation_canal_dare` |  | `mutation_gills_swimming_gala` |  |
+| `mut_gills` | Gills: Breathes underwater, needs a damp towel | `mutation_canal_dare` |  | `fitness_lane_swimming_rage`, `mutation_canal_dare`, `mutation_gills_swimming_gala` |  |
 | `mut_glowing` | Radioactive glow: Never needs a torch. Shouldn't need a doctor | the game |  |  |  |
 | `mut_photosynthesis` | Photosynthesis: Slightly green; lunch is sunshine | the game |  |  |  |
 | `mut_precognition` | Precognition: Sees the future, wrong half the time | the game |  |  |  |
@@ -16,5 +16,5 @@ Mutations: lasting changes that add their own option to polls. 11 flags.
 | `mut_random` |  | `altar_boons`, `food_mystery_mushroom`, `mutation_clinical_trial`, `mutation_glowing_puddle` |  |  |  |
 | `mut_rubber_bones` | Rubber bones: Bounces instead of breaking | the game |  |  |  |
 | `mut_second_head` | A second head: It's called Gary. Gary has opinions | the game |  | `mutation_gary_wants_a_holiday` |  |
-| `mut_telepathy` | Telepathy: Hears thoughts. Everyone's. All the time | `mutation_clinical_trial` |  |  |  |
-| `mut_third_arm` | Third arm: Very handy. People stare | `mutation_clinical_trial` |  | `mutation_third_arm_handshake` |  |
+| `mut_telepathy` | Telepathy: Hears thoughts. Everyone's. All the time | `mutation_clinical_trial` |  | `celeb_mime_chip_shop`, `sport_pub_quiz_final` |  |
+| `mut_third_arm` | Third arm: Very handy. People stare | `mutation_clinical_trial` |  | `mutation_third_arm_handshake`, `sport_welly_wanging` |  |

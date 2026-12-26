@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Take it to the seaside",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "pet_seagull_mugging"}]},
+                    "success": "You know about the gulls at this beach, so the goldfish stays under your hat until the coast is clear. It gazes at the waves for hours.",
+                    "failure": "The gull with the scar over one eye recognises you. It takes the goldfish. {pet} won't speak to you for days.",
+                }
+            ],
             "description": "Road trip. Bowl on the passenger seat.",
             "critical_success": "The goldfish sees the sea, cries one tiny tear and swims off to become the king of the ocean. Years later a dolphin delivers you a thank-you note.",
             "success": "A wonderful day at the beach. The goldfish stares at the waves for hours, happy. {pet} has an ice cream.",
@@ -26,6 +33,13 @@ EVENT = {
         },
         {
             "label": "Buy it a bigger bowl",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_hot_tub"]},
+                    "success": "You buy a bowl, then give it weekends in the hot tub, unheated. The goldfish believes this is the sea. Nobody corrects it.",
+                    "failure": "Someone turns the hot tub on. You get the goldfish out in time, and both of them give you the same look.",
+                }
+            ],
             "description": "Bring the sea to the fish.",
             "critical_success": "You build an aquarium with a tiny sea, a lighthouse and a working wave machine. The goldfish is moved to tears. So is {pet}.",
             "success": "A nice big bowl with a shell and a little castle. The goldfish seems happy enough.",

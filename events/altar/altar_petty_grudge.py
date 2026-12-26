@@ -13,6 +13,13 @@ EVENT = {
     "conditions": {"rep": {"goddess": {"max": -4}}},
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["offered_a_pet"]},
+                    "success": "The shoelaces stay tied. 'Only because someone in my garden keeps looking at the gate for you,' she says.",
+                    "failure": "She sends the flowers back, chewed. You recognise the tooth marks, and have to sit down.",
+                }
+            ],
             "label": "Take her a peace offering",
             "description": "Flowers, chocolates and a very long card.",
             "critical_success": "She reads the whole card, sniffs, and lets the traffic lights go green. You're forgiven a bit.",
@@ -67,6 +74,36 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Remind her you're her favourite",
+            "description": "She did say. There were no witnesses, but she said.",
+            "critical_success": "She goes pink, for stone. Every lace ties itself, every light turns green and your tea stays hot until Friday.",
+            "success": "'Oh. So you are,' she says, and calls off the whole campaign.",
+            "mild_success": "'On probation,' she says, but the lights ease off.",
+            "mild_failure": "'Were,' says the voice.",
+            "failure": "'Favourites don't neglect me,' she says, and does your socks as well.",
+            "critical_failure": "She denies the whole thing, loudly, over the supermarket speakers.",
+            "conditions": {
+                "flags": ["goddess_favourite"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "sets": {
+                "rep": {
+                    "goddess": "+3",
+                },
+            },
+            "failure_sets": {
+                "rep": {
+                    "goddess": "-1",
+                },
+            },
         },
     ],
 }

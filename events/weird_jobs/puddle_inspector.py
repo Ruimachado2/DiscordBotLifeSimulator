@@ -36,6 +36,13 @@ EVENT = {
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "health": "-XS"},
             "critical_failure_sets": {"flags": ["mood_soggy"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mood_soggy"]},
+                    "success": "You were soaked already, so there is nothing to lose. A perfect five, delivered like a professional.",
+                    "failure": "You are too waterlogged to jump properly. You flop. A pigeon watches, unmoved.",
+                }
+            ],
         },
         {
             "label": "Write 'fine' and go home",

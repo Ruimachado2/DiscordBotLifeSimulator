@@ -22,6 +22,18 @@ EVENT = {
             "failure_effects": {"money": "-M", "stress": "+M"},
             "difficulty": "hard",
             "sets": {"rep": {"council": "+3"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "elected_councillor",
+                        ],
+                    },
+                    "success": "You are a councillor. You quote their own rules at them from memory and the tall one apologises to the hedge.",
+                    "mild_success": "Your lanyard slows them down considerably, if not completely.",
+                    "failure": "It turns out you voted for this inspection. The hedge is taken.",
+                },
+            ],
         },
         {
             "label": "Pay whatever they want",

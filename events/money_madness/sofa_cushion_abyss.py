@@ -36,6 +36,13 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "effects": {"money": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "home_missing_remote"}]},
+                    "success": "A satisfying shower of coins, and a remote control. You're not even looking for one this time. The sofa seems relieved.",
+                    "failure": "The sofa falls on you. From underneath you can see a remote. You are not going through all that again.",
+                }
+            ],
         },
         {
             "label": "Leave it alone",

@@ -34,6 +34,15 @@ EVENT = {
         },
         {
             "label": "Hold a house meeting",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["demon_haunting"],
+                    },
+                    "success": "Pib chairs the meeting. The poltergeist is so keen to get away from him that it agrees to everything.",
+                    "failure": "Pib and the poltergeist form a voting bloc. You lose every motion, including the one about your own bedroom.",
+                },
+            ],
             "description": "Agenda item one: the yoghurts.",
             "critical_success": "The meeting is a triumph. The poltergeist apologises for the yoghurts and bakes a cake. It's a bit cold in the middle, but so is it.",
             "success": "You talk it out. It agrees to knock before slamming doors, which is basically the same, but polite.",

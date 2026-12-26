@@ -45,6 +45,19 @@ EVENT = {
         },
         {
             "label": "Burn the Ouija board",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "ghost_bad_haunter",
+                            }
+                        ],
+                    },
+                    "success": "The board burns and GH0ST_1781 leaves the chat. Gerald, your house ghost, says good riddance: 'No manners, the lot of them.'",
+                    "failure": "You set off the smoke alarm. Your house ghost Gerald pretends it was him, to impress the chat.",
+                },
+            ],
             "description": "Very dramatic. Very final.",
             "critical_success": "The board goes up in a puff of purple smoke and the ghost leaves the chat with a dignified farewell poem.",
             "success": "The board burns and the ghost disappears from the chat. Everyone agrees not to talk about it.",

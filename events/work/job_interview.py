@@ -25,6 +25,28 @@ EVENT = {
             "effects": {"intelligence": "+XS", "stress": "+S"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"income": 10},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "course_certificate",
+                        ],
+                    },
+                    "critical_success": "You prepared for every question, and the gold sticker on your certificate does the rest. They offer you the job before the interview is over.",
+                    "success": "You slide your evening class certificate across the desk, gold sticker up. 'Self-starter,' says the chair. The job is yours.",
+                    "failure": "You lead with the certificate from evening class. They ask what the course was. Your mind goes completely blank.",
+                },
+                {
+                    "conditions": {
+                        "experiences": [
+                            "degree",
+                        ],
+                    },
+                    "success": "'And I see you have a degree,' says the chair, who has one too, from the same place. You reminisce about the goose by the lake. Hired.",
+                    "mild_success": "Your degree gets you the job, though one of the panel asks you to say something clever and waits.",
+                    "failure": "They ask what you learned at university. All you can remember is the shared fridge.",
+                },
+            ],
         },
         {
             "label": "Wing it with charm",
@@ -53,6 +75,18 @@ EVENT = {
             "effects": {"happiness": "+XS", "stress": "+M"},
             "failure_effects": {"social": "-M"},
             "sets": {"income": 12},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": [
+                            "travelled",
+                        ],
+                    },
+                    "success": "You did travel for real, so 'ran a logistics operation across four countries' barely counts as a fib. Bigger title than expected.",
+                    "mild_success": "They noticed the bit about speaking Portuguese. Luckily you did once order chips in Lisbon. You get the job.",
+                    "failure": "One of the panel has been where you say you've been. She asks about the night bus. You were never on the night bus.",
+                },
+            ],
         },
         {
             "label": "Negotiate a higher salary",

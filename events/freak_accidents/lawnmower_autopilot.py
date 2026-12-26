@@ -64,6 +64,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "sport_lawnmower_derby"}]},
+                    "success": "You recognise the flames painted on its side and go straight to Doris's owner. One tap and it's asleep.",
+                    "failure": "You tell the owner it drives like Doris. It was the wrong thing to say, and you're called a busybody.",
+                },
+            ],
         },
     ],
 }

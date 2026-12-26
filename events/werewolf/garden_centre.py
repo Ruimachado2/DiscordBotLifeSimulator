@@ -23,6 +23,13 @@ EVENT = {
             "mild_failure": "A member of staff sticks a 'REDUCED' label on you. You hold still until closing time, then slink out deeply insulted.",
             "failure": "A child tries to climb you. You sneeze. The garden centre is evacuated.",
             "critical_failure": "A child climbs you, a dog barks and you leap onto the café roof. The police arrive. The news describes you as 'a large and hairy gnome'.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wolf_dog_show"}]},
+                    "success": "You hold a flawless show stance. A customer who saw you at the county show buys you on the spot, and you slip off their patio at dawn with £90 in your fur.",
+                    "failure": "A child recognises you from the county dog show and tries to give you a rosette. You sneeze. Evacuation.",
+                }
+            ],
             "checks": {"stress": -1, "health": 1},
             "effects": {"money": "+S", "stress": "-S"},
             "failure_effects": {"social": "-M", "stress": "+S"},

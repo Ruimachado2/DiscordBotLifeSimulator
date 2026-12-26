@@ -23,6 +23,19 @@ EVENT = {
             "critical_failure": "Your recorder fires a wet cork into the front row. It lands in the deputy head's coffee.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "rebel_garage_band"}],
+                        "not_happened": [
+                            {"event": "rebel_garage_band", "option": "cancel_the_gig"}
+                        ],
+                    },
+                    "success": "After Grievous Toast, one damp recorder is restful. It's almost in tune, and it's heartfelt.",
+                    "mild_success": "You play it like a rock solo. The music teacher isn't sure what to do with her face.",
+                    "failure": "You give it the full village hall treatment, squeak on the high note and set off a dog. You keep going bravely.",
+                }
+            ],
         },
         {
             "label": "Mime it",

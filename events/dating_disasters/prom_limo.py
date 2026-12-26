@@ -52,6 +52,22 @@ EVENT = {
             "mild_failure": "The bus goes the wrong way. You arrive as the last song finishes and the lights come on.",
             "failure": "Your uncle follows the bus in the harvester, honking and waving, the whole way.",
             "critical_failure": "The bus breaks down. Your uncle rescues you both in the harvester. Everyone sees.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "family_hearse_lesson",
+                                "option": "take_the_dual_carriageway",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A quiet bus ride, sharing headphones. You tell them about learning to drive in a hearse, and they laugh until the next stop. You start dating.",
+                    "mild_success": "The bus is fine. You find yourself taking your hat off as a hearse goes by, and have to explain.",
+                    "failure": "Your uncle follows the bus in the harvester. Your dad follows your uncle in the hearse. It looks like a very cheerful funeral.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-S"},
@@ -69,6 +85,20 @@ EVENT = {
             "checks": {"happiness": 1, "fitness": 1},
             "effects": {"happiness": "+M", "money": "-XS"},
             "critical_success_sets": {"flags": ["mood_in_love"]},
+        },
+        {
+            "label": "Drive it yourself",
+            "description": "You've got a licence. Sort of the same thing.",
+            "conditions": {"experiences": ["driving"]},
+            "critical_success": "You reverse a combine harvester into one parking space, disco ball spinning. The whole prom applauds and your date kisses you by the header. You start dating.",
+            "success": "You drive it beautifully and help your date down like royalty. You start dating.",
+            "mild_success": "You get there, at four miles an hour. Your date says it was 'nice to have time to talk' and you start dating.",
+            "mild_failure": "You can't find reverse and circle the school for the first hour.",
+            "failure": "You clip the headteacher's car. There is now less of it.",
+            "critical_failure": "You switch on the wrong lever and thresh the marquee.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+L", "social": "+S"},
+            "sets": {"partner": "dating"},
         },
     ],
 }

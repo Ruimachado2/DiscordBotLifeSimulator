@@ -12,6 +12,14 @@ EVENT = {
     "options": [
         {
             "label": "Do every drill it barks",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "The laps are nothing after a 10K. The swan looks at you, then at its clipboard, and hisses a new, longer lap into existence.",
+                    "mild_success": "You coast through the running and come unstuck at the press-ups. The swan notes it down.",
+                    "failure": "You pace it like a 10K. The swan does not do pacing. It stands on your back and hisses the count over you.",
+                }
+            ],
             "description": "Press-ups, sprints, lake laps. Yes, Sergeant.",
             "critical_success": "You complete the session without a single hiss. The swan nods, removes its beret and places it on your head. You're promoted.",
             "success": "An hour of savage drills. You can't feel your arms. The swan seems quietly proud.",
@@ -37,6 +45,22 @@ EVENT = {
         },
         {
             "label": "Bribe it with bread",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "job_goose_herder",
+                                "option": "earn_margaret_s_respect",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You know waterfowl. You offer a lettuce, as Margaret taught you. The swan is moved and gives you the morning off.",
+                    "mild_success": "The swan accepts the lettuce, though it has heard you're more of a goose person.",
+                    "failure": "The swan can smell goose on you. It takes the bread and your arm with it.",
+                }
+            ],
             "description": "Everyone has a price. Swans' is bread.",
             "critical_success": "The swan accepts the bread and signs off your fitness certificate without a single press-up. You frame it.",
             "success": "The swan eats the bread and gives you an easy session. Corruption has never felt so good.",
@@ -50,6 +74,14 @@ EVENT = {
         },
         {
             "label": "Walk away slowly",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["wanted_geese"]},
+                    "success": "You get to the gate before the geese recognise you. Just.",
+                    "mild_success": "The swan makes a note of your description. You know who it's for.",
+                    "failure": "The swan doesn't even need to honk for backup. The geese were already looking for you.",
+                }
+            ],
             "description": "You don't take orders from birds.",
             "critical_success": "You stroll home past a bakery and have the nicest breakfast of the year. The swan never finds you.",
             "success": "You leave. The swan hisses once in disgust. A normal morning resumes.",
@@ -58,6 +90,27 @@ EVENT = {
             "failure": "The swan honks for backup and three geese escort you out of the park.",
             "critical_failure": "The swan turns up outside your window every morning at 6am for a week, hissing the count.",
             "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+        {
+            "label": "Apologise to it, to be on the safe side",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "job_gwen_and_the_swan",
+                        "option": "apologise_to_the_swan",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "critical_failure": "It is the same swan. It had not, after all, finished.",
+            "failure": "You apologise for the wrong thing. The swan makes you do laps until you work out the right one.",
+            "mild_failure": "The swan says that's a different swan's apology and wants its own.",
+            "mild_success": "It accepts, and only makes you do the warm-up.",
+            "success": "The swan has heard you apologise to one of its relations. It gives you a deckchair and lets you watch.",
+            "critical_success": "The swan bows, cancels the session and gives the whole group the morning off in your honour.",
         },
     ],
 }

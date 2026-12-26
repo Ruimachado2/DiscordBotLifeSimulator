@@ -37,6 +37,13 @@ EVENT = {
             "mild_failure": "You get gravy everywhere and a butler follows you around with a cloth.",
             "failure": "You finish your plate, then lick it, then lick the duchess's plate. You aren't invited again.",
             "critical_failure": "You growl at the man who tries to take your plate away. He was the host. He calls the police.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "manor_fork_lesson"}]},
+                    "success": "You explain that a ghost has taken you through all eleven forks, and you have freely chosen none. The host is deeply impressed.",
+                    "failure": "Somewhere a long way off, a butler feels it. A cold voice in your ear says 'navvy' just as you lick the duchess's plate.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "health": "+S"},
             "failure_effects": {"social": "-M"},

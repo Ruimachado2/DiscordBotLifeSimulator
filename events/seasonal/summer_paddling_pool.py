@@ -34,6 +34,13 @@ EVENT = {
             "critical_failure": "The pump punctures the pool. Neighbours look on in silence while it exhales across the lawn.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "{neighbour} brings the pump round in person, already in swimming things.",
+                    "failure": "{neighbour}'s pump squeaks like a goose. {neighbour} has notes on how you're using it.",
+                }
+            ],
         },
         {
             "label": "Fill it with the garden hose",
@@ -59,6 +66,22 @@ EVENT = {
             "critical_failure": "You queue for an hour, then discover you have brought the wrong box. It is a garden gnome.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+S", "stress": "-XS"},
+        },
+        {
+            "label": "Have {hench} blow it up",
+            "description": "It's in the contract. Probably.",
+            "critical_success": "{hench} inflates it in ninety seconds, fills it, fetches lollies and does lifeguard in a tiny whistle. Worth every penny.",
+            "success": "{hench} puffs away heroically. The pool stands proud and you get in first.",
+            "mild_success": "It's up, and {hench} is lying down.",
+            "mild_failure": "{hench} is inflating the box.",
+            "failure": "{hench} passes out into it.",
+            "critical_failure": "{hench} takes the fall, into the pool, onto the fence.",
+            "conditions": {"flags": ["has_henchperson"]},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["hench_loyalty_up"]},
+            "failure_sets": {"flags": ["hench_loyalty_down"]},
         },
     ],
 }

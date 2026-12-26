@@ -48,6 +48,14 @@ EVENT = {
             "mild_failure": "You come back an hour later and they've packed your things very neatly. It's over, but at least everything is folded.",
             "failure": "You storm out so dramatically that they change the locks. It's over.",
             "critical_failure": "You slam the door so hard the thermostat falls off the wall. {partner} keeps it, the padlock and the good duvet. It's over.",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "You storm as far as {neighbour}'s kitchen, where the heating is lovely. You come home with a casserole and all is forgiven.",
+                    "mild_failure": "{neighbour} finds you on the pavement in your ski jacket and asks questions until you'd rather be cold at home.",
+                    "failure": "You storm out so dramatically that they change the locks. {neighbour} watches it all with a mug. It's over.",
+                }
+            ],
             "checks": {"stress": -1, "social": 1},
             "difficulty": "hard",
             "effects": {"stress": "-L"},

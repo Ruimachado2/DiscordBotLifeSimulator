@@ -28,6 +28,13 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "followup": {"event": "election_scandal", "in_days": 1},
             "failure_followup": {"event": "election_scandal", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "time_reginald_at_large"}]},
+                    "success": "You quote your Victorian lodger on potholes. 'A disgrace to the Empire,' you thunder, and the hall rises.",
+                    "failure": "All you can remember is Sir Reginald's view on hats, so you give it. At length.",
+                },
+            ],
         },
         {
             "label": "Debate the goat head-on",
@@ -47,6 +54,20 @@ EVENT = {
             "followup": {"event": "election_scandal", "in_days": 1},
             "failure_followup": {"event": "election_scandal", "in_days": 1},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "work_laid_off",
+                            },
+                        ],
+                    },
+                    "success": "You've competed with a goat for your own job and you know their tricks. You never break eye contact, and the hall gives it to you.",
+                    "mild_success": "You remember Bartleby and keep your notes well out of reach.",
+                    "failure": "You have a flashback to Bartleby in his tiny tie and shout 'not again'. The microphone is on.",
+                },
+            ],
         },
         {
             "label": "Lead the hall in your slogan",

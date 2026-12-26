@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "You press the button while {neighbour} is on gutter number three. Wonderful.",
+                    "failure": "You fog yourself in and walk straight into {neighbour}, who simply starts again from the beginning.",
+                    "critical_failure": "{neighbour} has a torch ready. They've seen this sort of thing before.",
+                }
+            ],
         },
         {
             "label": "Spook the neighbours",
@@ -37,9 +45,24 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["demon_haunting"]},
+                    "success": "Pib stands in the fog in his full horns. Next door screams beautifully and he has never been so happy.",
+                    "failure": "Pib adds smoke of his own. The fire brigade arrive and he waves at them from your chimney.",
+                    "mild_success": "One small scream, mostly at Pib's apron.",
+                }
+            ],
         },
         {
             "label": "Use it at the dentist",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "neighbour_shed_nightclub"}]},
+                    "success": "The dentist is Mr Huxley of MOLAR, back for one shift. Fog is what he's used to, and he drills to the beat.",
+                    "failure": "Mr Huxley of MOLAR is covering today. He mistakes the fog for club night and turns on the strobe. The alarm goes off and you are fined.",
+                }
+            ],
             "description": "You can't see the drill in fog.",
             "critical_success": "The fog calms you so thoroughly that you doze off, and the dentist praises you for being 'the calmest patient ever'.",
             "success": "You hide in lavender fog and barely notice the appointment. The dentist is nonplussed but fine.",
@@ -63,6 +86,31 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+M", "social": "+XS"},
             "failure_effects": {"money": "-S"},
+        },
+        {
+            "label": "Vanish from Gary",
+            "description": "He's by the bins with a notebook.",
+            "critical_failure": "The fog clears and you're holding his hand. He prints it as a secret engagement.",
+            "failure": "He photographs the fog. 'ROYAL SMOKE SCREEN', says the leaflet.",
+            "mild_failure": "You get away, minus one shoe, which he bags as evidence.",
+            "mild_success": "He loses you somewhere near the post box.",
+            "success": "You're gone before he finishes his question. A blissful, unbothered day.",
+            "critical_success": "He follows the wrong patch of fog for a week and pays a bounty to a lamp post. You collect it.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "stress": "-L",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "cast": {
+                    "reporter": "met",
+                },
+            },
         },
     ],
 }

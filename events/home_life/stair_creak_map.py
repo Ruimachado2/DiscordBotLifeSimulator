@@ -14,6 +14,26 @@ EVENT = {
     "options": [
         {
             "label": "Tiptoe along the edges",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "heist_the_crew"}],
+                        "not_happened": [{"event": "heist_the_crew", "option": "back_out_now"}],
+                    },
+                    "success": "Not one creak. A person who has planned a marrow heist can manage a biscuit.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_signal_corner",
+                                "option": "take_the_call_on_the_stair",
+                            },
+                        ],
+                    },
+                    "success": "All that standing on the bottom stair has taught you its moods. Not one creak.",
+                },
+            ],
             "description": "Everyone knows the edges don't creak.",
             "critical_success": "You glide down like a ninja in slippers, raid the biscuit tin and return unheard. The custard creams taste of pure victory.",
             "success": "Not one creak. You have your biscuit and your dignity, and you go back to bed feeling like a master thief.",

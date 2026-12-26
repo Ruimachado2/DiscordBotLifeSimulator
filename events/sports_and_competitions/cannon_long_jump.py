@@ -26,6 +26,13 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "deadly": "Fired from a cannon at the village fête and landed in the next county",
             "sets": {"personality": {"daring": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "freak_rogue_umbrella"}]},
+                    "success": "You've been airborne under a golf umbrella. You tuck in your elbows like a veteran and hit the sponges dead centre.",
+                    "failure": "The golf umbrella was far gentler. You overshoot by forty metres into a field of surprised cows.",
+                },
+            ],
         },
         {
             "label": "Do a normal long jump",

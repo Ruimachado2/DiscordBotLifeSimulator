@@ -37,6 +37,12 @@ EVENT = {
             "mild_failure": "You knit a lopsided thing that might be a hat. You wear it anyway.",
             "failure": "The jumper sheds. Fur, from a jumper made of fur. You're back where you started.",
             "critical_failure": "The landlord arrives to find you sitting in a mountain of your own fur, knitting. He gives notice on the spot.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_show_rosette"]},
+                    "success": "You make a beautiful jumper and pin your show rosette on it. The landlord sneezes, then asks where you got it.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S", "money": "-S"},

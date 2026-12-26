@@ -60,6 +60,34 @@ EVENT = {
             "critical_failure": "The visitor tells all its friends. Your garden is now listed in a galactic guide as 'liars, some grass'. Three more clipboards arrive by the weekend.",
             "checks": {"social": 1},
             "effects": {"stress": "+S", "money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_noise_complaint",
+                                "option": "knock_and_ask_politely",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'Ah,' it says, 'the crew by the waste ground said you were reasonable.' It sighs and goes away. You feel it quite keenly.",
+                    "failure": "It hits the mower with a small silver tool and it actually breaks. It will be telling the waste ground crew about you.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_noise_complaint",
+                                "option": "hum_back",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'Ah,' it says, 'the crew by the waste ground said you were reasonable.' It sighs and goes away. You feel it quite keenly.",
+                    "failure": "It hits the mower with a small silver tool and it actually breaks. It will be telling the waste ground crew about you.",
+                },
+            ],
         },
     ],
 }

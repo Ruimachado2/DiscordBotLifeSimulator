@@ -12,6 +12,14 @@ EVENT = {
     "options": [
         {
             "label": "Fill it in properly",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "Having actually seen the world, you fill in every cell, including a tab on which ferries to avoid. A thumbs-up and a single tear emoji.",
+                    "critical_success": "Your notes from your year of travelling are so good that the sheet is renamed after you.",
+                    "failure": "You suggest somewhere you loved on your travels. In sorting the tab, you delete the budget.",
+                }
+            ],
             "description": "Diligent and boring.",
             "critical_success": "Your tab is so tidy it gets used as the template. You are asked to run the next trip, and you are secretly delighted.",
             "success": "You fill in every cell. Your friend sends you a thumbs-up and a single tear emoji.",
@@ -24,6 +32,13 @@ EVENT = {
         },
         {
             "label": "Ignore it until the deadline",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_uncle_rons_caravan"]},
+                    "success": "At the last minute you offer Uncle Ron's caravan. The whole spreadsheet becomes irrelevant and you are a hero.",
+                    "failure": "The group books without you. You spend the week in Uncle Ron's caravan, in your own drive.",
+                }
+            ],
             "description": "It will sort itself out.",
             "critical_success": "Somebody else fills in your cells and gets everything right. You are praised for your 'relaxed energy'.",
             "success": "You fill it in at the last minute and it is surprisingly fine.",
@@ -36,6 +51,13 @@ EVENT = {
         },
         {
             "label": "Add a ludicrous tab",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "friend_left_turn_van"}]},
+                    "success": "Your tab is called 'Routes Using Only Left Turns'. Anyone who was in that van cries laughing, and half of it ends up in the plan.",
+                    "failure": "Your tab proposes the van. It is deleted with a single word: 'Never.'",
+                }
+            ],
             "description": "Bring the fun.",
             "critical_success": "Your 'Activities' tab includes a crocodile-wrestling day. Everyone votes for it, and you are legends.",
             "success": "The tab makes everybody laugh and half your suggestions end up in the plan.",

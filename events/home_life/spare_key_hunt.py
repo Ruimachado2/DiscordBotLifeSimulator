@@ -50,6 +50,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} is round in ten minutes with the key, already laughing.",
+                    "failure": "{friend} has lost the key, but stays on the step with you in the drizzle. That's something.",
+                }
+            ],
         },
         {
             "label": "Pay a locksmith",
@@ -63,6 +70,20 @@ EVENT = {
             "checks": {"money": 1},
             "effects": {"money": "-M", "stress": "-M"},
             "failure_effects": {"money": "-M"},
+        },
+        {
+            "label": "Knock and ask the lodger",
+            "description": "The goose is in. The goose is always in.",
+            "critical_success": "The goose opens the door with a tea towel over one wing and has made you toast. Nobody will believe you.",
+            "success": "The goose considers you through the letterbox, then turns the latch. You thank it sincerely.",
+            "mild_success": "The goose pushes the key through the flap, after a long pause and a biscuit.",
+            "mild_failure": "The goose puts the chain on and looks at you round it.",
+            "failure": "The goose draws the curtains. You hear the bath running.",
+            "critical_failure": "The goose calls the police about a stranger on the step.",
+            "effects": {"stress": "-M"},
+            "conditions": {"flags": ["goose_lodger"]},
+            "checks": {"social": 1},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

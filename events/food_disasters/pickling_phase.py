@@ -35,6 +35,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "food_salt_for_sugar"}]},
+                    "success": "People remember the salt cake and accept the jar bravely. It's delicious. You are forgiven.",
+                    "failure": "'Is it salt again?' asks a friend, and opens it on the bus to check. Two rows clear.",
+                },
+            ],
         },
         {
             "label": "Seal the cupboard and walk away",

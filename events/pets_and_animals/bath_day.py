@@ -21,6 +21,13 @@ EVENT = {
         },
         {
             "label": "Make it a game",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "pet_smelly_roll"}]},
+                    "success": "{pet} has form for this. You've had practice too: bubbles first, questions later. A rare victory.",
+                    "failure": "You slip chasing a bubble. {pet}, veteran of the last great roll, watches.",
+                }
+            ],
             "description": "Splashing counts as fun.",
             "critical_success": "It becomes a game of bubble chase and {pet} is the champion. You laugh so hard that you forget the smell.",
             "success": "You blow bubbles and {pet} chases them straight into the bath. A rare victory.",
@@ -33,6 +40,17 @@ EVENT = {
         },
         {
             "label": "Book a professional groomer",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "pet_smelly_roll", "option": "take_pet_to_the_groomer"}
+                        ]
+                    },
+                    "success": "The same groomer opens the door, sees {pet}, sighs and does a beautiful job anyway.",
+                    "failure": "The groomer remembers you. {pet} gets a very silly haircut, which may be revenge.",
+                }
+            ],
             "description": "Let someone else deal with the smell.",
             "critical_success": "The groomer sends {pet} back in a bow, perfectly clean, with a certificate. The groomer also says you are a good owner.",
             "success": "{pet} comes back smelling lovely and looking a bit smug. Worth every penny.",

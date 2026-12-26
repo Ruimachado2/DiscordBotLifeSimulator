@@ -39,6 +39,26 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "dare_tea_tray_sledge", "option": "sit_on_the_tray_and_go"}
+                        ]
+                    },
+                    "success": "Snow or marble, a tea tray is a tea tray and you've done this behind the church. Bump, bump, bump, laughing all the way.",
+                    "failure": "The hill behind the church was kinder. You lose the tray on step three and roll like a dropped suitcase.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "dare_tea_tray_sledge", "option": "wax_the_tray_first"}
+                        ]
+                    },
+                    "success": "Snow or marble, a tea tray is a tea tray and you've done this behind the church. Bump, bump, bump, laughing all the way.",
+                    "failure": "The hill behind the church was kinder. You lose the tray on step three and roll like a dropped suitcase.",
+                },
+            ],
         },
         {
             "label": "Wax the stairs for everyone",

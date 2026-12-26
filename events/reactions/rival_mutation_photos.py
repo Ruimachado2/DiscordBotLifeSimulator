@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Lean into it: become a celebrity",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "reaction_rival_filmed_meltdown"}]},
+                    "success": "The town has seen {rival}'s camera work before. This time you're ready, with a better photo and a better caption.",
+                    "failure": "People say it's the meltdown one again. You're now a double act with {rival}, and you're not the popular half.",
+                }
+            ],
             "description": "If they want a mutant, they'll get a mutant.",
             "critical_success": "You do a photo shoot, a podcast and a ribbon-cutting at the garden centre. You're the town's favourite mutant. {rival} tears down their own posters in a rage.",
             "success": "You post a better photo, with a better caption. The internet is on your side. {rival} looks petty.",
@@ -41,6 +48,21 @@ EVENT = {
         },
         {
             "label": "Turn up at {rival}'s door, mutation first",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_rival_in_trouble",
+                                "option": "help_them_nicely",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "{rival} opens the door, remembers the jump leads and goes red. The posters are gone by evening, with an apology.",
+                    "failure": "{rival} says one jump start doesn't buy silence, and films the whole thing.",
+                }
+            ],
             "description": "Let them see it up close.",
             "critical_success": "{rival} opens the door, sees it moving, and slams it shut. Through the letterbox they agree to delete everything. They're actually terrified of you now.",
             "success": "{rival} goes pale. The posters are gone by evening, and so is their smirk.",
@@ -54,6 +76,20 @@ EVENT = {
             "failure_effects": {"social": "-M"},
             "sets": {"cast": {"rival": "+2"}},
             "failure_sets": {"cast": {"rival": "-1"}},
+        },
+        {
+            "label": "Get {friend} to post something nicer",
+            "description": "Friends outrank lamp posts.",
+            "critical_success": "{friend} posts a photo of you being lovely, mutation and all. It gets ten times the shares. People stop you in the street to say hello.",
+            "success": "{friend}'s post does the trick. The lamp posts are bare by Friday.",
+            "mild_success": "Only forty people see it, but they're the right forty.",
+            "mild_failure": "{friend} picks a photo of you asleep, mouth open.",
+            "failure": "{friend} gets into a row in the comments that lasts all week.",
+            "critical_failure": "{friend}'s post explains the mutation in more detail than anyone needed.",
+            "conditions": {"flags": ["best_friend"]},
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

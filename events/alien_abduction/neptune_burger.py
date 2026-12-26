@@ -25,6 +25,13 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_exchange_student"}]},
+                    "success": "The Big Kraken is huge, hot and a bit smug. The cook turns out to be Glorp's aunt and slips you extra onion rings, former rings of somewhere nice.",
+                    "failure": "Your Big Kraken comes with the 'Sea Surprise' sauce, which Glorp once tried to warn you about. You spend the evening remembering.",
+                }
+            ],
         },
         {
             "label": "Try the Methane Shake",

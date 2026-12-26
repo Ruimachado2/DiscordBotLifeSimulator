@@ -13,6 +13,22 @@ EVENT = {
     "options": [
         {
             "label": "Go back and get a crust",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_goose_vendetta",
+                                "option": "offer_a_peace_loaf",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "The swan has heard about your peace loaf. It takes the crust, raises the barrier and bows. Word gets round on the water.",
+                    "critical_success": "The swan has heard about your peace loaf and waves you through free, for life.",
+                    "failure": "You bring an ordinary crust. 'The goose got a whole loaf,' says the swan's face.",
+                },
+            ],
             "description": "It's a fair price for a short cut.",
             "critical_success": "The swan accepts your crust and gives you a lifetime pass, a tiny receipt and a respectful bow.",
             "success": "You pay the crust. The barrier lifts. The swan nods you through. Civilised.",
@@ -52,6 +68,20 @@ EVENT = {
         },
         {
             "label": "Report it to the council",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_goose_vendetta",
+                                "option": "hire_a_goose_lawyer",
+                            }
+                        ],
+                    },
+                    "success": "The swan sees the council letter, then your name, and goes pale, which for a swan is something. Reginald the lawyer is a cousin. The booth goes.",
+                    "failure": "The swan is a cousin of Reginald, your old lawyer. The family gets the booth listed.",
+                },
+            ],
             "description": "This can't be legal.",
             "critical_success": "The council investigate and find the swan has a valid licence. But they give you a free bridge pass for reporting it. Everybody wins.",
             "success": "The council remove the booth. The swan sulks but moves to the pond.",

@@ -13,6 +13,13 @@ EVENT = {
     ),
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_uncle_rons_caravan"]},
+                    "success": "It's your caravan now, and you know how she corners. You catch it and steer it gently into a hedge. Everyone's safe.",
+                    "failure": "That's your own caravan leaving without you. You trip on the hill and roll down it faster than the caravan.",
+                }
+            ],
             "label": "Chase it down the hill",
             "description": "Run. Faster than you've ever run.",
             "critical_success": "You catch it, leap on the tow bar and stop it with the handbrake inches from the pier. Uncle Ron wakes up, asks if we're there yet and signs the caravan over to you out of gratitude.",

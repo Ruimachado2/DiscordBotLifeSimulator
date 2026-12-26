@@ -26,6 +26,13 @@ EVENT = {
         },
         {
             "label": "Buy a different colour",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rel_wifi_name_war", "within_days": 30}]},
+                    "success": "A blue brush for you, a green one for {partner}. They rename the Wi-Fi 'Blue Is Fine'.",
+                    "failure": "The new brush is green too. The Wi-Fi is now called 'Whose Is This'.",
+                }
+            ],
             "description": "Radical, but effective.",
             "critical_success": "You buy a set of six in rainbow colours. {partner} picks purple and you pick orange. You have never felt so organised.",
             "success": "A blue brush for you, a green one for {partner}. Simple, and somehow thrilling.",
@@ -50,6 +57,15 @@ EVENT = {
         },
         {
             "label": "Hold a formal hearing",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "rel_side_of_bed_swap", "within_days": 30}]
+                    },
+                    "success": "{partner} cites the Left Side of the Bed as precedent. You both get new brushes, which is what you wanted.",
+                    "failure": "The toothbrush case is joined to the bed case. It will run for years.",
+                }
+            ],
             "description": "Two witnesses: the toothpaste and the mirror.",
             "critical_success": "The hearing is a joint triumph. You both end up in fits of giggles and brush your teeth together with matching chairs.",
             "success": "{partner} wins on a technicality, but you both get new brushes, which is what you wanted.",
@@ -59,6 +75,20 @@ EVENT = {
             "critical_failure": "The case collapses when someone finds a third brush in the cupboard. It is no one's and it is hairy.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "stress": "-XS"},
+        },
+        {
+            "label": "Ask {child}",
+            "description": "Children notice everything.",
+            "critical_success": "{child} identifies both brushes, your mug, and three other things you'd lost. You are in awe.",
+            "success": "{child} points at the left one without looking up. It's good enough for both of you.",
+            "mild_success": "{child} says it's the left one, for fifty pence.",
+            "mild_failure": "{child} says they're both theirs now.",
+            "failure": "{child} reveals one of them has been used to clean a trainer.",
+            "critical_failure": "{child} reveals which one went down the toilet, and when.",
+            "conditions": {"children": {"min": 1}},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

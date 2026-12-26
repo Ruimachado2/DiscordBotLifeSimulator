@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Garlic sauce",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"ex": "met"}},
+                    "mild_success": "The sauce swirls into {ex} eating chips alone. You feel better than you should.",
+                    "failure": "The sauce swirls into {ex}, looking extremely well. You eat the kebab anyway, bitterly.",
+                }
+            ],
             "description": "The classic. The prophecy of the people.",
             "critical_success": "The garlic sauce shows you exactly what to do with your life. You wake up with a plan, a spring in your step and very strong breath.",
             "success": "The sauce swirls into a picture of you, happy and successful. You feel oddly confident for days.",
@@ -26,6 +33,21 @@ EVENT = {
         },
         {
             "label": "Chilli sauce",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "food_chilli_contest",
+                                "option": "eat_all_twelve_wings",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After twelve volcano wings this is ketchup. The vision is crisp, brave and clearly of you.",
+                    "failure": "Even a volcano wing champion has a limit. You lie on the pavement, steaming gently, as the van drives off.",
+                }
+            ],
             "description": "Extra hot. For the bold of destiny.",
             "critical_success": "Through the tears, you see a blazing future of adventure and glory. You also see God. He says hi.",
             "success": "A vision of courage and success. Your mouth is on fire but your soul is ready.",
@@ -63,6 +85,20 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "intelligence": "+S", "stress": "+S"},
             "sets": {"income": "+2"},
+        },
+        {
+            "label": "Ask it about your future with {partner}",
+            "description": "Two portions of prophecy.",
+            "conditions": {"partner": ["dating", "married"]},
+            "critical_success": "The sauce shows the two of you, very old, sharing chips and still arguing about vinegar. You go home and hug {partner} awake.",
+            "success": "A warm swirl shows {partner} laughing. You take them home a kebab and they are touched.",
+            "mild_success": "It shows {partner} asleep, which is accurate. You feel fond all the way home.",
+            "mild_failure": "It shows {partner} asking where you've been. Also accurate.",
+            "failure": "The sauce shows an argument about the washing up, in enormous detail.",
+            "critical_failure": "The sauce shows {partner} finding garlic sauce on the pillow. It comes true by morning.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

@@ -59,6 +59,13 @@ EVENT = {
             "critical_failure": "You buy the eggs and leave them in the shop. You have six peeled eggs of your own at home and a very long walk.",
             "checks": {"social": 1},
             "effects": {"money": "-S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "food_village_bake_off"}]},
+                    "success": "Dorothy sells them at the post office. 'Can't peel an egg?' she says, delighted. They're perfect.",
+                    "failure": "Dorothy, at the post office, takes a very long time finding your change. You miss the start of the picnic.",
+                },
+            ],
         },
     ],
 }

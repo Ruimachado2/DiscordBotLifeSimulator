@@ -7,4 +7,4 @@ Flags used by the cards in the chases category. 1 flag.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `escaped_a_chase` |  | `chase_bingo_scooters_2`, `chase_egg_hen_2`, `chase_idol_boulder_2` |  |  |  |
+| `escaped_a_chase` |  | `chase_bingo_scooters_2`, `chase_egg_hen_2`, `chase_idol_boulder_2` |  | `ambush_shopkeeper` |  |

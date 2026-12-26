@@ -11,6 +11,14 @@ EVENT = {
     "options": [
         {
             "label": "Practise a blank face",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["declared_dead"]},
+                    "success": "You do the face you wore while you were legally dead. It's flat, grey and flawless, and it matches your file exactly. Accepted.",
+                    "mild_success": "Your blank face is a touch too convincing for someone with your history. The clerk checks you have a pulse, then accepts it.",
+                    "failure": "The camera matches your face to a death certificate. The clerk offers you a mint and his condolences.",
+                }
+            ],
             "description": "Think of beige.",
             "critical_success": "Your blank face is so perfect the machine prints three copies and a certificate. The clerk calls you 'a natural'.",
             "success": "The photo is flat, grey and flawless. You look like you owe someone money. It is accepted.",

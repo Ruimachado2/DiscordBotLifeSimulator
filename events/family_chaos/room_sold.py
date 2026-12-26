@@ -65,6 +65,14 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Sawn in half by a retired magician. He said it was the easy one",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["juggling"]},
+                    "success": "You show Maurice your juggling and he gives you your room back on the spot, as a fellow professional. The doves clap.",
+                    "mild_success": "You juggle. Maurice makes one ball vanish and you are still looking for it.",
+                    "failure": "You juggle the doves, which is not what Maurice meant. He shuts you in the vanishing cabinet to think about it.",
+                }
+            ],
         },
     ],
 }

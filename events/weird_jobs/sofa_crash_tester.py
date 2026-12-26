@@ -24,6 +24,13 @@ EVENT = {
             "checks": {"health": 1},
             "difficulty": "easy",
             "effects": {"money": "+S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"injuries": {"min": 1}},
+                    "success": "You have been hurt enough to know how to fall. You land round the sore bits, and the sofa passes.",
+                    "failure": "You flop straight onto the bad bit. Clive fishes you out with a broom and asks if it was like that before.",
+                }
+            ],
         },
         {
             "label": "Write the comfort report",

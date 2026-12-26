@@ -18,6 +18,15 @@ EVENT = {
             "mild_failure": "It is one letter short. The club sighs.",
             "failure": "You say a word that is not even a word. A retired doctor gives you a look.",
             "critical_failure": "You say a rude word by mistake. The librarian shushes you for ten minutes.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "You murmur something about your degree and say a word that fits. The club cheers and a small prize is ordered.",
+                    "mild_failure": "'I have a degree,' you say, and then a word that nearly fits. The headmaster writes it in pencil.",
+                    "failure": "You explain, as a graduate, why your word is correct. It is not a word. A retired doctor gives you a look.",
+                    "critical_success": "The word, its Latin root and a footnote. The retired headmaster asks to see your certificate, then asks you to take over the club.",
+                },
+            ],
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -31,6 +40,14 @@ EVENT = {
             "mild_failure": "The tea urn is broken. You drink warm squash.",
             "failure": "You come back to find the headmaster has filled in the wrong word in pen.",
             "critical_failure": "The headmaster has filled in the whole puzzle with nonsense. He is very proud.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["bucket_summit"]},
+                    "success": "Over tea you tell them about the view from the top of the big hill. Spirits are lifted, and one clue falls.",
+                    "critical_success": "Halfway through your hill story the headmaster leaps up: the answer was 'an echo'. He hugs you.",
+                    "failure": "You tell the hill story again. You come back to find the headmaster has filled in the wrong word in pen to escape it.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-S", "social": "+XS"},
         },
@@ -56,6 +73,13 @@ EVENT = {
             "mild_failure": "You dream about crosswords all night and wake up exhausted.",
             "failure": "You sleep badly and wake up with a clue in your head that is wrong.",
             "critical_failure": "You wake up with the wrong answer and tell the whole club. It is very wrong.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "twilight_grandchild_gadget"}]},
+                    "success": "At breakfast the grandchildren's smart speaker says the answer, unprompted. You take full credit at the library.",
+                    "failure": "The smart speaker didn't quite catch the clue, and tells you about sheep all night.",
+                }
+            ],
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
             "failure_effects": {"stress": "+S"},

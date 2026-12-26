@@ -52,6 +52,13 @@ EVENT = {
         },
         {
             "label": "Start selling stickers",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_pun_review_bakery"}]},
+                    "success": "The baker stocks your stickers by the till, out of respect for a worthy pun opponent. Your side hustle is born.",
+                    "failure": "The printer misses an apostrophe. The baker replies with a pun about it, and Nigel is delighted.",
+                }
+            ],
             "description": "Fix apostrophes, for a small fee.",
             "critical_success": "Your sticker 'Apostrophe Rescue Kit' becomes a surprise hit. Shops order them by the hundred.",
             "success": "A few shops buy a pack of your stickers and your side hustle is born.",

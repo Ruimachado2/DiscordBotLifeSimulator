@@ -11,6 +11,13 @@ EVENT = {
     "options": [
         {
             "label": "Offer it to someone else",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["goose_lodger"]},
+                    "success": "You offer it round. Nobody takes it, so it goes home in a napkin for your lodger, who has been waiting up.",
+                    "failure": "Three people say 'if you're sure' and you admit it's promised to a goose. That takes some explaining.",
+                }
+            ],
             "description": "Politeness is a power move.",
             "critical_success": "Everybody insists you take it. You do, with grace, and the table applauds your humility.",
             "success": "Your generosity sets off a chain of politeness so long that you all go home hungry, glowing with virtue.",
@@ -23,6 +30,21 @@ EVENT = {
         },
         {
             "label": "Rock, paper, scissors",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "friend_last_slice",
+                                "option": "rock_paper_scissors",
+                                "outcome": "failure",
+                            }
+                        ]
+                    },
+                    "success": "You remember exactly who always throws scissors. You win, and the slice is delicious.",
+                    "failure": "Scissors again, six rounds, the same as last time. The same person storms off with the box.",
+                }
+            ],
             "description": "Settle it like grown-ups.",
             "critical_success": "You win seven rounds in a row and the others demand a recount. It's the best game of rock, paper, scissors in history.",
             "success": "You win it fair and square. The slice is delicious, and warm with victory.",
@@ -58,6 +80,20 @@ EVENT = {
             "checks": {"stress": -1},
             "failure_effects": {"social": "-M"},
             "effects": {"happiness": "+L", "social": "-S"},
+        },
+        {
+            "label": "Bake a fresh one from scratch",
+            "description": "A master baker does not fight over crusts.",
+            "conditions": {"experiences": ["master_baker"]},
+            "critical_success": "Twenty minutes later there is a whole pizza, better than the bought one. Your friends openly weep.",
+            "success": "Fresh pizza for all. The cold slice is retired with honours.",
+            "mild_success": "The dough needs longer, but it's eaten with enthusiasm.",
+            "mild_failure": "By the time it's proved, everyone has gone home.",
+            "failure": "You use icing sugar for flour. It is certainly a pizza.",
+            "critical_failure": "The oven catches. The cold slice is the only thing saved.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

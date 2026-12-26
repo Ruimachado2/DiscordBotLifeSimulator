@@ -21,6 +21,23 @@ EVENT = {
             "mild_failure": "You sit in the waiting room next to a cat. It's a long, tense hour for everyone.",
             "failure": "The vet takes your temperature in the traditional way. You will never speak of it.",
             "critical_failure": "You leave in a cone of shame. You have to wear it for a week, including at work.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "wolf_cure", "option": "ask_your_vet", "outcome": "loss"}
+                        ]
+                    },
+                    "success": "It's the same vet who tried to cure you. 'Still with us, then?' Your coat is glossy and your fleas are gone.",
+                    "failure": "It's the same vet who tried to cure you. She takes your temperature in the traditional way, again, to be sure.",
+                },
+                {
+                    "conditions": {"flags": ["was_vampire"]},
+                    "success": "The vet's notes go back to your vampire days. 'Teeth much improved,' she says. Glossy coat, no fleas.",
+                    "mild_failure": "The vet looks for your fangs, finds a great many more, and charges by the tooth.",
+                    "failure": "The vet takes your temperature in the traditional way. You've been undead and this is still worse.",
+                },
+            ],
             "checks": {"health": 1},
             "effects": {"money": "-XS", "health": "+M", "stress": "+S"},
             "failure_effects": {"happiness": "-M", "social": "-S"},

@@ -23,6 +23,19 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "not_happened": [
+                            {"event": "rebel_school_photo_day", "option": "hide_in_the_toilets"}
+                        ],
+                        "happened": [{"event": "rebel_school_photo_day"}],
+                    },
+                    "success": "Slide ninety is School Photo Day, goose's lighting and all. You take a bow. The room is yours.",
+                    "mild_success": "It goes well until Dad reaches School Photo Day and asks everyone to take a moment.",
+                    "failure": "Then comes School Photo Day, two metres wide on the living room wall, and your jokes die.",
+                }
+            ],
         },
         {
             "label": "Unplug the projector",

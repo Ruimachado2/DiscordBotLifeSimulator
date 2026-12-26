@@ -35,6 +35,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "-XS", "stress": "-S"},
             "failure_effects": {"stress": "+M", "money": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "lintwold_button_market",
+                                "option": "pinch_a_shiny_button",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'We heard about the button,' says the biggest, with real respect. 'A fellow professional!' They tip their hats and let you go.",
+                    "failure": "'You're the button pincher,' they say. They take your fluff, your coins and your dignity, to be fair to the market.",
+                }
+            ],
         },
         {
             "label": "Run for it",

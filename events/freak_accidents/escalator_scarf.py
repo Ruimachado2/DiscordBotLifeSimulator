@@ -51,6 +51,13 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "freak_stuck_zip_coat"}]},
+                    "success": "After the great zip incident, you are calm with clothing. You unwind, let the escalator have it and walk off.",
+                    "failure": "First the zip, now this. Your winter clothes are plainly against you. You end up tied to the handrail.",
+                },
+            ],
         },
         {
             "label": "Shout for help",

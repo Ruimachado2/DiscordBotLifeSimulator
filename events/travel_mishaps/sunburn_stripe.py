@@ -21,6 +21,14 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "critical_success": "{friend} draws matching circles on their own face in solidarity. By the photo, the whole group has them.",
+                    "success": "{friend} calls you 'the owl' with real affection. You wear it with pride.",
+                    "failure": "{friend} takes a close-up. It will be on every birthday card you ever get.",
+                }
+            ],
         },
         {
             "label": "Cover up with make-up",

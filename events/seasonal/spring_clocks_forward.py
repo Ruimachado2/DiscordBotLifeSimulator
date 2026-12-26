@@ -24,6 +24,13 @@ EVENT = {
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "invent_ten_minute_time_machine"}]},
+                    "success": "You've dealt with worse than one hour. After a fridge full of yous, this is restful.",
+                    "failure": "You try explaining the lost hour the way you'd explain a time machine. By lunchtime you've confused even yourself.",
+                }
+            ],
         },
         {
             "label": "Ignore it and stay on old time",

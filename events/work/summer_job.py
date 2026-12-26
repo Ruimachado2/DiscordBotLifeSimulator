@@ -48,6 +48,14 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+L", "intelligence": "+S", "stress": "+M"},
             "failure_effects": {"money": "-M", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "school_tuck_shop_bank"}]},
+                    "success": "Everything you learned at the Playground Bank applies. Your little business booms, without a single pastille.",
+                    "mild_success": "It does well, though your first customer tries to pay in sherbet.",
+                    "failure": "You trust a rumour and buy too much stock, just like the sherbet days.",
+                }
+            ],
         },
         {
             "label": "Enjoy your summer",
@@ -60,6 +68,23 @@ EVENT = {
             "critical_failure": "You spend the whole summer on the sofa watching other people's holiday photos online. Then the sofa breaks.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "money": "-XS"},
+        },
+        {
+            "label": "Busk as Grievous Toast",
+            "description": "The band needs money. So do you.",
+            "critical_success": "A passing festival organiser books you on the spot. The hat fills twice.",
+            "success": "A good summer on the high street. People pay, some to listen and some to stop.",
+            "mild_success": "You make enough for new strings and a bag of chips.",
+            "mild_failure": "Somebody drops a button in the hat and takes change.",
+            "failure": "The bassist takes the hat home and is never clear about what was in it.",
+            "critical_failure": "The council measures you as a minor earthquake and confiscates the amplifier.",
+            "conditions": {
+                "not_happened": [{"event": "rebel_garage_band", "option": "cancel_the_gig"}],
+                "happened": [{"event": "rebel_garage_band"}],
+            },
+            "checks": {"social": 1},
+            "effects": {"money": "+M", "happiness": "+M"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

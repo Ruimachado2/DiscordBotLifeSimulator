@@ -35,6 +35,18 @@ EVENT = {
             "critical_failure": "The new name is seen by the landlord, who is also in the chat. You get a very long email.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": [
+                            "travelled",
+                        ],
+                    },
+                    "success": "You name it after a bus station you once slept in. It comes with a story, and the flat makes you tell it twice.",
+                    "mild_success": "You name it after somewhere you went travelling. Nobody can pronounce it, but they try.",
+                    "failure": "You name it a word you picked up abroad. A flatmate looks it up. The chat goes quiet.",
+                },
+            ],
         },
         {
             "label": "Mute the chat for a week",

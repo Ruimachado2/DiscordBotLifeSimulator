@@ -13,6 +13,13 @@ EVENT = {
     "options": [
         {
             "label": "Argue the rules back",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "Three years of footnotes were good for something. You cite page forty-one back at them. A nod of respect.",
+                    "failure": "You begin 'at university we were taught'. You lose the argument, the game and the sheep.",
+                }
+            ],
             "description": "Two can read a rulebook.",
             "critical_success": "You find a footnote that overrules them. They shake your hand, and the group applauds the best debate ever held over a cardboard sheep.",
             "success": "You win the point with a clever reading. They give you a nod of respect and the game moves on.",
@@ -37,6 +44,13 @@ EVENT = {
         },
         {
             "label": "Let them win",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_board_game"}]},
+                    "success": "After the great family board game, this is nothing. You let them win and they are so pleased they stop correcting people.",
+                    "failure": "You've seen what games night can do to a family, so you throw it far too hard. They ask if you are all right.",
+                }
+            ],
             "description": "It's the quickest route to a snack.",
             "critical_success": "They win with great dignity and give a small speech. Everyone is so relieved that the night ends in cake.",
             "success": "They win, and they are so pleased that they stop correcting people. Peace has been bought for the price of a turnip.",

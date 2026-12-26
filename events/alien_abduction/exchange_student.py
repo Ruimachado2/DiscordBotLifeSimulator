@@ -39,6 +39,13 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+L", "academics": "+M"},
             "failure_effects": {"academics": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "time_teenage_grandad"}]},
+                    "success": "You teach Glorp long division and Glorp teaches you a much faster method. It beats anything you picked up from your teenage grandad.",
+                    "failure": "Glorp eats both sets of homework. The teacher, who still remembers the boy in flares, asks what it is about your family.",
+                }
+            ],
         },
         {
             "label": "Ask where they're really from",

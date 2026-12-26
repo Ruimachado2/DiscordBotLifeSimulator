@@ -35,6 +35,17 @@ EVENT = {
         },
         {
             "label": "Wait it out with the bread",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "friend_nearly_there", "option": "wait_it_out_with_the_bread"}
+                        ]
+                    },
+                    "success": "You know this friend. You brought a book this time, and have a perfectly peaceful hour and a half.",
+                    "failure": "The same waiter asks if you are all right. He remembers you from last time.",
+                }
+            ],
             "description": "They will come.",
             "critical_success": "You make the waiter your friend, you win a free pudding and your friend arrives to find you both laughing like old pals.",
             "success": "You read a book in the corner and have a perfectly peaceful time. When they arrive, you barely notice.",
@@ -56,6 +67,21 @@ EVENT = {
             "critical_failure": "You walk the wrong way, get lost and end up three towns over. Your friend finds you at a petrol station.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "stress": "+S"},
+        },
+        {
+            "label": "Drive round and collect them",
+            "description": "No more 'nearly there'.",
+            "conditions": {"experiences": ["driving"]},
+            "critical_success": "You find them, deliver them and get back before the starters warm. Dinner is on them, for ever.",
+            "success": "Ten real minutes later you're both at the table. A miracle.",
+            "mild_success": "You get them there, in slippers.",
+            "mild_failure": "They're not at home. They're at the restaurant. You are not.",
+            "failure": "You pass each other on the ring road, twice.",
+            "critical_failure": "You get a parking ticket outside their house while they finish their hair.",
+            "checks": {"stress": -1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

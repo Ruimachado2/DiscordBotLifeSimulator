@@ -38,6 +38,13 @@ EVENT = {
         },
         {
             "label": "Out-shout Florian",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_ten_second_recipe"}]},
+                    "success": "'BEANS ON A CRUMPET,' he screams, recognising you. You out-shout him on the spot and he thanks you for curing him.",
+                    "failure": "'THE CRUMPET PERSON,' he bellows, and finds another octave. You both lose your voices.",
+                }
+            ],
             "description": "Fight fire with louder fire.",
             "critical_success": "Your shout cures Florian, shatters every wine glass on set and gets you your own show: 'Calm Pan Panic'.",
             "success": "You shout so loudly that Florian is stunned into a calm, polite man. He thanks you for curing him. Ratings triple.",
@@ -59,6 +66,19 @@ EVENT = {
             "critical_failure": "You lock yourself in a store cupboard by mistake. A sack of flour falls on you, and you spend the live finale as a ghost.",
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "health": "+S"},
+        },
+        {
+            "label": "Bake the judges a loaf",
+            "description": "Ignore the lobster. Make bread.",
+            "critical_success": "The loaf is so good the judges fall silent and Florian Scorch takes off his own hat to you. There's a fee, a feature and a standing ovation.",
+            "success": "A perfect crust, a soft middle. The judges have seconds and Florian calls you 'a professional, finally'.",
+            "mild_success": "It's a good loaf, a bit rushed. They eat it anyway.",
+            "mild_failure": "No time to prove it. You serve something like a warm doorstop.",
+            "failure": "Florian opens the oven door to shout at it and it collapses.",
+            "critical_failure": "The blowtorch gets to it first. The loaf, the apron and the set all go up.",
+            "conditions": {"experiences": ["master_baker"]},
+            "effects": {"money": "+M", "happiness": "+L"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

@@ -22,6 +22,13 @@ EVENT = {
             "critical_failure": "The lamp flickers. The tutor takes off their glasses and says 'now look what you've done'.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "college_ghost_lecturer"}]},
+                    "success": "The tutor lowers their voice and says Professor Ashworth-Pye liked it left on. You nod. You've met. That explains plenty.",
+                    "failure": "You mention the dead professor. The tutor goes white and asks you to leave 'so the lamp can concentrate'.",
+                },
+            ],
         },
         {
             "label": "Write an essay about it",

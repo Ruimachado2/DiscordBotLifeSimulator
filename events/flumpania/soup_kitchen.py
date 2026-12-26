@@ -26,6 +26,13 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "critical_failure_effects": {"health": "-M"},
             "sets": {"income": 6, "flags": ["job_abroad"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["speaks_flumpanian"]},
+                    "success": "You answer the whole interview in fluent Flumpanian, which is to say 'soup', beautifully. You're hired, and paid in coins shaped like turnips.",
+                    "failure": "Your eyebrow gives you away: you prefer bread. Silence falls.",
+                }
+            ],
         },
         {
             "label": "Busk in the square instead",
@@ -43,6 +50,13 @@ EVENT = {
             "critical_failure_effects": {"money": "-S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["flumpanian_citizen"]},
+                    "success": "Citizens get the bowl with the handle. You sit on a sunny bench beside a goat and feel you belong.",
+                    "failure": "You burn your tongue so badly you can only say two of the three words, which for a citizen is a serious matter.",
+                }
+            ],
             "label": "Just have a bowl of soup",
             "description": "You came for the soup. You'll leave with the soup.",
             "critical_success": "It's the best soup you've ever had. The cook tells you the secret ingredient. It's more soup. You feel deeply at peace.",

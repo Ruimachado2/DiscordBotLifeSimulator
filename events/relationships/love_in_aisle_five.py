@@ -22,6 +22,13 @@ EVENT = {
             "mild_failure": "You tear it unevenly, apologise twice, and they leave politely with the crumbs and no phone number. Still, a nice croissant.",
             "failure": "You tear it unevenly. They get the big half and a small, permanent grudge forms. You never see them again.",
             "critical_failure": "You squeeze too hard and the croissant explodes over both of you. A shop assistant arrives with a mop and a look. You never see them again.",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"ex": "met"}},
+                    "success": "You split the croissant on a bench and talk for three hours without once thinking about {ex}. You have a date on Friday.",
+                    "failure": "You tear it unevenly. As they leave, you spot {ex} at the till, watching the whole thing with enormous interest.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "sets": {"partner": "dating", "flags": ["mood_in_love"]},
@@ -63,6 +70,13 @@ EVENT = {
             "mild_failure": "They thank you and leave. The muffin you buy instead is fine. Just fine.",
             "failure": "They eat it while making eye contact. You buy a sad muffin instead.",
             "critical_failure": "They take the croissant and, on reflection, your trolley. You go home with nothing but a cucumber that wasn't yours.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "success": "'You can have it,' you say. 'I bake better ones.' They want proof. You don't swap numbers, but you do swap an address for Saturday, and then you lose it.",
+                    "failure": "They eat it while you explain, as a master baker, everything that's wrong with it. They leave halfway through lamination.",
+                }
+            ],
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+XS"},

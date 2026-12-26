@@ -26,6 +26,22 @@ EVENT = {
             "effects": {"happiness": "+L", "intelligence": "+S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Fell into the vat on a school trip to the cheese factory",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_mystery_meat",
+                                "option": "eat_it_anyway",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Having survived the Tuesday pie, you fear no vat. An incredible view of the curds. You understand Clive now.",
+                    "mild_success": "You lean out, your stomach remembers the pie, and you lean back again, having seen enough.",
+                    "failure": "The pie in you shifts to the left. You follow it into the warm whey. The coach home is very quiet.",
+                }
+            ],
         },
         {
             "label": "Ask Clive lots of questions",

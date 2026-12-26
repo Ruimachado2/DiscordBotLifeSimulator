@@ -12,6 +12,19 @@ EVENT = {
     "options": [
         {
             "label": "Join the party",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "demon_bargain",
+                            }
+                        ],
+                    },
+                    "success": "Half the guests have read your contract and want your autograph. You dance till dawn.",
+                    "failure": "The demons eat everything, including the fridge, and leave a contract where it was.",
+                },
+            ],
             "description": "If you can't beat them...",
             "critical_success": "Best party of your life. You win the limbo, the demons carry you round the garden, and they tidy up before they leave.",
             "success": "You dance with demons until dawn. It's surprisingly wholesome.",

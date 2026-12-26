@@ -28,6 +28,15 @@ EVENT = {
         },
         {
             "label": "Apologise to Grizelda with an offering",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["goddess_favourite"],
+                    },
+                    "success": "'I suppose you ARE my favourite,' says the voice, with a long sigh. The spiders pack up and leave in a neat line.",
+                    "failure": "'Favourites should know better,' she says. The spiders eat the chocolates.",
+                },
+            ],
             "description": "Leave a box of chocolates on the windowsill and say sorry, loudly.",
             "critical_success": "The chocolates vanish, the spiders vanish, and a note appears: 'apology accepted. Mostly.'",
             "success": "The spiders pack up and leave in a neat line. She's still cross, but less.",

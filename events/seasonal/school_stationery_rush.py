@@ -38,6 +38,13 @@ EVENT = {
             "critical_failure": "You write every plan in the planner, then realise it's last year's. You have been carefully organising a year that already happened.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "stress": "-M", "intelligence": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "You haven't felt this organised since finals. You fill in the whole term and feel very grown up.",
+                    "failure": "You lose it on the bus, exactly as you lost your dissertation notes. Some things a degree can't fix.",
+                }
+            ],
         },
         {
             "label": "Reuse last year's chewed pen",

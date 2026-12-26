@@ -13,6 +13,13 @@ EVENT = {
     "options": [
         {
             "label": "Take a bow in the comments",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mood_viral"]},
+                    "success": "You're already everywhere this week, and you take the bow like a seasoned performer. They adore you.",
+                    "failure": "Twice famous in one week is apparently too much. Your thank-you has a typo and they clap even harder.",
+                }
+            ],
             "description": "Gracious, with a smiley face.",
             "critical_success": "Your reply goes viral on its own and you become the patron saint of bad parkers. A driving school sends you a thank-you hamper.",
             "success": "You thank everyone warmly and they love it. You feel truly appreciated.",

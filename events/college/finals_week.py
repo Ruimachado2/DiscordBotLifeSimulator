@@ -50,6 +50,14 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"intelligence": "+M", "academics": "+S", "social": "+S"},
             "failure_effects": {"academics": "-M", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} turns up with flashcards and snacks and explains the hard bit until it clicks.",
+                    "failure": "It's mostly you and {friend}, talking about anything else until the exam.",
+                    "mild_success": "{friend} gets you through the parts you'd both heard of.",
+                },
+            ],
         },
         {
             "label": "Drop the hardest class",
@@ -62,6 +70,35 @@ EVENT = {
             "critical_failure": "You drop the wrong class by mistake. The hardest one is still on, and you've lost the fees for your easiest.",
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "intelligence": "-XS", "academics": "-S", "money": "-XS"},
+        },
+        {
+            "label": "Ask Professor Ashworth-Pye for the old papers",
+            "description": "He set every one since 1868.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "college_ghost_lecturer",
+                        "option": "go_to_his_midnight_office_hours",
+                        "outcome": "win",
+                    }
+                ],
+                "not_happened": [
+                    {
+                        "event": "college_ghost_lecturer",
+                        "option": "help_him_move_on",
+                        "outcome": "win",
+                    }
+                ],
+            },
+            "critical_success": "He hands over a century of papers and then, warmly, the answers to this year's. You're a legend. He is delighted to have company.",
+            "success": "He riffles through a chilly drawer. The questions haven't changed much since Victoria, and you sail through.",
+            "mild_success": "Some of the papers are about steam. The rest help.",
+            "mild_failure": "He talks about 1891 until dawn.",
+            "failure": "You revise from the 1874 paper. Science has moved on.",
+            "critical_failure": "The papers turn to mist in the exam hall, along with your notes.",
+            "checks": {"intelligence": 1},
+            "effects": {"academics": "+M", "stress": "-S"},
+            "failure_effects": {"academics": "-S", "stress": "+M"},
         },
     ],
 }

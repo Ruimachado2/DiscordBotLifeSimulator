@@ -53,6 +53,21 @@ EVENT = {
         },
         {
             "label": "Knock and talk it over",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_sugar_ledger",
+                                "option": "invite_her_in_for_tea",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You mention the sugar, and how well that ended over tea. The kettle goes on and the line is rubbed out together.",
+                    "failure": "They've heard you're a soft touch from number nine, and arrive with a ledger of parking.",
+                }
+            ],
             "description": "Just a chat. About a line.",
             "critical_success": "You have a lovely chat, share tea and agree a new rota. Your driveway is shared with a friend.",
             "success": "You agree who parks where. The chalk line is rubbed out together.",
@@ -62,6 +77,20 @@ EVENT = {
             "critical_failure": "They produce a laminated plan of the driveway. It has a key. You are not on it.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Let the street decide",
+            "description": "You've friends on the Close. Use them.",
+            "conditions": {"rep": {"neighbours": {"min": 3}}},
+            "critical_success": "The whole Close turns out, paces it and rules in your favour. Someone paints your name on your side.",
+            "success": "A show of hands settles it. You get your hand's width back.",
+            "mild_success": "The street rules for the middle, and brings biscuits.",
+            "mild_failure": "Half the street remembers their own grievances and it becomes a long evening.",
+            "failure": "The vote goes to the neighbour, who has been baking.",
+            "critical_failure": "By nightfall every drive on the Close has a chalk line, and they blame you.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
         },
     ],

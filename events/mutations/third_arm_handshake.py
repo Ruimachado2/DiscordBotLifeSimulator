@@ -62,6 +62,13 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S", "happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "mutation_support_group"}]},
+                    "success": "You open with the man with antlers from Mutants Anonymous. Everyone relaxes, and the arm stops being the only thing they look at.",
+                    "failure": "It turns out antler stories only work at Mutants Anonymous, where they have antlers.",
+                }
+            ],
         },
     ],
 }

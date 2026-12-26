@@ -29,6 +29,20 @@ EVENT = {
         },
         {
             "label": "Talk to the bins",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_bin_tribunal",
+                            },
+                        ],
+                    },
+                    "mild_success": "The bins have heard about your tribunal. They shuffle back, but they're watching your timing.",
+                    "success": "The bins know you've stood trial for them. They close their lids out of respect and roll home.",
+                    "failure": "The bins have read the tribunal minutes. They call a meeting with all the bins on the street and vote against you.",
+                },
+            ],
             "description": "Apologise. Make them feel heard.",
             "critical_success": "The bins forgive you. From now on, they wheel themselves out every Tuesday. You never miss bin day again.",
             "success": "The bins accept your apology and go back to the side of the house, lids closed respectfully.",
@@ -41,6 +55,13 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "success": "You drive the lot to the tip and reverse up to the big skips first go. Oddly satisfying.",
+                    "failure": "You reverse up to the skip a bit firmly and a bag splits in the boot. You can never sell that car now.",
+                }
+            ],
             "label": "Take it to the tip yourself",
             "description": "Load the car. Hold your nose.",
             "critical_success": "The tip is wonderful. You find a free armchair, a perfectly good lamp and a new sense of purpose.",

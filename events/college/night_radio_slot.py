@@ -22,6 +22,19 @@ EVENT = {
             "critical_failure": "You play the wrong track, a full forty minutes of ringtone, and no one tells you.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "rebel_garage_band"}],
+                        "not_happened": [
+                            {"event": "rebel_garage_band", "option": "cancel_the_gig"}
+                        ],
+                    },
+                    "success": "Dennis asks for Grievous Toast. You still have the tape. Three more people ring in to ask what on earth it is.",
+                    "mild_success": "Somebody requests your old band. You play thirty seconds, which is the good bit.",
+                    "failure": "The only request is for you never to play Grievous Toast again. It is from your own flat.",
+                }
+            ],
         },
         {
             "label": "Read your own poetry",
@@ -34,6 +47,18 @@ EVENT = {
             "critical_failure": "The 'private' poem is about your lecturer. Somebody at the station knows him.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "mood_heartbroken",
+                        ],
+                    },
+                    "success": "Every word is about a certain person, and at 3 a.m. that's exactly what's wanted. Dennis the night porter sends a tissue emoji.",
+                    "mild_success": "Heartbreak poetry. Dennis asks if you're all right.",
+                    "failure": "You read the same name eleven times before a producer mutes you.",
+                },
+            ],
         },
         {
             "label": "Fill the slot with silence",

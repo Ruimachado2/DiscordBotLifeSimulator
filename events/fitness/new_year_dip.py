@@ -25,6 +25,22 @@ EVENT = {
             "effects": {"fitness": "+M", "health": "+S", "happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Froze solid mid-smug at the dawn sea swim",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_tug_of_war_tide",
+                                "option": "negotiate_with_the_sea",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The sea knows you since the tug of war, and keeps the worst of the waves off. You swim to the buoy and back, glowing.",
+                    "mild_success": "The sea is polite to you, though no warmer. You make the buoy.",
+                    "failure": "The sea has not forgiven you for talking it out of its rope. You float like a cork and the coastguard is called.",
+                }
+            ],
         },
         {
             "label": "Dip in up to your knees",

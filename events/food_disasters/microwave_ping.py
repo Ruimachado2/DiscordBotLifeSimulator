@@ -13,6 +13,13 @@ EVENT = {
     "options": [
         {
             "label": "Stir it and go again",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "food_burnt_popcorn"}]},
+                    "success": "Since the popcorn you stand guard over every second. Four careful rounds later, dinner is perfect.",
+                    "failure": "You watch it like a hawk, the popcorn still on your mind, and stir so nervously that the sauce lands on your top.",
+                }
+            ],
             "description": "Thirty seconds at a time. Patiently.",
             "critical_success": "The leftovers come out hot all the way through. It tastes better than yesterday. You feel unbeatable.",
             "success": "Four careful rounds later, dinner is perfectly warm.",

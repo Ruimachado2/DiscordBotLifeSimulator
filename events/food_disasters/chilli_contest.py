@@ -20,6 +20,22 @@ EVENT = {
             "mild_failure": "You make it to wing seven before your ears start steaming. You spend the rest of the night lying on the pub floor with an ice pack on your soul.",
             "failure": "After wing three you briefly leave your body and meet a talking chilli pepper who calls you weak. You wake up in the beer garden wrapped in a tablecloth.",
             "critical_failure": "One bite and you see the talking chilli, your ancestors and a short documentary about your mistakes. You wake up in A&E clutching a pint of milk.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "dare_ghost_pepper_challenge",
+                                "option": "eat_it_in_one_go",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After the pepper under the glass dome, these are crisps. You finish all twelve and your photo goes up by the fire extinguisher.",
+                    "critical_success": "The last champion sees through time and sees you eating that market pepper. She bows and hands over the belt.",
+                    "failure": "You thought the market pepper had trained you. After wing three you meet it again, as a talking chilli.",
+                },
+            ],
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L", "health": "-S"},

@@ -29,6 +29,13 @@ EVENT = {
         },
         {
             "label": "Let it guard the house",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"rival": "met"}},
+                    "success": "You come home to a hoovered carpet and {rival} on the path, very pale, saying something small and china chased them off.",
+                    "failure": "{clown} scares off the burglars, and {rival}, who has now told the whole street you keep a haunted doll.",
+                }
+            ],
             "description": "Nobody burgles a house with a clown in the window.",
             "critical_success": "Two burglars try your back door, see {clown} in the window and hand themselves in at the police station, sobbing. The street throws you a little party.",
             "success": "You come home to a spotless house and a hoovered carpet. {clown} is back on the mantelpiece, pretending it didn't do anything.",
@@ -43,6 +50,21 @@ EVENT = {
         },
         {
             "label": "Ask it for the lottery numbers",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_clown_birthday",
+                                "option": "throw_it_a_proper_party",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'For the party,' says {clown}, and gives you three numbers. Three is enough for a small win.",
+                    "failure": "{clown} gives you the age it turned, six times. It's still thinking about that party.",
+                }
+            ],
             "description": "It's cursed. It must know things.",
             "critical_success": "{clown} whispers six numbers. Four of them come up. You win a tidy sum, and {clown} gets a brand-new hat with the change.",
             "success": "{clown} gives you three numbers and a shrug. Three numbers is enough for a small win. You both celebrate with a cream tea.",
@@ -68,6 +90,22 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "failure_sets": {"cast": {"clown": "-1"}},
+        },
+        {
+            "label": "Teach it to juggle",
+            "description": "You've got the skill. It's got the thumbs. Just.",
+            "critical_success": "{clown} takes to it at once and juggles three sugar lumps on a cotton reel. It says nobody has taught it anything since 1840, and tidies the whole house out of gratitude.",
+            "success": "{clown} masters two sugar lumps and is so pleased that it polishes all your shoes.",
+            "mild_success": "{clown} can juggle one sugar lump, which is throwing. It's very proud.",
+            "mild_failure": "A sugar lump lands in the kettle.",
+            "failure": "{clown} chips a thumb and looks at you for a long time.",
+            "critical_failure": "{clown} moves on to the knives without asking.",
+            "conditions": {"experiences": ["juggling"]},
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"cast": {"clown": "+2"}},
             "failure_sets": {"cast": {"clown": "-1"}},
         },
     ],

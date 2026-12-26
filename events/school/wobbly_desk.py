@@ -33,6 +33,14 @@ EVENT = {
             "critical_failure": "The drumming shakes the board off its hook. Everyone is sent to the corridor.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "school_recorder_concert"}]},
+                    "success": "Desk percussion, far better than anything sixty damp recorders managed. The class plays it in a round.",
+                    "mild_success": "Somebody adds a recorder. The rhythm survives, barely.",
+                    "failure": "The music teacher hears it from next door and books you all a second concert.",
+                }
+            ],
         },
         {
             "label": "Swap desks with someone",

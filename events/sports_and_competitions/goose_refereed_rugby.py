@@ -65,5 +65,27 @@ EVENT = {
             "critical_failure": "The urn boils dry and fills the clubhouse with steam. The match is abandoned 'due to fog'.",
             "effects": {"social": "+S", "stress": "-S"},
         },
+        {
+            "label": "Honk at Malcolm, politely",
+            "description": "You've had your picture taken by one.",
+            "critical_success": "Malcolm knows that honk. He awards you the match before it starts and lets you hold the whistle.",
+            "success": "Malcolm honks back warmly. Every decision goes your way all afternoon.",
+            "mild_success": "He accepts the greeting and gives you one free knock-on.",
+            "mild_failure": "Your accent has slipped since school. He books you.",
+            "failure": "He thinks you're being sarcastic and sends you off before kick-off.",
+            "critical_failure": "It's a different, older insult than you meant. The match becomes a goose matter.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+M"},
+            "failure_effects": {"stress": "+M"},
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "rebel_school_photo_day",
+                        "option": "honk_at_the_photographer",
+                        "outcome": "win",
+                    }
+                ]
+            },
+        },
     ],
 }

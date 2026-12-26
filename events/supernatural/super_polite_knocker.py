@@ -18,6 +18,13 @@ EVENT = {
             "critical_failure": "You are now apologised to every day for a week. It is exhausting.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_vampire"], "form": ["human"]},
+                    "success": "You know what an invitation means to a certain sort of visitor. It's touched. It leaves quietly, taking your stress.",
+                    "failure": "You of all people should know better than to say that. It apologises in your hallway for an hour.",
+                }
+            ],
         },
         {
             "label": "Knock back",
@@ -30,6 +37,13 @@ EVENT = {
             "critical_failure": "The knocking comes back every ten minutes for the rest of the night. It's sorry, but it won't stop.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+S", "social": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "super_banshee_bin_day"}]},
+                    "success": "Next door's banshee joins in from her side. The knocks and the wail find a friendly rhythm and fade.",
+                    "failure": "Every door knocks, and the banshee wails that some people have to be up for the bins.",
+                }
+            ],
         },
         {
             "label": "Ignore it",

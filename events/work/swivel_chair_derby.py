@@ -23,6 +23,27 @@ EVENT = {
             "critical_failure": "You steer into the lift doors just as they open and arrive in the lobby in front of the managing director, still seated, still pointing.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "item_turbo_scooter",
+                        ],
+                    },
+                    "success": "After the turbo scooter, an office chair is nothing. You take the water cooler corner on two castors and win by a mile.",
+                    "mild_success": "You drive it like your scooter and come a close second.",
+                    "failure": "The chair has no turbo button. You keep pressing where it should be, straight into the fire extinguisher.",
+                },
+                {
+                    "conditions": {
+                        "experiences": [
+                            "juggling",
+                        ],
+                    },
+                    "success": "Years on a unicycle pay off. You steer with one toe, win by a nose and juggle the prize biscuits on the way back.",
+                    "mild_success": "Your unicycle balance keeps you upright, though not in front.",
+                },
+            ],
         },
         {
             "label": "Be the commentator",

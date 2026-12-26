@@ -20,6 +20,14 @@ EVENT = {
             "critical_failure": "Gran's coupon is real, but the shop is not. You are in the wrong shop with a clipboard and a stranger's trolley.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+S", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_alien_loyalty_card"]},
+                    "critical_success": "You lend Gran your abduction loyalty card. The till flashes green, a voice says 'valued customer' and she gets a free trolley for life.",
+                    "success": "You lend Gran the card the aliens gave you. It works. Gran does not ask why. She asks if there's a second one.",
+                    "failure": "Gran tries your abduction card. The till plays a shipping forecast and calls the manager.",
+                }
+            ],
         },
         {
             "label": "Carry the bags and keep quiet",

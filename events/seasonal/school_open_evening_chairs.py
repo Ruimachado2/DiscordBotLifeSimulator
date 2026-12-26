@@ -50,6 +50,13 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "stress": "+XS"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "'Ask your council about the roof,' says someone. You ARE the council. You promise a roof and get applause.",
+                    "failure": "Somebody recognises you and asks about the car park. You answer questions from a tiny chair for an hour.",
+                }
+            ],
         },
         {
             "label": "Quietly leave for biscuits",

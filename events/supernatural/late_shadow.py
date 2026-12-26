@@ -24,6 +24,13 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "super_reflection_strike"}]},
+                    "success": "It slips in, holding a very small sign about fair pay. You put the kettle on. You've been here before.",
+                    "failure": "It doesn't come. Your reflection has been talking to it.",
+                }
+            ],
         },
         {
             "label": "Walk very slowly",
@@ -63,6 +70,28 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"health": "-XS", "happiness": "-S"},
+        },
+        {
+            "label": "Ask your reflection to fetch it",
+            "description": "You stood by it in the strike.",
+            "critical_success": "Your reflection marches in with your shadow by the ear. Both are early from now on, and you feel wonderfully whole.",
+            "success": "One word from your reflection and the shadow's back on time. Solidarity.",
+            "mild_success": "It catches up, sulking.",
+            "mild_failure": "Your reflection says it'll ask around.",
+            "failure": "They go off together for the afternoon.",
+            "critical_failure": "They form a union of two and you're the management.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "super_reflection_strike",
+                        "option": "join_the_strike",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

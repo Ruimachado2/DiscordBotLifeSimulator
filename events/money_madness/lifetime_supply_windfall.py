@@ -86,6 +86,13 @@ EVENT = {
         },
         {
             "label": "Become a spoon musician",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_spoon_war"}]},
+                    "success": "SoupLord plays second spoons. 'The Cutlery Chaos' sells out its first gig and nobody mentions anybody's grip. Much.",
+                    "failure": "SoupLord turns up to the rehearsal, and says you still hold them like a medieval peasant. The entire street signs a petition.",
+                }
+            ],
             "description": "80,000 spoons. One orchestra.",
             "critical_success": (
                 "The Cutlery Chaos headlines a festival. Thirty thousand fans "

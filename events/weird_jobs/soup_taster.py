@@ -29,6 +29,18 @@ EVENT = {
             "critical_failure": "Your notes are mistaken for a confession. Security sits you down.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": [
+                            "master_baker",
+                        ],
+                    },
+                    "success": "A master baker knows what goes with what. Your notes end up on the tin, with a suggested loaf.",
+                    "mild_success": "Your notes are mostly about which bread you'd serve it with.",
+                    "failure": "Your notes say every soup needs your bread. The foreman takes it personally.",
+                },
+            ],
         },
         {
             "label": "Sneak a flask in",

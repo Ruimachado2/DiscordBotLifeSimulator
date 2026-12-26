@@ -21,6 +21,27 @@ EVENT = {
             "mild_failure": "You make the widow laugh so hard she drops her head. You spend the rest of the round finding it under the radiator.",
             "failure": "You ask how she died. That's the one thing you don't ask. She wails until the pub's lights explode.",
             "critical_failure": "You accidentally propose to the widow in 18th-century etiquette. She accepts. You are now haunted by your fiancée.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "friend_haunted_sleepover",
+                                "option": "let_norman_talk",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The widow knows Norman, the accountant from your sleepover, and he's given you a glowing reference. She sets you up with a living descendant of hers. You start dating.",
+                    "mild_failure": "The widow has heard about the séance from Norman. She has 'concerns about your candles'.",
+                    "failure": "She asks after Norman. You can't remember a word he said. She wails until the pub's lights blow.",
+                },
+                {
+                    "conditions": {"happened": [{"event": "friend_haunted_sleepover"}]},
+                    "mild_failure": "The widow has heard about your séance. She has 'concerns about your candles'.",
+                    "failure": "She asks what you did to poor Norman. You guess wrong. She wails until the pub's lights blow.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "sets": {"partner": "dating"},
@@ -63,6 +84,15 @@ EVENT = {
             "mild_failure": "Your bedsheet is a tablecloth. It still has a gravy stain. The ghosts are not fooled and are quite hurt.",
             "failure": "A ghost walks through you and hits your actual body. Everyone screams, including you.",
             "critical_failure": "The ghosts are delighted to meet a new one and try to take you back to the churchyard. It takes a vicar to sort it out.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["declared_dead"]},
+                    "critical_success": "You show them the certificate saying you were officially dead. You're treated as an old hand, voted chair of the night and bought a drink that goes straight through you.",
+                    "success": "You talk about your time being legally dead. It all checks out. Five pleasant chats, and nobody thinks to poke you.",
+                    "mild_success": "Your paperwork gets you in, though one ghost says that's 'not proper dead'.",
+                    "failure": "A ghost asks to see your death certificate. It's been cancelled. A walk-through inspection follows, and everyone screams, including you.",
+                }
+            ],
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
         },

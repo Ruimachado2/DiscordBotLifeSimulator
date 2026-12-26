@@ -26,6 +26,13 @@ EVENT = {
         },
         {
             "label": "Reply to the famous chef",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_florian_apron"]},
+                    "success": "You reply wearing Florian Scorch's own apron. The other chef takes one look and backs down. Your numbers soar.",
+                    "failure": "Florian Scorch himself asks, publicly, what you're doing in his apron making that. You are left with a lot of mocking comments.",
+                }
+            ],
             "description": "With another, even worse recipe.",
             "critical_success": "The chef tries your reply recipe on air and, against all odds, says it is 'actually rather good'. You are now friends.",
             "success": "Your reply is sassy and the internet loves it. Chef-against-you posts keep your numbers high.",

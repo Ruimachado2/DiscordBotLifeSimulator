@@ -36,6 +36,22 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"social": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rebel_fringe_at_midnight",
+                                "option": "cut_it_straight",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "You still have the hat from the Great Fringe Incident. It serves twice. A safe, warm week.",
+                    "mild_success": "Out comes the fringe hat again. People ask what you've done to your hair this time.",
+                    "failure": "It's the fringe hat, and it still doesn't suit you.",
+                }
+            ],
         },
         {
             "label": "Dramatically refuse to be close to anyone",

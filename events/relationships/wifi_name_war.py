@@ -48,6 +48,14 @@ EVENT = {
             "mild_failure": "Your counter-name is rude enough that a neighbour comments on it. {partner} is not impressed by the audience.",
             "failure": "{partner} changes the password to something you can't guess and you can't get online. You sit in the dark with your pride.",
             "critical_failure": "Your rename gets sent to the entire road, and the neighbour in number nine replies. {partner} takes this as a betrayal.",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "The two of you trade names all evening while {neighbour} holds up scores from the window. By midnight you've both got a ten.",
+                    "mild_failure": "{neighbour} joins in from next door with a network called 'We Can All See This'.",
+                    "failure": "{partner} changes the password and gives it to {neighbour} but not to you.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"happiness": "-M", "stress": "+S"},
@@ -61,6 +69,22 @@ EVENT = {
             "mild_failure": "The talk turns into a list of old complaints. The Wi-Fi is renamed 'Further Discussion Required'.",
             "failure": "The talk goes round in circles and ends with {partner} going to bed early. The Wi-Fi is renamed 'Goodnight'.",
             "critical_failure": "The talk goes so badly that {partner} sleeps at their sister's. The Wi-Fi is now called 'Gone Out', with a full stop.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rel_thermostat_war",
+                                "option": "couples_counselling",
+                                "outcome": "win",
+                                "within_days": 20,
+                            }
+                        ]
+                    },
+                    "success": "You use the counsellor's trick and say how the washing up makes you feel. The Wi-Fi goes back to 'Home' before the kettle boils.",
+                    "failure": "You try the counsellor's trick. {partner} has a better one. The Wi-Fi is renamed 'I Feel Unheard'.",
+                }
+            ],
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+M"},

@@ -55,6 +55,21 @@ EVENT = {
         },
         {
             "label": "Write a ransom note back",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "war_hostage",
+                                "option": "mount_a_daring_rescue",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "mild_success": "You mention you've done hostage rescues. The parcel is back, a bit squashed.",
+                    "success": "Number 9 remembers who got the hostage out of that shed. The parcel is back in ten minutes with an apology.",
+                },
+            ],
             "description": "Fight newspaper with newspaper.",
             "critical_success": "Your note is a masterpiece. Number 9 is so impressed that they return the parcel with a fruitcake and an apology.",
             "success": "'RETURN THE PARCEL OR I TELL EVERYONE ABOUT YOUR GNOMES.' The parcel is back in an hour.",

@@ -318,6 +318,24 @@ phone number). A follow-up that is due always comes before any other
 event. If it can't happen yet (wrong age, say), it waits up to a week
 and is then forgotten.
 
+### The past comes back
+
+The game remembers what the character did, for the whole of that life:
+which choice the channel made and how the dice fell. It can turn up
+again in three ways:
+
+- **A later event**, days or even weeks afterwards: the goat you hid in
+  a cupboard, a neighbour you crossed, the next chapter of a story.
+  Winning and failing often lead to different ones.
+- **Different words** on a later result. Someone recognises the
+  character, or an old skill (or old disaster) gets a mention. The
+  numbers are the same.
+- **An extra choice** that is only there because of the past: a
+  language picked up abroad, a licence, a friend made, an item kept.
+
+So it's worth remembering what the character has been up to. A new life
+starts with a clean slate.
+
 Big changes (a mutation, depression, a new form...) can also bring a
 [reaction](#reactions) the next day: someone close to the character
 turns up with something to say about it.

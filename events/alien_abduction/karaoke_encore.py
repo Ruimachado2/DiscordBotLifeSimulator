@@ -18,6 +18,21 @@ EVENT = {
             "critical_failure": "You sing so badly the fleet invades out of spite, but only the pub, and only for an evening.",
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_ferry_karaoke",
+                                "option": "sing_a_power_ballad",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You did it on the night ferry in a gale, you can do it for a mothership. The aliens flash their lights and the pub gives you free drinks for a month.",
+                    "failure": "Your voice goes completely, just when the ferry crowd said it never would. The aliens send down a throat lozenge the size of a melon.",
+                }
+            ],
         },
         {
             "label": "Make the whole pub sing",

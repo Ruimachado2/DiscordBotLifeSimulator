@@ -47,6 +47,13 @@ EVENT = {
             "mild_failure": "You fry someone's phone. They're less polite about it.",
             "failure": "You fry everyone's phones. The neighbours form a committee.",
             "critical_failure": "You touch the electricity substation to 'top up'.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["war_hero"]},
+                    "success": "You charge the whole of Cherry Close, as befits a hero of the war. Znarf fills in a form to thank you.",
+                    "failure": "You fry everyone's phones. The street that once cheered you forms a committee.",
+                },
+            ],
             "checks": {"social": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},

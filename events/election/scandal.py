@@ -30,6 +30,20 @@ EVENT = {
             "failure_sets": {"flags": ["election_scandal"]},
             "followup": {"event": "election_polling_day", "in_days": 1},
             "failure_followup": {"event": "election_polling_day", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_library_fine",
+                            },
+                        ],
+                    },
+                    "success": "You've faced librarians over a book about moss. A few buttons are nothing. You own it, and the town is charmed.",
+                    "mild_success": "You admit it calmly, though you keep glancing at the door for soft shoes.",
+                    "failure": "You start to own it, then mention 1994. Everyone wants to hear about that too.",
+                },
+            ],
         },
         {
             "label": "Deny everything",

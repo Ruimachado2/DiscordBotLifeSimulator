@@ -8,4 +8,4 @@ Flags used by the cards in the mutant spider category. 2 flags.
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
 | `spider_bitten` |  | `spider_bite` |  | `spider_powers` |  |
-| `spider_powers` | Spider powers: Sticks to walls, lifts cars | `spider_powers` |  | `spider_barbecue_flies`, `spider_ceiling_exam`, `spider_costume_nan`, `spider_optician`, `spider_parliament`, `spider_pigeon_protection`, `spider_rooftop_commute`, `spider_hero`, `spider_villain_pitch`, `spider_web_laundry` |  |
+| `spider_powers` | Spider powers: Sticks to walls, lifts cars | `spider_powers` |  | `fitness_lighthouse_stairs`, `food_pancake_ceiling`, `freak_hammock_flip`, `freak_rogue_umbrella`, `spider_barbecue_flies`, `spider_beige_new_colour`, `spider_ceiling_exam`, `spider_costume_nan`, `spider_optician`, `spider_parliament`, `spider_pigeon_protection`, `spider_rooftop_commute`, `spider_hero`, `spider_villain_pitch`, `spider_web_laundry` |  |

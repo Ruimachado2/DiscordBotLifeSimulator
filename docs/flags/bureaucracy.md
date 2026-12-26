@@ -7,5 +7,5 @@ Flags used by the cards in the bureaucracy category. 2 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `clive_friend` |  | `admin_sentient_student_loan` |  | `college_loan_goblin` |  |
-| `office_ghost` | Office ghost: Paid to rattle chains at the Department of Records | `admin_legally_dead` |  |  |  |
+| `clive_friend` |  | `admin_sentient_student_loan` |  | `admin_clive_settles_down`, `college_loan_goblin`, `college_quiz_final` |  |
+| `office_ghost` | Office ghost: Paid to rattle chains at the Department of Records | `admin_legally_dead` |  | `admin_office_of_queues` |  |

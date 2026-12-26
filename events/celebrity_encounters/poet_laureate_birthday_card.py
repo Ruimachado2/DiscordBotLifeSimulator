@@ -23,6 +23,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rebel_storm_poetry"}]},
+                    "success": "The teenager who wrote poems under a private raincloud comes back to you. You offer 'Gary, you're not scary'. She cries with joy and credits you.",
+                    "mild_success": "You reach for your teenage storm poetry and use only the mildest bit. She says it has 'honest bones'.",
+                    "failure": "Your old storm poetry comes pouring out, mostly about the sea and nobody understanding you. She is quiet for a very long minute.",
+                },
+            ],
         },
         {
             "label": "Suggest a plain card",

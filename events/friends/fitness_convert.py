@@ -18,6 +18,15 @@ EVENT = {
             "mild_failure": "You keep stopping to look at things. You see six dogs and a field of sheep.",
             "failure": "You get a stitch in the first hundred metres and spend the race in a state of regret.",
             "critical_failure": "You run the wrong way round the course, win nothing and wave at the real winners as they pass you.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "critical_success": "You've run a 10K. A 5K is a warm-up. You lap your friend, then go back to cheer them in.",
+                    "success": "You've done double this before. You stroll over the line and your friend's watch is deeply confused.",
+                    "mild_success": "The 10K medal didn't mean you'd kept it up. You finish, pinkly.",
+                    "failure": "You tell everyone you've run a 10K, set off much too fast and finish behind a man dressed as a teapot.",
+                }
+            ],
             "checks": {"fitness": 1, "health": 1},
             "failure_effects": {"health": "-S"},
             "effects": {"fitness": "+M", "happiness": "+S"},
@@ -56,6 +65,13 @@ EVENT = {
             "mild_failure": "Your friend is hurt, in a small and watch-measured way, but gets over it.",
             "failure": "Your friend goes quiet and the watch reports a 'rough morning'. You feel responsible.",
             "critical_failure": "Your friend reads your honesty aloud in the group chat, with commentary.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_gym"]},
+                    "success": "You invite them to the gym instead, where Big Winston hugs them until they forget about the 5K.",
+                    "mild_failure": "Your friend points out your gym card. You have no good answer.",
+                }
+            ],
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-M", "social": "+S"},
         },

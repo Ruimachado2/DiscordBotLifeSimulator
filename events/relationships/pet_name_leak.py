@@ -3,7 +3,7 @@
 EVENT = {
     "id": "rel_pet_name_leak",
     "stages": ["young_adult", "adult", "senior"],
-    "conditions": {"partner": ["dating", "married"]},
+    "conditions": {"partner": ["dating", "married"], "income": {"min": 1}},
     "title": "The Pet Name Leak",
     "description": (
         "{partner} calls you 'Snugglebum Pie'. It is a private thing. "

@@ -39,6 +39,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+S", "social": "+S", "stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "You did not sit through all those lectures for nothing. You say 'clause fourteen' and Brad goes the colour of his own brochure.",
+                    "mild_success": "You use a word from your degree. Brad doesn't know it. Neither, quite, do you.",
+                    "failure": "You cite a module you mostly slept through. Brad did the same one and passed.",
+                }
+            ],
         },
         {
             "label": "Rescue Uncle Gordon at the door",
@@ -65,6 +73,20 @@ EVENT = {
             "checks": {"happiness": 1, "health": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"social": "-S", "happiness": "-S"},
+        },
+        {
+            "label": "Set Gran on Brad",
+            "description": "She has a clipboard and a strategy. He only has a pen.",
+            "critical_success": "Gran finds a coupon that obliges Brad to pay everyone in the room. He does. Uncle Gordon gets a refund and Gran gets a hamper.",
+            "success": "Gran audits Brad for an hour. He gives her the buffet, the projector and Gordon's deposit back.",
+            "mild_success": "Gran gets two free pens out of him and calls it a draw.",
+            "mild_failure": "Gran joins a different queue of her own making and forgets Brad.",
+            "failure": "Gran and Brad discover they both love small print and leave you holding the bags.",
+            "critical_failure": "Gran signs, because there was a free tea towel.",
+            "conditions": {"happened": [{"event": "family_gran_loyalty_cards"}]},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
         },
     ],
 }

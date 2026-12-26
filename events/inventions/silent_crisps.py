@@ -52,6 +52,28 @@ EVENT = {
         },
         {
             "label": "Give them to a library",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "wanted_librarians",
+                        ],
+                    },
+                    "mild_success": "The librarians take the crisps and keep looking at your name on their card.",
+                    "success": "You leave the box on the desk and back away. They eat one, in silence, and nod. It's noted in your favour.",
+                    "failure": "A librarian eats one without a sound, then slides your laminated card across the desk without a sound either.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_library_fine",
+                            },
+                        ],
+                    },
+                    "success": "The librarians love them. One of them recognises your name from a very old book about moss, and kindly says nothing. Silently.",
+                },
+            ],
             "description": "A very small gift, but a lovely one.",
             "critical_success": "The librarian cries with joy. A plaque with your name goes up and the library has a ten-year supply.",
             "success": "The librarians love them. Your name is mentioned at the next quiet meeting.",

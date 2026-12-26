@@ -37,6 +37,12 @@ EVENT = {
         {
             "label": "Trip the man with the stopwatch",
             "description": "Purely by accident, you understand.",
+            "text_variants": [
+                {
+                    "conditions": {"children": {"max": 0}},
+                    "failure": "He stays up, you go down, and somebody else's child asks loudly who you even belong to.",
+                }
+            ],
             "critical_success": "He goes down in a graceful roll, you stride on to victory, and the parents agree he had it coming.",
             "success": "He stumbles, you win, and he mutters about 'sportsmanship' for the rest of the afternoon.",
             "mild_success": "He wobbles but stays upright. You still beat him, mostly out of nerves.",
@@ -48,6 +54,39 @@ EVENT = {
         },
         {
             "label": "Stay on the picnic blanket",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "sport_pancake_race", "option": "run_flat_out"}]
+                    },
+                    "success": "You ran with a frying pan. You have done your bit. You eat sponge in peace.",
+                    "mild_success": "Somebody remembers you from the pancake race and tries to get you up. You point at the cake.",
+                    "failure": "Somebody shouts that you did the pancake race, so surely you'll run. A dog finishes your sponge while you argue.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "sport_pancake_race", "option": "jog_and_flip_with_care"}
+                        ]
+                    },
+                    "success": "You ran with a frying pan. You have done your bit. You eat sponge in peace.",
+                    "mild_success": "Somebody remembers you from the pancake race and tries to get you up. You point at the cake.",
+                    "failure": "Somebody shouts that you did the pancake race, so surely you'll run. A dog finishes your sponge while you argue.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_pancake_race",
+                                "option": "bring_your_own_sugar_and_lemon",
+                            }
+                        ]
+                    },
+                    "success": "You ran with a frying pan. You have done your bit. You eat sponge in peace.",
+                    "mild_success": "Somebody remembers you from the pancake race and tries to get you up. You point at the cake.",
+                    "failure": "Somebody shouts that you did the pancake race, so surely you'll run. A dog finishes your sponge while you argue.",
+                },
+            ],
             "description": "Cake first, glory later.",
             "critical_success": "While everyone else runs, you win the cake raffle, the tombola and the bag of marbles. It is a good afternoon.",
             "success": "You eat two slices of Victoria sponge in peace and clap at the right moments.",
@@ -57,6 +96,20 @@ EVENT = {
             "critical_failure": "The picnic blanket is, it turns out, the finishing line. You are trampled by twelve parents at once.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S", "money": "-XS"},
+        },
+        {
+            "label": "Pace it like the 10K",
+            "description": "You've done this distance many times over.",
+            "critical_success": "You glide past the man with the stopwatch so smoothly that he asks you to coach him.",
+            "success": "An easy, well-paced win. The stopwatch man writes something down and underlines it.",
+            "mild_success": "You pace for ten kilometres. The race is sixty metres. You still take third.",
+            "mild_failure": "You're still warming up when it ends.",
+            "failure": "Your calf remembers the 10K and refuses.",
+            "critical_failure": "You run straight on past the line, out of the gates and halfway home.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "fitness": "+S"},
+            "failure_effects": {"happiness": "-S"},
+            "conditions": {"experiences": ["ran_a_10k"]},
         },
     ],
 }

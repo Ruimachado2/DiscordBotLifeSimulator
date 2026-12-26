@@ -50,6 +50,21 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rebel_curfew_presentation",
+                                "option": "present_with_total_confidence",
+                            }
+                        ]
+                    },
+                    "success": "You bring back the pie charts from the curfew talk, relabelled. You get thirty extra minutes, on a trial basis.",
+                    "mild_success": "They recognise the pie charts. You get ten minutes, for effort.",
+                    "failure": "'Not the pie charts again,' says your dad. They fold them up and add ten minutes to your bedtime.",
+                }
+            ],
         },
         {
             "label": "Hide a second phone in a sock",

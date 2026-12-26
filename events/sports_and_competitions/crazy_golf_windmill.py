@@ -39,6 +39,14 @@ EVENT = {
         },
         {
             "label": "Talk the child into a draw",
+            "text_variants": [
+                {
+                    "conditions": {"children": {"min": 1}},
+                    "success": "You've negotiated bedtime with {child}. A ten-year-old is easy. A draw is agreed, with no choc ices at all.",
+                    "mild_success": "You use your {child} voice. It works, at the cost of one choc ice.",
+                    "failure": "{child} takes the other child's side, loudly, in front of the whole crowd.",
+                }
+            ],
             "description": "Diplomacy. Possibly bribery.",
             "critical_success": "The child agrees to a draw and tells everyone you were the better sportsman. You share a lolly.",
             "success": "A draw is agreed. You both walk off feeling like champions.",
@@ -60,6 +68,27 @@ EVENT = {
             "critical_failure": "You lose and the child does a victory dance on the green. A seagull steals your chips.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+        {
+            "label": "Ask Wilf to caddie",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "job_sandcastle_surveyor",
+                        "option": "help_him_build_a_better_one",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1, "intelligence": 1},
+            "effects": {"happiness": "+L"},
+            "failure_effects": {"happiness": "-S"},
+            "critical_failure": "Wilf condemns the windmill as unfit for habitation and climbs on it. You are both asked to leave.",
+            "failure": "Wilf measures the wind with a wet finger for so long that you lose on time.",
+            "mild_failure": "Wilf's advice is 'dig a moat'. It does not help.",
+            "mild_success": "Wilf counts the sails aloud and you sneak through on 'now-ish'.",
+            "success": "'Now,' says your old commanding officer, who knows about structures. It goes straight through.",
+            "critical_success": "Wilf calls the shot to the second. Hole in one. The smug ten-year-old salutes him.",
         },
     ],
 }

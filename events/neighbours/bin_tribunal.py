@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Plead not guilty",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "home_bin_day"}]},
+                    "success": "You bring your history with bin day as evidence. The tribunal finds that nobody could be expected to get it right, and frees you.",
+                    "failure": "The prosecution also brings your history with bin day. Guilty, within seconds.",
+                }
+            ],
             "description": "The bins put themselves out. Probably foxes.",
             "critical_success": "Your defence is so brilliant that Mrs Pemberton takes off her wig and weeps. The bins are cleared and given an apology.",
             "success": "You produce a calendar with a misprint. The tribunal finds you innocent and blames the printers.",
@@ -27,6 +34,23 @@ EVENT = {
         },
         {
             "label": "Throw yourself on the mercy of the court",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_cat_translator",
+                                "option": "switch_it_off_and_pretend_it_never_happened",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "mild_success": "The judge has heard, from her own cat, what you said about her hedge. You cry about that too and get leaf duty.",
+                    "success": "Mrs Pemberton has heard, via Lord Whiskerton, what you said about her hedge. You weep so sincerely about it that she lets you off with one cake.",
+                    "mild_failure": "Mrs Pemberton holds up a cat collar, significantly, and gives your crying a four.",
+                    "failure": "You faint into the flapjacks. The judge, who knows exactly what you said about her hedge, fines you for every one.",
+                }
+            ],
             "description": "Cry. Really cry.",
             "critical_success": "Your tears move the whole street. They forgive you, and Mrs Pemberton lets you wear the wig.",
             "success": "The tribunal shows mercy. You're sentenced to bake one cake for the residents. You're quite proud of it.",

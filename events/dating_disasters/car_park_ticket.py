@@ -53,6 +53,14 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "critical_success": "You reverse up a full spiral ramp in one move. Your date asks who taught you, and looks at you in a new way.",
+                    "success": "You reverse round the ramp without touching a thing, which is a licence well earned. Your date calls you a genius.",
+                    "failure": "All that driving practice, and every exit still has the same barrier and the same sad crackle.",
+                }
+            ],
         },
         {
             "label": "Pay the fee gallantly",

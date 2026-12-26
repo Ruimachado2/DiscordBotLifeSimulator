@@ -12,6 +12,13 @@ EVENT = {
     "options": [
         {
             "label": "Grab the bread and run",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_goose_crown"]},
+                    "success": "You grab the bread and leg it, pondweed crown and all. Winning that crown bought you nothing today. The geese don't follow. They know your face, and now they know it was a betrayal.",
+                    "failure": "The geese see the crown, see the bread and knock you into the pond with real feeling. A dog walker films it.",
+                }
+            ],
             "description": "It's seeded. You'll never get another chance.",
             "critical_success": "You snatch the bread, outrun the geese and eat the best sandwich of your life on the bus. From the pond behind you comes a long, terrible honk. The geese want you now.",
             "success": "You grab the bread and leg it. The geese don't follow. They don't need to. They know your face, and they are patient.",
@@ -26,6 +33,13 @@ EVENT = {
         },
         {
             "label": "Feed the geese politely",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_goose_crown"]},
+                    "success": "The geese spot your pondweed crown and form an orderly queue. It's a lovely, rather formal moment.",
+                    "failure": "A young goose doesn't recognise the crown and bites you. It is severely honked at afterwards.",
+                }
+            ],
             "description": "One slice each. Form an orderly queue.",
             "critical_success": "The geese bow to you, one by one. You think you've been knighted by the pond.",
             "success": "The geese eat nicely and honk their thanks. It's a lovely moment.",

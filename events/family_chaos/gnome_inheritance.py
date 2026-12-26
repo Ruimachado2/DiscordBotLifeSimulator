@@ -50,6 +50,13 @@ EVENT = {
             "effects": {"happiness": "+S", "social": "-XS"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "home_gnome_uprising"}]},
+                    "success": "After the business on your lawn you do not take chances with gnomes. You give Colin a full speech and a cushion. He seems satisfied.",
+                    "failure": "You're halfway through when you remember sixty gnomes on your lawn, and lose your place. Colin watches, smug as ever.",
+                }
+            ],
             "label": "Give Colin a little ceremony",
             "description": "A proper welcome into the family.",
             "critical_success": "Everyone attends, with tea and cake, and a speech about Harold. Colin gets a tiny black armband. It is a wonderfully warm afternoon.",

@@ -27,6 +27,13 @@ EVENT = {
             "deadly": "Dived off the pier without checking the tide",
             "sets": {"personality": {"daring": "+1"}},
             "failure_sets": {"personality": {"daring": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mut_gills"]},
+                    "success": "Deep water, and you're in no hurry to come up. When you finally surface, people have started to worry, then cheer.",
+                    "failure": "The tide was out. Gills are no help at all on wet sand.",
+                },
+            ],
         },
         {
             "label": "Cannonball",

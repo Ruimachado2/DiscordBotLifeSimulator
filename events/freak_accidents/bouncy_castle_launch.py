@@ -51,6 +51,13 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "freak_balloon_bunch_lift"}]},
+                    "success": "You've left the ground by accident before, with sixty balloons. You lie back, enjoy the view and land softly.",
+                    "failure": "The balloons brought you down more politely. This lands on a barn roof.",
+                },
+            ],
         },
         {
             "label": "Throw a rope to the vicar",

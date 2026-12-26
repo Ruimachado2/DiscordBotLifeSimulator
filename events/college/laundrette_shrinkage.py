@@ -22,6 +22,14 @@ EVENT = {
             "critical_failure": "It splits in the middle of a seminar and you leave the room with a lever-arch file held across your chest.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} shrinks one too, in solidarity. You are now a look.",
+                    "mild_success": "{friend} says it's fine, in a high voice.",
+                    "failure": "A seam splits in the library and {friend} has to leave the room.",
+                }
+            ],
         },
         {
             "label": "Try to stretch it back",

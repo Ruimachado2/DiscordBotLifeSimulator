@@ -18,6 +18,14 @@ EVENT = {
             "critical_failure": "The trap works on the managing director. You are now on a 'conversation' with HR and he still smells of mustard.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S", "social": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "work_goose_intern"}]},
+                    "success": "The trap catches three small feathers and a full confession from Accounts, who were framing the goose.",
+                    "mild_success": "You catch the intern. He is unrepentant, but he does leave the crusts.",
+                    "failure": "You catch the goose, who has a lanyard and rights. HR sides with the lanyard.",
+                }
+            ],
         },
         {
             "label": "Write a passive-aggressive note",
@@ -55,6 +63,24 @@ EVENT = {
             "critical_failure": "You bring a huge casserole. It is gone in ten minutes and the thief leaves a note saying 'bit salty'.",
             "checks": {"social": 1},
             "effects": {"money": "-XS", "social": "+M", "happiness": "+S"},
+        },
+        {
+            "label": "Ask the yucca who did it",
+            "description": "It outranks everyone and sees everything.",
+            "critical_success": "A single leaf falls on a desk in Accounts. The culprit confesses, repays every lunch and buys you a new tub.",
+            "success": "The yucca leans, ever so slightly, towards the thief. That's enough.",
+            "mild_success": "No answer, but people saw you in a meeting with it, and the thefts pause.",
+            "mild_failure": "The yucca says nothing, as is its management style.",
+            "failure": "The leaf falls on you. It was your own lunch, eaten absent-mindedly. Allegedly.",
+            "critical_failure": "The yucca puts you on a performance plan for wasting its time.",
+            "conditions": {
+                "happened": [
+                    {"event": "work_plant_promoted", "option": "congratulate_your_new_boss"}
+                ]
+            },
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

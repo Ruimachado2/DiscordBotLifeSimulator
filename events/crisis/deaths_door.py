@@ -40,6 +40,16 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"health": "+XXL", "stress": "+M"},
             "failure_effects": {"health": "+M", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "deaths_door", "option": "public_hospital"}]
+                    },
+                    "success": "The same nurse as last time takes one look, says 'you again' and sorts you out in four minutes flat.",
+                    "critical_success": "The nurse kept your notes. She spots the real problem at once, and you leave better than you have been in years.",
+                    "mild_failure": "The nurse from last time is on holiday. You wait, and wait, and are recognised by the vending machine.",
+                }
+            ],
         },
         {
             "label": "Grandma's healing soup",
@@ -53,6 +63,15 @@ EVENT = {
             "checks": {"happiness": 1, "social": 1},
             "effects": {"health": "+XL", "happiness": "+S"},
             "failure_effects": {"health": "+S", "happiness": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "deaths_door", "option": "grandma_s_healing_soup"}]
+                    },
+                    "success": "One spoonful and colour floods back. Grandma made a double batch after your last scare. She's been waiting.",
+                    "failure": "Grandma has strengthened the recipe since last time. It is now entirely garlic. You feel slightly better, alone.",
+                }
+            ],
         },
         {
             "label": "Walk it off",
@@ -70,6 +89,35 @@ EVENT = {
             "failure_sets": {"personality": {"daring": "-1"}},
             "deadly": "Tried to walk it off. It did not walk off",
             "sets": {"personality": {"daring": "+1"}},
+        },
+        {
+            "label": "Ring {hench}",
+            "description": "They're paid to take the fall.",
+            "critical_success": "{hench} carries you to the hospital on their back, jumps the queue with a forged clipboard and you're right as rain.",
+            "success": "{hench} gets you to a doctor in record time.",
+            "mild_success": "{hench} gets you seen, eventually, after practising your signature on the forms.",
+            "mild_failure": "{hench} gets lost and you see most of the ring road.",
+            "failure": "{hench} brings soup, from the wrong flat.",
+            "critical_failure": "{hench} puts you in a wheelbarrow and lets go on the hill.",
+            "checks": {
+                "health": 1,
+            },
+            "effects": {
+                "health": "+L",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+            "conditions": {
+                "flags": [
+                    "has_henchperson",
+                ],
+            },
+            "sets": {
+                "flags": [
+                    "hench_loyalty_up",
+                ],
+            },
         },
     ],
 }

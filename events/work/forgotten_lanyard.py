@@ -59,5 +59,21 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "+S"},
         },
+        {
+            "label": "Try the Floor 13 pass",
+            "description": "It was in your other pocket.",
+            "critical_success": "The turnstile bows. Keith salutes. You are waved through for the rest of your life, and the canteen lady calls you 'your eminence'.",
+            "success": "Green light. Keith reads the pass, decides he didn't, and lets you in.",
+            "mild_success": "It works, but it takes you in by way of a corridor you've never seen.",
+            "mild_failure": "The turnstile thinks about it for twenty minutes.",
+            "failure": "The pass only opens one door, and it's upstairs. You miss your morning.",
+            "critical_failure": "Keith presses a button under the desk and a very quiet person arrives to ask where you got it.",
+            "conditions": {
+                "happened": [{"event": "work_floor_thirteen", "option": "press_the_button"}]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+        },
     ],
 }

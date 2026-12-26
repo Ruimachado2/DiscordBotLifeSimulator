@@ -62,5 +62,27 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+XS"},
             "failure_effects": {"happiness": "-S"},
         },
+        {
+            "label": "Leave the knot out with a thank-you note",
+            "description": "You know a tidy sort.",
+            "critical_success": "By morning the lights are on the tree, sorted by colour, and every spare bulb has been darned. A note says 'My pleasure'.",
+            "success": "Morning: one perfectly coiled string and a small note, 'No bother'.",
+            "mild_success": "It's sorted the knot into two smaller knots. Kind.",
+            "mild_failure": "It only does socks, says the note.",
+            "failure": "It's paired the bulbs and put them in your drawer.",
+            "critical_failure": "It thinks the whole tree is a mistake and has tidied it away.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "super_sock_thief",
+                        "option": "leave_a_thank_you_note",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+        },
     ],
 }

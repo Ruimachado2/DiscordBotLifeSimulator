@@ -12,6 +12,17 @@ EVENT = {
     "options": [
         {
             "label": "Add your own banger",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "friend_karaoke_slot", "option": "give_it_everything"}
+                        ]
+                    },
+                    "success": "You add the power ballad, the one with the key change. Everyone who was in the pub that night screams with joy.",
+                    "failure": "You add the karaoke ballad. Somebody replies with the video of you singing it.",
+                }
+            ],
             "description": "Fight fire with fire.",
             "critical_success": "Your song starts a spontaneous dance in the kitchen. Someone asks for it at their wedding.",
             "success": "Your banger lands perfectly between the shanty and the hymns. Everyone cheers and asks who added it.",
@@ -36,6 +47,13 @@ EVENT = {
         },
         {
             "label": "Find out who added the nan",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["demon_haunting"]},
+                    "success": "The culprit is Pib, who says that's his nan too. The nan stays, with honours.",
+                    "failure": "Pib swears it wasn't him, so loudly that everyone assumes it was you.",
+                }
+            ],
             "description": "A proper investigation.",
             "critical_success": "You crack the case: it was your oldest friend, who was recording her at Christmas. The whole group gets sentimental and swaps stories.",
             "success": "The culprit is found and quietly admires the attention. The nan stays, with honours.",

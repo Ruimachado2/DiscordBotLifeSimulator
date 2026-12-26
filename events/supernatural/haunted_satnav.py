@@ -22,6 +22,15 @@ EVENT = {
         },
         {
             "label": "Teach him modern roads",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": ["driving"],
+                    },
+                    "success": "You passed your test, so you speak with authority. He takes to roundabouts like a duck to water and calls them merry carriage wheels.",
+                    "failure": "'And who taught YOU?' says Mr Pembleton. You mention your driving test. He mentions 1874.",
+                },
+            ],
             "description": "Patiently explain roundabouts to a ghost.",
             "critical_success": 'Mr Pembleton masters the M25, then sat nav slang, then rap. He now says "recalculating, innit". You\'re very proud.',
             "success": 'He takes to roundabouts like a duck to water and calls them "merry carriage wheels". Directions are now perfect, if dramatic.',
@@ -56,6 +65,28 @@ EVENT = {
             "critical_failure": 'You sell it, and Mr Pembleton moves into your phone instead. Your alarm now shouts "Rise, you idle scoundrel!"',
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "+S", "stress": "-S"},
+        },
+        {
+            "label": "Let Sir Reginald have a word",
+            "description": "One Victorian to another.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "time_victorian_lodger",
+                        "option": "rent_him_the_spare_room",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Sir Reginald and Mr Pembleton turn out to share a club. Between them you get a scenic route with no traffic, ever.",
+            "success": "Sir Reginald explains the bypass over kippers. Mr Pembleton accepts it from a gentleman, and the directions are perfect.",
+            "mild_success": "They agree on the route after a long talk about hats. You're only a bit late.",
+            "mild_failure": "They fall to discussing Gladstone and you miss three turnings.",
+            "failure": "Sir Reginald takes Mr Pembleton's side. You are directed to the tannery by both of them.",
+            "critical_failure": "They declare a duel. Sir Reginald throws his glove at the dashboard and breaks the screen.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

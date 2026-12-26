@@ -68,5 +68,27 @@ EVENT = {
             "checks": {"stress": -1, "health": 1},
             "effects": {"stress": "-L", "health": "+S"},
         },
+        {
+            "label": "Ask Sir Reginald to take charge",
+            "description": "Your old lodger knows a thing or two about being in the wrong century.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "time_victorian_lodger",
+                        "option": "rent_him_the_spare_room",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Sir Reginald lectures the knight, the dinosaur and young nan on manners until all three go home out of sheer embarrassment. The official gives him a job.",
+            "success": "He fills in the forms in copperplate. The Department of Temporal Tidiness is so impressed it closes the case.",
+            "mild_success": "He sorts out the knight and then stops for kippers.",
+            "mild_failure": "He challenges the official to a duel. She has a time gun.",
+            "failure": "He declares that the dinosaur is now part of the Empire.",
+            "critical_failure": "He makes it much worse, very politely. There are now three of him.",
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "checks": {"social": 1},
+            "failure_effects": {"stress": "+L"},
+        },
     ],
 }

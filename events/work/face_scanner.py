@@ -45,6 +45,18 @@ EVENT = {
             "critical_failure": "IT decides you are the problem and wipes your profile. You are now officially no one, and that has paperwork.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "job_performance": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": [
+                            "declared_dead",
+                        ],
+                    },
+                    "success": "The ticket turns up the problem: you're still on file as dead. IT revives you by lunch, with a form.",
+                    "mild_success": "IT finds you listed as deceased, again, and changes it to 'mostly fine'.",
+                    "failure": "IT says the system is correct and you are, officially, not coming in.",
+                },
+            ],
         },
         {
             "label": "Go in through the fire exit",

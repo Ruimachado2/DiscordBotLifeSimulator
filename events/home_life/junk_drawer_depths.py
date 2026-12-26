@@ -26,6 +26,24 @@ EVENT = {
         },
         {
             "label": "Test every battery",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_cat_translator",
+                                "option": "switch_it_off_and_pretend_it_never_happened",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "One of them brings the cat collar back to life. 'About time,' says a voice from the drawer. You feel clever.",
+                },
+                {
+                    "conditions": {"happened": [{"event": "home_missing_remote"}]},
+                    "success": "A dozen still hold a charge. Enough to see the telly remote through the next great hunt, wherever it hides.",
+                },
+            ],
             "description": "One of them has to work.",
             "critical_success": "Thirty-eight of them work! You fill the remote, the torch and the smoke alarm, and sell the rest as a 'bulk lot' for a tidy sum.",
             "success": "A dozen still hold a charge. Every gadget in the house is suddenly very lively, and you feel clever.",

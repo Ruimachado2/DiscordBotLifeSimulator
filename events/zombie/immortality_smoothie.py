@@ -16,6 +16,13 @@ EVENT = {
     "options": [
         {
             "label": "Drink the whole thing",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_zombie"], "form": ["human"]},
+                    "success": "Mud and pennies. You know this taste. At midnight your heart stops again, with the air of someone who saw it coming.",
+                    "failure": "You throw up immediately. Your body remembers last time and is having none of it.",
+                }
+            ],
             "description": "Immortality and five-a-day.",
             "critical_success": "It tastes, oddly, of strawberries. At midnight your heart stops, very peacefully. You're a zombie with excellent skin and free smoothies for life.",
             "success": "It tastes of mud and pennies. You feel nothing. Then, at midnight, you feel nothing at all. Your heart has stopped. You're a zombie.",
@@ -43,6 +50,13 @@ EVENT = {
         },
         {
             "label": "Report the juice bar",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "An inspector arrives within minutes, because a councillor rang. The juice man shuffles off down the high street, very slowly.",
+                    "failure": "The health inspector is also a zombie, and a voter. He gives the place five stars and you a look.",
+                }
+            ],
             "description": "That ingredient was definitely moving.",
             "critical_success": "The inspectors close it down and the council gives you a 'Vigilant Citizen' badge. The juice man sends a grudging thank-you card, very slowly.",
             "success": "Health inspectors close it down within the hour. The juice man shuffles off down the high street, very slowly.",
@@ -57,6 +71,12 @@ EVENT = {
         },
         {
             "label": "Order a normal coffee",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_zombie"], "form": ["human"]},
+                    "success": "'Back again?' he groans, then sees your pink cheeks and makes you a perfectly good flat white. You go back every week, for old times' sake.",
+                }
+            ],
             "description": "Do you have oat milk?",
             "critical_success": "The flat white is perfect, the oat milk is really oats and the juice man gives you a loyalty card with nine stamps already on it.",
             "success": "He grunts and makes you a perfectly good flat white. It's the best coffee in town. You go back every week.",

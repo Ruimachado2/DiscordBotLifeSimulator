@@ -21,6 +21,14 @@ EVENT = {
             "mild_failure": "The awning lifts you three feet off the ground and drops you in a puddle. You let go after that.",
             "failure": "The awning carries you into a gorse bush. You spend the rest of the holiday picking out thorns.",
             "critical_failure": "You kite off the cliff on a caravan awning and are never seen in this county again.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_runaway_caravan"}]},
+                    "success": "You have seen a caravan set off down a hill before, and you are not doing that again. You save the awning. {partner} is deeply impressed.",
+                    "mild_failure": "You cling on, muttering 'not again', while the awning drags you across two pitches.",
+                    "critical_failure": "The caravan sets off down the slope with you attached. Somewhere, Uncle Ron would be proud.",
+                }
+            ],
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
@@ -36,6 +44,14 @@ EVENT = {
             "mild_failure": "{partner} plays a word you're sure isn't real. The gale is nothing compared to the argument.",
             "failure": "The caravan tips and every piece of every game ends up in your hair. You don't speak until morning.",
             "critical_failure": "The caravan rolls three fields over in the night. You wake up on a farm, still mid-game. The farmer wants to play.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_board_game"}]},
+                    "success": "{partner} suggests Uncle Desmond's game. 400 rules later the gale has blown itself out and neither of you noticed.",
+                    "mild_success": "You teach {partner} the rules of Desmond's game. You're still on the rules at dawn.",
+                    "failure": "Desmond's biting spinner gets loose as the caravan tips. You don't speak until it's found.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-M"},
@@ -66,6 +82,19 @@ EVENT = {
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-M"},
             "critical_success_sets": {"flags": ["mood_in_love"]},
+        },
+        {
+            "label": "Sleep in Ron's caravan instead",
+            "description": "It's survived a hill. And France, maybe.",
+            "conditions": {"flags": ["item_uncle_rons_caravan"]},
+            "critical_success": "Uncle Ron's old caravan is parked behind the hedge, rock steady. You sleep like two dormice and wake to a sunrise the brochure would have lied about.",
+            "success": "Ron's caravan doesn't so much as wobble. There's even a tin of soup in the cupboard.",
+            "mild_success": "It's steady, though it smells strongly of Uncle Ron.",
+            "mild_failure": "Ron's handbrake isn't what it was. You spend the night holding it.",
+            "failure": "The door sticks and you're both in the gale in your pyjamas until dawn.",
+            "critical_failure": "Ron's caravan sets off on another of its trips, with both of you in it. You wake up in a car park forty miles away.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
         },
     ],
 }

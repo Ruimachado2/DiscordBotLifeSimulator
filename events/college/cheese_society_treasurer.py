@@ -50,6 +50,14 @@ EVENT = {
             "checks": {"social": 1, "health": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "school_cheese_trip"}]},
+                    "success": "Halfway through, Clive from the school trip walks in, weeps at your Stilton and stays all night. The society has never been so learned.",
+                    "mild_success": "You pass off a lot of Clive's curd facts as your own. It goes down well.",
+                    "failure": "The smell takes you straight back to the vat on the school trip, and you set off the fire alarm getting out.",
+                }
+            ],
         },
         {
             "label": "Resign",

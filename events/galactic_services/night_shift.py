@@ -14,6 +14,13 @@ EVENT = {
     ),
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "Your degree turns out to be ideal for pricing in eleven dimensions. The moth is delighted.",
+                    "failure": "Your degree did not cover Earth money being refused by a till. You're paid in vouchers for a shop that closed in 1904.",
+                }
+            ],
             "label": "Work the till",
             "description": "It's a till. It has a lot of buttons. Some of the buttons are alive.",
             "critical_success": "You master the till in an hour. Customers queue for your till alone. The moth promotes you to 'Senior Associate' and gives you a day's wages in bonus.",
@@ -53,6 +60,13 @@ EVENT = {
             "failure_effects": {"stress": "+S", "happiness": "-S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_galactic_services"]},
+                    "success": "You've been through this mall before and know the good bench. You have a nap and a coffee. It's lovely.",
+                    "failure": "You know exactly how long the shuttle can take, having waited before. You lie awake doing the sums.",
+                }
+            ],
             "label": "Say no thanks and rest",
             "description": "You've got enough to worry about.",
             "critical_success": "You rest so well that you wake up feeling like a new person. The moth, from afar, nods in respect.",

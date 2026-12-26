@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Catch it with your bowl",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["juggling"]},
+                    "success": "Juggler's hands: you catch the ball in the bowl, the soup goes up, and you catch that too.",
+                    "failure": "You try to juggle the ball, the bowl and the spoon. You get a full lukewarm tomato shower.",
+                }
+            ],
             "description": "Hold steady. Hold the soup.",
             "critical_success": "The ball lands in the bowl with a soft plop and not a drop spills. The whole cricket team applauds and gives you a free pint voucher.",
             "success": "You catch it and only half the soup escapes. The fielder jogs over to say thank you and offers a handshake.",

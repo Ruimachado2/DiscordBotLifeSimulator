@@ -41,6 +41,13 @@ EVENT = {
         },
         {
             "label": "Find the book",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "ambush_librarians"}]},
+                    "success": "It's under the spare bed, where you have checked nightly since the soft shoes came. You return it very quietly and the fine is waived.",
+                    "failure": "You search for hours. Somewhere outside, you're almost sure, a floorboard does not creak.",
+                }
+            ],
             "description": "It's got to be in the loft.",
             "critical_success": "You find the book in a box of old cassettes and it turns out to be rather good. You also find a tenner.",
             "success": "It's under the spare bed. You return it with a shy smile and the fine is waived.",

@@ -25,6 +25,20 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "school_tuck_shop_bank"}],
+                        "not_happened": [
+                            {"event": "school_tuck_shop_bank", "option": "tell_a_teacher_about_it"},
+                            {"event": "school_tuck_shop_bank", "option": "eat_the_evidence"},
+                        ],
+                    },
+                    "success": "An old hand from the fruit pastille crisis, you hoard the strawberry ones and sell at a tidy profit.",
+                    "mild_success": "People remember you from the playground bank and watch your every trade. You still come out ahead.",
+                    "failure": "Nobody who lost pastilles in the bank run will buy from you. You are left holding forty strawberry erasers.",
+                }
+            ],
         },
         {
             "label": "Print your own erasers",

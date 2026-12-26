@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "sport_pub_quiz_final"}]},
+                    "success": "You've sat a Tuesday League final. A supermarket queue holds no terrors. Correct, and Rex pays for your shopping with a wink.",
+                    "mild_success": "'Weren't you in the league final?' says Rex. You're so pleased you only half-get it, and take the biscuits.",
+                    "failure": "'League finalist, this one!' Rex tells two hundred shoppers, just before you get it wrong.",
+                },
+            ],
         },
         {
             "label": "Phone a friend",
@@ -63,6 +71,20 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+L", "stress": "+XS"},
             "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Answer in full, with footnotes",
+            "description": "You didn't get a degree for nothing.",
+            "critical_success": "Your answer is so complete that Rex offers you a slot as the show's resident expert, fee and all, and the till staff take notes.",
+            "success": "Correct, with context. Rex pays for your shopping and looks slightly afraid of you.",
+            "mild_success": "You're right, eventually. The queue has aged.",
+            "mild_failure": "You overthink it and answer a different question, very well.",
+            "failure": "'My degree was in that,' you say, just before getting it wrong.",
+            "critical_failure": "You get it so wrong that someone in the queue asks for your university's address.",
+            "conditions": {"experiences": ["degree"]},
+            "checks": {"intelligence": 1},
+            "effects": {"money": "+S", "social": "+M"},
+            "failure_effects": {"happiness": "-M"},
         },
     ],
 }

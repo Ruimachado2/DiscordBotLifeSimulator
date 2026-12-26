@@ -56,6 +56,22 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
             "critical_success_sets": {"flags": ["mood_viral"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_play",
+                                "option": "audition_for_the_lead",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The school play voice comes back. The audience laughs and claps, and the vice-chancellor wipes away a tear.",
+                    "mild_success": "You project to the back row, as taught. The goose listens and is unmoved.",
+                    "failure": "You slip into your lines from the school play and are led off mid-soliloquy.",
+                }
+            ],
         },
         {
             "label": "Bribe the goose with bread",
@@ -69,6 +85,47 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rebel_school_photo_day",
+                                "option": "honk_at_the_photographer",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You honk first, as you did on photo day. Word has clearly got round the geese. You trade a sandwich for the degree, with great courtesy.",
+                    "mild_success": "It takes the sandwich and poses with you before handing the scroll over.",
+                    "failure": "You honk, your accent is rusty and every duck on campus comes to see what you meant.",
+                }
+            ],
+        },
+        {
+            "label": "Send {friend} round the back",
+            "description": "A two-person operation.",
+            "critical_success": "{friend} takes the goose from the left while you take it from the right. Scroll recovered, unmarked, to a standing ovation.",
+            "success": "{friend} distracts it with an interpretive dance and you get the scroll back.",
+            "mild_success": "You get most of the scroll. {friend} gets most of the pecks.",
+            "mild_failure": "{friend} hides behind the vice-chancellor.",
+            "failure": "The goose takes {friend}'s hat as well.",
+            "critical_failure": "The goose chases you both into the lake, in your gowns, in front of your families.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "conditions": {
+                "flags": [
+                    "best_friend",
+                ],
+            },
         },
     ],
 }

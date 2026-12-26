@@ -21,6 +21,23 @@ EVENT = {
             "mild_failure": "You trip on a hanky and set fire to a hay bale. The troupe puts it out by dancing on it.",
             "failure": "A flaming sword catches your trousers. You finish the dance in your pants, smouldering.",
             "critical_failure": "You morris dance too close to the swords. The bells ring for you one last time.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rel_meet_the_parents",
+                                "option": "join_the_dance_off",
+                                "outcome": "win",
+                                "within_days": 40,
+                            }
+                        ]
+                    },
+                    "success": "All that ballroom with {partner}'s parents pays off. You foxtrot through the flaming swords and {partner} has never looked prouder.",
+                    "critical_success": "You add a quickstep to the sword dance. The Bells of Doom vote it in for ever, and {partner}'s parents weep into their sequins in the front row.",
+                    "mild_failure": "Your ballroom posture holds. Your eyebrows do not entirely.",
+                }
+            ],
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
@@ -65,6 +82,20 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"happiness": "-M"},
+        },
+        {
+            "label": "Juggle the flaming sticks",
+            "description": "On the unicycle, obviously.",
+            "conditions": {"experiences": ["juggling"]},
+            "critical_success": "You juggle five burning sticks on one wheel. The Bells of Doom kneel. {partner} proposes all over again, or for the first time.",
+            "success": "Not one stick falls. {partner} tells everyone 'that one's mine'.",
+            "mild_success": "You keep them all up, at the cost of one eyebrow.",
+            "mild_failure": "A stick lands in the cider tent.",
+            "failure": "You ride into the bonfire and dance your way out, smoking.",
+            "critical_failure": "The unicycle carries on without you, on fire, towards the village hall.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+L", "social": "+M"},
+            "failure_effects": {"health": "-M"},
         },
     ],
 }

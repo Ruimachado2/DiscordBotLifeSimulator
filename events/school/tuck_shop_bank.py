@@ -23,6 +23,18 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_eraser_economy", "option": "corner_the_market"}
+                        ]
+                    },
+                    "success": "You learned plenty from the eraser market. The price of sherbet triples by lunch and you're out before anyone notices.",
+                    "mild_success": "Your eraser instincts serve you fairly well. A modest haul of pastilles.",
+                    "failure": "It's the pineapple crash all over again. You are left holding forty sherbet dips and an angry queue.",
+                }
+            ],
         },
         {
             "label": "Open a rival bank",

@@ -88,6 +88,13 @@ EVENT = {
             ),
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "health": "+M", "money": -120},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"hamster": "met"}},
+                    "success": "It's for {hamster}, obviously. He runs on solid gold with tremendous dignity and looks at you as if to say 'about time'.",
+                    "failure": "The wheel weighs 400 kilos and rolls down the hill. {hamster} watches it go and returns to his plastic one.",
+                }
+            ],
         },
         {
             "label": "The face-shaped island",

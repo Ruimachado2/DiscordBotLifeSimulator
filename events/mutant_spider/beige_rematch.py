@@ -68,5 +68,27 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-M", "social": "-S"},
         },
+        {
+            "label": "Call in the pigeons",
+            "description": "They've had your crusts. Time to collect.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "spider_pigeon_protection",
+                        "option": "pay_them_in_crusts",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Four hundred pigeons arrive at once. The Beige Menace is no longer beige. The town gives you a medal and the boss pigeon takes half.",
+            "success": "The pigeons mob the clock face until he drops his paintbrush and flees. Your crusts were well spent.",
+            "mild_success": "They drive him off, then decorate the clock in their own way.",
+            "mild_failure": "They want more bread first. Negotiations are slow.",
+            "failure": "He's brought breadcrumbs. They've changed sides.",
+            "critical_failure": "They attack the only thing on the roof that isn't beige. It's you.",
+            "effects": {"happiness": "+L", "social": "+M"},
+            "checks": {"social": 1},
+            "failure_effects": {"health": "-S", "stress": "+M"},
+        },
     ],
 }

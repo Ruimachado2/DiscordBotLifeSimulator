@@ -21,6 +21,18 @@ EVENT = {
             "mild_failure": "{partner} accepts the banana coldly and eats it in front of you, slowly, while making eye contact.",
             "failure": "{partner} takes the banana and throws it out of the window. It hits the postman. He wants an apology too.",
             "critical_failure": "{partner} opens their present for you: a plaque that says 'Remember'. They take it back and give it to the cat.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "partner": "married",
+                        "happened": [{"event": "rel_wedding_day"}],
+                    },
+                    "success": "{partner} laughs so hard they forgive you instantly. 'At least it isn't a goat,' they say, and have the banana framed next to the wedding photos.",
+                    "critical_success": "{partner} takes the banana, gets a little teary, and says it's the best thing anyone's brought to a celebration since the goat.",
+                    "mild_failure": "'The goat brought more than this,' says {partner}, and eats the banana without breaking eye contact.",
+                    "failure": "{partner} throws the banana out of the window and says the goat at your wedding made more effort.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
@@ -47,6 +59,23 @@ EVENT = {
             "mild_failure": "{partner} forgives you in words. In actions, they hide the remote for a week.",
             "failure": "{partner} lists every other date you've forgotten. It takes forty minutes. There's a laminated chart.",
             "critical_failure": "{partner} has recorded your confession and plays it at every family gathering from now on.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rel_shared_calendar",
+                                "option": "make_a_colour_coded_system",
+                                "outcome": "win",
+                                "within_days": 30,
+                            }
+                        ]
+                    },
+                    "success": "{partner} points out that it's on the colour-coded calendar, in gold, then forgives you because you honestly look so surprised.",
+                    "failure": "{partner} opens the colour-coded calendar and reads out the reminder you dismissed. Three times. It's in gold.",
+                    "mild_failure": "{partner} forgives you, then adds a new colour to the calendar called 'You Forgot'.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-M"},

@@ -21,6 +21,21 @@ EVENT = {
             "critical_failure": "You pay for the stamp, and the barista tells you the card is for a different shop.",
             "checks": {"money": 1, "happiness": 1},
             "effects": {"happiness": "+S", "money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_loyalty_card_stamps",
+                                "option": "buy_one_coffee_and_claim_the_prize",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your second completed card. The barista rings a small bell, and you feel you have a whole second personality.",
+                    "failure": "The machine is broken. After how well it went last time, you take this personally.",
+                }
+            ],
         },
         {
             "label": "Buy ten coffees at once",

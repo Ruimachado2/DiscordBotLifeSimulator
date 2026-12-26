@@ -22,6 +22,13 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "freak_bath_mat_surf"}]},
+                    "success": "You and slippery floors have an understanding since the bath mat. You skim alongside and save the lot.",
+                    "failure": "The bath mat taught you nothing. You catch the wrong end and set off a second row.",
+                },
+            ],
         },
         {
             "label": "Walk away, whistling",

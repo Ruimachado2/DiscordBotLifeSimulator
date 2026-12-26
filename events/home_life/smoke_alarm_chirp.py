@@ -28,6 +28,19 @@ EVENT = {
         },
         {
             "label": "Follow the chirp with a torch",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "toaster_grudge",
+                        ],
+                    },
+                    "mild_success": "You find it in the bread bin, where someone has clearly put it. From the kitchen, a soft click.",
+                    "success": "The chirp is coming from the toaster. Crumbles has been doing impressions. You unplug it and sleep.",
+                    "failure": "The chirp leads you into the garden, and the door clicks shut behind you. From inside, a toaster laughs.",
+                    "mild_failure": "You follow it round the house twice before you notice it moves whenever Crumbles does.",
+                },
+            ],
             "description": "Methodical. Room by room.",
             "critical_success": "You track the chirp to a forgotten alarm in a box of Christmas decorations. You also find £20 and your favourite mug.",
             "success": "You track it down in the airing cupboard and take the battery out. Victory at 4 a.m.",

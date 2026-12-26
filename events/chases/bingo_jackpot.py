@@ -55,6 +55,13 @@ EVENT = {
         },
         {
             "label": "Go home before you're tempted",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_a_chase"]},
+                    "success": "You've been chased before and your calves remember. A quiet evening in. Wise choice.",
+                    "failure": "You go home, then come back, then go home again. Part of you misses the running. Doris sees all of it.",
+                }
+            ],
             "description": "Bingo is a gateway game.",
             "critical_success": "On the way out, someone hands you their winning ticket because they 'can't be bothered'. Nice.",
             "success": "A quiet evening in. Wise choice.",

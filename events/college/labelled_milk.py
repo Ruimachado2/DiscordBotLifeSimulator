@@ -37,6 +37,13 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "social": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "college_cleaning_rota_war"}]},
+                    "success": "The flat has survived the Cleaning Rota War and nobody wants another. The meeting is over in four minutes, with hugs.",
+                    "failure": "Within a minute someone brings up the sponge. Veterans of the rota war take their old positions.",
+                },
+            ],
         },
         {
             "label": "Drink the milk on purpose",
@@ -50,6 +57,28 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-XS"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_fridge_civilisation",
+                                "option": "become_their_god",
+                                "outcome": "win",
+                            }
+                        ],
+                        "not_happened": [
+                            {
+                                "event": "college_yoghurt_embassy",
+                                "option": "step_down_as_their_god",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "The yoghurts see you do it and say nothing. You have an understanding.",
+                    "failure": "Something from the fridge civilisation has been in that milk. It would like a word.",
+                },
+            ],
         },
         {
             "label": "Leave a counter-label",
@@ -63,6 +92,35 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+M"},
+        },
+        {
+            "label": "Put the matter to your yoghurts",
+            "description": "They see everything in that fridge.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "college_fridge_civilisation",
+                        "option": "become_their_god",
+                        "outcome": "win",
+                    }
+                ],
+                "not_happened": [
+                    {
+                        "event": "college_yoghurt_embassy",
+                        "option": "step_down_as_their_god",
+                        "outcome": "win",
+                    }
+                ],
+            },
+            "critical_success": "The yoghurts name Dave, produce a diary of every theft and ask only for a blessing. The flat is at peace.",
+            "success": "A small pot points to the top shelf. Mystery solved, quietly.",
+            "mild_success": "Their evidence is mostly prophecy, but it narrows things down.",
+            "mild_failure": "They say Dave is a test of faith.",
+            "failure": "They want a sacrifice first. It's your own yoghurt.",
+            "critical_failure": "They declare that you are Dave. The flat hears.",
+            "checks": {"intelligence": 1},
+            "effects": {"social": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

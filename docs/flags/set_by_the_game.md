@@ -7,7 +7,7 @@ Flags the game itself gives: no card does. 13 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `demon_haunting` | Haunted by Pib: A minor demon of mild inconvenience lives here now. A prank a night, winnings doubled, losses up by a quarter, chaos offered | the game | `demon_bargain`, `demon_dare`, `demon_homesick`, `demon_party`, `demon_small_print` | `demon_bake_off`, `demon_bargain`, `demon_dare`, `demon_homesick`, `demon_party`, `demon_supermarket` |  |
+| `demon_haunting` | Haunted by Pib: A minor demon of mild inconvenience lives here now. A prank a night, winnings doubled, losses up by a quarter, chaos offered | the game | `demon_bargain`, `demon_dare`, `demon_homesick`, `demon_party`, `demon_small_print` | `demon_bake_off`, `demon_bargain`, `demon_dare`, `demon_homesick`, `demon_party`, `demon_small_print`, `demon_supermarket`, `super_haunted_biscuit_tin` | `demon_pib_postcard`, `demon_pib_weekend` |
 | `depressed` | Depression: Everything feels heavy; good days help it lift | the game |  | `cast_bunny_taunts`, `depression_dog_next_door`, `duvet_day`, `gp_waiting_room`, `depression`, `depression_houseplant`, `knock_at_the_door`, `depression_washing_up` | `strange_mood_fey` |
 | `heirloom_address_book` | Grandparent's address book: Inherited, full of useful friends | the game |  |  |  |
 | `heirloom_encyclopaedia` | Dusty encyclopaedia: Inherited from a clever ancestor | the game |  |  |  |

@@ -48,6 +48,17 @@ EVENT = {
         },
         {
             "label": "Organise a night watch rota",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "has_henchperson",
+                        ],
+                    },
+                    "success": "{hench} takes your shift, so you get a whole night's sleep and the credit.",
+                    "mild_success": "{hench} takes the worst hours and claims for biscuits. The rota holds.",
+                },
+            ],
             "description": "Somebody should be awake. It could be you, with a flask.",
             "critical_success": "The rota runs like clockwork. Every shift has a flask, a deckchair and a stern look. Nobody sleeps, and nobody minds.",
             "success": "The rota works. You get the late shift, a flask and a view. The aliens do nothing, apart from wave.",

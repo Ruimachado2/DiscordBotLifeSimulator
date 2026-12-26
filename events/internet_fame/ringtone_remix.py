@@ -50,6 +50,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "fame_bus_stop_poet"}]},
+                    "success": "You lay your bus stop poem over the ringtone. The voice of public transport has a single, and a local bar plays it at last orders.",
+                    "failure": "You add the bus stop rhyme. It gets two plays, both by you, and the number 14 is still late.",
+                    "critical_success": "Ringtone plus bus stop poem: the bus company buys it as their official hold music, and pays handsomely.",
+                },
+            ],
         },
         {
             "label": "Ignore it",

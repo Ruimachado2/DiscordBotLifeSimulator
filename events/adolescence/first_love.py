@@ -24,6 +24,26 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+S", "stress": "+XS"},
             "sets": {"partner": "dating"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "adolescence_borrowed_hoodie"}],
+                        "not_happened": [
+                            {
+                                "event": "adolescence_borrowed_hoodie",
+                                "option": "keep_wearing_it_and_say_nothing",
+                            },
+                            {
+                                "event": "adolescence_borrowed_hoodie",
+                                "option": "pretend_you_ve_never_seen_it",
+                            },
+                        ],
+                    },
+                    "success": "It's the person whose hoodie you borrowed. The date is perfect, and this time they lend it you on purpose.",
+                    "mild_success": "It's the hoodie lender. It's lovely, though they do keep glancing at your sleeves.",
+                    "failure": "It's the hoodie lender, and the evening turns into a long talk about what happened to the drawstring. The texting slowly fizzles out.",
+                }
+            ],
         },
         {
             "label": "Play it cool",

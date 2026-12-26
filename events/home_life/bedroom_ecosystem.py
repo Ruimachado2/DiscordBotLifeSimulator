@@ -58,6 +58,18 @@ EVENT = {
         },
         {
             "label": "Actually tidy it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_forgotten_mug",
+                            },
+                        ],
+                    },
+                    "success": "You tidy it all, mugs first, having learned what mugs can do. Your mum is so surprised she hugs you.",
+                },
+            ],
             "description": "Bin bags. Music. Hours of it.",
             "critical_success": "You tidy the whole room in one go and find your long-lost favourite hoodie. Your mum takes you for pizza.",
             "success": "You tidy it all. It feels amazing. Your mum is so surprised she hugs you.",

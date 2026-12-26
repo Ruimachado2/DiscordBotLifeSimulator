@@ -14,6 +14,17 @@ EVENT = {
     "options": [
         {
             "label": "Run a street lid amnesty",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "war_battle", "option": "charge_in_with_a_bin_lid"}]
+                    },
+                    "mild_success": "Whoever charged a saucer with a bin lid is now running a lid amnesty. People comply, warily.",
+                    "success": "Nobody argues with someone who once held a bin lid at the Battle of Cherry Close. Every lid goes home.",
+                    "critical_success": "Somebody starts clapping. The street presents you with your own battle lid, polished.",
+                    "failure": "Somebody says you only want the lids back for another war, and it turns into a debate about that.",
+                },
+            ],
             "description": "Everyone brings a lid. Everyone leaves with one.",
             "critical_success": "In ten minutes every lid is back where it belongs. A neighbour pours coffee, and for once the street feels like a street.",
             "success": "Lids are swapped, thanks are exchanged and it all goes strangely well.",

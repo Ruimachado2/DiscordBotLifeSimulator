@@ -15,6 +15,13 @@ EVENT = {
     "options": [
         {
             "label": "Buy a lottery ticket",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["heist_crew"]},
+                    "success": "Four numbers come up! A tidy win. Gary texts to ask if this means he can stop planning. It does not.",
+                    "failure": "Not a single number. Gary says this proves the marrow is the only sensible investment.",
+                }
+            ],
             "description": "Somebody has to win. Statistically, not you.",
             "critical_success": (
                 "Every number matches. Every single one. You scream so loudly "
@@ -118,6 +125,13 @@ EVENT = {
         },
         {
             "label": "Walk past and keep your money",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["heist_pulled_off"]},
+                    "success": "You walk past. You've had your jackpot: it was marrow-shaped. Your money stays exactly where it is.",
+                    "failure": "Your neighbour wins a modest prize and won't stop talking about it. You can't mention your own big win to anyone, ever. It's agony.",
+                }
+            ],
             "description": "The only guaranteed win is not playing.",
             "critical_success": (
                 "Smug about not gambling, you put your hands in your coat "

@@ -26,6 +26,19 @@ EVENT = {
         },
         {
             "label": "Put it to work",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_cat_four_names",
+                            }
+                        ],
+                    },
+                    "success": "You set up Professor Biscuits as a freelance accountant. The ginger visitor with four names applies for a job, under all four.",
+                    "failure": "The cat starts its own firm with the ginger one with four names, who is very hard to sue.",
+                },
+            ],
             "description": "That brain could pay the rent.",
             "critical_success": "Professor Biscuits lands a huge client and makes partner. The firm is renamed 'Biscuits and You', in that order, and the tuna flows freely.",
             "success": "You set the cat up as a freelance accountant. Clients love it. It insists on being paid in tuna, and frankly so do you.",

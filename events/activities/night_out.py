@@ -33,6 +33,18 @@ EVENT = {
             "critical_failure": 'You lose the pub quiz to a team called "Quiz Team Aguilera" and take it far too personally. Words are said.',
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "in_strange_mood",
+                        ],
+                    },
+                    "success": "A lovely, easy evening, apart from the shed drawings on every beer mat. Your friends keep one each, to be kind.",
+                    "mild_success": "Nice drinks. You spend half of them looking at the door handle and saying 'hmm'.",
+                    "failure": "You ask a stranger if you can have their earrings, 'for the work'. The evening ends early.",
+                },
+            ],
         },
     ],
 }

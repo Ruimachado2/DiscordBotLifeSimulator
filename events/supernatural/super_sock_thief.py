@@ -13,6 +13,19 @@ EVENT = {
     "options": [
         {
             "label": "Try to find the pairs",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_sock_hoard",
+                            }
+                        ],
+                    },
+                    "success": "Some of these have tooth marks. The collector has clearly raided the old pet hoard behind the sofa. You make eleven pairs and feel a rush of happiness.",
+                    "failure": "None match. Several are still damp from the furry dragon's hoard, and you give up.",
+                },
+            ],
             "description": "Maybe a miracle will happen.",
             "critical_success": "Every single sock finds its pair, and the leftover one is a perfect mate for the one on your foot. You feel unusually complete.",
             "success": "You make eleven pairs and feel a rush of happiness. Your drawer has never looked so good.",

@@ -53,6 +53,28 @@ EVENT = {
             "mild_failure": "He 'forgets' to pay. The episode does well, though.",
             "failure": "He gives your address out in the episode. Every hunter in the county now knows where you live.",
             "critical_failure": "The episode reaches a hunting club. They turn up at dawn with a minibus and a lot of nets.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wolf_pack_picnic",
+                                "option": "challenge_brenda_to_be_alpha",
+                                "outcome": "win",
+                            }
+                        ],
+                        "not_happened": [
+                            {
+                                "event": "wolf_brenda_rematch",
+                                "option": "give_her_the_title_back",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "You give him a frank interview as pack alpha, with Brenda sitting in, holding her binder. He is too frightened of her to come back.",
+                    "failure": "He gives your address out in the episode. Brenda hears it, and arrives with minutes of complaint.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+M", "social": "+S"},
             "failure_effects": {"stress": "+L", "health": "-M"},
@@ -69,6 +91,20 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Get Gary on the case",
+            "description": "Reporter against podcaster.",
+            "conditions": {"cast": {"reporter": "met"}},
+            "critical_success": "Gary exposes the podcast's eleven listeners as one man with ten phones. It never airs again.",
+            "success": "Gary insists you can't be a werewolf, being royalty. The two of them argue all afternoon and forget you.",
+            "mild_success": "They argue on the step. You shut the door on both.",
+            "mild_failure": "Gary agrees with him, for a share of the download numbers.",
+            "failure": "They team up: 'THE WEREWOLF PRINCE'. Your lawn is full of them.",
+            "critical_failure": "Gary holds the microphone while the other man loads the bullet. You leave through the back.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
         },
     ],

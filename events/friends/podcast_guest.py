@@ -12,6 +12,13 @@ EVENT = {
     "options": [
         {
             "label": "Say yes",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "success": "As an actual master baker, you talk hydration for forty minutes. Your friend says it's the best episode yet, and means it.",
+                    "failure": "You correct your friend's feeding schedule on air. They do not speak to you for the rest of the recording.",
+                }
+            ],
             "description": "Be a good friend. Talk about bread.",
             "critical_success": "You are a natural. The episode is shared by an actual stranger and the starter gets a fan club of eleven.",
             "success": "You chat happily for forty minutes. Your friend says it is the best episode yet, which is true by default.",

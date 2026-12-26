@@ -57,5 +57,24 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "-S"},
         },
+        {
+            "label": "Check the old answer key",
+            "description": "You never did throw it away.",
+            "critical_success": "By a miracle it's the key to this very Spanish paper. You get top marks in a subject you don't take.",
+            "success": "You find the right room on the back of it, where someone drew a map. You arrive in good time.",
+            "mild_success": "The key is for maths, but holding it calms you down.",
+            "mild_failure": "It's last year's. So, it turns out, are your answers.",
+            "failure": "The invigilator stops eating her apple and confiscates it.",
+            "critical_failure": "She recognises the handwriting as the teacher's. There is a very long meeting.",
+            "checks": {"intelligence": 1},
+            "effects": {"academics": "+S", "stress": "-S"},
+            "difficulty": "hard",
+            "failure_effects": {"stress": "+M", "academics": "-S"},
+            "conditions": {
+                "happened": [
+                    {"event": "answer_key", "option": "use_the_answer_key", "outcome": "win"}
+                ]
+            },
+        },
     ],
 }

@@ -8,6 +8,20 @@ EVENT = {
     "options": [
         {
             "label": "Accept the challenge",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "frog_witch_parking",
+                            }
+                        ],
+                    },
+                    "success": "You win by an inch. 'First the car park, now this,' says the witch, and leaves you a jar of chutney with a very pointed label.",
+                    "failure": "Her marrow wins. 'That's for the car park,' she says, and yours gets eaten by something with far too many legs.",
+                    "mild_failure": "Hers is bigger. She mentions the car park twice while collecting her rosette.",
+                },
+            ],
             "description": "Grow it the honest way.",
             "critical_success": "Your marrow is so huge it needs a forklift. The witch gasps, shakes your hand and teaches you a spell for slugs.",
             "success": "You win by an inch. The witch congratulates you through gritted teeth and leaves you a jar of very good chutney.",
@@ -45,6 +59,13 @@ EVENT = {
         },
         {
             "label": "Become her apprentice",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_frog"]},
+                    "success": "She sniffs. 'You've been a frog, haven't you? I can smell the pond. You'll do.' Your plot has never looked better.",
+                    "failure": "You get the spell wrong and your watering can pours gravy. 'You were handier as a frog,' she says.",
+                },
+            ],
             "description": "If you can't beat them...",
             "critical_success": "She takes you on and teaches you everything. Your tomatoes now ripen when you whistle.",
             "success": "She's a strict teacher but a good one. Your plot has never looked better.",

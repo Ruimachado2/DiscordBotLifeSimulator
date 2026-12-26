@@ -30,6 +30,13 @@ EVENT = {
         },
         {
             "label": "Argue about the signage",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You know the parking bylaws; you voted on them. She's so impressed she offers you a job as her lawyer.",
+                    "failure": "'Councillor, are you?' she says. 'Then you should have known.' Ribbit.",
+                }
+            ],
             "description": "That sign is far too small. Legally.",
             "critical_success": "You argue so brilliantly that the witch hires you as legal counsel for the whole coven, with a generous retainer and a cloak.",
             "success": "You win the argument on a technicality. She's so impressed she offers you a job as her lawyer.",
@@ -44,6 +51,20 @@ EVENT = {
         },
         {
             "label": "Offer to carry her shopping",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_allotment_witch",
+                            }
+                        ],
+                    },
+                    "success": "It's the witch from plot 14. She lets you keep the space, for old marrow's sake, and teaches you a spell for finding lost keys.",
+                    "failure": "It's the witch from plot 14, and she hasn't forgotten the marrow business. You drop a live toad. Ribbit.",
+                    "critical_failure": "The witch from plot 14 takes one look at you with her toads all over the tarmac and settles every old allotment score at once. Ribbit.",
+                },
+            ],
             "description": "Win her over with good manners.",
             "critical_success": "You carry the shopping so gracefully that the witch teaches you three spells and gives you a parking space of your own, with your name on it.",
             "success": "She lets you keep the space and teaches you a spell for finding lost keys. It works every time.",

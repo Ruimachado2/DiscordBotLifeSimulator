@@ -46,6 +46,18 @@ EVENT = {
             "critical_failure": "Your hair comes out purple, your hands blue and the bath bright green. Scrubbing the grout is now one of your chores.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "social": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "rebel_fringe_at_midnight", "option": "cut_it_straight"}
+                        ]
+                    },
+                    "success": "A blue fringe, the one you cut at midnight, finally doing what it was born to do. Everyone at school wants to know who did it.",
+                    "mild_success": "The blue is good. It draws a lot of attention to the fringe, which is a mixed blessing.",
+                    "failure": "It turns out green, starting with the fringe you cut yourself. Very, very green.",
+                }
+            ],
         },
         {
             "label": "Follow the rules",
@@ -59,6 +71,14 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-XS", "intelligence": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rebel_dog_lawyer"}]},
+                    "success": "Your parents notice. After the business with Biscuit as your lawyer, a quiet night in is deeply reassuring to them.",
+                    "mild_success": "Your dad is so pleased he gets the tribunal tea set out again, just for old times.",
+                    "failure": "You spend the night scrolling through everyone's concert videos while Biscuit watches, still in the tie, offering no legal advice.",
+                }
+            ],
         },
     ],
 }

@@ -20,6 +20,13 @@ EVENT = {
             "mild_failure": "{neighbour} answers the door, looks you up and down, and writes something in a notebook.",
             "failure": "{neighbour} lectures you for an hour about your bins. You leave knowing too much about bin law.",
             "critical_failure": "{neighbour} has a file on you. A thick one. With photos. You back away slowly.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["goose_lodger"]},
+                    "success": "{neighbour} is delighted to meet you and has twelve pages on the goose living in your house. You're the most interesting thing that's happened in years.",
+                    "failure": "{neighbour} lectures you for an hour on whether a goose counts for bin purposes. It does.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"stress": "+S"},

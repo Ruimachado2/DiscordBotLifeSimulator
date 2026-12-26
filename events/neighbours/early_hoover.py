@@ -52,6 +52,27 @@ EVENT = {
         },
         {
             "label": "Put in earplugs and defy them",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "goose_lodger",
+                        ],
+                    },
+                    "mild_success": "The hoover you can bear. The goose honking back at it, less so.",
+                    "failure": "Your lodger takes the hoover as a challenge and honks back through the ceiling until lunch.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_smoke_alarm_chirp",
+                            },
+                        ],
+                    },
+                    "success": "After the night of the chirp, a hoover is nothing. You sleep like a veteran.",
+                },
+            ],
             "description": "You will not be moved.",
             "critical_success": "The earplugs are magic. You sleep until eleven and wake up feeling reborn.",
             "success": "You drift off, and the hoover becomes distant waves. Lovely.",

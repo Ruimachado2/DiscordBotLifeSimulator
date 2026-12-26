@@ -46,6 +46,13 @@ EVENT = {
             "critical_failure": "Somebody takes the last strawberry cream and you find out they were not supposed to. There is a short, loud argument about hearts.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} wears the blindfold. They get the coffee one, you get the kiss. A very good evening.",
+                    "failure": "{partner} has eaten all the nice ones while you were blindfolded.",
+                }
+            ],
         },
         {
             "label": "Leave the box shut",

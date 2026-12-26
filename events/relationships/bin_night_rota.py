@@ -34,6 +34,14 @@ EVENT = {
             "mild_failure": "Someone trips on the doormat and the bin bag bursts. You both lose, and the tea goes cold.",
             "failure": "You collide on the path and the bags go everywhere. Your neighbour watches with a bowl of cereal.",
             "critical_failure": "You both slip on a banana skin from the burst bag and wrap the bin in a heap. The lorry drives past and waves.",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "You win by a nose. {neighbour}, who has been timing these, announces a new street record.",
+                    "mild_failure": "You collide on the path and {neighbour} awards the round to {partner}.",
+                    "failure": "The bags go everywhere. {neighbour} identifies several items aloud.",
+                }
+            ],
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "fitness": "+XS"},
             "failure_effects": {"health": "-XS", "social": "-S"},

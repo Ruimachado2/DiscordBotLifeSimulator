@@ -8,6 +8,13 @@ EVENT = {
     "options": [
         {
             "label": "Call a password summit",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} takes your side from the first minute. One profile each, and no deleting anyone's shows.",
+                    "failure": "The summit splits into factions. {friend} is on the other one, which hurts more than the canal thing.",
+                }
+            ],
             "description": "Laws will be drawn up.",
             "critical_success": "The summit produces a rota, a constitution and a group snack fund. It is the best-run thing any of you has ever done.",
             "success": "You agree one profile each and no deleting anyone's shows. Gary admits the boat was a lot.",
@@ -32,6 +39,13 @@ EVENT = {
         },
         {
             "label": "Make your own secret profile",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "Crumbles helps you set it up. The recommendations are suspiciously good and mostly about bread.",
+                    "failure": "Crumbles logs in as you and rates a hundred baking shows 'love it' for the whole group.",
+                }
+            ],
             "description": "Call it 'Definitely Not You'.",
             "critical_success": "Nobody spots your profile for months and the algorithm finally understands you. Your recommendations are perfect.",
             "success": "Your profile is a haven of quiet viewing. The recommendations are suspiciously good.",

@@ -31,6 +31,30 @@ EVENT = {
         },
         {
             "label": "Shut the door and lean on it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_back_of_the_wardrobe",
+                                "option": "keep_walking_through_the_coats",
+                            },
+                        ],
+                    },
+                    "success": "You know exactly where those coats go, and you have things to do. You lean until the clinking stops.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_back_of_the_wardrobe",
+                                "option": "go_in_with_a_torch_and_a_sandwich",
+                            },
+                        ],
+                    },
+                    "success": "You know exactly where those coats go, and you have things to do. You lean until the clinking stops.",
+                },
+            ],
             "description": "Nope. Absolutely not. Not today.",
             "critical_success": "You slam the door, wedge a chair under the handle and make a cup of tea. Later you find your jumper in the drawer, where it always was.",
             "success": "You shut the wardrobe and back away. The clinking stops. You decide you didn't need a jumper that badly.",

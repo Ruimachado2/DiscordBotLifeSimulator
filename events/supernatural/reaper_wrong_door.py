@@ -36,6 +36,16 @@ EVENT = {
         },
         {
             "label": "Invite him in for a cuppa",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": ["declared_dead"],
+                    },
+                    "success": "Death enjoys his tea. 'I've got you down here as already done,' he says, frowning. 'Paperwork.' You agree it's shocking.",
+                    "mild_success": "He checks his clipboard, finds you officially dead, then officially not, and needs another cup.",
+                    "failure": "Death stays for hours trying to work out whether you count. It's the dead-or-alive business all over again.",
+                },
+            ],
             "description": "He looks like he's had a long day.",
             "critical_success": "Death has a lovely time, tells you about his holidays and promises to come for you last of all.",
             "success": "Death enjoys his tea and a chat about the weather. He takes two sugars. He's nicer than you'd think.",
@@ -58,6 +68,30 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M"},
+        },
+        {
+            "label": "Show him your death certificate",
+            "description": "According to the council, he's already been.",
+            "critical_success": "He reads it twice, apologises profusely and tears a page out of the clipboard. You have no idea what was on it, and feel fantastic.",
+            "success": "'Oh, you've been done,' he says, and goes off to find Henderson.",
+            "mild_success": "He says it's a copy, but he'll let it go.",
+            "mild_failure": "He wants to check it with head office. He waits in the hall.",
+            "failure": "It's out of date. He tuts and takes a little of your health for the trouble.",
+            "critical_failure": "He stamps it VOID, looks at you thoughtfully and says he'll be in touch.",
+            "conditions": {
+                "experiences": ["declared_dead"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "stress": "-L",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+S",
+            },
         },
     ],
 }

@@ -54,6 +54,18 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "in_strange_mood",
+                        ],
+                    },
+                    "success": "You clean for three hours and put every interesting bit of fluff to one side, for the work. You feel much better.",
+                    "mild_success": "The house gets half clean. The other half is now 'materials'.",
+                    "failure": "You hoover up the drawings. All of them. The noise you make frightens the hoover.",
+                },
+            ],
         },
         {
             "label": "Book a rage room",

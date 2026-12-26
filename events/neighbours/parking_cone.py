@@ -12,6 +12,18 @@ EVENT = {
     "options": [
         {
             "label": "Move the cone and park",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_street_won",
+                        ],
+                    },
+                    "mild_failure": "Your neighbour says that after the saucer, nobody parks anywhere without asking. He has a point.",
+                    "success": "Your neighbour watches, remembers who saw off a flying saucer's parking, and takes the cone indoors.",
+                    "failure": "He comes out in slippers: 'First the saucer, now you.' It is a long history of the parking space.",
+                },
+            ],
             "description": "Public road. Public cone.",
             "critical_success": "You move the cone, park perfectly, and your neighbour, who watches from the window, gives you a slow, solemn nod and takes the cone away for good.",
             "success": "You park and the cone sits on the pavement like a shrunken traffic warden. Nothing more is said about it.",
@@ -36,6 +48,13 @@ EVENT = {
         },
         {
             "label": "Put out your own cone",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["war_standoff"]},
+                    "success": "Two cones, facing each other. After the standoff with the saucer the street knows how this goes, and someone quietly removes both.",
+                    "failure": "Your cone vanishes in the night. After the standoff, you know better than to ask who has it.",
+                }
+            ],
             "description": "Fight cone with cone.",
             "critical_success": "You put a cone in front of the other cone. Your neighbour is so moved by the symmetry that he comes over to shake your hand.",
             "success": "A second cone appears and the street holds its breath. By morning both cones have vanished and so has the feud.",
@@ -57,6 +76,20 @@ EVENT = {
             "critical_failure": "By the time you reach home your neighbour has parked in your old space, in a car you do not recognise. It is a very big car.",
             "checks": {"fitness": 1},
             "effects": {"health": "+XS", "stress": "-XS", "happiness": "-XS"},
+        },
+        {
+            "label": "Raise it as council business",
+            "description": "You are, after all, a councillor.",
+            "critical_success": "You get the whole street proper permits. People actually clap, which has never happened at a council matter.",
+            "success": "You explain the rules kindly. The cone goes, and you both keep your dignity.",
+            "mild_success": "The matter is referred to a sub-committee, which is you, later.",
+            "mild_failure": "He asks if this is what he voted for. You're not sure he did vote.",
+            "failure": "The local paper runs 'COUNCILLOR WAGES WAR ON CONE'.",
+            "critical_failure": "It emerges that you approved the cone yourself, in a meeting you slept through.",
+            "conditions": {"flags": ["elected_councillor"]},
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "failure_effects": {"social": "-M", "stress": "+S"},
         },
     ],
 }

@@ -58,6 +58,13 @@ EVENT = {
             "checks": {"stress": -1, "money": 1},
             "effects": {"stress": "-L", "happiness": "+XS", "money": "-L"},
             "failure_sets": {"place": "flumpania"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "You've been stuck in stranger airports than this. You talk the desk clerk onto the next flight home, turnip included.",
+                    "failure": "Even for someone who's seen the world this is new: the next flight home leaves in 2031. You wander out to see the country while you wait.",
+                }
+            ],
         },
         {
             "label": "Run for Grand Duke",

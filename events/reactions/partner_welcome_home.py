@@ -37,6 +37,26 @@ EVENT = {
             "checks": {"money": 1},
             "effects": {"happiness": "+M", "money": "-S"},
             "failure_effects": {"stress": "+S"},
+            # "happened" needs every entry, so there's one variant for each way in
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_back_of_the_wardrobe",
+                                "option": way_in,
+                                "within_days": 30,
+                            }
+                        ]
+                    },
+                    "success": "{partner} loves the fist of finest Lintwold lint, and keeps it in a jar by the bed.",
+                    "failure": "The souvenir is a Lintwold moth. It goes straight for {partner}'s best jumper.",
+                }
+                for way_in in (
+                    "keep_walking_through_the_coats",
+                    "go_in_with_a_torch_and_a_sandwich",
+                )
+            ],
         },
         {
             "label": "Just hug them",

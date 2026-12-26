@@ -19,6 +19,28 @@ EVENT = {
     "options": [
         {
             "label": "Stand with the street",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "neighbour": {
+                                "min": 3,
+                            },
+                        },
+                    },
+                    "success": "{neighbour} vouches for you before you've opened your mouth. Mr Pemberton lends you the good hat.",
+                },
+                {
+                    "conditions": {
+                        "cast": {
+                            "neighbour": {
+                                "max": -3,
+                            },
+                        },
+                    },
+                    "failure": "{neighbour} says you can't be trusted. The street puts you on 'tea duty' and watches you.",
+                },
+            ],
             "description": "They're your neighbours. You've known them for years, and they know where you live.",
             "critical_success": "Mr Pemberton salutes you. Then the street salutes you. You're the Chief Marshal of the Neighbourhood Defence before you've finished your tea.",
             "success": "The street is delighted to have you. Mr Pemberton lends you the good hat.",

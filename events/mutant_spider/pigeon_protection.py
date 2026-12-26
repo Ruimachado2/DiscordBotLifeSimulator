@@ -68,6 +68,30 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-XS"},
             "failure_effects": {"happiness": "-M", "money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "spider_villain_pitch", "option": "turn_him_down_flat"}
+                        ]
+                    },
+                    "success": "Word is you've seen off a man in a beige cape. After a week of glaring, the pigeons find someone else.",
+                    "failure": "The pigeons were talking to a man in beige. Your car is now a white car.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "spider_villain_pitch",
+                                "option": "fight_him_on_the_gasworks",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Word is you've seen off a man in a beige cape. After a week of glaring, the pigeons find someone else.",
+                    "failure": "The pigeons were talking to a man in beige. Your car is now a white car.",
+                },
+            ],
         },
     ],
 }

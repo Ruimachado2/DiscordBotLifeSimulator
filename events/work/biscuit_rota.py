@@ -35,6 +35,19 @@ EVENT = {
             "critical_failure": "The smoke alarm goes off at 7 am and the building is evacuated, which is a lot of fuss for one biscuit.",
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": [
+                            "master_baker",
+                        ],
+                    },
+                    "critical_success": "A master baker does the biscuit rota. Grown adults weep. The rota is retired in your honour.",
+                    "success": "Your biscuits are perfect, naturally. Someone from another floor transfers departments to be near them.",
+                    "mild_success": "Even a master baker has off days: a bit brown, still the best tin this year.",
+                    "failure": "The whole office expected miracles from a master baker. One burnt corner and there's talk.",
+                },
+            ],
         },
         {
             "label": "Swap with someone",

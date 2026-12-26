@@ -25,6 +25,22 @@ EVENT = {
             "failure_sets": {"personality": {"outgoing": "-1"}},
             "sets": {"personality": {"outgoing": "+1"}},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_interpretive_assembly",
+                                "option": "give_it_everything",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You already danced about punctuality in front of the whole school. A lead role is nothing. Standing ovation on opening night!",
+                    "mild_success": "You get the lead, on condition that you don't turn any of it into a dance.",
+                    "failure": "The drama teacher asks you to 'stop moving like punctuality'. You lose your place and forget your lines.",
+                }
+            ],
         },
         {
             "label": "Join the stage crew",
@@ -63,6 +79,24 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "intelligence": "+XS"},
+        },
+        {
+            "label": "Offer an interpretive dance instead",
+            "description": "You've done punctuality. You can do anything.",
+            "critical_success": "The drama teacher rewrites the whole play around your dance. It tours two other schools.",
+            "success": "Your dance becomes the opening number and people talk about it for weeks.",
+            "mild_success": "You're cast as a tree with a lot of freedom.",
+            "mild_failure": "The teacher says it's 'brave' and puts you on lights.",
+            "failure": "You take down the noticeboard during the finale of your audition.",
+            "critical_failure": "You're banned from the hall, the stage and the concept of rhythm.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
+            "conditions": {
+                "happened": [
+                    {"event": "school_interpretive_assembly", "option": "give_it_everything"}
+                ]
+            },
         },
     ],
 }

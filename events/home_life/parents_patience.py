@@ -42,6 +42,21 @@ EVENT = {
         },
         {
             "label": "Out-sing the mariachi band",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_opera_wall",
+                                "option": "sing_back",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Those nights of opera through the wall pay off. The band joins your side and your parents give up.",
+                    "critical_success": "You hit the high note from the sausage song. The band weeps, signs you up and your parents let you stay for ever.",
+                },
+            ],
             "description": "Fight music with music.",
             "critical_success": "Your counter-serenade is so stunning that the band begs to be your backing group. Your parents give up and you all tour the living room.",
             "success": "Your counter-serenade is so beautiful the band joins your side. Your parents give up and join in.",

@@ -46,6 +46,22 @@ EVENT = {
             "critical_failure": "The fleeces file a formal complaint about 'meeting-room aggression'. You get an email with a stern tone and a smiley.",
             "checks": {"social": 1},
             "effects": {"social": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "work_promotion",
+                                "option": "present_a_brilliant_plan",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You mention, lightly, the plan that got you promoted. The fleeces clear out, taking notes.",
+                    "mild_success": "The new title gets you the room, but not the good marker.",
+                    "failure": "Your new title is one rung below their manager's. You leave with your laptop.",
+                }
+            ],
         },
         {
             "label": "Take it outside",

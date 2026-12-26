@@ -47,6 +47,35 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["declared_dead"]},
+                    "success": "You've been officially dead. Damp socks hold no fear. The curse gives up, embarrassed.",
+                    "failure": "The curse looks you up, finds you're deceased and moves on to your friends.",
+                },
+            ],
+        },
+        {
+            "label": "Ask Bartholomew to put in a word",
+            "description": "You and the llama go back.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wanted_sacred_llama",
+                        "option": "give_him_a_nice_scratch",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "You scratch the spot. Bartholomew hums, the sky clears and the cult declares the curse a clerical error.",
+            "success": "A scratch, a hum, and your toast lands the right way up.",
+            "mild_success": "Bartholomew lifts most of it. Your socks stay damp.",
+            "mild_failure": "He wants a second scratch, and a third, and a carrot.",
+            "failure": "Bartholomew has been told about you. He spits.",
+            "critical_failure": "He eats the little wooden llama, which makes it a much bigger curse.",
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"rep": {"cult": "+4"}},
         },
     ],
 }

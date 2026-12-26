@@ -56,6 +56,13 @@ EVENT = {
             "sets": {"flags": ["-ball_and_chain"], "rep": {"goddess": "+2"}},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"hamster": "met"}},
+                    "success": "Gerald is taken, so you name the ball Other Gerald. Gerald the hamster inspects it and allows it. Your legs are getting really strong.",
+                    "failure": "Other Gerald rolls down a hill and takes you with him. Gerald the hamster watches, unsurprised.",
+                }
+            ],
             "label": "Learn to love it",
             "description": "It's a lifestyle now. Great for the calves.",
             "critical_success": "You start lifting it every morning. You've never been fitter. People ask where you got it.",
@@ -67,6 +74,32 @@ EVENT = {
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-M"},
+        },
+        {
+            "label": "Take it to the Gym Chads",
+            "description": "Somebody there lifts heavier than grudges.",
+            "critical_success": "Big Winston snaps the chain while weeping with admiration for how long you've carried it. Your legs are magnificent.",
+            "success": "Bernadette breaks it with her elbows. There is hugging.",
+            "mild_success": "Tiny Desmond gets the chain to stretch. You've a longer lead now.",
+            "mild_failure": "They can't break it, but everyone does sets with it.",
+            "failure": "Winston drops it on his toe and is so brave about it that you all cry.",
+            "critical_failure": "The ball rolls through the wall of the gym. The Chads are very understanding and very sad.",
+            "conditions": {
+                "flags": ["item_gym"],
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "fitness": "+M",
+                "stress": "-M",
+            },
+            "sets": {
+                "flags": ["-ball_and_chain"],
+                "rep": {
+                    "gym_chads": "+1",
+                },
+            },
         },
     ],
 }

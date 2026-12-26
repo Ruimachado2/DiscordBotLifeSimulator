@@ -34,6 +34,13 @@ EVENT = {
             "critical_failure": "You trip over the float, land on the marrow and burst it. Seeds rain down on the crowd. They call it a terrible omen. For you.",
             "checks": {"health": 1},
             "effects": {"happiness": "+L", "health": "+S", "social": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["juggling"]},
+                    "success": "You juggle three marrows while you dance. It goes viral, and the festival makes it the official routine.",
+                    "failure": "You try the dance with marrow juggling, pull a muscle in ten seconds and finish on the float.",
+                }
+            ],
         },
         {
             "label": "Quietly slip away",
@@ -58,6 +65,28 @@ EVENT = {
             "critical_failure": "The committee buys the sash back from you for 10p and names you Traitor of the Marrow. Your face is on posters in every shop.",
             "checks": {"money": 1, "intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
+        },
+        {
+            "label": "Judge the marrows like plot 14 taught you",
+            "description": "A long tap, a serious face.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "super_allotment_witch",
+                        "option": "become_her_apprentice",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "You whisper a little Latin to the float. The papier-mache marrow grows a foot. The city names a street after you.",
+            "success": "Your judging is so expert that the elders carry you to the prize table and feed you until dark.",
+            "mild_success": "You pick a winner. Only one family is upset, and they're upset politely.",
+            "mild_failure": "You use the Latin for beans on a marrow. The marrow is unmoved and so is the crowd.",
+            "failure": "You declare the sacred marrow 'a bit woody'. You are walked briskly out of the parade.",
+            "critical_failure": "The float sprouts, live, down the high street. The festival is cancelled and your name is taken.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"social": "+M", "happiness": "+M"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

@@ -23,6 +23,13 @@ EVENT = {
             "deadly": "Went for a check-up at a dentist that only opened after dusk",
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"rep": {"vampires": {"min": 3}}},
+                    "success": "He looks hurt. 'I thought we were friends,' he says, and cleans your teeth from a brave middle distance.",
+                    "failure": "Word will get round the crypt that you brought garlic. He does the whole check-up in silence, in a gas mask.",
+                }
+            ],
             "label": "Bring garlic bread",
             "description": "As a snack. Definitely as a snack.",
             "critical_success": "Dr Mournington flees through the window. The nurse, who is not a vampire, fixes your teeth for free and thanks you.",
@@ -35,6 +42,13 @@ EVENT = {
             "effects": {"health": "+S", "stress": "-M"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_vampire"], "form": ["human"]},
+                    "success": "'You've had the fangs yourself,' he says, peering in. 'I can see where they were.' A lovely, professional, clean.",
+                    "failure": "'And you gave them up,' he sniffs. 'We don't see quitters after midnight.'",
+                }
+            ],
             "label": "Ask if he's a vampire",
             "description": "Directly. Politely.",
             "critical_success": "He admits it, laughs, and gives you a lifetime of free appointments for being the first patient honest enough to ask.",
@@ -60,6 +74,30 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "health": "+XS"},
+        },
+        {
+            "label": "Say you're friends with the family",
+            "description": "The vampires do think well of you.",
+            "critical_success": "He bows low. No blood test, no charge and a lifetime of polishing, by appointment after dusk.",
+            "success": "'Any friend of the family,' he says, and does a perfect, bite-free check-up.",
+            "mild_success": "He's polite, but keeps eyeing your neck out of habit.",
+            "mild_failure": "He asks which family. You guess. Nearly.",
+            "failure": "You name a vampire he owes money to.",
+            "critical_failure": "He rings them. They've never heard of you. You leave by the window.",
+            "conditions": {
+                "rep": {
+                    "vampires": {
+                        "min": 3,
+                    },
+                },
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "health": "+M",
+                "stress": "-S",
+            },
         },
     ],
 }

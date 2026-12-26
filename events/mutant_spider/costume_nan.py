@@ -53,6 +53,21 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"social": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "spider_hero",
+                                "option": "become_a_masked_vigilante",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The local news has spent weeks on the masked hero. Nobody dreams it's the person in those pyjamas. Perfect disguise.",
+                    "failure": "With the whole town hunting for the masked hero, the police are very alert. Nan has to come and collect you.",
+                }
+            ],
         },
         {
             "label": "Tell nan you've retired",

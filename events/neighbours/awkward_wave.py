@@ -14,6 +14,21 @@ EVENT = {
     "options": [
         {
             "label": "Wave again, bigger",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_shed_nightclub",
+                                "option": "join_the_queue",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It's Mrs Huxley from the velvet rope. She waves back with both arms and you laugh all the way to the stop.",
+                    "failure": "Your wave looks exactly like the one you did on Mr Huxley's dance floor. They have not forgotten it.",
+                }
+            ],
             "description": "Double down. Own it.",
             "critical_success": "Your second wave is so warm that the neighbour laughs and jogs over. You get on the bus as friends.",
             "success": "They wave back with a grin. The tension is broken and you both end up laughing at the stop.",
@@ -38,6 +53,13 @@ EVENT = {
         },
         {
             "label": "Cross the road and chat",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["barnaby_friends"]},
+                    "success": "It's Barnaby, all of him. You chat all the way to the stop and one of him tells you about a spelling test.",
+                    "failure": "You call the top third of Barnaby by the bottom third's name. It's a long walk.",
+                }
+            ],
             "description": "Face the awkwardness head on.",
             "critical_success": "You cross, say hello and discover you have the same favourite pie shop. You are going for lunch on Saturday.",
             "success": "You chat all the way to the bus stop, mostly about the weather, and it turns out to be fine.",
@@ -50,6 +72,13 @@ EVENT = {
         },
         {
             "label": "Get out your phone",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mood_viral"]},
+                    "success": "You bury yourself in your phone and find it's all about you. You read every comment and arrive informed and slightly shaken.",
+                    "failure": "The neighbour has also got their phone out, and is watching the video of you.",
+                }
+            ],
             "description": "Nobody expects eye contact from a phone.",
             "critical_success": "The phone buzzes with a bit of really good news. You walk on, smiling. The neighbour thinks you are very cool.",
             "success": "You read an article about trains. It is the best article about trains and you arrive at the stop informed and calm.",

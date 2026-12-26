@@ -30,6 +30,13 @@ EVENT = {
             "mild_failure": "The neighbour cannot find them either, and borrows your last biscuit.",
             "failure": "The neighbour finds them, but wants to tell everyone on the street.",
             "critical_failure": "The neighbour finds them, tells the street and the story is in the parish newsletter.",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "{neighbour} doesn't even come in. They ring to say the glasses are on your head. They've been watching all morning.",
+                    "failure": "{neighbour} finds them, and puts 'PENSIONER LOSES OWN HEAD' on the front of the newsletter.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+XS"},
@@ -57,6 +64,20 @@ EVENT = {
             "critical_failure": "You buy the new pair and lose them on the walk home.",
             "checks": {"money": 1},
             "effects": {"happiness": "+S", "money": "-S"},
+        },
+        {
+            "label": "Send {pet} to fetch them",
+            "description": "It might work.",
+            "conditions": {"pets": {"min": 1}},
+            "critical_success": "{pet} returns with your glasses, your spare glasses and a ten-pound note from under the sofa.",
+            "success": "{pet} leads you to the mirror and looks at your head, then at you.",
+            "mild_success": "{pet} brings you a slipper, then, after a think, the glasses.",
+            "mild_failure": "{pet} brings you every left shoe in the house.",
+            "failure": "{pet} finds them and will not give them back.",
+            "critical_failure": "{pet} buries them in the garden, with the note.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

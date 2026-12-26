@@ -14,6 +14,21 @@ EVENT = {
     "options": [
         {
             "label": "Go for the top bounce",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_rocket_boots",
+                                "option": "light_them_both_at_once",
+                            },
+                        ],
+                    },
+                    "mild_success": "It's higher than the boots ever got you. You can see three ponds.",
+                    "success": "You've flown with fireworks on your shoes. This is gentle. You wave at the man on the plane.",
+                    "failure": "You bounce over three gardens into a greenhouse. The rocket boots should have taught you something.",
+                },
+            ],
             "description": "Aim for the clouds.",
             "critical_success": "You touch a cloud. It's damp. You land perfectly to a standing ovation from the whole street.",
             "success": "You bounce so high you wave to a man on a plane. He waves back. Absolutely magical.",
@@ -29,6 +44,13 @@ EVENT = {
         },
         {
             "label": "Teach the kids tricks",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["juggling"]},
+                    "success": "A forward roll, then juggling in mid-air. You are not just a hero but a legend with the under-tens.",
+                    "failure": "You try juggling mid-bounce and end up stuck in the springs under a shower of satsumas. The kids film it for ages.",
+                }
+            ],
             "description": "You did gymnastics. Once. For a week.",
             "critical_success": "The kids pick up backflips in an hour and the parents ask you to coach their trampoline team. Paid!",
             "success": "You teach the kids a forward roll and become their hero. They tell everyone about you.",

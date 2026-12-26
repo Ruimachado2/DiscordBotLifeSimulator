@@ -38,6 +38,18 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-L"},
             "failure_effects": {"stress": "+S", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "in_strange_mood",
+                        ],
+                    },
+                    "success": "A long, cold scream into the peas. You come out calm, holding a bag of them and a very good idea.",
+                    "mild_success": "You scream, then spend ten minutes arranging the peas into the shape from your drawings.",
+                    "failure": "Mid-scream you try to take the freezer door home, for the work. The tannoy asks for a manager.",
+                },
+            ],
         },
         {
             "label": "Abandon the trolley and leave",

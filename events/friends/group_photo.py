@@ -39,10 +39,25 @@ EVENT = {
             "mild_failure": "The phone slides off the wall and lands face down. You get a good shot of a wall.",
             "failure": "The timer goes off while you are still running. You are a streak.",
             "critical_failure": "The phone falls into a drain and the stranger is given a very polite glare as well.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_group_photo"}]},
+                    "success": "After fifteen goes at Auntie Maureen's family portrait, you can do this in your sleep. One press, one sprint, one perfect photo.",
+                    "mild_success": "Maureen's tripod training pays off, mostly. One of you is a blur.",
+                    "mild_failure": "Somebody puts a tea towel on their head. It's spreading.",
+                }
+            ],
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "fitness": "+XS"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} backs you at once. The group settles into a long, easy lunch and the photo is forgotten.",
+                    "failure": "{friend} stays quiet, which is how you learn {friend} had been looking forward to it. Mel is hurt too.",
+                }
+            ],
             "label": "Suggest the photo is not needed",
             "description": "Be in the moment.",
             "critical_success": "Everyone agrees and the afternoon turns into one of the best you have ever had. Nobody remembers to check a phone for hours.",

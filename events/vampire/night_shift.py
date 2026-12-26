@@ -36,6 +36,18 @@ EVENT = {
             "mild_failure": "The show airs, but you keep forgetting to breathe between sentences and worried listeners ring in. You're moved to the weather.",
             "failure": "Your only caller is a vampire hunter, every night. He's quite nice, actually. He's also writing down your address.",
             "critical_failure": "You read your own address out during a competition. The prize is 'meet the host'. Three people with crossbows enter. The show survives. Your nerves don't.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "vamp_hunters_door"}]},
+                    "success": "Your show is a cult hit. The Vampire Hunters' Guild phone in every week to request songs and pretend they aren't them.",
+                },
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "Your degree turns out to be in exactly nothing useful, which is perfect for 3am radio. 'Midnight with the Count' is a cult hit.",
+                    "critical_success": "You discuss your dissertation, four hundred years out of date, and insomniacs across the country take notes.",
+                    "failure": "You discuss your dissertation. Your only caller is a vampire hunter, every night. He's quite nice, actually.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+M", "money": "+S"},
             "sets": {"income": 10},

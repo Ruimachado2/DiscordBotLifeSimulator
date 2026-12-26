@@ -20,6 +20,14 @@ EVENT = {
             "critical_failure": "You hum back. The whole row is now humming and the teacher gives you all a detention.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "school_detention_choir"}]},
+                    "success": "It's him, the first note from the detention choir. He gives you a solemn nod and you take the harmony.",
+                    "mild_success": "He hums the detention song all through maths. It's nice to be remembered.",
+                    "failure": "He wants to get the whole detention choir back together, now, in double science. You are blamed.",
+                }
+            ],
         },
         {
             "label": "Pass notes to the back row",

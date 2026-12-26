@@ -21,8 +21,32 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M"},
             "critical_failure_effects": {"health": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["escaped_lintwold"],
+                        "happened": [
+                            {
+                                "event": "lintwold_hanger_woods",
+                                "option": "follow_the_humming",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "critical_success": "The hermit has a mug waiting with your name on it. 'Back again,' she says. 'Nothing that's lost stays gone.' You talk for what would be hours anywhere else.",
+                    "success": "The hermit recognises you and pours the cocoa without asking how you take it. She carries on the story exactly where she stopped.",
+                    "failure": "You remember the way wrong. The humming comes from the moths.",
+                }
+            ],
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["lintwold_map"]},
+                    "success": "From the top you hold up the Duchess's sock map and it all matches: the drift, the hanger, the grey hills. You feel strangely calm.",
+                    "failure": "You let go with one hand to check the sock map and slide all the way down, burning your hands on the wire.",
+                }
+            ],
             "label": "Climb the tallest hanger",
             "description": "See the lie of the land.",
             "critical_success": "From the top you can see all of Lintwold, and far off, a tiny glint, like a wardrobe door ajar. You'll know where to look.",

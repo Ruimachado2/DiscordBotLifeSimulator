@@ -20,6 +20,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "faction_vampire_night_bus",
+                                "option": "help_him_find_his_stop",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The lost gentleman from the night bus is here and introduces you to everyone as 'my guide'. You waltz until dawn.",
+                    "failure": "Your friend from the night bus tries to vouch for you, then asks loudly about buses all evening. People stare.",
+                },
+            ],
         },
         {
             "label": "Ask the Count for a favour",

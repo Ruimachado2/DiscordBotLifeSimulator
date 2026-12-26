@@ -28,6 +28,13 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["saucer_pilot"]},
+                    "success": "You read saucer maps. In a minute you've found the food court, the toilets and a shuttle stop marked 'HOME (EVENTUALLY)'.",
+                    "failure": "Your saucer lessons only covered this side of the Moon. You spend an hour in a corridor that's only there on Thursdays.",
+                }
+            ],
         },
         {
             "label": "Ask at the information desk",
@@ -41,6 +48,14 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_galactic_services"]},
+                    "success": "'Oh, you again,' says Kevin, pleased, and hands you the same leaflet, which he has saved. He skips the rules you broke least.",
+                    "mild_success": "Kevin remembers you, and remembers that you never said goodbye.",
+                    "failure": "Kevin says people who get out do not normally come back, and goes to lunch to think about it.",
+                }
+            ],
         },
         {
             "label": "Find a seat and have a good think",
@@ -67,6 +82,20 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Ask if anyone here knows Glorp",
+            "description": "Your old exchange student's family did love a service station.",
+            "conditions": {"happened": [{"event": "alien_exchange_student"}]},
+            "critical_success": "Glorp's cousin is on the desk. You get a staff discount, a warm bunk and directions to the shuttle that only staff know.",
+            "success": "Everyone knows Glorp. Someone buys you a drink on the strength of it and shows you where things are.",
+            "mild_success": "Somebody knew a Glorp. A different one. They're nice about it.",
+            "mild_failure": "Glorp owes money here. You're asked about it.",
+            "failure": "It means something rude in the local dialect.",
+            "critical_failure": "Glorp's parents are still in the coffee queue. They ask you to hold their place. All day.",
+            "effects": {"social": "+M", "stress": "-M"},
+            "checks": {"social": 1},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

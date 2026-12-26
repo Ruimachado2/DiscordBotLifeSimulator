@@ -18,6 +18,14 @@ EVENT = {
             "mild_failure": "The fan turns out to know only one song. The other two know that and say so.",
             "failure": "Your pick is revealed as a fan of a different band. They bring a banner for the wrong act.",
             "critical_failure": "Your pick brings a megaphone. You are all asked to leave before the support act.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "The biggest fan is {friend}, obviously. The other two grumble, then admit best friends are best friends.",
+                    "mild_success": "You pick {friend}. The others say 'of course you did' in a tone.",
+                    "failure": "You pick {friend}, who it turns out has been pretending to like the band since 2019.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+M"},
         },

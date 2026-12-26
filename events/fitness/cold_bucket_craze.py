@@ -23,6 +23,44 @@ EVENT = {
             "effects": {"fitness": "+S", "happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
             "critical_success_sets": {"flags": ["mood_pumped"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fitness_new_year_dip",
+                                "option": "swim_out_to_the_buoy_with_them",
+                            }
+                        ]
+                    },
+                    "success": "You've been in the sea at dawn with the Grey Bobbles. A bucket is practically a warm bath. You feel fantastic.",
+                    "mild_success": "'Call that cold?' you say, in a Grey Bobble voice, and then find that it is.",
+                    "failure": "The sea never made you drop it. The bucket slips, and the office floor and your pride are both soaked.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "fitness_new_year_dip", "option": "dip_in_up_to_your_knees"}
+                        ]
+                    },
+                    "success": "You've been in the sea at dawn with the Grey Bobbles. A bucket is practically a warm bath. You feel fantastic.",
+                    "mild_success": "'Call that cold?' you say, in a Grey Bobble voice, and then find that it is.",
+                    "failure": "The sea never made you drop it. The bucket slips, and the office floor and your pride are both soaked.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fitness_new_year_dip",
+                                "option": "carry_the_forever_warm_pebble_into_the_water",
+                            }
+                        ]
+                    },
+                    "success": "You've been in the sea at dawn with the Grey Bobbles. A bucket is practically a warm bath. You feel fantastic.",
+                    "mild_success": "'Call that cold?' you say, in a Grey Bobble voice, and then find that it is.",
+                    "failure": "The sea never made you drop it. The bucket slips, and the office floor and your pride are both soaked.",
+                },
+            ],
         },
         {
             "label": "Start with a cup",

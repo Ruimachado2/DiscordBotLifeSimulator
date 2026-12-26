@@ -90,6 +90,34 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+S", "happiness": "+XS"},
             "failure_effects": {"stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_car_boot_curse",
+                            },
+                        ],
+                    },
+                    "success": "Last time you were at a car boot sale you came home with a cursed clown. This time you only sell. It's a decent morning's takings.",
+                    "mild_success": "Business is slow. You keep your eyes firmly off the stall with the porcelain on it.",
+                    "failure": "It rains. You pack up early, and count your things twice to make sure there's nothing extra.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_car_boot_haggle",
+                                "option": "haggle_doreen_down",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Doreen has the next pitch. She has not forgotten losing a haggle to you, and sends every customer your way to watch you suffer. You sell the lot.",
+                    "mild_success": "Doreen buys a mug off you, after ten minutes on the price. It's the principle.",
+                    "failure": "Doreen has the next pitch and undercuts everything on your table. She calls it a rematch.",
+                },
+            ],
         },
         {
             "label": "Stay in bed and ignore the letters",

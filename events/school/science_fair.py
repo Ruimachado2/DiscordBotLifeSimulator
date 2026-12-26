@@ -53,6 +53,14 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"intelligence": "+S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "school_recorder_concert"}]},
+                    "success": "Clear results: the cactus loves heavy metal and leans away from the recorder. Second prize.",
+                    "mild_success": "You test one damp recorder on a fern. The fern's opinion is recorded as 'no'.",
+                    "failure": "You play the cactus 'Frère Jacques' in a round. The neighbours call the police.",
+                }
+            ],
         },
         {
             "label": "Copy last year's whistling potato",

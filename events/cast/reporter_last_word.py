@@ -36,6 +36,13 @@ EVENT = {
             "mild_failure": "He checks. The lollipop lady says you made it up. She is right.",
             "failure": "He combines both stories. You are now the heir to the lollipop.",
             "critical_failure": "The lollipop lady sends you the bill for harassment.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "war_arrival"}]},
+                    "success": "You tell him what really happened in the street war. He reads his notes, goes pale and takes a job on a gardening magazine.",
+                    "failure": "You tell him about the street war. He decides the whole thing was a cover-up for your royal birth.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"money": "-S", "stress": "+S"},

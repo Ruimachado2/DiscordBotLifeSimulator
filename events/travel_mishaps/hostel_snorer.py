@@ -45,6 +45,13 @@ EVENT = {
             "critical_failure": "You wake up covered in beanbag beads with a cat asleep on your head. It does not belong to the hostel.",
             "checks": {"health": 1},
             "effects": {"stress": "-S", "health": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "After all that travelling you can sleep anywhere. You wake refreshed, on a bean bag, hugging a guitar.",
+                    "failure": "You know the common room trick from your travels. So does the man who makes toast at four.",
+                }
+            ],
         },
         {
             "label": "Record him for the group chat",

@@ -11,6 +11,11 @@ EVENT = {
         "with great difficulty.\n\n"
         "His exams are notoriously hard. His office hours are at midnight."
     ),
+    "conditions": {
+        "not_happened": [
+            {"event": "college_ghost_lecturer", "option": "help_him_move_on", "outcome": "win"}
+        ]
+    },
     "options": [
         {
             "label": "Go to his midnight office hours",
@@ -24,6 +29,18 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+L", "stress": "+S", "academics": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "haunted",
+                        ],
+                    },
+                    "success": "Your own ghost tags along. The two of them talk patches for an hour and Professor Ashworth-Pye gives you extra marks for bringing company.",
+                    "mild_success": "Your ghost and the professor bicker over the chairs. You get a few useful notes in between.",
+                    "failure": "Your ghost and the professor fall out over whose patch the office is. Everything on the desk ends up on you.",
+                },
+            ],
         },
         {
             "label": "Sit in the front row and ask hard questions",

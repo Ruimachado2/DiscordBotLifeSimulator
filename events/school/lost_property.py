@@ -39,6 +39,18 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_forgotten_pe_kit", "option": "face_the_lost_box"}
+                        ]
+                    },
+                    "success": "Your kit flops out, along with that Lost Box shirt you once wore. It seems to have missed you.",
+                    "mild_success": "The Lost Box shirt answers first. Your own kit follows, sulking.",
+                    "failure": "Something shouts back your name, in the voice of a shirt that remembers being worn.",
+                }
+            ],
         },
         {
             "label": "Do PE in your pants",

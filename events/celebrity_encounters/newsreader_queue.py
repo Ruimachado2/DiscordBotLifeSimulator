@@ -23,6 +23,17 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "celeb_wrong_award_winner", "option": "give_a_tearful_speech"}
+                        ]
+                    },
+                    "success": "You report with the poise of someone who's been on stage at the Glitterbowl Awards. Hilary shakes your hand and the queue applauds.",
+                    "failure": "You freeze, then thank your dentist and 'the lighthouse itself' out of habit. Hilary wipes the silence away with a cough.",
+                },
+            ],
         },
         {
             "label": "Ask her for the weather",

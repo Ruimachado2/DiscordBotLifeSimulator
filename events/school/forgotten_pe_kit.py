@@ -21,6 +21,14 @@ EVENT = {
             "critical_failure": "The borrowed shorts belong to someone you've been avoiding. A big, awkward meeting happens on the track.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} always carries a spare, for you specifically. It has been washed and labelled 'WHEN YOU FORGET'.",
+                    "mild_success": "{friend} lends you the kit and will be mentioning it for some time.",
+                    "failure": "{friend} has forgotten theirs too. You face the Lost Box together, which is something.",
+                }
+            ],
         },
         {
             "label": "Face the Lost Box",
@@ -33,6 +41,14 @@ EVENT = {
             "critical_failure": "You find a name tape inside: 'D. HOBBS, 1989'. It's Mr Hobbs's old kit. He asks for it back.",
             "checks": {"health": 1},
             "effects": {"stress": "+S", "happiness": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "school_lost_property"}]},
+                    "success": "After the lost property cupboard, a box holds no fears. You find a decent kit on the first dip.",
+                    "mild_success": "A lost sock in there seems to recognise you from the cupboard. You take the shorts and leave.",
+                    "failure": "The socks in the box have heard about you from the ones in the cupboard. You get the stained kit.",
+                }
+            ],
         },
         {
             "label": "Pretend to be injured",
@@ -45,6 +61,18 @@ EVENT = {
             "critical_failure": "You are so convincing that you are given crutches. You must use them for a week, and the ankle is, annoyingly, fine.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_dodgeball_final", "option": "fake_an_injury"}
+                        ]
+                    },
+                    "success": "You limp exactly as you did at the dodgeball final. It's a mature performance. Frozen peas are fetched.",
+                    "mild_success": "You get the bench, and a long look from Mr Hobbs, who has spoken to Mr Brackley.",
+                    "failure": "Mr Hobbs has heard from Mr Brackley. You're sent to the nurse, who calls your mum.",
+                }
+            ],
         },
         {
             "label": "Do PE in your uniform",

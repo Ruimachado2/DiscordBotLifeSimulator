@@ -18,6 +18,13 @@ EVENT = {
             "critical_failure": "Your bluff is so bad it creates a small paradox. You're now technically unemployable in four centuries.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"money": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "You mention your degree. 'A real one? From the olden days?' She doesn't give you the job, which won't exist for 900 years, but the reference glows.",
+                    "failure": "She looks up your degree in the archive of the year 3000 and finds your coursework.",
+                }
+            ],
         },
         {
             "label": "Ask what the job is",
@@ -56,6 +63,28 @@ EVENT = {
             "critical_failure": "You walk out and the door leads to a broom cupboard in 1653. It takes a while to sort out.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+        },
+        {
+            "label": "Give the librarian as a reference",
+            "description": "She did say you'd been helpful.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "time_future_librarian",
+                        "option": "offer_to_volunteer",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "The reference is so glowing she hires you on the spot for one afternoon, paid in advance, in today's money.",
+            "success": "'You shelved for the Chrono-Library?' She stamps something and a small fee for your time appears in your pocket.",
+            "mild_success": "The reference mentions your filing was 'adequate'. That is very high praise in 3000.",
+            "mild_failure": "The reference is dated next year. She can't open it yet.",
+            "failure": "The librarian mentions a creased page. The interview ends quite quickly.",
+            "critical_failure": "The librarian arrives in person, shushing, and you are both asked to leave the century.",
+            "checks": {"social": 1},
+            "effects": {"money": "+M", "happiness": "+S"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

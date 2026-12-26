@@ -64,5 +64,30 @@ EVENT = {
             "effects": {"stress": "-M", "social": "+M"},
             "failure_effects": {"stress": "+M", "social": "-M"},
         },
+        {
+            "label": "Ring {friend} from the loo",
+            "description": "Whisper. They'll understand.",
+            "critical_success": "{friend} turns up with pudding, pretends it's your birthday and the whole row is forgotten.",
+            "success": "{friend} talks you down and you go back out calm enough to pass the gravy.",
+            "mild_success": "{friend} says 'breathe' a lot. It helps, a bit.",
+            "mild_failure": "{friend} is at work and whispers back that they can't talk.",
+            "failure": "The whole table can hear you through the door.",
+            "critical_failure": "You drop the phone in the loo. You've still got the gravy boat.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "stress": "-L",
+                "social": "+XS",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "flags": [
+                    "best_friend",
+                ],
+            },
+        },
     ],
 }

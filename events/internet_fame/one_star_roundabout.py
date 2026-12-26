@@ -25,6 +25,13 @@ EVENT = {
         },
         {
             "label": "Meet the council man",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_accidental_mayor"}]},
+                    "success": "He finds out you've held office in Little Puddlecombe, population 38. He takes your notes very seriously and adds a sign.",
+                    "failure": "He's heard about your mayoralty. 'Run your own roundabouts,' he says, on film. Puddlecombe hasn't got one.",
+                }
+            ],
             "description": "He wants a conversation. Bring a hat.",
             "critical_success": "He admits the roundabout was a mistake and names a new one after you. It is tiny and very good.",
             "success": "He takes your notes seriously and adds a sign. It reads 'Please Choose An Exit'. You feel heard.",

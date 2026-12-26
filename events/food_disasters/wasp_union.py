@@ -23,6 +23,13 @@ EVENT = {
             "critical_failure": "The wasps call a general strike and picket your front door. Even the postman won't come near.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You've sat through council meetings. Wasps are easy. A jar on the sill, minutes taken, peace.",
+                    "failure": "The wasps discover you're a councillor and add the whole bin collection to their demands.",
+                },
+            ],
         },
         {
             "label": "Fight for the jam",
