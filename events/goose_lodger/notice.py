@@ -20,6 +20,8 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-goose_lodger"]},
+            "money_lost": {"mild_success": "-XS"},
+            "money_gained": {"critical_success": "+L"},
         },
         {
             "label": "Find it somewhere better",
@@ -34,6 +36,7 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
             "sets": {"flags": ["-goose_lodger"]},
+            "money_lost": {"mild_success": "-XS"},
         },
         {
             "label": "Change the locks",

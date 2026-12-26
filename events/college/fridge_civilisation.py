@@ -3,9 +3,10 @@
 EVENT = {
     "id": "college_fridge_civilisation",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Civilisation in the Shared Fridge",
     "description": (
-        "Nobody has cleaned the shared fridge since September. Inside, a "
+        "Nobody has cleaned the shared fridge in your halls since September. Inside, a "
         "civilisation has arisen. The yoghurts have built a small city. The "
         "cheese has a parliament. A mouldy lasagne appears to be their king.\n\n"
         "This morning they put up a flag. It says 'NO MORE MILK THEFT'."

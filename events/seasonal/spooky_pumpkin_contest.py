@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "happiness": "+L", "social": "+M"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Carve the judge's face",

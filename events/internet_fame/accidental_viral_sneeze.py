@@ -45,7 +45,7 @@ EVENT = {
             "critical_success": "You vanish so completely that the internet decides Sneeze Person was a myth. You live in peace, and your toast never flies again.",
             "success": "The internet forgets you in three days. You enjoy a peaceful life of anonymous toast.",
             "mild_success": "The internet mostly forgets you, but every few weeks someone at the bus stop says 'bless you' with a wink.",
-            "mild_failure": "You delete everything, but your nan has already reposted it. Your nan has 400 followers, and all of them are sharing it.",
+            "mild_failure": "You delete everything, but the woman next door has already reposted it. She has 400 followers, and all of them are sharing it.",
             "failure": "Deleting it makes it MORE viral. There is now a documentary called 'Where Is Sneeze Person?'",
             "critical_failure": "You hide in a cave and get filmed by a nature documentary crew. Your sneeze echoes round the walls for nine seconds. It's even more viral.",
             "checks": {"stress": -1},

@@ -41,6 +41,7 @@ EVENT = {
             "critical_failure": "Grandad hangs up in a huff. The next card has a drawing of a very small cheque.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+S", "stress": "+S"},
+            "money_gained": {"mild_success": "+M", "success": "+M", "critical_success": "+M"},
         },
         {
             "label": "Take the cheque to a shop that sells pens",

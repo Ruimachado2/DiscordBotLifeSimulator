@@ -40,6 +40,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "-XS"},
             "failure_effects": {"stress": "+M", "social": "-XS"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Reverse out and take the other exit",

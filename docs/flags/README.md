@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-194 flags in 37 files.
+196 flags in 38 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -27,7 +27,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
 | [Cast](cast.md) | 3 | Flags used by the cards in the cast category |
 | [Chases](chases.md) | 1 | Flags used by the cards in the chases category |
-| [College](college.md) | 3 | Flags used by the cards in the college category |
+| [College](college.md) | 4 | Flags used by the cards in the college category |
 | [Crisis](crisis.md) | 1 | Flags used by the cards in the crisis category |
 | [Demon](demon.md) | 1 | Flags used by the cards in the demon category |
 | [Disasters](disasters.md) | 8 | Flags used by the cards in the disasters category |
@@ -56,3 +56,4 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Travel mishaps](travel_mishaps.md) | 1 | Flags used by the cards in the travel mishaps category |
 | [Twilight](twilight.md) | 9 | Flags used by the cards in the twilight category |
 | [Wanted](wanted.md) | 4 | Flags used by the cards in the wanted category |
+| [Work](work.md) | 1 | Flags used by the cards in the work category |

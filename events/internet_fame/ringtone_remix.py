@@ -34,6 +34,13 @@ EVENT = {
             "mild_failure": "You accidentally pick a worse song. It is a different kind of viral.",
             "failure": "You set it to silent, miss three calls and an interview invitation.",
             "critical_failure": "You choose the wrong setting and your phone plays the remix at full volume in a meeting.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You choose the wrong setting and your phone plays the remix at full volume at a funeral.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},

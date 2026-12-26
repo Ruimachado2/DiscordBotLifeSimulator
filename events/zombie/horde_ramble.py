@@ -55,6 +55,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "money_lost": {"failure": "-XS"},
         },
         {
             "label": "Pretend to be asleep",

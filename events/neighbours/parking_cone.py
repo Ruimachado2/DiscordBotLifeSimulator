@@ -7,18 +7,19 @@ EVENT = {
     "description": (
         "A traffic cone has appeared in the road outside your neighbour's house. It sits in the space, upright and orange. "
         "There is no sign on it. There is no permit. It has just been there, quietly claiming ownership of the tarmac.\n\n"
-        "You have parked in this space for four years. The cone has been there for two days."
+        "Everyone who visits you has parked in that space for four years. The cone has been there for two days."
     ),
     "options": [
         {
-            "label": "Move the cone and park",
+            "label": "Move the cone",
+            "key": "move_the_cone_and_park",
             "description": "Public road. Public cone.",
-            "critical_success": "You move the cone, park perfectly, and your neighbour, who watches from the window, gives you a slow, solemn nod and takes the cone away for good.",
-            "success": "You park and the cone sits on the pavement like a shrunken traffic warden. Nothing more is said about it.",
-            "mild_success": "You park, and later find that the cone has been put on your doorstep with a small note saying 'noted'.",
-            "mild_failure": "Your car is fine, but the cone comes back, and then another one. The road starts to look like roadworks.",
+            "critical_success": "You move the cone, and your neighbour, who watches from the window, gives you a slow, solemn nod and takes it away for good.",
+            "success": "The cone sits on the pavement like a shrunken traffic warden. Nothing more is said about it.",
+            "mild_success": "You move it, and later find that the cone has been put on your doorstep with a small note saying 'noted'.",
+            "mild_failure": "The cone comes back, and then another one. The road starts to look like roadworks.",
             "failure": "Your neighbour comes out in slippers to explain, at length, the history of the parking space. It is a very long history.",
-            "critical_failure": "They put five cones round your car overnight and a ticket on the windscreen. The ticket is handwritten and beautifully laminated.",
+            "critical_failure": "They put five cones across your gate overnight and a ticket on your front door. The ticket is handwritten and beautifully laminated.",
             "checks": {"social": 1},
             "effects": {"stress": "+S", "social": "-XS", "happiness": "+XS"},
         },
@@ -47,14 +48,15 @@ EVENT = {
             "effects": {"money": "-XS", "stress": "+XS", "happiness": "+XS"},
         },
         {
-            "label": "Park round the corner",
-            "description": "It's only a short walk. Be the bigger person.",
-            "critical_success": "The short walk becomes a delight. You discover a lovely street, a very pretty cat and a secret bakery.",
+            "label": "Leave them the space",
+            "key": "park_round_the_corner",
+            "description": "Walk the long way round it. Be the bigger person.",
+            "critical_success": "The walk round the cone becomes a delight. You discover a lovely street, a very pretty cat and a secret bakery.",
             "success": "A pleasant stroll in the fresh air does you good. The cone is forgotten and so is the grievance.",
-            "mild_success": "You park round the corner and walk home. A small cloud of principle hangs over you.",
-            "mild_failure": "The walk is longer than you remembered and it starts to rain. The cone, you feel, is laughing.",
+            "mild_success": "You walk round the cone and say nothing. A small cloud of principle hangs over you.",
+            "mild_failure": "The detour is longer than you thought and it starts to rain. The cone, you feel, is laughing.",
             "failure": "You carry the shopping the whole way home and the bag splits at the gate. Every apple takes a different road.",
-            "critical_failure": "By the time you reach home your neighbour has parked in your old space, in a car you do not recognise. It is a very big car.",
+            "critical_failure": "By the time you reach home your neighbour has put out three more cones, one of them on your doorstep. It is a very big cone.",
             "checks": {"fitness": 1},
             "effects": {"health": "+XS", "stress": "-XS", "happiness": "-XS"},
         },

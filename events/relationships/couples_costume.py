@@ -34,6 +34,13 @@ EVENT = {
             "mild_failure": "You get stuck in the salt shaker together. You arrive at the party as one, very cross, condiment.",
             "failure": "The taxi driver films the whole thing. It's on the local news by morning.",
             "critical_failure": "You both fall out of the taxi at a red light, half-dressed, in front of your boss's house.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You both fall out of the taxi at a red light, half-dressed, in front of the vicar's house.",
+                }
+            ],
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S", "social": "-S"},

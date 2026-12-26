@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_team_building_raft",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Away Day Raft Race",
     "description": (
         "Management has booked a team-building away day at a muddy lake. The task: build a "
@@ -55,8 +55,8 @@ EVENT = {
             "label": "Captain the raft over the weir",
             "description": "There's a shortcut. It is a waterfall.",
             "critical_success": "You fly over the weir with a heroic yell and land perfectly, miles ahead. The CEO gives you a promotion from the riverbank.",
-            "success": "You shoot the weir in a magnificent arc and win by the length of a car park. You are now 'that one' in every company legend.",
-            "mild_success": "You go over the weir and survive, though the raft doesn't. You swim the last bit and win on a technicality.",
+            "success": "You shoot the weir in a magnificent arc and win by the length of a car park. You get a raise and are now 'that one' in every company legend.",
+            "mild_success": "You go over the weir and survive, though the raft doesn't. You swim the last bit, win on a technicality and get a small raise for bravery.",
             "mild_failure": "You go over the weir sideways, lose a shoe and three colleagues. They're found later, sulking on a sandbank.",
             "failure": "The raft breaks up on the rocks. You're fished out by a man with a canoe and a lot to say about health and safety.",
             "critical_failure": "The weir is much taller than it looked. Your swivel chair spins all the way down. The ducks hold a small service.",
@@ -66,6 +66,7 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "sets": {"income": "+3"},
             "deadly": "Went over a weir on a raft made of swivel chairs",
+            "money_lost": {"mild_failure": "-XS"},
         },
     ],
 }

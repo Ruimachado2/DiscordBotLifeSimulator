@@ -26,13 +26,13 @@ EVENT = {
         },
         {
             "label": "Sell your own junk instead",
-            "description": "Open the boot. Hope for the best.",
+            "description": "Spread out a blanket. Hope for the best.",
             "critical_success": "A collector buys your old lunchbox for an outrageous sum. You also sell a sock. Just the one.",
             "success": "You clear out years of clutter and go home with cash and a lovely empty cupboard.",
             "mild_success": "You sell a few bits. Mostly to Doreen, who will sell them back to you next week.",
             "mild_failure": "Nobody wants your stuff. A man offers to take it all away for a fiver. You pay him.",
             "failure": "It rains. All your stuff gets wet. You go home with more junk than you came with, somehow.",
-            "critical_failure": "You accidentally sell your car keys. You walk home carrying a box of soggy board games.",
+            "critical_failure": "You accidentally sell your house keys. You wait on the doorstep with a box of soggy board games.",
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"money": "+S", "stress": "-S"},
@@ -48,6 +48,7 @@ EVENT = {
             "critical_failure": "The bacon van catches fire. Everyone blames the last customer. That's you.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"failure": "-M"},
         },
     ],
 }

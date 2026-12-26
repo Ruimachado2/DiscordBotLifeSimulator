@@ -37,6 +37,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+M"},
             "failure_effects": {"social": "-S"},
             "sets": {"form": "human"},
+            "money_gained": {"success": "+S", "critical_success": "+M"},
         },
         {
             "label": "Embrace the wolf",

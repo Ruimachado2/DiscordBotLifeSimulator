@@ -57,6 +57,7 @@ EVENT = {
             "critical_failure": "Dennis forwards a bill and an invoice to you in one envelope, marked 'owing', in your own handwriting.",
             "checks": {"stress": 1, "money": 1},
             "effects": {"stress": "-S", "money": "-S"},
+            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

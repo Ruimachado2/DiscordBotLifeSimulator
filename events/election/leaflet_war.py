@@ -28,6 +28,7 @@ EVENT = {
             "failure_sets": {"rep": {"council": "-1"}},
             "followup": {"event": "election_hustings", "in_days": 1},
             "failure_followup": {"event": "election_hustings", "in_days": 1},
+            "money_lost": {"critical_failure": "-S", "failure": "-S"},
         },
         {
             "label": "Hand-write them, door to door",

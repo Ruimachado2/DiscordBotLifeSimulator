@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Bin the whole thing",

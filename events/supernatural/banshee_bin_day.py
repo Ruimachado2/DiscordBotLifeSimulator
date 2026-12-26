@@ -42,6 +42,7 @@ EVENT = {
             "critical_failure": "She moves in. Not into your house exactly, more into your walls.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Buy earplugs",

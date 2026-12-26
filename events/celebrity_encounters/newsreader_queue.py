@@ -47,6 +47,7 @@ EVENT = {
             "critical_failure": "You flee with an unpaid-for lemon. Hilary reads out the full theft live from the doorway.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+XS"},
+            "money_lost": {"failure": "-XS"},
         },
         {
             "label": "Correct her grammar",

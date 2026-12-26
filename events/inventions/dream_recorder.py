@@ -34,6 +34,12 @@ EVENT = {
             "mild_failure": "It's the one where you turn up to work with no trousers. You relive it, in colour.",
             "failure": "It's a dream about your own funeral. Nobody came. You don't sleep well.",
             "critical_failure": "The dream stares back at you. You're not sure how a video can do that. You don't sleep for a week.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "It's the one where you go to the shops with no trousers. You relive it, in colour.",
+                }
+            ],
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
@@ -66,6 +72,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+L"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["mood_inspired"]},
+            "money_gained": {"success": "+M"},
         },
     ],
 }

@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_casual_friday",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "Casual Friday Goes Too Far",
     "description": (
         "The company has introduced Casual Friday. Last week, Derek came in a dressing "
@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "social": "+S"},
+            "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Come in pyjamas",

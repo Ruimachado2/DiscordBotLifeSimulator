@@ -34,6 +34,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M", "money": "-S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Go out until it's over",

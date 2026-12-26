@@ -37,6 +37,8 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "money_lost": {"critical_failure": "-XS"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Use your power for good",
