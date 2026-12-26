@@ -52,6 +52,7 @@ EVENT = {
             "critical_success": "A publisher spots your scrapbook online and offers you a deal for a small gift-book: 'Passive-Aggressive Notes of a Quiet Street'.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

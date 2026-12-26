@@ -41,6 +41,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Offered a swan the wrong kind of bread",
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Dare someone else instead",

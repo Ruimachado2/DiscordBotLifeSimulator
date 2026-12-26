@@ -21,6 +21,7 @@ EVENT = {
             "critical_failure": "They take offence and add more lights. The reindeer gets a friend, and the friend is bigger.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "+XS"},
+            "money_lost": {"failure": -1},
         },
         {
             "label": "Buy blackout curtains",

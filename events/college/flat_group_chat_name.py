@@ -48,6 +48,7 @@ EVENT = {
             "critical_failure": "You miss that you were meant to be home for a delivery. The parcel is gone and so is your patience.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "social": "-XS"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Print the name on a mug",

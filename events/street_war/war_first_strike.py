@@ -88,6 +88,7 @@ EVENT = {
             "failure_effects": {"stress": "+M", "social": "-S"},
             "followup": {"event": "war_crossfire", "in_days": 1},
             "failure_followup": {"event": "war_crossfire", "in_days": 1},
+            "money_lost": {"mild_failure": "-S"},
         },
     ],
 }

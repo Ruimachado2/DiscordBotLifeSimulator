@@ -66,6 +66,7 @@ EVENT = {
             "critical_failure": "A delivery driver hands you a dozen roses meant for next door, the neighbours see, and by morning the whole street thinks you have a secret admirer who keeps getting the address wrong.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+            "money_lost": {"critical_success": "-XS"},
         },
     ],
 }

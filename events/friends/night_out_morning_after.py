@@ -31,6 +31,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Apologise to everyone",

@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Return it to the real owner",

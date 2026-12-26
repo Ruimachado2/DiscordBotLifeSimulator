@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The ball lands in the soup, bounces and hits you on the elbow. You spend the afternoon being checked over by a retired nurse in whites.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "health": "-S", "social": "+S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Dive for cover under the table",
@@ -35,6 +36,7 @@ EVENT = {
             "critical_failure": "You dive, upset the table and sit in the soup, while the ball goes through the greenhouse. Both need clearing up.",
             "checks": {"fitness": 1},
             "effects": {"stress": "+S", "health": "-XS", "happiness": "-XS"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Hold out your hand and shout 'Howzat'",

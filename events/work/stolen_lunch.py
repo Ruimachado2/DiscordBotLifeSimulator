@@ -55,6 +55,7 @@ EVENT = {
             "critical_failure": "You bring a huge casserole. It is gone in ten minutes and the thief leaves a note saying 'bit salty'.",
             "checks": {"social": 1},
             "effects": {"money": "-XS", "social": "+M", "happiness": "+S"},
+            "money_gained": {"success": 5},
         },
     ],
 }

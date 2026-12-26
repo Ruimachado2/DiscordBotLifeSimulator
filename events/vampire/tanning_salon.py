@@ -29,6 +29,7 @@ EVENT = {
             "effects": {"social": "+M", "health": "-S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Booked twenty minutes on a sunbed. Tanned to a fine, even ash",
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Swap the bulbs for party lights",

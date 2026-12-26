@@ -52,6 +52,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"social": "-XS"},
+            "money_lost": {"critical_success": "-XS"},
         },
         {
             "label": "Watch it at a mate's house",
@@ -65,6 +66,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": "-M"},
         },
     ],
 }

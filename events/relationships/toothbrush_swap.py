@@ -35,6 +35,14 @@ EVENT = {
             "critical_failure": "The new brush has a built-in song. {partner} hears it at 6am, and not kindly.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
+            "money_lost": {
+                "critical_failure": "-XS",
+                "failure": "-XS",
+                "mild_failure": "-XS",
+                "mild_success": "-XS",
+                "success": "-XS",
+                "critical_success": "-XS",
+            },
         },
         {
             "label": "Say nothing and carry on",

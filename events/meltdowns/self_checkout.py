@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "social": "-M"},
             "sets": {"rep": {"appliances": "-1"}},
+            "money_gained": {"critical_success": 5},
         },
         {
             "label": "Scream into the frozen peas",

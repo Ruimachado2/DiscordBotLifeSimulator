@@ -38,6 +38,7 @@ EVENT = {
             "performance_lost": {"critical_failure": "-M", "mild_failure": "-XS"},
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "money_lost": {"mild_failure": "-S"},
         },
         {
             "label": "Organise a team bucket day",

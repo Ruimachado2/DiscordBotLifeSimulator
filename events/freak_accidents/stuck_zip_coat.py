@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "The zip comes away entirely, the coat falls open and the whole front has to be held together with a safety pin, a hair clip and hope.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-XS", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Ask a stranger for help",

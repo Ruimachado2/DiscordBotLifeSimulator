@@ -77,6 +77,7 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["-item_gym", "-item_season_ticket"], "rep": {"gym_chads": "-2"}},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Sell some old bits and bobs",
@@ -90,6 +91,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+S", "happiness": "+XS"},
             "failure_effects": {"stress": "+XS"},
+            "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Stay in bed and ignore the letters",

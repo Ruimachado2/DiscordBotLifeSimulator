@@ -54,6 +54,7 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"social": "-M", "stress": "+M"},
             "sets": {"flags": ["item_cupids_charm"]},
+            "money_lost": {"failure": "-XS"},
         },
         {
             "label": "Buy some jam and move on",
@@ -67,6 +68,14 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {
+                "critical_failure": "-XS",
+                "failure": "-XS",
+                "mild_failure": "-XS",
+                "mild_success": "-XS",
+                "success": "-XS",
+                "critical_success": "-XS",
+            },
         },
     ],
 }

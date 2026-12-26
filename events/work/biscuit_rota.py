@@ -47,6 +47,7 @@ EVENT = {
             "critical_failure": "The rota is photocopied and sent round with a note about people who 'trade favours with biscuits'. It is a scandal, of the smallest sort.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
+            "money_lost": {"success": "-XS"},
         },
         {
             "label": "Bring in a single digestive",

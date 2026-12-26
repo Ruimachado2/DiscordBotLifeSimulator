@@ -34,6 +34,7 @@ EVENT = {
             "critical_failure": "You're bankrupted by treats. {pet} takes over the household budget.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M", "money": "-S"},
+            "money_lost": {"critical_failure": "-L"},
         },
         {
             "label": "Cross the picket line",

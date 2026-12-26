@@ -71,6 +71,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "stress": "-M", "happiness": "+S"},
             "sets": {"cast": {"clown": "+1"}},
             "failure_sets": {"cast": {"clown": "-2"}},
+            "money_gained": {"success": "+XS"},
         },
     ],
 }

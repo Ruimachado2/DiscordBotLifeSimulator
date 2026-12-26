@@ -55,6 +55,7 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "money_lost": {"critical_success": "-XS"},
         },
         {
             "label": "Have a little lie-down",

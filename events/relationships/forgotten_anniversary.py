@@ -50,6 +50,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-M"},
+            "money_lost": {"mild_success": "-M"},
         },
         {
             "label": "Buy everything in the corner shop",

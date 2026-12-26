@@ -27,6 +27,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Run over by their own ride-on mower during the gnome war",
+            "money_lost": {"mild_success": "-S"},
         },
         {
             "label": "Give them the bird bath",
@@ -41,6 +42,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"failure": "-L", "mild_failure": "-M", "mild_success": "-XS"},
         },
         {
             "label": "Negotiate through the megaphone",

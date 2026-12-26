@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
+            "money_lost": {"failure": "-XS"},
         },
         {
             "label": "Report him to HR",
@@ -67,6 +68,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Pecked to death by an overachieving intern",
+            "money_lost": {"mild_success": "-XS"},
         },
     ],
 }

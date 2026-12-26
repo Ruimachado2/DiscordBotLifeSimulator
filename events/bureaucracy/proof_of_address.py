@@ -17,6 +17,7 @@ EVENT = {
             "critical_failure": "The menu is filed as evidence in a case about a different pizza. You are asked not to leave town for a fortnight.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Argue the seagull postcard is official",

@@ -32,6 +32,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["war_aliens_won", *CLEAR], "rep": {"neighbours": "-1"}},
             "failure_sets": {"flags": ["war_aliens_won", *CLEAR]},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Organise the resistance (of one)",

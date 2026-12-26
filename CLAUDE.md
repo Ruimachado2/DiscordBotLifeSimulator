@@ -142,7 +142,8 @@ new recurring oddity an entry there and in `docs/lore.md`.
    - effects use sizes (`"+M"`, `"-S"`), not raw numbers, unless it's a
      deliberate wild card. Bad values are costs and always happen
    - an outcome text with a bill, a fine or something of the character's
-     broken or taken needs `money_lost` for that result
+     broken or taken needs `money_lost` for that result; one where they
+     are paid, tipped or find money needs `money_gained` (or a money reward)
    - keep at least two options with no conditions and no money cost
    - most cards have 4 options, but 2 to `MAX_OPTIONS` (7) is fine
    - a text about the character's boss or job needs a job condition

@@ -215,6 +215,10 @@ money_lost   (optional) Money taken on particular results, for a bill,
              Only those results pay it, never scaled, and it doesn't
              lock the option when money is short. Any outcome text that
              says the character pays or loses something should have one.
+money_gained (optional) The same for money coming in: a tip, a prize, a
+             refund or a sale: {"success": "+S"}. Only those results get
+             it, never scaled. Any outcome text that says the character
+             is paid or finds money should have this or a money reward.
 performance_lost (optional) Job performance lost on particular results,
              like "money_lost": {"critical_failure": "-M"}. Nothing happens
              without a job. Any outcome text where the character gets into

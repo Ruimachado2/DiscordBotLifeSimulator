@@ -45,6 +45,7 @@ EVENT = {
             "critical_failure": "It rains overnight, the sofa is on the pavement, and the shop says that damage is 'not covered'. You owe them money.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "-XS", "stress": "+S", "happiness": "-S"},
+            "money_gained": {"mild_success": "+S", "success": "+M", "critical_success": "+M"},
         },
         {
             "label": "Keep it on the pavement",

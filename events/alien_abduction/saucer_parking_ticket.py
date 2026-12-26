@@ -29,6 +29,7 @@ EVENT = {
             ],
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Take the bus",
@@ -79,6 +80,7 @@ EVENT = {
             ],
             "checks": {"stress": -1, "happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

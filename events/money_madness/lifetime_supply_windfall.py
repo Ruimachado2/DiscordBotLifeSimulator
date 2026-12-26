@@ -117,6 +117,7 @@ EVENT = {
             ),
             "checks": {"happiness": 1, "social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "money_gained": {"success": "+S", "critical_success": "+M"},
         },
         {
             "label": "Demand they take them back",

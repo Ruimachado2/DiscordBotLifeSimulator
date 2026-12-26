@@ -27,6 +27,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Drilled into the one wire the house was hiding",
+            "money_lost": {"critical_failure": "-S", "failure": "-S", "mild_failure": "-S"},
         },
         {
             "label": "Fill the holes and pretend nothing happened",
@@ -55,6 +56,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"money": "-S"},
             "sets": {"flags": ["mood_inspired"]},
+            "money_gained": {"critical_success": "+L"},
         },
         {
             "label": "Call your dad",

@@ -27,6 +27,7 @@ EVENT = {
             "failure_effects": {"money": "-M", "happiness": "-M"},
             "sets": {"flags": ["-item_gaming_pc"]},
             "failure_sets": {"flags": ["-item_gaming_pc"]},
+            "money_lost": {"mild_success": "-M", "success": "-M", "critical_success": "-M"},
         },
         {
             "label": "Smash plates in the garden",
@@ -40,6 +41,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"stress": "-L", "money": "-XS"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Clean the whole house, angrily",
@@ -51,9 +53,10 @@ EVENT = {
             "failure": "You hoover up an important letter, a sock and a hamster's worth of fluff. The hoover dies. So does your calm.",
             "critical_failure": "You hoover so angrily the hoover explodes in a cloud of dust. The house is dirtier than when you started.",
             "checks": {"stress": -1, "health": 1},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"critical_failure": "-S", "failure": "-S"},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "money_gained": {"critical_success": 20},
         },
         {
             "label": "Book a rage room",

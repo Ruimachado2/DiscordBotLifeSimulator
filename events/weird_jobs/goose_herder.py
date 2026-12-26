@@ -48,6 +48,7 @@ EVENT = {
             "critical_failure": "The geese claim the park as their kingdom. The council now sends Margaret its letters.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M", "fitness": "+S"},
+            "money_gained": {"success": "+XS", "critical_success": "+M"},
         },
         {
             "label": "Lead them across the bypass",

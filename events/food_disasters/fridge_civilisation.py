@@ -64,6 +64,7 @@ EVENT = {
             "critical_failure": "The mini fridge declares independence from both you and the big fridge, and starts its own tiny war.",
             "checks": {"money": 1},
             "effects": {"stress": "-M", "happiness": "+S", "money": "-S"},
+            "money_lost": {"failure": "-S"},
         },
     ],
 }

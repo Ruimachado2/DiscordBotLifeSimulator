@@ -52,6 +52,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-L"},
         },
         {
             "label": "Argue that the forecast is wrong",
@@ -63,7 +64,7 @@ EVENT = {
             "failure": "Mid-argument, the tornado arrives behind you and takes your shed. Gale points at it without a word.",
             "critical_failure": "A bolt of lightning hits the spot you were pointing at, which was your own wheelie bin. Gale replays it every night that week.",
             "checks": {"intelligence": 1},
-            "money_lost": {"failure": "-M"},
+            "money_lost": {"critical_failure": "-M", "failure": "-M"},
             "effects": {"intelligence": "+S", "happiness": "+M"},
             "sets": {"flags": ["mood_smug"]},
         },

@@ -35,6 +35,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "critical_failure_effects": {"social": "-M"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Sell it to your cousins",

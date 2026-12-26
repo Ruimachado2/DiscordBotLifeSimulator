@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The bulge was {partner}'s phone, and your pat triggers a very loud voice assistant. It orders a case of soup.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Buy a second remote",
@@ -35,6 +36,14 @@ EVENT = {
             "critical_failure": "The new remote is for a different television. It switches on the boiler, the fan and a distant garden light, and {partner} says it is your fault.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "money_lost": {
+                "critical_failure": "-S",
+                "failure": "-S",
+                "mild_failure": "-S",
+                "mild_success": "-S",
+                "success": "-S",
+                "critical_success": "-S",
+            },
         },
         {
             "label": "Walk up and change the channel by hand",

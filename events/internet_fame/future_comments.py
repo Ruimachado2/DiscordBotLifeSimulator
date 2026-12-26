@@ -23,6 +23,8 @@ EVENT = {
             "effects": {"money": "-S", "happiness": "+M"},
             "critical_success_effects": {"money": "+XL"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"critical_failure": "-L"},
+            "money_gained": {"mild_success": "+XS", "success": "+M"},
         },
         {
             "label": "Ask about the trifle",

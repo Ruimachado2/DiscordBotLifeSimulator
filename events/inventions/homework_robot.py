@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+M", "social": "+M"},
             "sets": {"flags": ["mood_inspired"]},
+            "money_gained": {"success": "+XS", "critical_success": "+M"},
         },
         {
             "label": "Teach Brainbox to be your friend",

@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"fitness": "+M", "money": "+S", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
+            "money_lost": {"failure": -10, "mild_failure": -10},
         },
         {
             "label": "Tie the pedometer to a neighbour's dog",

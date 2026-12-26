@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Suggest a plain card",

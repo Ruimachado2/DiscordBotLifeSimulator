@@ -281,6 +281,8 @@ Each option has **costs** and **rewards**.
   charged, fined or billed, or something of yours is broken or taken, you
   lose money on that result, from 5 to 50 (1.5 times that from age 25).
   It doesn't matter whether you could afford it.
+- **Tips, prizes and sales**: when the story of a result says you are
+  paid, tipped, refunded or find money, you get it on that result.
 - **Rewards** (the good bits) depend on the roll:
 
 | Result | Rewards |

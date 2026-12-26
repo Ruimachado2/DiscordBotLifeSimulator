@@ -66,6 +66,7 @@ EVENT = {
             "critical_failure": "The swan hears you say you're biased against birds. It takes it personally. It knows where you live.",
             "checks": {"stress": -1, "intelligence": 1},
             "effects": {"stress": "-M"},
+            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

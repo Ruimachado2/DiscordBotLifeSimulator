@@ -50,6 +50,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"failure": "-S", "mild_failure": "-S"},
         },
         {
             "label": "Buy a loaf and say sorry",
@@ -63,6 +64,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+S", "stress": "-XS"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"mild_failure": "-XS"},
         },
     ],
 }

@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "The boiler takes your biscuits, your crisps and your best jumper. It wears the jumper. You don't know how.",
             "checks": {"happiness": 1, "social": 1},
             "difficulty": "easy",
-            "money_lost": {"critical_failure": "-XS"},
+            "money_lost": {"critical_failure": "-XS", "failure": "-S"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"appliances": "+1"}},

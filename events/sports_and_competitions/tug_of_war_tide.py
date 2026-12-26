@@ -61,6 +61,7 @@ EVENT = {
             "failure": "A big wave hits the pier and soaks you and your ice cream through.",
             "critical_failure": "The rope snaps, whips up and knocks your ice cream into your face from forty metres away. Uncanny.",
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_lost": {"success": "-XS", "critical_success": "-XS"},
         },
     ],
 }

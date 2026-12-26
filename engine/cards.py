@@ -370,6 +370,12 @@ def card_problems(event: Event) -> list[str]:
             if not str(amount).startswith("-"):
                 problems.append(f"{where} money_lost: use a loss like \"-S\", not '{amount}'")
             check_effects(f"{where} money_lost", {"money": amount})
+        for result, gain in option.get("money_gained", {}).items():
+            if result not in OUTCOME_TEXTS.values():
+                problems.append(f"{where} money_gained: unknown result '{result}'")
+            if str(gain).startswith(("-", "=")):
+                problems.append(f"{where} money_gained: use a gain like \"+S\", not '{gain}'")
+            check_effects(f"{where} money_gained", {"money": gain})
         for result, amount in option.get("performance_lost", {}).items():
             if result not in OUTCOME_TEXTS.values():
                 problems.append(f"{where} performance_lost: unknown result '{result}'")

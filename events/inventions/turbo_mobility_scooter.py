@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"happiness": "+XL", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Taken on the motorway by a self-driving mobility scooter with ambitions",
+            "money_lost": {"mild_success": "-XS"},
         },
         {
             "label": "Enter it in the village fête race",

@@ -63,6 +63,7 @@ EVENT = {
             "critical_failure": "You're accidentally locked in the garden centre overnight with an angry parrot.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"mild_failure": "-XS"},
         },
     ],
 }

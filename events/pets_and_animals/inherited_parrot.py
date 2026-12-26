@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "Every secret comes out at once. Three people storm off. One of them takes the trifle.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "money_gained": {"critical_success": "+L"},
         },
         {
             "label": "Teach him new phrases",
@@ -47,6 +48,7 @@ EVENT = {
             "critical_failure": "He learns to do your voice and calls your bank. You now own a timeshare in a bog.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+M"},
+            "money_lost": {"critical_failure": "-L", "failure": "-S"},
         },
         {
             "label": "Take him on a pub quiz tour",

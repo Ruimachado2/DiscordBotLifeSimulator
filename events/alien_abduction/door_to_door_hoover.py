@@ -25,6 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"mild_failure": -1},
         },
         {
             "label": "Haggle for a discount",

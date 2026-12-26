@@ -27,6 +27,7 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "sets": {"flags": ["mood_viral"]},
             "deadly": "Lost a drag race in a jet-powered shopping trolley",
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Use it to do the weekly shop",
@@ -66,6 +67,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"intelligence": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "money_lost": {"failure": "-S"},
         },
     ],
 }

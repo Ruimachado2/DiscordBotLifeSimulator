@@ -43,6 +43,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"health": "+S", "stress": "-XS"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Phone in sick",
@@ -71,6 +72,7 @@ EVENT = {
             "effects": {"stress": "-S", "happiness": "+M"},
             "failure_effects": {"health": "-L", "stress": "+S"},
             "deadly": "Rode the roof of a lorry under a bridge marked 'Low Bridge' in very large letters",
+            "money_lost": {"mild_failure": "-XS"},
         },
     ],
 }

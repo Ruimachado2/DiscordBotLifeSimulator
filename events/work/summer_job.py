@@ -60,6 +60,7 @@ EVENT = {
             "critical_failure": "You spend the whole summer on the sofa watching other people's holiday photos online. Then the sofa breaks.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "money": "-XS"},
+            "money_lost": {"critical_failure": "-S"},
         },
     ],
 }

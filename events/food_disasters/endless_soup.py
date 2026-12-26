@@ -64,6 +64,7 @@ EVENT = {
             "critical_failure": "The soup changes the locks. Your post now arrives addressed to 'The Soup'.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "money": "-S"},
+            "money_gained": {"critical_success": "+M"},
         },
     ],
 }

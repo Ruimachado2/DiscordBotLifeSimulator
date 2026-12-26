@@ -50,6 +50,7 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "sets": {"personality": {"daring": "+1"}},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Run the cheese betting stall",

@@ -26,6 +26,7 @@ EVENT = {
             "critical_failure": "The raccoon locks the doors from inside and honks the horn every night at 3 a.m. The neighbours blame you. The raccoon gets a fan club.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_lost": {"mild_failure": "-XS", "mild_success": "-S", "success": "-XS"},
         },
         {
             "label": "Charge it rent",
@@ -53,6 +54,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S", "stress": "-S"},
             "critical_failure_sets": {"flags": ["-item_car"]},
+            "money_lost": {"critical_failure": "-XL"},
         },
         {
             "label": "Sell the car, raccoon included",

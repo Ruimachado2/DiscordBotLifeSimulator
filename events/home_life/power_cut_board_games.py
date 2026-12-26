@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Build the ultimate cushion fort",

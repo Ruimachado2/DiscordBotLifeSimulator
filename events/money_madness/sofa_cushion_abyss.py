@@ -36,6 +36,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "effects": {"money": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-M"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Leave it alone",
@@ -49,6 +50,7 @@ EVENT = {
             "checks": {"stress": -1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Go in after the deepest coin",

@@ -51,6 +51,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"health": "-L"},
             "deadly": "Followed a cow off the number 42 and met her husband",
+            "money_lost": {"success": "-XS"},
         },
         {
             "label": "Film it for the internet",

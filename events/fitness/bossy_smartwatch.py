@@ -35,6 +35,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Put it in a drawer",
@@ -53,6 +54,7 @@ EVENT = {
                 }
             ],
             "effects": {"stress": "-M"},
+            "money_lost": {"mild_failure": "-M"},
         },
         {
             "label": "Take it on a gentle walk and have a chat",

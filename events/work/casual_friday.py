@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "social": "+S"},
+            "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Come in pyjamas",

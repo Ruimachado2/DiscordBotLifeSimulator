@@ -72,6 +72,7 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+L"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["mood_inspired"]},
+            "money_gained": {"success": "+M"},
         },
     ],
 }

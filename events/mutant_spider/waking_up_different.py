@@ -39,6 +39,7 @@ EVENT = {
             "checks": {"stress": -1, "intelligence": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "intelligence": "+S"},
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Tell your best friend",

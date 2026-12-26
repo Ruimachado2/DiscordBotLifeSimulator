@@ -46,6 +46,7 @@ EVENT = {
             "critical_failure": "You pay, then discover the claim had been approved all along. Derek's apology email is two lines long.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "money": "-XS"},
+            "money_gained": {"critical_failure": "+XS", "critical_success": "+S"},
         },
         {
             "label": "Take Derek out for coffee",
@@ -59,6 +60,7 @@ EVENT = {
             "checks": {"social": 1},
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"social": "+M", "happiness": "+S"},
+            "money_gained": {"mild_success": "+XS", "success": "+S", "critical_success": "+S"},
         },
     ],
 }

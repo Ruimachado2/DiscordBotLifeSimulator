@@ -23,6 +23,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "money_lost": {"critical_failure": "-S", "failure": "-S"},
         },
         {
             "label": "Open a rival bank",
@@ -36,6 +37,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Eat the evidence",
@@ -62,6 +64,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S", "intelligence": "+XS"},
             "failure_effects": {"social": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

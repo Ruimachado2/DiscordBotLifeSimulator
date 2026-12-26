@@ -48,6 +48,7 @@ EVENT = {
             ],
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+            "money_lost": {"success": "-S", "critical_success": "-S"},
         },
         {
             "label": "Become its manager",

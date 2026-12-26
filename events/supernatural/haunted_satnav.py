@@ -31,6 +31,7 @@ EVENT = {
             "critical_failure": 'He learns everything, then haunts the speed cameras. You get six tickets in one afternoon, all signed "Pembleton".',
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Change it to the robot voice",

@@ -18,6 +18,7 @@ EVENT = {
             "critical_failure": "You pay and are charged compound interest for the next seventy years. You can feel it.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "stress": "-S"},
+            "money_gained": {"mild_failure": "+XS", "critical_success": "+M"},
         },
         {
             "label": "Appeal it",
