@@ -28,7 +28,7 @@ which the engine fills in (engine/data/names.py has the name lists):
   {partner}  the partner's name     {child}  the eldest child's name
   {lover}    the longest-standing lover (the one who leaves first)
   {pet}      the first pet's name   {friend} the best friend's name
-  {rival}, {neighbour}, {mentor}, {ex}, {bunny}  the recurring cast
+  {rival}, {neighbour}, {mentor}, {ex}, {bunny}, {witch}  the recurring cast
              (engine/data/cast.py); a card that names one needs a
              "cast" condition on them (see conditions)
 If nobody fits, they read "your partner", "your pet"... so a card that
@@ -274,7 +274,8 @@ sets         (optional) Fields changed on a success:
                                   (or set it: {"daring": 2})
              {"cast": {"rival": "-1"}} how someone in the cast feels
                                   (meets them if needed); "gone" makes
-                                  them leave, "friend" makes them the
+                                  them leave, "frog" turns them into a
+                                  frog, also for good, "friend" makes them the
                                   best friend (with the best_friend flag)
              Flags listed in engine/data/traits.py are traits that help
              some rolls. Flags starting with "mood_" are moodlets

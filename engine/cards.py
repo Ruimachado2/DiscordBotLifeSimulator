@@ -38,6 +38,7 @@ from .data.mutations import MUTATIONS, RANDOM_MUTATION
 from .data.personality import PERSONALITY
 from .data.places import HOME, PLACES
 from .data.wanted import CLEAR_ANY_WANTED_FLAG, HUNTERS
+from .data.witch import FROG_OPTION
 from .experiences import experience_rule_problems
 from .factions import rep_condition_problems
 from .injuries import INJURIES
@@ -170,7 +171,7 @@ def card_problems(event: Event) -> list[str]:
                 or (isinstance(value, str) and value[:1] in "+-" and value[1:].isdigit())
             ):
                 problems.append(
-                    f'{where}: cast {role} must be a change like "+1", "gone" or "friend"'
+                    f'{where}: cast {role} must be a change like "+1", "gone", "frog" or "friend"'
                 )
             elif not is_set and value not in ("met", "unmet") and not isinstance(value, dict):
                 problems.append(f'{where}: cast {role} must be "met", "unmet" or {{"min", "max"}}')
@@ -541,6 +542,19 @@ def demon_problems() -> list[str]:
     return problems
 
 
+def frog_option_problems() -> list[str]:
+    """The witch's frog option (data/witch.py), checked like a card's on a stand-in card."""
+
+    card: Event = {
+        "id": "witch_frog_option",
+        "category": "cast",
+        "title": "frog",
+        "description": "frog",
+        "options": [FROG_OPTION, {**FROG_OPTION, "key": "witch_frog_copy"}],
+    }
+    return [f"the witch's frog option: {problem}" for problem in card_problems(card)]
+
+
 def crossover_problems() -> list[str]:
     """Crossovers (data/crossovers.py) must name real categories, stats and cast."""
 
@@ -599,6 +613,7 @@ def _check_cards() -> None:
     ]
     problems += mutation_problems()
     problems += demon_problems()
+    problems += frog_option_problems()
     problems += crossover_problems()
     problems += omen_problems()
 

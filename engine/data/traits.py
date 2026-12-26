@@ -452,6 +452,11 @@ TRAITS: dict[str, Trait] = {
         "description": "A minor demon of mild inconvenience lives here now. A prank a night, winnings doubled, losses up by a quarter, chaos offered",
         "categories": {"demon": 2.0},
     },
+    # Stolen from the witch (data/witch.py).
+    "witch_powers": {
+        "name": "Witch's powers",
+        "description": "Stolen fair and square. Any problem can be turned into a frog, if the spell doesn't bounce",
+    },
     # The Phoenix Amulet (data/phoenix_amulet.py), and how it can leave you after it's used.
     "item_phoenix_amulet": {
         "name": "The Phoenix Amulet",

@@ -44,6 +44,7 @@ PORTRAITS: dict[str, Portrait] = {
         "words": ["Grizelda"],
         "categories": ["altar"],
     },
+    "witch": {"title": "the witch", "emoji": "🧹", "placeholder": "witch"},
     "crumbles": {
         "name": "Crumbles",
         "title": "the sentient toaster",

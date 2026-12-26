@@ -896,6 +896,7 @@ Some people keep coming back. Every life has its own:
 | 🐹 Gerald the hamster | Always Gerald. Only met by helping him escape his cage (see below) |
 | 🌳 Talking tree | Sir Oakley, Madam Elmira, Old Rootsy... Only met when burying the gossiping diary goes terribly wrong (see below) |
 | 📰 Gary the reporter | Always Gary. Only met when he won't leave your lawn (see below) |
+| 🧹 Witch | Agnes Nettle, Old Mother Gristle, Mad Mabel... Met in her parking space or on the allotment (see below) |
 
 They get their names when the life starts, but the character only
 knows them once an event has introduced them. After that they turn up
@@ -968,6 +969,31 @@ chance to be rid of him.
 **What the neighbours make of the reporters**: admitting the lie on a
 natural 1 costs 2 standing with the Neighbours. Playing the part gains 2
 on a natural 20 and loses 2 on a natural 1.
+
+**The witch**: the character meets her by parking in her space or by
+being challenged on the allotment. Upset her there and she may turn them
+into a frog. Afterwards she pops round to borrow newts, offers broom
+rides if she likes you (2 or more) and arrives with a list if she doesn't
+(−2 or worse).
+
+**Stealing her powers** 🐸: very rarely, you find the witch asleep. Read
+her spell book, borrow her wand or try on her hat, and a **natural 20**
+takes her powers for the rest of the life. From then on polls have an
+extra option: **turn someone into a frog**. It picks someone from the
+cast (whoever the event is about, if it's about one of them), or a
+passing stranger.
+
+| Result | What happens |
+|---|---|
+| Success | They're a frog. A cast member is gone for good |
+| Mild failure | The spell fizzles |
+| Plain failure | It bounces back: **you** are the frog |
+| Natural 1 | You're a frog **and** the witch gets her powers back |
+
+Using it costs a little social, win or lose. There's no frog option on
+no-vote nights, in `/shop` and `/activity`, while you're a frog or while
+you're away from home. Sooner or later the witch comes to ask for her
+magic back, and you can hand it over or try to keep it.
 
 **Best friends**: the character can have only one best friend at a time.
 Some events give one however well they go, and many others give one on a
@@ -1434,7 +1460,7 @@ own events, and can usually be undone by the right event.
 | 🧑 Human | | | Perfectly ordinary |
 | 🐺 Werewolf | +1 stress | +2 on health rolls | On full moon nights nobody votes: the wolf decides |
 | 🧛 Vampire | −1 happiness | +2 on social rolls | Never ages or dies of old age; heals slowly (1 a day); vampire hunters get closer the longer it lasts |
-| 🐸 Frog | −1 social, −1 stress | | Lives in a pond: no wages, rent or spending, and only frog events happen. Can't get new mutations. Needs a kiss |
+| 🐸 Frog | −1 social, −1 stress | | Lives in a pond: no wages, rent or spending, and only frog events happen. Can't get new mutations. Needs a kiss. The [witch](#16-the-recurring-cast) is one way to end up here |
 | 🧟 Zombie | −1 health, −1 intelligence, −3 stress | +1 on health rolls | Never heals by itself; slowly falls apart. Can't get new mutations |
 
 Being two different creatures in one life earns **Shapeshifter**.
