@@ -1119,6 +1119,7 @@ kinds of event more likely.
 | The golden turnip | A natural 20 on the Flumpanian turnip-carving contest | +1 on happiness rolls |
 | Uncle Ron's caravan | A natural 20 on chasing the runaway caravan | −1 money and +1 happiness a day; travel mishaps a bit likelier |
 | Abduction loyalty card | A good review of the abduction | +1 on social rolls; alien events a bit likelier |
+| The Ever-Glowing Teapot | A natural 20 on making the alien a proper brew in The Tea Tasting | −1 stress every day; +1 on social rolls; alien events a bit likelier |
 | The forever-warm pebble | A natural 20 on keeping out of the exchange student Glorp's way | +1 on health rolls; cold-weather events (the power cut, being snowed in, icy pavements, the New Year dip, the frozen pond) each get an extra option that uses it |
 | Penelope's signed helmet | A natural 20 on helping the astronaut with her maths | +1 on intelligence rolls |
 | Chef Florian's apron | A natural 20 on cooking something incredible for the chef | +1 on happiness rolls; food disasters a bit likelier |
