@@ -7,12 +7,12 @@ Flags used by the cards in the disasters category. 9 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `disaster_fire` | House on fire: It's spreading. Somebody should do something | `disaster_start_chip_pan` | `disaster_fight_the_fire` | `disaster_fight_the_fire` |  |
+| `disaster_fire` | House on fire: It's spreading. Somebody should do something | `disaster_start_chip_pan` | `disaster_fight_the_fire`, `disaster_fire_buckets`, `disaster_fire_crumbles`, `disaster_fire_deckchairs` | `disaster_fight_the_fire`, `disaster_fire_buckets`, `disaster_fire_crumbles`, `disaster_fire_deckchairs` |  |
 | `disaster_flood` | Flooded: The water's rising. Somebody should do something | `disaster_start_dripping_pipe` | `disaster_fight_the_flood` | `disaster_fight_the_flood` |  |
-| `disaster_rumour` | A rumour going round: Everyone's whispering. Somebody should do something | `disaster_start_tiny_rumour` | `disaster_fight_the_rumour` | `disaster_fight_the_rumour` |  |
-| `disaster_snails` | Snail infestation: More every morning. Somebody should do something | `disaster_start_one_snail` | `disaster_fight_the_snails` | `disaster_fight_the_snails` |  |
+| `disaster_rumour` | A rumour going round: Everyone's whispering. Somebody should do something | `disaster_start_tiny_rumour` | `disaster_fight_the_rumour`, `disaster_rumour_true_wolf` | `disaster_fight_the_rumour`, `disaster_rumour_true_wolf` |  |
+| `disaster_snails` | Snail infestation: More every morning. Somebody should do something | `disaster_start_one_snail` | `disaster_fight_the_snails`, `disaster_snails_lettuce` | `disaster_fight_the_snails`, `disaster_snails_lettuce` |  |
 | `hedgehog_friends` |  | `pet_hedgehog_lodgers` |  | `disaster_start_one_snail` |  |
-| `spread_fire` |  | `disaster_fight_the_fire` |  |  |  |
+| `spread_fire` |  | `disaster_fight_the_fire`, `disaster_fire_buckets`, `disaster_fire_crumbles`, `disaster_fire_deckchairs` |  |  |  |
 | `spread_flood` |  | `disaster_fight_the_flood` |  |  |  |
-| `spread_rumour` |  | `disaster_fight_the_rumour` |  |  |  |
-| `spread_snails` |  | `disaster_fight_the_snails` |  |  |  |
+| `spread_rumour` |  | `disaster_fight_the_rumour`, `disaster_rumour_true_wolf` |  |  |  |
+| `spread_snails` |  | `disaster_fight_the_snails`, `disaster_snails_lettuce` |  |  |  |

@@ -61,6 +61,8 @@ PLACES: dict[str, Place] = {
         "checks": {"intelligence": -1},
         "daily": {"stress": 1},
         "time_stands_still": True,
+        # There's no sun behind the coats: a mutant who lives on it wilts.
+        "wilts": {"mut_photosynthesis": {"health": -4}},
     },
     # Galactic Services (events/galactic_services/), the alien motorway
     # services and mall, reached by being left behind there (a natural 1 in

@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   shroom_arrival [mushrooms/arrival.py]: eat_the_purple_one (next day)
+#   shroom_arrival [mushrooms/arrival.py]: eat_the_purple_one, give_each_head_its_own_mushroom (next day)
 # --- End of story links ---
 
 # Four mushrooms, four effects. The purple one starts the toadstool dream,
@@ -83,6 +83,43 @@ EVENT = {
             "failure_sets": DREAM,
             "followup": ARRIVAL,
             "failure_followup": ARRIVAL,
+        },
+        {
+            "label": "Give each head its own mushroom",
+            "description": "Purple for you, yellow for Gary. No swaps.",
+            "critical_failure": "You both reach for the purple one and fight over it on the way down.",
+            "failure": "Gary eats yours. You get the aftertaste and the trip.",
+            "mild_failure": "Gary complains about his for the whole journey downwards.",
+            "mild_success": "You float off while Gary tells you he feels golden.",
+            "success": "You drift away happy, and Gary hums all the way there.",
+            "critical_success": "Two heads, one glorious afternoon. You've never agreed with each other so completely.",
+            "conditions": {
+                "flags": ["mut_second_head"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "sets": {
+                "place": "toadstool_dream",
+                "flags": ["mood_golden"],
+            },
+            "failure_sets": {
+                "place": "toadstool_dream",
+            },
+            "followup": {
+                "event": "shroom_arrival",
+                "in_days": 1,
+            },
+            "failure_followup": {
+                "event": "shroom_arrival",
+                "in_days": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
         },
     ],
 }

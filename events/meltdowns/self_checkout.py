@@ -79,5 +79,29 @@ EVENT = {
             "failure_effects": {"social": "-M", "stress": "+M"},
             "critical_failure_sets": {"flags": ["mood_humiliated", "mood_viral"]},
         },
+        {
+            "label": "Take the cushion your best friend hands you",
+            "description": "They know exactly which one.",
+            "critical_failure": "You throw the cushion, and the friend's feelings with it.",
+            "failure": "You scream into it and it splits.",
+            "mild_failure": "It's the wrong cushion. They're very sorry.",
+            "mild_success": "You shout into it until it passes.",
+            "success": "Right cushion, right moment. They don't even ask.",
+            "critical_success": "You both end up laughing on the floor of aisle four.",
+            "conditions": {
+                "flags": ["best_friend"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "stress": "-L",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

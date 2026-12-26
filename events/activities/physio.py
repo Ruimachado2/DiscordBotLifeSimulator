@@ -12,6 +12,15 @@ EVENT = {
     "options": [
         {
             "label": "Book a physio",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["mut_rubber_bones"],
+                    },
+                    "success": "The physio bends the sore bit the wrong way by accident. With bones like yours it's perfectly comfortable, and it pings back good as new.",
+                    "failure": "The physio spends the session folding you into shapes, fascinated. It's comfortable, and it fixes nothing.",
+                },
+            ],
             "description": "A stern person with strong thumbs. Heals an injury if it goes well.",
             "critical_success": "The physio finds the exact spot, presses it once and something clicks back where it belongs. You walk out feeling ten years younger.",
             "success": "Six sessions of stretches and stern looks, and it's fixed. You even do the exercises at home.",

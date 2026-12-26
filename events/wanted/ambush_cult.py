@@ -87,9 +87,15 @@ EVENT = {
             "performance_lost": {"failure": "-S"},
             "text_variants": [
                 {
+                    "conditions": {
+                        "flags": ["signed_rockstar"],
+                    },
+                    "mild_failure": "Your fans have found the cultists, and they're humming your single together under the window until dawn.",
+                },
+                {
                     "conditions": {"flags": ["-has_job"]},
                     "failure": "They hum all night. You get up with eyes like a raccoon.",
-                }
+                },
             ],
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
@@ -113,6 +119,57 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["-wanted_cult"]},
+        },
+        {
+            "label": "Let Pib get the door",
+            "description": "He's been longing for visitors.",
+            "critical_failure": "Pib tells the cult where you keep everything, then offers to hold the llama while they look.",
+            "failure": "Pib invites the cult in for tea and shows them your bedroom. They'll be back, and they know the way.",
+            "mild_failure": "Pib puts the kettle on. The cult stays for three hours and leaves a note of what's still owing.",
+            "mild_success": "Pib talks so long about his mum that the cult gives up, just to get away. You're no longer wanted.",
+            "success": "Pib serves tea so dreadful that the cult signs anything to be excused from a second cup. You're no longer wanted.",
+            "critical_success": "Pib and the cult get on famously and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
+            "conditions": {
+                "flags": ["demon_haunting"],
+            },
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-wanted_cult"],
+            },
+        },
+        {
+            "label": "Make a getaway in the car",
+            "description": "Keys, coat, go. It only buys time.",
+            "critical_failure": "You reverse into the cult and then into your own gatepost.",
+            "failure": "It won't start. The cult helpfully wait, then surround you.",
+            "mild_failure": "You get to the end of the road and meet the cult coming the other way.",
+            "mild_success": "You get away, the long way round, with the handbrake on.",
+            "success": "You sweep off round the corner while the cult are still finding their glasses.",
+            "critical_success": "A getaway so smooth that you stop for chips on the way. You've never felt so alive.",
+            "conditions": {
+                "flags": ["item_car"],
+                "experiences": ["driving"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+M",
+            },
         },
     ],
 }

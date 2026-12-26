@@ -67,5 +67,61 @@ EVENT = {
             "effects": {"money": "-L", "stress": "-M"},
             "failure_effects": {"health": "-S"},
         },
+        {
+            "label": "Swing away with three arms",
+            "description": "Lamp posts, gutters, washing lines.",
+            "critical_failure": "Each hand thinks another is holding on.",
+            "failure": "Your hands disagree about which way to go.",
+            "mild_failure": "You swing in a full circle, back to the boulder.",
+            "mild_success": "Two hands for the branches, one for the loot. You scrape clear.",
+            "success": "You go hand over hand across the rooftops and lose the boulder.",
+            "critical_success": "A display so fine that people applaud. You're free and famous on your street.",
+            "conditions": {
+                "flags": ["mut_third_arm"],
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "failure_followup": {
+                "event": "chase_idol_boulder_2",
+                "in_days": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+M",
+            },
+        },
+        {
+            "label": "Drop to all fours and run",
+            "description": "The wolf is very good at this.",
+            "critical_failure": "You stop to chase a cat and the boulder catches you.",
+            "failure": "You catch a smell of sausages and lose your head.",
+            "mild_failure": "You run in a big circle out of habit.",
+            "mild_success": "You get away, panting, with a lot of hedge in your fur.",
+            "success": "You leave the boulder standing. You're free.",
+            "critical_success": "You run for the joy of it until you've forgotten you were being chased. So has everyone.",
+            "conditions": {
+                "form": "werewolf",
+            },
+            "checks": {
+                "health": 1,
+            },
+            "failure_followup": {
+                "event": "chase_idol_boulder_2",
+                "in_days": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+M",
+            },
+        },
     ],
 }

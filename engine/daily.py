@@ -52,10 +52,11 @@ from .injuries import injuries_of
 from .names import cast_names_of
 from .partner import compatibility_upkeep, has_affair, lover_upkeep
 from .personality import personality_amount, personality_normals
-from .places import away_upkeep, time_passes, wages_paid
+from .places import away_upkeep, time_passes, wages_paid, wilting
 from .stages import days_per_year, form_of
 from .twilight import twilight_upkeep
 from .types import Character, Upkeep
+from .wishes import feared_at_home
 
 
 def drift_change(value: int, normal: int, rate: float) -> int:
@@ -268,6 +269,7 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
     lines += family_upkeep(character)
     lines += away_upkeep(character)
     lines += item_upkeep(character)
+    lines += feared_at_home(character)
     lines += twilight_upkeep(character)
     lines += health_upkeep(character)
     return lines
@@ -321,10 +323,12 @@ def item_upkeep(character: Character) -> list[Upkeep]:
     """
 
     unpaid = character["money"] < MONEY_TO_STOP_PAYING_ITEMS
+    wilted = wilting(character)
     return [
         (trait["name"], dict(trait["daily"]))
         for flag, trait in traits_of(character)
         if trait.get("daily")
+        and flag not in wilted
         and not (unpaid and flag.startswith("item_") and trait["daily"].get("money", 0) < 0)
     ]
 
@@ -335,7 +339,11 @@ def health_upkeep(character: Character) -> list[Upkeep]:
     lines: list[Upkeep] = []
     health = character["health"]
     top = max_health(character["age"], character["form"], len(injuries_of(character)))
-    healing = not form_of(character).get("no_healing")
+    wilted = wilting(character)
+    healing = not form_of(character).get("no_healing") and not wilted
+
+    for cost in wilted.values():
+        lines.append(("Wilting without any sun", dict(cost)))
 
     if character["stress"] >= 80:
         lines.append(("Stress is taking its toll", {"health": -3}))

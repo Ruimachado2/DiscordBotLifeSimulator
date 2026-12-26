@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   services_moth_promotion [galactic_services/moth_reference.py]: any option except say_no_thanks_and_rest, offer_to_move_the_abandoned_saucer on a win (next day)
+#   services_moth_promotion [galactic_services/moth_reference.py]: work_the_till, mop_the_corridors, dress_as_pump_pump_and_wave on a win (next day)
 #   services_postcard_from_pump_pump [galactic_services/shuttle_driver_calls.py]: offer_to_move_the_abandoned_saucer on a win (in 5 to 14 days), if its conditions hold
 # --- End of story links ---
 
@@ -100,6 +100,51 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"place": "home", "flags": ["escaped_galactic_services"]},
             "money_gained": {"critical_success": "+L"},
+        },
+        {
+            "label": "Work three tills at once",
+            "description": "One hand each. The moth has gone quite pale.",
+            "critical_failure": "Your hands give each other's change. The mall runs out of money.",
+            "failure": "All three tills start singing.",
+            "mild_failure": "You manage two, and the third eats a customer's hat.",
+            "mild_success": "A busy shift and a decent wage.",
+            "success": "Three queues, no waiting. The moth pays you three ways.",
+            "critical_success": "The moth weeps, pays you triple and hangs your photo by the pumps.",
+            "conditions": {
+                "flags": ["mut_third_arm"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "money": "+L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
+        {
+            "label": "Take every night shift",
+            "description": "It's always night in here.",
+            "critical_failure": "You bite a customer's parcel out of habit.",
+            "failure": "A lamp in aisle nine flickers like dawn and you hide all shift.",
+            "mild_failure": "You hypnotise the till by accident.",
+            "mild_success": "A long, easy shift.",
+            "success": "Fresh as a daisy at hour thirty. The moth is amazed.",
+            "critical_success": "Employee of the month, every month. The moth frames your empty photograph.",
+            "conditions": {
+                "form": "vampire",
+            },
+            "difficulty": "easy",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "money": "+L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
         },
     ],
 }

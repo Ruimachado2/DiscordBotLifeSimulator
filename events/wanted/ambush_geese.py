@@ -111,5 +111,56 @@ EVENT = {
             "sets": {"flags": ["-wanted_geese"]},
             "failure_sets": {"flags": ["-wanted_geese"]},
         },
+        {
+            "label": "Let Pib get the door",
+            "description": "He's been longing for visitors.",
+            "critical_failure": "Pib tells the scarred goose where you keep everything, then offers to hold the bread bin while they look.",
+            "failure": "Pib invites the scarred goose in for tea and shows them your bedroom. They'll be back, and they know the way.",
+            "mild_failure": "Pib puts the kettle on. The scarred goose stays for three hours and leaves a note of what's still owing.",
+            "mild_success": "Pib talks so long about his mum that the scarred goose gives up, just to get away. You're no longer wanted.",
+            "success": "Pib serves tea so dreadful that the scarred goose signs anything to be excused from a second cup. You're no longer wanted.",
+            "critical_success": "Pib and the scarred goose get on famously and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
+            "conditions": {
+                "flags": ["demon_haunting"],
+            },
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-wanted_geese"],
+            },
+        },
+        {
+            "label": "Make a getaway in the car",
+            "description": "Keys, coat, go. It only buys time.",
+            "critical_failure": "You reverse into the geese and then into your own gatepost.",
+            "failure": "It won't start. The geese helpfully wait, then surround you.",
+            "mild_failure": "You get to the end of the road and meet the geese coming the other way.",
+            "mild_success": "You get away, the long way round, with the handbrake on.",
+            "success": "You sweep off round the corner while the geese are still finding their glasses.",
+            "critical_success": "A getaway so smooth that you stop for chips on the way. You've never felt so alive.",
+            "conditions": {
+                "flags": ["item_car"],
+                "experiences": ["driving"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+M",
+            },
+        },
     ],
 }

@@ -50,5 +50,35 @@ EVENT = {
             "effects": {"stress": "-M", "health": "+S"},
             "failure_effects": {"stress": "+M"},
         },
+        {
+            "label": "Light your own way",
+            "description": "You're a lantern with legs.",
+            "critical_failure": "Every moth in the county finds you. You're carried home under a cloud of them.",
+            "failure": "Your glow wakes a sleeping beetle, which chases you all the way back.",
+            "mild_failure": "You light up the grass beautifully and get lost in it anyway.",
+            "mild_success": "You trudge into Thimbledown with three moths and a headache.",
+            "success": "You shine your way straight to Thimbledown, where they're thrilled to save on candles.",
+            "critical_success": "The little folk see you coming and declare a festival of light, with a jar of buttons for the guest of honour.",
+            "conditions": {
+                "flags": ["mut_glowing"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "health": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "sets": {
+                "place": "thimbledown",
+            },
+            "critical_success_sets": {
+                "flags": ["pocket_buttons"],
+            },
+        },
     ],
 }

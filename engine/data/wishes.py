@@ -204,6 +204,8 @@ FEARS: dict[str, Wish] = {
         "text": "Afraid of animals (especially geese)",
         "emoji": "🪿",
         "categories": ["pets_and_animals"],
+        # The thing feared is in the house: it weighs on them every night.
+        "lives_with": {"goose_lodger": {"stress": 2}},
         "came_true": failed_at("pets_and_animals", events=ANIMAL_CHASE_EVENTS),
         "conquered": beat("pets_and_animals", events=ANIMAL_CHASE_EVENTS),
     },

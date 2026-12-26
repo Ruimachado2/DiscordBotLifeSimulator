@@ -51,5 +51,29 @@ EVENT = {
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
         },
+        {
+            "label": "Turn the wasp queen into a frog",
+            "description": "Think about how big a frog is, from here.",
+            "critical_failure": "The spell bounces off a bottle top. Now you're a very small frog, and then a very large problem.",
+            "failure": "You miss and frog a toadstool, which starts hopping on houses.",
+            "mild_failure": "The queen sneezes and carries on.",
+            "mild_success": "She turns into a frog the size of a house. It eats the other wasps and, eventually, leaves.",
+            "success": "An enormous frog flattens the raid and wanders off. The village calls it a mixed success.",
+            "critical_success": "The colossal frog takes a liking to the village and guards it. No wasp ever comes back.",
+            "conditions": {
+                "flags": ["witch_powers"],
+            },
+            "difficulty": "hard",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "health": "-S",
+            },
+        },
     ],
 }

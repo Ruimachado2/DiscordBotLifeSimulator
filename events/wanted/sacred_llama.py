@@ -17,6 +17,15 @@ EVENT = {
     "options": [
         {
             "label": "Ride the llama home",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["signed_rockstar"],
+                    },
+                    "mild_success": "Half the street recognises you and asks for a photo. Bartholomew poses, then sits down. The cult knows exactly who to look for.",
+                    "success": "You ride home past a crowd filming you. It's everywhere by teatime, and the cult doesn't need to ask who it was.",
+                },
+            ],
             "description": "Bartholomew deserves an adventure. So do you.",
             "critical_success": "You ride Bartholomew through town like a king. Children cheer. You keep the crown. The cult swears revenge from every window.",
             "success": "You ride the sacred llama home and he lives in your garden for a glorious afternoon before escaping. The cult knows it was you.",

@@ -16,6 +16,7 @@ ambush card always has a way to clear the flag ("-wanted_<id>").
         "emoji": "...",
         "closes": "shop",   # (optional) a menu they keep you out of
         "closed_text": "Why the menu is closed",
+        "easier_to_find": {"flag": 0.1},  # added to the ambush chance
     }
 """
 
@@ -25,6 +26,7 @@ HUNTERS: dict[str, Hunter] = {
     # The self-checkout thief (events/wanted/shoplift_self_checkout.py).
     "shopkeeper": {
         "name": "The Shopkeeper",
+        "easier_to_find": {"mood_going_viral": 0.15},
         "emoji": "🛒",
         "closes": "shop",
         "closed_text": "🛒 The shopkeeper is waiting behind the till with a very large stick. No shopping until you're no longer wanted.",
@@ -32,22 +34,27 @@ HUNTERS: dict[str, Hunter] = {
     # The council's own heavies, after the rude mural or an ignored eviction notice.
     "bailiffs": {
         "name": "The Bailiffs",
+        "easier_to_find": {"mood_going_viral": 0.15},
         "emoji": "📋",
     },
     # The Cult of the Lesser Llama, after their sacred llama went missing.
     "cult": {
         "name": "The Llama Cultists",
         "emoji": "🦙",
+        # A famous face is hard to hide.
+        "easier_to_find": {"signed_rockstar": 0.1, "mood_going_viral": 0.15},
     },
     # The college librarians, after the 1994 library fine
     # (events/college/library_fine.py).
     "librarians": {
         "name": "The Librarians",
+        "easier_to_find": {"mood_going_viral": 0.15},
         "emoji": "📚",
     },
     # The geese, after the bread.
     "geese": {
         "name": "The Geese",
+        "easier_to_find": {"mood_going_viral": 0.15},
         "emoji": "🪿",
     },
 }

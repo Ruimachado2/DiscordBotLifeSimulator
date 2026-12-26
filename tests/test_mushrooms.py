@@ -19,7 +19,10 @@ def dream_cards() -> list[Event]:
 
 def test_only_the_purple_mushroom_starts_the_dream_and_it_always_does() -> None:
     for option in engine.RAW_EVENTS[RING]["options"]:
-        if option["key"] == "eat_the_purple_one":
+        if option["key"] in (
+            "eat_the_purple_one",
+            "give_each_head_its_own_mushroom",
+        ):  # both eat purple
             assert option["sets"]["place"] == option["failure_sets"]["place"] == PLACE
             assert option["followup"] == option["failure_followup"]
         else:

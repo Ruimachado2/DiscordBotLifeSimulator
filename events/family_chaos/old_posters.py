@@ -1,0 +1,56 @@
+# The children find the rock star posters.
+
+EVENT = {
+    "id": "family_old_posters",
+    "title": "Is That You?",
+    "description": "{child} has found the posters. The hair. The trousers. The pout. 'Please,' they say, very quietly, 'tell me nobody at school has seen these.'",
+    "weight": 3,
+    "conditions": {
+        "children": {
+            "min": 1,
+        },
+        "flags": ["signed_rockstar"],
+    },
+    "options": [
+        {
+            "label": "Do the pose",
+            "description": "You've still got it.",
+            "critical_failure": "Something in your back goes, mid-pose, in front of their friends.",
+            "failure": "The trousers don't survive.",
+            "mild_failure": "They leave the room without a word.",
+            "mild_success": "A groan, but a fond one.",
+            "success": "They film it, against their will, and it's a hit.",
+            "critical_success": "Their friends think you're the coolest person alive. They're furious and proud.",
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+            },
+            "failure_effects": {
+                "social": "-S",
+                "stress": "+S",
+            },
+        },
+        {
+            "label": "Promise to burn them",
+            "description": "For the family.",
+            "critical_failure": "The bonfire draws a crowd of fans.",
+            "failure": "You can't do it, and they catch you hiding one.",
+            "mild_failure": "You burn the wrong box. It was their drawings.",
+            "mild_success": "They're relieved.",
+            "success": "A solemn little fire and a hug.",
+            "critical_success": "They stop you at the last second and keep one, for them.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
+    ],
+}

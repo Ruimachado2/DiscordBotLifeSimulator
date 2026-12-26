@@ -117,5 +117,38 @@ EVENT = {
                 },
             ],
         },
+        {
+            "label": "Canvass after dark, by invitation",
+            "description": "You can only come in if they ask.",
+            "critical_failure": "Nobody asks you in. You stand on doorsteps until dawn and leave smoking.",
+            "failure": "'Not at this hour,' says every door, and one produces garlic.",
+            "mild_failure": "You're invited into one house, by a man who only wants to talk about drains.",
+            "mild_success": "A few night owls let you in. It counts.",
+            "success": "Shift workers and insomniacs have never had a candidate call. They're yours.",
+            "critical_success": "Every door opens. You're so charming that the whole street asks you in, for ever.",
+            "conditions": {
+                "form": "vampire",
+            },
+            "checks": {
+                "social": 1,
+            },
+            "sets": {
+                "flags": ["election_endorsed"],
+            },
+            "followup": {
+                "event": "election_hustings",
+                "in_days": 1,
+            },
+            "failure_followup": {
+                "event": "election_hustings",
+                "in_days": 1,
+            },
+            "effects": {
+                "social": "+L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

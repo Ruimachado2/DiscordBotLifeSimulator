@@ -87,5 +87,63 @@ EVENT = {
             "failure_effects": {"health": "-M"},
             "sets": {"flags": ["-wanted_shopkeeper"]},
         },
+        {
+            "label": "Let Pib get the door",
+            "description": "He's been longing for visitors.",
+            "critical_failure": "Pib tells the shopkeeper where you keep everything, then offers to hold the dog while they look.",
+            "failure": "Pib invites the shopkeeper in for tea and shows them your bedroom. They'll be back, and they know the way.",
+            "mild_failure": "Pib puts the kettle on. The shopkeeper stays for three hours and leaves a note of what's still owing.",
+            "mild_success": "Pib talks so long about his mum that the shopkeeper gives up, just to get away. You're no longer wanted.",
+            "success": "Pib serves tea so dreadful that the shopkeeper signs anything to be excused from a second cup. You're no longer wanted.",
+            "critical_success": "Pib and the shopkeeper get on famously and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
+            "conditions": {
+                "flags": ["demon_haunting"],
+            },
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-wanted_shopkeeper"],
+            },
+        },
+        {
+            "label": "Turn the shopkeeper into a frog",
+            "description": "It would certainly settle the matter.",
+            "critical_failure": "The spell bounces off a shiny button. You're the frog.",
+            "failure": "Nothing happens except a smell of pond. They notice what you tried.",
+            "mild_failure": "You turn a nearby umbrella stand into a frog. It doesn't help.",
+            "mild_success": "The shopkeeper turns a bit green and hops off home to think. The hunt is over.",
+            "success": "One flick and the shopkeeper is a frog, with no interest in debts. The dog still has its stick.",
+            "critical_success": "A perfect frog, and a happy one. It thanks you and hops to the pond. The dog still has its stick.",
+            "conditions": {
+                "flags": ["witch_powers"],
+                "form": "human",
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "difficulty": "hard",
+            "sets": {
+                "flags": ["-wanted_shopkeeper"],
+            },
+            "critical_failure_sets": {
+                "form": "frog",
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "social": "-S",
+            },
+        },
     ],
 }

@@ -119,5 +119,69 @@ EVENT = {
                 ],
             },
         },
+        {
+            "label": "Read the gossips' minds",
+            "description": "You already know who started it. Let's make sure.",
+            "critical_failure": "You answer a thought out loud in the post office. Now the rumour is that the goat tells you things.",
+            "failure": "Forty minds in one queue, all thinking 'goat'. You come home with a headache, and it spreads.",
+            "mild_failure": "You learn what everyone thinks of your coat and nothing about who started it. It spreads.",
+            "mild_success": "You pick out the guilty thought and have a quiet word. It fades.",
+            "success": "You walk up to the right person before they've opened their mouth. They're so rattled they take it all back. The rumour is dead.",
+            "critical_success": "You find the culprit and recite their own secrets, very politely. They spend the week telling everyone how wonderful you are. The rumour is dead.",
+            "conditions": {
+                "flags": ["mut_telepathy"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-disaster_rumour"],
+            },
+            "failure_sets": {
+                "flags": ["spread_rumour"],
+            },
+        },
+        {
+            "label": "Ask Madam Elvira who started it",
+            "description": "It hears everything. It answers in verse.",
+            "critical_failure": "It recites your Year 9 poetry to the whole street instead. That spreads too.",
+            "failure": "It tells the culprit's name to everyone except you.",
+            "mild_failure": "Forty verses in, it still hasn't got to a name. Meanwhile the talk grows.",
+            "mild_success": "You work out the name from a difficult rhyme. It fades.",
+            "success": "A short ode names the culprit, who is mortified. The rumour is dead.",
+            "critical_success": "It performs the whole confession in the culprit's front garden. Nobody mentions goats again.",
+            "conditions": {
+                "cast": {
+                    "tree": "met",
+                },
+            },
+            "checks": {
+                "social": 1,
+            },
+            "sets": {
+                "flags": ["-disaster_rumour"],
+                "cast": {
+                    "tree": "+1",
+                },
+            },
+            "failure_sets": {
+                "flags": ["spread_rumour"],
+            },
+            "effects": {
+                "stress": "-M",
+                "intelligence": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

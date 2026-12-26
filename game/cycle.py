@@ -227,7 +227,13 @@ async def finish_day(bot):
             )
 
         if possession:
-            report["possession"] = possession_text(possession, options, votes, winning_option)
+            report["possession"] = possession_text(
+                possession,
+                options,
+                votes,
+                winning_option,
+                pib=engine.DEMON_FLAG in database.get_character()["flags"],
+            )
 
         # Loud voices are settled, and every vote counts towards the
         # voter's next personal token.
@@ -348,14 +354,14 @@ async def veto(channel, state, event, day):
     database.update_game_state(vetoed=",".join([*vetoed, event["id"]]))
 
 
-def possession_text(possession, options, votes, winner):
+def possession_text(possession, options, votes, winner, pib=False):
     """The reveal of the day's possessed voter, for the results."""
 
     def name(index):
         return f"**{chr(65 + index)}. {options[index]['label']}**"
 
     text = (
-        f"<@{possession['voter']}> was possessed! Their vote for {name(possession['was'])} "
+        f"{'Pib did it! ' if pib else ''}<@{possession['voter']}> was possessed! Their vote for {name(possession['was'])} "
         f"was secretly turned into a vote for {name(possession['now'])}."
     )
 

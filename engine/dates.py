@@ -10,7 +10,7 @@ from datetime import date
 from .data import crazy_days, omens, seasons
 from .data.constants import WILD_MARK
 from .past import happened_in_last_days
-from .types import Character, CrazyDay, Modifier, Omen, Season
+from .types import Character, CrazyDay, DateRule, Modifier, Omen, Season
 
 # The real date, for seasons and date omens. The offline tester sets it
 # so a run can be replayed on another day; None means today.
@@ -28,6 +28,31 @@ def current_season(day: date | None = None) -> Season | None:
     return next((s for s in seasons.SEASONS if s["when"](day)), None)
 
 
+def is_date(rule: DateRule, day: date) -> bool:
+    """Does the day fit a (month, day, weekday) rule? None matches any."""
+
+    month, day_of_month, weekday = rule
+    return (
+        (month is None or day.month == month)
+        and (day_of_month is None or day.day == day_of_month)
+        and (weekday is None or day.weekday() == weekday)
+    )
+
+
+def flag_omen(character: Character, day: date | None = None) -> Omen | None:
+    """The date omen that's only for this character (a witch on Friday the 13th)."""
+
+    flags = character.get("flags", [])
+    return next(
+        (
+            omen
+            for rule, flag, omen in omens.FLAG_DATE_OMENS
+            if flag in flags and is_date(rule, day or today())
+        ),
+        None,
+    )
+
+
 def omen_for(character: Character, day: date | None = None) -> Omen | None:
     """
     Today's omen, or None. Special dates always have theirs, then one
@@ -36,15 +61,15 @@ def omen_for(character: Character, day: date | None = None) -> Omen | None:
     asked (and in a replay).
     """
 
-    # Check for date omens first
+    # Check for date omens first, a flag's own ahead of everybody's.
     game_day = day or today()
+    own = flag_omen(character, game_day)
 
-    for (omen_month, omen_date_day, omen_weekday), omen in omens.DATE_OMENS:
-        if (
-            (omen_month is None or game_day.month == omen_month)
-            and (omen_date_day is None or game_day.day == omen_date_day)
-            and (omen_weekday is None or game_day.weekday() == omen_weekday)
-        ):
+    if own:
+        return own
+
+    for rule, omen in omens.DATE_OMENS:
+        if is_date(rule, game_day):
             return omen
 
     # An omen earned yesterday (a natural 20 that made a rainbow...).
@@ -87,6 +112,7 @@ def crazy_day(day: date | None = None, seed: object = "") -> CrazyDay | None:
 
 def omen_by_id(omen_id: str) -> Omen | None:
     every = omens.OMENS + [omen for _, omen in omens.DATE_OMENS]
+    every += [omen for _, _, omen in omens.FLAG_DATE_OMENS]
     return next((omen for omen in every if omen["id"] == omen_id), None)
 
 

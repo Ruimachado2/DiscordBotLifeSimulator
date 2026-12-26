@@ -45,5 +45,80 @@ EVENT = {
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
         },
+        {
+            "label": "Ride Gerald up the curtain",
+            "description": "He knows every route in the house.",
+            "critical_failure": "Gerald stops halfway to wash his face, and you don't hold on.",
+            "failure": "He takes the wrong curtain and you both come down in the sink.",
+            "mild_failure": "Gerald eats the biscuit before you've dismounted.",
+            "mild_success": "A bumpy ride, and he takes the bigger half.",
+            "success": "Gerald gets you there in seconds and you split the biscuit.",
+            "critical_success": "He shows you his secret store behind the bread bin. You feast like royalty.",
+            "conditions": {
+                "cast": {
+                    "hamster": {
+                        "min": 1,
+                    },
+                },
+            },
+            "difficulty": "easy",
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "health": "+S",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+        },
+        {
+            "label": "Bounce up to the table",
+            "description": "Falling off things has stopped mattering.",
+            "critical_failure": "You bounce out of the window and spend all day bouncing back.",
+            "failure": "You ricochet round the kitchen and never once hit the table.",
+            "mild_failure": "You keep bouncing just short of the edge.",
+            "mild_success": "Twenty bounces and you snatch a few crumbs on the way past.",
+            "success": "One great boing and you're on the biscuit. Getting down is the fun part.",
+            "critical_success": "You bounce off the dog bowl, the kettle and the ceiling, and land holding the whole packet.",
+            "conditions": {
+                "flags": ["mut_rubber_bones"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "fitness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
+        {
+            "label": "Climb it three-handed",
+            "description": "Two to climb and one for the biscuit.",
+            "critical_failure": "All three hands let go at once, each thinking another had it.",
+            "failure": "Your hands get in a knot and you slide into the sugar.",
+            "mild_failure": "You reach the top and drop the biscuit off the far side.",
+            "mild_success": "Up you go, and come back with what one hand can carry.",
+            "success": "You swarm up the cloth and bring the biscuit down in style.",
+            "critical_success": "You're up and down three times before lunch and stock a whole larder.",
+            "conditions": {
+                "flags": ["mut_third_arm"],
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "fitness": "+M",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+        },
     ],
 }

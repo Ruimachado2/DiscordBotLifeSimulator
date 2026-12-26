@@ -103,6 +103,11 @@ TRAITS: dict[str, Trait] = {
         "daily": {"stress": 2},
         "categories": {"strange_moods": 2},
     },
+    "item_artefact_cake": {
+        "name": "The Cake That Never Goes Stale",
+        "description": "Nine tiers. Nobody dares cut it",
+        "checks": {"happiness": 2, "social": 2},
+    },
     "item_artefact_orrery": {
         "name": "The Orrery of Small Tuesdays",
         "description": "A brass clockwork model of a week that never ends",

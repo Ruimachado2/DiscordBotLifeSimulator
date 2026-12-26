@@ -97,5 +97,37 @@ EVENT = {
             "followup": {"event": "war_hostage", "in_days": 1},
             "failure_followup": {"event": "war_hostage", "in_days": 1},
         },
+        {
+            "label": "Let Pib supply both sides",
+            "description": "He knows a man for gnome ammunition.",
+            "critical_failure": "Pib sells both sides your furniture.",
+            "failure": "Both sides find out and agree on one thing: you.",
+            "mild_failure": "Pib delivers two crates of rubber ducks and sends you the bill.",
+            "mild_success": "Pib sells each side half a weapon. Nothing works, and you take a cut.",
+            "success": "Both sides are armed with identical useless things, and very pleased. So is your wallet.",
+            "critical_success": "Pib's goods are so dreadful that both sides spend the week returning them. Peaceful, and profitable.",
+            "conditions": {
+                "flags": ["demon_haunting"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "followup": {
+                "event": "war_hostage",
+                "in_days": 1,
+            },
+            "failure_followup": {
+                "event": "war_hostage",
+                "in_days": 1,
+            },
+            "effects": {
+                "money": "+M",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "money": "-M",
+                "stress": "+M",
+            },
+        },
     ],
 }

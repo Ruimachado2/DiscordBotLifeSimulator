@@ -94,6 +94,7 @@ class EMOJI:
     PARTNER: Final = "💞"
     EXPERIENCE: Final = "📖"  # life experiences (learned to drive...)
     WANTED: Final = "🚨"
+    POSTED_HOME: Final = "📦"
 
     # --- Community tokens ---
     COMMUNITY_TOKEN: Final = "🎟️"

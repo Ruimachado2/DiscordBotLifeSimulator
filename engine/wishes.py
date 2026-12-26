@@ -23,6 +23,7 @@ from .options import meets_conditions
 from .types import (
     Character,
     DayReport,
+    Upkeep,
     Wish,
     WishChange,
     WishEnding,
@@ -69,6 +70,18 @@ def current_wishes(character: Character) -> list[tuple[WishKind, str, Wish, int]
             wishes.append((kind, wish_id, rules.wishes[wish_id], days_left))
 
     return wishes
+
+
+def feared_at_home(character: Character) -> list[Upkeep]:
+    """The nightly cost of living with what the character is afraid of."""
+
+    flags = character.get("flags", [])
+    return [
+        ("Your fear is living with you", dict(cost))
+        for _, _, wish, _ in current_wishes(character)
+        for flag, cost in wish.get("lives_with", {}).items()
+        if flag in flags
+    ]
 
 
 def wish_categories() -> set[str]:

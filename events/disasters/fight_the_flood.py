@@ -32,6 +32,14 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
+                        "form": "vampire",
+                    },
+                    "critical_failure": "The water is running, so you can't cross it. You're marooned on the kitchen table with a bucket while it rises round you.",
+                    "failure": "Running water, in your own hallway. You can't cross it to reach the back door, so you bail from one side. It's spreading.",
+                    "success": "You can't cross running water, so you bail until it stops running and then stroll across. The flood is over.",
+                },
+                {
+                    "conditions": {
                         "happened": [
                             {
                                 "event": "home_washing_line_rain",
@@ -121,6 +129,95 @@ EVENT = {
                 "flags": [
                     "spread_flood",
                 ],
+            },
+        },
+        {
+            "label": "Swim down and save the good stuff",
+            "description": "Everyone else needs to breathe. You don't.",
+            "critical_failure": "You get your gills caught in the banister and watch your photo albums drift past. The water rises.",
+            "failure": "You find the stairs, the sofa and no sign of the plug. The water keeps rising.",
+            "mild_failure": "You save one wellington. Not a pair. The water keeps rising.",
+            "mild_success": "You bring up the photo albums and find the leak on the way. The flood is over.",
+            "success": "You swim from room to room, rescue everything you love and turn off the stopcock underwater. The flood is over.",
+            "critical_success": "You rescue the lot, fix the pipe and find an earring you lost years ago. You've never been so at home at home. The flood is over.",
+            "conditions": {
+                "flags": ["mut_gills"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-disaster_flood"],
+            },
+            "failure_sets": {
+                "flags": ["spread_flood"],
+            },
+        },
+        {
+            "label": "Catch the car as it floats past",
+            "description": "It's coming by the window. Get in or wave goodbye.",
+            "critical_failure": "You get in as it sinks.",
+            "failure": "You wave goodbye from the window. The water keeps rising.",
+            "mild_failure": "You get in, and it takes you round the garden and back.",
+            "mild_success": "You paddle it to the drain and pull out whatever's blocking it.",
+            "success": "You start it, somehow, and its exhaust blows the water out of the hall.",
+            "critical_success": "The car makes a magnificent boat. You tow the flood clean out of the street.",
+            "conditions": {
+                "flags": ["item_car"],
+                "experiences": ["driving"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "sets": {
+                "flags": ["-disaster_flood"],
+            },
+            "failure_sets": {
+                "flags": ["spread_flood"],
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
+        {
+            "label": "Have a word with whatever's swimming about",
+            "description": "Gills help. Someone down there knows where the leak is.",
+            "critical_failure": "It's an eel and it takes offence.",
+            "failure": "You chat for an hour about pond weed. The water rises.",
+            "mild_failure": "It knows nothing, but it's lovely company.",
+            "mild_success": "A small fish points you to the leak.",
+            "success": "A carp leads you straight to the pipe and you stop the flood.",
+            "critical_success": "Every fish in the house lines up and drinks it dry, more or less.",
+            "conditions": {
+                "flags": ["mut_gills"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "sets": {
+                "flags": ["-disaster_flood"],
+            },
+            "failure_sets": {
+                "flags": ["spread_flood"],
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
             },
         },
     ],

@@ -121,5 +121,40 @@ EVENT = {
             "followup": {"event": "election_leaflet_war", "in_days": 1},
             "failure_followup": {"event": "election_leaflet_war", "in_days": 1},
         },
+        {
+            "label": "Turn the launch into a gig",
+            "description": "Policies are better with drums.",
+            "critical_failure": "You smash the tea urn like a guitar. It's in the paper.",
+            "failure": "The feedback empties the hall.",
+            "mild_failure": "They love the old hit and boo the policies.",
+            "mild_success": "A decent gig. Someone remembers there's an election.",
+            "success": "The hall is packed and dancing. Nobody hears a policy, and they all back you.",
+            "critical_success": "Three hundred people, one encore, and the goat crowd-surfing. Nobody hears a word and everybody's voting.",
+            "conditions": {
+                "flags": ["signed_rockstar"],
+            },
+            "checks": {
+                "happiness": 1,
+            },
+            "sets": {
+                "flags": ["election_endorsed"],
+            },
+            "followup": {
+                "event": "election_leaflet_war",
+                "in_days": 1,
+            },
+            "failure_followup": {
+                "event": "election_leaflet_war",
+                "in_days": 1,
+            },
+            "effects": {
+                "social": "+L",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "social": "-S",
+            },
+        },
     ],
 }

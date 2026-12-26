@@ -85,5 +85,63 @@ EVENT = {
             "sets": {"flags": ["-wanted_librarians"]},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },
+        {
+            "label": "Let Pib get the door",
+            "description": "He's been longing for visitors.",
+            "critical_failure": "Pib tells the head librarian where you keep everything, then offers to hold the laminated card while they look.",
+            "failure": "Pib invites the head librarian in for tea and shows them your bedroom. They'll be back, and they know the way.",
+            "mild_failure": "Pib puts the kettle on. The head librarian stays for three hours and leaves a note of what's still owing.",
+            "mild_success": "Pib talks so long about his mum that the head librarian gives up, just to get away. You're no longer wanted.",
+            "success": "Pib serves tea so dreadful that the head librarian signs anything to be excused from a second cup. You're no longer wanted.",
+            "critical_success": "Pib and the head librarian get on famously and swap addresses. It was all a misunderstanding, apparently. You're no longer wanted.",
+            "conditions": {
+                "flags": ["demon_haunting"],
+            },
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "sets": {
+                "flags": ["-wanted_librarians"],
+            },
+        },
+        {
+            "label": "Turn the head librarian into a frog",
+            "description": "It would certainly settle the matter.",
+            "critical_failure": "The spell bounces off a shiny button. You're the frog.",
+            "failure": "Nothing happens except a smell of pond. They notice what you tried.",
+            "mild_failure": "You turn a nearby umbrella stand into a frog. It doesn't help.",
+            "mild_success": "The head librarian turns a bit green and hops off home to think. The hunt is over.",
+            "success": "One flick and the head librarian is a frog, with no interest in debts. The others whisper 'ribbit' very quietly, to be supportive.",
+            "critical_success": "A perfect frog, and a happy one. It thanks you and hops to the pond. The others whisper 'ribbit' very quietly, to be supportive.",
+            "conditions": {
+                "flags": ["witch_powers"],
+                "form": "human",
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "difficulty": "hard",
+            "sets": {
+                "flags": ["-wanted_librarians"],
+            },
+            "critical_failure_sets": {
+                "form": "frog",
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "social": "-S",
+            },
+        },
     ],
 }

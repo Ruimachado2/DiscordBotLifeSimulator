@@ -20,6 +20,7 @@ from events import EVENTS, get_event
 from .cast import apply_cast_changes
 from .chains import book_chain_events
 from .data.constants import MENUS, VOTE_SHARE_TO_PICK_MENU_CHOICE
+from .dates import flag_omen, omen_modifiers
 from .effects import apply_flag_changes
 from .experiences import apply_experience_changes
 from .factions import apply_rep_changes, rep_changes
@@ -169,6 +170,8 @@ def take_choice(
         return report
 
     extra = vote_modifiers(votes, winner, character_before["vote_streak"]) if votes else []
+    # A witch's Friday the 13th is on every roll, menus included.
+    extra += omen_modifiers(flag_omen(character_before))
     result = resolve_option(choice, character_before, roll=roll, extra_modifiers=extra)
 
     database.update_character(result["effects"])

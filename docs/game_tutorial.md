@@ -1153,7 +1153,9 @@ remembers for the rest of the life, unless an event calms them down: a peace loa
 to catch up with you, and the day's event is their ambush instead. You
 can't veto an ambush or use a lucky reroll. Every ambush you survive
 makes the next one from that hunter **10% likelier** (up to 60%): they
-bring friends.
+bring friends. A signed rock star is easy to spot, so the Llama Cultists
+are another 10% likelier to find one. While you're **going viral**, every
+hunter is 15% likelier to (the 60% limit still applies).
 
 Every ambush has a way out. Paying up always works (it costs money, and
 can still go badly); talking, tricking or fighting your way out can
@@ -1506,8 +1508,9 @@ neighbour's cat (which can be deadly). The lights in the long grass lead
 to [Thimbledown](#thimbledown-the-village-in-the-long-grass-). To grow
 again, the scientist has to find you: that event gets likelier the longer
 you've been small. If you have a partner, they may find you under a teacup
-the next day. If you're friends with Gerald the hamster, he gives you a
-ride: +2 on miniature and Thimbledown events.
+the next day. If you're friends with Gerald the hamster, he offers to
+help with extra choices: dealing with the cat, getting to the biscuit,
+fetching the scientist and riding in the beetle joust.
 
 Being two different creatures in one life earns **Shapeshifter**.
 
@@ -1573,6 +1576,9 @@ first only does if it goes wrong.
 - **Time stands still at home**: no ageing, no wages, rent, family
   costs or spending, and follow-ups at home wait for you.
 - Being lost: **−1 on intelligence rolls** and **+1 stress** every night.
+- There's **no sun**. A character with photosynthesis wilts: **−4 health
+  every night**, no overnight recovery, and the sunshine money and
+  happiness stop. Find the way out quickly, or it can kill.
 - Win over the Moth Duchess and she draws you **a map**, which gives
   an easy way out when the light appears.
 - Finding the way home earns **Back Through the Coats**.
@@ -1685,7 +1691,6 @@ make a kind of event turn up more often.
 | 🧟 A zombie | −2 on relationship, dating and affair events |
 | 🧛 A vampire with a partner | +1 on relationship and affair events, and affairs are 1.5× as likely |
 | 🐸 A frog, with the Frogs at +4 or better | +2 on frog events |
-| 🐹 Miniature, and Gerald is a friend (opinion 1 or more) | +2 on miniature and Thimbledown events |
 | 🐾 Depressed, with a pet | +2 on depression events |
 | ❤️ Depressed, with a partner | +1 on depression events, and relationship events are 1.5× as likely |
 | 🧙 Depressed, and the mentor likes you (+2 or more) | +1 on depression events |
@@ -1693,10 +1698,98 @@ make a kind of event turn up more often.
 | 😈 Gone mad, and you've met the rival | −2 on events with the rival, and cast events are 1.5× as likely |
 | ✈️ In Flumpania, with a partner back home | +1 on affair events |
 | 🎸 Signed to a record label (a perfect, loudest-ever garage gig) | +1 on relationship, dating and affair events, plus a daily wage |
+| 🐸 Stolen witch powers, and you've met your rival | +2 on events with the rival |
 
 Frogs and zombies **can't get new mutations** (too small, and too
 dead): mutation events don't turn up for them, and any mutation an
 event would give is lost. Mutations they already had stay.
+
+### Extra choices and different words
+
+Not every meeting is a number. Some add a choice, a whole event or a
+different telling of what happened:
+
+| When | What happens |
+|---|---|
+| 🌊 A flood, with gills | Swim down and save your things |
+| 🌊 A flood, as a vampire | Running water gets in the way of bailing |
+| 🔥 A fire, with a third arm | Be a one-person bucket chain |
+| 🔥 A fire, with a henchperson | Send them in for the photo albums |
+| 🐌 Snails, with photosynthesis | They mistake you for a lettuce (its own event) |
+| 🗣️ A rumour, with telepathy | Read the gossips' minds |
+| 🗣️ A rumour, as a werewolf | The next rumour may be a true one (its own event) |
+| 🪿 A goose lodger, wanted by the geese | The lodger has been passing them notes (its own event) |
+| 🪿 A goose lodger, as a vampire | It was never invited in, and doesn't care |
+| 😈 Pib, and someone hunting you | Let Pib answer the door at an ambush |
+| 😈 Pib and a goose lodger | The two freeloaders team up |
+| 😈 Pib and a henchperson | A quarrel over whose job the mischief is |
+| 🩹 An injury, with rubber bones | The physio has a strange time |
+| 🐜 Miniature, with quills, a glow, rubber bones, a third arm or gills | New choices or words for life at thimble size |
+| 🐜 Thimbledown, with witch powers | Frog the wasp queen, and see how big a frog is from there |
+| 🧥 Lintwold, with photosynthesis | **You wilt**: −4 health every night, no overnight recovery, and no sunshine money or happiness. It can kill |
+| 🧥 Lintwold, as a werewolf | No time passes, so there's no full moon (its own event) |
+| 🦢 Flumpania, with telepathy | Read the swan's mind |
+| 🦢 Flumpania, as a zombie | Customs asks whether you're perishable (its own event) |
+| 🗿 Grizelda's favourite, liked by the llama cult | She finds out about the llama (its own event) |
+| 🧛 A vampire with a gym membership | A flex-off at a mirror you don't appear in (its own event) |
+| 🐺 A werewolf, with the neighbour or a pet | The neighbour has been logging the howls; the pet makes you pack leader (their own events) |
+| 🐺 An old werewolf | Howling with false teeth (its own event) |
+| 🧟 A zombie, at work or at home | Employee of the month for never taking lunch; the fridge offers to store your arm (their own events) |
+| 🐸 A frog | Apologise to the witch in ribbits, or move into your hot tub (their own events) |
+| 🧹 Witch powers | Frog the shopkeeper or librarian who's hunting you; your little brother wants a turn |
+| 🚗 A car you can drive, while wanted | A getaway at an ambush. It only buys time |
+| 📱 Going viral, while wanted | Your hunters have seen it: +15% ambush chance |
+| 😈 Pib and a partner | A turf war over the sofa (its own event) |
+| 👶 Children, and quills or a record deal | The baby takes after you; the children find your posters (their own events) |
+| 🫡 A henchperson | Your little brother says he was there first (its own event) |
+| 🎟️ A season ticket and a second head | That's two seats (its own event) |
+| 🤡 The clown and Gary | He's sure it's a government camera (its own event) |
+| 🌳 The talking tree, during a rumour | It knows who started it |
+| 🍄 The mushroom ring, with a second head | Give each head its own mushroom |
+| 🍞 A fire, with the toaster | Loyal Crumbles raises the alarm; with a grudge, it may have started it (its own event) |
+| 😈 Pib, after an offering to Grizelda | The two compare notes about you (its own event) |
+| 😈 Pib, when a voter is possessed | The results say Pib did it |
+| 🏃 A chase, with a car, a third arm or as a werewolf | Extra ways to get away |
+| 🤯 A meltdown, with witch powers | Somebody is going to hop |
+| ⛽ Galactic Services, as a rock star or with a third arm | The aliens have notes on your single; work three tills at once |
+| 🪿 Afraid of animals, with a goose lodger | **+2 stress every night** |
+| 🐺 A werewolf's full moon | The change heals one injury |
+| 🌊 A flood, with a car | Catch it as it floats past |
+| 🔥 A fire, and the neighbours | If they like you (+4 or more), buckets; if they don't (−4 or less), deckchairs (their own events) |
+| 🤝 A best friend, when you're wanted | They try to hide you (its own event) |
+| 🤝 A best friend, in a self-checkout meltdown | They hand you the right cushion |
+| 🍞 A master baker, with a goose lodger | Bake it something worth moving for |
+| 🤹 Juggling, with a third arm | Seven balls at the clown's birthday |
+| 👵 Grown-up children, from age 68 | They argue about the thermostat (its own event) |
+| 🎃 A zombie in October | Best costume (its own event) |
+| 🎄 Pib in December | He has views on crackers (its own event) |
+| 🐸 Witch powers on Friday the 13th | **+8 on every roll** (see Omens) |
+| 🧟 A zombie's meltdown | You lose your head (its own event) |
+| 🐸 A frog in Flumpania | Mistaken for royalty. A frog anywhere else away from home is posted back |
+| 🧛 A vampire at Galactic Services | Take every night shift |
+| 🐺 A werewolf | Asked to make up numbers at sports day (its own event) |
+| 🧠 Telepathy on jury duty | Listen to what the swan is thinking |
+| 🐟 Gills in a flood | Have a word with whatever's swimming about |
+| ✨ Glowing in a power cut | Be the lamp |
+| 🍰 A master baker and Grizelda | A cake for the altar (its own event) |
+| 💪 A gym member with an injury | The Gym Chads carry you to the physio (its own event) |
+| 🦙 The cult likes you (+4), in Lintwold | The llama is offended (its own event) |
+| 🍞 Pib and Crumbles | Crumbles won't have him in the kitchen (its own event) |
+| 🛸 A saucer pilot stuck at an airport | Fetch your saucer |
+| 😈 A rival, when you've changed form | They copy it, badly (its own event) |
+| 🎄 A vampire in December | Garlic in the stuffing (its own event) |
+| 🧛 A vampire and a passport photo | Send in the empty chair |
+| 🌿 Photosynthesis in July and August | A very good July (its own event) |
+| 🌀 Gone mad at the election hustings | Stand up and say what the walls told you |
+| 🧟 A zombie with a henchperson | They carry the bits (its own event) |
+| 🧟 A married zombie | Where does "till death" stand? (its own event) |
+| 🧛 A vampire student | Night classes (their own event) |
+| 🏺 Any strange mood artefact | Grizelda wants it: hand it over (+3 favour) or refuse (its own event) |
+| 🍰 A master baker in a strange mood | Give them the kitchen: **The Cake That Never Goes Stale** (+2 on happiness and social rolls) |
+| 🛸 A saucer pilot's bucket list | One more lap of the moon (counts as a dream) |
+| 🤝 A best friend, when you change form | They take it far too well (a reaction event) |
+| 🧩 The big stories | Rubber bones help in the heist; vampires, telepaths and rock stars campaign their own way; a zombie gets on with the manor's ghost; Pib can arm both sides in the street war |
+| 🎸 A signed rock star and the llama cult | Play them a humble song, sneak onto the leaflets or quit the band for the llama. Fans follow you to your duties, and if the cult is hunting you it finds you more easily (+10% ambush chance) |
 
 ### Reactions
 
@@ -1800,7 +1893,7 @@ Special dates always have their own omen:
 | Date | Omen |
 |---|---|
 | 1 January | New Year's Day, +3 |
-| Friday the 13th | −2 |
+| Friday the 13th | −2 (with witch powers, ⚡ **+8** instead, shop and activity rolls too) |
 | 14 February | Valentine's Day, +1 |
 | 29 February | Leap day, ⚡ +4 |
 | 17 March | St Patrick's Day, +2 |
@@ -1964,8 +2057,8 @@ The character can die from:
 
 - a ☠️ deadly option on a natural 1
 - health reaching 0 during an event
-- health reaching 0 overnight: "worn out by stress" (stress 80+), or
-  their health simply giving out
+- health reaching 0 overnight: "worn out by stress" (stress 80+),
+  wilting in Lintwold, or their health simply giving out
 - old age, from 75, likelier when frail (vampires never die of old age)
 - a zombie falling apart
 - a **freak mishap**: any night there's a tiny chance (0.15%) that something

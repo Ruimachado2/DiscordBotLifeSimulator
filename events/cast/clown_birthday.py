@@ -85,5 +85,29 @@ EVENT = {
             "sets": {"cast": {"clown": "+2"}},
             "failure_sets": {"cast": {"clown": "-1"}},
         },
+        {
+            "label": "Juggle seven balls",
+            "description": "Three arms. A small crowd is gathering.",
+            "critical_failure": "All seven land on the cake.",
+            "failure": "Your third hand has its own rhythm, and it's wrong.",
+            "mild_failure": "You manage four and hide the rest.",
+            "mild_success": "Seven go up and most come down in order.",
+            "success": "Seven balls, three hands, one delighted crowd.",
+            "critical_success": "The crowd fills the street. The clown can only take off their hat.",
+            "conditions": {
+                "experiences": ["juggling"],
+                "flags": ["mut_third_arm"],
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "social": "+M",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+        },
     ],
 }

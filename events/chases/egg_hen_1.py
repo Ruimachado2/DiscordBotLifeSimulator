@@ -67,5 +67,62 @@ EVENT = {
             "effects": {"money": "-L", "stress": "-M"},
             "failure_effects": {"health": "-XS"},
         },
+        {
+            "label": "Get away in the car",
+            "description": "Four wheels beat whatever that is.",
+            "critical_failure": "You reverse straight into Bertha.",
+            "failure": "It won't start. Bertha waits politely, then pounces.",
+            "mild_failure": "You take a wrong turn and meet Bertha head on.",
+            "mild_success": "You get away with the handbrake on and the engine complaining.",
+            "success": "You sail off. Bertha shrinks in the mirror. You're free.",
+            "critical_success": "Windows down, radio up, loot on the seat. The finest getaway ever made.",
+            "conditions": {
+                "flags": ["item_car"],
+                "experiences": ["driving"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "failure_followup": {
+                "event": "chase_egg_hen_2",
+                "in_days": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+M",
+            },
+        },
+        {
+            "label": "Drop to all fours and run",
+            "description": "The wolf is very good at this.",
+            "critical_failure": "You stop to chase a cat and Bertha catches you.",
+            "failure": "You catch a smell of sausages and lose your head.",
+            "mild_failure": "You run in a big circle out of habit.",
+            "mild_success": "You get away, panting, with a lot of hedge in your fur.",
+            "success": "You leave Bertha standing. You're free.",
+            "critical_success": "You run for the joy of it until you've forgotten you were being chased. So has everyone.",
+            "conditions": {
+                "form": "werewolf",
+            },
+            "checks": {
+                "health": 1,
+            },
+            "failure_followup": {
+                "event": "chase_egg_hen_2",
+                "in_days": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+M",
+            },
+        },
     ],
 }

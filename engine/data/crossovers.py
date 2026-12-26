@@ -23,6 +23,11 @@ Reactions: when something big changes (a new mutation, depression, a
 new form...), someone around the character may react the next day: a
 card with "reaction": "<trigger>" in events/reactions/, whose
 conditions say who reacts. engine/crossovers.py books it.
+
+Not every meeting needs a number: many are an option or a "text_variants"
+entry on a card, with conditions for both halves (Gerald helping a
+miniature character, a mutant swimming through a flood). This table is
+only for rolls and draw weights.
 """
 
 from ..types import Crossover
@@ -72,13 +77,6 @@ CROSSOVERS: dict[str, Crossover] = {
         "categories": ["internet_fame"],
         "bonus": 2,
         "weights": {"internet_fame": 2},
-    },
-    # The miniature form meets the cast: Gerald is exactly the right size.
-    "miniature_hamster": {
-        "name": "🐹 Gerald gives you a ride",
-        "when": {"form": "miniature", "cast": {"hamster": {"min": 1}}},
-        "categories": ["miniature", "thimbledown"],
-        "bonus": 2,
     },
     "vampire_photosynthesis": {
         "name": "🧛🌿 A vampire who needs sunshine",

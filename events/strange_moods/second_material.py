@@ -75,6 +75,53 @@ EVENT = {
             "sets": {"flags": ["fey_inspired"]},
             "failure_sets": {"flags": ["fey_wrong_material"]},
         },
+        {
+            "label": "Give them the run of the kitchen",
+            "description": "A baker in a mood wants one material: all of the butter.",
+            "critical_failure": "They ice the cat, then the walls, and have gone quite mad.",
+            "failure": "It collapses, and something in them collapses with it.",
+            "mild_failure": "It sinks. They sit beside it for a long time.",
+            "mild_success": "A very good, slightly lopsided nine-tier cake.",
+            "success": "The Cake That Never Goes Stale. People weep at it.",
+            "critical_success": "A masterpiece in sponge. Pilgrims arrive with their own forks.",
+            "conditions": {
+                "experiences": ["master_baker"],
+            },
+            "checks": {
+                "happiness": 1,
+            },
+            "sets": {
+                "flags": [
+                    "item_artefact_cake",
+                    "-in_strange_mood",
+                    "-fey_inspired",
+                    "-fey_wrong_material",
+                    "-fey_brass",
+                    "-fey_silver",
+                    "-fey_glass",
+                    "-fey_bottletops",
+                ],
+            },
+            "failure_sets": {
+                "flags": [
+                    "gone_mad",
+                    "-in_strange_mood",
+                    "-fey_inspired",
+                    "-fey_wrong_material",
+                    "-fey_brass",
+                    "-fey_silver",
+                    "-fey_glass",
+                    "-fey_bottletops",
+                ],
+            },
+            "effects": {
+                "stress": "-L",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+L",
+            },
+        },
     ],
     "followup": {"event": "strange_mood_creation", "in_days": 1},
 }

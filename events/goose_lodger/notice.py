@@ -14,6 +14,15 @@ EVENT = {
     "options": [
         {
             "label": "Read the notice out loud",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "form": "vampire",
+                    },
+                    "mild_failure": "You point out that you're the one who needs inviting in, and nobody invited it. It doesn't see what that has to do with geese.",
+                    "failure": "Nobody ever invited it in, you explain. It has never once needed that, and it eats the notice.",
+                },
+            ],
             "description": "Firmly, standing up.",
             "critical_success": "The goose bows, hands back your slippers, leaves a month's rent and goes.",
             "success": "It listens to the end, packs its little suitcase and waddles off.",
@@ -70,6 +79,33 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"social": "+S"},
             "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Bake it something worth moving for",
+            "description": "A loaf it can't refuse, delivered to a very nice pond.",
+            "critical_failure": "It takes the loaf, and the oven.",
+            "failure": "It eats the loaf in your chair and asks what's for pudding.",
+            "mild_failure": "It likes it enough to stay for seconds.",
+            "mild_success": "It follows the loaf out of the door and you shut it.",
+            "success": "One sniff and it's packed. It moves to the pond with the bread.",
+            "critical_success": "The whole flock is so moved that they'll think well of you for life.",
+            "conditions": {
+                "experiences": ["master_baker"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "intelligence": 1,
+            },
+            "sets": {
+                "flags": ["-goose_lodger"],
+            },
+            "effects": {
+                "happiness": "+L",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
         },
     ],
 }

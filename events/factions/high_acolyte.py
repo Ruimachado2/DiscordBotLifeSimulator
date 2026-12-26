@@ -20,6 +20,15 @@ EVENT = {
     "options": [
         {
             "label": "Make a kettle boil",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["signed_rockstar"],
+                    },
+                    "success": "Your fans have followed you in: there are three hundred beige robes on the lawn now. They go silent for the kettle, which is perfectly modest.",
+                    "failure": "Three hundred of your fans are on the lawn when the fuse blows, and they cheer for an encore.",
+                },
+            ],
             "description": "Nothing flashy. The llama values humility.",
             "critical_success": "It boils exactly as the last chant ends. Grown cultists weep. Bartholomew nods, which he has never done.",
             "success": "The kettle boils. It is perfectly modest, and everyone gets a cup.",
@@ -32,6 +41,14 @@ EVENT = {
         },
         {
             "label": "Attempt something grand",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["signed_rockstar"],
+                    },
+                    "success": "Your three hundred fans in beige hold up their lighters and it works, gloriously. Bartholomew is appalled by the numbers.",
+                },
+            ],
             "description": "You're High Acolyte. Aim high.",
             "critical_success": "You make it snow indoors, gently. Even Bartholomew is too enchanted to be offended.",
             "success": "It is grand, and it works, and you get away with it.",

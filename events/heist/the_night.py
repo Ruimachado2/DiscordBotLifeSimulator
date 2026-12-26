@@ -128,5 +128,39 @@ EVENT = {
             "followup": {"event": "heist_the_getaway", "in_days": 1},
             "failure_followup": {"event": "heist_the_alarm", "in_days": 1},
         },
+        {
+            "label": "Fold yourself through the gap under the canvas",
+            "description": "A letterbox would be roomy.",
+            "critical_failure": "You ping back out, straight into Mr Throgmorton's lap. No marrow.",
+            "failure": "You get through and can't unfold. The alarm goes off while you try. No marrow.",
+            "mild_failure": "Your head is in and the rest won't follow. You bounce, the bell rings. No marrow.",
+            "mild_success": "You squeeze in, a bit creased, and out again with the marrow.",
+            "success": "You slide under like a letter, take the marrow and slide out. Nothing was disturbed.",
+            "critical_success": "You pour yourself in, pour yourself out and leave the cushion plumped. It's the perfect crime.",
+            "conditions": {
+                "flags": ["mut_rubber_bones"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "fitness": 1,
+            },
+            "sets": {
+                "flags": ["heist_has_marrow"],
+            },
+            "followup": {
+                "event": "heist_the_getaway",
+                "in_days": 1,
+            },
+            "failure_followup": {
+                "event": "heist_the_alarm",
+                "in_days": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }
