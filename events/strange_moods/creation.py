@@ -43,6 +43,28 @@ EVENT = {
                     "-fey_bottletops",
                 ]
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "fey_inspired",
+                            "-fey_wrong_material",
+                        ],
+                    },
+                    "success": "Every material was exactly right, and it shows. The Orrery of Small Tuesdays is finished, and it's better than anything they've ever made.",
+                    "mild_success": "With the right materials, even a shaky finish holds. The Orrery of Small Tuesdays works, mostly.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "fey_wrong_material",
+                        ],
+                    },
+                    "success": "The Orrery of Small Tuesdays is finished, in spite of that business with the materials. One corner is still sulking.",
+                    "mild_failure": "Something they were given was never right, and at the very last moment it gives way. The light in their eyes goes out, and comes back on, wrong.",
+                    "failure": "The mood said it was the wrong material, and the mood was right. The thing doesn't work. They laugh about it for far too long.",
+                },
+            ],
         },
         {
             "label": "Let them finish the silver work",
@@ -81,6 +103,28 @@ EVENT = {
                     "-fey_bottletops",
                 ]
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "fey_inspired",
+                            "-fey_wrong_material",
+                        ],
+                    },
+                    "success": "Every material was exactly right, and it shows. The Silver Lute of Polite Applause is finished, and it's better than anything they've ever made.",
+                    "mild_success": "With the right materials, even a shaky finish holds. The Silver Lute of Polite Applause works, mostly.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "fey_wrong_material",
+                        ],
+                    },
+                    "success": "The Silver Lute of Polite Applause is finished, in spite of that business with the materials. One corner is still sulking.",
+                    "mild_failure": "Something they were given was never right, and at the very last moment it gives way. The light in their eyes goes out, and comes back on, wrong.",
+                    "failure": "The mood said it was the wrong material, and the mood was right. The thing doesn't work. They laugh about it for far too long.",
+                },
+            ],
         },
         {
             "label": "Let them finish the glass work",
@@ -119,6 +163,28 @@ EVENT = {
                     "-fey_bottletops",
                 ]
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "fey_inspired",
+                            "-fey_wrong_material",
+                        ],
+                    },
+                    "success": "Every material was exactly right, and it shows. The Stained-Glass Crown is finished, and it's better than anything they've ever made.",
+                    "mild_success": "With the right materials, even a shaky finish holds. The Stained-Glass Crown works, mostly.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "fey_wrong_material",
+                        ],
+                    },
+                    "success": "The Stained-Glass Crown is finished, in spite of that business with the materials. One corner is still sulking.",
+                    "mild_failure": "Something they were given was never right, and at the very last moment it gives way. The light in their eyes goes out, and comes back on, wrong.",
+                    "failure": "The mood said it was the wrong material, and the mood was right. The thing doesn't work. They laugh about it for far too long.",
+                },
+            ],
         },
         {
             "label": "Let them finish the bottle-top work",
@@ -157,6 +223,28 @@ EVENT = {
                     "-fey_bottletops",
                 ]
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "fey_inspired",
+                            "-fey_wrong_material",
+                        ],
+                    },
+                    "success": "Every material was exactly right, and it shows. The Bottle-Top Armour is finished, and it's better than anything they've ever made.",
+                    "mild_success": "With the right materials, even a shaky finish holds. The Bottle-Top Armour works, mostly.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "fey_wrong_material",
+                        ],
+                    },
+                    "success": "The Bottle-Top Armour is finished, in spite of that business with the materials. One corner is still sulking.",
+                    "mild_failure": "Something they were given was never right, and at the very last moment it gives way. The light in their eyes goes out, and comes back on, wrong.",
+                    "failure": "The mood said it was the wrong material, and the mood was right. The thing doesn't work. They laugh about it for far too long.",
+                },
+            ],
         },
         {
             "label": "Slide a sandwich under the door and hope",
@@ -194,6 +282,30 @@ EVENT = {
                     "-fey_bottletops",
                 ]
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "fey_wrong_material",
+                        ],
+                    },
+                    "success": "They eat the sandwich, forgive the bad materials and finish. It's a Baffling Artefact. It does something. Nobody can say what.",
+                    "failure": "Even a very good sandwich can't make up for the wrong materials. The thing doesn't work, and they won't stop laughing.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "strange_mood_second_material",
+                                "option": "steal_the_neighbour_s_prize_marrow",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Fed and calm, they finish. It's a Baffling Artefact with, somewhere in the middle, the neighbour's marrow.",
+                    "mild_success": "Fed, they finish something. It smells faintly of marrow. It does something, probably.",
+                },
+            ],
         },
         {
             "label": "Break down the door and stop them",

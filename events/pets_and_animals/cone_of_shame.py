@@ -12,6 +12,13 @@ EVENT = {
     "options": [
         {
             "label": "Make it a fashion statement",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_nans_costume"]},
+                    "success": "The cone, trimmed to match Nan's costume, stops the street. {pet} walks with its nose in the air.",
+                    "failure": "{pet} looks at Nan's sequins, then at you, and removes everything.",
+                }
+            ],
             "description": "Glitter and bunting.",
             "critical_success": "{pet} looks like a tiny satellite dish of joy. The neighbours take photos and a local shop asks to hang one in the window.",
             "success": "The cone, with ribbons and sequins, becomes the talk of the street. {pet} walks with its nose in the air.",
@@ -49,6 +56,13 @@ EVENT = {
         },
         {
             "label": "Wear a cone yourself in solidarity",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["has_job"]},
+                    "success": "You wear it on your work video call too. Nobody mentions it, and {pet} has never loved you more.",
+                    "failure": "You forget to take it off for work. Your boss asks if you're all right, in writing.",
+                }
+            ],
             "description": "A show of loyalty.",
             "critical_success": "{pet} is so moved it falls asleep on your lap, cone and all. You are both very happy and very ridiculous.",
             "success": "You both sit there in your cones. It is oddly bonding, and a guest takes a picture.",

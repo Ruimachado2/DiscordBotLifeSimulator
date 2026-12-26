@@ -67,6 +67,36 @@ EVENT = {
             "sets": {"gloom": "-3"},
             "failure_sets": {"gloom": "+1"},
             "failure_effects": {"happiness": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "{pet} insists, with a long, hard stare. Outside, it helps more than you expected.",
+                    "mild_success": "{pet} gets you as far as the corner, and the corner counts.",
+                    "failure": "{pet} nags you out of the door and you spend the day running on empty.",
+                }
+            ],
+        },
+        {
+            "label": "Get up for Biscuit",
+            "description": "He'll be at the fence about now.",
+            "critical_success": "He is at the fence, and so delighted that you laugh out loud in your dressing gown. An hour later you're both muddy and you've had breakfast.",
+            "success": "A walk round the block in your pyjama bottoms. Biscuit doesn't judge. The day has started.",
+            "mild_success": "You only get as far as the fence, and scratch his ears. It counts.",
+            "mild_failure": "He isn't there today. You stand in the garden for a bit and go back in.",
+            "failure": "You make it to the door and no further, and feel you've let a dog down.",
+            "critical_failure": "You trip on the stairs getting up in a hurry, and that's you back in bed, sore.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "depression_dog_next_door",
+                        "option": "take_biscuit_to_the_park",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "sets": {"gloom": "-3"},
         },
     ],
 }

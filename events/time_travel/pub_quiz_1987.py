@@ -12,6 +12,13 @@ EVENT = {
     ),
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["time_traveller"]},
+                    "success": "You've travelled further than this in a microwave. You win the round and remember to act surprised.",
+                    "failure": "You muddle which year you're in, again, and answer with something from last Wednesday. The quizmaster asks you to sit down.",
+                }
+            ],
             "label": "Answer using your knowledge of the future",
             "description": "You know every winner and all the prices.",
             "critical_success": "You get every single answer right, take the prize, and a man in a bad suit offers you a job. You say no. He looks at you for a long time.",
@@ -24,6 +31,13 @@ EVENT = {
             "effects": {"money": "+S", "happiness": "+S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "time_teenage_grandad"}]},
+                    "success": "The man at the next stool has your grandad's nose, sixteen years older than when he sat in your form. He stands you a pint and says you remind him of someone.",
+                    "failure": "You pay with a card. The man with your grandad's nose squints and says, 'I went to school with someone who carried one of those.'",
+                }
+            ],
             "label": "Order a pint and blend in",
             "description": "Just have the drink. See what happens.",
             "critical_success": "The pint costs about eighty pence. You get change from a pound and a free bag of pork scratchings, and you drink it with a sense of enormous calm.",

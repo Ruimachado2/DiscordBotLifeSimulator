@@ -24,9 +24,39 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_cheese_society_treasurer",
+                            },
+                        ],
+                    },
+                    "success": "You tell them about the biscuit tin, the nine pounds forty and Gary. The cheeses hang on every word and mature beautifully.",
+                    "mild_success": "Tales of the Cheddar Appreciation Society keep most of them awake and improving.",
+                    "failure": "You mention you were Treasurer of the Cheddar Appreciation Society. The cheeses know exactly what 'appreciation' means.",
+                },
+            ],
         },
         {
             "label": "Sing them lullabies",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "job_professional_apologiser"}],
+                        "not_happened": [
+                            {
+                                "event": "job_professional_apologiser",
+                                "option": "apologise_for_yourself_instead",
+                            }
+                        ],
+                    },
+                    "success": "'You're the apologiser,' says Gwen. 'About the swan.' The cheeses drift off while she decides to let it go. She says they've never smelt better.",
+                    "mild_success": "Gwen recognises you from the swan business and listens at the door, arms folded. The cheeses are calm.",
+                    "failure": "'You're that apologiser,' says Gwen, as your singing curdles the milk next door. 'Go on, then. Apologise.'",
+                }
+            ],
             "description": "Gentle, soothing, slightly off-key.",
             "critical_success": "Your lullabies are so calming the cheeses mature perfectly and so do you. You leave each shift deeply rested.",
             "success": "The cheeses drift into a deep, ripening sleep. Gwen says they've never smelt better.",

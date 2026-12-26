@@ -23,6 +23,13 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "effects": {"money": "+S", "happiness": "+M"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "freak_revolving_door"}]},
+                    "success": "After the bank's revolving door, five minutes on a roundabout is a lie-down. You collect your fiver.",
+                    "failure": "It's the bank door all over again. You are sick behind the swings and the toddler gets the next turn.",
+                },
+            ],
         },
         {
             "label": "Spin it yourself instead",

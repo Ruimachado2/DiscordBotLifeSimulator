@@ -63,5 +63,18 @@ EVENT = {
             "effects": {"fitness": "+L", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
         },
+        {
+            "label": "Swim underneath the lot of them",
+            "conditions": {"flags": ["mut_gills"]},
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+M", "happiness": "+M"},
+            "failure_effects": {"social": "-S"},
+            "critical_failure": "You surface directly under the breaststroke man and carry him, shouting, the length of the pool.",
+            "failure": "The lifeguard can't see you come up, dives in to rescue you and is very cross about it.",
+            "mild_failure": "The aggressive crawl woman kicks you in the gills on her way over.",
+            "mild_success": "You get your lengths in along the tiles, sharing them with a lost hair bobble.",
+            "success": "Twenty peaceful lengths along the bottom. No elbows, no floats, no etiquette at all.",
+            "critical_success": "You find your calm down there, plus a pound coin and somebody's lost goggles. A perfect swim.",
+        },
     ],
 }

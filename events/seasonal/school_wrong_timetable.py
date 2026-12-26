@@ -46,6 +46,13 @@ EVENT = {
             "critical_failure": "Your friend has been following a different friend for six weeks. The chain ends at a lost Year Eight.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} leads you to a perfectly decent lesson. Neither of you knows what it is, but you're together.",
+                    "failure": "{friend} has no idea either. You both end up in Year Seven, learning about volcanoes, and pass notes.",
+                }
+            ],
         },
         {
             "label": "Queue at the office for answers",

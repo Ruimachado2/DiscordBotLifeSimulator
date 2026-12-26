@@ -22,6 +22,15 @@ EVENT = {
             "mild_failure": "The volcano is magnificent but won't erupt. {child} explains it's 'resting'. You get a participation ribbon and a fog machine you can't return.",
             "failure": "The volcano erupts in the car. The car now smells of vinegar forever.",
             "critical_failure": "The volcano erupts in the car, on the motorway, through the sunroof. You make the local news under 'Lava Chaos on the Ring Road'.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "critical_success": "Your degree finally earns its keep. The volcano has a working magma chamber and a footnote. {child} wins the county round.",
+                    "success": "You didn't get a degree for nothing. It takes a diagram and an all-nighter, and the volcano erupts on cue. {child} thinks you're a genius.",
+                    "mild_failure": "You spend until 4am on the theory and twenty minutes on the volcano.",
+                    "failure": "You tell {child} you have a degree, then set up the reaction backwards. The car smells of vinegar forever, and they bring up the degree often.",
+                }
+            ],
             "checks": {"intelligence": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "-S", "stress": "+S"},

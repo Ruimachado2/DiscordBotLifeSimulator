@@ -34,6 +34,20 @@ EVENT = {
             "critical_failure": "The tune is accidentally broadcast across the whole estate at four in the morning. You are asked to leave.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "job_hold_music_composer",
+                            },
+                        ],
+                    },
+                    "success": "You reuse your best gas company hold music. Children queue patiently and happily for their call to be answered with a 99.",
+                    "mild_success": "It's your hold music, sped up. People stand waiting, unsure why.",
+                    "failure": "It's your hold music. Adults recognise it and become very upset about their gas bill.",
+                },
+            ],
         },
         {
             "label": "Test them on the children",

@@ -36,6 +36,13 @@ EVENT = {
             "mild_failure": "It hears 'lunch', but you're slippery. It drops you on the bank and you hop off with a beak-shaped bruise.",
             "failure": "It hears 'ribbit ribbit ribbit'. It hears 'lunch'.",
             "critical_failure": "It swallows you, then coughs you back up because you won't stop croaking from inside. You're alive, sticky and very quiet for a week.",
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "You mention {partner}, the mortgage and your star sign. The heron decides that anyone with that much going on would be stringy.",
+                    "mild_failure": "The heron half believes you. It takes one foot's worth of you to think about it, then puts you back.",
+                }
+            ],
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-XL"},
@@ -69,6 +76,20 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Bravely took on a heron. The heron won",
+        },
+        {
+            "label": "Croak for the pond",
+            "description": "The frogs owe you one.",
+            "conditions": {"rep": {"frogs": {"min": 3}}},
+            "critical_success": "Two hundred frogs surface at once and stare. The heron has never been so embarrassed, and becomes a vegetarian.",
+            "success": "The pond answers. The heron can't eat in front of an audience, and leaves.",
+            "mild_success": "A few frogs turn up. It's enough to put the heron off its stroke.",
+            "mild_failure": "The frogs cheer you on from a very safe distance.",
+            "failure": "The frogs are at choir practice. The heron gives you a peck before getting bored.",
+            "critical_failure": "Your croak sounds exactly like a dinner bell to a heron. It takes a leg's worth of convincing to leave.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"health": "-L"},
         },
     ],
 }

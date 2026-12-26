@@ -14,6 +14,28 @@ EVENT = {
     "options": [
         {
             "label": "Give a dramatic demonstration",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_pitch_show",
+                            },
+                        ],
+                    },
+                    "success": "'Not you again,' says Baroness Moneybags. Then the fan works, and she writes a cheque out of pure surprise.",
+                    "failure": "'Not you again,' says Baroness Moneybags, as the hat takes off. She ducks. She's practised.",
+                },
+                {
+                    "conditions": {
+                        "experiences": [
+                            "juggling",
+                        ],
+                    },
+                    "success": "You demonstrate it from a unicycle, juggling. Baroness Moneybags weeps and invests.",
+                    "critical_success": "You juggle three sandwiches out of the holder on one wheel. All five investors fight over you.",
+                },
+            ],
             "description": "Wear the hat. Eat the sandwich. Feel the breeze.",
             "critical_success": "The hat works so beautifully that all five investors buy one on air. Baroness Prudence wears one to the opera, and you're rich by Monday.",
             "success": "You put on the hat and switch on the fan. It works perfectly. Baroness Prudence Moneybags actually cries and invests her entire yacht in your company.",

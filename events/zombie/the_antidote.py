@@ -37,6 +37,14 @@ EVENT = {
             "mild_failure": "The soup warms you up but doesn't bring you back. Grandma sighs, sends you home with leftovers and tells you to wear a vest.",
             "failure": "The soup is delicious but you're still dead. Grandma gives you a second bowl anyway.",
             "critical_failure": "You eat too fast and your jaw falls into the bowl. Grandma fishes it out, glues it back on and tells you you're still dead.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "success": "You bake the bread to go with Grandma's soup, and between you it works. 'Proper crust,' she says, as your heart restarts.",
+                    "critical_success": "Your loaf and her soup are so good that your pulse returns with seconds. Grandma demands the recipe.",
+                    "failure": "The soup is delicious but you're still dead. Grandma asks why you didn't bring one of your loaves.",
+                },
+            ],
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"health": "+M", "stress": "-S"},

@@ -9,6 +9,25 @@ EVENT = {
     "options": [
         {
             "label": "Reclaim your socks",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "{pet} takes this as a declaration of war and hides every sock you own. You wear sandals to the shops.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_sock_thief",
+                                "option": "leave_a_thank_you_note",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "You gather the socks. The Sock Collector must disapprove of hoarding, because by morning they're all paired on your bed.",
+                    "failure": "The hoard was sorted by colour, neatly, with a note: 'Not my work.' You find one sock.",
+                },
+            ],
             "description": "Take back what is yours.",
             "critical_success": "{pet} lets you take the lot and even helps to pair them. You end up with a drawer in perfect order for the first time ever.",
             "success": "You gather the socks while {pet} sulks. You find nine matching pairs.",
@@ -16,12 +35,6 @@ EVENT = {
             "mild_failure": "{pet} guards the pile with a low rumble. You take four socks and a small scratch.",
             "failure": "{pet} moves the whole hoard while you look away. You find only a single sock, in the bread bin.",
             "critical_failure": "{pet} takes this as a declaration of war and hides every sock you own. You go to work in sandals.",
-            "text_variants": [
-                {
-                    "conditions": {"flags": ["-has_job"]},
-                    "critical_failure": "{pet} takes this as a declaration of war and hides every sock you own. You wear sandals to the shops.",
-                }
-            ],
             "checks": {"social": 1, "fitness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },

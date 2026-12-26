@@ -18,6 +18,15 @@ EVENT = {
     "options": [
         {
             "label": "Offer some money",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["goddess_darkness"],
+                    },
+                    "success": "The coins vanish. She doesn't forgive the rubble, but the flickering eases for almost an hour.",
+                    "failure": "The coins come straight back, one at a time, at your forehead. You did smash her altar. Three times.",
+                },
+            ],
             "description": "Coins in the bowl. She likes the sound.",
             "critical_success": "The coins vanish with a happy little chime. The statue's mouth twitches into nearly a smile. Grizelda is very pleased.",
             "success": "The money disappears in a puff of sulky smoke. You feel watched, but kindly. Grizelda is pleased.",
@@ -48,6 +57,16 @@ EVENT = {
         },
         {
             "label": "Offer {pet}",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["offered_a_pet"],
+                    },
+                    "success": "'Another one?' says the voice, delighted. 'The last one's been asking for company.' {pet} goes with a pop.",
+                    "mild_success": "{pet} vanishes. You hear two sets of paws on goddess gravel.",
+                    "failure": "{pet} vanishes. 'Twice now,' says Grizelda. 'Should I be worried about you?' You are, a bit.",
+                },
+            ],
             "description": "She did say offerings. She didn't say what kind.",
             "critical_success": "{pet} vanishes in a shower of golden sparks. A postcard arrives a week later: {pet} is very happy in the goddess's garden. Grizelda adores you.",
             "success": "{pet} disappears with a pop. You hear a delighted goddess voice: 'oh, who's a good one!' Grizelda is thrilled.",
@@ -115,6 +134,15 @@ EVENT = {
         },
         {
             "label": "Back away politely",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["goddess_favourite"],
+                    },
+                    "success": "'Leaving already?' says the statue. A warm breeze brings you a boiled sweet. Favourites get sweets.",
+                    "failure": "You trip over a root. 'Oh, my favourite,' sighs the statue, and moves the root, too late.",
+                },
+            ],
             "description": "Bow. Don't turn your back on her.",
             "critical_success": "As you back away, a warm breeze follows you all the way home. Somewhere, a goddess appreciates good manners.",
             "success": "You back away bowing. The woods feel a little friendlier.",

@@ -65,5 +65,18 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"intelligence": "+S", "stress": "-XS"},
         },
+        {
+            "label": "Send for Gerald",
+            "description": "It takes a hamster to talk to a hamster.",
+            "critical_success": "Gerald has one quiet word. Nibbles resigns, apologises and asks to join him.",
+            "success": "Gerald arrives by rucksack, negotiates over a seed and leaves Room 4B at peace.",
+            "mild_success": "Peace, on terms. Gerald takes the bigger wheel as his fee.",
+            "mild_failure": "Gerald reads the demands and finds them reasonable.",
+            "failure": "Gerald joins the barricade.",
+            "critical_failure": "Gerald takes over personally. The sticky notes become much better organised.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "conditions": {"cast": {"hamster": "met"}},
+        },
     ],
 }

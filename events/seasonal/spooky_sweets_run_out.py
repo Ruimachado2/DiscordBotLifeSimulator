@@ -60,6 +60,14 @@ EVENT = {
             "mild_failure": "The youngest child cries, and the middle child corrects your facts. Nobody gets any treats.",
             "failure": "The story is too scary. Three children cry, and one parent politely asks if you're 'okay'.",
             "critical_failure": "A toddler repeats your story word for word at school on Monday. You get a very careful letter.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_vampire"], "form": ["human"]},
+                    "success": "You tell them about your time as a vampire. One drops a satisfying, delighted gasp and they all leave happy.",
+                    "critical_success": "You do the old cape swirl from your vampire days. The ghouls go silent with awe, then applaud.",
+                    "failure": "You tell them what you actually did as a vampire. Three children cry about the council tax.",
+                },
+            ],
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},

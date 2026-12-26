@@ -70,6 +70,13 @@ EVENT = {
             "mild_failure": "The passer-by looks right at {bunny} and says 'what man?' {bunny} puts a paw to his painted lips. Shh.",
             "failure": "The passer-by sees nothing, and gives you a worried look and a leaflet about talking to someone. {bunny} reads it over your shoulder.",
             "critical_failure": "You point. The passer-by sees nothing. You point harder. {bunny} points at you too. The passer-by crosses the road, quickly.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "The passer-by is no use, so you ring {friend}, who says 'big rabbit? Describe him.' Being asked is strangely steadying.",
+                    "failure": "The passer-by sees nothing. You ring {friend}, and by the time they pick up, there's nothing under the streetlight at all.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},

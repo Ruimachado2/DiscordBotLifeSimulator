@@ -38,6 +38,23 @@ EVENT = {
             "mild_failure": "You send {lover} a postcard from the wrong country. They work it out and end things.",
             "failure": "By week three you're so tired you fall asleep at dinner. {lover} ends it on the spot.",
             "critical_failure": "Two of the holidays are at the same resort. On the same week. {lover} leaves you on the beach, in front of a lifeguard. You are mortified.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "affair_the_rota",
+                                "option": "make_a_colour_coded_calendar",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "critical_success": "The colour-coded calendar gets its finest hour. Every week runs like clockwork and you come home rested, somehow.",
+                    "success": "You simply open the colour-coded calendar and book August by colour. Everyone gets their holiday; you get a strange tan.",
+                    "mild_success": "The calendar holds, apart from the week two colours share a ferry.",
+                    "failure": "The calendar says one thing and your booking says another. You fall asleep at dinner and {lover} ends it on the spot.",
+                }
+            ],
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "-M", "stress": "+M"},
@@ -49,6 +66,14 @@ EVENT = {
             "label": "Say you can't get away",
             "key": "say_work_won_t_let_you_go",
             "description": "Blame a busy week. Nobody can argue with a busy week.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "All of them turn up at your door to 'surprise' you. At the same time. The whole street asks for an explanation. You are mortified.",
+                    "failure": "{lover} turns up at your door to 'surprise' you and finds you in the middle of packing for someone else.",
+                    "mild_failure": "{lover} rings your mum to check. Awkward.",
+                },
+            ],
             "critical_success": "Everyone believes you, and they all send you care packages. You have a lovely, quiet August.",
             "success": "They grumble, but they believe you. A peaceful summer at home.",
             "mild_success": "They believe you, but {lover} keeps sending pictures from the beach. Pointedly.",
@@ -56,14 +81,6 @@ EVENT = {
             "failure": "{lover} turns up at your work to 'surprise' you and finds it closed for the summer.",
             "critical_failure": "All of them turn up at your work to 'surprise' you. At the same time. Your boss asks for an explanation. You are mortified.",
             "performance_lost": {"critical_failure": "-M", "failure": "-S", "mild_failure": "-XS"},
-            "text_variants": [
-                {
-                    "conditions": {"flags": ["-has_job"]},
-                    "critical_failure": "All of them turn up at your door to 'surprise' you. At the same time. The whole street asks for an explanation. You are mortified.",
-                    "failure": "{lover} turns up at your door to 'surprise' you and finds you in the middle of packing for someone else.",
-                    "mild_failure": "{lover} rings your mum to check. Awkward.",
-                }
-            ],
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},

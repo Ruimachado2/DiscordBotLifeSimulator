@@ -21,6 +21,22 @@ EVENT = {
             "mild_failure": "The goat eats the order of service and headbutts the best man. You get married anyway, with some improvised hymns.",
             "failure": "The goat eats the rings, the vows and the vicar's notes. You get married anyway, off by heart.",
             "critical_failure": "The goat eats the rings, the vows, the vicar's robe and most of the marquee. You get married in a field, in the rain, with the goat as witness.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "friend_surprise_cupboard",
+                                "option": "negotiate_with_the_goat",
+                            }
+                        ]
+                    },
+                    "critical_success": "It's the goat from the surprise party, and it's brought you a present. It carries the rings down the aisle like a professional.",
+                    "success": "You recognise that goat. A party hat and a quiet word, and it walks down the aisle with the rings. Everybody agrees it's the best wedding they've ever been to.",
+                    "mild_failure": "The goat from the cupboard remembers you, and starts on your sleeve during the vows.",
+                    "failure": "The goat remembers your sleeve from the cupboard. It eats that, then the vows. You get married anyway.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "money_lost": {"critical_failure": "-M", "failure": "-S"},
             "effects": {"happiness": "+L", "social": "+M"},
@@ -61,6 +77,14 @@ EVENT = {
             "mild_failure": "Grandma handles it, loudly, in front of everyone. The guests now know the goat belongs to your uncle.",
             "failure": "Grandma handles it by adopting the goat. It's coming on the honeymoon.",
             "critical_failure": "Grandma handles it by challenging the goat to a fight. The goat wins. Grandma demands a rematch at the reception.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_extreme_grandparent"}]},
+                    "success": "Grandma, known online as xX_DeathNana_Xx, clears the goat, the cake and the DJ in one combo. Her fans send a toaster.",
+                    "mild_success": "Grandma sorts most of it between rounds on her handheld.",
+                    "failure": "Grandma live-streams the goat. Forty thousand strangers vote for it to come on the honeymoon, and she lets it.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+M"},

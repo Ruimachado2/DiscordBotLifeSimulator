@@ -7,4 +7,4 @@ Flags used by the cards in the demon category. 1 flag.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `banished_pib` |  | `demon_bargain`, `demon_dare`, `demon_homesick`, `demon_party`, `demon_small_print` |  |  |  |
+| `banished_pib` |  | `demon_bargain`, `demon_dare`, `demon_homesick`, `demon_party`, `demon_small_print` |  | `demon_pib_postcard`, `demon_pib_weekend` |  |

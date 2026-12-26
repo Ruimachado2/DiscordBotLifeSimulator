@@ -22,6 +22,13 @@ EVENT = {
             "critical_failure": "You both drop the ladle at the same time and the soup bowl on the table goes with it. You are asked to leave the buffet.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["juggling"]},
+                    "success": "You juggle three ladles-worth of imaginary dumplings for real. The other chef can only applaud.",
+                    "failure": "Your juggling draws the crowd, and then the dip goes up in the air. The other chef takes the bow.",
+                }
+            ],
         },
         {
             "label": "Go and change",
@@ -58,6 +65,13 @@ EVENT = {
             "critical_failure": "You stand next to the real decorations for an hour. Someone pins a spider on your hat.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} joins you behind the plant with crisps. Best party you've ever had.",
+                    "failure": "{partner} has been chatting to the other skeleton chef for an hour, thinking it's you.",
+                }
+            ],
         },
     ],
 }

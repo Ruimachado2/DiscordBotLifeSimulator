@@ -54,6 +54,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "You've been round the world and he's been round this mall for sixty years. You swap stories for an hour and both feel better.",
+                    "failure": "He's heard of every place you've been and didn't like any of them. It's a long, hard hour.",
+                }
+            ],
         },
         {
             "label": "Walk away. Rewards are a trap.",

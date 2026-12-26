@@ -18,6 +18,16 @@ EVENT = {
     "options": [
         {
             "label": "Beg for one last chance",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "mentor": "met",
+                        },
+                    },
+                    "success": "{mentor} happens to call and vouches for you, mysteriously. You can stay, on probation.",
+                },
+            ],
             "description": "Cry. Promise everything. Cry more.",
             "critical_success": "Your speech is so moving that your parents cancel the eviction, apologise for doubting you and dye the cat back to its normal colour.",
             "success": "Your tearful speech is so moving that your dad cries too. You can stay, on probation.",

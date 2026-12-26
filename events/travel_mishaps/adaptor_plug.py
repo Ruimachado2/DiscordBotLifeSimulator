@@ -22,6 +22,13 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mood_electrified"]},
+                    "success": "You are still faintly charged from before. You hold the phone for ten minutes and it reaches eighty per cent.",
+                    "failure": "There is a spark, mostly from you. The whole hotel goes dark.",
+                }
+            ],
         },
         {
             "label": "Borrow someone else's charger",
@@ -47,6 +54,13 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+XS"},
             "failure_effects": {"money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "A seasoned traveller sleeps through anything. The phone is dead, and so is the stress.",
+                    "failure": "Old hands don't need alarms, you told yourself. You miss the coach and take a taxi.",
+                }
+            ],
         },
         {
             "label": "Charge it in the lobby",

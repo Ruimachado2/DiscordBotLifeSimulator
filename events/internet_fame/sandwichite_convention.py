@@ -29,6 +29,21 @@ EVENT = {
         },
         {
             "label": "Run the merch stand",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "net_post_cult",
+                                "option": "reveal_what_the_sandwich_did",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You sell 4,000 'Justice For The King' tote bags, the king your tuna sandwich betrayed, and sign crusts for a queue that loops the building.",
+                    "failure": "You price everything in pence. A devotee asks what the sandwich did and you've forgotten your own story. You make £11.",
+                }
+            ],
             "description": "Holy relics, £20 each.",
             "critical_success": "You sell out of everything, including the stand itself. Someone buys the till roll as a holy relic. You need a second suitcase for the money.",
             "success": "You sell 4,000 'The Sandwich Knows' tote bags and sign crusts for a queue that loops the building twice.",
@@ -53,6 +68,13 @@ EVENT = {
         },
         {
             "label": "Announce a new prophecy",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_future_comments"}]},
+                    "success": "You declare 'the soup is coming', having had a tip from next week. The room erupts. A soup company offers a seven-figure sponsorship.",
+                    "failure": "A rival prophet declares 'the soup is NOT coming'. Your account from next week has gone strangely quiet. The schism lasts nine hours.",
+                }
+            ],
             "description": "Season two of the sandwich saga.",
             "critical_success": "You declare 'the soup is coming' and a soup lorry pulls up outside at that exact moment. People faint. You sign the deal on its bonnet.",
             "success": "You declare 'the soup is coming'. The room erupts. A soup company offers you a seven-figure sponsorship.",

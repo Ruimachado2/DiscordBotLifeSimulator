@@ -62,5 +62,18 @@ EVENT = {
             "critical_failure": "The lighthouse's foghorn goes off right next to you. You drop everything and hear a whistling for a week.",
             "effects": {"stress": "-M", "happiness": "+S"},
         },
+        {
+            "label": "Go up the outside wall",
+            "conditions": {"flags": ["spider_powers"]},
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+L", "social": "+M"},
+            "failure_effects": {"health": "-M"},
+            "critical_failure": "You stick so firmly at the halfway mark that the lighthouse keeper has to unpick you with a fish slice.",
+            "failure": "A gull objects to you halfway up and you slide most of the way back down.",
+            "mild_failure": "Your hands unstick at the wrong moment and you drop onto the gift shop awning.",
+            "mild_success": "You reach the balcony, slowly, and startle a man with a sandwich.",
+            "success": "Straight up the stonework and over the railing. The cat, whose record was on the stairs, is disgusted.",
+            "critical_success": "You're on the balcony in under a minute, waving. They have to start a whole new category for you.",
+        },
     ],
 }

@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Run for it",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_a_chase"]},
+                    "success": "This isn't your first chase. You pace yourself like an old hand and their batteries give out before your legs do. You're free.",
+                    "failure": "You've done this before and you got cocky. They cut you off at the zebra crossing. You escape through a garden, scratched.",
+                }
+            ],
             "description": "Four miles an hour. You can do five, surely.",
             "critical_success": "You jog off, then run, then catch a bus. The scooters are left far behind. Doris shakes her fist at the bus. You're free.",
             "success": "You run until the whistle fades. Their batteries give out before your legs do. You're free.",

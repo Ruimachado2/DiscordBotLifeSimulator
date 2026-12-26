@@ -7,7 +7,7 @@ Flags used by the cards in the election category. 5 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `elected_councillor` |  | `election_polling_day` |  |  | `election_the_nomination` |
+| `elected_councillor` |  | `election_polling_day` |  | `admin_dragon_tax_audit`, `election_first_surgery`, `neighbour_parking_cone`, `season_summer_hosepipe_ban`, `vamp_pitchfork_mob` | `election_goat_deputy`, `election_the_nomination` |
 | `election_candidate` |  | `election_the_nomination` | `election_campaign_launch`, `election_polling_day` |  | `election_the_nomination` |
 | `election_endorsed` |  | `election_campaign_launch` | `election_polling_day` | `election_hustings`, `election_polling_day`, `election_scandal` |  |
 | `election_scandal` |  | `election_hustings`, `election_leaflet_war`, `election_scandal` | `election_polling_day`, `election_scandal` |  | `election_polling_day` |

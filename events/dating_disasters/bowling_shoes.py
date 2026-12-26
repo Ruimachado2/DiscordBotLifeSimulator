@@ -34,6 +34,13 @@ EVENT = {
             "mild_failure": "Your socks have a hole in the toe. Your date politely looks at the ceiling for forty minutes.",
             "failure": "You are asked to leave the lane for safety reasons. You wait by the vending machine and eat a sad packet of crisps.",
             "critical_failure": "You are banned for life from the alley after a lengthy conversation about floors. Your date is mortified and takes a taxi home.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "date_crazy_golf_fury"}]},
+                    "success": "'At least you're not the crazy golf one,' your date says, having heard about that. Compared with that, socks are nothing. You get chatting over chips and agree to meet again.",
+                    "mild_success": "You mention the last person you played crazy golf with. Your date agrees to see you again, if only for your safety.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
             "sets": {"partner": "dating"},

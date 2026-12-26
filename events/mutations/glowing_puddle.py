@@ -69,6 +69,13 @@ EVENT = {
             "money_lost": {"failure": "-XS"},
             "effects": {"fitness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"mutations": {"min": 1}},
+                    "success": "You've had quite enough changes, thank you. You hurry past. The puddle sighs like it remembers you.",
+                    "failure": "You slip and put one foot in it. After the last lot, you know exactly what that fizz means.",
+                }
+            ],
         },
     ],
 }

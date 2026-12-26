@@ -23,6 +23,14 @@ EVENT = {
             "mild_failure": "Your ear falls into your glass of water mid-answer. You carry on. They take notes.",
             "failure": "Your handshake is so firm you leave a finger behind. They post it back with a rejection letter.",
             "critical_failure": "You lose your ear, your train of thought and your lower jaw, in that order. The interview ends early.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["declared_dead"]},
+                    "success": "'I've been dead on paper before,' you say. 'This is just more thorough.' You get the job. They say you have real staying power.",
+                    "critical_success": "You produce the old legally-dead certificate as proof of consistency. They promote you before you sit down.",
+                    "failure": "They check the records, find you were already dead once, and post your finger back with a rejection letter.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-M", "health": "-S"},

@@ -12,6 +12,28 @@ EVENT = {
     "options": [
         {
             "label": "Set the record straight right now",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "reporter": "met",
+                        },
+                    },
+                    "success": "They believe you, mostly because {reporter} the reporter already says you're royalty, and royals don't do goats.",
+                    "failure": "{reporter} the reporter pops out of the shelter. 'A ROYAL goat?' Now everyone knows.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_roof_llama",
+                            },
+                        ],
+                    },
+                    "success": "You explain it was a llama, once, on the roof, and not yours. They accept this.",
+                    "failure": "You say 'it was a llama, not a goat'. Now it's a goat AND a llama.",
+                },
+            ],
             "description": "'Excuse me. I am {name}. There is no goat.'",
             "critical_success": "You're so calm and charming that they apologise and spread a nice rumour about you instead.",
             "success": "They're embarrassed and promise to tell everyone it isn't true. Rumour squashed.",

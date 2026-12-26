@@ -18,6 +18,26 @@ EVENT = {
     "options": [
         {
             "label": "Wing it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": [
+                            "degree",
+                        ],
+                    },
+                    "success": "You fall back on three years of bluffing seminars. Your boss is impressed and gives you a small raise.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "war_leak",
+                            },
+                        ],
+                    },
+                    "success": "You've explained a five-star review to a furious street and a saucer. Forty bread slides are nothing.",
+                },
+            ],
             "description": "Who needs slides anyway?",
             "difficulty": "hard",
             "critical_success": "You give the speech of your life with no slides, no notes and a burnt shirt. The boss calls it 'bold' and gives you a pay rise. Crumbles is livid.",

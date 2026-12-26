@@ -46,6 +46,14 @@ EVENT = {
             "mild_failure": "You get the key wrong. He winces, you wince, and the dog next door howls the harmony.",
             "failure": "You sing so badly that a car alarm joins in. The tuxedo man gently closes his keyboard lid.",
             "critical_failure": "You sing so loudly you crack something in your throat. You're whispering for the rest of the week.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["signed_rockstar"]},
+                    "success": "The man recognises the voice from your record. The duet is a triumph and the street whoops.",
+                    "critical_success": "He drops the keyboard and asks for your autograph, on the rubber glove. Penelope is forgotten.",
+                    "failure": "Your voice is not what it was on the album. The tuxedo man gently closes his keyboard lid.",
+                },
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"health": "-XS"},

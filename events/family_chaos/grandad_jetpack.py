@@ -22,6 +22,15 @@ EVENT = {
             "mild_failure": "The jetpack goes sideways and takes you through the washing line.",
             "failure": "You fly straight up, then straight down, into the greenhouse.",
             "critical_failure": "The kettle boils over at two hundred feet and the deckchair folds up with you in it.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_leaf_blower_jetpack"]},
+                    "critical_success": "You've flown a leaf blower. A kettle and a deckchair hold no fear. You loop the greenhouse and land in the chair you took off from.",
+                    "success": "You've done this with a leaf blower. You fly round the garden three times and Grandad asks to see your technique again.",
+                    "mild_failure": "Your leaf blower habits are wrong for a kettle. You clip the washing line.",
+                    "failure": "You lean the way the leaf blower likes. The kettle disagrees. Greenhouse.",
+                }
+            ],
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M"},
@@ -37,6 +46,13 @@ EVENT = {
             "mild_failure": "You take something off and it turns out that was the bit that stopped it exploding.",
             "failure": "Your improvement sets the shed on fire. Grandad says it was due an upgrade anyway.",
             "critical_failure": "The jetpack takes off without anyone in it and is last seen heading for France. Grandad blames you.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "You add a parachute, a seat belt and some proper sums. Grandad says it's 'cheating', but lets you.",
+                    "failure": "Your calculations are lovely. The shed is still on fire.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},

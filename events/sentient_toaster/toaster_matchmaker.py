@@ -17,6 +17,27 @@ EVENT = {
     "options": [
         {
             "label": "Go on the date",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": [
+                            "degree",
+                        ],
+                    },
+                    "success": "The date goes brilliantly. You both have degrees and neither uses them. You agree to see each other again.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "toaster_job_coach",
+                            },
+                        ],
+                    },
+                    "success": "Crumbles coached you beforehand, as if it were an interview. It works. You agree to see each other again.",
+                    "failure": "You answer 'where do you see yourself in five years?' before they can ask anything else. It's never going to work.",
+                },
+            ],
             "description": "Crumbles worked so hard on this.",
             "critical_success": "It's magic. You talk for hours and laugh until your sides hurt. Meanwhile Crumbles and the fridge hold paws, or plugs. Everyone's in love.",
             "success": "The date goes brilliantly. You've got loads in common, starting with talking appliances. You agree to see each other again.",

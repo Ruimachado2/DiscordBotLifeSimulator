@@ -20,6 +20,14 @@ EVENT = {
             "mild_failure": "You land on 'THE PIT'. You must now speak only in rhymes until somebody rolls a six.",
             "failure": "The biting spinner bites. Desmond says that's a bonus point. For him.",
             "critical_failure": "You win, and Desmond reveals a 401st rule that makes you lose, go to jail and share a cell with Grandad.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_crown_of_uncle_desmond"]},
+                    "success": "You arrive wearing Desmond's own crown. The spinner recognises it and behaves. You win the round.",
+                    "mild_failure": "Desmond wants his crown back and has written rule 401 to get it.",
+                    "failure": "The spinner doesn't care whose crown you're wearing. It bites.",
+                }
+            ],
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "intelligence": "+M"},
             "failure_effects": {"stress": "+M"},
@@ -47,6 +55,14 @@ EVENT = {
             "mild_failure": "You land in jail too. Grandad is pleased to have company and shows you his tomatoes.",
             "failure": "The spinner bites your hand on the jailbreak. Desmond adds three more years to Grandad's sentence.",
             "critical_failure": "You knock the board over in the escape. Desmond says it means everyone has to start again. Grandad sobs.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_grandad_jetpack"}]},
+                    "success": "Grandad is free! He celebrates with a sherry and a plan to never be caged again, involving two fire extinguishers.",
+                    "mild_success": "Grandad is out on parole, and muttering about the jetpack.",
+                    "failure": "The spinner bites on the jailbreak. Grandad says next time he's going out through the roof.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "difficulty": "easy",
             "effects": {"social": "+M", "happiness": "+S"},
@@ -63,6 +79,19 @@ EVENT = {
             "checks": {"stress": -1, "intelligence": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Invoke the crown's privilege",
+            "description": "Rule 388: the crown wearer may end the game.",
+            "conditions": {"flags": ["item_crown_of_uncle_desmond"]},
+            "critical_success": "You end a game that has run since 1987. There is a stunned silence, then the family carries you round the room. Grandad is free for ever.",
+            "success": "The game is over before tea. Nobody knows what to do with the evening, so you all just chat.",
+            "mild_success": "The game ends for one hour, then restarts.",
+            "mild_failure": "Desmond finds rule 389, which cancels rule 388.",
+            "failure": "The spinner does not accept the ruling.",
+            "critical_failure": "Desmond declares a mutiny and the whole family chases you for the crown.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
         },
     ],
 }

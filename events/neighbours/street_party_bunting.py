@@ -32,6 +32,18 @@ EVENT = {
         },
         {
             "label": "Suggest a compromise",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_peace",
+                        ],
+                    },
+                    "mild_success": "You remind them you once got a saucer and a street to share bunting. They grumble and share.",
+                    "success": "The person who made peace with the planet Grzlx can manage two people with ladders. Done in five minutes.",
+                    "critical_success": "You suggest the alien method: perfect triangles, to the second. Both neighbours are awed into friendship.",
+                },
+            ],
             "description": "Every second flag red, the rest rainbow.",
             "critical_failure": "The compromise pleases nobody. Both sides unite against you and hang the bunting around your front door like a tangle.",
             "failure": "You spend two hours on a chart of flag patterns and the party is cancelled for rain. The chart is laminated, at least.",

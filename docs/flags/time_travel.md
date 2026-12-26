@@ -8,4 +8,4 @@ Flags used by the cards in the time travel category. 2 flags.
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
 | `paradox_twins` |  | `time_paradox_twins` |  | `time_paradox_meltdown` |  |
-| `time_traveller` |  | `time_microwave` |  | `time_paradox_twins` |  |
+| `time_traveller` |  | `time_microwave` |  | `time_paradox_twins`, `time_parking_fine_2090` |  |

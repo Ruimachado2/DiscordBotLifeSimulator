@@ -13,6 +13,13 @@ EVENT = {
     "options": [
         {
             "label": "Make the face on purpose",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_viral_sneeze"}]},
+                    "success": "From the maker of the Sneeze comes the Face. Your recreation goes round the world and the shopkeeper gives you a free sandwich.",
+                    "failure": "You pull the face too hard and a woman asks if it's another sneeze coming. Several people take cover.",
+                }
+            ],
             "description": "If they want it, give it to them.",
             "critical_success": "Your deliberate face is even better than the original. A greetings card company licenses it and you are paid in a surprising amount of cash.",
             "success": "Your recreation goes round the world. People cheer when you pull the face in the queue, and the shopkeeper gives you a free pasty.",

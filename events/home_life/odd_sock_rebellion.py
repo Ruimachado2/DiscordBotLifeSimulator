@@ -7,6 +7,21 @@ EVENT = {
     "options": [
         {
             "label": "Negotiate with the socks",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_sock_matcher",
+                            },
+                        ],
+                    },
+                    "mild_success": "The socks have heard about your machine. They sign, under protest.",
+                    "success": "You mention, casually, the sock matcher in the shed. The socks sign at once. Everything matches.",
+                    "failure": "The socks remember the machine. They have heard what it does to the others. Talks end.",
+                    "critical_failure": "This is about the machine. A sock that has seen the inside of it steps forward as a witness.",
+                },
+            ],
             "description": "Everyone has a right to be heard. Even footwear.",
             "critical_failure": "The socks hear your speech, vote you out and elect a leader: a tube sock called Gary. You now take instructions from Gary.",
             "failure": "You offer reasonable terms. The socks laugh in cotton and hide the other left one for good measure.",

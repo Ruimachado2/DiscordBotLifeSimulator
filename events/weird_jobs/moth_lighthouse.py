@@ -23,6 +23,14 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "effects": {"happiness": "+M", "money": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_lintwold"]},
+                    "success": "Every moth makes it home. The last one is wearing a tiny cardigan, and it stops to nod at you like an old acquaintance from the lint hills.",
+                    "mild_success": "Most make it home. A few in cardigans recognise you and want to stop and chat.",
+                    "failure": "The bulb blows. In the dark you hear tiny voices saying this is the one who was in Lintwold, and tutting.",
+                }
+            ],
         },
         {
             "label": "Read the handbook properly",
@@ -49,6 +57,28 @@ EVENT = {
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+L", "fitness": "+S"},
             "failure_effects": {"health": "-M"},
+        },
+        {
+            "label": "Ask your lodger moth to help",
+            "description": "It's in the airing cupboard. It knows the way home.",
+            "critical_success": "Your lodger flies out in its cardigan and leads ten thousand moths in by name. Some of the names are yours to keep.",
+            "success": "Your small moth sits by the bulb giving directions. Every last one gets home.",
+            "mild_success": "It helps for an hour, then wants carrying.",
+            "mild_failure": "It gives very confident directions to Lintwold, where nobody is trying to go.",
+            "failure": "It meets an old friend and they talk until morning under your jumper.",
+            "critical_failure": "It invites the whole flight to stay in your airing cupboard. They accept.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "lintwold_stowaway",
+                        "option": "give_it_the_airing_cupboard",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+L", "social": "+S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

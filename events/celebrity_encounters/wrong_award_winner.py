@@ -42,6 +42,18 @@ EVENT = {
         },
         {
             "label": "Grab the trophy and run",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["heist_pulled_off"]},
+                    "success": "Compared with the marrow, this is nothing. You stroll out with it like a professional and it looks magnificent on your mantelpiece.",
+                    "failure": "You're rugby-tackled by a famous action star. Mr Throgmorton could have told him to watch the front door.",
+                },
+                {
+                    "conditions": {"flags": ["heist_caught"]},
+                    "success": "Second time lucky. No alarm, no whistle, no deckchair. It looks magnificent on your mantelpiece.",
+                    "failure": "Security look you up. 'Marrow,' one says to the other, and they both tackle you.",
+                },
+            ],
             "description": "It's solid gold. Probably.",
             "critical_success": "You escape in a stolen golf buggy. The trophy really is gold. Nobody ever comes looking for it.",
             "success": "You get it home. It looks magnificent on your mantelpiece and you tell visitors you were 'very good in the lighthouse film'.",

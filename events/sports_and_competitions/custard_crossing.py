@@ -25,6 +25,22 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-XL", "happiness": "-S"},
             "deadly": "Drowned in custard, which honestly is how they'd have wanted it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_cheese_trip",
+                                "option": "lean_over_for_a_better_look",
+                                "outcome": "big_loss",
+                            }
+                        ]
+                    },
+                    "success": "You've been waist-deep in whey, so custard holds no fear. You ring the bell to a roar and smell of vanilla for a fortnight.",
+                    "mild_success": "You get across with the grim calm of someone who's been in a vat before.",
+                    "failure": "It's the cheese factory all over again, only sweeter. The custard sets with you in the middle.",
+                }
+            ],
         },
         {
             "label": "Do the paddle-board race",

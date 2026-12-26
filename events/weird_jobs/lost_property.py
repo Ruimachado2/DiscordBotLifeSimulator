@@ -17,6 +17,20 @@ EVENT = {
             "critical_failure": "You find a huge umbrella and pull it open inside. A bag of lost scarves explodes over everyone. Three fall in love.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+XS", "happiness": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_library_fine",
+                            },
+                        ],
+                    },
+                    "success": "Under the umbrella is a copy of 'Moss: A Very Long History', which you avoid touching. The umbrella is right. A tip.",
+                    "mild_success": "You find the umbrella, and also a library stamp that makes you very nervous.",
+                    "failure": "You find a date stamp among the umbrellas, leave in a hurry and give him whatever's nearest.",
+                },
+            ],
         },
         {
             "label": "Bluff and hand him any umbrella",

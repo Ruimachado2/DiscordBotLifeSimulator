@@ -50,6 +50,26 @@ EVENT = {
         },
         {
             "label": "Join the strike",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "A passing neighbour sees you holding a sign saying 'MORE TREATS' outside your house. Questions are asked.",
+                    "mild_failure": "You get a sunburn and a nasty look from the neighbour, who drives past.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_pigeon_union",
+                                "option": "join_the_union",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've done this with pigeons. You teach {pet} a proper chant and share the biscuits. United.",
+                    "failure": "Your boss sees you with a sign saying 'MORE TREATS' and asks which union this one is.",
+                },
+            ],
             "description": "You're underpaid too, frankly.",
             "critical_success": "You join {pet} on the picket line. Someone important sees it on the news and sends you both a hamper out of shame.",
             "success": "A lovely day on the lawn with {pet}, holding signs and eating biscuits. You feel united.",
@@ -58,13 +78,6 @@ EVENT = {
             "failure": "Your boss sees you holding a sign saying 'MORE TREATS' outside your house. Questions are asked.",
             "critical_failure": "You end up on the local news crawling on all fours with a sign. It follows you for years.",
             "performance_lost": {"failure": "-S", "mild_failure": "-XS"},
-            "text_variants": [
-                {
-                    "conditions": {"flags": ["-has_job"]},
-                    "failure": "A passing neighbour sees you holding a sign saying 'MORE TREATS' outside your house. Questions are asked.",
-                    "mild_failure": "You get a sunburn and a nasty look from the neighbour, who drives past.",
-                }
-            ],
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
         },

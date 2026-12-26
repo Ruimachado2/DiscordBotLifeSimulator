@@ -13,6 +13,13 @@ EVENT = {
     "options": [
         {
             "label": "Run the account as Kevin",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_bread_take"}]},
+                    "success": "Kevin's posts, strongly pro-crust, become the best bit of everyone's morning. Followers double.",
+                    "failure": "Somebody links Kevin to your crust opinions. He is accused of being a mouthpiece and does nothing to help.",
+                }
+            ],
             "description": "Short posts. Mostly 'coo'.",
             "critical_success": "Kevin's catchphrase 'coo, innit' goes everywhere. A snack brand begs for a sponsorship deal and pays well.",
             "success": "Kevin's posts become the best bit of everyone's morning. Followers double.",

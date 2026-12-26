@@ -24,6 +24,13 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "sets": {"rep": {"appliances": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "college_fridge_civilisation"}]},
+                    "success": "You've dealt with a fridge kingdom before. You know to bow to the cheese first, and the treaty is signed by lunch.",
+                    "failure": "Word has come from the last fridge about what you did there. They declare war on sight.",
+                },
+            ],
         },
         {
             "label": "Clean it out",

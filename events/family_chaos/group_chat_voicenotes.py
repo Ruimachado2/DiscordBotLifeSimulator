@@ -57,6 +57,13 @@ EVENT = {
             "mild_failure": "You record two minutes, then say something embarrassing in the last ten seconds. The chat is silent.",
             "failure": "Your note picks up the kettle, the dog and a rude word. Everyone listens twice.",
             "critical_failure": "You record while walking and forget it is still recording. Nine minutes of you humming and speaking to a pigeon go to the family.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "friend_group_chat"}]},
+                    "success": "You have learned from the group chat what one wrong message can do. Your note is three careful sentences and becomes the family standard.",
+                    "failure": "Once again it's the wrong chat. Your mates now know all about Auntie Maureen's hat.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+S", "stress": "+XS", "happiness": "+S"},
         },

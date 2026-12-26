@@ -49,6 +49,20 @@ EVENT = {
         },
         {
             "label": "Patent it first",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_sock_matcher",
+                                "option": "patent_it",
+                            },
+                        ],
+                    },
+                    "success": "The same patent clerk says 'Still good socks?' and waves it through.",
+                    "failure": "The patent clerk recognises you. 'No,' he writes, 'and how are the socks?'",
+                },
+            ],
             "description": "Paperwork before glory.",
             "critical_success": (
                 "The patent office approves it in record time, and a tech "

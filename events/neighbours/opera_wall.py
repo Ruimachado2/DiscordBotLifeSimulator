@@ -13,6 +13,21 @@ EVENT = {
     "options": [
         {
             "label": "Sing back",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "friend_karaoke_slot",
+                                "option": "give_it_everything",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You give them the key change from karaoke night. The neighbour falls silent, then starts writing you parts.",
+                    "failure": "You give them the karaoke ballad. They give it back, better.",
+                }
+            ],
             "description": "A duet through the plaster.",
             "critical_success": "Your voices blend perfectly. Someone records it through the window and you both end up on the radio.",
             "success": "You harmonise. The neighbour is thrilled and starts writing parts for you. Your nights are tuneful now.",

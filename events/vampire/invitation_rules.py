@@ -22,6 +22,21 @@ EVENT = {
             "mild_failure": "People think you're the taxi and keep handing you their coats.",
             "failure": "After three hours of hinting, the host closes the door. Gently. On your foot.",
             "critical_failure": "Someone invites you in, but they don't live there. You bounce off the doorway like a moth off a lamp.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "vamp_hunters_door",
+                                "option": "invite_them_in_for_tea",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The clipboard man from the Hunters' Guild is at the party. 'You had me in for biscuits,' he says. 'Come in.'",
+                    "failure": "The clipboard man from the Guild is at the party. He knows exactly what you're hinting at, and enjoys not saying it.",
+                }
+            ],
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"social": "+M", "happiness": "+M"},

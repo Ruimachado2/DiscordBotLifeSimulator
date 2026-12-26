@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Run out of the back door",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_a_chase"]},
+                    "success": "You've outrun worse. You vault the fence without looking and Bertha loses interest in favour of a bag of crisps. You're free.",
+                    "failure": "You've got away from things before. Bertha has got things before. She cuts you off at the gate and pecks you smartly on the backside.",
+                }
+            ],
             "description": "Hens can't climb fences. Can they?",
             "critical_success": "You vault the fence and catch a passing bus. Bertha stands at the stop, furious, as you pull away. She won't find you now.",
             "success": "You run until Bertha loses interest in favour of a bag of crisps someone dropped. You're free.",

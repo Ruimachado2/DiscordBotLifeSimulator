@@ -25,6 +25,14 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "celeb_body_double"}]},
+                    "success": "As someone once taken for Rex Granitejaw left out in the rain, you know a proper lookalike. The actor agrees and you get a free pie.",
+                    "mild_success": "You crown him with professional sympathy. It's a lonely business, being nearly somebody.",
+                    "failure": "An Elvis recognises you from the Rex Granitejaw business and calls you a fix. It becomes a sing-off.",
+                },
+            ],
         },
         {
             "label": "Pick the Gandalf",

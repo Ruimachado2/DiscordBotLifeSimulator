@@ -34,6 +34,13 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"rival": "met"}},
+                    "success": "It shines like new. {rival} looks in it for too long, and falls over a mat. Lovely.",
+                    "failure": "{rival} jogs your elbow. The cup lands on your foot, and {rival} calls it the curse.",
+                }
+            ],
         },
         {
             "label": "Tell a teacher",
@@ -58,6 +65,13 @@ EVENT = {
             "critical_failure": "The cup follows you. It turns up in your locker, your lunchbox and finally your bed.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "health": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} takes your elbow and you both back out without looking. Nothing happens. Perfect teamwork.",
+                    "failure": "You and {friend} trip over each other on the way out, and again at lunch.",
+                }
+            ],
         },
     ],
 }

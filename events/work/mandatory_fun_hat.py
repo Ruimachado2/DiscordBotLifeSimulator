@@ -31,6 +31,18 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "item_crown_of_uncle_desmond",
+                        ],
+                    },
+                    "success": "You wear the Crown of Uncle Desmond on top of the sad woolly hat. HR asks no questions and awards full marks.",
+                    "mild_success": "The crown over the hat gets respect, and one question about rule 212.",
+                    "failure": "The foil crown slides off the woolly hat into the soup. Two out of ten.",
+                },
+            ],
         },
         {
             "label": "Pretend you are on a very long call",

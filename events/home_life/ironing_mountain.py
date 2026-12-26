@@ -12,6 +12,22 @@ EVENT = {
     "options": [
         {
             "label": "Iron the lot, with a film on",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "invent_laundry_folder"}],
+                        "not_happened": [
+                            {
+                                "event": "invent_laundry_folder",
+                                "option": "give_it_to_your_most_chaotic_friend",
+                            }
+                        ],
+                    },
+                    "mild_success": "The folding basket watches, hurt. You iron most of it.",
+                    "success": "The folding basket hands you each item in turn, mostly shaped like owls. The mountain is gone by bedtime.",
+                    "failure": "The folding basket tries to help. You scorch a lovely top that it had just folded into an owl.",
+                },
+            ],
             "description": "A proper, calm marathon.",
             "critical_success": "By the end of the second film every shirt is crisp, you've forgotten you were doing a chore and you feel like a new, pressed person.",
             "success": "A long, steamy evening and the mountain is gone. You feel pleasingly clean and capable.",
@@ -50,6 +66,13 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["has_henchperson"]},
+                    "success": "{hench} says this is not what a henchperson is for, then does it beautifully, in neat, sharp squares.",
+                    "failure": "{hench} takes the job personally and loses one of your shirts. You end up comforting {hench}.",
+                }
+            ],
             "label": "Pay someone else to do it",
             "description": "Money for a clean shirt.",
             "critical_success": "The person you hire turns out to be a wizard of ironing. They also give you tips, a free tea towel and a long, interesting chat.",

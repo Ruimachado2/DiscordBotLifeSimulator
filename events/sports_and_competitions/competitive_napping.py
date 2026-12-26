@@ -24,6 +24,21 @@ EVENT = {
             "effects": {"money": "+S", "happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+S", "health": "-S"},
             "critical_success_sets": {"flags": ["item_napping_trophy"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_freshers_fair",
+                                "option": "join_the_competitive_napping_club",
+                            }
+                        ]
+                    },
+                    "success": "The Competitive Napping Club taught you well. You're gone before the camp bed stops creaking. Gold and a cheque.",
+                    "mild_success": "Your old club form is still in there. Bronze, with some dribble.",
+                    "failure": "The old club would be ashamed. You sleepwalk across the hall and into the trophy cabinet.",
+                },
+            ],
         },
         {
             "label": "Enter artistic snoring",

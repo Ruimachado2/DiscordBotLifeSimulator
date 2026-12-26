@@ -25,7 +25,20 @@ EVENT = {
                 {
                     "conditions": {"flags": ["-has_job"]},
                     "critical_success": "You gallop into the city like a hero, overtaking every car. You arrive early. The mayor shakes your hand just for the entrance.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_night_bus_middle_ages",
+                                "option": "enter_the_joust_for_a_horse_home",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Is it? It is: a horse that knows the way, like the one that got you home from the Middle Ages. You arrive very relaxed.",
+                    "failure": "The horse remembers you from somewhere medieval, and throws you into a hedge outside the station.",
+                },
             ],
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",

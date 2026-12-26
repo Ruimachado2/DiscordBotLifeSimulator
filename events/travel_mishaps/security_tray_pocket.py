@@ -21,6 +21,13 @@ EVENT = {
             "critical_failure": "The officer calls a supervisor, who calls a manager. The jar becomes Evidence A and you nearly miss your flight.",
             "checks": {"social": 1},
             "effects": {"stress": "-XS", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "travel_souvenir_gnome_customs"}]},
+                    "success": "It's the same officer who met your gnome. 'Marmalade. Honestly, that's an improvement.' You're waved through without the lid.",
+                    "failure": "It's the same officer who met your gnome. She takes no chances and calls for the sniffer dog.",
+                }
+            ],
         },
         {
             "label": "Eat it right there",

@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "sets": {"flags": ["mood_smug"]},
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "Third go round, you have the perfect reply ready. {partner} is speechless. You feel wonderful for ten whole minutes.",
+                    "failure": "{partner} now has four of you to be cross with, and manages it easily.",
+                    "mild_failure": "{partner} says 'you've already said that'. They're not even in the machine.",
+                }
+            ],
         },
         {
             "label": "Use it to always catch the bus",
@@ -74,7 +82,21 @@ EVENT = {
                 {
                     "conditions": {"flags": ["-has_job"]},
                     "failure": "The extra you takes over your hobbies, your friends and your side of the bed.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_clone_machine",
+                                "option": "fight_the_clone_for_your_identity",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've had enough spare yous to last a lifetime. It's a fridge again, and nobody has a firmer handshake than you.",
+                    "failure": "The extra you has heard about Wales and asks for the train times.",
+                    "critical_failure": "The extra you and the old clone have been writing to each other.",
+                },
             ],
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},

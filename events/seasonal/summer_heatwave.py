@@ -35,6 +35,13 @@ EVENT = {
             "mild_failure": "Only the dog from next door comes. The dog has a brilliant time. You sit on the step, sweating.",
             "failure": "The hosepipe ban is announced the moment you fill the pool. A neighbour reports you. The water board sends a stern letter.",
             "critical_failure": "The pool bursts, floods your garden, then the next garden, and washes a garden gnome all the way to the main road. The neighbours want compensation and the gnome back.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_hot_tub"]},
+                    "success": "You switch the hot tub off, call it a cold tub and invite the street. It's the best party anyone can remember.",
+                    "failure": "The hosepipe ban is announced as you top up the hot tub. A neighbour reports you, from inside it.",
+                },
+            ],
             "checks": {"social": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+M", "happiness": "+S"},

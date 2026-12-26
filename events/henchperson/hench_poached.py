@@ -57,6 +57,13 @@ EVENT = {
             "failure_sets": {"flags": ["-has_henchperson"]},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You mention planning permission for her volcano. She drives off very quickly. {hench} is impressed. More loyal.",
+                    "failure": "The Baroness has more councillors than you've had hot dinners. Her driver puts you back indoors, and {hench} saw.",
+                }
+            ],
             "label": "March out and tell the Baroness off",
             "description": "On your own doorstep? In your own street?",
             "critical_success": "The Baroness is so shocked anyone's spoken to her like that that she apologises and leaves. {hench} watched it all from the window, starry-eyed. Much more loyal.",

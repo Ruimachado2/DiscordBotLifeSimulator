@@ -26,6 +26,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S", "intelligence": "+XS"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_pub_quiz_ringer"}]},
+                    "success": "Sitting next to that anorak taught you a lot. You get six in a row, including one on moons that isn't in any book.",
+                    "mild_success": "You answer one with something the man in the anorak told you. It is correct, sideways.",
+                    "failure": "The tiebreaker is 'name three fruits'. You hear yourself say 'Plenk'.",
+                }
+            ],
         },
         {
             "label": "Name yourself 'Dave'",
@@ -52,6 +60,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "intelligence": "+S"},
             "failure_effects": {"social": "-M", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_pub_quiz_ringer"}]},
+                    "success": "You suggest 'Glorb, Plenk and Tuesday'. There is a long pause, then applause. The clipboard writes it down in pen.",
+                    "mild_success": "You explain where 'Plenk' comes from. They keep the name and doubt the story.",
+                    "failure": "Your suggestion is 'Plenk'. It is not a fruit, a name or anything, and the clipboard says so.",
+                }
+            ],
         },
         {
             "label": "Hide in the toilets for the music round",

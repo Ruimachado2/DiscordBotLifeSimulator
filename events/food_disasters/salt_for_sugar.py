@@ -25,7 +25,12 @@ EVENT = {
                 {
                     "conditions": {"flags": ["-has_job"]},
                     "critical_failure": "The confession makes it clear that you added a full cup. Someone puts the cake in a bag to 'study it'.",
-                }
+                },
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "success": "A master baker, salting a sponge. The room laughs for some time, eats biscuits and likes you far more for it.",
+                    "failure": "'But you're a MASTER BAKER,' says someone, and the cake sits there on its stand like an accusation.",
+                },
             ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},

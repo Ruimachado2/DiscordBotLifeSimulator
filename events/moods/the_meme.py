@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+L"},
             "failure_effects": {"money": "-M", "happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["signed_rockstar"]},
+                    "success": "Your record label puts the meme on the tour merchandise. It sells out twice.",
+                    "mild_success": "The fans buy a few, though they'd rather have one about the music.",
+                    "failure": "The label says it's 'off brand' and pulps the lot.",
+                }
+            ],
         },
         {
             "label": "Do the dance at the wedding",
@@ -66,6 +74,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} posts first, with the full story and photos. People read it and are kind.",
+                    "mild_success": "{friend} defends you in the comments, with more passion than accuracy.",
+                    "failure": "{friend} adds 'context' of their own, from several other occasions.",
+                }
+            ],
         },
     ],
 }

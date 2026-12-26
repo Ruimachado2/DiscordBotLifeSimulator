@@ -28,6 +28,14 @@ EVENT = {
             "critical_success": "The owner turns out to be a friend who left it as a surprise gift for you. It's a lasagne, and it's superb.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} goes very quiet, then admits it's the first thing they ever cooked for you, saved. You defrost it together.",
+                    "failure": "{partner} says it isn't theirs, in a tone that starts an argument about the whole freezer.",
+                    "mild_success": "{partner} thinks it might be soup. You have toast and a nice chat.",
+                },
+            ],
         },
         {
             "label": "Eat something else",

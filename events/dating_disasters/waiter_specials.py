@@ -38,6 +38,14 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mood_heartbroken"]},
+                    "critical_success": "You tell him yours. He tells you his. Your date hands round napkins and says they've never met anyone so honest on a first date.",
+                    "success": "One broken heart knows another. You and the waiter have a very good cry, and dessert is on the house.",
+                    "failure": "You start on your own heartbreak and cannot stop. Your date and the waiter comfort each other instead.",
+                }
+            ],
         },
         {
             "label": "Pretend you've heard it before",

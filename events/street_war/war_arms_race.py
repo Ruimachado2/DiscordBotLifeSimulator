@@ -50,6 +50,18 @@ EVENT = {
         },
         {
             "label": "Sell tickets to the escalation",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_pitch_show",
+                            },
+                        ],
+                    },
+                    "success": "You've pitched to five stern investors, so a queue of neighbours is easy. The snack van does very nicely.",
+                },
+            ],
             "description": "Folding chairs, a snack van, and a good view of the bus shelter.",
             "critical_success": "You sell out of tickets, snacks and a surprising amount of sunscreen. Both sides tip. It's a festival of war, and you're the promoter.",
             "success": "You sell tickets at a fiver a head. The snack van does very nicely. You make a good profit, and a lot of enemies.",

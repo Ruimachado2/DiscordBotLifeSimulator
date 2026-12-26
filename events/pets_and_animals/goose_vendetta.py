@@ -13,6 +13,19 @@ EVENT = {
     "options": [
         {
             "label": "Offer a peace loaf",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "The goose accepts the loaf, returns your keys polished, and now escorts you everywhere, hissing at anyone who looks at you funny.",
+                },
+                {
+                    "conditions": {
+                        "flags": ["item_goose_crown"],
+                    },
+                    "success": "The goose sees the goose crown poking out of your bag, drops your keys at once and backs away, bowing. That settles that.",
+                    "failure": "The goose takes the loaf AND the keys. Crown or no crown, this one is a republican.",
+                },
+            ],
             "description": "A full sourdough. Seeded. The good stuff.",
             "critical_success": "The goose accepts the loaf, returns your keys polished, and now escorts you to work every morning, hissing at anyone who looks at you funny.",
             "success": "The goose accepts the loaf, drops your keys and gives a single respectful honk. The feud is over. You are now on its Christmas card list.",
@@ -20,12 +33,6 @@ EVENT = {
             "mild_failure": "The goose eats the loaf, honks once and stays on the gate. You only get your keys back when it falls asleep three hours later.",
             "failure": "The goose takes the loaf AND the keys and waddles into the pond. You watch your keys sink while it eats your bread in front of you.",
             "critical_failure": "The goose takes the loaf as an insult, hisses for a full minute and summons the rest of the pond. They eat your doormat.",
-            "text_variants": [
-                {
-                    "conditions": {"flags": ["-has_job"]},
-                    "critical_success": "The goose accepts the loaf, returns your keys polished, and now escorts you everywhere, hissing at anyone who looks at you funny.",
-                }
-            ],
             "checks": {"social": 1, "happiness": 1},
             "money_lost": {"critical_failure": "-S", "failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-M"},

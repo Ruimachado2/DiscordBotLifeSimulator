@@ -34,6 +34,20 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "-S"},
             "money_gained": {"critical_success": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_cursed_dissertation",
+                            },
+                        ],
+                    },
+                    "success": "You learned a lot of Duck from Professor Waddle's chapters. The ducklings cross in formation and one asks for an autograph.",
+                    "mild_success": "Your dissertation Duck is a bit academic, but they get across.",
+                    "failure": "You quote Professor Waddle. These ducks are from a rival school of thought.",
+                },
+            ],
         },
         {
             "label": "Carry the ducklings across yourself",

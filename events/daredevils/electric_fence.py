@@ -41,6 +41,13 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-L"},
             "deadly": "Slipped onto an electric fence while finding a loophole",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "freak_static_shock"}]},
+                    "success": "After the business with the fleece, this is nothing. A tiny tingle, a shrug, and the party is impressed.",
+                    "failure": "The fence, it turns out, remembers your fleece. You do a little involuntary dance.",
+                },
+            ],
         },
         {
             "label": "Pick truth instead",

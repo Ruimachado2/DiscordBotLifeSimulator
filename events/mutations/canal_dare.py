@@ -38,6 +38,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"social": "-S", "health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mut_quills"]},
+                    "success": "Nobody argues with someone covered in quills. Your friend swims it and comes out grinning, damp and strange.",
+                    "failure": "They try to push you in, think better of it at the sight of the quills, and throw weed at you instead.",
+                }
+            ],
         },
         {
             "label": "Go home and have a bath",
@@ -51,6 +58,20 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-M"},
+        },
+        {
+            "label": "Show them how gills do it",
+            "description": "You've nothing to prove, but it's fun.",
+            "conditions": {"flags": ["mut_gills"]},
+            "critical_success": "You stay under for twenty minutes and come up with a bicycle and a wedding ring, whose owner cries all over you.",
+            "success": "You swim it twice, underwater, and surface waving. Nobody films anything else all week.",
+            "mild_success": "You get across, towing a shopping trolley that took a liking to you.",
+            "mild_failure": "The three-eyed fish recognise a relative and won't let you leave for an hour.",
+            "failure": "Something in the canal water disagrees with your gills. You wheeze all evening.",
+            "critical_failure": "You get tangled in forty years of trolleys and have to be fished out by the angling club.",
+            "checks": {"fitness": 1},
+            "effects": {"social": "+M", "happiness": "+M"},
+            "failure_effects": {"health": "-S"},
         },
     ],
 }

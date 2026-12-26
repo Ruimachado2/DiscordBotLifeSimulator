@@ -23,6 +23,18 @@ EVENT = {
             "difficulty": "hard",
             "sets": {"rep": {"frogs": "+4"}},
             "money_lost": {"mild_success": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "item_frog_ring",
+                        ],
+                    },
+                    "success": "You raise the pond's ring. The frog king remembers better days, and a truce is croaked out on the spot.",
+                    "mild_success": "The ring buys you a truce for the downstairs rooms.",
+                    "failure": "The frog king asks for the ring back. You don't understand, and wave. The frogs take that very badly.",
+                },
+            ],
         },
         {
             "label": "Call pest control",

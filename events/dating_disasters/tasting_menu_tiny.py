@@ -22,6 +22,14 @@ EVENT = {
             "mild_failure": "You say the pea is 'nice'. The waiter looks hurt on the pea's behalf.",
             "failure": "You swallow the pea and the smoke and cough for a full minute. Other tables turn round to look.",
             "critical_failure": "You inhale the smoke, sneeze and fire the pea across the room. A man at the next table catches it and puts it in his pocket.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_auntie_new_diet"}]},
+                    "success": "After an evening of Auntie Brenda's beige food, one pea with smoke on it is a riot of flavour. Your date says nobody has ever understood the pea so well.",
+                    "mild_success": "You call the pea 'very brave, for a green'. Brenda would not have allowed it.",
+                    "mild_failure": "You ask whether the pea counts as white or beige. Your date does not know what you mean, and neither does the waiter.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
         },

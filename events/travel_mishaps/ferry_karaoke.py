@@ -51,6 +51,13 @@ EVENT = {
             "effects": {"stress": "-M"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "travel_pensioner_cruise"}]},
+                    "success": "You learned this one during the pensioners' mutiny. Sailors weep. Somebody asks if you knew Big Margaret, and buys you a drink.",
+                    "failure": "You sing Big Margaret's version. An old sailor says those words are not fit for a ferry, and challenges you to a shanty-off.",
+                }
+            ],
             "label": "Sing a sea shanty",
             "description": "Read the room. The room is a boat.",
             "critical_success": "Your shanty gets the whole ferry singing, crew included. The captain lets you steer the ship for a bit. You'll never forget it.",

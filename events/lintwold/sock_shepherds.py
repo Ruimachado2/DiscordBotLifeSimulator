@@ -22,6 +22,17 @@ EVENT = {
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"stress": "+S"},
             "critical_failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["escaped_lintwold"],
+                        "happened": [{"event": "lintwold_sock_shepherds"}],
+                    },
+                    "success": "The shepherd looks up. 'You again.' He hands you the spare hanger, and the socks fall in behind you as if you never left.",
+                    "mild_success": "The socks remember you, mostly the one that thought you'd abandoned it.",
+                    "failure": "The flock hasn't forgiven you for going home. Half of them walk into a lint drift on purpose.",
+                }
+            ],
         },
         {
             "label": "Look for your own lost socks",
@@ -35,6 +46,21 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+L"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "spider_web_laundry",
+                                "option": "take_it_all_to_the_launderette",
+                                "outcome": "failure",
+                            }
+                        ]
+                    },
+                    "success": "There they are: every sock the launderette swore it never had. They nuzzle your ankles, all at once.",
+                    "failure": "The socks the launderette lost see you coming and lead you into a sock valley on purpose.",
+                }
+            ],
         },
         {
             "label": "Set the whole flock free",

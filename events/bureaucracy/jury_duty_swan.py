@@ -14,6 +14,18 @@ EVENT = {
     "options": [
         {
             "label": "Weigh the evidence carefully",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["heist_caught"]},
+                    "success": "You've stood where the swan stands, over a marrow. You lead the jury to a fair verdict and the judge praises your insight.",
+                    "failure": "The swan's lawyer has done some digging and mentions the Golden Marrow. The jury falls apart and the swan looks straight at you on the way out.",
+                },
+                {
+                    "conditions": {"flags": ["heist_pulled_off"]},
+                    "success": "Speaking as someone who has, hypothetically, moved a large item past an old man in a deckchair, you spot the flaw at once. The judge praises your common sense.",
+                    "mild_success": "You lead the jury most of the way, careful not to sound too well informed about theft. A fair verdict, more or less.",
+                },
+            ],
             "description": "Justice is blind. The swan is not.",
             "critical_success": "Your brilliant summing-up solves the case: it was the geese. The judge thanks you personally, and the swan bows.",
             "success": "You lead the jury to a fair verdict. The judge praises your common sense.",

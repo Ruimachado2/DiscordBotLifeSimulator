@@ -23,6 +23,22 @@ EVENT = {
             "critical_failure": "The queue absorbs you. You're given a tent and a number. Your mum visits on Sundays.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "happiness": "+S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_queueing_championship",
+                                "option": "enter_the_main_queue",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You queue with championship posture. Geoffrey with the tent recognises the technique and waves you ahead.",
+                    "failure": "You've competed in this, and you still fall asleep. Somebody draws a moustache on a former championship competitor.",
+                    "mild_success": "Your tutting gets you a polite nod and, eventually, a ticket.",
+                },
+            ],
         },
         {
             "label": "Queue-jump through the roof",
@@ -66,6 +82,20 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M"},
+        },
+        {
+            "label": "Send your office ghost up the queue",
+            "description": "You're on the books. Rattle something.",
+            "critical_success": "Your chains clear a path from here to the counter. Even Geoffrey steps aside. You're served before the clerk has finished screaming, and he thanks you for the visit.",
+            "success": "A few tasteful moans and the queue lets a colleague through. Professional courtesy: you're out in ten minutes.",
+            "mild_success": "You rattle half-heartedly. Some people move.",
+            "mild_failure": "The man with the tent has been haunted before. He is not impressed and nor is anyone behind him.",
+            "failure": "The Office has its own ghost, and you're on its patch. You're escorted to the back.",
+            "critical_failure": "Your own supervisor from Records is in the queue. Moonlighting. There's a form, and a docked fee.",
+            "conditions": {"flags": ["office_ghost"]},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": "-S"},
         },
     ],
 }

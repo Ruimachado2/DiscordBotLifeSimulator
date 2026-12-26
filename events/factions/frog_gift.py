@@ -34,6 +34,13 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "faction_frog_pond_council"}]},
+                    "success": "They remember you from the meeting and give you the long answer: 'sit still and wait, colleague'. It works.",
+                    "failure": "They remember you from the meeting, and advise the pond. Again. You still take it literally.",
+                },
+            ],
         },
         {
             "label": "Throw them a pond party",

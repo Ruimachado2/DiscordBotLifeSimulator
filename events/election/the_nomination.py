@@ -48,6 +48,20 @@ EVENT = {
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"rep": {"council": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "work_laid_off",
+                            },
+                        ],
+                    },
+                    "success": "You've met a goat with ambitions before, but you still put the sign up. The clerk nods.",
+                    "mild_success": "You back the goat, thinking of Bartleby's tiny tie, with mixed feelings.",
+                    "failure": "Halfway down the street you remember Bartleby and his tiny tie, and your arm won't knock.",
+                },
+            ],
         },
         {
             "label": "Write to the paper about it",

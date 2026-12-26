@@ -35,6 +35,13 @@ EVENT = {
             "key": "say_the_landlord_promised_more_time",
             "description": "Somebody did, in a way. In your heart.",
             "critical_success": "The bailiffs ring their office, where a man panics and agrees to anything. The case is closed for good.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["heist_has_marrow"]},
+                    "success": "You say it with a warm golden marrow under your jumper and the confidence of someone with bigger problems. They close the case.",
+                    "failure": "The landlord has never heard of you. Also, the tallest one wants to know what that is under your jumper. They fine you and leave before you can explain.",
+                }
+            ],
             "success": "You sound so sure that they give up and close the case.",
             "mild_success": "They don't believe you, but the paperwork would take all week. The case is closed.",
             "mild_failure": "They write down everything you say. The file gets thicker.",

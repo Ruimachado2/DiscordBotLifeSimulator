@@ -39,6 +39,13 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_lost_property_glove"}]},
+                    "success": "The drawer is full of seven-fingered left gloves. One looks very like the one from the bus stop, and it waves. You find a warm, soft pair in your own size beneath it.",
+                    "failure": "A seven-fingered glove recognises you from the bus stop, takes your hand and won't let go.",
+                }
+            ],
         },
         {
             "label": "Help the clerk with the backlog",

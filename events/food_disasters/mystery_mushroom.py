@@ -108,6 +108,13 @@ EVENT = {
         },
         {
             "label": "Put it back and walk away",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["demon_haunting"]},
+                    "success": "Pib wants to lick it. You march him home by the horns, proud of at least one of you.",
+                    "failure": "The squirrel follows you home and stares through the window all evening. Pib lets it in.",
+                }
+            ],
             "description": "Not everything in the woods is a snack.",
             "critical_success": (
                 "You leave the mushroom in peace and the whole forest seems "

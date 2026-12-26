@@ -19,6 +19,13 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "happiness": "+M"},
             "sets": {"experiences": ["saucer_pilot"]},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "success": "You already drive, so he only has to teach you the up and down. You pass the saucer test, and even the parking.",
+                    "failure": "You keep reaching for a gear stick that isn't there and hit the Moon at walking speed. It leaves a dent you can see from Earth.",
+                }
+            ],
         },
         {
             "label": "Try the loop-the-loop",

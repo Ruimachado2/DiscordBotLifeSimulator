@@ -23,6 +23,13 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_gym"]},
+                    "success": "The chads taught you to use your hips. The welly goes well past the old mark, and someone far off shouts 'great form, champ'.",
+                    "failure": "You put your whole leg day into it and let go late. The welly goes backwards into the tombola queue.",
+                },
+            ],
         },
         {
             "label": "Throw it gently and aim for style",
@@ -60,6 +67,19 @@ EVENT = {
             "critical_failure": "You are measuring when a welly lands on the tea tent. You are the one who has to apologise.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "social": "+XS"},
+        },
+        {
+            "label": "Wang it with your third arm",
+            "conditions": {"flags": ["mut_third_arm"]},
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+L", "social": "+M"},
+            "failure_effects": {"social": "-S"},
+            "critical_failure": "All three arms let go at different times. The welly goes into the tea urn and you go with it.",
+            "failure": "The third arm throws it backwards while the other two are still aiming.",
+            "mild_failure": "A steward rules that three-armed throwing is under review, and reviews it until teatime.",
+            "mild_success": "A respectable throw, after a short argument with the clipboard lady about arms.",
+            "success": "The third arm whips the welly clean past the old record. There's nothing in the rules about it. They've checked.",
+            "critical_success": "The welly is never found. The record is now simply written down as 'far'.",
         },
     ],
 }

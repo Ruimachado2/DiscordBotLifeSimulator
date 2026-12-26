@@ -20,6 +20,14 @@ EVENT = {
             "mild_failure": "Your dish is mostly cooked, apart from the middle, which is mostly frozen. The judges give you a polite 'participation' sticker.",
             "failure": "Your signature dish sets off every smoke alarm in a three-mile radius. The fire brigade arrive, taste it, and politely ask you to stop.",
             "critical_failure": "Grandad offers to help with the blowtorch. Your dish, the barbecue and Aunt Gwendolyn's eyebrows are all gone in one bright second.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_florian_apron"]},
+                    "success": "You tie on Chef Florian's apron. It still smells of lobster, and the judges go quiet with respect. You lift the gravy boat trophy high.",
+                    "mild_success": "The apron promises more than the dish delivers. Second place, behind the wet potato salad.",
+                    "failure": "Even the apron can't save it. Every smoke alarm for three miles goes off.",
+                }
+            ],
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+L", "social": "+M"},
         },
@@ -58,6 +66,19 @@ EVENT = {
             "critical_failure": "The Burger Baron mascot delivers your order in person, dancing, and asks Grandad to sign for it. You are disowned until pudding.",
             "checks": {"money": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+M", "money": "-S"},
+        },
+        {
+            "label": "Serve Nan's real gravy",
+            "description": "From the envelope behind the cow.",
+            "conditions": {"flags": ["nans_gravy_heir"]},
+            "critical_success": "One jug. Aunt Gwendolyn weeps, Uncle Derek puts it on his potato salad and declares it finally dry enough, and Nan hands you the trophy herself.",
+            "success": "The judges taste it and fall silent. The feud ends and the gravy boat is yours.",
+            "mild_success": "It's very nearly Nan's. She tells you so, in front of everyone, fondly.",
+            "mild_failure": "You've brought only gravy to a barbecue. People are confused.",
+            "failure": "You boil it over the coals until it can be used to mend the fence.",
+            "critical_failure": "You drop the jug on Nan. Nothing is said for the rest of the reunion, by anyone.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+L", "social": "+M"},
         },
     ],
 }

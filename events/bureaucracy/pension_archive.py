@@ -14,6 +14,14 @@ EVENT = {
     "options": [
         {
             "label": "Go down into the archive",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["declared_dead"]},
+                    "success": "Floor seven, cabinet M. Your file is stamped DECEASED, then crossed out, in your own handwriting. The clerk claps, and a small pension starts again.",
+                    "mild_success": "You find your file in the 'Departed' drawer, where it's been since that unfortunate letter. It takes some arguing, but it counts.",
+                    "failure": "You find your file under 'Departed'. The long-lost clerk assumes you're a ghost and wants to chat about it until teatime.",
+                }
+            ],
             "description": "Bring your own file back. Bring the sandwich.",
             "critical_success": "You find your file, plus a missing payment from 1974 with interest. You come up rich, with a great story and a pension that starts arriving the following week.",
             "success": "Floor seven, cabinet M. You find your file, dust it off and bring it back. The clerk claps, and a small pension starts arriving the following week.",

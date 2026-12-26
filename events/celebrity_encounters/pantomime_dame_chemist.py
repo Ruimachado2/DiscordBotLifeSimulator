@@ -23,6 +23,22 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "celeb_mime_chip_shop",
+                                "option": "translate_for_him",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After getting a mime his sausage, this is easy. You read her eyebrows, whisper to the pharmacist and earn a bag of toffees.",
+                    "mild_success": "You ask for something close, in the careful way you learned in the chip shop. She calls you 'darling'.",
+                    "failure": "Your chip shop method takes over and you act the whole thing out. The queue applauds.",
+                },
+            ],
         },
         {
             "label": "Join in with 'Oh no it isn't!'",

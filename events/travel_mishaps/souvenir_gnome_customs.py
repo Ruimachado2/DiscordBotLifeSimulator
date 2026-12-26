@@ -57,6 +57,13 @@ EVENT = {
             "critical_failure": "The gnome's head comes off and you run through the airport carrying it, which is somehow worse.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+XS", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "travel_security_tray_pocket"}]},
+                    "success": "You know this airport's security better than they'd like, ever since the marmalade. You're at the exit before anyone's up.",
+                    "failure": "The officer remembers the marmalade. The man on the luggage trolley was waiting for you.",
+                }
+            ],
         },
     ],
 }

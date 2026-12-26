@@ -29,6 +29,13 @@ EVENT = {
             "critical_failure": "The letter goes to the wrong Gwen, who is delighted. The right Gwen is not.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "intelligence": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "Your degree finally earns its keep: three paragraphs, one semicolon and no excuses. Gwen frames it.",
+                    "failure": "You footnote the apology. Gwen reads the footnotes and finds a new thing to be cross about.",
+                }
+            ],
         },
         {
             "label": "Hire a choir to apologise",
@@ -41,6 +48,35 @@ EVENT = {
             "critical_failure": "The choir sings so loudly the police are called. Gwen presses charges, though only for noise.",
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "-S", "social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "travel_ferry_karaoke", "option": "sing_a_power_ballad"}
+                        ]
+                    },
+                    "success": "The choir is one short, so you take the top line yourself, ferry style. Gwen laughs till she cries.",
+                    "failure": "You insist on your ferry key change. The choir leaves, and Gwen has only you.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "travel_ferry_karaoke", "option": "do_a_duet_with_the_host"}
+                        ]
+                    },
+                    "success": "The choir is one short, so you take the top line yourself, ferry style. Gwen laughs till she cries.",
+                    "failure": "You insist on your ferry key change. The choir leaves, and Gwen has only you.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "travel_ferry_karaoke", "option": "sing_a_sea_shanty"}
+                        ]
+                    },
+                    "success": "The choir is one short, so you take the top line yourself, ferry style. Gwen laughs till she cries.",
+                    "failure": "You insist on your ferry key change. The choir leaves, and Gwen has only you.",
+                },
+            ],
         },
         {
             "label": "Apologise for yourself instead",

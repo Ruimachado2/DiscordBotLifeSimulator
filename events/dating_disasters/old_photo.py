@@ -34,6 +34,14 @@ EVENT = {
             "mild_failure": "He says it is a 'legal grey area' and starts talking about contracts. You nod, politely terrified.",
             "failure": "He is mortally offended and walks out, leaving you with the bill for a starter and two sparkling waters.",
             "critical_failure": "He stands up, delivers a long speech about how everyone looks different with age, and the whole restaurant applauds. You have not helped your case.",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"ex": "met"}},
+                    "success": "He admits it freely and apologises. You tell him about {ex}, and he agrees that was much worse than a photo.",
+                    "mild_success": "He admits it. You end up comparing exes, and {ex} wins by a distance.",
+                    "failure": "He is mortally offended and walks out. Halfway to the door he waves at {ex}, who has seen the whole thing.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "+S", "money": "-XS"},
         },

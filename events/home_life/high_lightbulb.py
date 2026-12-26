@@ -24,9 +24,49 @@ EVENT = {
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_smoke_alarm_chirp",
+                                "option": "stack_chairs_to_reach_the_ceiling",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "failure": "The tower folds, exactly as you remember. You knew which way to fall this time.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_smoke_alarm_chirp",
+                                "option": "stack_chairs_to_reach_the_ceiling",
+                            }
+                        ]
+                    },
+                    "success": "You've stacked chairs in worse conditions, at 3 a.m., for a chirp. The bulb is in first go.",
+                },
+            ],
         },
         {
             "label": "Borrow a ladder from a neighbour",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_borrowed_ladder",
+                            },
+                        ],
+                    },
+                    "mild_success": "Brenda lends you a ladder with no name plate at all. The bulb goes in. Neither of you mentions Kevin.",
+                    "success": "Brenda lends you a ladder with a tiny brass plaque reading 'Sandra'. You don't ask. The bulb is in before you've reached the top.",
+                    "failure": "Brenda says her ladder is 'on holiday'. You hear nothing for three days.",
+                    "critical_success": "Brenda sends round a ladder called Trevor, with a biscuit tin and a box of spare bulbs strapped to him.",
+                },
+            ],
             "description": "They have one. You know they do.",
             "critical_success": "The neighbour hands over the ladder, a spare bulb and a cheery wave. Community in action.",
             "success": "You get the ladder and fit the bulb. The ladder comes back the same day, with a biscuit tin.",

@@ -30,6 +30,16 @@ EVENT = {
             "critical_success": "The summit ends in a group hug and a shared promise. The cardigan is revealed to be yours. Everyone laughs for a good five minutes.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "living": "shared",
+                        "happened": [{"event": "home_labelling_flatmate"}],
+                    },
+                    "success": "The summit produces a handsome rota. Somebody brings the label maker, and every degree is now accounted for.",
+                    "failure": "Somebody brings the label maker. The meeting overruns by an hour and you leave labelled 'COLD'.",
+                }
+            ],
         },
         {
             "label": "Dress for the weather inside",

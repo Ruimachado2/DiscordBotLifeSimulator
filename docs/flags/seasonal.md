@@ -7,4 +7,4 @@ Flags used by the cards in the seasonal category. 1 flag.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `forever_warm_pebble` | The forever-warm pebble: A gift from Glorp. It stays warm whatever the weather, and cold-weather events have an extra option for it | `alien_exchange_student` |  | `dare_frozen_pond`, `fitness_new_year_dip`, `services_freezer_aisle`, `season_winter_icy_pavement`, `season_winter_power_cut`, `season_winter_snowed_in` |  |
+| `forever_warm_pebble` | The forever-warm pebble: A gift from Glorp. It stays warm whatever the weather, and cold-weather events have an extra option for it | `alien_exchange_student` |  | `dare_frozen_pond`, `fitness_new_year_dip`, `freak_icicle_of_doom`, `services_freezer_aisle`, `season_winter_icy_pavement`, `season_winter_power_cut`, `season_winter_snowed_in` |  |

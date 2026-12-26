@@ -32,6 +32,16 @@ EVENT = {
         },
         {
             "label": "Refer it all to council mediation",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "toaster_grudge",
+                        ],
+                    },
+                    "mild_failure": "The mediator is distracted by a toaster heckling from your window.",
+                },
+            ],
             "description": "Somewhere there's a form. And a room with a beige carpet.",
             "critical_success": "The mediator turns out to be a legend. Within an hour, both sides are laughing, and Znarf is learning to knit.",
             "success": "The mediator is calm, firm and in possession of a very large biscuit tin. Both sides agree to peace, by tea time.",

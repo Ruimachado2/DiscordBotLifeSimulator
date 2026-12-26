@@ -23,6 +23,18 @@ EVENT = {
     "options": [
         {
             "label": "Welcome them with a casserole of your own",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_roast_drain_inquiry",
+                            },
+                        ],
+                    },
+                    "success": "The aliens love your lasagne. They say they followed the smell of the drains. Across the road, someone writes your name down.",
+                },
+            ],
             "description": "It's only polite. Even if the street watches.",
             "critical_success": "Znarf weeps a small green tear into your lasagne and says it's 'the best of Earth'. The whole saucer sends flowers. A net curtain across the road drops, as if in shock.",
             "success": "The aliens love your lasagne, and ask for the recipe in triplicate. Across the road, someone writes your name down in a little book.",

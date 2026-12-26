@@ -24,6 +24,29 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-M", "social": "+S"},
             "sets": {"rep": {"appliances": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "pet_toaster",
+                        ],
+                    },
+                    "success": "You mention that Crumbles, your toaster, speaks highly of it. The printer blushes toner and prints your report perfectly.",
+                    "mild_success": "Crumbles's name opens doors. The printer prints your report, apart from one page it felt strongly about.",
+                    "failure": "You mention your toaster. The printer has views about toasters. Three hundred of them, double-sided.",
+                },
+                {
+                    "conditions": {
+                        "rep": {
+                            "appliances": {
+                                "min": 4,
+                            },
+                        },
+                    },
+                    "success": "It has heard about you from the other appliances. It prints your report before you've asked, with a small heart.",
+                    "mild_success": "Your good name among appliances gets you most of the report.",
+                },
+            ],
         },
         {
             "label": "Handwrite the whole report",

@@ -7,4 +7,4 @@ Flags used by the cards in the galactic services category. 1 flag.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `escaped_galactic_services` |  | `services_food_court`, `services_freezer_aisle`, `services_odd_job`, `services_shuttle_home` |  |  |  |
+| `escaped_galactic_services` |  | `services_food_court`, `services_freezer_aisle`, `services_odd_job`, `services_shuttle_home` |  | `services_postcard_from_pump_pump` |  |

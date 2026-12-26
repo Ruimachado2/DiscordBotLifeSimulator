@@ -27,6 +27,17 @@ EVENT = {
         },
         {
             "label": "Pretend nobody's home",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "cast_neighbour_telescope", "option": "keep_a_faithful_log"}
+                        ]
+                    },
+                    "success": "You know exactly what {neighbour} can see from that window, having looked. You lie flat in the one blind spot until the van goes.",
+                    "failure": "You forget that you know the blind spot is behind the shed, not the sofa. They see you through the window.",
+                }
+            ],
             "description": "Lie on the floor until they go away.",
             "critical_success": "They give up after ten minutes and knock on {neighbour}'s door instead. They spend an hour questioning {neighbour}. Beautiful.",
             "success": "They leave a card through the letterbox and go. You bin it.",
@@ -40,6 +51,13 @@ EVENT = {
         },
         {
             "label": "Tell them {neighbour} is the real mutant",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": {"max": -1}}},
+                    "success": "You've been waiting for this. You describe {neighbour}'s feet with such feeling that the van goes next door at a run.",
+                    "failure": "{neighbour} has been expecting you to try something, and has a folder of photos of you, dated.",
+                }
+            ],
             "description": "Have you ever seen their feet?",
             "critical_success": "The scientists find something truly odd about {neighbour}'s feet. {neighbour} is taken away for 'tests' for a week. The street has never been so quiet.",
             "success": "The scientists go next door instead. {neighbour} spends an afternoon explaining their feet. They won't be calling anyone again soon.",
@@ -52,6 +70,20 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+M", "social": "-S"},
             "failure_sets": {"cast": {"neighbour": "-2"}},
+        },
+        {
+            "label": "Show them your death certificate",
+            "description": "They can't study somebody who isn't there.",
+            "critical_success": "They read it, apologise to your family for their loss and leave a small wreath. You keep the wreath.",
+            "success": "Their form has no box for this. They go back to the van to think, and then drive off.",
+            "mild_success": "They agree to study you posthumously, at some later date.",
+            "mild_failure": "They note that it has been cancelled, but admire the stamp.",
+            "failure": "A talking dead person is far more interesting than a mutant. They call for a bigger van.",
+            "critical_failure": "They have your certificate filed as a second specimen.",
+            "conditions": {"experiences": ["declared_dead"]},
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

@@ -40,6 +40,13 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "happiness": "+M", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["spider_powers"]},
+                    "success": "The lights hum back, then politely ask whether you're always this sticky. You wake up in your bed knowing things you shouldn't.",
+                    "failure": "Your new senses translate every word, and none of it is friendly. Your ears ring for a week.",
+                }
+            ],
         },
         {
             "label": "Film everything",
@@ -53,6 +60,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S", "stress": "+S"},
             "critical_failure_sets": {"flags": ["mood_humiliated", "mood_viral"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_tourists_group_photo"}]},
+                    "success": "Your shaky video goes viral. A sharp viewer spots a sun visor in one of the windows, the same as those tourists outside the town hall. You're on the evening news!",
+                    "failure": "The footage is a blurry white blob in a sun visor. People think you faked it.",
+                }
+            ],
         },
         {
             "label": "Pretend it isn't happening",

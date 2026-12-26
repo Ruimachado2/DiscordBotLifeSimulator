@@ -11,6 +11,21 @@ EVENT = {
     "options": [
         {
             "label": "Wade in and fetch it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fitness_new_year_dip",
+                                "option": "swim_out_to_the_buoy_with_them",
+                            }
+                        ]
+                    },
+                    "success": "You've swum in the winter sea with the Grey Bobbles. A duck pond is a paddle. You stroll in, fetch the jack and barely notice.",
+                    "mild_success": "It's nothing next to the sea, apart from what's on the bottom.",
+                    "failure": "You wade in with a Grey Bobble's confidence. The sea never had this much mud.",
+                }
+            ],
             "description": "Roll up the trousers.",
             "critical_success": "You wade in like a hero and come out with the jack, a lost wedding ring and a round of applause. The ring's owner is in tears.",
             "success": "You fetch the jack with a bit of squelching. The village gives you a polite and damp cheer.",
@@ -58,6 +73,19 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},
+        },
+        {
+            "label": "Send {pet} in after it",
+            "conditions": {"pets": {"min": 1}},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "critical_failure": "{pet} comes back with a duck. The duck has the jack. Nobody is giving anything up.",
+            "failure": "{pet} gets in the pond, loses interest and shakes itself dry over both teams.",
+            "mild_failure": "{pet} brings back a stick, very proudly, three times.",
+            "mild_success": "{pet} nudges it close enough to reach with an umbrella.",
+            "success": "{pet} fetches the jack and lays it, damp, exactly where it was. The village cheers.",
+            "critical_success": "{pet} fetches the jack and puts it down touching your team's boule. Nobody has the heart to argue.",
         },
     ],
 }

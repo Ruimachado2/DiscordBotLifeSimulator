@@ -11,5 +11,5 @@ Flags used by the cards in the altar category. 6 flags.
 | `altar_smashed_2` |  | `altar_offering` |  | `altar_offering` | `altar_offering` |
 | `ball_and_chain` | Ball and chain: Grizelda's second warning, clamped round your ankle | `altar_offering` | `altar_ball_and_chain` | `altar_ball_and_chain` |  |
 | `goddess_darkness` | Grizelda's darkness: Smashed her altar three times. The lights flicker wherever you go | `altar_offering` |  |  |  |
-| `goddess_favourite` | Grizelda's favourite: A petty goddess has decided you're one of the good ones | `altar_boons` |  |  |  |
-| `offered_a_pet` |  | `altar_offering` |  |  |  |
+| `goddess_favourite` | Grizelda's favourite: A petty goddess has decided you're one of the good ones | `altar_boons` |  | `altar_petty_grudge` |  |
+| `offered_a_pet` |  | `altar_offering` |  | `altar_pet_postcard` |  |

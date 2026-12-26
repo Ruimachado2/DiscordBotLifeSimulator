@@ -67,6 +67,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "spider_parliament",
+                                "option": "give_a_speech_on_spider_rights",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A quiet evening at home, where the spiders, true to their word, have stayed out of your shoes.",
+                    "failure": "Your auntie is deeply offended, and the Spider Parliament sends a note asking why you didn't bring back any flies.",
+                }
+            ],
         },
     ],
 }

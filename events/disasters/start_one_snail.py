@@ -12,6 +12,13 @@ EVENT = {
     "options": [
         {
             "label": "Pop it outside and seal the crack",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "disaster_fight_the_snails"}]},
+                    "success": "You've seen how this goes. Snail out, crack filled, and a stern look at the skirting board. No more snails.",
+                    "failure": "You've seen how this goes, and here it goes. Snails pour out like a slow, wet waterfall.",
+                }
+            ],
             "description": "Polite eviction, and a bit of filler.",
             "critical_success": "Snail out, crack sealed, and you find a family of hedgehogs in the garden who'll eat any others. Sorted.",
             "success": "The snail goes back to the garden and the crack is filled. No more snails.",
@@ -26,6 +33,13 @@ EVENT = {
         },
         {
             "label": "Adopt the snail",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "disaster_gordon_escapes"}]},
+                    "success": "Another jar goes on the windowsill. Gordon taught you to keep the lid on. The new one seems happy.",
+                    "failure": "The new one was not a he either. Hundreds of them.",
+                }
+            ],
             "description": "His name is Gordon now.",
             "critical_success": "Gordon is a delight. He lives in a jar with a leaf and you love him. No other snails come. He's an only snail.",
             "success": "Gordon settles into a jar on the windowsill. He seems happy. You're happy, and he's yours now.",
@@ -51,6 +65,21 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_sets": {"flags": ["disaster_snails"]},
+        },
+        {
+            "label": "Ask the hedgehogs to see to it",
+            "description": "Your old hotel guests owe you a favour.",
+            "critical_success": "The night shift escorts every snail back to the garden and leaves you a very good leaf.",
+            "success": "A hedgehog arrives, has a quiet word and the trails stop.",
+            "mild_success": "They move the snail out, then stay for supper.",
+            "mild_failure": "They arrive after their nap, by which time there are rather more snails.",
+            "failure": "The hedgehogs say indoor work is not in the agreement.",
+            "critical_failure": "The hedgehogs and the snails come to an arrangement, and you are not part of it.",
+            "conditions": {"flags": ["hedgehog_friends"]},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+S"},
             "failure_sets": {"flags": ["disaster_snails"]},
         },
     ],

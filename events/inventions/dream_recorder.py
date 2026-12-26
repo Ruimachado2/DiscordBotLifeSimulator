@@ -27,6 +27,29 @@ EVENT = {
         },
         {
             "label": "Watch it alone first",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "It's the one where you go to the shops with no trousers. You relive it, in colour.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_peace",
+                        ],
+                    },
+                    "success": "It's a lovely dream about the street party, bunting on both sides. You feel calm for days.",
+                    "critical_success": "You dream Pip does the crossword with you in a warm shed. You wake with all the answers.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "toaster_grudge",
+                        ],
+                    },
+                    "failure": "The dream is just a toaster, looking at you, for eight hours. You don't sleep well.",
+                },
+            ],
             "description": "Sensible. Probably.",
             "critical_success": "Your dream reveals where you left your grandad's war medal, your lucky pen and £200 in an old coat.",
             "success": "It's a lovely dream about the seaside. You feel calm and rested for days.",
@@ -34,12 +57,6 @@ EVENT = {
             "mild_failure": "It's the one where you turn up to work with no trousers. You relive it, in colour.",
             "failure": "It's a dream about your own funeral. Nobody came. You don't sleep well.",
             "critical_failure": "The dream stares back at you. You're not sure how a video can do that. You don't sleep for a week.",
-            "text_variants": [
-                {
-                    "conditions": {"flags": ["-has_job"]},
-                    "mild_failure": "It's the one where you go to the shops with no trousers. You relive it, in colour.",
-                }
-            ],
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},

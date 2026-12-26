@@ -33,6 +33,14 @@ EVENT = {
             "critical_failure": "A rival group invents a handshake that is better and has twelve steps. You are outdone.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "Only you and {friend} know all eleven steps. You could use it to identify each other in a crisis.",
+                    "mild_success": "{friend} remembers ten steps and bluffs the whistle. Nobody else notices.",
+                    "failure": "{friend} teaches it to a cousin 'just this once'. You give them a very long look.",
+                }
+            ],
         },
         {
             "label": "Simplify it back to a fist bump",

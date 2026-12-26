@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Confess",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_one_star_roundabout"}]},
+                    "success": "'The roundabout person,' she says. 'So you're like this about everything.' She takes it well and you leave with a signed copy.",
+                    "failure": "She has read your roundabout review too. She performs both, in a dramatic voice, to the whole carriage.",
+                }
+            ],
             "description": "Honesty is the best policy. Probably.",
             "critical_success": "Delphine laughs until she cries, says it was the only honest review she has ever had and writes the dog back to life in the next edition, dedicated to you.",
             "success": "She takes it well and spends the next hour explaining why the dog had to go. You leave with a signed copy and a weird feeling of friendship.",

@@ -22,6 +22,14 @@ EVENT = {
             "critical_failure": "The syrup sets like concrete. The tin has to be returned to the kitchen by a team of teachers.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rebel_homemade_perfume"}]},
+                    "success": "You've learned a lot since the perfume. No petals, no mint sauce. They sell out in ten minutes.",
+                    "mild_success": "They're good, with just a faint hint of the bucket you once made scent in.",
+                    "failure": "You use the bowl from the homemade perfume. The flapjacks taste of roast dinner and pond.",
+                }
+            ],
         },
         {
             "label": "Buy a packet and decant it",
@@ -46,6 +54,21 @@ EVENT = {
             "critical_failure": "You accidentally give the whole till to a toddler who gave you a sticker.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "money": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_tuck_shop_bank",
+                                "option": "invest_in_sherbet",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You run it with the nerve that made your sherbet fortune. The stall takes more money than ever before.",
+                    "mild_success": "Someone tries to pay in pastilles and, from habit, you almost take them.",
+                }
+            ],
         },
         {
             "label": "Bring oats in a bowl",

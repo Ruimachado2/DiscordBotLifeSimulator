@@ -38,6 +38,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+S", "social": "+M"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "college_night_radio_slot"}]},
+                    "success": "After a 3 a.m. radio slot, 24 hours of talking to strangers is nothing. Good donations, good fun, and a bed at the end.",
+                    "failure": "Your internet drops at hour 3. You carry on talking out of radio habit, to nobody, for quite a while.",
+                },
+            ],
         },
         {
             "label": "Hand the stream to {pet}",

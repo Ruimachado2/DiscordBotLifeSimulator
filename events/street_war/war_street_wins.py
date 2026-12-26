@@ -18,6 +18,26 @@ EVENT = {
     "options": [
         {
             "label": "Give a victory speech",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "neighbour": {
+                                "max": -3,
+                            },
+                        },
+                    },
+                    "success": "The speech goes well. Even {neighbour} claps, once, with visible effort.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_culprit",
+                        ],
+                    },
+                    "success": "It takes nerve, after that survey, but the speech goes well. A man at the back says 'hear, hear'.",
+                },
+            ],
             "description": "It's short, modest and, in the middle, quite long.",
             "critical_success": "Your speech is so good that someone puts it on the village noticeboard, framed. A small girl cries. It's the best thing anyone has said in Cherry Close.",
             "success": "The speech goes well. People clap, and a man at the back says 'hear, hear'. You're the hero of the day.",

@@ -53,5 +53,34 @@ EVENT = {
             "sets": {"rep": {"frogs": "+1"}},
             "failure_sets": {"rep": {"frogs": "-1"}},
         },
+        {
+            "label": "Show them the pond's ring",
+            "description": "Hold it up where they can all see.",
+            "critical_success": "Every frog rises. You are seated at the head of the meeting, and given the bottle-top crown to try on.",
+            "success": "A hush, then a chorus. You are plainly a friend of the pond.",
+            "mild_success": "They admire it and let you sit at the back.",
+            "mild_failure": "They think you're handing it back and queue up to take it.",
+            "failure": "It slips off into the pond. The meeting is adjourned while you fish.",
+            "critical_failure": "The one with the crown thinks you're claiming his job.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "conditions": {
+                "flags": [
+                    "item_frog_ring",
+                ],
+            },
+            "sets": {
+                "rep": {
+                    "frogs": "+2",
+                },
+            },
+        },
     ],
 }

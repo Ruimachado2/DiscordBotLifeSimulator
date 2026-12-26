@@ -42,6 +42,13 @@ EVENT = {
             "high_failure_sets": {"income": 0},
             "critical_failure_sets": {"income": 0},
             "performance_lost": {"mild_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"rival": "met"}},
+                    "success": "The email lands, including the paragraph about {rival}. The boss walks over and says 'fair point', on both counts.",
+                    "failure": "{rival} forwards your email to three other companies before you've stood up. You're fired.",
+                }
+            ],
         },
         {
             "label": "Hide in the stationery cupboard",

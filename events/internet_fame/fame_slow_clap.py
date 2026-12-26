@@ -13,6 +13,17 @@ EVENT = {
     "options": [
         {
             "label": "Take a bow in the comments",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You reply from the wrong account, your nan's. Her whole knitting circle wades into the comments, applauding too.",
+                },
+                {
+                    "conditions": {"flags": ["mood_viral"]},
+                    "success": "You're already everywhere this week, and you take the bow like a seasoned performer. They adore you.",
+                    "failure": "Twice famous in one week is apparently too much. Your thank-you has a typo and they clap even harder.",
+                },
+            ],
             "description": "Gracious, with a smiley face.",
             "critical_success": "Your reply goes viral on its own and you become the patron saint of bad parkers. A driving school sends you a thank-you hamper.",
             "success": "You thank everyone warmly and they love it. You feel truly appreciated.",
@@ -21,12 +32,6 @@ EVENT = {
             "failure": "Your thank-you contains a typo that turns it into something rude. Everyone claps even harder.",
             "critical_failure": "You reply from the wrong account, your work one. Your boss wades into the comments, applauding too.",
             "performance_lost": {"critical_failure": "-M"},
-            "text_variants": [
-                {
-                    "conditions": {"flags": ["-has_job"]},
-                    "critical_failure": "You reply from the wrong account, your nan's. Her whole knitting circle wades into the comments, applauding too.",
-                }
-            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
         },

@@ -9,10 +9,10 @@ Flags used by the cards in the heist category. 9 flags.
 |---|---|---|---|---|---|
 | `heist_big_cut` |  | `heist_the_offer` | `heist_the_alarm`, `heist_the_crew`, `heist_the_getaway` | `heist_the_getaway` |  |
 | `heist_blueprints` |  | `heist_casing_the_joint` | `heist_the_alarm`, `heist_the_getaway` | `heist_the_night` |  |
-| `heist_caught` |  | `heist_the_alarm`, `heist_the_getaway` |  |  |  |
+| `heist_caught` |  | `heist_the_alarm`, `heist_the_getaway` |  | `heist_community_service` |  |
 | `heist_crew` |  | `heist_the_offer` | `heist_the_alarm`, `heist_the_crew`, `heist_the_getaway` |  |  |
 | `heist_has_marrow` |  | `heist_the_alarm`, `heist_the_night` | `heist_the_getaway` |  |  |
 | `heist_inside_man` |  | `heist_the_crew` | `heist_the_alarm`, `heist_the_getaway` | `heist_casing_the_joint`, `heist_the_night` |  |
-| `heist_pulled_off` |  | `heist_the_getaway` |  |  |  |
+| `heist_pulled_off` |  | `heist_the_getaway` |  | `food_courgette_grower`, `heist_postcard_from_gary`, `senior_marrow_questions` |  |
 | `heist_safecracker` |  | `heist_the_crew` | `heist_the_alarm`, `heist_the_getaway` | `heist_the_getaway`, `heist_the_night` |  |
 | `heist_suspected` |  | `heist_casing_the_joint`, `heist_the_crew`, `heist_the_offer` | `heist_the_alarm`, `heist_the_crew`, `heist_the_getaway` |  | `heist_the_alarm`, `heist_the_night` |

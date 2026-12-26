@@ -23,6 +23,13 @@ EVENT = {
             "critical_failure": "Margaret betrays you to Brian and becomes his deputy. You're banned from the club.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "travel_pensioner_cruise"}]},
+                    "success": "Word has got round that you sailed with Big Margaret. Brian surrenders before you've finished standing up.",
+                    "failure": "Brian has heard about the cruise and was ready for you. It's the 'naughty seat' for the rest of the trip.",
+                }
+            ],
         },
         {
             "label": "Drive the coach yourself",

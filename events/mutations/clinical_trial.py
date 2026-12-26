@@ -67,6 +67,13 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"mutations": {"min": 1}},
+                    "success": "The scientist looks at your current arrangement and says 'clearly you know'. You leave unchanged with a free biro.",
+                    "failure": "'Bit late for questions, by the look of you,' says the scientist, and adds you to a list.",
+                }
+            ],
         },
     ],
 }

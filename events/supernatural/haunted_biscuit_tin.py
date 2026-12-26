@@ -50,6 +50,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+XS"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["offered_a_pet"]},
+                    "success": "It doesn't say, but it hums, and then does a very good impression of the pet you gave away. 'Doing fine,' it adds.",
+                    "failure": "'Mind your own business,' it says, 'you gave a pet to a STATUE.'",
+                }
+            ],
         },
         {
             "label": "Fill it with actual biscuits",
@@ -63,6 +70,20 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"money": "-XS"},
+        },
+        {
+            "label": "Let Pib have a word with it",
+            "description": "One voice from nowhere to another.",
+            "critical_success": "Pib climbs in, chats for an hour and comes out crying, with a shortbread recipe and the whereabouts of a wad of old notes.",
+            "success": "They get on. The tin whispers its pranks to him instead, and you get some peace.",
+            "mild_success": "Pib reports it's 'somebody's aunt' and loses interest.",
+            "mild_failure": "Pib eats a thimble.",
+            "failure": "Now the tin says rude things in Pib's voice.",
+            "critical_failure": "Pib moves into the tin and takes over the whispering, at full volume.",
+            "conditions": {"flags": ["demon_haunting"]},
+            "checks": {"social": 1},
+            "effects": {"stress": "-M", "money": "+S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

@@ -40,6 +40,20 @@ EVENT = {
         },
         {
             "label": "Make the burglar breakfast",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "toaster_moves_in",
+                                "option": "make_it_head_chef",
+                            },
+                        ],
+                    },
+                    "success": "Your head chef excels itself. The burglar weeps into the warm butter and promises to go straight.",
+                    "critical_success": "It's the head chef's finest work. The burglar asks for a job and pays for the lessons.",
+                },
+            ],
             "description": "Maybe they just need a good meal.",
             "critical_success": "Over tea and toast, the burglar breaks down and tells you their story. They turn their life round, and every Christmas you get a card and a cake.",
             "success": "The burglar is so moved by Crumbles' toast that they promise to go straight. You feel like a good person.",

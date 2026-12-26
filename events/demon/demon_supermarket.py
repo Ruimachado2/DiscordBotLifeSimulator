@@ -39,6 +39,19 @@ EVENT = {
         },
         {
             "label": "Enter him in the free tasting",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "demon_bake_off",
+                            }
+                        ],
+                    },
+                    "success": "Fresh from his baking phase, Pib gives detailed notes on every sample. The woman on the stall writes them down. You get a free yoghurt.",
+                    "failure": "Pib declares the samples 'soggy-bottomed', then eats the tray to make sure.",
+                },
+            ],
             "description": "There's a lady with cheese on sticks. Let him at it.",
             "critical_success": "Pib's honest reviews are so funny that the cheese lady hires you both for the weekend tasting. You get paid in money and Stilton.",
             "success": "He tries everything and makes a new friend. You get ten minutes of peace and a free yoghurt.",

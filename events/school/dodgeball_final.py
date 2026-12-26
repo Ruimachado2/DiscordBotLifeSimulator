@@ -53,6 +53,18 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_forgotten_pe_kit", "option": "pretend_to_be_injured"}
+                        ]
+                    },
+                    "success": "The nurse remembers your ankle from last time and fetches the same bag of peas. You watch from the bench like a regular.",
+                    "mild_success": "'That ankle again?' says the nurse, and lets it go.",
+                    "failure": "The nurse remembers the ankle, and that it was the other one.",
+                }
+            ],
         },
         {
             "label": "Negotiate a truce",

@@ -51,6 +51,18 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S", "money": "-S"},
             "critical_failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_detention_choir", "option": "take_the_high_part"}
+                        ]
+                    },
+                    "success": "You take the high part, as you did in detention. The amulet takes the low one and calms right down.",
+                    "mild_success": "It remembers no detention songs, but it's willing to learn.",
+                    "failure": "You go for the old high note and every glass in the kitchen cracks.",
+                }
+            ],
         },
         {
             "label": "Put it in the freezer and go back to bed",

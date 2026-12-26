@@ -24,6 +24,17 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "money_gained": {"critical_success": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "college_night_radio_slot", "option": "read_your_own_poetry"}
+                        ]
+                    },
+                    "success": "You've had practice, at 3 a.m. on student radio. The second poem is better, and a night porter called Dennis is first to share it.",
+                    "failure": "You dust off a poem from your radio days. The internet, unlike Dennis, is not asleep enough to enjoy it.",
+                },
+            ],
         },
         {
             "label": "Give a quiet interview to a local paper",

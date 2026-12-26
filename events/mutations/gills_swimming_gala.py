@@ -26,6 +26,13 @@ EVENT = {
             "failure_effects": {"health": "-S", "social": "-S"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_frog"]},
+                    "success": "You did a long stretch as a frog, so splashing like a person takes real acting. You come a convincing third.",
+                    "failure": "Halfway down the lane your legs remember the pond. The frog kick gives you away, and a lifeguard 'rescues' you.",
+                }
+            ],
             "label": "Swim like a normal person",
             "description": "Come up for air. Pretend it's hard.",
             "critical_success": "Your fake gasping is so convincing that you win Best Effort as well as the race. Nobody suspects a thing.",

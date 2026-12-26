@@ -7,7 +7,7 @@ Flags used by the cards in the college category. 4 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `course_certificate` | Course certificate: A gold sticker, framed, on the wall | `course_exam` |  |  |  |
+| `course_certificate` | Course certificate: A gold sticker, framed, on the wall | `course_exam` |  | `work_job_hunt` |  |
 | `graduate_offer_seen` |  | `college_graduate_job_offer` |  |  | `college_graduate_job_offer` |
 | `student` |  | `university` | `college_graduation_goose` | `admin_sentient_student_loan`, `college_all_nighter`, `college_bathtub_regatta`, `college_cheese_society_treasurer`, `college_cleaning_rota_war`, `college_cursed_dissertation`, `finals_week`, `college_flat_group_chat_name`, `college_freshers_fair`, `college_fridge_civilisation`, `college_ghost_lecturer`, `college_graduation_goose`, `college_house_viewing_stampede`, `college_labelled_milk`, `college_laundrette_shrinkage`, `college_lecture_capture`, `college_lecture_hall_pigeon`, `college_library_fine`, `college_library_seat_coats`, `college_loan_goblin`, `college_night_radio_slot`, `college_printing_credit`, `college_quiz_final`, `college_reply_all_lecturer`, `roommate`, `college_seminar_lamp`, `college_student_discount_hunt`, `food_fridge_civilisation` | `university` |
 | `wanted_librarians` | Wanted by the librarians: Soft shoes behind every bookshelf. They want the moss book back, and a very large sum for the fine | `college_library_fine` | `ambush_librarians` |  |  |

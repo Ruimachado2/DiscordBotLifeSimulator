@@ -38,6 +38,14 @@ EVENT = {
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} takes the top half and does the deep voice. You watch the whole film through a buttonhole.",
+                    "mild_success": "It works, but {friend} will not stop eating popcorn onto your head.",
+                    "failure": "{friend} laughs from the top of the coat, and you both go down the cinema steps in a heap.",
+                }
+            ],
         },
         {
             "label": "Watch the kids' film instead",

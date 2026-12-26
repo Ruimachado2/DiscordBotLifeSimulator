@@ -65,5 +65,31 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S", "money": "-S"},
         },
+        {
+            "label": "Mention you know a goose",
+            "description": "You made peace. That has to count.",
+            "critical_success": "One honk from behind the chip shop and forty gulls leave the county. Your goose nods once and goes.",
+            "success": "The big gull has heard about the peace loaf. It tips its head and leads the others away.",
+            "mild_success": "They back off, but keep one eye on the chips.",
+            "mild_failure": "The gull asks which goose, and you can't describe it beyond 'a goose'.",
+            "failure": "Gulls and geese are not speaking this year. You pay for it in chips.",
+            "critical_failure": "You've started a diplomatic incident. Both sides want the chips.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "pet_goose_vendetta",
+                        "option": "offer_a_peace_loaf",
+                        "outcome": "win",
+                    }
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+        },
     ],
 }

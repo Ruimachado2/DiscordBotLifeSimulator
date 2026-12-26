@@ -39,6 +39,13 @@ EVENT = {
         },
         {
             "label": "Cook something special",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_kitchen"]},
+                    "success": "Your fine kitchen produces a dinner {pet} will talk about for years. You feel like a proper parent.",
+                    "failure": "In your fine kitchen you get ambitious, with something {pet} is not meant to have. You catch it just in time.",
+                }
+            ],
             "description": "Skip the tin. Be the chef.",
             "critical_success": "{pet} eats your chicken and rice like a king, then follows you around for the rest of the day. It's very touching.",
             "success": "The home-cooked dinner is a hit. {pet} is delighted, and you feel like a proper parent.",

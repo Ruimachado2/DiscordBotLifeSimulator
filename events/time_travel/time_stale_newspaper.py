@@ -22,6 +22,13 @@ EVENT = {
             "critical_failure": "You read your own horoscope, which says you will fail, and spend the whole week quietly fulfilling it.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["time_traveller"]},
+                    "success": "You've met next week before. You skim straight to the bus times and the shop sale. A very small, very smug week follows.",
+                    "failure": "Under 'Local News': 'Microwave user at it again.' You make the mistakes anyway, on schedule.",
+                }
+            ],
         },
         {
             "label": "Finish the crossword",

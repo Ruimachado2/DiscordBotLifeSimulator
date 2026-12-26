@@ -24,6 +24,14 @@ EVENT = {
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "money_lost": {"mild_failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_lost_property_glove"}]},
+                    "success": "Having been through one glove business already, you list it with a very careful description. A collector in Norway snaps it up.",
+                    "failure": "The bidding is frozen by someone claiming to be from a lost property office a very long way up. You do not argue.",
+                    "mild_success": "It sells. You check the sky once, just in case anybody wants it back.",
+                },
+            ],
         },
         {
             "label": "Return it to the real owner",

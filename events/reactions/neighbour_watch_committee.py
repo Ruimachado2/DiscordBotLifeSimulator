@@ -26,6 +26,19 @@ EVENT = {
             "failure_effects": {"social": "-M", "stress": "+M"},
             "sets": {"cast": {"neighbour": "+2"}},
             "failure_sets": {"cast": {"neighbour": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "neighbour": {
+                                "min": 2,
+                            },
+                        },
+                    },
+                    "success": "{neighbour} stands up first and says you once took in a parcel. The pitchforks go back in the shed.",
+                    "mild_success": "{neighbour} speaks up for you, a bit. The vote is narrow.",
+                },
+            ],
         },
         {
             "label": "Keep your curtains shut and wait",

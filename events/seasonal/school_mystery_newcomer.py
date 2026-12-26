@@ -39,6 +39,13 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+S", "happiness": "+M"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"reporter": "met"}},
+                    "success": "You and {friend} find the newcomer is hiding from {reporter} too. You swear a solemn oath behind the recycling.",
+                    "failure": "It turns out to be {reporter} in sunglasses. He has been taking notes on you since September.",
+                }
+            ],
         },
         {
             "label": "Sit at the front and impress them",

@@ -25,6 +25,22 @@ EVENT = {
             "failure_effects": {"health": "-M", "social": "-S"},
             "sets": {"flags": ["mood_smells_of_fish"]},
             "failure_sets": {"flags": ["mood_smells_of_fish", "mood_soggy"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_synchronised_swimming_cameo",
+                                "option": "go_along_with_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your synchronised swimming training takes over. You ride the mackerel wave out in perfect time, one leg raised.",
+                    "mild_success": "You add a little twirl from the display. It costs you the landing, but not much.",
+                    "failure": "You go for the finale pose and are carried out under a pile of fish.",
+                }
+            ],
         },
         {
             "label": "Climb the ice counter",

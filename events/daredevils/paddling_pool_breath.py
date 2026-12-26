@@ -23,6 +23,14 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mut_gills"]},
+                    "success": "You have gills. Nobody asks and you don't bring it up. You surface eventually, mostly out of boredom, victorious.",
+                    "critical_success": "You stay down until teatime. The boy declares you a legend and the dolphin gets a sticker in your honour.",
+                    "failure": "The chlorine goes straight up your gills and you cough for ten minutes. The boy writes down your time anyway.",
+                },
+            ],
         },
         {
             "label": "Practise in secret first",

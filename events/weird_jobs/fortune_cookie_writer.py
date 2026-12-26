@@ -50,6 +50,14 @@ EVENT = {
             "critical_failure": "Your fortune 'Someone will ring you at 7:14' causes three million phone calls at 7:14. The network collapses and the outage is named after you.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "money": "+XS", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"rival": "met"}},
+                    "success": "One says '{rival} will sit on a trifle on Friday'. It comes true in front of witnesses, and you are hailed as a prophet.",
+                    "mild_success": "One about {rival} half comes true: it was a flan. People are cautiously impressed.",
+                    "failure": "{rival} opens one that names them, and brings the whole cookie tin round to discuss it.",
+                }
+            ],
         },
         {
             "label": "Copy-paste 'Help, I'm trapped'",

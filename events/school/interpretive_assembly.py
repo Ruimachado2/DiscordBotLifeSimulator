@@ -25,6 +25,22 @@ EVENT = {
             "failure_effects": {"social": "-M"},
             "sets": {"personality": {"outgoing": "+1"}},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_play",
+                                "option": "audition_for_the_lead",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've played a lead before, and it shows. You get a standing ovation from Year 7, who remember the spring play.",
+                    "mild_success": "It's very theatrical. Somebody shouts a line from the play and you bow by accident.",
+                    "failure": "The audience expected another star turn. The silence after you finish is the loudest thing you've ever heard.",
+                }
+            ],
         },
         {
             "label": "Dance about lateness instead",

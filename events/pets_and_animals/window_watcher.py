@@ -15,6 +15,13 @@ EVENT = {
     "options": [
         {
             "label": "Join the watch",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_artefact_orrery"]},
+                    "success": "You watch together, the orrery ticking on the sill. You have never felt more relaxed.",
+                    "failure": "The orrery clicks just as the postman passes. {pet} takes this as an emergency.",
+                }
+            ],
             "description": "Pull up a chair. Bring a biscuit.",
             "critical_success": "You and {pet} spot a distant squirrel doing a flip. You both sit there, thrilled. It is the best afternoon in weeks.",
             "success": "You spend an hour watching the street. {pet} leans on you the whole time, and you have never felt more relaxed.",
@@ -39,6 +46,14 @@ EVENT = {
         },
         {
             "label": "Make a proper chart",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "neighbour_watch_newsletter"}]},
+                    "success": "Your grid of arrivals is so neat that the Neighbourhood Watch asks to print it. {pet} approves, loudly.",
+                    "critical_success": "The Watch makes you their Chief Observer and gives {pet} page one of the newsletter.",
+                    "failure": "Your chart ends up in the newsletter as evidence of suspicious behaviour. Page three again.",
+                }
+            ],
             "description": "Log what {pet} sees. Make it official.",
             "critical_success": "Your chart is so good that you spot a pattern: the milkman is always three minutes late. You feel like an inspector.",
             "success": "You fill in a neat grid of arrivals. It is oddly satisfying, and {pet} approves, loudly.",

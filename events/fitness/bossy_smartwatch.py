@@ -12,6 +12,14 @@ EVENT = {
     "options": [
         {
             "label": "Do what the watch says",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "The watch finds your charity 10K in its records and gets ideas. By Friday you are fit, lost and two villages away.",
+                    "mild_success": "'You once did ten kilometres,' says the watch, all week. You manage most of what it asks.",
+                    "failure": "'That 10K was a fluke,' says the watch, as you collapse on the sofa. It vibrates until midnight.",
+                }
+            ],
             "description": "It knows your heart rate. It knows everything.",
             "critical_success": "You hit 30,000 steps every day for a week. The watch plays a fanfare and calls you 'acceptable', the nicest thing it's ever said.",
             "success": "You walk everywhere. You walk to places you weren't going. You're very fit and slightly lost.",
@@ -25,6 +33,21 @@ EVENT = {
         },
         {
             "label": "Shake it to fake the steps",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fitness_step_count_wager",
+                                "option": "tie_the_pedometer_to_the_dog",
+                            }
+                        ]
+                    },
+                    "success": "You've done this before, with a dog. Fake steps, real praise, no witnesses.",
+                    "mild_success": "The watch counts it, but asks who Gavin is and why he says you have form.",
+                    "failure": "The watch has been talking to Gavin's pedometer. It posts CHEAT, AGAIN to the whole street.",
+                }
+            ],
             "description": "It can't tell the difference. Probably.",
             "critical_success": "You shake it on the bus for an hour and it logs a marathon. It sends you a medal by post. You frame it, guiltily.",
             "success": "Fake steps, real praise. The watch is delighted with you. You're delighted with the sofa.",

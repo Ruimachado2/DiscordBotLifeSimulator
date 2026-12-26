@@ -39,6 +39,15 @@ EVENT = {
         },
         {
             "label": "Join the crowd at the back",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wanted_sacred_llama"}]},
+                    "success": "The llama is Bartholomew, out without the bike rack. He knows you. You dance for two hours side by side and he hums the choruses.",
+                    "mild_success": "You know that llama. Bartholomew stands in front of you all night, crown and everything.",
+                    "failure": "The llama is Bartholomew, and he remembers you. He spits in your pint during the first song.",
+                    "critical_failure": "Bartholomew, who has met you before, steps on your foot on purpose. He does not apologise.",
+                }
+            ],
             "description": "It's best from the middle of everyone.",
             "critical_success": "Grizzle spots you from the stage and dedicates the next song to his best mate. The whole hall turns round to look.",
             "success": "You dance for two hours, sing every word and go home hoarse and happy.",

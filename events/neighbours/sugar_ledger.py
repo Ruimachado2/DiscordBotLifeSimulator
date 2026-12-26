@@ -26,6 +26,13 @@ EVENT = {
         },
         {
             "label": "Counter with your own ledger",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["spoon_keeper"]},
+                    "success": "Your ledger is measured in teaspoons, and certified by a Keeper. She cannot argue with a Keeper.",
+                    "failure": "She recognises your teaspoon measures and calls them 'a secret society trick'. The debt goes up.",
+                }
+            ],
             "description": "You've kept notes too.",
             "critical_success": "Your ledger shows she owes you a ladder, three tea bags and a lawnmower. She laughs for the first time in years and calls it quits.",
             "success": "Your records are thorough. After a long, polite glare, you both agree it cancels out.",
@@ -38,6 +45,20 @@ EVENT = {
         },
         {
             "label": "Invite her in for tea",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "neighbour": {
+                                "min": 3,
+                            },
+                        },
+                    },
+                    "mild_success": "She'd heard from {neighbour} that you make a decent cup. It goes well enough.",
+                    "success": "{neighbour} has been singing your praises, so she shuts the ledger before the kettle boils.",
+                    "failure": "She stirs in one cup of sugar, writes it down and says she'll be checking what {neighbour} told her.",
+                },
+            ],
             "description": "With sugar. Obviously.",
             "critical_success": "Two hours later, the ledger is forgotten and she is telling stories about the street in the seventies. You've made a friend for life.",
             "success": "Tea, a biscuit, and a surprisingly good gossip. She leaves with a smile and the ledger closed.",

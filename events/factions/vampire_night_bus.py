@@ -24,6 +24,20 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "rep": {
+                            "vampires": {
+                                "max": -3,
+                            },
+                        },
+                    },
+                    "success": "He knows your name, and not in a good way. Still, you get him home, and he says he'll put in a word.",
+                    "mild_success": "He recognises you, stays very upright and lets you walk him as far as the corner.",
+                    "failure": "He realises who you are halfway there, and you both walk much faster, in the same direction, unfortunately.",
+                },
+            ],
         },
         {
             "label": "Pretend to be asleep",

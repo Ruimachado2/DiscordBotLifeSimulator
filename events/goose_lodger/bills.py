@@ -9,6 +9,19 @@ EVENT = {
     "options": [
         {
             "label": "Ask it to pay its share",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "admin_census_goose",
+                            },
+                        ],
+                    },
+                    "failure": "It reminds you, with a long look, that you did not have it in for tea at first asking. It hands you a bill for 'hurt feelings'.",
+                    "mild_failure": "It says something about the census and manners, and pays for one seed.",
+                },
+            ],
             "description": "Fair is fair.",
             "critical_success": "The goose lays down a golden egg, sighs and counts it as rent for the whole year.",
             "success": "It pays up in old coins from somewhere. You don't ask where.",

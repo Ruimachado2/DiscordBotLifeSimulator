@@ -23,6 +23,13 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["gym_regular"]},
+                    "success": "Your gym habit shows. You work through the whole row like you own it and still find a muscle you didn't know about.",
+                    "failure": "The gym never had a leg press like this one. You trap your finger in front of a man walking a spaniel.",
+                },
+            ],
         },
         {
             "label": "Do what the stick figure does",

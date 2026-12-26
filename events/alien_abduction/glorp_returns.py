@@ -26,7 +26,12 @@ EVENT = {
                 {
                     "conditions": {"flags": ["best_friend"]},
                     "critical_success": "Glorp arrives with a cake the size of a moon, the tea is perfect, and you two talk until sunrise. Some friendships are good across any number of stars.",
-                }
+                },
+                {
+                    "conditions": {"flags": ["abducted"]},
+                    "success": "Glorp arrives, eats the cup and four biscuits, and asks if you were the one in the empty road with all the lights. 'My uncle,' says Glorp. 'He says sorry.'",
+                    "mild_success": "It's nice to see Glorp, but they eat the teapot, then apologise on behalf of the lights on that road.",
+                },
             ],
             "checks": {"social": 1},
             "money_lost": {"mild_success": "-XS"},
@@ -59,7 +64,14 @@ EVENT = {
                 {
                     "conditions": {"flags": ["-has_job"]},
                     "mild_failure": "The lap takes three days. Anyone who was expecting you is not amused.",
-                }
+                },
+                {
+                    "conditions": {"experiences": ["saucer_pilot"]},
+                    "critical_success": "Glorp hands you the controls. You do the Moon roundabout perfectly, twice, and they give you a Moon-shaped souvenir spoon for it.",
+                    "success": "Glorp lets you drive. You signal at the roundabout, wave at your old instructor and are home before the kettle clicks.",
+                    "mild_success": "Glorp lets you drive until you stall it behind the Moon. It's still a nice evening.",
+                    "critical_failure": "Glorp lets you drive. You take the Moon roundabout the wrong way, exactly as your instructor warned you. You get a ticket and a dent.",
+                },
             ],
             "checks": {"health": 1, "stress": -1},
             "money_lost": {"critical_failure": "-M"},

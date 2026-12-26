@@ -14,6 +14,20 @@ EVENT = {
     "options": [
         {
             "label": "Climb up and get it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_borrowed_ladder",
+                                "option": "accept_the_new_ladder",
+                            }
+                        ]
+                    },
+                    "success": "Up you go on Kevin, the ladder that isn't yours, which is just long enough. The neighbour hugs you. So does the llama.",
+                    "failure": "The llama headbutts Kevin. You go down the quick way, into the hedge, and Kevin seems to blame you.",
+                }
+            ],
             "description": "Ladder, carrots, courage.",
             "critical_success": "You and the Professor share a quiet moment on the roof, watching the sunset. Then it climbs down on its own, and you get a round of applause.",
             "success": "You coax it down with a carrot and some gentle humming. The neighbour hugs you. So does the llama.",

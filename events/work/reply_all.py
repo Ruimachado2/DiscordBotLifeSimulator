@@ -24,6 +24,20 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "job_performance": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_reply_all_lecturer",
+                            },
+                        ],
+                    },
+                    "success": "You've been here before, with Dr Pemberton and 'a sedative with a lanyard'. Practised hands: the email vanishes in seconds.",
+                    "mild_success": "Your second great reply-all. The recall catches most of them, because this time you knew where the button was.",
+                    "failure": "Dr Pemberton taught you nothing. The recall fails and sends another copy, and the CEO reads every one.",
+                },
+            ],
         },
         {
             "label": "Double down",

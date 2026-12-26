@@ -45,6 +45,13 @@ EVENT = {
             "mild_failure": "The door ignores you. A neighbour's dog barks back, though.",
             "failure": "It speeds up. You shout louder and it speeds up more.",
             "critical_failure": "It shuts completely, locking you in with your own voice and a smell of paint.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["toaster_grudge"]},
+                    "success": "The door hesitates, then rises. It has heard the toaster's side of things and wants yours.",
+                    "failure": "The toaster has got to it first. It speeds up, humming something that sounds like crumbs.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "+XS"},
             "failure_effects": {"happiness": "-S"},

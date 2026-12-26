@@ -26,6 +26,14 @@ EVENT = {
             "effects": {"fitness": "+S", "happiness": "+M", "stress": "-S"},
             "sets": {"gloom": "-3"},
             "failure_effects": {"happiness": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rebel_dog_lawyer"}]},
+                    "success": "He's the spit of the Biscuit who once defended you at the kitchen table. An hour with him, and it's hard to stay grey.",
+                    "mild_success": "You keep expecting him to produce a tiny tie. It's nearly enough to make you smile.",
+                    "failure": "He has your old lawyer's eyes, and today even that is heavy. It feels like wading through treacle.",
+                }
+            ],
         },
         {
             "label": "Sit in the garden with Biscuit",

@@ -45,6 +45,20 @@ EVENT = {
             ),
             "checks": {"social": 1},
             "effects": {"money": "+S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_get_rich_scheme",
+                                "option": "sell_bottled_mountain_air",
+                            }
+                        ]
+                    },
+                    "success": "The second vintage of 'Breath of the Peaks' sells out. The food critic says it has matured.",
+                    "failure": "A customer from last time recognises your stall and opens a jar in front of the queue. Kebab.",
+                }
+            ],
         },
         {
             "label": "Rent out your shadow",
@@ -154,6 +168,28 @@ EVENT = {
             "conditions": {"intelligence": {"min": 40}},
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "intelligence": "+S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "debt_advice"}]},
+                    "success": "'From Red Letters to Rich Thoughts' is a surprise bestseller. The debt adviser buys two.",
+                    "failure": "Chapter one is about the drawer of red letters. There is no chapter two. It sells one copy, to the adviser.",
+                }
+            ],
+        },
+        {
+            "label": "Ask Trevor for a Gherkin & Tonic franchise",
+            "description": "Family discount.",
+            "critical_failure": "The brine leaks into the flat below. Trevor bills you for the lost pickle.",
+            "failure": "Nobody on your street wants a pickle at 8 a.m.",
+            "mild_failure": "You sell four jars, two of them to Trevor.",
+            "mild_success": "A folding table, a bow-tied gherkin and a steady little trade.",
+            "success": "Your branch does so well that Trevor visits to take notes.",
+            "critical_success": "Your branch outsells the original. Trevor weeps with pride and pays you to stop.",
+            "conditions": {"happened": [{"event": "money_gherkin_and_tonic"}]},
+            "checks": {"social": 1},
+            "effects": {"money": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": "-S"},
         },
     ],
 }

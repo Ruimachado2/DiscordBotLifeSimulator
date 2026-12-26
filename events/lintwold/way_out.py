@@ -61,6 +61,21 @@ EVENT = {
             "sets": {"place": "home", "flags": ["escaped_lintwold", "-lintwold_map"]},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "lintwold_hanger_woods",
+                                "option": "follow_the_humming",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You go back to the hermit for one more chapter, with the light left on. She says it'll come round again. A strange, soft calm settles on you.",
+                    "failure": "You set off for the hermit's hut and the lint-storm gets there first. You spend a grey, sneezy night under a coat-hanger tree.",
+                }
+            ],
             "label": "Stay in Lintwold a little longer",
             "description": "It's peaceful here. Home can wait. It's not going anywhere.",
             "critical_success": "You watch the lint fall all night with the moths, perfectly at peace. You feel more rested than you've been in years.",
@@ -72,6 +87,29 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Ride home on the sock flock",
+            "description": "They remember who herded them.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "lintwold_sock_shepherds",
+                        "option": "help_him_herd_the_socks",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "The whole flock carries you to the light on a soft woolly tide and tips you gently into bed. Every odd sock in the house now has its pair.",
+            "success": "The stripy one leads the way. You hop through the wardrobe door with a sock still clinging to your ankle.",
+            "mild_success": "They get you nearly there, then fancy a lie down. You crawl the last bit.",
+            "mild_failure": "The socks go left. The light is right.",
+            "failure": "They stampede past the door and you watch it shrink.",
+            "critical_failure": "They deliver you, with great pride, to the Moth Duchess's dinner table.",
+            "effects": {"happiness": "+L"},
+            "checks": {"social": 1},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"place": "home", "flags": ["escaped_lintwold", "-lintwold_map"]},
         },
     ],
 }

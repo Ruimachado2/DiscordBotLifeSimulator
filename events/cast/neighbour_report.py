@@ -59,6 +59,18 @@ EVENT = {
         },
         {
             "label": "Laugh it off",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["demon_haunting"],
+                        "cast": {
+                            "neighbour": "met",
+                        },
+                    },
+                    "success": "You laugh it off. The bigger story, on page two, is 'SMALL RED LODGER SEEN ON ROOF'.",
+                    "failure": "Everyone at the shop has read it, and page two, about who you've got living with you.",
+                },
+            ],
             "description": "Any publicity is good publicity.",
             "critical_success": "You frame the front page and hang it in your hall. {neighbour} sees it through the window and is quietly touched.",
             "success": "You laugh about it with the neighbours. It's actually a decent photo of your bins.",

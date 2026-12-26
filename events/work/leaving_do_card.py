@@ -24,6 +24,20 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "work_longest_notice_period",
+                            },
+                        ],
+                    },
+                    "success": "You know how long leaving can take. Maureen reads your note, dabs her eye and says you understand.",
+                    "mild_success": "You write from the heart about notice periods. It's a bit long, but she likes it.",
+                    "failure": "You write a whole page about your own three-month notice. It's her card.",
+                },
+            ],
         },
         {
             "label": "Draw a small cartoon",

@@ -36,6 +36,17 @@ EVENT = {
         },
         {
             "label": "Ask the group chat",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "Your message goes to the wrong chat. Your old landlord replies with a thumbs up and 'bin it'.",
+                },
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} replies first: a photo of a bin. You bin it, eat toast and feel looked after.",
+                    "failure": "{friend} dares you, and tells the chat you called yourself 'brave'.",
+                },
+            ],
             "description": "Democracy decides what's edible.",
             "critical_success": "Forty-two replies in ten minutes, all of them useful, and one friend turns up with a fresh yoghurt and a hug.",
             "success": "The chat votes it a clear 'no' and sends you recipe ideas for toast. You eat well and feel loved.",
@@ -43,17 +54,18 @@ EVENT = {
             "mild_failure": "Everyone has a different opinion and one friend sends a very long voice note about bacteria.",
             "failure": "The replies are unhelpful, and by the end you have been called 'brave' in a way that does not sound like a compliment.",
             "critical_failure": "Your message goes to the wrong chat. Your boss replies with a thumbs up and 'bin it'.",
-            "text_variants": [
-                {
-                    "conditions": {"flags": ["-has_job"]},
-                    "critical_failure": "Your message goes to the wrong chat. Your old landlord replies with a thumbs up and 'bin it'.",
-                }
-            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "+XS"},
         },
         {
             "label": "Cook with it",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "success": "A master baker knows a sour yoghurt is a gift. The flatbreads puff up like pillows.",
+                    "failure": "Even your certificate cannot raise this dough. The yoghurt has beaten a professional.",
+                }
+            ],
             "description": "Heat fixes everything. Probably.",
             "critical_success": "Your yoghurt flatbreads are a triumph. You wonder why you ever bought bread in the first place.",
             "success": "The flatbreads come out soft and golden. A good meal, and a smug, quiet pleasure at not wasting it.",

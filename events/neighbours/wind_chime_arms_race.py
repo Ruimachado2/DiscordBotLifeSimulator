@@ -27,6 +27,22 @@ EVENT = {
         },
         {
             "label": "Organise a street concert",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_opera_wall",
+                                "option": "become_their_manager",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "mild_success": "Your opera singer warms up over the top of the chimes. It's something.",
+                    "success": "You still manage that opera singer. With them in front and nine chimes behind, it's the gig of the year.",
+                    "critical_success": "Your opera singer and nine wind chimes get on local radio, and you take your manager's cut with a grin.",
+                },
+            ],
             "description": "If it's music, let's make it music.",
             "critical_success": "The chimes are tuned, the street plays along and a surprisingly good tune emerges. A local radio person hears it and asks for a recording.",
             "success": "A tipsy afternoon of chiming and clapping. It's almost a tune, and everyone claims it was their idea.",

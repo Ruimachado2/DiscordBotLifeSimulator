@@ -25,6 +25,13 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M", "money": "-S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"rep": {"council": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_shadow_permit"}]},
+                    "success": "Your shadow is already on file. The clerk adds the hat to it and grants both, with a little light on top.",
+                    "failure": "The planning officer checks your shadow file. Hat and shadow together break a height limit. In comes the crane.",
+                },
+            ],
         },
         {
             "label": "Win over the neighbours",

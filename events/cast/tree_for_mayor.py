@@ -15,6 +15,18 @@ EVENT = {
     "options": [
         {
             "label": "Run the campaign",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "tree": "met",
+                            "neighbour": "met",
+                        },
+                    },
+                    "success": "{neighbour} puts {tree} on the front of the newsletter. It comes a respectable second.",
+                    "failure": "{neighbour} has been watching the candidate through a telescope and prints everything. You lose a week and your voice.",
+                },
+            ],
             "description": "Every candidate needs someone to hold the leaflets.",
             "critical_success": "{tree} wins by a landslide. The town cheers. It gives a speech about leaves, and you are made Deputy Mayor of Shrubs.",
             "success": "{tree} comes a respectable second, ahead of two people and a man in a hat.",

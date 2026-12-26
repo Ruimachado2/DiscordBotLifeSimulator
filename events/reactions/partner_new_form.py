@@ -14,6 +14,15 @@ EVENT = {
     "options": [
         {
             "label": "Answer every question honestly",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "reaction_partner_sees_mutation", "within_days": 30}]
+                    },
+                    "success": "'We did the mutation,' says {partner}. 'We can do this.' By midnight there's a new rota on the fridge.",
+                    "failure": "'First the other thing and now this,' says {partner}, and moves the garlic.",
+                }
+            ],
             "description": "Even the one about the bite marks.",
             "critical_success": "You go through the whole list. By question forty {partner} is laughing, and by the end they say they'd love you if you were a teapot. You might hold them to that.",
             "success": "It's a long night, but {partner} gets it. They tape a new rota to the fridge with your new needs on it.",
@@ -27,6 +36,13 @@ EVENT = {
         },
         {
             "label": "Plan a romantic evening, monster-style",
+            "text_variants": [
+                {
+                    "conditions": {"partner": "married"},
+                    "success": "'For better or worse,' says {partner}, eyeing your teeth. 'I didn't read the small print.' It's a lovely evening.",
+                    "failure": "{partner} says the vows covered sickness and health, not howling into the soup.",
+                }
+            ],
             "description": "Moonlight, a raw steak, candles you don't need.",
             "critical_success": "It's the most romantic night you've ever had. {partner} says being with a monster is 'surprisingly exciting'. You blush, if you still can.",
             "success": "The evening is odd but lovely. {partner} admits the new you has a certain something.",
@@ -40,6 +56,13 @@ EVENT = {
         },
         {
             "label": "Give them time",
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "{pet} gets used to the new you first. {partner} watches the two of you on the sofa and comes round.",
+                    "failure": "{pet} has moved in with {partner}'s side of the argument and growls when you pass.",
+                }
+            ],
             "description": "They'll come round. Or they won't.",
             "critical_success": "After a few quiet days, {partner} comes to you with a cup of tea (and something for you to drink too). 'I'm ready,' they say. They are.",
             "success": "You give them space and they come round, slowly, on their own terms.",

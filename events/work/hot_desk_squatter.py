@@ -46,6 +46,14 @@ EVENT = {
             "critical_failure": "Your fairy lights fuse the floor's plug sockets. The whole floor goes dark, and the squatter is not impressed.",
             "checks": {"happiness": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "work_goose_intern"}]},
+                    "success": "You've watched a goose furnish a desk and learned from the best. By Friday you have a following.",
+                    "mild_success": "A very good nest. The goose inspects it and removes one cushion for himself.",
+                    "failure": "Facilities remove the nest. The goose's, next to it, is left strictly alone.",
+                }
+            ],
         },
         {
             "label": "Work from the kitchen",

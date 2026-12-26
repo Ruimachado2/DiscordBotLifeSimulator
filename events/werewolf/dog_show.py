@@ -17,6 +17,13 @@ EVENT = {
     "options": [
         {
             "label": "Trot round the ring",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "pet_best_in_show"}]},
+                    "success": "You trot beautifully and come second, behind Duchess the poodle. You know that owner, and that speech.",
+                    "failure": "You chase Duchess the poodle across three rings and into the refreshment tent. Her owner has waited for this.",
+                },
+            ],
             "description": "Head up, tail high.",
             "critical_success": "Best in Show. The judge weeps. You get a silver cup, a lifetime supply of biscuits and your photo in the paper.",
             "success": "You trot beautifully and come second, behind a poodle with a very good agent.",

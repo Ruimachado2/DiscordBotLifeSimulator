@@ -17,6 +17,19 @@ EVENT = {
     "options": [
         {
             "label": "Sit down and eat",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "ghost_bad_haunter",
+                            }
+                        ],
+                    },
+                    "success": "You've lived with a ghost before, so you simply pass the salt. Spindle, butler since 1801, is deeply impressed.",
+                    "failure": "You mention that your last ghost wasn't fussy about finger bowls. Spindle has never been so insulted.",
+                },
+            ],
             "description": "It would be rude not to. Pick a fork. Any fork.",
             "critical_success": "You pick the right fork first time. 'Spindle,' says the ghost, bowing. 'Butler since 1801. At last, someone with manners.' He adores you.",
             "success": "You eat the soup with the soup spoon. The ghost introduces himself as Spindle, butler since 1801, and very nearly smiles.",
@@ -34,6 +47,15 @@ EVENT = {
         },
         {
             "label": "Shine a torch and shout 'Who's there?'",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": ["declared_dead"],
+                    },
+                    "success": "'It's only me,' says the butler, Spindle. 'And you're on the list too, I hear.' You compare notes on being dead. It's a start.",
+                    "failure": "Spindle says you have no business screaming, having been dead yourself. You drive home anyway.",
+                },
+            ],
             "description": "Show this house who's in charge.",
             "critical_success": "'Spindle, the butler,' says the ghost, 'and there's no need to shout.' You chat until dawn. He's a dreadful snob, but good company.",
             "success": "The ghost, a butler called Spindle, is so startled he drops his tray. You both apologise. It's a start.",

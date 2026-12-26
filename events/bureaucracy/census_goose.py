@@ -14,6 +14,14 @@ EVENT = {
     "options": [
         {
             "label": "Answer every question honestly",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["declared_dead"]},
+                    "success": "You answer forty questions, including the one about having been dead. The goose reads that bit twice, ticks 'returned' and leaves satisfied.",
+                    "failure": "The goose's list says you're deceased. It honks at you for impersonating yourself until your neighbours come out to vouch for you.",
+                    "critical_failure": "The goose strikes you off the census as dead, firmly, with its own beak. You're not allowed to vote in your own house for a week.",
+                }
+            ],
             "description": "It's the law, and it's a goose.",
             "critical_success": "The goose is so moved by your honesty that it leaves a feather as a receipt. Your household is entered as 'exemplary'.",
             "success": "You answer forty questions, mostly by nodding. The goose ticks every box and leaves satisfied.",

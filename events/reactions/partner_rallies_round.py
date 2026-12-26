@@ -25,6 +25,15 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+S"},
             "sets": {"gloom": "-3"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "partner": "married",
+                    },
+                    "success": "You say it, the whole lot. {partner} reminds you of the bit in the vows about this. Things feel lighter.",
+                    "mild_success": "You manage half of it. {partner} says there's no rush, you're married, there's years.",
+                },
+            ],
         },
         {
             "label": "Let them plan a day out",

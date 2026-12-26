@@ -20,6 +20,13 @@ EVENT = {
             "effects": {"happiness": "+S", "social": "-XS"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["time_traveller"]},
+                    "success": "You compare notes, one traveller to another. He spoils the ending and tells you where to find a lost tenner.",
+                    "failure": "He recognises you: 'Microwave, wasn't it?' Then he spoils the ending of the wrong show out of sheer chumminess.",
+                }
+            ],
             "label": "Hear him out",
             "description": "Maybe he has news about other things too.",
             "critical_success": "He spoils the ending, then mentions three useful things about next week. You finish the show smug and slightly richer.",
@@ -44,6 +51,13 @@ EVENT = {
             "effects": {"social": "+M", "stress": "-XS"},
         },
         {
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "You've run ten kilometres for a medal. He has a shiny jumpsuit and no stamina. You stay perfectly unspoilt.",
+                    "failure": "Ten kilometres of training and he still has you: in the future, everybody's done twenty.",
+                }
+            ],
             "label": "Run away",
             "description": "Spoiler-free through speed.",
             "critical_success": "You outrun him, a bus and a mild fear of exercise. You feel amazing and finish the show that night.",

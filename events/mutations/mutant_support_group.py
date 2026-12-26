@@ -25,6 +25,13 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+M"},
             "failure_effects": {"stress": "+S"},
             "sets": {"gloom": "-2"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["spider_powers"]},
+                    "success": "You tell them about the ceiling. The man with antlers says 'same' and means it. It helps more than you thought.",
+                    "failure": "You web the biscuit tin without thinking while you talk. Even the man with antlers looks uncomfortable.",
+                }
+            ],
         },
         {
             "label": "Show off what you can do",
@@ -38,6 +45,13 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mut_gills"]},
+                    "success": "You put your whole head in the urn's washing-up bowl and chat from the bottom. A shy lad with a tail says you've inspired him.",
+                    "failure": "You demonstrate the gills, splash the urn and the urn lady takes it personally.",
+                }
+            ],
         },
         {
             "label": "Just eat the biscuits and listen",

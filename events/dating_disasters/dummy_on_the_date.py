@@ -24,6 +24,14 @@ EVENT = {
             "critical_failure": "Mr Biscuit proposes. Your date tries to take the proposal back. Nobody can tell who is who now.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "date_borrowed_dog"}]},
+                    "critical_success": "You tell Mr Biscuit about the other Biscuit, the spaniel. He is so moved that he lets your date have a turn talking.",
+                    "success": "'I once borrowed a Biscuit,' you say. Mr Biscuit wants the whole story, and your date seems pleased.",
+                    "failure": "You call him a good boy, out of habit from the last Biscuit. Your date takes him to the cloakroom.",
+                }
+            ],
         },
         {
             "label": "Ignore the dummy",

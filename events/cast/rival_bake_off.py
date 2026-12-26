@@ -13,6 +13,18 @@ EVENT = {
     "options": [
         {
             "label": "Bake something enormous",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": ["master_baker"],
+                        "cast": {
+                            "rival": "met",
+                        },
+                    },
+                    "success": "You are a master baker. The result is obscene. {rival} looks from your cake to their swan and quietly takes the swan home.",
+                    "failure": "Even a master baker can be too ambitious. It topples, and {rival} dines out on it.",
+                },
+            ],
             "description": "Go big or go home.",
             "critical_success": "Your five-tier castle cake has a working drawbridge. The judges weep. {rival} stares at it for a long time, then claps, slowly.",
             "success": "Your giant cake wins. {rival} congratulates you through gritted teeth and swears revenge next year.",

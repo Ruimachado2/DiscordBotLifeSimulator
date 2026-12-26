@@ -23,6 +23,13 @@ EVENT = {
         },
         {
             "label": "Pay the lot and be done",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["heist_pulled_off"]},
+                    "success": "You pay the whole bill from the marrow money. Nobody asks where it came from. Marguerite almost does.",
+                    "failure": "You pay the lot with suspiciously crisp notes and Marguerite highlights the serial numbers.",
+                }
+            ],
             "description": "Peace is worth more than a pound or two.",
             "critical_success": "Your generosity is noticed. A friend slips you the money in secret later, and Marguerite sends a card with an apology and a cheque.",
             "success": "You pay the whole bill with a flourish. Everyone is delighted, and you get a lot of hugs and some vague promises.",

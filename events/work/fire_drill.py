@@ -38,6 +38,18 @@ EVENT = {
             "money_lost": {"mild_success": "-XS"},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "work_plant_promoted", "option": "congratulate_your_new_boss"}
+                        ]
+                    },
+                    "success": "You carry out the yucca, who outranks you. It's the best career move you've made. Gary still docks thirty seconds.",
+                    "mild_success": "The yucca gives no thanks. Management will hear about this, or possibly not.",
+                    "failure": "The yucca is heavier since its promotion. You're both stuck in the revolving door for ten minutes.",
+                }
+            ],
         },
         {
             "label": "Stay at your desk and keep working",

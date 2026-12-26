@@ -12,6 +12,13 @@ EVENT = {
     "conditions": {"flags": ["has_henchperson"]},
     "options": [
         {
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["juggling"]},
+                    "success": "You teach {hench} to juggle first, to sort out the balance. It works, and {hench} has never been prouder. More loyal.",
+                    "failure": "You start them on juggling. {hench} takes the fall for all three balls. Less loyal.",
+                }
+            ],
             "label": "Train them yourself",
             "description": "Falling properly is a skill. You'll teach it, on cushions.",
             "critical_success": "After an afternoon on the cushions, {hench} can fall down a staircase like a leaf on the wind. You're both oddly fitter. Much more loyal.",

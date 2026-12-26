@@ -13,6 +13,13 @@ EVENT = {
     "options": [
         {
             "label": "Ask the drain for advice",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["rival_landlord"], "cast": {"rival": "met"}},
+                    "success": "'About {rival},' says the drain. 'Keep every receipt.' You do, and you feel much better about your landlord.",
+                    "failure": "'Pay {rival} in sandwiches,' says the drain. Your landlord accepts them, and adds a sandwich fee.",
+                },
+            ],
             "description": "It seems to know a lot, for a hole.",
             "critical_success": "The drain gives you a surprisingly wise answer about something that was bothering you for ages. You feel lighter, and the pipes sound quite pleased.",
             "success": "The advice is oddly good. You act on it and things go better than they would have done.",
@@ -58,6 +65,26 @@ EVENT = {
             "critical_failure": "The drain loves the worst jumper you own. You are now stuck with it, and the whole street knows.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "social": "+S"},
+        },
+        {
+            "label": "Croak down it",
+            "description": "You still remember how.",
+            "critical_success": "Something croaks back with the whereabouts of a lost ring. You find it and sell it for a small fortune.",
+            "success": "An old pond friend lives down there. You have a lovely catch-up.",
+            "mild_success": "You get a polite croak and no more.",
+            "mild_failure": "Your accent has slipped. It pretends not to understand.",
+            "failure": "You croak something rude by accident.",
+            "critical_failure": "You can't stop croaking until teatime, including on the phone.",
+            "conditions": {
+                "flags": ["was_frog"],
+            },
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "money": "+XS",
+            },
         },
     ],
 }

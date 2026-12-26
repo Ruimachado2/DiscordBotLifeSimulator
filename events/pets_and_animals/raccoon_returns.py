@@ -16,6 +16,21 @@ EVENT = {
     "options": [
         {
             "label": "Negotiate",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_raccoon_car",
+                                "option": "politely_evict_it",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "The leader produces your old eviction notice, framed. 'You were very polite,' the raccoon says, more or less. One bin night a week is agreed.",
+                    "failure": "The leader has kept your eviction notice and read the small print since. You accidentally hand over your kitchen on bank holidays.",
+                },
+            ],
             "description": "Read the pizza box. Seriously consider it.",
             "critical_success": "The treaty is so fair the raccoons throw you a parade. The band plays your favourite song and they swear to keep the bins tidy for ever.",
             "success": "You agree to one bin night a week of 'unrestricted access'. The raccoons sign the treaty with muddy paw prints. Peace in our time.",

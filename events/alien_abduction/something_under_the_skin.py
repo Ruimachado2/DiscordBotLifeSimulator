@@ -51,6 +51,13 @@ EVENT = {
             "critical_failure": "Your buyer turns out to be the aliens. They leave one-star feedback and take the implant back. And your toaster.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+L", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_returned_appendix"}]},
+                    "success": "A collector pays a ridiculous amount and asks, in a flat voice, whether you've still got the appendix. No other questions.",
+                    "failure": "Your buyer turns out to be a government agent with a file on you, your appendix and a lot of questions.",
+                }
+            ],
         },
         {
             "label": "Wrap your head in tin foil",

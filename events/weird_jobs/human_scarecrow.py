@@ -66,5 +66,30 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "deadly": "Carried off by an unusually organised murder of crows",
         },
+        {
+            "label": "Juggle turnips at them",
+            "description": "Scarecrows don't usually. That's the point.",
+            "critical_success": "The crows have never seen anything like it. They sign a lifelong treaty in return for a weekly show.",
+            "success": "The crows settle down to watch and forget all about the corn.",
+            "mild_success": "They watch politely and eat during the interval.",
+            "mild_failure": "You drop a turnip on the crow with the briefcase.",
+            "failure": "They join in, with the farmer's eggs.",
+            "critical_failure": "A turnip goes through the farmhouse window while you're shouting 'ta-da'.",
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "money": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "conditions": {
+                "experiences": [
+                    "juggling",
+                ],
+            },
+        },
     ],
 }

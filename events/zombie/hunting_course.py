@@ -67,8 +67,38 @@ EVENT = {
             "mild_failure": "Clive says 'no breaks until the target is down'. A few of them still take a biscuit.",
             "failure": "They have the tea and bat you anyway. Rude.",
             "critical_failure": "You put sugar in their tea with a hand that falls into the pot. They scream and attack all at once.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "manor_the_letter",
+                                "option": "sell_it_unseen",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It's Clive, who bought Mallowmere off you unseen. He's taken up hunting to get out of the house. Over tea he only wants to talk about the butler.",
+                    "critical_success": "Clive, the man who bought Mallowmere, is so grateful for a cup of tea with someone who isn't see-through that he sends the whole course home.",
+                    "failure": "It's Clive, who bought Mallowmere off you unseen. He has the tea and bats you anyway. 'That's for the spoons,' he says.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
+            "failure_effects": {"health": "-M"},
+        },
+        {
+            "label": "Call the Sunday ramble for backup",
+            "description": "Safety in numbers. Slow numbers.",
+            "conditions": {"happened": [{"event": "zombie_horde_ramble", "outcome": "win"}]},
+            "critical_success": "Forty zombies shuffle round the corner with a whistle. The office workers sign up for the ramble on the spot.",
+            "success": "The horde arrives in time for elevenses, and the course is abandoned.",
+            "mild_success": "Three zombies turn up. It's enough to cause a long discussion about insurance.",
+            "mild_failure": "The horde takes the scenic route and arrives on Tuesday.",
+            "failure": "The course counts the horde as a bonus module. You're all chased round the car park.",
+            "critical_failure": "The ramble leader can't find the address. You're left holding the whistle as the bats come out.",
+            "checks": {"social": 1},
+            "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-M"},
         },
     ],

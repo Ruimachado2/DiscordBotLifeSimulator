@@ -21,6 +21,13 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "critical_failure_effects": {"health": "-S"},
             "critical_success_sets": {"flags": ["item_golden_turnip"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["speaks_flumpanian"]},
+                    "success": "You explain your goat carving in three words and two eyebrows. It takes second place, and the judges are moved.",
+                    "failure": "You explain your carving with the wrong eyebrow. The judges believe you have carved their mother.",
+                }
+            ],
         },
         {
             "label": "Eat the ceremonial turnip",

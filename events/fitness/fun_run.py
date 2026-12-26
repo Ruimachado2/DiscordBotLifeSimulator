@@ -24,6 +24,14 @@ EVENT = {
             "effects": {"fitness": "+S", "happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
             "sets": {"experiences": ["ran_a_10k"]},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "You've done this before, and it shows. You cross the line smiling and hang the new medal beside the old one.",
+                    "mild_success": "Not your best 10K. The man dressed as a carrot, the same one, beats you again.",
+                    "failure": "The speed bump at kilometre two. You remembered it was there, and still found it. You watch the rest from the first aid tent, where they remember your name.",
+                }
+            ],
         },
         {
             "label": "Walk it in fancy dress",
@@ -36,6 +44,14 @@ EVENT = {
             "critical_failure": "A dog mistakes your banana costume for a real banana and chases you off the course. Bananas do not run well.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["signed_rockstar"]},
+                    "success": "People recognise the rock star in the banana suit. You sign autographs all the way round and collect a fortune in coins.",
+                    "mild_success": "Half the crowd want photos. You finish very hot and very late.",
+                    "failure": "It rains, and the photo of a soggy rock star banana is what your record label sees first.",
+                }
+            ],
         },
         {
             "label": "Cheer from the side",

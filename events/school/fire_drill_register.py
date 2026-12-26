@@ -38,6 +38,22 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "not_happened": [
+                            {
+                                "event": "school_sentient_register",
+                                "option": "feed_it_to_the_shredder",
+                            }
+                        ],
+                        "happened": [{"event": "school_sentient_register"}],
+                    },
+                    "success": "The register, carried out under the tutor's coat, recognises you anyway. 'Present,' it sighs. 'Regrettably.'",
+                    "mild_success": "The register says it will allow the voice, this once, as it is raining.",
+                    "failure": "The register remembers you. 'That,' it says from under the tutor's arm, 'is nobody.' Absent.",
+                }
+            ],
         },
         {
             "label": "Make a hat from your homework",

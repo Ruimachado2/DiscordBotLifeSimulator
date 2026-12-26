@@ -22,6 +22,16 @@ EVENT = {
         },
         {
             "label": "Count them out loud",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["goddess_darkness"],
+                    },
+                    "success": "Under the flickering light you've had since the altar, the stairs go back to thirteen. Even they don't want to get involved.",
+                    "failure": "The light flickers every third number and you lose count all night. You know exactly whose doing that is.",
+                    "critical_failure": "The light goes out on stair fourteen. Somewhere a goddess with folded arms says 'count that, then'.",
+                },
+            ],
             "description": "Make it admit to being fourteen.",
             "critical_success": "On the fourteenth count the stair gives up and quietly leaves. You get a free evening and an incredibly smug sense of victory.",
             "success": "The stairs go back to thirteen and the house is quiet. You feel slightly clever.",

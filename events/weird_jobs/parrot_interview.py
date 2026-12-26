@@ -34,6 +34,22 @@ EVENT = {
         },
         {
             "label": "Squawk back at him",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "job_duck_crossing_guard",
+                                "option": "quack_at_the_ducks",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your fluent Duck gives your squawk a lovely accent. Mr Pickles is charmed, and hires you.",
+                    "mild_success": "Mr Pickles says your squawk has 'a touch of pond' about it, but hires you on trial.",
+                    "failure": "You slip into Duck halfway through. Mr Pickles has strong views on ducks. Security is called.",
+                }
+            ],
             "description": "Speak his language. Fluently.",
             "critical_success": "Your squawk is so eloquent that Mr Pickles weeps. You're made Head of Bird Relations, with your own perch in the boardroom.",
             "success": (
@@ -91,6 +107,32 @@ EVENT = {
             "critical_failure": "Mr Pickles asks where you see yourself in five years. You say 'not here'. The parrot nods slowly and has you removed from the building.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+M", "happiness": "+M", "money": "+XS"},
+        },
+        {
+            "label": "Tell him about your travels",
+            "description": "He's from somewhere warm. Allegedly.",
+            "critical_success": "You describe a jungle you once saw from a coach. Mr Pickles weeps, makes you a partner and asks you to take him next time.",
+            "success": "Mr Pickles listens, rapt, to every hostel story. You are hired as Head of Abroad.",
+            "mild_success": "He enjoys the first hour. You are hired, part time, to tell the rest.",
+            "mild_failure": "He asks to see the photos, and there are only ones of your thumb.",
+            "failure": "It turns out he's been to all of those places, business class. He is not impressed.",
+            "critical_failure": "You imitate a local parrot you met on holiday. It was a relative. Security is called.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+S",
+                "money": "+S",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "conditions": {
+                "experiences": [
+                    "travelled",
+                ],
+            },
         },
     ],
 }

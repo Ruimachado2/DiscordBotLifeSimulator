@@ -37,6 +37,13 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"fitness": "+S", "stress": "-XS"},
             "sets": {"flags": ["-inj_any"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mut_gills"]},
+                    "success": "You do your lengths along the bottom, where it's quiet, length after slow length, and one morning it has simply gone.",
+                    "failure": "Six mornings lying on the bottom of the pool breathing comfortably is very relaxing and fixes nothing.",
+                },
+            ],
         },
         {
             "label": "Try the miracle cream from the market",

@@ -14,6 +14,36 @@ EVENT = {
     "options": [
         {
             "label": "Switch it on for the guests",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_edible_wallpaper",
+                            },
+                        ],
+                        "not_happened": [
+                            {
+                                "event": "invent_edible_wallpaper",
+                                "option": "take_it_down_and_paint_instead",
+                            }
+                        ],
+                    },
+                    "success": "Gravy at every seat, roast-dinner wallpaper behind it. Guests lick the room clean.",
+                    "failure": "The pump surges, the gravy meets the gravy wallpaper and the hallway becomes, legally, a dinner.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_gravy_pipeline",
+                            },
+                        ],
+                    },
+                    "success": "Pipeline, second attempt. You've fixed the drip. Everyone applauds the ceiling.",
+                    "failure": "You swore it was fixed this time. The guests brought umbrellas, and need them.",
+                },
+            ],
             "description": "Gravy on tap. What could go wrong.",
             "critical_success": "Gravy flows perfectly to every seat. Guests weep with joy and your auntie asks for one for her own table.",
             "success": "A smooth and delicious roast, with only one small drip. Everyone gets exactly the right amount.",

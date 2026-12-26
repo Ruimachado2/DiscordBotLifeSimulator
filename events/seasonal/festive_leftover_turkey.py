@@ -59,5 +59,23 @@ EVENT = {
             "checks": {"money": 1},
             "effects": {"money": "-S", "happiness": "+M"},
         },
+        {
+            "label": "Shrink the turkey",
+            "description": "It worked on the bills.",
+            "critical_success": "One zap and it's a bite-sized canape, perfectly cooked. You eat it, and Christmas is complete. You've never felt so free.",
+            "success": "The turkey is now one modest dinner. You eat it and it's over.",
+            "mild_success": "It shrinks to chicken size. Progress.",
+            "mild_failure": "You miss and shrink the cranberry sauce.",
+            "failure": "It grows.",
+            "critical_failure": "It grows, and takes the fridge with it.",
+            "conditions": {
+                "happened": [
+                    {"event": "invent_shrink_ray", "option": "shrink_your_bills", "outcome": "win"}
+                ]
+            },
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+M"},
+        },
     ],
 }

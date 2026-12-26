@@ -51,6 +51,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
             "money_lost": {"critical_failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_exchange_student",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "He says 'Not far, but sideways. Glorp says you were a good host.' It is the nicest thing anyone has said at a quiz.",
+                    "mild_success": "He says Glorp mentioned you, then goes very quiet about the rest.",
+                    "failure": "'Glorp said you'd be nosy,' he says, and turns his back for the whole music round.",
+                }
+            ],
         },
         {
             "label": "Report him to the quizmaster",

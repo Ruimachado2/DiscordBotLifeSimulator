@@ -44,6 +44,13 @@ EVENT = {
         },
         {
             "label": "Ask to join the pack",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_werewolf"], "form": ["human"]},
+                    "success": "'Back again?' say its eyebrows. One gentle bite and you wake at sunrise, naked in the same sort of field, feeling incredible.",
+                    "failure": "It sniffs you, recognises a quitter and laughs. You go home, unbitten and a little hurt.",
+                },
+            ],
             "description": "It looks like it's having a great time.",
             "critical_success": "It bites you, howls a welcome, and the whole pack turns up to throw you a party. You're a werewolf with fifteen new friends.",
             "success": "It considers you, then gently bites your arm. You wake up at sunrise, naked in a field, feeling incredible. You're a werewolf now.",
@@ -71,6 +78,21 @@ EVENT = {
             "money_lost": {"mild_success": "-S"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Tell it you've met your share of odd things",
+            "description": "Stay calm. You've seen a flying saucer.",
+            "conditions": {"experiences": ["saucer_pilot"]},
+            "critical_success": "It's so interested in the saucer that it forgets to bite, and you swap stories till sunrise. It leaves you the mustard.",
+            "success": "You talk about the Moon. It gets emotional about the Moon and wanders off, sniffing.",
+            "mild_success": "It listens politely and takes the sausages as a fee.",
+            "mild_failure": "It doesn't care for the Moon being brought up. It growls all night.",
+            "failure": "It asks for a lift. When you say no, it gives you a sulky nip.",
+            "critical_failure": "'Take me there,' it says, and bites to seal the deal.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"health": "-S"},
+            "failure_sets": {"form": "werewolf"},
         },
     ],
 }

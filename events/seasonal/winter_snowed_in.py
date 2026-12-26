@@ -21,6 +21,13 @@ EVENT = {
             "mild_failure": "Every time you clear a bit, a snowplough drives past and fills it in again. You and the plough are now enemies.",
             "failure": "You dig with great energy straight into the neighbour's hedge. Your back clicks in a way that sounds expensive.",
             "critical_failure": "You dig a magnificent tunnel, crawl in to admire it and the roof collapses. You are found two hours later by a dog, who is very pleased with themself.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_car"]},
+                    "success": "You dig a proud path, find the car and pat its frozen roof. It isn't going anywhere either.",
+                    "failure": "You dig with great energy, find your own wing mirror with the shovel and then your back clicks.",
+                },
+            ],
             "checks": {"health": 1},
             "effects": {"health": "+S", "happiness": "+S"},
             "failure_effects": {"health": "-M"},

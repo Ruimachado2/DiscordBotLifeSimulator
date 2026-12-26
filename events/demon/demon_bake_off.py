@@ -26,6 +26,15 @@ EVENT = {
         },
         {
             "label": "Be his assistant",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": ["master_baker"],
+                    },
+                    "success": "A master baker in the kitchen. Pib does exactly as he's told, for once, and calls you 'chef' all day.",
+                    "failure": "You tell him his bottom is soggy, professionally. He takes it extremely badly.",
+                },
+            ],
             "description": "Somebody has to read the recipe out loud.",
             "critical_success": "You and Pib make a towering croquembouche together. He wipes away a tiny tear and says you're 'not bad, for a mortal'.",
             "success": "You keep him to the recipe and the bread rises beautifully. So does your mood.",

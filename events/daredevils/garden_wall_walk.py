@@ -24,6 +24,14 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["spider_powers"]},
+                    "success": "Your feet stick to the brickwork. You stroll all eleven walls, step round the gap sideways and pretend it was balance.",
+                    "mild_success": "You only stick twice. The second time you have to leave a sock behind.",
+                    "failure": "Halfway across the gap your stickiness picks its moment to stop. You land in a rose bush, which has opinions.",
+                },
+            ],
         },
         {
             "label": "Take it slowly, one wall at a time",

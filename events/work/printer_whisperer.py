@@ -33,6 +33,21 @@ EVENT = {
             "critical_failure": "It restarts and prints a thousand copies of page one, then an error that just says 'Why?'.",
             "checks": {"stress": -1, "intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "work_sentient_printer",
+                                "option": "kick_it",
+                            },
+                        ],
+                    },
+                    "success": "The printer sees it's you, remembers the kick and prints your pages at once, very politely.",
+                    "mild_success": "It restarts while watching your feet the whole time. Your pages come out, slightly trembling.",
+                    "failure": "It restarts, remembers the kick and jams on purpose, on your page, for ever.",
+                },
+            ],
         },
         {
             "label": "Phone IT",

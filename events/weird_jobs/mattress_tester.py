@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Sleep with total commitment",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_apostrophe_crusade"}]},
+                    "success": "Nigel looks up from his clipboard. 'Actually,' he says, 'you're the greengrocer's apostrophe person.' You sleep so beautifully that he forgives you and makes you Head of Naps.",
+                    "failure": "Your snoring cracks the shop window. 'Actually,' says Nigel, who has not forgotten your apostrophe post, and he writes it up in your review, correctly punctuated.",
+                }
+            ],
             "description": "Eight hours. Full pyjamas. Nightcap.",
             "critical_success": "You sleep so perfectly that customers buy every mattress in the shop hoping to sleep like you. Nigel makes you Chief Dreamer, with a velvet name badge.",
             "success": (
@@ -52,6 +59,14 @@ EVENT = {
             "critical_failure": "You describe a mattress as 'haunted'. It sells out to ghost hunters, who all return it, furious that it isn't haunted enough.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "money": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "job_sofa_crash_tester"}]},
+                    "success": "Clive at Plumpington taught you a good report. 'Should be fine,' you write of the Cloud Emperor, and Nigel calls it the best line in the trade.",
+                    "mild_success": "You review the mattress as if fired at it from a cannon. Nigel cuts that part.",
+                    "failure": "You review the mattress by sofa standards. Nigel will not have sofa talk in his window.",
+                }
+            ],
         },
         {
             "label": "Bounce on every bed",

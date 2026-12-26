@@ -65,6 +65,14 @@ EVENT = {
             "mild_failure": "You miss the vows. You arrive panting just as the couple kiss, holding two key rings.",
             "failure": "The garage is shut. You come back with two onion rings. The guests laugh. {friend} doesn't.",
             "critical_failure": "You buy the rings, then get locked inside the garage toilet until the reception is over.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "success": "You drive to town and back before the vicar has finished clearing her throat. Two real rings, only slightly too big.",
+                    "mild_success": "You drive, you park badly, you return with rings. They're a bit shiny.",
+                    "failure": "You drive all the way to town. The shop is shut. You come back with two onion rings.",
+                }
+            ],
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"money": "-M", "happiness": "+M", "social": "+M"},
         },

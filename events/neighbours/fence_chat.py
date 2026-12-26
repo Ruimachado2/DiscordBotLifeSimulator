@@ -14,6 +14,29 @@ EVENT = {
     "options": [
         {
             "label": "Listen properly",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_roast_drain_inquiry",
+                            },
+                        ],
+                    },
+                    "mild_success": "Margaret has heard about the drain inquiry and wants your side. It's an hour, at least.",
+                    "success": "Margaret has heard about the drain inquiry. You listen gravely and she decides you're innocent after all.",
+                    "failure": "Margaret wants to talk about what went down the drains that Sunday. The bag leaks onto your shoe the whole time.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_peace",
+                        ],
+                    },
+                    "mild_success": "Margaret moves on from drains to what the aliens put down theirs.",
+                    "success": "Margaret tells you that since the peace party the aliens have the best drains on the street. You're one of the good ones.",
+                },
+            ],
             "description": "Nod in all the right places.",
             "critical_success": "Margaret is so pleased to be heard that she hands you a jar of her plum jam and a tip that saves you a fortune on the boiler.",
             "success": "You learn a lot about drains. Margaret goes home glowing and says you are 'one of the good ones'.",

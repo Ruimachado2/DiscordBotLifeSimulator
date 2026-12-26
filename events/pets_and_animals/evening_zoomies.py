@@ -12,6 +12,13 @@ EVENT = {
     "options": [
         {
             "label": "Join in",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_gym"]},
+                    "success": "All that time at the gym pays off. You keep pace with {pet} for three full laps and feel wonderful.",
+                    "failure": "The Gym Chads taught you to lift, not to corner. You slide into the wall.",
+                }
+            ],
             "description": "Run with them.",
             "critical_success": "You and {pet} race round the house like champions. You feel ten years younger and your neighbours applaud through the wall.",
             "success": "You run laps with {pet}. You are out of breath but laughing, and it feels good.",

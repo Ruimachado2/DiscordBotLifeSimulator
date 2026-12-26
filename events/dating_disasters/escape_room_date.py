@@ -23,6 +23,14 @@ EVENT = {
             "mild_failure": "The owner lets you out, eventually. Persimmon shakes your hand firmly and calls it 'a useful exercise'.",
             "failure": "You solve every puzzle, but they all just open more puzzles. You emerge six hours later, older and wiser, both of you named in the owner's will.",
             "critical_failure": "You enter the wrong code so many times the room locks down. The fire brigade frees you both at dawn. Persimmon files a report.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "friend_escape_room_lockout"}]},
+                    "success": "You've been in a locked room with a plastic cat before, and you learned from it. Persimmon watches you go straight for the clue and looks faint with love.",
+                    "mild_failure": "You spend ten minutes looking for a plastic cat that isn't in this one. Persimmon makes a note.",
+                    "critical_failure": "It's the same company as the Pharaoh's Surprisingly Damp Tomb. The game master remembers you and locks the second door too.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+M", "happiness": "+L", "social": "+M"},
             "sets": {"partner": "dating"},

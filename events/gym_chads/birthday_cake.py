@@ -37,6 +37,18 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "gym_chads_flex_off", "option": "enter_the_flex_off"}
+                        ]
+                    },
+                    "success": "You mention the flex-off and all that oil and courage. Every chad is in tears and Desmond has to sit down.",
+                    "mild_success": "Your flex-off story goes on a bit, but Winston mouths every word along with you.",
+                    "failure": "You call your own flex-off pose 'not my best work'. The room goes silent. Then Winston starts crying.",
+                }
+            ],
         },
         {
             "label": "Take a slice home for later",

@@ -51,6 +51,13 @@ EVENT = {
                 "social": "=50",
                 "stress": "=50",
             },
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["time_traveller"]},
+                    "success": "Click. You've had a microwave do this to you, so you're braced. You redo breakfast properly and feel cheerful.",
+                    "failure": "Click. Nothing resets, and you're charged a fee. The microwave would at least have had the manners to ding.",
+                },
+            ],
         },
         {
             "label": "Press it twice, really fast",

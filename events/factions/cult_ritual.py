@@ -26,6 +26,15 @@ EVENT = {
             "effects": {"stress": "-L", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
             "sets": {"rep": {"cult": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "ambush_cult", "option": "do_the_penance"}]
+                    },
+                    "success": "After your night of penance and hay, the chanting feels easy. Everyone hugs you afterwards, Bartholomew very nearly included.",
+                    "failure": "You sneeze during the sacred moment and blow out every candle. 'Penance,' somebody whispers, and you both know where the hay is kept.",
+                },
+            ],
         },
         {
             "label": "Help with the snacks instead",
@@ -54,6 +63,12 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"cult": "-1"}},
             "failure_sets": {"rep": {"cult": "-1", "neighbours": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "faction_cult_leaflet"}]},
+                    "success": "They're disappointed but kind, and leave a leaflet, which you have seen before. The llama, they say, is patient.",
+                },
+            ],
         },
     ],
 }

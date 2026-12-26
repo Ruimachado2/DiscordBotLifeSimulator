@@ -31,6 +31,13 @@ EVENT = {
             "checks": {"intelligence": 1},
             "money_lost": {"failure": "-M"},
             "effects": {"intelligence": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["time_traveller"]},
+                    "success": "You've been in that microwave: you know how this works. Future-you texts back a long list, mostly pensions, and one very good tip.",
+                    "failure": "Future-you texts: 'This is about the microwave, isn't it?' followed by a bill for texting the year 2066.",
+                }
+            ],
         },
         {
             "label": "Eat the sandwich anyway",

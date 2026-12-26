@@ -24,6 +24,20 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+M"},
             "critical_failure_sets": {"flags": ["mood_soggy"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_bathtub_regatta",
+                            },
+                        ],
+                    },
+                    "success": "You learned all about floating from that pink bathtub with the duck on it. Your raft glides, and your team carries you about.",
+                    "mild_success": "Veteran of the bathtub regatta, you keep it afloat nearly to the finish.",
+                    "failure": "The bathtub regatta taught you nothing. Your laminated plan is the only thing that floats.",
+                },
+            ],
         },
         {
             "label": "Sabotage Accounts",

@@ -37,6 +37,13 @@ EVENT = {
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"money": "+S", "social": "+M"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_suspicious_refund"}]},
+                    "success": "After the business with that mystery refund, you know to get a receipt. The bank thanks you with a reward and a lollipop.",
+                    "failure": "The bank looks up your account, finds 'an inconvenience' refund and has a lot of new questions.",
+                }
+            ],
         },
         {
             "label": "Organise the street to collect it",
@@ -51,6 +58,17 @@ EVENT = {
             "effects": {"money": "+M", "social": "+M"},
             "failure_effects": {"health": "-S", "social": "-S"},
             "sets": {"rep": {"neighbours": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": {"min": 2}}},
+                    "success": "{neighbour} takes one end of the human chain and nobody dares pocket a fiver. Everyone gets a share and a cup of tea.",
+                    "critical_success": "{neighbour} runs the thing like a harvest festival. The street votes you joint Treasurer and gives you the biggest share.",
+                },
+                {
+                    "conditions": {"cast": {"neighbour": {"max": -2}}},
+                    "failure": "{neighbour} starts a rival chain across the road. A brawl breaks out over a single fifty, and a garden gnome finds you.",
+                },
+            ],
         },
         {
             "label": "Run into the middle of it",
@@ -66,6 +84,28 @@ EVENT = {
             "effects": {"money": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Swept up in a twister of twenty-pound notes",
+        },
+        {
+            "label": "Send up your courier pigeons",
+            "description": "They've carried worse.",
+            "critical_failure": "The pigeons keep the lot and move abroad. One sends a postcard.",
+            "failure": "The pigeons take one look at the tornado and call a meeting.",
+            "mild_failure": "They bring back mostly leaflets.",
+            "mild_success": "A respectable delivery of fivers, less bread.",
+            "success": "Your old fleet flies in formation and brings back a fat stack each. Only one bishop is bothered.",
+            "critical_success": "They strip the tornado bare in eight minutes and hand over every note, out of loyalty.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "money_get_rich_scheme",
+                        "option": "train_pigeons_as_couriers",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"intelligence": 1},
+            "effects": {"money": "+L", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

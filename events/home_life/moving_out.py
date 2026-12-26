@@ -46,6 +46,30 @@ EVENT = {
         },
         {
             "label": "Move into the shed",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_shrink_ray",
+                            },
+                        ],
+                    },
+                    "mild_success": "A shed is a shed. You keep expecting to find a very small lawnmower. It'll do.",
+                    "success": "You've done your best work in a shed before. You hang fairy lights and live like royalty.",
+                },
+                {
+                    "conditions": {
+                        "happened": [{"event": "invent_garage_disaster"}],
+                        "not_happened": [
+                            {"event": "invent_garage_disaster", "option": "sell_it_to_a_neighbour"}
+                        ],
+                    },
+                    "mild_success": "You move in with the spare parts from your Automatic Everything Machine. They hum at night.",
+                    "success": "You rig the spare parts from your Automatic Everything Machine to make your bed every morning. Your parents are jealous.",
+                    "failure": "The spare parts from your machine object to a lodger. So do the hedgehogs. They've formed an alliance.",
+                },
+            ],
             "description": "Technically you've moved out.",
             "critical_success": "Your shed is so stylish that a home makeover show films it. Your parents ask if they can move in. You say you'll think about it.",
             "success": "You fit the shed with fairy lights and a beanbag. Your parents admit it looks better than the house.",

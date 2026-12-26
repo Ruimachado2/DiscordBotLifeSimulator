@@ -24,6 +24,22 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M", "social": "+XS"},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_dodgeball_final",
+                                "option": "face_mr_brackley_head_on",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've faced Mr Brackley. This is nothing. Your boss sees the look and backs down.",
+                    "mild_success": "Your voice wobbles, but you once caught a Brackley throw, and you keep going.",
+                    "failure": "Your boss throws the blame back harder than any dodgeball.",
+                }
+            ],
         },
         {
             "label": "Keep your head down",
@@ -66,6 +82,28 @@ EVENT = {
             "effects": {"stress": "-XL", "happiness": "+M", "money": "-S"},
             "sets": {"income": 0},
             "failure_sets": {"income": 0},
+        },
+        {
+            "label": "Invite the goose to your next meeting",
+            "description": "He still remembers who was good to him.",
+            "critical_success": "The goose sits in, hisses at exactly the right moment and your boss apologises to you in front of everyone, then again by email.",
+            "success": "Your boss tries to take credit for your work, meets the goose's eye and thinks better of it.",
+            "mild_success": "The goose behaves. Your boss behaves. Nobody knows how long it will last.",
+            "mild_failure": "The goose falls asleep on the agenda.",
+            "failure": "Your boss offers the goose a bigger sandwich, and he changes sides.",
+            "critical_failure": "The goose chases everybody, you included, and the meeting is minuted as your idea.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "work_goose_intern",
+                        "option": "give_him_your_sandwich",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

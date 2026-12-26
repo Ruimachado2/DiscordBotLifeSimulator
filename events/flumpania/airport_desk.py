@@ -50,6 +50,13 @@ EVENT = {
             "critical_failure": "You stay, get lost on the way back and spend the night on a bench next to a very judgemental goose.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["flumpanian_citizen"]},
+                    "success": "It's no hardship: you're a citizen. The clerk lets you sit behind the desk and stamp things.",
+                    "failure": "It rains soup, and as a citizen you're legally required to stand in it.",
+                }
+            ],
         },
         {
             "label": "Ask the swan for a royal jet",

@@ -13,6 +13,17 @@ EVENT = {
     "options": [
         {
             "label": "Take it for a walk",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "reporter": "met",
+                        },
+                    },
+                    "success": "You stay dry. {reporter} the reporter photographs your 'hovering royal canopy', getting soaked.",
+                    "failure": "It follows {reporter} the reporter instead. He takes this as proof of everything.",
+                },
+            ],
             "description": "Real-world testing.",
             "critical_success": "The umbrella follows you perfectly through the high street, shielding everyone nearby. The shops hand out free tea in thanks.",
             "success": "You stay dry all the way to the shops, and a small child waves as you pass. It's a triumph.",

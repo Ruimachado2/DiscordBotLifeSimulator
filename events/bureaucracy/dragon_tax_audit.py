@@ -14,6 +14,14 @@ EVENT = {
     "options": [
         {
             "label": "Go through every receipt with him",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_dragon_tax_return"}]},
+                    "success": "Every receipt checks out. He mentions his colleague in the reading glasses left a note about you: 'keeps receipts'. He flies off, slightly disappointed.",
+                    "mild_success": "His colleague in the reading glasses has left notes on your kitchen and your filing. You scrape through.",
+                    "failure": "He has his colleague's notes from last time. He sets fire to the receipts she didn't like either. You owe more than you earned.",
+                }
+            ],
             "description": "Slowly. Carefully. Avoid the fire.",
             "critical_success": "You find he owes you a rebate. A big one. Mr Smouldersby pays it in gold coins from his own hoard, grumbling.",
             "success": "Every receipt checks out. The dragon nods, slightly disappointed, and flies off.",
@@ -72,6 +80,21 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"stress": "-L", "money": "-M"},
+        },
+        {
+            "label": "Show him your councillor's lanyard",
+            "description": "A public servant, like himself.",
+            "conditions": {"flags": ["elected_councillor"]},
+            "critical_success": "He is so moved to meet a colleague that he finds you a rebate, and you both complain about meetings until dark.",
+            "success": "He checks the lanyard, clears his throat and finds your accounts 'broadly in order'.",
+            "mild_success": "He only audits the odd-numbered receipts.",
+            "mild_failure": "He says councillors get the thorough version.",
+            "failure": "He reports you to the standards committee, and fines you while you wait.",
+            "critical_failure": "He asks how a goat's rival affords this teapot. The fine is enormous.",
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "checks": {"social": 1},
+            "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },
     ],
 }

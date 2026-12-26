@@ -1,0 +1,87 @@
+# Clive, now a friend, wants help with his greatest hedge.
+
+EVENT = {
+    "id": "neighbour_clive_masterpiece",
+    "title": "Clive's Masterpiece",
+    "stages": [
+        "young_adult",
+        "adult",
+        "senior",
+    ],
+    "after": {
+        "event": "neighbour_hedge_war",
+        "option": "invite_clive_round_for_tea",
+        "outcome": ["success", "critical_success"],
+        "in_days": [
+            6,
+            15,
+        ],
+    },
+    "description": "Clive, your new hedge friend, is at the door with two pairs of shears and damp eyes. He's been invited to the County Topiary Show. 'I want to do the two of us,' he says. 'Having tea. Life size. I can't do my own side.'",
+    "options": [
+        {
+            "label": "Clip alongside him",
+            "description": "Friends trim together.",
+            "critical_failure": "You behead hedge-Clive in full view of the judge. Real Clive goes very quiet and very pale.",
+            "failure": "Your teapot looks like a cabbage with a handle. Clive is brave about it.",
+            "mild_failure": "It's recognisably two people, or one large dog.",
+            "mild_success": "A creditable effort. You're awarded 'Highly Commended' and a biscuit.",
+            "success": "Second place. Clive cries into a cup of tea, in both the hedge and real life.",
+            "critical_success": "First place. The prize is money, a rosette and a man from a magazine who calls you 'a duo'.",
+            "checks": {
+                "fitness": 1,
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "money": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
+        {
+            "label": "Just sit and be the model",
+            "description": "Hold very still with a cup.",
+            "critical_failure": "You doze off mouth open. He's extremely faithful to it.",
+            "failure": "You get cramp and the hedge-you has a face like a stubbed toe.",
+            "mild_failure": "Six hours holding a cup. The likeness is fair.",
+            "mild_success": "A pleasant afternoon of sitting and gossip.",
+            "success": "The likeness is lovely. You've never looked so calm, or so leafy.",
+            "critical_success": "Visitors come from three counties to see it, and each one says you look wise.",
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+XS",
+                "social": "-S",
+            },
+        },
+        {
+            "label": "Gently suggest he does a swan",
+            "description": "Anything but your nose again.",
+            "critical_failure": "He hears 'you're not worth a hedge' and does your nose again, larger.",
+            "failure": "He does a swan with your face. It's worse.",
+            "mild_failure": "He sulks for a day, then agrees.",
+            "mild_success": "The swan is fine. Clive says it lacks feeling, but fine.",
+            "success": "The swan is a triumph and he thanks you for your artistic eye.",
+            "critical_success": "The swan wins outright and Clive gives you half the prize as 'creative director'.",
+            "checks": {
+                "intelligence": 1,
+                "social": 1,
+            },
+            "effects": {
+                "intelligence": "+S",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
+    ],
+    "once": True,
+}

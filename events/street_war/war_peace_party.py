@@ -21,6 +21,19 @@ EVENT = {
     "options": [
         {
             "label": "Cut the ribbon on the shared hedge",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_hedge_war",
+                            },
+                        ],
+                    },
+                    "success": "Clive has trimmed the shared hedge into a handshake. You cut the ribbon and a polite cheer goes up on both sides.",
+                    "failure": "You cut the ribbon, and then the saucer's ramp. Clive sighs, and starts trimming the hedge into you falling over.",
+                },
+            ],
             "description": "It's a hedge, with a gate, between a house and a spaceship. It's the closest thing to a border they'll ever need.",
             "critical_success": "You cut the ribbon, and the hedge, in a long ripple, bursts into bloom. It's an alien hedge, and it's lovely. Both sides cry, and you do too.",
             "success": "You cut the ribbon, and a polite cheer goes up on both sides. The hedge is, officially, shared.",

@@ -40,6 +40,18 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["hench_loyalty_up"]},
             "failure_sets": {"flags": ["hench_loyalty_down"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "elected_councillor",
+                        ],
+                    },
+                    "success": "You make them Deputy to the Councillor. {hench} has cards printed that afternoon.",
+                    "mild_success": "'Councillor's Aide' is accepted, pending a lanyard.",
+                    "failure": "{hench} points out that you beat a goat and could surely afford actual money.",
+                },
+            ],
         },
         {
             "label": "Refuse",

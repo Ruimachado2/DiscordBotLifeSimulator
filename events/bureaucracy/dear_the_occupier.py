@@ -33,9 +33,23 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "money_gained": {"critical_success": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_postal_redirect_mix_up"}]},
+                    "success": "You suggest they write to Dennis of Hull, who has handled your post before and has time. They drop the case.",
+                    "failure": "They reply that according to their records the occupier is now a Mr Pocock. You argue this for weeks.",
+                },
+            ],
         },
         {
             "label": "Stand on the doorstep",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["declared_dead"]},
+                    "success": "The postman confirms he's seen you at the address, and, as he puts it, 'looking much better than last time you were dead'. That counts.",
+                    "failure": "You stand there all day. The postman, who still believes the letter about your death, refuses to look at you.",
+                }
+            ],
             "description": "Visibly occupy the premises until further notice.",
             "critical_success": "A passing official sees you standing there with great dignity, nods and stamps a form on your doorstep. You are the occupier, officially, in the rain.",
             "success": "After three hours the postman confirms he has seen you at the address. That counts as a witness.",

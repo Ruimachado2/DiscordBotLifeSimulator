@@ -13,6 +13,18 @@ EVENT = {
     "options": [
         {
             "label": "Juggle on the unicycle",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": ["juggling"],
+                        "cast": {
+                            "mentor": "met",
+                        },
+                    },
+                    "success": "You do it first go, eggs and all, while yawning. {mentor} looks briefly lost, then says there is nothing left to teach you before lunch.",
+                    "failure": "Showing off, you add a second cabbage. {mentor} writes 'proud' in the little book.",
+                },
+            ],
             "description": "Eggs, cabbage, balance. Wisdom.",
             "critical_success": "You ride the unicycle in a perfect circle juggling eggs and a cabbage. {mentor} weeps with pride. 'There is nothing more I can teach you. Until Tuesday.' You can now juggle on a unicycle for life.",
             "success": "After an hour you can do it, sort of. {mentor} nods. 'Good. Now you understand everything.' You don't, but you feel great.",

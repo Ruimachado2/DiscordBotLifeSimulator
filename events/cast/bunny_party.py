@@ -15,6 +15,22 @@ EVENT = {
     "options": [
         {
             "label": "Let him join in",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "bunny": "met",
+                        },
+                        "happened": [
+                            {
+                                "event": "cast_bunny_queue",
+                            }
+                        ],
+                    },
+                    "success": "{bunny} has brought carrot sticks, from his forty bags. He laughs at all your jokes. It's nice to have a fan, even a strange one.",
+                    "failure": "{bunny} tells every guest about the day in the supermarket queue. Somehow they all laugh at you.",
+                },
+            ],
             "description": "It's a party. Live a little.",
             "critical_success": "{bunny} turns out to be a brilliant dancer. Everyone has the best night, even if nobody can remember who the rabbit was.",
             "success": "{bunny} hovers by the crisps, laughing at all your jokes. It's nice to have a fan, even a strange one.",

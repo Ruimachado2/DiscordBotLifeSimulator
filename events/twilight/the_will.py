@@ -23,6 +23,14 @@ EVENT = {
             "mild_failure": "Word gets out, and three relatives you've never met start sending Christmas cards.",
             "failure": "The family argue about it while you're still alive and in the room.",
             "critical_failure": "The family argument becomes a feud. Two cousins aren't speaking, and they both blame you.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["manor_heir"]},
+                    "success": "The manor, the teapot and the debts of an ancestor are all signed away fairly. You sleep very soundly that night.",
+                    "critical_success": "You settle the manor so neatly that the portraits applaud. The solicitor asks if they're meant to do that.",
+                    "failure": "The family argue about who gets the manor, and its ghost, while you're still alive and in the room.",
+                },
+            ],
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
@@ -54,6 +62,14 @@ EVENT = {
             "mild_failure": "You try to splash out but can't bear to pay full price for anything.",
             "failure": "You spend a fortune on a timeshare in a place that turns out not to exist.",
             "critical_failure": "You spend it all on a racehorse. It's a donkey in a costume.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "You go back to the best place you saw on your travels, in a very nice coat. Worth every penny.",
+                    "critical_success": "Your old backpacking hostel remembers you and names a bunk after you. You buy the whole building a drink.",
+                    "failure": "You pay for a timeshare in a place you're sure you visited when you were young. It turns out not to exist.",
+                },
+            ],
             "checks": {"happiness": 1, "intelligence": 1},
             "effects": {"happiness": "+L", "money": "-L"},
             "failure_effects": {"stress": "+S"},

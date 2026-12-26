@@ -25,6 +25,22 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "sets": {"gloom": "-4"},
             "failure_effects": {"happiness": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "knock_at_the_door",
+                                "option": "tell_them_the_truth",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've said it aloud once, to the friend with the doughnuts, so the words are ready. The doctor listens and explains.",
+                    "mild_success": "It comes out in the same order as it did at your front door. It's a start.",
+                    "failure": "It was easier over doughnuts. You freeze and leave with a leaflet and a sinking feeling.",
+                }
+            ],
         },
         {
             "label": "Try the tablets",

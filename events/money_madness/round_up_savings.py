@@ -17,6 +17,12 @@ EVENT = {
             "critical_failure": "You leave it, and then forget the password. The pot is now a mystery with your name on it.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_coin_jar_investor"}]},
+                    "success": "You leave it be. No talking jar, no stock tips. It is a very peaceful way to have money.",
+                },
+            ],
         },
         {
             "label": "Treat yourself",
@@ -41,6 +47,12 @@ EVENT = {
             "critical_failure": "The new bank has a typo in its sort code and your savings go off to someone's very happy aunt.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"money": "+S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_dragon_tax_return"}]},
+                    "success": "A modest, sensible move. Having once done a tax return for a dragon, you read every footnote without fear. You feel quietly smug.",
+                },
+            ],
         },
         {
             "label": "Spend it on a round-number challenge",

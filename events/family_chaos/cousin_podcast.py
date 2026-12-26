@@ -21,6 +21,14 @@ EVENT = {
             "mild_failure": "You say something honest about Auntie Sue by accident. Kieran tells you it can be cut, and then doesn't.",
             "failure": "You overshare so much that the episode becomes a confessional. Your mum rings you before it has finished.",
             "critical_failure": "You admit to something nobody knew in front of a live microphone. Kieran, thrilled, says the episode is his best yet, and shares it with everyone.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_mum_viral"}]},
+                    "success": "Kieran's listeners have been waiting to hear from 'the cereal kid' in Mum's turnip video. You tell your side and three of them send cereal.",
+                    "mild_failure": "Every question is about the turnip video. Every single one.",
+                    "failure": "You overshare about the pants. Kieran titles the episode after them.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S", "stress": "+M"},

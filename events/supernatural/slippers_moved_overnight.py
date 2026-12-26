@@ -33,6 +33,13 @@ EVENT = {
             "critical_failure": "In the flour, there is a small perfect arrow pointing at you. It stays on your mind for weeks.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "+S", "happiness": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "super_extra_stair"}]},
+                    "success": "Tidy little prints lead from the slippers to the stairs and stop at the one in the middle. Well. Neat.",
+                    "failure": "You slip on your own flour and count fourteen stairs on the way down.",
+                }
+            ],
         },
         {
             "label": "Buy new slippers",
@@ -57,6 +64,21 @@ EVENT = {
             "critical_failure": "The slippers answer, in the morning, by being very neatly turned to face the door. It's clear what they think of you.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_sock_thief",
+                                "option": "leave_a_thank_you_note",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A tiny note by the bed: 'Just tidying. Yours, the Sock Collector.' You leave the gap for it.",
+                    "failure": "A note: 'I liked you better when you said thank you.' The slippers move two inches.",
+                }
+            ],
         },
     ],
 }

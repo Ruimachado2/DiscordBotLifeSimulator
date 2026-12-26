@@ -54,6 +54,13 @@ EVENT = {
         },
         {
             "label": "Walk on by",
+            "text_variants": [
+                {
+                    "conditions": {"rep": {"cult": {"min": 3}}},
+                    "success": "You wave. A voice inside sings your name without looking up. You walk on, a friend of the fleece.",
+                    "failure": "Bartholomew, who knows you well by now, follows you all the way home. The cult is mildly hurt you didn't pop in.",
+                }
+            ],
             "description": "Not your llama, not your problem.",
             "critical_success": "Bartholomew watches you go and gives a single approving nod. You feel strangely honoured all day.",
             "success": "You walk on. Life is simpler without llamas.",

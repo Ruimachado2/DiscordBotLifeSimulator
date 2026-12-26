@@ -34,6 +34,13 @@ EVENT = {
             "critical_failure": "You warn yourself so loudly you both jump, and a mug goes over. Then it goes over again, in the next loop.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["paradox_twins"]},
+                    "success": "You've had practice at talking to yourself across the kitchen table. The message lands first go and saves a spilled brew.",
+                    "failure": "After meeting yourself over the cereal, you should have known. You argue about whose turn it is to make the tea.",
+                }
+            ],
         },
         {
             "label": "Just sit very still",

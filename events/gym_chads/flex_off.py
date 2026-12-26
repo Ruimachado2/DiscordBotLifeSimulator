@@ -24,6 +24,14 @@ EVENT = {
             "effects": {"fitness": "+S", "happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
             "sets": {"rep": {"gym_chads": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_fridge_lifters_belt"]},
+                    "success": "You walk out wearing the fridge lifter's belt. A hush. You come second, and the winner asks if they may touch the buckle.",
+                    "mild_success": "The belt gets a bigger cheer than you do. You don't mind at all.",
+                    "failure": "The belt is so famous that the pressure gets to you. You exit walking like a flamingo.",
+                }
+            ],
         },
         {
             "label": "Be the cheerleader",

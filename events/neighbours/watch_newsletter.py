@@ -12,6 +12,35 @@ EVENT = {
     "options": [
         {
             "label": "Write a reply to the editor",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "war_leak", "outcome": "loss"}]},
+                    "mild_success": "It's printed under the headline 'SURVEY CULPRIT SPEAKS'.",
+                    "success": "You write so humbly about the five-star review that the committee prints it, and forgives page three.",
+                    "failure": "The next issue reprints your survey, ten out of ten, with a whole column about 'tone'.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "disaster_rumour",
+                        ],
+                    },
+                    "mild_success": "Your reply is printed beside a small cartoon of a goat.",
+                    "failure": "You mention that you don't keep a goat. The next issue's headline is 'NUMBER 14 DENIES GOAT'.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_gnome_uprising",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "mild_success": "Your reply is printed under an old photo of sixty gnomes on your lawn.",
+                    "success": "You remind the editor who saw off sixty gnomes on this street. A very nice apology follows.",
+                },
+            ],
             "description": "Politely, firmly and with a lot of adjectives.",
             "critical_success": "Your letter is printed in full on the front page, and the editor asks you to join the committee. It turns out the committee is delighted to have you.",
             "success": "Your reply is printed and the committee sends a very nice apology, with a small gift of biscuits.",

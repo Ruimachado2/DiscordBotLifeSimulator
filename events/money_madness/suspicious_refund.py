@@ -20,6 +20,13 @@ EVENT = {
         },
         {
             "label": "Ring the bank to ask",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["demon_haunting"]},
+                    "success": "It's a real refund. Pib, listening on the other extension, is furious.",
+                    "failure": "It was a mistake, and you owe it back with a fee. Pib laughs so much he has to lie down.",
+                }
+            ],
             "description": "Honesty, with a long hold.",
             "critical_success": "The bank is so impressed by your honesty that it gives you a bonus and a free pen.",
             "success": "You find it is a real refund. You are told to enjoy it, politely.",

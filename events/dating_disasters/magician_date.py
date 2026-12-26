@@ -16,6 +16,22 @@ EVENT = {
         {
             "label": "Do a trick back",
             "description": "Fight magic with magic.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "family_room_sold",
+                                "option": "become_a_magician_s_apprentice",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You do the coin trick Maurice taught you in exchange for your bedroom. 'That's a cruise ship move,' breathes Marvello. You start a double act that tours the country.",
+                    "mild_success": "Maurice's coin trick comes out a bit rusty. Marvello recognises the style, is charmed anyway and asks to see you again.",
+                    "failure": "You try the trick Maurice never got round to teaching you. It was the tablecloth one. Every plate in the restaurant goes with it.",
+                }
+            ],
             "critical_success": "Your coin trick is so good that Marvello hands you the cape. You start dating, and vanishing from parties together.",
             "success": "You pull a coin from behind Marvello's ear. They gasp, fall madly in love, and you start a double act that tours the country.",
             "mild_success": "The coin comes out of Marvello's ear, then rolls under the table. Marvello is charmed anyway and asks to see you again.",
@@ -61,6 +77,20 @@ EVENT = {
             "critical_failure": "You ask what they do, and Marvello saws the table in half by way of an answer. You go home holding your half of the salad.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "sets": {"partner": "dating"},
+        },
+        {
+            "label": "Juggle at them",
+            "description": "You brought the unicycle, just in case.",
+            "conditions": {"experiences": ["juggling"]},
+            "critical_success": "You juggle the bread rolls, the dove and Marvello's own wand from a unicycle. Marvello weeps into their cape and asks you out. You start dating, and the restaurant books you both for Sundays.",
+            "success": "Three rolls, one unicycle, no casualties. Marvello stops doing magic for the first time all night just to watch. You start dating.",
+            "mild_success": "You drop one roll into the soup, but the rest is so good that Marvello asks to see you again.",
+            "mild_failure": "The unicycle goes one way and the rolls go the other. Marvello saws the unicycle in half, to help.",
+            "failure": "You ride into the dessert trolley at speed.",
+            "critical_failure": "You take out a waiter, a chandelier and both halves of the other waiter.",
+            "checks": {"health": 1, "social": 1},
+            "effects": {"happiness": "+L", "social": "+S"},
             "sets": {"partner": "dating"},
         },
     ],

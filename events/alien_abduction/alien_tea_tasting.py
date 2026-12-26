@@ -23,6 +23,36 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "critical_success_sets": {"flags": ["item_ever_glowing_teapot"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_noise_sugar",
+                                "option": "invite_it_in_for_a_brew",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "critical_success": "The alien sips, weeps a single tear and says the neighbour in the slippers was right about you. It awards the pot a medal.",
+                    "success": "The alien nods. 'The one with the slippers said you were good with a mug,' it says, and writes 'correct' three times.",
+                    "failure": "The tea is stewed. The alien makes a note to have words with the one in the slippers, who recommended you.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_noise_sugar",
+                                "option": "lend_it_what_you_ve_got",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "critical_success": "The alien sips, weeps a single tear and says the neighbour in the slippers was right about you. It awards the pot a medal.",
+                    "success": "The alien nods. 'The one with the slippers said you were good with a mug,' it says, and writes 'correct' three times.",
+                    "failure": "The tea is stewed. The alien makes a note to have words with the one in the slippers, who recommended you.",
+                },
+            ],
         },
         {
             "label": "Argue about milk first or last",
@@ -48,6 +78,14 @@ EVENT = {
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+S", "money": "-S"},
             "critical_success_effects": {"money": 50},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "critical_success": "It is one of your own biscuits. The alien holds it up to the light, bows to it and asks if it may stand for election on your behalf.",
+                    "success": "It is one of your own biscuits, built to dunk. It holds, and a small gasp fills the room.",
+                    "failure": "Even your own biscuit cannot survive a twelve-second dunk. You take it personally.",
+                }
+            ],
         },
         {
             "label": "Tell it tea isn't a cure for everything",

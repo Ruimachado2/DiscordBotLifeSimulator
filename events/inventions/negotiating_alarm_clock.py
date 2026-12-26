@@ -37,6 +37,14 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "The toaster throws in a slice to sweeten the deal. You get up at quarter past to a full breakfast.",
+                    "failure": "The clock and the toaster have formed a union. The biscuit is now two biscuits, and it's six o'clock.",
+                    "mild_success": "The toaster counter-signs. You get up, eventually.",
+                }
+            ],
         },
         {
             "label": "Unplug it",
@@ -50,6 +58,14 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "money": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["toaster_grudge"]},
+                    "success": "You unplug it before the toaster can get to it. You sleep, and feel you've won one round at least.",
+                    "failure": "The clock doesn't need the plug. The toaster has been charging it all night.",
+                    "critical_failure": "You wake at four to the clock and the toaster laughing together in the kitchen.",
+                }
+            ],
         },
         {
             "label": "Offer it a better deal in writing",

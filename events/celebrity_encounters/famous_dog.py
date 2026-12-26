@@ -26,6 +26,13 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "sets": {"flags": ["mood_viral"]},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "Sir Waffles smells {pet} on your trousers and is delighted. 'My new bestie,' says the caption. {pet} is not speaking to you.",
+                    "failure": "Sir Waffles smells {pet} on your trousers and sneezes on you at the exact moment of the photo. You're 'Sneeze Person'.",
+                },
+            ],
         },
         {
             "label": "Negotiate as his new agent",

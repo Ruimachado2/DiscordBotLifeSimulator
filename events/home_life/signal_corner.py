@@ -13,6 +13,20 @@ EVENT = {
     "options": [
         {
             "label": "Take the call on the stair",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_stair_creak_map",
+                                "option": "map_the_creaks_properly",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You know which stair is which from your creak map. You do the whole call on the quiet side, perfectly balanced.",
+                },
+            ],
             "description": "Arm up, back straight, dignity optional.",
             "critical_success": "The call is crystal clear and so good that you hold the pose for forty minutes and walk away with the news you wanted.",
             "success": "You get through the whole call on one leg. It's uncomfortable but worth it, and you feel oddly proud.",

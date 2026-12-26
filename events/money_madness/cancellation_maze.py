@@ -20,6 +20,21 @@ EVENT = {
             "critical_failure": "The operator signs you up for a premium plan by mistake and says they cannot undo it until Thursday.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"money": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_cancellation_maze",
+                                "option": "call_the_number",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You know the drill: 'cancel please', four times, no eye contact. It's over in a minute.",
+                    "failure": "'Welcome back,' says the voice, warmly. They remember you, and you say yes by accident.",
+                }
+            ],
         },
         {
             "label": "Present yourself at the Lighthouse",

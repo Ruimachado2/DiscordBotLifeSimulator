@@ -44,6 +44,21 @@ EVENT = {
         },
         {
             "label": "Lean into it and go viral",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "failure": "Your nan sees the stream. Your neighbours see the stream. Your mum sees the stream. Everyone sees the stream.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "mood_viral",
+                        ],
+                    },
+                    "success": "The internet already knows your face. They love the sequel. Crumbles is livid.",
+                    "failure": "You were already trending. Now the sequel is your baby photos, and your mum is in the comments.",
+                },
+            ],
             "description": "If they're watching anyway...",
             "critical_success": "You put on a show. You and the furious toaster become an internet sensation: 'The Man vs. Toaster Saga'. Brands send you free stuff.",
             "success": "Your live commentary on your own embarrassing photos is a hit. Thousands of people love you, and Crumbles is furious.",
@@ -52,12 +67,6 @@ EVENT = {
             "failure": "Your boss sees the stream. Your colleagues see the stream. Your mum sees the stream. Everyone sees the stream.",
             "critical_failure": "Your photos become a meme. A famous one. Strangers point at you in the street. Crumbles has printed T-shirts.",
             "performance_lost": {"failure": "-S"},
-            "text_variants": [
-                {
-                    "conditions": {"flags": ["-has_job"]},
-                    "failure": "Your nan sees the stream. Your neighbours see the stream. Your mum sees the stream. Everyone sees the stream.",
-                }
-            ],
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+S"},
             "failure_effects": {"social": "-M", "happiness": "-S"},

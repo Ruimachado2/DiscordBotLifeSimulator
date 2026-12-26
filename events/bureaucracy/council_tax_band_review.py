@@ -49,6 +49,13 @@ EVENT = {
         },
         {
             "label": "Pretend nobody is home",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_shower_noise_complaint"}]},
+                    "success": "He knocks for a while and goes. Your neighbour, who reports your singing, fails to report you this once.",
+                    "failure": "The man with the decibel meter tells him you're definitely in, because he can hear you breathing. This goes in the report.",
+                }
+            ],
             "description": "Lie on the sofa in silence.",
             "critical_success": "He leaves a card, gives up, and the review is quietly lost in a drawer for a year.",
             "success": "He knocks for a while and goes away. You enjoy a quiet afternoon on the carpet.",

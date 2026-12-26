@@ -55,6 +55,14 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "critical_success": "You bake the bread first. The chef takes one bite, removes his very tall hat and smiles for the first time on record.",
+                    "success": "You make a cheese sandwich on bread you baked between demonstrations. The whole class abandons the fish.",
+                    "failure": "Even your bread cannot save you. The chef throws you out and keeps the loaf.",
+                }
+            ],
         },
         {
             "label": "Seduce the chef",

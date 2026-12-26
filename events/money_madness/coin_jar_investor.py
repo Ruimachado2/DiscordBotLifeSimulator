@@ -13,6 +13,17 @@ EVENT = {
     "options": [
         {
             "label": "Follow its stock tips",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "money_hamster_hedge_fund", "option": "invest_a_bit"}
+                        ]
+                    },
+                    "success": "The jar has been studying Sir Nibbles's wheel. Its picks double your money in a week. It insists on a bigger jar.",
+                    "failure": "The jar tries to copy Sir Nibbles and goes round in circles. Everything goes into 'Moon Gravel Ltd', which is a man called Tony.",
+                }
+            ],
             "description": "It's been listening to the radio. It must know something.",
             "critical_success": "The jar's tip is a tiny company making self-buttering toast. It goes huge. The jar now has its own accountant.",
             "success": "The jar's picks double your money in a week. It insists on a bigger jar as its bonus.",

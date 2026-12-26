@@ -47,7 +47,34 @@ EVENT = {
                 {
                     "conditions": {"flags": ["best_friend"]},
                     "critical_success": "The hen party adopts you, gives you a sash and a glass of fizz, and you end the journey as the bride's favourite stranger.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "travel_ferry_karaoke", "option": "sing_a_power_ballad"}
+                        ]
+                    },
+                    "success": "The loud carriage is singing, and someone recognises you from the night ferry karaoke. You make a friend.",
+                    "failure": "Someone from the night ferry spots you and demands the big number, with a child on recorder. You arrive with a headache.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "travel_ferry_karaoke", "option": "do_a_duet_with_the_host"}
+                        ]
+                    },
+                    "success": "The loud carriage is singing, and someone recognises you from the night ferry karaoke. You make a friend.",
+                    "failure": "Someone from the night ferry spots you and demands the big number, with a child on recorder. You arrive with a headache.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "travel_ferry_karaoke", "option": "sing_a_sea_shanty"}
+                        ]
+                    },
+                    "success": "The loud carriage is singing, and someone recognises you from the night ferry karaoke. You make a friend.",
+                    "failure": "Someone from the night ferry spots you and demands the big number, with a child on recorder. You arrive with a headache.",
+                },
             ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+M", "stress": "+XS"},

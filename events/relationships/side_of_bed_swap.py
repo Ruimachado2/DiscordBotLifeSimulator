@@ -27,6 +27,21 @@ EVENT = {
         },
         {
             "label": "Make a case for tradition",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rel_toothbrush_swap",
+                                "option": "hold_a_formal_hearing",
+                                "within_days": 30,
+                            }
+                        ]
+                    },
+                    "success": "Trained by the Toothbrush Hearing, you present exhibits, including the dent. {partner} moves back with a dramatic roll.",
+                    "failure": "{partner} has also learnt from the Toothbrush Hearing, and has exhibits of their own.",
+                }
+            ],
             "description": "It was your side first. Present the evidence.",
             "critical_success": "Your speech about the dent in the mattress is so moving that {partner} swaps back and even warms your side first.",
             "success": "{partner} agrees the dent is yours and moves back, with a sigh and a dramatic roll.",
@@ -51,6 +66,13 @@ EVENT = {
         },
         {
             "label": "Suggest sleeping in the middle",
+            "text_variants": [
+                {
+                    "conditions": {"children": {"min": 1}},
+                    "success": "You meet in the middle and sleep surprisingly well, until {child} arrives at six to find out why nobody has a side any more.",
+                    "failure": "{child} comes in too, and takes the middle. You both end up on the edges.",
+                }
+            ],
             "description": "Radical diplomacy.",
             "critical_success": "Sleeping in the middle brings you closer than you have been in months. You wake up wrapped around each other, smiling.",
             "success": "You both meet in the middle and sleep surprisingly well. It's rather lovely and nobody mentions it.",
@@ -60,6 +82,20 @@ EVENT = {
             "critical_failure": "In the night the mattress folds up in the middle with both of you in it. You wake up in a sandwich.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+        },
+        {
+            "label": "Let {pet} settle it",
+            "description": "Whoever {pet} sleeps next to wins the left.",
+            "critical_success": "{pet} stretches across the whole left side. You and {partner} share the right, very close, and neither of you complains.",
+            "success": "{pet} picks your side. {partner} accepts the ruling with a sniff.",
+            "mild_success": "{pet} sleeps at the bottom. You call it a draw.",
+            "mild_failure": "{pet} picks {partner}. You suspect bribery.",
+            "failure": "{pet} takes the book and the pillow and will not be moved.",
+            "critical_failure": "{pet} has been sick on the left. Nobody wants it now.",
+            "conditions": {"pets": {"min": 1}},
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

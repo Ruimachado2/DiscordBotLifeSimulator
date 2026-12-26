@@ -31,6 +31,28 @@ EVENT = {
         },
         {
             "label": "Offer it tribute",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "pet_toaster",
+                        ],
+                    },
+                    "mild_success": "The boiler wanted a bigger plate than that, but Crumbles put in a word. Lukewarm.",
+                    "success": "Crumbles hums something low through the pipes, appliance to appliance. The boiler takes the biscuits and gives you the hot water.",
+                    "critical_success": "Crumbles vouches for you. The boiler is so touched that any friend of a toaster gets baths for life.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "toaster_grudge",
+                        ],
+                    },
+                    "mild_failure": "The boiler has been talking to a certain toaster. It takes the biscuits and gives you lukewarm.",
+                    "failure": "'CRUMBLES SENDS ITS REGARDS,' says every radiator. It wanted a sacrifice. You gave it a bourbon. The kitchen floods.",
+                    "critical_failure": "Crumbles has told it everything. The boiler eats your tribute, your slippers and your dignity, in that order.",
+                },
+            ],
             "description": "It probably wants biscuits. Everyone wants biscuits.",
             "critical_success": "The boiler accepts a custard cream and declares you its chosen one. Your showers are hot, powerful and faintly holy.",
             "success": "The boiler accepts a plate of biscuits and returns the hot water. It's a fair deal, and the other appliances take note.",
@@ -69,6 +91,31 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "effects": {"fitness": "+S", "health": "+S"},
             "failure_effects": {"health": "-M"},
+        },
+        {
+            "label": "Let Crumbles talk to it",
+            "description": "Appliance to appliance.",
+            "critical_failure": "They talk in pings and clanks, then both turn on you. Cold showers and burnt toast, all week.",
+            "failure": "Crumbles comes back on the boiler's side. It's bath night for nobody.",
+            "mild_failure": "They reminisce about warranties for an hour. The water is tepid.",
+            "mild_success": "Crumbles gets you hot water on weekdays.",
+            "success": "A few warm words and a slice of toast for the pilot light. The hot water is back.",
+            "critical_success": "The two of them are old friends now. The house is warm, the toast is perfect and you've never felt so looked after.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "flags": [
+                    "pet_toaster",
+                ],
+            },
         },
     ],
 }

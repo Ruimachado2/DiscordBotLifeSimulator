@@ -1,0 +1,83 @@
+# Clive, who bought Mallowmere unseen, has found the gravy boat problem.
+
+EVENT = {
+    "id": "manor_clive_calls",
+    "title": "Clive Loves a Project",
+    "description": "It's Clive, who bought Mallowmere Hall off you without seeing it. He sounds tired. 'Lovely place,' he says. 'Just a quick one. There's a see-through man in a tailcoat and he says I hold my spoon like a navvy. Is that included?'",
+    "stages": ["young_adult", "adult", "senior"],
+    "once": True,
+    "after": {
+        "event": "manor_the_letter",
+        "option": "sell_it_unseen",
+        "outcome": "win",
+        "in_days": [6, 18],
+    },
+    "options": [
+        {
+            "label": "Go and help him",
+            "description": "You've never even seen the place.",
+            "critical_success": "You and the butler, Spindle, get on at once. Clive is so relieved he pays you a consultancy fee you could live on for a while.",
+            "success": "You broker a peace over tea. Clive pays for your time.",
+            "mild_success": "Spindle agrees to stop mentioning spoons before noon.",
+            "mild_failure": "Spindle takes against your shoes as well. Now he has two projects.",
+            "failure": "Clive locks you in with the ghost and goes on holiday.",
+            "critical_failure": "Spindle follows you home for the weekend, tutting.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "money": "+M",
+                "social": "+S",
+            },
+        },
+        {
+            "label": "Say it's a listed ghost",
+            "description": "He should have read the listing.",
+            "critical_success": "Clive is delighted: listed means grants. He sends you a hamper.",
+            "success": "Clive accepts this completely and hangs up happier.",
+            "mild_success": "Clive says he'll check. He won't.",
+            "mild_failure": "Clive asks for the certificate. You draw one. It's not your best.",
+            "failure": "Clive rings his solicitor, who rings yours, who you haven't got.",
+            "critical_failure": "Clive turns up on your doorstep with his suitcase. And the butler.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "intelligence": "+S",
+            },
+        },
+        {
+            "label": "Teach him spoons over the phone",
+            "description": "How hard can it be?",
+            "critical_success": "By the end of the call Clive has flawless table manners and a friend for eternity. So, somehow, do you.",
+            "success": "Spindle, listening in, says 'adequate'. Clive cries.",
+            "mild_success": "Clive improves slightly. The call lasts three hours.",
+            "mild_failure": "You get the spoons wrong. Spindle takes the phone.",
+            "failure": "You're now being corrected by a butler down a phone line.",
+            "critical_failure": "Spindle declares you both hopeless and starts ringing you nightly.",
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+            },
+        },
+        {
+            "label": "Say the line's bad",
+            "description": "Kshhh. Kshhh.",
+            "critical_success": "Clive sorts it out himself and sends a postcard of the two of them doing the crossword.",
+            "success": "You hang up. Clive never rings again. Lovely.",
+            "mild_success": "He rings back twice, then gives up.",
+            "mild_failure": "He texts you photographs of his spoon.",
+            "failure": "He writes. At length. Weekly.",
+            "critical_failure": "A tailcoated whisper comes down the dead line: 'Your crackle is very poor.'",
+            "checks": {
+                "stress": -1,
+            },
+            "effects": {
+                "stress": "-M",
+            },
+        },
+    ],
+}

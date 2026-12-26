@@ -18,6 +18,13 @@ EVENT = {
             "critical_failure": "Older-you tells you exactly what you'll die of. You've never been so careful around ducks.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"health": "+M", "intelligence": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["paradox_twins"]},
+                    "success": "Older-you has been through the business with two of you and the cereal. 'Check the yoghurt,' they say, then tell you which doctor to see.",
+                    "failure": "Older-you says the other one of you turned out fine and you, frankly, didn't. It stays with you.",
+                }
+            ],
         },
         {
             "label": "Challenge them to a race",

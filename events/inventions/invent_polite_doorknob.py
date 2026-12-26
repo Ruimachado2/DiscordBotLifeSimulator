@@ -14,6 +14,27 @@ EVENT = {
     "options": [
         {
             "label": "Let the postman test it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "goose_lodger",
+                        ],
+                    },
+                    "mild_success": "Your lodger answers first, hears 'after you' and takes the parcel in.",
+                    "success": "The knob says 'after you' to the postman, and pointedly nothing to the goose.",
+                    "failure": "The knob says 'after you' to the goose, who has been waiting for an invitation. So have his friends.",
+                },
+                {
+                    "conditions": {
+                        "cast": {
+                            "reporter": "met",
+                        },
+                    },
+                    "success": "The postman says 'thank you'. {reporter} the reporter, in a postman's hat, writes down 'royal door'.",
+                    "failure": "The postman is {reporter} the reporter in disguise. 'AFTER YOU?' he cries. 'Only royalty gets that!'",
+                },
+            ],
             "description": "Real-world conditions.",
             "critical_success": "The postman is charmed, tells the whole round and people come to say hello to your door. You get free biscuits for a week.",
             "success": "The postman says 'thank you' back and goes away smiling. The door has made a friend.",

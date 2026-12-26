@@ -50,6 +50,13 @@ EVENT = {
             "critical_failure": "The post office explodes slightly. Everyone's fine. It was the box.",
             "money_lost": {"mild_success": "-S"},
             "effects": {"stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_postal_redirect_mix_up"}]},
+                    "success": "You address it to Dennis Pocock of Hull. He'll know what to do with it. He always does.",
+                    "failure": "It comes back from Hull with a note: 'Not mine, love. D.' Your name is now on it in bigger capitals.",
+                },
+            ],
         },
         {
             "label": "Make a mystery-box conspiracy video",

@@ -7,5 +7,5 @@ Flags used by the cards in the sentient toaster category. 2 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `pet_toaster` | Crumbles the pet toaster: A sentient toaster with your back | `invent_sentient_toaster`, `toaster_kitchen_uprising` |  | `toaster_job_coach`, `toaster_matchmaker`, `toaster_moves_in`, `toaster_night_watch` |  |
+| `pet_toaster` | Crumbles the pet toaster: A sentient toaster with your back | `invent_sentient_toaster`, `toaster_kitchen_uprising` |  | `faction_appliances_revolt`, `freak_frozen_lolly_tongue`, `home_possessed_boiler`, `pet_doorbell`, `toaster_job_coach`, `toaster_matchmaker`, `toaster_moves_in`, `toaster_night_watch` |  |
 | `toaster_grudge` | Crumbles' grudge: A toaster is plotting against you | `invent_sentient_toaster` | `toaster_big_day_sabotage`, `toaster_first_revenge`, `toaster_kitchen_uprising`, `toaster_smart_home_coup` | `toaster_big_day_sabotage`, `toaster_first_revenge`, `toaster_kitchen_uprising`, `toaster_smart_home_coup` |  |

@@ -21,6 +21,14 @@ EVENT = {
             "mild_failure": "Your flip-flop flies off and lands on the van's roof. The van drives away with it. You hop home.",
             "failure": "You chase it for three streets before realising it's a recycling lorry playing music. You lie on a lawn to recover.",
             "critical_failure": "You run straight through a garden sprinkler, a barbecue and a family photo shoot. The van is long gone. The photo, featuring you, mid-air, wins a competition.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "You've run ten kilometres for a medal; two streets for a ninety-nine is nothing. Victory tastes of flake.",
+                    "critical_success": "You overtake the van. The driver has never seen anything like it and gives you free cones all summer.",
+                    "failure": "You pace it like a 10K. It is a recycling lorry playing music, and you've run three very disciplined streets.",
+                },
+            ],
             "checks": {"health": 1},
             "effects": {"happiness": "+M", "health": "+S"},
             "failure_effects": {"health": "-S"},

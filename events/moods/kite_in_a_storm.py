@@ -53,6 +53,14 @@ EVENT = {
             "critical_failure": "A gust lifts the bandstand roof a full inch and drops it again. Everyone screams. You don't go to the park for a month.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "moods_hearing_the_wifi"}]},
+                    "success": "Having been through all that with the wiring, you keep well away from the sparks and share the old lady's tea.",
+                    "mild_success": "You shelter, twitching a bit at every flash, but dry.",
+                    "failure": "The bandstand drips on the one spot you choose, and somewhere across the park a router laughs.",
+                }
+            ],
         },
         {
             "label": "Run home",

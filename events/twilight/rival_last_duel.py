@@ -57,6 +57,14 @@ EVENT = {
             "mild_failure": "{rival} thinks it's a trick and refuses.",
             "failure": "{rival} tells the whole town you chickened out.",
             "critical_failure": "{rival} spits on your hand. Then apologises, because that's disgusting, but the damage is done.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["bucket_reunion"]},
+                    "success": "'Making peace with everyone now, are we?' says {rival}, who has heard about the café. They shake your hand anyway.",
+                    "critical_success": "{rival} takes your hand, then your arm, and you walk to the café together. 'If they can have a second go,' they say, meaning your ex.",
+                    "failure": "{rival} says they're not one of your old flames and won't be made peace with. The whole town hears you chickened out.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "sets": {"cast": {"rival": "+3"}},

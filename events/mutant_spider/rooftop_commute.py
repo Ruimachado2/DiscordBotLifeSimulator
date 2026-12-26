@@ -28,6 +28,13 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M", "health": "-S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Web-swung into the side of a double-decker that was advertising travel insurance",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_nans_costume"]},
+                    "success": "Nan's knitted suit flaps heroically as you swing across town. You arrive early, windswept and very warm.",
+                    "failure": "A stitch of nan's suit catches on an aerial. Your web lets go and you unravel onto a bus shelter.",
+                }
+            ],
         },
         {
             "label": "Walk the whole way",

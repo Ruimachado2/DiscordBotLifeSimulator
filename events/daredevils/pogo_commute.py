@@ -44,6 +44,14 @@ EVENT = {
             "mild_failure": "The next bus is full of school children and loud crisps. You stand all the way.",
             "failure": "The next bus is also cancelled. You stand at the stop for an hour and watch the pogo stick in disappointment.",
             "critical_failure": "The bus drives past without stopping and splashes you from head to foot. The pogo stick would not have done that.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "success": "You can drive, and you are still standing at a bus stop with a pogo stick. The bus turns up and you read a whole chapter.",
+                    "mild_failure": "You spend the wait thinking about how you could have driven. The bus is late out of spite.",
+                    "failure": "The next bus is cancelled too. You can drive, you think, for an hour, while the pogo stick watches.",
+                },
+            ],
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "-XS"},
         },

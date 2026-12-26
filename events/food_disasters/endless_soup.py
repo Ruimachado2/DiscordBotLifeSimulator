@@ -21,6 +21,14 @@ EVENT = {
             "mild_failure": "Nobody wants soup in July. You end up giving it to the ducks, who now follow you around.",
             "failure": "The soup spills into the street and the council fine you for 'unlicensed leeks'.",
             "critical_failure": "Neighbours come round, the soup engulfs their shoes, and you get a letter from the residents' association.",
+            "text_variants": [
+                {
+                    "conditions": {"rep": {"neighbours": {"min": 3}}},
+                    "success": "The street likes you, so they bring their own bowls and a rota. The soup slows down, flattered.",
+                    "critical_success": "They declare a soup festival in your honour. The pot takes a bow and stops.",
+                    "failure": "Even your friends on the street can't keep up. The council fine you for 'unlicensed leeks'.",
+                },
+            ],
             "checks": {"social": 1},
             "money_lost": {"failure": "-S"},
             "effects": {"social": "+L", "happiness": "+M"},

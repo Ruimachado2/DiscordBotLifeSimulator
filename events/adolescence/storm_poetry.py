@@ -24,6 +24,22 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-M", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rebel_garage_band",
+                                "option": "play_an_acoustic_set",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Grievous Toast back you, quietly, after how well the acoustic set went. A storm of applause and a small storm of rain.",
+                    "mild_success": "The bassist plays something moody behind you. The cloud only really rains on him.",
+                    "failure": "The band join in uninvited. Lightning hits the bin lids, then the microphone, and your hair is permanently upright.",
+                }
+            ],
         },
         {
             "label": "Write a happy poem",
@@ -39,6 +55,21 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rebel_goth_phase",
+                                "option": "write_an_extremely_long_sad_poem_about_it",
+                            }
+                        ]
+                    },
+                    "success": "After the extremely long sad one, a happy poem feels like opening a window. Your English teacher looks relieved.",
+                    "mild_success": "It's happy for eight verses, then the bat gets a mention and it clouds over a little.",
+                    "failure": "Your friends find it next to the long sad one and read both aloud in a silly voice. It hails.",
+                }
+            ],
         },
         {
             "label": "Rent yourself out to farmers",

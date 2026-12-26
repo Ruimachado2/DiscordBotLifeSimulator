@@ -22,6 +22,15 @@ EVENT = {
             "mild_failure": "You answer 'brains' to every question. Twice it's actually correct.",
             "failure": "You write 'door' on every answer sheet. You remembered the word, though.",
             "critical_failure": "You think so hard a bit of your brain falls out of your ear onto the answer sheet. The quizmaster disqualifies you for 'cheating'.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "Somewhere in the porridge is your degree. You pull out a surprising number of answers. The team comes third.",
+                    "mild_failure": "You remember your graduation, the hat, and nothing that was on the course.",
+                    "failure": "You write the title of your dissertation on every answer sheet. You remembered it, though.",
+                    "critical_success": "Your whole education comes back at once, then leaves through your loose ear. The team wins first.",
+                },
+            ],
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "happiness": "+M"},

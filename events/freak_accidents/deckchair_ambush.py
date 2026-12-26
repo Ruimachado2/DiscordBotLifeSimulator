@@ -12,6 +12,13 @@ EVENT = {
     "options": [
         {
             "label": "Wrestle it into shape",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_gym"]},
+                    "success": "Big Winston taught you to respect the hinge. Three reps later it's a chair, and a passing stranger applauds your form.",
+                    "failure": "You lift from the knees, as the Gym Chads taught you, and the chair folds you up from the knees.",
+                }
+            ],
             "description": "You versus the chair. Only one of you sits down today.",
             "critical_success": "With one heroic heave the chair clicks into place. The crowd cheers. A child asks for your autograph.",
             "success": "After ten minutes of grunting, it's a chair. You sit in it with enormous pride.",
@@ -25,6 +32,13 @@ EVENT = {
         },
         {
             "label": "Ask the crowd for help",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"reporter": "met"}},
+                    "success": "The first to help is {reporter} the reporter, hoping for a royal sitting. He holds a leg, which is all you need.",
+                    "failure": "{reporter} the reporter gets there first. By teatime the leaflet says 'THRONE COLLAPSE'.",
+                }
+            ],
             "description": "Someone must know how these things work.",
             "critical_success": "A retired engineer sets it up in four seconds and buys you an ice cream. New friend!",
             "success": "Three strangers help. Together you build a chair, and a lasting bond.",
@@ -60,6 +74,21 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"money": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Have {hench} assemble it",
+            "description": "It's probably in the job somewhere.",
+            "conditions": {"flags": ["has_henchperson"]},
+            "critical_success": "{hench} assembles it in one motion, then a second one for your drink. The crowd asks for their card.",
+            "success": "{hench} gets it standing and holds the dodgy leg all afternoon without complaint.",
+            "mild_success": "It's a chair, of a kind. {hench} stands behind it being the back.",
+            "mild_failure": "{hench} and the deckchair agree to differ. You sit on the sand.",
+            "failure": "{hench} is folded into the deckchair and has to be fished out.",
+            "critical_failure": "The deckchair wins. {hench} goes home inside it.",
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["hench_loyalty_up"]},
+            "failure_sets": {"flags": ["hench_loyalty_down"]},
         },
     ],
 }

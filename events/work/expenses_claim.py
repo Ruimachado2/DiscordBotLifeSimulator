@@ -21,6 +21,28 @@ EVENT = {
             "critical_failure": "Your story is passed to HR as a creative writing sample. You receive a gentle call, then a form to fill in about 'honesty'.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+S", "job_performance": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "job_pigeon_census", "option": "count_them_one_by_one"}
+                        ]
+                    },
+                    "success": "You explain that you may well know this pigeon personally, from your census days. Derek checks, approves it and sends his regards.",
+                    "mild_success": "Your pigeon census background gets most of the claim through.",
+                    "failure": "Derek has read the pigeon census. He knows how reliable those census figures were. Claim refused.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "job_pigeon_census", "option": "bribe_them_with_bread"}
+                        ]
+                    },
+                    "success": "You explain that you may well know this pigeon personally, from your census days. Derek checks, approves it and sends his regards.",
+                    "mild_success": "Your pigeon census background gets most of the claim through.",
+                    "failure": "Derek has read the pigeon census. He knows how reliable those census figures were. Claim refused.",
+                },
+            ],
         },
         {
             "label": "Invent a very boring receipt",
