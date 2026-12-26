@@ -193,8 +193,8 @@ and a player-facing one in `lore.md`.
 - An alien motorway service station and mall: bright, polite, bureaucratic and
   never cruel. Staff are tired and kind (Kevin at information, a gentle moth
   who manages, a clerk at lost property). The mascot is Pump-Pump.
-- It's a place you're left behind in, never taken to: a natural 1 on an alien
-  card that involves a lift, a beam or a journey. Nobody ever explains how
+- It's a place you're left behind in, never taken to: a bad failure (usually a
+  natural 1) on an alien card that involves a lift, a beam or a journey. Nobody ever explains how
   the shuttle works or where it really goes.
 - Cards are in `events/galactic_services/` with `"place": "galactic_services"`.
   Keep the jokes about service stations (queues, meal deals, loyalty

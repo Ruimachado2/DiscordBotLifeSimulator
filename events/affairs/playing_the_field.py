@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "affair_playing_the_field",
+    "weight": 6,
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {"partner": "single"},
     "title": "Playing the Field",

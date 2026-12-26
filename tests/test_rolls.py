@@ -53,10 +53,10 @@ def test_natural_twenty_is_always_an_extreme_success() -> None:
     ("total", "level"),
     [
         (2, engine.HIGH_FAILURE),
-        (5, engine.HIGH_FAILURE),
-        (6, engine.MILD_FAILURE),
-        (9, engine.MILD_FAILURE),
-        (10, engine.MILD_SUCCESS),
+        (6, engine.HIGH_FAILURE),
+        (7, engine.MILD_FAILURE),
+        (10, engine.MILD_FAILURE),
+        (11, engine.MILD_SUCCESS),
         (14, engine.MILD_SUCCESS),
         (15, engine.HIGH_SUCCESS),
         (19, engine.HIGH_SUCCESS),
@@ -105,7 +105,7 @@ def test_rewards_grow_with_the_outcome(character: Character) -> None:
     option = make_option()
     gains = [
         engine.resolve_option(option, character, roll=roll)["effects"].get("happiness", 0)
-        for roll in (10, 15, 20)
+        for roll in (11, 15, 20)
     ]
     assert 0 < gains[0] < gains[1] < gains[2]
 

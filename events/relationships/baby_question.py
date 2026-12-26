@@ -9,7 +9,8 @@ EVENT = {
     "id": "rel_baby_question",
     "stages": ["young_adult", "adult"],
     "max_age": 45,
-    "conditions": {"partner": "married", "children": {"max": 1}},
+    "conditions": {"partner": ["dating", "married"], "children": {"max": 1}},
+    "weight": 7,
     "title": "The Baby Question",
     "description": (
         "{partner} is holding a friend's baby at a barbecue. The baby "

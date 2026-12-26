@@ -12,7 +12,7 @@ EVENT = {
     ),
     "stages": ["teen", "young_adult"],
     "conditions": {"experiences": ["-driving"]},
-    "weight": 2,
+    "weight": 6,
     "options": [
         {
             "label": "Drive perfectly",
