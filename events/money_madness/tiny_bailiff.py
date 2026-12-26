@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   money_tooth_fairy_audit [money_madness/tooth_fairy_audit.py]: ignore_the_letter on a loss (in 3 to 7 days)
+# --- End of story links ---
+
 # The Tooth Fairy's bailiff is still on the windowsill after the ignored letter.
 
 EVENT = {

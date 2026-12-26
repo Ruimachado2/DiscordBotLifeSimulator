@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   travel_stranger_suitcase [travel_mishaps/stranger_suitcase.py]: investigate_the_purring on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Follows the polite purring badger moving in (travel_stranger_suitcase).
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   super_sock_thief [supernatural/super_sock_thief.py]: leave_a_thank_you_note on a win (in 4 to 14 days)
+# --- End of story links ---
+
 # The Sock Collector replies to the thank-you note.
 
 EVENT = {

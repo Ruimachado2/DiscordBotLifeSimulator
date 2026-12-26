@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   super_jogger_fun_run [supernatural/jogger_fun_run.py]: offer_to_find_his_head on a win (in 5 to 15 days)
+# --- End of story links ---
+
 # The Headless Jogger
 
 EVENT = {

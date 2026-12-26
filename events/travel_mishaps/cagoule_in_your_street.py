@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   travel_photobomber_every_photo [travel_mishaps/photobomber_every_photo.py]: post_them_with_a_caption, print_one_and_frame_it on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # Follows the man in every holiday photo (travel_photobomber_every_photo).
 
 EVENT = {

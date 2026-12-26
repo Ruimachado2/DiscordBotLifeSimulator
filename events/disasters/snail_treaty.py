@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   disaster_fight_the_snails [disasters/fight_the_snails.py]: negotiate_with_the_snail_king on a big win (in 8 to 20 days)
+# --- End of story links ---
+
 # The snail king calls about the garden he was promised.
 
 EVENT = {

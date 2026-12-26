@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   adolescence_borrowed_hoodie [adolescence/borrowed_hoodie.py]: keep_wearing_it_and_say_nothing (in 40 to 100 days)
+# --- End of story links ---
+
 # The Hoodie, Again
 # The person whose hoodie you never gave back.
 

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_cow_on_the_bus [pets_and_animals/cow_on_the_bus.py]: make_conversation on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The cow from the bus gets on again.
 
 EVENT = {

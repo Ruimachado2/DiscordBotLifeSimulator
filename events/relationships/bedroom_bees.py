@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   rel_first_honey [relationships/first_honey.py]: move_the_hive_to_the_garden on a win (in 4 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Bees in the Bedroom
 
 EVENT = {

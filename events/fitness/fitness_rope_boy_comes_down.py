@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   fitness_endless_rope [fitness/endless_rope.py]: ask_the_1987_boy_to_come_down on a win (in 60 to 120 days)
+# --- End of story links ---
+
 # The Boy at the Top of the Rope
 # Years after asking the 1987 boy to come down, he does.
 

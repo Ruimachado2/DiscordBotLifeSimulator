@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   home_mug_civilisation [home_life/mug_civilisation.py]: give_them_independence_and_a_windowsill on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Part three of the forgotten mug: the windowsill nation sends an ambassador.
 
 EVENT = {

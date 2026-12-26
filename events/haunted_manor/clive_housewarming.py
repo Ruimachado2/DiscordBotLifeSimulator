@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   manor_clive_calls [haunted_manor/clive_calls.py]: go_and_help_him, teach_him_spoons_over_the_phone on a win (in 8 to 18 days)
+# --- End of story links ---
+
 # Clive has got the hang of his ghost, thanks to you.
 
 EVENT = {

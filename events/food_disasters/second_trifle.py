@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   food_cursed_trifle [food_disasters/cursed_trifle.py]: follow_it_exactly on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # After the glowing trifle, the family expects it again.
 
 EVENT = {

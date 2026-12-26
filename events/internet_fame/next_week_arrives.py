@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   net_future_comments [internet_fame/future_comments.py]: any option except block_them (in 7 days)
+# --- End of story links ---
+
 # Follows chatting to the commenter from next week: next week is now.
 
 EVENT = {

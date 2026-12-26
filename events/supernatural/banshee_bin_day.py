@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   super_banshee_warning [supernatural/banshee_warning.py]: invite_her_in_for_tea on a win (in 5 to 18 days)
+# --- End of story links ---
+
 # The Banshee Next Door
 
 EVENT = {

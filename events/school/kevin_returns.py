@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   school_class_stick_insect [school/class_stick_insect.py]: make_kevin_a_luxury_twig_palace, follow_the_care_sheet_to_the_letter on a win (in 6 to 20 days)
+# --- End of story links ---
+
 # Kevin the stick insect comes back for another weekend (school_class_stick_insect).
 
 EVENT = {

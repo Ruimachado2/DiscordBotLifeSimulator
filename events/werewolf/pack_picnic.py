@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wolf_brenda_rematch [werewolf/brenda_rematch.py]: challenge_brenda_to_be_alpha on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Pack Picnic
 # The local werewolf pack wants to meet you. There will be sandwiches.
 

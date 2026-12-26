@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   friend_haunted_sleepover [friends/haunted_sleepover.py]: let_norman_talk on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # Follows letting the accountant ghost talk (friend_haunted_sleepover).
 
 EVENT = {

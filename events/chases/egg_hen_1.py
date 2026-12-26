@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   chase_glowing_egg [chases/glowing_egg.py]: pocket_the_golden_egg (next day)
+# May book:
+#   chase_egg_hen_2 [chases/egg_hen_2.py]: any option except pay_the_farmer_for_the_egg on a loss (next day)
+# --- End of story links ---
+
 # The egg chase, part one (after chase_glowing_egg).
 
 EVENT = {

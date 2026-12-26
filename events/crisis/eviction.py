@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   crisis_family_wants_it_back [crisis/family_wants_it_back.py]: ask_family_for_help on a win (in 7 days)
+# --- End of story links ---
+
 # Eviction Notice
 
 EVENT = {

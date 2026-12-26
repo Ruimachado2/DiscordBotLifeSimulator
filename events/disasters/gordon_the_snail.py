@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   disaster_start_one_snail [disasters/start_one_snail.py]: adopt_the_snail on a win (in 7 to 18 days)
+# --- End of story links ---
+
 # Gordon, the adopted snail, needs you.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   altar_spider_aunts [altar/spider_aunts.py]: name_every_one_of_them on a win (in 6 to 16 days)
+# --- End of story links ---
+
 # The spider aunts repay being named.
 
 EVENT = {

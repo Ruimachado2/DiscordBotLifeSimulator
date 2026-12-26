@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   friend_borrowed_jumper [friends/borrowed_jumper.py]: buy_a_replacement on high success (in 5 to 20 days)
+# --- End of story links ---
+
 # Follows replacing a borrowed jumper with a better one.
 
 EVENT = {

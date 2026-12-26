@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   zombie_horde_ramble [zombie/horde_ramble.py]: join_the_ramble on high success (in 2 to 7 days)
+# --- End of story links ---
+
 # Days after the ramble: whose arm is this, anyway?
 
 EVENT = {

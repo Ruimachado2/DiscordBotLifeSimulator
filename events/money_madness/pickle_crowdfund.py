@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   money_gherkin_and_tonic [money_madness/gherkin_and_tonic_opens.py]: any option except pretend_you_didn_t_see_it on a win (in 8 to 16 days)
+# --- End of story links ---
+
 # The Pickle Crowdfund
 
 EVENT = {

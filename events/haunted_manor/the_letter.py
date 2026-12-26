@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   manor_clive_calls [haunted_manor/clive_calls.py]: sell_it_unseen on a win (in 6 to 18 days)
+#   manor_first_night [haunted_manor/first_night.py]: accept_a_week_in_a_manor, read_the_small_print_first (next day); bin_the_letter on a loss (next day)
+# --- End of story links ---
+
 # The Inherited Manor, part one: a solicitor's letter leaves the character a
 # haunted manor. Accepting (or failing to bin the letter) leads to
 # manor_first_night; selling it ends the chain here.

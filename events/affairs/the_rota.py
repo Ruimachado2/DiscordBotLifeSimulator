@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   affair_rota_anniversary [affairs/rota_anniversary.py]: make_a_colour_coded_calendar on a win (in 8 to 20 days), if its conditions hold
+# --- End of story links ---
+
 # The Rota: two or more lovers start comparing notes
 
 EVENT = {

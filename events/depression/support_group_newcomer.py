@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   depression_support_group_biscuits [depression/support_group_biscuits.py]: go_and_fetch_them_in on a win (in 10 to 30 days)
+# --- End of story links ---
+
 # The person from the window comes back (depression_support_group_biscuits).
 
 EVENT = {

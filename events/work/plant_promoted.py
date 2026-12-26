@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   work_yucca_appraisal [work/yucca_appraisal.py]: congratulate_your_new_boss on a win (in 5 to 12 days), if its conditions hold
+# --- End of story links ---
+
 # Promoted Over You
 
 EVENT = {

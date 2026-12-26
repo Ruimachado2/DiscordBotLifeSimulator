@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   college_laundrette_shrinkage [college/laundrette_shrinkage.py]: buy_a_new_one_at_the_charity_shop on high failure (in 4 to 14 days)
+# --- End of story links ---
+
 # Whoever sewed that name tape wants their jumper (college_laundrette_shrinkage).
 
 EVENT = {

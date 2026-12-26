@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   friend_flat_pack_wardrobe [friends/flat_pack_wardrobe.py]: hide_the_screws_and_say_nothing (in 4 to 10 days)
+# --- End of story links ---
+
 # Follows hiding the screws from the wardrobe.
 
 EVENT = {

@@ -1,3 +1,12 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   affair_ultimatum [affairs/ultimatum.py]: promise_to_leave_soon on a win (in 5 days)
+# May book:
+#   affair_caught [affairs/caught.py]: end_it_with_lover, ghost_them on a loss (in 2 days), if its conditions hold
+#   affair_lover_steps_up [affairs/lover_steps_up.py]: leave_partner_for_lover on a win (in 3 days), if its conditions hold
+#   affair_ultimatum [affairs/ultimatum.py]: promise_to_leave_soon on a win (in 5 days), if its conditions hold
+# --- End of story links ---
+
 # The Ultimatum: a secret lover wants the character to leave their partner
 
 EVENT = {

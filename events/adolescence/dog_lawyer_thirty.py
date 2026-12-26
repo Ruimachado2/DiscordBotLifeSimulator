@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rebel_dog_lawyer [adolescence/dog_lawyer.py]: represent_yourself on extreme failure (next day)
+# --- End of story links ---
+
 # The grounding ends (after rebel_dog_lawyer, "Represent yourself", natural 1):
 # the character was grounded until thirty and skipped the years in between.
 

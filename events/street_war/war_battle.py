@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_hostage [street_war/war_hostage.py]: any option (next day)
+# Always books:
+#   war_aftermath [street_war/war_aftermath.py]: any option (next day)
+# --- End of story links ---
+
 # The Street War, part seven (after war_hostage): the big set piece. It has no
 # flags of its own: it hurts or helps the character, and leads to
 # war_aftermath. A natural 1 on the bin-lid charge can kill.

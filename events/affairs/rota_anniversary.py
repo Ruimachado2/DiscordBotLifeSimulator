@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   affair_the_rota [affairs/the_rota.py]: make_a_colour_coded_calendar on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Follows the colour-coded calendar that kept the peace.
 
 EVENT = {

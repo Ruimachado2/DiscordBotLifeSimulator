@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   super_witch_finds_out [supernatural/witch_finds_out.py]: grow_her_a_new_one on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The replacement marrow goes to the village show.
 
 EVENT = {

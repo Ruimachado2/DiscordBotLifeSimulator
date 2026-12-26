@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   manor_unfinished_business [haunted_manor/unfinished_business.py]: any option except pack_your_bags_six_nights_is_plenty (next day); pack_your_bags_six_nights_is_plenty on a loss (next day)
+# May book:
+#   manor_fork_lesson [haunted_manor/spindle_fork_test.py]: offer_spindle_a_job_for_the_afterlife on a win (in 3 to 10 days)
+# --- End of story links ---
+
 # The Inherited Manor, the end (after manor_unfinished_business): the seventh
 # night. Laying Spindle to rest or keeping him on wins the house (the
 # manor_settled flag); selling to a hotel or losing to the house end it too.

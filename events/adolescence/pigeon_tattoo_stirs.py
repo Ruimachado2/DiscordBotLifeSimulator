@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rebel_shed_tattoo [adolescence/shed_tattoo.py]: get_the_pigeon on a win (in 25 to 80 days)
+# --- End of story links ---
+
 # The Pigeon Wants a Word
 # Follows Dez's pigeon tattoo.
 

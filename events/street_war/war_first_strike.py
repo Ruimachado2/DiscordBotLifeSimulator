@@ -1,3 +1,13 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_arrival [street_war/war_arrival.py]: any option (next day)
+# May book:
+#   war_crossfire [street_war/war_crossfire.py]: stay_out_of_it (next day)
+#   war_liaison [street_war/war_liaison.py]: stand_with_the_aliens (next day), if its conditions hold
+#   war_muster [street_war/war_muster.py]: stand_with_the_street (next day), if its conditions hold
+#   war_summit [street_war/war_summit.py]: call_a_peace_summit (next day), if its conditions hold
+# --- End of story links ---
+
 # The Street War, part two (after war_arrival): the Hedge Incident. The
 # community picks a side (or a summit, or neither), and the flag chosen
 # decides which of the four middle cards comes next: war_muster (street),

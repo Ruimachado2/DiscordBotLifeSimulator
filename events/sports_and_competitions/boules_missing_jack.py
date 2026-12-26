@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sport_boules_onion [sports_and_competitions/boules_onion.py]: propose_a_replacement_jack on high success (in 6 to 18 days)
+# --- End of story links ---
+
 # The Missing Jack
 
 EVENT = {

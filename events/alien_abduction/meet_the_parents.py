@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   alien_dating_match [alien_abduction/dating_match.py]: go_for_dinner on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # Follows a lovely dinner with a date from Andromeda (alien_dating_match): now meet the family.
 
 EVENT = {

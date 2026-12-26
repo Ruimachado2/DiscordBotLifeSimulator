@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   dare_swan_remembers [daredevils/swan_remembers.py]: wade_out_and_touch_the_nest, distract_gerald_with_bread (in 4 to 12 days)
+# --- End of story links ---
+
 # A dare to touch the swan's nest on the river island.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_hamster_escape [pets_and_animals/hamster_escape.py]: tell_your_brother (in 3 to 10 days)
+# --- End of story links ---
+
 # Gerald the hamster's list, for whoever told on him.
 
 EVENT = {

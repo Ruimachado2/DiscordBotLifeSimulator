@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_pigeon_post [pets_and_animals/pigeon_post.py]: write_back on mild success or high success (in 5 to 14 days)
+# --- End of story links ---
+
 # Follows a friendly reply to the pigeon's letters.
 
 EVENT = {

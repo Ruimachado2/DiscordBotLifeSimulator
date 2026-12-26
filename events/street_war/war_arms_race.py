@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_leak [street_war/war_leak.py]: any option (next day)
+# Always books:
+#   war_hostage [street_war/war_hostage.py]: any option (next day)
+# --- End of story links ---
+
 # The Street War, part five (after war_leak): both sides arm up. Two options
 # need a side flag, two are open to everyone. Leads to war_hostage.
 

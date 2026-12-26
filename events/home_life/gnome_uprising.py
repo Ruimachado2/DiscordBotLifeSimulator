@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   home_gnome_pond [home_life/gnome_pond.py]: negotiate_through_the_megaphone on a big win (in 6 to 14 days)
+# --- End of story links ---
+
 # The Gnome Uprising
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wolf_cure_pack_card [werewolf/where_are_they_now.py]: any option except embrace_the_wolf on a win (in 8 to 20 days), if its conditions hold
+# --- End of story links ---
+
 # A Silver Lining
 
 EVENT = {

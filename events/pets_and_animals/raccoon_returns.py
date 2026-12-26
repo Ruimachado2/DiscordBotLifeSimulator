@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_raccoon_car [pets_and_animals/raccoon_in_the_car.py]: any option (in 10 days)
+# --- End of story links ---
+
 # The Raccoon Returns
 # Follow-up to The Lodger in the Back Seat.
 

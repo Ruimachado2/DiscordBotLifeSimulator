@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   shroom_arrival [mushrooms/arrival.py]: any option on a loss (next day)
+# Always books:
+#   shroom_elbow_wedding [mushrooms/elbow_wedding.py]: any option (next day)
+# --- End of story links ---
+
 # The bad road: tried by odd socks. However it goes, the sentence is to
 # attend the wedding.
 

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   gym_chads_many_hands [gym_chads/many_hands.py]: any option (in 6 to 20 days)
+# --- End of story links ---
+
 # Winston Moves House
 # The chads carried your sofa; now it's Big Winston's turn.
 

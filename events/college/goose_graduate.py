@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   college_graduation_goose [college/graduation_goose.py]: let_the_goose_have_it (in 6 to 18 days)
+# --- End of story links ---
+
 # The goose that kept your degree scroll (college_graduation_goose) is using it.
 
 EVENT = {

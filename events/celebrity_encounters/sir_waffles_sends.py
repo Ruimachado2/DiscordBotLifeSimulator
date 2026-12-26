@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   celeb_famous_dog [celebrity_encounters/famous_dog.py]: give_him_back_politely on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Follows giving Sir Waffles back: he doesn't forget people who were polite.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   family_gordon_thought_about_it [family_chaos/gordon_thought_about_it.py]: question_brad_about_the_small_print on a win (in 6 to 14 days)
+# --- End of story links ---
+
 # The Timeshare
 
 EVENT = {

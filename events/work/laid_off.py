@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   work_bartleby_calls [work/bartleby_calls.py]: befriend_the_goat on a loss (in 5 to 15 days); take_the_redundancy_money (in 5 to 15 days)
+# --- End of story links ---
+
 # Replaced by a Goat
 
 EVENT = {

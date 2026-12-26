@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   toaster_first_revenge [sentient_toaster/toaster_first_revenge.py]: adopt_it_as_a_pet on a loss (in 3 days), if its conditions hold
+#   toaster_moves_in [sentient_toaster/toaster_moves_in.py]: adopt_it_as_a_pet on a win (in 4 days), if its conditions hold
+# --- End of story links ---
+
 # The Sentient Toaster
 
 EVENT = {

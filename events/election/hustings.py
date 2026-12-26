@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   election_leaflet_war [election/leaflet_war.py]: any option (next day)
+# Always books:
+#   election_scandal [election/scandal.py]: any option (next day)
+# --- End of story links ---
+
 # Running for the Council, part four (after election_leaflet_war): the
 # hustings debate against the goat. The slogan and the endorsement unlock
 # easier options. Leads to election_scandal.

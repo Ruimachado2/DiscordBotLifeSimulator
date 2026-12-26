@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   services_moth_promotion [galactic_services/moth_reference.py]: any option except say_no_thanks_and_rest, offer_to_move_the_abandoned_saucer on a win (next day)
+#   services_postcard_from_pump_pump [galactic_services/shuttle_driver_calls.py]: offer_to_move_the_abandoned_saucer on a win (in 5 to 14 days), if its conditions hold
+# --- End of story links ---
+
 # Galactic Services: a day's work to pay for the stay. Pays a little, like the
 # odd jobs abroad in Flumpania, but doesn't set a job.
 

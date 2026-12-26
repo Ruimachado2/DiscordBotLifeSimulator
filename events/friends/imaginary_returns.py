@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   friend_wobbles_invoice [friends/wobbles_invoice.py]: pay_him_in_imaginary_money on a loss (in 3 to 9 days)
+# --- End of story links ---
+
 # The Imaginary Friend Returns
 
 EVENT = {

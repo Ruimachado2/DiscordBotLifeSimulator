@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   alien_returned_cow [alien_abduction/returned_cow.py]: return_her_to_the_farmer on extreme failure (next day)
+# --- End of story links ---
+
 # Follows "Return her to the farmer" in returned_cow.py, on a natural 1.
 
 EVENT = {

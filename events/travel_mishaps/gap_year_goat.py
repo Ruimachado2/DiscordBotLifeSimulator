@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   travel_goat_takes_charge [travel_mishaps/goat_business.py]: hire_the_goat_as_a_guide on a win (in 8 to 20 days), if its conditions hold
+# --- End of story links ---
+
 # The Gap Year Goat
 
 EVENT = {

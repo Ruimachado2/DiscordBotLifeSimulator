@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   super_reaper_returns [supernatural/reaper_returns.py]: put_the_kettle_on on a win (in 8 to 22 days)
+# May book:
+#   super_reaper_blanket [supernatural/reaper_blanket.py]: teach_him_a_hobby on high success (in 6 to 18 days)
+# --- End of story links ---
+
 # Death, after tea with you, tries taking a day off.
 
 EVENT = {

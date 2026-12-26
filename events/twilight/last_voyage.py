@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   twilight_reunion_slides [twilight/reunion_slides.py]: sail_around_the_islands, climb_the_big_hill on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Last Voyage
 # Old age: one last great adventure. Success ticks off a bucket-list
 # dream.

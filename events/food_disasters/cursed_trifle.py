@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   food_second_trifle [food_disasters/second_trifle.py]: follow_it_exactly on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Great-Aunt Mildred's Trifle
 
 EVENT = {

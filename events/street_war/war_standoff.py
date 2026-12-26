@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_aftermath [street_war/war_aftermath.py]: any option on a loss (next day)
+# Always books:
+#   neighbour_swan_custody [neighbours/swan_custody.py]: any option (in 8 to 18 days), if its conditions hold
+# --- End of story links ---
+
 # The Street War, an ending (after war_aftermath, when the treaty, mediation
 # or victory claim failed): an uneasy truce. Sets war_standoff however the
 # options go.

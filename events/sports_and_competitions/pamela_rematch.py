@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   sport_tiddlywinks_nationals [sports_and_competitions/tiddlywinks_nationals.py]: flick_with_confidence, psych_out_pamela on a win (in 6 to 16 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "sport_pamela_rematch",
     "title": "Pamela Has Not Blinked Since",

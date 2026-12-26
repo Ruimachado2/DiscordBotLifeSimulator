@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   chase_bingo_scooters_1 [chases/bingo_scooters_1.py]: grab_the_jar_and_leg_it (next day)
+# --- End of story links ---
+
 # A chase (events/chases/): grab the bingo jackpot and the regulars come
 # after you on mobility scooters (chase_bingo_scooters_1, then _2).
 

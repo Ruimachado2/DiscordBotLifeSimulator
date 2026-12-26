@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   school_priya_engraved_spoon [school/priya_engraved_spoon.py]: any option (in 50 to 110 days)
+# --- End of story links ---
+
 # The Egg and Spoon Final
 
 EVENT = {

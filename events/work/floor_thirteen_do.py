@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   work_floor_thirteen [work/floor_thirteen.py]: press_the_button on a win (in 10 to 30 days)
+# --- End of story links ---
+
 # Floor 13 gets in touch again (work_floor_thirteen).
 
 EVENT = {

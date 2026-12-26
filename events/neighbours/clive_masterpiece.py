@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   neighbour_hedge_war [neighbours/hedge_war.py]: invite_clive_round_for_tea on a big win (in 6 to 15 days)
+# --- End of story links ---
+
 # Clive, now a friend, wants help with his greatest hedge.
 
 EVENT = {

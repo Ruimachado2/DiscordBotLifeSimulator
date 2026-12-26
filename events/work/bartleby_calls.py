@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   work_laid_off [work/laid_off.py]: befriend_the_goat on a loss (in 5 to 15 days); take_the_redundancy_money (in 5 to 15 days)
+# --- End of story links ---
+
 # Bartleby the goat (work_laid_off) gets in touch after taking your job.
 
 EVENT = {

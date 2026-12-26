@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   strange_mood_armchair_letter [strange_moods/lamp_and_armchair.py]: embrace_the_madness on a win (in 15 to 45 days)
+# --- End of story links ---
+
 # A way back from the madness a failed strange mood leaves.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   dare_swan_egg [daredevils/swan_egg.py]: wade_out_and_touch_the_nest, distract_gerald_with_bread (in 4 to 12 days)
+# --- End of story links ---
+
 # Some days after the dare: Gerald the swan doesn't forget a face.
 
 EVENT = {

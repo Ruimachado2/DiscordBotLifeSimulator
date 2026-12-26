@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   time_teenage_grandad [time_travel/teenage_grandad.py]: make_sure_he_meets_gran on a win (in 2 to 7 days)
+# --- End of story links ---
+
 # Follows getting your teenage grandad back to Gran (time_teenage_grandad): your real grandad remembers.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   family_dna_badger [family_chaos/dna_badger.py]: embrace_your_badger_side on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Follows embracing the badger side (family_dna_badger).
 
 EVENT = {

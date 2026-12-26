@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rel_bedroom_bees [relationships/bedroom_bees.py]: move_the_hive_to_the_garden on a win (in 4 to 8 days)
+# --- End of story links ---
+
 # Follows moving the bees out of the bedroom.
 
 EVENT = {

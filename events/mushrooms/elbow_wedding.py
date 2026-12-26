@@ -1,3 +1,11 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   shroom_custard_ferry [mushrooms/custard_ferry.py]: any option (next day)
+#   shroom_sock_court [mushrooms/sock_court.py]: any option (next day)
+# Always books:
+#   shroom_grand_cap [mushrooms/grand_cap.py]: any option (next day)
+# --- End of story links ---
+
 # Both roads meet here. A success wins a wedding favour, which helps with
 # the Grand Cap (grand_cap.py).
 

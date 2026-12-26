@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   money_goat_sitting [money_madness/goat_sitting.py]: buy_the_goat on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The Wedding Gift List
 
 EVENT = {

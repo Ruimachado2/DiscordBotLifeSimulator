@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   demon_pib_postcard [demon/pib_postcard.py]: rip_up_the_contract on a win (in 10 to 30 days), if its conditions hold
+#   demon_small_print [demon/demon_small_print.py]: sign_without_reading_it on a win (in 6 days), if its conditions hold
+# --- End of story links ---
+
 # Pib, the mischievous demon (data/demon.py), offers a deal.
 
 EVENT = {

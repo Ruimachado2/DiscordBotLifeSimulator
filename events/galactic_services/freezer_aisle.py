@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   services_postcard_from_pump_pump [galactic_services/shuttle_driver_calls.py]: borrow_the_delivery_saucer on a win (in 5 to 14 days), if its conditions hold
+# --- End of story links ---
+
 # Galactic Services: the cold aisle. A character with the forever-warm
 # pebble (forever_warm_pebble) gets an extra option.
 

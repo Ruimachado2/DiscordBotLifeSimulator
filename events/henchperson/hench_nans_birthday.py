@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   hench_nans_thank_you [henchperson/hench_nans_thank_you.py]: any option except say_no_you_need_them_thursday on a win (in 4 to 10 days), if its conditions hold
+# --- End of story links ---
+
 # The henchperson (engine/henchperson.py) has a life outside work, apparently.
 
 EVENT = {

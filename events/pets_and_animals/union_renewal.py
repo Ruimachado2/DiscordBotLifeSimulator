@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_dog_union [pets_and_animals/dog_union.py]: give_in_to_every_demand on a win (in 7 to 18 days)
+# --- End of story links ---
+
 # Follows giving in to every demand of the pet strike.
 
 EVENT = {

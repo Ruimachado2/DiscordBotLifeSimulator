@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   sport_mistaken_athlete [sports_and_competitions/mistaken_athlete.py]: play_like_your_life_depends_on_it, become_the_goalkeeper (in 8 to 25 days); sign_the_contract_quickly on a win (in 8 to 25 days)
+# --- End of story links ---
+
 # Big Steve Calls
 # Follows being mistaken for a professional.
 

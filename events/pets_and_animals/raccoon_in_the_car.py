@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   pet_raccoon_returns [pets_and_animals/raccoon_returns.py]: any option (in 10 days)
+# --- End of story links ---
+
 # The Lodger in the Back Seat
 # Start of the raccoon story. Happens only once.
 

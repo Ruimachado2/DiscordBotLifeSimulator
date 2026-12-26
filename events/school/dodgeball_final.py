@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   school_brackley_rematch [school/brackley_rematch.py]: face_mr_brackley_head_on (in 60 to 120 days)
+# --- End of story links ---
+
 # The Dodgeball Final
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_gulls_on_guard [pets_and_animals/gulls_on_guard.py]: hire_the_gulls on a big win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Seaside Seagull
 
 EVENT = {

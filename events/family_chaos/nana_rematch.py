@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   family_extreme_grandparent [family_chaos/extreme_grandparent.py]: join_her_team on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Follows playing in Nana's world final (family_extreme_grandparent).
 
 EVENT = {

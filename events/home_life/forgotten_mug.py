@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   home_mug_civilisation [home_life/mug_civilisation.py]: pretend_you_never_saw_it on a loss (in 5 to 12 days)
+# --- End of story links ---
+
 # The Forgotten Mug
 
 EVENT = {

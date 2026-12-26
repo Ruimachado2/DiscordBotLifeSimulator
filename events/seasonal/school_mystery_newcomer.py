@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   season_conker_match [seasonal/conker_match.py]: ask_them_straight_out on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # The Mysterious Newcomer
 
 EVENT = {

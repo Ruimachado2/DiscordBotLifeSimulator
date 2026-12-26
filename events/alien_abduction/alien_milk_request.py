@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   alien_tea_tasting [alien_abduction/alien_tea_tasting.py]: argue_about_milk_first_or_last on extreme success (in 1 to 3 days)
+# --- End of story links ---
+
 # The milk debate spreads (after a natural 20 on "Argue about milk first or
 # last" in alien_tea_tasting): another alien turns up wanting milk.
 

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   celeb_rex_submarine_premiere [celebrity_encounters/rex_submarine_premiere.py]: do_his_chat_show_interview on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # The Body Double
 
 EVENT = {

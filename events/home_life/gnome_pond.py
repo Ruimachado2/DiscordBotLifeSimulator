@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   home_gnome_uprising [home_life/gnome_uprising.py]: negotiate_through_the_megaphone on a big win (in 6 to 14 days)
+# --- End of story links ---
+
 # The pond promised to the gnomes through their own megaphone falls due.
 
 EVENT = {

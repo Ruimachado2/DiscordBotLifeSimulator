@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   season_school_mystery_newcomer [seasonal/school_mystery_newcomer.py]: ask_them_straight_out on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # The newcomer in sunglasses wants a conker match.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   time_victorian_lodger [time_travel/victorian_lodger.py]: rent_him_the_spare_room on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # Follows renting Sir Reginald the spare room (time_victorian_lodger): he settles in too well.
 
 EVENT = {

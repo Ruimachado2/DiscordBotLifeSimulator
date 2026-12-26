@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   work_goose_intern_reference [work/intern_reference.py]: write_him_a_glowing_reference on a win (in 8 to 25 days)
+# --- End of story links ---
+
 # The goose you wrote a reference for now holds your one-to-ones (work_goose_intern_reference).
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   alien_returned_cow [alien_abduction/returned_cow.py]: keep_her on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Follows keeping the cow from the sky (alien_returned_cow): her old friends come to visit.
 
 EVENT = {

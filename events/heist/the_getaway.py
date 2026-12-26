@@ -1,3 +1,13 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   heist_the_alarm [heist/the_alarm.py]: join_the_search_party_and_grab_the_marrow on a win (next day)
+#   heist_the_night [heist/the_night.py]: any option on a win (next day)
+# May book:
+#   heist_community_service [heist/community_service.py]: any option except put_it_back_with_an_anonymous_note on a loss (in 3 to 8 days), if its conditions hold
+#   heist_postcard_from_gary [heist/postcard_from_gary.py]: any option except put_it_back_with_an_anonymous_note on a win (in 6 to 14 days), if its conditions hold
+#   heist_throgmorton_thanks [heist/throgmorton_says_thanks.py]: put_it_back_with_an_anonymous_note on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Heist, the end (after heist_the_night or heist_the_alarm, with the
 # marrow in hand). Getting away sets heist_pulled_off and pays out big;
 # getting caught sets heist_caught. Either way the chain ends here.

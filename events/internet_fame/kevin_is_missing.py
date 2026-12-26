@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   net_pigeon_fan_page [internet_fame/pigeon_fan_page.py]: any option except shut_the_window_and_ignore_it on a win (in 5 to 14 days)
+# May book:
+#   net_kevin_brings_family [internet_fame/kevin_brings_family.py]: close_the_page_and_wait_by_the_window on a win (in 6 to 15 days); search_the_whole_town on mild success or high success (in 6 to 15 days)
+# --- End of story links ---
+
 # Follows looking after Kevin the pigeon's fame: the star doesn't show up for work.
 
 EVENT = {

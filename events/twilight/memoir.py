@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   twilight_memoir_signing [twilight/memoir_signing.py]: tell_the_whole_truth, make_it_a_bit_more_exciting on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # Writing the Memoir
 # Old age: putting a whole life on paper. A good book ticks off a
 # bucket-list dream.

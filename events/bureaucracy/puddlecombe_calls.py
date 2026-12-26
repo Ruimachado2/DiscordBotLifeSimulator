@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   admin_accidental_mayor [bureaucracy/accidental_mayor.py]: any option except resign_immediately on a win (in 7 to 18 days)
+# --- End of story links ---
+
 # Follows being Mayor by Mistake: Little Puddlecombe hasn't forgotten its mayor.
 
 EVENT = {

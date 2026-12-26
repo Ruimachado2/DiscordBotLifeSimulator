@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   gp_waiting_room [depression/gp_waiting_room.py]: ask_about_a_support_group on a win (in 10 to 30 days)
+# May book:
+#   depression_support_group_newcomer [depression/support_group_newcomer.py]: go_and_fetch_them_in on a win (in 10 to 30 days)
+# --- End of story links ---
+
 # Your turn on the support group biscuits (gp_waiting_room).
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   family_runaway_caravan [family_chaos/runaway_caravan.py]: let_it_go on high failure (in 3 to 8 days)
+# --- End of story links ---
+
 # Follows the caravan that ended up on the ferry to France.
 
 EVENT = {

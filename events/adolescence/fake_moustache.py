@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   rebel_maureens_wall [adolescence/maureens_wall.py]: try_the_moustache on high failure (in 40 to 110 days)
+# --- End of story links ---
+
 # The Fake Moustache
 
 EVENT = {

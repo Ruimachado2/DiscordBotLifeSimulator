@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   family_gravy_secret [family_chaos/gravy_secret.py]: keep_the_secret_for_ever, confront_nan_kindly on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Follows the gravy secret: Nan passes something on.
 
 EVENT = {

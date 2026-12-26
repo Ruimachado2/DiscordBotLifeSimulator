@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   services_postcard_from_pump_pump [galactic_services/shuttle_driver_calls.py]: any option on a win (in 5 to 14 days), if its conditions hold
+# --- End of story links ---
+
 # The way out of Galactic Services for anyone who can't fly a saucer (other
 # cards here have a fly-home option for those who can). It doesn't run until the character
 # has been there a few days (days_away), then turns up often. Getting home

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   lintwold_way_out [lintwold/way_out.py]: any option except stay_in_lintwold_a_little_longer on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # Follows getting out of Lintwold (lintwold_way_out): something came back in your pocket.
 
 EVENT = {

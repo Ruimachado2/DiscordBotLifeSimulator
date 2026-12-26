@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   work_floor_thirteen_do [work/floor_thirteen_do.py]: press_the_button on a win (in 10 to 30 days), if its conditions hold
+# --- End of story links ---
+
 # The Lanyard for Floor 13
 
 EVENT = {

@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   altar_offering [altar/altar_offering.py]: smash_the_altar_for_the_gems on a win (next day)
+# May book:
+#   altar_spider_aunts [altar/spider_aunts.py]: make_friends_with_them on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Grizelda's first wrath, the day after her altar is smashed (altar_offering.py).
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   money_barrys_sphinx [money_madness/barrys_sphinx.py]: invest_your_savings (in 8 to 16 days); offer_to_be_the_tour_guide, help_lay_the_capstone on a win (in 8 to 16 days)
+# --- End of story links ---
+
 # An Actual Pyramid Scheme
 
 EVENT = {

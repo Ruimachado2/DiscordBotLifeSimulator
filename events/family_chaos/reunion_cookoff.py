@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   family_pepper_grinder_inquiry [family_chaos/pepper_grinder_inquiry.py]: sabotage_the_competition on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Great Reunion Cook-Off
 
 EVENT = {

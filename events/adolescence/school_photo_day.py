@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   rebel_photo_on_the_mantelpiece [adolescence/photo_on_the_mantelpiece.py]: any option except hide_in_the_toilets (in 50 to 130 days)
+# --- End of story links ---
+
 # School Photo Day
 
 EVENT = {

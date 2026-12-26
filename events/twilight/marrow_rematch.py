@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   twilight_marrow_show [twilight/marrow_show.py]: enter_your_marrow, spy_on_dennis_s_marrow on a loss (in 3 to 9 days)
+# --- End of story links ---
+
 # The week after the village show: Dennis from number nine can't let the marrows lie.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   celeb_grumbleboots_premiere [celebrity_encounters/grumbleboots_premiere.py]: any option except walk_away_very_quickly on a win (in 7 to 15 days)
+# --- End of story links ---
+
 # Mr Grumbleboots Wants a Word
 
 EVENT = {

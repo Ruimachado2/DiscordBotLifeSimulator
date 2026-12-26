@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   school_dodgeball_final [school/dodgeball_final.py]: face_mr_brackley_head_on (in 60 to 120 days)
+# --- End of story links ---
+
 # Mr Brackley Wants a Rematch
 # Follows the school dodgeball final, years later.
 

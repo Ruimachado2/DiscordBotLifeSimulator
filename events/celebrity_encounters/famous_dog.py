@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   celeb_sir_waffles_sends [celebrity_encounters/sir_waffles_sends.py]: give_him_back_politely on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Sir Waffles Has Chosen You
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rebel_gossiping_diary [adolescence/gossiping_diary.py]: write_fake_secrets_in_it on extreme failure (next day)
+# --- End of story links ---
+
 # The reporters on the lawn (after rebel_gossiping_diary, "Write fake secrets in it",
 # natural 1): somebody believed the royalty lie. One reporter, Gary, may
 # stay for good (events/cast/reporter_*.py).

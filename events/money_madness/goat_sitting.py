@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   money_wedding_gift_list [money_madness/wedding_gift_list.py]: buy_the_goat on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The goat bought off the wedding list comes to stay during the honeymoon.
 
 EVENT = {

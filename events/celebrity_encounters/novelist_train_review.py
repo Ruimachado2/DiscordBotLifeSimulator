@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   celeb_delphine_chapter_nine [celebrity_encounters/delphine_chapter_nine.py]: any option except pretend_to_be_asleep (in 8 to 20 days)
+# --- End of story links ---
+
 # The Novelist Reads Your Review
 
 EVENT = {

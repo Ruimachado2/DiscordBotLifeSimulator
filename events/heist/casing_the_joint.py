@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   heist_the_crew [heist/the_crew.py]: any option except back_out_now (next day)
+# Always books:
+#   heist_the_night [heist/the_night.py]: any option (next day)
+# --- End of story links ---
+
 # The Heist, part three (after heist_the_crew): case the marquee. Success
 # can get the blueprints; sloppy work makes the village suspicious. Leads to
 # heist_the_night.

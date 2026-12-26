@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   faction_cult_ritual [factions/cult_ritual.py]: volunteer on a big win (in 5 to 14 days)
+# --- End of story links ---
+
 # The High Acolyte has duties.
 
 EVENT = {

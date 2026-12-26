@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   neighbour_barnaby_parents_evening [neighbours/barnaby_parents_evening.py]: confront_him_directly, investigate_at_night on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Very Nice Neighbour
 
 EVENT = {

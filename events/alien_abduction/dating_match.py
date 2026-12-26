@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_meet_the_parents [alien_abduction/meet_the_parents.py]: go_for_dinner on a win (in 4 to 10 days), if its conditions hold
+# --- End of story links ---
+
 # Not From Round Here
 
 EVENT = {

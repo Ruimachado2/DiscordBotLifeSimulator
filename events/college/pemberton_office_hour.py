@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   college_reply_all_lecturer [college/reply_all_lecturer.py]: apologise_to_everyone, say_it_was_deliberate (in 3 to 9 days); send_a_recall on a loss (in 3 to 9 days)
+# --- End of story links ---
+
 # Dr Pemberton has not forgotten the reply-all.
 
 EVENT = {

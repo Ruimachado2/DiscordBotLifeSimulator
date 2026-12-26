@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   invent_cat_translator [inventions/cat_translator.py]: listen_to_his_gossip on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Lord Whiskerton wants his translated memoirs taken down.
 
 EVENT = {

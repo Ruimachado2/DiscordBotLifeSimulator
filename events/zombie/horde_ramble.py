@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   zombie_spare_arm [zombie/spare_arm.py]: join_the_ramble on high success (in 2 to 7 days)
+# --- End of story links ---
+
 # The Horde Ramble
 # The local zombie horde has a Sunday walking group. You're invited.
 

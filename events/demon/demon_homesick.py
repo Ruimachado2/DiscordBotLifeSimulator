@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   demon_pib_postcard [demon/pib_postcard.py]: help_him_pack_and_wave_him_off on a win (in 8 to 25 days), if its conditions hold
+# --- End of story links ---
+
 # Pib, the mischievous demon (data/demon.py), misses home. One option sends him back.
 
 EVENT = {

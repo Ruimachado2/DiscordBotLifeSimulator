@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   money_rare_tin_of_beans [money_madness/tin_of_beans_auction.py]: sell_it_to_the_rude_one on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The rude collector who bought the old tin of beans has opened it.
 
 EVENT = {

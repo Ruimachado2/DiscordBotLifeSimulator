@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   eviction [crisis/eviction.py]: ask_family_for_help on a win (in 7 days)
+# --- End of story links ---
+
 # Follows "Ask family for help" in eviction.py: the help comes with a ledger.
 
 EVENT = {

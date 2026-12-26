@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   cast_mentor_chosen_one [cast/mentor_chosen_one.py]: accept_your_destiny on a win (in 5 to 14 days)
+# May book:
+#   cast_mentor_last_lesson [cast/mentor_last_lesson.py]: sit_the_quiz_honestly on a win (in 8 to 20 days), if its conditions hold
+# --- End of story links ---
+
 # The mentor's very long reading list comes due.
 
 EVENT = {

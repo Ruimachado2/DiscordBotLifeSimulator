@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   strange_mood_creation [strange_moods/creation.py]: any option except break_down_the_door_and_stop_them on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # Word gets round about what came out of the shed (strange_mood_creation).
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_rescue_centre [pets_and_animals/rescue_centre.py]: adopt_the_wobbly_dog (in 6 to 18 days)
+# --- End of story links ---
+
 # Tripod, the wobbly dog from the rescue centre, has a big day.
 
 EVENT = {

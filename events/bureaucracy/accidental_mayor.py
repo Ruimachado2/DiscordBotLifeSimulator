@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   admin_mayor_recall [bureaucracy/puddlecombe_calls.py]: any option except resign_immediately on a win (in 7 to 18 days)
+# --- End of story links ---
+
 # Mayor by Mistake
 
 EVENT = {

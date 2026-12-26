@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   strange_mood_madness [strange_moods/madness.py]: embrace_the_madness on a win (in 15 to 45 days)
+# --- End of story links ---
+
 # The armchair still wants a chat, weeks after the madness (strange_mood_madness).
 
 EVENT = {

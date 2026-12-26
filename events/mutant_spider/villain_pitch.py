@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   spider_beige_rematch [mutant_spider/beige_rematch.py]: any option (in 6 days)
+# --- End of story links ---
+
 # The Beige Menace
 # A supervillain wants you on his team. He comes back either way
 # (spider_beige_rematch).

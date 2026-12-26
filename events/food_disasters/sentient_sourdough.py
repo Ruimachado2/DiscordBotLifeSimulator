@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   food_doughreen_day_out [food_disasters/doughreen_day_out.py]: adopt_it_as_family (in 4 to 10 days), if its conditions hold
+# --- End of story links ---
+
 # The Starter Has Started
 
 EVENT = {

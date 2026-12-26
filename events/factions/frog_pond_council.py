@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   faction_frogs_collect [factions/frogs_collect.py]: sit_down_and_listen on a win (in 3 to 9 days), if its conditions hold
+# --- End of story links ---
+
 # How a human gets to know the frogs.
 
 EVENT = {

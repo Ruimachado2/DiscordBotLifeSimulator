@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   cast_neighbour_watching [cast/neighbour_watching.py]: any option except close_your_curtains_for_ever on a win (in 5 to 14 days)
+# May book:
+#   cast_neighbour_deputy [cast/neighbour_deputy.py]: keep_a_faithful_log on a win (in 6 to 14 days), if its conditions hold
+# --- End of story links ---
+
 # Having made friends, the neighbour shares the telescope.
 
 EVENT = {

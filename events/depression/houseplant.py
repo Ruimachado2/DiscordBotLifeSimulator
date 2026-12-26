@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   depression_spider_plant_babies [depression/depression_spider_plant_babies.py]: any option except let_it_be on a win (in 8 to 25 days)
+# --- End of story links ---
+
 # The Droopy Houseplant
 
 EVENT = {

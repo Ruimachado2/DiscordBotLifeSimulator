@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   alien_exchange_student [alien_abduction/exchange_student.py]: show_glorp_around_school on a win (in 14 days)
+# --- End of story links ---
+
 # Follows "Show Glorp around school" in exchange_student.py.
 
 EVENT = {

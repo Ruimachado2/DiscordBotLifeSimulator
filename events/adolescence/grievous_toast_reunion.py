@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rebel_garage_band [adolescence/garage_band.py]: any option (in 50 to 120 days)
+# --- End of story links ---
+
 # The Reunion Gig
 # Grievous Toast get back together, years after the village hall.
 

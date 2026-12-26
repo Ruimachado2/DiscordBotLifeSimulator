@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   food_doughreen_day_out [food_disasters/doughreen_day_out.py]: introduce_her_to_the_bakery on a win (in 7 to 18 days)
+# --- End of story links ---
+
 # Part three of the sourdough: the bakery visit turns into a career.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   college_cursed_dissertation [college/cursed_dissertation.py]: sell_the_duck_chapters_to_a_publisher on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # The duck chapters you sold (college_cursed_dissertation) are a book now.
 
 EVENT = {

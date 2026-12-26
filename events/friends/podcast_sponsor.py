@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   friend_podcast_guest [friends/podcast_guest.py]: say_yes on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Follows being a good guest on the sourdough podcast.
 
 EVENT = {

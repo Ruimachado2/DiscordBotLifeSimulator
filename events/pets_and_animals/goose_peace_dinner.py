@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_goose_vendetta [pets_and_animals/goose_vendetta.py]: offer_a_peace_loaf on a win (in 5 to 15 days)
+# --- End of story links ---
+
 # After the peace loaf, the goose invites you to tea.
 
 EVENT = {

@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   food_coffee_master_plan [food_disasters/coffee_master_plan.py]: plan_your_whole_life on a win (next day)
+#   food_coffee_parcels [food_disasters/coffee_parcels.py]: have_a_twelfth_for_science on a loss (next day)
+# --- End of story links ---
+
 # Eleven free refills. Failing the twelfth books coffee_parcels;
 # planning your life books coffee_master_plan.
 

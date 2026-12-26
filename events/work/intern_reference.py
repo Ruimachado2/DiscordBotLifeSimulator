@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   work_goose_intern [work/goose_intern.py]: mentor_him_properly on a win (in 8 to 20 days)
+# May book:
+#   work_goose_is_the_boss [work/goose_is_the_boss.py]: write_him_a_glowing_reference on a win (in 8 to 25 days), if its conditions hold
+# --- End of story links ---
+
 # The goose you mentored (work_goose_intern) has moved up in the world.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   dare_crane_climb [daredevils/crane_climb.py]: climb_to_the_very_top, climb_just_to_the_cab on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # Days after the cone went up the crane: it is still there.
 
 EVENT = {

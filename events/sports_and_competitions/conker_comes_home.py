@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   sport_cursed_conker [sports_and_competitions/cursed_conker.py]: bury_it_in_the_churchyard on a loss (in 3 to 8 days); play_with_the_cursed_conker (in 6 to 15 days)
+# --- End of story links ---
+
 # The Conker Comes Home
 # Follows playing with (or burying) the conker that cannot lose.
 

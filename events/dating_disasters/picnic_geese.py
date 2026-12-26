@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   date_goose_rematch [dating_disasters/goose_rematch.py]: challenge_the_goose_king on a win (in 7 to 20 days)
+# --- End of story links ---
+
 # The Goose Ambush
 
 EVENT = {

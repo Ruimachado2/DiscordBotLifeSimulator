@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   hench_nans_birthday [henchperson/hench_nans_birthday.py]: any option except say_no_you_need_them_thursday on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # Nan was grateful about that Thursday (hench_nans_birthday).
 
 EVENT = {

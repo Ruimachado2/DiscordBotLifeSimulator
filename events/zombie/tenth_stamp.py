@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   zombie_smoothie [zombie/immortality_smoothie.py]: order_a_normal_coffee on a big win (in 8 to 20 days)
+# --- End of story links ---
+
 # Ten coffees at the zombie juice bar.
 
 EVENT = {

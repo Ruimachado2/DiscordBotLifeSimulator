@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   election_polling_day [election/polling_day.py]: any option except concede_to_the_goat_early on a win (in 4 to 9 days)
+# --- End of story links ---
+
 # The councillor's first week, after winning the election.
 
 EVENT = {

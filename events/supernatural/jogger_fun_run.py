@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   super_headless_jogger [supernatural/headless_jogger.py]: offer_to_find_his_head on a win (in 5 to 15 days)
+# --- End of story links ---
+
 # The headless jogger, head recovered, enters a fun run.
 
 EVENT = {

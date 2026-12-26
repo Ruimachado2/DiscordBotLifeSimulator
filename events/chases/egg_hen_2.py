@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   chase_egg_hen_1 [chases/egg_hen_1.py]: any option except pay_the_farmer_for_the_egg on a loss (next day)
+# --- End of story links ---
+
 # The egg chase, last chance (after chase_egg_hen_1).
 
 EVENT = {

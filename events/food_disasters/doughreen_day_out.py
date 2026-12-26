@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   food_sentient_sourdough [food_disasters/sentient_sourdough.py]: adopt_it_as_family (in 4 to 10 days)
+# May book:
+#   food_doughreen_bakery_stall [food_disasters/doughreen_bakery_stall.py]: introduce_her_to_the_bakery on a win (in 7 to 18 days), if its conditions hold
+# --- End of story links ---
+
 # Days after adopting the starter: Doughreen is growing up.
 
 EVENT = {

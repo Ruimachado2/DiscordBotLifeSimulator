@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   manor_the_letter [haunted_manor/the_letter.py]: accept_a_week_in_a_manor, read_the_small_print_first (next day); bin_the_letter on a loss (next day)
+# May book:
+#   manor_secret_room [haunted_manor/secret_room.py]: any option except shine_a_torch_and_shout_who_s_there (next day); shine_a_torch_and_shout_who_s_there on a win (next day)
+# --- End of story links ---
+
 # The Inherited Manor, part two (after manor_the_letter): the first night and
 # Spindle, the ghost butler. Leads to manor_secret_room, unless the character
 # flees the house.

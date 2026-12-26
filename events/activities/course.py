@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   course_exam [college/course_exam.py]: sign_up_for_an_evening_course on a win (in 4 days)
+# --- End of story links ---
+
 # Learning something new (an activity: players pick it with /activity)
 
 EVENT = {

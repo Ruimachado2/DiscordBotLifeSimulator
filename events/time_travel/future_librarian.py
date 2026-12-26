@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   time_overdue_library_book [time_travel/overdue_library_book.py]: return_it_to_the_future on a win (in 4 days)
+# --- End of story links ---
+
 # The Librarian From 2193
 
 EVENT = {

@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   election_hustings [election/hustings.py]: any option (next day)
+# Always books:
+#   election_polling_day [election/polling_day.py]: any option (next day)
+# --- End of story links ---
+
 # Running for the Council, part five (after election_hustings): a scandal
 # surfaces. Leaving it unhandled (the election_scandal flag) locks the best
 # option on election_polling_day, which comes next.

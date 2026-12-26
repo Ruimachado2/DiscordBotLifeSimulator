@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   rebel_diary_reporters [adolescence/diary_reporters.py]: write_fake_secrets_in_it on extreme failure (next day)
+# --- End of story links ---
+
 # The Diary That Talks
 
 EVENT = {

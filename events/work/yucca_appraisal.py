@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   work_plant_promoted [work/plant_promoted.py]: congratulate_your_new_boss on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The yucca that got promoted over you (work_plant_promoted) holds your appraisal.
 
 EVENT = {

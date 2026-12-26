@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   lintwold_stowaway [lintwold/pocket_stowaway.py]: any option except stay_in_lintwold_a_little_longer on a win (in 3 to 9 days), if its conditions hold
+# --- End of story links ---
+
 # The only way out of Lintwold. It doesn't show itself until the
 # character has been there a few days (days_away), then turns up often.
 

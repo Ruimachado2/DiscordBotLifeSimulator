@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   family_maurice_in_the_shed [family_chaos/maurice_in_the_shed.py]: negotiate_with_maurice on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Your Room Is for Sale
 
 EVENT = {

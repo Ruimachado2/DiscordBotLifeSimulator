@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   manor_the_letter [haunted_manor/the_letter.py]: sell_it_unseen on a win (in 6 to 18 days)
+# May book:
+#   manor_clive_housewarming [haunted_manor/clive_housewarming.py]: go_and_help_him, teach_him_spoons_over_the_phone on a win (in 8 to 18 days)
+# --- End of story links ---
+
 # Clive, who bought Mallowmere unseen, has found the gravy boat problem.
 
 EVENT = {

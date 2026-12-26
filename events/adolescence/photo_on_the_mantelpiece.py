@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   rebel_school_photo_day [adolescence/school_photo_day.py]: any option except hide_in_the_toilets (in 50 to 130 days)
+# --- End of story links ---
+
 # The Photo on the Mantelpiece
 # School Photo Day, still on display years later.
 

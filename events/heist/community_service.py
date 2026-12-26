@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   heist_the_alarm [heist/the_alarm.py]: any option on a loss (in 3 to 8 days)
+#   heist_the_getaway [heist/the_getaway.py]: any option except put_it_back_with_an_anonymous_note on a loss (in 3 to 8 days)
+# --- End of story links ---
+
 # Follows getting caught, at the alarm or on the getaway: the parish council has its own idea of justice.
 
 EVENT = {

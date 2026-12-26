@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   neighbour_garden_rocket [neighbours/garden_rocket.py]: run_mission_control on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # Dolores builds a bigger rocket and asks for her old mission controller.
 
 EVENT = {

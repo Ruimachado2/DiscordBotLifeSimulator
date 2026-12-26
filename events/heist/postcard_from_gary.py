@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   heist_the_getaway [heist/the_getaway.py]: any option except put_it_back_with_an_anonymous_note on a win (in 6 to 14 days)
+# --- End of story links ---
+
 # Follows a getaway that worked: Gary writes from wherever the money took him.
 
 EVENT = {

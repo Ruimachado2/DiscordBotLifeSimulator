@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   rel_admiral_goes_home [relationships/admiral_goes_home.py]: any option (in 7 to 14 days), if its conditions hold
+# --- End of story links ---
+
 # Your Mother-in-Law's Parrot
 
 EVENT = {

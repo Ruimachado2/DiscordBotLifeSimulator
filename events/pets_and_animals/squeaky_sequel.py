@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_vet_bill [pets_and_animals/vet_bill.py]: make_it_famous on a big win (in 6 to 16 days)
+# --- End of story links ---
+
 # The viral rubber duck video wants a follow-up.
 
 EVENT = {

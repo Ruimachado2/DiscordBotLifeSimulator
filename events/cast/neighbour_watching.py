@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_neighbour_telescope [cast/neighbour_telescope.py]: any option except close_your_curtains_for_ever on a win (in 5 to 14 days), if its conditions hold
+# --- End of story links ---
+
 # Meeting the nosy neighbour.
 
 EVENT = {

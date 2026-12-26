@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   vamp_speed_dating [vampire/speed_dating.py]: flirt_with_the_hunters_anyway on a win (in 3 to 8 days)
+# May book:
+#   vamp_morwenna_toothbrush [vampire/morwenna_toothbrush.py]: cook_her_dinner_at_yours, take_her_on_a_night_flight on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # Days after speed dating: Morwenna the hunter wants a second date.
 
 EVENT = {

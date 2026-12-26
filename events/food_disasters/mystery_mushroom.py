@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   food_more_glowing_mushrooms [food_disasters/mushroom_restaurant_returns.py]: sell_it_to_a_fancy_restaurant on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The Glowing Mushroom
 
 EVENT = {

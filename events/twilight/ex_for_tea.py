@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   twilight_old_flame [twilight/old_flame.py]: go_and_make_peace, write_back_instead on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Some weeks after the café: the ex takes the invitation to keep in touch seriously.
 
 EVENT = {

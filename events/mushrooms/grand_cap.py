@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   shroom_elbow_wedding [mushrooms/elbow_wedding.py]: any option (next day)
+# --- End of story links ---
+
 # The finale. Every option goes home, win or lose; a success opens the
 # third eye. The two favour options need the flags the earlier cards give.
 

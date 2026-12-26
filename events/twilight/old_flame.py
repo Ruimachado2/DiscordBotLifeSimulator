@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   twilight_ex_for_tea [twilight/ex_for_tea.py]: go_and_make_peace, write_back_instead on a win (in 6 to 15 days), if its conditions hold
+# --- End of story links ---
+
 # One Last Word with the Ex
 # Old age: the ex gets in touch. Making peace ticks off a bucket-list
 # dream.

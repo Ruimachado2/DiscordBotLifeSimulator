@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   twilight_car_forty_one [twilight/car_forty_one.py]: answer_the_taxi_call on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # The Hearing Aid Picks Up a Signal
 
 EVENT = {

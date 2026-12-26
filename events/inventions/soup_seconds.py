@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   invent_soup_weather_machine [inventions/soup_weather_machine.py]: make_it_rain_soup_on_the_town on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The street wants the soup rain back.
 
 EVENT = {

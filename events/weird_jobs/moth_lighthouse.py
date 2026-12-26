@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   job_moths_remember [weird_jobs/moths_remember.py]: keep_the_light_burning_all_night, go_out_into_the_fog_to_guide_them on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Lighthouse for Moths
 
 EVENT = {

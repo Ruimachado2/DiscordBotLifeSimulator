@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_aliens_win [street_war/war_aliens_win.py]: any option (in 6 to 15 days)
+# --- End of story links ---
+
 # After the aliens win: the Embassy at number 9 throws a barbecue.
 
 EVENT = {

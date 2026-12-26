@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   heist_the_offer [heist/the_offer.py]: demand_a_bigger_cut on a win (next day); sign_up (next day)
+# May book:
+#   heist_casing_the_joint [heist/casing_the_joint.py]: any option except back_out_now (next day)
+# --- End of story links ---
+
 # The Heist, part two (after heist_the_offer): recruit the crew. An inside
 # man or a safecracker unlocks better options later. Leads to
 # heist_casing_the_joint, unless the character backs out.

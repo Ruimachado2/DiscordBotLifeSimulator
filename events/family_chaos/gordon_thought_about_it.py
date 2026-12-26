@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   family_uncle_timeshare [family_chaos/uncle_timeshare.py]: question_brad_about_the_small_print on a win (in 6 to 14 days)
+# --- End of story links ---
+
 # Follows questioning Brad at the timeshare meeting (family_uncle_timeshare).
 
 EVENT = {

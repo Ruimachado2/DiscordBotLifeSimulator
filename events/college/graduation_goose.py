@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   college_goose_graduate [college/goose_graduate.py]: let_the_goose_have_it (in 6 to 18 days)
+# --- End of story links ---
+
 # The Graduation Goose
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   sport_crazy_golf_windmill [sports_and_competitions/crazy_golf_windmill.py]: time_the_windmill_perfectly, hit_it_as_hard_as_you_can on a win (in 7 to 18 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "sport_golf_rematch",
     "title": "Best of Eighteen",

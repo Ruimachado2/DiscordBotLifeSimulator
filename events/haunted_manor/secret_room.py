@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   manor_first_night [haunted_manor/first_night.py]: any option except shine_a_torch_and_shout_who_s_there (next day); shine_a_torch_and_shout_who_s_there on a win (next day)
+# May book:
+#   manor_unfinished_business [haunted_manor/unfinished_business.py]: any option except leave_the_bookcase_well_alone (next day); leave_the_bookcase_well_alone on a win (next day)
+# --- End of story links ---
+
 # The Inherited Manor, part three (after manor_first_night): the secret room
 # behind the bookcase and Lady Agatha's diary. Leads to
 # manor_unfinished_business, unless the character gives up and goes home.

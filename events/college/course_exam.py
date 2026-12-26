@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   activity_course [activities/course.py]: sign_up_for_an_evening_course on a win (in 4 days)
+# --- End of story links ---
+
 # Exam Night
 # Follows the evening course from /activity.
 

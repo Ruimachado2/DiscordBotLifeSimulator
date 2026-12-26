@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   time_future_fiver [time_travel/future_fiver.py]: take_it_to_the_bank on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # The bank that was expecting your fiver comes calling.
 
 EVENT = {

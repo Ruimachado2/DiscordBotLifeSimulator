@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   date_lighthouse_match [dating_disasters/lighthouse_match.py]: reply_in_morse_code, let_her_down_gently on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # Follows matching with Beryl the lighthouse.
 
 EVENT = {

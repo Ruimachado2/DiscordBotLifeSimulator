@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_lawnmower_grass [alien_abduction/lawnmower_grass.py]: lend_it_the_mower on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Borrowed Lawnmower
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   travel_badger_acorns [travel_mishaps/badger_lodger.py]: investigate_the_purring on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # The Stranger's Suitcase
 
 EVENT = {

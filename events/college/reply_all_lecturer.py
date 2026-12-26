@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   college_pemberton_office_hour [college/pemberton_office_hour.py]: apologise_to_everyone, say_it_was_deliberate (in 3 to 9 days); send_a_recall on a loss (in 3 to 9 days)
+# --- End of story links ---
+
 # The Reply-All
 
 EVENT = {

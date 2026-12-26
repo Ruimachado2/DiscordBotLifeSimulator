@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   friend_podcast_sponsor [friends/podcast_sponsor.py]: say_yes on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # The Podcast Guest
 
 EVENT = {

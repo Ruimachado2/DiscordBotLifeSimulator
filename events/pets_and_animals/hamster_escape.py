@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_hamster_list [pets_and_animals/hamster_list.py]: tell_your_brother (in 3 to 10 days)
+# --- End of story links ---
+
 # The Hamster's Escape Plan
 
 EVENT = {

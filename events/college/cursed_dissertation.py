@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   college_waddle_signing [college/waddle_signing.py]: sell_the_duck_chapters_to_a_publisher on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # The Dissertation Writes Itself
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   neighbour_sugar_ledger [neighbours/sugar_ledger.py]: pretend_you_re_not_in (in 7 to 16 days)
+# --- End of story links ---
+
 # Mrs Pettifer comes back about the sugar she was hidden from.
 
 EVENT = {

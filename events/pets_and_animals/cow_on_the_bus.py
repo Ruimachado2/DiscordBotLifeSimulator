@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_cow_returns [pets_and_animals/cow_returns.py]: make_conversation on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The Cow on the Bus
 
 EVENT = {

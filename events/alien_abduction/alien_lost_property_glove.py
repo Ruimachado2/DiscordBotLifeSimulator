@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_glove_note_writer [alien_abduction/glove_note.py]: take_it_home on high failure (in 2 to 6 days)
+# --- End of story links ---
+
 # One Glove
 
 EVENT = {

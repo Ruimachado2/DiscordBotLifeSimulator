@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   cast_ex_returns [cast/ex_returns.py]: say_goodbye_for_good on extreme failure (in 1 to 3 days)
+# --- End of story links ---
+
 # Living next door to the ex, part one: the washing line.
 
 EVENT = {

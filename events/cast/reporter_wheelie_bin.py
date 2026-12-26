@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   cast_reporter_disguise [cast/reporter_disguise.py]: feed_him_nonsense on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # Gary went to interview a wheelie bin. It talked.
 
 EVENT = {

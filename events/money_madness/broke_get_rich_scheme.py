@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   money_shadow_wages [money_madness/shadow_wages.py]: rent_out_your_shadow on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Get-Rich-Quick Scheme
 
 EVENT = {

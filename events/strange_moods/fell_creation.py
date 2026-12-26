@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   strange_mood_fell [strange_moods/fell_mood.py]: any option (next day)
+# --- End of story links ---
+
 # The end of the fell mood: a cursed artefact, madness, or worse.
 
 EVENT = {

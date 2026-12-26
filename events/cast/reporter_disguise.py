@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_reporter_wheelie_bin [cast/reporter_wheelie_bin.py]: feed_him_nonsense on a win (in 3 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Gary tries a disguise (see diary_reporters.py for how he arrived).
 
 EVENT = {

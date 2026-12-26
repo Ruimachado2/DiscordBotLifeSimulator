@@ -1,3 +1,13 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_crossfire [street_war/war_crossfire.py]: any option (next day)
+#   war_liaison [street_war/war_liaison.py]: any option (next day)
+#   war_muster [street_war/war_muster.py]: any option (next day)
+#   war_summit [street_war/war_summit.py]: any option (next day)
+# Always books:
+#   war_arms_race [street_war/war_arms_race.py]: any option (next day)
+# --- End of story links ---
+
 # The Street War, part four (after any of the four middle cards): somebody
 # finds the glowing review that started it all. A failure here sets
 # war_culprit (the character is blamed), which later cards and the endings

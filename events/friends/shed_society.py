@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   friend_shed_society_summons [friends/shed_society_summons.py]: take_the_oath on a win (in 12 days)
+# --- End of story links ---
+
 # The Secret Society of the Shed
 
 EVENT = {

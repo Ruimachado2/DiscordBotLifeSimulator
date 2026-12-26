@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   twilight_memoir [twilight/memoir.py]: tell_the_whole_truth, make_it_a_bit_more_exciting on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # Days after the memoir: the town bookshop wants a signing, and the past turns up to it.
 
 EVENT = {

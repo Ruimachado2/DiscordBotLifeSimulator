@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   fitness_step_count_wager [fitness/step_count_wager.py]: take_the_wager, tie_the_pedometer_to_the_dog on a win (in 7 to 16 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "fitness_gavin_rematch",
     "title": "Gavin Has Been Training",

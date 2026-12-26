@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   strange_mood_second_material [strange_moods/second_material.py]: any option (next day)
+# --- End of story links ---
+
 # A strange mood takes hold: the channel picks the first material.
 
 EVENT = {

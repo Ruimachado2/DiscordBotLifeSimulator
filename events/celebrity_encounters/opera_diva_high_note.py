@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   celeb_ottoline_gala [celebrity_encounters/ottoline_gala.py]: sing_the_duet on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Diva in Aisle Seven
 
 EVENT = {

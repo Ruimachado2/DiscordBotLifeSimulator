@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   vamp_loft_couple [vampire/loft_couple.py]: knock_on_a_stranger_s_door on high success (in 4 to 12 days)
+# --- End of story links ---
+
 # The Clocks Went Forward
 # Nobody told you. The sun is rising an hour early.
 

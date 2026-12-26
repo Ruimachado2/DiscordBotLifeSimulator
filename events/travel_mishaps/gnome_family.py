@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   travel_souvenir_gnome_customs [travel_mishaps/souvenir_gnome_customs.py]: declare_the_gnome on a win (in 7 to 18 days)
+# --- End of story links ---
+
 # Follows the holiday gnome getting its tiny passport stamp (travel_souvenir_gnome_customs).
 
 EVENT = {

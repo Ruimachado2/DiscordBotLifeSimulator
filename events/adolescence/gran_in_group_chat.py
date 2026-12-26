@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   rebel_gran_group_chat_plot [adolescence/gran_group_chat_plot.py]: leave_the_chat on extreme failure (next day)
+# --- End of story links ---
+
 # Gran Joins the Group Chat
 
 EVENT = {

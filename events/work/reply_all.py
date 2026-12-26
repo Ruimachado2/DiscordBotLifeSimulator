@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   work_tangerine_day [work/tangerine_day.py]: double_down on a win (in 4 to 10 days), if its conditions hold
+# --- End of story links ---
+
 # Reply All
 
 EVENT = {

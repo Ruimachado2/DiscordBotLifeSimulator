@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   home_pigeon_union [home_life/pigeon_union.py]: join_the_union on a win (in 4 to 9 days)
+# --- End of story links ---
+
 # Comrades called to the picket line, after joining the pigeons' union.
 
 EVENT = {

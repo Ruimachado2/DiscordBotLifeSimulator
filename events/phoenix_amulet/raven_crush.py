@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   phoenix_admirer [phoenix_amulet/phoenix_admirer.py]: write_the_raven_a_letter_back on a win (in 3 to 8 days)
+# May book:
+#   phoenix_raven_wedding [phoenix_amulet/raven_wedding.py]: write_their_love_letter_for_them on a win (in 20 to 60 days)
+# --- End of story links ---
+
 # The Raven asked for advice about a crush (phoenix_admirer).
 
 EVENT = {

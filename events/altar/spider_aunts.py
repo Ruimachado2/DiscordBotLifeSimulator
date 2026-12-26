@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   altar_wrath_spiders [altar/altar_wrath_spiders.py]: make_friends_with_them on a win (in 8 to 20 days)
+# May book:
+#   altar_spider_cardigan [altar/spider_cardigan.py]: name_every_one_of_them on a win (in 6 to 16 days)
+# --- End of story links ---
+
 # The six spiders named after aunts have news.
 
 EVENT = {

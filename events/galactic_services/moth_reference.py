@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   services_odd_job [galactic_services/night_shift.py]: any option except say_no_thanks_and_rest, offer_to_move_the_abandoned_saucer on a win (next day)
+# --- End of story links ---
+
 # Follows a good shift for the moth manager (services_odd_job): he wants you to stay on.
 
 EVENT = {

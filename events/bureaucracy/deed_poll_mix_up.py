@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   admin_gerald_pennyfeather_post [bureaucracy/gerald_pennyfeather_post.py]: embrace_being_gerald on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Deed Poll Mix-Up
 
 EVENT = {

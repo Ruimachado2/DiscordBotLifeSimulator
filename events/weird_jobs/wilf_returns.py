@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   job_sandcastle_surveyor [weird_jobs/sandcastle_surveyor.py]: help_him_build_a_better_one on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # Follows helping Wilf with his castle (job_sandcastle_surveyor).
 
 EVENT = {

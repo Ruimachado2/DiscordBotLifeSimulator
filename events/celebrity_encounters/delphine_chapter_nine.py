@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   celeb_novelist_train_review [celebrity_encounters/novelist_train_review.py]: any option except pretend_to_be_asleep (in 8 to 20 days)
+# --- End of story links ---
+
 # Follows meeting the novelist on the train: you're in the next book.
 
 EVENT = {

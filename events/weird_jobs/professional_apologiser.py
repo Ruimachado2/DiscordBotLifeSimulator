@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   job_gwen_and_the_swan [weird_jobs/gwen_and_the_swan.py]: apologise_with_great_sincerity, write_a_beautiful_letter on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # Professional Apologiser
 
 EVENT = {

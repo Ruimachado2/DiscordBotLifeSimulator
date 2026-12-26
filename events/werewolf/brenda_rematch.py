@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   wolf_pack_picnic [werewolf/pack_picnic.py]: challenge_brenda_to_be_alpha on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # Days after winning the alpha challenge: being alpha comes with paperwork, and Brenda.
 
 EVENT = {

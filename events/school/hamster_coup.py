@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   school_nibbles_memoir [school/nibbles_memoir.py]: negotiate_with_nibbles on a win (in 30 to 80 days)
+# --- End of story links ---
+
 # The Hamster Coup
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_noise_sugar [alien_abduction/noise_neighbour_sugar.py]: knock_and_ask_politely, hum_back on a win (in 6 to 18 days)
+# --- End of story links ---
+
 # Noise Complaint
 
 EVENT = {

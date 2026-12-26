@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   depression_houseplant [depression/houseplant.py]: any option except let_it_be on a win (in 8 to 25 days)
+# --- End of story links ---
+
 # Spider Plant Babies
 # The droopy houseplant you looked after comes through.
 

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   demon_pib_postcard [demon/pib_postcard.py]: dare_him_back on a win (in 10 to 30 days), if its conditions hold
+# --- End of story links ---
+
 # Pib, the mischievous demon (data/demon.py), dares the character.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   dare_bathtub_luge [daredevils/bathtub_luge.py]: ride_the_bath_lying_down, add_a_sail on a win (in 6 to 14 days)
+# --- End of story links ---
+
 # A while after a good bath run: Norman starts a league.
 
 EVENT = {

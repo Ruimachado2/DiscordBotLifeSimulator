@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   friend_imaginary_returns [friends/imaginary_returns.py]: pay_him_in_imaginary_money on a loss (in 3 to 9 days)
+# --- End of story links ---
+
 # Follows getting the imaginary back pay wrong.
 
 EVENT = {

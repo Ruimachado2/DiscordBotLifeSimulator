@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   admin_deed_poll_mix_up [bureaucracy/deed_poll_mix_up.py]: embrace_being_gerald on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Follows embracing the deed poll mistake: being Gerald has responsibilities.
 
 EVENT = {

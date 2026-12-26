@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   college_yoghurt_embassy [college/yoghurt_embassy.py]: become_their_god on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # The Civilisation in the Shared Fridge
 
 EVENT = {

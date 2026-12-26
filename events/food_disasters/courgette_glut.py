@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   food_courgette_grower [food_disasters/courgette_grower.py]: cook_your_way_through_them, set_up_a_stall_at_the_gate on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Courgette Glut
 
 EVENT = {

@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   chase_idol_temptation [chases/idol_temptation.py]: swap_it_for_a_bag_of_sand (next day)
+# May book:
+#   chase_idol_boulder_2 [chases/idol_boulder_2.py]: any option except give_the_idol_back on a loss (next day)
+# --- End of story links ---
+
 # The idol chase, part one (after chase_idol_temptation).
 
 EVENT = {

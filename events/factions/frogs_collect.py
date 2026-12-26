@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   faction_frog_pond_council [factions/frog_pond_council.py]: sit_down_and_listen on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # You listened at the pond meeting and apparently agreed to something.
 
 EVENT = {

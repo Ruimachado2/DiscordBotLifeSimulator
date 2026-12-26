@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   fitness_sentient_shake [fitness/sentient_shake.py]: pour_it_down_the_sink on a loss (in 5 to 14 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "fitness_shake_in_the_pipes",
     "title": "Something Lifting in the Pipes",

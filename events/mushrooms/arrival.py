@@ -1,3 +1,11 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   shroom_ring [mushrooms/mushroom_ring.py]: eat_the_purple_one (next day)
+# May book:
+#   shroom_custard_ferry [mushrooms/custard_ferry.py]: any option on a win (next day)
+#   shroom_sock_court [mushrooms/sock_court.py]: any option on a loss (next day)
+# --- End of story links ---
+
 # The first card of the toadstool dream. A success leads to the custard
 # ferry, a failure to the Court of Odd Socks.
 

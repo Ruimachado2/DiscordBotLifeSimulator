@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   money_volcano_rumbles [money_madness/volcano_rumbles.py]: buy_the_volcano on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Too Rich to Function
 
 EVENT = {

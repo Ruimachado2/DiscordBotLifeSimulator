@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   frog_the_kiss [frog/the_kiss.py]: any option on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # Human again, but some frog is left over.
 
 EVENT = {

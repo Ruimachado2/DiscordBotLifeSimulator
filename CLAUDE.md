@@ -44,7 +44,7 @@ rename a file.
 | `main.py` | Starts the bot. The token is `DISCORD_TOKEN` in `.env` |
 | `docs/game_tutorial.md` | The player guide: every rule explained for players. Update it with every player-facing change |
 | `docs/emoji_list.md` | Every emoji in the game, where it's used, repeats and alternatives not picked. Written by `python -m playtester.emoji_list`, never by hand; a test fails when it's out of date |
-| `writer_tools/` | Command-line tools for story writers: `new_story`, `check_story` (plain-language errors, "did you mean", warnings for dead cards and flags nobody sets), `story_map` (Mermaid diagram + branch table), `flags` (search), `flags_doc` (writes the `docs/flags/` folder, generated: rerun it after adding flags, never edit it by hand). Run as `python -m writer_tools.<tool>`; the map in its `__init__.py` lists them |
+| `writer_tools/` | Command-line tools for story writers: `new_story`, `check_story` (plain-language errors, "did you mean", warnings for dead cards and flags nobody sets), `story_map` (Mermaid diagram + branch table), `flags` (search), `story_links` (writes the generated "Story links" comment atop each Python card: what it follows, always books and may book; rerun it after changing `followup`, `failure_followup` or `after`, a test fails when stale), `flags_doc` (writes the `docs/flags/` folder, generated: rerun it after adding flags, never edit it by hand). Run as `python -m writer_tools.<tool>`; the map in its `__init__.py` lists them |
 | `stories/` | YAML story files written by non-coders (cards in plain text, loaded with the Python cards). `_example_story.yaml` is the template. Guide: `docs/story_writing_guide.md` |
 | `docs/flags/` | Every flag, one file per concept (a category's flags, moods, mutations, injuries, items...), with what it is and which cards give, take away, need or refuse it. `README.md` is the index. Written by `python -m writer_tools.flags_doc`, never by hand; not enforced by a test, so rerun it when you add flags. A new story gets its own file |
 | `docs/` | Every doc but this file and the README: the player guide, admin guide, emoji list, flags list, lore and the writers' guide |
@@ -164,7 +164,10 @@ new recurring oddity an entry there and in `docs/lore.md`.
      write one variant each, or one entry without `option`
    - `was_<form>` flags are set on *becoming* that form, so a "you used to
      be a..." line also needs `"form": ["human"]`
-3. Run `python -c "import engine"`. `engine/cards.py` checks every card on
+3. If the card books or follows another, run
+   `python -m writer_tools.story_links` to update the "Story links"
+   comments (never edit them by hand).
+4. Run `python -c "import engine"`. `engine/cards.py` checks every card on
    load and fails loudly on mistakes.
 
 ## Running and checking

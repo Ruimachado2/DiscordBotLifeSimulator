@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   goose_lodger_postcard [home_life/goose_postcard.py]: read_the_notice_out_loud, find_it_somewhere_better on a win (in 10 to 25 days), if its conditions hold
+# --- End of story links ---
+
 # A chance to get the goose lodger out for good.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   cast_neighbour_telescope [cast/neighbour_telescope.py]: keep_a_faithful_log on a win (in 6 to 14 days)
+# --- End of story links ---
+
 # Keeping a good log gets the character promoted.
 
 EVENT = {

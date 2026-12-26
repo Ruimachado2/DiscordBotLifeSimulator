@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   freak_chimney_pigeon [freak_accidents/chimney_pigeon.py]: name_the_pigeon_and_leave_it (in 6 to 14 days)
+# --- End of story links ---
+
 # A week or so after naming the chimney pigeon: Kevin's household has grown.
 
 EVENT = {

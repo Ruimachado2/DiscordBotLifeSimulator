@@ -1,3 +1,10 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   war_first_strike [street_war/war_first_strike.py]: stand_with_the_street (next day)
+# Always books:
+#   war_leak [street_war/war_leak.py]: any option (next day)
+# --- End of story links ---
+
 # The Street War, part three, street side (after war_first_strike, "Stand with
 # the street"): the street gets ready. Leads to war_leak.
 

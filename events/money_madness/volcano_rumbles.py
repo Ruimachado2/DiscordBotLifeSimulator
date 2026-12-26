@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   money_buy_volcano [money_madness/rich_buy_volcano.py]: buy_the_volcano on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # A happily bought volcano has started making noises.
 
 EVENT = {

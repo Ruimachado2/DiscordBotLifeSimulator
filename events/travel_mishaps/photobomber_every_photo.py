@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   travel_cagoule_in_your_street [travel_mishaps/cagoule_in_your_street.py]: post_them_with_a_caption, print_one_and_frame_it on a win (in 10 to 25 days)
+# --- End of story links ---
+
 # The Man in Every Photo
 
 EVENT = {

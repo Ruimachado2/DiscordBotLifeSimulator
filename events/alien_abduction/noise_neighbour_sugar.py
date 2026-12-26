@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   alien_noise_complaint [alien_abduction/alien_noise_complaint.py]: knock_and_ask_politely, hum_back on a win (in 6 to 18 days)
+# --- End of story links ---
+
 # Follows a friendly end to alien_noise_complaint: the saucer crew, now neighbours, call round.
 
 EVENT = {

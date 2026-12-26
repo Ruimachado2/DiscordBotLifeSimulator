@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   time_pub_quiz_1987 [time_travel/pub_quiz_1987.py]: start_a_very_early_karaoke_night on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The song you sang early comes back to find you.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   rebel_grievous_toast_reunion [adolescence/grievous_toast_reunion.py]: any option (in 50 to 120 days)
+# --- End of story links ---
+
 # The Loudest Band in the Garage
 
 EVENT = {

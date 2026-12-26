@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   spider_beige_rematch [mutant_spider/beige_rematch.py]: any option except stay_in_bed on a win (in 8 to 20 days)
+# --- End of story links ---
+
 EVENT = {
     "id": "spider_beige_new_colour",
     "title": "The Menace Has a Swatch Book",

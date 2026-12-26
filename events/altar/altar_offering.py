@@ -1,3 +1,11 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   activity_altar_visit [activities/altar_visit.py]: go_and_find_grizelda_s_altar (next day)
+# May book:
+#   altar_pet_postcard [altar/pet_postcard.py]: offer_pet (in 7 to 20 days), if its conditions hold
+#   altar_wrath_spiders [altar/altar_wrath_spiders.py]: smash_the_altar_for_the_gems on a win (next day)
+# --- End of story links ---
+
 # Grizelda's altar (faction "goddess"): offerings raise her favour,
 # smashing the altar brings worse wrath each time (spiders, a ball and
 # chain, then her darkness).

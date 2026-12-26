@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   daredevil_cone_on_the_news [daredevils/crane_cone_news.py]: climb_to_the_very_top, climb_just_to_the_cab on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # Climbing the building-site crane to put a traffic cone on top.
 
 EVENT = {

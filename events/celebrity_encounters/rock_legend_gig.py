@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   celeb_rock_legend_next_door [celebrity_encounters/rock_legend_next_door.py]: become_his_best_mate on a win (in 5 days)
+# --- End of story links ---
+
 # Follows "Become his best mate" in rock_legend_next_door.py.
 
 EVENT = {

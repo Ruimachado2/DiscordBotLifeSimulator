@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_squeaky_sequel [pets_and_animals/squeaky_sequel.py]: make_it_famous on a big win (in 6 to 16 days), if its conditions hold
+# --- End of story links ---
+
 # The Vet Bill
 
 EVENT = {

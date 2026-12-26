@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   cast_tree_for_mayor [cast/tree_for_mayor.py]: run_the_campaign on mild success or high success (in 5 to 15 days)
+# --- End of story links ---
+
 # The talking tree did well enough at the polls to start holding surgeries.
 
 EVENT = {

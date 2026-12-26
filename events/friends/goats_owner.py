@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   friend_surprise_cupboard [friends/surprise_cupboard.py]: negotiate_with_the_goat on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # Follows the goat from the surprise party cupboard.
 
 EVENT = {

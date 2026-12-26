@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   admin_postal_redirect_mix_up [bureaucracy/postal_redirect_mix_up.py]: write_back_to_dennis, let_dennis_have_it on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # Follows the postal redirect: Dennis Pocock of Hull has read enough of your post to feel like family.
 
 EVENT = {
