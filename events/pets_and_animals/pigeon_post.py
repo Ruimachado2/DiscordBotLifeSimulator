@@ -23,6 +23,8 @@ EVENT = {
             "critical_failure": "Your letter reaches the wrong people. Three men in sunglasses search your kitchen and take all your spoons.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "intelligence": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
+            "money_gained": {"critical_success": "+L"},
         },
         {
             "label": "Follow the pigeon",

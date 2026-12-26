@@ -51,6 +51,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Skip his lectures",

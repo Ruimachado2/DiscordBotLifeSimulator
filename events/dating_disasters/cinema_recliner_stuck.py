@@ -51,6 +51,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-M", "stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Fetch a member of staff",

@@ -44,6 +44,12 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "social": "+S"},
+            "money_lost": {
+                "mild_failure": "-XS",
+                "mild_success": "-XS",
+                "success": "-S",
+                "critical_success": "-XS",
+            },
         },
         {
             "label": "Put it in a savings account",

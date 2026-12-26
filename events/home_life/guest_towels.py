@@ -16,6 +16,7 @@ EVENT = {
             "critical_success": "The guests are so moved by the Good Towel that they write a thank-you card. It is placed in the airing cupboard next to the bag.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Say the Good Towel is being washed",
@@ -40,6 +41,14 @@ EVENT = {
             "critical_success": "The new towels are so good that you buy a second set for yourself. The Good Towel has been quietly demoted.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+S", "stress": "-S"},
+            "money_lost": {
+                "critical_failure": "-S",
+                "failure": "-S",
+                "mild_failure": "-S",
+                "mild_success": "-S",
+                "success": "-S",
+                "critical_success": "-S",
+            },
         },
         {
             "label": "Hand out hand towels and a smile",

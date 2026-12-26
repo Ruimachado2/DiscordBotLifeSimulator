@@ -39,6 +39,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S"},
             "failure_effects": {"money": "-XS", "stress": "+S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Have a stern word with mum",

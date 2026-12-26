@@ -24,9 +24,10 @@ EVENT = {
             "failure": "You hoover too close and the hoover takes a chunk of your tail. Ouch.",
             "critical_failure": "The landlord arrives to find you hoovering your own back, naked and furious. He leaves quietly.",
             "checks": {"health": 1, "intelligence": 1},
-            "money_lost": {"mild_failure": "-S"},
+            "money_lost": {"mild_failure": "-S", "success": "-S"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-M", "stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Knit the fur into a jumper",
@@ -67,6 +68,8 @@ EVENT = {
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"health": "-L"},
             "deadly": "Slipped off the roof hiding from a landlord inspection. Passed it, though",
+            "money_lost": {"critical_failure": "-M"},
+            "money_gained": {"critical_success": 20},
         },
     ],
 }

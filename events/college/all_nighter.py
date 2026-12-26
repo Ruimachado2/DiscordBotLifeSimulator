@@ -39,6 +39,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M", "academics": "+M", "stress": "+S"},
             "failure_effects": {"intelligence": "-S", "academics": "-S"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Write about badgers",

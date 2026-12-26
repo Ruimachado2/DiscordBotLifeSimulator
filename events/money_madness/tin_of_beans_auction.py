@@ -46,6 +46,7 @@ EVENT = {
             "critical_failure": "The tin rolls off, down the stairs and out the front door. It is last seen heading for the canal.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Sell it to the rude one",

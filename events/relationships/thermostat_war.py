@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Storm out dramatically",
@@ -53,6 +54,7 @@ EVENT = {
             "effects": {"stress": "-L"},
             "failure_effects": {"happiness": "-L", "stress": "+M"},
             "failure_sets": {"partner": "single"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Apologise with interpretive dance",

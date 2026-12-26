@@ -50,6 +50,7 @@ EVENT = {
             "critical_failure": "Sandra declares you her nemesis for the poor-quality carrot. She follows you home.",
             "checks": {"social": 1},
             "effects": {"money": "-XS", "happiness": "+M", "stress": "-S"},
+            "money_lost": {"mild_failure": "-S"},
         },
         {
             "label": "Do yoga at home with a video",

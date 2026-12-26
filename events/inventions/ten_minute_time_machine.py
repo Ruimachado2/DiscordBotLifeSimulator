@@ -53,6 +53,7 @@ EVENT = {
             "effects": {"intelligence": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-M", "stress": "+M"},
             "critical_success_effects": {"money": 2000},
+            "money_gained": {"success": "+S"},
         },
         {
             "label": "Turn it back into a fridge",

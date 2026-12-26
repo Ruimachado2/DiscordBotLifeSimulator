@@ -66,6 +66,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"mild_failure": "-S"},
         },
     ],
 }

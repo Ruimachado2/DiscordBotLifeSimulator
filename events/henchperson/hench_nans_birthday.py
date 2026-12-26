@@ -40,6 +40,7 @@ EVENT = {
             "failure_effects": {"social": "-S", "stress": "+S"},
             "sets": {"flags": ["hench_loyalty_up"]},
             "failure_sets": {"flags": ["hench_loyalty_down"]},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Say no, you need them Thursday",

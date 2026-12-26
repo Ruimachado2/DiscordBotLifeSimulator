@@ -48,6 +48,7 @@ EVENT = {
             "critical_failure": "The bacon van catches fire. Everyone blames the last customer. That's you.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"failure": "-M"},
         },
     ],
 }

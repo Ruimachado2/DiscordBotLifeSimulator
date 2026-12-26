@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "They count it all again and say you owe more. You owe a great deal more. The numbers are in glitter.",
             "checks": {"money": 1, "intelligence": 1},
             "effects": {"money": "-S", "stress": "-S"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Dispute the count",
@@ -35,6 +36,7 @@ EVENT = {
             "critical_failure": "The tribunal finds you guilty of 'suspected pea fraud'. You are asked to submit a longer statement.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "+S", "happiness": "+XS"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Ignore the letter",

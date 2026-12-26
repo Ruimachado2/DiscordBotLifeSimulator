@@ -38,6 +38,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S", "academics": "+S"},
             "failure_effects": {"stress": "+M", "academics": "-S"},
+            "money_gained": {"critical_success": 50},
         },
         {
             "label": "Pay the fine",
@@ -52,6 +53,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-L", "money": "-M"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Go on the run",

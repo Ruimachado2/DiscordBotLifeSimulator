@@ -21,6 +21,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Hum a lullaby from your bed",

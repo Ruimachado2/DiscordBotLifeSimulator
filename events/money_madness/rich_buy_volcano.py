@@ -88,6 +88,7 @@ EVENT = {
             ),
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "health": "+M", "money": -120},
+            "money_lost": {"critical_failure": "-M", "failure": "-M"},
         },
         {
             "label": "The face-shaped island",
@@ -122,6 +123,7 @@ EVENT = {
             ),
             "checks": {"money": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": -250},
+            "money_gained": {"success": "+L"},
         },
         {
             "label": "Give it all to a pigeon charity",

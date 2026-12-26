@@ -42,6 +42,8 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "critical_failure_effects": {"social": -15},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "money_lost": {"failure": "-S"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Tell her to come away from the edge",

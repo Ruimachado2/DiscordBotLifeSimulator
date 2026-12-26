@@ -62,6 +62,7 @@ EVENT = {
             "failure": "A rival does the 100 hours instead and takes all your viewers.",
             "critical_failure": "Chat collectively decides you're their enemy. They send you 300 energy drinks. You don't sleep for a week.",
             "effects": {"stress": "-M", "health": "+S"},
+            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

@@ -21,6 +21,8 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Pecked to death by a very small dinosaur from the shed",
+            "money_lost": {"mild_failure": "-XS"},
+            "money_gained": {"critical_success": "+XL"},
         },
         {
             "label": "Keep it as a pet",

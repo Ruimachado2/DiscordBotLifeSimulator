@@ -53,6 +53,8 @@ EVENT = {
             "critical_failure": "The shop assistant calls security for staring at a price tag for forty minutes.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+S", "intelligence": "+S"},
+            "money_lost": {"mild_failure": "-S"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

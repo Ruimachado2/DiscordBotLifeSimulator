@@ -53,6 +53,7 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"appliances": "+1"}},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Walk away with dignity",

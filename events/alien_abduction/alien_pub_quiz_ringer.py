@@ -43,6 +43,7 @@ EVENT = {
             "critical_failure": "He hears 'where are you from' as 'where are you going' and leaves mid-round, taking your coat and the team pen.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Report him to the quizmaster",

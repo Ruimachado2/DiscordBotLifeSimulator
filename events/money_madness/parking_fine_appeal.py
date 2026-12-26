@@ -42,6 +42,8 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"money": "-S", "stress": "-S"},
+            "money_lost": {"critical_failure": "-XXL", "failure": "-S"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Find the other car",
@@ -55,6 +57,8 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "-XS", "happiness": "+S", "stress": "+XS"},
+            "money_lost": {"failure": "-XS"},
+            "money_gained": {"success": "+S", "critical_success": "+S"},
         },
     ],
 }

@@ -20,6 +20,7 @@ EVENT = {
             "critical_failure": "The permit comes with a fine for retrospective shadow. It is a large fine, and you cannot dispute it.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S", "money": "-XS"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Argue it is the sun's fault",

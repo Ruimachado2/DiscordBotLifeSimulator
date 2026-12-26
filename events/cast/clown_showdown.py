@@ -43,6 +43,7 @@ EVENT = {
             "failure_effects": {"stress": "+M", "happiness": "-S"},
             "sets": {"cast": {"clown": "+5"}},
             "failure_sets": {"cast": {"clown": "-1"}},
+            "money_lost": {"failure": "-L"},
         },
         {
             "label": "Give in and be its lodger",
@@ -73,6 +74,7 @@ EVENT = {
             "failure_effects": {"stress": "+S", "money": "-S"},
             "sets": {"cast": {"clown": "gone"}},
             "failure_sets": {"cast": {"clown": "-1"}},
+            "money_gained": {"critical_success": 1},
         },
     ],
 }

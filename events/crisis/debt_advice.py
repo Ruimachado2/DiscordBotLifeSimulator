@@ -26,6 +26,7 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "conditions": {"flags": ["-debt_relief_order"]},
             "sets": {"flags": ["debt_relief_order"]},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Agree a repayment plan",
@@ -68,6 +69,7 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "failure_sets": {"flags": ["wanted_bailiffs"]},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

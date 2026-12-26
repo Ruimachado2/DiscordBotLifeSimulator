@@ -27,6 +27,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"health": "+S", "happiness": "+M"},
             "failure_effects": {"money": "-M", "health": "-S"},
+            "money_lost": {"critical_success": "-S"},
         },
         {
             "label": "Help the night cleaner",
@@ -40,6 +41,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S", "health": "-S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Sleep in the pet bed aisle",

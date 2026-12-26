@@ -24,6 +24,8 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"mild_failure": "-S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Sell your brother's room back",

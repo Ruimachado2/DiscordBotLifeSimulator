@@ -50,6 +50,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "money_lost": {"critical_failure": "-XS", "mild_failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Accept nine o'clock",

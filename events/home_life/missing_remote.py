@@ -16,6 +16,7 @@ EVENT = {
             "critical_success": "You find the remote, three pens, a pair of glasses someone has been looking for since spring, and a fiver. Legendary.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+S", "stress": "-S", "happiness": "+S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Use the telly's own buttons",
@@ -52,6 +53,14 @@ EVENT = {
             "critical_success": "The mop is so good you buy another for a friend, and they send you a thank-you card in the form of the remote, which you suddenly remember lending them.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_lost": {
+                "critical_failure": "-S",
+                "failure": "-S",
+                "mild_failure": "-S",
+                "mild_success": "-S",
+                "success": "-S",
+                "critical_success": "-S",
+            },
         },
     ],
 }

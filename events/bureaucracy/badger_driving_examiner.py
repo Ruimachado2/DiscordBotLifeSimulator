@@ -27,6 +27,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+L", "stress": "-M", "money": "-S"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Show off a handbrake turn",
@@ -43,6 +44,7 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "sets": {"flags": ["mood_smug"], "experiences": ["driving"]},
             "deadly": "Took the handbrake turn a bit too literally on a driving test",
+            "money_lost": {"failure": "-L"},
         },
         {
             "label": "Ask if they're really badgers",

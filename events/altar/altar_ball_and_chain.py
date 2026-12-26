@@ -26,6 +26,7 @@ EVENT = {
             "effects": {"money": "-L", "fitness": "+S", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-ball_and_chain"]},
+            "money_gained": {"mild_failure": "+M"},
         },
         {
             "label": "Pick the lock with a hairpin",

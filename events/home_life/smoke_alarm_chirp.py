@@ -25,6 +25,7 @@ EVENT = {
             "effects": {"stress": "-L", "happiness": "+M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Fell off a tower of chairs hunting a chirp at 3 a.m.",
+            "money_lost": {"mild_failure": "-S"},
         },
         {
             "label": "Follow the chirp with a torch",
@@ -38,6 +39,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
+            "money_gained": {"critical_success": 20},
         },
         {
             "label": "Out-chirp it",

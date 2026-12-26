@@ -41,6 +41,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "money_gained": {"critical_success": 5},
         },
         {
             "label": "Make it a nature reserve",

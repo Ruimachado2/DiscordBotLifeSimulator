@@ -51,6 +51,8 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "money_lost": {"failure": "-XS"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Find the owner",

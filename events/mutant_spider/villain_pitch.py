@@ -29,6 +29,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "+S"},
             "failure_effects": {"happiness": "-M"},
+            "money_lost": {"failure": "-S"},
         },
         {
             "label": "Fight him on the gasworks",

@@ -47,6 +47,7 @@ EVENT = {
             "failure_sets": {"lovers": "-1"},
             "followup": {"event": "affair_ultimatum", "in_days": 5},
             "critical_failure_sets": {"flags": ["mood_heartbroken"]},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "End it with {lover}",

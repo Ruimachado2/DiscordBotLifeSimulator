@@ -26,6 +26,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+L", "social": "+M", "health": "-S", "stress": "+S"},
             "sets": {"personality": {"daring": "+1"}},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Call the police",

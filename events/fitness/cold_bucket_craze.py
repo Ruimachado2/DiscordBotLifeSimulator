@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "The cup goes into the printer, which then prints your own face in a very strange colour.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "money_lost": {"mild_failure": "-S"},
         },
         {
             "label": "Organise a team bucket day",

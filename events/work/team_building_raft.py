@@ -66,6 +66,7 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "sets": {"income": "+3"},
             "deadly": "Went over a weir on a raft made of swivel chairs",
+            "money_lost": {"mild_failure": "-XS"},
         },
     ],
 }

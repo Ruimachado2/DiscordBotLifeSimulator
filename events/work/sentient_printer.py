@@ -37,6 +37,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"intelligence": "+S", "stress": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Kick it",

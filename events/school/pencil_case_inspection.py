@@ -59,6 +59,7 @@ EVENT = {
             "critical_failure": "The art teacher calls it 'derivative' in front of everyone. You never recover.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
+            "money_gained": {"success": "+XS"},
         },
     ],
 }

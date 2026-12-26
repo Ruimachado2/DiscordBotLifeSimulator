@@ -62,6 +62,7 @@ EVENT = {
             "critical_failure": "The box hums along to the background music of your video. Then it applauds. You leave the country briefly.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "money_gained": {"critical_success": "+M"},
         },
     ],
 }

@@ -27,6 +27,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Outlived by a slightly better copy of themselves",
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Send the clone to work for you",

@@ -26,6 +26,7 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "deadly": "Leaned back for a better angle on the town hall clock",
             "sets": {"flags": ["mood_viral"]},
+            "money_lost": {"critical_failure": "-M", "mild_failure": "-M"},
         },
         {
             "label": "Take the selfie from the bell room window",

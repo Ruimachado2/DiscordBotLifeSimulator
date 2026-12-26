@@ -40,6 +40,7 @@ EVENT = {
             "critical_success": "You find the lost socks and the missing TV remote, a ten pound note and a tin of sweets from 2009. The sweets are fine. Probably.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"fitness": "+S", "stress": "-S"},
+            "money_gained": {"critical_success": 10},
         },
         {
             "label": "Buy a pack of identical black socks",
@@ -52,6 +53,14 @@ EVENT = {
             "critical_success": "The socks are so comfortable you float through your day. You also get a surprise refund for an earlier pack you forgot you bought.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_lost": {
+                "critical_failure": "-XS",
+                "failure": "-XS",
+                "mild_failure": "-XS",
+                "mild_success": "-XS",
+                "success": "-XS",
+            },
+            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

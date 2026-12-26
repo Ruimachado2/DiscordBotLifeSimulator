@@ -34,6 +34,7 @@ EVENT = {
             "critical_failure": "The barman looks at your clothes, your card and your haircut, and decides you're a mime and makes you perform. You do not enjoy it.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"critical_success": -1},
         },
         {
             "label": "Find the loo and go back in",

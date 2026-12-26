@@ -42,6 +42,7 @@ EVENT = {
             "critical_failure": "It blocks YOU first and tells all your friends you were a terrible owner.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+            "money_lost": {"success": "-S", "critical_success": "-S"},
         },
         {
             "label": "Become its manager",

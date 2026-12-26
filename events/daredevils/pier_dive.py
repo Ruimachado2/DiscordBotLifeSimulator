@@ -54,6 +54,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Read the sign out loud",

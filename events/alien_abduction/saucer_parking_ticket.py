@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "The saucer hums back at you in a rude register. A traffic warden turns up and gives you a ticket, too.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Take the bus",
@@ -58,6 +59,7 @@ EVENT = {
             "critical_failure": "The saucer stays overnight. In the morning it has a parking ticket again, and so do you.",
             "checks": {"stress": -1, "happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

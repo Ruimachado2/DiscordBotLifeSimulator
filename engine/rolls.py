@@ -236,6 +236,12 @@ def resolve_option(
     if lost is not None:
         roll_changes = merge(roll_changes, resolve_effects({"money": lost}, character))
 
+    # The other way round: a tip, a prize or a sale in the outcome text.
+    gained = option.get("money_gained", {}).get(OUTCOME_TEXTS[level])
+
+    if gained is not None:
+        roll_changes = merge(roll_changes, resolve_effects({"money": gained}, character))
+
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
 
     # Extra sets for one outcome alone: a natural 20 (a keepsake), a mild

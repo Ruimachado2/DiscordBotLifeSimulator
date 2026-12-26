@@ -37,6 +37,7 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Served an eviction notice on a badger in person",
+            "money_lost": {"mild_success": "-M"},
         },
         {
             "label": "Move into the shed with it",
@@ -56,6 +57,7 @@ EVENT = {
             ],
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+M"},
+            "money_gained": {"critical_success": "+XL"},
         },
         {
             "label": "Call the council",

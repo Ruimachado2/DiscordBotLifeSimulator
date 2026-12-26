@@ -61,6 +61,7 @@ EVENT = {
             "critical_failure": "The builders pave over your car by mistake. It's part of the patio now.",
             "checks": {"stress": -1},
             "effects": {"money": "-M", "stress": "-L"},
+            "money_lost": {"critical_failure": "-L"},
         },
     ],
 }

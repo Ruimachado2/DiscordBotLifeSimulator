@@ -46,6 +46,7 @@ EVENT = {
             "critical_failure": "You stare at the floor so long that the security guard asks you to move along. He is not rude, but he is firm.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"success": "-XS", "critical_success": -1},
         },
         {
             "label": "Open an account with one penny",

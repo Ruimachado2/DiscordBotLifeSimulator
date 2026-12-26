@@ -42,6 +42,7 @@ EVENT = {
             "sets": {"flags": ["escaped_a_chase"]},
             "deadly": "Tried to reason with a boulder",
             "critical_success_sets": {"flags": ["item_golden_idol"]},
+            "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Throw the idol into the quarry",
@@ -55,6 +56,8 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"stress": "-L"},
             "failure_effects": {"health": "-M"},
+            "money_lost": {"failure": "-M"},
+            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

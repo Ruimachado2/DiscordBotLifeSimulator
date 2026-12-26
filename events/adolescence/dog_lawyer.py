@@ -56,6 +56,7 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-S"},
+            "money_gained": {"critical_success": 5},
         },
         {
             "label": "Settle out of court",

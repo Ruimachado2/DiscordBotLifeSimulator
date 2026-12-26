@@ -57,6 +57,7 @@ EVENT = {
             "critical_failure": "You pay in today's money. In 2193 it's worth less than a button. You still owe a fortune.",
             "checks": {"money": 1},
             "effects": {"stress": "-L", "money": "-S"},
+            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

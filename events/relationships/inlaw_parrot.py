@@ -25,6 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            "money_lost": {"failure": "-M"},
         },
         {
             "label": "Win him over with snacks",
@@ -38,6 +39,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"money": "-XS", "happiness": "+M"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Let {partner} handle their mum's bird",

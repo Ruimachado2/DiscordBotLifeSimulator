@@ -50,6 +50,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Followed a heartbroken sat-nav off the end of a pier",
+            "money_lost": {"critical_failure": "-L"},
         },
         {
             "label": "Buy a new sat-nav",

@@ -70,6 +70,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["hench_loyalty_up"]},
             "failure_sets": {"flags": ["hench_loyalty_down"]},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

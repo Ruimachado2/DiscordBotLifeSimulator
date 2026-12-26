@@ -58,6 +58,7 @@ EVENT = {
             "critical_failure": "You slide into a bus stop, a bin and a pensioner, in that order. Everyone is fine, but you owe an apology.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
+            "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Roll the forever-warm pebble along the ice",

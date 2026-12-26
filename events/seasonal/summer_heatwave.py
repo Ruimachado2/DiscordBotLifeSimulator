@@ -53,6 +53,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "money_lost": {"mild_success": "-XS", "success": "-XS"},
         },
         {
             "label": "Buy a fancy air conditioner",

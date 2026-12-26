@@ -26,6 +26,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S", "social": "-S"},
+            "money_gained": {"critical_success": "+XS"},
         },
         {
             "label": "Question Brad about the small print",

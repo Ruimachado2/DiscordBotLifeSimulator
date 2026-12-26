@@ -59,6 +59,7 @@ EVENT = {
             "critical_failure": "You call the weather 'nice' in the middle of a hailstorm and the umbrella leaves through the window.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "social": "+XS"},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

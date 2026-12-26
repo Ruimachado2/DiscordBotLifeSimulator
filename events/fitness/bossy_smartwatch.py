@@ -35,6 +35,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "money_lost": {"critical_failure": "-M"},
         },
         {
             "label": "Put it in a drawer",
@@ -46,6 +47,7 @@ EVENT = {
             "failure": "It vibrates so hard in the drawer that the whole chest of drawers walks across the room.",
             "critical_failure": "It emails your boss, your family and your old PE teacher a report on your 'inactivity'.",
             "effects": {"stress": "-M"},
+            "money_lost": {"mild_failure": "-M"},
         },
         {
             "label": "Take it on a gentle walk and have a chat",

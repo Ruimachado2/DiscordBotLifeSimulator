@@ -32,6 +32,7 @@ EVENT = {
             "critical_failure": "Your coat is declared abandoned and is auctioned at the library's summer fair for forty pence.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Study on the stairs",

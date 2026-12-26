@@ -21,6 +21,7 @@ EVENT = {
             "effects": {"money": "-S", "social": "+M", "happiness": "+S", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
             "failure_followup": {"event": "night_out_morning_after", "in_days": 1},
+            "money_lost": {"failure": "-M"},
         },
         {
             "label": "Quiet drinks with friends",

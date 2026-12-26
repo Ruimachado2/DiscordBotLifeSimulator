@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The follow-up accidentally insults a bus company, which responds with a 40-line rhyming statement and a lawyer.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "money_gained": {"critical_success": "+M"},
         },
         {
             "label": "Give a quiet interview to a local paper",

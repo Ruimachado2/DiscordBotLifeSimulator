@@ -42,6 +42,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_sets": {"rep": {"neighbours": "-1"}},
+            "money_lost": {"failure": "-M"},
         },
         {
             "label": "Sell tickets to watch",
@@ -67,6 +68,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"health": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

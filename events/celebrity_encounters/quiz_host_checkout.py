@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "money_gained": {"success": "+S"},
         },
         {
             "label": "Phone a friend",

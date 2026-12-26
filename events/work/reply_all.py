@@ -51,6 +51,7 @@ EVENT = {
             "critical_failure": "You trip on the way in and the tangerine rolls under the CEO's desk. You crawl after it. The board meeting starts.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "+S"},
+            "money_lost": {"failure": "-XS"},
         },
         {
             "label": "Fake your own death",

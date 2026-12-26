@@ -44,6 +44,7 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S", "stress": "+S"},
             "sets": {"living": "shared"},
             "failure_sets": {"living": "shared"},
+            "money_lost": {"critical_failure": "-XS", "failure": "-XS"},
         },
         {
             "label": "Get a job and pay board",
