@@ -40,6 +40,27 @@ EVENT = {
         },
         {
             "label": "Turn it off and open a window",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "toaster_grudge",
+                        ],
+                    },
+                    "failure": "From the counter, a small puff of air. Crumbles has blown the curtains into the flame. The kitchen is on fire.",
+                    "success": "You turn off the gas and wait it out, while Crumbles watches, disappointed.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "disaster_start_chip_pan",
+                            },
+                        ],
+                    },
+                    "success": "You've been here before. Gas off, window open, hands in pockets. It goes out like it knows you.",
+                },
+            ],
             "description": "Let it calm down on its own.",
             "critical_success": "The flame goes out by itself and the smoke drifts away. The neighbours never knew.",
             "success": "You turn off the gas, step back and wait. It goes out. Phew.",

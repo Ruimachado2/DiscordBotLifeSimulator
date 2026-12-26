@@ -37,6 +37,14 @@ EVENT = {
             "mild_failure": "{lover} doesn't take it well and ends things by text during dessert.",
             "failure": "{lover} ends things by text during the toast. You read it out loud by mistake.",
             "critical_failure": "{lover} ends things, then turns up at the restaurant to say so in person. They leave before {partner} gets back from the loo. Just.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "affair_caught"}]},
+                    "success": "Lovely dinner. {partner} has been watching your phone ever since the last time, so you leave it in your coat. {lover} is a bit sulky, but gets over it.",
+                    "mild_success": "You get through dinner, under observation. {lover} will forgive you by Friday.",
+                    "failure": "{partner} is watching your phone, as they have since last time. {lover} ends things by text during the toast.",
+                }
+            ],
             "effects": {"happiness": "+S", "stress": "-XS"},
             "failure_effects": {"happiness": "-S"},
             "failure_sets": {"lovers": "-1"},

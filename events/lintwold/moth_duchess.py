@@ -41,6 +41,21 @@ EVENT = {
             "effects": {"social": "+S", "happiness": "+M"},
             "failure_effects": {"health": "-XS", "stress": "+S"},
             "sets": {"flags": ["lintwold_map"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "lintwold_button_market",
+                                "option": "pinch_a_shiny_button",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "She devours the jumper, finds the pinched button in the pocket, laughs like a rustling curtain and draws you the way out anyway.",
+                    "failure": "She eats the jumper, finds the stolen button, keeps it, and gives you nothing.",
+                }
+            ],
         },
         {
             "label": "Demand to be sent home",

@@ -24,6 +24,31 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "academics": "+S", "happiness": "+M", "money": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_cheese_society_treasurer",
+                            },
+                        ],
+                    },
+                    "success": "The final round is cheese. As a Treasurer of the Cheddar Appreciation Society you sweep it. The Professors are stunned.",
+                    "mild_success": "A cheese question saves you. Gary would be proud.",
+                    "failure": "The one cheese question comes up and you, a society Treasurer, say 'yellow'.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_lecture_hall_pigeon",
+                            },
+                        ],
+                    },
+                    "success": "The last question is about tariffs, and you sat next to a pigeon who took it very seriously. You win.",
+                    "mild_success": "The pigeon's lecture on tariffs gets you half a point.",
+                },
+            ],
         },
         {
             "label": "Cheat with your phone in the loo",

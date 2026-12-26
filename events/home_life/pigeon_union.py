@@ -13,6 +13,34 @@ EVENT = {
     "options": [
         {
             "label": "Negotiate in good faith",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_flat_of_your_own",
+                                "option": "make_peace_with_derek",
+                            },
+                        ],
+                    },
+                    "mild_success": "Another Derek. You've handled a Derek before, though that one was a lizard. You get half a deal.",
+                    "success": "Another Derek. You know how Dereks work: you offer a little hat. The strike is off.",
+                    "critical_success": "The pigeon Derek has heard good things from the lizard Derek. Terms are agreed on the nod.",
+                    "failure": "You try what worked on Derek the lizard. This Derek finds the comparison offensive and calls a general strike.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_cat_translator",
+                            },
+                        ],
+                    },
+                    "success": "You try the cat collar on Derek. Fair terms, clearly put, crumbs on Fridays. Why has nobody done this before?",
+                    "failure": "You try the cat collar on Derek. It translates everything into Cat. He calls a general strike.",
+                    "critical_failure": "The collar translates your offer as 'I am going to eat you'. Derek escalates.",
+                },
+            ],
             "description": "Sit down with Derek. Hear him out.",
             "critical_success": "You and Derek strike a historic deal. The pigeons guard the house from burglars and leave the car alone forever.",
             "success": "You agree on crumbs on Fridays. The pigeons are happy and promise to stop cooing at 4 a.m.",
@@ -63,6 +91,35 @@ EVENT = {
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"money": "-S", "stress": "-M"},
             "failure_effects": {"health": "-M"},
+        },
+        {
+            "label": "Call on your old comrades in the loft",
+            "description": "You still have your card.",
+            "critical_failure": "They check the card, find it's a bus pass, and tar you with what they have.",
+            "failure": "The comrades vote that this is a private matter and go for chips.",
+            "mild_failure": "They send one pigeon, who sits there.",
+            "mild_success": "A show of wings. The shop steward settles for Fridays.",
+            "success": "A brother is a brother. The dispute is settled at once, in your favour.",
+            "critical_success": "You're elected shop steward by a landslide, with a crumb salary and a tiny armband.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "home_pigeon_strike",
+                        "option": "march_with_the_pigeons",
+                        "outcome": "win",
+                    },
+                ],
+            },
         },
     ],
 }

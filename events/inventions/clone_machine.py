@@ -43,6 +43,19 @@ EVENT = {
         },
         {
             "label": "Make more clones",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_clone_machine",
+                            },
+                        ],
+                    },
+                    "mild_success": "The new clones have heard what happened to the last one. They're helpful, but jumpy.",
+                    "failure": "The clones have had a letter from Wales. They unionise at once.",
+                },
+            ],
             "description": "One's good. Six is better.",
             "critical_success": "Your clone army cleans the house, does the shop and forms a successful a cappella group. You're their manager.",
             "success": "Three clones make your life very easy. The washing-up has never been so done.",

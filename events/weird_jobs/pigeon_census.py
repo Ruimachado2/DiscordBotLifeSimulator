@@ -25,6 +25,20 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"money": "+S", "intelligence": "+S"},
             "sets": {"rep": {"council": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_lecture_hall_pigeon",
+                            },
+                        ],
+                    },
+                    "success": "Pigeon number one went to your tariff lectures. He organises the rest into a queue and you're done by noon.",
+                    "mild_success": "The pigeon from your economics lectures helps, when he isn't correcting you.",
+                    "failure": "The pigeon from your lectures tells the others you once tried to usher him out. They leave as one.",
+                },
+            ],
         },
         {
             "label": "Bribe them with bread",

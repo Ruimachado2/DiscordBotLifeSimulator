@@ -40,6 +40,14 @@ EVENT = {
             "mild_failure": "They say they will start it in the summer. They have a lot on.",
             "failure": "They put it on a pile of other books you will never see again.",
             "critical_failure": "They lose it on a train and give you a very large hug.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} takes it gladly and promises it back by spring, with notes. You're already looking forward to the notes.",
+                    "mild_failure": "{friend} says they'll get to it after your last one. You did not know there was a last one.",
+                    "failure": "{friend} puts it on a pile with two more of yours and a casserole dish you'd forgotten.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-XS"},
         },

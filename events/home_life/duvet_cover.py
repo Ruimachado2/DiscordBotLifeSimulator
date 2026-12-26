@@ -48,6 +48,18 @@ EVENT = {
         },
         {
             "label": "Ask someone to help",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "partner": [
+                            "dating",
+                            "married",
+                        ],
+                    },
+                    "success": "{partner} takes two corners. You chat the whole time and the job is done in five minutes.",
+                    "failure": "You and {partner} end up in an argument about which way is up. You each go off to make tea, separately.",
+                },
+            ],
             "description": "Two people, one duvet. A recipe for a laugh.",
             "critical_success": "You and your helper get it on in a dance of perfect timing. Afterwards you share a cup of tea and a feeling of triumph.",
             "success": "Four hands make it easy. You chat the whole time and the job is done in five minutes.",

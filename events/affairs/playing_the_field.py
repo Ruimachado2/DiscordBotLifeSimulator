@@ -65,6 +65,14 @@ EVENT = {
             "failure": "You delete the apps and spend Saturday wondering about the one with the dog.",
             "critical_failure": "You delete the apps, then see all three of them out together on Saturday, laughing.",
             "difficulty": "easy",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"ex": "met"}},
+                    "success": "You delete the apps and feel lighter at once. You also delete a photo of {ex} you'd forgotten about.",
+                    "mild_failure": "You delete the apps and spend Saturday wondering what {ex} is doing.",
+                    "failure": "You delete the apps and spend Saturday looking at {ex}'s profile instead.",
+                }
+            ],
             "effects": {"stress": "-S", "happiness": "+XS"},
         },
     ],

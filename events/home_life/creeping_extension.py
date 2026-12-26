@@ -41,6 +41,19 @@ EVENT = {
         },
         {
             "label": "Make friends with the extension",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_basement_tunnel",
+                            },
+                        ],
+                    },
+                    "mild_success": "It's friendly enough. It asks about the tunnel under your kitchen, as if they're related.",
+                    "success": "You've got used to building work arriving uninvited. You and the extension are soon sharing a bench.",
+                },
+            ],
             "description": "It's lonely. It wants to grow towards someone.",
             "critical_success": "The extension adopts you. It grows you a lovely greenhouse and keeps your tomatoes warm all winter.",
             "success": "You and the extension come to an understanding. It grows a little bench for you to sit on.",

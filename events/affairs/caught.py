@@ -26,6 +26,15 @@ EVENT = {
             "mild_failure": "{partner} doesn't believe a word, packs a bag and leaves. It's over.",
             "failure": "Your story falls apart at 'the emoji is for spreadsheets'. {partner} leaves you that night.",
             "critical_failure": "Your phone buzzes mid-denial: 'Miss you already 😘'. {partner} leaves, and takes the kettle.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "affair_caught"}]},
+                    "critical_success": "'Not again,' says {partner}. You produce such a complete and innocent explanation that they apologise for still thinking about last time.",
+                    "success": "You've been in this kitchen before, and you've had practice. {partner} believes you, just. You change {lover}'s name in your phone to 'Plumber'.",
+                    "mild_failure": "'That's what you said last time,' says {partner}, and leaves you that night.",
+                    "failure": "{partner} has kept notes since last time. Your story doesn't match them. They leave you that night.",
+                }
+            ],
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"stress": "-M"},

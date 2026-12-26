@@ -22,6 +22,14 @@ EVENT = {
             "mild_failure": "You tell the story so many times that you start disagreeing about the details. In public.",
             "failure": "The host asks you to stop explaining it. Then asks you to leave the kitchen. Then the party.",
             "critical_failure": "You tell the story to a real historian, who is dressed as a lamp. She corrects you all night.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_nans_costume"]},
+                    "success": "You throw on Nan's knitted costume over the top and announce you're the superhero who rescues sweeps from salt. Nobody can argue with knitwear.",
+                    "mild_success": "Nan's knitted costume ties it all together, more or less.",
+                    "failure": "The knitted costume raises more questions than the salt did. You're asked to leave the kitchen.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
         },

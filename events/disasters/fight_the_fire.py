@@ -14,6 +14,30 @@ EVENT = {
     "options": [
         {
             "label": "Call the fire brigade",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "disaster_start_chip_pan",
+                                "option": "order_a_takeaway_and_close_the_kitchen_door",
+                            },
+                        ],
+                    },
+                    "success": "The fire brigade puts it out, and asks about the takeaway menu on the door. The fire is out.",
+                    "failure": "They put out the wrong house, then stay for your leftover curry. Yours keeps burning.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_thermostat_war",
+                            },
+                        ],
+                    },
+                    "success": "The fire brigade puts it out and somebody in your house still tries to claim it was warm enough. The fire is out.",
+                },
+            ],
             "description": "It's what they're for. It'll cost you in callout fees and embarrassment.",
             "critical_success": "The fire brigade arrives in four minutes, puts it out in five and stays for tea. One of them is quite handsome. The fire is out.",
             "success": "The fire brigade puts it out and gives you a leaflet about chip pans. The fire is out.",
@@ -57,6 +81,44 @@ EVENT = {
             "failure_effects": {"stress": "+M", "money": "-S"},
             "sets": {"flags": ["-disaster_fire"]},
             "failure_sets": {"flags": ["spread_fire"]},
+        },
+        {
+            "label": "Ring the Gym Chads",
+            "description": "A bucket chain with biceps.",
+            "critical_failure": "Big Winston hugs you so hard you can't point to the fire. It spreads while you're being comforted.",
+            "failure": "They throw the bucket but not the water, very far, repeatedly. It spreads.",
+            "mild_failure": "Tiny Desmond counts every bucket as a rep and stops at twelve to rest.",
+            "mild_success": "A long chain of enormous people passes a single washing-up bowl. It works.",
+            "success": "Bernadette blows on it. The fire is out. Big Winston weeps with pride.",
+            "critical_success": "They put it out, repaint the room and leave you a protein shake and a kind card.",
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "flags": [
+                    "item_gym",
+                ],
+            },
+            "sets": {
+                "flags": [
+                    "-disaster_fire",
+                ],
+                "rep": {
+                    "gym_chads": "+1",
+                },
+            },
+            "failure_sets": {
+                "flags": [
+                    "spread_fire",
+                ],
+            },
         },
     ],
 }

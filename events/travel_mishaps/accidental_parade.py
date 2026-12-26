@@ -34,6 +34,13 @@ EVENT = {
             "critical_failure": "You trip over the float, land on the marrow and burst it. Seeds rain down on the crowd. They call it a terrible omen. For you.",
             "checks": {"health": 1},
             "effects": {"happiness": "+L", "health": "+S", "social": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["juggling"]},
+                    "success": "You juggle three marrows while you dance. It goes viral, and the festival makes it the official routine.",
+                    "failure": "You try the dance with marrow juggling, pull a muscle in ten seconds and finish on the float.",
+                }
+            ],
         },
         {
             "label": "Quietly slip away",

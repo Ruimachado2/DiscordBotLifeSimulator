@@ -25,6 +25,13 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_alien_loyalty_card"]},
+                    "success": "The salesbeing spots your loyalty card on the side. 'A valued abductee!' The living room has never looked better and you get the free dustpan and a stamp.",
+                    "failure": "The Hoovermatic eats the carpet fringe, then your loyalty card. The alien says points can't be replaced.",
+                }
+            ],
         },
         {
             "label": "Haggle for a discount",

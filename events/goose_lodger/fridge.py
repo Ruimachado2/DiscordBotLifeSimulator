@@ -22,6 +22,26 @@ EVENT = {
         },
         {
             "label": "Fit a lock to the fridge",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_spare_key_hunt",
+                            },
+                        ],
+                    },
+                    "failure": "You've form with keys. The fridge key is inside the fridge, and you pay someone to open it.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "pet_toaster",
+                        ],
+                    },
+                    "success": "The lock holds, and Crumbles stands guard. The goose looks at the toaster for hours and blinks first.",
+                },
+            ],
             "description": "A small one, with a key.",
             "critical_success": "The lock is perfect. Your food is safe and your shopping bill drops.",
             "success": "The lock holds. The goose stares at it for hours.",

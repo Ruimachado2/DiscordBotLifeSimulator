@@ -13,6 +13,15 @@ EVENT = {
     "options": [
         {
             "label": "Let it sing you to sleep",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["pet_toaster"],
+                    },
+                    "success": "The toaster must have had a word. The kettle sings its very best and you have the finest night's sleep in months.",
+                    "failure": "The toaster joins in, out of time, with a loud ping on every chorus. You wake with a headache.",
+                },
+            ],
             "description": "It's a very good tune.",
             "critical_success": "You sleep for ten blissful hours and wake with a spring in your step. The kettle hums happily and makes your tea in the morning, perfectly.",
             "success": "You drift off in minutes and have the best night's sleep you've had in months.",
@@ -25,6 +34,15 @@ EVENT = {
         },
         {
             "label": "Make a cup of tea",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["toaster_grudge"],
+                    },
+                    "failure": "The tea tastes of burnt crumbs. The kettle has been talking to the toaster.",
+                    "critical_failure": "The kettle pours the tea beside the cup, on purpose. From the worktop, the toaster clicks approvingly.",
+                },
+            ],
             "description": "It was boiling anyway.",
             "critical_success": "The kettle pours itself, steeps for exactly four minutes and the tea is the best you have ever had. You sit up and sip in glorious, quiet joy.",
             "success": "The tea is hot, strong and gently soothing. You go back to bed feeling pampered.",

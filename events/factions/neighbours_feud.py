@@ -21,6 +21,18 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"stress": "+M", "money": "-S"},
             "sets": {"rep": {"neighbours": "+4"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": [
+                            "master_baker",
+                        ],
+                    },
+                    "success": "No street can stay cross with a master baker. By teatime even number 12 has taken two.",
+                    "mild_success": "The bread does most of the apologising for you.",
+                    "failure": "They expected better from a master baker. A flat loaf is taken as an insult.",
+                },
+            ],
         },
         {
             "label": "Start a counter-petition",

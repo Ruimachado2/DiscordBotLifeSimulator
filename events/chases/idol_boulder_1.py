@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Keep running",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_a_chase"]},
+                    "success": "You've done a chase before: elbows in, don't look back. The boulder rolls off into a field and stops, defeated.",
+                    "failure": "Your experience tells you to turn left. Your experience is wrong. You climb a fence with the boulder grinding at your heels.",
+                }
+            ],
             "description": "Faster. Uphill, if possible. Boulders hate uphill.",
             "critical_success": "You sprint up the steepest hill in town. The boulder slows, stops, and rolls gently back down into the duck pond. You're free!",
             "success": "You outrun it at last. It rolls off into a field and stops, defeated. You collapse, gasping, alive.",

@@ -36,6 +36,22 @@ EVENT = {
         },
         {
             "label": "Join in with your own display",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_perpetual_motion",
+                                "option": "switch_it_on_properly",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "mild_success": "Powered by the machine in the shed, your display never goes off. Neither does anybody's patience.",
+                    "success": "Your display runs off the perpetual motion machine. It outshines the reindeer and costs nothing. The road queues up.",
+                    "failure": "The machine surges and every bulb on the street pops in turn. Everyone looks at your shed.",
+                },
+            ],
             "description": "If you cannot beat them, light up.",
             "critical_success": "Your lights are tasteful, warm and well-timed. The street votes it Best Display and your neighbour, grudgingly, gives you a trophy of tinsel.",
             "success": "Your display is small but cheerful. The two of you have a friendly rivalry that makes the whole road smile.",

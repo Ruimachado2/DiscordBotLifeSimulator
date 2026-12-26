@@ -59,6 +59,13 @@ EVENT = {
             "critical_failure": "The frogs lead you to their king, who wants you to stay and be their royal frog-catcher. You escape eventually.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"rep": {"frogs": {"min": 3}}},
+                    "success": "The frogs know you're a friend of the pond, eight hundred years early. They walk you to the time crack themselves.",
+                    "failure": "The frogs say they'll be your friends eventually, but not yet. You spend a night in a bog.",
+                }
+            ],
         },
     ],
 }

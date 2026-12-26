@@ -24,6 +24,20 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "-XS", "stress": "-M"},
             "followup": {"event": "crisis_family_wants_it_back", "in_days": 7},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "crisis_family_wants_it_back",
+                            },
+                        ],
+                    },
+                    "success": "Mum gets the ledger down before you've finished asking. She covers the rent and starts a fresh page, with a smiley sun.",
+                    "mild_success": "They help a bit, after reading out last time's entries.",
+                    "failure": "Your brother produces the chart. The answer is no, with references.",
+                },
+            ],
         },
         {
             "label": "Move in with a friend",

@@ -67,5 +67,35 @@ EVENT = {
             "sets": {"income": "+8"},
             "failure_sets": {"income": 0},
         },
+        {
+            "label": "Put your degree on the desk",
+            "description": "Derek doesn't have one.",
+            "critical_success": "'I did wonder who the goose was complaining about,' says your boss, an old classmate. The job is yours, with a raise and the cake.",
+            "success": "Your boss reads it, reads Derek, and gives you the job.",
+            "mild_success": "You get the job, on condition you never bring up university again.",
+            "mild_failure": "Your boss asks what you remember from it. A long silence follows.",
+            "failure": "Derek has two, it turns out.",
+            "critical_failure": "You drop the framed certificate on the briefcase cake. Derek gets the job and you get the bill for the frame.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "money_lost": {
+                "critical_failure": "-XS",
+            },
+            "conditions": {
+                "experiences": [
+                    "degree",
+                ],
+            },
+            "sets": {
+                "income": "+4",
+            },
+        },
     ],
 }

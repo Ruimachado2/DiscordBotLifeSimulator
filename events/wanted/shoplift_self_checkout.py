@@ -25,6 +25,13 @@ EVENT = {
         },
         {
             "label": "Push the trolley straight out the door",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_shopkeepers_stick"]},
+                    "success": "You roll out past the till where he used to keep his stick. You've still got it. He saw you, and he's been waiting for a rematch.",
+                    "failure": "The shopkeeper catches you at the door with a new, longer stick. You pay double and your photo goes back up behind the till.",
+                }
+            ],
             "description": "Free shopping. What could possibly go wrong?",
             "critical_success": "You stroll out with a trolley of luxury snacks and a bottle of fancy olive oil. Behind you, a faint voice: 'I KNOW YOUR FACE'. You're wanted, but you're eating well.",
             "success": "You make it out and round the corner with the whole trolley. The shopkeeper saw you. He will remember. You're now wanted by the shopkeeper.",

@@ -22,6 +22,17 @@ EVENT = {
             "mild_failure": "You forget the words in the second verse and hum for four minutes. Your date sings louder to cover for you, and never calls again.",
             "failure": "You sing the wrong song. Different song, same time, very loud. The judges are crying, and not in a good way.",
             "critical_failure": "You hit a note so high that every glass in the pub shatters. The bill is in your name. The date is over.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "friend_karaoke_slot", "outcome": "win"}]
+                    },
+                    "critical_success": "Your date saw the clip of you and the power ballad. 'That was YOU?' Together you win the regional final and they ask you out on the winners' podium. You start dating.",
+                    "success": "You've survived a key change before, in front of your friends and a phone camera. Your voices blend beautifully. You start dating.",
+                    "mild_failure": "You reach for the big note that went so well last time. It has moved.",
+                    "failure": "Somebody shows the judges the clip of your power ballad. Expectations are high. You sing the wrong song.",
+                }
+            ],
             "checks": {"happiness": 1, "social": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+M"},

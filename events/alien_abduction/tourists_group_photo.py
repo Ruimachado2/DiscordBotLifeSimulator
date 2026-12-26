@@ -47,6 +47,13 @@ EVENT = {
             "critical_failure": "The coach leaves without half of them. You spend the evening explaining to the town about the leftovers, who have taken over the bus shelter.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_rude_crop_circle"}]},
+                    "success": "They ask to see 'the famous lawn'. Word of your crop circle has travelled. They gasp, blush in unison and tip you handsomely.",
+                    "failure": "They only want to see your lawn, and are terribly let down that the rude word has grown out.",
+                }
+            ],
         },
         {
             "label": "Pretend to be a statue",

@@ -36,6 +36,18 @@ EVENT = {
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-S"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "school_egg_and_spoon_final", "option": "eat_the_egg"}
+                        ]
+                    },
+                    "success": "'I know what you did at the last final,' the egg screams, the whole way. You win anyway.",
+                    "mild_success": "The egg has heard about the one you ate. It spends the race giving a tearful speech, and you still finish.",
+                    "failure": "The egg says this is for its cousin, the one you ate, and throws itself at your head.",
+                }
+            ],
         },
         {
             "label": "Help the egg escape",

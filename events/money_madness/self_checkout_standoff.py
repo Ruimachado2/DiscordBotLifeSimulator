@@ -12,6 +12,21 @@ EVENT = {
     "options": [
         {
             "label": "Argue with the machine",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wanted_self_checkout",
+                                "option": "fix_the_machine_yourself",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The machine remembers being whacked. It lets you pay at once, very politely.",
+                    "failure": "The machine remembers being whacked. It asks you to wait for assistance, and takes its time sending for any.",
+                }
+            ],
             "description": "Use your firmest voice.",
             "critical_success": "The machine gives in, beeps happily and prints a coupon with a small apologetic face.",
             "success": "A bit of shouting later, the machine relents and lets you pay.",

@@ -29,6 +29,31 @@ EVENT = {
         },
         {
             "label": "Bail it out with a bucket",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_washing_line_rain",
+                                "option": "let_it_rain",
+                            },
+                        ],
+                    },
+                    "success": "You've let weather win before, and the washing never forgave you. You bail all night. The flood is over.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "disaster_start_dripping_pipe",
+                                "option": "put_a_bucket_under_it_and_forget_about_it",
+                            },
+                        ],
+                    },
+                    "success": "The same bucket, older and wiser, with you actually holding it this time. The flood is over.",
+                    "failure": "The same bucket. It failed you once. The water rises faster.",
+                },
+            ],
             "description": "One bucket at a time. All night.",
             "critical_success": "You bail with superhuman speed. By dawn the floor is dry and your arms are enormous. The flood is over.",
             "success": "A long, wet night of bailing. But it's done. The flood is over.",
@@ -56,6 +81,43 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-disaster_flood"]},
             "failure_sets": {"flags": ["spread_flood"]},
+        },
+        {
+            "label": "Ask the frogs for help",
+            "description": "They know water.",
+            "critical_failure": "The frogs declare your house an independent wetland. The water rises to meet the paperwork.",
+            "failure": "The frogs love it so much that they invite their relatives and open another tap.",
+            "mild_failure": "A committee of frogs debates drainage until your sofa floats.",
+            "mild_success": "They form a chain with acorn cups. Slow, but the flood is over.",
+            "success": "Two hundred frogs drink, splash and carry it off. The flood is over.",
+            "critical_success": "The frogs drain the lot and hand you a coin purse that was lost in your pipes in 1974. Dry at last.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "rep": {
+                    "frogs": {
+                        "min": 3,
+                    },
+                },
+            },
+            "sets": {
+                "flags": [
+                    "-disaster_flood",
+                ],
+            },
+            "failure_sets": {
+                "flags": [
+                    "spread_flood",
+                ],
+            },
         },
     ],
 }

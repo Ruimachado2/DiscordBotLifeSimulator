@@ -13,6 +13,30 @@ EVENT = {
     "options": [
         {
             "label": "Rename yours back",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_side_aliens",
+                        ],
+                    },
+                    "mild_success": "'GRZLX SAYS HELLO' goes down badly, since they remember whose side you took.",
+                    "success": "'WE STILL HAVE THE RAY' settles it. Their Wi-Fi becomes 'fair enough' overnight.",
+                    "failure": "Their new name is 'ASK THEM WHOSE SIDE THEY WERE ON', and you have to lie down.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_cat_translator",
+                                "option": "listen_to_his_gossip",
+                            },
+                        ],
+                    },
+                    "success": "Armed with Lord Whiskerton's gossip, you pick 'WE KNOW ABOUT THE MILK'. Their router goes silent for a week.",
+                    "critical_success": "'WE KNOW ABOUT THE MILK' is so devastating that they bring round a crate of it.",
+                },
+            ],
             "description": "'YOUR CAT HATES YOU' should do it.",
             "critical_success": "Your Wi-Fi names are so witty the whole street starts following the feud like a soap opera. The neighbours surrender with a fruitcake.",
             "success": "'YOUR CAT HATES YOU' lands perfectly. The next morning their Wi-Fi just says 'fair'.",

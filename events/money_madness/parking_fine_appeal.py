@@ -8,6 +8,13 @@ EVENT = {
     "options": [
         {
             "label": "Appeal it in writing",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["heist_caught"]},
+                    "success": "The fine is cancelled with a very brief apology. Nobody has checked your name against the marrow business. You breathe out.",
+                    "failure": "The appeals officer is on the village show committee. He remembers the marrow. The fine stays exactly where it is.",
+                }
+            ],
             "description": "Very polite. Quite long.",
             "critical_success": "The fine is cancelled and the council sends you a gift voucher, a mug and a letter that says 'sorry again'.",
             "success": "The fine is cancelled with a very brief apology.",
@@ -20,6 +27,14 @@ EVENT = {
         },
         {
             "label": "Go to the council in person",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_parking_ticket_incident"}]},
+                    "success": "The clerk sees your name and goes pale. 'Not the Velmoravia one?' The fine is gone before you've sat down.",
+                    "mild_success": "The clerk sees your name, remembers the international incident and offers half, just to have you out of the building.",
+                    "failure": "The clerk sees your name, remembers Velmoravia and hides. You spend an hour on a very strange course on bin collection.",
+                }
+            ],
             "description": "Look them in the eye.",
             "critical_success": "The clerk is so charmed that the fine is cancelled and your next three are pre-forgiven.",
             "success": "The clerk looks at your car on the drive photo and laughs. The fine is gone.",

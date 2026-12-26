@@ -63,6 +63,13 @@ EVENT = {
             "mild_failure": "Your mates call you a grass all week.",
             "failure": "Next door blames you for the whole thing.",
             "critical_failure": "Next door joins in and breaks his leg. Somehow this is your fault.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["rival_neighbour"], "cast": {"rival": "met"}},
+                    "success": "Next door is {rival}. They make everyone get down and enjoy it far too much. Nobody dies.",
+                    "failure": "Next door is {rival}, who has been waiting for this. You're blamed for the whole thing, with diagrams.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-M"},

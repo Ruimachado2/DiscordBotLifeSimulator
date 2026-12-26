@@ -48,6 +48,14 @@ EVENT = {
             "mild_failure": "A goose challenges you to a honk-off and you lose badly. Peck, peck, peck.",
             "failure": "They're insulted. Very insulted. You're pecked across most of the park.",
             "critical_failure": "They accept you as one of their own and make you swim the pond in November.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["goose_lodger"]},
+                    "success": "Your lodger has taught you the accent, mostly by complaining. They thunder past, nodding politely.",
+                    "critical_success": "You honk a phrase you learned through the bathroom door. Four hundred geese stop and ask after your lodger.",
+                    "failure": "You honk something your lodger says every morning. It turns out to be very rude.",
+                },
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-M", "social": "-S"},

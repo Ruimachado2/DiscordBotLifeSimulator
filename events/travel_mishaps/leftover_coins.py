@@ -46,6 +46,13 @@ EVENT = {
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-XS", "happiness": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_galactic_services"]},
+                    "success": "The jar goes on the shelf next to your Galactic Services vouchers, the museum of money nobody will take.",
+                    "failure": "The coins are lost at the bottom of the bag. After the freezer aisle, you can't feel too strongly about it.",
+                }
+            ],
         },
         {
             "label": "Try the slot machine",

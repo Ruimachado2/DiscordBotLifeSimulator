@@ -62,6 +62,13 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S", "happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "mutation_support_group"}]},
+                    "success": "You use the one you tried out at Mutants Anonymous. It went well there and it goes better here.",
+                    "failure": "It only worked at Mutants Anonymous, where they had antlers.",
+                }
+            ],
         },
     ],
 }

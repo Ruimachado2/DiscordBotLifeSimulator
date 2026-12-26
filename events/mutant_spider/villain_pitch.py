@@ -71,6 +71,17 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "spider_costume_nan", "option": "let_nan_knit_the_costume"}
+                        ]
+                    },
+                    "success": "Nan pops round with her needles and offers to knit him something with a bit of colour in. He has a good cry and agrees to mustard.",
+                    "failure": "He spots nan's knitted suit on the radiator, laughs for a full minute and leaves without washing up.",
+                }
+            ],
         },
     ],
 }

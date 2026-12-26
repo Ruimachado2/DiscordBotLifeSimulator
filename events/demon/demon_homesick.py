@@ -40,6 +40,19 @@ EVENT = {
         },
         {
             "label": "Video call his mum",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "demon_party",
+                            }
+                        ],
+                    },
+                    "success": "His mum saw the party photos. She tells him off for an hour and he comes away oddly cheerful at being missed.",
+                    "failure": "His mum has seen the party photos, with you in them. She has a lot of questions.",
+                },
+            ],
             "description": "Surely demons have mums.",
             "critical_success": "His mum is lovely, if a bit horned, and thanks you for looking after him. She sends you a recipe for a very hot soup that cures colds.",
             "success": "Pib chats to his mum for an hour and comes off the call cheerful. He even says thank you, quietly.",

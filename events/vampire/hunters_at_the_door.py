@@ -52,6 +52,14 @@ EVENT = {
             "mild_failure": "One of them spots your coffin through the kitchen door. You claim it's a very long bread bin. They leave, but they write down 'long bread bin'.",
             "failure": "The tea is a trap. Theirs, not yours. There was garlic in the biscuits.",
             "critical_failure": "They spike your tea with holy water. You spit it at the ceiling, stagger into the garden and spend three nights recovering in the compost heap.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_zombie"]},
+                    "success": "Over tea they learn you've been undead twice. The clipboard has no box for that, so they cross you off. For now.",
+                    "critical_success": "You swap zombie stories until dawn. The Guild makes you an honorary consultant and takes the crossbow home unfired.",
+                    "failure": "The tea is a trap. Theirs, not yours. 'We had you down as repeat business,' says the clipboard.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"health": "-S", "social": "+M", "stress": "-S"},
             "failure_effects": {"health": "-XL", "happiness": "-M"},

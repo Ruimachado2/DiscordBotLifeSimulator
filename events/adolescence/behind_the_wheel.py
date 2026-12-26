@@ -55,6 +55,14 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+S", "intelligence": "+XS", "stress": "-XS"},
             "failure_sets": {"personality": {"daring": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rebel_trolley_derby"}]},
+                    "success": "Anything is easy after steering a trolley down Gallows Hill. You become a surprisingly confident driver.",
+                    "mild_success": "You drive well, though you keep leaning out to push, out of trolley habit.",
+                    "failure": "You stall forty times. The trolley with the wobbly wheel watches from the trolley park. You give up for the year.",
+                }
+            ],
         },
         {
             "label": "Don't bother",

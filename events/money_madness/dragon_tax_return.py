@@ -13,6 +13,14 @@ EVENT = {
     "options": [
         {
             "label": "Show her every receipt",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_dragon_tax_audit"}]},
+                    "success": "She has Mr Smouldersby's file on you, slightly scorched. Your receipts beat it easily. She stamps your form and leaves without setting anything alight.",
+                    "mild_success": "She reads Mr Smouldersby's notes aloud, sighs, and lets you through with a small penalty for 'history'.",
+                    "failure": "Mr Smouldersby's notes on you run to nine pages. She finds the same mistake he would have, and singes your eyebrows on his behalf.",
+                }
+            ],
             "description": "Shoeboxes. Carrier bags. A biscuit tin.",
             "critical_success": "Your receipts are so complete the dragon purrs. She finds you've overpaid for years and gives you a big refund.",
             "success": "The dragon is satisfied. She stamps your form with a sooty claw and leaves without setting anything alight.",
@@ -26,6 +34,17 @@ EVENT = {
         },
         {
             "label": "Offer her a cup of tea",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "admin_dragon_tax_audit", "option": "offer_him_a_shiny_thing"}
+                        ]
+                    },
+                    "success": "'I hear you offer inspectors shiny things,' she says. You offer only tea, loudly and for the record. She approves, and lets a few things slide.",
+                    "failure": "'I hear you give inspectors presents,' she says, eyeing the mixing bowl. You've also used the last of the milk. Things get frosty, then very warm.",
+                }
+            ],
             "description": "A big cup. The biggest you've got.",
             "critical_success": "The dragon loves your tea so much she declares your tax affairs 'in excellent order' and visits every Sunday after.",
             "success": "The dragon relaxes over a mixing bowl of tea and lets a few things slide. You part on good terms.",
@@ -65,6 +84,22 @@ EVENT = {
             "effects": {"money": "+L", "happiness": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Toasted by a dragon over a disputed expense claim",
+        },
+        {
+            "label": "Offer her the golden idol",
+            "description": "Dragons like shiny. This is very shiny.",
+            "critical_success": "She curls round it, purring like a furnace, and writes you a refund out of sheer good mood.",
+            "success": "Her eyes go enormous. Your return is, she finds, immaculate. The idol leaves with her.",
+            "mild_success": "She takes it and lets most things slide.",
+            "mild_failure": "'That,' she says, 'belongs to a museum.' She bags it as evidence and writes you a fine.",
+            "failure": "Bribing a dragon works less often than you'd hope. She keeps the idol and bills you as well.",
+            "critical_failure": "She recognises it from a police poster and singes the lot.",
+            "conditions": {"flags": ["item_golden_idol"]},
+            "effects": {"stress": "-L", "happiness": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["-item_golden_idol"]},
+            "failure_sets": {"flags": ["-item_golden_idol"]},
+            "money_lost": {"mild_failure": "-S", "failure": "-M", "critical_failure": "-L"},
         },
     ],
 }

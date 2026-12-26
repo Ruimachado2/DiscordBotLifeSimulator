@@ -22,6 +22,15 @@ EVENT = {
             "critical_failure": "You try to cheat on the crossword with a dictionary. Big Margaret confiscates it and sentences you to sit beside Big Margaret at bingo all cruise.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "travel_coach_tour", "option": "join_the_mutiny"}]
+                    },
+                    "success": "Big Margaret has heard about that coach tour. She names you First Mate on the spot, and you win a tin of shortbread.",
+                    "failure": "The coach tour mutiny is on your record. Big Margaret wants to see whether you've improved. You haven't.",
+                }
+            ],
         },
         {
             "label": "Lead a counter-mutiny",

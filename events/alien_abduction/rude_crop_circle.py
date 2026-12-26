@@ -43,6 +43,13 @@ EVENT = {
             "critical_failure": "A thousand people trample your lawn into mud. The aliens fly over and add a sad face.",
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_tourists_group_photo"}]},
+                    "success": "A coachload of small grey tourists in sun visors pays to stand on your lawn. They can read it, and they are thrilled.",
+                    "failure": "The only visitors are grey, in sun visors, and fluent in the word. They're so upset the council fines you again.",
+                }
+            ],
         },
         {
             "label": "Mow it out",

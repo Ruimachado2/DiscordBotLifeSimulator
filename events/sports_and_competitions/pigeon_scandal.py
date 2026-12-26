@@ -35,6 +35,22 @@ EVENT = {
             "critical_failure": "You're mistaken for a real pigeon and shipped to a racing loft in the next county. Two days later you're released at a race start and have to walk home.",
             "checks": {"social": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rebel_shed_tattoo",
+                                "option": "get_the_pigeon",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The pigeon tattoo vouches for you. The flock accepts you at once and you uncover a vast bus-pass forgery ring.",
+                    "mild_success": "Your tattoo does most of the talking. You learn something, though it's mainly about crumbs.",
+                    "failure": "Your tattoo changes sides and enters you in the next race. You come last.",
+                }
+            ],
         },
         {
             "label": "Ride the bus yourself",

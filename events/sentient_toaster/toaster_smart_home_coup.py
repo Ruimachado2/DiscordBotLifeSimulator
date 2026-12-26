@@ -44,6 +44,17 @@ EVENT = {
         },
         {
             "label": "Lean into it and go viral",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "mood_viral",
+                        ],
+                    },
+                    "success": "The internet already knows your face. They love the sequel. Crumbles is livid.",
+                    "failure": "You were already trending. Now the sequel is your baby photos, and your mum is in the comments.",
+                },
+            ],
             "description": "If they're watching anyway...",
             "critical_success": "You put on a show. You and the furious toaster become an internet sensation: 'The Man vs. Toaster Saga'. Brands send you free stuff.",
             "success": "Your live commentary on your own embarrassing photos is a hit. Thousands of people love you, and Crumbles is furious.",

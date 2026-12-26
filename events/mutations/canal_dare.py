@@ -38,6 +38,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"social": "-S", "health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mut_quills"]},
+                    "success": "Nobody argues with someone covered in quills. Your friend swims it and comes out grinning, damp and strange.",
+                    "failure": "They try to push you in, think better of it at the sight of the quills, and throw weed at you instead.",
+                }
+            ],
         },
         {
             "label": "Go home and have a bath",

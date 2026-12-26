@@ -12,6 +12,35 @@ EVENT = {
     "options": [
         {
             "label": "Fix it yourself",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "disaster_start_dripping_pipe",
+                                "option": "fix_it_yourself",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "mild_failure": "You've fixed one drip before, under this very sink. This one hasn't heard about it.",
+                    "success": "You fixed the pipe under the sink. A tap holds no fear for you now. Done in a minute.",
+                    "critical_success": "Two drips, two victories. Your plumbing career goes on the CV in bold.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "disaster_start_dripping_pipe",
+                                "outcome": "loss",
+                            },
+                        ],
+                    },
+                    "mild_failure": "You remember the flood. Your hands shake, and the drip only slows.",
+                    "failure": "The handle comes off in your hand, just like the pipe did. You know this feeling. You hate this feeling.",
+                    "success": "After the business with the flood, you turn the water off first. A quick tweak and it's done. Growth.",
+                },
+            ],
             "description": "How hard can a washer be?",
             "critical_success": "You replace the washer with a satisfying twist and the silence is glorious. You feel like a person who understands plumbing.",
             "success": "A quick tweak with a spanner and the drip stops. You go back to bed with a small, steady glow of pride.",

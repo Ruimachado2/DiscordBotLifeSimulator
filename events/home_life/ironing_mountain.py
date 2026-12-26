@@ -12,6 +12,20 @@ EVENT = {
     "options": [
         {
             "label": "Iron the lot, with a film on",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_laundry_folder",
+                            },
+                        ],
+                    },
+                    "mild_success": "The folding basket watches, hurt. You iron most of it.",
+                    "success": "The folding basket hands you each item in turn, mostly shaped like owls. The mountain is gone by bedtime.",
+                    "failure": "The folding basket tries to help. You scorch a lovely top that it had just folded into an owl.",
+                },
+            ],
             "description": "A proper, calm marathon.",
             "critical_success": "By the end of the second film every shirt is crisp, you've forgotten you were doing a chore and you feel like a new, pressed person.",
             "success": "A long, steamy evening and the mountain is gone. You feel pleasingly clean and capable.",

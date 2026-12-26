@@ -43,6 +43,20 @@ EVENT = {
         },
         {
             "label": "Buy the mop",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_missing_remote",
+                            },
+                        ],
+                    },
+                    "success": "Another mop. The first one seemed lonely. You now tell visitors about both.",
+                    "mild_success": "You buy the mop again. It's the same mop. You have two, and they won't stand near each other.",
+                    "failure": "You buy a second mop from the same shouting man. He remembers your name.",
+                },
+            ],
             "description": "If you can't beat it, join it.",
             "critical_failure": "The mop arrives and turns out to be a wet cloth on a stick. You also discover you have signed up to receive a mop every month.",
             "failure": "The mop is fine, but you spent a whole evening in the grip of a man shouting about 'revolutionary absorption'.",

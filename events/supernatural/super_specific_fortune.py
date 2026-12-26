@@ -14,6 +14,23 @@ EVENT = {
     "options": [
         {
             "label": "Accept the sandwich",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "manor_the_letter",
+                                "option": "sell_it_unseen",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "It's Clive, the Clive who bought your manor. The sandwich is damp with moat. It's still superb, and he offers you a share in something.",
+                    "mild_success": "It's Clive from the manor sale. He wants to talk about the butler while you chew.",
+                    "failure": "It's Clive, who bought Mallowmere off you. The sandwich tastes of moat, and he'd like a word about the ghost.",
+                    "critical_failure": "It's Clive from the manor sale. The sandwich is pure moat, and there's a tailcoated complaint folded inside it.",
+                },
+            ],
             "description": "Embrace destiny. And cucumber.",
             "critical_success": "It's the best sandwich in Britain. Clive hires you as Chief Taster on the spot, with a company car shaped like a baguette.",
             "success": "You take a bite. It's the best sandwich you've ever eaten. Clive turns out to own a sandwich empire and offers you a job as Chief Taster.",
@@ -26,6 +43,21 @@ EVENT = {
         },
         {
             "label": "Refuse the sandwich",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "manor_the_letter",
+                                "option": "sell_it_unseen",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "failure": "You refuse, and Clive looks wounded. 'I took your manor off you,' he says. 'Ghost and all.' Strangers keep offering you wet bread for a month.",
+                    "mild_failure": "Clive, late of your manor sale, leaves the sandwich on your bag anyway.",
+                },
+            ],
             "description": "Defy fate. Defy Clive.",
             "critical_success": "You refuse. Madame Zelda faints, Clive bows, and you feel fate politely let go of your collar. You walk home whistling.",
             "success": "You refuse. Somewhere, a destiny alarm goes off. Madame Zelda faints. You feel incredibly powerful and spend the week ignoring every horoscope out of spite.",

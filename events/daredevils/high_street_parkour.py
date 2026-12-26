@@ -50,6 +50,14 @@ EVENT = {
             "mild_failure": "You catch a pedal and land in a bin.",
             "failure": "You get stuck in the bike rack and the fire brigade has to cut you out.",
             "critical_failure": "The fire brigade posts the photo online. It's their most popular post ever.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "Those 10K legs do the work. A nice clean vault, and you're not even out of breath.",
+                    "critical_success": "You vault the rack, the bollard and the bus queue. Someone recognises your finishing sprint from the charity run.",
+                    "failure": "Ten kilometres on the flat did not prepare you for this. The fire brigade has to cut you out.",
+                },
+            ],
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "fitness": "+S"},
             "failure_effects": {"health": "-S", "social": "-S"},

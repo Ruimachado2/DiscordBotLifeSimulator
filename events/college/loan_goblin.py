@@ -24,6 +24,20 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+L", "stress": "-M"},
             "failure_effects": {"money": "-S", "stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_loan_goblin",
+                            },
+                        ],
+                    },
+                    "success": "'You again,' says the goblin, and asks an easy one for a regular. Paid in full.",
+                    "mild_success": "The goblin recognises you and only charges half a processing fee.",
+                    "failure": "'You again,' says the goblin, and gets out the hard riddles.",
+                },
+            ],
         },
         {
             "label": "Charm the goblin",

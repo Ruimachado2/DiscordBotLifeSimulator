@@ -53,6 +53,13 @@ EVENT = {
         {
             "label": "Offer it a trade",
             "description": "You've got half a sausage roll in your pocket.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "The gull takes a slice of your toaster's best and leaves the chips. Business is business.",
+                    "critical_success": "The gull and the toaster strike a long-term deal. No bird on the seafront will touch your chips again.",
+                },
+            ],
             "checks": {"intelligence": 1},
             "critical_success": "The gull accepts and brings you a shiny pound coin the next day. Friends for life.",
             "success": "The gull takes the sausage roll and leaves the chips. Business is business.",

@@ -25,6 +25,14 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M", "stress": "+XS"},
             "failure_effects": {"health": "-XXL", "happiness": "-S"},
             "deadly": "Flattened by a runaway wheel of cheese",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "school_cheese_trip"}]},
+                    "success": "Clive from the school trip is at the top, shouting about curds. You fly down like a gazelle, catch the cheese and are carried through the village.",
+                    "mild_success": "You catch it second. Clive tells you afterwards, at length, what a fine rind you let go.",
+                    "failure": "You remember Clive saying a wheel like this weighs more than you. He was right. You are run over by the cheese.",
+                }
+            ],
         },
         {
             "label": "Roll down like a log",

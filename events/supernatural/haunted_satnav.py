@@ -22,6 +22,15 @@ EVENT = {
         },
         {
             "label": "Teach him modern roads",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": ["driving"],
+                    },
+                    "success": "You passed your test, so you speak with authority. He takes to roundabouts like a duck to water and calls them merry carriage wheels.",
+                    "failure": "'And who taught YOU?' says Mr Pembleton. You mention your driving test. He mentions 1874.",
+                },
+            ],
             "description": "Patiently explain roundabouts to a ghost.",
             "critical_success": 'Mr Pembleton masters the M25, then sat nav slang, then rap. He now says "recalculating, innit". You\'re very proud.',
             "success": 'He takes to roundabouts like a duck to water and calls them "merry carriage wheels". Directions are now perfect, if dramatic.',

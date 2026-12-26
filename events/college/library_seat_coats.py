@@ -32,6 +32,20 @@ EVENT = {
             "critical_failure": "Your coat is declared abandoned and is auctioned at the library's summer fair for forty pence.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_library_fine",
+                            },
+                        ],
+                    },
+                    "success": "No librarian will touch a coat with your name on it, after the moss business. The desk is yours all term.",
+                    "mild_success": "The librarians eye your coat, whisper your name and leave it, for now.",
+                    "failure": "The librarians recognise your name in the collar. Your coat is taken in as part payment for a certain book.",
+                },
+            ],
         },
         {
             "label": "Study on the stairs",

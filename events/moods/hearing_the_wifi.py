@@ -26,6 +26,14 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["mood_inspired"]},
             "failure_sets": {"flags": ["mood_paranoid"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "Your toaster makes the introductions. You and the microwave have a long, warm chat and it gives excellent advice.",
+                    "mild_success": "The toaster translates, loyally, and leaves out the ruder bits.",
+                    "failure": "The toaster tries to stick up for you, and now the whole kitchen has taken sides.",
+                }
+            ],
         },
         {
             "label": "Get free Wi-Fi from everyone",

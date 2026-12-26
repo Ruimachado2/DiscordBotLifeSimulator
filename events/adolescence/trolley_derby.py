@@ -65,6 +65,14 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+M"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "school_tuck_shop_bank"}]},
+                    "success": "Your playground banking past pays off. You make a tidy profit on the outsiders.",
+                    "mild_success": "You take bets in cash and, out of habit, a few fruit pastilles.",
+                    "failure": "Your notebook blows down the hill, and someone mentions the sherbet crash. Nobody trusts your memory.",
+                }
+            ],
         },
     ],
 }

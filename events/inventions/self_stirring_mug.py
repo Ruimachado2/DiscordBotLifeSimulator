@@ -13,6 +13,19 @@ EVENT = {
     "options": [
         {
             "label": "Unplug it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_mug_civilisation",
+                            },
+                        ],
+                    },
+                    "mild_success": "Calm returns. Something tiny in the mug cheers. They got everywhere.",
+                    "failure": "The teaspoon sticks in the ceiling, and you swear a very small flag is flying from it.",
+                },
+            ],
             "description": "Safety first. Tea second.",
             "critical_success": "The whirlpool settles into the best cup of tea you've ever had. You write the settings down on a napkin.",
             "success": "Calm returns. The tea is strong, sweet and perfectly blended, and you feel rather clever.",

@@ -41,6 +41,13 @@ EVENT = {
             "checks": {"stress": -1},
             "money_lost": {"critical_failure": "-M"},
             "effects": {"stress": "-M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "success": "You start the engine, run the heater and drive everyone somewhere with a chip shop. Hero of the trip.",
+                    "failure": "You lock the keys in your own car, which is worse than somebody else's. You spend the night under it.",
+                }
+            ],
         },
         {
             "label": "Let it go",

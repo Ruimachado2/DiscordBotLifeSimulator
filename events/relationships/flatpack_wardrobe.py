@@ -23,6 +23,15 @@ EVENT = {
             "mild_failure": "You build it inside out. The shelves are on the outside. {partner} hangs their coats on it anyway, sulking.",
             "failure": "The finished wardrobe is a bookcase. The instructions were for a bookcase. They have always been for a bookcase.",
             "critical_failure": "The wardrobe collapses as you step back to admire it. Inside it is the cat, who is unharmed and furious.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "friend_flat_pack_wardrobe"}]},
+                    "success": "You've been left holding a bag of spare screws before. This time you count every one. It takes four hours and nobody cries.",
+                    "mild_success": "It stands. {partner} asks why you keep counting the screws, and you say 'no reason'.",
+                    "mild_failure": "There is one screw left over. You go very pale and take the whole thing apart again.",
+                    "failure": "You were so worried about spare screws that you built a bookcase. {partner} is not sympathetic.",
+                }
+            ],
             "checks": {"intelligence": 1, "stress": -1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "stress": "-M"},

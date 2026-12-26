@@ -20,6 +20,14 @@ EVENT = {
             "mild_failure": "The Duchess flips at the roundabout. You land on a pouffe, luckily.",
             "failure": "The Duchess flips at the roundabout and there's no pouffe.",
             "critical_failure": "The footrest goes up at top speed.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "success": "You take the roundabout with proper mirror, signal, manoeuvre, in a floral wingback. Second place in a photo finish.",
+                    "mild_failure": "You stop to indicate. Armchairs stream past.",
+                    "failure": "Nothing on your driving test covered a wingback. The Duchess flips at the roundabout and there's no pouffe.",
+                },
+            ],
             "checks": {"fitness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},

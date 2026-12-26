@@ -27,6 +27,21 @@ EVENT = {
         },
         {
             "label": "Borrow a ladder from a neighbour",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_borrowed_ladder",
+                            },
+                        ],
+                    },
+                    "mild_success": "Brenda lends you a ladder. It is not Kevin. It introduces itself to nobody. The bulb goes in.",
+                    "success": "Brenda lends you Kevin. Kevin has been waiting for this. The bulb is in before you've reached the top.",
+                    "failure": "Brenda says Kevin is 'on holiday' and offers a stool called Sandra. You hear nothing for three days.",
+                    "critical_success": "Brenda sends Kevin round with a biscuit tin and a box of spare bulbs strapped to him.",
+                },
+            ],
             "description": "They have one. You know they do.",
             "critical_success": "The neighbour hands over the ladder, a spare bulb and a cheery wave. Community in action.",
             "success": "You get the ladder and fit the bulb. The ladder comes back the same day, with a biscuit tin.",

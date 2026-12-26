@@ -18,6 +18,14 @@ EVENT = {
             "mild_failure": "The prices have gone up since you arrived. You buy the picture only.",
             "failure": "A rival bidder snaps up the teapot. You are devastated.",
             "critical_failure": "The picture is sold to a man who says it matches his sofa. He will not discuss it.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["bucket_memoir"]},
+                    "success": "The seller recognises you from your book and knocks the price down. You carry it all home, having signed a slipper.",
+                    "critical_success": "A reader of your memoir buys it all back for you, on condition you tell them the bit you left out of chapter six.",
+                    "failure": "A fan of your memoir outbids you for the teapot, because it's 'THE teapot, from chapter two'.",
+                },
+            ],
             "checks": {"money": 1},
             "effects": {"happiness": "+S", "money": "-XS"},
             "failure_effects": {"stress": "+S"},
@@ -31,6 +39,15 @@ EVENT = {
             "mild_failure": "The organiser does not know. A very long conversation about the tombola follows.",
             "failure": "The organiser says it was you who donated them. You do not remember that at all.",
             "critical_failure": "The organiser shows you a signed form. It is your own signature, and it is very sloppy.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["declared_dead"]},
+                    "success": "It turns out the house was cleared that time you were officially dead. The vicar apologises and hands everything back.",
+                    "mild_success": "The organiser shows you the form: 'Effects of the deceased'. You get half of it back on proof of pulse.",
+                    "mild_failure": "The form says you're deceased, and nobody will give a dead person a teapot.",
+                    "failure": "The organiser says it was left over from when you were dead, and the sale is final.",
+                },
+            ],
             "checks": {"intelligence": 1},
             "effects": {"social": "+S", "stress": "-XS"},
             "failure_effects": {"stress": "+S"},

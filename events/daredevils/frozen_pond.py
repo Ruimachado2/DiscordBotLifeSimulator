@@ -64,6 +64,14 @@ EVENT = {
             "mild_failure": "Your mates call you soft. Your hot chocolate is also soft.",
             "failure": "You slip on the icy path to the café.",
             "critical_failure": "You slip on the path and slide all the way onto the pond.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_frog"]},
+                    "success": "Having once been a frog, you know what's under that ice. A lovely hot chocolate, well away from it.",
+                    "critical_success": "The café owner hears about your frog days and gives you extra marshmallows out of sympathy.",
+                    "failure": "You slip on the icy path to the café and, out of old habit, try to hop.",
+                },
+            ],
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
         },

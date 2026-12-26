@@ -20,6 +20,13 @@ EVENT = {
         },
         {
             "label": "Frame it and never cash it",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_great_aunt_will"}]},
+                    "success": "It hangs next to the Hortensia paperwork in your wall of family money. Grandad rings, cries a little and sends another one.",
+                    "failure": "You forget it and it goes out of date. Grandad, who heard what you'd do for Great-Aunt Hortensia, pretends very hard not to mind.",
+                }
+            ],
             "description": "It's a sentimental thing.",
             "critical_success": "A visiting expert says the frame is worth more than the cheque. Grandad is thrilled to hear you hung it up.",
             "success": "It looks lovely on the wall. Grandad rings and cries a little, and sends another one.",

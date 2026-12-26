@@ -70,5 +70,30 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
         },
+        {
+            "label": "Send {friend} round the back",
+            "description": "A two-person operation.",
+            "critical_success": "{friend} takes the goose from the left while you take it from the right. Scroll recovered, unmarked, to a standing ovation.",
+            "success": "{friend} distracts it with an interpretive dance and you get the scroll back.",
+            "mild_success": "You get most of the scroll. {friend} gets most of the pecks.",
+            "mild_failure": "{friend} hides behind the vice-chancellor.",
+            "failure": "The goose takes {friend}'s hat as well.",
+            "critical_failure": "The goose chases you both into the lake, in your gowns, in front of your families.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "conditions": {
+                "flags": [
+                    "best_friend",
+                ],
+            },
+        },
     ],
 }

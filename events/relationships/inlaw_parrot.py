@@ -35,6 +35,14 @@ EVENT = {
             "mild_failure": "He takes the grapes, then the biscuits, then your sandwich, then says something unspeakable.",
             "failure": "The Admiral bites you, takes the grapes and says your mother-in-law's catchphrase about you, twice.",
             "critical_failure": "He eats so many grapes that he becomes ill. The vet bill is huge. He blames you, loudly, to the vet.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rel_pet_name_leak"}]},
+                    "success": "Grapes work. The Admiral says nice things about you, chiefly 'Snugglebum Pie'. Your mother-in-law will have questions.",
+                    "mild_failure": "He takes the grapes, then announces 'MISSING YOU, SNUGGLEBUM PIE' to the window cleaner.",
+                    "failure": "The Admiral has been reading your messages. He bites you, takes the grapes and says 'Snugglebum' in your mother-in-law's voice.",
+                }
+            ],
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"money": "-XS", "happiness": "+M"},

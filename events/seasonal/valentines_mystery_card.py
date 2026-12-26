@@ -22,6 +22,14 @@ EVENT = {
             "mild_failure": "You accuse the wrong neighbour, loudly, in the post office. They're flattered, then confused, then not speaking to you.",
             "failure": "Your evidence wall of string and photos gets so big that your friends stage an intervention. Nobody admits to the card.",
             "critical_failure": "You follow the glitter trail for an hour and it leads back to your own front door. You may have sent it to yourself last year. Time is a flat circle.",
+            "text_variants": [
+                {
+                    "conditions": {"lovers": {"min": 1}},
+                    "success": "You trace the glitter to a craft shop. It was {lover}, who wanted something with your name on it for once.",
+                    "mild_failure": "The glitter trail leads to {lover}'s handbag, then stops. You decide not to ask where else they've been sending cards.",
+                    "failure": "Your evidence wall of string includes {lover}. Anyone who visits now knows.",
+                },
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},

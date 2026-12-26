@@ -32,6 +32,19 @@ EVENT = {
         },
         {
             "label": "Serve the good biscuits",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_silent_crisps",
+                            },
+                        ],
+                    },
+                    "success": "You add a bowl of silent crisps. For an hour nobody can tell they're eating, or why they've stopped arguing.",
+                    "failure": "An alien eats all the silent crisps without noticing, then the bowl. Mr Pemberton takes it personally.",
+                },
+            ],
             "description": "Nobody can stay angry with a chocolate digestive.",
             "critical_success": "The biscuits are so good that Znarf asks for the recipe and Mr Pemberton asks for a second one. Both sides leave with a packet and a promise.",
             "success": "The biscuits work. For twenty minutes, nobody mentions the hedge. It feels like progress.",

@@ -42,6 +42,14 @@ EVENT = {
             "mild_failure": "You hold the atlas upside down for ten minutes. It turns out everyone else was too polite to say.",
             "failure": "The atlas is from 1987. A road you'd like to use is now a shopping centre.",
             "critical_failure": "The atlas turns out to be a children's one. The route runs through a magic forest and past a dragon.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["driving"]},
+                    "success": "As a fellow driver you're taken seriously. You navigate neatly and Dad pretends to be impressed too.",
+                    "mild_failure": "You suggest a gear change while you're at it. You are now walking the last mile.",
+                    "failure": "The atlas is from 1987 and you insist you've driven that road. You haven't. It's a shopping centre.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
         },
@@ -57,6 +65,19 @@ EVENT = {
             "checks": {"happiness": 1, "stress": -1},
             "failure_effects": {"money": "-XS"},
             "effects": {"happiness": "+M", "stress": "-M"},
+        },
+        {
+            "label": "Take the wheel yourself",
+            "description": "Everyone out of the front.",
+            "conditions": {"experiences": ["driving"]},
+            "critical_success": "You drive, Dad naps, Mum speaks again and the sat nav says 'well done' in a tone nobody has ever heard from it.",
+            "success": "You drive the rest of the way and arrive early. Peace in the family.",
+            "mild_success": "You get there, with only one go round a ring road.",
+            "mild_failure": "Dad offers advice every four seconds until you give the wheel back.",
+            "failure": "The sat nav starts on you instead.",
+            "critical_failure": "You take Dad's short cut, to show him. You show him a ditch.",
+            "checks": {"intelligence": 1, "stress": -1},
+            "effects": {"happiness": "+S", "social": "+S", "stress": "+S"},
         },
     ],
 }

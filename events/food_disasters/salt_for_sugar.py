@@ -21,6 +21,13 @@ EVENT = {
             "mild_failure": "You confess, but a few of the slices are already gone. A lot of people hold their stomachs.",
             "failure": "Your confession is met with a polite silence, and the cake sits there on its stand like a sign.",
             "critical_failure": "The confession makes it clear that you added a full cup. A colleague puts the cake in a bag to 'study it'.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "success": "A master baker, salting a sponge. The room laughs for some time, eats biscuits and likes you far more for it.",
+                    "failure": "'But you're a MASTER BAKER,' says someone, and the cake sits there on its stand like an accusation.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
         },

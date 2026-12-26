@@ -13,6 +13,20 @@ EVENT = {
     "options": [
         {
             "label": "Double down",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wanted_bread_of_the_geese",
+                                "option": "grab_the_bread_and_run",
+                            }
+                        ]
+                    },
+                    "success": "A man who stole bread from geese is taken very seriously on crusts. The movement adopts you as their leader.",
+                    "failure": "Someone posts footage of you legging it from the pond with a bag of seeded. The march past your house is enormous.",
+                }
+            ],
             "description": "Crusts forever. No surrender.",
             "critical_success": "Your follow-up post, 'And the heel is the king of the loaf', unites the nation. Bakeries name a loaf after you.",
             "success": "The pro-crust movement adopts you as their leader. You're invited to open a bakery.",
@@ -40,6 +54,13 @@ EVENT = {
         },
         {
             "label": "Rally the pigeons",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_pigeon_fan_page"}]},
+                    "success": "Kevin takes the point. Behind him the pigeons form the word 'CRUST' in the sky. The video is everywhere. You've won.",
+                    "failure": "Kevin, who has his own merchandise to think about, sides against you. The pigeons turn. You're the one with the bread.",
+                }
+            ],
             "description": "They're already outside. They're ready.",
             "critical_success": "The pigeons march on the anti-crust headquarters in perfect formation. The debate ends. Pigeons everywhere salute you.",
             "success": "The pigeons form the word 'CRUST' in the sky. The video is everywhere. You've won.",

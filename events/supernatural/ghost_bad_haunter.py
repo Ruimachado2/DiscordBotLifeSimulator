@@ -14,6 +14,17 @@ EVENT = {
     "options": [
         {
             "label": "Give him haunting lessons",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "hamster": "met",
+                        },
+                    },
+                    "success": "This Gerald is no relation to the hamster, who has checked. After a week of training he rattles chains so well the neighbours move out.",
+                    "failure": "Gerald floats through the wall, moans politely and is demoted. Gerald the hamster, who was watching, is embarrassed for the name.",
+                },
+            ],
             "description": "Coach Gerald into a proper menace.",
             "critical_success": "Gerald becomes so terrifying the Ghost Council names him Haunter of the Year. He still dusts politely between moans. You're his guest of honour.",
             "success": "After a week of training, Gerald rattles chains so well the neighbours move out. He thanks you with a spectral fruit basket that tastes faintly of 1874.",
@@ -50,6 +61,21 @@ EVENT = {
         },
         {
             "label": "Introduce him to a dating app",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "manor_last_night",
+                                "option": "offer_spindle_a_job_for_the_afterlife",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Gerald matches with a lady ghost Spindle knows from the manor circuit. Spindle arranges the whole courtship, with correct cutlery.",
+                    "failure": "Spindle reviews Gerald's profile and calls it 'common'. Gerald now moans at 3am about class.",
+                },
+            ],
             "description": "Maybe he's just lonely.",
             "critical_success": "Gerald finds the love of his afterlife. They wed before the Ghost Council within a month, and you're asked to do the catering.",
             "success": "Gerald matches with a sophisticated Victorian lady ghost from the library. They haunt the park together every Sunday and he's never been happier. Neither have your teaspoons.",
@@ -59,6 +85,35 @@ EVENT = {
             "critical_failure": "Gerald's date is a Victorian ghost who disapproves of you. Now two ghosts moan in your kitchen at 3am, and one is judging your cutlery.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "stress": "-S"},
+        },
+        {
+            "label": "Send him to Spindle for training",
+            "description": "A proper old-fashioned apprenticeship.",
+            "critical_success": "Two months at Mallowmere and Gerald glides like a professional. He's offered under-butler and cries ectoplasm on your shoulder.",
+            "success": "Spindle teaches him posture, menace and spoons. Gerald passes his review with ease.",
+            "mild_success": "Gerald learns a lot, mainly about cutlery.",
+            "mild_failure": "Spindle sends him back with a note: 'Slouches.'",
+            "failure": "Gerald breaks something with a crest on it. You pay.",
+            "critical_failure": "Spindle returns him in person and stays a fortnight to complain.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "manor_last_night",
+                        "option": "offer_spindle_a_job_for_the_afterlife",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "money_lost": {
+                "failure": "-S",
+            },
         },
     ],
 }

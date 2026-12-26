@@ -71,5 +71,34 @@ EVENT = {
             "deadly": "Tried to walk it off. It did not walk off",
             "sets": {"personality": {"daring": "+1"}},
         },
+        {
+            "label": "Ring {hench}",
+            "description": "They're paid to take the fall.",
+            "critical_success": "{hench} carries you to the hospital on their back, jumps the queue with a forged clipboard and you're right as rain.",
+            "success": "{hench} gets you to a doctor in record time.",
+            "mild_success": "{hench} gets you seen, eventually, after practising your signature on the forms.",
+            "mild_failure": "{hench} gets lost and you see most of the ring road.",
+            "failure": "{hench} brings soup, from the wrong flat.",
+            "critical_failure": "{hench} puts you in a wheelbarrow and lets go on the hill.",
+            "checks": {
+                "health": 1,
+            },
+            "effects": {
+                "health": "+L",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+            "conditions": {
+                "flags": [
+                    "has_henchperson",
+                ],
+            },
+            "sets": {
+                "flags": [
+                    "hench_loyalty_up",
+                ],
+            },
+        },
     ],
 }

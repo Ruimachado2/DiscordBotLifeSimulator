@@ -72,6 +72,18 @@ EVENT = {
             "critical_failure": "The referee hears the turnip shouting and sends you off. Without their mascot, the Turnips lose so badly they're relegated into a league invented for the occasion.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "social": "+S", "money": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "item_season_ticket",
+                        ],
+                    },
+                    "success": "You've watched a whole season from your own seat next to the drummer. Your tactics are sound, for once. The Turnips draw.",
+                    "mild_success": "Season-ticket wisdom gets them a corner, their first since spring.",
+                    "failure": "You coach them like your own team. They lose like your own team.",
+                },
+            ],
         },
         {
             "label": "Hide inside the costume",

@@ -1,0 +1,83 @@
+# The defeated clone is doing irritatingly well in Wales.
+
+EVENT = {
+    "id": "invent_clone_postcard",
+    "title": "Greetings From Wales",
+    "stages": [
+        "young_adult",
+        "adult",
+    ],
+    "after": {
+        "event": "invent_clone_machine",
+        "option": "fight_the_clone_for_your_identity",
+        "outcome": "win",
+        "in_days": [
+            10,
+            25,
+        ],
+    },
+    "description": "A postcard of a castle arrives in your own handwriting, but neater. Your clone, the one you saw off in the hallway, is in Wales now. It has a bakery, a choir and a firm handshake that's locally famous. It would like you to visit. It has made up the spare bed, obviously.",
+    "options": [
+        {
+            "label": "Visit your better self",
+            "description": "Bury the hatchet.",
+            "critical_failure": "Everyone in the village thinks you're the clone having a bad week. You're marched to choir.",
+            "failure": "It's better than you at everything for three solid days.",
+            "mild_failure": "You spend the visit being compared, out loud, by a baker.",
+            "mild_success": "A civil weekend. You come home with a loaf.",
+            "success": "You get on like a house on fire, which figures. You come home calm and well fed.",
+            "critical_success": "It teaches you the handshake and signs over half the bakery's takings, 'being family'.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "health": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "happiness": "-S",
+            },
+        },
+        {
+            "label": "Send a curt reply",
+            "description": "You won that fight.",
+            "critical_failure": "It replies with a warm, forgiving, twelve-page letter. You can't bear it.",
+            "failure": "It takes your curtness beautifully, which is worse.",
+            "mild_failure": "You spell 'curt' wrong and it sends it back marked.",
+            "mild_success": "You write 'No thank you.' That seems to settle it.",
+            "success": "You feel clean, clear and entirely yourself.",
+            "critical_success": "It respects you so much that it sends a Christmas cheque every year. It's early.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "money": "+XS",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
+        {
+            "label": "Get it to do your tax by post",
+            "description": "It owes you a bed in a shed.",
+            "critical_failure": "It does your tax honestly. That is the problem.",
+            "failure": "It returns the forms with a loving note about your filing.",
+            "mild_failure": "It does half and asks you to think about your life.",
+            "mild_success": "Done, neatly, with a doodle of a sheep.",
+            "success": "It finds you a rebate. Of course it does.",
+            "critical_success": "It finds a rebate so large you almost feel bad about the hallway scuffle. Almost.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "money": "+M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
+    ],
+    "once": True,
+}

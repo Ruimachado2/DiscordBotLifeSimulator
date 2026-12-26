@@ -20,6 +20,13 @@ EVENT = {
             "mild_failure": "It eats the whole block in one go and demands more. You are now paying for its cheese habit.",
             "failure": "It spits the cheese back at you, molten. Your eyebrows will grow back. Probably.",
             "critical_failure": "The toastie maker rejects the cheese, slams shut on your sleeve and drags you round the kitchen until the fuse box gives up.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "Your toaster has a gentle word with it, appliance to appliance. It accepts the cheddar and settles down.",
+                    "failure": "The toaster tells it you have better cheese hidden. It spits the first lot back, molten.",
+                },
+            ],
             "checks": {"happiness": 1},
             "money_lost": {"mild_failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-S"},

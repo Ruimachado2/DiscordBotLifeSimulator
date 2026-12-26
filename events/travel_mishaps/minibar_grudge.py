@@ -24,6 +24,13 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "money_lost": {"mild_success": "-XS"},
             "effects": {"stress": "-M", "intelligence": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "travel_hotel_key_card"}]},
+                    "success": "You've already been through it with a locked door and a voice in room 214. The minibar doesn't stand a chance.",
+                    "failure": "The minibar has been talking to the voice in room 214. It knows your methods.",
+                }
+            ],
         },
         {
             "label": "Pay it in snacks",

@@ -25,6 +25,13 @@ EVENT = {
         },
         {
             "label": "Challenge them to a soup-off",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_lifetime_supply"}]},
+                    "success": "You arrive with a choice of eighty thousand spoons. The crowd is in awe before you've had a mouthful. SoupLord turns out to be lovely.",
+                    "failure": "Faced with 80,000 spoons you pick a left-handed one. Minestrone everywhere within four seconds.",
+                }
+            ],
             "description": "Settle it in person. Bowls at dawn.",
             "critical_success": "You eat the soup flawlessly with a spoon in each hand. The crowd chants your name, SoupLord bows and a soup company names a bowl after you.",
             "success": "You meet in a car park with 300 spectators. You eat the soup flawlessly. SoupLord turns out to be a lovely retired teacher and you become good friends.",

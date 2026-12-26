@@ -50,5 +50,35 @@ EVENT = {
             "effects": {"fitness": "+S", "stress": "-M"},
             "failure_effects": {"health": "-M", "happiness": "-S"},
         },
+        {
+            "label": "Send Crumbles in to negotiate",
+            "description": "One of their own, on your side.",
+            "critical_success": "Crumbles gives a speech about you and crumpets. The washing machine cries suds. Everything works better than new.",
+            "success": "Crumbles brokers a deal. The kettle boils again.",
+            "mild_success": "Crumbles gets the kettle and the lights back. The fridge is holding out.",
+            "mild_failure": "Crumbles comes back with a list of demands, longer than before.",
+            "failure": "The fridge calls Crumbles a traitor. There is a scene.",
+            "critical_failure": "Crumbles hears their side and finds it very persuasive.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "flags": [
+                    "pet_toaster",
+                ],
+            },
+            "sets": {
+                "rep": {
+                    "appliances": "+5",
+                },
+            },
+        },
     ],
 }

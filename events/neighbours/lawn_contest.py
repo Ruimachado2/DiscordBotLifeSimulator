@@ -14,6 +14,27 @@ EVENT = {
     "options": [
         {
             "label": "Out-garden him",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "disaster_snails",
+                        ],
+                    },
+                    "mild_success": "Your lawn has its own snail problem from the house side. A draw, on a technicality.",
+                    "failure": "Your kitchen snails come out to welcome Gerald's. The judges flee.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_creeping_extension",
+                            },
+                        ],
+                    },
+                    "success": "The bench your neighbour's extension grew for you wins the judges over. Gerald shakes your hand and goes home to cry.",
+                },
+            ],
             "description": "Three days. One lawn. No sleep.",
             "critical_success": "Your lawn is so perfect the judges lie down on it. You win, and Gerald quietly hands over his trophy.",
             "success": "You win by a blade of grass. Gerald shakes your hand, then goes home and cries into his petunias.",
@@ -61,6 +82,35 @@ EVENT = {
             "critical_failure": "The builders pave over your car by mistake. It's part of the patio now.",
             "checks": {"stress": -1},
             "effects": {"money": "-M", "stress": "-L"},
+        },
+        {
+            "label": "Invoke the snail treaty",
+            "description": "You know a king.",
+            "critical_failure": "The king takes your side so hard that no lawn on the street survives, yours first.",
+            "failure": "The king says the treaty covered gardens, not contests, and keeps yours.",
+            "mild_failure": "The king sends three knights. They arrive on Sunday.",
+            "mild_success": "Gerald's snails are recalled by royal order. A respectable second.",
+            "success": "The royal court polishes every blade of your grass overnight. You win.",
+            "critical_success": "The judges have never seen such a silvery shine. You win the cup, the cash and a crown of chives.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "money": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "disaster_fight_the_snails",
+                        "option": "negotiate_with_the_snail_king",
+                        "outcome": "win",
+                    },
+                ],
+            },
         },
     ],
 }

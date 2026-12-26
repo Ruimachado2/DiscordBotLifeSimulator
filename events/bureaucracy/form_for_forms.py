@@ -66,5 +66,18 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+M", "intelligence": "+S", "money": "-S"},
         },
+        {
+            "label": "Point out that you were once dead",
+            "description": "Surely the forms lapsed with you.",
+            "critical_success": "The woman behind the glass has waited her whole career for this. There is a Form 0, for the returned. It renews everything, for ever, free.",
+            "success": "Your library card, she agrees, expired with you and must be replaced without paperwork. It's in your hand.",
+            "mild_success": "She lets you skip Form 9a on compassionate grounds, but not Form 9.",
+            "mild_failure": "She asks for proof of death. You've thrown it away.",
+            "failure": "You're re-registered as dead while she looks it up. The library cancels your card out of respect.",
+            "critical_failure": "She calls the Department of Records, and it starts all over again.",
+            "conditions": {"experiences": ["declared_dead"]},
+            "effects": {"happiness": "+S", "stress": "-M"},
+            "failure_effects": {"stress": "+M"},
+        },
     ],
 }

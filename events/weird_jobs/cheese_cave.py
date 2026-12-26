@@ -24,6 +24,20 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_cheese_society_treasurer",
+                            },
+                        ],
+                    },
+                    "success": "You tell them about the biscuit tin, the sponsored cheese roll and Gary. The cheeses hang on every word and mature beautifully.",
+                    "mild_success": "Tales of the Cheddar Appreciation Society keep most of them awake and improving.",
+                    "failure": "You mention the tasting evening. The cheeses now know what you did to their relatives.",
+                },
+            ],
         },
         {
             "label": "Sing them lullabies",

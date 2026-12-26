@@ -25,6 +25,14 @@ EVENT = {
             "failure_effects": {"health": "-XXL"},
             "deadly": "Parkoured off level six of the multi-storey into the bingo",
             "sets": {"personality": {"daring": "+1"}, "flags": ["mood_pumped"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rebel_car_park_skate"}]},
+                    "success": "You know this car park from the night the skaters dared you. You fly the gap and land like a cat. 'Doubtless,' they call you.",
+                    "mild_success": "You make it. From up here you could swear a figure on a skateboard is still going round level two.",
+                    "failure": "The car park has not finished with you. Awning, bins, pavement.",
+                }
+            ],
         },
         {
             "label": "Learn the basics on the kerb",
@@ -61,6 +69,28 @@ EVENT = {
             "failure": "Your face meets the carpet on the second push-up. Carpet burn on the nose.",
             "critical_failure": "You do a push-up straight into the leg of the bed. Big bruise, no glory.",
             "effects": {"fitness": "+S", "stress": "-S"},
+        },
+        {
+            "label": "Use your rope arms",
+            "description": "You once touched the sports hall ceiling.",
+            "critical_success": "You go up the bingo hall drainpipe hand over hand and they make you their leader on the spot.",
+            "success": "Up, over and across with arms that remember that rope. They're deeply impressed.",
+            "mild_success": "You get there, slowly, hugging quite a lot of drainpipe.",
+            "mild_failure": "Your arms stopped remembering at about halfway.",
+            "failure": "The drainpipe comes away with you attached.",
+            "critical_failure": "You climb so high into the dark that someone has to ask you to come down.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+M", "social": "+S"},
+            "failure_effects": {"health": "-M"},
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "fitness_endless_rope",
+                        "option": "climb_to_the_very_top",
+                        "outcome": "win",
+                    }
+                ]
+            },
         },
     ],
 }

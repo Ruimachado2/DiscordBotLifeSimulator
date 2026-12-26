@@ -34,6 +34,18 @@ EVENT = {
             "critical_failure": "The 'private' poem is about your lecturer. Somebody at the station knows him.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "mood_heartbroken",
+                        ],
+                    },
+                    "success": "Every word is about a certain person, and at 3 a.m. that's exactly what's wanted. Dennis the night porter sends a tissue emoji.",
+                    "mild_success": "Heartbreak poetry. Dennis asks if you're all right.",
+                    "failure": "You read the same name eleven times before a producer mutes you.",
+                },
+            ],
         },
         {
             "label": "Fill the slot with silence",

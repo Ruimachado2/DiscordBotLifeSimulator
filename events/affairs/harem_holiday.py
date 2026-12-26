@@ -38,6 +38,23 @@ EVENT = {
             "mild_failure": "You send {lover} a postcard from the wrong country. They work it out and end things.",
             "failure": "By week three you're so tired you fall asleep at dinner. {lover} ends it on the spot.",
             "critical_failure": "Two of the holidays are at the same resort. On the same week. {lover} leaves you on the beach, in front of a lifeguard. You are mortified.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "affair_the_rota",
+                                "option": "make_a_colour_coded_calendar",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "critical_success": "The colour-coded calendar gets its finest hour. Every week runs like clockwork and you come home rested, somehow.",
+                    "success": "You simply open the colour-coded calendar and book August by colour. Everyone gets their holiday; you get a strange tan.",
+                    "mild_success": "The calendar holds, apart from the week two colours share a ferry.",
+                    "failure": "The calendar says one thing and your booking says another. You fall asleep at dinner and {lover} ends it on the spot.",
+                }
+            ],
             "checks": {"health": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "money": "-M", "stress": "+M"},

@@ -34,6 +34,33 @@ EVENT = {
         },
         {
             "label": "Turn off the electricity",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_possessed_boiler",
+                                "option": "offer_it_tribute",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You cut the power. The boiler, who remembers the biscuits, stays out of it. Crumbles is on its own.",
+                    "failure": "Crumbles has a battery backup. The boiler sends its apologies but can't get involved.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_possessed_boiler",
+                                "option": "fix_it_yourself",
+                            },
+                        ],
+                    },
+                    "success": "You cut the power. The boiler complains about last time, but it's too cold to do anything.",
+                    "failure": "The battery backup kicks in, and the boiler, which has not forgotten your spanner, joins the uprising.",
+                },
+            ],
             "description": "No power, no uprising.",
             "critical_success": "You flip the main switch. Silence. When you turn it back on, the appliances have forgotten everything. Crumbles too. It just says 'toast?' happily. The feud is over.",
             "success": "You cut the power. Without it, the uprising fizzles out. Crumbles sulks quietly in the dark, defeated.",

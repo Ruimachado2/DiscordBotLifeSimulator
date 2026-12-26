@@ -33,6 +33,13 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "travel_quiet_carriage"}]},
+                    "success": "You find a spare seat, well away from the Quiet Carriage and its man with opinions about sandwiches.",
+                    "failure": "The only free seat is opposite the man from the Quiet Carriage. He looks at your bag for a sandwich.",
+                }
+            ],
         },
         {
             "label": "Fetch the guard",

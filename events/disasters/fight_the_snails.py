@@ -72,5 +72,45 @@ EVENT = {
             "sets": {"flags": ["-disaster_snails"]},
             "failure_sets": {"flags": ["spread_snails"]},
         },
+        {
+            "label": "Set the goose lodger on them",
+            "description": "He'll eat anything that's yours.",
+            "critical_failure": "He eats your shoes, with the snails in, and invites forty friends for seconds.",
+            "failure": "He looks at the snails, looks at you and orders a takeaway. They spread.",
+            "mild_failure": "He eats three and needs a lie down on your bed.",
+            "mild_success": "He works through them slowly over a long night. They're gone, and so is the salad drawer.",
+            "success": "Not one snail left. He expects thanks and your supper.",
+            "critical_success": "He enjoys it so much that he leaves to open a snail restaurant. No snails, and no lodger.",
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "flags": [
+                    "goose_lodger",
+                ],
+            },
+            "sets": {
+                "flags": [
+                    "-disaster_snails",
+                ],
+            },
+            "failure_sets": {
+                "flags": [
+                    "spread_snails",
+                ],
+            },
+            "critical_success_sets": {
+                "flags": [
+                    "-goose_lodger",
+                ],
+            },
+        },
     ],
 }

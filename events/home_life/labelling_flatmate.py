@@ -41,6 +41,20 @@ EVENT = {
         },
         {
             "label": "Hide the label maker",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_flat_of_your_own",
+                                "option": "make_peace_with_derek",
+                            },
+                        ],
+                    },
+                    "success": "You hide it under Derek. Your flatmate would never disturb Derek. Peace returns.",
+                    "failure": "Derek gives it up for a new hat. Your flatmate labels you 'THIEF'.",
+                },
+            ],
             "description": "In the freezer. Under the peas.",
             "critical_success": "Without the label maker, your flatmate relaxes. They take up baking instead. The flat smells wonderful.",
             "success": "Your flatmate searches for a week, then gives up. Peace returns.",

@@ -14,6 +14,30 @@ EVENT = {
     "options": [
         {
             "label": "Hold an open house",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "neighbour": {
+                                "min": 2,
+                            },
+                        },
+                    },
+                    "mild_success": "{neighbour} leads the tour and says 'no goat today', which helps less than intended. It dies down.",
+                    "success": "{neighbour} stands at the door vouching for your goatless attic. The rumour is dead.",
+                },
+                {
+                    "conditions": {
+                        "cast": {
+                            "neighbour": {
+                                "max": -2,
+                            },
+                        },
+                    },
+                    "mild_failure": "{neighbour} brings a bale of hay and leaves it pointedly in your hall.",
+                    "failure": "{neighbour} has borrowed a goat for the occasion. It walks in while everyone is watching.",
+                },
+            ],
             "description": "Show everyone the attic. No goat. Case closed.",
             "critical_success": "Half the town comes. No goat. Free sandwiches. You become very popular. The rumour is dead.",
             "success": "People tramp through the attic, see no goat, and go home. The rumour is dead.",
@@ -56,6 +80,44 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-disaster_rumour"]},
             "failure_sets": {"flags": ["spread_rumour"]},
+        },
+        {
+            "label": "Give Gary a bigger story",
+            "description": "He has a printer and no restraint.",
+            "critical_failure": "He combines them: the lost royal goat. It's on every lamp post.",
+            "failure": "He declines the goat as 'obviously a distraction' and prints that you're hiding it.",
+            "mild_failure": "He runs it, but small, next to the goat.",
+            "mild_success": "His leaflet about flapjacks buries the goat. It's over.",
+            "success": "Nobody can think about goats after reading Gary. The rumour is dead.",
+            "critical_success": "His leaflet is so daft that the whole street buys you a drink. Goat forgotten, name cleared.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "cast": {
+                    "reporter": "met",
+                },
+            },
+            "sets": {
+                "flags": [
+                    "-disaster_rumour",
+                ],
+                "cast": {
+                    "reporter": "+1",
+                },
+            },
+            "failure_sets": {
+                "flags": [
+                    "spread_rumour",
+                ],
+            },
         },
     ],
 }

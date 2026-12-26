@@ -22,6 +22,18 @@ EVENT = {
             "critical_failure": "The boss sends the form to your whole team with a note saying 'for comparison'.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "course_certificate",
+                        ],
+                    },
+                    "success": "All fives, with the gold-sticker certificate stapled on as evidence. Nobody dares to argue.",
+                    "mild_success": "Fives all round. The certificate gets one of them past your manager.",
+                    "failure": "You attach your evening class certificate. A colleague asks what it has to do with Synergy and tells the whole kitchen.",
+                },
+            ],
         },
         {
             "label": "Be brutally honest",

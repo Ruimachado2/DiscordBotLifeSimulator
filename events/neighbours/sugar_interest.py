@@ -1,0 +1,83 @@
+# Mrs Pettifer comes back about the sugar she was hidden from.
+
+EVENT = {
+    "id": "neighbour_sugar_interest",
+    "title": "Compound Sugar",
+    "stages": [
+        "young_adult",
+        "adult",
+        "senior",
+    ],
+    "after": {
+        "event": "neighbour_sugar_ledger",
+        "option": "pretend_you_re_not_in",
+        "in_days": [
+            7,
+            16,
+        ],
+    },
+    "description": "Mrs Pettifer is back, and she has brought the notebook. 'You were behind the sofa,' she says. There is a new column headed 'HIDING', and the total is now measured in sacks.",
+    "options": [
+        {
+            "label": "Settle up with a whole sack",
+            "description": "End it.",
+            "critical_failure": "The sack splits on her doorstep. She charges you for every grain that got away.",
+            "failure": "It's caster. The debt is in granulated. She adds a conversion fee.",
+            "mild_failure": "She weighs it twice and says you're four spoons short.",
+            "mild_success": "She ticks the page. It's over, apart from a small footnote.",
+            "success": "She closes the book for good and gives you a jar of her marmalade.",
+            "critical_success": "She is so moved that she tears out the page and leaves you the notebook in her will.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
+        {
+            "label": "Audit her books",
+            "description": "Numbers can be wrong.",
+            "critical_failure": "Her sums are perfect and she finds an old borrowed egg while you watch.",
+            "failure": "You lose your place at page sixty and have to agree to everything.",
+            "mild_failure": "You find one error, in her favour. She's delighted.",
+            "mild_success": "You knock off the interest for leap years. It helps a bit.",
+            "success": "You prove the original cup was only three-quarters full. Case closed.",
+            "critical_success": "It turns out she owes you: your family lent hers flour in 1961. She pays in cash.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "intelligence": "+M",
+                "money": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
+        {
+            "label": "Hide again",
+            "description": "It nearly worked.",
+            "critical_failure": "She has a key. Why does she have a key?",
+            "failure": "You sneeze behind the sofa. She writes it down.",
+            "mild_failure": "She waits on the step until you have to come out for the milk.",
+            "mild_success": "She leaves a note and a stern drawing of a sofa.",
+            "success": "She gives up at dusk. You've won this round.",
+            "critical_success": "She mistakes the silence for your having moved away, crosses you out and bothers number twelve.",
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "social": "-S",
+            },
+        },
+    ],
+    "once": True,
+}

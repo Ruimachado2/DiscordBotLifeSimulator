@@ -20,6 +20,18 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "elected_councillor",
+                        ],
+                    },
+                    "success": "Councillor or not, you give a speech with no promises in it. The street has never heard anything like it.",
+                    "mild_success": "Your speech drifts into bin policy, but they're fond of you.",
+                    "failure": "You slip into your campaign speech. Somebody heckles for the goat.",
+                },
+            ],
         },
         {
             "label": "Run the barbecue",

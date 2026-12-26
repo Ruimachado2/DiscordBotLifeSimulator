@@ -22,6 +22,14 @@ EVENT = {
             "mild_failure": "Kevin is nice, but every time they turn round the tail knocks something over. You part as friends.",
             "failure": "Kevin tries the soup through the mouth hole. The costume absorbs all of it. The restaurant smells of tomato and wet badger for weeks.",
             "critical_failure": "Kevin's costume snags on the coat stand and drags half the restaurant into a conga line. You're banned. Kevin isn't.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_season_ticket"]},
+                    "success": "'I've seen you!' says Kevin. 'Every match, same seat.' He does your own celebration back at you, and that's that. You start dating.",
+                    "mild_success": "Kevin knows you from the stands, and mentions what you shouted at the linesman. You agree to see him again.",
+                    "mild_failure": "Kevin wants to talk about nothing but Saturday's match, through a mouth hole, for three hours.",
+                }
+            ],
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},
             "sets": {"partner": "dating"},

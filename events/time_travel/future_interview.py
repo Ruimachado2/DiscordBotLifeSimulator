@@ -18,6 +18,13 @@ EVENT = {
             "critical_failure": "Your bluff is so bad it creates a small paradox. You're now technically unemployable in four centuries.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"money": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "You mention your degree. 'A real one? From the olden days?' She doesn't give you the job, which won't exist for 900 years, but the reference glows.",
+                    "failure": "She looks up your degree in the archive of the year 3000 and finds your coursework.",
+                }
+            ],
         },
         {
             "label": "Ask what the job is",

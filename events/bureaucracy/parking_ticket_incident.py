@@ -15,6 +15,13 @@ EVENT = {
     "options": [
         {
             "label": "Pay the fine and apologise",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "money_parking_fine_appeal"}]},
+                    "success": "You've fought a parking fine before and you know when to fold. You pay, the Duchy accepts your apology and you receive a medal for 'services to not arguing'.",
+                    "failure": "Your payment gets mixed up with your last parking fine and accidentally collapses the Velmoravian currency. There are calls.",
+                }
+            ],
             "description": "It was only £30. Make it stop.",
             "critical_success": (
                 "Your apology is so gracious that Velmoravia makes you an "

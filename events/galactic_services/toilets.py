@@ -38,6 +38,13 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+M", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_saucer_driving_test"}]},
+                    "success": "You did your zero gravity on the way to the Moon roundabout. It's easy, and not as messy as you'd feared.",
+                    "failure": "It was much easier with a saucer to hang on to. A cleaner with a very long pole rescues you.",
+                }
+            ],
         },
         {
             "label": "Read the instruction leaflet",

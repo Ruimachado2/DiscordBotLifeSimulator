@@ -12,6 +12,18 @@ EVENT = {
     "options": [
         {
             "label": "Move the cone and park",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_street_won",
+                        ],
+                    },
+                    "mild_failure": "Your neighbour says that after the saucer, nobody parks anywhere without asking. He has a point.",
+                    "success": "Your neighbour watches, remembers who saw off a flying saucer's parking, and takes the cone indoors.",
+                    "failure": "He comes out in slippers: 'First the saucer, now you.' It is a long history of the parking space.",
+                },
+            ],
             "description": "Public road. Public cone.",
             "critical_success": "You move the cone, park perfectly, and your neighbour, who watches from the window, gives you a slow, solemn nod and takes the cone away for good.",
             "success": "You park and the cone sits on the pavement like a shrunken traffic warden. Nothing more is said about it.",

@@ -26,6 +26,18 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S", "happiness": "-XS"},
             "sets": {"flags": ["mood_pumped"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "rebel_school_photo_day", "option": "pull_a_daring_pose"}
+                        ]
+                    },
+                    "success": "It's the school photo pose, at last with the muscles to back it up. The chads roar approval.",
+                    "mild_success": "Bernadette spots an old school-photo habit in your neck and gently irons it out.",
+                    "failure": "You go straight into your school photo pose and pull the very same muscle.",
+                }
+            ],
         },
         {
             "label": "Let them oil you up",

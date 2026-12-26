@@ -47,6 +47,20 @@ EVENT = {
             "followup": {"event": "election_scandal", "in_days": 1},
             "failure_followup": {"event": "election_scandal", "in_days": 1},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "work_laid_off",
+                            },
+                        ],
+                    },
+                    "success": "You've argued with a goat at work and you know their tricks. You never break eye contact, and the hall gives it to you.",
+                    "mild_success": "You remember Bartleby and keep your notes well out of reach.",
+                    "failure": "You have a flashback to Bartleby eating your contract and shout 'not again'. The microphone is on.",
+                },
+            ],
         },
         {
             "label": "Lead the hall in your slogan",

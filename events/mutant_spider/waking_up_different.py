@@ -52,6 +52,13 @@ EVENT = {
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "{friend} is amazed and swears to keep your secret forever, then asks if you can get things off high shelves.",
+                    "failure": "{friend} thinks you're having a breakdown and calls your parents.",
+                }
+            ],
         },
         {
             "label": "Win money at arm wrestling",

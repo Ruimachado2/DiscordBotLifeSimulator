@@ -43,6 +43,18 @@ EVENT = {
         },
         {
             "label": "Show off your amazing new life",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["manor_settled"],
+                        "cast": {
+                            "ex": "met",
+                        },
+                    },
+                    "success": "You tell {ex} you have a manor and a butler. Both true. You walk out feeling twelve feet tall.",
+                    "failure": "You say you have a manor with forty rooms. {ex} laughs for a full minute. The one true thing and it sounds the daftest.",
+                },
+            ],
             "description": "Lie, if needed.",
             "critical_success": "You describe a life so dazzling that {ex} looks genuinely jealous. It's mostly true, and the bits that aren't sound true.",
             "success": "You tell {ex} you're doing brilliantly. They seem impressed. You walk out feeling ten feet tall.",

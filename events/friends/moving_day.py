@@ -21,6 +21,14 @@ EVENT = {
             "mild_failure": "You pivot it into a new, worse position. It's now upside down and somehow higher than before.",
             "failure": "The sofa pivots you instead. You are pinned to the wall for forty minutes while the pizza goes cold.",
             "critical_failure": "The sofa drops a flight on to your foot, then settles in the hallway for good. The building adopts it as a communal sofa.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "friend_flat_pack_wardrobe"}]},
+                    "success": "After the wardrobe business you respect furniture. One perfect pivot and the sofa pops free.",
+                    "mild_success": "The sofa moves. Nobody mentions that it's lost a few screws, and you certainly don't.",
+                    "mild_failure": "Your mate remembers your wardrobe and asks you to 'just hold the door'.",
+                }
+            ],
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"social": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-S"},
@@ -65,6 +73,19 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"social": "-M"},
+        },
+        {
+            "label": "Lift it like a fridge",
+            "description": "You've got the belt for this.",
+            "conditions": {"flags": ["item_fridge_lifters_belt"]},
+            "critical_success": "You put the sofa on your back and walk it up four flights without a pause. The whole building comes out to clap and your mate buys every pizza in town.",
+            "success": "Up it goes, in one. Your mate hasn't stopped staring at the belt.",
+            "mild_success": "You get it up, though the banister didn't.",
+            "mild_failure": "The belt creaks. The sofa stays put. So does everyone's opinion of the belt.",
+            "failure": "You lift the sofa, the landing carpet and a neighbour.",
+            "critical_failure": "The belt gives way mid-flight and the sofa rides you all the way down.",
+            "checks": {"health": 1, "fitness": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
         },
     ],
 }

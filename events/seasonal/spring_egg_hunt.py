@@ -37,6 +37,13 @@ EVENT = {
             "mild_failure": "Nobody recognises your authority. A child gives you a yellow card. You're not sure where they got it.",
             "failure": "Both teams turn on the referee. You are pelted with foil wrappers and retreat behind the ice-cream stand.",
             "critical_failure": "You blow the whistle so hard you faint into the duck pond. The hunt continues around you. Somebody hides an egg in your hood.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You chaired worse than this on the council. You calm the crowd, hand out fair prizes and a peacekeeper is re-born.",
+                    "failure": "Both teams remember how you voted on the car park. You retreat behind the bandstand under foil fire.",
+                },
+            ],
             "checks": {"social": 1, "stress": -1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

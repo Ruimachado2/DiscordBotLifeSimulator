@@ -24,6 +24,29 @@ EVENT = {
         },
         {
             "label": "Join the party",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_pigeon_union",
+                                "option": "join_the_union",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You mention your union card. Forty geese respect organised labour and teach you the good dance.",
+                    "failure": "One of them hears you march with pigeons. The game where you're the bread starts at once.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_hero",
+                        ],
+                    },
+                    "success": "The geese have heard about Cherry Close. They let the veteran lead the goose dance.",
+                },
+            ],
             "description": "If you can't beat them.",
             "critical_success": "You're the life of the party. The geese hold a whip-round to cover the food, and then some.",
             "success": "You learn a goose dance and make forty friends of a sort.",

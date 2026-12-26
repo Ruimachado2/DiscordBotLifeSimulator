@@ -24,6 +24,28 @@ EVENT = {
         },
         {
             "label": "Try the window",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "neighbour": {
+                                "min": 2,
+                            },
+                        },
+                    },
+                    "success": "{neighbour} comes out to help push, and the sofa glides in through the window.",
+                },
+                {
+                    "conditions": {
+                        "cast": {
+                            "neighbour": {
+                                "max": -2,
+                            },
+                        },
+                    },
+                    "failure": "The window frame cracks. {neighbour} watches from a deckchair and takes notes.",
+                },
+            ],
             "description": "Lift it up. Over the top. Through the gap.",
             "critical_success": "The sofa slides through the window like a very large, very soft letter. The neighbours watch with respect.",
             "success": "After much lifting and much shouting, the sofa goes in through the window. Somewhere a curtain twitches in admiration.",

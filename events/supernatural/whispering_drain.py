@@ -59,5 +59,25 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "social": "+S"},
         },
+        {
+            "label": "Croak down it",
+            "description": "You still remember how.",
+            "critical_success": "Something croaks back with the whereabouts of a lost ring. You find it and sell it for a small fortune.",
+            "success": "An old pond friend lives down there. You have a lovely catch-up.",
+            "mild_success": "You get a polite croak and no more.",
+            "mild_failure": "Your accent has slipped. It pretends not to understand.",
+            "failure": "You croak something rude by accident.",
+            "critical_failure": "You can't stop croaking until teatime, including on the phone.",
+            "conditions": {
+                "flags": ["was_frog"],
+            },
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "money": "+XS",
+            },
+        },
     ],
 }

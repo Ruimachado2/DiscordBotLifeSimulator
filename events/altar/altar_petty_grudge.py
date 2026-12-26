@@ -68,5 +68,35 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
         },
+        {
+            "label": "Remind her you're her favourite",
+            "description": "She did say. There were no witnesses, but she said.",
+            "critical_success": "She goes pink, for stone. Every lace ties itself, every light turns green and your tea stays hot until Friday.",
+            "success": "'Oh. So you are,' she says, and calls off the whole campaign.",
+            "mild_success": "'On probation,' she says, but the lights ease off.",
+            "mild_failure": "'Were,' says the voice.",
+            "failure": "'Favourites don't neglect me,' she says, and does your socks as well.",
+            "critical_failure": "She denies the whole thing, loudly, over the supermarket speakers.",
+            "conditions": {
+                "flags": ["goddess_favourite"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "sets": {
+                "rep": {
+                    "goddess": "+3",
+                },
+            },
+            "failure_sets": {
+                "rep": {
+                    "goddess": "-1",
+                },
+            },
+        },
     ],
 }

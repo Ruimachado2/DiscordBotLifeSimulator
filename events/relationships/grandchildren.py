@@ -62,6 +62,14 @@ EVENT = {
             "mild_failure": "Half the street loves it. The other half sends a petition. The grandchildren frame the petition as your first review.",
             "failure": "The neighbours call the council about the noise. You receive a warning letter addressed to 'the gremlins'.",
             "critical_failure": "The neighbours call the council, the council sends a man, and the man joins the band. He is terrible. The police arrive next.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_extreme_grandparent"}]},
+                    "success": "You tell them your own nan was a world champion gamer at 82 and you have a reputation to keep. The band plays the street party and gets an encore.",
+                    "mild_success": "You channel xX_DeathNana_Xx and play the tambourine with real menace.",
+                    "failure": "You try to live up to your nan's legend with a drum solo. The council is called.",
+                }
+            ],
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L", "health": "-XS"},

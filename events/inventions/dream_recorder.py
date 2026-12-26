@@ -27,6 +27,25 @@ EVENT = {
         },
         {
             "label": "Watch it alone first",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_peace",
+                        ],
+                    },
+                    "success": "It's a lovely dream about the street party, bunting on both sides. You feel calm for days.",
+                    "critical_success": "You dream Pip does the crossword with you in a warm shed. You wake with all the answers.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "toaster_grudge",
+                        ],
+                    },
+                    "failure": "The dream is just a toaster, looking at you, for eight hours. You don't sleep well.",
+                },
+            ],
             "description": "Sensible. Probably.",
             "critical_success": "Your dream reveals where you left your grandad's war medal, your lucky pen and £200 in an old coat.",
             "success": "It's a lovely dream about the seaside. You feel calm and rested for days.",

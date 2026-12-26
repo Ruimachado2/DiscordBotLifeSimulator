@@ -42,6 +42,13 @@ EVENT = {
             "critical_failure": "They make you their leader. Margaret leads a revolt against you at the next coffee morning.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_library_book_club"}]},
+                    "success": "They recognise you from the book club. 'Nine hundred times,' they say fondly, and invite you for tea.",
+                    "failure": "One of them asks, loudly, whether you've finished the herring book. Margaret hears everything and bans you from the WI.",
+                }
+            ],
         },
         {
             "label": "Switch to Wednesday bingo",

@@ -61,5 +61,29 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S", "health": "+XS"},
         },
+        {
+            "label": "Say you're friends with the family",
+            "description": "The vampires do think well of you.",
+            "critical_success": "He bows low. No blood test, no charge and a lifetime of polishing, by appointment after dusk.",
+            "success": "'Any friend of the family,' he says, and does a perfect, bite-free check-up.",
+            "mild_success": "He's polite, but keeps eyeing your neck out of habit.",
+            "mild_failure": "He asks which family. You guess. Nearly.",
+            "failure": "You name a vampire he owes money to.",
+            "critical_failure": "He rings them. They've never heard of you. You leave by the window.",
+            "conditions": {
+                "rep": {
+                    "vampires": {
+                        "min": 3,
+                    },
+                },
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "health": "+M",
+                "stress": "-S",
+            },
+        },
     ],
 }

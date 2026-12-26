@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Pay them in bread",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wanted_bread_of_the_geese"}]},
+                    "success": "Twelve loaves, seeded, the very same brand. The scarred goose inspects the seeds, nods, and calls it square. You're no longer wanted.",
+                    "failure": "Seeded bread, to make amends. They take it, your sandwich and your hat, to make the point. You're no longer wanted, but you're cold.",
+                }
+            ],
             "description": "A loaf for every goose. Maybe two.",
             "critical_success": "You hand out the finest sourdough in town. The scarred goose accepts it, honks once and leaves. The debt is paid and you're no longer wanted.",
             "success": "Twelve loaves later, the geese waddle away satisfied. You're no longer wanted.",
@@ -30,6 +37,15 @@ EVENT = {
         },
         {
             "label": "Challenge the scarred goose to single combat",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "admin_census_goose", "option": "fight_the_goose"}]
+                    },
+                    "success": "You've fought a goose with a clipboard. This one hasn't even got a lanyard. You win a long, undignified wrestle and they leave you a crown of pondweed.",
+                    "failure": "The census goose has briefed them on your technique. The scarred goose wins, then the others join in.",
+                }
+            ],
             "description": "You and him. No feathers held back.",
             "critical_success": "You stare the scarred goose down until he bows. The geese crown you their king with a ring of pondweed. You're no longer wanted: you're in charge.",
             "success": "You win a long, undignified wrestle. The geese leave you alone for ever, and leave you a crown of pondweed.",

@@ -51,6 +51,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_neptune_burger"}]},
+                    "success": "The long queue is for Burger Kraken. They remember your order from Neptune. The queue claps.",
+                    "failure": "You queue for two hours for the Kraken counter and get the 'Sea Surprise' again, to go. You miss the bus carrying it.",
+                }
+            ],
         },
         {
             "label": "Try the mystery special",

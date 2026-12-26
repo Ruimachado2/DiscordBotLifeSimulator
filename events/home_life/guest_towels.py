@@ -7,6 +7,18 @@ EVENT = {
     "options": [
         {
             "label": "Break out the Good Towel",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "partner": [
+                            "married",
+                        ],
+                    },
+                    "success": "The guests say it's the best towel they've ever had. {partner} admits, quietly, that they've been using it on Sundays.",
+                    "failure": "The Good Towel turns out to be mostly bows. {partner} says they did warn you, in 2014.",
+                    "critical_success": "The guests are so impressed they leave a tip. {partner} looks at you as if you hung the moon.",
+                },
+            ],
             "description": "Open the bag. Face the consequences.",
             "critical_failure": "A guest wipes a muddy dog with the Good Towel. The towel does not survive. The family holds a short, silent service.",
             "failure": "The Good Towel turns out to be mostly bows and no absorbency. Guests dry off with the tea towel instead and look at you with pity.",

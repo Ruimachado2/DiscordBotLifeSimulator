@@ -45,6 +45,18 @@ EVENT = {
             "sets": {"flags": ["election_endorsed"]},
             "followup": {"event": "election_leaflet_war", "in_days": 1},
             "failure_followup": {"event": "election_leaflet_war", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "item_nans_costume",
+                        ],
+                    },
+                    "success": "You wear Nan's knitted costume. The knitting circle examines every stitch and endorses you on the spot.",
+                    "mild_success": "They admire the costume more than the policies, but it gets you most of the circle.",
+                    "failure": "You wear Nan's costume. They find a dropped stitch and hold you responsible.",
+                },
+            ],
         },
         {
             "label": "Ask your mentor to back you",

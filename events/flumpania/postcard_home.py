@@ -23,6 +23,13 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["flumpania_grand_duke"]},
+                    "success": "{partner} gets a postcard signed 'Grand Duke', assumes you've been in the sun, and sends biscuits anyway.",
+                    "failure": "{partner} reads 'I am Grand Duke now' and takes it as proof you're not coming back. The reply is short.",
+                }
+            ],
         },
         {
             "label": "Phone home from the palace pond",

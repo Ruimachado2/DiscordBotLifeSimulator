@@ -25,6 +25,14 @@ EVENT = {
             "mild_failure": "You both mean well, but the old argument comes back before the cake does.",
             "failure": "{ex} still won't admit they were wrong about the caravan. You leave early.",
             "critical_failure": "The old argument erupts in the café. A waiter has to step between you. You're both banned.",
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["married", "dating"]},
+                    "success": "It's awkward for ten minutes, then it isn't. You show a photo of {partner}, {ex} says they look patient, and you part with a hug.",
+                    "critical_success": "You talk until the café shuts. {ex} says to tell {partner} they've done a wonderful job with you.",
+                    "failure": "{ex} still won't admit they were wrong about the caravan. You go home early and tell {partner} all about it, twice.",
+                },
+            ],
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"stress": "+S"},

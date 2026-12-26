@@ -29,6 +29,13 @@ EVENT = {
         },
         {
             "label": "Ask for her autograph",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_signed_helmet"]},
+                    "success": "She already signed you a helmet, she remembers. She adds a little drawing of a rocket to your bus ticket to make the set.",
+                    "failure": "The bus brakes and you sign her face by accident. 'First the maths, now this,' she says, very gracious about it.",
+                }
+            ],
             "description": "Your eight-year-old self would never forgive you otherwise.",
             "critical_success": "She signs your arm, your bus ticket and your chips, then gives you a real bit of Moon rock from her pocket.",
             "success": "She signs your bus ticket with a little drawing of a rocket. You'll frame it.",
@@ -65,6 +72,21 @@ EVENT = {
             "critical_failure": "You miss the last stop and the bus takes you to the depot. You're locked in until 6am with a broken heater.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+        },
+        {
+            "label": "Drive her to a proper launch site",
+            "description": "Somewhere with fewer bins. You've got a licence.",
+            "critical_success": "You find the perfect empty field. The launch is flawless, and on landing she gives you the best seat in her memoirs and half the advance.",
+            "success": "A lovely night drive with a rocket on the roof. She launches safely and waves as she goes.",
+            "mild_success": "You take a wrong turn and launch from a supermarket car park. It mostly works.",
+            "mild_failure": "The rocket doesn't fit under the railway bridge. A dent in both.",
+            "failure": "You're stopped by police with a biscuit-tin rocket on the roof rack. It's a long night.",
+            "critical_failure": "You brake hard and the rocket goes without either of you, through the lock-up wall.",
+            "conditions": {"experiences": ["driving"]},
+            "checks": {"intelligence": 1},
+            "effects": {"money": "+S", "happiness": "+L"},
+            "failure_effects": {"stress": "+M"},
+            "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },
     ],
 }

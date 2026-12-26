@@ -44,6 +44,17 @@ EVENT = {
         },
         {
             "label": "Teach it some manners",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "item_turbo_scooter",
+                        ],
+                    },
+                    "success": "It has already won the fête and feels it has nothing to prove. It agrees to forty.",
+                    "failure": "'I am a champion,' it says, and calls the other scooters. They circle your house at night.",
+                },
+            ],
             "description": "It's still your scooter.",
             "critical_success": "The scooter becomes a perfect gentleman. It holds doors open and carries your shopping. It even calls your grandchildren on their birthdays.",
             "success": "It agrees to keep to forty and stop beeping at buses.",

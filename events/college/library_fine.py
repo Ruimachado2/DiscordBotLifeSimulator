@@ -25,6 +25,21 @@ EVENT = {
             "money_lost": {"mild_success": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_printing_credit",
+                                "option": "beg_a_stranger_for_credit",
+                            },
+                        ],
+                    },
+                    "success": "One of the librarians is the patient one from 3 a.m. at the printer. She vouches for you and the fine vanishes.",
+                    "mild_success": "The librarian from the printer corner remembers you, and only adds a small fee for arguing.",
+                    "failure": "The librarian from the printer corner remembers you too. She has been very patient. She is now finished.",
+                },
+            ],
         },
         {
             "label": "Find the book",

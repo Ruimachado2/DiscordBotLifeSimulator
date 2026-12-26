@@ -18,6 +18,15 @@ EVENT = {
             "mild_failure": "You shout a number too soon and the hall shushes you in unison.",
             "failure": "Your card has the wrong number on it, and Maureen reads the number out for everyone to hear.",
             "critical_failure": "A false 'House!' is a crime. You are banned from the hall for a month, and the biscuits go to Jean.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "Your timing is perfect and the prize is yours. Maureen checks your card twice, out of respect for a former councillor, then smiles.",
+                    "mild_failure": "You shout one number early. Jean mutters that this is exactly what you were like on the council.",
+                    "failure": "Your card has the wrong number on it. 'And that,' says Maureen, 'is why some of us didn't vote for you.'",
+                    "critical_success": "A perfect card. Maureen asks if you'd like to open the hall extension you never quite got built. You wave regally with a tin of biscuits.",
+                },
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "money": "+S"},
             "failure_effects": {"social": "-S"},
@@ -31,6 +40,14 @@ EVENT = {
             "mild_failure": "Someone else shouts first, and she gives you a sympathetic wink.",
             "failure": "You wait too long. Jean wins with a roar and a dance.",
             "critical_failure": "You wait so long you fall asleep, and wake to find the hall locked up with you inside.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["will_written"]},
+                    "success": "You wait, you win, and you add the tin of biscuits to your will on the back of the card. The room is quietly envious.",
+                    "mild_success": "You win a line, not the house. The biscuits will not be troubling your solicitor.",
+                    "failure": "You wait too long. Jean wins with a roar, and asks if the hamper she isn't getting is in your will.",
+                },
+            ],
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
         },

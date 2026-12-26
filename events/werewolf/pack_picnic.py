@@ -22,6 +22,14 @@ EVENT = {
             "mild_failure": "You bring a cheese plate. Cheese is apparently an insult to the pack. Long story.",
             "failure": "You sniff the wrong person in the wrong place. The picnic goes quiet.",
             "critical_failure": "You accidentally eat Brenda's prize pork pie. The pack chases you out of the woods.",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "{neighbour} is there, very hairy, holding a flask. So that's why they're always at the window. You become firm friends.",
+                    "mild_failure": "{neighbour} is there and tells the whole pack about your bins.",
+                    "failure": "You sniff {neighbour} in the wrong place. The picnic goes quiet, and the street will hear of it.",
+                },
+            ],
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"social": "+L", "happiness": "+M"},

@@ -35,6 +35,21 @@ EVENT = {
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+L"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "spider_web_laundry",
+                                "option": "take_it_all_to_the_launderette",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "There they are: every sock the launderette swore it never had. They nuzzle your ankles, all at once.",
+                    "failure": "The socks the launderette lost see you coming and lead you into a sock valley on purpose.",
+                }
+            ],
         },
         {
             "label": "Set the whole flock free",

@@ -29,6 +29,20 @@ EVENT = {
         },
         {
             "label": "Talk to the bins",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_bin_tribunal",
+                            },
+                        ],
+                    },
+                    "mild_success": "The bins have heard about your tribunal. They shuffle back, but they're watching your timing.",
+                    "success": "The bins know you've stood trial for them. They close their lids out of respect and roll home.",
+                    "failure": "The bins have read the tribunal minutes. They call a meeting with all the bins on the street and vote against you.",
+                },
+            ],
             "description": "Apologise. Make them feel heard.",
             "critical_success": "The bins forgive you. From now on, they wheel themselves out every Tuesday. You never miss bin day again.",
             "success": "The bins accept your apology and go back to the side of the house, lids closed respectfully.",

@@ -24,6 +24,16 @@ EVENT = {
         },
         {
             "label": "Quiet cuddle and a treat",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["offered_a_pet"],
+                    },
+                    "success": "A special treat and a very long cuddle. You hold on a bit tighter than usual, after the business at the altar.",
+                    "mild_success": "A nice quiet cuddle, though {pet} keeps glancing at the woods.",
+                    "failure": "{pet} eyes the treat, then you, as if word has got round about the altar.",
+                },
+            ],
             "description": "Keep it small.",
             "critical_success": "{pet} climbs into your lap and stays there all evening. It is the best birthday either of you can remember.",
             "success": "A special treat and a long cuddle. {pet} looks like it has understood everything.",

@@ -17,6 +17,14 @@ EVENT = {
         {
             "label": "Go all in",
             "description": "Every machine. Every class. Today.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["gym_regular"]},
+                    "success": "You're a regular, so the January crowd parts for you. You show a stranger how the treadmill works and leave glowing.",
+                    "critical_success": "The newcomers think you work there. You run an accidental class and get a round of sweaty applause.",
+                    "failure": "Years of being a regular, and you show off in front of the January lot. The machine launches you gently onto the floor.",
+                },
+            ],
             "difficulty": "hard",
             "critical_success": "You smash every class, befriend the terrifying spin instructor and discover you actually love it. The resolution survives winter, and so do you.",
             "success": "You sweat through a full session and walk out glowing. Something deep inside you has decided it likes moving.",

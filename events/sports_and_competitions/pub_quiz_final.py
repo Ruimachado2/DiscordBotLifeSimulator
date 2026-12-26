@@ -44,6 +44,16 @@ EVENT = {
             "critical_failure": "You are banned from the Tuesday Night Quiz League for life. Dennis puts it in the newsletter.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "answer_key", "option": "use_the_answer_key"}]
+                    },
+                    "success": "You've had practice since school. You copy the answer without moving your head, and Dennis thanks you for the pen.",
+                    "mild_success": "The old answer key skills are rusty, but they'll do.",
+                    "failure": "One of the retired teachers is the one from the exam hall. She knew you'd do it. Yellow card.",
+                }
+            ],
         },
         {
             "label": "Go to the toilets and hide",

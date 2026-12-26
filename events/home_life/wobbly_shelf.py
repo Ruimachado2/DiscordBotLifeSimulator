@@ -58,6 +58,27 @@ EVENT = {
         },
         {
             "label": "Call your dad",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "item_gym",
+                        ],
+                    },
+                    "success": "Your dad finds Big Winston already holding the shelf up, weeping gently. Between them it takes a minute.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_wobbly_shelf",
+                            },
+                        ],
+                    },
+                    "success": "Your dad comes round, says 'again?', sighs once and puts the shelf up perfectly.",
+                    "failure": "'Again?' says your dad, and drills a hole of his own. Then another. Fourteen holes.",
+                },
+            ],
             "description": "Every family has someone who owns a stud finder.",
             "critical_success": "Your dad arrives, puts the shelf up in four minutes, fixes your door and leaves you a casserole. You love your dad.",
             "success": "Your dad comes round, sighs once, and puts the shelf up perfectly. He doesn't even make a joke about it.",

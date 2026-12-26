@@ -35,6 +35,18 @@ EVENT = {
             "critical_failure": "The ghost possesses your sheet. It walks off by itself and gets a better job at a rival funfair.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "haunted",
+                        ],
+                    },
+                    "success": "Your own ghost comes to work with you, and the two ghosts turn it into a competition. The riders have never screamed so much.",
+                    "mild_success": "The two ghosts argue about the patch, loudly, which is fairly frightening.",
+                    "failure": "Your ghost and the funfair ghost fight over the tunnel. The ride is shut for a week.",
+                },
+            ],
         },
         {
             "label": "Hide in the cupboard and play on your phone",

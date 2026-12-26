@@ -22,6 +22,14 @@ EVENT = {
             "mild_failure": "Mr Pellow faints at the sight of your fangs. You have to finish the job yourself with his mirror. You don't have a reflection.",
             "failure": "He pulls the wrong fang. Now you have one. You look like a very sad walrus.",
             "critical_failure": "He fills the fang with garlic paste 'for strength'. You run out of the ice-cream van screaming into the night.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_werewolf"]},
+                    "success": "Mr Pellow says he's seen these teeth before, last time at full moon. The fang is fixed.",
+                    "mild_failure": "He finds an old bit of sausage from your wolf days. The click remains.",
+                    "failure": "He pulls the wrong fang, saying it was easier when you had forty. Now you have one.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"money": "-S", "happiness": "+M", "health": "+S"},
             "failure_effects": {"health": "-M", "happiness": "-M"},

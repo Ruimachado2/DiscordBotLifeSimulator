@@ -22,6 +22,15 @@ EVENT = {
             "mild_failure": "Half an hour of silence and then a man saying 'right' for a long time.",
             "failure": "A burst of static makes you drop your tea.",
             "critical_failure": "It is very loud and then it is the national anthem, for some reason, for ten minutes.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["abducted"]},
+                    "success": "Between taxi calls you catch a familiar beeping from a long way up. Someone is saying you were a lovely guest.",
+                    "critical_success": "The taxi firm fades and a saucer comes through, asking after you by name. They play you a request.",
+                    "failure": "A burst of beeping you remember from the examination table makes you drop your tea.",
+                    "mild_failure": "It's mostly taxis, with one bleep asking if you still have the leaflet.",
+                },
+            ],
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},

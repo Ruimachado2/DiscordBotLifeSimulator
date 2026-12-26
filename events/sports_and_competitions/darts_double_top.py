@@ -20,6 +20,22 @@ EVENT = {
             "critical_failure": "The dart leaves your hand, ricochets off a light fitting and ends up in the fruit machine. You win nothing, but the machine pays out for Gary.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"happiness": "+L", "social": "+M", "money": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_archery_taster_session",
+                                "option": "take_it_seriously",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You breathe like Maureen taught you and say 'nock' under your breath. Double top. The crowd roars.",
+                    "mild_success": "The archery calm holds, more or less. It goes in off the wire.",
+                    "failure": "You stand side-on as if holding a bow and throw the dart into somebody's chips. Gary wins.",
+                }
+            ],
         },
         {
             "label": "Ask for the chalkboard",

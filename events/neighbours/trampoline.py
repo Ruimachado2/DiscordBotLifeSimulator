@@ -14,6 +14,21 @@ EVENT = {
     "options": [
         {
             "label": "Go for the top bounce",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_rocket_boots",
+                                "option": "light_them_both_at_once",
+                            },
+                        ],
+                    },
+                    "mild_success": "It's higher than the boots. You can see the pond you landed in.",
+                    "success": "You've flown with fireworks on your shoes. This is gentle. You wave at the man on the plane.",
+                    "failure": "You bounce over three gardens into a greenhouse. At least it's not the duck pond again.",
+                },
+            ],
             "description": "Aim for the clouds.",
             "critical_success": "You touch a cloud. It's damp. You land perfectly to a standing ovation from the whole street.",
             "success": "You bounce so high you wave to a man on a plane. He waves back. Absolutely magical.",

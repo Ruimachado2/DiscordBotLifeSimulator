@@ -34,6 +34,20 @@ EVENT = {
             "critical_failure": "HR sends a long email called 'a not-so-quick chat', with a slide deck.",
             "checks": {"social": 1, "stress": 1},
             "effects": {"stress": "+S", "happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "work_reply_all",
+                            },
+                        ],
+                    },
+                    "success": "After the tangerine business, people expect this sort of thing from you. A few quiet thumbs up.",
+                    "mild_success": "Somebody says 'at least it wasn't to the radio station this time'.",
+                    "failure": "HR sends a gentle email called 'another quick chat', with a small fruit attached.",
+                },
+            ],
         },
         {
             "label": "Quietly change it and say nothing",

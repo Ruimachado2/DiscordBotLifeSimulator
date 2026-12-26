@@ -26,6 +26,13 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "critical_failure_effects": {"health": "-M"},
             "sets": {"income": 6, "flags": ["job_abroad"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["speaks_flumpanian"]},
+                    "success": "You answer the whole interview in fluent Flumpanian, which is to say 'soup', beautifully. You're hired, and paid in coins shaped like turnips.",
+                    "failure": "Your eyebrow gives you away: you prefer bread. Silence falls.",
+                }
+            ],
         },
         {
             "label": "Busk in the square instead",

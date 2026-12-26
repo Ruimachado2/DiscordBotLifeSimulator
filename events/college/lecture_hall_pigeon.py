@@ -60,5 +60,32 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S", "intelligence": "-XS"},
         },
+        {
+            "label": "Greet it by name from the census",
+            "description": "You never forget a pigeon.",
+            "critical_success": "It remembers you. It passes you its notes, which cover the whole term and are flawless.",
+            "success": "It shuffles up to make room, and shares its notes.",
+            "mild_success": "It nods, coolly. You did ask it about local services for a very long time.",
+            "mild_failure": "You get the name wrong.",
+            "failure": "It remembers being written down as two pigeons.",
+            "critical_failure": "It was the auditor. It asks, loudly, about your figures.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "intelligence": "+M",
+                "academics": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "job_pigeon_census",
+                    },
+                ],
+            },
+        },
     ],
 }

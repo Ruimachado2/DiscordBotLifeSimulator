@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+L"},
             "failure_effects": {"money": "-M", "happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["signed_rockstar"]},
+                    "success": "Your record label puts the meme on the tour merchandise. It sells out twice.",
+                    "mild_success": "The fans buy a few, though they'd rather have one about the music.",
+                    "failure": "The label says it's 'off brand' and pulps the lot.",
+                }
+            ],
         },
         {
             "label": "Do the dance at the wedding",

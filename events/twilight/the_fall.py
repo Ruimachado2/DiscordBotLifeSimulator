@@ -23,6 +23,14 @@ EVENT = {
             "mild_failure": "Nobody hears for most of the afternoon. You get to know the carpet very well.",
             "failure": "Nobody comes until the postie the next morning. You're stiff, cold and very cross.",
             "critical_failure": "The neighbours think the shouting is the telly and turn theirs up. You lie there all night.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_gym"]},
+                    "success": "Two Gym Chads happen to be passing. Big Winston carries you to the sofa like a delicate barbell and weeps with relief.",
+                    "critical_success": "Bernadette arrives, lifts you, the wallpaper table and your spirits, and makes a fresh cup of tea. A bruise and nothing more.",
+                    "failure": "Nobody comes until Tiny Desmond wonders why you've missed your session. You're stiff, cold and very cross.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "+S"},
             "failure_effects": {"health": "-M", "happiness": "-S"},
@@ -37,6 +45,14 @@ EVENT = {
             "mild_failure": "Halfway up, you go back down. Harder.",
             "failure": "Something in your hip really doesn't like this. You end up in hospital for a week.",
             "critical_failure": "You try to stand, and the hallway spins away for good.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["bucket_skydive"]},
+                    "success": "'I've jumped out of a plane,' you tell the radiator. Slowly, carefully, you make it up, proud and only slightly bruised.",
+                    "mild_failure": "You survived a parachute and you're being beaten by a hall rug. You get up eventually, at an angle.",
+                    "failure": "It turns out jumping out of a plane was easier. You end up in hospital for a week, telling the nurses about the plane.",
+                },
+            ],
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+S", "stress": "-S"},

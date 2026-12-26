@@ -46,6 +46,31 @@ EVENT = {
         },
         {
             "label": "Move into the shed",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_shrink_ray",
+                            },
+                        ],
+                    },
+                    "mild_success": "The shed still smells of shrink ray. You keep finding very small tools. It'll do.",
+                    "success": "You already know this shed: you built a shrink ray in it. You shrink the clutter, hang fairy lights and live like royalty.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_garage_disaster",
+                            },
+                        ],
+                    },
+                    "mild_success": "You move in among the remains of the Automatic Everything Machine. It hums at night.",
+                    "success": "The leftovers of the Automatic Everything Machine make your bed every morning. Your parents are jealous.",
+                    "failure": "The remains of your machine object to a lodger. So do the hedgehogs. They've formed an alliance.",
+                },
+            ],
             "description": "Technically you've moved out.",
             "critical_success": "Your shed is so stylish that a home makeover show films it. Your parents ask if they can move in. You say you'll think about it.",
             "success": "You fit the shed with fairy lights and a beanbag. Your parents admit it looks better than the house.",

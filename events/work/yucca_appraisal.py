@@ -1,0 +1,85 @@
+# The yucca that got promoted over you (work_plant_promoted) holds your appraisal.
+
+EVENT = {
+    "id": "work_yucca_appraisal",
+    "title": "Your Appraisal with the Yucca",
+    "description": "You've been the yucca's trusted deputy for a while now, and it's appraisal time. You sit across from the pot in Meeting Room Two. There is a form. There is a long silence.\n\nHR says the yucca 'likes to let people fill the space'.",
+    "stages": [
+        "young_adult",
+        "adult",
+    ],
+    "conditions": {
+        "flags": [
+            "has_job",
+        ],
+    },
+    "once": True,
+    "after": {
+        "event": "work_plant_promoted",
+        "option": "congratulate_your_new_boss",
+        "outcome": "win",
+        "in_days": [
+            5,
+            12,
+        ],
+    },
+    "options": [
+        {
+            "label": "Water it before you begin",
+            "description": "A small kindness, professionally.",
+            "critical_success": "A new shoot unfurls in front of you. HR calls it the most positive appraisal ever recorded and doubles your bonus.",
+            "success": "The yucca perks up. You're rated 'exceeds expectations'.",
+            "mild_success": "The yucca looks pleased, or damp. You're rated 'meets'.",
+            "mild_failure": "You overwater it, and it spends the meeting dripping at you.",
+            "failure": "Water goes over the form. Your rating is now a blue smudge.",
+            "critical_failure": "You water the boss's laptop. The yucca says nothing, which is devastating.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+S",
+                "money": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
+        {
+            "label": "Ask for a raise",
+            "description": "It can hardly say no.",
+            "critical_success": "It doesn't say no for eleven whole minutes, which under company policy counts as a yes. A very large yes.",
+            "success": "No objection is raised. HR processes the raise.",
+            "mild_success": "A leaf droops slightly. HR reads it as half a yes.",
+            "mild_failure": "A leaf falls on the form. HR reads it as a clear no.",
+            "failure": "The yucca's silence goes on until the room is booked by someone else.",
+            "critical_failure": "A spider comes out of the soil and HR says negotiations are over.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "money": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+        },
+        {
+            "label": "Fill the silence with honesty",
+            "description": "Tell it everything.",
+            "critical_success": "You talk for an hour about your hopes. You leave lighter, taller and, according to HR, 'promotable'.",
+            "success": "You feel properly heard. Nobody has listened that long in years.",
+            "mild_success": "It's nice to say it out loud, though somebody was in the next room.",
+            "mild_failure": "You admit to the stapler. That was not on the form.",
+            "failure": "Halfway through you realise the meeting is being minuted.",
+            "critical_failure": "You cry into the pot. The yucca puts you on a plan.",
+            "effects": {
+                "stress": "-M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
+    ],
+}

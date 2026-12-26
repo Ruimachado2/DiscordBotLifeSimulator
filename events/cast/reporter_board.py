@@ -30,6 +30,18 @@ EVENT = {
         },
         {
             "label": "Poke holes in it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["manor_heir"],
+                        "cast": {
+                            "reporter": "met",
+                        },
+                    },
+                    "success": "You explain that the only thing you ever inherited was a haunted house from an aunt. He has no answer about the receipt, and much too much interest in the aunt.",
+                    "failure": "'Mallowmere Hall,' says {reporter}, and pins a photo of it in the middle of the wall. You've made it far worse.",
+                },
+            ],
             "description": "The moon can't be bribed.",
             "critical_success": "You take it apart thread by thread. He sits down, very quiet, and says perhaps he should try gardening.",
             "success": "He has no answer about the receipt. That stings him.",
@@ -46,6 +58,18 @@ EVENT = {
         },
         {
             "label": "Add your own string",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": ["declared_dead"],
+                        "cast": {
+                            "reporter": "met",
+                        },
+                    },
+                    "success": "You show him where you were officially dead. He sits down. It's the best day of his life.",
+                    "failure": "He finds your death certificate. 'FAKED HIS OWN PASSING,' says the headline, except it says it about you.",
+                },
+            ],
             "description": "In for a penny.",
             "critical_success": "Your theory about the lollipop lady is so good that he drops yours and follows that one. You are free of it for an afternoon and very proud.",
             "success": "The two of you have a lovely time. It is mostly about ducks.",

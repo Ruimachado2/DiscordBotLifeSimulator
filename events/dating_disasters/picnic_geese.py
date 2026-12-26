@@ -22,6 +22,14 @@ EVENT = {
             "mild_failure": "The geese take the strawberries and come back for the sandwiches. You eat a lonely crisp each and call it a night.",
             "failure": "The geese see the tax as weakness and take the blanket, the basket and one of your shoes.",
             "critical_failure": "The geese take everything, including your date, who now lives on the island with them and seems happier.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["goose_lodger"]},
+                    "success": "'You've got one of ours at home,' says the lead goose, and gives you the family rate. Your date thinks you have connections. You start dating.",
+                    "mild_failure": "The geese have been talking to your lodger. They know exactly how many strawberries you're good for.",
+                    "failure": "The geese say your lodger owes them money, take the blanket, the basket and one of your shoes, and call it part payment.",
+                }
+            ],
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "sets": {"partner": "dating"},
@@ -35,6 +43,15 @@ EVENT = {
             "mild_failure": "The goose king hits you with one wing and you fall into the lake. Your date helps you out, then goes home. The geese take note.",
             "failure": "The goose king chases you three times round the lake while your date films it. It gets a million views. The geese now know your name.",
             "critical_failure": "You lose a duel of honour to a goose. It's the last thing you ever lose.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_goose_crown"]},
+                    "critical_success": "You tip the Goose King's crown to a rakish angle. The king of these geese takes one look, and bows so low his beak gets muddy. Your date asks you out before he's straightened up. You start dating.",
+                    "success": "The crown does most of the work. Forty geese retreat with great respect, and your date wants to know where you got the hat. You start dating.",
+                    "mild_success": "The goose king recognises the crown and calls it a draw, for diplomatic reasons. Your date is impressed enough to see you again.",
+                    "mild_failure": "The goose king says anyone can find a crown. One wing, one lake. Your date helps you out, then goes home.",
+                }
+            ],
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
@@ -67,6 +84,19 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"happiness": "-S", "social": "-S"},
+        },
+        {
+            "label": "Fly the Goose King's banner",
+            "description": "You have friends on this lake. Sort of.",
+            "conditions": {"happened": [{"event": "date_goose_rematch", "outcome": "win"}]},
+            "critical_success": "The geese form a guard of honour around the blanket and fetch you extra strawberries from someone else's picnic. Your date is speechless all afternoon.",
+            "success": "The geese remember their respects and keep a polite distance. It's the most private picnic in town.",
+            "mild_success": "One goose stays to chaperone. It's surprisingly tactful.",
+            "mild_failure": "The guard of honour honks every time your date tries to speak.",
+            "failure": "The geese have a new king this week. Nobody told you.",
+            "critical_failure": "The new king considers your banner an insult to the old one. You leave by way of the lake.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
         },
     ],
 }

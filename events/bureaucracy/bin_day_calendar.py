@@ -11,6 +11,13 @@ EVENT = {
     "options": [
         {
             "label": "Study the calendar properly",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "admin_recycling_inspector"}]},
+                    "success": "With the inspector's marks still ringing in your ears, you study it until you understand it. You are the only person on the street who does.",
+                    "failure": "The more you read, the less it makes sense. Somewhere, a woman in a hi-vis tabard clicks her torch on.",
+                }
+            ],
             "description": "Highlighter pens. A glass of wine.",
             "critical_success": "You crack the calendar's code and write a clear leaflet for the street. The neighbours cheer you at the next bin day.",
             "success": "After an hour you understand it. You are the only person on the street who does.",

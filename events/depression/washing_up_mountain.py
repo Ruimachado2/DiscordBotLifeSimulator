@@ -56,6 +56,14 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "sets": {"gloom": "-3"},
             "failure_effects": {"happiness": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} dries, you wash, and you talk about nothing much. It's done before you notice.",
+                    "mild_success": "{partner} comes and sits on the side, mostly eating biscuits. It helps anyway.",
+                    "failure": "{partner} is busy tonight. It's not personal, but it feels it.",
+                }
+            ],
         },
         {
             "label": "Paper plates for a week",

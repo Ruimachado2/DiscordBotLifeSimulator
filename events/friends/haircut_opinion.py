@@ -57,6 +57,14 @@ EVENT = {
             "mild_failure": "The stylist's hand slips a little. You leave with a fringe you never asked for.",
             "failure": "The cut looks nothing like theirs. You have the worst of both, and a bill.",
             "critical_failure": "You come out with a bald patch the size of a tea plate. You wear a hat for a fortnight.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "friend_group_chat"}]},
+                    "success": "After the business with the group chat, this is the bravest apology there is. Your friend is delighted to have a twin.",
+                    "mild_success": "It's a penance haircut and everyone knows it. It sort of works.",
+                    "failure": "You got it to make up for the hedge remark. It's much more of a hedge than theirs.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"money": "-S", "social": "+M"},
         },

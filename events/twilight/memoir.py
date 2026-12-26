@@ -24,6 +24,21 @@ EVENT = {
             "mild_failure": "Writing it all down brings back things you'd rather forget. You stop at chapter four.",
             "failure": "The truth upsets three relatives and the man from the chip shop.",
             "critical_failure": "The book comes out and everyone you've ever known reads it at once. Nobody is speaking to you, including the chip shop man.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["heist_pulled_off"]},
+                    "critical_success": "The marrow chapter alone sells out the town bookshop. The judge who lost it asks for a signed copy, coldly.",
+                    "success": "It's all there, the good, the ridiculous and the marrow. Reading it back, you realise it's been quite a life.",
+                    "mild_failure": "You get to the marrow chapter, look at the statute of limitations and stop there.",
+                    "failure": "The truth about the marrow upsets the flower show committee and the man from the chip shop.",
+                },
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "It's all there, including your time on the council. Reading it back, you realise it's been quite a life.",
+                    "critical_success": "Your council years are a sensation. The library asks for a signed copy and the planning committee asks for a lawyer.",
+                    "failure": "The chapter on what really happened on the planning committee upsets three councillors and the man from the chip shop.",
+                },
+            ],
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "+S"},
             "failure_effects": {"social": "-S"},
@@ -38,6 +53,14 @@ EVENT = {
             "mild_failure": "The publisher files it under fiction. You're quietly furious about the dragon.",
             "failure": "Nobody believes a word of it, including the true parts.",
             "critical_failure": "A real spy agency writes asking how you know about chapter nine. You don't. Nobody believes that either.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "You did see the world, so the spy chapters have very convincing train timetables. The publisher calls it 'brave'.",
+                    "critical_success": "Your travel notes make the made-up bits sound true. It's a bestseller, and a hostel in Peru writes to complain.",
+                    "failure": "Nobody believes a word of it, including the photos from your travels.",
+                },
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "money": "+S"},
             "sets": {"flags": ["bucket_memoir"]},

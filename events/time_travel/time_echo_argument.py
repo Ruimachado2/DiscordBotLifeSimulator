@@ -22,6 +22,13 @@ EVENT = {
             "critical_failure": "You and tomorrow-you have the same idea at the same time, shout over each other and make so much noise the neighbours complain on both days.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["paradox_twins"]},
+                    "success": "You've been two of you before and know the tone to take. 'It takes five minutes,' you say, and the other one actually listens.",
+                    "failure": "'Not you again,' says the voice through the wall. It hasn't forgiven the party outfit.",
+                }
+            ],
         },
         {
             "label": "Do the washing-up right now",

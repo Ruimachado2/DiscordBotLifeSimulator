@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rebel_dog_lawyer"}]},
+                    "success": "No dog this time. You've learned from the tribunal, and the pie charts win you a nine-thirty curfew and a nod from your mum.",
+                    "mild_success": "It goes well, apart from your dad asking if 'counsel' will be joining us. Biscuit looks up hopefully.",
+                    "failure": "Your dad opens the file from the last tribunal. It has tabs. You say 'because' a lot.",
+                }
+            ],
         },
         {
             "label": "Skip the slides and beg",

@@ -21,6 +21,20 @@ EVENT = {
             "critical_failure": "Your story is passed to HR as a creative writing sample. You receive a gentle call, then a form to fill in about 'honesty'.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+S", "job_performance": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "job_pigeon_census",
+                            },
+                        ],
+                    },
+                    "success": "You explain that you know this pigeon personally, from the census. Derek checks, approves it and sends his regards.",
+                    "mild_success": "Your pigeon census background gets most of the claim through.",
+                    "failure": "Derek has read the pigeon census. He knows the pigeon never signed anything. Claim refused.",
+                },
+            ],
         },
         {
             "label": "Invent a very boring receipt",

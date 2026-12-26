@@ -43,6 +43,31 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "followup": {"event": "election_hustings", "in_days": 1},
             "failure_followup": {"event": "election_hustings", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "rep": {
+                            "neighbours": {
+                                "min": 3,
+                            },
+                        },
+                    },
+                    "success": "The street already likes you. They invite you in at every door and your note goes on the fridge, above the goat.",
+                    "mild_success": "Friendly faces at most doors, and only one dog.",
+                },
+                {
+                    "conditions": {
+                        "rep": {
+                            "neighbours": {
+                                "max": -3,
+                            },
+                        },
+                    },
+                    "success": "Your own street still isn't speaking to you, but a hand-written note softens a few of them.",
+                    "mild_success": "Half the doors stay shut. You know which half.",
+                    "failure": "The people who tipped over your bins are very pleased to see you, and tip over your leaflets.",
+                },
+            ],
         },
         {
             "label": "Answer your rival's attack leaflets",

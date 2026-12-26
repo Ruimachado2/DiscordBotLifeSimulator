@@ -39,6 +39,19 @@ EVENT = {
         },
         {
             "label": "Ask a relative who can do it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_laundry_folder",
+                            },
+                        ],
+                    },
+                    "mild_success": "Nobody can, but your folding basket has a go and produces an owl.",
+                    "success": "The relative consults your folding basket. Between them they manage it. You forget how by Thursday.",
+                },
+            ],
             "description": "Every family has one.",
             "critical_success": "Your gran folds it in five seconds, wordlessly, and teaches you the trick. You feel the generations in the room.",
             "success": "They fold it and show you how. You forget the technique by Thursday.",

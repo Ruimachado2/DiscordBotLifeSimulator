@@ -67,6 +67,14 @@ EVENT = {
             "sets": {"gloom": "-3"},
             "failure_sets": {"gloom": "+1"},
             "failure_effects": {"happiness": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "{pet} insists, with a long, hard stare. Outside, it helps more than you expected.",
+                    "mild_success": "{pet} gets you as far as the corner, and the corner counts.",
+                    "failure": "{pet} drags you out and you spend the walk running on empty.",
+                }
+            ],
         },
     ],
 }

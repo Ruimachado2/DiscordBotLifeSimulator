@@ -64,5 +64,30 @@ EVENT = {
             "effects": {"money": "+M", "social": "+XS"},
             "failure_effects": {"money": "-S"},
         },
+        {
+            "label": "Vanish from Gary",
+            "description": "He's by the bins with a notebook.",
+            "critical_failure": "The fog clears and you're holding his hand. He prints it as a secret engagement.",
+            "failure": "He photographs the fog. 'ROYAL SMOKE SCREEN', says the leaflet.",
+            "mild_failure": "You get away, minus one shoe, which he bags as evidence.",
+            "mild_success": "He loses you somewhere near the post box.",
+            "success": "You're gone before he finishes his question. A blissful, unbothered day.",
+            "critical_success": "He follows the wrong patch of fog for a week and pays a bounty to a lamp post. You collect it.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "stress": "-L",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "cast": {
+                    "reporter": "met",
+                },
+            },
+        },
     ],
 }

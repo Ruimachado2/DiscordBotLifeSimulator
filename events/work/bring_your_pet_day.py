@@ -18,6 +18,30 @@ EVENT = {
             "critical_failure": "Your pet shreds the quarterly report, then the boss's toupee. It is the best day your pet has ever had and the worst of your career.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "+S", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "pet_toaster",
+                        ],
+                    },
+                    "success": "You bring Crumbles. It does crumpets for the whole floor and is offered a contract.",
+                    "mild_success": "Crumbles is a hit until it trips the fuses. Still, everyone got toast first.",
+                    "failure": "Crumbles takes one look at the office microwave and there's a stand-off. No work is done.",
+                },
+                {
+                    "conditions": {
+                        "cast": {
+                            "hamster": {
+                                "min": 1,
+                            },
+                        },
+                    },
+                    "success": "You bring {hamster}. He works the room like a chief executive and somebody gives him a desk.",
+                    "mild_success": "{hamster} attends one meeting, takes notes and leaves early.",
+                    "failure": "{hamster} disappears into the server cupboard with his rucksack. The internet is down until five.",
+                },
+            ],
         },
         {
             "label": "Bring a pet you borrowed",

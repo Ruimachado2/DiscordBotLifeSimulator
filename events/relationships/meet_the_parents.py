@@ -24,6 +24,14 @@ EVENT = {
             "mild_failure": "You survive the foxtrot, but tread on their dad's foot eleven times. Their dad keeps a tally on the fridge.",
             "failure": "You foxtrot directly into the trophy cabinet. Forty years of glitter-covered memories are on the floor.",
             "critical_failure": "You spin so fast you fly through the patio doors and into the pond. Their mum scores you a two. For the splash.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "rel_roller_disco_vows"}]},
+                    "critical_success": "Years of your own parents' roller disco finally pay off. You do the whole routine without skates and their mum has to lie down. You are family now.",
+                    "success": "Anyone who survived their parents' roller disco vows can survive this. Their dad gives you his lucky cummerbund.",
+                    "mild_failure": "Your body remembers roller skates you aren't wearing, and you slide into the umbrella stand.",
+                }
+            ],
             "checks": {"health": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M", "stress": "+S"},
@@ -69,6 +77,19 @@ EVENT = {
             "failure_effects": {"social": "-M", "happiness": "-S"},
             "failure_sets": {"partner": "single"},
             "critical_failure_sets": {"flags": ["mood_heartbroken"]},
+        },
+        {
+            "label": "Juggle their trophies",
+            "description": "Ballroom is nothing. Watch this.",
+            "conditions": {"experiences": ["juggling"]},
+            "critical_success": "Six trophies in the air from a unicycle, in time to a tango. Their parents rise in sequins, weeping, and insist you are family now.",
+            "success": "Not one trophy touches the floor. {partner}'s parents have never seen anything like it and put your photo by the glitterball.",
+            "mild_success": "You drop only the smallest one, which nobody liked.",
+            "mild_failure": "A trophy clips the glitterball. There is a tense pause while it swings.",
+            "failure": "Forty years of ballroom history hits the floor in four seconds.",
+            "critical_failure": "The unicycle goes through the dance floor, and you with it. {partner}'s mum calls a taxi.",
+            "checks": {"health": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
         },
     ],
 }

@@ -13,6 +13,29 @@ EVENT = {
     "options": [
         {
             "label": "Hunt it down",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_forgotten_mug",
+                                "option": "pretend_you_never_saw_it",
+                            },
+                        ],
+                    },
+                    "mild_success": "You know, deep down, about the mug. You clear the hallway and leave the mug out of it.",
+                    "success": "It's the mug. The one you pretended not to see. You face it at last, and the house can breathe.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "goose_lodger",
+                        ],
+                    },
+                    "success": "You follow your nose to the goose's nest behind the coats. Case closed, window open.",
+                    "failure": "It's the goose. You know it's the goose. It knows you know. It does not move.",
+                },
+            ],
             "description": "Nose to the skirting boards.",
             "critical_success": "You find it behind the radiator: a single forgotten satsuma from a better decade. You bin it, open every window and feel like a detective.",
             "success": "After an hour on your hands and knees you find a bag of old gym kit under the stairs. Case closed, bag in the bin.",

@@ -90,6 +90,20 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+S", "happiness": "+XS"},
             "failure_effects": {"stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_car_boot_curse",
+                            },
+                        ],
+                    },
+                    "success": "You keep well clear of the stall where the porcelain clown was. It's a decent morning's takings.",
+                    "mild_success": "Business is slow. You keep checking your own table for anything porcelain.",
+                    "failure": "It rains. You pack up early, and count your things twice to make sure there's nothing extra.",
+                },
+            ],
         },
         {
             "label": "Stay in bed and ignore the letters",

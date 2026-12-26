@@ -78,6 +78,15 @@ EVENT = {
         },
         {
             "label": "Ask for nothing",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["offered_a_pet"],
+                    },
+                    "success": "She sniffs and says 'how sweet'. Then, gruffly: 'They're doing well, by the way. In the garden.'",
+                    "failure": "'Nothing? You've already given me the best thing,' she says, and you have to go and sit down.",
+                },
+            ],
             "description": "'Your company is gift enough.' Gods love that.",
             "critical_success": "She's so touched she cries a little, which comes out as a small rainbow. She likes you even more now.",
             "success": "She sniffs and says 'how sweet'. You think you've moved up her list.",

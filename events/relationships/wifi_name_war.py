@@ -48,6 +48,14 @@ EVENT = {
             "mild_failure": "Your counter-name is rude enough that a neighbour comments on it. {partner} is not impressed by the audience.",
             "failure": "{partner} changes the password to something you can't guess and you can't get online. You sit in the dark with your pride.",
             "critical_failure": "Your rename gets sent to the entire road, and the neighbour in number nine replies. {partner} takes this as a betrayal.",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"neighbour": "met"}},
+                    "success": "The two of you trade names all evening while {neighbour} holds up scores from the window. By midnight you've both got a ten.",
+                    "mild_failure": "{neighbour} joins in from next door with a network called 'We Can All See This'.",
+                    "failure": "{partner} changes the password and gives it to {neighbour} but not to you.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"happiness": "-M", "stress": "+S"},

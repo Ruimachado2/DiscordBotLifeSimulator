@@ -39,6 +39,20 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["gym_regular", "mood_pumped"], "rep": {"gym_chads": "+1"}},
             "failure_sets": {"flags": ["gym_regular"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "rep": {
+                            "gym_chads": {
+                                "min": 4,
+                            },
+                        },
+                    },
+                    "success": "Big Winston spots you through the whole session and weeps at your last set. A very good day.",
+                    "mild_success": "Tiny Desmond gives you a hug mid-squat. It slows things down, pleasantly.",
+                    "failure": "You pull something. The Chads aren't angry, only very, very sad.",
+                },
+            ],
         },
         {
             "label": "Go for a run",
@@ -52,6 +66,18 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": [
+                            "ran_a_10k",
+                        ],
+                    },
+                    "success": "An old 10K finisher never quite loses it. You glide round the park and get home feeling brand new.",
+                    "mild_success": "You once ran ten whole kilometres. Today you manage two, with dignity.",
+                    "failure": "You set off at your old 10K pace and are found on a bench, soaked, ten minutes later.",
+                },
+            ],
         },
     ],
 }

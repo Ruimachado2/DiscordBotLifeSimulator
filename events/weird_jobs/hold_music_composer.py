@@ -33,6 +33,20 @@ EVENT = {
             "critical_failure": "The tune gets stuck in a manager's head for a week. He calls you at home, humming.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "job_lift_musician",
+                            },
+                        ],
+                    },
+                    "success": "You adapt your best number from between floors two and four. A singalong breaks out on the gas company's phone line.",
+                    "mild_success": "Your lift-honed jingle keeps people on the line, mostly out of nostalgia for hardware.",
+                    "failure": "It's the battle hymn from the lingerie floor. Callers hang up and arm themselves.",
+                },
+            ],
         },
         {
             "label": "Record pan pipes",

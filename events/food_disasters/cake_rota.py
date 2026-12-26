@@ -19,6 +19,14 @@ EVENT = {
             "mild_failure": "The middle is a bit raw. People eat around it in silent, respectful rings.",
             "failure": "The cake collapses in the lift. You serve it with spoons and say it is a trifle. Nobody is fooled.",
             "critical_failure": "You drop the whole thing in the car park. A seagull eats it in front of everyone and the rota is revised to exclude you.",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "success": "You are a master baker and Denise knows it. The cake is a hit and the rota quietly moves your name to 'guest'.",
+                    "critical_success": "Your cake has tiers. Alan takes one look at his croquembouche photos and deletes them.",
+                    "failure": "Even a master baker can't beat the office lift. You serve it with spoons and say it is a trifle.",
+                },
+            ],
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"social": "+M", "stress": "+S", "money": "-XS"},
         },

@@ -12,6 +12,14 @@ EVENT = {
     "options": [
         {
             "label": "Fill it in properly",
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["declared_dead"]},
+                    "success": "You fill it in and write ALIVE across the top in capitals, having learned your lesson. The letters stop.",
+                    "mild_success": "The form is accepted, with a small query about whether you're still dead. You tick 'no' and hope.",
+                    "failure": "The roll still has you down as dead. They write to your house to ask who's been filling in forms there.",
+                }
+            ],
             "description": "Dull, but it's over.",
             "critical_success": "You do it in five minutes and the council sends a thank-you card, which is a first.",
             "success": "A tidy job. The letters stop and the house feels lighter.",

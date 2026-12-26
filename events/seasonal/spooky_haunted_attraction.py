@@ -23,6 +23,14 @@ EVENT = {
             "mild_failure": "Halfway through, a cold hand taps your shoulder. You run the rest of the way out, leaving a shoe behind. The shoe is now haunted.",
             "failure": "A ghost whispers your full name in your ear. You sprint out through the entrance, the wrong way, and sleep with the lights on for a week.",
             "critical_failure": "You get lost in the haunted maze for six hours. When you finally escape, your hair has a white streak in it and you can't hear the word 'boo' without fainting.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["haunted"]},
+                    "success": "You bring your own ghost. The two of them argue about technique and you stroll through untroubled.",
+                    "mild_failure": "Your ghost heckles the actors the whole way round. You are asked to control it.",
+                    "failure": "Your ghost and theirs both whisper your full name, in stereo. You sprint out through the entrance.",
+                },
+            ],
             "checks": {"stress": -1, "health": 1},
             "effects": {"happiness": "+L"},
             "failure_effects": {"stress": "+L"},
@@ -37,6 +45,14 @@ EVENT = {
             "mild_failure": "The ghost is friendly, but it follows you home and rearranges your cutlery every night. It's sweet. It's also exhausting.",
             "failure": "The ghost takes your friendliness as an invitation to move in. It now haunts your bathroom and sings Victorian songs at 3am.",
             "critical_failure": "The ghost is so happy to have a friend that it possesses you for a day out. You wake up in a museum, wearing a top hat, having lectured a school trip about trams.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["manor_ghost_friend"]},
+                    "success": "The ghost knows the one from your manor. You swap news, and promise to pass on a message about a gravy boat.",
+                    "critical_success": "'You're THAT one!' says the ghost. Word has got round from the manor. You get the grand tour and a free toffee apple.",
+                    "failure": "The ghost has heard from your manor's ghost that you keep a lovely house. It moves in.",
+                },
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},

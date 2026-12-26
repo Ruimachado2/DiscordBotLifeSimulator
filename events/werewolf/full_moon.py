@@ -21,6 +21,15 @@ EVENT = {
             "mild_failure": "A neighbour throws a slipper at you. You take it home and chew it, which doesn't help your reputation.",
             "failure": "The neighbours set up a petition. It has 400 signatures by breakfast. Several are from dogs.",
             "critical_failure": "You howl so loudly the church bells answer. The whole village wakes, sees you on the roof and holds an emergency meeting about you in the street.",
+            "text_variants": [
+                {
+                    "conditions": {"partner": ["dating", "married"]},
+                    "success": "{partner} passes a blanket up and joins in on the high notes. It's oddly beautiful.",
+                    "mild_success": "{partner} leans out and asks you to howl a bit quieter. You compromise on a long, soft one.",
+                    "mild_failure": "{partner} pretends not to know you from the garden, in their dressing gown.",
+                    "failure": "The neighbours set up a petition. {partner} signs it, twice.",
+                },
+            ],
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"social": "-M"},
@@ -62,6 +71,14 @@ EVENT = {
             "mild_failure": "You keep waking up to scratch behind your ear. By morning you're tired and the rug is mostly fur.",
             "failure": "You shed so much that the sofa now has its own beard.",
             "critical_failure": "You roll into the fireplace in your sleep and spend the rest of the night running round the garden with a smoking tail. So much for cosy.",
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "You sleep in front of the fire like a giant hairy dog, with {pet} curled up on top. Best sleep in months.",
+                    "critical_success": "{pet} accepts you as one of their own. You both wake at noon in a heap of blankets, deeply happy.",
+                    "failure": "{pet} takes exception to sharing the fire. You shed, they hiss, and the sofa now has its own beard.",
+                },
+            ],
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "health": "+S"},

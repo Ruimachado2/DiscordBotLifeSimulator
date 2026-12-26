@@ -9,6 +9,15 @@ EVENT = {
     "options": [
         {
             "label": "Press it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["goddess_darkness"],
+                    },
+                    "success": "The lift lights flicker, as they do for you now. The doors open on a quiet floor where nobody has ever heard of Grizelda. You make a lovely tea.",
+                    "failure": "The lights flicker, the doors open, and it's a meeting about you, chaired by a small stone woman.",
+                },
+            ],
             "description": "It's a button. It's there to be pressed.",
             "critical_success": "The doors open on a small, quiet room with a sofa and free biscuits. Nobody's about. You have the best break of your career.",
             "success": "The doors open on a floor of identical desks, all empty, and a tidy kitchen. You make a perfectly nice tea.",

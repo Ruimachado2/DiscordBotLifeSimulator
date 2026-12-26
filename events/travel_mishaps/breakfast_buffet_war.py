@@ -32,6 +32,13 @@ EVENT = {
             "critical_failure": "He shares his half with the whole table and you end up with the parsley.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "travel_sunbed_dawn_raid"}]},
+                    "success": "It's a veteran of the dawn sunbed raid. Comrades don't fight over a sausage: you halve it and he gives you his jam.",
+                    "failure": "He remembers you from the sunbed raid, and which lounger you took. He eats the whole sausage, slowly.",
+                }
+            ],
         },
         {
             "label": "Order a cooked breakfast",

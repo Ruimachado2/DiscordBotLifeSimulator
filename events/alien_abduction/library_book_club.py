@@ -64,6 +64,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_bingo_infiltration"}]},
+                    "success": "The three in matching cardigans from bingo are here. They nod, cover for you and you slip home to your feet up.",
+                    "failure": "The new members recognise you from bingo. They follow you home to ask how you knew they weren't from Kent.",
+                }
+            ],
         },
     ],
 }

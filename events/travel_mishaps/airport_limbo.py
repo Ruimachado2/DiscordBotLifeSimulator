@@ -38,6 +38,13 @@ EVENT = {
             "critical_failure": "The man who has been here since 2008 claims your corner is his. It turns into a feud.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "You've slept on floors on four continents. You make a cosy corner by the window, and the man who's been here since 2008 asks you for tips.",
+                    "failure": "All that travelling and you've never met security like this. They move you on every two hours.",
+                }
+            ],
         },
         {
             "label": "Demand compensation",

@@ -44,6 +44,13 @@ EVENT = {
             "mild_failure": "The torch dies halfway through and so does the game. You agree you were winning.",
             "failure": "A row starts over whether a made-up word counts. The power comes back mid-argument and nobody notices.",
             "critical_failure": "The only game you can find is a jigsaw with a missing sky. You are doing it in the dark.",
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "A game of Scrabble with a very bright torch, and {pet} sitting on the triple word score. Everyone is happy.",
+                    "failure": "{pet} walks across the board in the dark. A row starts about where the letters were.",
+                },
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
         },

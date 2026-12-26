@@ -34,6 +34,13 @@ EVENT = {
             "critical_failure": "You learn everything about the pie man, his whole life, and can't stop thinking about him.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+L", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["juggling"]},
+                    "success": "Juggling you've already done. This time it's the piano, and eighty Tuesdays later you can play it on the unicycle.",
+                    "failure": "You give up on the piano and juggle pies at the neighbours, who are also looping, and remember.",
+                }
+            ],
         },
         {
             "label": "Save the pie",

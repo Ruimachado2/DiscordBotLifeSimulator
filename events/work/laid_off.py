@@ -56,6 +56,18 @@ EVENT = {
             "failure_effects": {"health": "-S"},
             "sets": {"income": "+2"},
             "failure_sets": {"income": 0},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "elected_councillor",
+                        ],
+                    },
+                    "success": "It turns out Bartleby is a nephew of former Councillor Bramble, and he respects a clean campaign. You get a raise.",
+                    "mild_success": "Bartleby knows you beat his uncle. He's civil, and lets you keep your desk.",
+                    "failure": "Bartleby is Councillor Bramble's nephew. He has not forgotten the election. Out you go.",
+                },
+            ],
         },
         {
             "label": "Start a rival goat business",

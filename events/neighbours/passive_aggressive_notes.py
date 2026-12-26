@@ -7,6 +7,27 @@ EVENT = {
     "options": [
         {
             "label": "Reply with your own notes",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "goose_lodger",
+                        ],
+                    },
+                    "mild_success": "Your lodger adds a muddy footprint to your reply. The meaning is unclear but strong.",
+                    "success": "Your lodger delivers the note by hand. The notes stop for good, and nobody blames them.",
+                    "failure": "Your lodger 'helps' with the reply. It is mostly honking, spelled out.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_standoff",
+                        ],
+                    },
+                    "mild_success": "After a season of carrying notes between a street and a saucer, this is amateur stuff.",
+                    "success": "You learned note-writing on the front line. 'Well played,' they send back, with a single biscuit.",
+                },
+            ],
             "description": "Fight smiley with smiley.",
             "critical_failure": "Your note is read out by the neighbour at a street meeting, in the voice of a villain. Applause follows. For them.",
             "failure": "You mean to write 'Sorry, I'll move it' but a rogue emoji makes it look like a threat. Cold war begins.",

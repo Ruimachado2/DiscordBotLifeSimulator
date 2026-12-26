@@ -26,6 +26,13 @@ EVENT = {
         },
         {
             "label": "Sell your own junk instead",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_signed_helmet"]},
+                    "success": "Just knowing you're keeping the signed helmet makes it easy to part with the rest. You go home with cash and a lovely empty cupboard.",
+                    "failure": "It rains. You use the signed helmet to keep your head dry and go home with more junk than you came with.",
+                }
+            ],
             "description": "Open the boot. Hope for the best.",
             "critical_success": "A collector buys your old lunchbox for an outrageous sum. You also sell a sock. Just the one.",
             "success": "You clear out years of clutter and go home with cash and a lovely empty cupboard.",

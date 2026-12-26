@@ -71,5 +71,35 @@ EVENT = {
             "failure_effects": {"health": "-L"},
             "sets": {"income": 13},
         },
+        {
+            "label": "Show him your course certificate",
+            "description": "Gold sticker and all.",
+            "critical_success": "He has never seen a gold sticker up close. He opens a locked drawer and gives you the job behind it, with a very grand title.",
+            "success": "He nods at the sticker and produces a fifth leaflet, a clean dry one. It's a proper desk job.",
+            "mild_success": "He's impressed enough to find you something at a desk, if you share the chair.",
+            "mild_failure": "He says the sticker is lovely and offers you the stapler post.",
+            "failure": "He holds it upside down for some time, then offers you the stapler post.",
+            "critical_failure": "His pen leaks all over the certificate. You take the stapler post to get out of the building.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "conditions": {
+                "flags": [
+                    "course_certificate",
+                ],
+            },
+            "sets": {
+                "income": 11,
+            },
+            "failure_sets": {
+                "income": 5,
+            },
+        },
     ],
 }

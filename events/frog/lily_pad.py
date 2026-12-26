@@ -54,6 +54,15 @@ EVENT = {
         },
         {
             "label": "Make friends with the other frogs",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["was_frog"],
+                    },
+                    "success": "'Back again?' says the Tuesday support group. They've kept your lily-shaped chair. Someone brings flies.",
+                    "failure": "The support group have voted: once is bad luck, twice is carelessness. They stare at you. Ribbit.",
+                },
+            ],
             "description": "They might know how to turn back.",
             "critical_success": "The other frogs are former humans, and one used to be a chef. The support group now has catering, a newsletter and a Tuesday disco.",
             "success": "The other frogs are mostly former humans. They have a support group on Tuesdays. Someone brings flies.",

@@ -37,6 +37,20 @@ EVENT = {
             "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+S", "stress": "-M"},
             "sets": {"rep": {"appliances": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "rep": {
+                            "appliances": {
+                                "max": -3,
+                            },
+                        },
+                    },
+                    "success": "It has heard things about you from other appliances. Still, you grovel well, and the crisps drop.",
+                    "mild_success": "It gives you half your 40p, on the grounds of your reputation.",
+                    "failure": "Word has got round the appliances. The machine takes your offering and displays the word 'NO'.",
+                },
+            ],
         },
         {
             "label": "Organise an office boycott",

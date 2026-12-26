@@ -64,5 +64,39 @@ EVENT = {
             "money_lost": {"failure": "-XS", "mild_failure": "-XS"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
+        {
+            "label": "Ask Gerald to have a word",
+            "description": "Small to small.",
+            "critical_success": "Gerald goes in alone with the rucksack. The squirrels come out pale and start delivering nuts to YOU.",
+            "success": "Gerald has a quiet word on the fence. The flat cap comes off. No more notes.",
+            "mild_success": "They agree to one bag a week. Gerald takes a cut.",
+            "mild_failure": "Gerald and the boss squirrel talk for hours and seem to get on too well.",
+            "failure": "Gerald joins the racket.",
+            "critical_failure": "Gerald declares war and uses your kitchen as headquarters.",
+            "conditions": {
+                "cast": {
+                    "hamster": {
+                        "min": 1,
+                    },
+                },
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "sets": {
+                "cast": {
+                    "hamster": "+1",
+                },
+            },
+            "failure_sets": {
+                "cast": {
+                    "hamster": "-1",
+                },
+            },
+        },
     ],
 }

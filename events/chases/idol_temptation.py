@@ -57,6 +57,13 @@ EVENT = {
         },
         {
             "label": "Walk away",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["escaped_a_chase"]},
+                    "success": "The last time something chased you was quite enough. You leave. You hear later that someone else tried.",
+                    "failure": "You dream about the idol every night for a week, and in each dream you're running again.",
+                }
+            ],
             "description": "Nothing good ever came from a golden idol.",
             "critical_success": "On the way out you find the gift shop is selling chocolate idols at half price. Best of both worlds.",
             "success": "You leave. You hear later that someone else tried. They're fine. Mostly.",

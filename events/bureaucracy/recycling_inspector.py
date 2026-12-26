@@ -35,6 +35,20 @@ EVENT = {
         },
         {
             "label": "Offer her a cup of tea",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "admin_bin_day_calendar",
+                                "option": "hide_the_bins_in_next_door_s_garden",
+                            }
+                        ]
+                    },
+                    "success": "She accepts the tea and agrees not to mention the business with the bins and next door. A six, and a stack of the good bin bags.",
+                    "failure": "She says next door told her all about the bins, and now a custard cream. You are on a list.",
+                }
+            ],
             "description": "Nobody fines you while holding a biscuit.",
             "critical_success": "She stays for an hour, tells you about her allotment and gives you a ten out of ten for hospitality, which she says is not an official category.",
             "success": "She accepts the tea and rates you a six, leaving a stack of the good bin bags on your doorstep.",

@@ -44,6 +44,31 @@ EVENT = {
         },
         {
             "label": "Negotiate through the megaphone",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "war_hero",
+                        ],
+                    },
+                    "mild_success": "The leader recognises the hero of Cherry Close, and only takes half the lawn.",
+                    "success": "The leader recognises you from the battle. Sixty gnomes remove their hats, accept a little pond and go.",
+                    "critical_success": "'You fired on us with honour,' says the megaphone, or possibly 'near us'. They swear to guard your lawn for ever.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_rocket_boots",
+                                "option": "test_them_on_a_garden_gnome_first",
+                            },
+                        ],
+                    },
+                    "mild_success": "The front gnome is singed and has not forgotten the boots. He settles for a small pond.",
+                    "failure": "The front gnome removes his hat to show the scorch marks from your rocket boots. There will be no talks. War on next door.",
+                    "critical_failure": "It's the gnome from the rocket boots. He's been planning this since. Your shed is annexed by noon.",
+                },
+            ],
             "description": "Every gnome has a price.",
             "critical_success": "You and the gnome leader agree on a treaty. Your garden becomes the gnomes' official meeting place, and they weed it every night.",
             "success": "You promise them a little pond. They accept and leave. Diplomacy wins.",
@@ -67,6 +92,31 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+        },
+        {
+            "label": "Rev the turbo scooter at them",
+            "description": "Eighty miles an hour of persuasion.",
+            "critical_failure": "The scooter changes sides. It leads the gnomes back up your drive at full speed.",
+            "failure": "The scooter refuses to move and beeps at you in front of sixty gnomes.",
+            "mild_failure": "You do one lap. They're more curious than frightened.",
+            "mild_success": "The gnomes retreat to the pavement and reconsider.",
+            "success": "One rev and they scatter to their own gardens, hats flying.",
+            "critical_success": "The gnomes are so impressed that they ask for rides, pay per lap and swear loyalty.",
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "money": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "conditions": {
+                "flags": [
+                    "item_turbo_scooter",
+                ],
+            },
         },
     ],
 }

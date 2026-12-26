@@ -50,6 +50,14 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "fitness_new_year_dip"}]},
+                    "success": "The sea remembers you from the winter mornings with the Grey Bobbles. It lets go of the rope. The town gives you a sash.",
+                    "mild_success": "The sea recognises you and goes easy, apart from your shoes.",
+                    "failure": "The sea says hello to an old swimming friend the only way it knows. A big wave, right in the face.",
+                }
+            ],
         },
         {
             "label": "Sit on the pier with an ice cream",

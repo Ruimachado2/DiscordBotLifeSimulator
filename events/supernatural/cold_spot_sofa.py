@@ -26,6 +26,15 @@ EVENT = {
         },
         {
             "label": "Offer it a cushion",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["manor_heir"],
+                    },
+                    "success": "The patch warms a little. It smells faintly of Mallowmere: damp, polish and soup. Something followed you, and it likes the cushion.",
+                    "failure": "The cushion freezes solid. After Mallowmere Hall you know a disapproving draught when you meet one.",
+                },
+            ],
             "description": "Whatever it is, it might be uncomfortable.",
             "critical_success": "The cold spot warms up to a pleasant temperature and a faint 'ta' drifts across the room. The sofa is now the cosiest seat in the house.",
             "success": "The patch warms a little and the cushion stays put all evening. Whatever sat there seems grateful.",
@@ -59,6 +68,32 @@ EVENT = {
             "critical_failure": "Now both seats are cold, and the kitchen stool is too. You spend the evening in a very tidy, chilly standing position.",
             "checks": {"stress": -1, "happiness": 1},
             "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+        {
+            "label": "Ask Spindle what it is",
+            "description": "He'd know a guest from a draught.",
+            "critical_success": "Spindle pops over from Mallowmere, identifies a retired footman, and finds him a position at the manor. Your sofa is warm again, and he irons the cushions.",
+            "success": "Spindle has a quiet word. The cold patch gets up, apologises and leaves.",
+            "mild_success": "Spindle says it's only a lesser ghost. It moves to one end.",
+            "mild_failure": "Spindle won't come until you've dusted.",
+            "failure": "Spindle and the cold spot fall out over precedence. Now there are two.",
+            "critical_failure": "Spindle stays to supervise. The whole house is chilly and your forks are wrong.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "manor_last_night",
+                        "option": "offer_spindle_a_job_for_the_afterlife",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "happiness": "+S",
+            },
         },
     ],
 }

@@ -35,6 +35,13 @@ EVENT = {
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
             "failure_effects": {"money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "travel_satnav_romance"}]},
+                    "success": "After what that sat-nav put you through, one small dent holds no fear. A little poking and he lets it pass.",
+                    "failure": "You pop the bumper clean off. Somewhere, a sat-nav you used to know says 'recalculating'.",
+                }
+            ],
         },
         {
             "label": "Pay the fee and have done with it",

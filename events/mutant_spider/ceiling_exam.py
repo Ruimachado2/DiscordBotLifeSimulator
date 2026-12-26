@@ -40,6 +40,13 @@ EVENT = {
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"social": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "spider_web_laundry"}]},
+                    "success": "Weeks of dodging next door's net curtain have made you very quiet. You slip out and sit the exam later.",
+                    "failure": "You leave a strand of silk across the fire alarm. The whole school ends up on the playing field.",
+                }
+            ],
         },
         {
             "label": "Cough loudly to get help",

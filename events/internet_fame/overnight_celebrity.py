@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Go live and lean into it",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_viral_sneeze"}]},
+                    "success": "'It's the Sneeze Person!' says the chat. You've done this before, and you're charming, chaotic and watched by millions.",
+                    "failure": "Your stream crashes, restarts on the ceiling and someone posts your sneeze over it. The comments ask where the toast went.",
+                }
+            ],
             "description": "Wave. Smile. Say something iconic.",
             "critical_success": (
                 "You go live and say 'hello' in a way that changes the "
@@ -51,6 +58,13 @@ EVENT = {
         },
         {
             "label": "Delete every app",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_viral_sneeze"}]},
+                    "success": "You've deleted fame before. You know the drill: apps off, bath on. The journalists give up by teatime.",
+                    "failure": "'Sneeze Person Vanishes AGAIN,' says the headline. The mystery keeps them on your lawn for three days.",
+                }
+            ],
             "description": "If you can't see it, it isn't happening.",
             "critical_success": (
                 "You throw your phone in a drawer and discover birds, books "

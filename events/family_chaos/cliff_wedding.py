@@ -62,6 +62,14 @@ EVENT = {
             "mild_failure": "The wind blows your notes away mid-sentence. You finish with 'and so... yes'.",
             "failure": "The wind drops at exactly the moment you say something rude about the groom.",
             "critical_failure": "The wind snatches your notes and plasters them across the bride's face. She can't see. She walks into the cake.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_parents_remarry"}]},
+                    "success": "After your parents' fourth wedding, you can give a speech through anything, including a goose. The wind takes the bits you got wrong.",
+                    "mild_success": "You borrow a line from your parents' medieval service. Nobody hears the 'thee's'.",
+                    "failure": "The wind drops just as you say that at least this one's only getting married once.",
+                }
+            ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+S"},
             "failure_effects": {"social": "-M"},

@@ -26,6 +26,13 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-L"},
             "deadly": "Thrown from a rail replacement horse on the outskirts of town",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "travel_night_bus_middle_ages"}]},
+                    "success": "Is it? It is: a horse that knows the way, like the one that got you home from the Middle Ages. You arrive very relaxed.",
+                    "failure": "The horse remembers you from somewhere medieval, and throws you into a hedge outside the station.",
+                }
+            ],
         },
         {
             "label": "Complain to the station",

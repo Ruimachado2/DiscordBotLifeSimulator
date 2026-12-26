@@ -24,6 +24,14 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "gym_chads_many_hands"}]},
+                    "success": "'You trusted us with your sofa,' says Winston, hovering like a kind cloud. You lift a personal best.",
+                    "mild_success": "Winston chats about your sofa the whole set. It's distracting, but lovely.",
+                    "failure": "Winston asks how the sofa is, gets emotional about it and forgets to spot you.",
+                }
+            ],
         },
         {
             "label": "Ask them to teach you a lift",

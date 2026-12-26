@@ -27,6 +27,21 @@ EVENT = {
         },
         {
             "label": "Sing a human song",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "frog_lily_pad",
+                                "option": "make_friends_with_the_other_frogs",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "The support group, mostly former humans, know every word and come in on the chorus. The pond is still singing it a month later.",
+                    "failure": "The Tuesday group sing along, badly. Maestro calls it 'croak and roll' and bans you all.",
+                },
+            ],
             "description": "Something they'll never have heard.",
             "critical_success": "Your croaky pop song tops the pond charts for nine weeks. Frogs hop over from three ponds away to hear it, and even Maestro admits it's catchy.",
             "success": "Your croaky pop song is a huge hit. The whole pond is still singing it a month later.",

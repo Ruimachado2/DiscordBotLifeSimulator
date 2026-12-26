@@ -28,6 +28,24 @@ EVENT = {
         },
         {
             "label": "Help them, smugly",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "rival": "met",
+                        },
+                        "happened": [
+                            {
+                                "event": "cast_rival_arrives",
+                                "option": "challenge_them_to_a_race",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "'Not so fast today?' you say. {rival} has not got over the race, and thanks you through a fixed smile.",
+                    "failure": "You mention the race while you fail to fix it. {rival} calls a tow truck just to get away.",
+                },
+            ],
             "description": "Help, but make sure they know it.",
             "critical_success": "You fix the car and narrate every step. {rival} grits their teeth and says thank you. You will remember this forever.",
             "success": "You get them going, with a small lecture on car care. {rival} thanks you through a fixed smile.",

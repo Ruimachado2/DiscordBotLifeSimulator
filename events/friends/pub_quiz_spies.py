@@ -63,5 +63,18 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"social": "-M"},
         },
+        {
+            "label": "Call on your degree",
+            "description": "You wrote an essay on this once.",
+            "conditions": {"experiences": ["degree"]},
+            "critical_success": "The final question is on your dissertation. The oldest Gentleman removes both moustaches in respect and offers you 'a job abroad'.",
+            "success": "Your degree wins you the round on medieval drainage, and the meat raffle with it.",
+            "mild_success": "You remember about half of it, which is enough for a draw and half a raffle.",
+            "mild_failure": "It turns out your degree was in the one subject that doesn't come up.",
+            "failure": "You answer at great length and the quizmaster rules it out as 'showing off'.",
+            "critical_failure": "One of the Gentlemen marked your dissertation. He reads out his comments.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "intelligence": "+S"},
+        },
     ],
 }
