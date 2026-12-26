@@ -7,7 +7,7 @@ EVENT = {
     "description": (
         "You put your bins out on Tuesday. Bin day is Wednesday. The "
         "street has convened an emergency tribunal in the cul-de-sac, with "
-        "folding chairs, a gavel and Mrs Pemberton in a judge's wig.\n\n"
+        "folding chairs, a gavel and Mr Pemberton in a judge's wig.\n\n"
         "The charge: 'Premature Binning'. The public gallery is full. "
         "Someone is selling flapjacks."
     ),
@@ -22,7 +22,7 @@ EVENT = {
                 }
             ],
             "description": "The bins put themselves out. Probably foxes.",
-            "critical_success": "Your defence is so brilliant that Mrs Pemberton takes off her wig and weeps. The bins are cleared and given an apology.",
+            "critical_success": "Your defence is so brilliant that Mr Pemberton takes off his wig and weeps. The bins are cleared and given an apology.",
             "success": "You produce a calendar with a misprint. The tribunal finds you innocent and blames the printers.",
             "mild_success": "The tribunal can't decide. You're let off with a warning and a flapjack.",
             "mild_failure": "Guilty, but with 'mitigating circumstances'. You must hold the gavel at the next tribunal.",
@@ -45,14 +45,14 @@ EVENT = {
                             }
                         ]
                     },
-                    "mild_success": "The judge has heard, from her own cat, what you said about her hedge. You cry about that too and get leaf duty.",
-                    "success": "Mrs Pemberton has heard, via Lord Whiskerton, what you said about her hedge. You weep so sincerely about it that she lets you off with one cake.",
-                    "mild_failure": "Mrs Pemberton holds up a cat collar, significantly, and gives your crying a four.",
-                    "failure": "You faint into the flapjacks. The judge, who knows exactly what you said about her hedge, fines you for every one.",
+                    "mild_success": "The judge has heard, from his own cat, what you said about his hedge. You cry about that too and get leaf duty.",
+                    "success": "Mr Pemberton has heard, via Lord Whiskerton, what you said about his hedge. You weep so sincerely about it that he lets you off with one cake.",
+                    "mild_failure": "Mr Pemberton holds up a cat collar, significantly, and gives your crying a four.",
+                    "failure": "You faint into the flapjacks. The judge, who knows exactly what you said about his hedge, fines you for every one.",
                 }
             ],
             "description": "Cry. Really cry.",
-            "critical_success": "Your tears move the whole street. They forgive you, and Mrs Pemberton lets you wear the wig.",
+            "critical_success": "Your tears move the whole street. They forgive you, and Mr Pemberton lets you wear the wig.",
             "success": "The tribunal shows mercy. You're sentenced to bake one cake for the residents. You're quite proud of it.",
             "mild_success": "Your sobbing earns you a lighter sentence: you have to pick up everyone's leaves for a weekend.",
             "mild_failure": "Your crying is judged 'unconvincing'. A neighbour gives you marks out of ten. You get a four.",
@@ -66,10 +66,10 @@ EVENT = {
         {
             "label": "Challenge the judge to trial by combat",
             "description": "It's an ancient right. Allegedly.",
-            "critical_success": "You and Mrs Pemberton duel with wheelie bins. You win, she shakes your hand, and the street declares you 'Bin Champion'.",
+            "critical_success": "You and Mr Pemberton duel with wheelie bins. You win, he shakes your hand, and the street declares you 'Bin Champion'.",
             "success": "You win a bin race down the hill and are cleared. It's the most fun the street has had in years.",
             "mild_success": "It's a draw. The bins collide at the bottom and everyone agrees to call it even.",
-            "mild_failure": "Mrs Pemberton is 79 and much faster than you. You lose on the second lap.",
+            "mild_failure": "Mr Pemberton is 79 and much faster than you. You lose on the second lap.",
             "failure": "You ride your bin down the hill. The bin stops at the wall. You don't.",
             "critical_failure": "Your wheelie bin picks up speed down the hill and carries you straight under the actual bin lorry.",
             "checks": {"fitness": 1, "health": 1},
@@ -86,7 +86,7 @@ EVENT = {
             "mild_success": "The case is dropped, but your bins are now 'known to the tribunal'.",
             "mild_failure": "One bin gets stuck at the gate. The tribunal watches you fight it for ten minutes.",
             "failure": "You move them back in and miss the real bin day. Your bins are full for two weeks.",
-            "critical_failure": "You drop the bin and spill everything. Mrs Pemberton reads your receipts aloud to the gallery.",
+            "critical_failure": "You drop the bin and spill everything. Mr Pemberton reads your receipts aloud to the gallery.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "money_lost": {"success": -1},

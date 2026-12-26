@@ -902,24 +902,26 @@ come true).
 
 ## 16. The recurring cast
 
-Some people keep coming back. Every life has its own:
+Some people keep coming back. It's the same world every time, so most of
+them are the same person with the same name in every life. Only the rival
+and the ex are new each time:
 
 | | Who |
 |---|---|
-| 😈 Rival | Someone who keeps turning up to compete with them |
-| 🔭 Nosy neighbour | Mrs Pemberton, Old Ron, Brenda from Number 9... |
-| 🧙 Mysterious mentor | Professor Quill, Madame Zeta, Sensei Kevin... |
+| 😈 Rival | Someone who keeps turning up to compete with them. A new one each life |
+| 🔭 Nosy neighbour | Mr Pemberton |
+| 🧙 Mysterious mentor | Sensei Kevin |
 | 💔 Ex | Whoever the character's last partner was |
-| 🐰 Creepy man in the bunny suit | Mr Flopsy, Sir Hopsalot, Big Gary Carrot... Only met on a gloomy day (see [Depression](#12-depression)) |
-| 🤡 Cursed porcelain clown | Mr Biscuits, Coco Wobbles, Bobo the Unforgiving... Only met at the cursed car boot sale (see below) |
-| 🐹 Gerald the hamster | Always Gerald. Only met by helping him escape his cage (see below) |
-| 🌳 Talking tree | Sir Oakley, Madam Elmira, Old Rootsy... Only met when burying the gossiping diary goes terribly wrong (see below) |
-| 📰 Gary the reporter | Always Gary. Only met when he won't leave your lawn (see below) |
-| 🧪 Crazy scientist | Doctor Fizzwick, Professor Sprocket, Professor Zapp... Lives down the road (see below) |
-| 🧹 Witch | Agnes Nettle, Old Mother Gristle, Mad Mabel... Met in her parking space or on the allotment (see below) |
+| 🐰 Creepy man in the bunny suit | Sir Hopsalot. Only met on a gloomy day (see [Depression](#12-depression)) |
+| 🤡 Cursed porcelain clown | Bobo the Unforgiving. Only met at the cursed car boot sale (see below) |
+| 🐹 Gerald the hamster | Gerald. Only met by helping him escape his cage (see below) |
+| 🌳 Talking tree | Madam Elvira. Only met when burying the gossiping diary goes terribly wrong (see below) |
+| 📰 Gary the reporter | Gary. Only met when he won't leave your lawn (see below) |
+| 🧪 Crazy scientist | Doctor Sprocket. Lives down the road (see below) |
+| 🧹 Witch | Old Agnes Nettle. Met in her parking space or on the allotment (see below) |
 
-They get their names when the life starts, but the character only
-knows them once an event has introduced them. After that they turn up
+The character only knows them once an event has introduced them, and what
+they think of the character starts fresh each life. After that they turn up
 in their own events, and each remembers how they've been treated:
 
 | Opinion | Called | On their events |

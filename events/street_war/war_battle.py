@@ -50,7 +50,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You've faced a tribunal in this cul-de-sac. You give both sides the look Mrs Pemberton gave you, and they lower their weapons.",
+                    "success": "You've faced a tribunal in this cul-de-sac. You give both sides the look Mr Pemberton gave you, and they lower their weapons.",
                 },
             ],
             "description": "Arms out, voice calm. It's the bravest thing you can do, and the daftest.",

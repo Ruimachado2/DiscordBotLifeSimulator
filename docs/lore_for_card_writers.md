@@ -16,6 +16,10 @@ and a player-facing one in `lore.md`.
   bloodline. Menace is social or silly, never gory.
 - **Ordinary people take the strange in their stride.** Nobody in town is
   surprised by geese, frogs or a talking toaster.
+- **The cast are the same people every life.** Mr Pemberton (neighbour),
+  Sensei Kevin (mentor), Sir Hopsalot, Bobo the Unforgiving, Gerald, Madam
+  Elvira, Gary, Doctor Sprocket and Old Agnes Nettle never change; only the
+  rival and the ex do. Their opinion of the character does start fresh.
 - **Never contradict a card already in play.** Search `events/` for the name
   before writing about it.
 

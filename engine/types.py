@@ -737,7 +737,7 @@ class CastRole(TypedDict):
 
     title: str
     emoji: str
-    names: NotRequired[list[str]]
+    name: NotRequired[str]
 
 
 class Portrait(TypedDict):

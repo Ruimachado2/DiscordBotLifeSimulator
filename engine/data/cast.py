@@ -1,9 +1,10 @@
 """
 The recurring cast: people who keep coming back into a life, like a
 rival, a nosy neighbour, an odd mentor, an ex, a creepy man in a
-bunny suit, a cursed porcelain clown and a crazy scientist. Each life gets its
-own names for them when it starts, but the character only knows them
-once a card has introduced them.
+bunny suit, a cursed porcelain clown and a crazy scientist. It's the same
+world every life, so most have one name for good; only the rival and the ex
+are someone new each time. The character only knows them once a card has
+introduced them.
 
 Cards use them with placeholders ({rival}, {neighbour}, {mentor}, {ex},
 {bunny}, {clown}, {hamster}, {tree}, {reporter}, {witch}, {scientist})
@@ -26,8 +27,8 @@ they feel (OPINION_TO_GET_ROLL_POINT: a fan helps, a grudge gets in the way).
     "role": {
         "title": "rival",              how players see them ("Derek, your rival")
         "emoji": "😈",
-        "names": [...],                (optional) names to pick from, instead
-                                       of the usual PEOPLE_NAMES
+        "name": "Mr Pemberton",        (optional) their name in every life;
+                                       without one, a PEOPLE_NAMES name
     }
 
 The bunny-suit man ("bunny") is only introduced on a gloomy day, and
@@ -72,27 +73,12 @@ CAST: dict[str, CastRole] = {
     "neighbour": {
         "title": "nosy neighbour",
         "emoji": "🔭",
-        "names": [
-            "Mrs Pemberton",
-            "Mr Okafor",
-            "Old Ron",
-            "Brenda from Number 9",
-            "Colonel Smythe",
-            "Auntie Val",
-            "Mr Duckworth",
-        ],
+        "name": "Mr Pemberton",
     },
     "mentor": {
         "title": "mysterious mentor",
         "emoji": "🧙",
-        "names": [
-            "Professor Quill",
-            "Grandmaster Bev",
-            "Old Man Fennick",
-            "Madame Zeta",
-            "Sensei Kevin",
-            "Doctor Moth",
-        ],
+        "name": "Sensei Kevin",
     },
     "ex": {
         "title": "ex",
@@ -103,49 +89,27 @@ CAST: dict[str, CastRole] = {
     "bunny": {
         "title": "creepy man in the bunny suit",
         "emoji": "🐰",
-        "names": [
-            "Mr Flopsy",
-            "Uncle Bunbun",
-            "Sir Hopsalot",
-            "Barnaby Thump",
-            "Mister Nibbles",
-            "Big Gary Carrot",
-        ],
+        "name": "Sir Hopsalot",
     },
     # Met only at the cursed car boot sale; friend or foe from there.
     "clown": {
         "title": "cursed porcelain clown",
         "emoji": "🤡",
-        "names": [
-            "Mr Biscuits",
-            "Coco Wobbles",
-            "Little Doris",
-            "Señor Honk",
-            "Professor Pockets",
-            "Bobo the Unforgiving",
-            "Auntie Custard",
-        ],
+        "name": "Bobo the Unforgiving",
     },
     # Met only by helping him escape (events/pets_and_animals/hamster_escape.py).
     # Always Gerald. Small, scheming and loyal to whoever opened the door.
     "hamster": {
         "title": "escaped hamster",
         "emoji": "🐹",
-        "names": ["Gerald"],
+        "name": "Gerald",
     },
     # Met only when a buried diary grows (events/adolescence/gossiping_diary.py,
     # "Bury it in the garden", natural 1). Dignified, wordy and very rooted.
     "tree": {
         "title": "talking tree",
         "emoji": "🌳",
-        "names": [
-            "Sir Oakley",
-            "Madam Elmira",
-            "Old Rootsy",
-            "Brian the Beech",
-            "Lady Willowby",
-            "Reginald Ash",
-        ],
+        "name": "Madam Elvira",
     },
     # Met only when one reporter refuses to leave the lawn
     # (events/adolescence/diary_reporters.py, "Admit it was a lie", mild
@@ -153,35 +117,21 @@ CAST: dict[str, CastRole] = {
     "reporter": {
         "title": "conspiracy reporter",
         "emoji": "📰",
-        "names": ["Gary"],
+        "name": "Gary",
     },
     # Lives down the road and never stops inventing (events/cast/scientist_*.py).
     # Their shrink ray is the way into the miniature form.
     "scientist": {
         "title": "crazy scientist",
         "emoji": "🧪",
-        "names": [
-            "Doctor Fizzwick",
-            "Professor Boggle",
-            "Doctor Kettering",
-            "Professor Sprocket",
-            "Doctor Nettlecombe",
-            "Professor Zapp",
-        ],
+        "name": "Doctor Sprocket",
     },
     # Met in her parking space or on the allotment. Proud, petty and
     # practical. Her powers can be stolen (data/witch.py).
     "witch": {
         "title": "witch",
         "emoji": "🧹",
-        "names": [
-            "Agnes Nettle",
-            "Old Mother Gristle",
-            "Hazel Bramble",
-            "Mad Mabel",
-            "Widow Thistlewood",
-            "Morgana Pugh",
-        ],
+        "name": "Old Agnes Nettle",
     },
 }
 

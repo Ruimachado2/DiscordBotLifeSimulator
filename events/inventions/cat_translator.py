@@ -10,7 +10,7 @@ EVENT = {
     "title": "The Cat Translator",
     "description": (
         "You've built a collar that translates cat noises into English. "
-        "You test it on Mrs Pemberton's cat, Lord Whiskerton, who lives "
+        "You test it on Mr Pemberton's cat, Lord Whiskerton, who lives "
         "three doors down.\n\n"
         "The collar crackles into life. 'At last,' says Lord Whiskerton, "
         "in a deep, posh voice. 'I have a great deal to say about this street.'"
@@ -62,7 +62,7 @@ EVENT = {
             "success": "You switch it off. Lord Whiskerton gives you a long look, then leaves. It's for the best.",
             "mild_success": "You switch it off, though he keeps miaowing in a way that sounds a lot like 'coward'.",
             "mild_failure": "It won't switch off. He narrates your whole evening, unkindly.",
-            "failure": "He takes the collar to Mrs Pemberton. She now knows everything you said about her hedge.",
+            "failure": "He takes the collar to Mr Pemberton, who now knows everything you said about his hedge.",
             "critical_failure": "He keeps the collar and becomes a local celebrity. He gives interviews about you.",
             "checks": {"stress": -1},
             "difficulty": "easy",
