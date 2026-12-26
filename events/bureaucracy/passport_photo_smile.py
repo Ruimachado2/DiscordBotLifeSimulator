@@ -65,5 +65,27 @@ EVENT = {
             "checks": {"money": 1},
             "effects": {"happiness": "+M", "stress": "-S", "money": "-S"},
         },
+        {
+            "label": "Send in the empty chair",
+            "description": "That's how you come out. It's an honest likeness.",
+            "critical_failure": "They rule that the chair may travel and you may not.",
+            "failure": "Rejected: the chair is smiling.",
+            "mild_failure": "They want the chair's signature.",
+            "mild_success": "A clerk shrugs and stamps it.",
+            "success": "The best passport photo ever taken. Nothing to criticise.",
+            "critical_success": "You're issued a passport for life, and there's a lot of it.",
+            "conditions": {
+                "form": "vampire",
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

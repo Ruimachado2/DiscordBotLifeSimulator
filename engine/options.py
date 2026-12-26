@@ -13,6 +13,7 @@ from .effects import money_cost
 from .experiences import experience_problems
 from .factions import reputation
 from .injuries import injuries_of
+from .items import artefacts_of
 from .mutations import mutation_option, mutations_of
 from .past import past_problems
 from .personality import personality_of
@@ -36,6 +37,7 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
                                          are (places.py)
     {"mutations": {"min": 2}}            how many mutations they have
     {"injuries": {"min": 1}}             how many injuries they have
+    {"artefacts": {"min": 1}}            how many strange mood artefacts
     {"experiences": ["driving", "-x"]}  has / hasn't these life
                                          experiences (experiences.py)
     {"happened": [{"event": "id", "option": "key", "outcome": "win"}]}
@@ -103,6 +105,8 @@ def unmet_conditions(conditions: Conditions | None, character: Character) -> lis
             value = days_away(character)
         elif field == "mutations":
             value = len(mutations_of(character))
+        elif field == "artefacts":
+            value = len(artefacts_of(character))
         elif field == "injuries":
             value = len(injuries_of(character))
         else:

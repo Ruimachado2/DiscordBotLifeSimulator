@@ -89,5 +89,31 @@ EVENT = {
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"happiness": "-S"},
         },
+        {
+            "label": "Take the saucer round the moon once more",
+            "description": "You've had the licence for years. One last lap.",
+            "critical_failure": "You clip the moon and it's in all the papers.",
+            "failure": "It won't start. You sit in it and make the noises.",
+            "mild_failure": "You get half way and turn back for your glasses.",
+            "mild_success": "A gentle lap, with a flask.",
+            "success": "The whole Earth in the window. Nothing left to wish for.",
+            "critical_success": "The aliens line the route and wave you round.",
+            "conditions": {
+                "experiences": ["saucer_pilot"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "sets": {
+                "flags": ["bucket_moon"],
+            },
+            "effects": {
+                "happiness": "+L",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+        },
     ],
 }

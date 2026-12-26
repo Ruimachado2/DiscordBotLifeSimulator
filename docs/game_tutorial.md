@@ -1778,6 +1778,16 @@ different telling of what happened:
 | 🛸 A saucer pilot stuck at an airport | Fetch your saucer |
 | 😈 A rival, when you've changed form | They copy it, badly (its own event) |
 | 🎄 A vampire in December | Garlic in the stuffing (its own event) |
+| 🧛 A vampire and a passport photo | Send in the empty chair |
+| 🌿 Photosynthesis in July and August | A very good July (its own event) |
+| 🌀 Gone mad at the election hustings | Stand up and say what the walls told you |
+| 🧟 A zombie with a henchperson | They carry the bits (its own event) |
+| 🧟 A married zombie | Where does "till death" stand? (its own event) |
+| 🧛 A vampire student | Night classes (their own event) |
+| 🏺 Any strange mood artefact | Grizelda wants it: hand it over (+3 favour) or refuse (its own event) |
+| 🍰 A master baker in a strange mood | Give them the kitchen: **The Cake That Never Goes Stale** (+2 on happiness and social rolls) |
+| 🛸 A saucer pilot's bucket list | One more lap of the moon (counts as a dream) |
+| 🤝 A best friend, when you change form | They take it far too well (a reaction event) |
 | 🧩 The big stories | Rubber bones help in the heist; vampires, telepaths and rock stars campaign their own way; a zombie gets on with the manor's ghost; Pib can arm both sides in the street war |
 | 🎸 A signed rock star and the llama cult | Play them a humble song, sneak onto the leaflets or quit the band for the llama. Fans follow you to your duties, and if the cult is hunting you it finds you more easily (+10% ambush chance) |
 

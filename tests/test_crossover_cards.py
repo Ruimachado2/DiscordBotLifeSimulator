@@ -75,3 +75,14 @@ def test_a_frog_is_never_stranded_without_a_card(character: Character, place: st
     send_home_if_stranded(database.get_character())
 
     assert engine.choose_event()["id"]
+
+
+def test_an_artefact_can_be_given_away(character: Character) -> None:
+    database.set_character(flags=["item_artefact_lute", "item_car"])
+    event = next(event for event in EVENTS if event["id"] == "altar_artefact_wanted")
+
+    engine.play_day(event, 0, roll=12)
+
+    flags = database.get_character()["flags"]
+    assert "item_artefact_lute" not in flags
+    assert "item_car" in flags

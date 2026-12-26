@@ -15,24 +15,23 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-211 flags in 44 files.
+214 flags in 43 files.
 
 | File | Flags | What's in it |
 |---|---|---|
 | [Activities](activities.md) | 1 | Flags used by the cards in the activities category |
-| [Adolescence](adolescence.md) | 1 | Flags used by the cards in the adolescence category |
 | [Affairs](affairs.md) | 2 | Flags used by the cards in the affairs category |
 | [Alien abduction](alien_abduction.md) | 2 | Flags used by the cards in the alien abduction category |
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
 | [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
 | [Cast](cast.md) | 4 | Flags used by the cards in the cast category |
 | [Chases](chases.md) | 1 | Flags used by the cards in the chases category |
-| [College](college.md) | 4 | Flags used by the cards in the college category |
+| [College](college.md) | 3 | Flags used by the cards in the college category |
 | [Crisis](crisis.md) | 1 | Flags used by the cards in the crisis category |
-| [Dating disasters](dating_disasters.md) | 1 | Flags used by the cards in the dating disasters category |
 | [Demon](demon.md) | 1 | Flags used by the cards in the demon category |
 | [Disasters](disasters.md) | 9 | Flags used by the cards in the disasters category |
 | [Election](election.md) | 5 | Flags used by the cards in the election category |
+| [Factions](factions.md) | 1 | Flags used by the cards in the factions category |
 | [Family chaos](family_chaos.md) | 1 | Flags used by the cards in the family chaos category |
 | [Fitness](fitness.md) | 1 | Flags used by the cards in the fitness category |
 | [Flumpania](flumpania.md) | 4 | Flags used by the cards in the flumpania category |
@@ -44,7 +43,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
-| [Items](items.md) | 38 | Things the character owns, mostly bought in the shop |
+| [Items](items.md) | 39 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
 | [Moods](moods.md) | 19 | Moods that wear off after a few days |
 | [Mushrooms](mushrooms.md) | 4 | Flags used by the cards in the mushrooms category |
@@ -55,11 +54,11 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Pets and animals](pets_and_animals.md) | 1 | Flags used by the cards in the pets and animals category |
 | [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
-| [Set by the game](set_by_the_game.md) | 13 | Flags the game itself gives: no card does |
+| [Set by the game](set_by_the_game.md) | 14 | Flags the game itself gives: no card does |
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |
 | [Street war](street_war.md) | 5 | Flags used by the cards in the street war category |
 | [Thimbledown](thimbledown.md) | 2 | Flags used by the cards in the thimbledown category |
 | [Time travel](time_travel.md) | 2 | Flags used by the cards in the time travel category |
-| [Twilight](twilight.md) | 9 | Flags used by the cards in the twilight category |
-| [Wanted](wanted.md) | 3 | Flags used by the cards in the wanted category |
+| [Twilight](twilight.md) | 10 | Flags used by the cards in the twilight category |
+| [Wanted](wanted.md) | 5 | Flags used by the cards in the wanted category |
 | [Work](work.md) | 1 | Flags used by the cards in the work category |

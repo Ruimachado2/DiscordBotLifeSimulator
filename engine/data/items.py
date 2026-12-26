@@ -22,6 +22,7 @@ ITEMS_LEAST_VALUABLE_FIRST: list[str] = [
     "item_season_ticket",
     "item_leaf_blower_jetpack",
     "item_artefact_baffling",
+    "item_artefact_cake",
     "item_artefact_bone_flute",
     "item_artefact_lute",
     "item_artefact_orrery",
@@ -47,3 +48,7 @@ ITEMS_LEAST_VALUABLE_FIRST: list[str] = [
     "item_sad_moons_second_thought",
     "item_phoenix_amulet",
 ]
+
+# "-artefact_any" in a card's sets gives away a strange mood artefact.
+TAKE_ANY_ARTEFACT_FLAG = "artefact_any"
+ARTEFACT_PREFIX = "item_artefact_"

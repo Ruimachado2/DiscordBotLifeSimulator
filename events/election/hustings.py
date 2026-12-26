@@ -160,5 +160,37 @@ EVENT = {
                 "social": "-M",
             },
         },
+        {
+            "label": "Stand up and say what the walls told you",
+            "description": "You've gone quite mad. So far it's polling well.",
+            "critical_failure": "You bite the lectern. Even the goat looks worried.",
+            "failure": "You address the ceiling for an hour.",
+            "mild_failure": "They're not sure, but they remember you.",
+            "mild_success": "Several people say it's the first honest speech in years.",
+            "success": "The hall rises. Your chair manifesto is a sensation.",
+            "critical_success": "A landslide of enthusiasm. It's worrying how well you're doing.",
+            "conditions": {
+                "flags": ["gone_mad"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "social": 1,
+            },
+            "followup": {
+                "event": "election_scandal",
+                "in_days": 1,
+            },
+            "failure_followup": {
+                "event": "election_scandal",
+                "in_days": 1,
+            },
+            "effects": {
+                "social": "+L",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }
