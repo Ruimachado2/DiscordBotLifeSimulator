@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "It's a cradle. There's a note about 'next'.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Send it back with the truth",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "She arrives with the parcel, and a suitcase.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Sell it online",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "Dilys is the winning bidder. She leaves one star.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": "+XS", "social": "-S"},
         },
     ],
 }

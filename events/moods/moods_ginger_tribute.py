@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "It's the fishmonger's entire till drawer, and he has followed the trail.",
             "checks": {"happiness": 1},
             "effects": {"money": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Return it all",
@@ -51,7 +51,7 @@ EVENT = {
             "failure": "It takes offence and brings you one enormous sock as a warning.",
             "critical_failure": "It calls the other thirteen back for a meeting about you.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
         },
     ],
 }

@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "He sees the news, says 'no thank you' and tries to take you back up with him.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Find his family",
@@ -37,8 +37,8 @@ EVENT = {
             "failure": "You knock on forty wrong doors in the rain.",
             "critical_failure": "The family say he still owes his brother for a cassette.",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Ask what's up there",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "He tells you everything, at length, in the order it happened. It takes thirty years' worth of an evening.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

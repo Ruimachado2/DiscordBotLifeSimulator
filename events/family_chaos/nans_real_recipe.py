@@ -45,7 +45,7 @@ EVENT = {
             "failure": "Nan is wounded and serves you dry dinners for a month.",
             "critical_failure": "Nan hands the envelope to Uncle Gareth, who reads it aloud on the bus.",
             "checks": {"social": 1},
-            "effects": {"happiness": "+S", "stress": "-S"},
+            "effects": {"happiness": "+S", "stress": "-M"},
         },
         {
             "label": "Ask where the recipe came from",

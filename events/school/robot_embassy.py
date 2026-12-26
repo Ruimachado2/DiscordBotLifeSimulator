@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "The deal is voided and your name is struck from the flag.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Send a polite card",
@@ -51,7 +51,7 @@ EVENT = {
             "failure": "The robot takes it as a diplomatic snub and photocopies its disappointment.",
             "critical_failure": "Every appliance in your house hears about it by teatime.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "difficulty": "easy",
             "critical_failure_sets": {"rep": {"appliances": "-2"}},
         },

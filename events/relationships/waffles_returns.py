@@ -29,7 +29,7 @@ EVENT = {
             "critical_failure": "Halfway through your speech, Waffles comes in with the car keys. The car is no longer where you left it.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Take Waffles to training classes",
@@ -53,7 +53,7 @@ EVENT = {
             "failure": "The argument moves from socks to bins to something said years ago at a wedding.",
             "critical_failure": "Waffles, upset by the shouting, buries {partner}'s shoes and your dignity in the same hole.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
         },
         {
@@ -67,7 +67,7 @@ EVENT = {
             "critical_failure": "Waffles takes the whole bed and growls when you come back. You're on the sofa until further notice.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "health": "+XS"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "The lift takes you back down on Monday. You're sure it was Friday a moment ago.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "money": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Ask what Floor 13 actually does",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "They hand you a form to join permanently and won't take the pen back. You escape through the stationery cupboard.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Send your apologies down the post chute",
@@ -50,7 +50,7 @@ EVENT = {
             "failure": "Your emails start going missing. You know where they are going.",
             "critical_failure": "The lift stops at a floor between twelve and fourteen every time you're in it, and opens, and waits.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "difficulty": "easy",
         },
     ],

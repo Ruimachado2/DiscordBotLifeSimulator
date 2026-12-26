@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "The acorns turn out to be legal tender nowhere. The badger takes offence and the curtains.",
             "effects": {"happiness": "+M", "stress": "-M"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Ring the magician",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "He makes your front door vanish and says it'll turn up.",
             "effects": {"money": "+M", "social": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },
         {
@@ -49,9 +49,9 @@ EVENT = {
             "mild_failure": "You find them still arguing at four in the morning, in your kitchen.",
             "failure": "The badger leaves a resignation note and takes the good mop.",
             "critical_failure": "Both of them turn on you for not having an opinion.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+S", "happiness": "-S"},
+            "failure_effects": {"stress": "+XS", "happiness": "-S"},
         },
     ],
 }

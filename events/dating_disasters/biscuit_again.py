@@ -51,9 +51,9 @@ EVENT = {
             "mild_failure": "They offer to come round and help.",
             "failure": "They turn up with a dog thermometer.",
             "critical_failure": "They meet Biscuit in the street, with his real owner, looking very well indeed.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

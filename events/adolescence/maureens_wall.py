@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "One gets stuck on your lip with thirty-year-old glue. It will be there until the weekend at least.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+S", "money": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Buy a ticket and watch the last film",

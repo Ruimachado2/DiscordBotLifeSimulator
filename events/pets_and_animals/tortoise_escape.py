@@ -31,7 +31,7 @@ EVENT = {
             },
             "effects": {
                 "social": "+M",
-                "stress": "-S",
+                "stress": "-M",
             },
         },
         {

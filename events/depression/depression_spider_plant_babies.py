@@ -37,7 +37,7 @@ EVENT = {
             "failure": "You knock the lot onto the carpet, and it's harder to take than it ought to be.",
             "critical_failure": "The big one falls with them. You sit on the floor in the soil for a while.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
             "sets": {"gloom": "-3"},
         },
         {
@@ -63,7 +63,7 @@ EVENT = {
             "failure": "They seem to want something from you, and today you haven't got it.",
             "critical_failure": "You draw the curtain on them, then feel bad about the light.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "difficulty": "easy",
             "sets": {"gloom": "-1"},
         },

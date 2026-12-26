@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "The cue ball leaves through the window and Dennis follows it with his eyes for a long time.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+XS"},
         },
         {
             "label": "Ask to play it imaginary again",
@@ -48,8 +48,8 @@ EVENT = {
             "mild_failure": "You add the pegs up wrong and start a feud between two retired postmen.",
             "failure": "You cough on his winning shot.",
             "critical_failure": "You score for the wrong side all night. Dennis is too polite to say until the trophy has gone.",
-            "effects": {"stress": "-S", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"stress": "-M", "social": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

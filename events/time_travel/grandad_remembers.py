@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "He remembers the football results you never gave him and won't stop asking for them.",
             "effects": {"happiness": "+L", "social": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Ask what she was like back then",
@@ -48,9 +48,9 @@ EVENT = {
             "mild_failure": "You deny it so hard you knock over the gravy.",
             "failure": "He finds a 1971 school photo. You're in the back row, waving.",
             "critical_failure": "He decides you're a ghost and hasn't sat next to you since.",
-            "effects": {"stress": "-S", "money": "+XS"},
+            "effects": {"stress": "-M", "money": "+XS"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

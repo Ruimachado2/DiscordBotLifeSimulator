@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "You cut the corner to beat him and are disqualified over the loudspeaker.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S", "social": "-S"},
+            "failure_effects": {"stress": "+XS", "social": "-S"},
         },
         {
             "label": "Hand out water and hold the spare number",
@@ -62,7 +62,7 @@ EVENT = {
             "failure": "He sees you buying crisps. He can see now.",
             "critical_failure": "You catch an actual cold.",
             "checks": {"social": 1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
         },
     ],

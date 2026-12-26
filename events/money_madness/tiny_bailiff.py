@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"money": "-S", "stress": "-M"},
             "money_lost": {"critical_failure": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Make him a cup of tea",
@@ -37,8 +37,8 @@ EVENT = {
             "failure": "He records the tea as an attempted bribe.",
             "critical_failure": "He records the tea as a bribe and calls for backup. There are forty on the windowsill now.",
             "checks": {"social": 1},
-            "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "effects": {"social": "+S", "stress": "-M"},
+            "failure_effects": {"stress": "+S", "happiness": "-S"},
         },
         {
             "label": "Show him your adult teeth",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "He climbs in to check, and you sneeze. There is paperwork about it.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "money": "+XS"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

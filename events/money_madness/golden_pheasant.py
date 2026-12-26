@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You query a figure. The pheasant screams until you withdraw the query.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Close the account",
@@ -36,7 +36,7 @@ EVENT = {
             "failure": "You say 'close' and it closes your front door, with you outside.",
             "critical_failure": "It takes this very badly and goes for your ankles.",
             "checks": {"social": 1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"health": "-S"},
         },
         {
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "Your interest is in your shoes. You don't want it.",
             "critical_failure": "The interest compounds. By evening there are nine of them.",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+XS"},
         },
     ],
 }

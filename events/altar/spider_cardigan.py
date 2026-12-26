@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "It tightens whenever you say anything about spiders. You find this out more than once.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": "+XS"},
         },
         {
             "label": "Wear it at home only",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "You fall asleep in it and wake up cocooned to the sofa.",
             "checks": {"happiness": 1},
             "effects": {"health": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Knit them something back",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "You knit an aunt into the scarf. It takes all night to get her out.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "intelligence": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "sets": {"rep": {"goddess": "+2"}},
         },
         {
@@ -63,7 +63,7 @@ EVENT = {
             "failure": "'Secondhand?' says a voice. The cardigan comes back inside out.",
             "critical_failure": "She sneezes at it, and the aunts are so offended they blame you.",
             "checks": {"social": 1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "sets": {"rep": {"goddess": "+3"}},
             "failure_sets": {"rep": {"goddess": "-1"}},
         },

@@ -23,7 +23,7 @@ EVENT = {
             "failure": "The meeting ends in a heap of growling.",
             "critical_failure": "You've lost the scotch egg money. There's no coming back from that.",
             "checks": {"intelligence": 1},
-            "effects": {"social": "+L", "stress": "+S"},
+            "effects": {"social": "+L", "stress": "+XS"},
         },
         {
             "label": "Make Brenda your deputy",

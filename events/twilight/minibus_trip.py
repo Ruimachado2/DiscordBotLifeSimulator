@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "The tide comes in round the wheels. The coastguard brings everyone home, very cross.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "A mystery tour",
@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "The door opens on a hill and your sandwiches leave for good.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

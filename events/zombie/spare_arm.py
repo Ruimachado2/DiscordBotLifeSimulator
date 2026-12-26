@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "The whole horde arrives to hold a tribunal on your lawn.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Let the arm decide",
@@ -61,7 +61,7 @@ EVENT = {
             "failure": "The arm gives you up by tapping the kettle in Morse.",
             "critical_failure": "Your own arm drops off mid-wave. He takes that one instead.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"social": "-M"},
         },
     ],

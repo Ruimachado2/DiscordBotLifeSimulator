@@ -54,8 +54,8 @@ EVENT = {
             "failure": "She follows you round the shop saying your full name.",
             "critical_failure": "Your mum appears and says it loudly, with your middle name.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"social": "-S", "stress": "+XS"},
         },
     ],
 }

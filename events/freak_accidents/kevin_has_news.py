@@ -22,7 +22,7 @@ EVENT = {
             "critical_failure": "Kevin's relatives move into the other chimney, the airing cupboard and the loo.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Teach the children to fly",
@@ -35,7 +35,7 @@ EVENT = {
             "critical_failure": "They learn from you. Neither will ever leave the ground.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Find them a nice loft elsewhere",
@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "Kevin returns with a solicitor pigeon.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Never light the fire again",

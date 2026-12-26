@@ -35,7 +35,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": "+XS",
             },
         },
         {
@@ -55,7 +55,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": "+S",
             },
         },
         {
@@ -68,7 +68,7 @@ EVENT = {
             "failure": "They can see your feet.",
             "critical_failure": "They look through the letterbox and you make eye contact. It lasts a long time.",
             "effects": {
-                "stress": "-S",
+                "stress": "-M",
             },
         },
     ],

@@ -36,7 +36,7 @@ EVENT = {
             "mild_failure": "You cry so loudly he stops the show to tell you to pack it in.",
             "failure": "You fall asleep before the second sketch. He noticed. He noticed immediately.",
             "critical_failure": "You sob through his big solo and he bites you on the way out, on principle.",
-            "effects": {"happiness": "+L", "stress": "-S"},
+            "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"happiness": "-S", "social": "-S"},
         },
         {
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "He says percentages are for people with faith in him, and yours wavered.",
             "critical_failure": "The otter counter-sues.",
             "effects": {"money": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-S"},
         },
@@ -75,8 +75,8 @@ EVENT = {
             "mild_failure": "He rings in the advert break to ask where you are.",
             "failure": "He turns up afterwards with a stool and re-performs the whole thing in your lounge until four.",
             "critical_failure": "He follows the empty seat home, sits on your bed and judges you until morning.",
-            "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"happiness": "+S", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

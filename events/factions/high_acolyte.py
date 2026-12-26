@@ -23,7 +23,7 @@ EVENT = {
             "failure": "The fuse blows for the whole street.",
             "critical_failure": "The kettle speaks. That is far too much wonder, and the llama turns his back.",
             "effects": {"happiness": "+S", "social": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Attempt something grand",
@@ -36,8 +36,8 @@ EVENT = {
             "critical_failure": "You summon nothing at all, extremely loudly, in front of everyone.",
             "checks": {"intelligence": 1, "happiness": 1},
             "difficulty": "hard",
-            "effects": {"happiness": "+L", "stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+M"},
+            "effects": {"happiness": "+L", "stress": "-M"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
             "failure_sets": {"rep": {"cult": "-1"}},
         },
         {
@@ -50,7 +50,7 @@ EVENT = {
             "failure": "There is a leaving ceremony. It lasts all night.",
             "critical_failure": "Bartholomew eats the hood with you half in it.",
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "sets": {"rep": {"cult": "-1"}},
         },
     ],

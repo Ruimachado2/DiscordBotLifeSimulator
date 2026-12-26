@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"money": "+M", "fitness": "+S"},
             "money_lost": {"critical_failure": "-M"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": "-S", "stress": "+S"},
         },
         {
             "label": "Bring your mum to the meeting",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "Mum and Barry fall out so badly that Christmas is split across two car parks, and you host both.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "social": "+S"},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": "+S", "happiness": "-S"},
         },
         {
             "label": "Move the meeting and don't tell him",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "He builds the left leg himself, from your shed. All of your shed.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"social": "-M", "stress": "+S"},
+            "failure_effects": {"social": "-M", "stress": "+XS"},
         },
     ],
 }

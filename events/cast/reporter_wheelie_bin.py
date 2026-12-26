@@ -56,7 +56,7 @@ EVENT = {
             "critical_failure": "Next door call a residents' meeting about you, with minutes.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Read the article and enjoy it",
@@ -69,7 +69,7 @@ EVENT = {
             "critical_failure": "The sequel is called 'WHAT THE BIN SAW'.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

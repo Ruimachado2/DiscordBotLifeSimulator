@@ -37,8 +37,8 @@ EVENT = {
             "failure": "He sees you, and the silence lasts a very long time.",
             "critical_failure": "The plant follows you home, very slowly, over several days.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Take it home to think about it",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "You drink it by mistake in the dark and spend a very grey, very unwell week.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": "-M", "stress": "+XS"},
         },
     ],
 }

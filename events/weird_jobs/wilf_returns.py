@@ -48,7 +48,7 @@ EVENT = {
             "mild_failure": "He draws you with a very small head.",
             "failure": "You are demoted to Third In Command. Second is a crab.",
             "critical_failure": "He arrives at your house with his dad, his spade and a bucket of the evidence.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"intelligence": 1},
             "failure_effects": {"happiness": "-S"},
         },

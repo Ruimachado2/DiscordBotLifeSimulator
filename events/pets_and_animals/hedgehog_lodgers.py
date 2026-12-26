@@ -36,7 +36,7 @@ EVENT = {
             "failure": "They invite the slugs in as guests.",
             "critical_failure": "A dispute over overtime ends with a hedgehog in your wellington.",
             "checks": {"social": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
             "sets": {"flags": ["hedgehog_friends"]},
         },
         {

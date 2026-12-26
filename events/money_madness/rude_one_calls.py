@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Block him",
@@ -37,8 +37,8 @@ EVENT = {
             "failure": "He posts your name on the forum as THE BEAN PERSON.",
             "critical_failure": "He turns up at your door holding the open tin. It has been in his car all week.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+S", "social": "-S"},
         },
         {
             "label": "Tell him it was always like that",
@@ -52,7 +52,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "money": "+XS"},
             "money_lost": {"critical_failure": "-S"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+XS"},
         },
     ],
 }

@@ -40,7 +40,7 @@ EVENT = {
                 "money": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": "+S",
             },
         },
         {
@@ -60,7 +60,7 @@ EVENT = {
                 "social": "+M",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": "+XS",
             },
         },
         {

@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "She tells the family. You receive forty-one disappointed cards.",
             "effects": {"happiness": "+S", "stress": "-M"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Stay in character",
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "She moves into the front room to help plan it.",
             "effects": {"money": "+S", "social": "+S"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Pretend you're out",

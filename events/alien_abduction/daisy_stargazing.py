@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "They try to take you instead of Daisy, to see what you're like. You're back by midnight, very cross.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "money": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "money_lost": {"mild_failure": "-XS"},
         },
         {
@@ -52,8 +52,8 @@ EVENT = {
             "failure": "They spot the bush with a medal on it. There is an awkward silence from above.",
             "critical_failure": "They beam up every actual bush on the street. The neighbours know exactly who to blame.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+S", "stress": "-S"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "effects": {"intelligence": "+S", "stress": "-M"},
+            "failure_effects": {"social": "-S", "stress": "+XS"},
         },
     ],
 }

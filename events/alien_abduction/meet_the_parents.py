@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "The trifle is declared a weapon. You spend the evening in a holding bubble with a spoon.",
             "effects": {"happiness": "+L", "social": "+M"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Answer all their questions honestly",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "You honestly admit you prefer Earth food. Nine parents stop chewing at once.",
             "effects": {"intelligence": "+S", "happiness": "+M"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": "+S", "happiness": "-S"},
         },
         {
             "label": "Say you've got a cold",
@@ -49,9 +49,9 @@ EVENT = {
             "mild_failure": "{partner} knows you're fibbing. {partner} has seven ways of knowing.",
             "failure": "All nine parents arrive at your bedside with soup. You have to keep sneezing for four hours.",
             "critical_failure": "They quarantine the whole house as a precaution. {partner} is not speaking to you.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"health": -1},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": "+S", "social": "-S"},
         },
     ],
 }

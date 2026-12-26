@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "The goat leads everybody up the church roof, looks at you meaningfully and goes home.",
             "effects": {"money": "+M", "fitness": "+M"},
             "checks": {"fitness": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Get it a proper licence",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "The goat headbutts the licensing officer. You're fined.",
             "effects": {"social": "+S", "money": "+S"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "money_lost": {"critical_failure": "-S"},
         },
         {
@@ -50,9 +50,9 @@ EVENT = {
             "mild_failure": "It runs tours anyway, from the back garden, after dark.",
             "failure": "It eats your shoes, one at a time, while looking at you.",
             "critical_failure": "It gets on a bus and is away four days. It comes back with a second goat's hat.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

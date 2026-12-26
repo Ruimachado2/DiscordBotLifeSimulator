@@ -56,7 +56,7 @@ EVENT = {
             "failure": "The lid sticks. You both wrestle with it in a very long silence.",
             "critical_failure": "The jar has fermented. It goes off on his doorstep like a small cannon.",
             "checks": {"social": 1},
-            "effects": {"social": "+S", "stress": "-S"},
+            "effects": {"social": "+S", "stress": "-M"},
         },
         {
             "label": "Say your marrow days are over",

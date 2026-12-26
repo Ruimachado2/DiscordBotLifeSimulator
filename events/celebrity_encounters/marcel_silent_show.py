@@ -24,7 +24,7 @@ EVENT = {
             "label": "Take the chair on stage",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "critical_failure": "You eat the chips. They were the whole second act.",
             "failure": "You say 'hello' out of nerves. Marcel clutches his heart and has to sit down.",
             "mild_failure": "You miss the imaginary chair he offers and fall past the real one.",

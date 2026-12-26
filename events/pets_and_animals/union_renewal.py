@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "Something is left on your pillow as a statement.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Offer a long walk instead of terms",

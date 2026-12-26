@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "A park keeper finds you in the bush with a teaspoon and has a number of questions.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "money": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Write back that you know nothing",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "Your cutlery drawer is empty by morning. There is a single feather in it.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

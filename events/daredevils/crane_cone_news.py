@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "You own up live on the radio. So does the security guard, about you.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "money_lost": {"mild_failure": "-S"},
         },
         {
@@ -45,8 +45,8 @@ EVENT = {
             "failure": "Your mates let it slip, loudly, outside the police station.",
             "critical_failure": "The paper prints a photo of you and calls it a mystery. It is not a mystery to your mum.",
             "checks": {"stress": -1},
-            "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Sell Colin T-shirts",
@@ -59,7 +59,7 @@ EVENT = {
             "critical_failure": "The crane driver asks for royalties.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Say you've never seen a cone",
@@ -70,7 +70,7 @@ EVENT = {
             "mild_failure": "Your face goes the colour of Colin.",
             "failure": "You're still holding the receipt for a cone.",
             "critical_failure": "You walk home past the roadworks and every cone turns to look.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
         },
     ],

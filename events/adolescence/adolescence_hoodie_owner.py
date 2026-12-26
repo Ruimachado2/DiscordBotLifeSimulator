@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "They say they spent an entire winter cold and want it noted.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+XS"},
         },
         {
             "label": "Ask them out",
@@ -51,8 +51,8 @@ EVENT = {
             "failure": "The whole bus queue takes their side.",
             "critical_failure": "Their mum is on the bus. She sewed the name in.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"social": "-M", "stress": "+S"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"social": "-M", "stress": "+XS"},
         },
     ],
 }

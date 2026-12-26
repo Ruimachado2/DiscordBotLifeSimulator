@@ -69,7 +69,7 @@ EVENT = {
             "failure": "Your replacement is your worst nightmare: enthusiastic.",
             "critical_failure": "You're conscripted as a marker flag.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
         },
     ],
 }

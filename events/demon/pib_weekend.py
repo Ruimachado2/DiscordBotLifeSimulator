@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "He invites friends. You have met some of them before.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+L", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "money_lost": {"failure": "-S"},
         },
         {
@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "The list turns out to be a binding contract, and you've broken rule one.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Take him out for the day",
@@ -59,7 +59,7 @@ EVENT = {
             "critical_failure": "He releases every pedalo on the boating lake and blames your handwriting.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },
         {
@@ -72,7 +72,7 @@ EVENT = {
             "failure": "He cries lava on your doormat.",
             "critical_failure": "He posts himself through the letterbox, piece by piece, to argue.",
             "checks": {"social": 1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
         },
     ],

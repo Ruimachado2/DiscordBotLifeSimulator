@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "She sits on the bandstand and will not be moved, by you or the brass band.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Introduce her to the bakery",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "You're kneaded back, at length.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Let her go out on her own",
@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "She's been elected to something.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+L"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

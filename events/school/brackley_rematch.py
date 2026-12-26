@@ -37,7 +37,7 @@ EVENT = {
             "failure": "He calls it a tactical delay and throws a biscuit at you.",
             "critical_failure": "He sees it as surrender and tells the whole village, with a poster.",
             "checks": {"social": 1},
-            "effects": {"social": "+M", "stress": "-S"},
+            "effects": {"social": "+M", "stress": "-M"},
         },
         {
             "label": "Post the headband back",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "He waits by your bins with a soft ball. Every Tuesday, for a month.",
             "critical_failure": "He posts back one hundred headbands. The postman holds you responsible.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "difficulty": "easy",
         },
     ],

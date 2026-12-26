@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "Priya's cousin is in the Vampire Hunters' Guild, and is coming for pudding.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": "+S", "social": "-S"},
         },
         {
             "label": "Stick with being a goth",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "The hall mirror gives you away, or rather it doesn't.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": "-S", "stress": "+S"},
         },
         {
             "label": "Fix their loft as a thank-you",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "The floor gives way, you arrive at dinner from above and you pay for the ceiling.",
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "money": "+S"},
-            "failure_effects": {"money": "-S", "stress": "+S"},
+            "failure_effects": {"money": "-S", "stress": "+XS"},
             "money_lost": {"failure": "-S", "critical_failure": "-S"},
         },
     ],

@@ -39,7 +39,7 @@ EVENT = {
             "critical_failure": "What you left was 'a good impression', and they'd like to come and get some more. A coachload.",
             "effects": {"happiness": "+M", "money": "+S"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "money_lost": {"mild_failure": "-XS", "failure": "-XS", "critical_failure": "-S"},
         },
         {
@@ -53,7 +53,7 @@ EVENT = {
             "critical_failure": "Your postcard is taken as a booking. A shuttle waits outside, honking.",
             "effects": {"social": "+M"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Put it on the fridge",
@@ -66,7 +66,7 @@ EVENT = {
             "critical_failure": "The fridge is now set to absolute zero. So is the milk.",
             "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

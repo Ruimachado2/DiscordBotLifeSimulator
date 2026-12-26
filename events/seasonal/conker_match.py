@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "Your conker explodes. The sunglasses will never be the same.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
-            "failure_effects": {"social": "-M", "stress": "+S"},
+            "failure_effects": {"social": "-M", "stress": "+XS"},
         },
         {
             "label": "Ask about Reginald instead",
@@ -61,7 +61,7 @@ EVENT = {
             "failure": "Everyone hears you forfeited.",
             "critical_failure": "Reginald is pushed through your letterbox, at speed.",
             "checks": {"stress": -1},
-            "effects": {"health": "+S", "stress": "-S"},
+            "effects": {"health": "+S", "stress": "-M"},
             "failure_effects": {"social": "-S"},
         },
     ],

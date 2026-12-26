@@ -48,7 +48,7 @@ EVENT = {
             "label": "Suggest you just go for a walk",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-M", "fitness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "critical_failure": "He power-walks the whole way, shouting numbers.",
             "failure": "Halfway round you disagree about the route and go home separately.",
             "mild_failure": "It rains, and he blames you for suggesting it.",
@@ -58,7 +58,7 @@ EVENT = {
         },
         {
             "label": "Hide behind the curtains",
-            "effects": {"stress": "-XS"},
+            "effects": {"stress": "-S"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "He waits on your path all day, counting aloud.",
             "failure": "He saw the curtain move. So did the rest of the street.",

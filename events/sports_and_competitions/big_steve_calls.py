@@ -76,7 +76,7 @@ EVENT = {
             "failure": "He falls asleep on the sofa until Thursday.",
             "critical_failure": "He decides to move in for a bit, to 'find himself'.",
             "checks": {"social": 1},
-            "effects": {"social": "+S", "stress": "-S"},
+            "effects": {"social": "+S", "stress": "-M"},
             "difficulty": "easy",
         },
     ],

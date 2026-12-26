@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "The council howls back, by letter.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Send a hamper",
@@ -69,7 +69,7 @@ EVENT = {
             "failure": "They turn up to ask if you got it.",
             "critical_failure": "You miss them so much you sleep in the dog bed aisle, as a civilian.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
         },
     ],
 }

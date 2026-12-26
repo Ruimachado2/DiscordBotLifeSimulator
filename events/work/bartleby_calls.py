@@ -46,7 +46,7 @@ EVENT = {
                 "happiness": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": "+XS",
             },
         },
         {
@@ -63,7 +63,7 @@ EVENT = {
             },
             "effects": {
                 "happiness": "+M",
-                "stress": "-S",
+                "stress": "-M",
             },
             "failure_effects": {
                 "happiness": "-S",
@@ -79,7 +79,7 @@ EVENT = {
             "failure": "You hang up on your mum by mistake instead.",
             "critical_failure": "You miss, drop the phone in the sink and can still hear bleating.",
             "effects": {
-                "stress": "-S",
+                "stress": "-M",
                 "happiness": "+XS",
             },
         },

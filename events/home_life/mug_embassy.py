@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You've signed over the windowsill, the sill below and visiting rights to your toothbrush.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Send in the yoghurt-pot peacekeepers",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "The yoghurt pot had its own civilisation. You are now at war with two.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Open the window and wish them well",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "They march back in through the letterbox with allies: the ants.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+XS"},
         },
     ],
 }

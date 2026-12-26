@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "Your old rival buys every copy and builds a small wall with them outside your house.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Slip out for a bun",

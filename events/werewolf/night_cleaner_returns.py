@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You mop the whole shop with your own tail and then can't stop chasing it.",
             "checks": {"fitness": 1},
             "effects": {"money": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Invite him in for a brew",
@@ -48,8 +48,8 @@ EVENT = {
             "failure": "He produces a till receipt with a paw print on it.",
             "critical_failure": "Halfway through denying it, you bark at his mop.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Teach him to howl along",

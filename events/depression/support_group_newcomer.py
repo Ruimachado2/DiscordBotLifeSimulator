@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "The group leader points out the nut rule. There is a long, careful silence.",
             "checks": {"happiness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "sets": {"gloom": "-3"},
         },
         {
@@ -50,7 +50,7 @@ EVENT = {
             "failure": "They think it was the cake.",
             "critical_failure": "You hurry off and walk straight into the group leader, carrying forty paper plates.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-XS"},
+            "effects": {"stress": "-S"},
             "difficulty": "easy",
         },
     ],

@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "He bursts into tears into the soup. Spindle blames you for the soup.",
             "checks": {"social": 1},
             "effects": {"money": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Send your apologies",
@@ -70,8 +70,8 @@ EVENT = {
             "failure": "Your reply was on lined paper. Spindle does not forgive lined paper.",
             "critical_failure": "The whole party comes round to yours, ghost included.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

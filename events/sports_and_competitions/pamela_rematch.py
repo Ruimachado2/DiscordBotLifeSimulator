@@ -24,7 +24,7 @@ EVENT = {
             "label": "Play her on the kitchen table",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+XS"},
             "critical_failure": "She wins seven games running and blesses your table on the way out.",
             "failure": "She has clearly practised nothing else. You're beaten soundly.",
             "mild_failure": "One counter off. She doesn't gloat, which is worse.",
@@ -46,7 +46,7 @@ EVENT = {
         },
         {
             "label": "Offer her the title",
-            "effects": {"social": "+M", "stress": "-S"},
+            "effects": {"social": "+M", "stress": "-M"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "She is so offended that she mentions you, not by name, on Sunday.",
             "failure": "'Offered,' says Pamela, as if it were a dead fish.",

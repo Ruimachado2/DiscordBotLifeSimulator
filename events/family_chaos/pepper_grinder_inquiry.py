@@ -45,7 +45,7 @@ EVENT = {
             "mild_failure": "Derek looks through the letterbox. You make eye contact.",
             "failure": "They sit in your garden until dark, eating their own snacks and discussing you.",
             "critical_failure": "They have a spare key. Your mum gave it to them. The inquiry happens with you still on the floor.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
         },
     ],
 }

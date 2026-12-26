@@ -35,7 +35,7 @@ EVENT = {
             "failure": "He practises on you for three hours.",
             "critical_failure": "He does a rap. In the lecture. Saying it was your idea.",
             "effects": {"social": "+M", "academics": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "checks": {"social": 1},
         },
         {
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "He plays back a recording of you snoring in the front row.",
             "critical_failure": "He says that's going in an email, and copies in four hundred people.",
             "effects": {"stress": "-M", "academics": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "checks": {"intelligence": 1},
         },
         {
@@ -61,7 +61,7 @@ EVENT = {
             "failure": "You fall asleep on chapter two, in his chair.",
             "critical_failure": "You spill tea on his only copy of his own book.",
             "effects": {"academics": "+L", "happiness": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "checks": {"stress": -1},
             "money_lost": {"critical_failure": "-S"},
         },

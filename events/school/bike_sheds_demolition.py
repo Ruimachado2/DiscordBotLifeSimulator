@@ -33,7 +33,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "sets": {"rep": {"appliances": "+2"}},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "difficulty": "hard",
         },
         {
@@ -60,7 +60,7 @@ EVENT = {
             "failure": "Your kettle refuses to boil in protest.",
             "critical_failure": "The robot's final broadcast is on every screen in town, and it names you.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "critical_failure_sets": {"rep": {"appliances": "-2"}},
             "difficulty": "easy",
         },

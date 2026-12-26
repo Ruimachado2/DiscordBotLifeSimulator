@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "The hand has come back for the rest of the arm.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Ask it to pay back rent",
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "It won't let go for two days.",
             "critical_failure": "It shakes, you shake, and something else comes off.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
         },
         {
             "label": "Pretend you've moved",
@@ -60,8 +60,8 @@ EVENT = {
             "failure": "It finds the spare key, having hidden it itself.",
             "critical_failure": "It tells the police you've gone missing.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

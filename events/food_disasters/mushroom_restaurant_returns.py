@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "The squirrels have been organising. It does not go well for either of you.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"money": "+L"},
-            "failure_effects": {"health": "-S", "stress": "+M"},
+            "failure_effects": {"health": "-S", "stress": "+S"},
         },
         {
             "label": "Paint an ordinary one purple",
@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "A food critic turns purple. Everything comes back to you.",
             "checks": {"social": 1},
             "effects": {"money": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "money_lost": {"failure": "-S"},
         },
         {
@@ -48,8 +48,8 @@ EVENT = {
             "mild_failure": "He follows you on your walks for a week.",
             "failure": "He doesn't believe you and tells the town you're hoarding.",
             "critical_failure": "He camps in your garden, glowing, until Thursday.",
-            "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

@@ -23,8 +23,8 @@ EVENT = {
             "failure": "You miss the one thing, which was the shelf.",
             "critical_failure": "You check the loft ladder. That was the thing.",
             "checks": {"intelligence": 1},
-            "effects": {"health": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "effects": {"health": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-S", "stress": "+XS"},
             "money_lost": {"mild_failure": "-S"},
         },
         {
@@ -37,7 +37,7 @@ EVENT = {
             "failure": "The bed collapses.",
             "critical_failure": "You doze off with toast under the grill.",
             "checks": {"happiness": 1},
-            "effects": {"health": "+S", "stress": "-S"},
+            "effects": {"health": "+S", "stress": "-M"},
             "failure_effects": {"health": "-S"},
             "money_lost": {"critical_failure": "-S"},
         },
@@ -66,7 +66,7 @@ EVENT = {
             "critical_failure": "The big thing was her staying for the week.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

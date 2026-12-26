@@ -30,7 +30,7 @@ EVENT = {
             "failure": "A rival pigeon account claims the chicks are not his.",
             "critical_failure": "Pauline objects to the photo in the most direct way a pigeon can.",
             "effects": {"money": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "checks": {"social": 1},
         },
         {
@@ -43,7 +43,7 @@ EVENT = {
             "failure": "Fans assume you're hiding something terrible and camp on the pavement.",
             "critical_failure": "The chicks move into your coat hood and will not leave.",
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "checks": {"stress": -1},
         },
         {
@@ -70,7 +70,7 @@ EVENT = {
             "failure": "Kevin chases {pet} under the bed.",
             "critical_failure": "There are feathers everywhere, none of them serious, all of them filmed.",
             "effects": {"happiness": "+L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "conditions": {"pets": {"min": 1}},
             "checks": {"happiness": 1},
         },

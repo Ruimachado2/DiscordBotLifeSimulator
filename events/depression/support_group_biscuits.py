@@ -24,7 +24,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "sets": {"gloom": "-4"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Bring proper biscuits",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "It's easier to skip the next one too, and you know it.",
             "critical_failure": "You tell them you've got a cold, then meet the group leader in the chemist's looking perfectly well.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-XS"},
+            "effects": {"stress": "-S"},
         },
     ],
 }

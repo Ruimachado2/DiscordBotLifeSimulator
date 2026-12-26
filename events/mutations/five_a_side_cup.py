@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "You call the referee something in front of his mum. The team is banned till Easter.",
             "effects": {"social": "+M", "intelligence": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Just bring the oranges",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "The antlered keeper is allergic. The match is abandoned.",
             "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

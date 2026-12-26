@@ -21,7 +21,7 @@ EVENT = {
             "failure": "You tell past you exactly what to avoid, and watch them go and do it.",
             "critical_failure": "Your warning is the reason any of it happens. You recognise your own wording, too late.",
             "effects": {"stress": "-L", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "checks": {"intelligence": 1},
         },
         {
@@ -46,7 +46,7 @@ EVENT = {
             "mild_failure": "You say Friday by mistake and spend the day wondering what you've changed.",
             "failure": "Past you blocks you. That stings more than expected.",
             "critical_failure": "Past you posts a screenshot, mocking you, and you remember how good it felt to do it.",
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"happiness": "-S", "social": "-S"},
         },
         {
@@ -58,8 +58,8 @@ EVENT = {
             "mild_failure": "The notifications keep coming. You're very insistent.",
             "failure": "Past you takes your silence personally and posts about it all evening.",
             "critical_failure": "Your own comments start arriving dated the week after next, and they sound cross.",
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

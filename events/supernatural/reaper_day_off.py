@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "He checks his clipboard at three, goes grey, which is hard for him, and leaves you to get home.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "health": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "money_lost": {"critical_failure": "-S"},
         },
         {
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "He picks fencing.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Do all your most dangerous jobs while you can't die",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "You've got your watch wrong. It's been six for an hour.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "money": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Let him sit quietly with a magazine",
@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "He dozes off in your chair and it's cold for a week.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-L"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

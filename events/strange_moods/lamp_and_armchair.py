@@ -22,8 +22,8 @@ EVENT = {
             "failure": "Your visitor walks in while you're mid-sentence.",
             "critical_failure": "Two hours later the sofa joins in, and you have to open a window and have a word with yourself.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Explain that it's over",
@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "You cry into a cushion, which starts the whole thing again with the cushion.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Leave it on the pavement",
@@ -48,7 +48,7 @@ EVENT = {
             "failure": "The neighbours ask why you've been waving at it.",
             "critical_failure": "It comes back. Nobody will admit to carrying it.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
         },
     ],

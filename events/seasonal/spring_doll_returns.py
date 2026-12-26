@@ -17,8 +17,8 @@ EVENT = {
             "failure": "Every teapot in the house is now warm and smiling.",
             "critical_failure": "A third one arrives, for the cake.",
             "checks": {"social": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Donate the pair to the jumble sale",
@@ -30,8 +30,8 @@ EVENT = {
             "failure": "Nobody will buy them and the vicar won't keep them.",
             "critical_failure": "They win the raffle. So do you. The prize is them.",
             "checks": {"intelligence": 1},
-            "effects": {"money": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"money": "+S", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Take them to someone who knows dolls",

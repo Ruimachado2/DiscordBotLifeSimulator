@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "You're asked to say grace and burst gently into smoke. You leave under a tablecloth.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"health": "-M", "stress": "+S"},
+            "failure_effects": {"health": "-M", "stress": "+XS"},
         },
         {
             "label": "Give her a drawer",
@@ -44,7 +44,7 @@ EVENT = {
             "failure": "'A drawer,' she says. 'After three centuries, a drawer.'",
             "critical_failure": "The drawer is full of letters from someone called Lucinda, 1784. It's a long night.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"happiness": "-S"},
         },
         {
@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "She demonstrates. On the cushion. Your favourite cushion.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Hide in the coffin until Saturday's over",
@@ -70,7 +70,7 @@ EVENT = {
             "failure": "She goes with a man from the Guild called Tim. Tim has a very good crossbow.",
             "critical_failure": "She nails the lid down, 'as you like it in there so much'.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-M"},
         },
     ],

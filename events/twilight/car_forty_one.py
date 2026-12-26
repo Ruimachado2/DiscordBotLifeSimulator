@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "You declare a taxi emergency. The army asks questions.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Offer him a cup of tea",
@@ -61,7 +61,7 @@ EVENT = {
             "failure": "Dispatch blacklists you from all cabs north of the kettle.",
             "critical_failure": "All forty cars ahead of him arrive to check.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
         },
     ],
 }

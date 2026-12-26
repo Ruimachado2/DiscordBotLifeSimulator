@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "The account owes forty years of fees. A man in a grey suit comes round.",
             "effects": {"money": "+L"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "money_lost": {"critical_failure": "-S"},
         },
         {
@@ -36,9 +36,9 @@ EVENT = {
             "mild_failure": "You get somebody else's accountant. He is less warm.",
             "failure": "Norman arrives with a three-hour update on tax allowances.",
             "critical_failure": "You summon an auditor. A very dead, very thorough auditor.",
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Leave it to grow",

@@ -68,7 +68,7 @@ EVENT = {
             "critical_failure": "She finds out and has the original made into a tea towel.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Change the subject",
@@ -80,7 +80,7 @@ EVENT = {
             "failure": "Mum calls you by the name she used when the photo was taken.",
             "critical_failure": "You trip on the rug and end up nose to nose with yourself.",
             "checks": {"social": 1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "difficulty": "easy",
         },
     ],

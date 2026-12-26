@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You unplug Nana by accident at match point. She does not speak for a long while.",
             "effects": {"happiness": "+M", "money": "+S"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Make her a proper supper instead",
@@ -48,9 +48,9 @@ EVENT = {
             "mild_failure": "He talks about his hip for an hour.",
             "failure": "He screenshots your message and Nana sees it. Traitor.",
             "critical_failure": "He thinks you're his new teammate. Nana thinks so too.",
-            "effects": {"social": "+M", "stress": "-S"},
+            "effects": {"social": "+M", "stress": "-M"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

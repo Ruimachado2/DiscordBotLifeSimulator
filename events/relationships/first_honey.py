@@ -35,7 +35,7 @@ EVENT = {
             "failure": "The bees find the stall and take their honey home, with most of your customers running.",
             "critical_failure": "A rival beekeeper says it's stolen and the whole market believes him.",
             "checks": {"social": 1},
-            "effects": {"money": "+M", "stress": "+S"},
+            "effects": {"money": "+M", "stress": "+XS"},
         },
         {
             "label": "Give some back to the bees",

@@ -38,7 +38,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": "+XS",
             },
         },
         {
@@ -58,7 +58,7 @@ EVENT = {
                 "intelligence": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": "+S",
             },
         },
         {
@@ -71,10 +71,10 @@ EVENT = {
             "failure": "They read you the poem through the letterbox.",
             "critical_failure": "They move into your flower bed to sulk.",
             "effects": {
-                "stress": "-XS",
+                "stress": "-S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": "+XS",
             },
         },
     ],

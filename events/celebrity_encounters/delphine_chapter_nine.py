@@ -43,7 +43,7 @@ EVENT = {
             "failure": "You give it one star again, out of habit. She has already started chapter ten.",
             "critical_failure": "Your review gives away the ending. Her readers find out where you live, and send spoilers for everything you're watching.",
             "effects": {"social": "+M", "money": "+S"},
-            "failure_effects": {"social": "-M", "stress": "+S"},
+            "failure_effects": {"social": "-M", "stress": "+XS"},
             "checks": {"intelligence": 1},
         },
         {
@@ -75,8 +75,8 @@ EVENT = {
             "mild_failure": "A guest picks it up, reads chapter nine and looks at you differently.",
             "failure": "You trip over it and land open at chapter nine.",
             "critical_failure": "It wedges the door so well that you're stuck in the kitchen for an afternoon with nothing to read but it.",
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

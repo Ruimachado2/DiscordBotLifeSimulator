@@ -54,7 +54,7 @@ EVENT = {
             "critical_failure": "The oven door falls off and the dough escapes across the floor, still rising.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "money": "-XS"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Recreate the first meeting",

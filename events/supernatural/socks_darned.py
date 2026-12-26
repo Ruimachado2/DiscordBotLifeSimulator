@@ -43,7 +43,7 @@ EVENT = {
             },
             "effects": {
                 "happiness": "+M",
-                "stress": "-S",
+                "stress": "-M",
             },
         },
         {
@@ -76,7 +76,7 @@ EVENT = {
                 "stress": -1,
             },
             "effects": {
-                "stress": "-S",
+                "stress": "-M",
             },
         },
     ],

@@ -20,7 +20,7 @@ EVENT = {
             "critical_failure": "She prints it beside your address. People come to look at your vegetable patch.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Blame the geese",
@@ -32,8 +32,8 @@ EVENT = {
             "failure": "The geese write a letter to the editor.",
             "critical_failure": "The geese arrive during the interview.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-S", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Say you never cared for marrows",
@@ -44,8 +44,8 @@ EVENT = {
             "mild_failure": "You say 'courgette' far too quickly.",
             "failure": "She notices the photo on your mantelpiece.",
             "critical_failure": "You start to deny it and end up drawing her the floor plan.",
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

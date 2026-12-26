@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You're buried. It takes the shepherd till what passes for morning to dig you out.",
             "effects": {"happiness": "+M", "social": "+S"},
             "checks": {"fitness": 1},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": "+XS"},
         },
         {
             "label": "Lead them somewhere nice",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "You lead them into the Moth Duchess's pantry. She is thrilled. They are not.",
             "effects": {"happiness": "+S", "intelligence": "+M"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Hide in a drawer",
@@ -48,9 +48,9 @@ EVENT = {
             "mild_failure": "Someone shuts the drawer.",
             "failure": "The dryer sheet finds you. It's very thorough.",
             "critical_failure": "The drawer is one of the Duchess's. You wake to a moth in cardigan armour, tutting.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

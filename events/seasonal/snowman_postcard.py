@@ -35,7 +35,7 @@ EVENT = {
             "failure": "You write too big. The letter flattens his tree.",
             "critical_failure": "You lick the envelope and there's a complaint of a giant tongue.",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
         },
         {
             "label": "Sprinkle icing sugar through the letterbox",
@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "Ants.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Tell him it's thawing everywhere",
@@ -60,7 +60,7 @@ EVENT = {
             "failure": "His reply is a single, very cold dot.",
             "critical_failure": "He organises the other snow globes. They have demands.",
             "checks": {"happiness": 1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
         },
     ],
 }

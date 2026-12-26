@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "The sugar goes into the engine. The saucer hiccups all night, at the fillings-itching pitch.",
             "effects": {"social": "+M", "happiness": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Invite it in for a brew",
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "It invites the rest of the crew. Twelve of them. In slippers. Your sofa gives up.",
             "effects": {"happiness": "+M", "social": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Say you're all out",
@@ -56,9 +56,9 @@ EVENT = {
             "mild_failure": "It asks to check. You stand in front of the cupboard for ten awkward minutes.",
             "failure": "Its mug has a sensor. The mug goes off. Everyone is embarrassed.",
             "critical_failure": "The saucer parks in your front garden until you find your manners.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": "+XS"},
         },
     ],
 }

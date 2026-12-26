@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "Your dad puts the jar out with the garden waste by mistake, and Monday is spent in the compost heap.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Share the eggs round the class",
@@ -57,7 +57,7 @@ EVENT = {
             "failure": "The class hears you abandoned your children. It's a long week.",
             "critical_failure": "Kevin escapes that afternoon and is found in your bag. Nobody believes you didn't plan it.",
             "checks": {"social": 1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "difficulty": "easy",
         },
     ],

@@ -25,7 +25,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "money": "+S"},
             "money_lost": {"critical_failure": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Take him out for the day",
@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "effects": {"fitness": "+S", "social": "+M", "happiness": "+S"},
             "money_lost": {"critical_failure": "-S"},
-            "failure_effects": {"stress": "+S", "health": "-XS"},
+            "failure_effects": {"stress": "+XS", "health": "-XS"},
         },
         {
             "label": "Ask a neighbour with a garden",
@@ -51,8 +51,8 @@ EVENT = {
             "failure": "They say no, and the goat has already eaten their hedge while you were asking.",
             "critical_failure": "He eats a prize rose. The whole street now knows whose goat it is.",
             "checks": {"social": 1},
-            "effects": {"stress": "-S", "social": "+S"},
-            "failure_effects": {"social": "-M", "stress": "+S"},
+            "effects": {"stress": "-M", "social": "+S"},
+            "failure_effects": {"social": "-M", "stress": "+XS"},
         },
     ],
 }

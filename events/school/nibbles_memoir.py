@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "He prints your foreword with every other word chewed out. It now reads as a confession.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Correct chapter seven",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "He barricades your bookshelf until the matter is settled. It takes a week and a lot of seeds.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Put it on the shelf",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "A sticky note appears on the fridge: 'COWARD'.",
             "critical_failure": "Overnight the whole shelf is rearranged so that his book is the only one you can reach.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "difficulty": "easy",
         },
     ],

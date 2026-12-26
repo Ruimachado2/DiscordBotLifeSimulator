@@ -50,7 +50,7 @@ EVENT = {
             "failure": "The woman produces a matching curtain-eating history. Barbara goes home.",
             "critical_failure": "The woman tells the whole town you're a goat thief, with posters, and takes Barbara too.",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": "+S", "stress": "+S"},
+            "effects": {"happiness": "+S", "stress": "+XS"},
             "failure_sets": {"pets": "-1"},
         },
     ],

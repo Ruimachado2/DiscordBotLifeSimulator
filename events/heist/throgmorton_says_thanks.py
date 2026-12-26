@@ -23,7 +23,7 @@ EVENT = {
             "failure": "You doze off on your first watch. A child draws a moustache on the marrow.",
             "critical_failure": "The marrow goes missing on your first night. It turns up in the vicar's wheelbarrow, but you never hear the end of it.",
             "effects": {"money": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": "+S", "social": "-S"},
             "checks": {"fitness": 1},
         },
         {
@@ -35,8 +35,8 @@ EVENT = {
             "mild_failure": "He is deeply offended and makes you apologise to the deckchair.",
             "failure": "He names a figure that shocks you, and you pay some of it just to make him leave.",
             "critical_failure": "He blows the whistle right there in your doorway and tells the entire street.",
-            "effects": {"social": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"social": "+S", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
             "money_lost": {"failure": "-S"},
         },
         {
@@ -61,7 +61,7 @@ EVENT = {
             "mild_failure": "He sets up the deckchair outside your door and rests his eyes there until teatime.",
             "failure": "He tells the committee you're 'too good for us now'. The village show will remember.",
             "critical_failure": "You shut the door on the deckchair. There's a crack. He looks at you for a very long time.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S", "happiness": "-S"},
         },
     ],

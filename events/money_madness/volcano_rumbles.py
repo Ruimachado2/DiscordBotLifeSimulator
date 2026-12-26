@@ -23,9 +23,9 @@ EVENT = {
             "failure": "Wrong gravy. Your guests' shoes are ruined and so is the patio.",
             "critical_failure": "It erupts, gently but all afternoon. You pay for the neighbouring village's windows.",
             "checks": {"intelligence": 1},
-            "effects": {"money": "+M", "stress": "-S"},
+            "effects": {"money": "+M", "stress": "-M"},
             "money_lost": {"failure": "-S", "critical_failure": "-L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Open it to paying visitors",
@@ -39,7 +39,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+L", "social": "+S"},
             "money_lost": {"failure": "-S", "critical_failure": "-L"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Return it to the website",
@@ -53,7 +53,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "stress": "-M"},
             "money_lost": {"failure": "-M", "critical_failure": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

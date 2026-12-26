@@ -58,7 +58,7 @@ EVENT = {
         },
         {
             "label": "Say your putting days are over",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "The child tells the entire seafront you were scared. There are posters.",
             "failure": "They leave a second note. It just says 'chicken', with a picture.",

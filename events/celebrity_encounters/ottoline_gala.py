@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Sing at the Gala",
             "checks": {"health": 1, "social": 1},
-            "effects": {"happiness": "+L", "social": "+L", "money": "+S", "stress": "+S"},
+            "effects": {"happiness": "+L", "social": "+L", "money": "+S", "stress": "+XS"},
             "failure_effects": {"social": "-M", "happiness": "-S"},
             "critical_failure": "Your top note puts out every candle and one chandelier. The Gala ends in the dark.",
             "failure": "Without the frozen peas behind you, nothing comes out but a squeak.",
@@ -28,7 +28,7 @@ EVENT = {
             "label": "Ask to do it in the supermarket instead",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "critical_failure": "The manager bans you both. The ban is delivered in a very good baritone.",
             "failure": "Ottoline takes it as an insult to her art and sings about you at the bus stop.",
             "mild_failure": "The tannoy keeps interrupting your finale with offers on mince.",
@@ -39,8 +39,8 @@ EVENT = {
         {
             "label": "Turn pages for the pianist",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": "+S", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"happiness": "+S", "stress": "-M"},
+            "failure_effects": {"stress": "+XS"},
             "critical_failure": "You turn two pages at once and the pianist plays the wrong opera for some minutes.",
             "failure": "The music slides off the stand. You crawl after it during the quiet bit.",
             "mild_failure": "You sneeze on the soft note. Ottoline's eyes find you at once.",
@@ -50,7 +50,7 @@ EVENT = {
         },
         {
             "label": "Send your apologies and some onions",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
             "critical_failure": "The onions arrive during rehearsal and she explodes the orchestra's water glasses.",
             "failure": "She returns the onions, pointedly, one at a time.",

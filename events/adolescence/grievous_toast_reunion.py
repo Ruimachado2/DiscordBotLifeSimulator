@@ -62,7 +62,7 @@ EVENT = {
             "failure": "The bassist says something about you into the microphone.",
             "critical_failure": "You're hit by a flying drumstick with your own name on it.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+S", "stress": "-S"},
+            "effects": {"happiness": "+S", "stress": "-M"},
             "difficulty": "easy",
         },
     ],

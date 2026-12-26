@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "A man from number forty-two knocks to ask why his appointment was moved for a blanket.",
             "checks": {"health": 1},
             "effects": {"health": "+M", "stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Send him a ball of yellow wool",
@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "He turns up to thank you in person at three in the morning. Your heart takes a day to recover.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "money_lost": {"success": "-XS"},
         },
         {

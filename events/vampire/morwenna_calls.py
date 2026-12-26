@@ -49,8 +49,8 @@ EVENT = {
             "failure": "Your note is read out at the Guild meeting.",
             "critical_failure": "The reply arrives through the window, attached to a bolt.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Turn up as your own cousin",
@@ -63,7 +63,7 @@ EVENT = {
             "critical_failure": "She stakes the moustache.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

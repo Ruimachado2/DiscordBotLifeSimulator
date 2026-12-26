@@ -36,7 +36,7 @@ EVENT = {
             "critical_failure": "She tells you everything, then remembers herself and waves a little light. You've lost the afternoon.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Say you have never seen it",
@@ -48,8 +48,8 @@ EVENT = {
             "failure": "She freezes your account until you remember, which takes a day of being very sorry.",
             "critical_failure": "A second you arrives from next week and confirms you're fibbing.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

@@ -51,7 +51,7 @@ EVENT = {
             },
             "effects": {
                 "happiness": "+M",
-                "stress": "-S",
+                "stress": "-M",
                 "money": "-XS",
             },
             "sets": {
@@ -100,7 +100,7 @@ EVENT = {
                 "stress": -1,
             },
             "effects": {
-                "stress": "-S",
+                "stress": "-M",
                 "happiness": "+S",
             },
         },

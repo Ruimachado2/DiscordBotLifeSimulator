@@ -31,7 +31,7 @@ EVENT = {
             },
             "effects": {
                 "intelligence": "+L",
-                "stress": "-S",
+                "stress": "-M",
             },
             "sets": {
                 "cast": {

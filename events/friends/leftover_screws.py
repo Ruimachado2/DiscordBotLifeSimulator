@@ -45,7 +45,7 @@ EVENT = {
             "mild_failure": "You use a library book and it gets squashed.",
             "failure": "The books slide out at 3am, one by one, then all at once.",
             "critical_failure": "The wardrobe walks over the books and pins you to the bed until morning.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
         },
     ],
 }

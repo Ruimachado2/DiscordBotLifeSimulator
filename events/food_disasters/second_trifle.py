@@ -23,7 +23,7 @@ EVENT = {
             "critical_failure": "The trifle chants back, and louder, and will not stop.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"stress": "+L"},
+            "failure_effects": {"stress": "+M"},
         },
         {
             "label": "Teach Aunt Pam to make it",
@@ -35,8 +35,8 @@ EVENT = {
             "failure": "She chants it wrong. Newts, mostly in your house, for some reason.",
             "critical_failure": "Mildred appears, sees what you've done and follows you home.",
             "checks": {"social": 1},
-            "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"social": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Burn the envelope",
@@ -49,7 +49,7 @@ EVENT = {
             "critical_failure": "The envelope reappears in your fridge, damp and cross.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S", "happiness": "-S"},
+            "failure_effects": {"stress": "+XS", "happiness": "-S"},
         },
         {
             "label": "Say you only make it once a century",
@@ -60,7 +60,7 @@ EVENT = {
             "mild_failure": "Pam finds the recipe in your drawer.",
             "failure": "Grandad says he'll wait, and stays on your sofa to do it.",
             "critical_failure": "The cousin turns up anyway, with the baby and forty guests.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
         },
     ],

@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "It dissolves the student council, literally.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Write its speech",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "The speech is so warm that the speaker turns to juice.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+XS"},
         },
         {
             "label": "Resign from the campaign",
@@ -50,7 +50,7 @@ EVENT = {
             "critical_failure": "Everything in your bag is set in jelly by home time.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Stage a spoon rebellion",

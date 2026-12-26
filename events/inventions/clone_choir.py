@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "The second minibus arrives.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },
         {
@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "The concert lasts six hours and the council fines you for the lot.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "money_lost": {"critical_failure": "-M"},
         },
         {
@@ -66,7 +66,7 @@ EVENT = {
             "critical_failure": "Now nobody, including you, is certain which one you are. They stay to help work it out.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

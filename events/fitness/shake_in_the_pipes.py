@@ -27,7 +27,7 @@ EVENT = {
         {
             "label": "Call a plumber",
             "effects": {"stress": "-M"},
-            "failure_effects": {"money": "-S", "stress": "+S"},
+            "failure_effects": {"money": "-S", "stress": "+XS"},
             "money_lost": {"critical_failure": "-S", "failure": "-S"},
             "critical_failure": "The plumber comes out of your bathroom enormous and hands in his notice.",
             "failure": "He drinks a bit for a dare, shouts for an hour and still charges you.",
@@ -39,8 +39,8 @@ EVENT = {
         {
             "label": "Feed it celery down the plughole",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-S", "health": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"stress": "-M", "health": "+S"},
+            "failure_effects": {"stress": "+S"},
             "critical_failure": "Celery makes it lean and furious. It gets into the shower head.",
             "failure": "It spits the celery back up at the ceiling.",
             "mild_failure": "It eats the celery and asks what else you've got.",

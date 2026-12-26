@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "He puts you on a performance plan, then looks deeply sorry about it, which is worse.",
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Share the sandwich and catch up",
@@ -37,7 +37,7 @@ EVENT = {
             "failure": "He has a hard stop at quarter past and shows you out mid-sentence.",
             "critical_failure": "You mention Christmas dinner without thinking. The silence lasts all afternoon.",
             "checks": {"social": 1, "stress": -1},
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"happiness": "-S"},
         },
         {
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "He arranges a follow-up with nine other geese.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

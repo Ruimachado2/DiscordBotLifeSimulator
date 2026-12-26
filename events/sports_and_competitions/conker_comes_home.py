@@ -32,8 +32,8 @@ EVENT = {
             "failure": "It cracks your knuckles for sport and stays for tea.",
             "critical_failure": "It beats you so thoroughly that your pockets, shoes and bed are full of shells for a month.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-S", "stress": "+XS"},
         },
         {
             "label": "Give it to a child",
@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "The child and the conker form a team, and they come for your lunch money.",
             "checks": {"social": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": "+XS"},
         },
         {
             "label": "Put it in the oven",
@@ -59,7 +59,7 @@ EVENT = {
             "critical_failure": "It comes out bigger. Much bigger. It would like a word.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

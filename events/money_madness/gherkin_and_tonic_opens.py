@@ -50,7 +50,7 @@ EVENT = {
             "failure": "The lid-tightening is beyond you. Every bag leaves dripping.",
             "critical_failure": "You cut your hand, then put it in the vinegar.",
             "effects": {"money": "+M", "happiness": "+S"},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": "+XS"},
             "checks": {"fitness": 1},
             "money_lost": {"mild_failure": "-XS"},
         },

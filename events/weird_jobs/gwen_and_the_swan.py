@@ -47,7 +47,7 @@ EVENT = {
             "critical_failure": "You say 'duck' by mistake. It follows you home.",
             "effects": {"money": "+S", "social": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"health": "-S", "stress": "+S"},
+            "failure_effects": {"health": "-S", "stress": "+XS"},
         },
         {
             "label": "Ask Gwen what actually happened",
@@ -60,7 +60,7 @@ EVENT = {
             "critical_failure": "Gwen tells you, and now the swan knows that you know.",
             "effects": {"intelligence": "+S", "happiness": "+S"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Say you only do people",
@@ -71,7 +71,7 @@ EVENT = {
             "mild_failure": "Gwen says you apologised quickly enough for money.",
             "failure": "The swan waits outside your own door instead.",
             "critical_failure": "The swan has a friend who does apologise to swans, and they're taking all your clients.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
             "failure_effects": {"social": "-S"},
         },

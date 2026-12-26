@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You let slip who wrote the letter. The cake is thrown, and most of it at you.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": "+XS"},
         },
         {
             "label": "Own up before the vows",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "The wedding is off for an hour, and you're made to knead bread until it's back on.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Send a present and stay home",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "The Raven comes to fetch you, in full wedding dress, up a ladder.",
             "critical_failure": "The whole reception moves to your flower bed.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "difficulty": "easy",
         },
     ],

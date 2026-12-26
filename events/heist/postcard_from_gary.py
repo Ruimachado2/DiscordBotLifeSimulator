@@ -57,7 +57,7 @@ EVENT = {
             "failure": "Your postcard is read aloud at the village show committee, who have been waiting. You spend a tense week.",
             "critical_failure": "You sign it with your full name, address and the words 'the marrow job'. You spend a month jumping at the letterbox.",
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Burn it, as instructed",
@@ -81,7 +81,7 @@ EVENT = {
             "failure": "A visitor reads it and asks what marrows. You explain badly, for twenty minutes.",
             "critical_failure": "Mr Throgmorton comes round selling raffle tickets and reads it over your shoulder. He says nothing. He just keeps coming round.",
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

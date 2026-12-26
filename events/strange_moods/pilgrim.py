@@ -76,7 +76,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": "+XS",
             },
         },
         {
@@ -93,7 +93,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": "+XS",
             },
         },
         {
@@ -109,10 +109,10 @@ EVENT = {
                 "intelligence": 1,
             },
             "effects": {
-                "stress": "-S",
+                "stress": "-M",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": "+S",
             },
         },
     ],

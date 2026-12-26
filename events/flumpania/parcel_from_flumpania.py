@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "It's the goat's laundry. There is so much of it.",
             "effects": {"happiness": "+L"},
             "checks": {"health": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Write back",
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "You declare a small war by post. It takes three letters to call it off.",
             "effects": {"social": "+M", "intelligence": "+S"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "text_variants": [
                 {
                     "conditions": {"flags": ["speaks_flumpanian"]},
@@ -64,9 +64,9 @@ EVENT = {
             "mild_failure": "The postman wants to know why you're sending him a goat smell.",
             "failure": "It comes back marked 'no'.",
             "critical_failure": "A duck in a tiny hat delivers it by hand, and waits while you open it, looking hurt.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+S", "happiness": "-S"},
+            "failure_effects": {"stress": "+XS", "happiness": "-S"},
         },
     ],
 }

@@ -57,7 +57,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": "+S",
             },
         },
         {
@@ -70,11 +70,11 @@ EVENT = {
             "failure": "The duck refuses to leave the shop window.",
             "critical_failure": "The duck claims the whole thing was its idea, and has a lawyer.",
             "effects": {
-                "stress": "-S",
+                "stress": "-M",
                 "money": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": "+XS",
             },
         },
     ],

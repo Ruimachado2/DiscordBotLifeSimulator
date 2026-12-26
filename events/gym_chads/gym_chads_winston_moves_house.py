@@ -66,7 +66,7 @@ EVENT = {
             "failure": "He reads your note aloud and the whole convoy has a little cry.",
             "critical_failure": "The flapjacks have nuts. Bernadette again.",
             "checks": {"social": 1},
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
             "failure_sets": {"rep": {"gym_chads": "-1"}},
         },

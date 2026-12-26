@@ -50,8 +50,8 @@ EVENT = {
             "failure": "Someone recognises the face and follows you round the supermarket, singing.",
             "critical_failure": "The paper offers a reward and your own neighbour claims it.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

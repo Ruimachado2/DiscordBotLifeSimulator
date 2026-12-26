@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "He claims the town for Queen Victoria and plants an umbrella. You are listed as his accomplice.",
             "effects": {"social": "+L", "happiness": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M", "social": "-S"},
+            "failure_effects": {"stress": "+S", "social": "-S"},
             "sets": {"rep": {"council": "+1"}},
         },
         {
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "He orders four hundred top hats on your card.",
             "effects": {"money": "+M", "intelligence": "+S"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "money_lost": {"failure": "-XS", "critical_failure": "-M"},
         },
         {
@@ -50,9 +50,9 @@ EVENT = {
             "mild_failure": "He returns with a petition and wants you to get five hundred names.",
             "failure": "You get a call from the library. He is refusing to leave until they stock Dickens properly.",
             "critical_failure": "He is arrested for brandishing a kipper. You have to vouch for his date of birth.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

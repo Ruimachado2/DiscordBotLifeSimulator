@@ -48,7 +48,7 @@ EVENT = {
             "mild_failure": "The goose stays on the step all day and you leave by the window.",
             "failure": "Forty geese gather and discuss you, at volume, until midnight.",
             "critical_failure": "The goose eats your post, including something that was clearly important.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
         },
     ],
 }

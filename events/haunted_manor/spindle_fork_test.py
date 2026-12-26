@@ -26,7 +26,7 @@ EVENT = {
             },
             "effects": {
                 "intelligence": "+M",
-                "stress": "-S",
+                "stress": "-M",
             },
         },
         {
@@ -76,7 +76,7 @@ EVENT = {
             },
             "effects": {
                 "happiness": "+S",
-                "stress": "-S",
+                "stress": "-M",
             },
         },
     ],

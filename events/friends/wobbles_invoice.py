@@ -48,7 +48,7 @@ EVENT = {
             "critical_failure": "You shout at the empty doorway just as the postman arrives.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

@@ -33,7 +33,7 @@ EVENT = {
             "mild_failure": "Ron replies with an invoice for the caravan's parking.",
             "failure": "Your card goes to the wrong Ron, who is now very keen to meet you.",
             "critical_failure": "Ron reads your card as a declaration of war between the village and yours, and signs it as deputy mayor.",
-            "effects": {"happiness": "+S", "stress": "-S"},
+            "effects": {"happiness": "+S", "stress": "-M"},
         },
         {
             "label": "Let Ron have his new life",

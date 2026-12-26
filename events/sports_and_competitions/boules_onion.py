@@ -16,7 +16,7 @@ EVENT = {
             "label": "Unveil it with a short speech",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+XS"},
             "critical_failure": "The cabinet door sticks, you pull, and the onion is last seen heading for the pond.",
             "failure": "Your speech is about onions in general. It goes on.",
             "mild_failure": "You pull the cloth off and the cabinet comes with it. The onion survives.",
@@ -39,7 +39,7 @@ EVENT = {
         {
             "label": "Eat it when nobody is looking",
             "checks": {"fitness": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-S", "social": "-M"},
             "critical_failure": "You are caught mid-crunch by the whole committee. Your photograph replaces the onion's.",
             "failure": "It has been in that cabinet too long. You know this now.",
@@ -50,7 +50,7 @@ EVENT = {
         },
         {
             "label": "Stay at home",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "The local paper prints 'ONION FOUNDER SNUBS ONION'.",
             "failure": "The club takes it to heart and sends you the minutes, all nine pages.",

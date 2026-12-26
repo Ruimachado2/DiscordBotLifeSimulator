@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "The honour is that they are all staying.",
             "effects": {"happiness": "+L"},
             "checks": {"happiness": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Offer them an old jumper",
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "They eat the jumper you have on.",
             "effects": {"social": "+S", "happiness": "+S"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "failure_effects": {"happiness": "-S", "stress": "+XS"},
         },
         {
             "label": "Switch off the porch light",
@@ -56,9 +56,9 @@ EVENT = {
             "mild_failure": "They find the kitchen light.",
             "failure": "The old moth taps the window all night.",
             "critical_failure": "They take it that the lighthouse has gone out and get lost in your house.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

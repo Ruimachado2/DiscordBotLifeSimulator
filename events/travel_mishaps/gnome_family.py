@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "They declare your lawn a gnome republic. You need a passport to get the bins out.",
             "effects": {"happiness": "+M"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Fill in the sponsorship form",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "You've accidentally sponsored every gnome at the airport.",
             "effects": {"money": "+S", "intelligence": "+S"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "money_lost": {"failure": "-XS", "critical_failure": "-S"},
         },
         {
@@ -49,9 +49,9 @@ EVENT = {
             "mild_failure": "They come back. It was a circular route.",
             "failure": "The first gnome turns its back on you and hasn't turned round since.",
             "critical_failure": "They return with a solicitor, who is also a gnome.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": "+S", "happiness": "-S"},
         },
     ],
 }

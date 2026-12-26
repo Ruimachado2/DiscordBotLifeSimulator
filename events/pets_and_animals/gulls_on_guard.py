@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "He is from the council, and now there is a file on you with 'gulls' written on it twice.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Give the gulls a pay rise",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "They go back to being muggers, starting with you.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S", "happiness": "-S"},
+            "failure_effects": {"stress": "+XS", "happiness": "-S"},
         },
     ],
 }

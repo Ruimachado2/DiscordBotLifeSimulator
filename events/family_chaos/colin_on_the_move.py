@@ -31,7 +31,7 @@ EVENT = {
             "failure": "You trip over Colin on the landing at midnight. He is unharmed. You are not.",
             "critical_failure": "Colin lets something in behind him. You don't see what. It has eaten all the biscuits.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
         },
         {
             "label": "Ask the neighbours if they saw anything",
@@ -55,7 +55,7 @@ EVENT = {
             "failure": "You stay up for three nights. Colin waits you out.",
             "critical_failure": "You blink, just once, and Colin is on your lap. You do not sleep again this week.",
             "checks": {"intelligence": 1},
-            "effects": {"intelligence": "+S", "stress": "+S"},
+            "effects": {"intelligence": "+S", "stress": "+XS"},
         },
     ],
 }

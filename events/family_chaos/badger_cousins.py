@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "They move indoors, under your bed, and object to the alarm clock.",
             "effects": {"happiness": "+M", "social": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Go back to their sett with them",
@@ -48,7 +48,7 @@ EVENT = {
             "mild_failure": "They wait politely on the step for you to change your mind.",
             "failure": "They're deeply hurt. Your nan goes with them for a week.",
             "critical_failure": "They tell the whole sett. Every lawn you ever own will be dug up.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"intelligence": 1},
             "failure_effects": {"happiness": "-S"},
         },

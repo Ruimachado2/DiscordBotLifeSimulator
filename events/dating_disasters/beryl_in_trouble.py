@@ -43,7 +43,7 @@ EVENT = {
             "failure": "The ferry follows you as you go to the toilet and ends up on the sand.",
             "critical_failure": "A second lighthouse sees your torch and gets the wrong idea entirely.",
             "checks": {"health": 1},
-            "effects": {"money": "+S", "stress": "+S"},
+            "effects": {"money": "+S", "stress": "+XS"},
         },
         {
             "label": "Talk her through it",

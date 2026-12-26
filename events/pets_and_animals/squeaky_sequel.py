@@ -25,7 +25,7 @@ EVENT = {
             "critical_failure": "The fans decide you've silenced Squeaky. There is a hashtag.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "money": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Let {pet} improvise",
@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "{pet} eats the microphone. The sequel is just muffled chewing and a bill.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
-            "failure_effects": {"money": "-M", "stress": "+S"},
+            "failure_effects": {"money": "-M", "stress": "+XS"},
             "money_lost": {"mild_failure": "-S", "critical_failure": "-S"},
         },
         {
@@ -52,7 +52,7 @@ EVENT = {
             "critical_failure": "The headline is 'SQUEAKY'S OWNER: WHAT ARE THEY HIDING?'.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

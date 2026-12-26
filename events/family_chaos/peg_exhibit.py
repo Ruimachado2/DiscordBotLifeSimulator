@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "The case is burgled on opening night, and the family are first on the list.",
             "effects": {"social": "+M", "happiness": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Finders keepers",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "You're on a new wanted poster next to Peg's. It's the same picture.",
             "effects": {"money": "+M"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
         },
         {
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "The pie sets the oven alight. Peg never had this problem; she didn't bake.",
             "effects": {"happiness": "+M"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }

@@ -62,7 +62,7 @@ EVENT = {
                 "social": "+XS",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": "+S",
             },
         },
         {
@@ -75,10 +75,10 @@ EVENT = {
             "failure": "They know about the back door.",
             "critical_failure": "They get in through the cat flap, one at a time, for an hour.",
             "effects": {
-                "stress": "-XS",
+                "stress": "-S",
             },
             "failure_effects": {
-                "stress": "+M",
+                "stress": "+S",
             },
         },
     ],

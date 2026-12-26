@@ -38,8 +38,8 @@ EVENT = {
         },
         {
             "label": "Put the kettle on and hear about 1998",
-            "effects": {"social": "+M", "stress": "-S"},
-            "failure_effects": {"stress": "+S"},
+            "effects": {"social": "+M", "stress": "-M"},
+            "failure_effects": {"stress": "+XS"},
             "critical_failure": "The story starts in 1971 to give it context. She stays the night.",
             "failure": "You ask who came second in 1998. It was her sister. They don't speak.",
             "mild_failure": "You nod off during the semi-final and she notices.",
@@ -49,7 +49,7 @@ EVENT = {
         },
         {
             "label": "Say you've retired from hooping",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "Pat tells the leisure centre you ran scared. There's a poster.",
             "failure": "She looks so disappointed that you feel it for a week.",

@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "Maurice vanishes and you don't. He turns up in your wardrobe, asking about the room.",
             "effects": {"money": "+S", "happiness": "+M"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Round up the doves",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "One of them was a pigeon in make-up. It is furious at being found out.",
             "effects": {"happiness": "+S", "fitness": "+S"},
             "checks": {"fitness": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Stay indoors and leave him to it",
@@ -48,7 +48,7 @@ EVENT = {
             "mild_failure": "He plays sad music through the shed wall all evening.",
             "failure": "He fails the audition and will be in the shed for ever.",
             "critical_failure": "He practises the big finish without help. The shed is now in two halves, and so is your dad's bike.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
             "failure_effects": {"happiness": "-S"},
         },

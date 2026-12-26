@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "You've kept the glove by the radiator and it has shrunk. The wail can be heard two streets away.",
             "effects": {"happiness": "+M", "stress": "-M"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Claim it was like that when you found it",
@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "It follows you for a week, saying 'saw you' every time you pick anything up.",
             "effects": {"money": "+S"},
             "checks": {"intelligence": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Draw the curtains",
@@ -48,9 +48,9 @@ EVENT = {
             "mild_failure": "You can hear it breathing on its cold hand.",
             "failure": "It moves to the wall by the other window.",
             "critical_failure": "It comes down the chimney for the glove, and brings all the soot with it.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "failure_effects": {"stress": "+S", "happiness": "-S"},
         },
     ],
 }

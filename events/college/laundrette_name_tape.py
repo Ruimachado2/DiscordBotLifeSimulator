@@ -38,7 +38,7 @@ EVENT = {
             "critical_failure": "She takes the sleeve as a deposit.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Run for the bus",
@@ -51,7 +51,7 @@ EVENT = {
             "critical_failure": "She was the bus driver.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+XS"},
-            "failure_effects": {"social": "-S", "stress": "+S"},
+            "failure_effects": {"social": "-S", "stress": "+XS"},
         },
     ],
 }

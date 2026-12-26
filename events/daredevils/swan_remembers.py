@@ -35,7 +35,7 @@ EVENT = {
             "critical_failure": "You count four. So does Gerald.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Run for the bus",
@@ -60,8 +60,8 @@ EVENT = {
             "failure": "He is still there on Thursday.",
             "critical_failure": "He has found the cat flap.",
             "checks": {"stress": -1},
-            "effects": {"stress": "-S"},
-            "failure_effects": {"stress": "+M"},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

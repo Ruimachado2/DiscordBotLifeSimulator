@@ -70,7 +70,7 @@ EVENT = {
                 "social": "+S",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": "+XS",
             },
             "sets": {
                 "rep": {
@@ -121,7 +121,7 @@ EVENT = {
                 "happiness": "+XS",
             },
             "failure_effects": {
-                "stress": "+S",
+                "stress": "+XS",
             },
             "text_variants": [
                 {

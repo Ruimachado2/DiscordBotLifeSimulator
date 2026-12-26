@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "He says 'Not yet,' looks at his watch and walks off. You think about it for days.",
             "effects": {"happiness": "+S", "social": "+S"},
             "checks": {"social": 1},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
         {
             "label": "Get in the background of his photo",
@@ -45,7 +45,7 @@ EVENT = {
             "critical_failure": "He has no camera. He has never had a camera. Who took all yours?",
             "effects": {"happiness": "+M"},
             "checks": {"happiness": 1},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Walk the other way",
@@ -56,9 +56,9 @@ EVENT = {
             "mild_failure": "He's at the other end of the block too, or somebody is.",
             "failure": "You walk into a lamp post while checking over your shoulder.",
             "critical_failure": "That evening you find him in the background of a video call.",
-            "effects": {"stress": "-S"},
+            "effects": {"stress": "-M"},
             "checks": {"stress": -1},
-            "failure_effects": {"stress": "+S", "health": "-XS"},
+            "failure_effects": {"stress": "+XS", "health": "-XS"},
         },
     ],
 }

@@ -37,7 +37,7 @@ EVENT = {
             "critical_failure": "You polish it so hard it goes soft. She goes very quiet.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Say it is all her own work",
@@ -49,7 +49,7 @@ EVENT = {
             "failure": "The little bird tells the judges who really grew it, and you're both disqualified.",
             "critical_failure": "She thinks you're ashamed of it. Your runner beans turn their backs on you.",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"happiness": "-S"},
         },
     ],

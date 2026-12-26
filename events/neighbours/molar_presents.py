@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "Your laptop updates for two hours in front of a paying crowd.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"money": "+M", "social": "+M"},
-            "failure_effects": {"stress": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
         {
             "label": "Ask for a cut of the door",

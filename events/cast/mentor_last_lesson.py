@@ -24,7 +24,7 @@ EVENT = {
             "critical_failure": "{mentor} reads it out, goes pale, and suggests you both pretend they didn't.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
             "sets": {"cast": {"mentor": "+1"}},
         },
         {
@@ -53,7 +53,7 @@ EVENT = {
             "critical_failure": "The fog takes the chair. {mentor} blames you.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-M"},
-            "failure_effects": {"stress": "+S"},
+            "failure_effects": {"stress": "+XS"},
         },
     ],
 }
