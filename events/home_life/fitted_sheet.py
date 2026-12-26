@@ -40,7 +40,7 @@ EVENT = {
         {
             "label": "Ask a relative who can do it",
             "description": "Every family has one.",
-            "critical_success": "Your gran folds it in five seconds, wordlessly, and teaches you the trick. You feel the generations in the room.",
+            "critical_success": "A passing gran folds it in five seconds, wordlessly, and teaches you the trick. You feel the generations in the room.",
             "success": "They fold it and show you how. You forget the technique by Thursday.",
             "mild_success": "They fold it but will not show you how. A family secret.",
             "mild_failure": "They fold it while telling you the whole time that you are doing it wrong.",

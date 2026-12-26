@@ -14,11 +14,11 @@ EVENT = {
         {
             "label": "Negotiate in good faith",
             "description": "Sit down with Derek. Hear him out.",
-            "critical_success": "You and Derek strike a historic deal. The pigeons guard the house from burglars and leave the car alone forever.",
+            "critical_success": "You and Derek strike a historic deal. The pigeons guard the house from burglars and leave your washing alone forever.",
             "success": "You agree on crumbs on Fridays. The pigeons are happy and promise to stop cooing at 4 a.m.",
             "mild_success": "Derek accepts your offer, but wants it in writing. In crumbs.",
             "mild_failure": "Derek walks out of the talks. The pigeons stage a sit-in on your bed.",
-            "failure": "Derek calls a general strike. Every pigeon in the street now lives on your car.",
+            "failure": "Derek calls a general strike. Every pigeon in the street now lives on your windowsill.",
             "critical_failure": "The pigeons go on hunger strike, and it's somehow your fault in the local paper.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+M"},
@@ -47,6 +47,13 @@ EVENT = {
             "mild_failure": "The union makes you go on strike too. You can't go to work. Your boss is confused.",
             "failure": "You're expelled from the union for 'being a big pink thing'. Derek is sorry, but rules are rules.",
             "critical_failure": "You're elected union leader, then blamed for everything. The pigeons hold a vote of no confidence on your head.",
+            "performance_lost": {"mild_failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "The union makes you go on strike too. You can't leave the house. The milkman is confused.",
+                }
+            ],
             "checks": {"happiness": 1, "social": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "social": "+S"},

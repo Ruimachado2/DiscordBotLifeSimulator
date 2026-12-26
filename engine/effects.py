@@ -10,6 +10,7 @@ from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
     HOUSING,
+    JOB_FLAG,
     LOWEST_MAX_HEALTH,
     MAX_HEALTH_LOST_PER_INJURY,
     MONEY_SIZES,
@@ -143,6 +144,10 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
             value = income_offer(value, character)
 
         final[field] = value
+
+    # No wage, no job: whatever took the pay away took the job with it.
+    if final.get("income") == 0:
+        final["flags"] = [*final.get("flags", []), f"-{JOB_FLAG}"]
 
     return final
 

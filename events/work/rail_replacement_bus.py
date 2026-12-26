@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_rail_replacement_bus",
     "stages": ["young_adult", "adult", "senior"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Replacement Bus",
     "description": (
         "The trains to work have been cancelled because of 'a leaf of unusual size'. "

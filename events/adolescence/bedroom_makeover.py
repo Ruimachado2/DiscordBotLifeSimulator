@@ -3,6 +3,7 @@
 EVENT = {
     "id": "rebel_bedroom_makeover",
     "stages": ["teen"],
+    "conditions": {"living": "parents"},
     "title": "The Black Bedroom",
     "description": (
         "You have decided your bedroom, currently a cheerful yellow, no longer "

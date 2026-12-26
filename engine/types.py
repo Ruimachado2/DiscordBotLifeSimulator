@@ -181,6 +181,8 @@ class Option(TypedDict):
     """Extra effects on a natural 1 only."""
     money_lost: NotRequired[dict[str, str]]
     """A bill or breakage: money taken on the results named ("failure": "-S")."""
+    performance_lost: NotRequired[dict[str, str]]
+    """Trouble at work: job performance lost on the results named, if they have a job."""
     sets: NotRequired[Sets]
     """Fields changed on a success."""
     failure_sets: NotRequired[Sets]

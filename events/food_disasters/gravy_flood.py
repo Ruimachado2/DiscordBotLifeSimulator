@@ -8,7 +8,7 @@ EVENT = {
         "went wrong with the granules. The jug is overflowing, the kitchen "
         "floor is a brown lake and the gravy is still coming, thick and "
         "steaming.\n\n"
-        "The dog is thrilled. Everyone else is standing on chairs."
+        "A neighbour's dog has wandered in and is thrilled. Everyone else is standing on chairs."
     ),
     "options": [
         {
@@ -42,11 +42,11 @@ EVENT = {
         {
             "label": "Serve it as soup",
             "description": "Ladle it straight off the floor. Call it rustic.",
-            "critical_success": "Your 'Floor Gravy' becomes a family tradition. Your nan says it's the best she's had since the war.",
+            "critical_success": "Your 'Floor Gravy' becomes a family tradition. Your oldest neighbour says it's the best she's had in fifty years.",
             "success": "Everyone has a bowl. It's surprisingly good. Nobody asks where it came from.",
             "mild_success": "The family eat it bravely, though your uncle finds a dog hair and leaves early.",
             "mild_failure": "Nobody touches it. The dog, however, has the best day of its life.",
-            "failure": "Your nan takes one spoonful and has to go home.",
+            "failure": "Your fussiest guest takes one spoonful and has to go home.",
             "critical_failure": "Everybody gets food poisoning. The family WhatsApp group has never been so active.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},

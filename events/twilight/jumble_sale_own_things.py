@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["senior"],
     "title": "Your Own Things at the Jumble Sale",
     "description": (
-        "The church hall jumble sale is in full swing. You are browsing the second-hand books when you notice a table of familiar things: your teapot, your slippers and a framed picture of your wedding.\n\n"
+        "The church hall jumble sale is in full swing. You are browsing the second-hand books when you notice a table of familiar things: your teapot, your slippers and a framed photo of your younger self.\n\n"
         "Someone has been very helpful with the house clearance."
     ),
     "options": [
@@ -25,8 +25,8 @@ EVENT = {
         {
             "label": "Find out who donated them",
             "description": "A quiet word with the organiser.",
-            "critical_success": "It was a well-meaning grandchild, who apologises. You are handed back everything, and a hug.",
-            "success": "A relative owns up. It is an awkward chat, but the things come home.",
+            "critical_success": "It was a well-meaning neighbour, who apologises. You are handed back everything, and a hug.",
+            "success": "Someone you know owns up. It is an awkward chat, but the things come home.",
             "mild_success": "You get half the story and half the things back.",
             "mild_failure": "The organiser does not know. A very long conversation about the tombola follows.",
             "failure": "The organiser says it was you who donated them. You do not remember that at all.",

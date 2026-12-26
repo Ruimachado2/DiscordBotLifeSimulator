@@ -55,6 +55,13 @@ EVENT = {
             "mild_failure": "The snoring is too quiet to hear on the video. Typical.",
             "failure": "The phone lights up the dorm. He wakes up, sees it and asks what you are doing.",
             "critical_failure": "You accidentally send it to your boss. Your boss replies with a thumbs-up and a question.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You accidentally send it to your mum. Your mum replies with a thumbs-up and a question.",
+                }
+            ],
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+S"},

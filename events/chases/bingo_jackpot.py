@@ -43,7 +43,7 @@ EVENT = {
         {
             "label": "Become the caller",
             "description": "Someone has to. Two little ducks, twenty-two!",
-            "critical_success": "You're a natural. The crowd loves you. They make you the permanent Thursday caller and pay you in sherry.",
+            "critical_success": "You're a natural. The crowd loves you. They make you the permanent Thursday caller and pay you in biscuits.",
             "success": "You call a cracking game. Doris says you've got a lovely voice.",
             "mild_success": "You get a few numbers wrong, but nobody minds.",
             "mild_failure": "You call 'legs eleven' for number 7. There's a riot, a small one.",

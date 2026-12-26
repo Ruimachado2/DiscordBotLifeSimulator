@@ -5,7 +5,7 @@ EVENT = {
     "title": "The Ball and Chain",
     "description": (
         "The iron ball Grizelda chained to your ankle clanks along behind you "
-        "everywhere: to work, to the shops, to the toilet at 3am. It has the letter G "
+        "everywhere: to the park, to the shops, to the toilet at 3am. It has the letter G "
         "on it. It has started to feel like it has opinions.\n\n"
         "Today you've had enough."
     ),

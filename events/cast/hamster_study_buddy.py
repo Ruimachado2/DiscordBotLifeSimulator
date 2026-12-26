@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Let him quiz you",
             "description": "He has flashcards. He made them himself.",
-            "critical_success": "{hamster} quizzes you until midnight, never once wrong. The next test feels like a gift. Your teacher asks what your secret is.",
+            "critical_success": "{hamster} quizzes you until midnight, never once wrong. The next test feels like a gift. Everyone asks what your secret is.",
             "success": "{hamster}'s flashcards are weirdly good. You remember all of it the next morning.",
             "mild_success": "You get through half the cards before {hamster} falls asleep on the pile.",
             "mild_failure": "Half the cards are about sunflower seeds. You learn a lot about sunflower seeds.",

@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "super_lift_thirteenth_floor",
+    "conditions": {"flags": ["has_job"]},
     "stages": ["young_adult", "adult", "senior"],
     "weight": 0.8,
     "title": "Floor Thirteen",
@@ -16,6 +17,7 @@ EVENT = {
             "mild_failure": "The doors open on a carpeted void with a single stapler. You say hello. The stapler doesn't.",
             "failure": "The doors open on a meeting that's already in progress. They all look at you. You are late.",
             "critical_failure": "The doors open on a floor full of your old performance reviews. They have all been annotated.",
+            "performance_lost": {"failure": "-S"},
             "checks": {"intelligence": -1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
         },

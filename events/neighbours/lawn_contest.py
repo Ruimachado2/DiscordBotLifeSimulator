@@ -58,7 +58,7 @@ EVENT = {
             "mild_success": "The patio is nice but it gets very hot. You fry an egg on it once.",
             "mild_failure": "The paving is wonky. Your chairs slide gently into the hedge.",
             "failure": "The snails love the patio. They're everywhere now, sunbathing.",
-            "critical_failure": "The builders pave over your car by mistake. It's part of the patio now.",
+            "critical_failure": "The builders pave over your bike by mistake. It's part of the patio now.",
             "checks": {"stress": -1},
             "effects": {"money": "-M", "stress": "-L"},
         },

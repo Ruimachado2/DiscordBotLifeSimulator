@@ -62,7 +62,7 @@ EVENT = {
             "description": "There's a large rabbit harassing customers.",
             "critical_success": "Security escort {bunny} out. He goes quietly, ears drooping. On the CCTV it's definitely a man in a suit. Definitely. Probably.",
             "success": "The guard asks {bunny} to leave. He does, with a dignified hop. The cashier gives you a free bag for your trouble.",
-            "mild_success": "The guard can't find anyone, but walks you to your car anyway. {bunny} is sitting on the roof.",
+            "mild_success": "The guard can't find anyone, but walks you out anyway. {bunny} is sitting on top of the bus shelter.",
             "mild_failure": "The guard looks where you point, then looks at you for a long time, then writes something down.",
             "failure": "The guard sees nobody, and asks you to leave. {bunny} holds the door for you.",
             "critical_failure": "The guard sees nobody and you're banned from the shop. Your photo goes up by the till. {bunny} has drawn ears on it.",

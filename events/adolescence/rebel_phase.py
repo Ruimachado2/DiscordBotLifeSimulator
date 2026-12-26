@@ -3,6 +3,7 @@
 EVENT = {
     "id": "rebel_phase",
     "stages": ["teen"],
+    "conditions": {"living": "parents"},
     "title": "The Rebel Phase",
     "description": (
         "Your parents just set a 10 p.m. curfew. Everyone else gets to "

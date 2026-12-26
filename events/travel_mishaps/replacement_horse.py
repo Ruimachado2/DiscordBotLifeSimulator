@@ -15,12 +15,18 @@ EVENT = {
         {
             "label": "Ride the horse",
             "description": "You'll be late otherwise.",
-            "critical_success": "You gallop into the city like a hero, overtaking every car. You arrive early. Your boss gives you a promotion just for the entrance.",
+            "critical_success": "You gallop into the city like a hero, overtaking every car. You arrive early. Your boss talks about your entrance for weeks.",
             "success": "A surprisingly lovely ride through the countryside. You arrive only a little late and very relaxed.",
             "mild_success": "You get there, but the horse stops at every station and won't hurry.",
             "mild_failure": "The horse takes you to its favourite field and refuses to move until lunch.",
             "failure": "The horse throws you into a hedge outside the station. The commuters film it.",
             "critical_failure": "The horse bolts for the motorway with you clinging to its neck.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_success": "You gallop into the city like a hero, overtaking every car. You arrive early. The mayor shakes your hand just for the entrance.",
+                }
+            ],
             "checks": {"fitness": 1, "health": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
@@ -41,13 +47,15 @@ EVENT = {
         },
         {
             "label": "Work from home",
+            "conditions": {"flags": ["has_job"]},
             "description": "Go back to bed. Answer emails in pyjamas.",
             "critical_success": "You have your most productive day ever. Your boss suggests you work from home forever.",
             "success": "A calm day of work from the sofa. Nobody notices you're in your pyjamas.",
             "mild_success": "Fine, though you join a video call with a cereal bowl on your head by mistake.",
-            "mild_failure": "Your internet goes down. You spend the day playing cards with your cat.",
+            "mild_failure": "Your internet goes down. You spend the day playing cards with a pigeon at the window.",
             "failure": "Your boss calls and asks why you didn't take the horse like everyone else.",
             "critical_failure": "Your boss turns up at your house. On the horse.",
+            "performance_lost": {"critical_failure": "-M", "failure": "-S"},
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
         },
@@ -60,6 +68,12 @@ EVENT = {
             "mild_failure": "The queue descends into a shouting match. The horse leaves.",
             "failure": "The commuters riot. You end up in the middle, holding a ticket machine.",
             "critical_failure": "The commuters elect the horse as queue leader instead of you. It's very good at it.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "success": "A tidy queue and fair turns. Everyone gets where they're going eventually. You make friends.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
         },

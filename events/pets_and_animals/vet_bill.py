@@ -6,7 +6,7 @@ EVENT = {
     "title": "The Vet Bill",
     "description": (
         "{pet} has eaten something it shouldn't have. Specifically, "
-        "your car keys, a sock and what appears to be a small rubber duck.\n\n"
+        "your house keys, a sock and what appears to be a small rubber duck.\n\n"
         "It seems perfectly happy about this. It is squeaking slightly "
         "when it walks."
     ),
@@ -19,7 +19,7 @@ EVENT = {
             "mild_success": "{pet} is fine, but the vet only finds the keys and the sock. The duck is 'expected to make its own way out'. It squeaks occasionally.",
             "mild_failure": "{pet} is fine, but the bill comes with a surcharge for 'novelty items'. You pay it in a daze.",
             "failure": "The bill is enormous. The vet keeps the duck 'for the wall of fame'.",
-            "critical_failure": "The vet removes the duck, then {pet} eats the vet's stethoscope in the waiting room. You pay for both and drive home very carefully.",
+            "critical_failure": "The vet removes the duck, then {pet} eats the vet's stethoscope in the waiting room. You pay for both and walk home very carefully.",
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"money": "-M", "stress": "-M"},

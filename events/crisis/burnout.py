@@ -21,6 +21,12 @@ EVENT = {
             "mild_failure": "You rest for two days, then spend the other five answering messages from bed.",
             "failure": "You can't stop worrying about everything you're missing.",
             "critical_failure": "Your relaxing retreat turns out to be a boot camp. You spend the week doing press-ups in the rain, worrying about work.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "Your relaxing retreat turns out to be a boot camp. You spend the week doing press-ups in the rain, worrying about everything.",
+                }
+            ],
             "checks": {"money": 1, "happiness": 1},
             "effects": {"stress": "-XXL", "happiness": "+M", "money": "-XS"},
             "sets": {"personality": {"driven": "-1"}},
@@ -60,6 +66,15 @@ EVENT = {
             "mild_failure": "You nearly make it, then faint at your desk on the last day. A colleague wakes you and marches you to the doctor. The grey feeling follows you home.",
             "failure": "You collapse from exhaustion and end up seeing a doctor. Afterwards everything feels grey, and it stays grey for a while.",
             "critical_failure": "You collapse onto the photocopier, which copies your face four hundred times. You spend a week in hospital on a drip, staring at the ceiling and feeling nothing at all.",
+            "performance_lost": {"critical_failure": "-M", "mild_failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You collapse in the library and knock over every shelf. You spend a week in hospital on a drip, staring at the ceiling and feeling nothing at all.",
+                    "mild_failure": "You nearly make it, then faint at the kitchen table on the last day. A neighbour wakes you and marches you to the doctor. The grey feeling follows you home.",
+                    "critical_success": "You finish everything early, the crunch is over, and a surprise refund lands, so you take the rest of the week off.",
+                }
+            ],
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+S", "intelligence": "+XS", "health": "-M", "stress": "+S"},

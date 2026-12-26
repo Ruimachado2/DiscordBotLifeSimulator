@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "Your First Summer Job",
     "description": (
-        "Summer is approaching. Your parents suggest getting a "
+        "Summer is approaching. The family group chat suggests getting a "
         "summer job to earn some money. You have several options."
     ),
     "options": [

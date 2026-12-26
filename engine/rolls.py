@@ -236,6 +236,13 @@ def resolve_option(
     if lost is not None:
         roll_changes = merge(roll_changes, resolve_effects({"money": lost}, character))
 
+    # The same for trouble at work: only felt by someone with a job
+    # (resolve_effects leaves job stats out otherwise).
+    slipped = option.get("performance_lost", {}).get(OUTCOME_TEXTS[level])
+
+    if slipped is not None:
+        roll_changes = merge(roll_changes, resolve_effects({"job_performance": slipped}, character))
+
     sets = resolve_sets(option.get("sets") if succeeded else option.get("failure_sets"), character)
 
     # Extra sets for one outcome alone: a natural 20 (a keepsake), a mild

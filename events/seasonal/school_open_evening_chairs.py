@@ -4,6 +4,7 @@ EVENT = {
     "id": "season_school_open_evening_chairs",
     "season": "back_to_school",
     "stages": ["adult"],
+    "conditions": {"children": {"min": 1}},
     "title": "The Tiny Chair",
     "description": (
         "It's the new term's open evening. The teacher has put out chairs for the grown-ups. "

@@ -41,6 +41,12 @@ EVENT = {
             "mild_failure": "Mr Pembleton does an impression of the robot voice. It's very bad. He still sends you to the tannery.",
             "failure": 'The settings menu is now in copperplate handwriting. Every option is "Victorian gentleman".',
             "critical_failure": "You press reset and now there are three Victorian gentlemen arguing about the best route to Bath.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "success": "The robot voice is back. Mr Pembleton sulks, but he does let you get where you're going on time.",
+                }
+            ],
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M"},

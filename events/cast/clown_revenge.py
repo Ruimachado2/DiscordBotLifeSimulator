@@ -36,7 +36,14 @@ EVENT = {
             "mild_success": "You glue its hat to its head. {clown} is cross, but you think it's a bit impressed.",
             "mild_failure": "You set up a bucket of water over the door. {clown} sees it coming and swaps it for your shampoo bottle. You walk into it yourself.",
             "failure": "Your prank goes wrong and you end up with custard in your own hair. {clown} films it. It's on the internet by teatime.",
-            "critical_failure": "You start a prank war. You are losing the prank war. Your car is full of balloons, your bed is full of jelly and your boss has seen everything.",
+            "critical_failure": "You start a prank war. You are losing the prank war. Your shoes are full of balloons, your bed is full of jelly and your boss has seen everything.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "You start a prank war. You are losing the prank war. Your shoes are full of balloons, your bed is full of jelly and the whole street has seen everything.",
+                }
+            ],
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+M", "social": "-S"},

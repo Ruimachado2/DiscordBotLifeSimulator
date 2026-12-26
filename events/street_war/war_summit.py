@@ -53,7 +53,7 @@ EVENT = {
             "mild_success": "They share the settee, though both of them sit very far to the edge. The sofa tips.",
             "mild_failure": "Mr Pemberton stands up. Znarf stands up. They stand there, being polite, for twenty minutes.",
             "failure": "Znarf sits on Mr Pemberton's hat. There is a hush, then a silence, then a bigger silence.",
-            "critical_failure": "Both of them sit on the same cushion, which isn't a cushion. It's your cat.",
+            "critical_failure": "Both of them sit on the same cushion, which isn't a cushion. It's a neighbour's cat.",
             "checks": {"social": 1},
             "effects": {"social": "+S"},
             "failure_effects": {"stress": "+S", "happiness": "-S"},

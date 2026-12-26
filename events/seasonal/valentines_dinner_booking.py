@@ -30,6 +30,7 @@ EVENT = {
         },
         {
             "label": "Book it for one. Proudly.",
+            "conditions": {"partner": "single"},
             "description": "A table, a candle and nobody to share the chips with.",
             "critical_success": "You dine alone with such style that the whole restaurant applauds. The chef sends out free dessert and the violinist plays you a solo. Iconic.",
             "success": "Best meal of the year. No small talk, no sharing, all the bread. You leave feeling like the main character.",

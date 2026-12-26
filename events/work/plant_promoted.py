@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_plant_promoted",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "Promoted Over You",
     "description": (
         "The new promotions list is out. You applied for Team Leader. You did not get it. "
@@ -17,7 +17,7 @@ EVENT = {
             "description": "Be gracious. Water it, even.",
             "critical_success": "The yucca appreciates your attitude and makes you its right-hand person. You get a raise and a desk by the window, next to it.",
             "success": "You become the yucca's trusted deputy. In practice you do everything and it takes the credit, but the pay's better.",
-            "mild_success": "The yucca seems to like you. Its leaves turn towards you in meetings. Small wins.",
+            "mild_success": "The yucca seems to like you. Its leaves turn towards you in meetings, and a small raise appears. Small wins.",
             "mild_failure": "You overwater it. It drops a leaf on your desk. Everyone knows what that means.",
             "failure": "The yucca puts you on a performance plan. It's a single sheet of paper with a picture of the sun on it. You don't understand it at all.",
             "critical_failure": "You knock its pot over while congratulating it. The yucca says nothing, but your appraisal says 'violent'.",
@@ -52,6 +52,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
+            "critical_success_sets": {"income": "+2"},
         },
         {
             "label": "Quietly look for another job",

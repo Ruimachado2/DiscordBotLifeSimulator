@@ -21,6 +21,12 @@ EVENT = {
             "mild_failure": "You confess, but a few of the slices are already gone. A lot of people hold their stomachs.",
             "failure": "Your confession is met with a polite silence, and the cake sits there on its stand like a sign.",
             "critical_failure": "The confession makes it clear that you added a full cup. A colleague puts the cake in a bag to 'study it'.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "The confession makes it clear that you added a full cup. Someone puts the cake in a bag to 'study it'.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
         },
@@ -33,6 +39,14 @@ EVENT = {
             "mild_failure": "Someone asks what herbs are in it. You say 'a few' and they never ask again.",
             "failure": "A colleague who actually bakes takes one bite and sighs. You are caught, and everyone knows.",
             "critical_failure": "The boss insists you bring the cake to the board meeting as an example of creativity. They taste it. The boss is not smiling.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "Someone insists you bring the cake to the village show as an example of creativity. The judge tastes it. The judge is not smiling.",
+                    "failure": "Someone who actually bakes takes one bite and sighs. You are caught, and everyone knows.",
+                }
+            ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
         },
@@ -57,6 +71,13 @@ EVENT = {
             "mild_failure": "You buy a cake, but it's the wrong flavour for the occasion. Nobody can quite say why.",
             "failure": "You are caught carrying the shop box into the building. A person says 'oh' in a way that means 'Oh'.",
             "critical_failure": "Someone finds the original in the bin and shows it round the office. It has a very clear salt crust.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "Someone finds the original in the bin and shows it to everyone. It has a very clear salt crust.",
+                    "mild_success": "The shop cake is fine, though someone spots the price sticker and says nothing, very loudly.",
+                }
+            ],
             "checks": {"social": 1},
             "effects": {"money": "-S", "stress": "-S"},
         },

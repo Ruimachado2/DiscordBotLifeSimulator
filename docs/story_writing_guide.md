@@ -72,10 +72,19 @@ number (`money: 5000`).
 If an outcome says the character gets a bill or a fine, or has something
 broken or taken, give it `money_lost` for that result.
 
+If an outcome talks about the character's boss or job, only show it to
+people with a job: put `when: { flags: [has_job] }` on the card or
+option, or add other words for people without one:
+`text_variants: [{ conditions: { flags: [-has_job] }, failure: Words without a boss. }]`. If they
+get into trouble at work, give it `performance_lost` for that result.
+Earning money isn't the same as having a job: a card that gives someone a job
+sets `flags: [has_job]` as well as the `income`.
+
 ```yaml
 effects: { happiness: +M, stress: -S }
 failure_effects: { health: -L }     # what a failure does instead of the reward
 money_lost: { critical_failure: -S }  # a bill or breakage, on that result only
+performance_lost: { critical_failure: -M }  # trouble at work (only with a job)
 checks: { intelligence: 1 }         # 1: a high stat helps; -1: a low one helps
 difficulty: hard                    # easy, normal or hard
 ```

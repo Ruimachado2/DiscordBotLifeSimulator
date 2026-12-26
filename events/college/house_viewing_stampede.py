@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_house_viewing_stampede",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The House Viewing Stampede",
     "description": (
         "You've found a student house for next year. It's cheap, it has a "

@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_reply_all",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "Reply All",
     "description": (
         "You meant to send a private message to one colleague calling the new CEO "
@@ -38,7 +38,8 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"stress": "+M", "social": "-S"},
-            "failure_sets": {"income": 0},
+            "critical_failure_sets": {"income": 0},
+            "performance_lost": {"mild_failure": "-S", "failure": "-M"},
         },
         {
             "label": "Apologise in person",

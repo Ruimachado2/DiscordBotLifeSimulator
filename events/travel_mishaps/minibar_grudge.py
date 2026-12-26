@@ -61,7 +61,7 @@ EVENT = {
             "mild_success": "You get out, though the minibar shouts the bill after you down the corridor.",
             "mild_failure": "The bill follows you to the B&B, slipped under the door.",
             "failure": "The minibar charges your card on the way out. You can't stop it.",
-            "critical_failure": "The minibar appears in the boot of your car. It's still counting.",
+            "critical_failure": "The minibar appears at the bottom of your wardrobe. It's still counting.",
             "checks": {"stress": -1},
             "money_lost": {"failure": "-S", "mild_failure": "-S", "mild_success": "-XS"},
             "effects": {"stress": "-M"},

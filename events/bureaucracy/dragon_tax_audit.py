@@ -18,7 +18,7 @@ EVENT = {
             "critical_success": "You find he owes you a rebate. A big one. Mr Smouldersby pays it in gold coins from his own hoard, grumbling.",
             "success": "Every receipt checks out. The dragon nods, slightly disappointed, and flies off.",
             "mild_success": "Most receipts check out. He keeps the one for the novelty mug as 'a fine'.",
-            "mild_failure": "He finds you claimed your cat as a business expense. He's not angry, just smoky.",
+            "mild_failure": "He finds you claimed a cat as a business expense. He's not angry, just smoky.",
             "failure": "He sets fire to the receipts he doesn't like. That's most of them. You owe more than you earned.",
             "critical_failure": "He sets fire to the receipts, the shoebox, the sofa and your eyebrows, then adds a fine for the smoke.",
             "checks": {"intelligence": 1, "stress": -1},

@@ -3,6 +3,7 @@
 EVENT = {
     "id": "college_bathtub_regatta",
     "stages": ["young_adult"],
+    "conditions": {"flags": ["student"]},
     "title": "The Charity Bathtub Regatta",
     "description": (
         "It's charity week, and the big event is the bathtub regatta: teams "

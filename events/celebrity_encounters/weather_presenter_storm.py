@@ -61,7 +61,7 @@ EVENT = {
             "mild_success": "It drizzles, so you're both a bit right. You shake hands and agree never to speak of it again.",
             "mild_failure": "It hails. Just on you. Gale says nothing, but she doesn't need to.",
             "failure": "Mid-argument, the tornado arrives behind you and takes your shed. Gale points at it without a word.",
-            "critical_failure": "A bolt of lightning hits the spot you were pointing at, which was your own car. Gale replays it every night that week.",
+            "critical_failure": "A bolt of lightning hits the spot you were pointing at, which was your own wheelie bin. Gale replays it every night that week.",
             "checks": {"intelligence": 1},
             "money_lost": {"failure": "-M"},
             "effects": {"intelligence": "+S", "happiness": "+M"},

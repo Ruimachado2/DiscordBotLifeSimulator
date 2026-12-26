@@ -44,6 +44,13 @@ EVENT = {
             "mild_failure": "The coat sticks halfway over your head and you stand in the road in a coat tunnel, muttering.",
             "failure": "You are stuck with your arms up and your face in the lining. A cyclist rings his bell in sympathy.",
             "critical_failure": "The coat will not come off or go back down. You end up shuffling to work as a padded flag, sleeves flapping.",
+            "performance_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "critical_failure": "The coat will not come off or go back down. You end up shuffling round the shops as a padded flag, sleeves flapping.",
+                }
+            ],
             "checks": {"fitness": 1},
             "effects": {"stress": "+S", "health": "-XS", "happiness": "-XS"},
         },

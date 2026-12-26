@@ -99,7 +99,7 @@ EVENT = {
             "mild_success": "You stay in bed and make a list of things to sell next time. It's a start.",
             "mild_failure": "You stay in bed, but you can't stop thinking about the letters.",
             "failure": "A third letter arrives. It's in capital letters.",
-            "critical_failure": "You hide under the duvet when the doorbell goes. It was someone wanting to buy your car.",
+            "critical_failure": "You hide under the duvet when the doorbell goes. It was someone wanting to pay good money for your old lamp.",
             "difficulty": "easy",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},

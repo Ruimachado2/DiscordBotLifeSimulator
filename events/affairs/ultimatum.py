@@ -72,6 +72,13 @@ EVENT = {
             "mild_failure": "{lover} doesn't take the hint, and turns up at your work. Now it's personal.",
             "failure": "{lover} doesn't take the hint and starts following {partner} on everything.",
             "critical_failure": "{lover} doesn't take the hint and joins {partner}'s book club.",
+            "performance_lost": {"mild_failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["-has_job"]},
+                    "mild_failure": "{lover} doesn't take the hint, and turns up at your door. Now it's personal.",
+                }
+            ],
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"lovers": "-1"},

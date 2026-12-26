@@ -3,7 +3,7 @@
 EVENT = {
     "id": "work_floor_thirteen",
     "stages": ["young_adult", "adult"],
-    "conditions": {"income": {"min": 1}},
+    "conditions": {"flags": ["has_job"]},
     "title": "The Lanyard for Floor 13",
     "description": (
         "You find a lanyard in the lift. The pass says 'FLOOR 13 – ALL ACCESS'. Your "
@@ -17,7 +17,7 @@ EVENT = {
             "description": "Curiosity never hurt anyone in an office.",
             "critical_success": "Floor 13 is the secret executive lounge: free cake, massage chairs and a pay rise for anyone who finds it. You found it.",
             "success": "Floor 13 is a quiet office where everyone is very kind and the biscuits are posh. They give you a raise for visiting.",
-            "mild_success": "Floor 13 is just a storeroom full of old staplers, but there's a lovely view and a free cup of tea.",
+            "mild_success": "Floor 13 is just a storeroom full of old staplers, but there's a lovely view, a free cup of tea and a payroll mistake that gives you a raise.",
             "mild_failure": "Floor 13 is the 1987 office party, still going. You get stuck doing the conga for three hours.",
             "failure": "Floor 13 is the department where lost emails go. They make you sort them. You're there until midnight.",
             "critical_failure": "Floor 13 is HR's secret floor. They have files on everyone. Including a very long one about you.",
