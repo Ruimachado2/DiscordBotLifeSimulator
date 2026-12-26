@@ -80,5 +80,28 @@ EVENT = {
             "effects": {"stress": "-M"},
             "money_gained": {"critical_success": "+XS"},
         },
+        {
+            "label": "Listen to what the swan is thinking",
+            "description": "You'll know who did it. Explaining how is the hard part.",
+            "critical_failure": "You answer a thought out loud and are arrested for contempt.",
+            "failure": "Swans think mostly about bread.",
+            "mild_failure": "You know who did it and nobody believes why.",
+            "mild_success": "You nudge the jury the right way.",
+            "success": "You ask exactly the right question and it all comes out.",
+            "critical_success": "The real culprit confesses to your face. The judge asks for your lottery numbers.",
+            "conditions": {
+                "flags": ["mut_telepathy"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "intelligence": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

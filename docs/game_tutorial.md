@@ -1758,6 +1758,20 @@ different telling of what happened:
 | 🎃 A zombie in October | Best costume (its own event) |
 | 🎄 Pib in December | He has views on crackers (its own event) |
 | 🐸 Witch powers on Friday the 13th | **+8 on every roll** (see Omens) |
+| 🧟 A zombie's meltdown | You lose your head (its own event) |
+| 🐸 A frog in Flumpania | Mistaken for royalty. A frog anywhere else away from home is posted back |
+| 🧛 A vampire at Galactic Services | Take every night shift |
+| 🐺 A werewolf | Asked to make up numbers at sports day (its own event) |
+| 🧠 Telepathy on jury duty | Listen to what the swan is thinking |
+| 🐟 Gills in a flood | Have a word with whatever's swimming about |
+| ✨ Glowing in a power cut | Be the lamp |
+| 🍰 A master baker and Grizelda | A cake for the altar (its own event) |
+| 💪 A gym member with an injury | The Gym Chads carry you to the physio (its own event) |
+| 🦙 The cult likes you (+4), in Lintwold | The llama is offended (its own event) |
+| 🍞 Pib and Crumbles | Crumbles won't have him in the kitchen (its own event) |
+| 🛸 A saucer pilot stuck at an airport | Fetch your saucer |
+| 😈 A rival, when you've changed form | They copy it, badly (its own event) |
+| 🎄 A vampire in December | Garlic in the stuffing (its own event) |
 | 🧩 The big stories | Rubber bones help in the heist; vampires, telepaths and rock stars campaign their own way; a zombie gets on with the manor's ghost; Pib can arm both sides in the street war |
 | 🎸 A signed rock star and the llama cult | Play them a humble song, sneak onto the leaflets or quit the band for the llama. Fans follow you to your duties, and if the cult is hunting you it finds you more easily (+10% ambush chance) |
 

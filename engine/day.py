@@ -77,7 +77,7 @@ from .names import cast_names_of, name_best_friend, personalise_event, sync_name
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
 from .phoenix_amulet import cheat_death
-from .places import moved, time_passes, update_place, wilting
+from .places import moved, send_home_if_stranded, time_passes, update_place, wilting
 from .portraits import note_appearances
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
@@ -172,6 +172,8 @@ def play_day(
 
     # The Phoenix Amulet may undo a death (phoenix_amulet.py).
     report["phoenix"] = cheat_death(database.get_character())
+    # A frog can't be left somewhere with no cards for frogs (places.py).
+    report["place_news"] += send_home_if_stranded(database.get_character())
 
     _new_day(report)
 

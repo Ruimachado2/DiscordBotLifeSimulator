@@ -20,11 +20,12 @@ moved() when the place changes and update_place() at the end of the day.
 """
 
 import database
-from events import get_event
+from events import EVENTS, get_event
 
 from .conditional_stats import has_job
 from .data.constants import DAYS_AWAY_TO_LOSE_JOB, HOMESICK_PER_DAY, JOB_FLAG
 from .data.emojis import EMOJI
+from .data.forms import FORMS
 from .data.places import HOME, PLACES
 from .effects import apply_flag_changes
 from .types import Character, Event, Place, Upkeep
@@ -61,6 +62,25 @@ def fits_place(event: Event, character: Character) -> bool:
     """A card only happens in its place ("place", default home)."""
 
     return event.get("place", HOME) == character.get("place", HOME)
+
+
+def send_home_if_stranded(character: Character) -> list[str]:
+    """
+    A form that only has its own cards (a frog) may find none where it
+    is: whoever it happens to is sent home, or no day could happen.
+    """
+
+    form = character.get("form", "human")
+
+    if is_home(character) or not FORMS[form].get("own_events_only"):
+        return []
+
+    if any(fits_place(event, character) and form in event.get("forms", []) for event in EVENTS):
+        return []
+
+    database.set_character(place=HOME)
+    news = f"{EMOJI.POSTED_HOME} Someone puts you in a shoebox with air holes and posts you home."
+    return [news, *moved(character, database.get_character())]
 
 
 def wages_paid(character: Character) -> bool:

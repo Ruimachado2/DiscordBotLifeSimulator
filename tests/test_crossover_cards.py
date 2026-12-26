@@ -2,9 +2,12 @@
 
 from datetime import date
 
+import pytest
+
 import database
 import engine
 from engine.daily import health_upkeep, item_upkeep
+from engine.places import send_home_if_stranded
 from engine.types import Character
 from events import EVENTS
 
@@ -63,3 +66,12 @@ def test_a_witch_gets_plus_eight_on_friday_the_13th(character: Character) -> Non
 
     assert omen and engine.total_modifier(engine.omen_modifiers(omen)) == 8
     assert engine.omen_by_id(omen["id"]) == omen
+
+
+@pytest.mark.parametrize("place", ["flumpania", "lintwold", "toadstool_dream"])
+def test_a_frog_is_never_stranded_without_a_card(character: Character, place: str) -> None:
+    database.set_character(form="frog", place=place)
+
+    send_home_if_stranded(database.get_character())
+
+    assert engine.choose_event()["id"]

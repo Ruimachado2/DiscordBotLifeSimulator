@@ -70,5 +70,29 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "money": "-S"},
         },
+        {
+            "label": "Fetch your saucer",
+            "description": "You have a licence. Why are you queuing?",
+            "critical_failure": "It's clamped in the long stay car park.",
+            "failure": "You land in the wrong country, then the wrong one again.",
+            "mild_failure": "You get there, a week late, from above.",
+            "mild_success": "A quick hop. No queues.",
+            "success": "You're on the beach before the board updates.",
+            "critical_success": "You give half the terminal a lift. They never stop thanking you.",
+            "conditions": {
+                "experiences": ["saucer_pilot"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "stress": "-L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "money": "-S",
+            },
+        },
     ],
 }

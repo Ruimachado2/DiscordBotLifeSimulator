@@ -123,5 +123,28 @@ EVENT = {
                 "stress": "+M",
             },
         },
+        {
+            "label": "Take every night shift",
+            "description": "It's always night in here.",
+            "critical_failure": "You bite a customer's parcel out of habit.",
+            "failure": "A lamp in aisle nine flickers like dawn and you hide all shift.",
+            "mild_failure": "You hypnotise the till by accident.",
+            "mild_success": "A long, easy shift.",
+            "success": "Fresh as a daisy at hour thirty. The moth is amazed.",
+            "critical_success": "Employee of the month, every month. The moth frames your empty photograph.",
+            "conditions": {
+                "form": "vampire",
+            },
+            "difficulty": "easy",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "money": "+L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

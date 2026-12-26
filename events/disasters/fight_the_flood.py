@@ -191,5 +191,34 @@ EVENT = {
                 "stress": "+M",
             },
         },
+        {
+            "label": "Have a word with whatever's swimming about",
+            "description": "Gills help. Someone down there knows where the leak is.",
+            "critical_failure": "It's an eel and it takes offence.",
+            "failure": "You chat for an hour about pond weed. The water rises.",
+            "mild_failure": "It knows nothing, but it's lovely company.",
+            "mild_success": "A small fish points you to the leak.",
+            "success": "A carp leads you straight to the pipe and you stop the flood.",
+            "critical_success": "Every fish in the house lines up and drinks it dry, more or less.",
+            "conditions": {
+                "flags": ["mut_gills"],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "sets": {
+                "flags": ["-disaster_flood"],
+            },
+            "failure_sets": {
+                "flags": ["spread_flood"],
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
     ],
 }

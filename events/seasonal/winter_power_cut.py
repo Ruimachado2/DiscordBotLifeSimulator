@@ -82,5 +82,29 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
         },
+        {
+            "label": "Be the lamp",
+            "description": "You glow. The street has noticed.",
+            "critical_failure": "You blow your own fuse and smell of toast.",
+            "failure": "You flicker whenever someone turns a page.",
+            "mild_failure": "Only your left ear lights up.",
+            "mild_success": "A few neighbours pull up chairs.",
+            "success": "The street queues up to read by you, with biscuits.",
+            "critical_success": "A whole night of stories by your light. They talk about it for years.",
+            "conditions": {
+                "flags": ["mut_glowing"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+L",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
     ],
 }
