@@ -1,9 +1,10 @@
-# The University Decision
+# The University Decision: always booked on the 18th birthday
+# (engine/day.py), and drawn now and then while they are 18 to 24.
 
 EVENT = {
     "id": "university",
     "stages": ["young_adult"],
-    "conditions": {"experiences": ["-degree"], "flags": ["-student", "-has_job"]},
+    "conditions": {"experiences": ["-degree"], "flags": ["-student"]},
     "weight": 3,
     "title": "The University Decision",
     "description": (
@@ -13,6 +14,7 @@ EVENT = {
         {
             "label": "Go to university",
             "description": "Invest in your education.",
+            "conditions": {"flags": ["-has_job"]},
             "critical_success": "Your first-choice university accepts you with a personal note from the head of department calling your essay 'a joy'.",
             "success": "You get accepted into your preferred university!",
             "mild_success": "You get in, but only to your second-choice course. Medieval cheese history turns out to be quite interesting.",
@@ -24,8 +26,35 @@ EVENT = {
             "sets": {"flags": ["student"]},
         },
         {
+            "label": "Quit and go to university",
+            "description": "Hand in your notice and study.",
+            "conditions": {"flags": ["has_job"]},
+            "critical_success": "Your first-choice university snaps you up, and your boss gives you a send-off with a cake shaped like a mortar board.",
+            "success": "You get in, hand in your notice and leave with a card signed by everyone.",
+            "mild_success": "You get in on your second-choice course and hand in your notice. Nobody at work notices until Thursday.",
+            "mild_failure": "You end up on three waiting lists, so you quietly keep your job.",
+            "failure": "The application goes nowhere. Luckily you hadn't said anything at work.",
+            "critical_failure": "You send your application to your boss by mistake. You keep your job, but the looks are dreadful.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+L", "money": "-S", "stress": "+S"},
+            "sets": {"flags": ["student"], "income": 0},
+        },
+        {
+            "label": "Stick with the job",
+            "description": "A wage is a wage.",
+            "critical_success": "You throw yourself into it and someone important notices. You were clearly right to stay.",
+            "success": "You settle in properly and feel good about your choice.",
+            "mild_success": "You stay. It's fine, and fine is underrated.",
+            "mild_failure": "You stay, and spend the week wondering what a lecture is like.",
+            "failure": "Everyone you know posts pictures from freshers' week while you count stock.",
+            "critical_failure": "You announce loudly that university is for people with no imagination, to a customer who turns out to be a professor.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+S", "money": "+S"},
+        },
+        {
             "label": "Get a full-time job",
             "description": "Start earning money immediately.",
+            "conditions": {"flags": ["-has_job"]},
             "critical_success": "You land a great job, and your boss is so impressed that you get a desk by the window and a mug with your name on it.",
             "success": "You find a great job with opportunities for growth.",
             "mild_success": "You get the job, but your first month is spent fixing the printer. Still, the money is decent.",
@@ -46,7 +75,7 @@ EVENT = {
             "mild_failure": "You get as far as the first country, love it, and run out of money there. You come home early, but tanned.",
             "failure": "You spend more money than expected and have to return early.",
             "critical_failure": "You spend most of your budget in the airport during a four-day delay. You never actually leave the country.",
-            "conditions": {"money": {"min": 30}},
+            "conditions": {"money": {"min": 30}, "flags": ["-has_job"]},
             "checks": {"money": 1, "social": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+M", "money": "-M"},
@@ -55,6 +84,7 @@ EVENT = {
         {
             "label": "Take a year off",
             "description": "Figure out what you really want.",
+            "conditions": {"flags": ["-has_job"]},
             "critical_success": "You discover pottery, astronomy and sailing, in that order, and somehow all three come together in your future plans.",
             "success": "You discover a passion that changes your plans.",
             "mild_success": "You discover a passion, but it's competitive yo-yo. Your plans change, a little.",

@@ -578,8 +578,11 @@ A whole life is roughly 430 days: about seven months at two polls a
 day. Each stage has its own events (school for teens, college for young
 adults, and so on).
 
-**University.** A young adult gets **The University Decision** while they
-have no job and no degree. College cards only turn up if they get in, and
+**University.** The poll after the 18th birthday is **The University
+Decision**, job or no job (a meltdown or an ambush can push it back a few
+days). With a job, you choose between quitting to study and sticking with
+it. It can also turn up again by chance up to age 24.
+College cards only turn up if they get in, and
 graduating ends student life and gives them a degree.
 
 **Cards fit the character.** Cards and choices that talk about a car,

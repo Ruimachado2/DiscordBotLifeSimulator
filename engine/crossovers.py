@@ -98,7 +98,10 @@ def reaction_triggers(report: DayReport, character_after: Character) -> list[str
         "gone_mad": "gone_mad" in gained,
         "depressed": report["depression"] == "started",
         "meltdown": bool(report["event"].get("meltdown")),
-        "lost_job": has_job(character_before) and not has_job(character_after),
+        # Leaving to study isn't losing it.
+        "lost_job": has_job(character_before)
+        and not has_job(character_after)
+        and "student" not in character_after["flags"],
         "lover": character_after["lovers"] > character_before["lovers"],
         "home": character_before["place"] != HOME
         and character_after["place"] == HOME
