@@ -432,6 +432,13 @@ TRAITS: dict[str, Trait] = {
         "checks": {"social": 1},
         "categories": {"alien_abduction": 0.5},
     },
+    "item_ever_glowing_teapot": {
+        "name": "The Ever-Glowing Teapot",
+        "description": "Always warm, always a cup in it. Visitors from far away can smell it",
+        "checks": {"social": 1},
+        "daily": {"stress": -1},
+        "categories": {"alien_abduction": 0.5},
+    },
     # Glorp's farewell gift (a natural 20 on "Keep out of Glorp's way" in
     # alien_exchange_student). Cold-weather cards have an extra option for it.
     "forever_warm_pebble": {
