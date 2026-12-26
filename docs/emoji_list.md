@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-322 uses of 181 different emojis, 78 of them used in more than one place.
+324 uses of 182 different emojis, 78 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -44,6 +44,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🏠 | 3 | EMOJI › HOME (engine/data/emojis.py)<br>PLACES "Home" (engine/data/places.py)<br>WANTS › own_place "Wants a place of their own" (engine/data/wishes.py) |
 | 🌧️ | 3 | EMOJI › SLUMP (engine/data/emojis.py)<br>EMOJI › GLOOM (engine/data/emojis.py)<br>CURSES › curse_raincloud "Curse of the Personal Raincloud" (engine/data/tokens.py) |
 | 🛒 | 3 | EMOJI › SHOP (engine/data/emojis.py)<br>HUNTERS › shopkeeper "The Shopkeeper" (engine/data/wanted.py)<br>HUNTERS › shopkeeper › closed_text "🛒 The shopkeeper is waiting behind the …" (engine/data/wanted.py) |
+| 🌟 | 3 | EMOJI › BEST_MOMENT (engine/data/emojis.py)<br>MOODLETS › mood_golden "Golden" (engine/data/moodlets.py)<br>WANTS › celebrity "Wants to meet a celebrity" (engine/data/wishes.py) |
 | 💘 | 3 | DATE_OMENS › valentines_day "Valentine's Day" (engine/data/omens.py)<br>SEASONS › valentines "Valentine's week" (engine/data/seasons.py)<br>WANTS › love "Wants to fall in love" (engine/data/wishes.py) |
 | ⚡ | 2 | WILD_MARK (engine/data/constants.py)<br>MOODLETS › mood_electrified "Electrified" (engine/data/moodlets.py) |
 | 🔁 | 2 | VOTER_AWARDS "🔁 Hoist by their own petard" (engine/data/constants.py)<br>EMOJI › CURSE_BACKFIRE (engine/data/emojis.py) |
@@ -73,7 +74,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🪦 | 2 | EMOJI › GRAVE (engine/data/emojis.py)<br>EXPERIENCES › declared_dead "Was officially dead" (engine/data/experiences.py) |
 | 🏅 | 2 | EMOJI › VOTER_AWARDS (engine/data/emojis.py)<br>EXPERIENCES › ran_a_10k "Has run a 10K" (engine/data/experiences.py) |
 | 👶 | 2 | EMOJI › NEW_LIFE (engine/data/emojis.py)<br>WANTS › baby "Wants a baby" (engine/data/wishes.py) |
-| 🌟 | 2 | EMOJI › BEST_MOMENT (engine/data/emojis.py)<br>WANTS › celebrity "Wants to meet a celebrity" (engine/data/wishes.py) |
 | 🛸 | 2 | EXPERIENCES › saucer_pilot "Can fly a saucer" (engine/data/experiences.py)<br>WANTS › weird "Wants something truly strange to happen" (engine/data/wishes.py) |
 | 📋 | 2 | FACTIONS › council "The Council" (engine/data/factions.py)<br>HUNTERS › bailiffs "The Bailiffs" (engine/data/wanted.py) |
 | 🍞 | 2 | FACTIONS › appliances "The Appliances" (engine/data/factions.py)<br>PORTRAITS › crumbles "Crumbles" (engine/data/portraits.py) |
@@ -277,7 +277,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💀 | EMOJI › VOTER_JINXED |  |  | ×3 |
 | 📅 | EMOJI › RECAP |  |  |  |
 | 📈 | EMOJI › RECAP_STATS |  |  | ×3 |
-| 🌟 | EMOJI › BEST_MOMENT |  |  | ×2 |
+| 🌟 | EMOJI › BEST_MOMENT |  |  | ×3 |
 | 💥 | EMOJI › WORST_MOMENT |  |  | ×3 |
 | 🥇 | EMOJI › MEDALS |  |  |  |
 | 🥈 | EMOJI › MEDALS |  |  |  |
@@ -342,6 +342,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💪 | MOODLETS › mood_pumped | Pumped |  | ×3 |
 | 👀 | MOODLETS › mood_paranoid | Paranoid |  | ×2 |
 | 📱 | MOODLETS › mood_viral | Going viral |  | ×2 |
+| 🌟 | MOODLETS › mood_golden | Golden |  | ×3 |
 | 🤡 | MOODLETS › mood_meme | Living meme |  | ×4 |
 | 🧪 | MOODLETS › mood_mad_genius | Mad genius |  |  |
 | 🦚 | MOODLETS › mood_insufferable | Insufferable |  |  |
@@ -422,6 +423,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🦢 | PLACES › flumpania | Abroad in Flumpania |  |  |
 | 🧥 | PLACES › lintwold | Lost in Lintwold |  |  |
 | ⛽ | PLACES › galactic_services | Stranded at Galactic Services |  |  |
+| 🍄 | PLACES › toadstool_dream | Away with the mushrooms |  |  |
 
 ### engine/data/portraits.py
 
@@ -495,7 +497,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💼 | WANTS › job | Wants a better job |  | ×4 |
 | 🏠 | WANTS › own_place | Wants a place of their own |  | ×3 |
 | 💡 | WANTS › genius | Wants to invent something brilliant |  | ×2 |
-| 🌟 | WANTS › celebrity | Wants to meet a celebrity | 🎬 | ×2 |
+| 🌟 | WANTS › celebrity | Wants to meet a celebrity | 🎬 | ×3 |
 | 🍷 | WANTS › good_night_out | Wants a brilliant night with friends | 🎉 |  |
 | 🛸 | WANTS › weird | Wants something truly strange to happen |  | ×2 |
 | 🪿 | FEARS › animals | Afraid of animals (especially geese) |  | ×2 |

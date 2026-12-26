@@ -136,6 +136,14 @@ the wrong flight: it's a real country with visas, jobs and very particular
 customs. You reach Lintwold through the back of the wardrobe, and time stands
 still while you're there.
 
+## The ring of four mushrooms
+
+A red one, a blue one, a yellow one and a purple one, growing in a perfect
+circle with a handwritten sign. Nobody knows who writes the signs. The purple
+one hums, and those who eat it tend to meet an aunt they haven't got, a very
+formal teaspoon and somebody called the Grand Cap, then wake up with leaves in
+their hair and the same afternoon still going.
+
 ## Galactic Services
 
 A motorway service station the size of a small moon, somewhere on the way to everywhere. It has a mall, a food court of four hundred cuisines and a mascot called Pump-Pump. Aliens stop there for a quick coffee. People who get left behind find the shuttle home only runs from the third day, and it's always polite, always delayed and never quite where the sign says. Anyone who can fly a saucer tends to find one with the keys in.

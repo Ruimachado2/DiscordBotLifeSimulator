@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-193 flags in 37 files.
+198 flags in 38 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -44,7 +44,8 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
 | [Items](items.md) | 37 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
-| [Moods](moods.md) | 17 | Moods that wear off after a few days |
+| [Moods](moods.md) | 18 | Moods that wear off after a few days |
+| [Mushrooms](mushrooms.md) | 4 | Flags used by the cards in the mushrooms category |
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |
 | [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |

@@ -618,6 +618,8 @@ class Place(Trait):
     time_stands_still: NotRequired[bool]
     """No time passes at home: no ageing, no wages, rent or family costs, and
     follow-ups at home wait."""
+    in_their_head: NotRequired[bool]
+    """A dream or a vision: they never really left, so nobody welcomes them home."""
 
 
 class Mutation(Trait):

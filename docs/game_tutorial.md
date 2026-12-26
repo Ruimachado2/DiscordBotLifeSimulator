@@ -35,7 +35,7 @@ choices.
 19. [Mutations](#19-mutations)
 20. [The shop and activities](#20-the-shop-and-activities)
 21. [Forms: werewolves, vampires, frogs and zombies](#21-forms-werewolves-vampires-frogs-and-zombies)
-22. [Away from home: Flumpania, Lintwold and Galactic Services](#22-away-from-home-flumpania-lintwold-and-galactic-services)
+22. [Away from home: Flumpania, Lintwold, Galactic Services and the mushrooms](#22-away-from-home-flumpania-lintwold-galactic-services-and-the-mushrooms)
 23. [When things collide: crossovers and reactions](#23-when-things-collide-crossovers-and-reactions)
 24. [Which events turn up](#24-which-events-turn-up)
 25. [Omens, seasons and crazy days](#25-omens-seasons-and-crazy-days)
@@ -771,6 +771,7 @@ brilliant speech, say, or turning soggy after falling in the pond.
 | Pumped | 2 days | +1 health rolls |
 | Paranoid | 3 days | −1 stress rolls; +1 stress a day |
 | Going viral | 3 days | +2 social rolls |
+| Golden | 3 days | +1 happiness and social rolls |
 
 ### Moods that fuse
 
@@ -1423,7 +1424,7 @@ Being two different creatures in one life earns **Shapeshifter**.
 
 ---
 
-## 22. Away from home: Flumpania, Lintwold and Galactic Services
+## 22. Away from home: Flumpania, Lintwold, Galactic Services and the mushrooms
 
 Most of a life happens at home, but a couple of rare events (a few lives in
 every ten) can whisk the character off somewhere else for a while. While they're away:
@@ -1431,7 +1432,7 @@ every ten) can whisk the character off somewhere else for a while. While they're
 - **Only that place's events happen.** Everything at home waits: no
   home events, no meltdowns, and `/shop` and `/activity` have nothing
   to offer. Follow-ups due at home may run out while you're gone
-  (except in Lintwold, where they wait for you).
+  (except in Lintwold and the mushroom dream, where they wait for you).
 - **The place works like a trait**, shown in the status: it changes
   some rolls and does something every night.
 - The status and the day's results say where the character is, and
@@ -1512,6 +1513,37 @@ lift home, or stand in the stuck tractor beam.
   food court and the odd jobs card each offer a saucer to fly home, from
   the first day. A bad roll leaves you where you are.
 - Getting home either way earns **Last Exit**.
+
+### Away with the mushrooms 🍄
+
+Once in a life, a grown-up (18 or over) may come across **The Ring of
+Four Mushrooms** in the woods. The channel picks one to eat:
+
+| Mushroom | A good roll | A bad roll |
+|---|---|---|
+| Red with white spots | Fitter and healthier, and **Pumped** | Loses health. ☠️ A natural 1 kills |
+| Blue | Much cleverer, and **Inspired** | Stress, and **Paranoid** |
+| Yellow | Happier, less stressed, and **Golden** | Less sociable, and **Smells of fish** |
+| Purple | A little happier, and off into the dream | Stressed, and off into the dream anyway |
+
+The **purple** one always starts a trip, whatever the roll. It is one
+story told over the next polls: **Auntie Spore**, then either **Mr
+Teaspoon's ferry** (if that went well) or **the Court of Odd Socks** (if
+it didn't), then **the Duke of Elbows' wedding**, and at last **His
+Dampness, the Grand Cap**, who can send you home.
+
+- **It's all one afternoon**: no ageing, no wages, rent or family costs,
+  and follow-ups at home wait for you. Nobody welcomes you back, because
+  you never left.
+- Help from earlier in the dream pays off at the end: a good turn for Mr
+  Teaspoon, or a success at the wedding, each adds an **easy** choice
+  with the Grand Cap.
+- Every choice with the Grand Cap gets you home. A success also leaves a
+  **slightly open third eye**: +1 on intelligence rolls and more
+  supernatural events, for life.
+- If the story is ever lost (nobody votes for a week), **Adrift in the
+  Purple** turns up and any choice wakes you.
+- Meeting the Grand Cap earns **Tripped the Light Fantastic**.
 
 ---
 
@@ -1601,7 +1633,7 @@ an event at random from the ones that **can** happen:
   home or a past event (you can't get divorced if you're single).
 - **Form**: creature events only happen to that creature.
 - **Place**: away from home, only that place's events happen (see
-  [Away from home](#22-away-from-home-flumpania-lintwold-and-galactic-services)).
+  [Away from home](#22-away-from-home-flumpania-lintwold-galactic-services-and-the-mushrooms)).
 - **Season**: a few events only happen at a certain time of year.
 - **Once-only** events never come back.
 - An option is only offered if the character can take it (enough money,
@@ -1950,6 +1982,7 @@ need finding.
 | Lord of the Manor | Settle the inherited manor and its ghost |
 | Galactic Diplomat | End the war between the street and the aliens in peace |
 | Last Exit | Find your way home from Galactic Services |
+| Tripped the Light Fantastic | Meet the Grand Cap and find the way back |
 
 ---
 
