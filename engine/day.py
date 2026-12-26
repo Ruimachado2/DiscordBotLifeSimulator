@@ -42,6 +42,7 @@ from .data.constants import (
     DEATH_HEALTH,
     DEATH_OLD_AGE,
     DEATH_STRESS,
+    DEATH_WILTED,
     FATE_BONUS,
     FOLLOWUP_GRACE_DAYS,
     MILD_FAILURE,
@@ -76,7 +77,7 @@ from .names import cast_names_of, name_best_friend, personalise_event, sync_name
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
 from .phoenix_amulet import cheat_death
-from .places import moved, time_passes, update_place
+from .places import moved, time_passes, update_place, wilting
 from .portraits import note_appearances
 from .rolls import resolve_option, vote_modifiers
 from .stages import days_per_year, form_of
@@ -509,6 +510,8 @@ def _end_of_day(report: DayReport) -> None:
             kill(form_of(character)["worn_out"])
         elif character["stress"] >= 80:
             kill(DEATH_STRESS)
+        elif wilting(character):
+            kill(DEATH_WILTED)
         else:
             kill(DEATH_HEALTH)
 

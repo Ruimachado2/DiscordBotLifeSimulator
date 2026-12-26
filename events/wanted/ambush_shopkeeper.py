@@ -113,5 +113,37 @@ EVENT = {
                 "flags": ["-wanted_shopkeeper"],
             },
         },
+        {
+            "label": "Turn the shopkeeper into a frog",
+            "description": "It would certainly settle the matter.",
+            "critical_failure": "The spell bounces off a shiny button. You're the frog.",
+            "failure": "Nothing happens except a smell of pond. They notice what you tried.",
+            "mild_failure": "You turn a nearby umbrella stand into a frog. It doesn't help.",
+            "mild_success": "The shopkeeper turns a bit green and hops off home to think. The hunt is over.",
+            "success": "One flick and the shopkeeper is a frog, with no interest in debts. The dog still has its stick.",
+            "critical_success": "A perfect frog, and a happy one. It thanks you and hops to the pond. The dog still has its stick.",
+            "conditions": {
+                "flags": ["witch_powers"],
+                "form": "human",
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "difficulty": "hard",
+            "sets": {
+                "flags": ["-wanted_shopkeeper"],
+            },
+            "critical_failure_sets": {
+                "form": "frog",
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "social": "-S",
+            },
+        },
     ],
 }

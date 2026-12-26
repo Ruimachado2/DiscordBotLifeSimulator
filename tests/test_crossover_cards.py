@@ -1,6 +1,8 @@
 """Crossovers told through cards: options that need two systems to meet."""
 
+import database
 import engine
+from engine.daily import health_upkeep, item_upkeep
 from engine.types import Character
 from events import EVENTS
 
@@ -25,3 +27,25 @@ def test_a_famous_face_is_found_more_often(character: Character) -> None:
 
     assert engine.ambush_chance("cult", character) > before
     assert engine.ambush_chance("geese", character) == before
+
+
+def test_a_plant_person_wilts_where_there_is_no_sun(character: Character) -> None:
+    character["flags"].append("mut_photosynthesis")
+    character["health"] = 50
+    at_home = health_upkeep(character)
+    assert any(changes.get("health", 0) > 0 for _, changes in at_home)
+
+    character["place"] = "lintwold"
+
+    nights = health_upkeep(character)
+    assert sum(changes.get("health", 0) for _, changes in nights) < 0
+    assert not any(changes.get("money") for _, changes in item_upkeep(character))
+
+
+def test_the_full_moon_mends_an_injury(character: Character) -> None:
+    database.set_character(form="werewolf", flags=["inj_bad_knee"])
+    event = next(event for event in EVENTS if event["id"] == "wolf_full_moon")
+
+    engine.play_day(event, 0, roll=12)
+
+    assert "inj_bad_knee" not in database.get_character()["flags"]

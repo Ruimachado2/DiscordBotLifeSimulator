@@ -149,5 +149,39 @@ EVENT = {
                 "flags": ["spread_rumour"],
             },
         },
+        {
+            "label": "Ask Madam Elvira who started it",
+            "description": "It hears everything. It answers in verse.",
+            "critical_failure": "It recites your Year 9 poetry to the whole street instead. That spreads too.",
+            "failure": "It tells the culprit's name to everyone except you.",
+            "mild_failure": "Forty verses in, it still hasn't got to a name. Meanwhile the talk grows.",
+            "mild_success": "You work out the name from a difficult rhyme. It fades.",
+            "success": "A short ode names the culprit, who is mortified. The rumour is dead.",
+            "critical_success": "It performs the whole confession in the culprit's front garden. Nobody mentions goats again.",
+            "conditions": {
+                "cast": {
+                    "tree": "met",
+                },
+            },
+            "checks": {
+                "social": 1,
+            },
+            "sets": {
+                "flags": ["-disaster_rumour"],
+                "cast": {
+                    "tree": "+1",
+                },
+            },
+            "failure_sets": {
+                "flags": ["spread_rumour"],
+            },
+            "effects": {
+                "stress": "-M",
+                "intelligence": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

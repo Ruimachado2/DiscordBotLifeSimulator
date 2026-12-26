@@ -106,5 +106,43 @@ EVENT = {
             "followup": {"event": "manor_secret_room", "in_days": 1},
             "failure_followup": {"event": "manor_secret_room", "in_days": 1},
         },
+        {
+            "label": "Compare notes, one dead to another",
+            "description": "Professional courtesy.",
+            "critical_failure": "Your jaw drops off into his soup. He takes it as an insult.",
+            "failure": "You groan hello. He thinks you're mocking him.",
+            "mild_failure": "He finds your smell rather much, and says so.",
+            "mild_success": "A polite, slightly stiff chat about draughts.",
+            "success": "You swap tips on lurching and fading until breakfast. He's a friend.",
+            "critical_success": "He has never been so understood. He lays a place for you, permanently.",
+            "conditions": {
+                "form": "zombie",
+            },
+            "difficulty": "easy",
+            "checks": {
+                "social": 1,
+            },
+            "sets": {
+                "flags": ["manor_ghost_friend"],
+            },
+            "failure_sets": {
+                "flags": ["manor_ghost_cross"],
+            },
+            "followup": {
+                "event": "manor_secret_room",
+                "in_days": 1,
+            },
+            "failure_followup": {
+                "event": "manor_secret_room",
+                "in_days": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
     ],
 }

@@ -79,5 +79,29 @@ EVENT = {
             "checks": {"intelligence": 1},
             "failure_effects": {"stress": "+M"},
         },
+        {
+            "label": "Read the swan's mind",
+            "description": "You'll understand it, even if you can't answer.",
+            "critical_failure": "The swan feels you in there. It is furious, and it is strong.",
+            "failure": "It's thinking about bread, loudly, and nothing else.",
+            "mild_failure": "You understand everything, then mispronounce 'soup' and ruin it.",
+            "mild_success": "You learn what it wants and mime it, badly but well enough.",
+            "success": "You hand it exactly what it wanted before it asks. You still can't say soup.",
+            "critical_success": "You and the swan reach a perfect silent understanding. It's the best conversation either of you has had.",
+            "conditions": {
+                "flags": ["mut_telepathy"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

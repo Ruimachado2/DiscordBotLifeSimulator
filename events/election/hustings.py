@@ -125,5 +125,40 @@ EVENT = {
             "followup": {"event": "election_scandal", "in_days": 1},
             "failure_followup": {"event": "election_scandal", "in_days": 1},
         },
+        {
+            "label": "Answer questions before they're asked",
+            "description": "You can hear them coming.",
+            "critical_failure": "You answer what the vicar is really thinking, out loud. The hall gasps.",
+            "failure": "Sixty minds at once. You reply to the goat.",
+            "mild_failure": "You answer the wrong person's question and look very odd.",
+            "mild_success": "You get ahead of a couple of awkward ones.",
+            "success": "Every answer arrives just as the question does. They think you're brilliant.",
+            "critical_success": "You tell the hall exactly what it has been longing to hear. There are tears.",
+            "conditions": {
+                "flags": ["mut_telepathy"],
+            },
+            "difficulty": "easy",
+            "checks": {
+                "intelligence": 1,
+            },
+            "failure_sets": {
+                "flags": ["election_scandal"],
+            },
+            "followup": {
+                "event": "election_scandal",
+                "in_days": 1,
+            },
+            "failure_followup": {
+                "event": "election_scandal",
+                "in_days": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "social": "-M",
+            },
+        },
     ],
 }

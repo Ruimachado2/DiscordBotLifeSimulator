@@ -111,5 +111,37 @@ EVENT = {
                 "flags": ["-wanted_librarians"],
             },
         },
+        {
+            "label": "Turn the head librarian into a frog",
+            "description": "It would certainly settle the matter.",
+            "critical_failure": "The spell bounces off a shiny button. You're the frog.",
+            "failure": "Nothing happens except a smell of pond. They notice what you tried.",
+            "mild_failure": "You turn a nearby umbrella stand into a frog. It doesn't help.",
+            "mild_success": "The head librarian turns a bit green and hops off home to think. The hunt is over.",
+            "success": "One flick and the head librarian is a frog, with no interest in debts. The others whisper 'ribbit' very quietly, to be supportive.",
+            "critical_success": "A perfect frog, and a happy one. It thanks you and hops to the pond. The others whisper 'ribbit' very quietly, to be supportive.",
+            "conditions": {
+                "flags": ["witch_powers"],
+                "form": "human",
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "difficulty": "hard",
+            "sets": {
+                "flags": ["-wanted_librarians"],
+            },
+            "critical_failure_sets": {
+                "form": "frog",
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "social": "-S",
+            },
+        },
     ],
 }

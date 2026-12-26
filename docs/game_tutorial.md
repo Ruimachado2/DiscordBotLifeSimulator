@@ -1151,7 +1151,8 @@ to catch up with you, and the day's event is their ambush instead. You
 can't veto an ambush or use a lucky reroll. Every ambush you survive
 makes the next one from that hunter **10% likelier** (up to 60%): they
 bring friends. A signed rock star is easy to spot, so the Llama Cultists
-are another 10% likelier to find one.
+are another 10% likelier to find one. While you're **going viral**, every
+hunter is 15% likelier to (the 60% limit still applies).
 
 Every ambush has a way out. Paying up always works (it costs money, and
 can still go badly); talking, tricking or fighting your way out can
@@ -1572,6 +1573,9 @@ first only does if it goes wrong.
 - **Time stands still at home**: no ageing, no wages, rent, family
   costs or spending, and follow-ups at home wait for you.
 - Being lost: **−1 on intelligence rolls** and **+1 stress** every night.
+- There's **no sun**. A character with photosynthesis wilts: **−4 health
+  every night**, no overnight recovery, and the sunshine money and
+  happiness stop. Find the way out quickly, or it can kill.
 - Win over the Moth Duchess and she draws you **a map**, which gives
   an easy way out when the light appears.
 - Finding the way home earns **Back Through the Coats**.
@@ -1715,6 +1719,36 @@ different telling of what happened:
 | 😈 Pib and a henchperson | A quarrel over whose job the mischief is |
 | 🩹 An injury, with rubber bones | The physio has a strange time |
 | 🐜 Miniature, with quills, a glow, rubber bones, a third arm or gills | New choices or words for life at thimble size |
+| 🐜 Thimbledown, with witch powers | Frog the wasp queen, and see how big a frog is from there |
+| 🧥 Lintwold, with photosynthesis | **You wilt**: −4 health every night, no overnight recovery, and no sunshine money or happiness. It can kill |
+| 🧥 Lintwold, as a werewolf | No time passes, so there's no full moon (its own event) |
+| 🦢 Flumpania, with telepathy | Read the swan's mind |
+| 🦢 Flumpania, as a zombie | Customs asks whether you're perishable (its own event) |
+| 🗿 Grizelda's favourite, liked by the llama cult | She finds out about the llama (its own event) |
+| 🧛 A vampire with a gym membership | A flex-off at a mirror you don't appear in (its own event) |
+| 🐺 A werewolf, with the neighbour or a pet | The neighbour has been logging the howls; the pet makes you pack leader (their own events) |
+| 🐺 An old werewolf | Howling with false teeth (its own event) |
+| 🧟 A zombie, at work or at home | Employee of the month for never taking lunch; the fridge offers to store your arm (their own events) |
+| 🐸 A frog | Apologise to the witch in ribbits, or move into your hot tub (their own events) |
+| 🧹 Witch powers | Frog the shopkeeper or librarian who's hunting you; your little brother wants a turn |
+| 🚗 A car you can drive, while wanted | A getaway at an ambush. It only buys time |
+| 📱 Going viral, while wanted | Your hunters have seen it: +15% ambush chance |
+| 😈 Pib and a partner | A turf war over the sofa (its own event) |
+| 👶 Children, and quills or a record deal | The baby takes after you; the children find your posters (their own events) |
+| 🫡 A henchperson | Your little brother says he was there first (its own event) |
+| 🎟️ A season ticket and a second head | That's two seats (its own event) |
+| 🤡 The clown and Gary | He's sure it's a government camera (its own event) |
+| 🌳 The talking tree, during a rumour | It knows who started it |
+| 🍄 The mushroom ring, with a second head | Give each head its own mushroom |
+| 🍞 A fire, with the toaster | Loyal Crumbles raises the alarm; with a grudge, it may have started it (its own event) |
+| 😈 Pib, after an offering to Grizelda | The two compare notes about you (its own event) |
+| 😈 Pib, when a voter is possessed | The results say Pib did it |
+| 🏃 A chase, with a car, a third arm or as a werewolf | Extra ways to get away |
+| 🤯 A meltdown, with witch powers | Somebody is going to hop |
+| ⛽ Galactic Services, as a rock star or with a third arm | The aliens have notes on your single; work three tills at once |
+| 🪿 Afraid of animals, with a goose lodger | **+2 stress every night** |
+| 🐺 A werewolf's full moon | The change heals one injury |
+| 🧩 The big stories | Rubber bones help in the heist; vampires, telepaths and rock stars campaign their own way; a zombie gets on with the manor's ghost; Pib can arm both sides in the street war |
 | 🎸 A signed rock star and the llama cult | Play them a humble song, sneak onto the leaflets or quit the band for the llama. Fans follow you to your duties, and if the cult is hunting you it finds you more easily (+10% ambush chance) |
 
 ### Reactions
@@ -1982,8 +2016,8 @@ The character can die from:
 
 - a ☠️ deadly option on a natural 1
 - health reaching 0 during an event
-- health reaching 0 overnight: "worn out by stress" (stress 80+), or
-  their health simply giving out
+- health reaching 0 overnight: "worn out by stress" (stress 80+),
+  wilting in Lintwold, or their health simply giving out
 - old age, from 75, likelier when frail (vampires never die of old age)
 - a zombie falling apart
 - a **freak mishap**: any night there's a tiny chance (0.15%) that something

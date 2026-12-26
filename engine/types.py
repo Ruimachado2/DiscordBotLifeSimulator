@@ -624,6 +624,9 @@ class Place(Trait):
     follow-ups at home wait."""
     in_their_head: NotRequired[bool]
     """A dream or a vision: they never really left, so nobody welcomes them home."""
+    wilts: NotRequired[dict[str, dict[str, int]]]
+    """Flags that can't cope here: the trait's own daily changes stop, these
+    happen instead, and health doesn't recover overnight."""
 
 
 class Mutation(Trait):
@@ -782,6 +785,9 @@ class Wish(TypedDict):
     """True on the day it comes true."""
     conquered: NotRequired[Callable[["DayReport"], bool]]
     """Fears only: True on the day the fear is faced and beaten."""
+    lives_with: NotRequired[dict[str, dict[str, int]]]
+    """Flags that put the thing feared under the same roof, with what that
+    costs each night."""
     conditions: NotRequired[Conditions]
 
 

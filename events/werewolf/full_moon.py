@@ -4,11 +4,14 @@ EVENT = {
     "id": "wolf_full_moon",
     "forms": ["werewolf"],
     "no_vote": True,
+    # The change mends an injury, however the night goes: every option has
+    # "-inj_any" (engine/injuries.py).
     "weight": 3,
     "title": "Full Moon",
     "description": (
         "The moon rises, fat and silver. Your skin itches. Your teeth feel "
         "too big for your mouth. Your clothes, sadly, do not survive.\n\n"
+        "Anything that ached stops aching as you change.\n\n"
         "Nobody gets a vote tonight. The wolf is in charge."
     ),
     "options": [
@@ -31,6 +34,8 @@ EVENT = {
                 },
             ],
             "checks": {"health": 1, "happiness": 1},
+            "sets": {"flags": ["-inj_any"]},
+            "failure_sets": {"flags": ["-inj_any"]},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"social": "-M"},
         },
@@ -44,6 +49,8 @@ EVENT = {
             "failure": "You wake up inside the butcher's freezer, wearing a string of sausages like a scarf. The butcher is very understanding, for a price.",
             "critical_failure": "You eat the butcher's prize-winning competition sausage and fall asleep in the window display. The whole high street sees you when the shutters go up.",
             "checks": {"health": 1, "intelligence": 1},
+            "sets": {"flags": ["-inj_any"]},
+            "failure_sets": {"flags": ["-inj_any"]},
             "money_lost": {"mild_success": "-XS", "success": "-XS", "critical_success": "-XS"},
             "effects": {"happiness": "+M", "health": "+S"},
             "failure_effects": {"money": "-M", "health": "-S"},
@@ -65,6 +72,8 @@ EVENT = {
             "failure": "The bin lorry wins. You spend the next day picking tea bags out of your fur.",
             "critical_failure": "You chase the bin lorry, it chases you back, and the bin men tip you into it by mistake. You wake up at the recycling centre, sorted under 'general waste'.",
             "checks": {"health": 1},
+            "sets": {"flags": ["-inj_any"]},
+            "failure_sets": {"flags": ["-inj_any"]},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-L", "stress": "+S"},
@@ -87,6 +96,8 @@ EVENT = {
                 },
             ],
             "checks": {"stress": -1},
+            "sets": {"flags": ["-inj_any"]},
+            "failure_sets": {"flags": ["-inj_any"]},
             "difficulty": "easy",
             "effects": {"stress": "-M", "health": "+S"},
         },

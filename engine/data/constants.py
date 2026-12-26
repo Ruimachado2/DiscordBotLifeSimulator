@@ -587,6 +587,7 @@ VETO_OPTION: Option = {
 DEATH_STRESS = "Worn out by stress"
 DEATH_HEALTH = "Their health finally gave out"
 DEATH_OLD_AGE = "Died peacefully of old age"
+DEATH_WILTED = "Wilted in Lintwold for want of a bit of sun"
 
 
 # Freak mishaps (engine/mishaps.py): every night, MISHAP_CHANCE that a

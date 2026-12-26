@@ -38,6 +38,15 @@ def place_of(character: Character) -> Place:
     return PLACES[character.get("place", HOME)]
 
 
+def wilting(character: Character) -> dict[str, dict[str, int]]:
+    """The flags that can't cope where the character is, with what each costs a day."""
+
+    flags = character.get("flags", [])
+    return {
+        flag: cost for flag, cost in place_of(character).get("wilts", {}).items() if flag in flags
+    }
+
+
 def is_home(character: Character) -> bool:
     return character.get("place", HOME) == HOME
 

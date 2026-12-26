@@ -67,5 +67,62 @@ EVENT = {
             "effects": {"money": "-L", "stress": "-M"},
             "failure_effects": {"social": "-S"},
         },
+        {
+            "label": "Get away in the car",
+            "description": "Four wheels beat whatever that is.",
+            "critical_failure": "You reverse straight into the pensioners.",
+            "failure": "It won't start. Doris waits politely, then pounces.",
+            "mild_failure": "You take a wrong turn and meet the pensioners head on.",
+            "mild_success": "You get away with the handbrake on and the engine complaining.",
+            "success": "You sail off. Doris shrinks in the mirror. You're free.",
+            "critical_success": "Windows down, radio up, loot on the seat. The finest getaway ever made.",
+            "conditions": {
+                "flags": ["item_car"],
+                "experiences": ["driving"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "failure_followup": {
+                "event": "chase_bingo_scooters_2",
+                "in_days": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+M",
+            },
+        },
+        {
+            "label": "Swing away with three arms",
+            "description": "Lamp posts, gutters, washing lines.",
+            "critical_failure": "Each hand thinks another is holding on.",
+            "failure": "Your hands disagree about which way to go.",
+            "mild_failure": "You swing in a full circle, back to the pensioners.",
+            "mild_success": "Two hands for the branches, one for the loot. You scrape clear.",
+            "success": "You go hand over hand across the rooftops and lose the pensioners.",
+            "critical_success": "A display so fine that people applaud. You're free and famous on your street.",
+            "conditions": {
+                "flags": ["mut_third_arm"],
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "failure_followup": {
+                "event": "chase_bingo_scooters_2",
+                "in_days": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+M",
+            },
+        },
     ],
 }

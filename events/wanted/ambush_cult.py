@@ -146,5 +146,30 @@ EVENT = {
                 "flags": ["-wanted_cult"],
             },
         },
+        {
+            "label": "Make a getaway in the car",
+            "description": "Keys, coat, go. It only buys time.",
+            "critical_failure": "You reverse into the cult and then into your own gatepost.",
+            "failure": "It won't start. The cult helpfully wait, then surround you.",
+            "mild_failure": "You get to the end of the road and meet the cult coming the other way.",
+            "mild_success": "You get away, the long way round, with the handbrake on.",
+            "success": "You sweep off round the corner while the cult are still finding their glasses.",
+            "critical_success": "A getaway so smooth that you stop for chips on the way. You've never felt so alive.",
+            "conditions": {
+                "flags": ["item_car"],
+                "experiences": ["driving"],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+M",
+            },
+        },
     ],
 }
