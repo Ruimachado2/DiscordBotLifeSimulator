@@ -1,12 +1,12 @@
 """
 The recurring cast: people who keep coming back into a life, like a
 rival, a nosy neighbour, an odd mentor, an ex, a creepy man in a
-bunny suit and a cursed porcelain clown. Each life gets its
+bunny suit, a cursed porcelain clown and a crazy scientist. Each life gets its
 own names for them when it starts, but the character only knows them
 once a card has introduced them.
 
 Cards use them with placeholders ({rival}, {neighbour}, {mentor}, {ex},
-{bunny}, {clown}, {hamster}, {tree}, {reporter})
+{bunny}, {clown}, {hamster}, {tree}, {reporter}, {scientist})
 and need a "cast" condition on that person:
     {"cast": {"rival": "unmet"}}          not met yet (an introduction)
     {"cast": {"rival": "met"}}            met (and not gone)
@@ -49,6 +49,9 @@ poetry. Its cards are events/cast/tree_*.py.
 Gary the reporter ("reporter") stays behind when the diary reporters
 leave. He has a big conspiracy about the character and keeps trying to
 trick them into admitting it. His cards are events/cast/reporter_*.py.
+
+The crazy scientist ("scientist") turns up at every age with a new
+invention. Their cards are events/cast/scientist_*.py.
 
 The ex is special: whenever a partner leaves, they become the ex (and
 already met, with a grudge of EX_STARTING_OPINION).
@@ -146,6 +149,20 @@ CAST: dict[str, CastRole] = {
         "title": "conspiracy reporter",
         "emoji": "📰",
         "names": ["Gary"],
+    },
+    # Lives down the road and never stops inventing (events/cast/scientist_*.py).
+    # Their shrink ray is the way into the miniature form.
+    "scientist": {
+        "title": "crazy scientist",
+        "emoji": "🧪",
+        "names": [
+            "Doctor Fizzwick",
+            "Professor Boggle",
+            "Doctor Kettering",
+            "Professor Sprocket",
+            "Doctor Nettlecombe",
+            "Professor Zapp",
+        ],
     },
 }
 

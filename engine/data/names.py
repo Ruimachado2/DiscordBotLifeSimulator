@@ -85,6 +85,7 @@ NAME_FALLBACKS: dict[str, str] = {
     "hamster": "Gerald",
     "tree": "the talking tree",
     "reporter": "Gary",
+    "scientist": "the scientist",
     # The henchperson (data/henchperson.py); cards need the has_henchperson flag.
     "hench": "your henchperson",
 }
