@@ -172,6 +172,18 @@ and a player-facing one in `lore.md`.
   customs. Lintwold is soft, dusty and dreamlike, and time stands still there.
 - Never explain how either one connects to home.
 
+## The toadstool dream
+
+- Never say whether it's a dream or a real place. Whoever set out the sign
+  by the mushroom ring is never seen.
+- Dream logic, played with good manners: a teaspoon ferryman (Mr Teaspoon,
+  proud and touchy), a mushroom aunt (Auntie Spore), a court of single
+  socks, the Duke of Elbows and the Grand Cap (ancient, damp, SPEAKS IN
+  CAPITALS). Silly and warm, never frightening or gory.
+- Only grown-ups meet the ring. Cards are in `events/mushrooms/` with
+  `"place": "toadstool_dream"`; no money changes hands and nothing costs
+  health, as the character is only lying in the woods.
+
 ## Galactic Services
 
 - An alien motorway service station and mall: bright, polite, bureaucratic and

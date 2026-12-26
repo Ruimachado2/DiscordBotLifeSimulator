@@ -253,6 +253,7 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
             ),
             ("Became a Flumpanian citizen", has_flag("flumpanian_citizen"), None),
             ("Had a strange mood", has_flag("had_strange_mood"), (3, 25)),
+            ("Met the Grand Cap (the mushroom trip)", has_flag("met_the_grand_cap"), None),
             ("Made an artefact", has_flag("item_artefact_"), None),
             ("Adopted the sentient toaster", has_flag("pet_toaster"), None),
             ("Earned the toaster's grudge", has_flag("toaster_grudge"), None),

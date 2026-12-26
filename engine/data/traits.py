@@ -57,6 +57,13 @@ TRAITS: dict[str, Trait] = {
         "description": "Hurts when it rains. Great at parties",
         "checks": {"health": -1, "social": 1},
     },
+    # The toadstool dream's reward (events/mushrooms/grand_cap.py).
+    "third_eye": {
+        "name": "Slightly open third eye",
+        "description": "Sees a bit more than is strictly there",
+        "checks": {"intelligence": 1},
+        "categories": {"supernatural": 0.5},
+    },
     # Officially Deceased (events/bureaucracy/legally_dead.py): haunting
     # the clerk can get you a job, or a ghost.
     "office_ghost": {

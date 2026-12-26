@@ -127,6 +127,13 @@ MOODLETS: dict[str, Moodlet] = {
         "checks": {"social": 2},
         "categories": {"internet_fame": 1, "celebrity_encounters": 0.5},
     },
+    "mood_golden": {
+        "name": "Golden",
+        "emoji": "🌟",
+        "description": "Warm, glowing and fond of everyone",
+        "days": 3,
+        "checks": {"happiness": 1, "social": 1},
+    },
     "mood_wired": {
         "name": "Wired",
         "emoji": "☕",
