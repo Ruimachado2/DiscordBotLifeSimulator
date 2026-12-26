@@ -38,6 +38,7 @@ from .conditional_stats import inactive_stats
 from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
+    AGE_TO_DECIDE_UNIVERSITY,
     COMMUNITY_TOKENS_MAX,
     DEATH_HEALTH,
     DEATH_OLD_AGE,
@@ -49,6 +50,7 @@ from .data.constants import (
     STAR_FLAG,
     STAR_HAPPINESS_MIN,
     STREAK_DAYS_TO_GET_TOKEN,
+    UNIVERSITY_EVENT_ID,
     VOTERS_TO_KEEP_STREAK,
 )
 from .data.demon import DEMON_EMOJI, DEMON_NAME
@@ -582,6 +584,7 @@ def _new_day(report: DayReport) -> None:
         report["moods_ended"] = expire_moodlets()
         character_after = database.get_character()
         report["birthday"] = character_after["age"] != character_before["age"]
+        _book_university(report, character_after)
         # Someone may react tomorrow to a big change today (crossovers.py).
         book_reaction(report, character_after)
         # A rut brings the demon; a big change sends him away (demon.py).
@@ -603,6 +606,14 @@ def _new_day(report: DayReport) -> None:
     database.save_daily_stats(
         character_after, character_before["day"], inactive_stats(character_after)
     )
+
+
+def _book_university(report: DayReport, character_after: Character) -> None:
+    """On the birthday that ends school, book the University Decision for next."""
+
+    if report["birthday"] and character_after["age"] == AGE_TO_DECIDE_UNIVERSITY:
+        database.schedule_event(UNIVERSITY_EVENT_ID, character_after["day"])
+        report["scheduled"].append((UNIVERSITY_EVENT_ID, character_after["day"]))
 
 
 # 4. Achievements and the end of a life

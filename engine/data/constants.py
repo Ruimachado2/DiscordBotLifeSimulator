@@ -64,6 +64,26 @@ CRITICAL_FAILURE, HIGH_FAILURE, MILD_FAILURE = 0, 1, 2
 MILD_SUCCESS, HIGH_SUCCESS, CRITICAL_SUCCESS = 3, 4, 5
 
 
+# The lowest total (roll plus modifier) that reaches each level. Anything
+# lower than a mild failure is a high failure. Only a natural 1 or 20 is
+# extreme.
+TOTAL_TO_GET_MILD_FAILURE = 7
+
+
+TOTAL_TO_GET_MILD_SUCCESS = 11
+
+
+TOTAL_TO_GET_HIGH_SUCCESS = 15
+
+
+# The University Decision (this event) is booked for the day the character
+# reaches this age, so every life gets to choose.
+AGE_TO_DECIDE_UNIVERSITY = 18
+
+
+UNIVERSITY_EVENT_ID = "university"
+
+
 # How much of an option's rewards (its positive effects) you get.
 REWARD_MULTIPLIERS = {5: 1.5, 4: 1, 3: 0.5}
 
@@ -615,10 +635,10 @@ MISHAP_FIT_FACTOR = 0.5
 # MELTDOWN_CHANCE_PER_STRESS for every point of stress above it, plus
 # SPIRAL_CHANCE_PER_MELTDOWN for every meltdown in the last SPIRAL_WINDOW_DAYS (the
 # spiral), up to MELTDOWN_MAX_CHANCE.
-STRESS_TO_RISK_MELTDOWN = 75
+STRESS_TO_RISK_MELTDOWN = 80
 MELTDOWN_BASE_CHANCE = 0.08
-MELTDOWN_CHANCE_PER_STRESS = 0.012
-SPIRAL_CHANCE_PER_MELTDOWN = 0.1
+MELTDOWN_CHANCE_PER_STRESS = 0.01
+SPIRAL_CHANCE_PER_MELTDOWN = 0.05
 SPIRAL_WINDOW_DAYS = 7
 MELTDOWN_MAX_CHANCE = 0.6
 

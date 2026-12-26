@@ -9,7 +9,7 @@ EVENT = {
     "id": "rel_proposal",
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {"partner": "dating"},
-    "weight": 1.5,
+    "weight": 6,
     "title": "The Proposal",
     "description": (
         "You've been together a while now. You catch yourself looking at "

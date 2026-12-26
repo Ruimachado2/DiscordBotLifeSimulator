@@ -28,6 +28,9 @@ from .data.constants import (
     STREAK_BONUS,
     STREAK_DAYS_TO_GET_BONUS,
     TORN_PENALTY,
+    TOTAL_TO_GET_HIGH_SUCCESS,
+    TOTAL_TO_GET_MILD_FAILURE,
+    TOTAL_TO_GET_MILD_SUCCESS,
     UNANIMOUS_BONUS,
     VOTERS_TO_GET_UNANIMOUS_BONUS,
 )
@@ -110,11 +113,11 @@ def calculate_outcome(roll: int, total: int) -> tuple[str, int]:
         total = max(2, min(19, total))
         level = (
             HIGH_FAILURE
-            if total <= 5
+            if total < TOTAL_TO_GET_MILD_FAILURE
             else MILD_FAILURE
-            if total <= 9
+            if total < TOTAL_TO_GET_MILD_SUCCESS
             else MILD_SUCCESS
-            if total <= 14
+            if total < TOTAL_TO_GET_HIGH_SUCCESS
             else HIGH_SUCCESS
         )
 

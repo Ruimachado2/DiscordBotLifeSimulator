@@ -13,6 +13,7 @@ from .data.constants import (
     FITNESS_TO_BE_FIT,
     FITNESS_TO_BE_UNFIT,
     MAX_MODIFIER,
+    TOTAL_TO_GET_MILD_SUCCESS,
     WILD_MARK,
 )
 from .depression import depression_modifiers, is_depressed
@@ -163,8 +164,8 @@ def success_chance(modifier: int) -> int:
     """
     The chance (in %) that a roll with this modifier is at least a mixed
     success: a natural 20 always is, a natural 1 never, and otherwise the
-    roll plus the modifier must reach 10.
+    roll plus the modifier must reach TOTAL_TO_GET_MILD_SUCCESS.
     """
 
-    wins = 1 + sum(1 for roll in range(2, 20) if roll + modifier >= 10)
+    wins = 1 + sum(1 for roll in range(2, 20) if roll + modifier >= TOTAL_TO_GET_MILD_SUCCESS)
     return wins * 5

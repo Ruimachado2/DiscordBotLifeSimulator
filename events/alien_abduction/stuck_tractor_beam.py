@@ -3,6 +3,7 @@
 EVENT = {
     "id": "alien_stuck_tractor_beam",
     "stages": ["young_adult", "adult", "senior"],
+    "weight": 3,
     "title": "Beam Me Out of This Garden",
     "description": (
         "A pale shaft of light has been shining on your back garden since breakfast. "

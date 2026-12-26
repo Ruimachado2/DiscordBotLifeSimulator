@@ -188,9 +188,9 @@ penalties (the "modifier") are added, and the total decides the result:
 | Roll + modifier | Result |
 |---|---|
 | A natural **1** (whatever the modifier) | 💀 **Extreme failure** |
-| 2 to 5 | High failure |
-| 6 to 9 | Mild failure |
-| 10 to 14 | Mild success |
+| 2 to 6 | High failure |
+| 7 to 10 | Mild failure |
+| 11 to 14 | Mild success |
 | 15 to 19 | High success |
 | A natural **20** (whatever the modifier) | 🌟 **Extreme success** |
 
@@ -578,8 +578,11 @@ A whole life is roughly 430 days: about seven months at two polls a
 day. Each stage has its own events (school for teens, college for young
 adults, and so on).
 
-**University.** A young adult gets **The University Decision** while they
-have no job and no degree. College cards only turn up if they get in, and
+**University.** The poll after the 18th birthday is **The University
+Decision**, job or no job (a meltdown or an ambush can push it back a few
+days). With a job, you choose between quitting to study and sticking with
+it. It can also turn up again by chance up to age 24.
+College cards only turn up if they get in, and
 graduating ends student life and gives them a degree.
 
 **Cards fit the character.** Cards and choices that talk about a car,
@@ -762,22 +765,22 @@ off: wages and parents' help aren't affected.
 
 ## 13. Stress meltdowns
 
-Push stress too high and the character may snap. From **stress 75**,
+Push stress too high and the character may snap. From **stress 80**,
 the day's event can be replaced by a **meltdown**: a tantrum, a
 breakdown, something thrown across the room. The poll and `/status`
 show the meltdown risk.
 
 | | Chance the day is a meltdown |
 |---|---|
-| Stress 75 | 8% |
-| Each point of stress above 75 | +1.2% |
-| Each meltdown in the last 7 days (the spiral) | +10% |
+| Stress 80 | 8% |
+| Each point of stress above 80 | +1% |
+| Each meltdown in the last 7 days (the spiral) | +5% |
 | Most it can be | 60% |
 
 Meltdowns tend to make things worse (failing one adds more stress), so
 one can lead to another. Three in a week earns **Tantrum Spiral**, ten
 in a life **Pressure Cooker**. The way out is to bring stress down
-below 75.
+below 80.
 
 ---
 
@@ -1587,7 +1590,10 @@ Services**: a motorway service station the size of a moon, with a mall,
 a food court of four hundred cuisines, toilets with optional gravity and
 a mascot called Pump-Pump. It happens on a natural 1 when you ask the
 exchange student where they're really from, ask the little saucer for a
-lift home, or stand in the stuck tractor beam.
+lift home, or stand in the stuck tractor beam. Sharing a lift in the
+maroon saucer at the bus stop (**Going Your Way**) can strand you too: on
+a natural 1 if you hop in, or any high failure or natural 1 if you offer
+to navigate.
 
 - **Life at home carries on without you**, as in Flumpania: your job at
   home pays nothing and is given away after **5 days**, and a partner or
@@ -1809,10 +1815,11 @@ aliens, time travel, mutant spiders, the sentient toaster, the frog,
 werewolves, vampires, zombies, fitness, depression, moods, strange
 moods, the recurring cast, old age (the last act), the epic chains (the
 heist, the council election, the inherited manor), factions, mutations,
-meltdowns, seasonal events, and the places away from home: Flumpania and
-Lintwold.
+meltdowns, everyday ailments (bugs, toothache, wobbly ladders: the
+quickest ways to lose health), seasonal events, and the places away from
+home: Flumpania and Lintwold.
 
-First, if stress is 75 or more, the day may be a
+First, if stress is 80 or more, the day may be a
 [meltdown](#13-stress-meltdowns) instead. Otherwise the bot picks
 an event at random from the ones that **can** happen:
 
@@ -2241,7 +2248,7 @@ voters.
 - **Deadly options** only kill on a natural 1, but it's always 5%.
 - **Aim for the want, dodge the fear.** Both are on every poll, and
   getting the want is +10 happiness.
-- **Mind the meltdowns.** From stress 75, meltdowns feed on each other.
+- **Mind the meltdowns.** From stress 80, meltdowns feed on each other.
   Calm it down before it spirals.
 - **Be nice to the character.** Curses make them dislike you, and a
   disliked player's vote only counts half.

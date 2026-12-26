@@ -216,6 +216,10 @@ def has_flag(prefix: str) -> Callable[[Facts], bool]:
     return lambda f: any(flag.startswith(prefix) for flag in f["flags"])
 
 
+# Places that should be seen more often than the usual 2-20% of lives
+PLACE_TARGETS = {"galactic_services": (4, 8), "thimbledown": (4, 8)}
+FORM_TARGETS = {"werewolf": (4, 8), "vampire": (4, 8)}
+
 # (heading, [(label, test on a life's facts, target % range or None)])
 HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
     (
@@ -227,7 +231,7 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
             ("Got married", lambda f: f["partner"] >= 2, (25, 75)),
             ("Had a child", lambda f: f["children"] > 0, (20, 70)),
             ("Had a pet", lambda f: f["pets"] > 0, (20, 80)),
-            ("Had an extra lover", lambda f: f["lovers"] > 0, (5, 35)),
+            ("Had an extra lover", lambda f: f["lovers"] > 0, (10, 35)),
             ("Learned to drive", lambda f: "driving" in f["experiences"], (45, 85)),
             ("Lived in an open relationship", has_flag("open_relationship"), None),
             (
@@ -251,7 +255,7 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
             ("Had a stress meltdown", lambda f: f["meltdowns"] > 0, (15, 60)),
             ("Had 3 or more meltdowns", lambda f: f["meltdowns"] >= 3, (0, 25)),
             ("Went mad (strange mood gone wrong)", has_flag("gone_mad"), (0, 10)),
-            ("Died of old age", lambda f: f["cause"] == engine.DEATH_OLD_AGE, (0, 50)),
+            ("Died of old age", lambda f: f["cause"] == engine.DEATH_OLD_AGE, (0, 55)),
             ("Died in a freak mishap", lambda f: f["cause"] in engine.MISHAPS, (5, 45)),
         ],
     ),
@@ -266,13 +270,17 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
                 (
                     f"Became a {engine.FORMS[form]['name'].lower()}",
                     lambda f, form=form: form in f["forms"],
-                    None,
+                    FORM_TARGETS.get(form),
                 )
                 for form in engine.FORMS
                 if form != "human"
             ),
             *(
-                (f"Went away: {place['name']}", lambda f, pid=pid: pid in f["places"], (2, 20))
+                (
+                    f"Went away: {place['name']}",
+                    lambda f, pid=pid: pid in f["places"],
+                    PLACE_TARGETS.get(pid, (2, 20)),
+                )
                 for pid, place in engine.PLACES.items()
                 if pid != engine.HOME
             ),

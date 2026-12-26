@@ -4,7 +4,7 @@ EVENT = {
     "id": "miniature_long_grass",
     "title": "Lights in the Long Grass",
     "forms": ["miniature"],
-    "weight": 3,
+    "weight": 8,
     "description": "At the bottom of the garden, where nobody mows, you can see little lights and hear the clink of something like money. Someone your size is down there.",
     "options": [
         {

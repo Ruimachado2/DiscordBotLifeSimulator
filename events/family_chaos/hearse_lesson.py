@@ -4,7 +4,7 @@ EVENT = {
     "id": "family_hearse_lesson",
     "stages": ["teen", "young_adult"],
     "conditions": {"experiences": ["-driving"]},
-    "weight": 2,
+    "weight": 6,
     "title": "Driving Lessons in a Hearse",
     "description": (
         "Dad has bought a second-hand hearse to teach you to drive. It was "

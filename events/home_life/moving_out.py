@@ -6,7 +6,7 @@ EVENT = {
     "id": "home_moving_out",
     "stages": ["young_adult", "adult"],
     "conditions": {"living": "parents"},
-    "weight": 4,
+    "weight": 6,
     "title": "Flying the Nest",
     "description": (
         "You come home to find your bedroom has been turned into a "
