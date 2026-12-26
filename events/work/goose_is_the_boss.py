@@ -4,7 +4,7 @@ EVENT = {
     "id": "work_goose_is_the_boss",
     "stages": ["young_adult", "adult"],
     "once": True,
-    "conditions": {"flags": ["has_job"]},
+    "conditions": {"income": {"min": 1}},
     "after": {
         "event": "work_goose_intern_reference",
         "option": "write_him_a_glowing_reference",

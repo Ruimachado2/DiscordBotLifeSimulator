@@ -58,7 +58,7 @@ EVENT = {
             "label": "Wear a cone yourself in solidarity",
             "text_variants": [
                 {
-                    "conditions": {"flags": ["has_job"]},
+                    "conditions": {"income": {"min": 1}},
                     "success": "You wear it on your work video call too. Nobody mentions it, and {pet} has never loved you more.",
                     "failure": "You forget to take it off for work. Your boss asks if you're all right, in writing.",
                 }

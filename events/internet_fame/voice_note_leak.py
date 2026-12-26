@@ -26,7 +26,7 @@ EVENT = {
             "failure_effects": {"stress": "+M", "social": "-S"},
             "text_variants": [
                 {
-                    "conditions": {"flags": ["-has_job"]},
+                    "conditions": {"income": {"max": 0}},
                     "success": "People love how unashamed you are. Having no boss to mention it to, you enjoy every minute.",
                     "failure": "Your old boss hears about the shirts anyway, and sends a message that is just a shirt.",
                     "mild_success": "It becomes a catchphrase. Somebody at the job centre quotes it at you.",
