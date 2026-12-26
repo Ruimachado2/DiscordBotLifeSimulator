@@ -26,7 +26,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["paradox_twins"]},
                     "success": "You've been two of you before and know the tone to take. 'It takes five minutes,' you say, and the other one actually listens.",
-                    "failure": "'Not you again,' says the voice through the wall. It hasn't forgiven the party outfit.",
+                    "failure": "'Not you again,' says the voice through the wall. It hasn't forgiven you about the cereal.",
                 }
             ],
         },

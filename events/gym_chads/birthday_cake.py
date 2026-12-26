@@ -46,7 +46,7 @@ EVENT = {
                     },
                     "success": "You mention the flex-off and all that oil and courage. Every chad is in tears and Desmond has to sit down.",
                     "mild_success": "Your flex-off story goes on a bit, but Winston mouths every word along with you.",
-                    "failure": "You call the flex-off 'the one I lost'. The room goes silent. Then Winston starts crying.",
+                    "failure": "You call your own flex-off pose 'not my best work'. The room goes silent. Then Winston starts crying.",
                 }
             ],
         },

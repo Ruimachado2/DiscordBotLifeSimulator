@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Sleep with total commitment",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_apostrophe_crusade"}]},
+                    "success": "Nigel looks up from his clipboard. 'Actually,' he says, 'you're the greengrocer's apostrophe person.' You sleep so beautifully that he forgives you and makes you Head of Naps.",
+                    "failure": "Your snoring cracks the shop window. 'Actually,' says Nigel, who has not forgotten your apostrophe post, and he writes it up in your review, correctly punctuated.",
+                }
+            ],
             "description": "Eight hours. Full pyjamas. Nightcap.",
             "critical_success": "You sleep so perfectly that customers buy every mattress in the shop hoping to sleep like you. Nigel makes you Chief Dreamer, with a velvet name badge.",
             "success": (

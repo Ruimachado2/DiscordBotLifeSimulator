@@ -25,10 +25,25 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_season_ticket"]},
-                    "success": "'I've seen you!' says Kevin. 'Every match, same seat.' He does your own celebration back at you, and that's that. You start dating.",
-                    "mild_success": "Kevin knows you from the stands, and mentions what you shouted at the linesman. You agree to see him again.",
+                    "success": "'I've seen you!' says Kevin. 'Every match, same seat.' They do your own celebration back at you, and that's that. You start dating.",
+                    "mild_success": "Kevin knows you from the stands, and mentions what you shouted at the linesman. You agree to see them again.",
                     "mild_failure": "Kevin wants to talk about nothing but Saturday's match, through a mouth hole, for three hours.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [{"event": "family_dna_badger"}],
+                        "not_happened": [
+                            {
+                                "event": "family_dna_badger",
+                                "option": "demand_a_retest",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "You mention that you're twelve per cent badger. Kevin goes very still, then holds your hand in both paws. They've waited years to meet someone who'd understand. You start dating.",
+                    "mild_success": "You mention your twelve per cent. Kevin asks which twelve, seems pleased with the answer and agrees to a second date.",
+                    "mild_failure": "You mention your twelve per cent badger. Kevin thinks you're making fun of the costume. You part politely.",
+                },
             ],
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "money": "+XS"},

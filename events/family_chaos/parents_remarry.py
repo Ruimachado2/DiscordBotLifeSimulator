@@ -13,6 +13,14 @@ EVENT = {
     "options": [
         {
             "label": "Do it properly",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_goose_crown"]},
+                    "critical_success": "You wear the Goose King's crown with the armour. Reverend Honk bows, stays bowed and conducts the whole service from down there. It is the best of the four.",
+                    "success": "Reverend Honk takes one look at your crown and behaves impeccably. Your parents are so happy, and slightly jealous of the hat.",
+                    "failure": "Reverend Honk thinks your crown means you've come for his job. He bites you during the vows, from three angles.",
+                }
+            ],
             "description": "Suit of armour. Full commitment.",
             "critical_success": "You give them away with such dignity that Reverend Honk honks three times, which is very lucky. Everyone weeps into their mead.",
             "success": "A lovely, ridiculous ceremony. Your parents are so happy, and the goose behaves.",
@@ -39,6 +47,14 @@ EVENT = {
         },
         {
             "label": "Arrange a surprise jousting display",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "family_rons_postcard"}]},
+                    "success": "Uncle Ron, once deputy mayor of a French village by mistake, opens the joust with a speech and a baguette for a lance. Your parents love it.",
+                    "mild_failure": "Uncle Ron, who hasn't lost the habit of office, declares the joust shut for lunch. So is pudding.",
+                    "critical_failure": "You end up in the saddle yourself. The other knight is Uncle Ron, who says they take this very seriously in his village.",
+                }
+            ],
             "description": "It's medieval. Go big.",
             "critical_success": "The joust is breathtaking. Your dad, aged 70, wins on a borrowed pony. It's the best day of his life.",
             "success": "The joust is a huge hit and the guests talk about nothing else. Your parents love it.",

@@ -145,6 +145,14 @@ new recurring oddity an entry there and in `docs/lore.md`.
    - most cards have 4 options, but 2 to `MAX_OPTIONS` (7) is fine
    - `{partner}`, `{child}`, `{pet}`, `{friend}` need conditions that make
      sure that person exists
+   - cards call back to each other: before writing one, look for a past
+     card it could follow (`after`), remember (`text_variants`) or open a
+     choice from. A callback must be true every time it shows: check which
+     option **and** outcome set it, and what may have changed since
+   - a `happened` **list** needs every entry. For "any of these picks",
+     write one variant each, or one entry without `option`
+   - `was_<form>` flags are set on *becoming* that form, so a "you used to
+     be a..." line also needs `"form": ["human"]`
 3. Run `python -c "import engine"`. `engine/cards.py` checks every card on
    load and fails loudly on mistakes.
 

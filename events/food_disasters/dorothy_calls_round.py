@@ -3,7 +3,7 @@
 EVENT = {
     "id": "food_dorothy_calls_round",
     "title": "Dorothy Is on the Step",
-    "description": "It's Dorothy from the post office. She is holding the welding mask and an empty cake tin. 'Forty years,' she says. 'Forty years, and nobody has ever come that close.' She does not look like she's going to go home.",
+    "description": "It's Dorothy from the post office. She is holding the welding mask and an empty cake tin. 'Forty years,' she says. 'Forty years, and nobody has ever given me a run like that.' She does not look like she's going to go home.",
     "stages": ["senior"],
     "once": True,
     "after": [

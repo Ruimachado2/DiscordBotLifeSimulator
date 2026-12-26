@@ -27,7 +27,7 @@ EVENT = {
                         "partner": "married",
                         "happened": [{"event": "rel_wedding_day"}],
                     },
-                    "success": "{partner} laughs so hard they forgive you instantly. 'At least it isn't a goat,' they say, and put the banana in the wedding album.",
+                    "success": "{partner} laughs so hard they forgive you instantly. 'At least it isn't a goat,' they say, and have the banana framed next to the wedding photos.",
                     "critical_success": "{partner} takes the banana, gets a little teary, and says it's the best thing anyone's brought to a celebration since the goat.",
                     "mild_failure": "'The goat brought more than this,' says {partner}, and eats the banana without breaking eye contact.",
                     "failure": "{partner} throws the banana out of the window and says the goat at your wedding made more effort.",

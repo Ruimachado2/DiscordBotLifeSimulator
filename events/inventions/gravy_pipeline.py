@@ -22,6 +22,12 @@ EVENT = {
                                 "event": "invent_edible_wallpaper",
                             },
                         ],
+                        "not_happened": [
+                            {
+                                "event": "invent_edible_wallpaper",
+                                "option": "take_it_down_and_paint_instead",
+                            }
+                        ],
                     },
                     "success": "Gravy at every seat, roast-dinner wallpaper behind it. Guests lick the room clean.",
                     "failure": "The pump surges, the gravy meets the gravy wallpaper and the hallway becomes, legally, a dinner.",

@@ -38,7 +38,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["paradox_twins"]},
                     "success": "You've had practice at talking to yourself across the kitchen table. The message lands first go and saves a spilled brew.",
-                    "failure": "After sharing a house with yourself, you should have known. You argue about whose turn it is to make the tea.",
+                    "failure": "After meeting yourself over the cereal, you should have known. You argue about whose turn it is to make the tea.",
                 }
             ],
         },

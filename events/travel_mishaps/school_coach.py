@@ -111,7 +111,7 @@ EVENT = {
             "label": "Offer Clive your dad's short cut",
             "description": "You heard it argued over all the way to your cousin's.",
             "critical_success": "The short cut is real. You arrive before you set off, roughly, and Clive asks for your dad's autograph.",
-            "success": "It mostly works, as it did last time. You reach the museum and tell everyone about it for a month.",
+            "success": "It mostly works. You reach the museum and tell everyone about it for a month.",
             "mild_success": "It works in the end, with a detour past a very small boy on a bike.",
             "mild_failure": "It is the same dead end. The same boy is there.",
             "failure": "The sat nav from home was right all along. You are in a quarry.",

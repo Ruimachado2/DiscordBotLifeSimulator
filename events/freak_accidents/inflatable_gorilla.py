@@ -69,7 +69,7 @@ EVENT = {
             "label": "Fly it like a saucer",
             "description": "Lean, tilt, think calm thoughts.",
             "conditions": {"experiences": ["saucer_pilot"]},
-            "critical_success": "You loop the showroom, set the gorilla down on its own pegs and are offered a job. Somewhere, Znarf is proud.",
+            "critical_success": "You loop the showroom, set the gorilla down on its own pegs and are offered a job. Somewhere round the back of the Moon, your old instructor is proud.",
             "success": "It handles like a slow, purple saucer. You park it neatly in the showroom car park.",
             "mild_success": "You land it across three parking spaces. The examiner would have failed you, but you're down.",
             "mild_failure": "There are no controls. You keep reaching for them.",

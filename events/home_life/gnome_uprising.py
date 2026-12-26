@@ -47,13 +47,11 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "flags": [
-                            "war_hero",
-                        ],
+                        "happened": [{"event": "war_battle"}],
                     },
                     "mild_success": "The leader recognises the hero of Cherry Close, and only takes half the lawn.",
                     "success": "The leader recognises you from the battle. Sixty gnomes remove their hats, accept a little pond and go.",
-                    "critical_success": "'Some of us served in that war,' says the megaphone. 'Mostly as ammunition.' They swear to guard your lawn for ever.",
+                    "critical_success": "'Some of us served in that war,' says the megaphone. 'Mostly as ammunition.' They settle for a little pond and swear to guard your lawn for ever.",
                 },
                 {
                     "conditions": {
@@ -70,7 +68,7 @@ EVENT = {
                 },
             ],
             "description": "Every gnome has a price.",
-            "critical_success": "You and the gnome leader agree on a treaty. Your garden becomes the gnomes' official meeting place, and they weed it every night.",
+            "critical_success": "You and the gnome leader agree on a treaty. Your garden becomes the gnomes' official meeting place, and they weed it every night. One small clause mentions a pond.",
             "success": "You promise them a little pond. They accept and leave. Diplomacy wins.",
             "mild_success": "You agree on shared use of the bird bath. Tuesdays and Thursdays are theirs.",
             "mild_failure": "The gnome leader takes offence at your tone and the talks collapse.",

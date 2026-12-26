@@ -7,6 +7,6 @@ Flags used by the cards in the college category. 3 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `course_certificate` | Course certificate: A gold sticker, framed, on the wall | `course_exam` |  |  |  |
+| `course_certificate` | Course certificate: A gold sticker, framed, on the wall | `course_exam` |  | `work_job_hunt` |  |
 | `graduate_offer_seen` |  | `college_graduate_job_offer` |  |  | `college_graduate_job_offer` |
 | `wanted_librarians` | Wanted by the librarians: Soft shoes behind every bookshelf. They want the moss book back, and a very large sum for the fine | `college_library_fine` | `ambush_librarians` |  |  |

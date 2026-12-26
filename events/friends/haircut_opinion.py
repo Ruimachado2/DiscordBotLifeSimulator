@@ -60,6 +60,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
+                        "flags": ["best_friend"],
                         "happened": [{"event": "friend_group_chat"}],
                         "not_happened": [
                             {"event": "friend_group_chat", "option": "throw_your_phone_in_a_lake"},

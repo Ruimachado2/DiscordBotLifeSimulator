@@ -44,7 +44,7 @@ EVENT = {
         {
             "text_variants": [
                 {
-                    "conditions": {"flags": ["was_vampire"]},
+                    "conditions": {"flags": ["was_vampire"], "form": ["human"]},
                     "success": "'You've had the fangs yourself,' he says, peering in. 'I can see where they were.' A lovely, professional, clean.",
                     "failure": "'And you gave them up,' he sniffs. 'We don't see quitters after midnight.'",
                 }

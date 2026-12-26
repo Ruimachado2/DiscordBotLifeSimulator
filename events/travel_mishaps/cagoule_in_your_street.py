@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
     "title": "Yellow Cagoule",
-    "description": "It's a dry day in your own street. At the bus stop, looking vaguely at nothing, is a man in a yellow cagoule. You've seen him before: in the harbour, the market, the castle and your framed or posted holiday.",
+    "description": "It's a dry day in your own street. At the bus stop, looking vaguely at nothing, is a man in a yellow cagoule. You've seen him before: in the harbour, the market, the castle and the holiday photo you can't stop showing people.",
     "after": [
         {
             "event": "travel_photobomber_every_photo",

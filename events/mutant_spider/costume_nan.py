@@ -65,7 +65,7 @@ EVENT = {
                         ]
                     },
                     "success": "The local news has spent weeks on the masked hero. Nobody dreams it's the person in those pyjamas. Perfect disguise.",
-                    "failure": "After the business with the cape, the police were on the lookout. Nan has to collect you.",
+                    "failure": "With the whole town hunting for the masked hero, the police are very alert. Nan has to come and collect you.",
                 }
             ],
         },

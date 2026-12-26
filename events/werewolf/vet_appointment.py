@@ -23,6 +23,15 @@ EVENT = {
             "critical_failure": "You leave in a cone of shame. You have to wear it for a week, including at work.",
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {"event": "wolf_cure", "option": "ask_your_vet", "outcome": "loss"}
+                        ]
+                    },
+                    "success": "It's the same vet who tried to cure you. 'Still with us, then?' Your coat is glossy and your fleas are gone.",
+                    "failure": "It's the same vet who tried to cure you. She takes your temperature in the traditional way, again, to be sure.",
+                },
+                {
                     "conditions": {"flags": ["was_vampire"]},
                     "success": "The vet's notes go back to your vampire days. 'Teeth much improved,' she says. Glossy coat, no fleas.",
                     "mild_failure": "The vet looks for your fangs, finds a great many more, and charges by the tooth.",

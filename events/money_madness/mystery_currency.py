@@ -58,7 +58,11 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "home_wobbly_shelf"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "home_wobbly_shelf", "option": "embrace_the_holes_as_art"}
+                        ]
+                    },
                     "success": "The turnips cover every one of the shelf holes. The lounge looks fabulous, and you feel very rich, in spirit.",
                     "failure": "On Thursday, every Groat fades to blank paper, and all the holes from the shelf show through.",
                 }

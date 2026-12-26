@@ -24,7 +24,16 @@ EVENT = {
             "critical_failure": "The recording also captures you talking in your sleep, and it is worse. {partner} plays it at dinner with friends.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "rel_sleepwalking_partner"}]},
+                    "conditions": {
+                        "happened": [{"event": "rel_sleepwalking_partner"}],
+                        "not_happened": [
+                            {
+                                "event": "rel_sleepwalking_partner",
+                                "option": "take_them_to_a_sleep_clinic",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
                     "success": "Halfway through, the recording switches from snoring to {partner} explaining their plans for the extension. You both listen, amazed, and agree to a nasal strip.",
                     "failure": "{partner} hears their own sleeping voice ordering twelve tonnes of gravel and doesn't speak to you for the morning.",
                 }

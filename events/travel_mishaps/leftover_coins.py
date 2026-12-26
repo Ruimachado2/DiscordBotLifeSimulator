@@ -49,8 +49,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["escaped_galactic_services"]},
-                    "success": "The jar goes on the shelf next to your Galactic Services vouchers, the museum of money nobody will take.",
-                    "failure": "The coins are lost at the bottom of the bag. After the freezer aisle, you can't feel too strongly about it.",
+                    "success": "The jar goes on the shelf next to your memories of Galactic Services, where nothing had a price and these still wouldn't have covered it.",
+                    "failure": "The coins are lost at the bottom of the bag. After Galactic Services, you can't feel too strongly about losing things.",
                 }
             ],
         },

@@ -13,6 +13,13 @@ EVENT = {
     "options": [
         {
             "label": "Ask the drain for advice",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["rival_landlord"], "cast": {"rival": "met"}},
+                    "success": "'About {rival},' says the drain. 'Keep every receipt.' You do, and you feel much better about your landlord.",
+                    "failure": "'Pay {rival} in sandwiches,' says the drain. Your landlord accepts them, and adds a sandwich fee.",
+                },
+            ],
             "description": "It seems to know a lot, for a hole.",
             "critical_success": "The drain gives you a surprisingly wise answer about something that was bothering you for ages. You feel lighter, and the pipes sound quite pleased.",
             "success": "The advice is oddly good. You act on it and things go better than they would have done.",

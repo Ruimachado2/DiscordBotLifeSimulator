@@ -3,7 +3,7 @@
 EVENT = {
     "id": "phoenix_raven_crush",
     "title": "The Raven Has News",
-    "description": "Another note in purple ink, through the letterbox. 'IT'S ABOUT THE CRUSH,' it begins. 'They work at the bakery. They said good morning. WHAT DOES IT MEAN. Yours in darkness, The Raven.'",
+    "description": "Another note in purple ink, through the letterbox. 'THERE IS A CRUSH,' it begins, getting straight to the point. 'They work at the bakery. They said good morning. WHAT DOES IT MEAN. Yours in darkness, The Raven.'",
     "stages": [
         "teen",
         "young_adult",

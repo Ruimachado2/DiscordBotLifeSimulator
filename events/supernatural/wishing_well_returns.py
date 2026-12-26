@@ -30,7 +30,12 @@ EVENT = {
                     "success": "You've approved worse forms on the council. The hand reads your title and a space opens up by tea time.",
                     "failure": "The hand recognises the councillor who never fixed the well's little roof. 'Insufficient detail.'",
                     "critical_failure": "The hand passes up a petition about parking. It has your name at the top.",
-                }
+                },
+                {
+                    "conditions": {"happened": [{"event": "frog_witch_parking"}]},
+                    "success": "The hand checks your form against a list headed RESERVED: WITCH, and finds you a space that isn't on it.",
+                    "failure": "Rejected. The hand points at a list headed RESERVED: WITCH. Your name is on a second list underneath.",
+                },
             ],
         },
         {

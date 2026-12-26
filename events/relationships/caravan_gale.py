@@ -24,7 +24,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "family_runaway_caravan"}]},
-                    "success": "You have lost a caravan to a hill before, and you are not doing it again. You save the awning. {partner} is deeply impressed.",
+                    "success": "You have seen a caravan set off down a hill before, and you are not doing that again. You save the awning. {partner} is deeply impressed.",
                     "mild_failure": "You cling on, muttering 'not again', while the awning drags you across two pitches.",
                     "critical_failure": "The caravan sets off down the slope with you attached. Somewhere, Uncle Ron would be proud.",
                 }

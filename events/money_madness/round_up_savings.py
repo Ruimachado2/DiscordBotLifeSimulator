@@ -20,7 +20,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "money_coin_jar_investor"}]},
-                    "success": "You leave it be. No jar, no hamster, no advice. It is a very peaceful way to have money.",
+                    "success": "You leave it be. No talking jar, no stock tips. It is a very peaceful way to have money.",
                 },
             ],
         },

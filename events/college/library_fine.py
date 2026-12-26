@@ -32,7 +32,7 @@ EVENT = {
                             {
                                 "event": "college_printing_credit",
                                 "option": "beg_a_stranger_for_credit",
-                                "outcome": "loss",
+                                "outcome": "failure",
                             },
                         ],
                     },

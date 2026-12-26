@@ -49,7 +49,16 @@ EVENT = {
             "effects": {"money": "+S", "stress": "+XS"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "alien_rude_crop_circle"}]},
+                    "conditions": {
+                        "happened": [{"event": "alien_rude_crop_circle"}],
+                        "not_happened": [
+                            {
+                                "event": "alien_rude_crop_circle",
+                                "option": "mow_it_out",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
                     "success": "They ask to see 'the famous lawn'. Word of your crop circle has travelled. They gasp, blush in unison and tip you handsomely.",
                     "failure": "They only want to see your lawn, and are terribly let down that the rude word has grown out.",
                 }

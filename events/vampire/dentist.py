@@ -29,6 +29,19 @@ EVENT = {
                     "mild_failure": "He finds an old bit of sausage from your wolf days. The click remains.",
                     "failure": "He pulls the wrong fang, saying it was easier when you had forty. Now you have one.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_night_dentist",
+                                "option": "have_the_full_check_up",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'Mournington's work,' says Mr Pellow, tapping a tooth, and tuts. He fixes the fang properly.",
+                    "failure": "'Mournington's work,' says Mr Pellow, and pulls the wrong one to make a point. Now you have one fang.",
+                },
             ],
             "checks": {"social": 1},
             "effects": {"money": "-S", "happiness": "+M", "health": "+S"},

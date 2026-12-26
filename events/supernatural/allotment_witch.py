@@ -17,9 +17,9 @@ EVENT = {
                             }
                         ],
                     },
-                    "success": "You win by an inch. 'First my parking space, now my title,' says the witch, and leaves you a jar of chutney with a very pointed label.",
-                    "failure": "Her marrow wins. 'That's for the parking,' she says, and yours gets eaten by something with far too many legs.",
-                    "mild_failure": "Hers is bigger. She mentions the parking space twice while collecting her rosette.",
+                    "success": "You win by an inch. 'First the car park, now this,' says the witch, and leaves you a jar of chutney with a very pointed label.",
+                    "failure": "Her marrow wins. 'That's for the car park,' she says, and yours gets eaten by something with far too many legs.",
+                    "mild_failure": "Hers is bigger. She mentions the car park twice while collecting her rosette.",
                 },
             ],
             "description": "Grow it the honest way.",

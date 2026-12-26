@@ -48,7 +48,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["travelled"]},
-                    "success": "After a year of travelling you can sleep anywhere. You wake refreshed, on a bean bag, hugging a guitar.",
+                    "success": "After all that travelling you can sleep anywhere. You wake refreshed, on a bean bag, hugging a guitar.",
                     "failure": "You know the common room trick from your travels. So does the man who makes toast at four.",
                 }
             ],

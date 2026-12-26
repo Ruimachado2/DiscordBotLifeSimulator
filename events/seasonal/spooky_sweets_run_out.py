@@ -62,7 +62,7 @@ EVENT = {
             "critical_failure": "A toddler repeats your story word for word at school on Monday. You get a very careful letter.",
             "text_variants": [
                 {
-                    "conditions": {"flags": ["was_vampire"]},
+                    "conditions": {"flags": ["was_vampire"], "form": ["human"]},
                     "success": "You tell them about your time as a vampire. One drops a satisfying, delighted gasp and they all leave happy.",
                     "critical_success": "You do the old cape swirl from your vampire days. The ghouls go silent with awe, then applaud.",
                     "failure": "You tell them what you actually did as a vampire. Three children cry about the council tax.",

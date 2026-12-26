@@ -66,7 +66,14 @@ EVENT = {
                                 "option": "become_their_god",
                                 "outcome": "win",
                             }
-                        ]
+                        ],
+                        "not_happened": [
+                            {
+                                "event": "college_yoghurt_embassy",
+                                "option": "step_down_as_their_god",
+                                "outcome": "win",
+                            }
+                        ],
                     },
                     "success": "The yoghurts see you do it and say nothing. You have an understanding.",
                     "failure": "Something from the fridge civilisation has been in that milk. It would like a word.",
@@ -96,7 +103,14 @@ EVENT = {
                         "option": "become_their_god",
                         "outcome": "win",
                     }
-                ]
+                ],
+                "not_happened": [
+                    {
+                        "event": "college_yoghurt_embassy",
+                        "option": "step_down_as_their_god",
+                        "outcome": "win",
+                    }
+                ],
             },
             "critical_success": "The yoghurts name Dave, produce a diary of every theft and ask only for a blessing. The flat is at peace.",
             "success": "A small pot points to the top shelf. Mystery solved, quietly.",

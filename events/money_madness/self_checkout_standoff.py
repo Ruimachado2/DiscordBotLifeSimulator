@@ -52,6 +52,14 @@ EVENT = {
         {
             "label": "Wait for a human",
             "description": "She will be back from lunch eventually.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "meltdown_self_checkout"}]},
+                    "success": "She knows you from the day of the bagging area, and is at your side before the light has flashed twice. One tap. Everything works.",
+                    "mild_success": "She spots you from the far end of the shop, remembers, and approaches slowly with her palms out. You pay.",
+                    "failure": "She sees who it is, remembers the bagging area and goes to fetch a manager before anything has even happened.",
+                },
+            ],
             "critical_success": "The assistant returns, waves her magic card and chats to you about her holiday.",
             "success": "She returns, taps once, and everything works. You chat about biscuits.",
             "mild_success": "It takes ten minutes, and you read the whole side of a cereal box.",

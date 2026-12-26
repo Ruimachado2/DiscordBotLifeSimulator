@@ -66,10 +66,25 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "alien_bingo_infiltration"}]},
+                    "conditions": {
+                        "happened": [{"event": "alien_bingo_infiltration", "option": "expose_them"}]
+                    },
+                    "success": "The new members clock you from the bingo and suddenly find their snacks fascinating. Nobody stops you slipping home.",
+                    "failure": "The new members recognise you from the bingo. They follow you home to ask how you knew they weren't from Kent.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_bingo_infiltration",
+                                "option": "make_friends_with_them",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "The three in matching cardigans from bingo are here. They nod, cover for you and you slip home to your feet up.",
-                    "failure": "The new members recognise you from bingo. They follow you home to ask how you knew they weren't from Kent.",
-                }
+                    "failure": "Your friends from the bingo won't hear of you walking home alone. They follow you in and ask more questions.",
+                },
             ],
         },
     ],

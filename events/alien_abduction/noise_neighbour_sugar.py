@@ -25,7 +25,7 @@ EVENT = {
             "label": "Lend it what you've got",
             "description": "One bag. It's a start.",
             "critical_success": "It takes one grain, thanks you for your generosity and leaves a jar of something that tastes of holidays. You will never need to buy honey again.",
-            "success": "It accepts the bag with enormous gratitude and returns the mug full of space sweets, the same kind you remember.",
+            "success": "It accepts the bag with enormous gratitude and returns the mug full of space sweets.",
             "mild_success": "It takes the sugar and says it'll bring the mug back. You watch your mug walk into the saucer.",
             "mild_failure": "It takes the sugar, then the salt, 'to be safe'. You drink bitter tea for a week.",
             "failure": "It tips the whole bag into its slipper and looks at you as if to ask where the rest is.",

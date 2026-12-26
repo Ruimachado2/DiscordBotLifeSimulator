@@ -14,6 +14,13 @@ EVENT = {
     "options": [
         {
             "label": "Chase it down the road",
+            "text_variants": [
+                {
+                    "conditions": {"pets": {"min": 1}},
+                    "success": "{pet} gets there first and carries it home in their mouth, very proud. The hand is furious.",
+                    "failure": "{pet} thinks it's a game. You trip over them and lose a foot too. Now hand and foot are both off together.",
+                },
+            ],
             "description": "It's got your bus pass. This is war.",
             "critical_success": "You catch the hand at the bus stop, give it a firm talking-to and sew it back on. It's never been better behaved.",
             "success": "You catch it by the postbox and take it home in your pocket.",

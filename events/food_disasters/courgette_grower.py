@@ -68,7 +68,7 @@ EVENT = {
             "success": "You swap marrow talk until dark. They have never had such a good listener.",
             "mild_success": "You almost say 'golden' and turn it into a cough.",
             "mild_failure": "They ask how you know so much about marrow security.",
-            "failure": "They recognise your face from a very old newspaper and wheel the barrow home, fast.",
+            "failure": "They recognise your face from an old newspaper and wheel the barrow home, fast.",
             "critical_failure": "You mime the getaway and knock the barrow down the hill.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M"},

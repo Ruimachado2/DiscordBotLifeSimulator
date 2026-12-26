@@ -72,7 +72,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "flags": ["was_frog"],
+                        "happened": [{"event": "frog_the_kiss", "outcome": "win"}],
                     },
                     "success": "'Back again?' says the Tuesday support group. They've kept your lily-shaped chair. Someone brings flies.",
                     "failure": "The support group have voted: once is bad luck, twice is carelessness. They stare at you. Ribbit.",

@@ -18,7 +18,7 @@ EVENT = {
             "label": "Drink the whole thing",
             "text_variants": [
                 {
-                    "conditions": {"flags": ["was_zombie"]},
+                    "conditions": {"flags": ["was_zombie"], "form": ["human"]},
                     "success": "Mud and pennies. You know this taste. At midnight your heart stops again, with the air of someone who saw it coming.",
                     "failure": "You throw up immediately. Your body remembers last time and is having none of it.",
                 }
@@ -73,7 +73,7 @@ EVENT = {
             "label": "Order a normal coffee",
             "text_variants": [
                 {
-                    "conditions": {"flags": ["was_zombie"]},
+                    "conditions": {"flags": ["was_zombie"], "form": ["human"]},
                     "success": "'Back again?' he groans, then sees your pink cheeks and makes you a perfectly good flat white. You go back every week, for old times' sake.",
                 }
             ],

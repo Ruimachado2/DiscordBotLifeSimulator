@@ -36,6 +36,7 @@ EVENT = {
                             {
                                 "event": "home_washing_line_rain",
                                 "option": "let_it_rain",
+                                "outcome": "loss",
                             },
                         ],
                     },

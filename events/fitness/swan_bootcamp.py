@@ -56,7 +56,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You know waterfowl. You offer a lettuce, as Margaret would have wanted. The swan is moved and gives you the morning off.",
+                    "success": "You know waterfowl. You offer a lettuce, as Margaret taught you. The swan is moved and gives you the morning off.",
                     "mild_success": "The swan accepts the lettuce, though it has heard you're more of a goose person.",
                     "failure": "The swan can smell goose on you. It takes the bread and your arm with it.",
                 }

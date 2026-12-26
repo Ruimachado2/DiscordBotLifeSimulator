@@ -26,7 +26,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "wolf_dog_show"}]},
-                    "success": "You hold a flawless show stance. A customer who saw you at the county show buys you on the spot, and you slip off their patio at dawn.",
+                    "success": "You hold a flawless show stance. A customer who saw you at the county show buys you on the spot, and you slip off their patio at dawn with £90 in your fur.",
                     "failure": "A child recognises you from the county dog show and tries to give you a rosette. You sneeze. Evacuation.",
                 }
             ],

@@ -16,6 +16,12 @@ EVENT = {
             "in_days": [8, 25],
         },
         {
+            "event": "demon_small_print",
+            "option": "rip_up_the_contract",
+            "outcome": "win",
+            "in_days": [10, 30],
+        },
+        {
             "event": "demon_bargain",
             "option": "rip_up_the_contract",
             "outcome": "win",

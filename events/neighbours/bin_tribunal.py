@@ -34,6 +34,23 @@ EVENT = {
         },
         {
             "label": "Throw yourself on the mercy of the court",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_cat_translator",
+                                "option": "switch_it_off_and_pretend_it_never_happened",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "mild_success": "The judge has heard, from her own cat, what you said about her hedge. You cry about that too and get leaf duty.",
+                    "success": "Mrs Pemberton has heard, via Lord Whiskerton, what you said about her hedge. You weep so sincerely about it that she lets you off with one cake.",
+                    "mild_failure": "Mrs Pemberton holds up a cat collar, significantly, and gives your crying a four.",
+                    "failure": "You faint into the flapjacks. The judge, who knows exactly what you said about her hedge, fines you for every one.",
+                }
+            ],
             "description": "Cry. Really cry.",
             "critical_success": "Your tears move the whole street. They forgive you, and Mrs Pemberton lets you wear the wig.",
             "success": "The tribunal shows mercy. You're sentenced to bake one cake for the residents. You're quite proud of it.",

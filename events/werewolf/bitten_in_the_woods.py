@@ -44,6 +44,13 @@ EVENT = {
         },
         {
             "label": "Ask to join the pack",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["was_werewolf"], "form": ["human"]},
+                    "success": "'Back again?' say its eyebrows. One gentle bite and you wake at sunrise, naked in the same sort of field, feeling incredible.",
+                    "failure": "It sniffs you, recognises a quitter and laughs. You go home, unbitten and a little hurt.",
+                },
+            ],
             "description": "It looks like it's having a great time.",
             "critical_success": "It bites you, howls a welcome, and the whole pack turns up to throw you a party. You're a werewolf with fifteen new friends.",
             "success": "It considers you, then gently bites your arm. You wake up at sunrise, naked in a field, feeling incredible. You're a werewolf now.",

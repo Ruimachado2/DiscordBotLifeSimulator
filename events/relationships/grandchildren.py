@@ -65,7 +65,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "family_extreme_grandparent"}]},
-                    "success": "You tell them your own nan was a world champion gamer at 82 and you have a reputation to keep. The band plays the street party and gets an encore.",
+                    "success": "You tell them your own nan was a professional gamer at 82 and you have a reputation to keep. The band plays the street party and gets an encore.",
                     "mild_success": "You channel xX_DeathNana_Xx and play the tambourine with real menace.",
                     "failure": "You try to live up to your nan's legend with a drum solo. The council is called.",
                 }

@@ -23,6 +23,21 @@ EVENT = {
     "options": [
         {
             "label": "Apologise to the swan",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "admin_jury_duty_swan"}],
+                        "not_happened": [
+                            {
+                                "event": "admin_jury_duty_swan",
+                                "option": "try_to_get_out_of_jury_duty",
+                            }
+                        ],
+                    },
+                    "success": "You know this swan. It wore a tiny wig when you did jury duty. It hears you out as one court regular to another, and leaves. Gwen pays you from the biscuit tin.",
+                    "failure": "It's the swan from the dock, and it never forgets a juror. It tells you this at length, with its wings.",
+                }
+            ],
             "description": "Professionally. It'll know if you're not.",
             "critical_success": "The swan accepts with a bow so deep that Gwen films it. She pays you double and the swan gives you a feather.",
             "success": "The swan hears you out, thinks about it and leaves. Gwen pays you from the biscuit tin.",

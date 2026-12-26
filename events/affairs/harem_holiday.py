@@ -64,6 +64,15 @@ EVENT = {
         },
         {
             "label": "Say work won't let you go",
+            "text_variants": [
+                {
+                    "conditions": {"income": {"max": 0}},
+                    "success": "You haven't got any work. They're all too polite to mention it. A peaceful summer at home.",
+                    "mild_failure": "Somebody asks what work, exactly. You say 'mainly admin' and the group chat discusses it until September.",
+                    "failure": "{lover} points out in the group chat that you haven't got a job. It is a long August.",
+                    "critical_failure": "{lover} turns up to 'surprise' you at the job you don't have, and waits at a stranger's reception desk all afternoon. Everyone hears about it.",
+                }
+            ],
             "description": "Blame the boss. Everyone hates the boss.",
             "critical_success": "Everyone believes you, and they all send you care packages. You have a lovely, quiet August.",
             "success": "They grumble, but they believe you. A peaceful summer at home.",

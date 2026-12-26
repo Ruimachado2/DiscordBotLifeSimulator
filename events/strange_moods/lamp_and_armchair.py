@@ -1,4 +1,4 @@
-# The seminar lamp moves in with the armchair (strange_mood_madness).
+# The armchair still wants a chat, weeks after the madness (strange_mood_madness).
 
 EVENT = {
     "id": "strange_mood_armchair_letter",

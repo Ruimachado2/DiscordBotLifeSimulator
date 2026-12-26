@@ -1,7 +1,7 @@
 EVENT = {
     "id": "fitness_pat_comes_calling",
     "title": "Pat Would Like a Word",
-    "description": "Pat, hoop champion since 1998, is on your doorstep with two hoops and a flask. 'I've not been able to stop thinking about your hips,' she says, loudly enough for the whole street.",
+    "description": "Pat from the Hoop-Off, hooping since well before 1998, is on your doorstep with two hoops and a flask. 'I've not been able to stop thinking about your hips,' she says, loudly enough for the whole street.",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "once": True,
     "followup_only": True,

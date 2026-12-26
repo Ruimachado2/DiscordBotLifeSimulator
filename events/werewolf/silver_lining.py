@@ -12,6 +12,26 @@ EVENT = {
     "options": [
         {
             "label": "Book Madame Zelda's cure",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_specific_fortune",
+                                "option": "become_a_fortune_teller_too",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'My rival from the pier,' says Zelda, and charges you the professional rate, which is double. You never sprout fur again.",
+                    "failure": "Zelda gives her old rival a lovely glossy coat. You are still a werewolf, and she looks very pleased about it.",
+                },
+                {
+                    "conditions": {"happened": [{"event": "super_specific_fortune"}]},
+                    "success": "It's Zelda from the pier. 'I did see this coming,' she says, waves some sage and charges you a fortune. You never sprout fur again.",
+                    "failure": "It's Zelda from the pier, and she did see this coming. You get a lovely glossy coat and you are still a werewolf.",
+                },
+            ],
             "description": "Silver, sage and a dance at midnight.",
             "critical_success": "The cure works perfectly. You never sprout fur again, and Zelda throws in a palm reading that promises a long, hairless life.",
             "success": "Zelda waves some sage, sings something in Latin and charges you a fortune. You never sprout fur again.",

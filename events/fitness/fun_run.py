@@ -29,7 +29,7 @@ EVENT = {
                     "conditions": {"experiences": ["ran_a_10k"]},
                     "success": "You've done this before, and it shows. You cross the line smiling and hang the new medal beside the old one.",
                     "mild_success": "Not your best 10K. The man dressed as a carrot, the same one, beats you again.",
-                    "failure": "That speed bump at kilometre two again. You watch the rest from the first aid tent, where they remember your name.",
+                    "failure": "The speed bump at kilometre two. You remembered it was there, and still found it. You watch the rest from the first aid tent, where they remember your name.",
                 }
             ],
         },

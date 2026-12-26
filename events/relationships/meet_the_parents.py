@@ -26,8 +26,12 @@ EVENT = {
             "critical_failure": "You spin so fast you fly through the patio doors and into the pond. Their mum scores you a two. For the splash.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "rel_roller_disco_vows"}]},
-                    "critical_success": "Years of your own parents' roller disco finally pay off. You do the whole routine without skates and their mum has to lie down. You are family now.",
+                    "conditions": {
+                        "happened": [
+                            {"event": "rel_roller_disco_vows", "option": "embrace_it_and_skate"}
+                        ]
+                    },
+                    "critical_success": "Your own parents' roller disco finally pays off. You do the whole routine without skates and their mum has to lie down. You are family now.",
                     "success": "Anyone who survived their parents' roller disco vows can survive this. Their dad gives you his lucky cummerbund.",
                     "mild_failure": "Your body remembers roller skates you aren't wearing, and you slide into the umbrella stand.",
                 }

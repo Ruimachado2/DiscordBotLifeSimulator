@@ -40,7 +40,7 @@ EVENT = {
             "success": "Your new marrow tips the scales by one ounce. Sweet, small, perfect revenge.",
             "mild_success": "A draw. You both claim it.",
             "mild_failure": "The scales are his. You have doubts about the scales.",
-            "failure": "He wins again, on your own lawn, in front of the postie.",
+            "failure": "He wins, on your own lawn, in front of the postie.",
             "critical_failure": "You lift the marrow wrong and your back announces its retirement.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},

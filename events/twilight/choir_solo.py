@@ -78,7 +78,7 @@ EVENT = {
         {
             "label": "Howl the high notes",
             "description": "You had a wolf phase. Some of the range stayed.",
-            "conditions": {"flags": ["was_werewolf"]},
+            "conditions": {"flags": ["was_werewolf"], "form": ["human"]},
             "critical_success": "A top note so pure that every dog in the village arrives to agree. The concert is moved outdoors by popular demand.",
             "success": "The high notes come out as a clean, lovely howl. The audience puts it down to technique.",
             "mild_success": "Mostly singing, with a short bay at the end. People find it moving.",

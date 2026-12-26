@@ -4,6 +4,7 @@ EVENT = {
     "id": "date_marvello_double_act",
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
+    "conditions": {"partner": ["dating", "married"]},
     "title": "The Double Act",
     "description": "The Astounding Marvello has booked your first proper show together: the back room of a pub, a box of saws and a dove with a bad attitude.\n\nIt all started with that coin behind their ear. 'Tonight,' says Marvello, from inside a cape, 'you're the one doing the sawing.'",
     "after": {

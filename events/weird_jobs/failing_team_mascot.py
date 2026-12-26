@@ -79,7 +79,7 @@ EVENT = {
                             "item_season_ticket",
                         ],
                     },
-                    "success": "You've watched a whole season from your own seat next to the drummer. Your tactics are sound, for once. The Turnips draw.",
+                    "success": "You've watched a whole season from your season ticket seat. Your tactics are sound, for once. The Turnips draw.",
                     "mild_success": "Season-ticket wisdom gets them a corner, their first since spring.",
                     "failure": "You coach them like your own team. They lose like your own team.",
                 },

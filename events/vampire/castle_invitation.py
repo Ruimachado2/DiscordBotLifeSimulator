@@ -67,7 +67,7 @@ EVENT = {
             "critical_failure": "The Count is devastated and holds the dinner party in your garden instead. It starts at midnight. You are not invited.",
             "text_variants": [
                 {
-                    "conditions": {"flags": ["was_vampire"]},
+                    "conditions": {"flags": ["was_vampire"], "form": ["human"]},
                     "success": "You've done eternal life already. The Count sends a gracious card back, addressed 'To a returning member', with a bottle of very red wine.",
                     "critical_success": "The Count remembers you and quite understands. He sends your old cape, dry-cleaned.",
                     "failure": "The Count takes it personally, after everything you shared. Bats circle your house every night for a month.",

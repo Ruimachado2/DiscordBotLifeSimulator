@@ -11,6 +11,11 @@ EVENT = {
         "with great difficulty.\n\n"
         "His exams are notoriously hard. His office hours are at midnight."
     ),
+    "conditions": {
+        "not_happened": [
+            {"event": "college_ghost_lecturer", "option": "help_him_move_on", "outcome": "win"}
+        ]
+    },
     "options": [
         {
             "label": "Go to his midnight office hours",

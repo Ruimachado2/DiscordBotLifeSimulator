@@ -29,13 +29,6 @@ EVENT = {
             "critical_failure": "The book is so good you do not notice the shop opening. The lady in the good coat finds you at the back.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "stress": "-S"},
-            "text_variants": [
-                {
-                    "conditions": {"happened": [{"event": "alien_library_book_club"}]},
-                    "success": "It's the bleak Scandinavian novel from book club, again. You've still got eight hundred and ninety-eight readings to go, and the lady pays you a bonus.",
-                    "failure": "You doze off over the book club novel and lose your place to a tall grey man who has read it nine hundred times.",
-                }
-            ],
         },
         {
             "label": "Sell your spot at the front",

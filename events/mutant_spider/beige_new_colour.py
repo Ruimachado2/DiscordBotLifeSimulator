@@ -24,6 +24,12 @@ EVENT = {
             "in_days": [8, 20],
             "outcome": "win",
         },
+        {
+            "event": "spider_beige_rematch",
+            "option": "call_in_the_pigeons",
+            "in_days": [8, 20],
+            "outcome": "win",
+        },
     ],
     "options": [
         {

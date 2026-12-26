@@ -14,6 +14,21 @@ EVENT = {
         {
             "label": "Stick to the five pounds",
             "description": "Rules are rules.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "work_casual_friday",
+                                "option": "full_medieval_armour",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "A decent mug and a bar of chocolate. Brenda, whose horse once bowed to you, says 'hm', which is high praise.",
+                    "failure": "Brenda unwraps a novelty pen and holds it like a small dead animal. She says her horse expected more of a knight.",
+                },
+            ],
             "critical_success": "Your five-pound candle makes Brenda smile for the first time in recorded history.",
             "success": "A decent mug and a bar of chocolate. Brenda says 'hm', which is high praise.",
             "mild_success": "It is a perfectly fine gift, and nobody remembers it by lunch.",

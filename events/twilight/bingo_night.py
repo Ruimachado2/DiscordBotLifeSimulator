@@ -81,6 +81,14 @@ EVENT = {
         {
             "label": "Go and get tea instead",
             "description": "The urn is hot.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "sport_archery_taster_session"}]},
+                    "critical_success": "You come back with tea for six, and Maureen, who once taught you to say 'nock', slips you a free number. It wins.",
+                    "success": "Maureen, who also teaches archery, waits for you to sit down and says 'nock' instead of 'knock' on the door number. Only you get it.",
+                    "failure": "You spill the tea on a card which, Maureen announces in her archery voice, was the winner.",
+                }
+            ],
             "critical_success": "You come back with tea for six, a plate of custard creams and a free number from Maureen. It wins.",
             "success": "The tea is hot and the biscuits are fresh. You miss the number and don't mind.",
             "mild_success": "The tea is a bit stewed, but the company is good.",

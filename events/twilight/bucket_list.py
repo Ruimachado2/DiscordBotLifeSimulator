@@ -28,7 +28,7 @@ EVENT = {
                     "conditions": {"experiences": ["saucer_pilot"]},
                     "success": "You've flown a saucer, so you keep giving Brett advice. The parachute opens and for four minutes you're sixteen again. Crossed off.",
                     "mild_failure": "Without a saucer round you it feels very draughty. You politely decline at the door. Brett jumps alone.",
-                    "critical_success": "You steer the parachute like a saucer and land on the exact spot you took off from. Brett asks who taught you. 'Znarf,' you say.",
+                    "critical_success": "You steer the parachute like a saucer and land on the exact spot you took off from. Brett asks who taught you. 'An alien,' you say, and leave it there.",
                 },
             ],
             "checks": {"health": 1, "fitness": 1},

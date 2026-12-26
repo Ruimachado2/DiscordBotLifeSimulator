@@ -69,7 +69,7 @@ EVENT = {
                 {
                     "conditions": {"experiences": ["saucer_pilot"]},
                     "critical_success": "Glorp hands you the controls. You do the Moon roundabout perfectly, twice, and they give you a Moon-shaped souvenir spoon for it.",
-                    "success": "Glorp lets you drive. You signal at the roundabout, wave at your old dent and are home before the kettle clicks.",
+                    "success": "Glorp lets you drive. You signal at the roundabout, wave at your old instructor and are home before the kettle clicks.",
                     "mild_success": "Glorp lets you drive until you stall it behind the Moon. It's still a nice evening.",
                     "critical_failure": "Glorp lets you drive. You take the Moon roundabout the wrong way, exactly as your instructor warned you. You get a ticket and a dent.",
                 }

@@ -79,7 +79,7 @@ EVENT = {
                     "conditions": {"happened": [{"event": "burnout", "option": "power_through"}]},
                     "success": "Somehow, you make it through the crunch. Again. You know exactly which day your legs will go, and you dodge it.",
                     "mild_success": "You scrape through, the same way you scraped through last time. That isn't a plan.",
-                    "failure": "You have been here before, and you said never again. You collapse and see the same doctor, who has kept your file out.",
+                    "failure": "You have been here before, and you said never again. You collapse, and end up in front of a doctor who does not look surprised.",
                 }
             ],
         },

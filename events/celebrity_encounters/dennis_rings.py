@@ -3,8 +3,8 @@
 EVENT = {
     "id": "celeb_dennis_rings",
     "stages": ["young_adult", "adult", "senior"],
-    "title": "The Number on Your Arm",
-    "description": "The number Dennis 'The Chalk' Pomfrey gave you in the lift rings before you can. There is an exhibition night at the snooker club, his partner has a bad wrist, and he has told everyone about your imaginary game.\n\nThis time there is a real table.",
+    "title": "Dennis Rings",
+    "description": "Dennis 'The Chalk' Pomfrey, from the stuck lift, has tracked you down. There is an exhibition night at the snooker club, his partner has a bad wrist, and he has told everyone about your imaginary game.\n\nThis time there is a real table.",
     "after": {
         "event": "celeb_snooker_lift",
         "option": "play_imaginary_snooker",

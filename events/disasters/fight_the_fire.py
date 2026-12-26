@@ -21,6 +21,7 @@ EVENT = {
                             {
                                 "event": "disaster_start_chip_pan",
                                 "option": "order_a_takeaway_and_close_the_kitchen_door",
+                                "outcome": "loss",
                             },
                         ],
                     },

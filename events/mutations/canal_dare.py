@@ -63,7 +63,7 @@ EVENT = {
             "label": "Show them how gills do it",
             "description": "You've nothing to prove, but it's fun.",
             "conditions": {"flags": ["mut_gills"]},
-            "critical_success": "You stay under for twenty minutes and come up with a bicycle, a wedding ring and a reward from a very grateful woman.",
+            "critical_success": "You stay under for twenty minutes and come up with a bicycle and a wedding ring, whose owner cries all over you.",
             "success": "You swim it twice, underwater, and surface waving. Nobody films anything else all week.",
             "mild_success": "You get across, towing a shopping trolley that took a liking to you.",
             "mild_failure": "The three-eyed fish recognise a relative and won't let you leave for an hour.",

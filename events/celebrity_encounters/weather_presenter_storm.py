@@ -55,6 +55,14 @@ EVENT = {
         },
         {
             "label": "Argue that the forecast is wrong",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "net_weather_petition"}]},
+                    "success": "'The petition person,' says Gale. It stays sunny, as requested by forty thousand signatures. She buys you an ice cream through gritted teeth.",
+                    "mild_success": "It drizzles. Gale says your petition can't have it both ways, and you shake hands.",
+                    "failure": "'Ask the sky to try harder, did you?' says Gale. The tornado arrives behind you, trying very hard, and takes your shed.",
+                }
+            ],
             "description": "It's clearly going to be sunny.",
             "critical_success": "The sun comes out, a rainbow appears over your house and Gale admits on air that you were right. Meteorologists start citing you.",
             "success": "It stays sunny. Gale grumbles, then buys you an ice cream. Your neighbours call you 'the human barometer'.",

@@ -56,6 +56,13 @@ EVENT = {
         },
         {
             "label": "Use it at the dentist",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "neighbour_shed_nightclub"}]},
+                    "success": "The dentist is Mr Huxley of MOLAR, back for one shift. Fog is what he's used to, and he drills to the beat.",
+                    "failure": "Mr Huxley of MOLAR is covering today. He mistakes the fog for club night and turns on the strobe. The alarm goes off and you are fined.",
+                }
+            ],
             "description": "You can't see the drill in fog.",
             "critical_success": "The fog calms you so thoroughly that you doze off, and the dentist praises you for being 'the calmest patient ever'.",
             "success": "You hide in lavender fog and barely notice the appointment. The dentist is nonplussed but fine.",

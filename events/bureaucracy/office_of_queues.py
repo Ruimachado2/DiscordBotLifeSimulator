@@ -35,7 +35,7 @@ EVENT = {
                         ]
                     },
                     "success": "You queue with championship posture. Geoffrey with the tent recognises the technique and waves you ahead.",
-                    "failure": "You've competed in this, and you still fall asleep. Somebody draws a moustache on a former silver medallist.",
+                    "failure": "You've competed in this, and you still fall asleep. Somebody draws a moustache on a former championship competitor.",
                     "mild_success": "Your tutting gets you a polite nod and, eventually, a ticket.",
                 },
             ],

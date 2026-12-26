@@ -45,7 +45,7 @@ EVENT = {
                 {
                     "conditions": {"experiences": ["driving"]},
                     "success": "You start the engine, run the heater and drive everyone somewhere with a chip shop. Hero of the trip.",
-                    "failure": "You lock the keys in your own car, which is worse than somebody else's. You spend the night under it.",
+                    "failure": "You lock the keys in the car, and you're the one who can drive. You spend the night under it.",
                 }
             ],
         },

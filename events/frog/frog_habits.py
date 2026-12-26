@@ -58,6 +58,21 @@ EVENT = {
         },
         {
             "label": "Visit the old pond",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "frog_pond_choir",
+                                "option": "sing_your_heart_out",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Maestro asks for one more solo. It comes out as a very human hum, and the pond is still moved.",
+                    "failure": "The choir asks for your famous solo. All you have now is a baritone. They all jump in.",
+                },
+            ],
             "description": "See how everyone's doing.",
             "critical_success": "The whole pond turns out. You leave with your head held high and a lily in your buttonhole.",
             "success": "A nice afternoon on the bank. It's good to see them.",

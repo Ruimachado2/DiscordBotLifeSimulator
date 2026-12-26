@@ -48,7 +48,11 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "-XS"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "rebel_phase", "option": "sneak_out"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "rebel_phase", "option": "sneak_out", "outcome": "loss"}
+                        ]
+                    },
                     "success": "Your mum answers on the first ring. 'At least you rang this time,' she says, and comes to get you.",
                     "mild_success": "She collects you, after asking twice whether there was a concert involved.",
                     "failure": "'Did you climb out of a window to get there?' You didn't, this time. It's a long drive home.",

@@ -20,7 +20,7 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"flags": ["was_vampire"]},
+                    "conditions": {"flags": ["was_vampire"], "form": ["human"]},
                     "success": "You know what an invitation means to a certain sort of visitor. It's touched. It leaves quietly, taking your stress.",
                     "failure": "You of all people should know better than to say that. It apologises in your hallway for an hour.",
                 }

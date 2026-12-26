@@ -81,7 +81,14 @@ EVENT = {
                         "option": "go_to_his_midnight_office_hours",
                         "outcome": "win",
                     }
-                ]
+                ],
+                "not_happened": [
+                    {
+                        "event": "college_ghost_lecturer",
+                        "option": "help_him_move_on",
+                        "outcome": "win",
+                    }
+                ],
             },
             "critical_success": "He hands over a century of papers and then, warmly, the answers to this year's. You're a legend. He is delighted to have company.",
             "success": "He riffles through a chilly drawer. The questions haven't changed much since Victoria, and you sail through.",

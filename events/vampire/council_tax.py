@@ -15,6 +15,13 @@ EVENT = {
     "options": [
         {
             "label": "Argue that you're a different person",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "'Councillor,' says the officer, standing up. Your 'ancestor' is found to owe the lot, and he's long dead.",
+                    "failure": "'Councillor,' says the officer, 'your signature on last week's minutes matches the one from 1612. Exactly.'",
+                },
+            ],
             "description": "That was your great-great-great-great... grandad.",
             "critical_success": "You produce a wonderful fake family tree with portraits. The council apologises and sends you a commemorative mug.",
             "success": "They believe you. Your 'ancestor' owes the money, and he's long dead.",

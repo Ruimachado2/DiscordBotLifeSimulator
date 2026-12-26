@@ -11,7 +11,7 @@ EVENT = {
         "in_days": [20, 60],
     },
     "title": "A Very Dark Invitation",
-    "description": "A black envelope, purple ink, a smear of icing. The Raven and the baker are getting married on Saturday.\n\nThe baker still thinks The Raven wrote that letter. 'PLEASE,' says the postscript, 'DO THE SPEECH. YOU ARE GOOD WITH THE WORDS.'",
+    "description": "A black envelope, purple ink, a smear of icing. The Raven and the baker are getting married on Saturday.\n\nThe baker has never been quite sure who wrote that letter. 'PLEASE,' says the postscript, 'DO THE SPEECH. YOU ARE GOOD WITH THE WORDS.'",
     "options": [
         {
             "label": "Give a moving speech",

@@ -1,7 +1,7 @@
 EVENT = {
     "id": "fitness_gavin_rematch",
     "title": "Gavin Has Been Training",
-    "description": "Gavin from next door has not got over the tenner. He is on your path at seven in the morning in a headband, with two pedometers, one on each wrist. 'Double or nothing,' he says. 'I've been walking.'",
+    "description": "Gavin from next door has not got over the wager. He is on your path at seven in the morning in a headband, with two pedometers, one on each wrist. 'Double or nothing,' he says. 'I've been walking.'",
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
     "followup_only": True,
@@ -29,7 +29,7 @@ EVENT = {
             "failure": "Gavin beats you by three hundred steps and does a lap of honour. Slowly, because of his feet.",
             "mild_failure": "You forget to wear the pedometer on your best day.",
             "mild_success": "A dead heat, near enough. You agree never to speak of the money.",
-            "success": "You win again. Gavin pays up in silence and takes off the headband.",
+            "success": "You win, clearly this time. Gavin pays up in silence and takes off the headband.",
             "critical_success": "You win by miles and he asks, quite humbly, if you'd walk with him on Sundays.",
         },
         {

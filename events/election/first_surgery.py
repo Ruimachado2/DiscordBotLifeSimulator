@@ -130,7 +130,7 @@ EVENT = {
                             {
                                 "event": "election_hustings",
                                 "option": "debate_the_goat_head_on",
-                                "outcome": "loss",
+                                "outcome": "failure",
                             }
                         ]
                     },

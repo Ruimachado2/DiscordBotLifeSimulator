@@ -33,6 +33,7 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "home_gnome_uprising",
+                                "outcome": "win",
                             },
                         ],
                     },

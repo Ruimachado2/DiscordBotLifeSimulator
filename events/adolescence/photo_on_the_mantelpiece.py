@@ -5,7 +5,20 @@ EVENT = {
     "id": "rebel_photo_on_the_mantelpiece",
     "stages": ["young_adult", "adult"],
     "once": True,
-    "after": {"event": "rebel_school_photo_day", "outcome": "any", "in_days": [50, 130]},
+    "after": [
+        {"event": "rebel_school_photo_day", "option": "do_a_normal_smile", "in_days": [50, 130]},
+        {"event": "rebel_school_photo_day", "option": "pull_a_daring_pose", "in_days": [50, 130]},
+        {
+            "event": "rebel_school_photo_day",
+            "option": "photobomb_the_group_shot",
+            "in_days": [50, 130],
+        },
+        {
+            "event": "rebel_school_photo_day",
+            "option": "honk_at_the_photographer",
+            "in_days": [50, 130],
+        },
+    ],
     "title": "The Mantelpiece",
     "description": "Your mum has company round, you're there too, and so is the school photo, in a bigger frame than you remember, lit by its own little lamp.\n\nEveryone has turned to look at it. Then at you.",
     "options": [
@@ -32,17 +45,6 @@ EVENT = {
                     },
                     "success": "You explain that a goose gave you that light on purpose, after you honked first. Nobody argues. It is a superb portrait.",
                     "critical_success": "A guest who keeps geese recognises the style at once and asks, in a whisper, if they may honk near it.",
-                },
-                {
-                    "conditions": {
-                        "happened": {
-                            "event": "rebel_school_photo_day",
-                            "option": "hide_in_the_toilets",
-                            "outcome": "win",
-                        }
-                    },
-                    "success": "It's a drawing of you that your mum did from memory, since you hid from the real one. You defend it with feeling.",
-                    "failure": "There is no photo, only a card saying 'ABSENT (TOILETS)' in a silver frame. Everyone asks.",
                 },
                 {
                     "conditions": {

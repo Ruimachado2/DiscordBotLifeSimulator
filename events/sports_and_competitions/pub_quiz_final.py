@@ -12,6 +12,14 @@ EVENT = {
         {
             "label": "Answer with confidence",
             "description": "Fourteen. Say it like you mean it.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "twilight_marrow_show"}]},
+                    "success": "You say fourteen and it is right. Dennis, who you last saw fussing over a marrow, raises his glass a quarter of an inch.",
+                    "mild_success": "It is right, but only because the teachers said eleven. Dennis says your marrow had more sense.",
+                    "failure": "You say sixteen with enormous confidence. Across the pub, Dennis writes it down to bring up at the next village show.",
+                }
+            ],
             "critical_success": "Fourteen is correct. The pub erupts, the landlord pours you a free pint and the retired teachers shake your hand like true sportspeople.",
             "success": "You say fourteen and it is right. You are given a trophy that is clearly a gravy boat.",
             "mild_success": "It is right, but only because the teachers said eleven. You win by being slightly less wrong.",

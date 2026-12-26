@@ -7,10 +7,10 @@ Things the character owns, mostly bought in the shop. 37 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `item_alien_loyalty_card` | Abduction loyalty card: Nine more abductions and the tenth is free. The aliens now know exactly where to find you | `alien_customer_survey` |  | `services_loyalty_desk`, `services_shuttle_home` |  |
+| `item_alien_loyalty_card` | Abduction loyalty card: Nine more abductions and the tenth is free. The aliens now know exactly where to find you | `alien_customer_survey` |  | `alien_return`, `services_loyalty_desk`, `services_shuttle_home` |  |
 | `item_any` |  | the game | `alien_returned_cow`, `admin_dragon_tax_audit` |  |  |
 | `item_artefact_armour` | Bottle-Top Armour of the Last Orders: Ten thousand bottle tops. Clinks. Protects | `strange_mood_creation` |  |  |  |
-| `item_artefact_baffling` | A Baffling Artefact: Nobody knows what it is, but it hums nicely | `strange_mood_creation` |  |  |  |
+| `item_artefact_baffling` | A Baffling Artefact: Nobody knows what it is, but it hums nicely | `strange_mood_creation` | `phoenix_museum_curator` | `phoenix_museum_curator` |  |
 | `item_artefact_bone_flute` | The Sunday Roast Bone Flute: Plays one haunting note. People listen | `strange_mood_fell_creation` |  |  |  |
 | `item_artefact_crown` | The Stained-Glass Crown: Light pours through it in colours that cheer | `strange_mood_creation` |  |  |  |
 | `item_artefact_hair_tapestry` | The Drain Hair Tapestry: Shows the future, mostly. Smells of shampoo | `strange_mood_fell_creation` |  |  |  |
@@ -18,21 +18,21 @@ Things the character owns, mostly bought in the shop. 37 flags.
 | `item_artefact_orrery` | The Orrery of Small Tuesdays: A brass clockwork model of a week that never ends | `strange_mood_creation` |  |  |  |
 | `item_artefact_tooth_throne` | The Throne of Lost Teeth: Sit on it and nothing can hurt you. Nobody visits | `strange_mood_fell_creation` |  |  |  |
 | `item_car` | Second-hand car: Always has a lift to offer; petrol isn't free | `shop_big_purchase` | `admin_parking_ticket_incident`, `crisis_car_boot_sale` | `admin_parking_ticket_incident`, `crisis_car_boot_sale` | `shop_big_purchase` |
-| `item_crown_of_uncle_desmond` | Crown of Uncle Desmond: A foil-and-cardboard crown from a game nobody else has finished. Relatives listen when you speak, and you know all 400 rules | `family_board_game` |  |  |  |
+| `item_crown_of_uncle_desmond` | Crown of Uncle Desmond: A foil-and-cardboard crown from a game nobody else has finished. Relatives listen when you speak, and you know all 400 rules | `family_board_game` |  | `family_board_game` |  |
 | `item_cupids_charm` | Cupid's Charm: A tiny, slightly chewed golden arrow. Every romance, affair and date goes your way: you always roll a natural 20 | `rel_cupids_charm_stall` |  |  | `rel_cupids_charm_stall` |
 | `item_deaths_silver_token` | Death's silver token: A little silver token from a grateful Reaper. You do seem to be a bit luckier | `super_reaper_wrong_door` |  |  |  |
 | `item_flask_of_hindsight` | The Flask of Hindsight: They know what nearly got you. No freak mishaps and no new injuries | `time_older_self_visit` |  |  |  |
 | `item_florian_apron` | Chef Florian's apron: Scorched, signed and slightly lobster-scented. Kitchen events come knocking, and you feel brave at the hob | `celeb_chef_kitchen` |  |  |  |
-| `item_fridge_lifters_belt` | The fridge-lifter's belt: Strongest in Little Grumbling, and the belt says so. Sturdier all round | `fitness_strongest_in_town` |  |  |  |
-| `item_frog_ring` | The pond's ring: A ring from the frogs, cold and slightly damp. People trust you a bit more with it on | `faction_frog_gift` |  |  |  |
+| `item_fridge_lifters_belt` | The fridge-lifter's belt: Strongest in Little Grumbling, and the belt says so. Sturdier all round | `fitness_strongest_in_town` |  | `friend_moving_day` |  |
+| `item_frog_ring` | The pond's ring: A ring from the frogs, cold and slightly damp. People trust you a bit more with it on | `faction_frog_gift` |  | `faction_frog_pond_council`, `faction_frogs_collect` |  |
 | `item_gaming_pc` | Gaming PC: Sharpens the mind, swallows the evenings | `shop_big_purchase` | `crisis_car_boot_sale`, `eviction`, `meltdown_smash_it_all` | `crisis_car_boot_sale`, `meltdown_smash_it_all` | `shop_big_purchase` |
-| `item_golden_idol` | The golden idol: Kept after a very polite chat with a boulder. It makes you feel lucky, and it keeps tempting you towards bad ideas | `chase_idol_boulder_2` |  |  |  |
-| `item_golden_turnip` | The golden turnip: A carved turnip from Flumpania that never goes off. It sits on the mantelpiece and makes you smile | `flumpania_turnip_festival` |  |  |  |
-| `item_goose_crown` | Crown of the Goose King: The geese bow when you pass. Mostly | `ambush_geese` |  |  |  |
-| `item_gym` | Gym membership: Stronger every week (when you actually go) | `shop_new_hobby` | `crisis_car_boot_sale` | `activity_gym`, `crisis_car_boot_sale`, `gym_chads_birthday_cake`, `gym_chads_flex_off`, `gym_chads_gentle_disappointment`, `gym_chads_leg_day_intervention`, `gym_chads_many_hands`, `gym_chads_posing_lesson`, `gym_chads_protein_ritual`, `gym_chads_spotter` | `activity_gym`, `shop_new_hobby` |
+| `item_golden_idol` | The golden idol: Kept after a very polite chat with a boulder. It makes you feel lucky, and it keeps tempting you towards bad ideas | `chase_idol_boulder_2` | `eviction`, `money_dragon_tax_return` | `eviction`, `money_dragon_tax_return` |  |
+| `item_golden_turnip` | The golden turnip: A carved turnip from Flumpania that never goes off. It sits on the mantelpiece and makes you smile | `flumpania_turnip_festival` |  | `flumpania_visa` |  |
+| `item_goose_crown` | Crown of the Goose King: The geese bow when you pass. Mostly | `ambush_geese` |  | `job_goose_herder`, `work_goose_intern` |  |
+| `item_gym` | Gym membership: Stronger every week (when you actually go) | `shop_new_hobby` | `crisis_car_boot_sale` | `activity_gym`, `altar_ball_and_chain`, `crisis_car_boot_sale`, `disaster_fight_the_fire`, `fitness_strongest_in_town`, `freak_cheese_wheel_avalanche`, `gym_chads_birthday_cake`, `gym_chads_flex_off`, `gym_chads_gentle_disappointment`, `gym_chads_winston_moves_house`, `gym_chads_leg_day_intervention`, `gym_chads_many_hands`, `gym_chads_posing_lesson`, `gym_chads_protein_ritual`, `gym_chads_spotter`, `twilight_marrow_show` | `activity_gym`, `shop_new_hobby` |
 | `item_hot_tub` | Garden hot tub: Melts the stress away; the neighbours have opinions | `shop_big_purchase` | `crisis_car_boot_sale`, `eviction` | `crisis_car_boot_sale` | `shop_big_purchase` |
 | `item_kitchen` | Fancy kitchen: Cooks like a pro, sets off the smoke alarm | `shop_new_hobby` |  |  | `shop_new_hobby` |
-| `item_leaf_blower_jetpack` | Leaf blower jetpack: Still warm, still illegal, and it still smells of cut grass. It makes you fitter and dares you to try things | `dare_leaf_blower_jetpack` |  |  |  |
+| `item_leaf_blower_jetpack` | Leaf blower jetpack: Still warm, still illegal, and it still smells of cut grass. It makes you fitter and dares you to try things | `dare_leaf_blower_jetpack` |  | `dare_crane_climb` |  |
 | `item_nans_costume` | Nan's knitted costume: Warm, stretchy and fabulous, with your initial on the front. Children knit their own | `spider_costume_nan` |  |  |  |
 | `item_napping_trophy` | County Napping Open trophy: Awarded while you were still snoring. You sleep better with it on the shelf | `sport_competitive_napping` |  |  |  |
 | `item_never_quite_dark_star` | The Never-Quite-Dark Star: A real one, outside the window. Happiness never sinks too low and gloom builds half as fast | `alien_dating_match` |  |  |  |
@@ -42,5 +42,5 @@ Things the character owns, mostly bought in the shop. 37 flags.
 | `item_shopkeepers_stick` | The shopkeeper's big stick: Taken from the shopkeeper himself. Nobody argues with you in a queue now | `ambush_shopkeeper` |  |  |  |
 | `item_show_rosette` | Best in Show rosette: Pinned to the wall where everyone can see it. Duchess has never forgiven you | `pet_best_in_show`, `wolf_dog_show` |  |  |  |
 | `item_signed_helmet` | Penelope's signed helmet: A space helmet signed 'thanks for the maths'. Sums come easier with it on | `celeb_astronaut_night_bus` |  |  |  |
-| `item_turbo_scooter` | Turbo mobility scooter: It still has opinions about where you should be going. You get there fast | `invent_turbo_mobility_scooter` |  |  |  |
-| `item_uncle_rons_caravan` | Uncle Ron's caravan: Washed up by the sea and now yours. It costs a little to keep and makes every journey a holiday | `family_runaway_caravan` |  |  |  |
+| `item_turbo_scooter` | Turbo mobility scooter: It still has opinions about where you should be going. You get there fast | `invent_turbo_mobility_scooter` |  | `home_gnome_uprising` |  |
+| `item_uncle_rons_caravan` | Uncle Ron's caravan: Washed up by the sea and now yours. It costs a little to keep and makes every journey a holiday | `family_runaway_caravan` |  | `rel_caravan_gale` |  |

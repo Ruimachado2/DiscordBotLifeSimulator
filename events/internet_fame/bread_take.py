@@ -56,7 +56,10 @@ EVENT = {
             "label": "Rally the pigeons",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "net_pigeon_fan_page"}]},
+                    "conditions": {
+                        "happened": [{"event": "net_pigeon_fan_page"}],
+                        "not_happened": [{"event": "net_kevin_is_missing", "outcome": "loss"}],
+                    },
                     "success": "Kevin takes the point. Behind him the pigeons form the word 'CRUST' in the sky. The video is everywhere. You've won.",
                     "failure": "Kevin, who has his own merchandise to think about, sides against you. The pigeons turn. You're the one with the bread.",
                 }

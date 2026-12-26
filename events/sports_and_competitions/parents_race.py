@@ -37,6 +37,12 @@ EVENT = {
         {
             "label": "Trip the man with the stopwatch",
             "description": "Purely by accident, you understand.",
+            "text_variants": [
+                {
+                    "conditions": {"children": {"max": 0}},
+                    "failure": "He stays up, you go down, and somebody else's child asks loudly who you even belong to.",
+                }
+            ],
             "critical_success": "He goes down in a graceful roll, you stride on to victory, and the parents agree he had it coming.",
             "success": "He stumbles, you win, and he mutters about 'sportsmanship' for the rest of the afternoon.",
             "mild_success": "He wobbles but stays upright. You still beat him, mostly out of nerves.",

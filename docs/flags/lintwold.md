@@ -7,5 +7,5 @@ Flags used by the cards in the lintwold category. 2 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `escaped_lintwold` |  | `lintwold_way_out` |  |  |  |
+| `escaped_lintwold` |  | `lintwold_way_out` |  | `lintwold_stowaway` |  |
 | `lintwold_map` |  | `lintwold_moth_duchess` | `lintwold_way_out` | `lintwold_way_out` | `lintwold_moth_duchess` |

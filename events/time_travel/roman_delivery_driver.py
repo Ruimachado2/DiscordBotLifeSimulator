@@ -63,7 +63,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "time_victorian_lodger"}]},
                     "success": "He's delighted to talk. You've had practice with visitors from the past, and at least this one doesn't want kippers.",
-                    "failure": "He gets homesick and sniffs. You hand him one of the handkerchiefs Sir Reginald left behind.",
+                    "failure": "He gets homesick and sniffs. You hand him one of Sir Reginald's enormous handkerchiefs.",
                 }
             ],
         },

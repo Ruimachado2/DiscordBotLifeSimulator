@@ -37,7 +37,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"experiences": ["juggling"]},
-                    "success": "Juggling you've already done. This time it's the piano, and eighty Tuesdays later you can play it on the unicycle.",
+                    "success": "Juggling you've already done. This time it's the piano, and eighty Tuesdays later you can juggle and play it at once.",
                     "failure": "You give up on the piano and juggle pies at the neighbours, who are also looping, and remember.",
                 }
             ],
