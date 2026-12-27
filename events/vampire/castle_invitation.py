@@ -4,7 +4,7 @@ EVENT = {
     "id": "vamp_castle_invitation",
     "conditions": {"form": "human"},
     "stages": ["young_adult", "adult", "senior"],
-    "weight": 1.8,
+    "weight": 1.4,
     "once": True,
     "title": "An Invitation to the Castle",
     "description": (
