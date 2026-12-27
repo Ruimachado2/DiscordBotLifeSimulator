@@ -277,6 +277,8 @@ class Event(TypedDict):
     after: NotRequired[Trigger | list[Trigger]]
     """What this card follows on from: it's booked when that happens
     (engine/chains.py). Such a card is only drawn when booked."""
+    echo: NotRequired[Literal["triumph", "disaster"]]
+    """It brings up a real day of this life by name (echoes.py)."""
     followup_only: NotRequired[bool]
     meltdown: NotRequired[bool]
     """Only happens as a stress meltdown (meltdowns.py), never drawn as usual."""

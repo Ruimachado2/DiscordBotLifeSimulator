@@ -31,6 +31,7 @@ from .data.constants import (
 )
 from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS
 from .data.demon import DEMON_NAME, DEMON_OPTION
+from .data.echoes import ECHO_OUTCOMES
 from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.items import TAKE_ANY_ITEM_FLAG
@@ -345,6 +346,12 @@ def card_problems(event: Event) -> list[str]:
 
     if "after" in event and (menu or event.get("meltdown") or event.get("ambush")):
         problems.append("a card that follows on from another can't be a menu, meltdown or ambush")
+
+    if "echo" in event and event["echo"] not in ECHO_OUTCOMES:
+        problems.append(f"echo must be one of {', '.join(ECHO_OUTCOMES)}")
+
+    if "echo" not in event and "{past_" in str(event):
+        problems.append('{past_event} and the like need "echo" on the card')
 
     check_sets("sets", event.get("sets"))
 

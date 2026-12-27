@@ -40,6 +40,7 @@ from .data.emojis import EMOJI
 from .data.forms import FORMS
 from .data.past import OUTCOME_WORDS
 from .data.places import HOME, PLACES
+from .echoes import echoed_day
 from .rolls import deciding_modifier
 from .types import Cause, Character, DayReport, Event, MenuReport, Row, TurningPoint
 from .wanted import WANTED_PREFIX
@@ -116,6 +117,9 @@ def follows_from_past(event: Event, causes: Container[str]) -> bool:
     choice? The quick version of event_cause(), for weighing many events.
     """
 
+    if event.get("echo"):
+        return True
+
     return bool((event.get("conditions") or {}).get("happened")) or any(
         cause in causes for cause in _CAUSES_NEEDED[event["id"]]
     )
@@ -129,6 +133,14 @@ def quiet_days(character: Character) -> int:
 
 def event_cause(event: Event, character: Character) -> Cause | None:
     """The earlier choice today's event follows from, or None if it came out of the blue."""
+
+    if row := echoed_day(event, character):
+        return {
+            "day": row["day"],
+            "event_title": row["event_title"],
+            "option_label": row["chosen_option"],
+            "picked_by": "channel",
+        }
 
     causes = database.get_causes()
     booked = causes.get(f"event:{event['id']}")
