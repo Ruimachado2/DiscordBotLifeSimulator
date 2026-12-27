@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wx_frog_shower [weather/frog_shower.py]: ask_what_they_want on a win (in 5 to 12 days)
+# May book:
+#   wx_ditch_opening [weather/ditch_opening.py]: speak_for_them on a big win (in 5 to 14 days)
 # --- End of story links ---
 
 # The Frogs' Day at the Town Hall

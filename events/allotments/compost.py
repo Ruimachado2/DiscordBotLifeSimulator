@@ -64,5 +64,27 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"intelligence": "+S", "stress": "-S"},
         },
+        {
+            "label": "Ask the slugs to turn it",
+            "description": "Old comrades from the snail war.",
+            "critical_success": "Ten thousand slugs turn it overnight into soil so fine that growers queue to buy it.",
+            "success": "By morning it's turned, settled and faintly silver.",
+            "mild_success": "They turn the near side and have a rest.",
+            "mild_failure": "They'll be with you by the end of the month.",
+            "failure": "They eat the fork handle and call it a fee.",
+            "critical_failure": "The slugs move in and declare the heap a republic.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "allot_slug_treaty",
+                        "option": "march_out_beside_them",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "money_gained": {"critical_success": "+S"},
+        },
     ],
 }

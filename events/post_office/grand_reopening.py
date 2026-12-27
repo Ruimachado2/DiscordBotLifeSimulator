@@ -76,6 +76,21 @@ EVENT = {
         },
         {
             "label": "Stand at the back with a bun",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_queue_that_stayed",
+                                "option": "give_a_short_speech",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The queue you founded has turned out in order, and they pass the first bun back to you.",
+                    "failure": "The queue you founded hands you the bunting to take down, one at a time.",
+                },
+            ],
             "description": "You've done your bit.",
             "critical_success": "The postmistress finds you anyway and hands you a year's free stamps and the last iced bun.",
             "success": "A very good bun, earned.",

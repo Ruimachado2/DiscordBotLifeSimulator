@@ -18,6 +18,19 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "diy_key_returns",
+                                "option": "hand_it_in_at_the_hardware_shop",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The key cutter remembers the last one. He cuts you a plain one very slowly, and checks it on nothing.",
+                    "failure": "'Not you again,' he says, and says you must have done something to it.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "diy_hardware_aisle",
                                 "option": "ask_the_man_in_the_apron",
                                 "outcome": "win",

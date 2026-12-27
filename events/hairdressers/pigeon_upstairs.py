@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   hair_big_day_updo [hairdressers/big_day_updo.py]: go_taller on mild failure (next day)
+# May book:
+#   hair_pigeon_spring [hairdressers/pigeon_spring.py]: let_it_stay_until_spring on a win (in 10 to 20 days)
 # --- End of story links ---
 
 # The Upstairs Tenant

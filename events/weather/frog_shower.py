@@ -45,6 +45,21 @@ EVENT = {
                     "frogs": "+1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_frog_petition",
+                                "option": "carry_them_there_in_a_washing_up_bowl",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Some of them remember the washing-up bowl and hop in politely. You set them "
+                    "down by the canal.",
+                }
+            ],
         },
         {
             "label": "Put up an umbrella",
@@ -101,6 +116,23 @@ EVENT = {
                     "frogs": "-2",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_frog_petition",
+                                "option": "speak_for_them",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "They want the other half of the second ditch. You learn a great deal about "
+                    "drainage.",
+                    "failure": "Half of them love the ditch you won and half want a better one. You're "
+                    "caught between two factions.",
+                }
+            ],
         },
         {
             "label": "Greet them as a Friend of the Pond",

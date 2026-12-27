@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   tech_robot_vacuum [gadgets/robot_vacuum.py]: let_it_clean on a win (in 3 to 8 days)
+# May book:
+#   tech_vacuum_waiting_list [gadgets/vacuum_waiting_list.py]: let_it_expand on a big win (in 3 to 9 days)
 # --- End of story links ---
 
 # The Map Grows

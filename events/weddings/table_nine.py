@@ -29,6 +29,21 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "wed_table_nine_marrow",
+                                "option": "declare_it_a_joint_entry",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "You tell them about the joint marrow. They talk, grudgingly, then warmly. "
+                    "Nobody throws anything.",
+                    "failure": "You tell them about the joint marrow. These two can't abide marrows. A "
+                    "bread roll is thrown, then the basket.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "twilight_marrow_show",
                                 "option": "enter_your_marrow",
                             },

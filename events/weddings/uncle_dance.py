@@ -30,6 +30,21 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "wed_uncle_rematch",
+                                "option": "dance_it_out_on_the_pavement",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "'Kerb, floor, it makes no difference,' says the uncle sadly, and you "
+                    "out-dance him cleanly again.",
+                    "failure": "You beat him on the pavement, but this is a proper floor. Your trousers "
+                    "give way mid-spin.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "wed_uncle_dance",
                                 "option": "accept_the_challenge",
                                 "outcome": "win",
@@ -69,6 +84,21 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-S"},
             "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_uncle_rematch",
+                                "option": "turn_the_music_down",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "He has not forgotten your chat about volume. He dances quietly, tires "
+                    "himself out, and honour is satisfied.",
+                    "failure": "He is still sore about the volume, and calls your sway 'an insult to the "
+                    "family'.",
+                },
                 {
                     "conditions": {
                         "happened": [

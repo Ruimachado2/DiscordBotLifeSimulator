@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   camp_frogs_in_wellies [camping/frogs_in_wellies.py]: negotiate_terms on a win (in 6 to 15 days)
+# May book:
+#   camp_slug_deputation [camping/slug_deputation.py]: ask_for_something_in_return on a win (in 5 to 15 days)
 # --- End of story links ---
 
 # The Boot Treaty Comes Up for Renewal

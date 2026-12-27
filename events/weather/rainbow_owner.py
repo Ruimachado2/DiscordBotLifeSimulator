@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wx_rainbow_end [weather/rainbow_end.py]: climb_into_the_skip on a win (in 3 to 10 days)
+# May book:
+#   wx_teaspoon_man [weather/teaspoon_man.py]: offer_him_a_swap on a win (in 4 to 12 days)
 # --- End of story links ---
 
 # A Small Man in Green

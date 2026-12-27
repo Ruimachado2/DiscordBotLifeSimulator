@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   allot_roomy_shed [allotments/roomy_shed.py]: explore_the_corridor on a win (in 5 to 12 days)
+# May book:
+#   allot_marmalade [allotments/marmalade.py]: water_every_tree on a win (in 3 to 9 days)
 # --- End of story links ---
 
 # Water the Orangery

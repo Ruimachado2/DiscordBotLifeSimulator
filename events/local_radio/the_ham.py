@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   radio_roadshow [local_radio/roadshow.py]: enter_guess_the_weight_of_the_ham on a win (in 1 to 4 days)
+# May book:
+#   radio_empty_dishes [local_radio/empty_dishes.py]: feed_the_whole_street on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # What To Do With A Ham

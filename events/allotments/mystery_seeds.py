@@ -28,6 +28,21 @@ EVENT = {
         },
         {
             "label": "Wait for Wednesday",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_purple_harvest",
+                                "option": "wait_for_a_wednesday",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've waited for a Wednesday before and you know it pays. The best beans of your life.",
+                    "critical_failure": "On Wednesday the packet says 'Not Wednesdays either', which after last time feels personal.",
+                },
+            ],
             "description": "Patience, for once.",
             "critical_success": "Wednesday's planting wins you the admiration of every grower on the site.",
             "success": "You plant them on Wednesday and get the best beans of your life.",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   park_duck_rota [the_park/duck_rota.py]: smuggle_them_a_crust on a big loss (in 4 to 10 days)
+# May book:
+#   park_pond_patrol [the_park/pond_patrol.py]: volunteer_to_patrol_the_pond on a big win (in 5 to 14 days)
 # --- End of story links ---
 
 # The keeper reviews the crust business.

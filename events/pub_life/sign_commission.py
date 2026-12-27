@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   pub_new_sign [pub_life/new_sign.py]: a_heroic_ferret on a win (in 5 to 14 days)
+# May book:
+#   pub_badger_feud [pub_life/badger_feud.py]: paint_him_a_heroic_badger on a big win (in 3 to 9 days)
 # --- End of story links ---
 
 # Signs and Wonders
@@ -47,6 +49,21 @@ EVENT = {
         },
         {
             "label": "Stay loyal to the Ferret",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_county_darts",
+                                "option": "play_your_own_game",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "A county cup winner doesn't paint for the other side. She hears, and your glass is quietly filled.",
+                    "failure": "Both villages have seen you with the county cup, and both now think you're difficult.",
+                },
+            ],
             "description": "Some things aren't for sale.",
             "critical_success": "The landlord hears of it and stands you drinks until spring.",
             "success": "She hears, and your glass is quietly filled.",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   thrift_goose_donation [charity_shop/goose_donation.py]: open_the_parcel on extreme success (in 2 to 7 days)
+# May book:
+#   thrift_milk_every_morning [charity_shop/milk_every_morning.py]: give_it_a_sensible_order on high success (in 2 to 6 days)
 # --- End of story links ---
 
 # Follows the medal from the goose's parcel.

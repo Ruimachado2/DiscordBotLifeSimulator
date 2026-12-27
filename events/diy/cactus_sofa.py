@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   diy_shelf_of_destiny [diy/shelf_of_destiny.py]: give_the_cactus_a_chair on high failure (in 2 to 6 days)
+# May book:
+#   diy_film_night [diy/film_night.py]: share_the_sofa on a win (in 3 to 9 days)
 # --- End of story links ---
 
 # The cactus has moved on from chairs.

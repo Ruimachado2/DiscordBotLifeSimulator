@@ -18,6 +18,21 @@ EVENT = {
     "options": [
         {
             "label": "Press it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_second_button",
+                                "option": "press_it_too",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've done the blue one, so the red one holds no fear. A little model mill whirrs into life.",
+                    "failure": "The blue button made you cocky. You're sprayed with a century of boiler water.",
+                },
+            ],
             "description": "It's a button. It wants pressing.",
             "critical_success": "A steam organ unseen since 1961 bursts into song. The town weeps and you're a local legend.",
             "success": "A little model mill whirrs into life. Everyone is charmed.",

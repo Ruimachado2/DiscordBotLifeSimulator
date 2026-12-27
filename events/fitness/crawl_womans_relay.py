@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fitness_lane_swimming_rage [fitness/lane_swimming_rage.py]: join_the_crawl_woman_and_race on a big win (in 2 to 9 days)
+# May book:
+#   fitness_relay_dinner [fitness/relay_dinner.py]: swim_the_last_leg on a win (in 3 to 10 days)
 # --- End of story links ---
 
 # The Relay Team

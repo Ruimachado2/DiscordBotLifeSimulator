@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   pub_treble_twenty [pub_life/treble_twenty.py]: aim_properly on a win (in 5 to 12 days); throw_with_flair on a big win (in 5 to 12 days)
+# May book:
+#   pub_darts_cup [pub_life/darts_cup.py]: play_your_own_game on a big win (in 2 to 7 days)
 # --- End of story links ---
 
 # The County Final
@@ -37,6 +39,21 @@ EVENT = {
     "options": [
         {
             "label": "Play your own game",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_goose_at_the_bar",
+                                "option": "challenge_it_at_darts",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've beaten a goose at this. Mere people hold no fear, and your side brings the cup home.",
+                    "failure": "You keep checking the doorway for a goose wanting a rematch, and throw your way to a score of eleven.",
+                },
+            ],
             "description": "Don't look at the crowd.",
             "critical_success": "You finish on a bullseye and the village gets its first cup since the floods. She says 'good', which is a speech.",
             "success": "Steady and clever. Your side brings the cup home.",
@@ -92,6 +109,29 @@ EVENT = {
             "failure_effects": {
                 "social": "-S",
             },
+        },
+        {
+            "label": "Let Gary do the sums",
+            "description": "Two heads, one oche.",
+            "critical_success": "Gary calls every finish before you throw. The cup is yours and he gets his own applause.",
+            "success": "Gary does the sums, you do the arm. You win.",
+            "mild_success": "Gary's sums are right and your arm isn't.",
+            "mild_failure": "Gary sneezes on the double.",
+            "failure": "Gary argues the score with the whole other team.",
+            "critical_failure": "You're disqualified for fielding two players in one shirt.",
+            "conditions": {
+                "flags": ["mut_second_head"],
+                "happened": [
+                    {
+                        "event": "mutation_gary_new_friends",
+                        "option": "apologise_to_gary",
+                        "outcome": "win",
+                    }
+                ],
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"happiness": "-M"},
         },
     ],
 }

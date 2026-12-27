@@ -39,6 +39,19 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "swim_brendas_noodle",
+                                "option": "turn_it_into_a_gentle_float",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Brenda heard about your floating and works you twice as hard. You keep pace and earn the coffee.",
+                    "failure": "'This isn't a lie down,' says Brenda, who heard. You're splashed, lapped and corrected by everyone's nan.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "fitness_new_year_dip",
                                 "option": "swim_out_to_the_buoy_with_them",
                                 "outcome": "win",

@@ -33,6 +33,19 @@ EVENT = {
                     "critical_success": "The swan has heard about your peace loaf and waves you through free, for life.",
                     "failure": "You bring an ordinary crust. 'The goose got a whole loaf,' says the swan's face.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_swan_bridge",
+                                "option": "pay_the_buttered_crust",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You have buttered for this swan before. A plain crust goes down as an old customer's right.",
+                    "failure": "The swan remembers you as a butter customer and rejects the dry crust with contempt.",
+                },
             ],
             "description": "It's a fair price for a short cut.",
             "critical_success": "The swan accepts your crust and gives you a lifetime pass, a tiny receipt and a respectful bow.",
@@ -133,6 +146,38 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},
+        },
+        {
+            "label": "Show your gift shop badge",
+            "description": "Staff go free. Surely.",
+            "critical_success": "The swan salutes the badge, lifts the barrier and hands you a share of the morning's takings.",
+            "success": "Staff go free. The barrier lifts without a word.",
+            "mild_success": "You're let through on condition you cover Saturday.",
+            "mild_failure": "It's last season's badge.",
+            "failure": "Staff, it turns out, pay double.",
+            "critical_failure": "The swan takes the badge, and then the lanyard, with you still in it.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "pet_swan_bridge",
+                        "option": "get_a_job_in_the_gift_shop",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
         },
     ],
 }

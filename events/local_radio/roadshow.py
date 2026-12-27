@@ -13,6 +13,20 @@ EVENT = {
     "options": [
         {
             "label": "Enter Guess the Weight of the Ham",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_the_ham",
+                                "option": "eat_it_yourself_patiently",
+                            },
+                        ],
+                    },
+                    "success": "Having once eaten your way through one, you know a ham to the ounce. You win another very large one.",
+                    "mild_failure": "You guess high. The last ham felt much heavier by the end.",
+                },
+            ],
             "description": "Lift nothing. Look hard.",
             "critical_success": "You're right to the gram. The ham is yours and the crowd carries it home behind you.",
             "success": "Close enough to win. A very large ham.",

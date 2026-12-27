@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wx_freezer_window [weather/freezer_window.py]: knock_politely on a win (in 6 to 15 days)
+# May book:
+#   wx_freezer_lodgers [weather/freezer_lodgers.py]: run_them_to_a_neighbour_s_freezer on a win (in 4 to 12 days)
 # --- End of story links ---
 
 # The Freezer Is Off

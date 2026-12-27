@@ -19,6 +19,21 @@ EVENT = {
     "options": [
         {
             "label": "Give a short speech",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_grand_reopening",
+                                "option": "cut_the_ribbon",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'That's who cut the ribbon,' they whisper. A warm speech, warmly stood for.",
+                    "failure": "'Cuts one ribbon and thinks they're somebody,' they say, and send you to the back.",
+                },
+            ],
             "description": "A founder's duty.",
             "critical_success": "Grown people weep. You're made Life President, with first place in every queue in town.",
             "success": "A warm speech, warmly stood for, in an orderly line.",

@@ -27,6 +27,21 @@ EVENT = {
         },
         {
             "label": "Paint it yourself",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_sign_commission",
+                                "option": "paint_a_grand_fish",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "After a whole haddock, a few letters are nothing. A handsome sign, straight and correctly spelt.",
+                    "failure": "The fish shop's haddock went better. You drip paint onto a parked bicycle and its owner.",
+                },
+            ],
             "description": "Ladder, brush, confidence.",
             "critical_success": "Gold lettering worthy of a museum. The council asks who did it, admiringly.",
             "success": "A handsome sign, straight and correctly spelt.",

@@ -15,6 +15,21 @@ EVENT = {
     "options": [
         {
             "label": "Negotiate a treaty",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_slug_treaty",
+                                "option": "march_out_beside_them",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The slugs know a comrade from the snail war. Terms are agreed before you finish the sentence.",
+                    "failure": "You offend the lead slug by forgetting its war stories. The lettuces are gone by nightfall.",
+                },
+            ],
             "description": "One lettuce for them, the rest for you.",
             "critical_success": "The slugs accept, honour every clause and mount a guard against snails.",
             "success": "A deal is struck. They take the end lettuce and leave the rest.",
@@ -27,6 +42,17 @@ EVENT = {
         },
         {
             "label": "Patrol by torchlight",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "allot_slug_treaty", "option": "say_you_were_never_at_war"}
+                        ]
+                    },
+                    "mild_success": "You get most of them. One recognises you from the small print and hides in your boot.",
+                    "failure": "The slugs remember your small print. You catch a chill and they catch a lettuce.",
+                },
+            ],
             "description": "Pick them off one at a time and rehome them far away.",
             "critical_success": "You clear the plot and escort the slugs to a lovely ditch. Not a leaf is lost.",
             "success": "Sixty slugs are relocated. The lettuces survive the night.",

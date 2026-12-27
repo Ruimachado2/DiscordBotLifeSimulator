@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   hair_saturday_job [hairdressers/saturday_job.py]: sweep_like_a_champion on mild success (next day)
+# May book:
+#   hair_tuft_friend [hairdressers/tuft_friend.py]: keep_it_as_a_pet on a win (in 5 to 15 days)
 # --- End of story links ---
 
 # The Ginger Tuft

@@ -25,7 +25,20 @@ EVENT = {
                     },
                     "success": "Someone who stole bread from geese is taken very seriously on crusts. The movement adopts you as their leader.",
                     "failure": "Someone posts footage of you legging it from the pond with a bag of seeded. The march past your house is enormous.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "net_souplord_tea",
+                                "option": "bring_bread_and_change_the_subject",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "SoupLord, who has eaten your bread, posts in your defence with full punctuation. The pro-crust movement adopts you both and you're invited to open a bakery.",
+                    "failure": "SoupLord weighs in to help, with views on dunking. Now there are two arguments, and the anti-crust lobby is marching past your house.",
+                },
             ],
             "description": "Crusts forever. No surrender.",
             "critical_success": "Your follow-up post, 'And the heel is the king of the loaf', unites the nation. Bakeries name a loaf after you.",

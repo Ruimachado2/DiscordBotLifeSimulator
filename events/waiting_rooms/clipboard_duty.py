@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wait_pension_queue [waiting_rooms/pension_queue.py]: challenge_for_leadership on a win (in 5 to 14 days)
+# May book:
+#   wait_hedge_ruling [waiting_rooms/hedge_ruling.py]: settle_it_with_a_ruling on a win (in 4 to 10 days)
 # --- End of story links ---
 
 # Clipboard Duty

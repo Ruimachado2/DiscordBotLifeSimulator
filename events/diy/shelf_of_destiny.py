@@ -65,6 +65,21 @@ EVENT = {
         },
         {
             "label": "Give the cactus a chair",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_cactus_sofa",
+                                "option": "get_it_a_tiny_sofa",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The cactus has a tiny sofa already, but accepts the chair as a spare.",
+                    "failure": "One tiny sofa, one chair, and still it wants yours.",
+                },
+            ],
             "description": "Lateral thinking.",
             "critical_success": "The cactus flowers for the first time ever. It clearly wanted a chair all along.",
             "success": "The cactus looks very comfortable.",

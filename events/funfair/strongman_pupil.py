@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fair_high_striker [funfair/high_striker.py]: hit_the_sweet_spot on a big win (in 1 to 3 days)
+# May book:
+#   fair_strongman_stall [funfair/strongman_stall.py]: teach_him_the_knack on a big win (in 4 to 14 days)
 # --- End of story links ---
 
 # The Strongman Takes Notes

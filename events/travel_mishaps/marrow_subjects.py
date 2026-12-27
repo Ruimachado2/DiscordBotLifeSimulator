@@ -33,6 +33,21 @@ EVENT = {
         },
         {
             "label": "Send a marrow in your place",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_marrow_at_home",
+                                "option": "stuff_it_and_feed_the_street",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "It presides beautifully. You're glad you didn't stuff this one.",
+                    "failure": "It comes back with a note. Word has reached them that you once served a marrow for supper.",
+                },
+            ],
             "description": "It will stand in for you.",
             "critical_success": "Your stand-in marrow is received with such awe that both growers weep and make it up.",
             "success": "It presides beautifully.",

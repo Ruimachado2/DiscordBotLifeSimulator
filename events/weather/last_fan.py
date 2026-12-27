@@ -99,5 +99,28 @@ EVENT = {
                 },
             ],
         },
+        {
+            "label": "Go home to your own hailstone",
+            "description": "It's still in the freezer, being cold.",
+            "critical_success": "The tiny residents turn their hailstone towards you and blow. You "
+            "have never been so comfortable.",
+            "success": "You sit with the freezer door open and the little lights on. Bliss.",
+            "mild_success": "Cool enough, until they complain about the draught.",
+            "mild_failure": "They're asleep, and want the door shut.",
+            "failure": "You leave it open too long and they bang on the peas.",
+            "critical_failure": "Everything thaws but the hailstone. It's a big shop to replace.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wx_freezer_thaw",
+                        "option": "hold_an_umbrella_over_the_drips",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "money_lost": {"critical_failure": "-S"},
+        },
     ],
 }

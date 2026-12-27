@@ -43,6 +43,21 @@ EVENT = {
         },
         {
             "label": "Tidy the whole rack",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_second_edition",
+                                "option": "a_leaflet_about_being_kind_to_yourself",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Forty leaflets in order, with yours at the front where it belongs.",
+                    "failure": "The rack falls off the wall, and your own leaflet lands face down.",
+                },
+            ],
             "description": "Alphabetical order soothes.",
             "critical_success": "The practice manager is so moved that there's a small ceremony and a book token.",
             "success": "Forty leaflets in order. You feel at peace.",

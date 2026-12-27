@@ -33,7 +33,20 @@ EVENT = {
                     "success": "'You've got one of ours at home,' says the lead goose, and gives you the family rate. Your date thinks you have connections. You start dating.",
                     "mild_failure": "The geese have been talking to your lodger. They know exactly how many strawberries you're good for.",
                     "failure": "The geese say your lodger owes them money, take the blanket, the basket and one of your shoes, and call it part payment.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_goose_manners",
+                                "option": "accept_the_envelope",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The leader has a good long look at you, mutters something about a pitch at Buttercup Meadows and waves the strawberries through, untaxed. Your date is astonished. You start dating.",
+                    "failure": "You mention your good name with the geese. They have no record of it under 'strawberries' and take the blanket, the basket and one of your shoes.",
+                },
             ],
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M"},

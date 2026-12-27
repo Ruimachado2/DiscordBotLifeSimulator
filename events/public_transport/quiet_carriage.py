@@ -56,6 +56,23 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_gutter_man",
+                                "option": "go_and_look_at_them",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've been up a ladder for this sort of thing. All three of you agree it's "
+                    "the leaves.",
+                    "failure": "You tell them to get up a ladder, as you did. Their whole gutter comes "
+                    "down. They have your name.",
+                }
+            ],
         },
         {
             "label": "Stare out of the window and seethe",
@@ -77,6 +94,26 @@ EVENT = {
                 "stress": "+S",
                 "happiness": "-S",
             },
+        },
+        {
+            "label": "Hum your jingle at him",
+            "description": "The one they play before delays.",
+            "critical_success": "The whole carriage takes it up. He cannot hear a word, hangs up "
+            "and joins the second verse.",
+            "success": "He gets it stuck in his head and loses his place about the gutters. "
+            "Silence.",
+            "mild_success": "He hums back, which is quieter than the call.",
+            "mild_failure": "Somebody shushes you, not him.",
+            "failure": "He says it's the worst tune he's ever heard.",
+            "critical_failure": "The carriage thinks there's a delay and there is nearly a riot.",
+            "conditions": {
+                "happened": [
+                    {"event": "bus_jingle_platform", "option": "hum_along", "outcome": "win"}
+                ]
+            },
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"social": "-S"},
+            "checks": {"social": 1},
         },
     ],
 }

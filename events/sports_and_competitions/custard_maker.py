@@ -21,6 +21,21 @@ EVENT = {
     "options": [
         {
             "label": "Taste it and be honest",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_crocodile_recalls",
+                                "option": "hear_both_sides",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You've ruled on custard before, for a crocodile. You pronounce it silk, and get a nod from behind the wheelie bin.",
+                    "failure": "Settling a crocodile's custard claim was easier. You spill this one down your front.",
+                },
+            ],
             "description": "Spoon at the ready.",
             "critical_success": "It is perfect. You say so, and the custard maker steps out of the hedge in tears and embraces you.",
             "success": "Smooth as silk. You say so, and get a nod from behind the wheelie bin.",

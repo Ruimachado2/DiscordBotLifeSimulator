@@ -3,6 +3,7 @@
 #   swim_aqua_aerobics [swimming_baths/aqua_aerobics.py]: keep_up_with_brenda on a big win (in 4 to 14 days)
 # May book:
 #   gym_chads_aqua_day [gym_chads/gym_chads_aqua_day.py]: teach_it_exactly_her_way on a win (in 3 to 12 days), if its conditions hold
+#   swim_brenda_returns [swimming_baths/brenda_returns.py]: teach_it_exactly_her_way on a win (in 3 to 9 days)
 # --- End of story links ---
 
 # The Noodle Passes On

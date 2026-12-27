@@ -34,10 +34,25 @@ EVENT = {
             "label": "Ask about the knee goal",
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "celeb_terrys_cup",
+                                "option": "fill_it_with_soup_for_him",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "'Soup!' he cries, spotting you, and gives you the long version with an "
+                    "unnecessary slide tackle.",
+                    "failure": "As a friend of the cup, you're asked whether it was really his knee. You "
+                    "give the wrong answer.",
+                },
+                {
                     "conditions": {"flags": ["item_season_ticket"]},
                     "success": "He spots the season ticket poking out of your pocket and tells you the version he only tells real fans. There's a slide tackle and everything.",
                     "failure": "He spots your season ticket and asks which end you sit in. His knee goal was at the other one. It gets heated.",
-                }
+                },
             ],
             "description": "Let him tell the story. All of it.",
             "critical_success": "Terry acts out the goal across the field, the whole sale joins in, and someone hands him a trophy made from a flowerpot.",

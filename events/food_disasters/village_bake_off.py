@@ -33,6 +33,20 @@ EVENT = {
                     "mild_failure": "A very correct sponge. The judges say it lacks a welding mask.",
                     "failure": "The certificate on your table does not stop the sponge folding into a small dense brick. Dorothy reads it aloud.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_baker_the_sponge",
+                                "option": "carry_one_end",
+                                "outcome": "win",
+                            }
+                        ],
+                        "cast": {"baker": "met"},
+                    },
+                    "success": "You've carried one end of {baker}'s big sponge and you know where the weight goes. Yours stands up straight, the judges weep and Dorothy is beaten for the first time in living memory.",
+                    "failure": "You build it big, the way {baker} does. You haven't got her nerve, and the middle gives way on the trestle table.",
+                },
             ],
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+L", "social": "+M"},

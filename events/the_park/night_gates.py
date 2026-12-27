@@ -29,6 +29,21 @@ EVENT = {
         },
         {
             "label": "Camp on the bandstand",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_under_bandstand",
+                                "option": "leave_it_a_blanket",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The snoring under the steps is company now. A surprisingly peaceful night on the boards.",
+                    "failure": "You're cold and damp, and whatever's under the steps is snug in your blanket.",
+                },
+            ],
             "description": "A night under the stars.",
             "critical_success": "The best sleep of your life. The dawn chorus is arranged in your honour.",
             "success": "A surprisingly peaceful night on the boards.",

@@ -19,6 +19,13 @@ EVENT = {
     "options": [
         {
             "label": "Read the small print",
+            "text_variants": [
+                {
+                    "conditions": {"cast": {"hamster": {"min": 1}}},
+                    "success": "Gerald reads it over your shoulder and taps item six: the terms lapse if anyone reads them.",
+                    "failure": "Gerald reads it over your shoulder, signs on your behalf and now you owe them a walnut tree.",
+                },
+            ],
             "description": "There's a lot of it, very small.",
             "critical_success": "You find a loophole in item nine. The squirrels are so impressed that they pay you, in coins from under the bandstand.",
             "success": "Item six says the terms lapse if anyone reads them. Nobody ever had.",

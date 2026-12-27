@@ -78,6 +78,21 @@ EVENT = {
             "critical_failure": "You rub your eye after touching the sauce bowl. You commentate the final half-blind, screaming 'IT BURNS', and everyone assumes you're just very passionate.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M", "stress": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_lifter_melon_show",
+                                "option": "do_the_commentary",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've talked a whole hall through one melon. Twelve chicken wings are nothing. By wing nine grown adults are in tears, and the diner books you for next year.",
+                    "failure": "You commentate it like the melon, very slowly. The champion has finished before you've described the first wing.",
+                }
+            ],
         },
     ],
 }

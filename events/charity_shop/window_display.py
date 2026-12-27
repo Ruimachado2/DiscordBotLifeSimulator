@@ -57,10 +57,23 @@ EVENT = {
             "failure_sets": {"flags": ["mood_humiliated"]},
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_live_mannequin",
+                                "option": "take_the_booking",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After the department store, this is a rest. Crowds gather and you model a dressing gown like a professional.",
+                    "mild_failure": "You're used to better windows, and doze off in a deckchair in full view.",
+                },
+                {
                     "conditions": {"flags": ["signed_rockstar"]},
                     "success": "Somebody recognises you from your music. Crowds gather to watch a rock star model a dressing gown.",
                     "failure": "You sneeze and take the backdrop down, and a fan sends the photo to your record label.",
-                }
+                },
             ],
         },
     ],

@@ -51,6 +51,21 @@ EVENT = {
         },
         {
             "label": "Just eat the cake",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "tech_derek_loaf",
+                                "option": "offer_to_bake_it_with_him",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Two slices, and you talk recipes like someone who has baked with Derek.",
+                    "failure": "You mention how Derek would have done it, and she keeps calling you by the wrong name on purpose.",
+                },
+            ],
             "description": "One hero's portion.",
             "critical_success": "It's the best cake you've ever had, and she writes the recipe down for you, something she has never done.",
             "success": "Two slices and a very good story about a bus conductor.",

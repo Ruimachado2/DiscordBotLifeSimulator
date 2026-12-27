@@ -20,6 +20,21 @@ EVENT = {
     "options": [
         {
             "label": "Peg it down properly",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_chair_dries_out",
+                                "option": "join_the_committee",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Solid as a church, and you can report it to the committee yourself.",
+                    "failure": "The pegs come out one by one while you're eating a committee bun.",
+                },
+            ],
             "description": "Every single peg.",
             "critical_success": "A gale takes every other tent in the county. Yours doesn't move an inch, and you're photographed beside it.",
             "success": "Solid as a church. The tea goes undisturbed.",
@@ -46,6 +61,21 @@ EVENT = {
         },
         {
             "label": "Hand back the mallet",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_chair_dries_out",
+                                "option": "join_the_committee",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "They understand, and minute it. Committee members should not also be wardens.",
+                    "failure": "You're on the committee now, so there's nobody to hand it to but yourself. The gazebo takes off mid-sentence.",
+                },
+            ],
             "description": "You had one good day. Stop there.",
             "critical_success": "They accept with such respect that they keep the title for you, and throw in a hamper.",
             "success": "They understand. Legends should retire early.",
@@ -56,6 +86,29 @@ EVENT = {
             "effects": {"stress": "-S"},
             "checks": {"social": 1},
             "failure_sets": {"rep": {"neighbours": "-1"}},
+        },
+        {
+            "label": "Put your ferret to work",
+            "description": "Your client needs the exposure.",
+            "critical_success": "It guards every peg so fiercely that people pay to watch.",
+            "success": "One ferret, no loose pegs, a happy crowd.",
+            "mild_success": "It guards one peg and sleeps on it.",
+            "mild_failure": "It digs up a peg to see what's under it.",
+            "failure": "It runs up the gazebo and the gazebo takes this badly.",
+            "critical_failure": "It gnaws every guy rope through.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "fete_ferret_fan",
+                        "option": "become_the_ferret_s_manager",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

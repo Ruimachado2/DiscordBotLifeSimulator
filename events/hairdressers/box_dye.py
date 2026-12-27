@@ -27,6 +27,21 @@ EVENT = {
         },
         {
             "label": "Guess the timing",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_dye_roots",
+                                "option": "say_you_meant_it",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You rinse at exactly the right moment. Nobody needs to know you didn't mean this one either.",
+                    "failure": "It's green. You're going to have to say you meant it again.",
+                },
+            ],
             "description": "Leave it on until it looks about right.",
             "critical_success": "Instinct wins. It's the best colour anybody in your postcode has ever had.",
             "success": "You rinse at exactly the right moment, by sheer luck.",
@@ -66,6 +81,35 @@ EVENT = {
                     "failure": "You've had one bad go and still can't stop thinking about having another.",
                 },
             ],
+        },
+        {
+            "label": "Ring the barber first",
+            "description": "You've needed rescuing before.",
+            "critical_success": "The barber talks you through it for nothing and you emerge glowing.",
+            "success": "Clear orders down the telephone. A warm, even chestnut.",
+            "mild_success": "He says 'ten more minutes', then has to go. It's close enough.",
+            "mild_failure": "He gets the shade muddled with another customer's.",
+            "failure": "He puts you on hold, and the hold music is long. So is the dye.",
+            "critical_failure": "You drop the telephone in the bowl.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "hair_dye_roots",
+                        "option": "throw_yourself_on_the_barber",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "difficulty": "easy",
         },
     ],
 }

@@ -38,6 +38,19 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "swim_goose_rematch",
+                                "option": "race_it_properly_this_time",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The rematch is settled history, and it races you purely for fun. You win, and it honks twice.",
+                    "failure": "It has been training since the rematch. It beats you, then tells the other geese.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "swim_galas_length",
                                 "option": "swim_all_forty",
                                 "outcome": "win",
@@ -72,6 +85,19 @@ EVENT = {
                 "critical_success": "+XS",
             },
             "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_goose_rematch",
+                                "option": "concede_with_a_speech",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Word of your speech has got about. The goose keeps well to its side and nods at every turn.",
+                    "mild_success": "Fine, except that the goose seems to expect another speech.",
+                },
                 {
                     "conditions": {
                         "happened": [

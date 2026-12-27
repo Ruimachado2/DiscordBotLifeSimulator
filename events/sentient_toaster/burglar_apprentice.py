@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   toaster_night_watch [sentient_toaster/toaster_night_watch.py]: make_the_burglar_breakfast on a big win (in 6 to 15 days)
+# May book:
+#   toaster_second_slice [sentient_toaster/second_slice.py]: let_crumbles_take_them_on on a big win (in 5 to 14 days), if its conditions hold
 # --- End of story links ---
 
 # The Reformed Burglar

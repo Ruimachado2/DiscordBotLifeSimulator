@@ -33,6 +33,22 @@ EVENT = {
                 "health": "-M",
             },
             "deadly": "Buried under a tonne of heritage coal while reaching for a toffee",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_gala_day",
+                                "option": "give_the_rides_to_the_children",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The children from gala day cheer you on every yard. A fine run.",
+                    "failure": "Soot, blisters, and the train rolls gently backwards past the children from "
+                    "gala day.",
+                }
+            ],
         },
         {
             "label": "Blow the whistle",

@@ -38,6 +38,19 @@ EVENT = {
                     "success": "You've had the worst this town can sneeze at you, and nothing gets through.",
                     "failure": "You soldiered through one bug already. This one has a second verse.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_lozenge_man",
+                                "option": "ask_about_the_cough",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "It's the man whose cough you know all about. You hold your breath at the right verse and get away with it.",
+                    "failure": "You knew every verse of that cough. Now you can perform it yourself.",
+                },
             ],
         },
         {
@@ -55,6 +68,21 @@ EVENT = {
         },
         {
             "label": "Offer him a lozenge",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_lozenge_man",
+                                "option": "take_one_from_the_tin",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "It's your friend with the dented tin. He takes yours out of politeness, hushes, and the room is grateful.",
+                    "failure": "It's your friend with the dented tin, and he is hurt that yours isn't from a tin at all.",
+                },
+            ],
             "description": "Fight it at the source.",
             "critical_success": "The cough stops for the first time since spring. The room rises to its feet.",
             "success": "He takes it, hushes and everyone gives you grateful looks.",

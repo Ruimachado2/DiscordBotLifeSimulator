@@ -1,0 +1,65 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   wed_goose_invitation [weddings/goose_invitation.py]: go_in_your_best_hat on a win (in 6 to 14 days)
+# --- End of story links ---
+
+# An Egg at the Pond
+
+EVENT = {
+    "id": "wed_goose_egg",
+    "stages": ["young_adult", "adult", "senior"],
+    "after": {
+        "event": "wed_goose_invitation",
+        "option": "go_in_your_best_hat",
+        "outcome": "win",
+        "in_days": [6, 14],
+    },
+    "once": True,
+    "title": "An Egg at the Pond",
+    "description": "The happy pair from the pond have an egg. A very precisely folded card asks "
+    "whether, having turned up in a hat, you would mind sitting with it for an hour.",
+    "options": [
+        {
+            "label": "Sit very still beside it",
+            "description": "Do not, under any circumstances, sit on it.",
+            "critical_success": "It hatches while you're there. The gosling looks at the hat, "
+            "then at you, and every goose in town bows for a week.",
+            "success": "A peaceful hour. You're thanked with a polished stone and a long nod.",
+            "mild_success": "You get pins and needles but never move.",
+            "mild_failure": "You doze off and are woken by a hiss.",
+            "failure": "You sneeze on the egg. It is taken personally.",
+            "critical_failure": "You wander off for a snack and return to the whole family "
+            "waiting.",
+            "checks": {"stress": -1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Read it a story",
+            "description": "It's never too early.",
+            "critical_success": "The egg rocks at all the good bits. You're asked to come every "
+            "week, and bring the hat.",
+            "success": "A lovely story. The mother goose listens to the end.",
+            "mild_success": "You do the voices. One voice is unwise.",
+            "mild_failure": "You pick a story with a fox in it.",
+            "failure": "The father goose reads over your shoulder and hisses at the plot.",
+            "critical_failure": "You've brought a cookery book. It falls open at the omelettes.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "social": "+M"},
+            "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Send your hat instead",
+            "description": "It's the hat they really know.",
+            "critical_success": "The hat is a huge success. They hatch the egg in it and return "
+            "it with their highest thanks.",
+            "success": "The hat does a splendid job and comes back warm.",
+            "mild_success": "The hat comes back with a feather in it.",
+            "mild_failure": "The hat is not considered company.",
+            "failure": "The hat comes back in pieces.",
+            "critical_failure": "They keep the hat and come round for the matching one.",
+            "effects": {"stress": "-S"},
+            "difficulty": "easy",
+        },
+    ],
+}

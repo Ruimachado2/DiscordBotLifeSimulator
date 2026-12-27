@@ -64,5 +64,21 @@ EVENT = {
             "failure_effects": {"health": "-S"},
             "money_lost": {"critical_failure": "-S"},
         },
+        {
+            "label": "Have Mr Grout hold the ladder",
+            "description": "He's very steady with things made of wood.",
+            "critical_success": "Not a wobble. While you're up there he sands the light fitting into something a collector would weep over.",
+            "success": "He holds it like a rock and talks about pine. Bulb changed.",
+            "mild_success": "Bulb in. He won't let go until he's finished his story.",
+            "mild_failure": "He lets go to point at a knot in the wood.",
+            "failure": "He starts sanding the ladder with you on it.",
+            "critical_failure": "He sands clean through a leg.",
+            "conditions": {
+                "happened": [{"event": "diy_late_sander", "option": "ask_nicely", "outcome": "win"}]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
     ],
 }

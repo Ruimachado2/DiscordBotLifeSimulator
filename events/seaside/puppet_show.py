@@ -15,6 +15,21 @@ EVENT = {
     "options": [
         {
             "label": "Side with the crocodile",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_crocodile_recalls",
+                                "option": "say_court_is_closed",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "He forgives you for closing court early, takes a bow and gives you a sausage.",
+                    "failure": "The whole audience has heard that you shut his last trial. They are for the other side.",
+                },
+            ],
             "description": "He has a point.",
             "critical_success": "Your ruling is so just that the crowd chants your name and fills your lap with coins.",
             "success": "The crocodile takes a bow and gives you a sausage.",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   bus_quiet_carriage [public_transport/quiet_carriage.py]: join_the_phone_call on a win (in 6 to 15 days)
+# May book:
+#   bus_gutter_queue [public_transport/gutter_queue.py]: go_and_look_at_them on a big win (in 4 to 12 days)
 # --- End of story links ---
 
 # The Gutters Are Back

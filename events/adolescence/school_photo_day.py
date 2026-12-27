@@ -16,6 +16,21 @@ EVENT = {
     "options": [
         {
             "label": "Do a normal smile",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_photos_arrive",
+                                "option": "draw_on_better_hair",
+                                "outcome": "loss",
+                            },
+                        ],
+                    },
+                    "success": "A nice, clean photo that needs no felt tip at all. Your gran puts it on the fridge.",
+                    "failure": "The flash catches you mid-sneeze. Don't reach for the felt tip. You know how that goes.",
+                },
+            ],
             "description": "A safe choice. A boring choice. A choice.",
             "critical_success": "It's a perfect school photo. Your relatives frame it, your teachers keep a copy and a stranger asks for your autograph.",
             "success": "A nice, clean photo. Your gran puts it on the fridge and says you look 'so grown up'.",

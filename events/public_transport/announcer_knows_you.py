@@ -54,6 +54,23 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_announcer_favour",
+                                "option": "coach_them_through_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'For my coach? Anything.' It drops its voice and tells you to try platform "
+                    "one. It's right.",
+                    "failure": "It wants to practise the engineering works on you first. All trains wait "
+                    "until it has finished.",
+                }
+            ],
         },
         {
             "label": "Take the coat off and leave",

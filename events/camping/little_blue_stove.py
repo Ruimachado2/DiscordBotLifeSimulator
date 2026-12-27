@@ -80,6 +80,19 @@ EVENT = {
                     "success": "Sausages, in rolls you made yourself on a camping stove. People walk over from the next county to look.",
                     "failure": "You were so busy on the bread that the stove flared and took your left eyebrow.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "food_wasp_delivery",
+                                "option": "ask_for_guard_duty",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A small striped guard takes up position around the pan. Nobody comes near, and you eat six perfect sausages in total peace.",
+                    "failure": "The wasp guard arrives to protect your sausages and mistakes you for a threat to them. You eat from a distance, badly.",
+                },
             ],
         },
         {

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   play_review [amateur_dramatics/review.py]: write_a_reply on high failure (in 4 to 10 days)
+# May book:
+#   play_critics_play [amateur_dramatics/critics_play.py]: invite_him_to_tea on a win (in 6 to 15 days)
 # --- End of story links ---
 
 # The Third Letter

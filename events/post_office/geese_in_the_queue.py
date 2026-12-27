@@ -38,6 +38,19 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_insured_to_yourself",
+                                "option": "keep_it_safe_until_they_call",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Word has got round that you mind wardrobes for geese. They let you sort the insurance and give a solemn nod.",
+                    "failure": "You mention wardrobes. It was the wrong thing to mention. Every beak turns.",
+                },
+                {
+                    "conditions": {
                         "flags": ["wanted_geese"],
                     },
                     "success": "You sort out their insurance so well that, though they clearly know your face, today they give a solemn nod.",
@@ -92,6 +105,29 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+M",
             },
+        },
+        {
+            "label": "Read them the shipping forecast",
+            "description": "Zog's, naturally.",
+            "critical_success": "They're so soothed that they settle their insurance, let you go first and tip you for the recital.",
+            "success": "Four geese close their eyes. By 'moderate or good' the parcel is sorted.",
+            "mild_success": "They move along, mildly seasick.",
+            "mild_failure": "They know nothing of Zog and want it explained.",
+            "failure": "You say 'gales'. They brace, wings out, across the whole shop.",
+            "critical_failure": "One of them has a cousin in Zog with a complaint about your forecasts.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "alien_sea_area",
+                        "option": "take_the_job_seriously",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+S", "happiness": "+M"},
+            "money_gained": {"critical_success": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

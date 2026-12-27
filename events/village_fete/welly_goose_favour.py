@@ -20,6 +20,21 @@ EVENT = {
     "options": [
         {
             "label": "Do the goose's favour",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_goose_quiz",
+                                "option": "join_the_goose_team",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It knows you sat in on a goose quiz team, and expects good work. You fish its hat out of a drain. Accounts are square.",
+                    "failure": "It expected better from a quiz team-mate of geese. The favour is minding an egg, and the egg is not impressed with you.",
+                },
+            ],
             "description": "Whatever it is.",
             "critical_success": "It only wanted a gate held open. Forty geese file through and each one nods. You'll be remembered.",
             "success": "You fish its hat out of a drain. Accounts are square.",
@@ -33,6 +48,21 @@ EVENT = {
         },
         {
             "label": "Offer bread instead",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_goose_quiz",
+                                "option": "join_the_goose_team",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It takes the bread, mentions your general knowledge to nobody in particular, and calls it even.",
+                    "failure": "Team-mates don't pay in bread. It sends the loaf back with a beak hole through it.",
+                },
+            ],
             "description": "Surely that covers it.",
             "critical_success": "It weighs the loaf, approves and leaves an old silver button by your door.",
             "success": "It takes the bread and calls it even.",

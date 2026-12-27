@@ -50,6 +50,21 @@ EVENT = {
         },
         {
             "label": "Knock first",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_note_under_door",
+                                "option": "slide_some_sugar",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Someone knocks back and slides out your sugar spoon, washed. You're on good terms.",
+                    "mild_failure": "Someone says 'no sugar, not today' and you take it personally.",
+                },
+            ],
             "description": "Manners cost nothing.",
             "critical_success": "Someone knocks back twice and slides out a very old toffee tin full of coins.",
             "success": "Someone knocks back. You agree to leave each other be.",

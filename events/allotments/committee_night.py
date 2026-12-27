@@ -78,5 +78,23 @@ EVENT = {
                 }
             ],
         },
+        {
+            "label": "Speak for the scarecrow",
+            "description": "As its assistant.",
+            "critical_success": "You read its statement, which is a long rustle, and the butt question is settled for a generation.",
+            "success": "The committee can't argue with management. You go home with its thanks.",
+            "mild_success": "They note its views and yours.",
+            "mild_failure": "The statement has been partly eaten by a crow.",
+            "failure": "The chairman asks whose side you're on.",
+            "critical_failure": "The committee votes to unstuff your employer, and you're next on the agenda.",
+            "conditions": {
+                "happened": [
+                    {"event": "allot_scarecrow_memo", "option": "accept_the_post", "outcome": "win"}
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "sets": {"rep": {"council": "+1"}},
+        },
     ],
 }

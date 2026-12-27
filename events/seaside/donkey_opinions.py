@@ -29,6 +29,21 @@ EVENT = {
         },
         {
             "label": "Have a heart to heart",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_marmalade_calls",
+                                "option": "offer_her_a_carrot",
+                                "outcome": "loss",
+                            },
+                        ],
+                    },
+                    "success": "She forgives you your last offering and leans on you warmly.",
+                    "failure": "She sighs heavily. She has not forgotten what you offered her last time.",
+                },
+            ],
             "description": "Ear to ear.",
             "critical_success": "You leave with a clear head, a new friend and the best advice you never heard.",
             "success": "She leans on you warmly. Something is understood.",
@@ -67,6 +82,33 @@ EVENT = {
                     "failure": "You trusted them as you trusted the goat. A gate is left open and you spend the day herding.",
                 }
             ],
+        },
+        {
+            "label": "Bring her a proper carrot",
+            "description": "You know she likes to be asked.",
+            "critical_success": "She takes it, considers you at length and lays her head in your lap. The donkey lady has never seen the like.",
+            "success": "She accepts it and gets up, her mind made up in your favour.",
+            "mild_success": "She eats it and thinks some more.",
+            "mild_failure": "She'd gone off carrots since.",
+            "failure": "Another donkey gets it first and there is a scene.",
+            "critical_failure": "She takes the carrot and your sleeve with it.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "sea_marmalade_calls",
+                        "option": "offer_her_a_carrot",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "difficulty": "easy",
         },
     ],
 }

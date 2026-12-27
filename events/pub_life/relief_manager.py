@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   pub_behind_the_bar [pub_life/behind_the_bar.py]: pull_pints, offer_crisps_only on a win (in 6 to 16 days)
+# May book:
+#   pub_pirate_encore [pub_life/pirate_encore.py]: throw_a_themed_night on a big win (in 4 to 10 days)
 # --- End of story links ---
 
 # Mine Host
@@ -37,6 +39,21 @@ EVENT = {
     "options": [
         {
             "label": "Run it by the book",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_goose_quiz",
+                                "option": "join_the_goose_team",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A goose team comes in for a quiz practice and behaves for you, of all people. A smooth weekend and a fair wage.",
+                    "failure": "Your old quiz team-mates practise in the cellar, leave the tap on, and you're bailing until Monday.",
+                },
+            ],
             "description": "Open on time, close on time.",
             "critical_success": "The till is up, the floor is clean and she pays you double with tears in her eyes.",
             "success": "A smooth weekend and a fair wage for it.",
@@ -60,6 +77,21 @@ EVENT = {
         },
         {
             "label": "Throw a themed night",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_ferret_fan",
+                                "option": "become_the_ferret_s_manager",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The ferret you manage makes a personal appearance as ship's cat. Everyone drinks up.",
+                    "failure": "The ferret you manage was on the plank. It was a bad idea, and it has a clause about it.",
+                },
+            ],
             "description": "Pirates. Definitely pirates.",
             "critical_success": "The finest night in living memory. She comes home to a full till and a parrot.",
             "success": "Everyone dressed up and drank up.",

@@ -13,6 +13,21 @@ EVENT = {
     "options": [
         {
             "label": "Give an honest opinion",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_portrait_sitting",
+                                "option": "paint_him_yourself",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "He trusts the eyes that painted him. He thanks you gravely and lets you flatten the sticky-up bit.",
+                    "failure": "Painting him once, he says, does not entitle you to that. He sweeps out, though the door makes him wait.",
+                },
+            ],
             "description": "Tell him about the sticky-up bit.",
             "critical_success": "Nobody has been honest with him since 1871. He gives you an antique coin and his lasting goodwill.",
             "success": "He thanks you gravely and lets you flatten the sticky-up bit.",

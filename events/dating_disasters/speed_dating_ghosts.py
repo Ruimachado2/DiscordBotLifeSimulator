@@ -41,6 +41,20 @@ EVENT = {
                     "mild_failure": "The widow has heard about your séance. She has 'concerns about your candles'.",
                     "failure": "She asks what you did to poor Norman. You guess wrong. She wails until the pub's lights blow.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_vampire_rematch",
+                                "option": "let_him_win",
+                                "outcome": "win",
+                            }
+                        ],
+                        "cast": {"vampire": "met"},
+                    },
+                    "success": "{vampire} has given you plenty of practice with old-fashioned company. The widow is enchanted and sets you up with a living descendant of hers. You start dating, with a see-through chaperone.",
+                    "failure": "You try the little bow that goes down so well with {vampire}. She was once jilted by a man who bowed like that. She wails until the lights explode.",
+                },
             ],
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},

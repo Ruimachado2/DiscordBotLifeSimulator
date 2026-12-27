@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   diy_tool_library [diy/tool_library.py]: volunteer_on_the_desk on a win (in 3 to 9 days)
+# May book:
+#   diy_grout_visit [diy/grout_visit.py]: ask_nicely on a win (in 3 to 9 days)
 # --- End of story links ---
 
 # Fetching in an overdue sander.

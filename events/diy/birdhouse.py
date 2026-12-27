@@ -31,6 +31,19 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "diy_bird_tenants",
+                                "option": "fix_the_roof",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your old tenants heard about the roof work. Their relations are already queueing.",
+                    "failure": "Your old tenants supervise, loudly, and you get a splinter the size of a pencil.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "diy_birdhouse",
                                 "option": "follow_the_plan",
                                 "outcome": "win",

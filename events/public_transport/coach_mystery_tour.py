@@ -34,6 +34,23 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_mrs_plum_rematch",
+                                "option": "put_the_kettle_on_and_hide_the_cards",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Mrs Plum has come too, and knows a man at a chip shop. Everyone comes home "
+                    "pink and happy.",
+                    "failure": "Mrs Plum insists on reading the map. You end up at a sewage works with good "
+                    "signage.",
+                }
+            ],
         },
         {
             "label": "Run the back seat card school",

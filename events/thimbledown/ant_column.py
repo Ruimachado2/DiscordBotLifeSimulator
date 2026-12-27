@@ -65,6 +65,22 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+L"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thimbledown_queens_tenth",
+                                "option": "offer_her_a_tour_instead",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "She remembers the tour fondly. She accepts a tenth of the crumbs and leaves "
+                    "the rest.",
+                    "failure": "You offer another look at the sights. She has seen them, and is offended.",
+                }
+            ],
         },
     ],
 }

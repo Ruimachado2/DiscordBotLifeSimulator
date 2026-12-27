@@ -96,6 +96,23 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_pants_flag",
+                                "option": "claim_them_as_a_civic_gift",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "The town hall has had one pair off you already. You treat yourself to new "
+                    "ones and feel like a new person.",
+                    "failure": "The wind comes back for the replacements. The council has started to expect "
+                    "it.",
+                }
+            ],
         },
     ],
 }

@@ -44,6 +44,21 @@ EVENT = {
             "critical_failure": "The wall belongs to a man who was leaning on the other side of it, and he has views.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "intelligence": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_lifter_melon_show",
+                                "option": "do_the_trick",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Why bother a wall? You put it between your elbows, think of the melon and the shell falls apart in neat pieces. The stall woman takes her hat off.",
+                    "failure": "You try the melon trick on it. A toffee apple is not a melon, and you have two very sore elbows.",
+                }
+            ],
         },
         {
             "label": "Carry it about proudly",

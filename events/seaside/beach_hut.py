@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   sea_hut_second_note [seaside/hut_second_note.py]: any option except rent_it_to_strangers on a win (in 5 to 14 days)
+#   sea_hut_second_note [seaside/hut_second_note.py]: give_it_a_coat_of_paint, just_have_a_cup_of_tea on a win (in 5 to 14 days)
 # --- End of story links ---
 
 # Beach Hut Thirteen
@@ -30,6 +30,21 @@ EVENT = {
         },
         {
             "label": "Just have a cup of tea",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_hut_second_note",
+                                "option": "send_a_postcard_back",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The neighbours at Twelve, your pen friends, wave their mugs. An afternoon of perfect nothing.",
+                    "failure": "The door swings shut and locks. Twelve assume you want to be alone.",
+                },
+            ],
             "description": "Door open, feet up.",
             "critical_success": "The finest cup of tea ever brewed. You watch the sea and every worry goes out with the tide.",
             "success": "An afternoon of perfect nothing.",
@@ -53,6 +68,38 @@ EVENT = {
             "effects": {"social": "+S"},
             "money_gained": {"critical_success": "+L", "success": "+M", "mild_success": "+XS"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
+        },
+        {
+            "label": "Invite Twelve round",
+            "description": "You're on biscuit terms now.",
+            "critical_success": "Twelve bring a hamper and insist on paying towards the kettle for ever.",
+            "success": "Four mugs, two huts and a very good afternoon.",
+            "mild_success": "They come, and stay rather long.",
+            "mild_failure": "You've only the two chairs and there's an awkwardness.",
+            "failure": "The talk gets on to where your chairs go.",
+            "critical_failure": "The kettle gives out and takes the friendship with it.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "sea_hut_second_note",
+                        "option": "go_and_have_the_word",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "social": "-S",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
         },
     ],
 }

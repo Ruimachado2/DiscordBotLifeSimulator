@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_wasp_union [food_disasters/wasp_union.py]: negotiate on a win (in 4 to 10 days)
+# May book:
+#   food_wasp_arrest [food_disasters/wasp_arrest.py]: ask_for_guard_duty on a win (in 3 to 9 days)
 # --- End of story links ---
 
 # The Wasps Keep Their Word

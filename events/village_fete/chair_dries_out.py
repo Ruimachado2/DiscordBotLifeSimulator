@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fete_sponge_stocks [village_fete/sponge_stocks.py]: suggest_the_chair_goes_in on a win (in 3 to 8 days)
+# May book:
+#   fete_first_meeting [village_fete/first_meeting.py]: join_the_committee on a win (in 3 to 8 days)
 # --- End of story links ---
 
 # Follows getting the committee chair into the wet sponge stocks.

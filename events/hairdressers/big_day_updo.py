@@ -39,6 +39,19 @@ EVENT = {
                     "success": "The last of the barber's balm holds it up like scaffolding. Doorways will simply have to manage.",
                     "failure": "The balm attracts company, and the whole tower sags under the weight of bees.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_pigeon_upstairs",
+                                "option": "let_it_stay_until_spring",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "A magnificent tower, built by one who has had a tenant and fears nothing.",
+                    "failure": "The tower collapses. A familiar-looking pigeon at the window seems very disappointed.",
+                },
             ],
         },
         {

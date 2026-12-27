@@ -63,6 +63,21 @@ EVENT = {
         },
         {
             "label": "Ask for a prompt",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_gerry_needs_you",
+                                "option": "run_his_lines_with_him",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Gerry owes you a page of lines, and hisses yours from the wings. On you go.",
+                    "failure": "Gerry helps from the wings with 'You rang?', and you say it.",
+                },
+            ],
             "description": "There's no shame in it.",
             "critical_success": "You ask so charmingly that the audience shouts it for you, and joins in for the rest of the night.",
             "success": "The prompter delivers. On you go.",
@@ -95,6 +110,28 @@ EVENT = {
             "critical_failure": "The hail brings down the French windows.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+        },
+        {
+            "label": "Look up to the lighting box",
+            "description": "You did bring mints.",
+            "critical_success": "The spotlight swings to the prompter's page, then bathes you in gold as you deliver it. Uproar.",
+            "success": "The light picks out your line, chalked on the sofa. Saved.",
+            "mild_success": "A helpful flicker. You get the gist.",
+            "mild_failure": "It lights the fire exit. You consider it.",
+            "failure": "The box is sucking a mint and isn't listening.",
+            "critical_failure": "The spotlight goes out, and you're alone in the dark with the kettle.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "play_mints_run_out",
+                        "option": "bring_the_good_mints",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"stress": -1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   sea_beach_hut [seaside/beach_hut.py]: any option except rent_it_to_strangers on a win (in 5 to 14 days)
+#   sea_beach_hut [seaside/beach_hut.py]: give_it_a_coat_of_paint, just_have_a_cup_of_tea on a win (in 5 to 14 days)
+# May book:
+#   sea_shingle_dispute [seaside/shingle_dispute.py]: go_and_have_the_word on a loss (in 3 to 10 days)
 # --- End of story links ---
 
 # A Second Note From Hut Thirteen

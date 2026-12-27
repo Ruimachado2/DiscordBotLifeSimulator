@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   job_cloud_namer [weird_jobs/cloud_namer.py]: give_them_grand_names on a win (in 6 to 16 days)
+# May book:
+#   wx_jealous_cloud [weather/jealous_cloud.py]: give_it_a_longer_title on high failure (in 2 to 6 days)
 # --- End of story links ---
 
 # A Cloud Answers to Its Name

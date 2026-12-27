@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   post_upside_down_stamp [post_office/upside_down_stamp.py]: start_a_collection on a win (in 5 to 14 days)
+# May book:
+#   post_stamp_talk [post_office/stamp_talk.py]: show_them_your_album on a big win (in 4 to 12 days)
 # --- End of story links ---
 
 # The Stamp Society

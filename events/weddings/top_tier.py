@@ -32,6 +32,23 @@ EVENT = {
             "effects": {"social": "+M"},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_first_anniversary",
+                                "option": "thaw_it_with_ceremony",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "You've a name for this now. Wrapped, labelled and safe, and the couple are "
+                    "delighted.",
+                    "failure": "Even a famous cake keeper can leave the freezer open overnight. You just "
+                    "have.",
+                }
+            ],
         },
         {
             "label": "Just one slice a week",

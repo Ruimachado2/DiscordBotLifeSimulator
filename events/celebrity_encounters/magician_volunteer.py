@@ -46,6 +46,23 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "critical_success_effects": {"money": 500},
             "money_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "celeb_flint_wants_the_trick",
+                                "option": "join_his_act",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'My old double bill!' He guesses your card, the crowd cheers and you keep a "
+                    "rabbit-shaped balloon.",
+                    "failure": "'You know how this one goes,' he whispers. You don't. Real spiders pour up "
+                    "your sleeve.",
+                }
+            ],
         },
         {
             "label": "Do a better trick than him",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   cast_wobbles_job_interview [cast/wobbles_job_interview.py]: let_him_feed_you_answers on a win (in 2 to 8 days)
+# May book:
+#   cast_wobbles_pay_rise [cast/wobbles_pay_rise.py]: give_him_a_drawer on a win (in 3 to 10 days), if its conditions hold
 # --- End of story links ---
 
 # Captain Wobbles thinks helping at the interview got him a job too.

@@ -48,6 +48,21 @@ EVENT = {
         },
         {
             "label": "Make friends with them too",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_goose_quiz",
+                                "option": "join_the_goose_team",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You tell them about your night on a goose quiz team. You and Gary share the same new friends.",
+                    "failure": "You tell the one about the goose quiz and Gary corrects every part of it.",
+                },
+            ],
             "description": "Two can play.",
             "critical_success": "By midnight they like you better. Gary is furious and very impressed.",
             "success": "A good night. You and Gary share the same new friends.",

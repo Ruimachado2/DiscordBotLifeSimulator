@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   admin_licensed_as_dog [bureaucracy/licensed_as_dog.py]: make_the_council_walk_you on a win (in 4 to 12 days)
+# May book:
+#   admin_man_with_spaniels [bureaucracy/man_with_spaniels.py]: point_him_to_the_dog_rescue on a big win (in 8 to 18 days)
 # --- End of story links ---
 
 # Follows having the council walk you.

@@ -31,6 +31,19 @@ EVENT = {
                     "success": "It catches your smell, mistakes you for family and looks away first.",
                     "failure": "It can smell that you've been among fish, and it does not approve.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_fish_remembers",
+                                "option": "slip_it_a_crumb",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "It remembers the crumb and looks away first, as a private favour.",
+                    "failure": "One crumb, it turns out, buys nothing. You press your face to the glass as the dentist comes out.",
+                },
             ],
         },
         {

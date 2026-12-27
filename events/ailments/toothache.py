@@ -77,5 +77,28 @@ EVENT = {
             "effects": {"health": "+S", "stress": "-S"},
             "failure_effects": {"health": "-S"},
         },
+        {
+            "label": "Hold Mr Frost's mug to it",
+            "description": "It's been in the freezer since he brought it back.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "cast_vendor_mug",
+                        "option": "taste_what_s_in_it",
+                        "outcome": "success",
+                    }
+                ]
+            },
+            "critical_success": "The ache freezes, gives up and never comes back. You feel marvellous about everything.",
+            "success": "A lovely deep cold. The tooth goes quiet.",
+            "mild_success": "It numbs it nicely for the afternoon.",
+            "mild_failure": "Your whole face goes numb except the tooth.",
+            "failure": "The mug sticks to your cheek and you answer the door wearing it.",
+            "critical_failure": "It's so cold the tooth cracks, and the dentist charges extra for frost.",
+            "difficulty": "easy",
+            "effects": {"health": "+S", "stress": "-S"},
+            "failure_effects": {"health": "-XS"},
+            "money_lost": {"critical_failure": "-S"},
+        },
     ],
 }

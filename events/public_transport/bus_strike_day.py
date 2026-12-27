@@ -91,6 +91,23 @@ EVENT = {
                     "council": "+1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_depot_biscuits",
+                                "option": "bring_a_bigger_tin",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The drivers recognise your tin. They share the biscuits and go back to work "
+                    "by lunchtime.",
+                    "failure": "They were expecting the bigger tin. You're drawn into the talks and are "
+                    "still there at midnight.",
+                }
+            ],
         },
         {
             "label": "Borrow a bus and drive it yourself",
@@ -114,6 +131,30 @@ EVENT = {
             "effects": {"happiness": "+L", "money": "+S"},
             "difficulty": "hard",
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
+        },
+        {
+            "label": "Get the announcer to appeal to them",
+            "description": "They owe you a favour.",
+            "critical_success": "The appeal is so moving that drivers weep at the depot and send a "
+            "bus to your door for you alone.",
+            "success": "A heartfelt appeal over every speaker in town. The buses are out by lunch.",
+            "mild_success": "Two drivers come back.",
+            "mild_failure": "The announcer gets as far as 'custard cream' and chokes up.",
+            "failure": "The announcer reads out the engineering works by mistake.",
+            "critical_failure": "Your name is broadcast as the person who wants the strike settled. "
+            "Both sides would like a word.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "bus_announcer_favour",
+                        "option": "coach_them_through_it",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "checks": {"social": 1},
         },
     ],
 }

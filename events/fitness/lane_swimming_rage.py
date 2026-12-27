@@ -56,6 +56,21 @@ EVENT = {
         },
         {
             "label": "Join the crawl woman and race",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fitness_relay_team",
+                                "option": "swim_the_last_leg",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'My fourth leg,' she says, and races you properly. A draw, and you both get out grinning.",
+                    "failure": "She says the relay must have been a fluke, and kicks water in your face.",
+                },
+            ],
             "description": "If you can't beat her.",
             "critical_success": "You match her length for length and finish side by side. She shakes your hand and asks if you want to join her club.",
             "success": "A fierce race and a draw. You both get out of the pool grinning.",

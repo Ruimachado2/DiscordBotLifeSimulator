@@ -45,6 +45,17 @@ EVENT = {
         },
         {
             "label": "Tell the park keeper",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "park_keeper_hat", "option": "wade", "outcome": "win"}
+                        ]
+                    },
+                    "success": "For the one who saved his hat, he says he'll see to it at once, and does.",
+                    "failure": "Hat or no hat, he asks what you were doing there at night.",
+                },
+            ],
             "description": "It's his bandstand.",
             "critical_success": "The keeper confesses he's been looking for his uncle for some time, and rewards you handsomely.",
             "success": "He says he'll see to it, and does.",

@@ -19,6 +19,21 @@ EVENT = {
     "options": [
         {
             "label": "Sit and have a cup",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_jogger_lesson",
+                                "option": "teach_him_to_walk",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your walking pupil goes by, very slowly, and waves. The man with the flask approves. A lovely hour.",
+                    "mild_failure": "Your walking pupil stops to say hello and you knock the flask over. He says it's fine. It isn't.",
+                },
+            ],
             "description": "It would be rude not to.",
             "critical_success": "The tea is superb, the silence is better, and he slips you a winning tip for the meat raffle.",
             "success": "You pass a lovely hour saying almost nothing.",

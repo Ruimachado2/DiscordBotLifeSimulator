@@ -83,5 +83,25 @@ EVENT = {
                 "happiness": "+S",
             },
         },
+        {
+            "label": "Use the melon trick",
+            "description": "Elbows out. Think of the coconut.",
+            "conditions": {
+                "happened": [
+                    {"event": "cast_lifter_melon_show", "option": "do_the_trick", "outcome": "win"}
+                ]
+            },
+            "critical_success": "It bursts in two perfect halves and a shower of old coins. You bow to the kitchen.",
+            "success": "One squeeze and it's open. You eat it feeling unstoppable.",
+            "mild_success": "It cracks, eventually, after a lot of grunting.",
+            "mild_failure": "It shoots out from between your elbows and under the cooker.",
+            "failure": "A melon gives. A coconut doesn't. Your elbows will remember this.",
+            "critical_failure": "It flies out of your arms and through a pane of glass.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "fitness": "+XS"},
+            "failure_effects": {"health": "-S"},
+            "money_gained": {"critical_success": "+S"},
+            "money_lost": {"critical_failure": "-S"},
+        },
     ],
 }

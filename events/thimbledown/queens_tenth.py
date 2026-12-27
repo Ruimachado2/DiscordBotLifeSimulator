@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   thimbledown_ant_column [thimbledown/ant_column.py]: talk_to_the_ant_queen on high success (in 3 to 7 days)
+# May book:
+#   thimbledown_queens_second_tour [thimbledown/queens_second_tour.py]: offer_her_a_tour_instead on a win (in 3 to 8 days)
 # --- End of story links ---
 
 # Thimbledown: the ant queen collects.

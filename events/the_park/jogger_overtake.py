@@ -18,6 +18,19 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "park_jogger_lesson",
+                                "option": "run_him_ragged",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "He's learned everything you taught him. You still beat him, by a whistle.",
+                    "failure": "He overtakes you using your own advice, and shouts it back at you.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "park_outdoor_gym",
                                 "option": "do_the_full_circuit",
                                 "outcome": "win",
@@ -78,6 +91,24 @@ EVENT = {
             "critical_failure": "He signs you up for his running club before you can speak. They meet at dawn.",
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+        {
+            "label": "Blow the coaching whistle",
+            "description": "You still have his.",
+            "critical_success": "He stops dead, salutes and runs your errands for the afternoon, calling it interval training.",
+            "success": "He drops into star jumps at once. You stroll past in triumph.",
+            "mild_success": "He slows, out of habit.",
+            "mild_failure": "Three strangers start doing laps for you.",
+            "failure": "A dog answers it instead.",
+            "critical_failure": "Every jogger in the park converges on you, wanting instruction.",
+            "conditions": {
+                "happened": [
+                    {"event": "park_jogger_lesson", "option": "run_him_ragged", "outcome": "win"}
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

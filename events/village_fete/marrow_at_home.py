@@ -20,6 +20,21 @@ EVENT = {
     "options": [
         {
             "label": "Stuff it and feed the street",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "tech_derek_loaf",
+                                "option": "offer_to_bake_it_with_him",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Derek brings a banana loaf for afters, the good recipe. People go home full and say kind things about you both.",
+                    "failure": "Derek has come to help, with sultanas. The oven door won't shut on it, and neither will the kitchen door.",
+                },
+            ],
             "description": "It'll take every dish in the house.",
             "critical_success": "The whole street comes with forks. There are speeches, seconds and a marrow toast.",
             "success": "A hearty supper. People go home full and say kind things about you.",
@@ -33,6 +48,21 @@ EVENT = {
         },
         {
             "label": "Hollow it out and make something",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_marrow_subjects",
+                                "option": "rule_by_post",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A former Marrow Monarch knows a marrow. You make a splendid lantern that stops people in the street.",
+                    "failure": "Your subjects must never hear of this. You scoop too far and it folds up like a wet sock.",
+                },
+            ],
             "description": "A hat, a boat, a very small shed.",
             "critical_success": "Your marrow boat crosses the duck pond to cheers, and the fête committee asks for a repeat.",
             "success": "You make a splendid marrow lantern that stops people in the street.",
@@ -57,6 +87,30 @@ EVENT = {
             "checks": {"stress": -1},
             "failure_sets": {"rep": {"neighbours": "-1"}},
             "money_lost": {"critical_failure": "-S"},
+        },
+        {
+            "label": "Post it to your subjects",
+            "description": "They'd know what to do with it.",
+            "critical_success": "The city of the Marrow Monarch holds a feast day and sends tribute in a fat envelope.",
+            "success": "It's received with a brass band, they write. Your hallway is yours.",
+            "mild_success": "They say it's nice, and they've seen bigger.",
+            "mild_failure": "The postage is shocking.",
+            "failure": "It comes back marked 'not at this address'.",
+            "critical_failure": "It bursts in the sorting office and the bill follows you home.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "travel_accidental_parade",
+                        "option": "wave_like_royalty",
+                        "outcome": "big_win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M"},
+            "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+M"},
+            "money_lost": {"mild_failure": "-XS", "critical_failure": "-S"},
         },
     ],
 }

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   cast_vampire_board_game [cast/vampire_board_game.py]: invite_him_in, play_on_the_doorstep on a win (in 5 to 15 days)
+# May book:
+#   cast_vampire_tuesday_club [cast/vampire_tuesday_club.py]: teach_him_snakes_and_ladders on extreme success (in 3 to 10 days), if its conditions hold
 # --- End of story links ---
 
 # Mr Ashgrove has been thinking about that game of Ludo.

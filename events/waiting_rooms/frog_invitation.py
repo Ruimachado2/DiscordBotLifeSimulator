@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wait_frog_patient [waiting_rooms/frog_patient.py]: keep_it_company on a win (in 4 to 10 days)
+# May book:
+#   wait_frog_return_visit [waiting_rooms/frog_return_visit.py]: go_and_take_something on a win (in 5 to 14 days)
 # --- End of story links ---
 
 # Tea at the Pond

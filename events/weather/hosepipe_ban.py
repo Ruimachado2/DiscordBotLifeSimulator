@@ -123,5 +123,24 @@ EVENT = {
             "sets": {"cast": {"neighbour": "+1"}},
             "failure_sets": {"rep": {"council": "-1"}},
         },
+        {
+            "label": "Fetch water from the frogs' ditch",
+            "description": "You did get it for them.",
+            "critical_success": "The frogs form a bucket chain and do the whole lawn. It is the "
+            "talk of the county, and nothing in it is illegal.",
+            "success": "A polite word, two cans and a green lawn, all within the rules.",
+            "mild_success": "You get one can and a passenger.",
+            "mild_failure": "The frogs want to discuss it first, at length.",
+            "failure": "You're seen as taking liberties with the ditch.",
+            "critical_failure": "You drain the half. There is a demonstration on your lawn.",
+            "conditions": {
+                "happened": [
+                    {"event": "wx_frog_petition", "option": "speak_for_them", "outcome": "big_win"}
+                ]
+            },
+            "effects": {"happiness": "+M", "fitness": "+S"},
+            "sets": {"rep": {"neighbours": "+1"}},
+            "failure_sets": {"rep": {"frogs": "-1"}},
+        },
     ],
 }

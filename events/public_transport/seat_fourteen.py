@@ -36,6 +36,14 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "bus_bandstand_tuba"}]},
+                    "success": "You lift it the proper bandsman's way and get it home without a scratch.",
+                    "failure": "An afternoon at the bandstand did not prepare you for bus doors. You wedge "
+                    "yourself in them and have to leave it behind.",
+                }
+            ],
         },
         {
             "label": "Hand it to the driver",

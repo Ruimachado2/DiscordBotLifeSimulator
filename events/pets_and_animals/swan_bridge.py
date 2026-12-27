@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   pet_swan_toll [pets_and_animals/swan_toll.py]: report_it_to_the_council on high failure (in 5 to 12 days)
+# May book:
+#   pet_swan_stocktake [pets_and_animals/swan_stocktake.py]: get_a_job_in_the_gift_shop on a win (in 4 to 12 days)
 # --- End of story links ---
 
 # The council funded the swan.

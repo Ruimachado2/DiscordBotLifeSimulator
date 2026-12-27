@@ -55,6 +55,15 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"stress": "+M", "social": "-S"},
             "critical_success_sets": {"flags": ["mood_inspired"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wed_wedding_video"}]},
+                    "success": "Having seen yourself on film, you keep it short and true. Your honest "
+                    "little speech goes down beautifully.",
+                    "failure": "Somebody at the back has seen that video and is already filming. You start "
+                    "crying and cannot stop.",
+                }
+            ],
         },
         {
             "label": "Propose a very short toast",

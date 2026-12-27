@@ -77,6 +77,21 @@ EVENT = {
         },
         {
             "label": "Judge the custard",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_custard_maker",
+                                "option": "lie_beautifully",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The custard maker, speaking to you again, saves you the first spoonful. It is the best job you will ever have.",
+                    "failure": "The custard maker keeps refilling your bowl until you can't move. Somebody mistakes you for a swimmer and throws you in.",
+                },
+            ],
             "description": "Somebody has to check the consistency.",
             "critical_success": "Your scoring is so precise that the Custard Board offers you a seat for life. Your first ruling: more nutmeg.",
             "success": "You spend the day tasting custard with a clipboard. It is the best job you will ever have.",

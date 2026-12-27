@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fete_face_painting [village_fete/face_painting.py]: paint_him_a_magnificent_tiger on a win (in 2 to 6 days)
+# May book:
+#   fete_tiger_meeting [village_fete/tiger_meeting.py]: give_him_fresh_stripes on a big win (in 3 to 8 days)
 # --- End of story links ---
 
 # Follows painting the serious man a tiger.
@@ -33,6 +35,21 @@ EVENT = {
         },
         {
             "label": "Talk him into a wash",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_chair_dries_out",
+                                "option": "offer_to_take_your_turn_in_the_stocks",
+                                "outcome": "any",
+                            }
+                        ]
+                    },
+                    "success": "You've had a wetter time of it in the stocks, you tell him. He washes and admits it was time.",
+                    "failure": "You bring the stocks sponge, out of habit. He growls at it.",
+                },
+            ],
             "description": "Gently.",
             "critical_success": "He weeps the whole tiger off and says he's never felt so seen. You've made a friend for an afternoon.",
             "success": "He washes, looks in the mirror and admits it was time.",

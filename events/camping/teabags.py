@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   camp_something_unzipping [camping/something_unzipping.py]: ask_who_s_there on high failure (in 4 to 12 days)
+# May book:
+#   camp_about_the_milk [camping/about_the_milk.py]: leave_some_on_the_step on high failure (in 2 to 6 days)
 # --- End of story links ---
 
 # About Those Teabags

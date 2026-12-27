@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wait_wrong_name [waiting_rooms/wrong_name.py]: be_pennywhistle on a win (in 5 to 12 days)
+# May book:
+#   wait_pennywhistle_tea [waiting_rooms/pennywhistle_tea.py]: deliver_it_to_the_right_person on a big win (in 5 to 14 days)
 # --- End of story links ---
 
 # Results for Pennywhistle

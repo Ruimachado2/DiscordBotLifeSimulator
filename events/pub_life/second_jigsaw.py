@@ -49,6 +49,21 @@ EVENT = {
         },
         {
             "label": "Organise the regulars",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_chair_dries_out",
+                                "option": "join_the_committee",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You run it like a committee, with minutes. Many hands make light sky.",
+                    "failure": "You ask for apologies for absence, and they all give them and go home.",
+                },
+            ],
             "description": "A rota, a tea urn, a plan.",
             "critical_success": "A production line of pensioners finishes it in an hour. You are made chair of jigsaws.",
             "success": "Many hands make light sky.",
@@ -88,6 +103,26 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+        },
+        {
+            "label": "Call in your subjects",
+            "description": "A monarch has people. Small ones.",
+            "critical_success": "Eight hundred spiders finish the sky before the kettle boils. The landlord weeps and wipes your slate.",
+            "success": "Your subjects pass the pieces along. It's done by ten.",
+            "mild_success": "They do the edges and want a break.",
+            "mild_failure": "They web the pieces to the ceiling.",
+            "failure": "They rule that sky is not their department.",
+            "critical_failure": "They web the landlord to her own chair and you're to blame.",
+            "conditions": {
+                "flags": ["spider_powers"],
+                "happened": [
+                    {"event": "spider_matters_of_state", "option": "rule_wisely", "outcome": "win"}
+                ],
+            },
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "intelligence": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

@@ -22,6 +22,19 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_knob_in_the_coat",
+                                "option": "put_it_back_on_the_door",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The knob has been practising since its return. The postman says 'thank you' "
+                    "back and goes away smiling.",
+                },
+                {
+                    "conditions": {
                         "flags": [
                             "goose_lodger",
                         ],

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   home_sofa_door [home_life/sofa_door.py]: keep_it_on_the_pavement on a win (in 3 to 8 days)
+# May book:
+#   home_sofa_bus [home_life/sofa_bus.py]: run_it_as_a_lounge, join_the_queue_for_a_sit on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The sofa has found a following.
@@ -19,6 +21,21 @@ EVENT = {
     "options": [
         {
             "label": "Run it as a lounge",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "tech_locker_night_off",
+                                "option": "work_the_doors",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've worked a parcel locker's doors, so a sofa queue is nothing. A steady trickle of sitters and coins.",
+                    "failure": "You try your door manner from the parcel locker. The council wants a licence for it, and for the lamp.",
+                },
+            ],
             "description": "With a tin for donations.",
             "critical_success": "It's written up as the town's finest lounge and the tin fills twice over.",
             "success": "A steady trickle of sitters and coins.",
@@ -56,6 +73,29 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "money_lost": {"critical_failure": "-M"},
+        },
+        {
+            "label": "Borrow the hi-vis man's cones",
+            "description": "Proper crowd control.",
+            "critical_success": "He sets them out himself, waves the queue through and splits the takings with you.",
+            "success": "An orderly queue at last, and nobody's in the road.",
+            "mild_success": "The cones are obeyed by about half.",
+            "mild_failure": "Someone sits on a cone.",
+            "failure": "The queue follows the cones round the corner and can't get back.",
+            "critical_failure": "The council thinks you've closed the street.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "pub_hi_vis_favour",
+                        "option": "help_him_hold_the_sign",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M"},
+            "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

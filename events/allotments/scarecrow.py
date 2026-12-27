@@ -15,6 +15,21 @@ EVENT = {
     "options": [
         {
             "label": "Demote it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_scarecrow_memo",
+                                "option": "report_it_to_the_committee",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It remembers last time, and is back on its stick before you've finished asking.",
+                    "failure": "It has not forgiven you for the committee. The birds take its side and you are pelted with peas.",
+                },
+            ],
             "description": "Back on its stick.",
             "critical_success": "It goes back without a fuss, and the birds, deeply impressed, now answer to you.",
             "success": "Order is restored. The queue disperses, grumbling.",

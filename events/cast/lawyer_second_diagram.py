@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   cast_lawyer_retainer [cast/lawyer_retainer.py]: shut_the_door_on_the_lot_of_them on a big loss (in 3 to 8 days)
+# May book:
+#   net_diagram_gallery [internet_fame/diagram_gallery.py]: draw_three_diagrams_back on extreme success (in 2 to 8 days)
 # --- End of story links ---
 
 # The gnome man, ignored once, is back with more paperwork.

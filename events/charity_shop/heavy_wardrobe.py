@@ -29,6 +29,21 @@ EVENT = {
         },
         {
             "label": "Take it apart first",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_wardrobe_friday",
+                                "option": "rebuild_it_while_he_waits",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've built one of these with its donor watching. This one is child's play.",
+                    "mild_failure": "Seven screws left over again. You'd hoped you were past that.",
+                },
+            ],
             "description": "Think, then lift.",
             "critical_success": "Behind the back panel is a bundle of old notes, and the shop insists you keep a share.",
             "success": "Flat-packed by hand and rebuilt upstairs. Genius.",
@@ -55,6 +70,29 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "checks": {"happiness": 1},
             "money_gained": {"critical_success": "+M"},
+        },
+        {
+            "label": "Order a goose to take the top end",
+            "description": "You still have the medal voice.",
+            "critical_success": "Twelve geese report for duty, the wardrobe floats upstairs and a passer-by pays to see it again.",
+            "success": "A crisp honk, a smooth lift, and up it goes.",
+            "mild_success": "Up it goes, with a goose still inside.",
+            "mild_failure": "The goose supervises while you do both ends.",
+            "failure": "The goose orders you to take the top end.",
+            "critical_failure": "The geese march it out of the shop and down the high street.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "thrift_outranked_goose",
+                        "option": "give_it_a_sensible_order",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "money_gained": {"critical_success": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

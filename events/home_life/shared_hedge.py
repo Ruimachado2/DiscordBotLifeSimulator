@@ -31,6 +31,21 @@ EVENT = {
         },
         {
             "label": "Draw up a rota",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_chair_dries_out",
+                                "option": "join_the_committee",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You have committee training. Everyone signs, some of them in three places.",
+                    "failure": "You call it a subcommittee. Two people turn up with shears on the same day.",
+                },
+            ],
             "description": "Alternate Sundays.",
             "critical_success": "The rota is so fair that it's framed in the village hall.",
             "success": "Everyone signs. Some of them in three places.",
@@ -53,6 +68,25 @@ EVENT = {
             "critical_failure": "It comes in through the letterbox.",
             "difficulty": "easy",
             "effects": {"stress": "-S"},
+        },
+        {
+            "label": "Send the robot vacuum round it",
+            "description": "It likes a border.",
+            "critical_success": "It maps every root, finds the saucer's lost door and both sides pay a finder's fee.",
+            "success": "It hoovers the trimmings as they fall. Both sides are charmed.",
+            "mild_success": "It does the bottom foot very thoroughly.",
+            "mild_failure": "It maps the hedge and refuses to come out.",
+            "failure": "It blames one side for the leaves, aloud.",
+            "critical_failure": "It goes in and comes out with a form to fill in.",
+            "conditions": {
+                "happened": [
+                    {"event": "tech_robot_vacuum", "option": "let_it_clean", "outcome": "win"}
+                ]
+            },
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

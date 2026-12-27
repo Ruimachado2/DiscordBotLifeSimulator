@@ -45,6 +45,19 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "wx_rainbow_owner",
+                                "option": "offer_him_a_swap",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "failure": "The skip is collected with you in it. A very small man waves you off with "
+                    "your own teaspoon.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_rainbow_owner",
                                 "option": "give_it_back",
                                 "outcome": "win",
                             }

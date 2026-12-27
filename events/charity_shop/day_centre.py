@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   thrift_false_teeth [charity_shop/false_teeth.py]: track_down_the_owners on a big win (in 3 to 9 days)
+# May book:
+#   thrift_bingo_regulars [charity_shop/bingo_regulars.py]: call_the_bingo on a win (in 3 to 9 days)
 # --- End of story links ---
 
 # Follows reuniting the donated teeth with their owners.

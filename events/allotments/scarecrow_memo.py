@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   allot_scarecrow [allotments/scarecrow.py]: dress_it_for_the_job on a win (in 4 to 10 days)
+# May book:
+#   allot_scarecrow_appraisal [allotments/scarecrow_appraisal.py]: accept_the_post on a win (in 4 to 10 days)
 # --- End of story links ---
 
 # A Memo From the Scarecrow

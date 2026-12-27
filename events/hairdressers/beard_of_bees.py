@@ -27,6 +27,21 @@ EVENT = {
         },
         {
             "label": "Offer marketing advice",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_jar_stall",
+                                "option": "sell_it_with_a_flourish",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "He remembers your Saturday on the stall, takes your label as gospel and slips you something for it.",
+                    "failure": "'It sold without a slogan,' he says, and then yours is quoted in a complaint.",
+                },
+            ],
             "description": "He needs a name and a jar.",
             "critical_success": "'Barber's Glue' sells out by teatime. He insists on cutting you in.",
             "success": "He loves your label design and slips you something for it.",

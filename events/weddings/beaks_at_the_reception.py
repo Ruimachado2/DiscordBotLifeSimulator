@@ -54,6 +54,23 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-M"},
             "money_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_goose_invitation",
+                                "option": "go_in_your_best_hat",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "They know you from the service on the pond. They dine quietly and leave a "
+                    "small polished stone as a gift.",
+                    "failure": "Having had you at a goose wedding, they expect better than these seats. "
+                    "They want the cake and they get it.",
+                }
+            ],
         },
         {
             "label": "Charge with a tablecloth",
@@ -111,6 +128,29 @@ EVENT = {
                     },
                 ],
             },
+        },
+        {
+            "label": "Show them the polished stone",
+            "description": "A goose gave you one. That must count.",
+            "critical_success": "They inspect it, bow very low and leave at once, taking nothing. "
+            "Both families are astonished.",
+            "success": "The stone does it. They nod and go and sit quietly by the pond.",
+            "mild_success": "Four are convinced by the stone. Five want to see it again.",
+            "mild_failure": "One of them says it's last season's stone.",
+            "failure": "They think you're returning it, and are offended.",
+            "critical_failure": "You drop it in the soup, and they all go in after it.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wed_beaks_at_the_reception",
+                        "option": "lay_them_extra_places",
+                        "outcome": "success",
+                    }
+                ]
+            },
+            "effects": {"social": "+M", "happiness": "+S"},
+            "checks": {"social": 1},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

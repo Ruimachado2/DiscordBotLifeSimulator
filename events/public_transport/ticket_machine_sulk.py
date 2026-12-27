@@ -43,6 +43,22 @@ EVENT = {
                     "appliances": "+1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_machine_replaced",
+                                "option": "start_a_petition",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "'STILL HERE, THANKS TO YOU,' says the screen, and knocks something off your "
+                    "fare.",
+                    "failure": "It reads you every name on your petition. The train leaves.",
+                }
+            ],
         },
         {
             "label": "Give it a firm thump",

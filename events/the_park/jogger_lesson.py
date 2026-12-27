@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   park_jogger_overtake [the_park/jogger_overtake.py]: race_him on a big win (in 3 to 9 days)
+# May book:
+#   park_walking_club [the_park/walking_club.py]: teach_him_to_walk on a win (in 5 to 14 days)
 # --- End of story links ---
 
 # The beaten jogger wants lessons.

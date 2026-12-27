@@ -45,6 +45,21 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"health": "-L", "stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_magician_spare_dove",
+                                "option": "let_him_stay",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The dove comes too and coos just loud enough to cover the car alarm. You sleep like a log among the flowerpots.",
+                    "failure": "The dove comes too, and it turns out to have views on sheds. Between it and the alarm, you're up all night.",
+                }
+            ],
         },
         {
             "label": "Sleep in the surgery waiting room",
@@ -61,6 +76,27 @@ EVENT = {
                 ]
             },
             "effects": {"stress": "-M", "health": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Read the letter you saved",
+            "description": "For a bad day, you said. This is the sixth bad night.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "cast_postie_your_reply",
+                        "option": "put_it_away_for_a_bad_day",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Halfway down you've written 'try the back bedroom'. You do, and sleep for eleven hours.",
+            "success": "It's so calm and sensible that you drop off before the signature.",
+            "mild_success": "It helps, and you doze between alarms.",
+            "mild_failure": "You lie awake admiring your own turns of phrase.",
+            "failure": "The letter is mainly about how well you're sleeping.",
+            "critical_failure": "You start writing back, and by dawn you've done nine pages and no sleeping.",
+            "effects": {"stress": "-M", "health": "+XS"},
             "failure_effects": {"stress": "+S"},
         },
     ],

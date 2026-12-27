@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   alien_broken_translator [alien_abduction/broken_translator.py]: reply_in_the_shipping_forecast on high failure (in 2 to 8 days)
+# May book:
+#   alien_zog_gale [alien_abduction/zog_gale.py]: take_the_job_seriously on a big win (in 5 to 14 days)
 # --- End of story links ---
 
 # Sea Area Zog

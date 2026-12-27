@@ -35,6 +35,21 @@ EVENT = {
         },
         {
             "label": "Donate the brown thing",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_toffee_bag",
+                                "option": "put_it_back_in_the_drawer",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "mild_failure": "It's the same very old toffee. They remember. Back it comes, in the same bag.",
+                    "failure": "It's the same very old toffee, and under the lights it finally remembers how to smell.",
+                },
+            ],
             "description": "Let the experts decide.",
             "critical_success": "It's a rare Saxon something. Nobody knows what. The display case gets its own light.",
             "success": "They're baffled and delighted. It gets a card saying OBJECT, with your name underneath.",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wed_beaks_at_the_reception [weddings/beaks_at_the_reception.py]: lay_them_extra_places on a win (in 5 to 12 days)
+# May book:
+#   wed_goose_egg [weddings/goose_egg.py]: go_in_your_best_hat on a win (in 6 to 14 days)
 # --- End of story links ---
 
 # Feathers Requested

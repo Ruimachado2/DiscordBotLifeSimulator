@@ -49,6 +49,21 @@ EVENT = {
         },
         {
             "label": "Ask round the bar",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_county_darts",
+                                "option": "play_your_own_game",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "Nobody refuses a county cup winner. A fine evening of theories, none of them dull.",
+                    "failure": "Someone says they know, but only wants to talk about your winning dart, then leaves for Canada.",
+                },
+            ],
             "description": "Somebody must remember.",
             "critical_success": "Every regular has a different story and each one buys you a drink to tell it.",
             "success": "A fine evening of theories, none of them dull.",

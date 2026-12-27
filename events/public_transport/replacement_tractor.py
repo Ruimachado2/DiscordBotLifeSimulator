@@ -72,5 +72,28 @@ EVENT = {
                 "mild_failure": "-XS",
             },
         },
+        {
+            "label": "Be the band",
+            "description": "You know how a tuba part goes.",
+            "critical_success": "Your oom is so fine that Phil drives in time to it and drops "
+            "everyone at their own door. A hat is passed round.",
+            "success": "Oom, pah, oom. The miles fly by and even the chairs seem happier.",
+            "mild_success": "The passengers bear it well.",
+            "mild_failure": "Phil joins in half a beat behind.",
+            "failure": "You run out of breath at the first hill.",
+            "critical_failure": "A bull answers, and wishes to meet the tuba.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "bus_bandstand_tuba",
+                        "option": "stand_at_the_back_and_go_oom",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"social": "-S"},
+            "money_gained": {"critical_success": "+S"},
+        },
     ],
 }

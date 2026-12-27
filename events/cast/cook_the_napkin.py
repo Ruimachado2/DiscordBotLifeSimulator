@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   cast_cook_school_seconds [cast/cook_school_seconds.py]: ask_for_the_recipe on a win (in 8 to 25 days)
+# May book:
+#   cast_cook_she_knows [cast/cook_she_knows.py]: use_margarine on a win (in 6 to 18 days), if its conditions hold
 # --- End of story links ---
 
 # The recipe on the napkin gets its first real outing.

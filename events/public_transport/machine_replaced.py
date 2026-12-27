@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   bus_ticket_machine_sulk [public_transport/ticket_machine_sulk.py]: ask_how_it_is on a win (in 8 to 20 days)
+# May book:
+#   bus_hallway_machine [public_transport/hallway_machine.py]: offer_it_a_home_in_your_hallway on a win (in 5 to 14 days)
 # --- End of story links ---
 
 # The Machine's Last Week

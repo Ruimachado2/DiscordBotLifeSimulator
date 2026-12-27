@@ -19,6 +19,21 @@ EVENT = {
     "options": [
         {
             "label": "Examine the paws",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_small_book_review",
+                                "option": "volunteer_to_patrol_the_pond",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The circle has heard you patrol the pond for the keeper. Your ruling on the mud is accepted at once.",
+                    "failure": "You accuse a whippet. Someone says this is what comes of giving people patrols.",
+                },
+            ],
             "description": "Evidence first.",
             "critical_success": "Green fibres, left hind foot. The guilty party confesses and the circle carries you round the oak.",
             "success": "Mud tells no lies. Your ruling stands.",

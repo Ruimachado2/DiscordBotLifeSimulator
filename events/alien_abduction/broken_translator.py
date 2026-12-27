@@ -20,6 +20,21 @@ EVENT = {
     "options": [
         {
             "label": "Reply in the shipping forecast",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_sea_area",
+                                "option": "take_the_job_seriously",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It recognises the voice of Sea Area Zog. You talk shop about swells and part with a bow.",
+                    "failure": "Your forecasts for Zog have been discussed aboard. You're given a second sea area to make up for them.",
+                },
+            ],
             "description": "When in Rome.",
             "critical_success": "You deliver a flawless reply. The alien weeps, bows and makes you an honorary pilot of sea areas.",
             "success": "You hold a perfectly good conversation about Viking and Forties. Everyone parts with a bow.",

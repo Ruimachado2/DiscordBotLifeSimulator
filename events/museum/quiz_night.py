@@ -30,6 +30,19 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "mus_maureen_keith_cake",
+                                "option": "eat_both_at_once",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Maureen and Keith both want you, so you sit between their tables and help both to a respectable second.",
+                    "mild_failure": "Maureen's table and Keith's table each say you gave the other one the answer.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "time_pub_quiz_1987",
                                 "option": "answer_using_your_knowledge_of_the_future",
                                 "outcome": "win",
@@ -38,7 +51,7 @@ EVENT = {
                     },
                     "success": "A respectable second. You've done this quiz circuit before, some of it decades ago.",
                     "failure": "You shout an answer that won't be true until next year.",
-                }
+                },
             ],
         },
         {

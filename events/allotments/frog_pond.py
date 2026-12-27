@@ -28,9 +28,22 @@ EVENT = {
             "failure_sets": {"rep": {"frogs": "-1"}},
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_frog_thanks",
+                                "option": "ask_them_in",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Three frogs who've had a bath at yours shuffle up to make room. The committee backs down rather than move you.",
+                    "failure": "The pond goes anyway, and three frogs who've had a bath at yours won't look at you.",
+                },
+                {
                     "conditions": {"rep": {"frogs": {"min": 4}}},
                     "success": "Word of your past kindness has spread. The frogs carry you to the front and the committee folds.",
-                }
+                },
             ],
         },
         {

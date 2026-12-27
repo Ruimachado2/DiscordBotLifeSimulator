@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   war_street_wins [street_war/war_street_wins.py]: any option (in 10 to 20 days)
+# May book:
+#   home_znarf_hedge [home_life/znarf_hedge_news.py]: send_him_a_hedge_cutting on a big win (in 8 to 18 days)
 # --- End of story links ---
 
 # Znarf writes home, to you.

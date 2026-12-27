@@ -41,6 +41,19 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "play_third_letter",
+                                "option": "invite_him_to_tea",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Mostly kind, since the scones. You're 'vigorous'.",
+                    "failure": "Scones or no scones, he compares you unfavourably to the furniture, at length.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "play_opening_night",
                                 "option": "play_it_as_rehearsed",
                                 "outcome": "big_win",
@@ -49,7 +62,7 @@ EVENT = {
                     },
                     "success": "Mostly kind. He mentions opening night twice and calls you 'vigorous'.",
                     "failure": "He says it's all been downhill since opening night, at length.",
-                }
+                },
             ],
         },
         {

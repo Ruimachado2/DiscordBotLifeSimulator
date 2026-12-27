@@ -51,6 +51,21 @@ EVENT = {
         },
         {
             "label": "Call them a lighting effect",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_mints_run_out",
+                                "option": "bring_the_good_mints",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The spotlight, well supplied with mints, makes the bare window look marvellous. They accept it for the season.",
+                    "failure": "The spotlight picks you out at the window, and you're made to stand there in a sheet.",
+                },
+            ],
             "description": "The bare window look.",
             "critical_success": "The committee is so taken with the idea that they remove the rest.",
             "success": "They accept it for the season.",

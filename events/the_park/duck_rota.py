@@ -13,6 +13,21 @@ EVENT = {
     "options": [
         {
             "label": "Bring proper duck food",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_small_book_review",
+                                "option": "volunteer_to_patrol_the_pond",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Having been policed by you before, the ducks approve with hardly any discussion.",
+                    "failure": "They remember you on patrol, and follow you home quacking about it.",
+                },
+            ],
             "description": "Oats and peas, like a responsible adult.",
             "critical_success": "The ducks are converted. The park keeper gives you an honorary whistle and the ducks give you a feather each.",
             "success": "The ducks approve, after some discussion.",

@@ -16,6 +16,21 @@ EVENT = {
     "options": [
         {
             "label": "Out-build him",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_moat_rematch",
+                                "option": "practise_in_the_garden",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "All that builder's sand has paid off. A handsome castle, and he pretends not to look.",
+                    "failure": "It went better in the garden, where there was no sea.",
+                },
+            ],
             "description": "Turrets. Many turrets.",
             "critical_success": "Your fortress outlasts the tide and the engineer salutes you with his spade.",
             "success": "A handsome castle. He pretends not to look.",
@@ -56,6 +71,21 @@ EVENT = {
         },
         {
             "label": "Recruit Marmalade",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_marmalade_calls",
+                                "option": "walk_her_to_the_station",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "She hasn't forgotten that you saw her safely to the station. She guards your castle until the flag is planted.",
+                    "failure": "She mistakes this for another walk to the station and goes through both castles to get there.",
+                },
+            ],
             "description": "A donkey who is on your side.",
             "conditions": {
                 "happened": [
@@ -75,6 +105,35 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Build from your winning plan",
+            "description": "The one he called outstanding, or worse.",
+            "critical_success": "It stands exactly as drawn. He asks you to sign the plan for him.",
+            "success": "Ruler, pencil and spade agree. A very fine castle.",
+            "mild_success": "It holds, though the sand hasn't read the drawing.",
+            "mild_failure": "You hold the plan upside down for the first hour.",
+            "failure": "The wind takes the plan out to sea.",
+            "critical_failure": "He built yours first, and better.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "sea_moat_rematch",
+                        "option": "send_back_a_better_plan",
+                        "outcome": "big_win",
+                    },
+                ],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "intelligence": "+S",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
         },
     ],
 }

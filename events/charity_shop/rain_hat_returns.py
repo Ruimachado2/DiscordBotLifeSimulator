@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   thrift_haggler [charity_shop/haggler.py]: out_haggle_her on a win (in 3 to 9 days)
+# May book:
+#   thrift_spaniel_ear [charity_shop/spaniel_ear.py]: haggle_her_down_again on high success (in 3 to 9 days)
 # --- End of story links ---
 
 # Follows out-haggling the woman in the rain hat.
