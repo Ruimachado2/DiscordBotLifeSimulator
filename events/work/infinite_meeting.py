@@ -67,9 +67,9 @@ EVENT = {
                                 "event": "cast_boss_the_new_mug",
                                 "option": "use_it_proudly",
                                 "outcome": "win",
+                                "within_days": 30,
                             }
                         ],
-                        "within_days": 30,
                     },
                     "success": "You settle in with the mug that has your name on, spelled nearly right, and sip through every agenda item. Somebody calls it 'engagement'.",
                     "failure": "You settle in with your new mug and miss a birthday, a bin day and a season of your favourite programme. The minutes mention 'slurping'.",

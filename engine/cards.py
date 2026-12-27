@@ -43,7 +43,7 @@ from .experiences import experience_rule_problems
 from .factions import rep_condition_problems
 from .injuries import INJURIES
 from .past import past_rule_problems
-from .types import Event, Option
+from .types import Character, Event, Option
 
 # The fields a card may use: the ones in types.py, less the special
 # options' markers the engine adds itself.
@@ -56,6 +56,31 @@ OPTION_FIELDS = (Option.__required_keys__ | Option.__optional_keys__) - {
     "mutation",
     "demon",
 }
+
+
+# What a "conditions" block may ask about: the character's own fields, and
+# the things worked out from them (options.py unmet_conditions()).
+CONDITION_FIELDS = Character.__annotations__.keys() | {
+    "artefacts",
+    "cast",
+    "days_away",
+    "experiences",
+    "happened",
+    "injuries",
+    "mutations",
+    "not_happened",
+    "personality",
+    "rep",
+}
+
+
+def condition_field_problems(where: str, conditions: Any) -> list[str]:
+    """A misspelt or misplaced condition would only crash the game once it was checked."""
+
+    return [
+        f"{where}: unknown condition '{field}'"
+        for field in sorted((conditions or {}).keys() - CONDITION_FIELDS)
+    ]
 
 
 def card_problems(event: Event) -> list[str]:
@@ -282,6 +307,7 @@ def card_problems(event: Event) -> list[str]:
         (f"option '{option.get('label')}' conditions", option.get("conditions", {}))
         for option in event["options"]
     ]:
+        problems += condition_field_problems(where, rule)
         wanted = rule.get("place", [])
         for place in [wanted] if isinstance(wanted, str) else wanted:
             if place not in PLACES:
@@ -457,6 +483,7 @@ def check_variant(where: str, variant: Any, card_cast: Any) -> list[str]:
     if not variant.get("conditions") or not texts:
         problems.append(f"{where}: needs conditions and at least one outcome text")
 
+    problems += condition_field_problems(where, variant.get("conditions"))
     have = {*card_cast, *variant.get("conditions", {}).get("cast", {})}
 
     for name in sorted({name for text in texts for name in PLACEHOLDER_PATTERN.findall(text)}):
