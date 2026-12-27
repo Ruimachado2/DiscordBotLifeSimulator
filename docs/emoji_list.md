@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-361 uses of 204 different emojis, 88 of them used in more than one place.
+362 uses of 204 different emojis, 88 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -30,6 +30,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🎯 | 3 | VOTER_AWARDS "🎯 Most influential" (engine/data/constants.py)<br>VOTER_AWARDS "🎯 Punching bag" (engine/data/constants.py)<br>EMOJI › MODIFIERS (engine/data/emojis.py) |
 | 🗳️ | 3 | VOTER_AWARDS "🗳️ Most dedicated" (engine/data/constants.py)<br>EMOJI › VOTING_RESULTS (engine/data/emojis.py)<br>EMOJI › VOTERS (engine/data/emojis.py) |
 | 💀 | 3 | VOTER_AWARDS "💀 Jinx" (engine/data/constants.py)<br>EMOJI › DEATH_SEEN (engine/data/emojis.py)<br>EMOJI › VOTER_JINXED (engine/data/emojis.py) |
+| 🕯️ | 3 | VOTER_AWARDS "🕯️ Exorcist" (engine/data/constants.py)<br>EMOJI › CLOSE_SHAVE (engine/data/emojis.py)<br>EMOJI › EXORCISE (engine/data/emojis.py) |
 | 🎁 | 3 | VOTER_AWARDS "🎁 Philanthropist" (engine/data/constants.py)<br>EMOJI › DONATE (engine/data/emojis.py)<br>EMOJI › INHERITANCE (engine/data/emojis.py) |
 | 🎃 | 3 | CRAZY_DATES › halloween "Halloween" (engine/data/crazy_days.py)<br>DATE_OMENS › halloween "Halloween night" (engine/data/omens.py)<br>SEASONS › spooky "Spooky season" (engine/data/seasons.py) |
 | 🐺 | 3 | CROSSOVERS › werewolf_quills › name "🐺🦔 A werewolf covered in quills" (engine/data/crossovers.py)<br>CROSSOVERS › werewolf_pets › name "🐺 Animals can smell the wolf" (engine/data/crossovers.py)<br>FORMS › werewolf "Werewolf" (engine/data/forms.py) |
@@ -58,7 +59,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🔁 | 2 | VOTER_AWARDS "🔁 Hoist by their own petard" (engine/data/constants.py)<br>EMOJI › CURSE_BACKFIRE (engine/data/emojis.py) |
 | 📣 | 2 | VOTER_AWARDS "📣 Kingmaker" (engine/data/constants.py)<br>EMOJI › LOUD_VOICE (engine/data/emojis.py) |
 | 🍼 | 2 | VOTER_AWARDS "🍼 Godparent" (engine/data/constants.py)<br>EMOJI › NAME_PICKED (engine/data/emojis.py) |
-| 🕯️ | 2 | VOTER_AWARDS "🕯️ Exorcist" (engine/data/constants.py)<br>EMOJI › EXORCISE (engine/data/emojis.py) |
 | 🔪 | 2 | CRAZY_DATES › friday_13th "Friday the 13th" (engine/data/crazy_days.py)<br>DATE_OMENS › friday_13th "Friday the 13th" (engine/data/omens.py) |
 | 👁️ | 2 | CROSSOVERS › back_eye_rival › name "👁️ The eye in the back of your head is …" (engine/data/crossovers.py)<br>MUTATIONS › mut_back_eye "Eye in the back of your head" (engine/data/mutations.py) |
 | 👀 | 2 | CROSSOVERS › mutant_neighbour › name "👀 {neighbour} keeps staring at your mut…" (engine/data/crossovers.py)<br>MOODLETS › mood_paranoid "Paranoid" (engine/data/moodlets.py) |
@@ -158,7 +158,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📣 | VOTER_AWARDS | 📣 Kingmaker |  | ×2 |
 | 💰 | VOTER_AWARDS | 💰 Patron |  | ×4 |
 | 🍼 | VOTER_AWARDS | 🍼 Godparent |  | ×2 |
-| 🕯️ | VOTER_AWARDS | 🕯️ Exorcist |  | ×2 |
+| 🕯️ | VOTER_AWARDS | 🕯️ Exorcist |  | ×3 |
 | 🎁 | VOTER_AWARDS | 🎁 Philanthropist |  | ×3 |
 | 😈 | VOTER_AWARDS | 😈 Troublemaker |  | ×7 |
 | 🎯 | VOTER_AWARDS | 🎯 Punching bag |  | ×3 |
@@ -235,6 +235,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🚨 | EMOJI › AMBUSH |  |  | ×2 |
 | 💭 | EMOJI › WISHES |  |  |  |
 | 🧵 | EMOJI › BECAUSE |  |  |  |
+| 🕯️ | EMOJI › CLOSE_SHAVE |  |  | ×3 |
 | 🌠 | EMOJI › AMBITION |  |  | ×2 |
 | 🎆 | EMOJI › AMBITION_FULFILLED |  |  | ×2 |
 | ✅ | EMOJI › STEP_DONE |  |  |  |
@@ -291,7 +292,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📣 | EMOJI › LOUD_VOICE |  |  | ×2 |
 | 💰 | EMOJI › SPONSOR |  |  | ×4 |
 | 🍼 | EMOJI › NAME_PICKED |  |  | ×2 |
-| 🕯️ | EMOJI › EXORCISE |  |  | ×2 |
+| 🕯️ | EMOJI › EXORCISE |  |  | ×3 |
 | 🎁 | EMOJI › DONATE |  |  | ×3 |
 | 😈 | EMOJI › REVENGE |  |  | ×7 |
 | 🔥 | EMOJI › ON_A_ROLL |  |  | ×3 |

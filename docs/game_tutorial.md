@@ -251,6 +251,10 @@ Some options work *against* a stat (being rich can make a
   something works.
 - A mild success ends either streak.
 
+**Practice.** Picking something the character has picked before in this
+life gets **+2** if it failed last time (they learnt from it), or **+1** if
+it worked.
+
 **People.** On a card that features someone from the
 [recurring cast](#16-the-recurring-cast), how they feel about the
 character counts: half their opinion, rounded towards zero (a sworn
@@ -1905,7 +1909,7 @@ aliens, time travel, mutant spiders, the sentient toaster, the frog,
 werewolves, vampires, zombies, fitness, depression, moods, strange
 moods, the recurring cast, old age (the last act), the epic chains (the
 heist, the council election, the inherited manor), factions, mutations,
-meltdowns, everyday ailments (bugs, toothache, wobbly ladders: the
+meltdowns, close shaves, everyday ailments (bugs, toothache, wobbly ladders: the
 quickest ways to lose health), seasonal events, and the places away from
 home: Flumpania and Lintwold. There is also everyday life about town:
 allotments, the seaside, buses and trains, the weather, the museum,
@@ -2150,14 +2154,24 @@ The character can die from:
   wilting in Lintwold, or their health simply giving out
 - old age, from 75, likelier when frail (vampires never die of old age)
 - a zombie falling apart
-- a **freak mishap**: any night there's a tiny chance (0.22%) that something
-  daft ends the life out of nowhere, like a falling piano, a grape or a
-  gang of geese. It's **twice as likely** at 40 health or less or 75
-  stress or more, and **half as likely** when fit (fitness 70+). Not even
-  careful voting is completely safe
+- a **freak mishap**: something daft, like a falling piano, a grape or a
+  gang of geese, but never without a warning (see below)
 
 ...unless they own **the Phoenix Amulet**, which undoes one death of any
 kind (see [The Phoenix Amulet](#the-phoenix-amulet-)).
+
+### Close shaves 🕯️
+
+Any night there's a small chance (0.4%) that something daft **nearly**
+ends the life. The results say what it was, and from then on the
+character is **on borrowed time**: each night there's a **1%** chance
+that the same thing comes back and finishes the job.
+
+- The next day brings a chance to put it right. It can't come back
+  before you've had that chance. If it goes wrong, or you'd rather not
+  bother, another comes a week later, and more after that.
+- Both chances are **twice as likely** at 40 health or less or 75 stress
+  or more, and **half as likely** when fit (fitness 70+).
 
 When they die:
 

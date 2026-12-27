@@ -610,12 +610,15 @@ DEATH_OLD_AGE = "Died peacefully of old age"
 DEATH_WILTED = "Wilted in Lintwold for want of a bit of sun"
 
 
-# Freak mishaps (engine/mishaps.py): every night, MISHAP_CHANCE that a
-# freak mishap ends the life, so careful play doesn't always reach old
-# age. MISHAP_RUN_DOWN_FACTOR times as likely at HEALTH_TO_BE_RUN_DOWN
+# Freak mishaps (engine/mishaps.py): every night, CLOSE_SHAVE_CHANCE of a
+# near miss, which is a warning. Until it's put right, every night has
+# MISHAP_CHANCE that the same thing comes back and ends the life. So
+# careful play doesn't always reach old age, but nobody dies unwarned.
+# Both are MISHAP_RUN_DOWN_FACTOR times as likely at HEALTH_TO_BE_RUN_DOWN
 # health or less, or STRESS_TO_BE_RUN_DOWN stress or more;
 # MISHAP_FIT_FACTOR times as likely when fit (fitness FITNESS_TO_BE_FIT+).
-MISHAP_CHANCE = 0.0022
+CLOSE_SHAVE_CHANCE = 0.004
+MISHAP_CHANCE = 0.01
 
 
 MISHAP_RUN_DOWN_FACTOR = 2.0
@@ -807,3 +810,9 @@ VOTER_AWARDS = [
 SUCCESSES_TO_BE_ON_A_ROLL = 4
 FAILURES_TO_BE_IN_A_SLUMP = 2
 MOMENTUM_BONUS = 1
+
+
+# Picking an option the character has picked before in this life: they
+# learnt more from getting it wrong than from getting it right.
+LEARNT_FROM_FAILURE_BONUS = 2
+DONE_BEFORE_BONUS = 1

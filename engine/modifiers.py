@@ -5,14 +5,21 @@ checks add to the D20, and the success chance shown on polls.
 
 from collections.abc import Iterable
 
+import database
+
 from .cast import opinion_modifiers
 from .conditional_stats import stat_counts
 from .crossovers import crossover_modifiers
 from .data.constants import (
+    CRITICAL_FAILURE,
+    DONE_BEFORE_BONUS,
     FITNESS_ROLL_BONUS,
     FITNESS_TO_BE_FIT,
     FITNESS_TO_BE_UNFIT,
+    LEARNT_FROM_FAILURE_BONUS,
     MAX_MODIFIER,
+    MILD_SUCCESS,
+    OUTCOME_NAMES,
     TOTAL_TO_GET_MILD_SUCCESS,
     WILD_MARK,
 )
@@ -111,6 +118,9 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     # Two systems meeting: a werewolf with the pets, precognition and the rival...
     modifiers += crossover_modifiers(option, character)
 
+    # The same choice again: learnt from last time.
+    modifiers += practice_modifiers(option)
+
     # Fitness helps anything physical (options that check health).
     if "health" in stat_checks and "fitness" not in stat_checks:
         if character["fitness"] >= FITNESS_TO_BE_FIT:
@@ -134,6 +144,20 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
         modifiers.append(("In high spirits", 1))
 
     return modifiers
+
+
+def practice_modifiers(option: Option) -> list[Modifier]:
+    """The character has made this very choice before in this life, and learnt from it."""
+
+    last = database.last_outcome(option.get("event_id"), option.get("key"))
+
+    if last is None:
+        return []
+
+    if last in (OUTCOME_NAMES[level] for level in range(CRITICAL_FAILURE, MILD_SUCCESS)):
+        return [("Learnt from last time", LEARNT_FROM_FAILURE_BONUS)]
+
+    return [("Has done this before", DONE_BEFORE_BONUS)]
 
 
 def total_modifier(modifiers: Iterable[Modifier]) -> int:
