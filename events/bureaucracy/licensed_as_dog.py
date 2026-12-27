@@ -80,5 +80,29 @@ EVENT = {
             "money_lost": {"failure": "-S"},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
+        {
+            "label": "Just renew it",
+            "description": "There's a discount, and you have the fur for it.",
+            "critical_failure": "They book you in for the vet.",
+            "failure": "The discount is for small breeds only.",
+            "mild_failure": "You get a tag that jingles all day.",
+            "mild_success": "Renewed, with a small saving.",
+            "success": "Half price, free biscuits and the run of the park.",
+            "critical_success": "Best in Show. There's prize money.",
+            "conditions": {
+                "form": "werewolf",
+            },
+            "difficulty": "easy",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "money": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
     ],
 }

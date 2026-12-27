@@ -124,5 +124,37 @@ EVENT = {
                 "stress": "+M",
             },
         },
+        {
+            "label": "Simply outrun them",
+            "description": "You've been training for exactly this.",
+            "critical_failure": "You trip on your own lace and Bertha catches up.",
+            "failure": "You go off far too fast and have to sit down.",
+            "mild_failure": "You're quicker, but Bertha knows a short cut.",
+            "mild_success": "A hard run, and you're clear.",
+            "success": "You leave Bertha far behind, barely puffing.",
+            "critical_success": "You're so fast that you lap the chase and cheer it on. Nobody can touch you.",
+            "conditions": {
+                "fitness": {
+                    "min": 70,
+                },
+            },
+            "difficulty": "easy",
+            "checks": {
+                "health": 1,
+            },
+            "failure_followup": {
+                "event": "chase_egg_hen_2",
+                "in_days": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "stress": "-M",
+                "fitness": "+S",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+M",
+            },
+        },
     ],
 }

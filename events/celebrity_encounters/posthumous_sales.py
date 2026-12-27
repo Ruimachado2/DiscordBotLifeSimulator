@@ -1,0 +1,54 @@
+# A declared-dead rock star sells well.
+
+EVENT = {
+    "id": "celeb_posthumous_sales",
+    "title": "Better Than Ever",
+    "description": "The label rings, thrilled. Since you were officially declared dead your records have never sold so well. They'd be grateful if you didn't spoil it.",
+    "weight": 3,
+    "conditions": {
+        "flags": ["signed_rockstar"],
+        "experiences": ["declared_dead"],
+    },
+    "options": [
+        {
+            "label": "Stay quietly dead",
+            "description": "Take the royalties.",
+            "critical_failure": "You're spotted buying milk and the label sues.",
+            "failure": "A fan recognises your walk.",
+            "mild_failure": "A dull month in a hat.",
+            "mild_success": "The cheques arrive.",
+            "success": "A very profitable silence.",
+            "critical_success": "You release a 'lost tape' and it outsells the lot.",
+            "checks": {
+                "stress": -1,
+            },
+            "effects": {
+                "money": "+XL",
+            },
+            "failure_effects": {
+                "money": "-M",
+                "stress": "+M",
+            },
+        },
+        {
+            "label": "Make a miraculous return",
+            "description": "Smoke machine and all.",
+            "critical_failure": "The smoke machine sets off the alarm and nobody sees you.",
+            "failure": "Fans ask for refunds.",
+            "mild_failure": "A muted welcome.",
+            "mild_success": "A decent comeback.",
+            "success": "The crowd goes wild.",
+            "critical_success": "The greatest return in music. They want to know how you did it.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "social": "+L",
+            },
+            "failure_effects": {
+                "happiness": "-M",
+            },
+        },
+    ],
+}

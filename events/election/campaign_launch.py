@@ -156,5 +156,43 @@ EVENT = {
                 "social": "-S",
             },
         },
+        {
+            "label": "Take on Madam Elvira as your adviser",
+            "description": "She's been rooted in this town longer than the council.",
+            "critical_failure": "She tells the hall what you said about them in private.",
+            "failure": "She speaks for two hours and it's about moss.",
+            "mild_failure": "Her advice is to stand still and wait ten years.",
+            "mild_success": "A sensible tip or two.",
+            "success": "She knows everybody's secrets and uses them kindly.",
+            "critical_success": "The hall is spellbound. Backers queue at her trunk.",
+            "conditions": {
+                "cast": {
+                    "tree": {
+                        "min": 1,
+                    },
+                },
+            },
+            "checks": {
+                "social": 1,
+            },
+            "sets": {
+                "flags": ["election_endorsed"],
+            },
+            "followup": {
+                "event": "election_leaflet_war",
+                "in_days": 1,
+            },
+            "failure_followup": {
+                "event": "election_leaflet_war",
+                "in_days": 1,
+            },
+            "effects": {
+                "social": "+L",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

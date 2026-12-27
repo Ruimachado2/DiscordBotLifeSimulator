@@ -25,13 +25,13 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
 | [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
 | [Cast](cast.md) | 4 | Flags used by the cards in the cast category |
+| [Celebrity encounters](celebrity_encounters.md) | 1 | Flags used by the cards in the celebrity encounters category |
 | [Chases](chases.md) | 1 | Flags used by the cards in the chases category |
 | [College](college.md) | 3 | Flags used by the cards in the college category |
 | [Crisis](crisis.md) | 1 | Flags used by the cards in the crisis category |
 | [Demon](demon.md) | 1 | Flags used by the cards in the demon category |
 | [Disasters](disasters.md) | 9 | Flags used by the cards in the disasters category |
 | [Election](election.md) | 5 | Flags used by the cards in the election category |
-| [Factions](factions.md) | 1 | Flags used by the cards in the factions category |
 | [Family chaos](family_chaos.md) | 1 | Flags used by the cards in the family chaos category |
 | [Fitness](fitness.md) | 1 | Flags used by the cards in the fitness category |
 | [Flumpania](flumpania.md) | 4 | Flags used by the cards in the flumpania category |
@@ -49,7 +49,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Mushrooms](mushrooms.md) | 4 | Flags used by the cards in the mushrooms category |
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |
-| [Neighbours](neighbours.md) | 5 | Flags used by the cards in the neighbours category |
+| [Neighbours](neighbours.md) | 4 | Flags used by the cards in the neighbours category |
 | [Old forms](old_forms.md) | 2 | Remembers a form the character used to have |
 | [Pets and animals](pets_and_animals.md) | 1 | Flags used by the cards in the pets and animals category |
 | [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |
@@ -60,5 +60,5 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Thimbledown](thimbledown.md) | 2 | Flags used by the cards in the thimbledown category |
 | [Time travel](time_travel.md) | 2 | Flags used by the cards in the time travel category |
 | [Twilight](twilight.md) | 10 | Flags used by the cards in the twilight category |
-| [Wanted](wanted.md) | 5 | Flags used by the cards in the wanted category |
+| [Wanted](wanted.md) | 6 | Flags used by the cards in the wanted category |
 | [Work](work.md) | 1 | Flags used by the cards in the work category |
