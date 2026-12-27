@@ -66,5 +66,28 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
         },
+        {
+            "label": "Ask for a refund",
+            "description": "You haven't got a shadow. You never needed this.",
+            "critical_failure": "They send a man round to fit you with one, at cost.",
+            "failure": "No shadow, no records, no refund.",
+            "mild_failure": "They offer vouchers.",
+            "mild_success": "A small refund, grudgingly.",
+            "success": "Refunded in full, with apologies.",
+            "critical_success": "Refunded for every year you've ever had, which is a great many.",
+            "conditions": {
+                "form": "vampire",
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "money": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+        },
     ],
 }

@@ -1813,6 +1813,18 @@ different telling of what happened:
 | 🐸 A student with witch powers | A very tempting invigilator (its own event) |
 | 🪦 Once declared dead, at polling day | Call in the dead vote |
 | 🐸 Friendly frogs (+4), in a house fire | The pond turns up, spitting (its own event) |
+| 🏛️ A councillor with a goose lodger | It wants planning permission for a nest (its own event) |
+| 🏛️ A vampire councillor | Surgery at midnight (its own event) |
+| 🏛️ A councillor who has met Gary | He looks into your expenses (its own event) |
+| 🌳 Madam Elvira as your friend, at your campaign launch | Take her on as your adviser |
+| 🎸 A depressed rock star | The sad album, which lifts the gloom (its own event) |
+| 🤡 A friendly clown, in a meltdown | Balloon animals (its own event) |
+| 🏃 A chase, when very fit (70+) | Simply outrun them |
+| 🐸 Witch powers with grown-up children | A word about the green grandchild (its own event) |
+| 🐺 A werewolf licensed as a dog | Just renew it, at a discount |
+| 🧛 A vampire and the shadow permit | Ask for a refund |
+| 🛸 The street won the war, and you're wanted | The neighbours charge out with bin lids (its own event) |
+| 🪦 A rock star once declared dead | Sales have never been better (its own event) |
 | 🧩 The big stories | Rubber bones help in the heist; vampires, telepaths and rock stars campaign their own way; a zombie gets on with the manor's ghost; Pib can arm both sides in the street war |
 | 🎸 A signed rock star and the llama cult | Play them a humble song, sneak onto the leaflets or quit the band for the llama. Fans follow you to your duties, and if the cult is hunting you it finds you more easily (+10% ambush chance) |
 
