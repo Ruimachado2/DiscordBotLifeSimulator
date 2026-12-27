@@ -185,6 +185,41 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
 
 - A nuisance, never evil. He's bored, and boredom is what draws him in.
 
+## The ghost form and Timothy
+
+- Being a ghost is an administrative mistake, never a tragedy. Cards need
+  `"forms": ["ghost"]` (`events/ghost/`). Unfinished business is always small:
+  a library book, a houseplant.
+- Timothy is Death's work experience boy: teenage, apologetic, plastic scythe.
+  Death speaks in CAPITALS to him and is patient about it.
+- The Department's own ghost (above) is a rival for territory, never a friend
+  outright. Don't confuse it with the character's own ghost.
+
+## The robot
+
+- Big Sue's work, or a free trial's. Cheerful and slightly rusty, never cold or
+  sinister; the joke is maintenance, not menace. Cards are in `events/robot/`.
+- The appliances treat a robot as a relative. Nobody explains whether they are.
+- The original parts are kept politely in a box. Never gory.
+
+## Lawn ornaments
+
+- A gnome can't move, speak or be seen to blink (whispering takes everything
+  it has). Options are about looking, thinking, leaning and being moved.
+  Cards are in `events/gnome/`, with no money effects.
+- The committee: a heron, a hedgehog with a lantern and half a cherub. They're
+  neighbours on the lawn, not cast. The hedgehog used to be a person; never
+  say who.
+- Gary is right about gnomes for once, and nobody must ever believe him.
+
+## The paintings in the museum
+
+- They come alive after closing and are vain, kind and gossipy: a duchess with
+  a fan, a bishop, a lady with a lute, a shipwreck and half a lemon with a
+  grievance. They aren't cast. Cards are in `events/portrait/`, with no money
+  effects.
+- Never say how many used to be people, or what happened to the drummer boy.
+
 ## Mr Smouldersby
 
 - The tax office's most senior inspector, a dragon. Pompous, thorough and

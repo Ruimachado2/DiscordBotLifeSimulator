@@ -13,6 +13,7 @@ done: a choice about what the ambition is worth.
 """
 
 from ..types import Ambition, Changes
+from .forms import FORMS
 
 AMBITION_PREFIX = "ambition_"
 FULFILLED_PREFIX = "fulfilled_"
@@ -27,6 +28,9 @@ AMBITION_CARDS = {18: "ambition_young", 40: "ambition_midlife", 65: "ambition_la
 
 # Days after the birthday (the University Decision comes first at 18).
 AMBITION_CARD_WAIT_DAYS = 1
+
+# Everything a character can turn into, for the steps about being changed.
+CREATURES = [form for form in FORMS if form != "human"]
 
 AMBITIONS: dict[str, Ambition] = {
     "fortune": {
@@ -99,7 +103,7 @@ AMBITIONS: dict[str, Ambition] = {
                 "name": "Be changed by it: a mutation, a new form or another world",
                 "any_of": [
                     {"mutations": {"min": 1}},
-                    {"form": ["werewolf", "vampire", "frog", "zombie", "miniature"]},
+                    {"form": CREATURES},
                     {
                         "place": [
                             "flumpania",
@@ -111,10 +115,7 @@ AMBITIONS: dict[str, Ambition] = {
                             "sub_basement",
                         ]
                     },
-                    *(
-                        {"flags": [f"was_{form}"]}
-                        for form in ("werewolf", "vampire", "frog", "zombie", "miniature")
-                    ),
+                    *({"flags": [f"was_{form}"]} for form in CREATURES),
                 ],
             },
         ],

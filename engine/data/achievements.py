@@ -240,6 +240,38 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         ),
     },
     {
+        "id": "rest_in_paperwork",
+        "name": "Rest in Paperwork",
+        "description": "Turn back into a human after being a ghost",
+        "check": lambda life: (
+            life["character"]["form"] == "human" and "was_ghost" in life["character"]["flags"]
+        ),
+    },
+    {
+        "id": "warranty_void",
+        "name": "Warranty Void",
+        "description": "Turn back into a human after being a robot",
+        "check": lambda life: (
+            life["character"]["form"] == "human" and "was_robot" in life["character"]["flags"]
+        ),
+    },
+    {
+        "id": "off_the_lawn",
+        "name": "Off the Lawn",
+        "description": "Turn back into a human after being a garden gnome",
+        "check": lambda life: (
+            life["character"]["form"] == "human" and "was_gnome" in life["character"]["flags"]
+        ),
+    },
+    {
+        "id": "out_of_the_frame",
+        "name": "Out of the Frame",
+        "description": "Turn back into a human after being a portrait",
+        "check": lambda life: (
+            life["character"]["form"] == "human" and "was_portrait" in life["character"]["flags"]
+        ),
+    },
+    {
         "id": "shapeshifter",
         "name": "Shapeshifter",
         "description": "Be two different creatures in one life",
@@ -609,6 +641,10 @@ HINTS: dict[str, str] = {
     "peak_fitness": "Train with /activity and keep at it: fitness fades without the gym",
     "with_great_power": "Some spiders are worth getting bitten by",
     "frog_prince": "A kiss can undo what a kiss did",
+    "rest_in_paperwork": "Unfinished business needn't be big business",
+    "warranty_void": "Big Sue never throws a part away",
+    "off_the_lawn": "Win best in show, or meet somebody with butterfingers",
+    "out_of_the_frame": "Someone else may fancy a hang",
     "naturalised": "Take the wrong flight and stay long enough to fill in the forms",
     "back_through_the_coats": "There's more at the back of the wardrobe than coats",
     "goddess_favourite": "Somebody keeps leaving flowers on the path in the woods (/activity)",

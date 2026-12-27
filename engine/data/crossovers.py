@@ -115,6 +115,38 @@ CROSSOVERS: dict[str, Crossover] = {
         "categories": ["relationships", "dating_disasters", "affairs"],
         "bonus": -2,
     },
+    "ghost_haunts": {
+        "name": "👻 This is what you're for",
+        "when": {"form": "ghost"},
+        "categories": ["supernatural", "haunted_manor"],
+        "bonus": 2,
+        "weights": {"supernatural": 1.5, "ghost": 8},
+    },
+    "ghost_romance": {
+        "name": "👻 Keeps falling through the sofa",
+        "when": {"form": "ghost"},
+        "categories": ["relationships", "dating_disasters", "affairs"],
+        "bonus": -1,
+    },
+    "robot_appliances": {
+        "name": "🤖 Talking to family",
+        "when": {"form": "robot"},
+        "categories": ["sentient_toaster", "gadgets", "robot"],
+        "bonus": 1,
+        "weights": {"gadgets": 1.5, "robot": 8},
+    },
+    "robot_water": {
+        "name": "🤖 Not waterproof",
+        "when": {"form": "robot"},
+        "categories": ["swimming_baths", "seaside", "weather"],
+        "bonus": -2,
+    },
+    "gnome_neighbour": {
+        "name": "🍄 {neighbour} approves of a tidy lawn",
+        "when": {"form": "gnome", "cast": {"neighbour": "met"}},
+        "featuring": "neighbour",
+        "bonus": 2,
+    },
     "vampire_romance": {
         "name": "🧛 Dark and mysterious, and up all night",
         "when": {"form": "vampire", "partner": ["dating", "married"]},

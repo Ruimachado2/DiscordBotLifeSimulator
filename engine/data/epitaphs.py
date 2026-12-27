@@ -26,6 +26,10 @@ EPITAPHS: list[tuple[Callable[[Character, LifeRecord], bool], str]] = [
     (lambda c, life: "was_werewolf" in c["flags"], "Howled at their last moon."),
     (lambda c, life: "was_frog" in c["flags"], "Once a frog. Kissed and never forgot it."),
     (lambda c, life: "was_zombie" in c["flags"], "Died twice. Counting it as a win."),
+    (lambda c, life: "was_ghost" in c["flags"], "Has done this before. Knows the way."),
+    (lambda c, life: "was_robot" in c["flags"], "Have you tried turning them off and on again?"),
+    (lambda c, life: "was_gnome" in c["flags"], "Out standing in their field."),
+    (lambda c, life: "was_portrait" in c["flags"], "Always looked good in a frame."),
     # Family.
     (lambda c, life: c["partner"] == "married", "Loved by {partner}, tolerated by everyone else."),
     (lambda c, life: c["lovers"] >= 2, "Loved by many. On a strict rota."),
