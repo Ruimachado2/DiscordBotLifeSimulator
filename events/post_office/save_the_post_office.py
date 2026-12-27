@@ -1,0 +1,90 @@
+# Save Our Post Office
+
+EVENT = {
+    "id": "post_save_the_post_office",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "Save Our Post Office",
+    "description": "A notice on the door says the post office is to be replaced by a locker. The postmistress has made a petition and is looking straight at you.",
+    "options": [
+        {
+            "label": "Collect signatures",
+            "description": "Door to door with a clipboard.",
+            "critical_success": "You get every name in town and a few from elsewhere. The locker is cancelled and there's a plaque with your face.",
+            "success": "Four hundred signatures. The council agrees to think very hard, then gives in.",
+            "mild_success": "You get the locker moved round the side. The post office limps on.",
+            "mild_failure": "Most people sign as 'Mickey Mouse'.",
+            "failure": "You lose the clipboard on the bus.",
+            "critical_failure": "You've been collecting signatures in favour of the locker.",
+            "checks": {
+                "social": 1,
+                "fitness": 1,
+            },
+            "effects": {
+                "social": "+L",
+                "happiness": "+S",
+            },
+            "sets": {
+                "rep": {
+                    "neighbours": "+1",
+                },
+            },
+            "critical_success_sets": {
+                "rep": {
+                    "neighbours": "+2",
+                },
+            },
+        },
+        {
+            "label": "March on the council",
+            "description": "Bring a banner and sandwiches.",
+            "critical_success": "The councillors weep, reprieve the post office and offer you a paid seat on the Committee of Letters.",
+            "success": "Your banner makes the evening news and the plan is quietly dropped.",
+            "mild_success": "They promise a review of the review.",
+            "mild_failure": "You march to the wrong building and picket a dentist.",
+            "failure": "Your banner reads SAVE OUR POT OFFICE.",
+            "critical_failure": "You glue yourself to the mayor's door and pay to have it unstuck.",
+            "difficulty": "hard",
+            "checks": {
+                "social": 1,
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "sets": {
+                "rep": {
+                    "council": "-1",
+                },
+            },
+            "failure_sets": {
+                "rep": {
+                    "council": "-1",
+                },
+                "flags": ["mood_humiliated"],
+            },
+        },
+        {
+            "label": "Buy a great many stamps",
+            "description": "Keep the takings up.",
+            "critical_success": "Your heroic purchase tips the accounts, saves the shop and includes one rare stamp worth far more than you spent.",
+            "success": "The takings look splendid and the postmistress kisses your forehead.",
+            "mild_success": "It buys them another month.",
+            "mild_failure": "You've bought stamps for a price that went out last week.",
+            "failure": "The locker sells them cheaper.",
+            "critical_failure": "You leave the whole lot in the rain and have a solid brick of stamps.",
+            "effects": {
+                "money": "-S",
+                "happiness": "+M",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+        },
+    ],
+}

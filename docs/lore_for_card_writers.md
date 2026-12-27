@@ -224,3 +224,15 @@ and a player-facing one in `lore.md`.
 - Miniature cards (`events/miniature/`, `events/thimbledown/`) need
   `"forms": ["miniature"]`, and no money effects. A card that makes the
   character big again in Thimbledown must also send them home.
+
+## Around town
+
+- **Little Bracing** is the seaside town (`events/seaside/`): bracing, gully
+  and proud of it.
+- **Muddle Junction** is where trains stop. Never explain the delay.
+- **Puddle FM** is the tiny radio station above the carpet shop
+  (`events/local_radio/`).
+- **Brenda**, seventy, runs aqua aerobics at the baths
+  (`events/swimming_baths/`).
+- These are places and local faces, not cast: they keep no opinion of the
+  character and need no `"cast"` condition.

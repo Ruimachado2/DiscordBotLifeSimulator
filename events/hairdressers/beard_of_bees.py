@@ -1,0 +1,54 @@
+# The Barber's Experimental Balm
+
+EVENT = {
+    "id": "hair_beard_of_bees",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "The Barber's Experimental Balm",
+    "description": "The barber has made a hair balm from honey, lard and 'something off the allotment'. He'd like a volunteer. A bee is already interested.",
+    "options": [
+        {
+            "label": "Volunteer your head",
+            "description": "Free is free.",
+            "critical_success": "Your hair has never been so glossy. Bees escort you home as an honour guard and do no harm.",
+            "success": "Glossy, soft and only slightly sticky. You're delighted.",
+            "mild_success": "Very shiny. You have to keep shooing one persistent bee.",
+            "mild_failure": "You stick to the headrest and it takes warm water to free you.",
+            "failure": "You're chased to the duck pond by everything with a stripe.",
+            "critical_failure": "Your head sets solid like a toffee apple. It takes a week to crack.",
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"health": "-S"},
+            "failure_sets": {"flags": ["mood_soggy"]},
+            "deadly": "Followed by bees for one gloss too many",
+        },
+        {
+            "label": "Offer marketing advice",
+            "description": "He needs a name and a jar.",
+            "critical_success": "'Barber's Glue' sells out by teatime. He insists on cutting you in.",
+            "success": "He loves your label design and slips you something for it.",
+            "mild_success": "He likes the idea but keeps the name 'Lard Surprise'.",
+            "mild_failure": "He takes your advice so badly that he names it after you.",
+            "failure": "Your slogan is quoted in a complaint.",
+            "critical_failure": "The council's trading officer reads your label aloud at a public meeting, in a flat voice.",
+            "checks": {"intelligence": 1},
+            "effects": {"money": "+S"},
+            "failure_sets": {
+                "rep": {
+                    "council": "-1",
+                }
+            },
+        },
+        {
+            "label": "Politely decline",
+            "description": "Back away from the jar.",
+            "critical_success": "The next volunteer's head attracts a swarm. You look wise, and people start asking your opinion on things.",
+            "success": "You escape with a normal head.",
+            "mild_success": "You decline, but he dabs a bit behind your ear for luck.",
+            "mild_failure": "He looks so hurt that you take a jar home, where it attracts ants.",
+            "failure": "You back into the shelf and wear a good deal of it anyway.",
+            "critical_failure": "You back out of the door into the bee.",
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "difficulty": "easy",
+        },
+    ],
+}

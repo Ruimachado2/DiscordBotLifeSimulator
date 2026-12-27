@@ -1,0 +1,56 @@
+# A Cut Above
+
+EVENT = {
+    "id": "hair_sign_writer",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "A Cut Above",
+    "description": "The barber wants a new pun for the shopfront. He's been through every one he can think of and is now sitting in his own chair, staring.",
+    "options": [
+        {
+            "label": "Offer your best pun",
+            "description": "Clear your throat.",
+            "critical_success": "The pun is so good that coaches stop to photograph it. He pays you handsomely.",
+            "success": "He laughs, paints it up and slips you a little something.",
+            "mild_success": "He uses half of it. The other half was the good half.",
+            "mild_failure": "He points out that it's the name of the fish shop.",
+            "failure": "He doesn't get it, and you have to explain it, and then explain it again.",
+            "critical_failure": "It goes up in huge letters and means something dreadful in the next town. They send a delegation.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S"},
+            "money_gained": {"critical_success": "+M", "success": "+XS"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Paint it yourself",
+            "description": "Ladder, brush, confidence.",
+            "critical_success": "Gold lettering worthy of a museum. The council asks who did it, admiringly.",
+            "success": "A handsome sign, straight and correctly spelt.",
+            "mild_success": "Good letters, though they get smaller as you run out of room.",
+            "mild_failure": "It says 'A CUT ABOVF'. He's trying to live with it.",
+            "failure": "You drip paint onto a parked bicycle and its owner.",
+            "critical_failure": "You paint over the window, the door and part of a waiting customer.",
+            "checks": {"fitness": 1, "intelligence": 1},
+            "effects": {"money": "+S"},
+            "money_lost": {"critical_failure": "-S"},
+            "sets": {
+                "rep": {
+                    "council": "+1",
+                }
+            },
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Ask for payment in haircuts",
+            "description": "Sit down and be creative together.",
+            "critical_success": "You invent a pun and a whole new hairstyle, and both are a sensation.",
+            "success": "You both settle on a good one over biscuits, and you get a free trim.",
+            "mild_success": "You get a trim, but only of one sideburn.",
+            "mild_failure": "He cuts while thinking. He is not thinking about your head.",
+            "failure": "He gets excited about an idea and takes a chunk out with it.",
+            "critical_failure": "He shaves the pun into the back of your head so he can see how it reads.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
+        },
+    ],
+}

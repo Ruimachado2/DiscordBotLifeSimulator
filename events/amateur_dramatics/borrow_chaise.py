@@ -1,0 +1,73 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   play_chaise_return [amateur_dramatics/chaise_return.py]: borrow_one_from_a_stranger on a win (in 4 days)
+# --- End of story links ---
+
+# The Chaise Longue Hunt
+
+EVENT = {
+    "id": "play_borrow_chaise",
+    "stages": [
+        "young_adult",
+        "adult",
+        "senior",
+    ],
+    "title": "The Chaise Longue Hunt",
+    "description": "Act two cannot happen without a chaise longue. The props cupboard contains a deckchair and a stuffed pike.",
+    "options": [
+        {
+            "label": "Borrow one from a stranger",
+            "description": "Knock on the big house.",
+            "critical_success": "The lady at the big house lends a genuine antique and buys twenty tickets.",
+            "success": "A handsome chaise is yours until Sunday, strictly on trust.",
+            "mild_success": "You get one, smelling powerfully of dog, on loan till Sunday.",
+            "mild_failure": "They lend you a pouffe.",
+            "failure": "They think you're casing the house.",
+            "critical_failure": "They set the sprinklers on you and then ring the director.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+        },
+        {
+            "label": "Build one",
+            "description": "An old door and four tins.",
+            "critical_success": "It's so handsome that a furniture shop asks who made it.",
+            "success": "It holds a whole leading lady.",
+            "mild_success": "It holds, if nobody breathes.",
+            "mild_failure": "It's a door on tins and looks it.",
+            "failure": "You staple yourself to the upholstery.",
+            "critical_failure": "It collapses with the director on it.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "intelligence": "+M",
+            },
+            "difficulty": "hard",
+            "failure_effects": {
+                "health": "-S",
+            },
+        },
+        {
+            "label": "Paint the deckchair",
+            "description": "From row M, who'd know?",
+            "critical_success": "From row M it's so grand that the paper praises the period detail.",
+            "success": "Gold paint does a lot of heavy lifting.",
+            "mild_success": "It passes, until someone tries to recline.",
+            "mild_failure": "It folds up during the love scene.",
+            "failure": "You're gold up to the elbows for a week.",
+            "critical_failure": "It folds up with your fingers in it.",
+            "effects": {
+                "happiness": "+S",
+            },
+            "difficulty": "easy",
+            "failure_effects": {
+                "health": "-XS",
+            },
+        },
+    ],
+}

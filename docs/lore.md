@@ -22,6 +22,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [Galactic Services](#galactic-services)
 - [The crazy scientist](#the-crazy-scientist)
 - [Thimbledown](#thimbledown)
+- [Around town](#around-town)
 
 ## The geese
 
@@ -170,3 +171,11 @@ A village in the long grass, where nobody mows. Its people are very small,
 very brave and pay for everything in buttons. They have been at war with the
 wasps for as long as anyone can remember, which for them is since Tuesday
 before last, or possibly for ever.
+
+## Around town
+
+Little Bracing is where people go for the sea, and the sea is not pleased to
+see them. Trains stop outside Muddle Junction for reasons nobody will say.
+Puddle FM broadcasts from above the carpet shop, on a good day as far as the
+bypass. Brenda has taught aqua aerobics at the baths for longer than the
+baths have had a roof.

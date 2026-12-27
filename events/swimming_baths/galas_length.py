@@ -1,0 +1,84 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   swim_chlorine_hair [swimming_baths/chlorine_hair.py]: swim_all_forty on a win (next day)
+# --- End of story links ---
+
+# The Sponsored Length
+
+EVENT = {
+    "id": "swim_galas_length",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "The Sponsored Length",
+    "description": "The pool is doing a sponsored swim to mend its own roof. A woman with a clipboard has already written your name down for forty lengths.",
+    "options": [
+        {
+            "label": "Swim all forty",
+            "description": "You've been volunteered. Commit.",
+            "critical_success": "You do sixty without noticing. The crowd chants and the roof fund overflows.",
+            "success": "Forty lengths, job done, and you feel like a dolphin with a certificate.",
+            "mild_success": "You manage twenty-six and count the rest generously.",
+            "mild_failure": "Cramp at length twelve. You're towed in with a long pole.",
+            "failure": "You do four, very slowly, and the clipboard woman writes something sharp.",
+            "critical_failure": "You swim the whole thing in the wrong lane and none of it counts.",
+            "checks": {
+                "fitness": 1,
+            },
+            "difficulty": "hard",
+            "effects": {
+                "fitness": "+L",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+S",
+            },
+            "sets": {
+                "rep": {
+                    "neighbours": "+1",
+                },
+            },
+            "critical_success_sets": {
+                "flags": ["mood_pumped"],
+            },
+        },
+        {
+            "label": "Count everyone else's lengths",
+            "description": "A vital role.",
+            "critical_success": "Your counting is so precise that you're made Official Counter for life and given a lanyard.",
+            "success": "You count beautifully and the swimmers adore you.",
+            "mild_success": "You count mostly right. One man insists he did two more.",
+            "mild_failure": "You lose count and have to guess in front of the swimmers.",
+            "failure": "You fall asleep on the bench and wake to angry wet people.",
+            "critical_failure": "Your totals are read at the town hall and they're nonsense. The fund is in chaos.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "social": "+S",
+            },
+            "sets": {
+                "rep": {
+                    "council": "+1",
+                },
+            },
+        },
+        {
+            "label": "Donate instead",
+            "description": "Buy your way out.",
+            "critical_success": "Your coin turns out to be the one that reaches the target. They name a roof tile after you.",
+            "success": "A generous gesture. The clipboard woman crosses you off, smiling.",
+            "mild_success": "Accepted, with a small sigh about commitment.",
+            "mild_failure": "She takes your money and your name stays on the list.",
+            "failure": "You're charged per length for all forty.",
+            "critical_failure": "Your money goes down the pool filter, and they ask for it again.",
+            "effects": {
+                "money": "-S",
+                "happiness": "+S",
+            },
+            "money_lost": {
+                "failure": "-S",
+                "critical_failure": "-M",
+            },
+        },
+    ],
+}
