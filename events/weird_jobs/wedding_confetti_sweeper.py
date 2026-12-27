@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   job_ring_in_confetti [weird_jobs/ring_in_the_confetti.py]: collect_it_for_craft_use (in 3 to 7 days)
+# --- End of story links ---
+
 # The Confetti Sweeper
 
 EVENT = {

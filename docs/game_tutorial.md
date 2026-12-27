@@ -332,7 +332,8 @@ again in three ways:
 
 - **A later event**, days or even weeks afterwards: the goat you hid in
   a cupboard, a neighbour you crossed, the next chapter of a story.
-  Winning and failing often lead to different ones.
+  Winning and failing often lead to different ones. Even small, silly
+  days can have a sequel: let a wedding cake run away and see.
 - **Different words** on a later result. Someone recognises the
   character, or an old skill (or old disaster) gets a mention. The
   numbers are the same.

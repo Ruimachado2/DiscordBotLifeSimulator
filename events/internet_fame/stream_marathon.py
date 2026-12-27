@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   net_chat_at_the_door [internet_fame/chat_at_the_door.py]: go_the_full_distance (in 4 to 9 days)
+# --- End of story links ---
+
 # The 100-Hour Stream
 
 EVENT = {
