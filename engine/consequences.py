@@ -4,6 +4,8 @@ each flag, opinion, standing and booked event ("causes"), so it can say:
 
 - when drawing the day's event, which ones follow from the past, so
   they're likelier (follows_from_past(), event_draw.py);
+- on a poll, under each option, which earlier choice opened it and
+  whether it can matter after today (option_stakes());
 - on a poll, which earlier choice today's event follows from
   (event_cause());
 - on a result, that it will matter later (memory_hint(), without
@@ -22,17 +24,20 @@ from typing import Any, cast
 import database
 from events import EVENTS
 
+from .chains import follows_option
 from .conditional_stats import has_job
 from .data.consequences import (
     BOOKED_HINT,
     CONSEQUENCES_SHOWN,
     LIFE_TURNS,
+    MAY_MATTER_HINT,
     ORDINARY_FLAGS,
     PICKED_BY,
     REMEMBERED_HINT,
     SCORE_PER_BIG_CHANGE,
     SCORE_PER_LATER_EVENT,
     SCORE_PER_NATURAL_20_OR_1,
+    STICKS_HINT,
     TURNING_POINTS_SHOWN,
 )
 from .data.constants import UNIVERSITY_EVENT_ID
@@ -42,8 +47,18 @@ from .data.past import OUTCOME_WORDS
 from .data.places import HOME, PLACES
 from .echoes import echoed_day
 from .rolls import deciding_modifier
-from .types import Cause, Character, DayReport, Event, MenuReport, Row, TurningPoint
+from .types import Cause, Character, DayReport, Event, MenuReport, Option, Row, TurningPoint
 from .wanted import WANTED_PREFIX
+
+# Every option field that can leave a flag behind.
+SETS_FIELDS = (
+    "sets",
+    "failure_sets",
+    "critical_success_sets",
+    "mild_success_sets",
+    "high_failure_sets",
+    "critical_failure_sets",
+)
 
 FATE_MARK = " (fate)"  # added to the option's label in the history
 
@@ -82,13 +97,14 @@ def _direction(limits: Any) -> str:
 def _causes_needed(event: Event) -> list[str]:
     """The causes that could explain this event, the most telling first."""
 
-    conditions = event.get("conditions") or {}
-    needed = []
+    needed = [f"flag:{WANTED_PREFIX}{event['ambush']}"] if "ambush" in event else []
+    return needed + _causes_of(event.get("conditions") or {})
 
-    if "ambush" in event:
-        needed.append(f"flag:{WANTED_PREFIX}{event['ambush']}")
 
-    needed += [
+def _causes_of(conditions: Any) -> list[str]:
+    """The causes that could explain why these conditions hold."""
+
+    needed = [
         f"flag:{flag}"
         for flag in conditions.get("flags", [])
         if not flag.startswith("-") and flag not in ORDINARY_FLAGS
@@ -151,7 +167,20 @@ def event_cause(event: Event, character: Character) -> Cause | None:
     ):
         return _cause(booked)
 
-    for entry in _as_list((event.get("conditions") or {}).get("happened")):
+    if happened := _past_cause(event.get("conditions")):
+        return happened
+
+    for name in _CAUSES_NEEDED.get(event["id"], []):
+        if name in causes:
+            return _cause(causes[name])
+
+    return None
+
+
+def _past_cause(conditions: Any) -> Cause | None:
+    """The earlier day that a "happened" condition looks back at."""
+
+    for entry in _as_list((conditions or {}).get("happened")):
         row = database.last_time(entry["event"], entry.get("option"), _outcomes(entry))
 
         if row:
@@ -163,11 +192,64 @@ def event_cause(event: Event, character: Character) -> Cause | None:
                 "picked_by": "fate" if label.endswith(FATE_MARK) else "channel",
             }
 
-    for name in _CAUSES_NEEDED.get(event["id"], []):
-        if name in causes:
-            return _cause(causes[name])
-
     return None
+
+
+# -----------------------------------
+# WHAT AN OPTION OWES, AND WHAT IT MAY LEAD TO
+# -----------------------------------
+
+
+def option_stakes(option: Option) -> list[str]:
+    """
+    For the poll, before anyone votes: which earlier choice opened this
+    option, and whether picking it can matter after today.
+    """
+
+    lines = []
+    conditions = option.get("conditions")
+
+    if conditions:
+        causes = database.get_causes()
+        opened = _past_cause(conditions) or next(
+            (_cause(causes[name]) for name in _causes_of(conditions) if name in causes), None
+        )
+
+        if opened:
+            lines.append(
+                f"{EMOJI.OPENED} Only possible because of day {opened['day']}, "
+                f"**{opened['event_title']}**: {opened['option_label']}"
+            )
+
+    if option.get("choice_sets") or option.get("conduct"):
+        lines.append(f"{EMOJI.STICKS} {STICKS_HINT}")
+    elif _may_matter_later(option):
+        lines.append(f"{EMOJI.MATTERS_LATER} {MAY_MATTER_HINT}")
+
+    return lines
+
+
+def _may_matter_later(option: Option) -> bool:
+    """Can some result of this option book something, or be looked back at by a later card?"""
+
+    if option.get("followup") or option.get("failure_followup"):
+        return True
+
+    event_id = option.get("event_id", "")
+    flags = [
+        flag
+        for field in SETS_FIELDS
+        for flag in cast(dict[str, Any], option.get(field) or {}).get("flags", [])
+    ]
+
+    return (
+        any(flag in _FLAGS_USED_LATER for flag in flags)
+        or any(
+            entry.get("option") in (None, option.get("key"))
+            for entry in _PAST_USED_LATER.get(event_id, [])
+        )
+        or follows_option(event_id, option.get("key"))
+    )
 
 
 def _cause(row: Row) -> Cause:

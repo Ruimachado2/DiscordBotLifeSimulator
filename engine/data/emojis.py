@@ -47,6 +47,10 @@ class EMOJI:
     BECAUSE: Final = "🧵"  # the earlier choice this event follows from
     CONDUCT: Final = "👀"  # what people think of them
     CLOSE_SHAVE: Final = "🕯️"  # a near miss that will come back
+    REASONS: Final = "⚖️"  # what sways a roll
+    OPENED: Final = "🔓"  # an option only there because of the past
+    STICKS: Final = "📌"  # an option that counts whatever the roll
+    MATTERS_LATER: Final = "🐘"  # an option (or a result) that may come back
     AMBITION: Final = "🌠"  # the life's goal
     AMBITION_FULFILLED: Final = "🎆"
     STEP_DONE: Final = "✅"

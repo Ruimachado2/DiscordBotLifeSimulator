@@ -812,6 +812,10 @@ FAILURES_TO_BE_IN_A_SLUMP = 2
 MOMENTUM_BONUS = 1
 
 
+# How many of the things that sway a roll the poll names under an option.
+REASONS_SHOWN = 2
+
+
 # Picking an option the character has picked before in this life: they
 # learnt more from getting it wrong than from getting it right.
 LEARNT_FROM_FAILURE_BONUS = 2

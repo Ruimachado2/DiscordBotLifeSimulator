@@ -92,3 +92,32 @@ def test_choices_with_consequences_are_the_turning_points(character: Character) 
     assert point["day"] == 3
     assert point["came_of_it"] == ["got married", "The Honeymoon (day 9)"]
     assert "Propose" in engine.turning_points_text()
+
+
+def test_the_poll_says_what_a_choice_can_lead_to(character):
+    options = [o for event in engine.EVENTS for o in event["options"]]
+    sticks = next(o for o in options if o.get("conduct") and not o.get("conditions"))
+    books = next(
+        o
+        for o in options
+        if o.get("followup")
+        and not (o.get("conduct") or o.get("choice_sets") or o.get("conditions"))
+    )
+
+    assert [engine.STICKS_HINT in line for line in engine.option_stakes(sticks)] == [True]
+    assert [engine.MAY_MATTER_HINT in line for line in engine.option_stakes(books)] == [True]
+
+
+def test_the_poll_says_which_choice_opened_an_option(character):
+    option = next(
+        o
+        for event in engine.EVENTS
+        for o in event["options"]
+        if (o.get("conditions") or {}).get("flags") == ["item_gym"]
+        or (o.get("conditions") or {}).get("flags") == ["saucer_pilot"]
+    )
+    flag = option["conditions"]["flags"][0]
+    assert not any("The Start" in line for line in engine.option_stakes(option))
+
+    database.set_cause(f"flag:{flag}", 3, "x", "The Start", "Go", "channel")
+    assert "day 3, **The Start**: Go" in engine.option_stakes(option)[0]

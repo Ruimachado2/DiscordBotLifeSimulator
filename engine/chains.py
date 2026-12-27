@@ -56,6 +56,14 @@ def _index(cards: list[Event]) -> dict[str, list[tuple[Event, Trigger]]]:
 _FOLLOWERS = _index(EVENTS)
 
 
+def follows_option(event_id: str, option_key: str | None) -> bool:
+    """Can another card follow on from this option, on some result of it?"""
+
+    return any(
+        trigger.get("option") in (None, option_key) for _, trigger in _FOLLOWERS.get(event_id, [])
+    )
+
+
 def _matches(trigger: Trigger, option_key: str | None, outcome: str) -> bool:
     if "option" in trigger and trigger["option"] != option_key:
         return False

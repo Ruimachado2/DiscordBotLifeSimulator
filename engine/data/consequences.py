@@ -22,6 +22,11 @@ CONSEQUENCE_MAX_FACTOR = 6.0
 QUIET_DAYS_TO_GUARANTEE_CONSEQUENCE = 6
 DAYS_TO_REPEAT_CONSEQUENCE = 30
 
+# On the poll, under an option: it changes something however it goes, or
+# some result of it can come back later.
+STICKS_HINT = "Counts for something however it goes"
+MAY_MATTER_HINT = "Could come back later"
+
 # How to say who picked an option, before its label.
 PICKED_BY = {
     "channel": "the channel chose",
