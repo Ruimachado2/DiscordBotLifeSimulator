@@ -76,11 +76,23 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_leaflet_rack",
+                                "option": "write_your_own_leaflet",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You set it out as clearly as your surgery leaflet. People read it and are kind about it.",
+                },
+                {
                     "conditions": {"flags": ["best_friend"]},
                     "success": "{friend} posts first, with the full story and photos. People read it and are kind.",
                     "mild_success": "{friend} defends you in the comments, with more passion than accuracy.",
                     "failure": "{friend} adds 'context' of their own, from several other occasions.",
-                }
+                },
             ],
         },
     ],

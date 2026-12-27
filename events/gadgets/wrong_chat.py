@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   tech_derek_loaf [gadgets/derek_loaf.py]: stand_by_every_word on a big win (in 2 to 6 days)
+# --- End of story links ---
+
 # Sent to Everyone
 
 EVENT = {
@@ -48,6 +53,36 @@ EVENT = {
             "critical_failure": "Derek reports the hack to the police and you have to give a statement.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "tech_prove_youre_you",
+                                "option": "use_password_again",
+                                "outcome": "failure",
+                            }
+                        ]
+                    },
+                    "success": "They buy it at once. Everyone remembers the forty garden gnomes.",
+                    "failure": "'Still using password1, are we?' says someone, politely. Which is worse.",
+                },
+            ],
+        },
+        {
+            "label": "Offer him a lesson",
+            "description": "You do know your way round a loaf.",
+            "critical_success": "His next banana bread is the talk of the county. He tells everyone who taught him.",
+            "success": "Derek turns out a moist, glorious loaf and forgives all.",
+            "mild_success": "He takes notes and ignores the important one.",
+            "mild_failure": "He says he's been baking since before you were born.",
+            "failure": "You correct his mashing. He leaves the chat.",
+            "critical_failure": "He sets your tea towel alight and blames your method. You buy a new one.",
+            "money_lost": {"critical_failure": "-XS"},
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"social": "-S"},
+            "conditions": {"experiences": ["master_baker"]},
         },
     ],
 }

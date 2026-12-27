@@ -26,6 +26,18 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "sets": {"rep": {"appliances": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["signed_rockstar"]},
+                    "success": "It skips your message and plays your own single. It says it's honoured, and mentions rain later.",
+                    "failure": "It plays your own single, then asks the listeners what went wrong.",
+                },
+                {
+                    "conditions": {"flags": ["best_friend"]},
+                    "success": "It reads your message to {friend} in its smoothest voice, and mentions rain later.",
+                    "mild_success": "It gets {friend}'s name wrong but the song right.",
+                },
+            ],
         },
         {
             "key": "tell_it_off",

@@ -76,6 +76,20 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"rep": {"council": "+1"}},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_doorstep_dump",
+                                "option": "ring_the_council",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'You're the doorway with the canoe,' they say warmly. You join the parks committee and save a bench.",
+                }
+            ],
         },
     ],
 }

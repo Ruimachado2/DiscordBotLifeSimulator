@@ -13,6 +13,16 @@ EVENT = {
     "options": [
         {
             "label": "Stack chairs to reach the ceiling",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "diy_ladder_wobble", "option": "top_step", "outcome": "loss"}
+                        ]
+                    },
+                    "failure": "You and high places again. You land in the laundry basket, heavily and painfully.",
+                },
+            ],
             "description": "Three chairs and a stool. Stable enough.",
             "critical_success": "You reach the hidden alarm at the very top of the stairwell and pull out the battery in one triumphant move. The silence is glorious.",
             "success": "You find the chirping alarm hidden behind the curtain pole and silence it. Sweet, sweet sleep.",

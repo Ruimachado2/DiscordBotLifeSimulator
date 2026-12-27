@@ -22,6 +22,17 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"stress": "-M", "social": "+S"},
             "failure_effects": {"social": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "tech_wrong_chat", "option": "claim_you_were_hacked"}
+                        ]
+                    },
+                    "success": "It turns out they wanted to go anyway. You don't even have to mention hackers this time.",
+                    "failure": "Several people take it very much to heart, and you've already used 'I was hacked'.",
+                },
+            ],
         },
         {
             "label": "Out-spell it",

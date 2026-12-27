@@ -31,6 +31,20 @@ EVENT = {
             "failure_effects": {"social": "-M"},
             "sets": {"flags": ["mood_viral"]},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_uncle_dance",
+                                "option": "accept_the_challenge",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You put in the moves that beat a large uncle. The new video does even better.",
+                },
+            ],
         },
         {
             "label": "Demand she takes it down",

@@ -25,6 +25,34 @@ EVENT = {
                 "intelligence": "+S",
                 "social": "+M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_maureen_keith_cake",
+                                "option": "eat_both_at_once",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Maureen and Keith both want you, so you sit between their tables and help both to a respectable second.",
+                    "mild_failure": "Maureen's table and Keith's table each say you gave the other one the answer.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "time_pub_quiz_1987",
+                                "option": "answer_using_your_knowledge_of_the_future",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A respectable second. You've done this quiz circuit before, some of it decades ago.",
+                    "failure": "You shout an answer that won't be true until next year.",
+                },
+            ],
         },
         {
             "label": "Run the tombola",
@@ -69,6 +97,23 @@ EVENT = {
                     "council": "+1",
                 },
             },
+        },
+        {
+            "label": "Get the Quizzly Bears back together",
+            "description": "Undefeated since freshers' week. Almost.",
+            "conditions": {
+                "happened": [
+                    {"event": "college_quiz_final", "option": "play_it_straight", "outcome": "win"}
+                ]
+            },
+            "critical_success": "The Quizzly Bears sweep every round. The museum names a bucket after the team.",
+            "success": "The old team still has it. A hamper, and a dry Iron Age.",
+            "mild_success": "Two of you turn up. It's enough for third.",
+            "mild_failure": "You argue about who got the cheese question in the final.",
+            "failure": "The Bears have forgotten everything, including each other's names.",
+            "critical_failure": "The Bears come last, to a table of one.",
+            "checks": {"intelligence": 1},
+            "effects": {"social": "+M", "happiness": "+M"},
         },
     ],
 }

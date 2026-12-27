@@ -23,6 +23,21 @@ EVENT = {
             "sets": {"flags": ["mood_pumped"]},
             "failure_sets": {"flags": ["mood_soggy"]},
             "critical_failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "season_winter_gym_resolution",
+                                "option": "cold_water_swimming",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You have done this in a winter lake. Little Bracing is a warm bath, and she is most impressed.",
+                    "mild_success": "The winter lake taught you a lot. In to the waist, with dignity.",
+                }
+            ],
         },
         {
             "label": "Paddle with trousers rolled",

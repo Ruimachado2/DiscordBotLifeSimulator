@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   invent_knob_in_the_coat [inventions/knob_in_the_coat.py]: switch_it_off_and_use_a_normal_one on high failure (in 1 to 4 days)
+# --- End of story links ---
+
 # The Polite Doorknob
 
 EVENT = {
@@ -15,6 +20,19 @@ EVENT = {
         {
             "label": "Let the postman test it",
             "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_knob_in_the_coat",
+                                "option": "put_it_back_on_the_door",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The knob has been practising since its return. The postman says 'thank you' "
+                    "back and goes away smiling.",
+                },
                 {
                     "conditions": {
                         "flags": [

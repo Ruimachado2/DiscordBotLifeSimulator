@@ -44,6 +44,20 @@ EVENT = {
             "critical_failure": "The shanty owner starts a counter-playlist called 'Songs Without Mercy'. It is three times longer and you are the villain of it.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_rule_forty_one",
+                                "option": "lead_a_midnight_giggle",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "failure": "You're caught mid-delete. After leading a whole campsite in a giggle past bedtime, this barely stings.",
+                },
+            ],
         },
         {
             "label": "Find out who added the nan",

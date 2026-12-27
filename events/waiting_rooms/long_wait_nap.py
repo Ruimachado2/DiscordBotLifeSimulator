@@ -31,6 +31,21 @@ EVENT = {
             "effects": {"fitness": "+M"},
             "failure_effects": {"health": "-S"},
             "money_lost": {"failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_long_wait_nap",
+                                "option": "have_a_proper_nap",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "Having slept through your name before, you take no chances. Your blood is very much moving.",
+                    "failure": "You're so determined not to nod off this time that you give yourself cramp.",
+                },
+            ],
         },
         {
             "label": "Daydream about revenge",

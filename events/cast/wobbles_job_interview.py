@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_wobbles_staff_pass [cast/wobbles_staff_pass.py]: let_him_feed_you_answers on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Captain Wobbles tags along to a job interview, to help.
 
 EVENT = {
@@ -11,6 +16,21 @@ EVENT = {
         {
             "label": "Ignore him completely",
             "description": "Eyes on the living people.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_wobbles_returns",
+                                "outcome": "any",
+                                "option": "tell_him_you_re_too_old_for_this",
+                            },
+                        ],
+                    },
+                    "success": "You told him you were too old for this, and you prove it. You never once look at him, and the job is yours.",
+                    "failure": "He puts his hat on the manager. 'Too old, are we?' You snort during a question about teamwork. No job.",
+                },
+            ],
             "critical_success": "You answer every question while he dances on the table. 'Unshakeable focus,' says the panel, and hires you on the spot.",
             "success": "You never once look at him. The job is yours.",
             "mild_success": "You only say 'shush' once. They take you on anyway.",

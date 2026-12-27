@@ -27,6 +27,21 @@ EVENT = {
                 "health": "-S",
                 "happiness": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_galas_length",
+                                "option": "swim_all_forty",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "All those sponsored lengths pay off. A new record by a whisker, and the clipboard woman nods as if she planned it.",
+                    "failure": "Your arms are still on the sponsored swim. You're stuck in the gap between two inflatables, legs waving.",
+                },
+            ],
         },
         {
             "label": "Lie on the octopus",

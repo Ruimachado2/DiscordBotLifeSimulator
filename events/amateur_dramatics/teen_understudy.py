@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   play_gerry_needs_you [amateur_dramatics/gerry_needs_you.py]: warn_him_about_the_prawn on a win (in 10 to 30 days)
+# --- End of story links ---
+
 # Understudy to Gerry
 
 EVENT = {
@@ -24,6 +29,21 @@ EVENT = {
                 "intelligence": "+M",
                 "happiness": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_play",
+                                "option": "audition_for_the_lead",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've carried a school play. Gerry wobbles, you take act two and don't drop a word.",
+                    "failure": "Gerry's fine, and asks if this is how they taught you at school.",
+                }
+            ],
         },
         {
             "label": "Warn him about the prawn",

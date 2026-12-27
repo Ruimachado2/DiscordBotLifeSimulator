@@ -22,6 +22,13 @@ EVENT = {
             "critical_failure": "The oven, the tea towel and your eyebrows all suffer. There is no sponge.",
             "effects": {"happiness": "+M"},
             "checks": {"intelligence": 1, "stress": -1},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["master_baker"]},
+                    "success": "Your hands remember their sourdough days. A proper sponge, a proper rise, a blue rosette.",
+                    "failure": "You've baked far harder things than this, which makes using salt for sugar all the worse.",
+                }
+            ],
         },
         {
             "label": "Borrow a shop one and rough it up",

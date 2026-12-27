@@ -73,5 +73,34 @@ EVENT = {
                 "health": "-XS",
             },
         },
+        {
+            "label": "Tell the one about Norman",
+            "description": "Every word of it happened.",
+            "critical_success": "At the pension allowances a grown man screams. It's the finest ghost story the field has heard.",
+            "success": "The accountant who won't stop talking goes down a storm. Nobody wants the spirit board.",
+            "mild_success": "They like the glass sliding about. The tax part loses them.",
+            "mild_failure": "You do the pension allowances in full. Two campers leave.",
+            "failure": "Somebody says their uncle was Norman and they won't have him mocked.",
+            "critical_failure": "The torch dies and a dry voice behind you asks for your receipts. You scream loudest.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "friend_haunted_sleepover",
+                        "option": "let_norman_talk",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+M",
+            },
+            "failure_sets": {
+                "flags": ["mood_humiliated"],
+            },
+        },
     ],
 }

@@ -53,6 +53,21 @@ EVENT = {
             "failure": "The barber calls colleagues over to look. They take turns.",
             "critical_failure": "The barber says there's nothing they can do, and offers a moment's silence.",
             "effects": {"money": "-XS", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_sign_writer",
+                                "option": "ask_for_payment_in_haircuts",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The barber remembers your pun fondly. They even it out and only tut eleven times.",
+                    "failure": "The barber says this goes well beyond anything a pun can cover, and calls colleagues over to look.",
+                },
+            ],
         },
     ],
 }

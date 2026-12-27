@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   invent_silent_supper [inventions/silent_supper.py]: give_them_to_a_library on a big win (in 4 to 10 days), if its conditions hold
+# --- End of story links ---
+
 # The Silent Crisp
 
 EVENT = {
@@ -48,9 +53,22 @@ EVENT = {
             "critical_failure": "You eat ten bags in the dark and wake up without remembering. The shed looks suspiciously empty.",
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_silent_supper",
+                                "option": "cater_the_whole_thing",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You learnt proper technique at the librarians' supper. A glorious weekend "
+                    "of silent snacking.",
+                },
+                {
                     "conditions": {"flags": ["-has_job"]},
                     "critical_success": "You discover you can eat them anywhere without detection. You are the calmest person for miles.",
-                }
+                },
             ],
             "checks": {"health": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
@@ -59,6 +77,19 @@ EVENT = {
         {
             "label": "Give them to a library",
             "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_silent_supper",
+                                "option": "cater_the_whole_thing",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "They remember the supper. A librarian silently pencils you in for next "
+                    "year.",
+                },
                 {
                     "conditions": {
                         "flags": [

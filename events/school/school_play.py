@@ -39,7 +39,20 @@ EVENT = {
                     "success": "You already danced about punctuality in front of the whole school. A lead role is nothing. Standing ovation on opening night!",
                     "mild_success": "You get the lead, on condition that you don't turn any of it into a dance.",
                     "failure": "The drama teacher asks you to 'stop moving like punctuality'. You lose your place and forget your lines.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_teen_understudy",
+                                "option": "learn_his_lines",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After going on for Gerry, a school audition is easy. You land the lead and get a standing ovation.",
+                    "failure": "You freeze, and out comes one of Gerry's lines, cough and all.",
+                },
             ],
         },
         {

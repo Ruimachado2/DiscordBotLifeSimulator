@@ -51,6 +51,13 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"money": "+S", "fitness": "+XS"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["has_job"]},
+                    "success": "The floor shines. Nothing at your job back home has ever come up like that. The moth says 'good work'.",
+                    "failure": "The mop is alive and wins. Your boss back home would not believe any of this.",
+                },
+            ],
         },
         {
             "label": "Dress as Pump-Pump and wave",

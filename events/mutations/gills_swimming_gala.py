@@ -24,6 +24,21 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": "-S", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mutation_canal_dare",
+                                "option": "swim_across",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After the old canal, the leisure centre is like swimming in lemonade. You win by half a length.",
+                    "failure": "The video from the old canal is shown to the judges. You're disqualified for 'previous gills'.",
+                },
+            ],
         },
         {
             "text_variants": [

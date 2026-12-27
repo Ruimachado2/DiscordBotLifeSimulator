@@ -46,6 +46,21 @@ EVENT = {
             "critical_failure": "The form is read out in a team meeting as an example of 'what not to do'.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"stress": "-S", "money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_dragon_assessor",
+                                "option": "count_the_gnomes_fairly",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You assess yourself as strictly as you once assessed four hundred gnomes. HR has never seen a form with workings, and the review is kind and useful.",
+                    "failure": "You count your own achievements twice, the way you counted for Mr Smouldersby. The total goes down the second time, and it's all in your file.",
+                }
+            ],
         },
         {
             "label": "Write an enormous essay in 'Anything else?'",

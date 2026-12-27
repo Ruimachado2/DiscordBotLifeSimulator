@@ -35,6 +35,21 @@ EVENT = {
                     "mood_humiliated",
                 ],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rebel_trolley_derby",
+                                "option": "be_the_pusher__not_the_rider",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've pushed a trolley down Gallows Hill. Pushing a horse is nothing.",
+                    "failure": "You give it a trolley derby shove and the horse splits in the middle.",
+                }
+            ],
         },
         {
             "label": "Fight for the front",
@@ -77,6 +92,21 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_bake_sale_flapjacks",
+                                "option": "run_the_stall_instead",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You work row B like a school bake sale. Not a humbug is left.",
+                    "failure": "You try your bake sale patter and your tray launches into row B.",
+                }
+            ],
         },
     ],
 }

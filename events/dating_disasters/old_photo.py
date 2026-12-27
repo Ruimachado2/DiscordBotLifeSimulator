@@ -24,6 +24,12 @@ EVENT = {
             "critical_failure": "The man at the next table, the one in the photo, turns out to be his younger brother. He joins you for dessert.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "hair_photos_arrive"}]},
+                    "success": "You tell him about your own school photo, and he laughs until the evening runs itself.",
+                },
+            ],
         },
         {
             "label": "Say you were catfished",

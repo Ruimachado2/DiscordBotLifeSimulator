@@ -30,6 +30,20 @@ EVENT = {
             "effects": {"money": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+S", "social": "-S"},
             "checks": {"fitness": 1},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_night_watch",
+                                "option": "sit_up_all_night",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Anyone who can sit up with an otter can sit up with a marrow. There's a little envelope in it too.",
+                }
+            ],
         },
         {
             "label": "Ask what he wants for keeping quiet",

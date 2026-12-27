@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   mus_second_button [museum/second_button.py]: press_it on a big win (in 4 to 12 days)
+# --- End of story links ---
+
 # Do Not Touch the Button
 
 EVENT = {
@@ -13,6 +18,21 @@ EVENT = {
     "options": [
         {
             "label": "Press it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_second_button",
+                                "option": "press_it_too",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've done the blue one, so the red one holds no fear. A little model mill whirrs into life.",
+                    "failure": "The blue button made you cocky. You're sprayed with a century of boiler water.",
+                },
+            ],
             "description": "It's a button. It wants pressing.",
             "critical_success": "A steam organ unseen since 1961 bursts into song. The town weeps and you're a local legend.",
             "success": "A little model mill whirrs into life. Everyone is charmed.",
@@ -71,6 +91,20 @@ EVENT = {
                 "stress": "+XS",
                 "happiness": "+S",
             },
+        },
+        {
+            "label": "Check the volunteers' logbook",
+            "description": "Somebody must have written it down.",
+            "conditions": {"flags": ["mus_volunteer"]},
+            "critical_success": "The 1961 entry explains everything, and has a pound note pressed in it, worth a fortune to a collector.",
+            "success": "'Do not press. Oil first.' You oil it, press it and it purrs.",
+            "mild_success": "The entry says 'ask Ron'. You leave the button be.",
+            "mild_failure": "Coffee has claimed the important page.",
+            "failure": "You're so busy reading that you lean on the button.",
+            "critical_failure": "The last entry is in your handwriting. You haven't written it yet.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "happiness": "+S"},
+            "money_gained": {"critical_success": "+M"},
         },
     ],
 }

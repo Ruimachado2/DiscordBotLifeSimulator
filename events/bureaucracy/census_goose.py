@@ -20,7 +20,19 @@ EVENT = {
                     "success": "You answer forty questions, including the one about having been dead. The goose reads that bit twice, ticks 'returned' and leaves satisfied.",
                     "failure": "The goose's list says you're deceased. It honks at you for impersonating yourself until your neighbours come out to vouch for you.",
                     "critical_failure": "The goose strikes you off the census as dead, firmly, with its own beak. You're not allowed to vote in your own house for a week.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_goose_donation",
+                                "option": "write_them_a_proper_receipt",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The goose checks its notes and finds your very proper receipt. It ticks every box before you've answered.",
+                },
             ],
             "description": "It's the law, and it's a goose.",
             "critical_success": "The goose is so moved by your honesty that it leaves a feather as a receipt. Your household is entered as 'exemplary'.",
@@ -77,6 +89,29 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "money": "+XS"},
             "sets": {"rep": {"council": "-1"}},
+        },
+        {
+            "label": "Show it your goose paperwork",
+            "description": "You still have the carbon copy.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "thrift_goose_donation",
+                        "option": "write_them_a_proper_receipt",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "It reads the copy, bows low and fills in the whole census for you.",
+            "success": "One look at your receipt and it stamps the form 'known to us'.",
+            "mild_success": "It accepts the copy, but asks question 12 anyway.",
+            "mild_failure": "It's the wrong copy. It wants the pink one.",
+            "failure": "It takes the carbon copy as evidence and starts again from question one.",
+            "critical_failure": "It reads that you once wrote 'gooses' in the margin. Forty geese want a word.",
+            "effects": {"stress": "-S", "happiness": "+S"},
+            "checks": {"intelligence": 1},
+            "sets": {"rep": {"council": "+1"}},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

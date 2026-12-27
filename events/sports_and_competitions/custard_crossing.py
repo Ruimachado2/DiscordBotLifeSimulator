@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sport_custard_maker [sports_and_competitions/custard_maker.py]: judge_the_custard on mild failure (in 2 to 8 days)
+# --- End of story links ---
+
 # The Custard Lake Crossing
 
 EVENT = {
@@ -39,7 +44,20 @@ EVENT = {
                     "success": "You've been waist-deep in whey, so custard holds no fear. You ring the bell to a roar and smell of vanilla for a fortnight.",
                     "mild_success": "You get across with the grim calm of someone who's been in a vat before.",
                     "failure": "It's the cheese factory all over again, only sweeter. The custard sets with you in the middle.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_galas_length",
+                                "option": "swim_all_forty",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'Forty lengths? Try it in pudding,' they said. You do, ring the bell and are hauled out to a roar.",
+                    "failure": "The sponsored swim was in water. The custard sets with you in the middle and firefighters free you with ladles.",
+                },
             ],
         },
         {
@@ -59,6 +77,21 @@ EVENT = {
         },
         {
             "label": "Judge the custard",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_custard_maker",
+                                "option": "lie_beautifully",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The custard maker, speaking to you again, saves you the first spoonful. It is the best job you will ever have.",
+                    "failure": "The custard maker keeps refilling your bowl until you can't move. Somebody mistakes you for a swimmer and throws you in.",
+                },
+            ],
             "description": "Somebody has to check the consistency.",
             "critical_success": "Your scoring is so precise that the Custard Board offers you a seat for life. Your first ruling: more nutmeg.",
             "success": "You spend the day tasting custard with a clipboard. It is the best job you will ever have.",

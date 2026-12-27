@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   food_wasp_delivery [food_disasters/wasp_return.py]: negotiate on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Wasp Union
 
 EVENT = {
@@ -28,6 +33,19 @@ EVENT = {
                     "conditions": {"flags": ["elected_councillor"]},
                     "success": "You've sat through council meetings. Wasps are easy. A jar on the sill, minutes taken, peace.",
                     "failure": "The wasps discover you're a councillor and add the whole bin collection to their demands.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_slug_delegation",
+                                "option": "negotiate_a_treaty",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You have drawn up treaties with slugs. Wasps are easy: one small jar on the sill and peace.",
+                    "failure": "You use the terms that worked on slugs. The wasps are deeply insulted, in your hair.",
                 },
             ],
         },

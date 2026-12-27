@@ -79,6 +79,21 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"social": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_goose_manners",
+                                "option": "invite_them_in",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've had a whole delegation to tea and nothing got broken. One goose is easy. You share a quiet cup and it's almost nice.",
+                    "failure": "You tell it you've had better-mannered geese in this house. It takes this personally and puts its feet on the table.",
+                }
+            ],
         },
         {
             "label": "Bake it something worth moving for",
@@ -106,6 +121,29 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+        },
+        {
+            "label": "Show it your ADEQUATE HUMAN card",
+            "description": "You have this in writing.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "camp_goose_manners",
+                        "option": "accept_the_envelope",
+                        "outcome": "success",
+                    }
+                ]
+            },
+            "critical_success": "It reads the card twice, bows, packs and leaves a little rent on the chair.",
+            "success": "An adequate human has rights. It gathers its things and goes, with dignity.",
+            "mild_success": "It goes, after holding the card up to the light for some time.",
+            "mild_failure": "It wants to know what you've done lately that was adequate.",
+            "failure": "It doesn't recognise the stamp and settles back into your chair.",
+            "critical_failure": "It bites a corner off the card. You are now, officially, an ADEQUATE HUM.",
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
+            "sets": {"flags": ["-goose_lodger"]},
         },
     ],
 }

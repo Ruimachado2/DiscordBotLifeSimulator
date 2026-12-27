@@ -100,6 +100,13 @@ EVENT = {
             "failure_effects": {
                 "stress": "+XS",
             },
+            "text_variants": [
+                {
+                    "conditions": {"rep": {"cult": {"min": 3}}},
+                    "success": "Half the callers bring llama leaflets. All of them are lovely about your shed.",
+                    "failure": "The llama people want tea, and then to hold a meeting. There is not enough tea.",
+                },
+            ],
         },
         {
             "label": "Say there is no shed",

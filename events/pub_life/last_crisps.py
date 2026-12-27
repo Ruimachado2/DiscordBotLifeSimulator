@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pub_hi_vis_favour [pub_life/hi_vis_favour.py]: open_it_flat_to_share on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The Last Bag of Pickled Onion
 
 EVENT = {
@@ -19,6 +24,21 @@ EVENT = {
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-S"},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_last_crisps",
+                                "option": "arm_wrestle_for_it",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "It's the same man, and he's been doing wrist exercises. A longer struggle, and the packet is still yours.",
+                    "failure": "It's the same man, and he's been doing wrist exercises. Your wrist makes a noise like the crisps.",
+                },
+            ],
         },
         {
             "label": "Open it flat to share",

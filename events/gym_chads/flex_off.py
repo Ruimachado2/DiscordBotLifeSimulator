@@ -45,6 +45,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_talent_scout",
+                                "option": "offer_to_be_the_mascot",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your time in the dolphin suit taught you to caper. You cheer so warmly that several contestants cry.",
+                    "failure": "You do your dolphin routine without the dolphin, and your pom-pom hits a judge in the eye.",
+                },
+            ],
         },
         {
             "label": "Just watch from the back",

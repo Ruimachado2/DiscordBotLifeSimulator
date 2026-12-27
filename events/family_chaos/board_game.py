@@ -26,7 +26,20 @@ EVENT = {
                     "success": "You arrive wearing Desmond's own crown. The spinner recognises it and behaves. You win the round.",
                     "mild_failure": "Desmond wants his crown back and has written rule 401 to get it.",
                     "failure": "The spinner doesn't care whose crown you're wearing. It bites.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_vampire_rematch",
+                                "option": "play_to_win",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've beaten a man with ninety years of Ludo behind him. Desmond doesn't stand a chance, and you're crowned 'Lord of the Gravy Square'.",
+                    "failure": "You play with the icy focus that once saw off a vampire. The spinner isn't undead and isn't impressed. It bites.",
+                },
             ],
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M", "intelligence": "+M"},

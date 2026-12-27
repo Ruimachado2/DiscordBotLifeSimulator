@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fete_chair_dries_out [village_fete/chair_dries_out.py]: suggest_the_chair_goes_in on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # Into the Stocks
 
 EVENT = {
@@ -21,6 +26,21 @@ EVENT = {
             "sets": {"flags": ["mood_soggy"], "rep": {"neighbours": "+1"}},
             "failure_sets": {"flags": ["mood_soggy"]},
             "money_gained": {"critical_success": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_bin_tribunal",
+                                "option": "plead_not_guilty",
+                                "outcome": "failure",
+                            }
+                        ]
+                    },
+                    "success": "Your bins did a week in the stocks, so you know the etiquette. Soaked, dignified and a local hero.",
+                    "failure": "Your bins never complained about the stocks. You do, loudly, because the sponges have been in the duck pond.",
+                }
+            ],
         },
         {
             "label": "Sell the sponges instead",

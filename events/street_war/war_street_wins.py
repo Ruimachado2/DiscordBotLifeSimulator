@@ -2,6 +2,7 @@
 # Follows:
 #   war_aftermath [street_war/war_aftermath.py]: declare_victory_for_the_street on a win (next day)
 # Always books:
+#   home_znarf_postcard [home_life/znarf_postcard.py]: any option (in 10 to 20 days), if its conditions hold
 #   neighbour_znarf_postcard [neighbours/znarf_postcard.py]: any option (in 8 to 20 days), if its conditions hold
 # --- End of story links ---
 

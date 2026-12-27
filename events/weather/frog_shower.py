@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wx_frog_petition [weather/frog_petition.py]: ask_what_they_want on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # A Light Shower of Frogs
 
 EVENT = {
@@ -40,6 +45,21 @@ EVENT = {
                     "frogs": "+1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_frog_petition",
+                                "option": "carry_them_there_in_a_washing_up_bowl",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Some of them remember the washing-up bowl and hop in politely. You set them "
+                    "down by the canal.",
+                }
+            ],
         },
         {
             "label": "Put up an umbrella",
@@ -96,6 +116,46 @@ EVENT = {
                     "frogs": "-2",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_frog_petition",
+                                "option": "speak_for_them",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "They want the other half of the second ditch. You learn a great deal about "
+                    "drainage.",
+                    "failure": "Half of them love the ditch you won and half want a better one. You're "
+                    "caught between two factions.",
+                }
+            ],
+        },
+        {
+            "label": "Greet them as a Friend of the Pond",
+            "description": "Wear the ribbon.",
+            "critical_success": "They carry you round the block and leave a coin from every wishing pond in the county.",
+            "success": "They recognise the ribbon, bow and hop off in an orderly fashion.",
+            "mild_success": "Most of them recognise it.",
+            "mild_failure": "The ribbon is upside down, which means something else.",
+            "failure": "They have a new leader, who doesn't recognise your ribbon.",
+            "critical_failure": "You've worn it to a rival pond's demonstration.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wx_frog_shower",
+                        "option": "catch_them_in_a_tea_towel",
+                        "outcome": "critical_success",
+                    }
+                ]
+            },
+            "effects": {"social": "+M", "happiness": "+M"},
+            "difficulty": "easy",
+            "sets": {"rep": {"frogs": "+1"}},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

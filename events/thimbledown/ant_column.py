@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   thimbledown_queens_tenth [thimbledown/queens_tenth.py]: talk_to_the_ant_queen on high success (in 3 to 7 days)
+# --- End of story links ---
+
 # Thimbledown: the ants want the winter stores.
 
 EVENT = {
@@ -9,6 +14,20 @@ EVENT = {
     "options": [
         {
             "label": "Hold the line",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thimbledown_wasp_raid",
+                                "option": "charge_with_a_darning_needle",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The ants have heard what you did to the wasps. They turn round in an orderly way.",
+                },
+            ],
             "description": "Stand in the gateway with a lolly stick.",
             "critical_success": "Not one ant gets past you. They salute and march off. The songs about it are already being written.",
             "success": "You bat them back until they give up. The stores are safe.",
@@ -46,6 +65,22 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+L"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thimbledown_queens_tenth",
+                                "option": "offer_her_a_tour_instead",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "She remembers the tour fondly. She accepts a tenth of the crumbs and leaves "
+                    "the rest.",
+                    "failure": "You offer another look at the sights. She has seen them, and is offended.",
+                }
+            ],
         },
     ],
 }

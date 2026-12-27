@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fitness_lighthouse_cat [fitness/lighthouse_cat.py]: sprint_up_for_the_record on a big win (in 2 to 10 days)
+# --- End of story links ---
+
 # The Lighthouse Stair Challenge
 
 EVENT = {
@@ -53,6 +58,13 @@ EVENT = {
         },
         {
             "label": "Take a picnic on the headland",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "fitness_lighthouse_cat"}]},
+                    "success": "The cat joins you on the blanket. Neither of you mentions stairs.",
+                    "failure": "The cat watches the wind take your umbrella, your hat and your sandwich, and looks pointedly at the lighthouse.",
+                },
+            ],
             "description": "Watch the lighthouse from a nice, flat field.",
             "critical_success": "A lovely picnic, a perfect sunset and the cat wanders over to share your sausage roll. Bliss.",
             "success": "Sandwiches, sea air and the pleasure of watching other people suffer on stairs.",

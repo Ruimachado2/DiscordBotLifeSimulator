@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   park_flask_man [the_park/flask_man.py]: offer_to_share on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The Contested Bench
 
 EVENT = {
@@ -22,6 +27,21 @@ EVENT = {
         },
         {
             "label": "Offer to share",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_flask_man",
+                                "option": "sit_and_have_a_cup",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'Our bench,' he says, and has poured you a cup before you've sat down.",
+                    "failure": "He says one cup of tea didn't make it yours, and stares until you leave.",
+                },
+            ],
             "description": "It's a long bench. In theory.",
             "critical_success": "He turns out to be excellent company and a retired champion at crosswords. You leave with a new hobby and half a pork pie.",
             "success": "You share the bench and a pleasant silence.",

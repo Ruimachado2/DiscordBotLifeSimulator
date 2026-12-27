@@ -45,6 +45,18 @@ EVENT = {
                     "success": "Your best clip is you whispering to a pigeon about tariffs. It is the most watched lecture the university has ever had.",
                     "failure": "The pigeon comes across far better than you. The comments want it to have your place.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "rebel_secret_handshake",
+                                "option": "teach_it_to_the_whole_year",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You post the best clips yourself, ending on the handshake. People love it.",
+                },
             ],
         },
         {

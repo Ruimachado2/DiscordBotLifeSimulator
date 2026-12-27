@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   mus_night_log [museum/night_log.py]: sit_up_all_night on a win (in 2 days)
+#   mus_season_ticket [museum/season_ticket.py]: set_a_trap on high success (in 4 to 10 days)
 # --- End of story links ---
 
 # A Night with the Otter
@@ -31,9 +32,31 @@ EVENT = {
                 "happiness": "+S",
                 "stress": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["manor_settled"]},
+                    "success": "After Mallowmere, one stuffed otter holds no fears. You stay awake and log one squeak.",
+                    "failure": "You've slept in a haunted manor, and it's still a car alarm that sends you into the Bronze Age.",
+                }
+            ],
         },
         {
             "label": "Set a trap",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_season_ticket",
+                                "option": "renew_it_for_the_pigeon",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You catch the culprit: the very old pigeon, who holds up its new season ticket and looks hurt.",
+                    "failure": "The curator arrives early with the pigeon, on its season ticket, and both walk into the whole trap.",
+                },
+            ],
             "description": "Flour on the floor. Classic.",
             "critical_success": "The flour shows a single neat set of paw prints going to the biscuit tin and back. The curator frames a photo.",
             "success": "You catch the culprit: a very old pigeon with a season ticket.",
@@ -64,6 +87,27 @@ EVENT = {
                 "health": "+S",
             },
             "difficulty": "easy",
+        },
+        {
+            "label": "Deputise the old pigeon",
+            "description": "It has a season ticket. It may as well help.",
+            "critical_success": "The pigeon does the rounds so well that the alarm never dares again, and you sleep through to a standing ovation.",
+            "success": "The pigeon keeps watch and you keep the armchair. A perfect arrangement.",
+            "mild_success": "It watches the biscuits, chiefly.",
+            "mild_failure": "It falls asleep first.",
+            "failure": "It sets off the alarm to show you where it is.",
+            "critical_failure": "It invites every pigeon it knows.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "mus_season_ticket",
+                        "option": "renew_it_for_the_pigeon",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
         },
     ],
 }

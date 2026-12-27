@@ -19,6 +19,21 @@ EVENT = {
     "options": [
         {
             "label": "Retaliate with topiary",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "home_znarf_hedge",
+                                "option": "write_out_pruning_advice",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your pruning leaflet is read on another planet, and it shows. Your majestic Clive falling into a pond draws tourists and a council award.",
+                    "failure": "You follow your own pruning leaflet, step by step. The result is a hedge potato. Clive falls off his chair.",
+                },
+            ],
             "description": "Two can play at hedge art.",
             "critical_success": "Your topiary Clive is so lifelike it wins a national gardening prize. Clive, defeated and secretly flattered, asks you for lessons.",
             "success": "You sculpt your side into a majestic Clive falling into a pond. Tourists start visiting. The council gives you both an award.",

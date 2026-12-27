@@ -55,6 +55,13 @@ EVENT = {
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
             "sets": {"rep": {"council": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You are the council. Spikes go up by lunch, and the pigeons move to the next town.",
+                    "failure": "The pigeons have a valid licence, and your signature is on it.",
+                },
+            ],
         },
         {
             "label": "Ignore them",

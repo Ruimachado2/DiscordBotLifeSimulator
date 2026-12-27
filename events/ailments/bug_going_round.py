@@ -32,6 +32,22 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"health": "+S", "social": "-XS"},
             "failure_effects": {"health": "-L", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_vendor_mug",
+                                "option": "fill_it_up_again",
+                                "outcome": "win",
+                            }
+                        ],
+                        "cast": {"vendor": "met"},
+                    },
+                    "success": "The van stops outside. {vendor} hasn't forgotten the second mug, and hands something cold and lemony through your window. By teatime you're on the mend.",
+                    "failure": "{vendor} hears you're poorly and kindly leaves a tub on the step. You can't face going to get it, and lie there listening to it melt.",
+                }
+            ],
         },
         {
             "label": "Try Nan's onion remedy",

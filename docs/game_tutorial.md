@@ -1852,7 +1852,7 @@ several big things happen on one day, the first one in this list wins.
 
 ## 24. Which events turn up
 
-There are about 1,700 event cards in over 80 categories: school,
+There are about 1,900 event cards in over 80 categories: school,
 college, work, weird jobs, money madness, relationships, dating
 disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
@@ -2102,7 +2102,7 @@ The character can die from:
   wilting in Lintwold, or their health simply giving out
 - old age, from 75, likelier when frail (vampires never die of old age)
 - a zombie falling apart
-- a **freak mishap**: any night there's a tiny chance (0.15%) that something
+- a **freak mishap**: any night there's a tiny chance (0.22%) that something
   daft ends the life out of nowhere, like a falling piano, a grape or a
   gang of geese. It's **twice as likely** at 40 health or less or 75
   stress or more, and **half as likely** when fit (fitness 70+). Not even

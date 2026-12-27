@@ -39,6 +39,20 @@ EVENT = {
             "checks": {"fitness": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_guard_the_icing",
+                                "option": "stand_to_attention",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You once guarded a cake without blinking. A vicar is no harder, and he stays put.",
+                },
+            ],
         },
         {
             "label": "Stay in the car with the heater on",
@@ -76,7 +90,19 @@ EVENT = {
                     "success": "After your parents' fourth wedding, you can give a speech through anything, including a goose. The wind takes the bits you got wrong.",
                     "mild_success": "You borrow a line from your parents' medieval service. Nobody hears the 'thee's'.",
                     "failure": "The wind drops just as you say that at least this one's only getting married once.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_borrowed_speech",
+                                "option": "read_it_anyway",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You once read a stranger's speech at no notice at all. The wind drowns out very little, and it's lovely.",
+                },
             ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+S"},
@@ -95,6 +121,36 @@ EVENT = {
             "conditions": {"experiences": ["driving"]},
             "checks": {"intelligence": 1},
             "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Rig a confetti bucket",
+            "description": "You've done porches. How hard is a cliff?",
+            "critical_success": "You've allowed for the wind perfectly. A spiral of confetti circles the couple for the whole vows.",
+            "success": "One tug, one gust, and it lands exactly on Tamsin.",
+            "mild_success": "Most of it goes to sea, but what lands looks lovely.",
+            "mild_failure": "It all comes straight back at you.",
+            "failure": "The bucket takes off with the confetti.",
+            "critical_failure": "The string catches the vicar.",
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "difficulty": "hard",
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wed_chief_of_confetti",
+                        "option": "rig_the_porch",
+                        "outcome": "win",
+                    },
+                ],
+            },
         },
     ],
 }

@@ -12,6 +12,20 @@ EVENT = {
         {
             "label": "The island from your old drawings",
             "description": "Third crayon on the left.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_wobbles_returns",
+                                "outcome": "win",
+                                "option": "play_the_old_game",
+                            },
+                        ],
+                    },
+                    "success": "You crossed the sea on two cushions once already, so you know the way. The island is every bit as good.",
+                },
+            ],
             "critical_success": "You find it, palm tree and purple sun and all. Everyone you ever drew is on the beach, waving. You wake up years younger inside.",
             "success": "You sail all afternoon and land on the island. It's smaller than you remembered and every bit as good.",
             "mild_success": "You sight the island just before your nap, which is near enough.",
@@ -42,6 +56,33 @@ EVENT = {
         {
             "label": "Drop anchor and swap stories",
             "description": "A quiet harbour will do.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_wobbles_job_interview",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "He tells the one about the job interview, where he sat on the panel. You laugh until the ship rocks.",
+                    "failure": "He says you never thanked him properly for that job, and the evening turns heavy.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_wobbles_pay_rise",
+                                "option": "promote_him_instead",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "He tells you about his proudest day, the day you made him Senior Drawer Manager. It's the best company there is.",
+                    "failure": "He asks who is looking after the drawer now. You both go quiet, and the evening turns heavy.",
+                },
+            ],
             "critical_success": "Between you, you remember a whole childhood, down to the smell of the hallway. Nothing you've lost feels quite so lost.",
             "success": "You trade stories until it's dark. It's the best company there is.",
             "mild_success": "He tells the one about the thing under the bed. You drop off halfway, and he doesn't mind.",

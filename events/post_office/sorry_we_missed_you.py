@@ -77,5 +77,32 @@ EVENT = {
                 "critical_failure": "-S",
             },
         },
+        {
+            "label": "Drive to the depot",
+            "description": "Before they can hide it.",
+            "critical_success": "You arrive before your own parcel does. The staff are so shaken that they give you a voucher and a chair.",
+            "success": "Ten minutes, one signature, one parcel. No buses were involved.",
+            "mild_success": "You get it, after circling for somewhere to park.",
+            "mild_failure": "You park in the van bay and are told off at length.",
+            "failure": "You pass the courier going the other way, with your parcel.",
+            "critical_failure": "You reverse into the depot bollard and pay for a new one.",
+            "conditions": {
+                "flags": ["item_car"],
+                "experiences": ["driving"],
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
     ],
 }

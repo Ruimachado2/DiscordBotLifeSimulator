@@ -24,6 +24,20 @@ EVENT = {
     "options": [
         {
             "label": "Build a bunting barricade",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_shed_build",
+                                "option": "build_it_alone",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A person who built a shed alone finds a barricade easy. The aliens go round it, very politely.",
+                },
+            ],
             "description": "Bunting is strong. Nobody can get through bunting.",
             "critical_success": "The barricade is a masterpiece: bunting, bin lids and a tasteful trestle. A passing tractor beam bounces off it. Mr Pemberton cries.",
             "success": "The barricade goes up in an hour and holds up beautifully. The aliens go round it, very politely.",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   season_snow_war_truce [seasonal/snow_war_rematch.py]: start_a_street_snow_war (in 2 to 5 days)
+# --- End of story links ---
+
 # Snowed In
 
 EVENT = {
@@ -23,9 +28,35 @@ EVENT = {
             "critical_failure": "You dig a magnificent tunnel, crawl in to admire it and the roof collapses. You are found two hours later by a dog, who is very pleased with themself.",
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "season_snow_war_truce",
+                                "option": "launch_a_surprise_attack",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "mild_success": "You clear half a path while number twelve watch you very closely, remembering the ambush.",
+                    "failure": "Number twelve remember your ambush. They fill the path in behind you and your back clicks turning round.",
+                },
+                {
                     "conditions": {"flags": ["item_car"]},
                     "success": "You dig a proud path, find the car and pat its frozen roof. It isn't going anywhere either.",
                     "failure": "You dig with great energy, find your own wing mirror with the shovel and then your back clicks.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_waiting_list",
+                                "option": "dig_the_whole_lot_over",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After Plot 14, snow is nothing. You dig a path as straight as a row of leeks.",
+                    "failure": "You dig as you dug Plot 14, straight into the neighbour's hedge. Your back remembers both.",
                 },
             ],
             "checks": {"health": 1},
@@ -46,6 +77,21 @@ EVENT = {
         },
         {
             "label": "Start a street snow war",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "season_snow_war_truce",
+                                "option": "broker_the_truce",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The old truce holds just long enough for everyone to build forts. The whole street joins in. Glorious.",
+                    "failure": "'You were the peacemaker!' cry the kids from number twelve, and show a traitor no mercy.",
+                },
+            ],
             "description": "If nobody can leave, everyone can play.",
             "critical_success": "Your snowball fight becomes a full street war with forts, flags and a peace treaty signed in hot chocolate. You are declared Snow General for life.",
             "success": "The whole street joins in. You meet neighbours you've ignored for years, and they all have terrible throwing arms. Glorious.",

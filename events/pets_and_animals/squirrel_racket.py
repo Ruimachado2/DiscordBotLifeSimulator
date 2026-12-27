@@ -47,6 +47,20 @@ EVENT = {
         },
         {
             "label": "Confront the boss",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_squirrel_keys",
+                                "option": "climb_up_after_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The boss has heard you'll climb a chestnut for your keys. It calls off the threat.",
+                },
+            ],
             "description": "Climb the oak tree. Have words.",
             "critical_success": "You climb the tree and make the squirrel boss an offer it can't refuse. It retires to Spain. You run the garden now.",
             "success": "You reach the top and stare down the boss. It respects your guts and calls off the threat.",

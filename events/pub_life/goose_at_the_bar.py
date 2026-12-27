@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pub_goose_quiz [pub_life/goose_quiz.py]: serve_it_politely on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # A Goose Orders a Half
 
 EVENT = {
@@ -19,6 +24,21 @@ EVENT = {
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "money_gained": {"critical_success": "+S", "success": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_beaks_at_the_reception",
+                                "option": "lay_them_extra_places",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "It has clearly heard about the wedding. It drinks, nods and leaves a coin.",
+                    "failure": "It has heard about the wedding, and expects the same hospitality for eleven friends.",
+                },
+            ],
         },
         {
             "label": "Ask it to settle up first",
@@ -34,6 +54,17 @@ EVENT = {
             "effects": {"intelligence": "+M"},
             "failure_effects": {"stress": "+S"},
             "money_lost": {"failure": "-XS", "critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "goose_lodger",
+                        ],
+                    },
+                    "failure": "It says your lodger will vouch for it, and walks out. You're made to cover it.",
+                    "mild_failure": "It settles up with a button it says it got from your lodger.",
+                },
+            ],
         },
         {
             "label": "Challenge it at darts",

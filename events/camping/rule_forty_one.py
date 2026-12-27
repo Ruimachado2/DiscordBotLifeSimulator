@@ -32,6 +32,15 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["elected_councillor"],
+                    },
+                    "success": "You mention, lightly, that you're a councillor. He strokes his lanyard and puts rule forty-one up for review.",
+                    "failure": "You mention you're a councillor. He says the council has no power here, and hands you a laminated warning.",
+                },
+            ],
         },
         {
             "label": "Laugh very quietly",

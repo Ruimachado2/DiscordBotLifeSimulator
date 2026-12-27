@@ -47,6 +47,19 @@ EVENT = {
                     "mild_success": "Even a master baker has off days: a bit brown, still the best tin this year.",
                     "failure": "The whole office expected miracles from a master baker. One burnt corner and there's talk.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_elders_indoors",
+                                "option": "bake_them_something",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "Your tin once came back empty from a whole row of Folding Chair Elders. The office is a soft crowd after that.",
+                    "failure": "The office isn't as patient as the Elders. They don't chew slowly and nod. They just put them down.",
+                },
             ],
         },
         {

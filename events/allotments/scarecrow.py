@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   allot_scarecrow_memo [allotments/scarecrow_memo.py]: dress_it_for_the_job on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Scarecrow Gets Promoted
 
 EVENT = {
@@ -10,6 +15,34 @@ EVENT = {
     "options": [
         {
             "label": "Demote it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_scarecrow_memo",
+                                "option": "report_it_to_the_committee",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It remembers last time, and is back on its stick before you've finished asking.",
+                    "failure": "It has not forgiven you for the committee. The birds take its side and you are pelted with peas.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_scarecrow_appraisal",
+                                "option": "hand_in_your_notice",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "As former staff, you know exactly which stick it came off. Order is restored.",
+                    "failure": "The birds remember your resignation and take its side. You are pelted with peas.",
+                },
+            ],
             "description": "Back on its stick.",
             "critical_success": "It goes back without a fuss, and the birds, deeply impressed, now answer to you.",
             "success": "Order is restored. The queue disperses, grumbling.",

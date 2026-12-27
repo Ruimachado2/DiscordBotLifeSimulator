@@ -78,6 +78,16 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "hair_big_day_updo", "option": "go_taller", "outcome": "win"}
+                        ]
+                    },
+                    "success": "You still remember how the big hairdo went, and do it again for the sofa. {partner} is dazzled.",
+                },
+            ],
         },
     ],
 }

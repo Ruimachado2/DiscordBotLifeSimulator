@@ -21,6 +21,35 @@ EVENT = {
             "difficulty": "hard",
             "sets": {"rep": {"neighbours": "+1"}},
             "failure_sets": {"rep": {"neighbours": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_sponge_challenger",
+                                "option": "accept_the_bake_off",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "The woman in the cardigan is one of the twelve. You give the rosette to the best cake, hers or not, and even she nods.",
+                    "mild_failure": "The woman in the cardigan is one of the twelve, and watching you struggle with lemon and coffee is plainly the best day of her year.",
+                    "failure": "You award first place to a shop-bought one. The woman in the cardigan photographs you doing it.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_sponge_entry",
+                                "option": "bake_it_from_scratch",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The bakers remember your rosette in the sponge class, so they take your word for it. Everyone agrees.",
+                    "failure": "You award first place to a shop-bought one. 'And you with a rosette,' says somebody, very quietly.",
+                },
+            ],
         },
         {
             "label": "Give everybody a rosette",
@@ -36,6 +65,21 @@ EVENT = {
         },
         {
             "label": "Eat until you're sure",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_first_meeting",
+                                "option": "just_eat_the_biscuits",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Committee biscuits were excellent training. Thorough, sticky and very happy work, and your verdict is warmly received.",
+                    "mild_success": "Even with all that committee biscuit training, you only get a winner out from a lying-down position.",
+                },
+            ],
             "description": "This is a serious matter requiring seconds.",
             "critical_success": "You finish all twelve cakes and remain upright. The bakers have never felt so appreciated.",
             "success": "Thorough, sticky and very happy work. Your verdict is warmly received.",

@@ -54,6 +54,20 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"money": "-S", "social": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_lemon_tart",
+                                "option": "follow_it_to_the_letter",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You bring the lemon tart from the waiting room recipe. It goes in the middle of the table, next to a photo of you they've already framed.",
+                },
+            ],
         },
         {
             "label": "Talk about anything but dancing",

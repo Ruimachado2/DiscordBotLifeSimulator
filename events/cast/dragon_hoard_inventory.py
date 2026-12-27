@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_dragon_assessor [cast/dragon_assessor.py]: count_it_all_with_him on a win (in 5 to 15 days), if its conditions hold
+# --- End of story links ---
+
 # Mr Smouldersby needs a hand counting his own shiny things.
 
 EVENT = {
@@ -27,6 +32,21 @@ EVENT = {
         {
             "label": "Polish the best pieces",
             "description": "A job that wants elbows.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_dragon_courtesy_call",
+                                "outcome": "win",
+                                "option": "invite_him_in_for_tea",
+                            },
+                        ],
+                    },
+                    "success": "He serves you tea from his second-best goblet, as you once served him, and admires your polishing over the rim.",
+                    "failure": "You scratch his favourite goblet. 'I only ever scorched your tea things slightly,' he says.",
+                },
+            ],
             "critical_success": "The hoard gleams so brightly that he has to wear his reading glasses. He calls you an artist.",
             "success": "He admires himself in a tray for some minutes and thanks you sincerely.",
             "mild_success": "Some of it shines. He is fairly pleased.",

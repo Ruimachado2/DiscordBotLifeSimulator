@@ -9,6 +9,21 @@ EVENT = {
         {
             "label": "Ask for money",
             "description": "Sentiment doesn't pay the bills.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_boss_arrives",
+                                "outcome": "win",
+                                "option": "ask_about_a_pay_rise",
+                            },
+                        ],
+                    },
+                    "success": "You've asked a boss about money on a first day before, so this is nothing. You put it beautifully and get a rise.",
+                    "failure": "You try the line you used on a first day once. It was better then. {boss} goes off the idea.",
+                },
+            ],
             "critical_success": "{boss} fights upstairs for you and wins a proper rise and a bonus on top.",
             "success": "You get a rise, and {boss} looks as pleased as you do.",
             "mild_success": "It's a modest rise. {boss} apologises for the size of it.",

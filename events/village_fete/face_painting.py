@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fete_tiger_touch_up [village_fete/tiger_touch_up.py]: paint_him_a_magnificent_tiger on a win (in 2 to 6 days)
+# --- End of story links ---
+
 # Face Painting Gone Official
 
 EVENT = {

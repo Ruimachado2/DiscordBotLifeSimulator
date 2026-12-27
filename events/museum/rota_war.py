@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   mus_volunteer_sign_up [museum/volunteer_sign_up.py]: sign_up on a win (in 2 days)
+# May book:
+#   mus_maureen_keith_cake [museum/maureen_keith_cake.py]: broker_a_peace on a win (in 5 to 12 days)
 # --- End of story links ---
 
 # The Great Rota Dispute
@@ -43,6 +45,21 @@ EVENT = {
                     "neighbours": "+1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_cleaning_rota_war",
+                                "option": "write_your_own_rota",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've written a rota for a student kitchen. Maureen and Keith are easy after that.",
+                    "failure": "You draw them the little pictures that worked on your flatmates. You double-book yourself for every Sunday until you die.",
+                }
+            ],
         },
         {
             "label": "Take Saturday yourself",

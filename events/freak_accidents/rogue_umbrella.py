@@ -65,6 +65,21 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_runaway_washing",
+                                "option": "give_chase",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Having caught your own washing in mid-air, you pluck the lamp post as you pass and hang on until the gust dies.",
+                    "failure": "This wind remembers the washing. You miss the lamp post and hit the bus stop sign.",
+                },
+            ],
         },
         {
             "label": "Web yourself to the church steeple",

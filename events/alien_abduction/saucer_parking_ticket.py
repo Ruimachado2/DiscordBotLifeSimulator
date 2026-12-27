@@ -60,6 +60,13 @@ EVENT = {
             "critical_failure": "A swarm of tiny forms descends on you from the saucer. You spend the whole day filling them in, with a pen that runs out.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You sign it 'Councillor'. The saucer pays up at once and apologises to the whole ward.",
+                    "failure": "The saucer issues a counter-ticket, and copies in the rest of the council.",
+                },
+            ],
         },
         {
             "label": "Wait it out with a cuppa",
@@ -96,6 +103,22 @@ EVENT = {
             "checks": {"intelligence": 1},
             "failure_effects": {"stress": "+M"},
             "money_lost": {"critical_failure": "-S"},
+        },
+        {
+            "label": "Flash your loyalty card",
+            "description": "Valued customers have rights.",
+            "critical_success": "The saucer is mortified. It moves at once and puts a month's parking money through your door.",
+            "success": "'So sorry, valued customer.' It moves, and you get to your day.",
+            "mild_success": "It moves over just enough to squeeze past.",
+            "mild_failure": "It offers you an abduction by way of apology and waits for an answer.",
+            "failure": "The card has expired.",
+            "critical_failure": "It clamps your gate post until you renew.",
+            "money_gained": {"critical_success": "+M"},
+            "money_lost": {"critical_failure": "-S"},
+            "checks": {"social": 1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+S"},
+            "conditions": {"flags": ["item_alien_loyalty_card"]},
         },
     ],
 }

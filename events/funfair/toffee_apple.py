@@ -23,6 +23,15 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "fair_candyfloss", "option": "eat_the_whole_thing"}]
+                    },
+                    "success": "A tremendous crack. Teeth that survived the candyfloss can survive anything.",
+                    "failure": "Your teeth had only just forgiven you for the candyfloss. Out comes a filling, and the dentist charges to put it back.",
+                },
+            ],
         },
         {
             "label": "Smash it on a wall",
@@ -35,6 +44,21 @@ EVENT = {
             "critical_failure": "The wall belongs to a man who was leaning on the other side of it, and he has views.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "intelligence": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_lifter_melon_show",
+                                "option": "do_the_trick",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Why bother a wall? You put it between your elbows, think of the melon and the shell falls apart in neat pieces. The stall woman takes her hat off.",
+                    "failure": "You try the melon trick on it. A toffee apple is not a melon, and you have two very sore elbows.",
+                }
+            ],
         },
         {
             "label": "Carry it about proudly",

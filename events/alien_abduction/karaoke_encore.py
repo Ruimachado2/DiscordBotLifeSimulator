@@ -31,7 +31,12 @@ EVENT = {
                     },
                     "success": "You did it on the night ferry in a gale, you can do it for a mothership. The aliens flash their lights and the pub gives you free drinks for a month.",
                     "failure": "Your voice goes completely, just when the ferry crowd said it never would. The aliens send down a throat lozenge the size of a melon.",
-                }
+                },
+                {
+                    "conditions": {"flags": ["signed_rockstar"]},
+                    "success": "The fleet already owns the single. They know every word, and the pub gives you free drinks for a month.",
+                    "failure": "Your professional voice gives out. The record label would not be pleased. A giant lozenge descends.",
+                },
             ],
         },
         {

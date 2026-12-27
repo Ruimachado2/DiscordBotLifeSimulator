@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   toaster_burglar_apprentice [sentient_toaster/burglar_apprentice.py]: make_the_burglar_breakfast on a big win (in 6 to 15 days), if its conditions hold
+# --- End of story links ---
+
 # Crumbles on Night Watch
 # Drawn while Crumbles is your pet: it catches a burglar.
 

@@ -20,6 +20,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"happiness": "-S", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_ferry_karaoke",
+                                "option": "sing_a_sea_shanty",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You give them the shanty that made sailors weep. The four hours fly by.",
+                    "failure": "The coach has no time for sea shanties and asks you to stop, by show of hands.",
+                }
+            ],
         },
         {
             "label": "Drive yourself instead",

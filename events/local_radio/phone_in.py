@@ -38,6 +38,34 @@ EVENT = {
             "critical_success_sets": {
                 "flags": ["mood_viral"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "net_apostrophe_crusade",
+                                "option": "double_down",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You bring the same fire you brought to the greengrocer's apostrophe. Listeners ring in to agree.",
+                    "failure": "A caller points out that you're the apostrophe person, and your neighbours with tall hedges are all listening.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_empty_dishes",
+                                "option": "hold_a_second_street_supper",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Everyone who ate at your second street supper rings in to agree. The host can't get a word in.",
+                    "failure": "A caller says you should stick to suppers, and she should know, as she brought a trifle.",
+                },
+            ],
         },
         {
             "label": "Defend the hedge",

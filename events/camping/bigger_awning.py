@@ -38,6 +38,20 @@ EVENT = {
                     "neighbour": "-1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "dare_garden_zipline",
+                                "option": "retie_the_knots_properly",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Every guy rope on your pitch pings tight and hung with bunting. {neighbour} looks, then goes quiet.",
+                },
+            ],
         },
         {
             "label": "Admire it",

@@ -25,6 +25,20 @@ EVENT = {
         },
         {
             "label": "Evict it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_contested_bench",
+                                "option": "sit_down_first",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You sit in the shed's only chair first and don't budge. The badger knows when it's beaten and packs.",
+                },
+            ],
             "description": "Your shed, your rules.",
             "critical_success": "The badger leaves with dignity, shakes your hand and gives you back your cardigan, freshly washed.",
             "success": "After a firm talk, the badger packs its tiny suitcase and moves out. The shed is yours again.",

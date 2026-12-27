@@ -20,6 +20,17 @@ EVENT = {
             "failure_effects": {"happiness": "-S", "stress": "+S"},
             "critical_success_sets": {"flags": ["mood_smug"]},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "demon_haunting",
+                        ],
+                    },
+                    "success": "Pib holds a second plate under the table. A magnificent haul, secured with almost no dignity.",
+                    "failure": "Pib tugs your elbow and the towering plate goes down your front.",
+                },
+            ],
         },
         {
             "label": "Help the caterers",
@@ -33,6 +44,21 @@ EVENT = {
             "checks": {"social": 1, "health": 1},
             "effects": {"social": "+M"},
             "money_gained": {"critical_success": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_behind_the_bar",
+                                "option": "pull_pints",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "After an hour behind the bar at the Ferret, a buffet is nothing. The couple are very grateful.",
+                    "mild_success": "You serve like you're still pulling pints, and get first go at the trifle.",
+                },
+            ],
         },
         {
             "label": "Wait your turn",
@@ -46,6 +72,21 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"health": "+S"},
             "failure_effects": {"health": "-XS", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_buffet_at_seven",
+                                "option": "strike_first",
+                                "outcome": "critical_failure",
+                            },
+                        ],
+                    },
+                    "success": "Having met a trestle table before, you keep well back. There's plenty left, and it's lovely.",
+                    "mild_failure": "You keep so far back from the trestles that only the garnish remains.",
+                },
+            ],
         },
     ],
 }

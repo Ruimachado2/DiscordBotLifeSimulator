@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   home_sock_treaty [home_life/sock_treaty.py]: negotiate_with_the_socks on a big win (in 7 to 10 days)
+# --- End of story links ---
+
 # The Odd Sock Rebellion
 
 EVENT = {

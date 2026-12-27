@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wx_pants_flag [weather/pants_flag.py]: give_chase on high failure (in 2 to 6 days)
+# --- End of story links ---
+
 # Gale Warning on Washing Day
 
 EVENT = {
@@ -61,6 +66,13 @@ EVENT = {
             "critical_failure_sets": {
                 "flags": ["mood_humiliated"],
             },
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wx_pants_flag"}]},
+                    "success": "After the flagpole business you've had practice. Your face gives away nothing.",
+                    "failure": "The whole town has seen that pair on a flagpole. They land at your feet and everyone knows.",
+                },
+            ],
         },
         {
             "label": "Let the wind have them",
@@ -84,6 +96,23 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_pants_flag",
+                                "option": "claim_them_as_a_civic_gift",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "The town hall has had one pair off you already. You treat yourself to new "
+                    "ones and feel like a new person.",
+                    "failure": "The wind comes back for the replacements. The council has started to expect "
+                    "it.",
+                }
+            ],
         },
     ],
 }

@@ -75,6 +75,20 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["hench_loyalty_up"]},
             "failure_sets": {"flags": ["hench_loyalty_down"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_microphone",
+                                "option": "belt_out_a_power_ballad",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You lend the lighthouse your karaoke ballad. Nan claps along and {hench} is chuffed. More loyal.",
+                },
+            ],
         },
     ],
 }

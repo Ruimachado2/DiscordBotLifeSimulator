@@ -99,5 +99,26 @@ EVENT = {
                 "stress": "-S",
             },
         },
+        {
+            "label": "Show him the silver card",
+            "description": "From the gentleman in the fog.",
+            "critical_success": "He goes even paler. Free dentistry for life, a warm blanket and a lift home.",
+            "success": "He reads it, bows and gives you the gentlest check-up of your life. No needles. No necks.",
+            "mild_success": "He honours it, grudgingly, and rushes the polish.",
+            "mild_failure": "He says the card is for a different sort of favour.",
+            "failure": "He says it expired in 1890.",
+            "critical_failure": "The card was for one favour, and he says you've just asked to be drunk from. Politely, he obliges.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wx_pea_souper",
+                        "option": "invite_the_fog_in",
+                        "outcome": "critical_success",
+                    }
+                ]
+            },
+            "effects": {"health": "+M", "stress": "-M"},
+            "failure_effects": {"health": "-S"},
+        },
     ],
 }

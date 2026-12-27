@@ -22,6 +22,21 @@ EVENT = {
             "critical_success_sets": {"flags": ["mood_pumped"]},
             "money_lost": {"critical_failure": "-S"},
             "deadly": "Dived for a bouquet and simply never stopped",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "family_cliff_wedding",
+                                "option": "dive_for_the_bouquet",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You've done this on a cliff. On flat ground it's no trouble, and the cheer is enormous.",
+                    "failure": "You managed it on a cliff, in a gale. On a nice flat floor you miss completely and go sliding on your front.",
+                },
+            ],
         },
         {
             "label": "Volley it onward",
@@ -49,6 +64,45 @@ EVENT = {
             "effects": {"stress": "-XS"},
             "failure_effects": {"health": "-XS", "happiness": "-S"},
             "critical_success_sets": {"flags": ["mood_in_love"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "partner": [
+                            "married",
+                        ],
+                    },
+                    "success": "It sails past. {partner} breathes out.",
+                    "mild_success": "It clips your ear on the way by. {partner} asks if you were reaching for it.",
+                },
+            ],
+        },
+        {
+            "label": "Catch it the cliff way",
+            "description": "One hand, rolling landing.",
+            "critical_success": "A one-handed catch and roll across the dance floor. A seagull would have bowed.",
+            "success": "You pluck it from the air without spilling your drink.",
+            "mild_success": "You catch it, and land slightly on an auntie.",
+            "mild_failure": "There's no wind to push it back to you.",
+            "failure": "You roll perfectly into the gift table.",
+            "critical_failure": "You roll perfectly out of the marquee and into the pond.",
+            "effects": {
+                "happiness": "+L",
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "family_cliff_wedding",
+                        "option": "dive_for_the_bouquet",
+                        "outcome": "win",
+                    },
+                ],
+            },
         },
     ],
 }

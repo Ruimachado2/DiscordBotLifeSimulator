@@ -18,6 +18,21 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+XS"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_chief_of_confetti",
+                                "option": "pick_a_door_and_commit",
+                                "outcome": "loss",
+                            },
+                        ],
+                    },
+                    "success": "You've learnt about doors the hard way. They step out into a flawless paper blizzard.",
+                    "failure": "It's the other door this time. You still manage to drench the vicar.",
+                },
+            ],
         },
         {
             "label": "Rig the porch",

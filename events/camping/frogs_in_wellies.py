@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   camp_boot_treaty [camping/boot_treaty.py]: negotiate_terms on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Frogs in the Wellies
 
 EVENT = {
@@ -32,6 +37,19 @@ EVENT = {
                     "frogs": "-1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "rep": {
+                            "frogs": {
+                                "min": 4,
+                            },
+                        },
+                    },
+                    "success": "They recognise you, stand to attention and are out by noon, leaving a saucer of rainwater for you.",
+                    "mild_success": "One leaves at once, out of respect. The other still wants it in writing.",
+                },
+            ],
         },
         {
             "label": "Tip them out",
@@ -78,6 +96,34 @@ EVENT = {
             "sets": {
                 "rep": {
                     "frogs": "+1",
+                },
+            },
+        },
+        {
+            "label": "Talk to them as one of their own",
+            "description": "It comes back to you.",
+            "critical_success": "They're so moved to hear proper frog from a face that size that they guard your tent all week.",
+            "success": "Two croaks and a blink. They move out with their signs, wishing you well.",
+            "mild_success": "You manage the greeting and forget the rest.",
+            "mild_failure": "Your accent is very garden pond. They're snobbish about it.",
+            "failure": "You've said something about tadpoles that can't be unsaid.",
+            "critical_failure": "You catch a fly halfway through, in front of pitch four.",
+            "conditions": {
+                "flags": ["was_frog"],
+                "form": ["human"],
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "sets": {
+                "rep": {
+                    "frogs": "+2",
+                },
+            },
+            "failure_sets": {
+                "rep": {
+                    "frogs": "-1",
                 },
             },
         },

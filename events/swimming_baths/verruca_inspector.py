@@ -46,6 +46,21 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_lifeguard_whistle",
+                                "option": "ask_what_rule_it_was",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Word has reached him that you make people check the rule board. He concedes the point and switches off his torch at once.",
+                    "failure": "He has heard about you and the rule board, and has read his own all week. You show your feet anyway, after twenty minutes.",
+                },
+            ],
         },
         {
             "label": "Sneak in behind a family",

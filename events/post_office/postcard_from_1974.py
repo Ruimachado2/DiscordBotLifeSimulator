@@ -75,5 +75,34 @@ EVENT = {
                 "critical_failure": "-XS",
             },
         },
+        {
+            "label": "Ask Norman if he knew her",
+            "description": "He was around in 1974.",
+            "critical_success": "Norman did Pearl's accounts. He finds an unclaimed something in your name, don't ask how, and it's plenty.",
+            "success": "The glass slides to 'LOVELY WOMAN. SEND MY REGARDS.' You add them to your reply.",
+            "mild_success": "Norman says he'd have to check his files.",
+            "mild_failure": "Norman wants to talk about the donkey's tax status.",
+            "failure": "Norman says client confidentiality applies, for ever.",
+            "critical_failure": "Norman is very cross that you've only just asked, and audits your sock drawer.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "friend_haunted_sleepover",
+                        "option": "let_norman_talk",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "effects": {
+                "happiness": "+M",
+                "intelligence": "+XS",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
     ],
 }

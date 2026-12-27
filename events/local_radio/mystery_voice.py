@@ -29,6 +29,21 @@ EVENT = {
             "money_gained": {
                 "mild_success": "+XS",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_dead_air",
+                                "option": "talk_until_he_s_back",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Having filled Puddle FM's silence yourself, you know every voice in the building. Correct. The jackpot and a moment of pure glory.",
+                    "failure": "'You've been on this station,' says the host, as you guess yourself. 'You of all people.'",
+                },
+            ],
         },
         {
             "label": "Ring twenty times with guesses",

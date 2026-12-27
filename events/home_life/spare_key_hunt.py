@@ -13,6 +13,12 @@ EVENT = {
     "options": [
         {
             "label": "Check under the plant pot",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "diy_key_returns", "outcome": "any"}]},
+                    "success": "There's a key under the pot. It's your own, and you check twice that it isn't that other one.",
+                },
+            ],
             "description": "Every burglar's first guess, too.",
             "critical_success": "The key is there, along with a small tin of emergency chocolate you forgot you hid. Past you was a genius.",
             "success": "The key is under the pot, a bit muddy but ready to work.",
@@ -27,6 +33,20 @@ EVENT = {
         },
         {
             "label": "Climb in through a window",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_night_gates",
+                                "option": "climb_the_railings",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After the park railings, a downstairs window is nothing. In you go.",
+                },
+            ],
             "description": "Slightly criminal. Mostly your own house.",
             "critical_success": "You slide through the window like a ninja. It is the most athletic thing you have ever done.",
             "success": "You wriggle in through the downstairs window with only moderate dignity.",

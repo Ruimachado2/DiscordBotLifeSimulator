@@ -93,5 +93,36 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
         },
+        {
+            "label": "Give it the shelter stare",
+            "description": "You've beaten worse than this.",
+            "critical_success": "The ghost blinks, salutes and escorts you to the front itself.",
+            "success": "A long silence. It drifts to the back without a word.",
+            "mild_success": "A draw. You both reach the counter together.",
+            "mild_failure": "It's been dead for decades. It can out-stare you all day.",
+            "failure": "You stare straight through it and into the clerk, who takes it badly.",
+            "critical_failure": "It stares back. You're still seeing it when you shut your eyes.",
+            "conditions": {
+                "happened": [
+                    {"event": "bus_shelter_queue", "option": "stare_her_down", "outcome": "win"}
+                ]
+            },
+            "effects": {"happiness": "+M", "social": "+S"},
+            "difficulty": "hard",
+        },
+        {
+            "label": "Send it to your side queue",
+            "description": "You did start one.",
+            "critical_success": "The queue's members take it in, give it a rota and a flask, and it's never pushed in since.",
+            "success": "It joins the second queue, at the back, and seems glad to belong.",
+            "mild_success": "It joins, but asks to be treasurer.",
+            "mild_failure": "The second queue can't see it and let it stand at the front.",
+            "failure": "Your own queue says founders don't send riff-raff.",
+            "critical_failure": "The whole second queue follows the ghost to the first one.",
+            "conditions": {"happened": [{"event": "post_queue_that_stayed"}]},
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "stress": "-XS"},
+            "failure_effects": {"stress": "+S"},
+        },
     ],
 }

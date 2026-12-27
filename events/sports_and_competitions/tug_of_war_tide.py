@@ -24,6 +24,21 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-L"},
             "failure_sets": {"flags": ["mood_soggy"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_wave_machine",
+                                "option": "stand_at_the_deep_end",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You have ridden the leisure centre's biggest wave and you are not impressed by this one. A draw, for the first time anyone remembers.",
+                    "failure": "The sea has clearly heard about you and the wave machine. One tug and you go in up to your neck.",
+                },
+            ],
         },
         {
             "label": "Pull in the middle",

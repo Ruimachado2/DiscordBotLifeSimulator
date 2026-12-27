@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_alien_queue_demonstration [cast/alien_queue_demonstration.py]: teach_them_to_queue on a win (in 4 to 12 days), if its conditions hold
+# --- End of story links ---
+
 # Znarf has been told to take up a human hobby. Only before the street war.
 
 EVENT = {
@@ -43,6 +48,20 @@ EVENT = {
         {
             "label": "Teach them a card game",
             "description": "Three hands is surely cheating.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_alien_doorstep_study",
+                                "outcome": "win",
+                                "option": "offer_a_cup_of_tea",
+                            },
+                        ],
+                    },
+                    "success": "You play over tea, in a cup held in all three hands. {alien} writes 'snap' on the form in capitals.",
+                },
+            ],
             "critical_success": "{alien} lets you win with such skill that you never notice, and tucks a pot of coins into your pocket.",
             "success": "A lovely long game. {alien} writes 'snap' on the form in capitals.",
             "mild_success": "You play two rounds before the rules give out.",
@@ -69,6 +88,47 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "money_lost": {"critical_failure": "-S"},
             "failure_sets": {"cast": {"alien": "-1"}},
+        },
+        {
+            "label": "Teach them to juggle",
+            "description": "Three hands. What could be easier?",
+            "conditions": {
+                "experiences": [
+                    "juggling",
+                ],
+            },
+            "critical_success": "{alien} keeps eleven things up at once, unicycling. Head office sends a bonus to the teacher.",
+            "success": "They're a natural. Three hands was what juggling had been waiting for.",
+            "mild_success": "They manage two balls with three hands, thoughtfully.",
+            "mild_failure": "The third hand keeps the ball as a sample.",
+            "failure": "They juggle your crockery, most of the way.",
+            "critical_failure": "They switch off gravity to help. You pay for everything that came down afterwards.",
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "fitness": "+S",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "sets": {
+                "cast": {
+                    "alien": "+2",
+                },
+            },
+            "failure_sets": {
+                "cast": {
+                    "alien": "-1",
+                },
+            },
         },
     ],
 }

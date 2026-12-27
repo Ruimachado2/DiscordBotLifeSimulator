@@ -45,6 +45,13 @@ EVENT = {
             "checks": {"social": 1},
             "failure_effects": {"stress": "+XS"},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mus_volunteer"]},
+                    "success": "Your museum colleagues send good advice and a cheque for the photographs.",
+                    "failure": "Your own curator is chased round your garden until dark.",
+                }
+            ],
         },
         {
             "label": "Leave her to it",

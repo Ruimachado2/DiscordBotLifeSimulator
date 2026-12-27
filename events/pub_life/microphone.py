@@ -21,6 +21,21 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "money_lost": {"critical_failure": "-M"},
             "critical_success_sets": {"flags": ["mood_viral"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_microphone",
+                                "option": "belt_out_a_power_ballad",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The pub has been waiting for this. They join in from the first line, arms aloft.",
+                    "failure": "The pub was expecting what you did last time. It empties into the beer garden, in the rain.",
+                },
+            ],
         },
         {
             "label": "Mumble through a classic",
@@ -50,6 +65,24 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"rep": {"appliances": "+1"}},
             "failure_sets": {"rep": {"appliances": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "pet_toaster",
+                        ],
+                    },
+                    "success": "You mention who you live with. It has heard of your toaster, and calls someone else.",
+                },
+                {
+                    "conditions": {
+                        "flags": [
+                            "toaster_grudge",
+                        ],
+                    },
+                    "failure": "It has been talking to a toaster you know. It plays the same song at you until you leave.",
+                },
+            ],
         },
     ],
 }

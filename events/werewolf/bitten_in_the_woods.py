@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   post_sausage_parcel [post_office/sausage_parcel.py]: offer_it_the_rest_of_the_sausages on a win (in 6 to 15 days), if its conditions hold
+# --- End of story links ---
+
 # Something in the Woods
 
 EVENT = {
@@ -93,6 +98,35 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
             "failure_sets": {"form": "werewolf"},
+        },
+        {
+            "label": "Shout 'Oi!' again",
+            "description": "It worked on the last thing at your tent.",
+            "critical_success": "It's so startled that it drops your sausages and a wallet with something in it, and never looks back.",
+            "success": "It runs. You're very good at this now.",
+            "mild_success": "It backs off, taking one sausage for its trouble.",
+            "mild_failure": "Your voice cracks. It laughs, and eats slowly while looking at you.",
+            "failure": "It takes this personally and gives you a nip.",
+            "critical_failure": "It shouts back. Then it bites.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "camp_something_unzipping",
+                        "option": "burst_out_with_a_torch",
+                        "outcome": "success",
+                    },
+                ],
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
+            "failure_sets": {
+                "form": "werewolf",
+            },
         },
     ],
 }

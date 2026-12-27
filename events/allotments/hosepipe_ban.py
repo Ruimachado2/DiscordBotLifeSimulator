@@ -21,6 +21,20 @@ EVENT = {
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
             "failure_sets": {"flags": ["mood_soggy"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "season_summer_hosepipe_ban",
+                                "option": "water_by_bucket_at_midnight",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "All that midnight bucket work at home pays off. The tomatoes live and your arms are magnificent.",
+                }
+            ],
         },
         {
             "label": "Sneak out the hose at midnight",
@@ -35,6 +49,21 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
             "failure_sets": {"rep": {"council": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "season_summer_hosepipe_ban",
+                                "option": "report_the_sprinkler",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You know exactly how sprinklers get reported, so you leave no trace at all.",
+                    "failure": "Somebody has reported you, just as you once reported a sprinkler. He has a torch and a fixed penalty.",
+                }
+            ],
         },
         {
             "label": "Do a rain dance",
@@ -48,6 +77,50 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+S"},
+        },
+        {
+            "label": "Draw water from the roomy shed",
+            "description": "There was a conservatory in there.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "allot_roomy_shed",
+                        "option": "explore_the_corridor",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Deep in the shed you find a fountain that no ban has ever heard of. The whole row flourishes.",
+            "success": "You carry out two cans from the orangery. The tomatoes adore it.",
+            "mild_success": "The water tastes of oranges. The tomatoes are unsure.",
+            "mild_failure": "You cannot find the right door.",
+            "failure": "The shed will not let the water leave.",
+            "critical_failure": "You come out hours later with empty cans and dead tomatoes.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "intelligence": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Ask your cloud",
+            "description": "It does pots.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wx_jealous_cloud",
+                        "option": "give_it_a_job_instead",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Your cloud waters every plot on the row, gently. A ban on hosepipes says nothing about employees.",
+            "success": "It drizzles along your tomatoes and nowhere else. The man in the hedge takes notes and finds no offence.",
+            "mild_success": "It does the front row only, as is its habit.",
+            "mild_failure": "It waters the man in the hedge. He is not sure who to write to.",
+            "failure": "It says allotments were not in the job, and hangs there, dry.",
+            "critical_failure": "It gets carried away and washes the tomatoes into the next plot.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

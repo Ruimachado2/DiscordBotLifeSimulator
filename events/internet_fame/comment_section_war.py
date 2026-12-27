@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   net_souplord_tea [internet_fame/souplord_tea.py]: challenge_them_to_a_soup_off on high success (in 5 to 16 days)
+# --- End of story links ---
+
 # The Great Spoon Debate
 
 EVENT = {

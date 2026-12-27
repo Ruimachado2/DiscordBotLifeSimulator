@@ -28,6 +28,20 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_save_the_post_office",
+                                "outcome": "big_win",
+                            },
+                        ],
+                    },
+                    "success": "For the person who helped save the place, the pen gives up a thin blue line at once.",
+                    "failure": "The chain snaps. The postmistress says that after all you've done for them, you may keep running after it.",
+                },
+            ],
         },
         {
             "label": "Bring out your own pen",

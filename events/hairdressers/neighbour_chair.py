@@ -67,6 +67,21 @@ EVENT = {
                 "cast": {"neighbour": "-1"},
                 "rep": {"neighbours": "-1"},
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_saturday_job",
+                                "option": "listen_to_the_gossip",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You learned your trade leaning on a salon broom. {neighbour} is spellbound.",
+                    "failure": "Your best material dates from your Saturday job, and half of it is about their family.",
+                },
+            ],
         },
     ],
 }

@@ -43,6 +43,18 @@ EVENT = {
                     "success": "The person who made peace with the planet Grzlx can manage two people with ladders. Done in five minutes.",
                     "critical_success": "You suggest the alien method: perfect triangles, to the second. Both neighbours are awed into friendship.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_cake_judge",
+                                "option": "give_everybody_a_rosette",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You solved twelve bakers with rosettes for all. Mixed bunting is easy. The two neighbours shake hands.",
+                },
             ],
             "description": "Every second flag red, the rest rainbow.",
             "critical_failure": "The compromise pleases nobody. Both sides unite against you and hang the bunting around your front door like a tangle.",

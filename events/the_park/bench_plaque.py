@@ -8,6 +8,20 @@ EVENT = {
     "options": [
         {
             "label": "Sit on it beautifully",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_contested_bench",
+                                "option": "sit_down_first",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Having won a bench before, you sit like an expert. A passer-by takes a photo.",
+                },
+            ],
             "description": "Live up to the plaque.",
             "critical_success": "You sit so well that strangers stop to applaud. The park keeper polishes the plaque and adds a tiny star.",
             "success": "You sit with real poise. A passer-by takes a photo.",

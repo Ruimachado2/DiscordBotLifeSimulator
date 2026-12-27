@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wait_second_edition [waiting_rooms/second_edition.py]: write_your_own_leaflet on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Is It You?
 
 EVENT = {
@@ -20,9 +25,39 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["mood_inspired"]},
             "failure_sets": {"flags": ["mood_paranoid"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_leaflet_rack",
+                                "option": "write_your_own_leaflet",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Halfway down you realise it quotes you. You sit up and feel taller.",
+                    "failure": "It quotes your own leaflet, slightly wrong. Who is doing this? You can't stop looking round.",
+                },
+            ],
         },
         {
             "label": "Tidy the whole rack",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_second_edition",
+                                "option": "a_leaflet_about_being_kind_to_yourself",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Forty leaflets in order, with yours at the front where it belongs.",
+                    "failure": "The rack falls off the wall, and your own leaflet lands face down.",
+                },
+            ],
             "description": "Alphabetical order soothes.",
             "critical_success": "The practice manager is so moved that there's a small ceremony and a book token.",
             "success": "Forty leaflets in order. You feel at peace.",

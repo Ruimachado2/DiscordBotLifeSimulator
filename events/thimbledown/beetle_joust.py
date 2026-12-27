@@ -9,6 +9,20 @@ EVENT = {
     "options": [
         {
             "label": "Ride in the joust",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thimbledown_beetle_joust",
+                                "option": "ride_in_the_joust",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "You came back for another go and won. The buttons are yours.",
+                },
+            ],
             "description": "How hard can a beetle be?",
             "critical_success": "You unseat the champion with one perfect poke and win the whole jar.",
             "success": "A glorious tilt. The buttons are yours.",

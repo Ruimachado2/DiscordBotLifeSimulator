@@ -59,6 +59,21 @@ EVENT = {
             "critical_failure": "The burrito is, by mistake, the spiciest thing in the market. You cry anyway and nobody gives you a bucket.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_little_blue_stove",
+                                "option": "cook_a_feast",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "A warm burrito on a bench, nearly as good as your campsite sausages.",
+                    "failure": "The burrito falls apart and a pigeon takes it. You think wistfully of your little blue stove.",
+                },
+            ],
         },
     ],
 }

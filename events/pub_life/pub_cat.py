@@ -47,6 +47,21 @@ EVENT = {
             "effects": {"intelligence": "+S"},
             "failure_effects": {"social": "-S"},
             "money_gained": {"critical_success": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_pub_cat",
+                                "option": "never_move_again",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "It has not forgotten your lap. It takes the fee, with visible regret, and moves to a stranger.",
+                    "mild_failure": "It remembers your lap. It takes the scratchings and stays.",
+                },
+            ],
         },
     ],
 }

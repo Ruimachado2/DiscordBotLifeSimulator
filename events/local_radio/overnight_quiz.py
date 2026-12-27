@@ -28,6 +28,21 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_pub_quiz_final",
+                                "option": "answer_with_confidence",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'Is that the gravy boat champion?' says the tired voice. Eighty. Correct. A tin of shortbread is yours.",
+                    "mild_failure": "'Aren't you the one who won the pub final?' You say a hundred and sixty. There's a longer pause than usual.",
+                },
+            ],
         },
         {
             "label": "Turn over and sleep",

@@ -21,6 +21,20 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "happiness": "+M", "health": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_leftover_coins",
+                                "option": "keep_them_for_next_time",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The stallholder is thrilled by your foreign coins from the jar and gives you buttons and a hot lint pie.",
+                }
+            ],
         },
         {
             "label": "Look for things you've lost",

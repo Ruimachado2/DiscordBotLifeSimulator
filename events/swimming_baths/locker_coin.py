@@ -49,6 +49,21 @@ EVENT = {
             "failure_effects": {
                 "happiness": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_night_swim",
+                                "option": "ring_the_emergency_number",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'You again, from the night you got locked in,' he says, and has the master key out before you finish.",
+                    "mild_failure": "He still remembers being got out of bed the night you were locked in, and sends a deputy who has never seen a key.",
+                },
+            ],
         },
         {
             "label": "Give it a thump",

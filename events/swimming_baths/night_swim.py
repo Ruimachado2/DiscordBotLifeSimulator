@@ -29,6 +29,20 @@ EVENT = {
             "sets": {
                 "flags": ["mood_inspired"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_locker_coin",
+                                "option": "shout_for_the_caretaker",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "failure": "The lights snap on. It's the caretaker from the locker business, and he has brought the whole cleaning rota to see you mid-backstroke.",
+                },
+            ],
         },
         {
             "label": "Follow the footprints",

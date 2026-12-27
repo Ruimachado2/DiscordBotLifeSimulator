@@ -24,6 +24,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "+XS", "happiness": "+XS"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_shelter_queue",
+                                "option": "argue_your_case",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The shelter once found in your favour and word travels. They make room and you get to work on time.",
+                    "mild_failure": "Someone who lost to you at the shelter is driving. The bus takes the scenic route through three villages.",
+                },
+            ],
         },
         {
             "label": "Walk it",
@@ -37,6 +52,17 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "stress": "-XS"},
             "failure_effects": {"health": "-XS", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "bus_bus_strike_day", "option": "walk_it", "outcome": "win"}
+                        ]
+                    },
+                    "success": "Your strike-day legs remember the drill. You arrive on time and feel annoyingly smug.",
+                    "failure": "The strike day made you cocky. You take a wrong turn and end up in a field of confused sheep.",
+                },
+            ],
         },
         {
             "label": "Work from the station cafe",
@@ -77,6 +103,21 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_new_driver",
+                                "option": "take_the_wheel_yourself",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After a whole bus, your own car feels like a slipper. You sail past the replacement and arrive with time for a coffee.",
+                    "critical_failure": "You've driven a bus, you tell yourself, just before parking on the leaf.",
+                },
+            ],
         },
     ],
 }

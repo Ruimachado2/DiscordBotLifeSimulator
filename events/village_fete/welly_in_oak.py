@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fete_welly_goose_favour [village_fete/welly_goose_favour.py]: ask_a_goose on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # The Welly in the Oak
 
 EVENT = {
@@ -32,6 +37,13 @@ EVENT = {
             "critical_failure": "You hit a wasps' nest. The fête ends early and at speed.",
             "effects": {"social": "+S", "happiness": "+S"},
             "checks": {"fitness": 1, "happiness": 1},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["juggling"]},
+                    "success": "A juggler's eye. You toss your welly once for balance, then clonk, down it comes.",
+                    "failure": "You give the welly a show-off spin first, and it lands on the man with the clipboard.",
+                }
+            ],
         },
         {
             "label": "Ask a goose",
@@ -44,6 +56,21 @@ EVENT = {
             "critical_failure": "The goose takes offence at the tone. You leave the field with forty of them behind you.",
             "effects": {"happiness": "+S", "social": "+S"},
             "checks": {"social": 1},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_goose_donation",
+                                "option": "write_them_a_proper_receipt",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The goose recognises the person who wrote that very proper receipt. The welly is at your feet before you finish asking.",
+                    "mild_success": "The goose remembers your receipt and brings the welly down, but keeps the insole for its own records.",
+                }
+            ],
         },
     ],
 }

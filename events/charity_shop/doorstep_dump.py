@@ -51,6 +51,36 @@ EVENT = {
             "money_lost": {"failure": "-S"},
             "sets": {"rep": {"council": "+1"}},
             "failure_sets": {"rep": {"council": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You ring as a councillor. A van arrives before you've put the phone down, with an apology.",
+                    "failure": "'Councillor,' says the voice, 'you voted for that doorway fine yourself.'",
+                }
+            ],
+        },
+        {
+            "label": "Ask the geese to carry it",
+            "description": "They did like your receipt.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "thrift_goose_donation",
+                        "option": "write_them_a_proper_receipt",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Forty geese have it all inside in a minute, and leave a silver coin for the honour.",
+            "success": "A file of geese moves the lot upstairs. They want a receipt, naturally.",
+            "mild_success": "They bring in all but the canoe, which they've taken a liking to.",
+            "mild_failure": "They bring it in, then bring more.",
+            "failure": "They want the receipt in triplicate and you've no carbon paper.",
+            "critical_failure": "They misunderstand, and by noon the whole shop is on the pavement.",
+            "effects": {"happiness": "+M", "social": "+S"},
+            "checks": {"social": 1},
+            "money_gained": {"critical_success": "+S"},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

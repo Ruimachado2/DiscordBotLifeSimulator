@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   thrift_day_centre [charity_shop/day_centre.py]: track_down_the_owners on a big win (in 3 to 9 days)
+# --- End of story links ---
+
 # A Carrier Bag of Teeth
 
 EVENT = {

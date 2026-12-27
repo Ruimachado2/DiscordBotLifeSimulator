@@ -38,6 +38,21 @@ EVENT = {
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"health": "-L"},
             "deadly": "Raced an icicle out of the front door and lost",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_black_ice",
+                                "option": "glide_with_style",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've skated this street before. You're out and gone a second before it drops.",
+                    "failure": "The glide went to your head. It clips you on the way down.",
+                },
+            ],
         },
         {
             "label": "Go out the back door",

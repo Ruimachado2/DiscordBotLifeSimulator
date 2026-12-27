@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   admin_dog_walker_returns [bureaucracy/dog_walker_returns.py]: make_the_council_walk_you on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # Licensed as a Dog
 
 EVENT = {

@@ -32,6 +32,21 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_box_dye",
+                                "option": "guess_the_timing",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "After what you once did at your own sink, electric blue done by a professional feels very restful.",
+                    "failure": "It comes out in patches. You've been here before, over your own bath.",
+                },
+            ],
         },
         {
             "label": "Just have the usual",

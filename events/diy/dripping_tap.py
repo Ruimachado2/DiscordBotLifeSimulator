@@ -47,5 +47,26 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S"},
         },
+        {
+            "label": "Use the washer from aisle nine",
+            "description": "It's been in your pocket since.",
+            "critical_success": "A perfect fit. The tap is so grateful that it runs hot first time, every time, for a week.",
+            "success": "In it goes, and the waltz ends.",
+            "mild_success": "It very nearly fits. The waltz becomes a polka.",
+            "mild_failure": "The washer goes down the plughole.",
+            "failure": "Wrong size, wrong tap and, now, wet ceiling.",
+            "critical_failure": "The man in the brown apron is at the door to tell you that wasn't what it was for, with a bill.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "diy_hardware_aisle",
+                        "option": "ask_the_man_in_the_apron",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "effects": {"happiness": "+M", "intelligence": "+XS"},
+            "money_lost": {"critical_failure": "-S"},
+        },
     ],
 }

@@ -36,7 +36,19 @@ EVENT = {
                     "conditions": {"flags": ["spoon_keeper"]},
                     "success": "Your ledger is measured in teaspoons, and certified by a Keeper. She cannot argue with a Keeper.",
                     "failure": "She recognises your teaspoon measures and calls them 'a secret society trick'. The debt goes up.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_haggler",
+                                "option": "hold_your_ground",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Having seen off a haggler in a rain hat, you don't blink. After a long, polite glare, you both agree it cancels out.",
+                },
             ],
             "description": "You've kept notes too.",
             "critical_success": "Your ledger shows she owes you a ladder, three tea bags and a lawnmower. She laughs for the first time in years and calls it quits.",
@@ -85,6 +97,25 @@ EVENT = {
             "critical_failure": "She walks round to the back and taps on the kitchen window. You are lying on the floor eating crisps. She writes it down.",
             "checks": {"fitness": 1},
             "effects": {"stress": "-S", "social": "-S"},
+        },
+        {
+            "label": "Haggle the interest down",
+            "description": "You learnt from a rain hat.",
+            "conditions": {
+                "happened": [
+                    {"event": "thrift_haggler", "option": "out_haggle_her", "outcome": "win"}
+                ]
+            },
+            "critical_success": "By the end she owes you a cup, and bakes it into a cake.",
+            "success": "You get it down to one level spoonful and shake on it.",
+            "mild_success": "You meet in the middle, which is still a lot of sugar.",
+            "mild_failure": "She's met your sort before.",
+            "failure": "The interest goes up every time you open your mouth.",
+            "critical_failure": "You end by signing for a sack.",
+            "effects": {"happiness": "+M", "social": "+S"},
+            "checks": {"intelligence": 1, "social": 1},
+            "money_lost": {"critical_failure": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

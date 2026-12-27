@@ -47,6 +47,21 @@ EVENT = {
             "effects": {"social": "+L"},
             "difficulty": "hard",
             "failure_effects": {"happiness": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_coughing_man",
+                                "option": "offer_him_a_lozenge",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It's the man you gave a lozenge to. He saves you a seat and talks all the way to your turn.",
+                    "failure": "The only person who looks up is the man with the cough, and he has plenty to tell you.",
+                },
+            ],
         },
     ],
 }

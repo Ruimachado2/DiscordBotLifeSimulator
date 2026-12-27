@@ -21,6 +21,33 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_scarecrow",
+                                "option": "join_the_queue",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "The scarecrow gave you the nod once, and word has got round. Blue carries by two votes.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_scarecrow_appraisal",
+                                "option": "ask_for_a_rise",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "You got a rise out of a sack of straw. A committee is nothing. Blue carries by two votes.",
+                    "failure": "Blue is crushed. From someone who got a rise out of straw, the young growers had expected more.",
+                },
+            ],
         },
         {
             "label": "Stand for chairperson",
@@ -49,6 +76,45 @@ EVENT = {
             "critical_failure": "You take the last biscuit. It was the chairman's. It is now minuted.",
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_slug_delegation",
+                                "option": "negotiate_a_treaty",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You have negotiated with slugs; this committee holds no fears. Nine custard creams.",
+                }
+            ],
+        },
+        {
+            "label": "Speak for the scarecrow",
+            "description": "As its assistant.",
+            "critical_success": "You read its statement, which is a long rustle, and the butt question is settled for a generation.",
+            "success": "The committee can't argue with management. You go home with its thanks.",
+            "mild_success": "They note its views and yours.",
+            "mild_failure": "The statement has been partly eaten by a crow.",
+            "failure": "The chairman asks whose side you're on.",
+            "critical_failure": "The committee votes to unstuff your employer, and you're next on the agenda.",
+            "conditions": {
+                "not_happened": [
+                    {
+                        "event": "allot_scarecrow_appraisal",
+                        "option": "hand_in_your_notice",
+                        "outcome": "win",
+                    }
+                ],
+                "happened": [
+                    {"event": "allot_scarecrow_memo", "option": "accept_the_post", "outcome": "win"}
+                ],
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "sets": {"rep": {"council": "+1"}},
         },
     ],
 }

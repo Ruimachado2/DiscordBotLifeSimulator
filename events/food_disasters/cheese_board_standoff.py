@@ -16,6 +16,20 @@ EVENT = {
             "critical_success": "You take the brie and the whole party applauds. The corduroy man offers you his cracker as a prize.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_breakfast_buffet_war",
+                                "option": "snatch_the_sausage",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You have won a sausage under pressure. The brie is child's play and the corduroy man applauds.",
+                }
+            ],
         },
         {
             "label": "Offer it to the stranger",

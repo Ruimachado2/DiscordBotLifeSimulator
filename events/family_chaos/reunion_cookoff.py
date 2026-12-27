@@ -85,5 +85,34 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L", "social": "+M"},
         },
+        {
+            "label": "Do your famous road barbecue",
+            "description": "The one they still talk about.",
+            "critical_success": "Gwendolyn and Derek queue twice and agree on something for the first time in years.",
+            "success": "Your barbecue wins by a mile of sausages.",
+            "mild_success": "A respectable second, with good smoke.",
+            "mild_failure": "Burnt on the outside and on the inside.",
+            "failure": "The smoke settles on the judging table.",
+            "critical_failure": "Grandad helps with the blowtorch.",
+            "effects": {
+                "happiness": "+M",
+                "social": "+M",
+            },
+            "checks": {
+                "social": 1,
+            },
+            "failure_effects": {
+                "social": "-S",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "pub_meat_mountain",
+                        "option": "throw_a_barbecue",
+                        "outcome": "win",
+                    },
+                ],
+            },
+        },
     ],
 }

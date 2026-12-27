@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   wed_speaker_for_hire [weddings/speaker_for_hire.py]: read_it_anyway on a big win (in 3 days)
+#   wed_wedding_video [weddings/wedding_video.py]: read_it_anyway on a loss (in 4 to 10 days)
 # --- End of story links ---
 
 # The Borrowed Speech
@@ -24,6 +25,21 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_borrowed_speech",
+                                "option": "read_it_anyway",
+                                "outcome": "loss",
+                            },
+                        ],
+                    },
+                    "success": "You've been burnt before, so you check every name twice. Not one stumble, and the applause is long.",
+                    "failure": "You check every name twice and still thank everyone for coming to Darren's retirement.",
+                },
+            ],
         },
         {
             "label": "Speak from the heart",
@@ -39,6 +55,15 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"stress": "+M", "social": "-S"},
             "critical_success_sets": {"flags": ["mood_inspired"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wed_wedding_video"}]},
+                    "success": "Having seen yourself on film, you keep it short and true. Your honest "
+                    "little speech goes down beautifully.",
+                    "failure": "Somebody at the back has seen that video and is already filming. You start "
+                    "crying and cannot stop.",
+                }
+            ],
         },
         {
             "label": "Propose a very short toast",
@@ -52,6 +77,51 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"social": "+S", "stress": "-XS"},
             "money_lost": {"failure": "-XS", "critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_team_name",
+                                "option": "a_dreadful_pun",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You finish on the pun from the quiz. The room loves you for it.",
+                    "mild_success": "You try the pun from the quiz. A decent toast, with a groan.",
+                },
+            ],
+        },
+        {
+            "label": "Sing it instead",
+            "description": "You've held a room before.",
+            "critical_success": "Your sung version of a stranger's speech brings the house down. Nobody notices the names.",
+            "success": "Set to a power ballad, it goes down a storm.",
+            "mild_success": "The chorus carries you over the awkward bit.",
+            "mild_failure": "You can't find a rhyme for the bride's name.",
+            "failure": "You hit the high note on the groom's ex.",
+            "critical_failure": "The marquee empties into the rain, as audiences sometimes do.",
+            "effects": {
+                "social": "+L",
+                "happiness": "+S",
+            },
+            "checks": {
+                "social": 1,
+            },
+            "difficulty": "hard",
+            "failure_effects": {
+                "happiness": "-M",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "pub_microphone",
+                        "option": "belt_out_a_power_ballad",
+                        "outcome": "win",
+                    },
+                ],
+            },
         },
     ],
 }

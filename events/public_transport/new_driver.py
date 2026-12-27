@@ -84,6 +84,17 @@ EVENT = {
                 "happiness": "-S",
                 "stress": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "bus_bus_strike_day", "option": "walk_it", "outcome": "win"}
+                        ]
+                    },
+                    "success": "You learnt the back ways on the day of the strike. You arrive well before the bus does.",
+                    "failure": "You try your strike-day short cut. It was only ever short going the other way.",
+                },
+            ],
         },
     ],
 }

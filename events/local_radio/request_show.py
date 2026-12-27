@@ -68,6 +68,22 @@ EVENT = {
             "failure_effects": {
                 "health": "-XS",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "partner": ["dating", "married"],
+                        "happened": [
+                            {
+                                "event": "radio_song_for_partner",
+                                "option": "switch_off_and_dance_instead",
+                                "outcome": "win",
+                            }
+                        ],
+                    },
+                    "success": "{partner} hears it from the hall and joins you, as on the night you switched Lovers' Hour off. A lovely three minutes.",
+                    "mild_failure": "{partner} tries the turn from last time and you catch your hip on the drawer.",
+                },
+            ],
         },
     ],
 }

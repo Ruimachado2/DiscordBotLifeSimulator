@@ -27,6 +27,13 @@ EVENT = {
             "money_gained": {"critical_success": "+XS"},
             "effects": {"money": "-XS", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "fair_something_round"}]},
+                    "success": "The ticket says SOMETHING ROUND IS COMING. She doesn't quite meet your eye. She remembers the cheese.",
+                    "failure": "The ticket says OH DEAR. Last time she at least gave you a shape.",
+                },
+            ],
         },
         {
             "label": "Tell her fortune",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   mus_mermaid_petition [museum/mermaid_petition.py]: tell_the_truth on a big win (in 3 to 8 days)
+# --- End of story links ---
+
 # The Genuine Mermaid
 
 EVENT = {
@@ -13,6 +18,21 @@ EVENT = {
     "options": [
         {
             "label": "Tell the truth",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_mermaid_petition",
+                                "option": "stand_by_the_kipper",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The visitor has heard about your kipper speech and agrees before you've finished. The curator sighs.",
+                    "failure": "One of your old petitioners is passing, and the curator hears the row. You're banned from the whole fish wing.",
+                },
+            ],
             "description": "That is a kipper.",
             "critical_success": "Your honesty is so bracing that the curator puts up a new sign reading PROBABLY A KIPPER. Visitors double.",
             "success": "The visitor thanks you and the curator, after a pause, agrees.",
@@ -29,6 +49,21 @@ EVENT = {
         },
         {
             "label": "Defend the mermaid",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_mermaid_petition",
+                                "option": "sign_the_petition_yourself",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You signed for her, and you meant it. The visitor leaves enchanted.",
+                    "failure": "You're waving your petition signature about when the doll half falls off.",
+                },
+            ],
             "description": "Who are we to say?",
             "critical_success": "Your speech on wonder gets a round of applause and a free family ticket.",
             "success": "The visitor leaves enchanted. The mermaid seems pleased.",
@@ -62,6 +97,20 @@ EVENT = {
                 "stress": "-S",
             },
             "difficulty": "easy",
+        },
+        {
+            "label": "Give a short lecture on it",
+            "description": "You did not get a degree for nothing.",
+            "conditions": {"experiences": ["degree"]},
+            "critical_success": "Your lecture on the history of fake mermaids is so good the museum pays you to do it weekly.",
+            "success": "Kipper and doll are both explained, and both somehow more wonderful for it.",
+            "mild_success": "The visitor follows as far as the second footnote.",
+            "mild_failure": "Your degree wasn't in this, and it shows.",
+            "failure": "The visitor has a better degree, in fish.",
+            "critical_failure": "You talk until the lights go off. The mermaid is the only one left.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+M", "social": "+XS"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   allot_shed_orangery [allotments/shed_orangery.py]: explore_the_corridor on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # Roomier Than It Looks
 
 EVENT = {
@@ -10,6 +15,21 @@ EVENT = {
     "options": [
         {
             "label": "Explore the corridor",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_shed_orangery",
+                                "option": "water_every_tree",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The orange trees rustle hello, and somebody among them passes you the trowel.",
+                    "failure": "You go to see the orange trees, lose track, and come out three hours later with no trowel.",
+                },
+            ],
             "description": "Just a little way.",
             "critical_success": "You stroll through an orangery in full summer and come out refreshed, pocketing a very fine peach.",
             "success": "A pleasant walk, a warm breeze and, eventually, the trowel.",

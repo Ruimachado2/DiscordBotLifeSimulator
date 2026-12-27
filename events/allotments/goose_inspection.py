@@ -20,6 +20,13 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "allot_weigh_in", "outcome": "big_win"}]},
+                    "success": "The lead goose has heard about show day. A respectful honk, and your cabbage passes.",
+                    "failure": "The lead goose has heard about show day and expected far better. The cabbage is eaten on the spot.",
+                }
+            ],
         },
         {
             "label": "Shoo them off",
@@ -46,6 +53,20 @@ EVENT = {
             "critical_failure": "One of them was already in the shed.",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Show them your rosette",
+            "description": "Credentials, held at beak height.",
+            "conditions": {"happened": [{"event": "allot_weigh_in", "outcome": "big_win"}]},
+            "critical_success": "The geese examine it, form a line and salute. Nobody touches your row all year.",
+            "success": "A rosette is a rosette. They honk and move on.",
+            "mild_success": "They take the rosette for inspection and return most of it.",
+            "mild_failure": "They ask who judged it.",
+            "failure": "They decide you are showing off and eat the cabbage.",
+            "critical_failure": "The rosette is confiscated by beak and the row with it.",
+            "checks": {"social": 1},
+            "effects": {"social": "+S", "happiness": "+M"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

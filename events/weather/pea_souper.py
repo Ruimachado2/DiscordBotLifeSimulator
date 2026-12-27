@@ -33,6 +33,17 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "bus_new_driver", "option": "guide", "outcome": "win"}
+                        ]
+                    },
+                    "success": "You once guided a whole bus home. A lost postman is nothing, and there's a biscuit in it.",
+                    "failure": "You once guided a whole bus home. Today you walk into a bollard and apologise to it at length.",
+                },
+            ],
         },
         {
             "label": "Invite the fog in",
@@ -82,6 +93,26 @@ EVENT = {
             "critical_failure_sets": {
                 "flags": ["mood_paranoid"],
             },
+        },
+        {
+            "label": "Blow the fog away with your fan",
+            "description": "The one that has always blown your way.",
+            "critical_success": "It clears the whole town. People come out blinking and buy you things.",
+            "success": "A clean, fog-free path opens in front of you all the way to the shops.",
+            "mild_success": "You get a small clear patch the size of a dinner plate.",
+            "mild_failure": "The flex isn't long enough.",
+            "failure": "The fan blows the fog into your house.",
+            "critical_failure": "It blows the hats off a funeral you couldn't see.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wx_last_fan",
+                        "option": "ask_the_fan_who_it_prefers",
+                        "outcome": "critical_success",
+                    }
+                ]
+            },
+            "effects": {"happiness": "+M", "social": "+S"},
         },
     ],
 }

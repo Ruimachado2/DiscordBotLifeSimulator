@@ -45,7 +45,21 @@ EVENT = {
                     "success": "After fifteen goes at Auntie Maureen's family portrait, you can do this in your sleep. One press, one sprint, one perfect photo.",
                     "mild_success": "Maureen's tripod training pays off, mostly. One of you is a blur.",
                     "mild_failure": "Somebody puts a tea towel on their head. It's spreading.",
-                }
+                },
+                {
+                    "conditions": {
+                        "flags": ["best_friend"],
+                        "happened": [
+                            {
+                                "event": "post_photo_booth",
+                                "option": "squeeze_in_with_friend",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The timer photo is shaky but warm, and {friend} pins it next to your strip from the post office booth.",
+                    "failure": "You are a streak. {friend} says the photo booth at the post office did this better.",
+                },
             ],
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "fitness": "+XS"},

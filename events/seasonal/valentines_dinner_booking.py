@@ -76,5 +76,22 @@ EVENT = {
             "effects": {"stress": "-M"},
             "money_lost": {"critical_success": "-XS"},
         },
+        {
+            "label": "Cook for one or two in Beach Hut Thirteen",
+            "description": "A kettle, a view and no violins.",
+            "conditions": {
+                "happened": [{"event": "sea_beach_hut", "outcome": "win"}],
+                "not_happened": [
+                    {"event": "sea_beach_hut", "option": "rent_it_to_strangers", "outcome": "loss"}
+                ],
+            },
+            "critical_success": "Chips, a sunset and a sea like glass. It is the best Valentine's table in the county.",
+            "success": "Two striped chairs, a flask and no swan. Lovely.",
+            "mild_success": "Chilly, but charming.",
+            "mild_failure": "The kettle takes an age.",
+            "failure": "The wind takes dinner.",
+            "critical_failure": "A swan has found out about the hut.",
+            "effects": {"happiness": "+M", "stress": "-S"},
+        },
     ],
 }

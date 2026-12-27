@@ -21,6 +21,21 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
             "failure_sets": {"flags": ["mood_paranoid"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "invent_clone_machine",
+                                "option": "fight_the_clone_for_your_identity",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You part on friendly terms, which is more than you managed with the clone in the hallway.",
+                    "failure": "You're not sure which of you walked out. You've had this trouble with copies before.",
+                },
+            ],
         },
         {
             "label": "Find the trick",

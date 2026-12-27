@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   park_squirrel_terms [the_park/squirrel_terms.py]: trade on high failure (in 2 to 6 days)
+# --- End of story links ---
+
 # The Squirrel Has Your Keys
 
 EVENT = {
@@ -22,6 +27,16 @@ EVENT = {
         },
         {
             "label": "Trade",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "pet_squirrel_racket", "option": "pay_up", "outcome": "win"}
+                        ]
+                    },
+                    "success": "They know you as a reliable payer of nuts. One peanut, on account, and the keys are yours.",
+                },
+            ],
             "description": "Everyone has a price.",
             "critical_success": "The squirrel swaps your keys for a biscuit and throws in a lost banknote.",
             "success": "One peanut and the keys are yours.",
@@ -47,6 +62,21 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+        },
+        {
+            "label": "Send Gerald up",
+            "description": "Rodent to rodent.",
+            "critical_success": "Gerald returns with your keys and a small bag of the squirrel's savings, which he lets you hold.",
+            "success": "A brief word on a branch and the keys drop into your hand.",
+            "mild_success": "He gets the keys, minus one he says is his fee.",
+            "mild_failure": "Gerald and the squirrel get talking and forget you.",
+            "failure": "Gerald takes the squirrel's side.",
+            "critical_failure": "Gerald keeps the keys.",
+            "conditions": {"cast": {"hamster": {"min": 1}}},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "money_gained": {"critical_success": "+S"},
+            "sets": {"cast": {"hamster": "+1"}},
+            "failure_sets": {"cast": {"hamster": "-1"}},
         },
     ],
 }

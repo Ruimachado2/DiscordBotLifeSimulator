@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   radio_behind_the_glass [local_radio/behind_the_glass.py]: run_the_sound_desk on high failure (in 1 to 3 days)
+# --- End of story links ---
+
 # Youth Takeover Hour
 
 EVENT = {

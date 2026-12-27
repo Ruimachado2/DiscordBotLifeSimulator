@@ -42,6 +42,21 @@ EVENT = {
             "failure_effects": {
                 "health": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "friend_karaoke_slot",
+                                "option": "give_it_everything",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The lungs that managed that power ballad find the snorer's key and cancel it out.",
+                    "failure": "Your snore changes key in the last chorus. Two more snorers join in. It's a choir now.",
+                },
+            ],
         },
         {
             "label": "Lie there and seethe",
@@ -64,6 +79,28 @@ EVENT = {
             "sets": {
                 "flags": ["mood_inspired"],
             },
+        },
+        {
+            "label": "Move into the little tent",
+            "description": "They did give it to you.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "camp_five_spare_poles",
+                        "option": "hand_them_over_and_help",
+                        "outcome": "critical_success",
+                    }
+                ]
+            },
+            "critical_success": "You pitch it by the stream in two minutes and sleep until noon. Someone has left you a bacon roll.",
+            "success": "Up it goes, far away. Silence, and every pole accounted for.",
+            "mild_success": "It's a bit short for your feet, but it's quiet.",
+            "mild_failure": "You can still hear them, faintly, in time with the flaps.",
+            "failure": "One pole is missing. You wear the tent until morning.",
+            "critical_failure": "You pitch it in the dark, on the edge of the pond.",
+            "checks": {"intelligence": 1},
+            "effects": {"stress": "-M", "health": "+XS"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

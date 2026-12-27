@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_baker_the_sponge [cast/baker_the_sponge.py]: find_her_what_she_needs, offer_to_help_bake_it on a win (in 2 to 7 days), if its conditions hold
+# --- End of story links ---
+
 # The neighbour at number 14 comes round to borrow something alarming.
 
 # Not while the aliens may be holding her (events/street_war/war_hostage.py).
@@ -70,6 +75,44 @@ EVENT = {
             "failure_effects": {"social": "-S"},
             "sets": {"cast": {"baker": "+1"}},
             "failure_sets": {"cast": {"baker": "-1"}},
+        },
+        {
+            "label": "Lend her your whole kitchen",
+            "description": "Island, fancy tap and all.",
+            "conditions": {
+                "flags": [
+                    "item_kitchen",
+                ],
+            },
+            "critical_success": "She bakes there all afternoon, weeps over the sparkling tap and leaves you the finest sponge ever made on this street.",
+            "success": "A triumph of a sponge, and she leaves half behind as rent.",
+            "mild_success": "She says your oven runs hot, but the cake is nice.",
+            "mild_failure": "There's flour in places you didn't know you had.",
+            "failure": "She leaves the self-closing drawer full of batter.",
+            "critical_failure": "Something nine feet long won't come out of your oven, and you pay to have the door refitted.",
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "sets": {
+                "cast": {
+                    "baker": "+2",
+                },
+            },
+            "failure_sets": {
+                "cast": {
+                    "baker": "-1",
+                },
+            },
         },
     ],
 }

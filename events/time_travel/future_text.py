@@ -36,7 +36,21 @@ EVENT = {
                     "conditions": {"flags": ["time_traveller"]},
                     "success": "You've been in that microwave: you know how this works. Future-you texts back a long list, mostly pensions, and one very good tip.",
                     "failure": "Future-you texts: 'This is about the microwave, isn't it?' followed by a bill for texting the year 2066.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_postie_your_reply",
+                                "option": "read_it_as_if_it_s_new",
+                                "outcome": "win",
+                            }
+                        ],
+                        "cast": {"postie": "met"},
+                    },
+                    "success": "You've had post from yourself before, by way of {postie}, so you know to be polite. A long list of advice comes back, mostly pensions, and some of it is very kind.",
+                    "failure": "You've had post from yourself before and it came free. This comes with a phone bill for texting the year 2066.",
+                },
             ],
         },
         {

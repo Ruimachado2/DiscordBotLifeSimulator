@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_nine_hundredth_reading [alien_abduction/nine_hundredth_reading.py]: pick_the_next_book_yourself on high success (in 6 to 14 days)
+# --- End of story links ---
+
 # The Book Club Takes a Turn
 
 EVENT = {
@@ -15,6 +20,21 @@ EVENT = {
     "options": [
         {
             "label": "Ask for their notes",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_nine_hundredth_reading",
+                                "option": "offer_them_the_sequel",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "They've moved on to the sequels and have notes on all of them. You learn a startling amount about the vicar.",
+                    "failure": "Their notes on the sequel give away the ending of tonight's book too, somehow.",
+                },
+            ],
             "description": "A fresh pair of tentacles.",
             "critical_success": "Their notes are astonishing. The club has never had a better evening, and the librarian cries at the point about the herring.",
             "success": "Their reading is startling and a bit alarming, but everybody learns something about the herring.",

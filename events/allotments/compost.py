@@ -23,6 +23,21 @@ EVENT = {
             "money_gained": {"critical_success": "+S"},
             "failure_effects": {"social": "-S", "health": "-XS"},
             "failure_sets": {"flags": ["mood_smells_of_fish"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "food_courgette_glut",
+                                "option": "hide_them_and_say_nothing",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Down in the heap are courgettes you have met before. They made superb soil.",
+                    "mild_success": "Half turned. Something courgette-shaped looks up at you, and you stop there.",
+                }
+            ],
         },
         {
             "label": "Cook a potato in it",
@@ -48,6 +63,28 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"intelligence": "+S", "stress": "-S"},
+        },
+        {
+            "label": "Ask the slugs to turn it",
+            "description": "Old comrades from the snail war.",
+            "critical_success": "Ten thousand slugs turn it overnight into soil so fine that growers queue to buy it.",
+            "success": "By morning it's turned, settled and faintly silver.",
+            "mild_success": "They turn the near side and have a rest.",
+            "mild_failure": "They'll be with you by the end of the month.",
+            "failure": "They eat the fork handle and call it a fee.",
+            "critical_failure": "The slugs move in and declare the heap a republic.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "allot_slug_treaty",
+                        "option": "march_out_beside_them",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

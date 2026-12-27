@@ -18,7 +18,20 @@ EVENT = {
                     "conditions": {"experiences": ["degree"]},
                     "success": "Three years of footnotes were good for something. You cite page forty-one back at them. A nod of respect.",
                     "failure": "You begin 'at university we were taught'. You lose the argument, the game and the sheep.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_rules_review",
+                                "option": "argue_for_laughter",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You have beaten a warden's laminate. A board game is nothing. They give you a nod of respect.",
+                    "failure": "You bring up your triumph at the rules review. They ask to see the minutes, and you lose the sheep.",
+                },
             ],
             "description": "Two can read a rulebook.",
             "critical_success": "You find a footnote that overrules them. They shake your hand, and the group applauds the best debate ever held over a cardboard sheep.",

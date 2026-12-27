@@ -20,6 +20,13 @@ EVENT = {
             "checks": {"fitness": 1},
             "difficulty": "hard",
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_gym"]},
+                    "success": "Those gym mornings pay off. Crack! Down goes a coconut, glue or no glue.",
+                    "failure": "'Warm up first,' Winston always says. Your shoulder goes twang and the coconuts are unmoved.",
+                }
+            ],
         },
         {
             "label": "Inspect the posts",

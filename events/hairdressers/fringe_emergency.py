@@ -25,6 +25,13 @@ EVENT = {
             "failure_effects": {"happiness": "-M"},
             "sets": {"flags": ["hair_home_cut"]},
             "failure_sets": {"flags": ["hair_home_cut", "mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "hair_hat_weather"}]},
+                    "success": "You have learned from last time. One small snip, then you put the scissors in another room.",
+                    "failure": "You swore never again after the hat weather. You were right to.",
+                },
+            ],
         },
         {
             "label": "Get it done properly",
@@ -36,6 +43,15 @@ EVENT = {
             "failure": "The barber was having a bad day and it shows, mostly on you.",
             "critical_failure": "You said 'just a bit off the top'. They heard 'off'.",
             "effects": {"money": "-XS", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "hair_mirror_reveal", "option": "say_lovely"}]
+                    },
+                    "success": "The barber remembers that you love everything they do, and for once they're right.",
+                    "failure": "The barber remembers that you called the last one lovely, and has gone further in the same direction.",
+                },
+            ],
         },
         {
             "label": "Buy a headband",

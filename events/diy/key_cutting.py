@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   diy_key_returns [diy/key_returns.py]: drop_it_down_a_drain on high failure (in 1 to 4 days)
+# --- End of story links ---
+
 # The Key That Opens Too Much
 
 EVENT = {
@@ -8,6 +13,33 @@ EVENT = {
     "options": [
         {
             "label": "Take it back",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_key_returns",
+                                "option": "hand_it_in_at_the_hardware_shop",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The key cutter remembers the last one. He cuts you a plain one very slowly, and checks it on nothing.",
+                    "failure": "'Not you again,' he says, and says you must have done something to it.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_hardware_aisle",
+                                "option": "ask_the_man_in_the_apron",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The man in the brown apron recognises you and swaps it for an ordinary, boring, excellent key.",
+                },
+            ],
             "description": "That's not right.",
             "critical_success": "The key cutter is so grateful for your honesty that he gives you his entire tip jar.",
             "success": "He swaps it for an ordinary, boring, excellent key.",

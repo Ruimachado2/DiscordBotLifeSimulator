@@ -78,6 +78,13 @@ EVENT = {
                 "failure": "-S",
                 "critical_failure": "-L",
             },
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "job_chime_tester", "outcome": "win"}]},
+                    "success": "You tested the chimes for the driver's cousin, so you're family. A natural with the scoop, and you get a share.",
+                    "mild_failure": "You show off your chime expertise, continuously.",
+                },
+            ],
         },
     ],
 }

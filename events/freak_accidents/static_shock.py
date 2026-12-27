@@ -75,6 +75,21 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_last_fan",
+                                "option": "ask_the_fan_who_it_prefers",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your fan blows the static gently off you, and you step out carefully into the world.",
+                    "critical_failure": "The fan means well and blows on you. It doesn't fade. It builds.",
+                },
+            ],
         },
     ],
 }

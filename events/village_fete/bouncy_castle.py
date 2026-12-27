@@ -20,6 +20,21 @@ EVENT = {
             "checks": {"fitness": 1},
             "money_lost": {"critical_failure": "-M"},
             "critical_success_effects": {"stress": -15},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_trampoline",
+                                "option": "go_for_the_top_bounce",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After the neighbours' trampoline this is gentle stuff, and you bounce like a professional. Your shoes are somewhere.",
+                    "failure": "The trampoline gave you big ideas. The castle has walls, briefly, and then you're in the hay bales.",
+                }
+            ],
         },
         {
             "label": "Guard it until he's back",

@@ -23,6 +23,13 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wait_lemon_tart", "outcome": "win"}]},
+                    "success": "The last tart was such a success that you take the pudding page too, very cleanly.",
+                    "failure": "The receptionist has heard about your tart, and has had her eye on you since you sat down.",
+                },
+            ],
         },
         {
             "label": "Memorise it",

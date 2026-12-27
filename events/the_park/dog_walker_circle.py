@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   park_oak_ruling [the_park/oak_ruling.py]: join_the_gossip on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The Dog Walkers' Circle
 
 EVENT = {
@@ -8,6 +13,20 @@ EVENT = {
     "options": [
         {
             "label": "Join the gossip",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_jogger_overtake",
+                                "option": "cut_across_the_grass",
+                                "outcome": "failure",
+                            }
+                        ]
+                    },
+                    "failure": "The jogger got here first. Everyone has heard about you and the short cut.",
+                },
+            ],
             "description": "Just listen. And add a bit.",
             "critical_success": "You know something nobody else does. They give you the good spot by the trunk and the freedom of the oak.",
             "success": "You swap some fine gossip and leave glowing.",
@@ -22,6 +41,20 @@ EVENT = {
         },
         {
             "label": "Bring your own pet",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_best_in_show",
+                                "option": "train_hard_for_weeks",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Word of the village show has got round. You and {pet} are mobbed.",
+                },
+            ],
             "description": "A ticket in.",
             "critical_success": "Your pet is elected chair. You're allowed to hold the lead and take notes.",
             "success": "{pet} makes friends and, by association, so do you.",

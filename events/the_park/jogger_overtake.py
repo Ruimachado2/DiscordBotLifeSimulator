@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   park_jogger_lesson [the_park/jogger_lesson.py]: race_him on a big win (in 3 to 9 days)
+# --- End of story links ---
+
 # The Smug Jogger
 
 EVENT = {
@@ -8,6 +13,33 @@ EVENT = {
     "options": [
         {
             "label": "Race him",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_jogger_lesson",
+                                "option": "run_him_ragged",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "He's learned everything you taught him. You still beat him, by a whistle.",
+                    "failure": "He overtakes you using your own advice, and shouts it back at you.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_outdoor_gym",
+                                "option": "do_the_full_circuit",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "All those squeaky machines pay off. You pass him humming the first few notes of the anthem.",
+                },
+            ],
             "description": "One lap. Everything on the line.",
             "critical_success": "You pass him so fast his headband spins. He asks you to coach him. You say you'll think about it.",
             "success": "You beat him by a nose and pretend you aren't dying.",
@@ -36,6 +68,20 @@ EVENT = {
         },
         {
             "label": "Let him have it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_jogger_overtake",
+                                "option": "race_him",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "He sees it's you, remembers last time and suddenly has a shoelace to do.",
+                },
+            ],
             "description": "Some people need this.",
             "critical_success": "He trips over his own smugness and you help him up with enormous grace. It's the best moment of your month.",
             "success": "You stroll on in perfect peace.",
@@ -45,6 +91,24 @@ EVENT = {
             "critical_failure": "He signs you up for his running club before you can speak. They meet at dawn.",
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+        {
+            "label": "Blow the coaching whistle",
+            "description": "You still have his.",
+            "critical_success": "He stops dead, salutes and runs your errands for the afternoon, calling it interval training.",
+            "success": "He drops into star jumps at once. You stroll past in triumph.",
+            "mild_success": "He slows, out of habit.",
+            "mild_failure": "Three strangers start doing laps for you.",
+            "failure": "A dog answers it instead.",
+            "critical_failure": "Every jogger in the park converges on you, wanting instruction.",
+            "conditions": {
+                "happened": [
+                    {"event": "park_jogger_lesson", "option": "run_him_ragged", "outcome": "win"}
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

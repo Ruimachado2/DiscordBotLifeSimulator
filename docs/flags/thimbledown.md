@@ -7,5 +7,5 @@ Flags used by the cards in the thimbledown category. 2 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `pocket_buttons` | A pocketful of buttons: Money, in Thimbledown | `miniature_long_grass`, `thimbledown_ant_column`, `thimbledown_beetle_joust`, `thimbledown_button_market`, `thimbledown_wasp_raid`, `thimbledown_way_home` | `thimbledown_button_market`, `thimbledown_way_home` | `thimbledown_button_market` |  |
+| `pocket_buttons` | A pocketful of buttons: Money, in Thimbledown | `miniature_long_grass`, `thimbledown_ant_column`, `thimbledown_beetle_joust`, `thimbledown_button_market`, `thimbledown_queens_second_tour`, `thimbledown_queens_tenth`, `thimbledown_wasp_raid`, `thimbledown_way_home` | `thimbledown_button_market`, `thimbledown_way_home` | `thimbledown_button_market` |  |
 | `thimbledown_hero` | Hero of Thimbledown: Stood up to wasps. Not much frightens them now | `thimbledown_wasp_raid` |  |  |  |

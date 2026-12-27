@@ -40,7 +40,19 @@ EVENT = {
                     "conditions": {"flags": ["heist_has_marrow"]},
                     "success": "You say it with a warm golden marrow under your jumper and the confidence of someone with bigger problems. They close the case.",
                     "failure": "The landlord has never heard of you. Also, the tallest one wants to know what that is under your jumper. They fine you and leave before you can explain.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_sorry_we_missed_you",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You explain that the post is useless, with the conviction of someone who knows that red card. They give up.",
+                    "failure": "You blame the post. The tallest one points at the pile from under your own fruit bowl.",
+                },
             ],
             "success": "You sound so sure that they give up and close the case.",
             "mild_success": "They don't believe you, but the paperwork would take all week. The case is closed.",

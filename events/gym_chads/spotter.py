@@ -26,11 +26,25 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "gym_chads_aqua_day",
+                                "option": "put_them_through_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'You taught us to float,' whispers Winston, and you lift a personal best.",
+                    "failure": "Winston starts reminiscing about the shallow end, gets emotional and "
+                    "forgets to spot you.",
+                },
+                {
                     "conditions": {"happened": [{"event": "gym_chads_many_hands"}]},
                     "success": "'You trusted us with your sofa,' says Winston, hovering like a kind cloud. You lift a personal best.",
                     "mild_success": "Winston chats about your sofa the whole set. It's distracting, but lovely.",
                     "failure": "Winston asks how the sofa is, gets emotional about it and forgets to spot you.",
-                }
+                },
             ],
         },
         {

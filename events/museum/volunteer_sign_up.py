@@ -62,6 +62,21 @@ EVENT = {
                 "intelligence": "+S",
                 "happiness": "+XS",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_donate_junk",
+                                "option": "donate_the_spoon",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A pleasant hour. You visit your spoon twice and tell a stranger it's yours.",
+                    "mild_success": "Half the rooms are shut, including the one with your spoon.",
+                }
+            ],
         },
         {
             "label": "Keep walking",

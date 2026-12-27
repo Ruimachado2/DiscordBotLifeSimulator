@@ -38,6 +38,14 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "money": "+XS"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "school_tuck_shop_bank", "outcome": "win"}]
+                    },
+                    "success": "After the playground bank, a society tin holds no mysteries. The books balance and Gary is found out.",
+                }
+            ],
         },
         {
             "label": "Hold a tasting evening",
@@ -57,7 +65,19 @@ EVENT = {
                     "success": "Halfway through, Clive from the school trip walks in, weeps at your Stilton and stays all night. The society has never been so learned.",
                     "mild_success": "You pass off a lot of Clive's curd facts as your own. It goes down well.",
                     "failure": "The smell takes you straight back to the vat on the school trip, and you set off the fire alarm getting out.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_cheese_trip",
+                                "option": "ask_clive_lots_of_questions",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Everything Clive told you at the factory comes flooding back. You're the toast of the society.",
+                },
             ],
         },
         {

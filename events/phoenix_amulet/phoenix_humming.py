@@ -28,6 +28,20 @@ EVENT = {
         {
             "label": "Call a professional",
             "description": "A gas engineer, not a priest. Probably.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_fixer_singing_boiler",
+                                "outcome": "win",
+                                "option": "keep_the_singing",
+                            },
+                        ],
+                    },
+                    "success": "The engineer finds a cracked pipe behind the singing boiler, which complains in a deep bass throughout. Fixed.",
+                },
+            ],
             "critical_success": "The engineer finds a leak that would have been very bad news, shakes your hand, and gives you a discount for 'having good instincts'.",
             "success": "The engineer finds a cracked pipe and fixes it. He asks how you knew. You say 'a hunch'. The amulet hums smugly.",
             "mild_success": "The engineer tightens something and charges you for it. The hum stops, so fair enough.",
@@ -76,6 +90,39 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "health": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Ask Big Sue to have a listen",
+            "description": "If it hums, she can thump it.",
+            "conditions": {
+                "cast": {
+                    "fixer": "met",
+                },
+            },
+            "critical_success": "Big Sue thumps the wall once. The hum turns into a lovely chord, the boiler is better than new and she won't take a penny.",
+            "success": "She finds the fault by ear, mends it and tells the amulet to hush. It does.",
+            "mild_success": "She mends something. The amulet hums a bit less.",
+            "mild_failure": "She mends the amulet's hum into a whistle.",
+            "failure": "She fixes the wrong thing, very thoroughly.",
+            "critical_failure": "She thumps the amulet. It thumps back, through the boiler, and you pay for the boiler.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "sets": {
+                "cast": {
+                    "fixer": "+1",
+                },
+            },
         },
     ],
 }

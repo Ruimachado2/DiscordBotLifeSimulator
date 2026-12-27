@@ -64,6 +64,42 @@ EVENT = {
             "effects": {
                 "stress": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_panto_horse",
+                                "option": "be_the_back_legs",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Anyone who's done panto can stand still in a silly costume. Nobody notices.",
+                    "failure": "You sneeze in front of a party of pensioners, two of whom saw your panto.",
+                }
+            ],
+        },
+        {
+            "label": "Touch up their faces too",
+            "description": "You've painted a whole library.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "play_auditions",
+                        "option": "offer_to_paint_scenery",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "The milkmaid has never looked so alive. An art society asks who your teacher was.",
+            "success": "Six rosy, clean waxworks. Scout hut training pays off.",
+            "mild_success": "Five look well. The blacksmith looks surprised.",
+            "mild_failure": "All six now look faintly like Gerry.",
+            "failure": "You give the milkmaid a moustache that won't come off.",
+            "critical_failure": "A school trip sees the new faces and two children have to be taken home.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+M", "intelligence": "+XS"},
         },
     ],
 }

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wed_guard_the_icing [weddings/guard_the_icing.py]: stand_to_attention on a win (in 2 days)
+# May book:
+#   wed_first_anniversary [weddings/first_anniversary.py]: any option except give_it_straight_back on a win (in 12 to 25 days)
 # --- End of story links ---
 
 # The Top Tier
@@ -30,6 +32,23 @@ EVENT = {
             "effects": {"social": "+M"},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_first_anniversary",
+                                "option": "thaw_it_with_ceremony",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "You've a name for this now. Wrapped, labelled and safe, and the couple are "
+                    "delighted.",
+                    "failure": "Even a famous cake keeper can leave the freezer open overnight. You just "
+                    "have.",
+                }
+            ],
         },
         {
             "label": "Just one slice a week",

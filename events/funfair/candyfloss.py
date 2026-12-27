@@ -34,6 +34,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "sets": {"rep": {"neighbours": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_alien_queue_demonstration",
+                                "option": "rope_in_the_whole_street",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You hold it up and a dozen neighbours form a perfect queue without being asked. They've had practice. Everyone gets a tuft.",
+                    "failure": "The neighbours queue for it in the approved manner, and you run out halfway down. There is muttering, in an orderly line.",
+                }
+            ],
         },
         {
             "label": "Politely decline",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   radio_the_ham [local_radio/the_ham.py]: enter_guess_the_weight_of_the_ham on a win (in 1 to 4 days)
+# --- End of story links ---
+
 # The Roadshow Arrives
 
 EVENT = {
@@ -8,6 +13,20 @@ EVENT = {
     "options": [
         {
             "label": "Enter Guess the Weight of the Ham",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_the_ham",
+                                "option": "eat_it_yourself_patiently",
+                            },
+                        ],
+                    },
+                    "success": "Having once eaten your way through one, you know a ham to the ounce. You win another very large one.",
+                    "mild_failure": "You guess high. The last ham felt much heavier by the end.",
+                },
+            ],
             "description": "Lift nothing. Look hard.",
             "critical_success": "You're right to the gram. The ham is yours and the crowd carries it home behind you.",
             "success": "Close enough to win. A very large ham.",
@@ -105,6 +124,24 @@ EVENT = {
             "money_lost": {
                 "failure": "-S",
             },
+        },
+        {
+            "label": "Sing your jingle from the van",
+            "description": "The crowd may know it.",
+            "critical_success": "The whole square sings it back. The man with the van weeps and hands you the takings from the bucket.",
+            "success": "Three notes in and the queue at the chemist has joined you. A lovely, loud afternoon.",
+            "mild_success": "They sing along, though with different words about the bin lorry.",
+            "mild_failure": "Someone shouts that it has been in their head since you wrote it, and not kindly.",
+            "failure": "You forget your own jingle and have to be prompted by a child.",
+            "critical_failure": "The crowd remembers exactly whose tune it is and chases the van, with you in it.",
+            "conditions": {
+                "happened": [
+                    {"event": "radio_jingle", "option": "write_a_banger", "outcome": "win"}
+                ]
+            },
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

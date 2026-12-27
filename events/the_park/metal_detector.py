@@ -24,6 +24,20 @@ EVENT = {
         },
         {
             "label": "Fetch the keeper",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "park_keeper_hat", "outcome": "win"}]},
+                    "mild_success": "The keeper, who still remembers his hat, promises to dig on Thursday as a special favour.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "park_keeper_hat", "option": "wade", "outcome": "loss"}
+                        ]
+                    },
+                    "mild_failure": "The keeper remembers you and the hat, assumes the worst and confiscates the detector. Its owner is livid.",
+                },
+            ],
             "description": "Do it properly.",
             "critical_success": "It's the lost mayoral chain! There's a reward, a ceremony and a small sausage roll.",
             "success": "The keeper digs, finds his long-lost trowel and is overjoyed.",

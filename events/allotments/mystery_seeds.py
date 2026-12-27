@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   allot_purple_harvest [allotments/purple_harvest.py]: plant_them_anyway on a win (in 4 to 9 days)
+# --- End of story links ---
+
 # Seeds in a Plain Packet
 
 EVENT = {
@@ -23,6 +28,21 @@ EVENT = {
         },
         {
             "label": "Wait for Wednesday",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_purple_harvest",
+                                "option": "wait_for_a_wednesday",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've waited for a Wednesday before and you know it pays. The best beans of your life.",
+                    "critical_failure": "On Wednesday the packet says 'Not Wednesdays either', which after last time feels personal.",
+                },
+            ],
             "description": "Patience, for once.",
             "critical_success": "Wednesday's planting wins you the admiration of every grower on the site.",
             "success": "You plant them on Wednesday and get the best beans of your life.",
@@ -44,6 +64,20 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
             "money_gained": {"critical_success": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_waiting_list",
+                                "option": "ask_the_old_hands_for_advice",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The old hands told you about packets like this. You learn a great deal, mostly to leave Tuesdays alone.",
+                }
+            ],
         },
     ],
 }

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sea_flamingo_returns [seaside/flamingo_returns.py]: leave_it_in_the_shop on a loss (in 4 to 12 days); sail_it_out_to_sea on high failure (in 4 to 12 days)
+# --- End of story links ---
+
 # The Inflatable Flamingo
 
 EVENT = {
@@ -10,6 +15,21 @@ EVENT = {
     "options": [
         {
             "label": "Sail it out to sea",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_flamingo_returns",
+                                "option": "make_friends_with_it",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Since that evening on your flamingo armchair, you know how to sit. A stately float and a gentle landing.",
+                    "failure": "You thought you and flamingos had an understanding. This one throws you off and goes back alone.",
+                },
+            ],
             "description": "Recline upon your steed.",
             "critical_success": "You drift in majesty past the pier as crowds wave, and wash up beside an ice cream you did not order.",
             "success": "A stately float and a gentle landing.",
@@ -38,6 +58,21 @@ EVENT = {
         },
         {
             "label": "Leave it in the shop",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_flamingo_returns",
+                                "option": "let_the_air_out",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You have flattened one of these before. You leave this one well alone and feel very wise.",
+                    "critical_failure": "It follows you to the coach park. It seems to know what you did to the last one.",
+                },
+            ],
             "description": "It looked at you funny.",
             "critical_success": "The shopkeeper, relieved, gives you a free bucket, spade and a knowing handshake.",
             "success": "A wise choice. You feel it in your bones.",

@@ -21,6 +21,12 @@ EVENT = {
             "critical_failure": "You move it to the same night as {partner}'s mother's birthday. Nobody has marked that one.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "money": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wait_dentist_fish"}]},
+                    "success": "{partner} knows you hate to keep that fish waiting, and is touched that you moved it anyway.",
+                },
+            ],
         },
         {
             "label": "Ask {partner} to move theirs",

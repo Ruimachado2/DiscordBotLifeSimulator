@@ -43,6 +43,21 @@ EVENT = {
                     "mood_smug",
                 ],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_play",
+                                "option": "audition_for_the_lead",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A clean performance. You've had an opening night before, and it shows.",
+                    "failure": "At school the man in the front row was your dad. This one minds being accused.",
+                }
+            ],
         },
         {
             "label": "Improvise boldly",
@@ -81,6 +96,28 @@ EVENT = {
                 "stress": "-M",
                 "health": "+S",
             },
+        },
+        {
+            "label": "Unleash the pause",
+            "description": "The Scout hut remembers it.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "play_forgotten_line",
+                        "option": "stare_meaningfully",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "The pause is so vast that the murderer confesses just to end it. It isn't even their cue.",
+            "success": "You stare. The hall holds its breath. Then you arrest exactly the right person.",
+            "mild_success": "A good pause, a shade long.",
+            "mild_failure": "Someone's dad stops filming to check the battery.",
+            "failure": "The prompter, who has heard about your pauses, shouts immediately.",
+            "critical_failure": "The curtain comes down, as they think you've finished.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+L", "social": "+M"},
+            "difficulty": "hard",
         },
     ],
 }

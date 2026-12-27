@@ -66,7 +66,12 @@ EVENT = {
                     "conditions": {"happened": [{"event": "time_victorian_lodger"}]},
                     "success": "He's delighted to talk. You've had practice with visitors from the past, and at least this one doesn't want kippers.",
                     "failure": "He gets homesick and sniffs. You hand him one of Sir Reginald's enormous handkerchiefs.",
-                }
+                },
+                {
+                    "conditions": {"flags": ["mus_volunteer"]},
+                    "success": "He corrects three of the museum's labels. You'll be the toast of the volunteers.",
+                    "failure": "You mention you dust a model of a man just like him. He starts to sniff.",
+                },
             ],
         },
     ],

@@ -49,6 +49,14 @@ EVENT = {
             "failure_effects": {"health": "-M"},
             "critical_failure_effects": {"health": "-M"},
             "difficulty": "hard",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "sea_crab_in_charge", "option": "swear"}]
+                    },
+                    "success": "You have stood before a crab court. A swan is only bigger. The hissing ends in a draw.",
+                }
+            ],
         },
         {
             "label": "Remind it you won the election",
@@ -102,6 +110,22 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+        },
+        {
+            "label": "Greet it as you would a crab",
+            "description": "You have experience of small monarchs.",
+            "conditions": {
+                "happened": [{"event": "sea_crab_in_charge", "option": "swear", "outcome": "win"}]
+            },
+            "critical_success": "The swan has never been knelt to so correctly. It gives you a royal feather and lunch.",
+            "success": "A proper court greeting. The swan is satisfied.",
+            "mild_success": "It accepts, on a trial basis.",
+            "mild_failure": "You raise a claw. It does not have one and resents the point.",
+            "failure": "The swan finds out you serve another crown.",
+            "critical_failure": "The swan declares war on the rock pool, and you carry the message.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

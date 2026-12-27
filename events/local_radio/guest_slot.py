@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   radio_dead_air [local_radio/dead_air.py]: talk_until_he_s_back on a win (in 2 days)
+# May book:
+#   radio_damp_man [local_radio/damp_man.py]: host_a_late_night_advice_hour on mild success (in 3 to 9 days)
 # --- End of story links ---
 
 # The Offer of a Slot

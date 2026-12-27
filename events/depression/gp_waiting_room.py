@@ -73,6 +73,16 @@ EVENT = {
             "difficulty": "easy",
             "checks": {"stress": -1},
             "effects": {"stress": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "wait_leaflet_rack", "option": "read_it", "outcome": "loss"}
+                        ]
+                    },
+                    "success": "You leave with a blood test form, and walk past the leaflet rack without looking at it.",
+                },
+            ],
         },
         {
             "label": "Ask about a support group",

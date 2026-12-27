@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   camp_goose_manners [camping/goose_manners.py]: offer_them_the_pitch on a win (in 5 to 14 days), if its conditions hold
+# --- End of story links ---
+
 # Geese on Pitch Four
 
 EVENT = {
@@ -25,6 +30,15 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["goose_lodger"],
+                    },
+                    "success": "You mention who you've got lodging at home. They exchange a look, pity you and move to pitch five.",
+                    "mild_success": "Your lodger's name comes up. They agree to share, out of sympathy. You get the flat half.",
+                },
+            ],
         },
         {
             "label": "Shoo them",
@@ -47,6 +61,22 @@ EVENT = {
                 "health": "-S",
                 "stress": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["wanted_geese"],
+                    },
+                    "mild_failure": "They don't move. They know exactly who you are, and seem to have booked for that reason.",
+                    "failure": "They already have your face on file. Reinforcements arrive and you spend the night in the recycling area.",
+                },
+                {
+                    "conditions": {
+                        "flags": ["item_goose_crown"],
+                    },
+                    "success": "You put on the pondweed crown before flapping. They bow and go.",
+                    "failure": "You flap so hard the pondweed crown comes off. Bareheaded, you're just a person, and they call for more.",
+                },
+            ],
         },
         {
             "label": "Offer them the pitch",
@@ -63,6 +93,38 @@ EVENT = {
             },
             "money_gained": {
                 "critical_success": "+S",
+            },
+        },
+        {
+            "label": "Have a word in honk",
+            "description": "You did well at the post office.",
+            "critical_success": "Your accent is praised. They move off, and leave the pitch fee for you as a mark of respect.",
+            "success": "A short, dignified exchange. They take pitch five and wish you a dry week.",
+            "mild_success": "You agree on something. Possibly lunch.",
+            "mild_failure": "Your honk has gone rusty. They ask you to repeat it, slowly, all evening.",
+            "failure": "You've offered them your tent by mistake.",
+            "critical_failure": "You say something about their mother. You of all people knew better.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "post_geese_in_the_queue",
+                        "option": "offer_to_translate",
+                        "outcome": "big_win",
+                    },
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
             },
         },
     ],

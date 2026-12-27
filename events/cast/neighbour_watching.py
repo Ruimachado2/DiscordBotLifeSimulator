@@ -30,7 +30,18 @@ EVENT = {
                     "conditions": {"flags": ["goose_lodger"]},
                     "success": "{neighbour} is delighted to meet you and has twelve pages on the goose living in your house. You're the most interesting thing that's happened in years.",
                     "failure": "{neighbour} lectures you for an hour on whether a goose counts for bin purposes. It does.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_baker_gossip",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "{neighbour} is delighted, and already knows you've had flapjacks at number 14. You swap notes on the recycling.",
+                },
             ],
             "checks": {"social": 1},
             "effects": {"social": "+M"},

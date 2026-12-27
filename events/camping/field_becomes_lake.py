@@ -55,6 +55,21 @@ EVENT = {
             "failure_sets": {
                 "flags": ["mood_soggy"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "dare_paddling_pool_breath",
+                                "option": "face_down_no_fear",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The champion of eight inches of water finally gets some depth. Best day of the trip.",
+                    "failure": "You try your breath-holding trick face down by the warden's awning, and bring the awning down.",
+                },
+            ],
         },
         {
             "label": "Drive to a hotel",
@@ -76,6 +91,38 @@ EVENT = {
             },
             "money_lost": {
                 "critical_failure": "-S",
+            },
+        },
+        {
+            "label": "Float out in the bath",
+            "description": "You've had practice.",
+            "critical_success": "You ferry three families to dry ground and they insist on paying the fare.",
+            "success": "You sail across the field in a tin bath from the shower block, steering by leaning. Pure technique.",
+            "mild_success": "You get across, sitting in two inches of water.",
+            "mild_failure": "The bath spins slowly for an hour.",
+            "failure": "It's a much slower bath on grass. You walk it, wet.",
+            "critical_failure": "You shoot down the slope into the warden's awning.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "dare_bathtub_luge",
+                        "option": "ride_the_bath_lying_down",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "effects": {
+                "happiness": "+L",
+                "social": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+            "failure_sets": {
+                "flags": ["mood_soggy"],
             },
         },
     ],

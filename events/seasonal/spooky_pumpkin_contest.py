@@ -39,6 +39,17 @@ EVENT = {
             "effects": {"money": "-S", "happiness": "+L", "social": "+M"},
             "failure_effects": {"stress": "+M"},
             "money_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "allot_marrow_destiny", "option": "feed", "outcome": "win"}
+                        ]
+                    },
+                    "success": "Stout and seaweed, just as you gave the marrow. Four neighbours roll it into the hall and it wins by a mile.",
+                    "failure": "The stout and seaweed that did wonders for the marrow only encourages the weeds. Your pumpkin is tiny.",
+                }
+            ],
         },
         {
             "label": "Carve the judge's face",

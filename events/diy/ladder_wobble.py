@@ -25,6 +25,20 @@ EVENT = {
         },
         {
             "label": "Fetch something sturdier",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_garage_boot_bench",
+                                "option": "carry_it_home",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You stand on the great oak workbench you walked home. It could hold a cow. Lit.",
+                },
+            ],
             "description": "A table, and three cushions.",
             "critical_success": "Your scaffold of furniture is so sound that a passing builder asks to take notes.",
             "success": "Safe, sensible and lit.",
@@ -49,6 +63,22 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S"},
             "money_lost": {"critical_failure": "-S"},
+        },
+        {
+            "label": "Have Mr Grout hold the ladder",
+            "description": "He's very steady with things made of wood.",
+            "critical_success": "Not a wobble. While you're up there he sands the light fitting into something a collector would weep over.",
+            "success": "He holds it like a rock and talks about pine. Bulb changed.",
+            "mild_success": "Bulb in. He won't let go until he's finished his story.",
+            "mild_failure": "He lets go to point at a knot in the wood.",
+            "failure": "He starts sanding the ladder with you on it.",
+            "critical_failure": "He sands clean through a leg.",
+            "conditions": {
+                "happened": [{"event": "diy_late_sander", "option": "ask_nicely", "outcome": "win"}]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "failure_effects": {"health": "-S"},
         },
     ],
 }

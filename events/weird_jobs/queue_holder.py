@@ -17,6 +17,21 @@ EVENT = {
             "critical_failure": "You tell a story that goes on for four hours and the queue turns on you. You lose your place and your stool.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S", "money": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_shelter_queue",
+                                "option": "let_her_go_ahead",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "The woman with the tartan trolley is three places back and tells them all you're a good sort. It's a happy little village by lunchtime.",
+                    "failure": "The woman with the tartan trolley is three places back. She talks of nothing but bins.",
+                },
+            ],
         },
         {
             "label": "Read a book and ignore everyone",

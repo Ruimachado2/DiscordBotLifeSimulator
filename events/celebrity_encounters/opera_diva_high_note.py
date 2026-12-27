@@ -72,5 +72,22 @@ EVENT = {
             "effects": {"money": "+M", "stress": "+S"},
             "failure_effects": {"health": "-S"},
         },
+        {
+            "label": "Answer with your jingle voice",
+            "description": "You have sung for Puddle FM.",
+            "critical_success": "Old men take off their hats by the frozen peas. Ottoline takes off hers, and she was not wearing one.",
+            "success": "She knows that voice. 'From the wireless!' she cries, and the aisle applauds you both.",
+            "mild_success": "Lovely, apart from the word 'Puddle', which you still sing to everything.",
+            "mild_failure": "You go flat and she carries on at you until you find the note.",
+            "failure": "Your voice cracks, and so does a jar she had her eye on.",
+            "critical_failure": "The shop tannoy takes against you and whines until everyone leaves.",
+            "conditions": {
+                "happened": [
+                    {"event": "radio_jingle", "option": "sing_it_yourself", "outcome": "win"}
+                ]
+            },
+            "effects": {"happiness": "+M", "social": "+L"},
+            "failure_effects": {"happiness": "-S"},
+        },
     ],
 }

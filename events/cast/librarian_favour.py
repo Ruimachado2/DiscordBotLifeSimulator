@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_librarian_the_borrower [cast/librarian_the_borrower.py]: go_and_ask_politely on a win (in 4 to 12 days), if its conditions hold
+# --- End of story links ---
+
 # The Head Librarian calls in a favour.
 
 # She can't turn up if the character has already turned her into a frog.
@@ -38,6 +43,21 @@ EVENT = {
         {
             "label": "Creep in and retrieve it",
             "description": "Borrow some soft shoes.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_librarian_truce",
+                                "outcome": "win",
+                                "option": "offer_to_volunteer_instead",
+                            },
+                        ],
+                    },
+                    "success": "You learnt to push a trolley without a squeak, and it pays off. You glide past the borrower and lift the book.",
+                    "failure": "All that silent shelving, and you still meet the vase on the way out. You pay for it.",
+                },
+            ],
             "critical_success": "In and out without a creak. {librarian} offers you a job on the spot, then thinks better of saying it aloud.",
             "success": "You glide past the sleeping borrower and lift the book. Very professional.",
             "mild_success": "You get the book and leave one sock behind.",

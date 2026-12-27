@@ -80,5 +80,27 @@ EVENT = {
                 "critical_failure": "-M",
             },
         },
+        {
+            "label": "Send in Brenda's class as a relay",
+            "description": "You taught them once. They remember.",
+            "critical_success": "Twelve pensioners do a hundred lengths without getting their hair wet. The roof is mended twice over.",
+            "success": "They share the forty out and finish singing.",
+            "mild_success": "They manage it, with a long stop for a chat at twenty.",
+            "mild_failure": "Half of them only do floating.",
+            "failure": "They ask where Brenda is and get out.",
+            "critical_failure": "They turn on you in the shallow end, with floats.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "swim_brendas_noodle",
+                        "option": "teach_it_exactly_her_way",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "sets": {"rep": {"neighbours": "+1"}},
+        },
     ],
 }

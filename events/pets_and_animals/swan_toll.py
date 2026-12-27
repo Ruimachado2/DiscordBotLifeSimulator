@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_swan_bridge [pets_and_animals/swan_bridge.py]: report_it_to_the_council on high failure (in 5 to 12 days)
+# --- End of story links ---
+
 # The Swan Toll Bridge
 
 EVENT = {
@@ -27,6 +32,19 @@ EVENT = {
                     "success": "The swan has heard about your peace loaf. It takes the crust, raises the barrier and bows. Word gets round on the water.",
                     "critical_success": "The swan has heard about your peace loaf and waves you through free, for life.",
                     "failure": "You bring an ordinary crust. 'The goose got a whole loaf,' says the swan's face.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_swan_bridge",
+                                "option": "pay_the_buttered_crust",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You have buttered for this swan before. A plain crust goes down as an old customer's right.",
+                    "failure": "The swan remembers you as a butter customer and rejects the dry crust with contempt.",
                 },
             ],
             "description": "It's a fair price for a short cut.",
@@ -82,6 +100,18 @@ EVENT = {
                     "success": "The swan sees the council letter, then your name, and goes pale, which for a swan is something. Reginald the lawyer is a cousin. The booth goes.",
                     "failure": "The swan is a cousin of Reginald, your old lawyer. The family gets the booth listed.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_boating_lake_swan",
+                                "option": "negotiate",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The council sends for the boating lake swan to have a word. The booth comes down.",
+                },
             ],
             "description": "This can't be legal.",
             "critical_success": "The council investigate and find the swan has a valid licence. But they give you a free bridge pass for reporting it. Everybody wins.",
@@ -94,6 +124,60 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "intelligence": "+S"},
             "sets": {"rep": {"council": "+1"}},
+        },
+        {
+            "label": "Blow the duck pond whistle",
+            "description": "You are honorary something.",
+            "critical_success": "Ducks arrive in formation. The swan folds up its booth and hands you the takings.",
+            "success": "Forty ducks turn up. The swan lifts the barrier in silence.",
+            "mild_success": "Two ducks come. It's enough to get you through sideways.",
+            "mild_failure": "The ducks come and pay the toll.",
+            "failure": "The ducks side with the swan.",
+            "critical_failure": "The whistle summons the park keeper, who wants it back and fines you for blowing it.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "park_duck_rota",
+                        "option": "bring_proper_duck_food",
+                        "outcome": "critical_success",
+                    }
+                ]
+            },
+            "effects": {"happiness": "+M", "social": "+S"},
+            "money_gained": {"critical_success": "+S"},
+            "money_lost": {"critical_failure": "-S"},
+        },
+        {
+            "label": "Show your gift shop badge",
+            "description": "Staff go free. Surely.",
+            "critical_success": "The swan salutes the badge, lifts the barrier and hands you a share of the morning's takings.",
+            "success": "Staff go free. The barrier lifts without a word.",
+            "mild_success": "You're let through on condition you cover Saturday.",
+            "mild_failure": "It's last season's badge.",
+            "failure": "Staff, it turns out, pay double.",
+            "critical_failure": "The swan takes the badge, and then the lanyard, with you still in it.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "pet_swan_bridge",
+                        "option": "get_a_job_in_the_gift_shop",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
         },
     ],
 }

@@ -36,7 +36,12 @@ EVENT = {
                     },
                     "success": "You queue and board. The man with the tiny trolley waves you off with his long beard. He isn't ready yet. A few hours later, you're home.",
                     "failure": "You queue for hours, and the driver closes the door. The man with the trolley pats your arm. 'First time I tried, too,' he says.",
-                }
+                },
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "You queue like someone who has seen a lot of borders, and are dropped, very gently, at home.",
+                    "failure": "In all your travels you never met a queue like it. The driver closes the door. He's sorry.",
+                },
             ],
             "label": "Join the queue and board politely",
             "description": "It's the right thing to do. It's also the only thing.",

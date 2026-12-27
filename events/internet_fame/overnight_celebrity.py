@@ -19,7 +19,20 @@ EVENT = {
                     "conditions": {"happened": [{"event": "net_viral_sneeze"}]},
                     "success": "'It's the Sneeze Person!' says the chat. You've done this before, and you're charming, chaotic and watched by millions.",
                     "failure": "Your stream crashes, restarts on the ceiling and someone posts your sneeze over it. The comments ask where the toast went.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_dead_air",
+                                "option": "talk_until_he_s_back",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've talked into a silence at Puddle FM before. Your stream is charming, chaotic and watched by millions.",
+                    "mild_failure": "You open with the weather you can see, as you once did on the radio, and then a cat walks across the keyboard.",
+                },
             ],
             "description": "Wave. Smile. Say something iconic.",
             "critical_success": (

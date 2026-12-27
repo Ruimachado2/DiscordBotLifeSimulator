@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   bus_gala_day [public_transport/gala_day.py]: any option on a win (in 10 to 22 days)
+# --- End of story links ---
+
 # Volunteer Day on the Little Steam Line
 
 EVENT = {
@@ -28,6 +33,22 @@ EVENT = {
                 "health": "-M",
             },
             "deadly": "Buried under a tonne of heritage coal while reaching for a toffee",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_gala_day",
+                                "option": "give_the_rides_to_the_children",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The children from gala day cheer you on every yard. A fine run.",
+                    "failure": "Soot, blisters, and the train rolls gently backwards past the children from "
+                    "gala day.",
+                }
+            ],
         },
         {
             "label": "Blow the whistle",
@@ -49,6 +70,17 @@ EVENT = {
             "failure_effects": {
                 "social": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "bus_gala_day", "option": "wear_the_hat", "outcome": "win"}
+                        ]
+                    },
+                    "success": "The committee remembers your gala. You blow it crisp, confident and on time.",
+                    "critical_failure": "The hero of gala day sends the train off without its passengers. The committee holds an inquiry.",
+                },
+            ],
         },
         {
             "label": "Run the tea hut",
@@ -74,6 +106,21 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_ice_cream_shortage",
+                                "option": "hop_in_the_van_and_help",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your ice cream van manner works on tea too. A roaring trade, and you're slipped a share of the takings.",
+                    "mild_failure": "You give ice cream van change all afternoon, out of your own pocket.",
+                },
+            ],
         },
     ],
 }

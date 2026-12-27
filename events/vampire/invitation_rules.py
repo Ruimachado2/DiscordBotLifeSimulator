@@ -54,6 +54,19 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-M", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_pitch_nine_snorer",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "A few people come out to keep you company. You've had worse nights outside a stranger's flap.",
+                },
+            ],
         },
         {
             "label": "Try to force your way in",

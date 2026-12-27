@@ -46,6 +46,21 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "checks": {"happiness": 1},
             "difficulty": "hard",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_window_display",
+                                "option": "go_avant_garde",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The same eye that dressed that window dresses you. It works. Nobody knows why, but it works.",
+                    "failure": "The window was art. This, apparently, is curtain, and it jingles.",
+                }
+            ],
         },
     ],
 }

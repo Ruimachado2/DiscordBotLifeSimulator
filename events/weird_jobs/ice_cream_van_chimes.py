@@ -60,6 +60,21 @@ EVENT = {
             "critical_failure": "Parents arrive to ask why you are interviewing their children about ice cream. It takes ten minutes to explain.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_ice_cream_shortage",
+                                "option": "hop_in_the_van_and_help",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The kids remember you from behind the counter and give excellent, honest notes.",
+                    "failure": "A child says you gave her a small scoop in the heatwave. She gives you a low score.",
+                },
+            ],
         },
         {
             "label": "Buy yourself a 99",

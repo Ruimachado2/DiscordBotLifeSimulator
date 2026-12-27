@@ -23,6 +23,21 @@ EVENT = {
         {
             "label": "Celebrate at the library",
             "description": "A silent party.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_librarian_truce",
+                                "outcome": "win",
+                                "option": "offer_to_volunteer_instead",
+                            },
+                        ],
+                    },
+                    "success": "The shelving volunteers turn out in soft shoes. There is cake, cut without a sound, and you are one of theirs.",
+                    "failure": "You pull a real cracker. 'And we let you have a trolley,' somebody whispers.",
+                },
+            ],
             "critical_success": "The librarians mime 'Happy Birthday' in perfect harmony. You have never felt so loved so quietly.",
             "success": "There is cake, cut without a sound, and a party popper that has been carefully disarmed.",
             "mild_success": "There's one biscuit and a candle nobody is allowed to light. It's still nice.",
@@ -54,6 +69,20 @@ EVENT = {
         {
             "label": "Send a thank-you note",
             "description": "In your best handwriting.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_librarian_favour",
+                                "outcome": "win",
+                                "option": "go_and_ask_politely",
+                            },
+                        ],
+                    },
+                    "success": "{librarian} files it next to the book you got back from 1994, which is the highest shelf there is.",
+                },
+            ],
             "critical_success": "{librarian} laminates your note and pins it behind the desk, where it will outlast us all.",
             "success": "{librarian} reads it twice and is seen to smile, according to one unreliable witness.",
             "mild_success": "{librarian} returns it with a gentle correction and a small tick.",

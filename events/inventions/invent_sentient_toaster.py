@@ -28,6 +28,21 @@ EVENT = {
             "critical_failure": "Crumbles unionises the whole kitchen. The fridge refuses to cool, the oven goes on strike and you live on dry crackers for a month.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_chatty_toaster",
+                                "option": "hear_it_out",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It has heard from a toaster in the charity shop that you're a good listener. You agree on weekends off.",
+                    "failure": "It expected better, from what the charity shop toaster said. It hires a lawyer, who is a kettle.",
+                },
+            ],
         },
         {
             "label": "Unplug it",
@@ -40,6 +55,15 @@ EVENT = {
             "critical_failure": "You unplug Crumbles and the whole street loses power. When it comes back, every toaster in the area is called Crumbles.",
             "checks": {"health": 1, "stress": -1},
             "effects": {"stress": "-M", "health": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "thrift_chatty_toaster", "option": "unplug_it"}]
+                    },
+                    "failure": "It was warned about you by a toaster in the charity shop. It runs on spite and launches bread.",
+                    "mild_failure": "It says it's heard about the charity shop, and holds on to the plug.",
+                },
+            ],
         },
         {
             "label": "Put it on the internet",

@@ -12,6 +12,21 @@ EVENT = {
         {
             "label": "Step into the box",
             "description": "Think of a worry. Not too big a one.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_magician_sofa",
+                                "outcome": "win",
+                                "option": "give_him_the_sofa",
+                            },
+                        ],
+                    },
+                    "success": "'You gave me a sofa,' he says, shutting the lid very gently, and for once the right thing vanishes. You feel light as a dove.",
+                    "failure": "You come out with his worries instead, including several about where he'd sleep before your sofa.",
+                },
+            ],
             "critical_success": "The trick goes wrong in the best way ever recorded: every worry in the theatre vanishes, and yours turns into a pocketful of loose cash.",
             "success": "You climb out feeling light as a dove. Whatever it was, you can't even remember it.",
             "mild_success": "The worry vanishes until about Thursday.",
@@ -43,6 +58,21 @@ EVENT = {
         {
             "label": "Lead the applause",
             "description": "Loudly, from the front.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_magician_pick_a_card",
+                                "outcome": "win",
+                                "option": "help_catch_the_dove",
+                            },
+                        ],
+                    },
+                    "success": "The dove remembers being caught, lands on your head and bows. The whole house rises to its feet.",
+                    "failure": "The dove recognises you from the bus stop, panics and ends the act early.",
+                },
+            ],
             "critical_success": "Your cheering is so infectious that he finally does a trick perfectly. He cries, you cry, the doves look smug.",
             "success": "You clap the whole house into a standing ovation. He will never forget it.",
             "mild_success": "A few people join in.",

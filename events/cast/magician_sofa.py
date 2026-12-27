@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_magician_spare_dove [cast/magician_spare_dove.py]: give_him_the_sofa on a win (in 3 to 9 days), if its conditions hold
+# --- End of story links ---
+
 # Maurice has made his own front door disappear and needs somewhere to sleep.
 
 EVENT = {
@@ -44,6 +49,21 @@ EVENT = {
         {
             "label": "Help him get his door back",
             "description": "Then he can go home.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_magician_pick_a_card",
+                                "outcome": "win",
+                                "option": "show_him_a_trick_instead",
+                            },
+                        ],
+                    },
+                    "success": "You show him how your trick works, very slowly, and he does the same thing backwards. Pop: one front door.",
+                    "failure": "You try your own trick on the problem. Now the windows have gone too.",
+                },
+            ],
             "critical_success": "You say the words backwards and the door returns with a brass knocker shaped like your face. He is deeply honoured by you.",
             "success": "After an hour of reading his notes aloud, the door pops back. He's home by supper.",
             "mild_success": "The door comes back, upside down. It'll do.",
@@ -72,6 +92,47 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "sets": {"cast": {"magician": "-1"}},
             "failure_sets": {"cast": {"magician": "-2"}},
+        },
+        {
+            "label": "Put him up in the caravan",
+            "description": "Uncle Ron's won't mind.",
+            "conditions": {
+                "flags": [
+                    "item_uncle_rons_caravan",
+                ],
+            },
+            "critical_success": "He turns the caravan inside out by accident and finds a tin of Ron's savings, which he insists are yours.",
+            "success": "He's snug out there, the doves are thrilled and your sofa stays where it is.",
+            "mild_success": "He stays out there, but comes in for the toilet at all hours.",
+            "mild_failure": "The caravan now has feathers in everything.",
+            "failure": "He makes a wheel disappear. You won't be going anywhere.",
+            "critical_failure": "He makes the whole caravan disappear and can only bring back the number plate. It's costly to get home from wherever it went.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+S",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "sets": {
+                "cast": {
+                    "magician": "+1",
+                },
+            },
+            "failure_sets": {
+                "cast": {
+                    "magician": "-1",
+                },
+            },
         },
     ],
 }

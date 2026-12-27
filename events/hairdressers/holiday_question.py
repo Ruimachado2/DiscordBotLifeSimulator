@@ -31,6 +31,21 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_holiday_question",
+                                "option": "invent_a_holiday",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "'Nowhere,' you say. 'No margarine this time?' she says, and you're friends again.",
+                    "failure": "She says at least you've stopped making places up, and the whole salon turns round to hear about that.",
+                },
+            ],
         },
         {
             "label": "Pretend to be asleep",
@@ -58,6 +73,20 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"happiness": "-S"},
             "conditions": {"experiences": ["travelled"]},
+        },
+        {
+            "label": "Describe Galactic Services",
+            "description": "You've been somewhere all right.",
+            "critical_success": "She is so gripped by the meal deals that she cuts a ring of planets into the back, free of charge.",
+            "success": "She hangs on every word about the moth and gives you a superb cut.",
+            "mild_success": "She likes it, though she thinks you mean somewhere off the motorway.",
+            "mild_failure": "She asks which junction, and you can't say.",
+            "failure": "She thinks you've had a knock on the head and speaks very slowly.",
+            "critical_failure": "She tells the whole salon, who want to see your loyalty card.",
+            "conditions": {"flags": ["escaped_galactic_services"]},
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

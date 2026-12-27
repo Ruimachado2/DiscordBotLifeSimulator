@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   park_under_bandstand [the_park/under_bandstand.py]: camp_on_the_bandstand on high failure (in 3 to 8 days)
+# --- End of story links ---
+
 # Locked In for the Night
 
 EVENT = {
@@ -24,6 +29,21 @@ EVENT = {
         },
         {
             "label": "Camp on the bandstand",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_under_bandstand",
+                                "option": "leave_it_a_blanket",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The snoring under the steps is company now. A surprisingly peaceful night on the boards.",
+                    "failure": "You're cold and damp, and whatever's under the steps is snug in your blanket.",
+                },
+            ],
             "description": "A night under the stars.",
             "critical_success": "The best sleep of your life. The dawn chorus is arranged in your honour.",
             "success": "A surprisingly peaceful night on the boards.",
@@ -38,6 +58,20 @@ EVENT = {
         },
         {
             "label": "Shout until someone comes",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_dog_walker_circle",
+                                "option": "join_the_gossip",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "One of the dog walkers knows your voice from the oak and fetches the keeper.",
+                },
+            ],
             "description": "Dignity is for daytime.",
             "critical_success": "Your voice carries so beautifully that the keeper lets you out and pays you to be town crier for the afternoon.",
             "success": "A kind dog walker fetches the keeper.",
@@ -47,6 +81,28 @@ EVENT = {
             "critical_failure": "The whole street comes out in dressing gowns to see who it is. It's you.",
             "checks": {"social": 1},
             "effects": {"social": "+XS", "stress": "-XS"},
+            "money_gained": {"critical_success": "+S"},
+        },
+        {
+            "label": "Use the keeper's key",
+            "description": "He did give it to you.",
+            "critical_success": "The key turns like butter, and you charge two other stranded people for the service.",
+            "success": "Click. You stroll out, lock up behind you and feel like royalty.",
+            "mild_success": "It only opens the small gate. You leave through it sideways.",
+            "mild_failure": "You try it in every gate but the right one first.",
+            "failure": "The key snaps and you spend the night with half of it.",
+            "critical_failure": "You lock yourself further in, somehow, and the keeper takes the key back at dawn.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "park_keeper_favour",
+                        "option": "ask_for_a_key_to_the_park",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "difficulty": "easy",
+            "effects": {"stress": "-M", "happiness": "+S"},
             "money_gained": {"critical_success": "+S"},
         },
     ],

@@ -30,6 +30,21 @@ EVENT = {
             "critical_failure_sets": {
                 "flags": ["mood_paranoid"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_goose_in_the_pool",
+                                "option": "share_the_lane_politely",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It recognises your voice from lane four and slows down for you. It's about the pond. The goose seems satisfied.",
+                    "failure": "It recognises you from the swimming baths and takes a liberty. What you honk back turns out to be a challenge.",
+                },
+            ],
         },
         {
             "label": "Offer it a song",

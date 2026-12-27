@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   bus_jingle_platform [public_transport/jingle_platform.py]: write_a_jingle_with_a_catchy_hook on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # The Hold Music Composer
 
 EVENT = {

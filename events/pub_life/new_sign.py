@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pub_sign_commission [pub_life/sign_commission.py]: a_heroic_ferret on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # A New Sign for the Ferret
 
 EVENT = {
@@ -8,6 +13,34 @@ EVENT = {
     "options": [
         {
             "label": "A heroic ferret",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_ferret_fan",
+                                "option": "become_the_ferret_s_manager",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your own client sits for the portrait. A fine ferret, and the landlord pays up gladly.",
+                    "failure": "Your client refuses to sit still, so you paint from memory. It looks exactly like the landlord. She's noticed.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_ferret_fan",
+                                "option": "join_the_fan_club",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The fan club approves every whisker. A fine ferret, and the landlord pays up gladly.",
+                    "failure": "The fan club has notes. So does the landlord, because it looks exactly like her.",
+                },
+            ],
             "description": "Noble, in a ruff.",
             "critical_success": "It's magnificent. People travel to see it, and the landlord pays well over the odds.",
             "success": "A fine ferret. The landlord pays up gladly.",

@@ -26,7 +26,19 @@ EVENT = {
                     },
                     "success": "Twelve loaves, seeded, the very same brand. The scarred goose inspects the seeds, nods, and calls it square. You're no longer wanted.",
                     "failure": "Seeded bread, to make amends. They take it, your sandwich and your hat, to make the point. You're no longer wanted, but you're cold.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_geese_on_pitch_four",
+                                "option": "offer_them_the_pitch",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "They remember who gave up the pitch, take a few loaves for form's sake and call it off.",
+                },
             ],
             "description": "A loaf for every goose. Maybe two.",
             "critical_success": "You hand out the finest sourdough in town. The scarred goose accepts it, honks once and leaves. The debt is paid and you're no longer wanted.",
@@ -94,6 +106,21 @@ EVENT = {
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-S", "social": "-S"},
             "sets": {"flags": ["-wanted_geese"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_geese_in_the_queue",
+                                "option": "offer_to_translate",
+                                "outcome": "big_win",
+                            },
+                        ],
+                    },
+                    "success": "The scarred goose recognises the voice from the post office. A short word about insurance and they go.",
+                    "failure": "You try your post office honk. It was for parcels only. The geese bite you anyway.",
+                },
+            ],
         },
         {
             "label": "Bake them a peace loaf",

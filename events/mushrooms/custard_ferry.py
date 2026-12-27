@@ -3,6 +3,8 @@
 #   shroom_arrival [mushrooms/arrival.py]: any option on a win (next day)
 # Always books:
 #   shroom_elbow_wedding [mushrooms/elbow_wedding.py]: any option (next day)
+# May book:
+#   home_teaspoon_letter [home_life/teaspoon_letter.py]: ask_him_how_he_is on a win (in 8 to 16 days)
 # --- End of story links ---
 
 # The good road: Mr Teaspoon's ferry. A success leaves him owing a favour,

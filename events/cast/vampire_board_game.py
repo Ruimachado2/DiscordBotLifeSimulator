@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_vampire_rematch [cast/vampire_rematch.py]: invite_him_in, play_on_the_doorstep on a win (in 5 to 15 days), if its conditions hold
+# --- End of story links ---
+
 # A lonely, old-fashioned vampire turns up with a board game, hoping to be
 # asked in. For human characters only: vampires need no introducing to him.
 

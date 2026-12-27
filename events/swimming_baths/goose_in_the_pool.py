@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   swim_goose_rematch [swimming_baths/goose_lane_four.py]: race_it on mild success (in 2 to 8 days)
+# --- End of story links ---
+
 # Lane Four Is Taken
 
 EVENT = {
@@ -28,6 +33,34 @@ EVENT = {
             "critical_failure_sets": {
                 "flags": ["mood_paranoid"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_goose_rematch",
+                                "option": "race_it_properly_this_time",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The rematch is settled history, and it races you purely for fun. You win, and it honks twice.",
+                    "failure": "It has been training since the rematch. It beats you, then tells the other geese.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_galas_length",
+                                "option": "swim_all_forty",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your sponsored-swim legs carry you home first. It accepts the result like a gentleman and honks twice.",
+                    "mild_failure": "Not even your sponsored lengths prepared you for this. It does an extra one to make a point.",
+                },
+            ],
         },
         {
             "label": "Share the lane politely",
@@ -51,6 +84,34 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+XS",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_goose_rematch",
+                                "option": "concede_with_a_speech",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Word of your speech has got about. The goose keeps well to its side and nods at every turn.",
+                    "mild_success": "Fine, except that the goose seems to expect another speech.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_goose_caller",
+                                "option": "offer_it_a_song",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You hum the tune you once sang down the phone at Puddle FM. A goose who has heard about it nods at every turn.",
+                    "failure": "You hum your old phone-in song to be friendly. Word had reached this goose that it was mockery. It bites your toe.",
+                },
+            ],
         },
         {
             "label": "Complain at the desk",

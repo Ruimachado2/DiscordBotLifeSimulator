@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   travel_marrow_subjects [travel_mishaps/marrow_subjects.py]: wave_like_royalty on a big win (in 6 to 15 days)
+# --- End of story links ---
+
 # The Accidental Parade
 
 EVENT = {
@@ -22,6 +27,13 @@ EVENT = {
             "critical_failure": "Your sash snags on the marrow float and drags you the length of the route. You're the main attraction, unwillingly.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "allot_weigh_in", "outcome": "big_win"}]},
+                    "success": "Somebody recognises the winner of a marrow show. By the end of the route you are Marrow Monarch, with a big wooden key to the city.",
+                    "failure": "You wave like a champion marrow grower and knock the head off the papier-mache marrow. Old women weep.",
+                }
+            ],
         },
         {
             "label": "Do a dance routine",

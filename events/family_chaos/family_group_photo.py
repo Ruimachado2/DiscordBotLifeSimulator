@@ -24,6 +24,20 @@ EVENT = {
             "critical_failure": "The tripod collapses onto the cake. Everyone is in the photo, covered in sponge.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_photographer_gone_home",
+                                "option": "take_charge",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You've shot a whole wedding. The photo is perfect, and Maureen is slightly offended by how easy you make it look.",
+                },
+            ],
         },
         {
             "label": "Join Uncle Terry with a tea towel",

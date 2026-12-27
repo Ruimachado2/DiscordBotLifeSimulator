@@ -1,5 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
+#   mus_toffee_bag [museum/toffee_bag.py]: donate_the_brown_thing on mild failure (in 2 to 6 days)
 #   mus_your_display [museum/your_display.py]: donate_the_spoon on a win (in 3 days)
 # --- End of story links ---
 
@@ -34,6 +35,21 @@ EVENT = {
         },
         {
             "label": "Donate the brown thing",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_toffee_bag",
+                                "option": "put_it_back_in_the_drawer",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "mild_failure": "It's the same very old toffee. They remember. Back it comes, in the same bag.",
+                    "failure": "It's the same very old toffee, and under the lights it finally remembers how to smell.",
+                },
+            ],
             "description": "Let the experts decide.",
             "critical_success": "It's a rare Saxon something. Nobody knows what. The display case gets its own light.",
             "success": "They're baffled and delighted. It gets a card saying OBJECT, with your name underneath.",

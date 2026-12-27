@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   bus_seat_fourteen [public_transport/seat_fourteen.py]: take_it_home_for_safekeeping on a win (in 2 days)
+# May book:
+#   bus_bandstand_tuba [public_transport/bandstand_tuba.py]: ask_for_a_lesson_first on a big win (in 5 to 12 days)
 # --- End of story links ---
 
 # The Tuba Man Calls

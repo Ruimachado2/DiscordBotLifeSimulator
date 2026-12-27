@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wait_pennywhistle_results [waiting_rooms/pennywhistle_results.py]: be_pennywhistle on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # They've Called Somebody Else
 
 EVENT = {
@@ -64,6 +69,28 @@ EVENT = {
             "effects": {"social": "+M"},
             "money_gained": {"critical_success": "+S"},
             "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Check the car park first",
+            "description": "You know where Pennywhistles get to.",
+            "critical_success": "There they are, with a flask and a spare biscuit for you. The nurse calls you next out of pure relief.",
+            "success": "Found in one. The nurse is so grateful that you're seen straight away.",
+            "mild_success": "They're there, but insist on finishing a crossword first.",
+            "mild_failure": "It's a different car park's Pennywhistle.",
+            "failure": "The car park is empty and you've lost your seat.",
+            "critical_failure": "You knock on every window and set off an alarm.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wait_wrong_name",
+                        "option": "find_pennywhistle",
+                        "outcome": "big_win",
+                    }
+                ]
+            },
+            "effects": {"social": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "difficulty": "easy",
         },
     ],
 }

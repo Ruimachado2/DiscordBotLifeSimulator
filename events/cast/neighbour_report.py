@@ -14,6 +14,21 @@ EVENT = {
         {
             "label": "Write a letter to the editor",
             "description": "Set the record straight.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_baker_feud",
+                                "outcome": "win",
+                                "option": "back_neighbour",
+                            },
+                        ],
+                    },
+                    "success": "{neighbour} remembers who stood by him over the lemon drizzle. Your letter goes on the front, with an apology.",
+                    "failure": "Even your loyalty over the lemon drizzle doesn't save your spelling. {neighbour} prints it, corrected in red.",
+                },
+            ],
             "critical_success": "Your letter is so witty that {neighbour} prints it on the front page and gives you a monthly column. You're a local celebrity.",
             "success": "{neighbour} prints your letter and a small apology. The street is on your side.",
             "mild_success": "Your letter is printed, but on page nine, next to the lost cat adverts.",
@@ -30,6 +45,21 @@ EVENT = {
         {
             "label": "Feed them juicy gossip",
             "description": "Give the paper a better story.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_baker_gossip",
+                                "outcome": "win",
+                                "option": "trade_something_juicy",
+                            },
+                        ],
+                    },
+                    "success": "You pass on the one you got from number 14. {neighbour} has never had anything so fresh, and you make the masthead.",
+                    "failure": "It's one from number 14, and {neighbour} can tell by the flour. Now everyone knows where you've been.",
+                },
+            ],
             "critical_success": "You make up a story about a celebrity moving into number 12. The street goes wild, {neighbour} adores you and nobody ever checks.",
             "success": "Your gossip makes the front page instead of you. {neighbour} thanks you warmly. You're now a trusted source.",
             "mild_success": "{neighbour} uses your gossip, but credits it to 'a source who puts their bins out late'.",

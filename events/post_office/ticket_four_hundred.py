@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   post_queue_that_stayed [post_office/side_queue.py]: open_a_side_queue on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Ticket Number Four Hundred
 
 EVENT = {
@@ -28,6 +33,20 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_save_the_post_office",
+                                "outcome": "big_win",
+                            },
+                        ],
+                    },
+                    "success": "The postmistress spots the saviour of the post office and waves you to the front.",
+                    "failure": "The postmistress is too busy to spot you, hero or not. You nod off and miss your number.",
+                },
+            ],
         },
         {
             "label": "Open a side queue",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   spider_matters_of_state [mutant_spider/matters_of_state.py]: accept_the_crown on a win (in 3 to 9 days), if its conditions hold
+# --- End of story links ---
+
 # The Spider Parliament
 # The town's spiders have noticed you. They'd like a word.
 

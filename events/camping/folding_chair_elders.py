@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   camp_elders_indoors [camping/elders_in_winter.py]: set_down_your_chair on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # The Folding Chair Elders
 
 EVENT = {
@@ -30,6 +35,21 @@ EVENT = {
                     "neighbours": "+1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_rules_review",
+                                "option": "become_assistant_warden",
+                                "outcome": "big_win",
+                            },
+                        ],
+                    },
+                    "success": "They've heard you've been an assistant warden. They shuffle up at once and offer a mint to the tabard.",
+                    "failure": "Your chair folds up with you in it, and somebody remarks that wardens aren't what they were.",
+                },
+            ],
         },
         {
             "label": "Give them a show",
@@ -53,6 +73,21 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_seventeen_poles",
+                                "option": "wing_it",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You throw up a windbreak by pure instinct, as you once did a tent. A ripple of applause and a humbug.",
+                    "failure": "You try the trick that once got a tent up. The mallet disagrees, and they ask for it again.",
+                },
+            ],
         },
         {
             "label": "Start a rival row",

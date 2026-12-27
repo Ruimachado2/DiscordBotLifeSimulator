@@ -57,6 +57,21 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_sock_thief",
+                                "option": "leave_a_thank_you_note",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The sock collector's neatly sorted pile is just the thing. Grip like a gecko.",
+                    "failure": "You fall over hunting for a matching one, which the collector would have wanted.",
+                },
+            ],
         },
         {
             "label": "Grit the whole street yourself",
@@ -83,6 +98,21 @@ EVENT = {
                     "neighbours": "+1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_black_ice",
+                                "option": "grit_the_whole_street_yourself",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The street remembers last time and has the kettle on before you start.",
+                    "failure": "They're all watching from their windows, expecting great things. You put your back out.",
+                },
+            ],
         },
     ],
 }

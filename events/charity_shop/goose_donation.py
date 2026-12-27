@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   thrift_outranked_goose [charity_shop/outranked_goose.py]: open_the_parcel on extreme success (in 2 to 7 days)
+# --- End of story links ---
+
 # A Donation from the Geese
 
 EVENT = {
@@ -9,6 +14,21 @@ EVENT = {
     "options": [
         {
             "label": "Write them a proper receipt",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_outranked_goose",
+                                "option": "stand_it_down",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "One of them has stood at ease on your path before. It vouches for you, and they march out.",
+                    "failure": "Word is you stand geese down. They eat the receipt and remain.",
+                },
+            ],
             "description": "In triplicate.",
             "critical_success": "They inspect it, approve and leave a second parcel full of old silver coins. You have been noticed, favourably.",
             "success": "They accept it with a solemn honk and march out.",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wait_frog_invitation [waiting_rooms/frog_invitation.py]: keep_it_company on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Frog Before You
 
 EVENT = {
@@ -22,6 +27,15 @@ EVENT = {
                 }
             },
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "wait_frog_patient", "option": "sneak_in_first"}]
+                    },
+                    "success": "It remembers you pushing in. It takes its turn with enormous dignity, and lets the matter drop.",
+                    "failure": "It remembers you pushing in last time, and takes every minute it can.",
+                },
+            ],
         },
         {
             "label": "Sneak in first",
@@ -69,6 +83,15 @@ EVENT = {
                 }
             },
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "wait_frog_invitation", "outcome": "win"}]
+                    },
+                    "success": "Your friend from the pond shuffles up on its cushion. A nice chat about damp.",
+                    "failure": "It's your friend from the pond, having a very bad week. It bursts into tears, and so does the receptionist.",
+                },
+            ],
         },
     ],
 }

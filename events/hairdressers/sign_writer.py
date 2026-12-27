@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   hair_sign_commission [hairdressers/sign_commission.py]: paint_it_yourself on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # A Cut Above
 
 EVENT = {
@@ -22,6 +27,21 @@ EVENT = {
         },
         {
             "label": "Paint it yourself",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_sign_commission",
+                                "option": "paint_a_grand_fish",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "After a whole haddock, a few letters are nothing. A handsome sign, straight and correctly spelt.",
+                    "failure": "The fish shop's haddock went better. You drip paint onto a parked bicycle and its owner.",
+                },
+            ],
             "description": "Ladder, brush, confidence.",
             "critical_success": "Gold lettering worthy of a museum. The council asks who did it, admiringly.",
             "success": "A handsome sign, straight and correctly spelt.",
@@ -50,6 +70,28 @@ EVENT = {
             "critical_failure": "He shaves the pun into the back of your head so he can see how it reads.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Write him a leaflet instead",
+            "description": "You've done one before, and people read it.",
+            "critical_success": "His leaflet brings in customers from three towns, and he pays you properly.",
+            "success": "He leaves a pile by the door and slips you something for your trouble.",
+            "mild_success": "He likes it, and puts it where nobody looks.",
+            "mild_failure": "It's mostly about waiting, out of habit.",
+            "failure": "A customer reads it and decides to leave their hair alone.",
+            "critical_failure": "It reads like health advice about scissors, and the council pops in.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wait_leaflet_rack",
+                        "option": "write_your_own_leaflet",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"intelligence": 1},
+            "effects": {"money": "+S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
         },
     ],

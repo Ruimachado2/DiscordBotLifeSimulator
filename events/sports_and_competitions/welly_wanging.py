@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sport_welly_1987 [sports_and_competitions/welly_1987.py]: go_for_the_record on a big win (in 3 to 12 days)
+# --- End of story links ---
+
 # Welly Wanging
 
 EVENT = {
@@ -29,10 +34,38 @@ EVENT = {
                     "success": "The chads taught you to use your hips. The welly goes well past the old mark, and someone far off shouts 'great form, champ'.",
                     "failure": "You put your whole leg day into it and let go late. The welly goes backwards into the tombola queue.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_roadshow",
+                                "option": "join_the_welly_throwing",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You practised this at the Puddle FM Roadshow. A magnificent throw, well past the old mark.",
+                    "failure": "It is the Roadshow all over again, only backwards, into the tombola queue.",
+                },
             ],
         },
         {
             "label": "Throw it gently and aim for style",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_welly_1987",
+                                "option": "give_him_the_record_back",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "A graceful throw. The man from 1987 leads the applause from beside his restored name.",
+                    "failure": "It lands in a cowpat. The man from 1987 looks away out of loyalty.",
+                },
+            ],
             "description": "Points for elegance, surely.",
             "critical_success": "Your welly turns twice in the air and lands upright. There is no style prize, so the village invents one on the spot.",
             "success": "A graceful, mid-range throw. The crowd claps politely, which is the highest praise in the village.",
@@ -80,6 +113,35 @@ EVENT = {
             "mild_success": "A respectable throw, after a short argument with the clipboard lady about arms.",
             "success": "The third arm whips the welly clean past the old record. There's nothing in the rules about it. They've checked.",
             "critical_success": "The welly is never found. The record is now simply written down as 'far'.",
+        },
+        {
+            "label": "Use the little finger",
+            "description": "The old way, from 1987.",
+            "critical_success": "The welly leaves your hand like a swallow. The man from 1987 removes his hat and weeps.",
+            "success": "All in the little finger. The welly goes well past the old mark.",
+            "mild_success": "A good throw, though the finger will need a rest.",
+            "mild_failure": "You think so hard about the finger that you forget to let go on time.",
+            "failure": "The finger does its part. The rest of you sends the welly into the tombola.",
+            "critical_failure": "The finger is caught in the welly and you follow it over the rope.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "sport_welly_1987",
+                        "option": "ask_him_to_teach_you_the_old_way",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "health": "-XS",
+            },
         },
     ],
 }

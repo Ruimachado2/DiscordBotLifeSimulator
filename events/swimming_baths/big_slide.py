@@ -29,6 +29,17 @@ EVENT = {
                 "flags": ["mood_humiliated"],
             },
             "deadly": "Took the Kraken head first. It was not finished with them.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "swim_diving_board", "option": "dive", "outcome": "big_loss"}
+                        ]
+                    },
+                    "success": "After that belly flop off the high board you have nothing left to fear. You shoot out like a greased otter to real applause.",
+                    "failure": "The café remembers your belly flop and has come to the window. You go round one bend backwards and arrive with your dignity somewhere else.",
+                },
+            ],
         },
         {
             "label": "Go down sensibly",

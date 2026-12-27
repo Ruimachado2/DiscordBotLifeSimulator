@@ -73,5 +73,22 @@ EVENT = {
             "effects": {"intelligence": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
         },
+        {
+            "label": "Answer her in your Youth Takeover voice",
+            "description": "You have done the news.",
+            "critical_success": "Hilary remembers that broadcast. She hands you her lemon and the rest of the bulletin, and the queue rises to its feet.",
+            "success": "Your deepest voice meets hers. She calls you 'a colleague' and you glow all the way home.",
+            "mild_success": "A decent bulletin about bin bags, with one squeak.",
+            "mild_failure": "You reach the word 'allotment' and it all comes back.",
+            "failure": "You giggle at your own headline and the queue reports on that instead.",
+            "critical_failure": "You announce a lemon shortage. There is panic in the fruit aisle.",
+            "conditions": {
+                "happened": [
+                    {"event": "radio_school_takeover", "option": "read_the_news", "outcome": "win"}
+                ]
+            },
+            "effects": {"social": "+M", "happiness": "+M"},
+            "failure_effects": {"social": "-S"},
+        },
     ],
 }

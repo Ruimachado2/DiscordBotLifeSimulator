@@ -22,6 +22,13 @@ EVENT = {
             "effects": {"fitness": "+L", "health": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
             "sets": {"flags": ["mood_pumped"]},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["ran_a_10k"]},
+                    "success": "You've run a 10K; you do this before breakfast. The watch is a bit put out that you didn't need it.",
+                    "failure": "A blister and a stitch. The watch asks whether that 10K was really you.",
+                },
+            ],
         },
         {
             "label": "Shake your arm",

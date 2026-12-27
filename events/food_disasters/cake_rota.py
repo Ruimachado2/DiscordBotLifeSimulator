@@ -27,6 +27,33 @@ EVENT = {
                     "critical_success": "Your cake has tiers. Alan takes one look at his croquembouche photos and deletes them.",
                     "failure": "Even a master baker can't beat the office lift. You serve it with spoons and say it is a trifle.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_elders_indoors",
+                                "option": "bake_them_something",
+                                "outcome": "critical_success",
+                            }
+                        ]
+                    },
+                    "success": "You make the shortbread the Folding Chair Elders wrote into their minutes. Denise eats one in silence and withdraws from the contest.",
+                    "failure": "You make the shortbread the Elders praised. The office is not the Elders. It's gone by ten and nobody takes minutes.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_cook_the_napkin",
+                                "option": "follow_it_to_the_letter",
+                                "outcome": "win",
+                            }
+                        ],
+                        "cast": {"cook": "met"},
+                    },
+                    "success": "{cook}'s crumble again, butter and all. Alan asks who taught you and you just tap your nose.",
+                    "failure": "You try {cook}'s crumble in an office tin. It doesn't travel. It arrives as two separate layers and a lot of explaining.",
+                },
             ],
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"social": "+M", "stress": "+S", "money": "-XS"},

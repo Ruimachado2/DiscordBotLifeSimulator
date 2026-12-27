@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   bus_mrs_plum_rematch [public_transport/mrs_plum_rematch.py]: run_the_back_seat_card_school (in 7 to 18 days)
+# --- End of story links ---
+
 # A Coach Trip to Who Knows Where
 
 EVENT = {
@@ -29,6 +34,23 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_mrs_plum_rematch",
+                                "option": "put_the_kettle_on_and_hide_the_cards",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Mrs Plum has come too, and knows a man at a chip shop. Everyone comes home "
+                    "pink and happy.",
+                    "failure": "Mrs Plum insists on reading the map. You end up at a sewage works with good "
+                    "signage.",
+                }
+            ],
         },
         {
             "label": "Run the back seat card school",
@@ -57,6 +79,21 @@ EVENT = {
                 "mild_failure": "-XS",
                 "failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_mrs_plum_rematch",
+                                "option": "ask_her_to_teach_you_the_shuffle",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Mrs Plum's shuffle does the job. A tidy win, and from seat nine a proud little nod.",
+                    "failure": "Mrs Plum taught you the shuffle, not the counter to it. She takes you for every penny you brought.",
+                },
+            ],
         },
         {
             "label": "Sleep under the blanket",

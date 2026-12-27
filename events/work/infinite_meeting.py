@@ -59,7 +59,21 @@ EVENT = {
                     "success": "You recognise the beige stillness from Floor 13 and settle in like a local. Your manager is amazed.",
                     "mild_success": "Someone passes round posh biscuits you've only seen upstairs. You ask nothing.",
                     "failure": "The minutes are being taken by someone in a Floor 13 lanyard. There may be no end to this.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_boss_the_new_mug",
+                                "option": "use_it_proudly",
+                                "outcome": "win",
+                                "within_days": 30,
+                            }
+                        ],
+                    },
+                    "success": "You settle in with the mug that has your name on, spelled nearly right, and sip through every agenda item. Somebody calls it 'engagement'.",
+                    "failure": "You settle in with your new mug and miss a birthday, a bin day and a season of your favourite programme. The minutes mention 'slurping'.",
+                },
             ],
         },
         {

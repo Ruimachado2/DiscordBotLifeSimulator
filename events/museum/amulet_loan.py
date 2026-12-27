@@ -26,6 +26,13 @@ EVENT = {
                 "success": "+XS",
                 "critical_success": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_phoenix_amulet"]},
+                    "success": "The Phoenix Amulet tolerates the company. You find a coin and a parking space.",
+                    "failure": "The tooth and the Phoenix Amulet don't get on. You spend the day untangling them and stepping in things.",
+                }
+            ],
         },
         {
             "label": "Investigate it",
@@ -45,6 +52,13 @@ EVENT = {
             "failure_effects": {
                 "health": "-XS",
             },
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "All that studying, and you know a horse tooth on sight. You write the label with your letters after your name.",
+                    "mild_failure": "You begin a proper study of it and drop it down the back of a radiator for an hour.",
+                }
+            ],
         },
         {
             "label": "Put it back politely",

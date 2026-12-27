@@ -24,6 +24,13 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mus_volunteer"]},
+                    "success": "You start him gently at the museum, where he dusts things properly and then discovers crisps in the vending machine.",
+                    "failure": "You start at the museum. He climbs into the Victorian kitchen and won't come out.",
+                }
+            ],
         },
         {
             "label": "Push him back into the cupboard",

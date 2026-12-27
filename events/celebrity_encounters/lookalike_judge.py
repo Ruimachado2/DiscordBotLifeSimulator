@@ -74,5 +74,18 @@ EVENT = {
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"social": "-S"},
         },
+        {
+            "label": "Phone Big Steve for a second opinion",
+            "description": "He knows about mistaken identity.",
+            "critical_success": "Big Steve arrives, is mistaken for three famous people at once and wins the whole thing himself. He splits the voucher with you.",
+            "success": "He picks the quietest Elvis, and nobody dares argue with a man that size.",
+            "mild_success": "He picks himself by mistake, then backs down with good grace.",
+            "mild_failure": "He cries because nobody entered as him.",
+            "failure": "Two Elvises say he's not a lookalike of anyone, and he takes it to heart.",
+            "critical_failure": "He sits on the judges' table. It was a good table.",
+            "conditions": {"happened": [{"event": "sport_big_steve_calls", "outcome": "any"}]},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
     ],
 }

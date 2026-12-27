@@ -41,6 +41,20 @@ EVENT = {
         },
         {
             "label": "Leave it as it is",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_wallpaper_layers",
+                                "option": "stick_the_corner_back_down",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "mild_failure": "You stare at the wall and remember exactly what's under one corner of it.",
+                },
+            ],
             "description": "The wall never complained.",
             "critical_success": "While dusting it you find an old painted mural underneath, and a museum pays to see it.",
             "success": "You save a weekend and feel very wise.",

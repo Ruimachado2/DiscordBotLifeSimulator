@@ -7,4 +7,4 @@ Flags used by the cards in the museum category. 1 flag.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `mus_volunteer` |  | `mus_volunteer_sign_up` |  |  | `mus_volunteer_sign_up` |
+| `mus_volunteer` |  | `mus_volunteer_sign_up` |  | `mus_do_not_touch` | `mus_volunteer_sign_up` |

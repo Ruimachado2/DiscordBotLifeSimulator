@@ -8,6 +8,21 @@ EVENT = {
     "options": [
         {
             "label": "Answer honestly",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_stamp_talk",
+                                "option": "mime_the_whole_thing",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You answer in mime, as you did above the chemist. 'Lovely,' say the scales, and charge you the lowest rate going.",
+                    "mild_failure": "You mime 'socks'. The scales want to know whose, and why, and when last washed.",
+                },
+            ],
             "description": "It's only some socks.",
             "critical_success": "The scales are charmed. They declare your socks weightless and every appliance in town hears how nice you are.",
             "success": "'Lovely,' say the scales, and charge you the lowest rate going.",

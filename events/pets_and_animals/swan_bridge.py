@@ -1,0 +1,63 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   pet_swan_toll [pets_and_animals/swan_toll.py]: report_it_to_the_council on high failure (in 5 to 12 days)
+# May book:
+#   pet_swan_stocktake [pets_and_animals/swan_stocktake.py]: get_a_job_in_the_gift_shop on a win (in 4 to 12 days)
+# --- End of story links ---
+
+# The council funded the swan.
+
+EVENT = {
+    "id": "pet_swan_bridge",
+    "stages": ["teen", "young_adult", "adult"],
+    "title": "The Swan's New Premises",
+    "after": {
+        "event": "pet_swan_toll",
+        "option": "report_it_to_the_council",
+        "outcome": "failure",
+        "in_days": [5, 12],
+    },
+    "description": "The grant has come through. The swan's booth on the footbridge now has two storeys, a window box and a gift shop. A sign says the toll has risen to ONE CRUST, BUTTERED.",
+    "options": [
+        {
+            "label": "Pay the buttered crust",
+            "description": "Choose your battles.",
+            "critical_success": "The swan is so touched by the quality of the butter that you're given a lifetime pass and a commission on the gift shop.",
+            "success": "The barrier lifts. The swan nods, as to a valued customer.",
+            "mild_success": "Margarine. You're let through with a look.",
+            "mild_failure": "You butter the wrong side.",
+            "failure": "It's now two crusts.",
+            "critical_failure": "The swan inspects your butter and confiscates your whole loaf.",
+            "effects": {"stress": "-S", "money": "-XS"},
+            "money_gained": {"critical_success": "+S"},
+        },
+        {
+            "label": "Get a job in the gift shop",
+            "description": "If you can't beat it.",
+            "critical_success": "You're so good that the swan makes you manager, weekends only, paid in coins it has collected from tourists.",
+            "success": "A pleasant shift selling tiny swans.",
+            "mild_success": "You're paid partly in crusts.",
+            "mild_failure": "You give the wrong change to a goose.",
+            "failure": "You're sacked by honk.",
+            "critical_failure": "You break the window box and owe for it.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M"},
+            "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
+            "money_lost": {"critical_failure": "-S"},
+        },
+        {
+            "label": "Wade across instead",
+            "description": "Free, and wet.",
+            "critical_success": "You wade so gracefully that the swan applauds and joins you.",
+            "success": "Wet ankles, clean conscience.",
+            "mild_success": "You're damp to the waist.",
+            "mild_failure": "You go in to the chin.",
+            "failure": "The swan has a second booth midstream.",
+            "critical_failure": "The swan breaks off work to sit on your head.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+M", "happiness": "+S"},
+            "failure_effects": {"health": "-S"},
+            "failure_sets": {"flags": ["mood_soggy"]},
+        },
+    ],
+}

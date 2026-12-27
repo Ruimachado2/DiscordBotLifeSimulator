@@ -54,6 +54,20 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"money": "-M", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_rule_forty_one",
+                                "option": "laugh_very_quietly",
+                                "outcome": "big_win",
+                            },
+                        ],
+                    },
+                    "success": "You have fooled a campsite warden by laughing silently. Librarians are harder, but not a squeak escapes. They go.",
+                },
+            ],
         },
         {
             "label": "Run through the reference section",

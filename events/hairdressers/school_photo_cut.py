@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Always books:
+#   hair_photos_arrive [hairdressers/photos_arrive.py]: any option (in 5 to 12 days)
+# --- End of story links ---
+
 # Clippers the Night Before
 
 EVENT = {
@@ -31,6 +36,21 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+S"},
             "failure_effects": {"social": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_saturday_job",
+                                "option": "sweep_like_a_champion",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've swept up after enough good haircuts to know how one goes. It's tidy.",
+                    "failure": "It turns out sweeping up after haircuts is not the same as giving one.",
+                },
+            ],
         },
         {
             "label": "Just use a comb",

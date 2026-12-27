@@ -40,6 +40,18 @@ EVENT = {
                     "success": "Crumbles gives the toast, in both senses. Everything in the house hums for a week.",
                     "failure": "The blender tells Crumbles what it really thinks of crumpets. Nobody can take it back.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_chatty_toaster",
+                                "option": "hear_it_out",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The toaster from the charity shop is spoken of highly. Everything in the house hums for a week.",
+                },
             ],
         },
         {

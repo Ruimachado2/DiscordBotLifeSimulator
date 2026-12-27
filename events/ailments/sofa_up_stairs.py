@@ -20,6 +20,21 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+S"},
             "failure_effects": {"health": "-XL"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_baker_the_sponge",
+                                "option": "carry_one_end",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've carried a sponge the size of a wardrobe without denting the icing. A sofa is child's play.",
+                    "failure": "You carry it as gently as a sponge. Sofas want a firmer hand, and this one slides back down on top of you.",
+                }
+            ],
         },
         {
             "label": "Direct from the top",
@@ -33,6 +48,21 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"social": "+S"},
             "failure_effects": {"health": "-L", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_baker_the_sponge",
+                                "option": "take_the_door_frame_off",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've done this with a sponge. One look and you have the door off, the sofa through and the door back on.",
+                    "failure": "You suggest taking the door frame off, as an old hand. It's their door. The sofa stays in the hall and so does the frame.",
+                }
+            ],
         },
         {
             "label": "Invent a bad knee",

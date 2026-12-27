@@ -124,6 +124,21 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "followup": {"event": "election_scandal", "in_days": 1},
             "failure_followup": {"event": "election_scandal", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_sponge_entry",
+                                "option": "bake_it_from_scratch",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It's your own sponge, the rosette sort. The goat has nothing like it. So do you go down well, by association.",
+                    "failure": "It's your own sponge, so they can't call it shop-bought. They call it bribery instead, and the vicar confiscates it.",
+                }
+            ],
         },
         {
             "label": "Answer questions before they're asked",

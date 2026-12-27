@@ -14,6 +14,21 @@ EVENT = {
         {
             "label": "Trade something juicy",
             "description": "About the postbox. Allegedly.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_neighbour_telescope",
+                                "outcome": "win",
+                                "option": "keep_a_faithful_log",
+                            },
+                        ],
+                    },
+                    "success": "You read her a page from your day on the telescope. {baker} has to sit down, and tells you the one about number 9.",
+                    "failure": "Your story comes from the telescope log, and it turns out to be about {baker}'s cousin.",
+                },
+            ],
             "critical_success": "Your gossip is so good that {baker} has to sit down. In return you learn who is selling a sideboard full of forgotten cash, and get there first.",
             "success": "A fair swap. You hear the one about number 9, and it was worth it.",
             "mild_success": "{baker} has heard yours already, but gives you half of hers.",

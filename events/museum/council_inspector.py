@@ -75,5 +75,23 @@ EVENT = {
                 },
             },
         },
+        {
+            "label": "Hand him your night report",
+            "description": "Times, noises, biscuits.",
+            "conditions": {
+                "happened": [
+                    {"event": "mus_night_log", "option": "stick_to_the_facts", "outcome": "win"}
+                ]
+            },
+            "critical_success": "He reads it twice, says it's the only honest document in the building and signs on the spot.",
+            "success": "A museum that logs its squeaks can't be doing much wrong. He ticks every box.",
+            "mild_success": "He approves it, apart from the biscuits, again.",
+            "mild_failure": "He wants a report on every other night too.",
+            "failure": "He asks to meet the squeak.",
+            "critical_failure": "He reads page two aloud at the town hall.",
+            "effects": {"intelligence": "+S", "social": "+S"},
+            "sets": {"rep": {"council": "+1"}},
+            "failure_sets": {"rep": {"council": "-1"}},
+        },
     ],
 }

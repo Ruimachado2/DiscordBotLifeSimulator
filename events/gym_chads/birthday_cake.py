@@ -47,7 +47,20 @@ EVENT = {
                     "success": "You mention the flex-off and all that oil and courage. Every chad is in tears and Desmond has to sit down.",
                     "mild_success": "Your flex-off story goes on a bit, but Winston mouths every word along with you.",
                     "failure": "You call your own flex-off pose 'not my best work'. The room goes silent. Then Winston starts crying.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_phone_in",
+                                "option": "give_a_passionate_speech",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Desmond heard you on Puddle FM and has been waiting for this. Every chad is in tears and Desmond has to sit down.",
+                    "failure": "You start on tall hedges out of habit, drift into leg day and the room goes silent. Then Winston starts crying and they all comfort him.",
+                },
             ],
         },
         {

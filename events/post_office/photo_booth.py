@@ -25,6 +25,22 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "form": ["vampire"],
+                    },
+                    "success": "Four flawless pictures of an empty stool. The clerk has seen it before and stamps one.",
+                    "failure": "The booth finds nothing to photograph and prints only your left ear, which you weren't aware it could see.",
+                },
+                {
+                    "conditions": {
+                        "experiences": ["declared_dead"],
+                    },
+                    "success": "Grim, flat, lit from beneath. The clerk says it's just right for someone who was deceased.",
+                    "failure": "The booth photographs only your left ear. The clerk says that's more than most dead people manage.",
+                },
+            ],
         },
         {
             "label": "Smile anyway",
@@ -46,6 +62,15 @@ EVENT = {
             "failure_sets": {
                 "flags": ["mood_meme"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "form": ["zombie"],
+                    },
+                    "success": "They let it through. It's a lovely one, and most of you is in it.",
+                    "failure": "The flash catches you mid-smile as something drops off.",
+                },
+            ],
         },
         {
             "label": "Squeeze in with {friend}",

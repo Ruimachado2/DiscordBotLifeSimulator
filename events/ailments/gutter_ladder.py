@@ -19,6 +19,21 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-XL", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fair_strongman_pupil",
+                                "option": "get_him_to_train_you_instead",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "With your strongman shoulders you barely need the rungs. Up, scoop, down, and a little flex for the window.",
+                    "failure": "You go up with all the confidence a strongman gave you. The string on that rung had not been trained at all.",
+                }
+            ],
         },
         {
             "label": "Poke it with a broom from the window",

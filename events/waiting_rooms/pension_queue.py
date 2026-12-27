@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wait_clipboard_duty [waiting_rooms/clipboard_duty.py]: challenge_for_leadership on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Early Birds
 
 EVENT = {
@@ -43,6 +48,28 @@ EVENT = {
             "critical_failure": "You're told that your ailment may well have cleared up by the time they can fit you in. It hasn't.",
             "effects": {"happiness": "+S"},
             "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Run it the salon way",
+            "description": "You've held the window chair. This is nothing.",
+            "critical_success": "By nine the queue has a constitution, a tea rota and you as president for life.",
+            "success": "Two motions and a biscuit later, you're at the front.",
+            "mild_success": "You get the second spot and a grudging nod.",
+            "mild_failure": "Somebody here goes to your salon and tells them what you're like.",
+            "failure": "The clipboard man has heard of you and is ready.",
+            "critical_failure": "A vote of no confidence is carried before you've sat down.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "hair_blue_rinse",
+                        "option": "claim_the_window_chair",
+                        "outcome": "big_win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"social": "-S"},
         },
     ],
 }

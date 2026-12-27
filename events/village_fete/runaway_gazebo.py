@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fete_gazebo_warden [village_fete/gazebo_warden.py]: grab_a_leg on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Gazebo Takes Flight
 
 EVENT = {
@@ -22,6 +27,13 @@ EVENT = {
             "difficulty": "hard",
             "deadly": "Held on to the gazebo. Gazebo had plans.",
             "sets": {"rep": {"neighbours": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["ball_and_chain"]},
+                    "success": "Grizelda's iron ball makes a superb anchor. The gazebo gives up at once. Free teas for you, for ever.",
+                    "failure": "The gazebo takes you, ball, chain and all, over the hedge into a cowpat of great depth.",
+                }
+            ],
         },
         {
             "label": "Rescue the urn",

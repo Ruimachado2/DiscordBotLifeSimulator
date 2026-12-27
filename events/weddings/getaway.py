@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wed_honeymoon_postcard [weddings/honeymoon_postcard.py]: any option except organise_a_human_tunnel on a win (in 5 to 10 days)
+# --- End of story links ---
+
 # No Getaway Car
 
 EVENT = {
@@ -20,6 +25,21 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+S"},
             "money_gained": {"critical_success": "+M", "success": "+XS"},
             "money_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_honeymoon_postcard",
+                                "option": "meet_them_in_style",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You're known for a good welcome, so they expect a good send-off. A smooth, "
+                    "stately exit with cans clattering behind.",
+                }
+            ],
         },
         {
             "label": "Push them in a wheelbarrow",
@@ -33,6 +53,23 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "social": "+S"},
             "failure_effects": {"health": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_honeymoon_postcard",
+                                "option": "meet_them_in_style",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've ribbons left over from that welcome at the station. A bumpy, "
+                    "giggling, perfect send-off.",
+                    "failure": "You've reused the ribbons from the station welcome. One winds round the "
+                    "wheel and you tip them into a hedge.",
+                }
+            ],
         },
         {
             "label": "Organise a human tunnel",
@@ -48,6 +85,18 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"social": "-S"},
             "sets": {"rep": {"neighbours": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "rep": {
+                            "neighbours": {
+                                "min": 4,
+                            },
+                        },
+                    },
+                    "success": "Half the road turns out because it's you asking. The couple run through it beaming.",
+                },
+            ],
         },
     ],
 }

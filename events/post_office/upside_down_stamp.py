@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   post_stamp_society [post_office/stamp_society.py]: start_a_collection on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Upside-Down Stamp
 
 EVENT = {
@@ -71,6 +76,20 @@ EVENT = {
                 "failure": "-XS",
                 "critical_failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_postcard_from_1974",
+                                "option": "write_back",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You write to Pearl on it. The letter arrives in a single hour, fifty years early.",
+                },
+            ],
         },
     ],
 }

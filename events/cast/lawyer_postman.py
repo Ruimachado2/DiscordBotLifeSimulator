@@ -12,6 +12,21 @@ EVENT = {
         {
             "label": "Let him lead anyway",
             "description": "He's a professional.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_lawyer_bill",
+                                "outcome": "win",
+                                "option": "work_it_off_in_walks",
+                            },
+                        ],
+                    },
+                    "success": "{lawyer} remembers those walks and behaves for you like a much better dog. The post office pays up.",
+                    "failure": "{lawyer} sees the shorts, thinks it's walk time and takes a piece with him. You pay for the shorts.",
+                },
+            ],
             "critical_success": "{lawyer} masters himself, offers the postman a paw and settles the matter so handsomely that you get the parcel's value and a hamper.",
             "success": "{lawyer} keeps it to one low growl. The post office pays up.",
             "mild_success": "{lawyer} barks throughout, but you get a small voucher out of sheer alarm.",

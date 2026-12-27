@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   home_pavement_sofa [home_life/pavement_sofa.py]: keep_it_on_the_pavement on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # The Sofa That Will Not Fit
 
 EVENT = {
@@ -12,6 +17,20 @@ EVENT = {
     "options": [
         {
             "label": "Take the door off its hinges",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_flatpack_bookcase",
+                                "option": "rebuild",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After BJORNTVÅ, a door is nothing. Off, in, on, with no parts left over. You make everyone tea.",
+                },
+            ],
             "description": "Doors are only suggestions with hinges.",
             "critical_success": "The door comes off with a single pop. The sofa glides in as if it had always lived here and the delivery men give you a round of applause.",
             "success": "The door off, the sofa in, the door back on. It takes an hour, but it is done. You make everyone tea.",

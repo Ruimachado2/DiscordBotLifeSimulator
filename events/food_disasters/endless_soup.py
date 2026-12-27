@@ -74,5 +74,28 @@ EVENT = {
             "effects": {"stress": "-M", "money": "-S"},
             "money_gained": {"critical_success": "+M"},
         },
+        {
+            "label": "Use SoupLord's family ladle",
+            "description": "It has seen off bigger pots.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "net_souplord_tea",
+                        "option": "choose_the_correct_spoon",
+                        "outcome": "critical_success",
+                    }
+                ]
+            },
+            "critical_success": "At the touch of the ladle the soup stands to attention, then fills exactly one hundred jars. They sell by lunch.",
+            "success": "The soup knows a proper ladle when it meets one. It settles to a polite half pot.",
+            "mild_success": "It slows to a trickle you can live with.",
+            "mild_failure": "The ladle is very fine, and now also full for ever.",
+            "failure": "You ladle for six hours. The pot doesn't notice.",
+            "critical_failure": "The soup takes the ladle. You'll have to explain that to SoupLord, and clean the hall.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+M"},
+        },
     ],
 }

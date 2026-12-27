@@ -21,6 +21,18 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"cast": {"neighbour": "+1"}},
             "failure_sets": {"cast": {"neighbour": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "cast": {
+                            "neighbour": {
+                                "min": 3,
+                            },
+                        },
+                    },
+                    "success": "A very pleasant day. {neighbour} introduces you to everyone as 'practically family'.",
+                },
+            ],
         },
         {
             "label": "Smuggle food home together",
@@ -35,6 +47,21 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "failure_effects": {"social": "-M"},
             "sets": {"cast": {"neighbour": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_neighbour_plus_one",
+                                "option": "smuggle_food_home_together",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You've done this together before and have a system now. Two bulging napkins each and not a soul the wiser.",
+                    "failure": "The bride's father has heard about you two. He catches you with a chicken leg in each pocket.",
+                },
+            ],
         },
         {
             "label": "Make your excuses",

@@ -22,6 +22,21 @@ EVENT = {
             "critical_failure": "Taking it apart, you discover you built it into the carpet. The carpet is staying.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "+S", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_seventeen_poles",
+                                "option": "follow_the_instructions",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "After seventeen poles and the wrong instructions, a wardrobe is nothing. The doors click shut.",
+                    "failure": "You swap part nine for part twelve, which worked on a tent. The doors now open into the wall.",
+                },
+            ],
         },
         {
             "label": "Hide the screws and say nothing",

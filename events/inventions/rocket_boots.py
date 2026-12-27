@@ -28,6 +28,17 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "sets": {"flags": ["mood_viral"]},
             "deadly": "Rocket boots, no brakes, one church spire",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "dare_leaf_blower_jetpack", "option": "full_throttle"}
+                        ]
+                    },
+                    "success": "After the leaf blowers, this feels almost sensible. You shoot up, hover and pick your own hedge.",
+                    "failure": "The leaf blowers should have taught you. Duck pond, then tree.",
+                },
+            ],
         },
         {
             "label": "Test them on a garden gnome first",

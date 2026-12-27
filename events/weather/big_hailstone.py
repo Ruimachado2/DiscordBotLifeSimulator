@@ -35,6 +35,14 @@ EVENT = {
                 "critical_success": "+S",
             },
             "deadly": "Flattened by a hailstone shaped exactly like a teapot",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wx_freezer_thaw"}]},
+                    "success": "You check for a tiny window first, then put it gently between the peas and "
+                    "a lolly. You know the drill.",
+                    "mild_failure": "It melts in your pocket. You very much hope nobody was in.",
+                }
+            ],
         },
         {
             "label": "Shelter and wait",

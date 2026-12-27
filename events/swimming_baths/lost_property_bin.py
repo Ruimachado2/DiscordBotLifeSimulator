@@ -24,6 +24,20 @@ EVENT = {
             "failure_sets": {
                 "flags": ["mood_soggy"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "net_lost_glove_saga",
+                                "option": "return_it_to_the_real_owner",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "failure": "The owner walks in as you're drying your ears with it, and has read about you and the glove. 'Aren't you going to knock on doors for this one?'",
+                },
+            ],
         },
         {
             "label": "Dig to the bottom",

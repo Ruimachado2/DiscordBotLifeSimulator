@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fete_marrow_at_home [village_fete/marrow_at_home.py]: pick_it_up_to_judge on a big win (in 1 to 4 days)
+# --- End of story links ---
+
 # Guess the Weight of the Marrow
 
 EVENT = {
@@ -34,6 +39,13 @@ EVENT = {
             "effects": {"intelligence": "+S", "happiness": "+S"},
             "checks": {"intelligence": 1},
             "money_gained": {"critical_success": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"experiences": ["degree"]},
+                    "success": "Your degree was not in marrows, but it shows. You're within a few grams.",
+                    "failure": "You're still writing out your method, with references, when they announce the winner.",
+                }
+            ],
         },
         {
             "label": "Ask the marrow",
@@ -47,6 +59,13 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "checks": {"happiness": 1},
             "conditions": {"personality": {"curious": {"min": 1}}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mut_telepathy"]},
+                    "success": "The marrow has a very slow, green mind, and it knows its own weight almost exactly.",
+                    "failure": "You read the marrow's mind. It is thinking about rain, and nothing with numbers in it.",
+                }
+            ],
         },
     ],
 }

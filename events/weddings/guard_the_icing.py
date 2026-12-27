@@ -24,6 +24,17 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "demon_haunting",
+                        ],
+                    },
+                    "success": "Pib is under the table the whole time. You don't blink once, and the cake survives.",
+                    "failure": "Pib dares you to blink. The bottom tier now has a face in it, with horns.",
+                },
+            ],
         },
         {
             "label": "Build a barricade",

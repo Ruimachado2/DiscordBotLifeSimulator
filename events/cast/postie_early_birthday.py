@@ -25,6 +25,21 @@ EVENT = {
         {
             "label": "Save them for the day",
             "description": "Put them in a drawer and be strong.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_postie_warning",
+                                "outcome": "win",
+                                "option": "give_it_back_unopened",
+                            },
+                        ],
+                    },
+                    "success": "You put them away without peeping. 'You didn't peep last time either,' says {postie}. 'You're my favourite kind.'",
+                    "failure": "The drawer rustles all night. You, who once handed back a letter unopened, give in before breakfast.",
+                },
+            ],
             "critical_success": "{postie} is amazed. 'Nobody ever waits,' she says, and you feel enormously calm and grown up.",
             "success": "You put them away without peeping. {postie} looks properly impressed.",
             "mild_success": "You only hold one up to the light. {postie} pretends not to see.",
@@ -65,6 +80,50 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
             "failure_sets": {"cast": {"postie": "-2"}},
+        },
+        {
+            "label": "Give her a lift round",
+            "description": "The car's right there.",
+            "conditions": {
+                "flags": [
+                    "item_car",
+                ],
+                "experiences": [
+                    "driving",
+                ],
+            },
+            "critical_success": "You finish a week's round in an hour, including next week's. {postie} is so happy she sorts you a card with money in.",
+            "success": "Windows down, post flying out of hands into letterboxes. She has never been home so early.",
+            "mild_success": "You do most of it. She makes you stop at every gate.",
+            "mild_failure": "You keep overshooting and reversing.",
+            "failure": "The wind takes a tray of next spring's post out of the window.",
+            "critical_failure": "You drive into next Tuesday, scrape the car on it and pay to have it seen to.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "sets": {
+                "cast": {
+                    "postie": "+2",
+                },
+            },
+            "failure_sets": {
+                "cast": {
+                    "postie": "-1",
+                },
+            },
         },
     ],
 }

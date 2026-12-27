@@ -57,6 +57,21 @@ EVENT = {
                     "appliances": "-1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_radio_in_the_wall",
+                                "option": "debate_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your kitchen radio has put in a good word. It hums, warms up and serves you a free cup.",
+                    "failure": "It has heard about your argument with a radio, and takes the radio's side. It locks the whole soup button.",
+                },
+            ],
         },
         {
             "label": "Eat the emergency biscuit",

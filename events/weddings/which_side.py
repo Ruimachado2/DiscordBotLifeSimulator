@@ -19,6 +19,21 @@ EVENT = {
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+S"},
             "critical_success_effects": {"health": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_which_side",
+                                "option": "give_her_the_best_seat",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "'You again,' she says, pleased. She settles in and tells you which marriages will last. This one will.",
+                    "mild_failure": "'You again,' she says, and takes the seat that was the bride's mother's.",
+                },
+            ],
         },
         {
             "label": "Ask for her invitation",
@@ -32,6 +47,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"intelligence": "+S"},
             "failure_effects": {"social": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_which_side",
+                                "option": "give_her_the_best_seat",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "It's the same old lady, and she looks a little hurt that you've forgotten. She produces a crumpled card all the same.",
+                    "failure": "It's the same old lady you seated before. 'After I was so nice,' she says, and bursts into tears in front of everyone.",
+                },
+            ],
         },
         {
             "label": "Make up a third side",

@@ -43,6 +43,21 @@ EVENT = {
         {
             "label": "Sing a duet with it",
             "description": "You've been practising in the shower for years.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_fixer_dripping_tap",
+                                "outcome": "win",
+                                "option": "hold_the_torch_and_learn",
+                            },
+                        ],
+                    },
+                    "success": "You give the pipes the Secret Third Turn to tune it, then sing. {fixer} beats time with a wrench, proud as anything.",
+                    "failure": "You try to tune it with the wrong spanner. You know which one. She told you nine times.",
+                },
+            ],
             "critical_success": "You and the boiler bring the whole street to tears. {fixer} sobs into her tool bag and calls it her finest work.",
             "success": "A splendid duet. {fixer} beats time with a wrench.",
             "mild_success": "You manage one verse before it drowns you out.",
@@ -68,6 +83,42 @@ EVENT = {
             "effects": {"health": "+S", "fitness": "+XS"},
             "failure_effects": {"health": "-S"},
             "failure_sets": {"cast": {"fixer": "-1"}},
+        },
+        {
+            "label": "Accompany it on your lute",
+            "description": "It could do with a band.",
+            "conditions": {
+                "flags": [
+                    "item_artefact_lute",
+                ],
+            },
+            "critical_success": "The two of you are so good that people pay to sit in your hallway. {fixer} buys a season pass.",
+            "success": "Lute and bass, a perfect match. The water has never been hotter.",
+            "mild_success": "It's nice, though the boiler wants to lead.",
+            "mild_failure": "You're in different keys all evening.",
+            "failure": "A string snaps and the boiler sulks cold.",
+            "critical_failure": "The harmony shakes a pipe loose, and you pay for the flood you made together.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "money_lost": {
+                "critical_failure": "-M",
+            },
+            "sets": {
+                "cast": {
+                    "fixer": "+2",
+                },
+            },
         },
     ],
 }

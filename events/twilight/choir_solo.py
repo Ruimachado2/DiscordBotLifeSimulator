@@ -26,6 +26,18 @@ EVENT = {
                     "mild_success": "You manage most of it, with one unnecessary rock-star howl in the second verse.",
                     "failure": "You forget the words and hand the microphone to the audience, as you did on tour. They don't know the words either.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_microphone",
+                                "option": "belt_out_a_power_ballad",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Years of the Ferret's karaoke were not wasted. The audience claps for rather longer than politeness requires.",
+                },
             ],
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "stress": "+S", "social": "+S"},

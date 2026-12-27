@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_second_coach [alien_abduction/second_coach.py]: offer_to_show_them_the_sights on a big win (in 5 to 14 days)
+# --- End of story links ---
+
 # Alien tourists ask for a group photo
 
 EVENT = {
@@ -50,6 +55,19 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_second_coach",
+                                "option": "sell_them_souvenirs",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "This lot have heard about your tea towels. They do the roundabout, the ham and the chip shop, and tip you.",
+                    "failure": "They only want tea towels, and you haven't one left. A sulky tour follows.",
+                },
+                {
+                    "conditions": {
                         "happened": [{"event": "alien_rude_crop_circle"}],
                         "not_happened": [
                             {
@@ -61,7 +79,7 @@ EVENT = {
                     },
                     "success": "They ask to see 'the famous lawn'. Word of your crop circle has travelled. They gasp, blush in unison and tip you handsomely.",
                     "failure": "They only want to see your lawn, and are terribly let down that the rude word has grown out.",
-                }
+                },
             ],
         },
         {

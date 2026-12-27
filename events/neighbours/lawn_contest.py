@@ -36,6 +36,18 @@ EVENT = {
                     },
                     "success": "The bench your neighbour's extension grew for you wins the judges over. Gerald shakes your hand and goes home to cry.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_giant_marrow",
+                                "option": "pick_it_up_to_judge",
+                                "outcome": "critical_failure",
+                            }
+                        ]
+                    },
+                    "failure": "One of the judges is a marrow grower with a long memory and a split marrow. You never stood a chance.",
+                },
             ],
             "description": "Three days. One lawn. No sleep.",
             "critical_success": "Your lawn is so perfect the judges lie down on it. You win, and Gerald quietly hands over his trophy.",

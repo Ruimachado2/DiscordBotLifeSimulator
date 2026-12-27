@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   bus_goose_memory [public_transport/goose_memory.py]: hide_in_the_toilet on a loss (in 4 to 10 days)
+# --- End of story links ---
+
 # Tickets, Said the Goose
 
 EVENT = {
@@ -30,6 +35,22 @@ EVENT = {
                 "failure": "-S",
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_goose_memory",
+                                "option": "claim_to_be_your_own_cousin",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "It checks its notebook, finds you are the harmless cousin, and moves on.",
+                    "failure": "It checks its notebook and asks which cousin you are. You hesitate. It "
+                    "reads the penalty out in honks.",
+                }
+            ],
         },
         {
             "label": "Admit it and apologise",
@@ -54,6 +75,17 @@ EVENT = {
             "money_lost": {
                 "failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "bus_goose_inspector", "option": "admit_it_and_apologise"}
+                        ]
+                    },
+                    "success": "It remembers that you owned up last time, and accepts with a single, dignified nod.",
+                    "failure": "'Again,' it honks, more or less. Penalty noted, and collected.",
+                },
+            ],
         },
         {
             "label": "Hide in the toilet",

@@ -20,6 +20,21 @@ EVENT = {
             "failure_effects": {"health": "-S"},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "family_group_photo",
+                                "option": "take_charge_of_the_camera",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "After Auntie Maureen's family portrait, this is easy. The pictures are lovely and everybody says so.",
+                    "failure": "You managed all thirty of your own relatives, but here you photograph your own nostril for half an hour.",
+                },
+            ],
         },
         {
             "label": "Go artistic",
@@ -49,6 +64,31 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "money_lost": {"failure": "-XS", "critical_failure": "-M"},
+        },
+        {
+            "label": "Let Pib take them",
+            "description": "He's tiny. He can get anywhere.",
+            "critical_success": "Pib gets angles no human could. The album is the talk of the town, and he's quietly thrilled.",
+            "success": "Lovely pictures, and only two have horns in.",
+            "mild_success": "Most are fine. Every guest has been given bunny ears.",
+            "mild_failure": "Forty photographs up forty noses.",
+            "failure": "He swaps the groom's head for a ham in every shot.",
+            "critical_failure": "He sells the pictures to a cheese advert and you get the letter.",
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "checks": {
+                "social": 1,
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "conditions": {
+                "flags": [
+                    "demon_haunting",
+                ],
+            },
         },
     ],
 }

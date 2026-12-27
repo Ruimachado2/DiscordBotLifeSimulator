@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   spider_handbag_lady [mutant_spider/handbag_lady.py]: step_in on a win (in 2 to 7 days), if its conditions hold
+# --- End of story links ---
+
 # Trouble in the Alley
 # Final part of the mutant spider story.
 
@@ -27,6 +32,13 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M", "health": "-S", "stress": "+S"},
             "sets": {"personality": {"daring": "+1"}},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_nans_costume"]},
+                    "success": "The muggers see the knitted suit with your initial on and run. The woman asks for the pattern.",
+                    "failure": "A loose thread catches on a bin, and one of them gets a punch in while you unravel.",
+                },
+            ],
         },
         {
             "label": "Call the police",
@@ -55,6 +67,13 @@ EVENT = {
             "effects": {"happiness": "+XL", "social": "+M", "stress": "+M", "health": "-M"},
             "failure_effects": {"health": "-XXL", "happiness": "-S"},
             "deadly": "Tripped over their own cape mid-rescue. A hero to the end",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_nans_costume"]},
+                    "success": "The local news can't stop talking about the masked hero in the lovely knitwear.",
+                    "failure": "The wool snags, you unravel and the muggers laugh as they run.",
+                },
+            ],
         },
         {
             "label": "Walk away",

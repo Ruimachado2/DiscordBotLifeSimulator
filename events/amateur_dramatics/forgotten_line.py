@@ -28,6 +28,21 @@ EVENT = {
                 "happiness": "+M",
                 "social": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_recorder_concert",
+                                "option": "improvise_a_jazz_solo",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It's the recorder concert all over again, only it works first time and nobody knows but the author.",
+                    "failure": "You make the noise that got you through the recorder concert. It doesn't translate.",
+                }
+            ],
         },
         {
             "label": "Stare meaningfully",
@@ -48,6 +63,21 @@ EVENT = {
         },
         {
             "label": "Ask for a prompt",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_gerry_needs_you",
+                                "option": "run_his_lines_with_him",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Gerry owes you a page of lines, and hisses yours from the wings. On you go.",
+                    "failure": "Gerry helps from the wings with 'You rang?', and you say it.",
+                },
+            ],
             "description": "There's no shame in it.",
             "critical_success": "You ask so charmingly that the audience shouts it for you, and joins in for the rest of the night.",
             "success": "The prompter delivers. On you go.",
@@ -59,6 +89,49 @@ EVENT = {
                 "stress": "-S",
             },
             "difficulty": "easy",
+        },
+        {
+            "label": "Recite one of your poems",
+            "description": "It's in there somewhere, unlike the line.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "rebel_storm_poetry",
+                        "option": "read_it_at_the_open_mic",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "A small cloud forms, thunder lands exactly on the accusation, and they call it the best effect ever staged.",
+            "success": "Your old poem fits the scene and it drizzles most dramatically.",
+            "mild_success": "It gets you to the next cue, slightly damp.",
+            "mild_failure": "It's the verse about your mum.",
+            "failure": "The cloud opens over the prompter.",
+            "critical_failure": "The hail brings down the French windows.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+        },
+        {
+            "label": "Look up to the lighting box",
+            "description": "You did bring mints.",
+            "critical_success": "The spotlight swings to the prompter's page, then bathes you in gold as you deliver it. Uproar.",
+            "success": "The light picks out your line, chalked on the sofa. Saved.",
+            "mild_success": "A helpful flicker. You get the gist.",
+            "mild_failure": "It lights the fire exit. You consider it.",
+            "failure": "The box is sucking a mint and isn't listening.",
+            "critical_failure": "The spotlight goes out, and you're alone in the dark with the kettle.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "play_mints_run_out",
+                        "option": "bring_the_good_mints",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"stress": -1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

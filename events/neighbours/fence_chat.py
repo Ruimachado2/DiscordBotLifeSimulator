@@ -36,6 +36,18 @@ EVENT = {
                     "mild_success": "Margaret moves on from drains to what the aliens put down theirs.",
                     "success": "Margaret tells you that since the peace party the aliens have the best drains on the street. You're one of the good ones.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_runaway_gazebo",
+                                "option": "grab_a_leg",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Margaret wants the whole story of the gazebo, and then tells it back to you with more drains in. You go down well.",
+                },
             ],
             "description": "Nod in all the right places.",
             "critical_success": "Margaret is so pleased to be heard that she hands you a jar of her plum jam and a tip that saves you a fortune on the boiler.",

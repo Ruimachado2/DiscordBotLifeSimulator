@@ -107,5 +107,40 @@ EVENT = {
                 "critical_failure": "-S",
             },
         },
+        {
+            "label": "Ask your cloud to do the watering",
+            "description": "No hose, no law broken.",
+            "critical_success": "Your cloud waters every lawn in the close in turn. They're talking about a statue of you both.",
+            "success": "A gentle, exactly lawn-shaped shower. The council can find nothing to object to.",
+            "mild_success": "It waters the path very thoroughly.",
+            "mild_failure": "It won't work to order and drips on your head instead.",
+            "failure": "It waters {neighbour}'s lawn and not yours, with obvious affection.",
+            "critical_failure": "It brings friends. The close floods, and the posters now feature you.",
+            "conditions": {
+                "happened": [{"event": "wx_own_cloud", "option": "befriend", "outcome": "win"}]
+            },
+            "effects": {"happiness": "+L"},
+            "sets": {"cast": {"neighbour": "+1"}},
+            "failure_sets": {"rep": {"council": "-1"}},
+        },
+        {
+            "label": "Fetch water from the frogs' ditch",
+            "description": "You did get it for them.",
+            "critical_success": "The frogs form a bucket chain and do the whole lawn. It is the "
+            "talk of the county, and nothing in it is illegal.",
+            "success": "A polite word, two cans and a green lawn, all within the rules.",
+            "mild_success": "You get one can and a passenger.",
+            "mild_failure": "The frogs want to discuss it first, at length.",
+            "failure": "You're seen as taking liberties with the ditch.",
+            "critical_failure": "You drain the half. There is a demonstration on your lawn.",
+            "conditions": {
+                "happened": [
+                    {"event": "wx_frog_petition", "option": "speak_for_them", "outcome": "big_win"}
+                ]
+            },
+            "effects": {"happiness": "+M", "fitness": "+S"},
+            "sets": {"rep": {"neighbours": "+1"}},
+            "failure_sets": {"rep": {"frogs": "-1"}},
+        },
     ],
 }

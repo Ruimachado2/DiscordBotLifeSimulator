@@ -18,6 +18,21 @@ EVENT = {
         {
             "label": "Back {baker}",
             "description": "She does have the rolling pin.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_baker_borrowing",
+                                "outcome": "win",
+                                "option": "offer_to_help_bake_it",
+                            },
+                        ],
+                    },
+                    "success": "You've baked beside her and you know her drizzle anywhere. {baker} takes the rosette and saves you the corner piece.",
+                    "failure": "You say you'd know her baking anywhere, then praise the wrong one. After that sponge you did together!",
+                },
+            ],
             "critical_success": "You produce a flour-covered recipe card dated years back. {baker} wins outright and names a bun after you.",
             "success": "{baker} takes the rosette and saves you the corner piece.",
             "mild_success": "{baker} comes joint first and says joint is a kind of winning.",
@@ -33,6 +48,21 @@ EVENT = {
         {
             "label": "Back {neighbour}",
             "description": "He has written it all down.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_neighbour_telescope",
+                                "outcome": "win",
+                                "option": "keep_a_faithful_log",
+                            },
+                        ],
+                    },
+                    "success": "You've kept his notebook and you know how careful he is. {neighbour} takes the rosette and records your loyalty.",
+                    "failure": "His notes turn out to be about bins. You of all people should know that he mostly writes about bins.",
+                },
+            ],
             "critical_success": "The notes are flawless. {neighbour} wins and is so moved he lowers the binoculars for a whole afternoon.",
             "success": "{neighbour} takes the rosette and records your loyalty, with the time.",
             "mild_success": "{neighbour} wins on a technicality and reads it out twice.",

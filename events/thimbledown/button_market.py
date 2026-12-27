@@ -37,6 +37,21 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-pocket_buttons"]},
             "failure_sets": {"flags": ["-pocket_buttons"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thimbledown_queens_second_tour",
+                                "option": "guide_all_four_hundred",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "The square remembers you got four hundred ants round without losing a soul, and toasts you over a single raspberry.",
+                    "failure": "Somebody asks if the ants are coming. A beetle arrives instead and eats the lot.",
+                },
+            ],
         },
         {
             "label": "Haggle for a thistledown coat",

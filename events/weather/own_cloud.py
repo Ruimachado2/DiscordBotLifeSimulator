@@ -36,6 +36,23 @@ EVENT = {
             "failure_sets": {
                 "flags": ["mood_soggy"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_ministry_cloud",
+                                "option": "throw_it_a_party",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It has heard about your parties. You chat, it eases to a light mist and "
+                    "follows you home like a good sort.",
+                    "failure": "It has heard about your parties and was not asked. It takes offence and "
+                    "drenches you to the vest.",
+                }
+            ],
         },
         {
             "label": "Outrun it",
@@ -83,6 +100,21 @@ EVENT = {
                 "failure": "-XS",
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "super_haunted_umbrella",
+                                "option": "apologise_to_the_umbrella",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The umbrella, having had its apology, takes your side. You stay dry and unbothered until the cloud wanders off.",
+                    "failure": "The umbrella remembers it has feelings and refuses to open in front of strangers.",
+                },
+            ],
         },
     ],
 }

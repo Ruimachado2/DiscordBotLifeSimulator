@@ -77,5 +77,31 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S", "health": "-XS"},
         },
+        {
+            "label": "Mention the pitch at Buttercup Meadows",
+            "description": "Surely that counts for something.",
+            "critical_success": "Word had reached them. They give you the first slice and walk you home as an honoured friend.",
+            "success": "There's a murmur, a nod, and they let you share the bag in peace.",
+            "mild_success": "They've heard a different version, but let it go.",
+            "mild_failure": "They've never heard of Buttercup Meadows.",
+            "failure": "These are the geese who wanted pitch five.",
+            "critical_failure": "They take the bread, then your shoes, in honour of the occasion.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "camp_geese_on_pitch_four",
+                        "option": "offer_them_the_pitch",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "health": "-XS",
+            },
+        },
     ],
 }

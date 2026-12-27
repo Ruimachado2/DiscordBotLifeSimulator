@@ -49,6 +49,20 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"health": "+S", "stress": "-M"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_brisk_dip",
+                                "option": "charge_straight_in",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After Little Bracing, a lake holds no terrors. You leave tingling and very smug.",
+                }
+            ],
         },
         {
             "label": "Walk to the shops instead",

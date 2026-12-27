@@ -53,6 +53,19 @@ EVENT = {
                     "mild_success": "The certificate gets you a small raise and a long look at the gold sticker.",
                     "failure": "Your boss reads your certificate, peels the gold sticker off to see if it's real, and laughs. No raise.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_boss_favourite",
+                                "outcome": "win",
+                                "option": "ask_to_learn_something",
+                            },
+                        ],
+                    },
+                    "success": "You bring up what you learnt over a week of lunches with a boss. Your boss is impressed and signs off a raise.",
+                    "failure": "You mention your week of training lunches. 'Lunches,' says your boss, thinking you want one. No raise.",
+                },
             ],
         },
         {

@@ -58,6 +58,20 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-M"},
             "money_gained": {"success": 1, "critical_success": 40},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_flamingo",
+                                "option": "leave_it_in_the_shop",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You know when to leave a thing with its seller. You never see it again.",
+                }
+            ],
         },
         {
             "label": "Start a toastie business",

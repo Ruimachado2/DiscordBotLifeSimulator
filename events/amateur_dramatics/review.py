@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   play_third_letter [amateur_dramatics/third_letter.py]: write_a_reply on high failure (in 4 to 10 days)
+# --- End of story links ---
+
 # The Review in the Gazette
 
 EVENT = {
@@ -31,6 +36,34 @@ EVENT = {
                     "mood_heartbroken",
                 ],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_third_letter",
+                                "option": "invite_him_to_tea",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Mostly kind, since the scones. You're 'vigorous'.",
+                    "failure": "Scones or no scones, he compares you unfavourably to the furniture, at length.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_opening_night",
+                                "option": "play_it_as_rehearsed",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "Mostly kind. He mentions opening night twice and calls you 'vigorous'.",
+                    "failure": "He says it's all been downhill since opening night, at length.",
+                },
+            ],
         },
         {
             "label": "Write a reply",

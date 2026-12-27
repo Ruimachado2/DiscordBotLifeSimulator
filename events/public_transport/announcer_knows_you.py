@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   bus_announcer_favour [public_transport/announcer_favour.py]: thank_the_nearest_speaker on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The Announcer Has a Soft Spot
 
 EVENT = {
@@ -49,6 +54,23 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_announcer_favour",
+                                "option": "coach_them_through_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'For my coach? Anything.' It drops its voice and tells you to try platform "
+                    "one. It's right.",
+                    "failure": "It wants to practise the engineering works on you first. All trains wait "
+                    "until it has finished.",
+                }
+            ],
         },
         {
             "label": "Take the coat off and leave",

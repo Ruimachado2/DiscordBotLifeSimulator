@@ -53,6 +53,20 @@ EVENT = {
             "effects": {"money": "-XS", "stress": "-M"},
             "failure_effects": {"health": "-S", "stress": "+M"},
             "failure_followup": {"event": "chase_egg_hen_2", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_geese_on_pitch_four",
+                                "option": "show_your_own_booking",
+                                "outcome": "big_win",
+                            },
+                        ],
+                    },
+                    "success": "You've managed five geese with a booking form. One hen is easy. She eats the corn and wanders off.",
+                },
+            ],
         },
         {
             "label": "Pay the farmer for the egg",

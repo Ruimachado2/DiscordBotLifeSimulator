@@ -22,6 +22,21 @@ EVENT = {
             "critical_failure": "You are spotted by the Neighbourhood Watch, who log the whole thing on a clipboard with great ceremony.",
             "checks": {"fitness": 1, "stress": -1},
             "effects": {"happiness": "+M", "fitness": "+XS", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_hosepipe_ban",
+                                "option": "carry_water_by_hand",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After the allotment water carrying, one lawn is nothing. The tomatoes perk up.",
+                    "mild_success": "Your arms remember the allotment. Most of the tomatoes are saved.",
+                }
+            ],
         },
         {
             "label": "Report the sprinkler",
@@ -34,6 +49,21 @@ EVENT = {
             "critical_failure": "It is your own sprinkler. You report yourself, and the form is very long.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "social": "+XS", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_hosepipe_ban",
+                                "option": "sneak_out_the_hose_at_midnight",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "The man in the hedge takes the call himself. He is delighted to have you on his side for once.",
+                    "failure": "The man in the hedge takes the call. He remembers your hose, and the sprinkler was an art installation.",
+                }
+            ],
         },
         {
             "label": "Let the lawn go brown",

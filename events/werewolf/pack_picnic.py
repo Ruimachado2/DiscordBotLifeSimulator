@@ -34,6 +34,19 @@ EVENT = {
                     "mild_failure": "{neighbour} is there and tells the whole pack about your bins.",
                     "failure": "You sniff {neighbour} in the wrong place. The picnic goes quiet, and the street will hear of it.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_folding_chair_elders",
+                                "option": "set_down_your_chair",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You bring your folding chair. The older wolves shuffle up at once. You're in.",
+                    "failure": "You set your folding chair down in Old Somebody's spot. It's an elder thing and a wolf thing. The picnic goes quiet.",
+                },
             ],
             "checks": {"social": 1},
             "difficulty": "easy",
@@ -80,6 +93,20 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-M", "money": "-S"},
+        },
+        {
+            "label": "Say you're the Generous Camper",
+            "description": "The label said so.",
+            "critical_success": "Brenda rises to her feet. The whole pack applauds, and you're given the seat of honour and the last scotch egg.",
+            "success": "A happy howl goes round. Anyone who feeds a stranger is a friend here.",
+            "mild_success": "One of them remembers. He's very shy about the paw print.",
+            "mild_failure": "They ask where the sausages are this time.",
+            "failure": "Brenda says anyone can claim to be a camper.",
+            "critical_failure": "Twelve hungry faces think you've brought more. You haven't.",
+            "conditions": {"happened": [{"event": "post_sausage_parcel"}]},
+            "checks": {"social": 1},
+            "effects": {"social": "+L", "happiness": "+S"},
+            "failure_effects": {"social": "-S"},
         },
     ],
 }

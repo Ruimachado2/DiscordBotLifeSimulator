@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   post_letterbox_pudding [post_office/letterbox_pudding.py]: feed_it_the_junk_mail on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The Letterbox with a Grudge
 
 EVENT = {

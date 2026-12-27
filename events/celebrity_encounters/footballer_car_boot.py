@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   celeb_terrys_cup [celebrity_encounters/terrys_cup.py]: haggle_for_the_cup on a win (in 3 to 10 days)
+# --- End of story links ---
+
 # The Retired Footballer's Car Boot
 
 EVENT = {
@@ -29,10 +34,25 @@ EVENT = {
             "label": "Ask about the knee goal",
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "celeb_terrys_cup",
+                                "option": "fill_it_with_soup_for_him",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "'Soup!' he cries, spotting you, and gives you the long version with an "
+                    "unnecessary slide tackle.",
+                    "failure": "As a friend of the cup, you're asked whether it was really his knee. You "
+                    "give the wrong answer.",
+                },
+                {
                     "conditions": {"flags": ["item_season_ticket"]},
                     "success": "He spots the season ticket poking out of your pocket and tells you the version he only tells real fans. There's a slide tackle and everything.",
                     "failure": "He spots your season ticket and asks which end you sit in. His knee goal was at the other one. It gets heated.",
-                }
+                },
             ],
             "description": "Let him tell the story. All of it.",
             "critical_success": "Terry acts out the goal across the field, the whole sale joins in, and someone hands him a trophy made from a flowerpot.",
@@ -71,6 +91,21 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_mistaken_athlete",
+                                "option": "play_like_your_life_depends_on_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Terry squints. 'You're the Big Steve from the cup final.' You manage twelve and he is deeply honoured.",
+                    "failure": "'You scored in a cup final?' says Terry, watching the ball go into the bric-a-brac.",
+                },
+            ],
         },
     ],
 }

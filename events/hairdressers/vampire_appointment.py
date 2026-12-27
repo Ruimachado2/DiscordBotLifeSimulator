@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   hair_portrait_sitting [hairdressers/portrait_sitting.py]: suggest_a_painted_portrait on a big win (in 3 to 10 days)
+# --- End of story links ---
+
 # No Mirrors, Please
 
 EVENT = {
@@ -8,6 +13,21 @@ EVENT = {
     "options": [
         {
             "label": "Give an honest opinion",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_portrait_sitting",
+                                "option": "paint_him_yourself",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "He trusts the eyes that painted him. He thanks you gravely and lets you flatten the sticky-up bit.",
+                    "failure": "Painting him once, he says, does not entitle you to that. He sweeps out, though the door makes him wait.",
+                },
+            ],
             "description": "Tell him about the sticky-up bit.",
             "critical_success": "Nobody has been honest with him since 1871. He gives you an antique coin and his lasting goodwill.",
             "success": "He thanks you gravely and lets you flatten the sticky-up bit.",
@@ -66,6 +86,21 @@ EVENT = {
             "effects": {"intelligence": "+S"},
             "money_gained": {"critical_success": "+S", "success": "+XS"},
             "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Mention you know Mr Ashgrove",
+            "description": "Name-drop, politely.",
+            "critical_success": "They are old friends. He sends you home with a silver-backed brush and his warmest regards to you both.",
+            "success": "He brightens at the name, forgets the mirror business and tips you.",
+            "mild_success": "He knows the name, though they're not speaking this century.",
+            "mild_failure": "He asks what Mr Ashgrove has been saying about his hair.",
+            "failure": "It turns out there's a feud about a borrowed cape.",
+            "critical_failure": "He insists on walking you home to hear all the news, slowly.",
+            "conditions": {"cast": {"vampire": {"min": 1}}},
+            "checks": {"social": 1},
+            "effects": {"social": "+S", "money": "+XS"},
+            "failure_effects": {"social": "-S"},
+            "sets": {"rep": {"vampires": "+1"}},
         },
     ],
 }

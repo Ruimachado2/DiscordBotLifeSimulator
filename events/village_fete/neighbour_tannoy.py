@@ -21,6 +21,15 @@ EVENT = {
             "money_gained": {"critical_success": "+S"},
             "sets": {"cast": {"neighbour": "-1"}},
             "failure_sets": {"cast": {"neighbour": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "neighbour_hedge_war", "option": "lean_into_it"}]
+                    },
+                    "mild_failure": "He keeps hold, and the whole field hears you both arguing about the hedge with your nose in it.",
+                    "failure": "You pull the wrong lead and silence the brass band, just in time for everyone to hear 'and that nose!'.",
+                }
+            ],
         },
         {
             "label": "Praise his marrows loudly",
@@ -48,6 +57,30 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "checks": {"happiness": 1},
             "difficulty": "easy",
+        },
+        {
+            "label": "Sell the crowd sponges to throw",
+            "description": "You know how to run a stall.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "fete_sponge_stocks",
+                        "option": "sell_the_sponges_instead",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "You sell out in a minute. {neighbour} leaves the field to applause, dripping, and you keep a tidy cut.",
+            "success": "A well-thrown sponge ends the broadcast.",
+            "mild_success": "One sponge gets him. He carries on, damply.",
+            "mild_failure": "They miss him and hit the raffle.",
+            "failure": "They throw them at you.",
+            "critical_failure": "{neighbour} announces your prices, and your hedge, together.",
+            "effects": {"money": "+S", "happiness": "+S"},
+            "checks": {"intelligence": 1},
+            "sets": {"cast": {"neighbour": "-1"}},
+            "failure_sets": {"cast": {"neighbour": "-1"}},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

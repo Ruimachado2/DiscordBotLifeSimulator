@@ -26,6 +26,21 @@ EVENT = {
             "checks": {"happiness": 1, "health": 1},
             "effects": {"happiness": "+XL", "intelligence": "+L", "social": "-M"},
             "sets": {"personality": {"curious": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "alien_dating_match",
+                                "option": "go_for_dinner",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've dated one of their lot, so you know to take your own lunch. You come home a week later, changed.",
+                    "failure": "You mention your date from Andromeda. It was the wrong thing to say. They drop you in the wrong country.",
+                },
+            ],
         },
         {
             "label": "Fight them off",

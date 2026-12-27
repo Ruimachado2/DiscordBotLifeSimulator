@@ -43,6 +43,21 @@ EVENT = {
         {
             "label": "Give him something shiny",
             "description": "A biscuit tin lid, buffed to a mirror.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_dragon_courtesy_call",
+                                "outcome": "win",
+                                "option": "admire_his_medals",
+                            },
+                        ],
+                    },
+                    "success": "He remembers somebody who asked nicely about every medal. He tucks the lid under his wing and calls the matter closed.",
+                    "failure": "'You liked my medals once,' he says sadly, 'and now you bring me tin.' He fines you.",
+                },
+            ],
             "critical_success": "He sees his own face in it and is lost for words. The inspection is over and the grudge with it.",
             "success": "He tucks it under his wing and agrees that things seem broadly in order.",
             "mild_success": "He keeps the lid and shortens the visit.",
@@ -68,6 +83,47 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+M", "health": "-S"},
+        },
+        {
+            "label": "Show him your course certificate",
+            "description": "Framed. Stamped. Irresistible.",
+            "conditions": {
+                "flags": [
+                    "course_certificate",
+                ],
+            },
+            "critical_success": "He is so impressed by the stamp that he apologises, folds his stool and refunds you something from 1998.",
+            "success": "He reads every word, respects a qualified person and goes home.",
+            "mild_success": "He checks it for errors for an hour, then leaves.",
+            "mild_failure": "He asks what you claimed for the course.",
+            "failure": "He finds a spelling mistake on it and is delighted.",
+            "critical_failure": "He breathes on it to test the ink. There is no more certificate, and he fines you for not having one.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "sets": {
+                "cast": {
+                    "dragon": "+2",
+                },
+            },
+            "failure_sets": {
+                "cast": {
+                    "dragon": "-1",
+                },
+            },
         },
     ],
 }

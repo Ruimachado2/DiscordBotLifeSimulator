@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   thrift_tomorrows_complaint [charity_shop/tomorrows_complaint.py]: buy_the_warm_one on extreme failure (next day)
+# --- End of story links ---
+
 # The Fifty Pence Box
 
 EVENT = {
@@ -22,6 +27,21 @@ EVENT = {
         },
         {
             "label": "Dig through the lot",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_tomorrows_complaint",
+                                "option": "take_it_back_to_the_box",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "mild_success": "The warm one is still in there, humming. You learn a great deal about brass bands, well away from it.",
+                    "failure": "Your fingers meet something warm and you jump so hard the box scatters across the pavement.",
+                },
+            ],
             "description": "Patience of a collector.",
             "critical_success": "At the very bottom is a rare pressing. A dealer takes it off you for a splendid sum.",
             "success": "You emerge dusty and triumphant with three good ones you swap with a friendly dealer for a fiver.",
@@ -48,6 +68,13 @@ EVENT = {
             "checks": {"fitness": 1, "happiness": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["signed_rockstar"]},
+                    "success": "You tell two pensioners what's wrong with the bass line, then dance to it anyway. The best ten minutes of the week.",
+                    "failure": "A real recording artist, they say, ought to know where his hips are. The glassware agrees.",
+                }
+            ],
         },
     ],
 }

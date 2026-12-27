@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_postie_your_reply [cast/postie_your_reply.py]: write_a_reply on a win (in 20 to 40 days), if its conditions hold
+# --- End of story links ---
+
 # A postie who likes you sneaks you a peek at a letter from later on.
 
 EVENT = {
@@ -9,6 +14,20 @@ EVENT = {
         {
             "label": "Read it carefully",
             "description": "You wouldn't lie to yourself.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_postie_early_birthday",
+                                "outcome": "win",
+                                "option": "save_them_for_the_day",
+                            },
+                        ],
+                    },
+                    "success": "It says: 'You waited for your cards, so you can be trusted with this. Check your coat pockets.' There's money in them.",
+                },
+            ],
             "critical_success": "It's a list of things not to fret about, and it's very long. You feel lighter than you have in ages. {postie} beams.",
             "success": "It says to check your coat pockets. You do, and there's money. {postie} says you're welcome.",
             "mild_success": "It says 'bring a brolly'. Sound advice. {postie} seems satisfied.",
@@ -54,6 +73,21 @@ EVENT = {
         {
             "label": "Ask for next week's news",
             "description": "While she's breaking rules anyway.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_postie_arrives",
+                                "outcome": "big_win",
+                                "option": "ask_how_that_works",
+                            },
+                        ],
+                    },
+                    "success": "'Second class,' she says again, with the same wink, and gives you a raffle number to try. It wins a little something.",
+                    "failure": "'You were always a one for asking,' says {postie}, and shuts the bag.",
+                },
+            ],
             "critical_success": "{postie} laughs and hands you a raffle leaflet with one number circled. It comes up.",
             "success": "{postie} says, 'Take a ticket at the chip shop.' It wins a little something.",
             "mild_success": "{postie} says it'll be drizzly. It's not much, but she's told you.",

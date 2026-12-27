@@ -70,5 +70,46 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "failure_sets": {"cast": {"vampire": "-2"}},
         },
+        {
+            "label": "Sit him at your gaming PC",
+            "description": "Bigger screen. Bigger buttons.",
+            "conditions": {
+                "flags": [
+                    "item_gaming_pc",
+                ],
+            },
+            "critical_success": "He takes to it so completely that he wins an online tournament before dawn and insists you have the prize money.",
+            "success": "He plays a farming game until sunrise and has never been happier. The phone is forgotten.",
+            "mild_success": "He clicks each thing once, very formally.",
+            "mild_failure": "He asks the other players how they are, at length, one by one.",
+            "failure": "He types in quill capitals and gets your account a warning.",
+            "critical_failure": "He challenges a stranger to a duel at dawn, under your name.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "social": "+S",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "sets": {
+                "cast": {
+                    "vampire": "+2",
+                },
+                "rep": {
+                    "vampires": "+1",
+                },
+            },
+            "failure_sets": {
+                "cast": {
+                    "vampire": "-1",
+                },
+            },
+        },
     ],
 }

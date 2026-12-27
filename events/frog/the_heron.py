@@ -91,5 +91,31 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"health": "-L"},
         },
+        {
+            "label": "Call the boot frogs",
+            "description": "They owe you a pair of wellies.",
+            "critical_success": "Half a campsite's worth of frogs arrives by wellington. The heron leaves the county.",
+            "success": "They turn up with tiny signs saying NO HERONS. It gives in.",
+            "mild_success": "One turns up. It's enough to distract him.",
+            "mild_failure": "They're still negotiating the fee when he pecks you.",
+            "failure": "They send their apologies, in writing.",
+            "critical_failure": "They remember that they never liked you much.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "camp_frogs_in_wellies",
+                        "option": "wear_sandals",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+        },
     ],
 }

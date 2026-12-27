@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-217 flags in 46 files.
+217 flags in 48 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -23,11 +23,12 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Affairs](affairs.md) | 2 | Flags used by the cards in the affairs category |
 | [Alien abduction](alien_abduction.md) | 2 | Flags used by the cards in the alien abduction category |
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
+| [Amateur dramatics](amateur_dramatics.md) | 1 | Flags used by the cards in the amateur dramatics category |
 | [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
-| [Cast](cast.md) | 5 | Flags used by the cards in the cast category |
+| [Cast](cast.md) | 6 | Flags used by the cards in the cast category |
 | [Celebrity encounters](celebrity_encounters.md) | 1 | Flags used by the cards in the celebrity encounters category |
 | [Chases](chases.md) | 1 | Flags used by the cards in the chases category |
-| [College](college.md) | 3 | Flags used by the cards in the college category |
+| [College](college.md) | 2 | Flags used by the cards in the college category |
 | [Crisis](crisis.md) | 1 | Flags used by the cards in the crisis category |
 | [Demon](demon.md) | 1 | Flags used by the cards in the demon category |
 | [Disasters](disasters.md) | 9 | Flags used by the cards in the disasters category |
@@ -36,13 +37,14 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Family chaos](family_chaos.md) | 1 | Flags used by the cards in the family chaos category |
 | [Fitness](fitness.md) | 1 | Flags used by the cards in the fitness category |
 | [Flumpania](flumpania.md) | 4 | Flags used by the cards in the flumpania category |
-| [Friends](friends.md) | 2 | Flags used by the cards in the friends category |
+| [Friends](friends.md) | 1 | Flags used by the cards in the friends category |
 | [Galactic services](galactic_services.md) | 1 | Flags used by the cards in the galactic services category |
 | [Goose lodger](goose_lodger.md) | 1 | Flags used by the cards in the goose lodger category |
 | [Hairdressers](hairdressers.md) | 1 | Flags used by the cards in the hairdressers category |
 | [Haunted manor](haunted_manor.md) | 7 | Flags used by the cards in the haunted manor category |
 | [Heist](heist.md) | 9 | Flags used by the cards in the heist category |
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
+| [Home life](home_life.md) | 1 | Flags used by the cards in the home life category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
 | [Items](items.md) | 39 | Things the character owns, mostly bought in the shop |
@@ -52,7 +54,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Mushrooms](mushrooms.md) | 4 | Flags used by the cards in the mushrooms category |
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |
-| [Neighbours](neighbours.md) | 4 | Flags used by the cards in the neighbours category |
+| [Neighbours](neighbours.md) | 3 | Flags used by the cards in the neighbours category |
 | [Old forms](old_forms.md) | 2 | Remembers a form the character used to have |
 | [Pets and animals](pets_and_animals.md) | 1 | Flags used by the cards in the pets and animals category |
 | [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |
