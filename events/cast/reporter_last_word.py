@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Tell him the boring truth",
+            "conduct": "honest",
             "description": "You made it up. All of it.",
             "critical_success": "For once he believes you. He thanks you, shakes your hand and retires to keep bees.",
             "success": "He reads your face for a long time, closes the notebook and goes.",
@@ -29,6 +30,7 @@ EVENT = {
         },
         {
             "label": "Give him a bigger story",
+            "conduct": "shifty",
             "description": "The lollipop lady runs the moon.",
             "critical_success": "He goes pale, grabs his coat and sprints off after the lollipop lady. You never see him again.",
             "success": "The lollipop theory takes him clean out of your life.",

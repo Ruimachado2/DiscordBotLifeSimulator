@@ -86,6 +86,7 @@ EVENT = {
         },
         {
             "label": "Pretend you're out",
+            "conduct": "shifty",
             "description": "It's late. You've got work in the morning.",
             "critical_success": "Glorp sees the dark window, leaves a thank-you note and a tiny glowing plant, and goes home happy. You sleep wonderfully.",
             "success": "Glorp knocks politely and leaves. In the morning there's a small, warm, mildly guilty note on the mat.",

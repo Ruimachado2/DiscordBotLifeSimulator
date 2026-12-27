@@ -69,6 +69,7 @@ EVENT = {
         },
         {
             "label": "Report him to the quizmaster",
+            "conduct": "honest",
             "description": "Cheating is cheating.",
             "critical_success": "The quizmaster thanks you, gives you the free pie and quietly confiscates the stranger's tiny glowing earpiece.",
             "success": "The stranger is asked to move to the other team, who are so bad they don't notice his answers.",

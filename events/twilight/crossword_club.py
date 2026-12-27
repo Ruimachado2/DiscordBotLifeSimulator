@@ -53,6 +53,7 @@ EVENT = {
         },
         {
             "label": "Admit you have no idea",
+            "conduct": "honest",
             "description": "Honesty is the best policy.",
             "critical_success": "Everyone is so relieved that they confess they have no idea either. The club bonds over its collective failure.",
             "success": "The club laughs and moves on to the next clue. You feel lighter.",

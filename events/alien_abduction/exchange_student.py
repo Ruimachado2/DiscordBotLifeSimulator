@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Help with their homework",
+            "conduct": "kind",
             "description": "Glorp is struggling with long division.",
             "critical_success": "Glorp explains maths from eleven dimensions. You both get top marks and you now understand the universe a bit.",
             "success": "You teach Glorp long division and Glorp teaches you a much faster method. Win-win.",

@@ -32,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Ignore him",
+            "conduct": "selfish",
             "description": "He is not your cat.",
             "critical_success": "He sees how very busy you are and leaves you alone. You have peace and a clean kitchen.",
             "success": "You close the window and he moves on. Your tuna lives to see another day.",

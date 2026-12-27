@@ -49,6 +49,7 @@ EVENT = {
         },
         {
             "label": "Help the clerk with the backlog",
+            "conduct": "kind",
             "description": "They're clearly overworked, and you're clearly not busy.",
             "critical_success": "You clear the backlog in an afternoon. The clerk is moved to tears and promotes you to Assistant Deputy Clerk. It comes with a lanyard and a very small badge.",
             "success": "You sort a mountain of umbrellas into piles. The clerk says it's the first time anyone's been useful since 1923.",

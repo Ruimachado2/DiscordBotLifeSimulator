@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Be charming and honest",
+            "conduct": "honest",
             "description": "Answer properly. Be a good guest.",
             "critical_success": "Your answers are so warm and funny that Kieran gets his first five-star review, from a stranger. The family listens to it at Sunday lunch, and Nan cries.",
             "success": "The episode goes down well, and Kieran thanks you for 'giving it depth'. Three people you've never met send nice messages.",

@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Share the prize with the street",
+            "conduct": "kind",
             "description": "Sashes for all.",
             "critical_success": "{alien} finds enough sashes for everyone. There is a party and you are its guest of honour.",
             "success": "The neighbours are baffled and then delighted. {alien} takes notes on generosity.",

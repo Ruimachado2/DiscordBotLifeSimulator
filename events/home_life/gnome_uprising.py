@@ -36,6 +36,7 @@ EVENT = {
         },
         {
             "label": "Give them the bird bath",
+            "conduct": "kind",
             "description": "It's just a bird bath. Let them have it.",
             "critical_success": "The gnomes carry off the bird bath in a glorious procession. In return, they guard your garden forever. Not a single slug survives.",
             "success": "The gnomes take the bird bath and leave peacefully. Your lawn is quiet. The birds are a bit annoyed.",

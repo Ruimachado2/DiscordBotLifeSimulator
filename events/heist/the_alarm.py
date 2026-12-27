@@ -93,6 +93,7 @@ EVENT = {
         },
         {
             "label": "Blame Gary",
+            "conduct": "shifty",
             "description": "He's in a hedge in a bobble balaclava. It's a strong case.",
             "critical_success": "You point at the hedge and shout 'HIM!'. Gary is led away still protesting. The committee thanks you with a cream tea.",
             "success": "The police find Gary in the hedge and you look shocked and innocent. You walk free.",

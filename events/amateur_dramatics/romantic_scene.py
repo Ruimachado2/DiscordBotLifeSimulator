@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Fake it with an angle",
+            "conduct": "shifty",
             "description": "Old stage trick.",
             "critical_success": "So well done that half the town is sure you're courting.",
             "success": "From the seats it looks like the real thing.",

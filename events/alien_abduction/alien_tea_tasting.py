@@ -94,6 +94,7 @@ EVENT = {
         },
         {
             "label": "Tell it tea isn't a cure for everything",
+            "conduct": "honest",
             "description": "Honest, which is rare for a kitchen.",
             "critical_success": "The alien thanks you for honesty and says no one has ever told it that. It leaves a hearty reference letter for your kindness, to be used with local authorities.",
             "success": "The alien is relieved to hear it and writes it down. Over a second cup you both agree that tea is only a very good start.",

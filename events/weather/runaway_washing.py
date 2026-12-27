@@ -42,6 +42,7 @@ EVENT = {
         },
         {
             "label": "Deny they're yours",
+            "conduct": "shifty",
             "description": "Never seen them.",
             "critical_success": "Someone else claims them, with pride. You walk away free, and they were old anyway.",
             "success": "Your face gives away nothing. The mystery remains unsolved.",

@@ -46,6 +46,7 @@ EVENT = {
         },
         {
             "label": "Crush them in a solo",
+            "conduct": "selfish",
             "description": "They want competition? Give them competition.",
             "critical_success": "Your power ballad is so good your date drops to their knees in respect. They ask to be your manager, and also your partner. You start dating.",
             "success": "You win. Your date is furious for about a minute, then deeply impressed. You start dating, and you are insufferably pleased with yourself.",
@@ -75,6 +76,7 @@ EVENT = {
         },
         {
             "label": "Fake a sore throat",
+            "conduct": "shifty",
             "description": "Cough cough. Oh no. What a shame.",
             "critical_success": "Your cough is so convincing that the pub sends you home with honey, lemon and a free taxi. Your date sends get-well flowers.",
             "success": "Everyone believes you. You watch from the bar with a hot drink. It's actually a lovely evening.",

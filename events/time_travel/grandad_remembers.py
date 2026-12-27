@@ -20,6 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Own up",
+            "conduct": "honest",
             "description": "It was you. He was wearing flares.",
             "critical_success": "He laughs until he cries, then gives you the watch he bought for his first date. 'You earned that, daddy-o.'",
             "success": "He nods for a long time, shakes your hand and says it was the best advice he ever had.",
@@ -46,6 +47,7 @@ EVENT = {
         },
         {
             "label": "Deny everything",
+            "conduct": "shifty",
             "description": "The timeline is delicate enough.",
             "critical_success": "He winks. 'Course not,' he says, and slips you a tenner for your trouble.",
             "success": "He shrugs and goes back to his peas. The universe stays in one piece.",

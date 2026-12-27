@@ -40,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Return it to the real owner",
+            "conduct": "honest",
             "description": "A calm and decent thing to do.",
             "critical_success": "The owner turns out to be a delightful retired bell-ringer. The reunion is filmed and a lovely story goes round the world.",
             "success": "You find the owner, who cries on the doorstep. The comment section forgives you for everything.",

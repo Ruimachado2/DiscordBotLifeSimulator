@@ -37,6 +37,7 @@ EVENT = {
         },
         {
             "label": "Leave them a snack",
+            "conduct": "kind",
             "text_variants": [
                 {
                     "conditions": {"flags": ["hedgehog_friends"]},

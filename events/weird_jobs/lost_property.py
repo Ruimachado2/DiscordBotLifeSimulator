@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Bluff and hand him any umbrella",
+            "conduct": "shifty",
             "description": "Close enough.",
             "critical_success": "He loves the umbrella so much he sends you a card. It's a good card.",
             "success": "He takes it and is thrilled. He says it is better than his old one.",
@@ -47,6 +48,7 @@ EVENT = {
         },
         {
             "label": "Keep the nicest lost things for yourself",
+            "conduct": "selfish",
             "description": "Finders keepers, up to a point.",
             "critical_success": "The lost things were all part of a bring-and-buy sale. You get a prize for being thrifty.",
             "success": "You score a very nice coat, which fits well.",

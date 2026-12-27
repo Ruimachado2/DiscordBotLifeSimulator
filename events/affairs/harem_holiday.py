@@ -64,6 +64,7 @@ EVENT = {
         },
         {
             "label": "Say you can't get away",
+            "conduct": "shifty",
             "key": "say_work_won_t_let_you_go",
             "description": "Blame a busy week. Nobody can argue with a busy week.",
             "text_variants": [

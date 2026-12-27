@@ -35,6 +35,7 @@ EVENT = {
         },
         {
             "label": "Offer to look after her eggs",
+            "conduct": "kind",
             "description": "Babysit. For a giant hen. What could go wrong?",
             "critical_success": "Bertha considers, then nods. You keep her eggs warm for a week. She trusts you now. She even lets you keep the money, and one fluffy chick follows you home.",
             "success": "You become Bertha's official egg-sitter. She stops chasing you, and one chick decides it's yours. You got away with it, sort of.",

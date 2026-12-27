@@ -21,6 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Tell them the truth",
+            "conduct": "honest",
             "description": "They did save your afterlife.",
             "critical_success": "They're thrilled. They've always wanted a friend who can get things down from high places, and the loft is yours whenever.",
             "success": "Sam says it explains a lot, Priya says it explains the bat, and dinner carries on.",

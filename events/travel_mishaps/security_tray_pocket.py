@@ -43,6 +43,7 @@ EVENT = {
         },
         {
             "label": "Blame the previous owner of the coat",
+            "conduct": "shifty",
             "description": "It's a second-hand coat. Technically true.",
             "critical_success": "The officer finds this wholly plausible, tuts at the whole world and sends you on your way with sympathy and no jar.",
             "success": "The officer nods slowly. 'Always check second-hand pockets,' they say, and take the jar.",

@@ -13,6 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Deny everything",
+            "conduct": "shifty",
             "description": "You were never here.",
             "critical_success": "You argue so well she rubs it out and apologises with a drink.",
             "success": "She squints, shrugs and wipes it off.",

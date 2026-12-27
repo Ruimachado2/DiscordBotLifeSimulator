@@ -46,6 +46,7 @@ EVENT = {
         },
         {
             "label": "Sell him a visit",
+            "conduct": "selfish",
             "description": "Fifty pence a look.",
             "critical_success": "He pays it gladly and tells all his old team. They queue.",
             "success": "He pays, and stays for a second look.",

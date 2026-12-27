@@ -38,6 +38,7 @@ EVENT = {
         },
         {
             "label": "Shake it to fake the steps",
+            "conduct": "shifty",
             "text_variants": [
                 {
                     "conditions": {

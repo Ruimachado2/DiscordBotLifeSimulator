@@ -59,6 +59,7 @@ EVENT = {
         },
         {
             "label": "Sell it to the lads",
+            "conduct": "selfish",
             "description": "Let someone else take the risk.",
             "critical_success": "A bidding war breaks out. You sell it for an absurd sum and three of them ask you to build them one each.",
             "success": "You sell it for a decent bit of cash and a bag of crisps.",

@@ -29,6 +29,7 @@ EVENT = {
         },
         {
             "label": "Pretend you live in the next village",
+            "conduct": "shifty",
             "description": "Get off at the first chance. Just not here.",
             "critical_success": "Your fake village is called Little Wibbling, and your date has a cousin there. They ask you for a tour. You manage to bluff it completely.",
             "success": "You get off in a random village and wave goodbye, like a mysterious film character. They think it's very cool.",

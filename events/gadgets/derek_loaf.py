@@ -23,6 +23,7 @@ EVENT = {
     "options": [
         {
             "label": "Be honest again",
+            "conduct": "honest",
             "description": "It got you this far.",
             "critical_success": "It's superb, you say so, and you mean it. Derek cries, and names the recipe after you.",
             "success": "It's much better, and you can say it with a clear conscience.",

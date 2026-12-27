@@ -54,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Return the tray to the hall",
+            "conduct": "honest",
             "description": "Doing the right thing, in the snow.",
             "critical_success": "The hall committee finds you returning it, is deeply moved and offers you a lifetime of free tea.",
             "success": "You put the tray back and nobody ever knows. You feel unusually good about yourself.",

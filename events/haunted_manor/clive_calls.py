@@ -22,6 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Go and help him",
+            "conduct": "kind",
             "description": "You've never even seen the place.",
             "critical_success": "You and the butler, Spindle, get on at once. Clive is so relieved he pays you a consultancy fee you could live on for a while.",
             "success": "You broker a peace over tea. Clive pays for your time.",

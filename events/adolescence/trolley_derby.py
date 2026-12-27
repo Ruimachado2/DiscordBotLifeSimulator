@@ -42,6 +42,7 @@ EVENT = {
         },
         {
             "label": "Sabotage the favourite",
+            "conduct": "shifty",
             "description": "Loosen a wheel on Big Daz's trolley.",
             "critical_success": "Big Daz's trolley falls apart gently and he lands on a pile of coats. He wins nothing, nobody's hurt, nobody knows. Perfect crime.",
             "success": "Big Daz wobbles out of the race. You come second and feel a bit guilty.",

@@ -25,6 +25,7 @@ EVENT = {
         },
         {
             "label": "Evict it",
+            "conduct": "selfish",
             "text_variants": [
                 {
                     "conditions": {

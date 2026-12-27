@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Pretend you didn't see anything",
+            "conduct": "shifty",
             "description": "Put the notebook back. Whistle.",
             "critical_success": "{hench} is so relieved they work twice as hard for a week to make up for it.",
             "success": "You both pretend nothing happened. It's awkward, but fine.",

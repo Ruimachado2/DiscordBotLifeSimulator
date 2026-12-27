@@ -8,6 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Answer honestly",
+            "conduct": "honest",
             "text_variants": [
                 {
                     "conditions": {

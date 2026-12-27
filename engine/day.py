@@ -36,6 +36,7 @@ from .ambitions import book_ambition_card, update_ambition
 from .cast import apply_cast_changes, sync_cast
 from .chains import book_chain_events
 from .conditional_stats import inactive_stats
+from .conduct import note_conduct
 from .consequences import event_cause, note_link, record_day_causes
 from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
@@ -241,6 +242,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
         "place_news": [],
         "ambition_news": [],
         "close_shave": [],
+        "conduct_news": [],
         "demon_news": [],
         "phoenix": None,
         "hench": None,
@@ -312,6 +314,12 @@ def _play_choice(
     report["momentum"] = (character_before["momentum"], momentum)
 
     _apply_result(report, result)
+
+    # What the channel's pick says about the character. Fate's picks say nothing.
+    if not report["fate"] and not report["no_vote"]:
+        report["conduct_news"], known = note_conduct(option, database.get_character())
+        report["flag_changes"] += known
+
     _book_followups(report, result)
     report["scheduled"] += book_chain_events(
         report["event"]["id"], option, result["outcome"], character_before["day"]

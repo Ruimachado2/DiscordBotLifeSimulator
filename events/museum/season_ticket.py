@@ -51,6 +51,7 @@ EVENT = {
         },
         {
             "label": "Say the museum is shut",
+            "conduct": "shifty",
             "description": "A small untruth.",
             "critical_success": "The pigeon believes you and takes up gardening. Your window boxes have never looked better.",
             "success": "It thinks it over and leaves.",

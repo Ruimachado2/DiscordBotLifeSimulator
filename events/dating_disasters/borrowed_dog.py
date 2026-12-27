@@ -20,6 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Pretend Biscuit is yours",
+            "conduct": "shifty",
             "description": "Say it with confidence. Dogs can smell lies, but dates can't.",
             "critical_success": "Biscuit sits, rolls over and fetches your date's glove. Your date says you have clearly trained him beautifully. You have not trained anything.",
             "success": "Biscuit trots beside you like a gentleman. Your date asks his age and you say 'about six' and are not wrong.",
@@ -40,6 +41,7 @@ EVENT = {
         },
         {
             "label": "Confess immediately",
+            "conduct": "honest",
             "description": "Honesty. Awkward, but honest.",
             "critical_success": "Your date laughs so hard they snort, then says nobody has ever borrowed a dog for them before. It is the nicest thing anyone has done by accident.",
             "success": "Your date finds it hilarious and takes Biscuit's lead. You take turns being the person he drags.",

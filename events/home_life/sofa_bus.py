@@ -30,6 +30,7 @@ EVENT = {
     "options": [
         {
             "label": "Help her get it on the bus",
+            "conduct": "kind",
             "description": "It's clearly hers now.",
             "critical_success": "The driver is so impressed that he pays you to be rid of it from his route map.",
             "success": "It goes on sideways and everyone cheers.",

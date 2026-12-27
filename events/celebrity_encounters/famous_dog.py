@@ -53,6 +53,7 @@ EVENT = {
         },
         {
             "label": "Try to steal him",
+            "conduct": "shifty",
             "description": "He's sitting on your feet. Technically he stole you.",
             "critical_success": "He jumps into your bag willingly. Then he tells his followers (somehow) that he's 'living my best life'. Nobody presses charges, and Sir Waffles moves in.",
             "success": "You get to the bus stop before they catch you. Sir Waffles looks proud of you.",
@@ -69,6 +70,7 @@ EVENT = {
         },
         {
             "label": "Give him back politely",
+            "conduct": "kind",
             "description": "Good dogs go home.",
             "critical_success": "His owner is so grateful that you're invited to Sir Waffles's birthday party, which has a chocolate fountain and a minor royal.",
             "success": "The team thanks you and gives you a signed paw print. It's surprisingly moving.",

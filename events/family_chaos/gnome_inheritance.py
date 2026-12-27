@@ -45,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Swap Colin with a cousin's gnome",
+            "conduct": "shifty",
             "description": "They got the car, after all.",
             "critical_success": "Your cousin's gnome is a rare limited edition worth quite a lot. The family never finds out and you feel like a legend.",
             "success": "The swap goes unnoticed. Your cousin's gnome is slightly nicer, and you feel only a little bit guilty.",

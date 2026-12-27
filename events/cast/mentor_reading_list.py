@@ -26,6 +26,7 @@ EVENT = {
     "options": [
         {
             "label": "Sit the quiz honestly",
+            "conduct": "honest",
             "description": "How bad can runes be?",
             "critical_success": "Full marks, including the runes. {mentor} stands up so fast the chair falls over. 'Oh. Oh, it really IS you.'",
             "success": "You pass comfortably. {mentor} looks relieved, as if they'd been wrong before.",
@@ -53,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Bluff it",
+            "conduct": "shifty",
             "description": "'Ah yes. The third prophecy. Fascinating.'",
             "critical_success": "Your bluff is so good {mentor} takes notes, and later quotes you to other mentors.",
             "success": "{mentor} nods wisely. Neither of you has read it.",

@@ -13,6 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Listen with an open heart",
+            "conduct": "kind",
             "description": "Sit by the bin. Let it share.",
             "critical_success": "The bin opens up about everything. By the end you're both crying, and the street's recycling rate doubles overnight.",
             "success": "The bin feels heard. It starts accepting cardboard again. The council gives you a certificate.",

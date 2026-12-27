@@ -90,6 +90,7 @@ EVENT = {
         },
         {
             "label": "Pretend it's not you",
+            "conduct": "shifty",
             "description": "It's someone with the same pants.",
             "critical_success": "Everyone believes you. You even say 'poor kid' about yourself to strangers. Masterful.",
             "success": "Most people believe you. The rest are too polite to argue.",

@@ -8,6 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Give her the best seat",
+            "conduct": "kind",
             "description": "Don't argue.",
             "critical_success": "She pats your hand. For the rest of the day everything you drop lands the right way up.",
             "success": "She settles in happily and tells you which marriages will last. This one will.",

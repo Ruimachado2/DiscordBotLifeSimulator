@@ -26,6 +26,7 @@ EVENT = {
         },
         {
             "label": "Offer it a cushion",
+            "conduct": "kind",
             "text_variants": [
                 {
                     "conditions": {

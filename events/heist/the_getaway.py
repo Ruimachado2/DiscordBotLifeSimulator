@@ -141,6 +141,7 @@ EVENT = {
         },
         {
             "label": "Take the lion's share",
+            "conduct": "selfish",
             "description": "You did negotiate the bigger cut. Time to collect it, and run.",
             "critical_success": "You sell the marrow, pay Gary in exposure and keep a jaw-dropping sum. You pulled it off, and Gary still thinks you're his best mate.",
             "success": "You flog the marrow and pocket the big cut, as agreed. Gary grumbles. You pulled it off!",

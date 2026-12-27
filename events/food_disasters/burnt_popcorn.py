@@ -13,6 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Own up at once",
+            "conduct": "honest",
             "description": "Honesty is the best policy. Smell is the worst.",
             "critical_success": "You confess so cheerfully that everyone cheers. Someone makes you a certificate and the smell is forgiven.",
             "success": "People laugh, you apologise, and a colleague gives you a bag of fresh popcorn from the cupboard. It is a very kind gesture.",
@@ -37,6 +38,7 @@ EVENT = {
         },
         {
             "label": "Blame the vending machine",
+            "conduct": "shifty",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "freak_vending_machine_grudge"}]},

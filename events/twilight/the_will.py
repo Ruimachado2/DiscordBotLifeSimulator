@@ -16,6 +16,7 @@ EVENT = {
     "options": [
         {
             "label": "Leave it to the family",
+            "conduct": "kind",
             "description": "Fair shares, no fuss.",
             "critical_success": "The family gather for Sunday lunch and toast your fairness. Even the cousins agree. A miracle.",
             "success": "It's done, signed and fair. You sleep very soundly that night.",

@@ -18,6 +18,7 @@ EVENT = {
     "options": [
         {
             "label": "Blame the bus",
+            "conduct": "shifty",
             "description": "Buses are full of strangers and their hair.",
             "critical_success": "You deliver a ten-minute lecture on the hygiene of public transport. {partner} is so grossed out they wash the coat and forget the question.",
             "success": "{partner} accepts the bus. They start driving you to work, though.",

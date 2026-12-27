@@ -56,6 +56,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be out",
+            "conduct": "shifty",
             "description": "Lie flat and think quiet thoughts.",
             "critical_success": "He leaves a note praising a household with nothing to hide, and a gold coin for the postage you never spent.",
             "success": "He waits a polite hour, then goes. You keep your afternoon.",

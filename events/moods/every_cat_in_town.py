@@ -35,6 +35,7 @@ EVENT = {
         },
         {
             "label": "Adopt the ginger one",
+            "conduct": "kind",
             "description": "It has clearly chosen you.",
             "critical_success": "The ginger cat moves in, dismisses the other thirteen with one look and sleeps on your feet every night. You've never felt so protected.",
             "success": "The ginger cat walks in like it owns the place. It does now. The others leave, respectfully.",

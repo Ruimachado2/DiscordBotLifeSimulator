@@ -61,6 +61,7 @@ EVENT = {
         },
         {
             "label": "Blame someone else",
+            "conduct": "shifty",
             "description": "It was already like this when you moved in. Allegedly.",
             "critical_success": "Everyone agrees it must have been the previous tenants. A weight lifts, and so does the smell, somehow.",
             "success": "You make such a confident case that the others start to apologise for it. You accept graciously.",

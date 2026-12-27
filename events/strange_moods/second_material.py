@@ -15,6 +15,7 @@ EVENT = {
     "options": [
         {
             "label": "Steal the neighbour's prize marrow",
+            "conduct": "shifty",
             "description": "It's very big. It definitely grew.",
             "critical_success": "The marrow is enormous, glossy and perfect. The mood is delighted. The neighbour will never know. They will definitely know.",
             "success": "The marrow is acquired. The character carries it home like a baby.",

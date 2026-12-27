@@ -29,6 +29,7 @@ EVENT = {
         },
         {
             "label": "Give Earth one star",
+            "conduct": "honest",
             "description": "Be honest. The trains, for a start.",
             "critical_success": "They take your feedback seriously and fix the trains. Everyone in the country is happier and nobody knows why.",
             "success": "They nod, write everything down, and give you a voucher for a free abduction.",

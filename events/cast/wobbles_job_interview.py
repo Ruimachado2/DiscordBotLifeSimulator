@@ -15,6 +15,7 @@ EVENT = {
     "options": [
         {
             "label": "Ignore him completely",
+            "conduct": "selfish",
             "description": "Eyes on the living people.",
             "text_variants": [
                 {
@@ -61,6 +62,7 @@ EVENT = {
         },
         {
             "label": "Introduce him to the panel",
+            "conduct": "honest",
             "description": "Honesty is a strength.",
             "critical_success": "The manager goes quiet, then asks after her own old friend, a giraffe. You talk for an hour and leave with the job.",
             "success": "They decide it's a bold test of their open-mindedness, and pass it by hiring you.",

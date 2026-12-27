@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Pay it back",
+            "conduct": "honest",
             "description": "Honesty is the best policy.",
             "critical_success": "The Revenue Office is so impressed they cancel the interest and send you a certificate of good character with a gold star.",
             "success": "You pay a small amount and receive a polite receipt on a leaf.",

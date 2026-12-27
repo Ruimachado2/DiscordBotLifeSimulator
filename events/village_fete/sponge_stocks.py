@@ -71,6 +71,7 @@ EVENT = {
         },
         {
             "label": "Fake a cold",
+            "conduct": "shifty",
             "description": "Sniff convincingly.",
             "critical_success": "Your performance is so moving that you're sent home with soup and a fruit cake.",
             "success": "They believe you and find another victim.",

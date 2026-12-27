@@ -39,6 +39,7 @@ EVENT = {
         },
         {
             "label": "Share what's in your fridge",
+            "conduct": "kind",
             "description": "There is half a pint. It may still be good.",
             "critical_success": "Half a pint turns out to be exactly right. The alien weeps, takes notes and names a small moon after your fridge.",
             "success": "The alien treats your half pint like treasure and stays for a cup. It is a lovely afternoon.",

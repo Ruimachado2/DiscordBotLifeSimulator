@@ -44,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Sabotage the drawbridge",
+            "conduct": "shifty",
             "description": "A single, well-aimed bucket.",
             "critical_success": "A perfect crime. His walls fall and the whole beach blames a wave.",
             "success": "The drawbridge is out of order. He is baffled.",

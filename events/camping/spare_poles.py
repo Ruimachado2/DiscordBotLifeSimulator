@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Hand them over and help",
+            "conduct": "honest",
             "description": "Five poles, one apology.",
             "critical_success": "With all seventeen in, it turns out to be a marquee. They're so thrilled that they give you the little one.",
             "success": "You pitch it together properly and it looks like a different tent. It is, rather.",

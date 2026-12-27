@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Pay it its share",
+            "conduct": "kind",
             "description": "It did do all the standing.",
             "critical_success": "Your shadow is so moved that it goes out on weekends by itself and brings the takings home.",
             "success": "You leave half the money on the floor in the sun. By evening it's gone, and your shadow is back where it belongs.",

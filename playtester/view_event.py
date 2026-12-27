@@ -117,6 +117,9 @@ def show_event(event: Event, character: Character) -> list[Option]:
             detail.append(f"checks: {describe_checks(option['checks'])}")
         if option.get("conditions"):
             detail.append(f"needs: {describe_conditions(option['conditions'])}")
+        if option.get("conduct"):
+            detail.append(f"conduct: {option['conduct']}")
+
         if option.get("choice_sets"):
             detail.append(f"always sets: {option['choice_sets']}")
         if option.get("sets"):
@@ -322,6 +325,7 @@ def life_change_lines(report: DayReport) -> list[str]:
 
     lines = (
         [text for text in (report.get("phoenix"), report.get("hench")) if text]
+        + list(report.get("conduct_news", []))
         + list(report.get("close_shave", []))
         + list(report.get("ambition_news", []))
         + list(report.get("place_news", []))

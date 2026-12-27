@@ -44,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Confess everything",
+            "conduct": "honest",
             "description": "Honesty is the best policy. Supposedly.",
             "critical_success": "Your honesty is so refreshing that both dates applaud. One of them stays and buys you dinner. You start dating.",
             "success": "One date leaves, the other respects you for it. You start dating.",
@@ -58,6 +59,7 @@ EVENT = {
         },
         {
             "label": "Fake your own disappearance",
+            "conduct": "shifty",
             "description": "Out the kitchen door. Change your number.",
             "critical_success": "The chef helps you escape in a laundry basket and offers you a job. You're home in time for the telly.",
             "success": "You slip out through the kitchen unseen. Both dates assume the other one stood them up.",

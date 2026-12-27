@@ -47,6 +47,7 @@ EVENT = {
         },
         {
             "label": "Teach them a card game",
+            "conduct": "selfish",
             "description": "Three hands is surely cheating.",
             "text_variants": [
                 {

@@ -35,6 +35,7 @@ EVENT = {
         },
         {
             "label": "Ask for your share",
+            "conduct": "selfish",
             "description": "It's your wrist.",
             "critical_success": "He hands over half without a murmur and weeps about loyalty.",
             "success": "He agrees that's fair and pays up in coins.",

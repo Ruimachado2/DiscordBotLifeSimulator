@@ -11,6 +11,7 @@ EVENT = {
     "options": [
         {
             "label": "Ring in and tell the truth",
+            "conduct": "honest",
             "description": "Honesty, with sound effects.",
             "critical_success": "Your boss is stuck on the same train, two carriages down. You spend the morning together, getting on famously.",
             "success": "Your boss believes you and tells you to take your time.",

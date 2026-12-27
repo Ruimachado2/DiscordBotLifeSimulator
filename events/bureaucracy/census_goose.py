@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Answer every question honestly",
+            "conduct": "honest",
             "text_variants": [
                 {
                     "conditions": {"experiences": ["declared_dead"]},
@@ -79,6 +80,7 @@ EVENT = {
         },
         {
             "label": "Pretend nobody lives here",
+            "conduct": "shifty",
             "description": "Lie very still behind the door.",
             "critical_success": "The goose gives up and leaves. As a bonus, you're left off the council tax register for a year.",
             "success": "The goose waits, honks, then moves on to next door. You hear screaming. Not your problem.",

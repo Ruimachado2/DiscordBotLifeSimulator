@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Confess everything",
+            "conduct": "honest",
             "description": "It was one time. It meant nothing.",
             "critical_success": "Your honesty melts them. They forgive you, fix it and give you a lifetime discount of pure affection.",
             "success": "They sigh, forgive you and say they'll see you in six weeks.",
@@ -32,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Say it grew like that",
+            "conduct": "shifty",
             "description": "Deny everything.",
             "critical_success": "They're so astonished that they write to a hair journal about you. You get a mention.",
             "success": "They squint, shrug and accept a miracle.",

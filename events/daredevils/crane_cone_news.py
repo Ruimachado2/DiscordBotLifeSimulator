@@ -28,6 +28,7 @@ EVENT = {
     "options": [
         {
             "label": "Own up and take a bow",
+            "conduct": "honest",
             "description": "History should be credited.",
             "critical_success": "The builders make you an honorary crane person and the paper runs you with a hard hat. Colin gets a plaque with your name on.",
             "success": "You own up. The town cheers, the builders grumble and somebody buys you chips.",
@@ -68,6 +69,7 @@ EVENT = {
         },
         {
             "label": "Say you've never seen a cone",
+            "conduct": "shifty",
             "description": "Deny everything, including cones.",
             "critical_success": "You're so convincing that you doubt it yourself.",
             "success": "Nobody pushes. Colin remains a mystery.",

@@ -37,6 +37,7 @@ EVENT = {
         },
         {
             "label": "Be brutally honest",
+            "conduct": "honest",
             "description": "One star for Ownership. It is a fair mark.",
             "critical_success": "The boss admires your honesty so much that she gives you a mentor and a plant.",
             "success": "Your honesty is a surprise, and the review is kind and quite useful.",

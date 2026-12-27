@@ -17,6 +17,7 @@ EVENT = {
     "options": [
         {
             "label": "Pretend you're selling double glazing",
+            "conduct": "shifty",
             "description": "Nobody suspects a salesperson.",
             "critical_success": "Your pitch is so good the hunters order triple glazing for their headquarters. They leave delighted, with a brochure and no idea who you are.",
             "success": "You talk about window frames for so long that the hunters flee. They will never return to this street.",

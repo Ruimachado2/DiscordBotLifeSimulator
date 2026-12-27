@@ -55,6 +55,7 @@ EVENT = {
         },
         {
             "label": "Sell it to the rude one",
+            "conduct": "selfish",
             "description": "He's offering cash and he's very insistent.",
             "critical_success": "The rude man turns out to be extremely rich and extremely rude. He pays double and leaves without a word.",
             "success": "You meet him in a car park, swap tin for cash and go home feeling slightly sinister.",

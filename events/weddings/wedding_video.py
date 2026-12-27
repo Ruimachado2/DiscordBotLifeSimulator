@@ -43,6 +43,7 @@ EVENT = {
         },
         {
             "label": "Send the couple a proper apology",
+            "conduct": "honest",
             "description": "With biscuits.",
             "critical_success": "They reply that the speech was the best bit and frame your note.",
             "success": "All forgiven. You're invited round for tea.",

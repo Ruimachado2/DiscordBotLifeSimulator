@@ -22,6 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Apologise properly",
+            "conduct": "kind",
             "description": "Flowers, a polish and a heartfelt letter.",
             "difficulty": "hard",
             "critical_success": "You read your letter aloud. Crumbles weeps steam. It forgives you completely and makes you the best toast of your life to prove it. The feud is over.",

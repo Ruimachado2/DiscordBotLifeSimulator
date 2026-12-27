@@ -47,6 +47,7 @@ EVENT = {
         },
         {
             "label": "Give them away",
+            "conduct": "kind",
             "description": "One each for the street.",
             "critical_success": "By the weekend there are spider plants in windows all down the road, and people wave when they see you.",
             "success": "Seven doorsteps, seven thank-yous and two cups of tea.",

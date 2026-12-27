@@ -22,6 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Clear his name and let him rest",
+            "conduct": "kind",
             "description": "Read the truth aloud to the whole house.",
             "critical_success": "Every portrait applauds. Spindle serves one last perfect dinner, bows, and fades away smiling. The house sighs and settles. It's yours.",
             "success": "You read out the truth. Spindle straightens his tie, says 'thank you', and drifts peacefully into the light. Mallowmere Hall is yours.",
@@ -69,6 +70,7 @@ EVENT = {
         },
         {
             "label": "Sell it to Snoozewell Hotels",
+            "conduct": "selfish",
             "description": "Their brochure says 'boutique haunted getaway'.",
             "critical_success": "Snoozewell pay a fortune and make Spindle head night porter. Guests love him. You get free weekends forever.",
             "success": "Snoozewell buy it for a very nice sum. Spindle grumbles, but the uniforms are smart.",

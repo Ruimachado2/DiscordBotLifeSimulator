@@ -71,6 +71,7 @@ EVENT = {
         },
         {
             "label": "Eat them all at once",
+            "conduct": "selfish",
             "description": "It can't steal what you've swallowed.",
             "critical_success": "Gone in seven seconds. A man from the chip shop offers you a free bag out of pure awe.",
             "success": "You win, hot-mouthed and full.",

@@ -32,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Read out the ingredients honestly",
+            "conduct": "honest",
             "description": "Honey. Lard. The allotment.",
             "critical_success": "Your honesty is so refreshing that they buy it for the story.",
             "success": "Slow but steady, and nobody comes back angry.",

@@ -29,6 +29,7 @@ EVENT = {
         },
         {
             "label": "Admit you were only using the toilets",
+            "conduct": "honest",
             "description": "Honesty is the best policy. Probably.",
             "critical_success": "The audience laughs so much that the clip becomes the most watched in awards history. You're given an honorary award for honesty.",
             "success": "Everyone laughs. Dame Clementine gives you a goodie bag anyway. It has a scented candle and a tiny gold statue of a toilet.",
@@ -70,6 +71,7 @@ EVENT = {
         },
         {
             "label": "Pretend you really were in the film",
+            "conduct": "shifty",
             "description": "You were the lighthouse keeper's mysterious friend.",
             "critical_success": "Your interviews are so convincing that the film is re-released with a 'director's cut' that actually includes you.",
             "success": "You do three red-carpet interviews about 'finding the character'. A talent agent hands you her card.",

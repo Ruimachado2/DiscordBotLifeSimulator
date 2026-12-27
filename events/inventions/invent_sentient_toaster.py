@@ -91,6 +91,7 @@ EVENT = {
         },
         {
             "label": "Adopt it as a pet",
+            "conduct": "kind",
             "description": "Every toaster deserves a loving home. Get this wrong and it will never forget.",
             "critical_success": "Crumbles bursts into happy sparks, names you its 'Human Of Honour' and toasts a heart into your bread. It sleeps at the foot of your bed, warm as a hot-water bottle.",
             "success": "You buy Crumbles a little cushion and a name tag. It purrs like a fan heater and follows you round the house on its cable. You have a pet toaster now.",

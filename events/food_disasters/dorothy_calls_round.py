@@ -54,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Give her the rosette",
+            "conduct": "kind",
             "description": "You have had your moment.",
             "critical_success": "She won't take it. She pins it on your cardigan herself and becomes your fiercest friend.",
             "success": "She holds it a long time, then hands it back, and stays for tea.",
@@ -66,6 +67,7 @@ EVENT = {
         },
         {
             "label": "Pretend you're out",
+            "conduct": "shifty",
             "description": "Lie flat beneath the window.",
             "critical_success": "She leaves a tin of shortbread and a note: 'Well played.' Best result there is.",
             "success": "After twenty minutes she goes. You get up, creakily.",

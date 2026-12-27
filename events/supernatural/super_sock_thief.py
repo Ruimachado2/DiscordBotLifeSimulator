@@ -55,6 +55,7 @@ EVENT = {
         },
         {
             "label": "Donate the socks to a charity shop",
+            "conduct": "kind",
             "description": "Somebody out there is missing one.",
             "critical_success": "The shop assistant sorts them in a flash, a local person finds both halves of a pair they lost twenty years ago and tells the paper. You get a lovely round of applause.",
             "success": "The shop takes the bag with a smile and says it's the best donation this month. You walk home a little lighter.",

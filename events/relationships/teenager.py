@@ -32,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Give them space",
+            "conduct": "kind",
             "description": "They'll come back around.",
             "critical_success": "A week later {child} sits at the kitchen table and tells you everything. The hair was 'a phase'. You're forgiven for breathing.",
             "success": "Two weeks later they ask for help with their homework. And then they stay to chat. It's a miracle.",

@@ -26,6 +26,7 @@ EVENT = {
         },
         {
             "label": "Help them finish it properly",
+            "conduct": "kind",
             "description": "Two old heads are better than one.",
             "critical_success": "Between you the thing finally works, as the world's most comfortable chair. You're both enormously proud.",
             "success": "You spend a happy afternoon with spanners and stories. It's the best company you've had in ages.",

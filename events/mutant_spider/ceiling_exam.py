@@ -64,6 +64,7 @@ EVENT = {
         },
         {
             "label": "Pretend you meant to do that",
+            "conduct": "shifty",
             "description": "Confidence is everything.",
             "critical_success": "You announce it's a protest about exam stress. The whole hall applauds and the chief examiner agrees to longer breaks.",
             "success": "You wave at everyone like it's a stunt. People talk about it for weeks. You're a legend.",

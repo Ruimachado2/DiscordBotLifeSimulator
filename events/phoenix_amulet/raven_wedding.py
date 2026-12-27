@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Own up before the vows",
+            "conduct": "honest",
             "description": "A marriage shouldn't start with your handwriting.",
             "critical_success": "The baker laughs and says she knew: burglars can't spell 'croissant'. She marries them anyway, and seats you at the top table.",
             "success": "There's a long pause, then a shrug. The wedding goes ahead, more honest than before.",

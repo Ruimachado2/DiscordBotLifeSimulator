@@ -8,6 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Invent a holiday",
+            "conduct": "shifty",
             "description": "Say the first place that sounds sunny.",
             "critical_success": "Your imaginary fortnight is so vivid that the whole salon books one. They send you a postcard to thank you.",
             "success": "You describe the little harbour and the man who sells peaches. The hairdresser sighs happily and gives you a very good cut.",
@@ -21,6 +22,7 @@ EVENT = {
         },
         {
             "label": "Tell the truth",
+            "conduct": "honest",
             "description": "You're going nowhere. Own it.",
             "critical_success": "Your honesty moves her deeply. She admits she is going nowhere too, and you both feel marvellous about it.",
             "success": "'Nowhere,' you say. 'Lovely,' she says, and you sit in the nicest silence you've had all year.",

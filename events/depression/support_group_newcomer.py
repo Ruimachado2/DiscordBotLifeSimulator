@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Take them in to share it",
+            "conduct": "kind",
             "description": "There are chairs for both of you.",
             "critical_success": "The whole circle claps the cake. Your newcomer stands a bit taller, and so do you.",
             "success": "It goes round the circle and there's none left, which is the best review going.",

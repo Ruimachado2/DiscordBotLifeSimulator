@@ -56,6 +56,7 @@ EVENT = {
         },
         {
             "label": "Say the mower is broken",
+            "conduct": "shifty",
             "description": "A small lie. A very small one.",
             "critical_success": "The visitor shrugs, repairs the mower for you, and leaves a thank-you note. It now starts first time and you feel deeply guilty.",
             "success": "The visitor sighs, accepts and goes away. Your conscience is only mildly pinched.",

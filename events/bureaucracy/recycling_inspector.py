@@ -61,6 +61,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be out",
+            "conduct": "shifty",
             "description": "Close the curtain. Breathe quietly.",
             "critical_success": "She waits ten minutes, shrugs and leaves. The bins score ten out of ten, because nobody was there to complain.",
             "success": "She knocks twice, sighs and leaves a card saying 'No Fault Found'. You celebrate quietly with a yoghurt.",

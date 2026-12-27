@@ -11,6 +11,7 @@ EVENT = {
     "options": [
         {
             "label": "Give it five stars",
+            "conduct": "shifty",
             "description": "Lie to make it stop.",
             "critical_success": "It's so pleased that it puts everything back the way it was, just for you.",
             "success": "It stops asking. That's all you wanted.",

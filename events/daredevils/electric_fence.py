@@ -51,6 +51,7 @@ EVENT = {
         },
         {
             "label": "Pick truth instead",
+            "conduct": "honest",
             "description": "It's allowed. It's in the rules.",
             "critical_success": "Your truth is so outrageous that everyone forgets the fence. It's the story of the night.",
             "success": "You tell a mildly embarrassing truth. Everyone laughs. Nobody gets electrocuted.",

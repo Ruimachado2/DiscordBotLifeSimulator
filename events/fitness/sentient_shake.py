@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Sell it back at the market",
+            "conduct": "selfish",
             "description": "Somebody will pay good money for a talking shake.",
             "critical_success": "A bodybuilder buys it for a fortune and they become best friends. They send you a postcard: both enormous.",
             "success": "You sell it to a curious gym owner for more than you paid.",

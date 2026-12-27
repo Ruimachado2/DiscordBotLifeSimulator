@@ -20,6 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Offer to share it",
+            "conduct": "kind",
             "description": "Half each. Very mature.",
             "critical_success": "You split the croissant perfectly in half, as if by fate. Three hours on a bench, a date on Friday, and the bakery now calls you 'the couple'.",
             "success": "You split the croissant on a bench outside and talk for three hours. You have a date on Friday.",

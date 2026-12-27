@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Sabotage her marrow",
+            "conduct": "shifty",
             "description": "A little salt never hurt anyone.",
             "critical_success": "You sneak over at midnight and find her marrow is actually a very large, very friendly toad. You make friends instead.",
             "success": "You get away with it. Her marrow wilts. You win, though you feel a bit guilty.",

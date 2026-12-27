@@ -64,6 +64,7 @@ EVENT = {
         },
         {
             "label": "Kick it",
+            "conduct": "selfish",
             "description": "The oldest repair technique in the book.",
             "critical_success": "One perfect kick and the printer's sentience drains away with a sad beep. It prints your report and, briefly, a thank-you note.",
             "success": "The printer coughs out your report, then a small cloud of toner, then silence. Respect has been established.",

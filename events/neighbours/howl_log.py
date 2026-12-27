@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Blame a passing dog",
+            "conduct": "shifty",
             "description": "A large one. With your voice.",
             "critical_failure": "You bark to show him what the dog sounds like. It is note for note.",
             "failure": "He asks the dog's name. You give your own.",

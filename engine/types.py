@@ -146,6 +146,16 @@ class TextVariant(TypedDict):
     critical_success: NotRequired[str]
 
 
+class ConductRule(TypedDict):
+    """One kind of conduct (data/conduct.py)."""
+
+    scale: str
+    step: int
+    """1 or -1: which way along the scale."""
+    word: str
+    opposite: str
+
+
 class Option(TypedDict):
     """One choice on an event card, or a special poll option (fate, veto, leave)."""
 
@@ -185,6 +195,8 @@ class Option(TypedDict):
     """A tip, prize or sale: money paid on the results named ("success": "+S")."""
     performance_lost: NotRequired[dict[str, str]]
     """Trouble at work: job performance lost on the results named, if they have a job."""
+    conduct: NotRequired[Literal["honest", "shifty", "kind", "selfish"]]
+    """What picking this says about the character (conduct.py), whatever the roll."""
     choice_sets: NotRequired[Sets]
     """Fields changed whatever the roll: what picking this says or does by itself."""
     sets: NotRequired[Sets]
@@ -524,6 +536,7 @@ class DayReport(TypedDict):
     """Arriving somewhere, coming home, a job lost while away (places.py)."""
     ambition_news: list[str]
     close_shave: list[str]
+    conduct_news: list[str]
     """Steps of the life ambition ticked off, or the ambition fulfilled (ambitions.py)."""
     demon_news: list[str]
     """The demon moving in or out, and money he doubled (demon.py)."""

@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Help him fit in",
+            "conduct": "kind",
             "description": "Teach him modern slang.",
             "critical_success": "Your grandad becomes the coolest kid in school. He goes back to 1971 and invents three dances. You remember him teaching you them.",
             "success": "He fits in well and has a great time. You have a new friend who happens to be your grandad.",
@@ -51,6 +52,7 @@ EVENT = {
         },
         {
             "label": "Pretend you've never met",
+            "conduct": "selfish",
             "description": "This is too weird.",
             "critical_success": "You avoid him all term and he goes back to 1971 happy. At Christmas, real Grandad winks at you over the turkey.",
             "success": "You keep out of each other's way. He goes home. Nothing changes. Good.",

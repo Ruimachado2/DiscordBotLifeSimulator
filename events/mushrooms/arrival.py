@@ -42,6 +42,7 @@ EVENT = {
         },
         {
             "label": "Help with the knitting",
+            "conduct": "kind",
             "description": "That scarf isn't going to finish itself. Or is it?",
             "critical_success": "Your needles blur. You knit a whole hill and a small bridge, which takes you straight to the river.",
             "success": "You add a very respectable stripe. Auntie Spore sends you off to the river with a biscuit.",

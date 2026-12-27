@@ -54,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Admit it and apologise",
+            "conduct": "honest",
             "description": "Geese respect paperwork.",
             "critical_success": "The goose is so touched by your honesty that it shares its flask and marks you down as a friend of the railway.",
             "success": "It accepts the apology with a single, dignified nod.",

@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Come clean about the biscuits",
+            "conduct": "honest",
             "description": "The truth, gently.",
             "critical_success": "The true version is so much stranger that three people ask to sit down.",
             "success": "They like you the better for it.",
@@ -47,6 +48,7 @@ EVENT = {
         },
         {
             "label": "Hide the otter and blame it",
+            "conduct": "shifty",
             "description": "The star has cancelled.",
             "critical_success": "The missing otter causes such a thrill that nobody notices you say nothing at all.",
             "success": "They spend a happy hour hunting it.",

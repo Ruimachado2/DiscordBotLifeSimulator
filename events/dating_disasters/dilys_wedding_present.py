@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Send it back with the truth",
+            "conduct": "honest",
             "description": "It's gone on long enough.",
             "critical_success": "Dilys writes by return: 'Knew it. Keep the quilt. Christmas is at two.' You've acquired an aunt.",
             "success": "She sends a card saying she is sad but not surprised, and encloses fudge.",
@@ -46,6 +47,7 @@ EVENT = {
         },
         {
             "label": "Sell it online",
+            "conduct": "selfish",
             "description": "'Hand-knitted, one previous fiction.'",
             "critical_success": "A collector of Dilys knitwear, a real and serious field, pays handsomely.",
             "success": "It sells by teatime to a very tall man.",

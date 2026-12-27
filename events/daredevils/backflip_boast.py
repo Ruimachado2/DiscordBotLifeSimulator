@@ -47,6 +47,7 @@ EVENT = {
         },
         {
             "label": "Admit you made it up",
+            "conduct": "honest",
             "description": "Honesty. Painful honesty.",
             "critical_success": "Your honesty is so charming that someone teaches you a proper safe cartwheel instead. You make a new friend.",
             "success": "People laugh, and someone else admits they can't do one either. Bonding.",
@@ -60,6 +61,7 @@ EVENT = {
         },
         {
             "label": "Fake an urgent phone call",
+            "conduct": "shifty",
             "description": "'Sorry, it's my nan. Must go.'",
             "critical_success": "Your fake call is so convincing that the party ends in a group hug for your nan.",
             "success": "You slip away. Nobody follows. The backflip is forgotten by Monday.",

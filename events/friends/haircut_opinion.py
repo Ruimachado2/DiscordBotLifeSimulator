@@ -26,6 +26,7 @@ EVENT = {
         },
         {
             "label": "Be honest, gently",
+            "conduct": "honest",
             "description": "Say what you really think, in a soft voice.",
             "critical_success": "They are so relieved to hear the truth that they book a fix the next day and thank you with a round of drinks.",
             "success": "They take it well. 'Yeah,' they say, 'I thought so, too.' You both laugh, and the mood is lighter.",

@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Help the caterers",
+            "conduct": "kind",
             "description": "Unwrap, refill, carry.",
             "critical_success": "The caterers send you home with a tray of everything and a few coins from the tip jar.",
             "success": "You're a natural. The couple are very grateful.",

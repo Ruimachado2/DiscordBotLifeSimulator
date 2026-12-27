@@ -18,6 +18,7 @@ EVENT = {
     "options": [
         {
             "label": "Tell the truth",
+            "conduct": "honest",
             "text_variants": [
                 {
                     "conditions": {

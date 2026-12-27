@@ -52,6 +52,7 @@ EVENT = {
         },
         {
             "label": "Pretend you can't see him either",
+            "conduct": "selfish",
             "description": "Look straight through him.",
             "critical_success": "It works so well that Captain Wobbles starts to believe he isn't real, and fades away peacefully, waving.",
             "success": "He gives up after a week and goes to haunt your cousin instead. Peace at last.",

@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Feed him nonsense",
+            "conduct": "shifty",
             "description": "Tell him the truth is in the bins.",
             "critical_success": "{reporter} spends a week in the recycling and emerges with a local paper award for a feature on yoghurt pots. He is delighted.",
             "success": "He thanks you in a whisper and goes to interview a wheelie bin.",

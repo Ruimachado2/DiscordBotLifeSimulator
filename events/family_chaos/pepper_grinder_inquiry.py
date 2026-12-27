@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Confess and hand back the trophy",
+            "conduct": "honest",
             "description": "It was never really yours.",
             "critical_success": "They are so moved by your honesty that they let you keep the trophy, and give you Derek's potato salad recipe as a penance you come to enjoy.",
             "success": "You confess. There is tutting, then tea, then forgiveness.",
@@ -31,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Blame the potato salad",
+            "conduct": "shifty",
             "description": "It was already a bit wet.",
             "critical_success": "Your theory of 'salt migration from a wet salad' is so convincing that they write to a university about it. You keep the trophy and your good name.",
             "success": "They go off to argue with each other, which is where this started. You keep the trophy.",

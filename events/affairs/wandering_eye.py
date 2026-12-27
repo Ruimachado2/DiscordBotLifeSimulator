@@ -63,6 +63,7 @@ EVENT = {
         },
         {
             "label": "Tell {partner} about the flirting",
+            "conduct": "honest",
             "description": "Honesty is the best policy, they say.",
             "critical_success": "{partner} finds it hilarious, comes with you the next morning, and tips the barista for 'good taste'. You've never felt closer.",
             "success": "{partner} laughs and says they're flattered on your behalf. Trust levels: high.",

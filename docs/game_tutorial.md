@@ -676,6 +676,27 @@ Once a scale has leaned far enough one way, it moves one step. The
 results post tells you when it happens. A few events can also change
 the personality directly (each card only once per life).
 
+### What they're known for 👀
+
+Some choices say what kind of person the character is: owning up or
+blaming the vending machine, sharing the chips or selling the tickets.
+These count **whatever the dice say**. The results tell you when one has.
+
+Pick three more of one kind than of its opposite, and word gets round:
+
+| Known to be | What it does |
+|---|---|
+| **Honest** | +1 on social rolls |
+| **Shifty** | +1 on intelligence rolls |
+| **Kind** | +1 happiness a day |
+| **Selfish** | +1 money a day |
+
+- Doing what they're known for gets **+2** on the roll. Doing the opposite
+  gets **−1**: nobody expects it of them.
+- Each one brings events of its own, from people who've heard.
+- Anyone can change. Enough of the opposite and people stop saying it.
+- Fate's picks and no-vote nights don't count.
+
 ---
 
 ## 11. Love, family and pets

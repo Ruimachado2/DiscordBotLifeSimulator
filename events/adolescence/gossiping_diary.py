@@ -32,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Write fake secrets in it",
+            "conduct": "shifty",
             "description": "Feed it lies. Rule the gossip.",
             "critical_success": "Your fake secrets spread so well that you're now rumoured to be a former child spy. People treat you with great respect.",
             "success": "Your mum now thinks you're secretly learning the harp. She's very proud.",

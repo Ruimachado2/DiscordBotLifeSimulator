@@ -39,6 +39,7 @@ EVENT = {
         },
         {
             "label": "Blame the washing machine",
+            "conduct": "shifty",
             "description": "It's a classic defence.",
             "critical_success": "Your speech is so stirring that the court votes to declare war on washing machines and makes you guest of honour at a wedding.",
             "success": "The jury mutter that they always suspected it. You're released into the care of a wedding.",

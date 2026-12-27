@@ -54,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Sabotage the swan",
+            "conduct": "shifty",
             "description": "A small nudge. Nobody would know.",
             "critical_success": "The swan's crown slips at the perfect moment and the whole thing honks over. Nobody saw you. You win with your biscuits.",
             "success": "A carefully placed sneeze sends the swan's head flying. {rival} is furious. You win by default, very quietly.",

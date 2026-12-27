@@ -22,6 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Adopt the wobbly dog",
+            "conduct": "kind",
             "text_variants": [
                 {
                     "conditions": {
@@ -60,6 +61,7 @@ EVENT = {
         },
         {
             "label": "Adopt the tortoise",
+            "conduct": "kind",
             "description": "Professor Shellington will outlive you.",
             "critical_success": "Professor Shellington settles in and shares a strawberry with you every evening. Your heart rate slows to a gentle stroll. Life has never been calmer.",
             "success": "The Professor settles in beautifully. Life slows down in the best possible way.",

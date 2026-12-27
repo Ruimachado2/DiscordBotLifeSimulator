@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Share them round the street",
+            "conduct": "kind",
             "description": "Door to door.",
             "critical_success": "The whole street has a sunny week and votes you their favourite person in it.",
             "success": "Everyone gets a bag. Everyone smiles.",

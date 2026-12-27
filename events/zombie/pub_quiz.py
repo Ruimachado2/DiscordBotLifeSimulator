@@ -63,6 +63,7 @@ EVENT = {
         },
         {
             "label": "Cheat with a phone under the table",
+            "conduct": "shifty",
             "description": "You can still sort of type.",
             "critical_success": "Your phone autocorrects every answer to the right one, somehow. The team wins the jackpot rollover.",
             "success": "You type slowly but correctly. The team wins. Nobody suspects the zombie.",

@@ -42,6 +42,7 @@ EVENT = {
         },
         {
             "label": "Sell it to a neighbour",
+            "conduct": "selfish",
             "description": "Let someone else find out what it does.",
             "critical_success": "Derek pays handsomely, the machine works beautifully, and the whole street places orders. You get a cut of every sale and pie on Sundays.",
             "success": "Your neighbour Derek pays you a tidy sum. The machine works perfectly for him, and he brings you a homemade pie every week as a thank-you.",

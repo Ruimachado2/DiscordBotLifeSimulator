@@ -22,6 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Give your honest opinion",
+            "conduct": "honest",
             "description": "He asked.",
             "critical_success": "He listens, cuts two hundred pages and it's wonderful. Your name goes on the front.",
             "success": "He takes it on the chin and thanks you.",

@@ -76,6 +76,7 @@ EVENT = {
         },
         {
             "label": "Share your washing-up water",
+            "conduct": "kind",
             "description": "All in it together.",
             "critical_success": "{neighbour} is moved to tears and the whole close starts a bucket brigade in your honour.",
             "success": "{neighbour} thanks you warmly and brings round a jug of squash.",

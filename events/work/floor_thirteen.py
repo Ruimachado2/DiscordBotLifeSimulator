@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Hand it in at reception",
+            "conduct": "honest",
             "description": "It's not yours. Do the right thing.",
             "critical_success": "Reception thanks you and gives you a reward: a lifetime pass to the staff canteen's secret menu.",
             "success": "Reception gives you a gold star sticker and a slightly unnerving wink.",

@@ -22,6 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Help them all",
+            "conduct": "kind",
             "description": "With great memory comes great duty.",
             "critical_success": "You unlock thirty accounts, one wedding album and a pensioner's recipe collection. They insist on a whip-round for you.",
             "success": "Everyone gets back in. You're thanked with biscuits and coins.",

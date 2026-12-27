@@ -47,6 +47,7 @@ EVENT = {
         },
         {
             "label": "Share the stage with the laptop",
+            "conduct": "honest",
             "description": "Credit where it's due.",
             "critical_success": "The laptop does a reading in a gentle voice and the room weeps. The sequel is agreed on the spot, fifty-fifty.",
             "success": "A warm, strange evening. The laptop seems happy at last.",

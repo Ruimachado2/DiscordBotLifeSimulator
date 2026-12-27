@@ -60,6 +60,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be your own twin",
+            "conduct": "shifty",
             "description": "'Oh, you want my BROTHER.'",
             "critical_success": "He believes you completely, apologises and gives your 'twin' a lifetime ban, which doesn't bother you at all. You're no longer wanted.",
             "success": "He squints, sighs, and decides it's not worth it. You're no longer wanted.",

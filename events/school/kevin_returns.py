@@ -41,6 +41,7 @@ EVENT = {
         },
         {
             "label": "Share the eggs round the class",
+            "conduct": "kind",
             "description": "A Kevin for every home.",
             "critical_success": "Every pupil gets one, and for a month you are all united by a shared, very still responsibility. You are the hero.",
             "success": "The class takes them gladly. You make some new friends over leaf supplies.",

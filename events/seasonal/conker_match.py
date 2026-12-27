@@ -32,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Bake yours in the oven first",
+            "conduct": "shifty",
             "description": "Everyone does it. Nobody admits it.",
             "critical_success": "It's like swinging a cannonball. You win, undetected, and they give you the job of club treasurer and the biscuit money.",
             "success": "Victory, and a faint smell of roasting that they politely ignore.",

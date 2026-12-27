@@ -32,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Say the Good Towel is being washed",
+            "conduct": "shifty",
             "description": "A lie as old as the towel itself.",
             "critical_failure": "A guest finds the Good Towel in the airing cupboard, still in its bag. The silence is longer than any towel.",
             "failure": "You are caught in the lie by a child who says 'but it's right there'. You become the villain of the weekend.",
@@ -64,6 +65,7 @@ EVENT = {
         },
         {
             "label": "Hand out hand towels and a smile",
+            "conduct": "honest",
             "description": "Brave. Slightly damp. Honest.",
             "critical_failure": "A guest drips all over the carpet and uses the dog as a backup. The dog is not thrilled either.",
             "failure": "The hand towels are too small and everyone ends up damp, sulking and wrapped in a tablecloth.",

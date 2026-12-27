@@ -36,6 +36,7 @@ EVENT = {
         },
         {
             "label": "Sell it as a talking novelty",
+            "conduct": "selfish",
             "description": "One careful owner.",
             "critical_success": "A collector pays a fortune, and the toaster is thrilled to be going somewhere with a conservatory.",
             "success": "It sells at once, and waves its flex goodbye.",

@@ -8,6 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Judge fairly and fearlessly",
+            "conduct": "honest",
             "description": "Taste everything. Tell the truth.",
             "critical_success": "Your verdicts are so wise that a losing baker thanks you. It's never happened before.",
             "success": "You give the rosette to the best cake and, astonishingly, everyone agrees.",

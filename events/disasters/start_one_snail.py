@@ -38,6 +38,7 @@ EVENT = {
         },
         {
             "label": "Adopt the snail",
+            "conduct": "kind",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "disaster_gordon_escapes"}]},

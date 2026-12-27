@@ -15,6 +15,7 @@ EVENT = {
     "options": [
         {
             "label": "Apologise properly",
+            "conduct": "kind",
             "description": "Sit down, make it a cup of tea, say sorry.",
             "critical_success": "You say sorry and mean it. {clown} takes off the balaclava, sniffs, and gives you the milk back. You talk until midnight. It's had a hard life.",
             "success": "{clown} accepts your apology, and the milk, and a custard cream. Things are a lot calmer now.",

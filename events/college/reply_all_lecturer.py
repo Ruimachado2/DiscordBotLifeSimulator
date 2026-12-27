@@ -31,6 +31,7 @@ EVENT = {
         },
         {
             "label": "Apologise to everyone",
+            "conduct": "honest",
             "description": "Reply All, again.",
             "critical_success": "Your apology is so graceful that Dr Pemberton thanks you and offers to rewrite the lecture.",
             "success": "A warm apology goes down well. Dr Pemberton sends a kind, short reply.",

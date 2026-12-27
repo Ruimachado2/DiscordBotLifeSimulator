@@ -52,6 +52,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be injured",
+            "conduct": "shifty",
             "description": "A very convincing limp.",
             "critical_success": "Your limp is so perfect that Mr Hobbs gives you the role of lesson referee. You spend an hour with a whistle and a clipboard, in bliss.",
             "success": "You get a seat on the bench and a bag of frozen peas for your invented ankle. Nobody asks questions.",

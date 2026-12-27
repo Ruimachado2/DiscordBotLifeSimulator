@@ -16,6 +16,7 @@ EVENT = {
     "options": [
         {
             "label": "Help him herd the socks",
+            "conduct": "kind",
             "description": "It's honest work, and the socks look lonely.",
             "critical_success": "You herd the whole flock home before the lint storm. The shepherd gives you his bobble hat, which never lets your ears get cold.",
             "success": "You spend a peaceful day herding socks. They follow you like ducklings by the end of it.",

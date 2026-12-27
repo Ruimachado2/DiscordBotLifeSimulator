@@ -71,6 +71,7 @@ EVENT = {
         },
         {
             "label": "Help him move on",
+            "conduct": "kind",
             "description": "He's been teaching for 150 years. He deserves a rest.",
             "critical_success": "You find his unfinished paper, finish it for him, and he floats away into the light with a happy little wave. The department gives you a prize.",
             "success": "He thanks you, gives his last lecture and drifts off peacefully. There's a lovely, chilly silence.",

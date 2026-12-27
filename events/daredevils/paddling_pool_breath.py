@@ -47,6 +47,7 @@ EVENT = {
         },
         {
             "label": "Cheat with a snorkel",
+            "conduct": "shifty",
             "description": "It's not mentioned in the rules.",
             "critical_success": "Nobody notices and you win the trophy, which is a plastic spade. The boy says it's the best day of his life.",
             "success": "You use the snorkel and win. It's the most sneaky victory of the summer.",

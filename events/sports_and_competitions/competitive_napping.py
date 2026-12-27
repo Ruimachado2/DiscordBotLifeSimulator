@@ -54,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Sabotage the champion's pillow",
+            "conduct": "shifty",
             "description": "A pinch of itching powder. Nobody will know.",
             "critical_success": "The champion scratches all night and you win the title in a crushing upset. She shakes your hand. She knows. She'll be back.",
             "success": "The champion tosses and turns and you win. You'll feel guilty about it in about ten years.",

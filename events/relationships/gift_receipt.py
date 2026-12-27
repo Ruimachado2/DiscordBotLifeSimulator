@@ -28,6 +28,7 @@ EVENT = {
         },
         {
             "label": "Confess and laugh about it",
+            "conduct": "honest",
             "description": "You found the receipt. You're curious.",
             "critical_success": "{partner} admits to being unsure of the whole thing, and you laugh for ten minutes, then keep the jumper.",
             "success": "It becomes a funny story you tell for years, with sound effects.",
@@ -72,6 +73,7 @@ EVENT = {
         },
         {
             "label": "Return the favour with a worse gift",
+            "conduct": "selfish",
             "description": "Make a point. A small, silly point.",
             "critical_success": "You give {partner} a pair of enormous slippers shaped like fish, and they love them so much they wear them to bed.",
             "success": "{partner} laughs at the gift, then wears it, and you are even.",

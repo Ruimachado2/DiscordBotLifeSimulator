@@ -20,6 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Give it back, washed and ironed",
+            "conduct": "honest",
             "description": "Return things as you'd like to find them.",
             "critical_success": "He is so touched by the ironing that he makes you Honorary Treasurer of the Sunday Ramble, which involves no money at all.",
             "success": "He clicks it back on and shakes your hand with it.",
@@ -58,6 +59,7 @@ EVENT = {
         },
         {
             "label": "Pretend you only have the two",
+            "conduct": "shifty",
             "description": "Count them. Go on.",
             "critical_success": "You're so convincing he counts his own, finds one too few and goes off to check the riverbank.",
             "success": "He shrugs, which takes him a while with one side, and goes.",

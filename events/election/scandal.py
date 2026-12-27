@@ -54,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Deny everything",
+            "conduct": "shifty",
             "description": "What library? What buttons? What book?",
             "critical_success": "You deny it so calmly that the paper prints an apology and a correction, and the librarian starts doubting her own records.",
             "success": "You deny it. Nobody can prove the buttons were yours. The story fizzles out.",
@@ -72,6 +73,7 @@ EVENT = {
         },
         {
             "label": "Blame the goat",
+            "conduct": "shifty",
             "description": "It's eaten worse. Who's to say it didn't eat the book?",
             "critical_success": "Your theory catches on: the goat ate the book, you paid for its crime. The paper calls you 'a hero of the stacks'. The council is not amused.",
             "success": "Enough people believe the goat did it that the story turns on Councillor Bramble. The council goes quiet and cross.",

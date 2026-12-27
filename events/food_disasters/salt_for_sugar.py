@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Confess immediately",
+            "conduct": "honest",
             "description": "Own the cake. Own the salt.",
             "critical_success": "Everyone laughs so hard that someone starts a 'worst bake' league, and you are crowned its first champion with a tea towel.",
             "success": "You admit it. The room laughs and everyone eats biscuits instead. You are a hero of honesty.",

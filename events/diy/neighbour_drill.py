@@ -38,6 +38,7 @@ EVENT = {
         },
         {
             "label": "Pretend you're out",
+            "conduct": "shifty",
             "description": "Lie flat behind the sofa.",
             "critical_success": "Flawless. {neighbour} goes away convinced you're a mysterious and busy person.",
             "success": "The knocking stops. You win.",

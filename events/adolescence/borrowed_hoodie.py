@@ -18,6 +18,7 @@ EVENT = {
     "options": [
         {
             "label": "Return it washed and folded",
+            "conduct": "honest",
             "description": "Do the decent thing, with a little bag.",
             "critical_success": "You hand it over in a ribbon-tied bag. They are so touched they lend you another one, and a friendship is born.",
             "success": "They thank you warmly and say you could have kept it. You feel decent and slightly cold.",
@@ -39,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Keep wearing it and say nothing",
+            "conduct": "shifty",
             "description": "If you act confident, it becomes yours.",
             "critical_success": "They never mention it again, and a week later a rumour starts that you invented the hoodie.",
             "success": "Nobody says a word. You are warm and morally fuzzy.",
@@ -65,6 +67,7 @@ EVENT = {
         },
         {
             "label": "Pretend you've never seen it",
+            "conduct": "shifty",
             "description": "What hoodie? You're wearing a jumper.",
             "critical_success": "They question their own memory so deeply that they apologise to you.",
             "success": "They shrug. Maybe it was someone else's.",

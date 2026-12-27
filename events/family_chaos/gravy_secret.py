@@ -31,6 +31,7 @@ EVENT = {
         },
         {
             "label": "Confront Nan, kindly",
+            "conduct": "honest",
             "description": "Honesty at the sink.",
             "critical_success": "Nan laughs until she cries, then makes you promise to guard it. You become the keeper of the cow, and the gravy tastes better than ever.",
             "success": "Nan admits it with a shrug and a wink. You share a secret and a mug of tea, and she calls you her favourite.",
@@ -43,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Announce it at dinner",
+            "conduct": "selfish",
             "description": "The truth shall make you famous.",
             "critical_success": "The family cheers, the cow tin goes on the mantelpiece and a cousin decides to start a podcast about it. Nan, to her credit, takes a bow.",
             "success": "There is a stunned silence, then laughter. Nan throws a pea at you with remarkable aim.",

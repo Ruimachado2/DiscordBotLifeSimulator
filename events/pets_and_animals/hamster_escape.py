@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Help him escape",
+            "conduct": "kind",
             "description": "Every hamster deserves a dream.",
             "critical_success": "Gerald's plan works perfectly. A week later you get a postcard from a beach, signed with one tiny paw print. You feel like a hero.",
             "success": "You open the back door at midnight. Gerald salutes and vanishes into the night. Your brother is told he 'went to a farm'.",

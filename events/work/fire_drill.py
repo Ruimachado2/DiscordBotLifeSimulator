@@ -27,6 +27,7 @@ EVENT = {
         },
         {
             "label": "Rescue the office plant",
+            "conduct": "kind",
             "description": "Nobody gets left behind. Not even Fernando.",
             "critical_success": "You carry Fernando the fern out like a hero in a disaster film. The local paper runs a photo. Fernando looks wonderful.",
             "success": "You emerge from the smoke-free building clutching the fern. Your colleagues cheer. Gary docks you thirty seconds.",

@@ -74,6 +74,7 @@ EVENT = {
         },
         {
             "label": "Adopt it as a house guest",
+            "conduct": "kind",
             "description": "Name it. Give it a little chair. Be nice.",
             "critical_success": "You name the doll Margot and give it a chair by the window. From then on, things in the house quietly fix themselves. You've never had a better housemate.",
             "success": "The doll seems happy with its little chair. Lost keys keep turning up in its lap, which is helpful, if eerie.",

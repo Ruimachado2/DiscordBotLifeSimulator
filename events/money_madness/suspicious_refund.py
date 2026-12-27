@@ -20,6 +20,7 @@ EVENT = {
         },
         {
             "label": "Ring the bank to ask",
+            "conduct": "honest",
             "text_variants": [
                 {
                     "conditions": {"flags": ["demon_haunting"]},
@@ -40,6 +41,7 @@ EVENT = {
         },
         {
             "label": "Put it in savings and say nothing",
+            "conduct": "shifty",
             "description": "The sensible thing.",
             "critical_success": "The money is kept, and a nice bonus arrives out of nowhere. You decide not to ask.",
             "success": "The money grows nicely and you feel smug.",

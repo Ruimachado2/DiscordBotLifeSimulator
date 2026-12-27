@@ -26,6 +26,7 @@ EVENT = {
         },
         {
             "label": "Return any notes you find",
+            "conduct": "honest",
             "description": "It belongs to the bank. Honesty first.",
             "critical_success": "The bank is so impressed by your honesty that they give you a reward and a free account with a nice pen.",
             "success": "You hand back a bag of notes. The bank thanks you with a reward and a lollipop.",

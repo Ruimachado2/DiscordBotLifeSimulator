@@ -30,6 +30,7 @@ EVENT = {
         },
         {
             "label": "Date two of them, honestly",
+            "conduct": "honest",
             "description": "Tell them both about each other. Very modern.",
             "critical_success": "Both of them think it's refreshing. You're dating one, seeing the other, and the three of you have a group chat about brunch.",
             "success": "After an honest talk, both say yes. You're dating one in an open relationship, with the other as your lover.",

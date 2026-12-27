@@ -20,6 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Count honestly",
+            "conduct": "honest",
             "text_variants": [
                 {
                     "conditions": {

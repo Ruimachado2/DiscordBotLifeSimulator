@@ -51,6 +51,7 @@ EVENT = {
         },
         {
             "label": "Tell him he isn't ready",
+            "conduct": "honest",
             "description": "Honest feedback. To a goose.",
             "critical_success": "He thinks about it for a full minute, then enrols on a leadership course and thanks you in a card.",
             "success": "He takes it well, hisses only once and asks for more mentoring.",

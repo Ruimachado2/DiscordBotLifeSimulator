@@ -28,6 +28,7 @@ EVENT = {
     "options": [
         {
             "label": "Confess and apologise to everyone",
+            "conduct": "honest",
             "description": "It's awful, but it's the truth. The aliens did ask. You did say ten.",
             "critical_success": "You confess in the village hall, then in the saucer. Both sides are so shocked at an honest person that they forgive you on the spot. You get applause from both sides.",
             "success": "You own up, with a small speech. People are cross, then quiet, then, in the end, impressed.",
@@ -45,6 +46,7 @@ EVENT = {
         },
         {
             "label": "Blame the council",
+            "conduct": "shifty",
             "description": "They're always responsible for something. This is as good as anything.",
             "critical_success": "Everyone is convinced it was the council, and the council is so overwhelmed that it forms a committee to deal with its own guilt. Nobody looks at you again.",
             "success": "The street agrees it was probably the council. The aliens agree that it was probably the council. There's finally something that everyone agrees on.",
@@ -61,6 +63,7 @@ EVENT = {
         },
         {
             "label": "Deny everything",
+            "conduct": "shifty",
             "description": "That could be anybody's handwriting. It's a very common name.",
             "critical_success": "You deny so convincingly that you convince yourself. The paper is declared a forgery, and you're offered an apology.",
             "success": "You deny it, with a raised eyebrow and a good frown. Enough people believe you.",

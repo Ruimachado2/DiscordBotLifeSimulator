@@ -83,6 +83,7 @@ EVENT = {
         },
         {
             "label": "Fake a sprained ankle",
+            "conduct": "shifty",
             "description": "Can't dance if you're injured.",
             "critical_success": "They wrap your ankle, feed you cake and let you judge the dance-off from the sofa. You're invited back every Sunday.",
             "success": "They fuss over you all evening with ice packs and cake. Honestly, it's lovely.",

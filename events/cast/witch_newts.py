@@ -44,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be out",
+            "conduct": "shifty",
             "description": "Lie flat behind the sofa.",
             "critical_success": "You lie so still that she gives up and tries next door. You find a coin and a lost sock while you're down there.",
             "success": "She leaves in the end. It only takes an hour.",

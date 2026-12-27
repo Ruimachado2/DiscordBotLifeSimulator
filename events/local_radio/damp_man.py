@@ -21,6 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Own up on air",
+            "conduct": "honest",
             "description": "Honesty, at midnight.",
             "critical_success": "Your apology is so handsome that the man cries, forgives you and brings cake every Thursday.",
             "success": "He is satisfied, and listeners ring in to say how refreshing it is.",

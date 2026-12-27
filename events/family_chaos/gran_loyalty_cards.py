@@ -44,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Point out she's holding someone else's coupon",
+            "conduct": "honest",
             "description": "Honesty. In public.",
             "critical_success": "Gran is touched and returns the coupon to its owner, who is so moved that she gives you both a free jar of jam.",
             "success": "Gran huffs, hands it back and a small cheer goes up. She tells the story for weeks.",

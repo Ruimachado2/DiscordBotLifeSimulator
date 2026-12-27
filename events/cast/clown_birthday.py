@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Pretend you didn't see the invitation",
+            "conduct": "shifty",
             "description": "It's a clown. It's not a real birthday.",
             "critical_success": "You get away with it: {clown} thinks the invitation fell behind the radiator. It throws itself a small party and seems fine.",
             "success": "You go out for the day. {clown} is a bit quiet when you get back, but there's no harm done.",

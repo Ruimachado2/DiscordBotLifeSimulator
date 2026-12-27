@@ -41,6 +41,7 @@ EVENT = {
         },
         {
             "label": "Sabotage Accounts",
+            "conduct": "shifty",
             "description": "A loosened screw here, a damp spreadsheet there.",
             "critical_success": "Accounts' raft dissolves at the starting whistle. Nobody suspects you. Their manager blames the spirit level.",
             "success": "Accounts' raft lists sharply to the left and drifts into the reeds. You win by a length and a smug smile.",

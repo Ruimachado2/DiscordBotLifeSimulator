@@ -66,6 +66,7 @@ EVENT = {
         },
         {
             "label": "Give him a sunflower seed and a thank-you",
+            "conduct": "kind",
             "description": "Favours aren't always a business.",
             "critical_success": "{hamster} is so moved that he does a little dance on the table. It's the nicest thing that has happened all week.",
             "success": "{hamster} accepts the seed with great dignity and keeps it in his cheek for later. You feel oddly warm.",

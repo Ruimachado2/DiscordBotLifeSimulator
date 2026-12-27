@@ -37,6 +37,7 @@ EVENT = {
         },
         {
             "label": "Help him build a better one",
+            "conduct": "kind",
             "description": "Roll up your sleeves.",
             "critical_success": "Together you build a magnificent sand palace and the town newspaper takes a photo. You are called a hero of the shore.",
             "success": "The two of you build a very decent tower. Wilf declares you his 'second-in-command'.",

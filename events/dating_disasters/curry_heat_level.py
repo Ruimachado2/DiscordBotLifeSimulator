@@ -59,6 +59,7 @@ EVENT = {
         },
         {
             "label": "Admit you have a weak tongue",
+            "conduct": "honest",
             "description": "Ask for the mildest, and a lot of rice.",
             "critical_success": "Your date admits they hate spice too, and you both order a korma and laugh until the poppadoms arrive.",
             "success": "They are relieved. You share a mild curry and a cheerful moment.",

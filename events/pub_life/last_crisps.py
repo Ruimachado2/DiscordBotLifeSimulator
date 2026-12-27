@@ -42,6 +42,7 @@ EVENT = {
         },
         {
             "label": "Open it flat to share",
+            "conduct": "kind",
             "description": "Tear it down the seam.",
             "critical_success": "You part as sworn friends. He mends your fence that week for nothing.",
             "success": "A fair split and a pleasant chat.",

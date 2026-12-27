@@ -15,6 +15,7 @@ EVENT = {
     "options": [
         {
             "label": "Play it straight",
+            "conduct": "honest",
             "description": "Your best guesses. Honest answers.",
             "critical_success": "You beat the Professors by one point on a tie-breaker about otters. The union explodes with joy. The lamp is yours.",
             "success": "You win! The Professors shake your hands, stunned, and ask you to join them next year.",
@@ -54,6 +55,7 @@ EVENT = {
         },
         {
             "label": "Cheat with your phone in the loo",
+            "conduct": "shifty",
             "description": "Look up the answers in the toilets.",
             "critical_success": "You get every answer right, nobody notices, and you win. You'll never be able to tell anyone how.",
             "success": "You win, and feel slightly dirty about it.",

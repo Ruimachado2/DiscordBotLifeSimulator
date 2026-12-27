@@ -13,6 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Invent a heroic deed",
+            "conduct": "shifty",
             "description": "Something with a canal.",
             "critical_success": "Your tale is so vivid that the council puts up a small plaque.",
             "success": "They lap it up. A free drink follows you about for weeks.",
@@ -42,6 +43,7 @@ EVENT = {
         },
         {
             "label": "Be honest and modest",
+            "conduct": "honest",
             "description": "You once returned a trolley.",
             "critical_success": "The trolley story moves the nation, or at least the postcode. A shop sends a hamper.",
             "success": "A charming little chat. You go down well.",

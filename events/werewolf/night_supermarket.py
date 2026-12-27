@@ -36,6 +36,7 @@ EVENT = {
         },
         {
             "label": "Help the night cleaner",
+            "conduct": "kind",
             "description": "He seems nice. And lonely.",
             "critical_success": "You and the cleaner mop every aisle together and become best mates. He gives you a staff discount card.",
             "success": "You push the mop with your nose all night. The cleaner calls you 'a very good boy'.",

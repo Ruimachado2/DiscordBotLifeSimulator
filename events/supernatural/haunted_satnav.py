@@ -63,6 +63,7 @@ EVENT = {
         },
         {
             "label": "Sell it on",
+            "conduct": "selfish",
             "description": "Let someone else get lost in history.",
             "critical_success": "A local history society pays a small fortune for it. Mr Pembleton is thrilled to be among people who appreciate a good tannery.",
             "success": 'It sells for a fair price. The buyer leaves a five-star review: "Arrived in 1874. Would travel again."',

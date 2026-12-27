@@ -18,6 +18,7 @@ EVENT = {
     "options": [
         {
             "label": "Tell past you the truth",
+            "conduct": "honest",
             "description": "Everything that happens. Briefly.",
             "critical_success": "Past you listens. Somewhere behind you a whole bad week quietly unhappens, and you feel it leave your shoulders.",
             "success": "You type out what you know. It feels wonderful to be, for once, the one who knows.",

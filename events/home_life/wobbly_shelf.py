@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Fill the holes and pretend nothing happened",
+            "conduct": "shifty",
             "description": "Toothpaste works as filler. Probably.",
             "critical_success": "You fill the holes so neatly with toothpaste that the wall looks better than before. It even smells minty.",
             "success": "The holes are gone. Nobody will ever know. You put the shelf in the cupboard.",

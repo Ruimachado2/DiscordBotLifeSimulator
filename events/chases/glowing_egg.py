@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Buy six ordinary eggs",
+            "conduct": "honest",
             "description": "Put a pound in the honesty box. Be honest.",
             "critical_success": "The eggs make the best omelette of your life. The giant hen nods at you with what might be respect.",
             "success": "Lovely fresh eggs. Lovely honest you.",

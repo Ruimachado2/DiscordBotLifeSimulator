@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Sabotage it with onions",
+            "conduct": "shifty",
             "description": "Swap every garlic bulb for a shallot.",
             "critical_success": "The swap is flawless. The festival flops so hard the organiser moves away, and the town holds an annual Onion Day without ever knowing why.",
             "success": "Nobody can tell the difference. The festival is a flop and is quietly renamed 'Onion Day'.",

@@ -40,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Hide the screws and say nothing",
+            "conduct": "shifty",
             "description": "It stands. That is enough.",
             "critical_success": "The wardrobe stands for ten years. You eventually find the screws in a biscuit tin and feel nothing.",
             "success": "The wardrobe holds. Everyone nods and pretends it was a triumph.",

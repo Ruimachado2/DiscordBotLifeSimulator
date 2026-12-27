@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Return it all",
+            "conduct": "honest",
             "description": "Door to door, with apologies.",
             "critical_success": "The neighbours are so charmed that one bakes you a pie.",
             "success": "Gloves, keys and one set of false teeth all go home.",

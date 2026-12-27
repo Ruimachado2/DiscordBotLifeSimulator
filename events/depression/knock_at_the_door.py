@@ -55,6 +55,7 @@ EVENT = {
         },
         {
             "label": "Tell them the truth",
+            "conduct": "honest",
             "description": "That you're not OK, and haven't been for a while.",
             "critical_success": "They listen to every word, hug you for a long time, and help you make a doctor's appointment there and then. You feel a weight shift.",
             "success": "Saying it out loud is terrifying, and then it isn't. They get it. You're not on your own with this any more.",

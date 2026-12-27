@@ -16,6 +16,7 @@ EVENT = {
     "options": [
         {
             "label": "Return it with a heartfelt speech",
+            "conduct": "honest",
             "description": "Dignity, at least.",
             "critical_success": "You return the jumper with such feeling that your mate hugs you, forgives everything and lends you a scarf out of sheer admiration.",
             "success": "Your speech is moving and the jumper is clean. Your mate says you can keep it, which was never the point but is nice.",
@@ -29,6 +30,7 @@ EVENT = {
         },
         {
             "label": "Pretend it was always yours",
+            "conduct": "shifty",
             "description": "Brazen it out.",
             "critical_success": "You wear it with such confidence that your mate decides they must be thinking of a different jumper. They compliment it.",
             "success": "Your mate squints, frowns and shrugs. Nobody mentions it ever again.",
@@ -55,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Return it in a gift bag with a mince pie",
+            "conduct": "honest",
             "description": "Make it a festive moment.",
             "critical_success": "The gift bag melts your mate's heart. They give you a jumper of their own, a better one, and the pie is declared a triumph.",
             "success": "Your mate loves the pie and forgets the jumper entirely. A neat piece of diplomacy.",

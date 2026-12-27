@@ -18,6 +18,7 @@ EVENT = {
     "options": [
         {
             "label": "Sell it at the next car boot",
+            "conduct": "selfish",
             "description": "Pass the curse on. Ethically questionable. It will remember.",
             "critical_success": "A collector pays £20 for {clown} and thanks you for the bargain. You feel like a tycoon as it waves goodbye from the back of a van. It is not a friendly wave.",
             "success": "A man buys {clown} for £2, a 300% profit. As the car pulls away, {clown} turns its head to watch you. Porcelain heads shouldn't turn.",

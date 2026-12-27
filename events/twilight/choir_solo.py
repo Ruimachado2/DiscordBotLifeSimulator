@@ -64,6 +64,7 @@ EVENT = {
         },
         {
             "label": "Pretend to have lost your voice too",
+            "conduct": "shifty",
             "description": "A whisper and a cough.",
             "critical_success": "You are so convincing that the conductor sends you home with honey and lemon and a tin of soup. It's the best sick day you've had.",
             "success": "The conductor believes you and finds someone else. You are free, with a clear conscience, nearly.",

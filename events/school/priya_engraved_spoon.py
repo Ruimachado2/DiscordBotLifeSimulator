@@ -51,6 +51,7 @@ EVENT = {
         },
         {
             "label": "Pretend you're somebody else",
+            "conduct": "shifty",
             "description": "'Sorry, never held a spoon in my life.'",
             "critical_success": "She believes you completely, and you get away with a free egg.",
             "success": "She squints, apologises and moves along to frozen peas.",

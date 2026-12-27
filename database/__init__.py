@@ -13,6 +13,7 @@ one. Calling a function before choosing a game fails loudly.
     schema.py      the tables, created when the bot starts
     character.py   the character's stats and fields
     ambitions.py   the steps done of each life ambition
+    conduct.py     how honest and how kind the choices have been
     mishaps.py     the freak death that was narrowly missed
     cast.py        the recurring cast: rival, neighbour, mentor, ex, witch
     state.py       the open poll, pace, shop and activities; resetting
@@ -41,6 +42,7 @@ from . import connection
 from .ambitions import *
 from .cast import *
 from .character import *
+from .conduct import *
 from .connection import close, connect, current_game, game, select_game, use
 from .consequences import *
 from .demon import *

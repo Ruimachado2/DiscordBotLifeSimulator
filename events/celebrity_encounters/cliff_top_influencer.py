@@ -59,6 +59,7 @@ EVENT = {
         },
         {
             "label": "Sell her a candle of your own",
+            "conduct": "selfish",
             "description": "It's a candle in a jam jar. Business is business.",
             "critical_success": "She loves it so much she launches 'Jam Jar Glow' with you as partner. Your face is on the label in every shop.",
             "success": "She buys a dozen and mentions you in her story. Orders come flooding in.",

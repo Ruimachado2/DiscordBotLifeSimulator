@@ -363,6 +363,7 @@ def life_lines(report: DayReport) -> list[str]:
 
     lines = (
         [text for text in (report.get("phoenix"), report.get("hench")) if text]
+        + list(report.get("conduct_news", []))
         + list(report.get("close_shave", []))
         + list(report.get("ambition_news", []))
         + list(report.get("place_news", []))

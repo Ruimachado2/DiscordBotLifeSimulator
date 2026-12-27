@@ -67,6 +67,7 @@ EVENT = {
         },
         {
             "label": "Pretend you've never seen a tuba",
+            "conduct": "shifty",
             "description": "Deny everything.",
             "critical_success": "He believes you so completely that he apologises and buys you a bun. The tuba is yours.",
             "success": "He leaves, puzzled. The tuba stays quiet in the hall like an accomplice.",

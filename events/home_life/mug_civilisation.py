@@ -67,6 +67,7 @@ EVENT = {
         },
         {
             "label": "Give them independence and a windowsill",
+            "conduct": "kind",
             "description": "The grown-up answer.",
             "critical_failure": "They annex the whole windowsill, then the curtain, then your best jumper.",
             "failure": "They reject the windowsill as too draughty and stay where they are.",

@@ -49,6 +49,7 @@ EVENT = {
         },
         {
             "label": "Admit you got it from a charity shop",
+            "conduct": "honest",
             "description": "Honesty is the best policy.",
             "critical_success": "The goose says that's how everybody gets one, and takes you to tea.",
             "success": "It thinks about this, then shrugs as only a goose can.",

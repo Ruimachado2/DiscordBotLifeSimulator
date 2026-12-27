@@ -23,6 +23,7 @@ EVENT = {
     "options": [
         {
             "label": "Come clean",
+            "conduct": "honest",
             "description": "Show them the stain.",
             "critical_success": "The owner says the stain makes it the best it's ever looked, and donates it to the society.",
             "success": "They laugh it off and book seats for the next show.",

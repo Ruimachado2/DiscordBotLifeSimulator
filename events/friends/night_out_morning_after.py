@@ -40,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Apologise to everyone",
+            "conduct": "honest",
             "description": "One message to the whole group. Just in case.",
             "critical_success": "Everyone says you were the best part of the night and there's nothing to apologise for. Your friends love you more than ever.",
             "success": "Your friends laugh it off and send you the funniest photos. All is forgiven, and you have new nicknames.",

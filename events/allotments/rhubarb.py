@@ -12,6 +12,7 @@ EVENT = {
     "options": [
         {
             "label": "Share it fifty-fifty",
+            "conduct": "kind",
             "description": "Cut it down the middle.",
             "critical_success": "You bake a crumble together and {neighbour} declares it the finest peace in years.",
             "success": "The rhubarb is divided fairly and both of you go home pink-armed and content.",
