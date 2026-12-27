@@ -618,7 +618,7 @@ DEATH_WILTED = "Wilted in Lintwold for want of a bit of sun"
 # health or less, or STRESS_TO_BE_RUN_DOWN stress or more;
 # MISHAP_FIT_FACTOR times as likely when fit (fitness FITNESS_TO_BE_FIT+).
 CLOSE_SHAVE_CHANCE = 0.004
-MISHAP_CHANCE = 0.01
+MISHAP_CHANCE = 0.04
 
 
 MISHAP_RUN_DOWN_FACTOR = 2.0

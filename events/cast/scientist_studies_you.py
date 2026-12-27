@@ -4,7 +4,7 @@ EVENT = {
     "id": "cast_scientist_studies_you",
     "title": "For Science",
     "description": "{scientist} has arrived with a tape measure, a jar and a look of real joy. They're offering a small fee to study you.",
-    "weight": 2,
+    "weight": 1,
     "conditions": {
         "cast": {
             "scientist": "met",

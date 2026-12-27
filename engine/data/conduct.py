@@ -20,13 +20,13 @@ CONDUCT: dict[str, ConductRule] = {
 }
 
 # This many more choices of one kind than of its opposite earn the name...
-CONDUCT_TO_BE_KNOWN = 3
+CONDUCT_TO_BE_KNOWN = 4
 # ...it's lost again when the lead drops to this...
 CONDUCT_TO_BE_FORGOTTEN = 1
 # ...and it never gets further ahead than this, so anyone can change.
-CONDUCT_MAX = 5
+CONDUCT_MAX = 6
 
 # Rolls on marked options: easier when it's what they're known for (they're
 # believed), harder when it's the opposite (nobody expects it).
-IN_CHARACTER_BONUS = 2
+IN_CHARACTER_BONUS = 1
 OUT_OF_CHARACTER_PENALTY = -1

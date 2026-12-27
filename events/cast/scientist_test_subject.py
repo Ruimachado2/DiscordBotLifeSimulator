@@ -4,7 +4,7 @@ EVENT = {
     "id": "cast_scientist_test_subject",
     "title": "Volunteer Wanted",
     "stages": ["young_adult", "adult"],
-    "weight": 2,
+    "weight": 1,
     "conditions": {"cast": {"scientist": "met"}, "form": "human"},
     "description": "{scientist} is on your doorstep with a fizzing green bottle and a form that is mostly blank.\n\n'I need a volunteer,' they say. 'Perfectly safe. The last one only hiccupped bubbles for a week.'",
     "options": [

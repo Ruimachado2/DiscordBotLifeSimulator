@@ -18,7 +18,7 @@ EVENT = {
             "critical_failure": "You freeze at the exact moment when, in real life, you didn't. The curtain comes down on you. It's a heavy curtain.",
             "checks": {"social": 1, "stress": -1},
             "difficulty": "hard",
-            "effects": {"happiness": "+L", "social": "+M"},
+            "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
         },
         {
@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "They've put in a part about your parents. Your parents are sitting behind you. It's got a song.",
             "difficulty": "easy",
             "checks": {"happiness": 1},
-            "effects": {"happiness": "+M", "stress": "-M"},
+            "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
         },
         {

@@ -688,16 +688,16 @@ Some choices say what kind of person the character is: owning up or
 blaming the vending machine, sharing the chips or selling the tickets.
 These count **whatever the dice say**. The results tell you when one has.
 
-Pick three more of one kind than of its opposite, and word gets round:
+Pick four more of one kind than of its opposite, and word gets round:
 
 | Known to be | What it does |
 |---|---|
 | **Honest** | +1 on social rolls |
 | **Shifty** | +1 on intelligence rolls |
-| **Kind** | +1 happiness a day |
+| **Kind** | +1 social a day |
 | **Selfish** | +1 money a day |
 
-- Doing what they're known for gets **+2** on the roll. Doing the opposite
+- Doing what they're known for gets **+1** on the roll. Doing the opposite
   gets **−1**: nobody expects it of them.
 - Each one brings events of its own, from people who've heard.
 - Anyone can change. Enough of the opposite and people stop saying it.
@@ -958,7 +958,7 @@ life is for:
 
 | Ambition | Its four steps, in any order |
 |---|---|
-| 💎 Make a fortune | Earn a wage • save 120 money • save 250 • save 500 |
+| 💎 Make a fortune | Earn a wage • save 200 money • save 500 • save 1,000 |
 | 🏡 Raise a family | Find someone • leave the parents' house • get married • have a child |
 | 🎗️ Be the pride of the town | Standing 3+ with the neighbours • standing 3+ with the council • social 65+ • standing 6+ with either, or win the election |
 | 🗝️ Get to the bottom of this town | Meet somebody who can't be explained • standing 4+ with the frogs, the appliances, the cult or Grizelda • bring something odd home • be changed by it |
@@ -967,10 +967,10 @@ life is for:
 - Whatever the dice say, the ambition you vote for is the one you get.
   Events that fit it turn up more often from then on.
 - Every poll shows the steps, done and left. One step is ticked off a
-  night, for **+8 happiness** and **−5 stress**.
+  night, for **+5 happiness**.
 - After the **second step** comes a crossroads: a choice about what the
   ambition is worth. What you pick there sticks, however the dice fall.
-- All four steps fulfil it: **+25 happiness**, **−20 stress**, the
+- All four steps fulfil it: **+15 happiness**, **−10 stress**, the
   achievement **A Life's Work** and its own epitaphs.
 - At **40** and **65** the channel is asked again. Pick the same one to
   carry on from where you'd got to, or change direction.
@@ -2194,7 +2194,7 @@ kind (see [The Phoenix Amulet](#the-phoenix-amulet-)).
 
 Any night there's a small chance (0.4%) that something daft **nearly**
 ends the life. The results say what it was, and from then on the
-character is **on borrowed time**: each night there's a **1%** chance
+character is **on borrowed time**: each night there's a **4%** chance
 that the same thing comes back and finishes the job.
 
 - The next day brings a chance to put it right. It can't come back

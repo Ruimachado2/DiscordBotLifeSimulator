@@ -18,7 +18,7 @@ EVENT = {
             "failure": "They do exactly what you say. You're both asked to leave the area.",
             "critical_failure": "They do exactly what you say, but better, in front of everyone, while you hold the notebook.",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": "+M", "intelligence": "+S"},
+            "effects": {"happiness": "+S", "intelligence": "+S"},
             "failure_effects": {"stress": "+S", "happiness": "-S"},
         },
         {
@@ -32,7 +32,7 @@ EVENT = {
             "failure": "They cry on the step. You didn't know you could feel bad about being lucky.",
             "critical_failure": "They sit down on the step to wait for theirs. They're there until Thursday, and it rains.",
             "checks": {"social": 1},
-            "effects": {"stress": "-M", "happiness": "+S"},
+            "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
         },
         {
