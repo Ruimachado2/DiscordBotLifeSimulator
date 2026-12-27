@@ -35,6 +35,7 @@ import database
 from .cast import apply_cast_changes, sync_cast
 from .chains import book_chain_events
 from .conditional_stats import inactive_stats
+from .consequences import event_cause, note_link, record_day_causes
 from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
@@ -135,6 +136,9 @@ def play_day(
     report = _start_report(event, curr_character, omen)
     report["stakes"] = stakes
 
+    # Which earlier choice led here (consequences.py).
+    report["because"] = event_cause(event, curr_character)
+
     # Who the card features has now appeared in the life (/gallery).
     note_appearances(event, curr_character)
 
@@ -223,6 +227,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
         "streak": character["vote_streak"],
         "achievements": [],
         "life": None,
+        "because": None,
         "form_change": None,
         "no_vote": bool(event.get("no_vote")),
         "omen": omen,
@@ -312,6 +317,8 @@ def _play_choice(
 
     report["option"] = option
     report["result"] = result
+    note_link(report)
+    record_day_causes(report)
     _check_event_death(report, option, result)
 
 

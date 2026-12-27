@@ -19,6 +19,7 @@ from events import EVENTS, get_event
 
 from .cast import apply_cast_changes
 from .chains import book_chain_events
+from .consequences import record_menu_causes
 from .data.constants import MENUS, VOTE_SHARE_TO_PICK_MENU_CHOICE
 from .dates import flag_omen, omen_modifiers
 from .effects import apply_flag_changes
@@ -228,5 +229,6 @@ def take_choice(
     report["result"] = result
     report["flag_changes"] = result["flag_changes"]
     report["character_after"] = database.get_character()
+    record_menu_causes(report)
 
     return report

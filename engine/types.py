@@ -439,6 +439,25 @@ class Legacy(TypedDict):
     inheritance: int
 
 
+class Cause(TypedDict):
+    """The choice that brought something about, or that an event follows from (consequences.py)."""
+
+    day: int
+    event_title: str
+    option_label: str
+    picked_by: str
+    """Who picked it: "channel", "fate" or "chance"."""
+
+
+class TurningPoint(TypedDict):
+    """A choice that shaped the life, and what came of it."""
+
+    day: int
+    event_title: str
+    option_label: str
+    came_of_it: list[str]
+
+
 class DayReport(TypedDict):
     """Everything that happened in one day (day.play_day), for display."""
 
@@ -491,6 +510,8 @@ class DayReport(TypedDict):
     """Mood flags that wore off overnight."""
     scheduled: list[tuple[str, int]]
     """Follow-ups booked today, as (event id, day)."""
+    because: Cause | None
+    """The earlier choice today's event followed from (consequences.py)."""
     form_change: tuple[str, str] | None
     """(old form, new form)."""
     momentum: tuple[int, int] | None

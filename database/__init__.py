@@ -19,6 +19,7 @@ one. Calling a function before choosing a game fails loudly.
     players.py     players' personal tokens, favour and token actions
     menus.py       votes in the shop and activity votes
     history.py     what happened each day
+    consequences.py  which choice brought what about
     followups.py   follow-up events waiting for their day
     moments.py     /predict guesses and the last high-stakes poll
     moodlets.py    when each of the character's moods wears off
@@ -38,6 +39,7 @@ from . import connection
 from .cast import *
 from .character import *
 from .connection import close, connect, current_game, game, select_game, use
+from .consequences import *
 from .demon import *
 from .disasters import *
 from .experiences import *

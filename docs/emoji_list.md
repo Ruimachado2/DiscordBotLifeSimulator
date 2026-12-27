@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-348 uses of 195 different emojis, 84 of them used in more than one place.
+353 uses of 200 different emojis, 84 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -220,6 +220,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | ⚠️ | EMOJI › STRESS_WARNING |  |  | ×4 |
 | 🚨 | EMOJI › AMBUSH |  |  | ×2 |
 | 💭 | EMOJI › WISHES |  |  |  |
+| 🧵 | EMOJI › BECAUSE |  |  |  |
 | 🌕 | EMOJI › FULL_MOON |  |  |  |
 | 👻 | EMOJI › POSSESSION |  |  | ×3 |
 | 🔥 | EMOJI › HIGH_STAKES |  |  | ×3 |
@@ -227,6 +228,8 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🎲 | EMOJI › FATE |  |  | ×4 |
 | 🍀 | EMOJI › LUCKY |  |  | ×4 |
 | 🎯 | EMOJI › MODIFIERS |  |  | ×3 |
+| ⚖️ | EMOJI › DECIDED_BY |  |  |  |
+| 🐘 | EMOJI › REMEMBERED |  |  |  |
 | 📊 | EMOJI › EFFECTS |  |  | ×2 |
 | 🤝 | EMOJI › STANDING |  |  | ×2 |
 | 🏛️ | EMOJI › STANDING_AFTER_MENU |  |  | ×2 |
@@ -290,6 +293,8 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🪦 | EMOJI › GRAVE |  |  | ×2 |
 | 🆕 | EMOJI › DEATH_NEW |  |  |  |
 | 💀 | EMOJI › DEATH_SEEN |  |  | ×3 |
+| 🧭 | EMOJI › TURNING_POINTS |  |  |  |
+| ➜ | EMOJI › LED_TO |  |  |  |
 | 🏆 | EMOJI › LIFE_SCORE |  |  | ×3 |
 | 🎁 | EMOJI › INHERITANCE |  |  | ×3 |
 | 🏅 | EMOJI › VOTER_AWARDS |  |  | ×2 |

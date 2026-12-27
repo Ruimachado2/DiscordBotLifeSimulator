@@ -277,6 +277,12 @@ async def story(interaction: discord.Interaction):
         return
 
     embed = discord.Embed(title=f"{EMOJI.LIFE_STORY} Life Story", color=discord.Color.purple())
+    turning_points = engine.turning_points_text()
+
+    if turning_points:
+        embed.description = (
+            f"{EMOJI.TURNING_POINTS} **The choices that shaped this life so far**\n{turning_points}"
+        )
 
     for item in history:
         embed.add_field(

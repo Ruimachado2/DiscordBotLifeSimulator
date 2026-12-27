@@ -53,6 +53,9 @@ def show_event(event: Event, character: Character) -> list[Option]:
     print(dim("  " + "  |  ".join(meta)))
     print()
     wrap(event["description"])
+    because = engine.because_text(engine.event_cause(event, character))
+    if because:
+        print(cyan(f"\n  Because: {because.replace('*', '')}"))
     if omen:
         print(
             yellow(
@@ -213,6 +216,10 @@ def show_report(report: DayReport, votes_text: str | None = None) -> None:
             f"  Outcome: {colour(bold(result['outcome']))} "
             f"(level {result['level']}, {source} x{result['multiplier']:g})"
         )
+
+        decided = engine.deciding_text(report)
+        if decided:
+            print(f"  Decided by: {decided.replace('*', '')}")
 
         print()
         wrap(result["narrative"])

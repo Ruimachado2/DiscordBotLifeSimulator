@@ -44,6 +44,7 @@ class EMOJI:
     STRESS_WARNING: Final = "⚠️"
     AMBUSH: Final = "🚨"
     WISHES: Final = "💭"  # wants and fears
+    BECAUSE: Final = "🧵"  # the earlier choice this event follows from
     FULL_MOON: Final = "🌕"  # no vote: fate decides
     POSSESSION: Final = "👻"
     HIGH_STAKES: Final = "🔥"
@@ -53,6 +54,8 @@ class EMOJI:
     FATE: Final = "🎲"  # "Let fate decide"
     LUCKY: Final = "🍀"  # the lucky-token button and reroll
     MODIFIERS: Final = "🎯"
+    DECIDED_BY: Final = "⚖️"  # the modifier that made the difference
+    REMEMBERED: Final = "🐘"  # this result will matter later
     EFFECTS: Final = "📊"
     STANDING: Final = "🤝"
     STANDING_AFTER_MENU: Final = "🏛️"  # the same idea as STANDING, shown after a shop or activity
@@ -130,6 +133,8 @@ class EMOJI:
     GRAVE: Final = "🪦"
     DEATH_NEW: Final = "🆕"  # a cause of death not seen before
     DEATH_SEEN: Final = "💀"  # a cause of death already in the collection
+    TURNING_POINTS: Final = "🧭"  # the choices that shaped a life
+    LED_TO: Final = "➜"  # between a choice and what came of it
     LIFE_SCORE: Final = "🏆"
     INHERITANCE: Final = "🎁"
     VOTER_AWARDS: Final = "🏅"
