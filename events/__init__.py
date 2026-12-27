@@ -110,6 +110,13 @@ after        (optional) What this card follows on from, so it can be
              is never drawn at random; its own conditions still apply on
              the day (engine/chains.py). Several cards can follow the same
              event with different outcomes: that's how a story branches.
+echo         (optional) "triumph" or "disaster": the card brings up a
+             real day of this life by name, one the channel picked that
+             went very well or badly. {past_event} is that day's title,
+             {past_choice} the option picked and {past_age} how old they
+             were. It's only drawn when such a day exists, and each day
+             is brought up once (engine/echoes.py). The text can't know
+             what the day was about, so it must fit any of them.
 followup_only (optional, default False) The event is never drawn at
              random; it only happens as someone's follow-up.
 meltdown     (optional, default False) The event is never drawn at

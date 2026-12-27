@@ -74,6 +74,10 @@ NAME_FALLBACKS: dict[str, str] = {
     "child": "your kid",
     "pet": "your pet",
     "friend": "your best friend",
+    # A day of the past that a card with "echo" brings up (echoes.py).
+    "past_event": "That Business",
+    "past_choice": "whatever it was",
+    "past_age": "some",
     "lover": "your lover",
     # The recurring cast (data/cast.py); cards need a "cast" condition.
     "rival": "your rival",

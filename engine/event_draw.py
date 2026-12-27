@@ -29,6 +29,7 @@ from .data.constants import (
     WISH_EXTRA_WEIGHT,
 )
 from .dates import current_season
+from .echoes import echoed_day
 from .effects import traits_of
 from .meltdowns import meltdown_event
 from .menus import menu_of
@@ -131,6 +132,9 @@ def event_blockers(event: Event, character: Character, happened: set[str]) -> li
             f"{character.get('place', 'home')}"
         )
 
+    if event.get("echo") and echoed_day(event, character) is None:
+        reasons.append(f"no past {event['echo']} to bring up")
+
     reasons += unmet_conditions(event.get("conditions"), character)
 
     options = len(real_options(event, character))
@@ -196,6 +200,7 @@ def can_happen(event: Event, character: Character, happened: set[str]) -> bool:
         and fits_season(event)
         and not (event.get("once") and event["id"] in happened)
         and meets_conditions(event.get("conditions"), character)
+        and (not event.get("echo") or echoed_day(event, character) is not None)
         and has_enough_options(event, character)
     )
 

@@ -104,6 +104,20 @@ def last_outcome(event_id, option_key):
     return row[0] if row else None
 
 
+def get_days_by_outcome(outcomes, up_to_day):
+    """The channel's own picks up to a day that ended in one of these outcomes, oldest first."""
+
+    with connect() as db:
+        db.row_factory = sqlite3.Row
+        rows = db.execute(
+            "SELECT day, event_id, event_title, chosen_option, outcome, age FROM history "
+            f"WHERE game_id = ? AND day <= ? AND fate = 0 AND outcome IN ({', '.join('?' * len(outcomes))}) "
+            "ORDER BY id",
+            (current_game(), up_to_day, *outcomes),
+        ).fetchall()
+        return [dict(row) for row in rows]
+
+
 def get_life_history():
     """Every decision of the current life, oldest first."""
 

@@ -1961,6 +1961,9 @@ an event at random from the ones that **can** happen:
   quiet (up to six times), unless it has turned up lately. After **6
   days** with nothing from the past, the next event is one that follows
   from it, if there is one.
+- Some events bring up **a real day of this life**, by name, with what the
+  channel picked: a plaque for a triumph, or a bus stop that won't let a
+  disaster drop. Each day is only brought up once.
 - A **follow-up** that is due always comes first.
 
 **Epic chains** are big stories told over several polls in a row, each

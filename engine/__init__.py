@@ -48,6 +48,7 @@ Where things are:
     moodlets.py    moods that wear off after a few days, and fuse
     experiences.py life experiences: a record of things that happened
                    (learning to drive...) that cards can check
+    echoes.py      cards that bring up a real past day by name
     conduct.py     what the character is known for (honest, shifty, kind, selfish)
     ambitions.py   the life's goal: its steps, its crossroads and fulfilling it
     consequences.py  which earlier choice brought today's event about, what
@@ -124,6 +125,7 @@ from .deaths import *
 from .demon import *
 from .depression import *
 from .disasters import *
+from .echoes import *
 from .effects import *
 from .event_draw import *
 from .experiences import *
