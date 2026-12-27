@@ -138,6 +138,7 @@ def _play_life(life_seed: int, max_days: int, policy: str) -> Facts:
         "had_job": False,
         "own_place": False,
         "days": 0,
+        "linked_days": 0,
     }
 
     report = None
@@ -147,6 +148,7 @@ def _play_life(life_seed: int, max_days: int, policy: str) -> Facts:
         after = report["character_after"]
         event = report["event"]
         facts["days"] += 1
+        facts["linked_days"] += report["because"] is not None
 
         facts["flags"].update(after["flags"])
         facts["forms"].add(after["form"])
@@ -309,6 +311,7 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
 # Numbers per life: (label, how to read it from a life's facts)
 PER_LIFE = [
     ("Days lived", lambda f: f["days"]),
+    ("% of days that followed from a choice", lambda f: 100 * f["linked_days"] / f["days"]),
     ("Age at the end", lambda f: f["age"]),
     ("Most mutations at once", lambda f: f["mutations"]),
     ("Meltdowns", lambda f: f["meltdowns"]),

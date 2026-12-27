@@ -77,3 +77,12 @@ def get_links():
             "SELECT * FROM links WHERE game_id = ? ORDER BY day, rowid", (current_game(),)
         ).fetchall()
         return [without_game(row) for row in rows]
+
+
+def last_link_day():
+    """The last day that followed from an earlier choice, or None."""
+
+    with connect() as db:
+        return db.execute(
+            "SELECT MAX(day) FROM links WHERE game_id = ?", (current_game(),)
+        ).fetchone()[0]
