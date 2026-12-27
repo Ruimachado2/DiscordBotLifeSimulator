@@ -56,6 +56,7 @@ EVENT = {
             "critical_failure": "You burn the lunch and the crumpet video is still trending. You eat cereal in the dark.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "health": "+XS"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Sell it as a 'meal kit'",

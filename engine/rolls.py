@@ -316,6 +316,14 @@ def resolve_option(
     )
     flag_changes = resolve_wanted(flag_changes, character) + thought_changes
     rep_changes = sets.pop("rep", {})
+
+    # What the outcome text itself does to a faction, on top of the sets.
+    for faction, change in option.get("standing", {}).get(OUTCOME_TEXTS[level], {}).items():
+        rep_changes = {
+            **rep_changes,
+            faction: f"{int(rep_changes.get(faction, 0)) + int(change):+d}",
+        }
+
     cast_changes = sets.pop("cast", {})
     # Only one best friend: the first one keeps the spot, so a name for a
     # second one is dropped.

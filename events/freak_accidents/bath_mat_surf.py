@@ -22,6 +22,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Grab the towel rail",

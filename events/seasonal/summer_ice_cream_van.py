@@ -45,6 +45,11 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "standing": {
+                "failure": {"neighbours": "-1"},
+                "mild_success": {"neighbours": "+1"},
+                "success": {"neighbours": "+1"},
+            },
         },
         {
             "label": "Make your own ice cream",
@@ -58,6 +63,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-XS", "happiness": "+M", "intelligence": "+XS"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
             "critical_success_effects": {"money": "+L"},
         },
         {

@@ -59,6 +59,7 @@ EVENT = {
             "effects": {"money": "+M"},
             "failure_effects": {"stress": "+S"},
             "money_lost": {"critical_failure": "-M"},
+            "standing": {"critical_failure": {"council": "-1"}, "failure": {"neighbours": "-1"}},
         },
         {
             "label": "Pretend you're the clone and they've got the wrong house",

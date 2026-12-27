@@ -27,6 +27,7 @@ EVENT = {
             "failure_effects": {"health": "-XL"},
             "deadly": "Flipped one burger too close to the sun",
             "money_lost": {"mild_failure": "-M"},
+            "standing": {"success": {"neighbours": "+1"}},
         },
         {
             "label": "Keep it on low",
@@ -59,6 +60,7 @@ EVENT = {
             "critical_failure": "The barbecue, deeply offended, files a formal complaint with your neighbourhood association. You lose.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "money": "-S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Enrol it in astronaut school",

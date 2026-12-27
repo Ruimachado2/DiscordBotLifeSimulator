@@ -38,6 +38,7 @@ EVENT = {
             "critical_failure": "The trifle is fine, but every spoon, fork and kettle in the house now chants loudly on the hour. The neighbours have formed a rival choir.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Improve the recipe",

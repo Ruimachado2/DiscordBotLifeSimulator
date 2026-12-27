@@ -48,6 +48,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+L", "intelligence": "+S", "stress": "+M"},
             "failure_effects": {"money": "-M", "stress": "+S"},
+            "standing": {"critical_failure": {"council": "-1"}},
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "school_tuck_shop_bank"}]},
@@ -86,6 +87,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
     ],
 }

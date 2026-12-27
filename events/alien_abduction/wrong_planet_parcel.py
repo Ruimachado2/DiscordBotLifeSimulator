@@ -34,6 +34,11 @@ EVENT = {
             "critical_failure": "Your neighbour says that's a rude thing to post through someone's door and tells the whole street about it.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
+            "standing": {
+                "critical_failure": {"neighbours": "-2"},
+                "failure": {"neighbours": "-1"},
+                "success": {"neighbours": "+1"},
+            },
             "text_variants": [
                 {
                     "conditions": {

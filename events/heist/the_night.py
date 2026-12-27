@@ -153,6 +153,7 @@ EVENT = {
             "conditions": {"flags": ["heist_blueprints"]},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+M"},
+            "standing": {"failure": {"geese": "-1"}},
             "sets": {"flags": ["heist_has_marrow"]},
             "followup": {"event": "heist_the_getaway", "in_days": 1},
             "failure_followup": {"event": "heist_the_alarm", "in_days": 1},

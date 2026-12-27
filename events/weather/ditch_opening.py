@@ -32,6 +32,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "standing": {"success": {"council": "+1"}},
             "sets": {"rep": {"frogs": "+1"}},
         },
         {

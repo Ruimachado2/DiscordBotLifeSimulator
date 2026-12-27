@@ -96,11 +96,12 @@ EVENT = {
             "sets": {"pets": "+1"},
             "failure_sets": {"pets": "+1"},
             "money_lost": {"critical_failure": "-M", "failure": "-M"},
+            "standing": {"failure": {"council": "-1"}},
             "text_variants": [
                 {
                     "conditions": {"cast": {"hamster": "met"}},
                     "success": "It's for {hamster}, obviously. He runs on solid gold with tremendous dignity and looks at you as if to say 'about time'.",
-                    "failure": "The wheel weighs 400 kilos and rolls down the hill. {hamster} watches it go and returns to his plastic one.",
+                    "failure": "The wheel weighs 400 kilos and rolls down the hill. {hamster} watches it go and returns to his plastic one. The council invoices you for the fountain.",
                 }
             ],
         },

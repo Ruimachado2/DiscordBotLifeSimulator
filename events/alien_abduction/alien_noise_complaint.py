@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "The council says you are the third complaint this week, and that you're the noisy one.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S", "social": "+XS"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Hum back",
@@ -47,6 +48,7 @@ EVENT = {
             "critical_failure": "You hum so hard that you pull a muscle in your throat and your neighbour throws a slipper.",
             "checks": {"social": 1, "health": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Buy earplugs",

@@ -54,6 +54,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "social": "+S"},
             "failure_effects": {"money": "-M", "stress": "+M"},
+            "standing": {"failure": {"council": "-1"}},
             "sets": {"flags": ["-wanted_bailiffs"]},
         },
         {

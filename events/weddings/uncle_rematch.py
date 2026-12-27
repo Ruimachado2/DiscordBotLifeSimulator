@@ -76,6 +76,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "standing": {"failure": {"neighbours": "-1"}, "critical_success": {"neighbours": "+1"}},
         },
     ],
 }

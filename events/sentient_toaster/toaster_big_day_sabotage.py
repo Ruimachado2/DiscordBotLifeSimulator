@@ -88,6 +88,7 @@ EVENT = {
             "critical_failure": "The argument gets so loud the neighbours call the police. You explain you were 'having a word with your toaster'. They take notes.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+M"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
             "sets": {"flags": ["-toaster_grudge"]},
         },
     ],

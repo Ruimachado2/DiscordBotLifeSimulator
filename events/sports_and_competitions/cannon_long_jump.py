@@ -64,6 +64,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "standing": {"failure": {"council": "-1"}, "critical_success": {"council": "+1"}},
         },
         {
             "label": "Hold the sponge pool steady",

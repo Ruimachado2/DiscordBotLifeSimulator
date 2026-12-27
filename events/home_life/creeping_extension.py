@@ -26,6 +26,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "standing": {"critical_failure": {"council": "-2"}},
         },
         {
             "label": "Prune it back yourself",

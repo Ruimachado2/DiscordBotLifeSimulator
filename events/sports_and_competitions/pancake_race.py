@@ -30,6 +30,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "standing": {"critical_success": {"council": "+1"}},
         },
         {
             "label": "Jog and flip with care",

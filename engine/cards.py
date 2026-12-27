@@ -203,6 +203,16 @@ def card_problems(event: Event) -> list[str]:
             elif not is_set and value not in ("met", "unmet") and not isinstance(value, dict):
                 problems.append(f'{where}: cast {role} must be "met", "unmet" or {{"min", "max"}}')
 
+    def check_rep(where: str, changes: Any) -> None:
+        if not isinstance(changes, dict):
+            problems.append(f'{where}: rep must be {{faction: "+n"}}')
+            return
+        for key, change in changes.items():
+            if key not in FACTIONS:
+                problems.append(f"{where}: unknown faction '{key}' (use {', '.join(FACTIONS)})")
+            elif not (isinstance(change, str) and change[:1] in "+-" and change[1:].isdigit()):
+                problems.append(f'{where}: rep change for {key} must be like "+2" or "-1"')
+
     def check_sets(where: str, sets: Any) -> None:
         for field, value in (sets or {}).items():
             if field == "flags":
@@ -214,18 +224,7 @@ def card_problems(event: Event) -> list[str]:
             elif field == "experiences":
                 problems.extend(experience_rule_problems(where, value))
             elif field == "rep":
-                if not isinstance(value, dict):
-                    problems.append(f'{where}: rep must be {{faction: "+n"}}')
-                    continue
-                for key, change in value.items():
-                    if key not in FACTIONS:
-                        problems.append(
-                            f"{where}: unknown faction '{key}' (use {', '.join(FACTIONS)})"
-                        )
-                    elif not (
-                        isinstance(change, str) and change[:1] in "+-" and change[1:].isdigit()
-                    ):
-                        problems.append(f'{where}: rep change for {key} must be like "+2" or "-1"')
+                check_rep(where, value)
             elif field == "living" and value not in HOUSING:
                 problems.append(f"{where}: living must be one of {', '.join(HOUSING)}")
             elif field == "form" and value not in FORMS:
@@ -411,6 +410,10 @@ def card_problems(event: Event) -> list[str]:
             if str(gain).startswith(("-", "=")):
                 problems.append(f"{where} money_gained: use a gain like \"+S\", not '{gain}'")
             check_effects(f"{where} money_gained", {"money": gain})
+        for result, changes in option.get("standing", {}).items():
+            if result not in OUTCOME_TEXTS.values():
+                problems.append(f"{where} standing: unknown result '{result}'")
+            check_rep(f"{where} standing", changes)
         for result, amount in option.get("performance_lost", {}).items():
             if result not in OUTCOME_TEXTS.values():
                 problems.append(f"{where} performance_lost: unknown result '{result}'")

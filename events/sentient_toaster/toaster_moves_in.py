@@ -32,6 +32,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "money_lost": {"failure": "-S"},
             "effects": {"health": "+S", "happiness": "+M"},
+            "standing": {"critical_failure": {"neighbours": "-2"}},
         },
         {
             "label": "Make it your study buddy",
@@ -69,6 +70,7 @@ EVENT = {
             "critical_failure": "You trip over the extension lead, fall in the duck pond and Crumbles has to be rescued by a park ranger. Everyone films it.",
             "checks": {"health": 1, "social": 1},
             "effects": {"social": "+M", "fitness": "+S"},
+            "standing": {"mild_success": {"neighbours": "+1"}, "success": {"neighbours": "+1"}},
         },
         {
             "label": "Give it a cosy corner and let it rest",

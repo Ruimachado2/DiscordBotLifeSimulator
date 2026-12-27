@@ -23,6 +23,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-XL"},
+            "standing": {"critical_success": {"council": "+1"}},
             "deadly": "Carried off by an umbrella over the bypass",
         },
         {
@@ -65,6 +66,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S", "social": "-S"},
+            "standing": {"critical_failure": {"council": "-1"}},
             "text_variants": [
                 {
                     "conditions": {

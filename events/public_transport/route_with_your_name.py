@@ -39,6 +39,7 @@ EVENT = {
             "money_gained": {
                 "success": "+XS",
             },
+            "standing": {"critical_failure": {"council": "-1"}},
             "critical_success_sets": {
                 "rep": {
                     "council": "+1",

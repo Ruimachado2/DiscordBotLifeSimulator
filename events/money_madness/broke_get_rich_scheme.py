@@ -99,6 +99,7 @@ EVENT = {
             ),
             "checks": {"health": 1},
             "effects": {"money": "+S", "health": "+S", "stress": "-S"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Train pigeons as couriers",

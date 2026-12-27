@@ -63,6 +63,7 @@ EVENT = {
             "critical_failure": "A neighbour sees you holding a clipboard at the window and calls the council. You explain it was for {pet}.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+S", "social": "-XS"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Take {pet} for a real walk",

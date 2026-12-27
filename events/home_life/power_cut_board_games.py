@@ -45,6 +45,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Tell ghost stories",
@@ -82,6 +83,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Go to bed early",
@@ -115,6 +117,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "standing": {"success": {"neighbours": "+1"}},
             "conditions": {
                 "happened": [
                     {

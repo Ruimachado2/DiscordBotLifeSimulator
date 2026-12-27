@@ -54,6 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"money": "-S", "stress": "+S"},
+            "standing": {"critical_failure": {"council": "-1"}},
             "sets": {"rep": {"council": "+1"}},
             "text_variants": [
                 {

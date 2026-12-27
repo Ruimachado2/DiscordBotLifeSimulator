@@ -247,6 +247,16 @@ high_failure_sets (optional) Extra "sets" (same format as below) on a
 critical_failure_sets (optional) Extra "sets" (same format as below) on a
              natural 1 only, on top of "failure_sets": a lasting
              consequence, like {"rep": {"appliances": "-3"}}.
+standing     (optional) Faction standing changed on particular results,
+             like "money_lost": {"failure": {"neighbours": "-1"}}. Added
+             to any "rep" in the sets and to what the card's own faction
+             does. Any outcome text that leaves the neighbours (or another
+             faction) clearly pleased or annoyed should have one: 1 for
+             most, 2 when it's the whole street or real damage. A text
+             that only mentions them (a neighbour's cat, a council form)
+             needs none. The council counts the mayor, a fine and a plaque;
+             the geese need to like or resent the character, not just steal
+             a hat.
 conduct      (optional) "honest", "shifty", "kind" or "selfish": what
              picking the option says about the character. Three more of
              one than of its opposite earn a known_ trait

@@ -54,6 +54,7 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "standing": {"critical_success": {"council": "+1"}},
         },
         {
             "label": "Feed it the junk mail",

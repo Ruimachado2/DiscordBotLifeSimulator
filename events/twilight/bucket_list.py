@@ -66,6 +66,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "money": "-S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
             "sets": {"flags": ["bucket_tattoo"]},
         },
         {

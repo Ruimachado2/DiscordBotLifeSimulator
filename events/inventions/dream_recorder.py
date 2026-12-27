@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "The dream is so strange that the whole parish has the same nightmare that night. They know it's your fault.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "standing": {"failure": {"council": "-2"}},
             "failure_sets": {"flags": ["mood_humiliated"], "rep": {"neighbours": "-1"}},
         },
         {

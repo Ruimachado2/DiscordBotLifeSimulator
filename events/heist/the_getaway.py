@@ -192,6 +192,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+S", "social": "-S"},
+            "standing": {"failure": {"council": "-1"}},
             "sets": {
                 "flags": [
                     "-heist_crew",

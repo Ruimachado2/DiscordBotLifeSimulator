@@ -29,6 +29,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+XL"},
             "failure_effects": {"health": "-XL"},
+            "standing": {"critical_success": {"council": "+1"}},
             "deadly": "Did an encore backflip off the bandstand roof",
         },
         {

@@ -47,6 +47,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-M", "stress": "+S"},
+            "standing": {"critical_failure": {"council": "-2"}, "failure": {"neighbours": "-1"}},
             "failure_sets": {"flags": ["mood_paranoid"]},
         },
         {

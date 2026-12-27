@@ -60,6 +60,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Let them go, gently",
@@ -73,6 +74,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S", "money": "-S"},
+            "standing": {"failure": {"neighbours": "-1"}},
             "critical_failure_effects": {"money": "-M"},
             "sets": {"flags": ["-has_henchperson"]},
             "failure_sets": {"flags": ["-has_henchperson"]},

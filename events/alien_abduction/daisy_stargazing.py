@@ -59,6 +59,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-M"},
             "failure_effects": {"social": "-S", "stress": "+XS"},
+            "standing": {"critical_failure": {"neighbours": "-2"}},
         },
     ],
 }

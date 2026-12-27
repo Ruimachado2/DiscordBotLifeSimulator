@@ -32,6 +32,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "standing": {"success": {"geese": "+1"}},
         },
         {
             "label": "Turn it down",

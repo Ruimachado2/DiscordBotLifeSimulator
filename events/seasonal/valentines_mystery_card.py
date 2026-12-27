@@ -26,13 +26,14 @@ EVENT = {
                 {
                     "conditions": {"lovers": {"min": 1}},
                     "success": "You trace the glitter to a craft shop. It was {lover}, who wanted something with your name on it for once.",
-                    "mild_failure": "The glitter trail leads to {lover}'s handbag, then stops. You decide not to ask where else they've been sending cards.",
+                    "mild_failure": "You accuse two innocent neighbours before the glitter trail leads to {lover}'s handbag, then stops. You decide not to ask where else they've been sending cards.",
                     "failure": "Your evidence wall of string includes {lover}. Anyone who visits now knows.",
                 },
             ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "standing": {"mild_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Pin it proudly on the fridge",
@@ -73,6 +74,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "-XS", "social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
     ],
 }

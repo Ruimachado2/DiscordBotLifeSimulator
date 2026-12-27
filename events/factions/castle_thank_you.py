@@ -68,6 +68,7 @@ EVENT = {
             "critical_failure": "You say 'come back later' through the door. That counts as an invitation.",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
             "failure_sets": {"rep": {"vampires": "-1"}},
         },
     ],

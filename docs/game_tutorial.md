@@ -1173,6 +1173,26 @@ only a high success or a high failure moves them: a mild result leaves
 your standing alone. Some options also raise or lower a standing on
 purpose.
 
+**The neighbours notice everything.** On any event at all, a result that
+says they were pleased or put out moves your standing with them, even a
+mild one: usually 1 point, or 2 when the whole street is involved or
+something of theirs gets wrecked. Fry everyone's phones and it costs you
+2; clear the street of leaves and it earns you 2.
+
+**So does the council.** The same goes for the council and the mayor on
+any event: get fined, reported or shut down and you lose a point; win a
+plaque, a badge or the mayor's thanks and you gain one. It's 2 for the big
+moments: fill the town's potholes and it earns you 2; reorganise every bin
+collection in town and it costs you 2. Being put on hold or sent another
+form changes nothing: that's just the council.
+
+**And the geese.** Any goose will do, since they all talk to each other.
+Impress one, feed one properly or lose to one politely and you gain a
+point; insult one, or win one in a tombola, and you lose a point. It's 2
+for things that will be talked about at the pond, such as reversing into
+several of them. A goose stealing your hat changes nothing: that's not
+about you.
+
 | Standing | Called |
 |---|---|
 | −10 to −7 | Sworn enemy |

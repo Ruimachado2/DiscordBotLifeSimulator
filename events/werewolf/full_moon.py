@@ -28,8 +28,8 @@ EVENT = {
                 {
                     "conditions": {"partner": ["dating", "married"]},
                     "success": "{partner} passes a blanket up and joins in on the high notes. It's oddly beautiful.",
-                    "mild_success": "{partner} leans out and asks you to howl a bit quieter. You compromise on a long, soft one.",
-                    "mild_failure": "{partner} pretends not to know you from the garden, in their dressing gown.",
+                    "mild_success": "{partner} leans out and asks you to howl a bit quieter. You compromise on a long, soft one. It still wakes the neighbours.",
+                    "mild_failure": "{partner} pretends not to know you from the garden, in their dressing gown. The neighbours, sadly, know exactly who you are.",
                     "failure": "The neighbours set up a petition. {partner} signs it, twice.",
                 },
             ],
@@ -38,6 +38,11 @@ EVENT = {
             "failure_sets": {"flags": ["-inj_any"]},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"social": "-M"},
+            "standing": {
+                "failure": {"neighbours": "-2"},
+                "mild_failure": {"neighbours": "-1"},
+                "mild_success": {"neighbours": "-1"},
+            },
         },
         {
             "label": "Raid the butcher's",

@@ -60,6 +60,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-L", "social": "-M"},
+            "standing": {"failure": {"neighbours": "-2"}, "critical_success": {"neighbours": "+2"}},
             "deadly": "Tried to top up at the substation",
             "sets": {"flags": ["mood_electrified"]},
         },

@@ -59,7 +59,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "net_weather_petition"}]},
-                    "success": "'The petition person,' says Gale. It stays sunny, as requested by forty thousand signatures. She buys you an ice cream through gritted teeth.",
+                    "success": "'The petition person,' says Gale. It stays sunny, as requested by forty thousand signatures. She buys you an ice cream through gritted teeth. The neighbours, in shorts, are very grateful.",
                     "mild_success": "It drizzles. Gale says your petition can't have it both ways, and you shake hands.",
                     "failure": "'Ask the sky to try harder, did you?' says Gale. The tornado arrives behind you, trying very hard, and takes your shed.",
                 }
@@ -74,6 +74,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-M", "failure": "-M"},
             "effects": {"intelligence": "+S", "happiness": "+M"},
+            "standing": {"success": {"neighbours": "+1"}},
             "sets": {"flags": ["mood_smug"]},
         },
     ],

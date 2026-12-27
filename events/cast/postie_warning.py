@@ -68,6 +68,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
             "sets": {"cast": {"postie": "+1"}},
             "failure_sets": {"cast": {"postie": "-1"}},
         },

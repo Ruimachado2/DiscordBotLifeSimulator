@@ -39,6 +39,7 @@ EVENT = {
             "effects": {"money": "-S", "happiness": "+L", "social": "+M"},
             "failure_effects": {"stress": "+M"},
             "money_lost": {"critical_failure": "-M"},
+            "standing": {"success": {"neighbours": "+1"}},
             "text_variants": [
                 {
                     "conditions": {

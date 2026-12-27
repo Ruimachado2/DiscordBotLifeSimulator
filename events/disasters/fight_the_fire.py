@@ -64,6 +64,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"stress": "-L", "happiness": "+M"},
             "failure_effects": {"health": "-L"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
             "sets": {"flags": ["-disaster_fire"]},
             "failure_sets": {"flags": ["spread_fire"]},
             "deadly": "Fought a house fire with a garden hose",
@@ -143,6 +144,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "standing": {"critical_success": {"neighbours": "+1"}},
             "sets": {
                 "flags": ["-disaster_fire"],
             },

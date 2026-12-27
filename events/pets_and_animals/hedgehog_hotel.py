@@ -66,6 +66,7 @@ EVENT = {
             "critical_failure": "The neighbours trample the leaf pile for a better look. The hedgehogs write a strongly worded nothing.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "standing": {"success": {"neighbours": "+1"}, "critical_success": {"neighbours": "+2"}},
         },
         {
             "label": "Do absolutely nothing",

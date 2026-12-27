@@ -47,6 +47,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "health": "+S"},
+            "standing": {"mild_success": {"neighbours": "-1"}},
         },
         {
             "label": "Get a new toaster",

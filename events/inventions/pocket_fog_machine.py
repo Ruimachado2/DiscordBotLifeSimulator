@@ -50,11 +50,12 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"failure": {"neighbours": "-1"}, "mild_failure": {"neighbours": "-1"}},
             "text_variants": [
                 {
                     "conditions": {"flags": ["demon_haunting"]},
                     "success": "Pib stands in the fog in his full horns. Next door screams beautifully and he has never been so happy.",
-                    "failure": "Pib adds smoke of his own. The fire brigade arrive and he waves at them from your chimney.",
+                    "failure": "Pib adds smoke of his own. The neighbours call the fire brigade, and he waves at them from your chimney.",
                     "mild_success": "One small scream, mostly at Pib's apron.",
                 }
             ],

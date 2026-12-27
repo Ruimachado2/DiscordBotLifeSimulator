@@ -74,6 +74,7 @@ EVENT = {
             "conditions": {"social": {"min": 55}},
             "checks": {"social": 1},
             "effects": {"money": "+S", "happiness": "+L", "social": "+M", "stress": "+S"},
+            "standing": {"mild_failure": {"neighbours": "-1"}},
         },
     ],
 }

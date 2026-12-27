@@ -82,6 +82,11 @@ EVENT = {
             "critical_failure": "The council declares your house the official launch site and orders you to evacuate it. You watch the countdown from a camping chair in the rain.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "money": "+XS"},
+            "standing": {
+                "failure": {"council": "-1"},
+                "success": {"council": "+1"},
+                "critical_success": {"council": "+2"},
+            },
         },
         {
             "label": "Give her some flying tips",

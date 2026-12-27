@@ -46,6 +46,10 @@ EVENT = {
             "critical_failure": "It was the neighbour's lilac. You are standing in their flowerbed, covered in yellow, holding shears.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"stress": "-S", "happiness": "+S", "health": "-S"},
+            "standing": {
+                "critical_failure": {"neighbours": "-2"},
+                "critical_success": {"neighbours": "+1"},
+            },
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "super_allotment_witch"}]},

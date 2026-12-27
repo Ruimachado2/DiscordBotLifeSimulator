@@ -104,6 +104,10 @@ EVENT = {
             "difficulty": "easy",
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+S", "stress": "-XS"},
+            "standing": {
+                "critical_failure": {"neighbours": "-1"},
+                "critical_success": {"neighbours": "+1"},
+            },
         },
     ],
 }

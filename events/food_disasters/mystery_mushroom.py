@@ -46,6 +46,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "standing": {"failure": {"neighbours": "-1"}},
             "critical_success_effects": {"intelligence": "=100"},
             "critical_failure_effects": {"health": "=15"},
             "critical_failure_sets": {"flags": ["mut_random"]},

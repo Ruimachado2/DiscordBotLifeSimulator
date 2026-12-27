@@ -41,6 +41,7 @@ EVENT = {
             "failure": "Your neighbours hear that you chose gravel. There are looks.",
             "critical_failure": "Yours is the only vote for gravel, and it's somehow in the local paper with your face.",
             "effects": {"stress": "-S"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
         {
             "label": "Ask him in for a cup of tea",

@@ -57,6 +57,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
+            "standing": {"success": {"neighbours": "+1"}},
             "sets": {"flags": ["-on_borrowed_time"]},
         },
         {

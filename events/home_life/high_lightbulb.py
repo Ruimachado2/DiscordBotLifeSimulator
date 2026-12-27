@@ -85,6 +85,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Live with the dark",

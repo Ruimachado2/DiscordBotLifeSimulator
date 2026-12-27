@@ -20,7 +20,7 @@ EVENT = {
                         "happened": [{"event": "cast_tree_for_mayor", "option": "run_the_campaign"}]
                     },
                     "success": "You work in a line from the election leaflets. {tree} goes all rustly and says it was a very good campaign.",
-                    "failure": "Your verse rhymes 'ballot' with 'shallot'. {tree} says this is why it lost confidence in you on polling day.",
+                    "failure": "Your verse rhymes 'ballot' with 'shallot'. {tree} says this is why it lost confidence in you on polling day. The neighbours, who are all in verse two, agree.",
                 }
             ],
             "description": "Rhyme 'geese' with something.",
@@ -33,6 +33,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "standing": {"failure": {"neighbours": "-1"}, "critical_success": {"neighbours": "+1"}},
             "sets": {"cast": {"tree": "+1"}},
             "failure_sets": {"cast": {"tree": "-1"}},
         },
@@ -70,6 +71,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
             "failure_sets": {"cast": {"tree": "-1"}},
         },
         {
@@ -84,6 +86,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"money": "-XS", "stress": "+S"},
+            "standing": {"critical_failure": {"council": "-1"}},
             "sets": {"cast": {"tree": "+1"}},
             "failure_sets": {"cast": {"tree": "-1"}},
         },

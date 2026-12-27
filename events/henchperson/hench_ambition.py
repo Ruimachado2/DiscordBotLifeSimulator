@@ -52,6 +52,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "failure_effects": {"money": "-M", "stress": "+M"},
+            "standing": {"mild_failure": {"neighbours": "-1"}},
             "sets": {"flags": ["-has_henchperson"]},
             "failure_sets": {"flags": ["-has_henchperson"]},
         },

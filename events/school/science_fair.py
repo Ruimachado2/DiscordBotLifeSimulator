@@ -59,6 +59,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"intelligence": "+S", "happiness": "+S"},
+            "standing": {"failure": {"neighbours": "-1"}},
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "school_recorder_concert"}]},

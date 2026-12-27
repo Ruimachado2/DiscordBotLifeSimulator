@@ -65,15 +65,20 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "family_extreme_grandparent"}]},
-                    "success": "You tell them your own nan was a professional gamer at 82 and you have a reputation to keep. The band plays the street party and gets an encore.",
+                    "success": "You tell them your own nan was a professional gamer at 82 and you have a reputation to keep. The band plays the street party and gets an encore. The neighbours ask for another.",
                     "mild_success": "You channel xX_DeathNana_Xx and play the tambourine with real menace.",
-                    "failure": "You try to live up to your nan's legend with a drum solo. The council is called.",
+                    "failure": "You try to live up to your nan's legend with a drum solo. The neighbours call the council.",
                 }
             ],
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L", "health": "-XS"},
             "money_gained": {"critical_success": "+M"},
+            "standing": {
+                "critical_failure": {"neighbours": "-1"},
+                "failure": {"neighbours": "-1", "council": "-1"},
+                "success": {"neighbours": "+1"},
+            },
         },
     ],
 }

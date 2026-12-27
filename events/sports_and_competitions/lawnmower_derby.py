@@ -52,6 +52,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}, "success": {"neighbours": "+1"}},
         },
         {
             "label": "Be a marshal instead",

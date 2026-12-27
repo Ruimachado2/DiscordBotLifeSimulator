@@ -58,6 +58,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "social": "+M"},
             "failure_effects": {"health": "-S", "social": "-S"},
+            "standing": {"critical_failure": {"neighbours": "-2"}},
             "sets": {"rep": {"neighbours": "+1"}},
             "text_variants": [
                 {

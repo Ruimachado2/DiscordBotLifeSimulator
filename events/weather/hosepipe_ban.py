@@ -108,6 +108,7 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "standing": {"critical_success": {"neighbours": "+2"}},
         },
         {
             "label": "Ask your cloud to do the watering",

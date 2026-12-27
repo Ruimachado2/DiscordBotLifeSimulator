@@ -74,6 +74,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+XS"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Offer to drive the bus",

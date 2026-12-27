@@ -50,6 +50,7 @@ EVENT = {
             "critical_failure": "The certificate is real, the ghost is offended and the six notaries turn up to haunt you as well. Your house now has a waiting list for the bathroom.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "social": "+M"},
+            "standing": {"success": {"neighbours": "+1"}},
         },
         {
             "label": "Play the cursed accordion",

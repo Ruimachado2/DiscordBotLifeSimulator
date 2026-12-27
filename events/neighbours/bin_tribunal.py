@@ -62,6 +62,7 @@ EVENT = {
             "difficulty": "easy",
             "money_lost": {"critical_failure": "-S", "failure": "-XS"},
             "effects": {"social": "+S", "stress": "-S"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Challenge the judge to trial by combat",

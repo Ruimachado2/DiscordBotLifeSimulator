@@ -22,6 +22,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-XL"},
+            "standing": {"critical_success": {"council": "+1"}},
             "deadly": "Run down by a wheelie bin on bin day",
         },
         {

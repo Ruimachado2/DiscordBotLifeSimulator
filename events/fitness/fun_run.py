@@ -44,6 +44,7 @@ EVENT = {
             "critical_failure": "A dog mistakes your banana costume for a real banana and chases you off the course. Bananas do not run well.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "standing": {"critical_success": {"council": "+1"}},
             "text_variants": [
                 {
                     "conditions": {"flags": ["signed_rockstar"]},

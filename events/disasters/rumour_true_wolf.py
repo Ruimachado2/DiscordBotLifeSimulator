@@ -85,6 +85,7 @@ EVENT = {
             "failure_effects": {
                 "social": "-S",
             },
+            "standing": {"mild_success": {"neighbours": "+1"}},
             "sets": {
                 "flags": ["-disaster_rumour"],
             },

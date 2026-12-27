@@ -62,6 +62,7 @@ EVENT = {
             "failure_effects": {
                 "social": "-S",
             },
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Say you only do seating",

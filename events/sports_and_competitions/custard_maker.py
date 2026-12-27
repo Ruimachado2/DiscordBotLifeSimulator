@@ -74,6 +74,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-XS"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"geese": "+1"}},
         },
     ],
 }

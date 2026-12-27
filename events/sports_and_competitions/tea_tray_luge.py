@@ -39,6 +39,10 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-S"},
+            "standing": {
+                "critical_failure": {"council": "-1"},
+                "critical_success": {"council": "+1"},
+            },
             "text_variants": [
                 {
                     "conditions": {

@@ -65,6 +65,7 @@ EVENT = {
             "critical_failure": "They send a letter of sheer disappointment. It is the worst one of all, and you read it twice.",
             "checks": {"stress": 1, "social": 1},
             "effects": {"stress": "+S", "happiness": "-S"},
+            "standing": {"mild_failure": {"neighbours": "-1"}},
         },
     ],
 }

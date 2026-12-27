@@ -32,6 +32,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"fitness": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_failure": {"geese": "-1"}, "critical_success": {"geese": "+1"}},
         },
         {
             "label": "Concede with a speech",
@@ -45,6 +46,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "standing": {"critical_failure": {"geese": "-1"}, "critical_success": {"geese": "+2"}},
         },
         {
             "label": "Say you have a verruca",
@@ -58,6 +60,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-XS"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"geese": "+1"}},
         },
     ],
 }

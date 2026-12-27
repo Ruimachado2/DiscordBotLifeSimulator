@@ -65,6 +65,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},
             "money_gained": {"critical_success": "+M"},
+            "standing": {"mild_failure": {"geese": "-1"}},
             "sets": {"rep": {"frogs": "+1"}},
             "failure_sets": {"rep": {"council": "-1"}},
         },

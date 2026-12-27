@@ -54,6 +54,7 @@ EVENT = {
             "critical_failure": "The council arrives to license the disco, which takes longer than the disco did.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "standing": {"success": {"neighbours": "+1"}},
         },
     ],
 }

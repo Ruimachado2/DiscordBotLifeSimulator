@@ -42,6 +42,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"money": "-XS"},
+            "standing": {"critical_success": {"neighbours": "+2"}},
         },
         {
             "label": "Ask the doctor to sort it",

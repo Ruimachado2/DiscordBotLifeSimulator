@@ -50,6 +50,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"money": "-XS", "social": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Do a spooky story instead",

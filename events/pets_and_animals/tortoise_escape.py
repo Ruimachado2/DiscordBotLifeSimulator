@@ -38,6 +38,7 @@ EVENT = {
                 "social": "+M",
                 "stress": "-M",
             },
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Think like a tortoise",

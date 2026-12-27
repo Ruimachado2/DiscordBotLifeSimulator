@@ -77,6 +77,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_failure": {"council": "-1"}},
             "sets": {"rep": {"council": "+1", "cult": "-2"}},
             "failure_sets": {"rep": {"cult": "-1"}},
         },

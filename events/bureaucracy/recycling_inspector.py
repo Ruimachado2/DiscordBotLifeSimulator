@@ -32,6 +32,7 @@ EVENT = {
             "critical_failure": "You tip the glass bin and it goes everywhere. The whole street comes out to watch, and a neighbour films the lecture.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"stress": "-S", "social": "+S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Offer her a cup of tea",
@@ -58,6 +59,7 @@ EVENT = {
             "critical_failure": "You spill the tea on her clipboard and the ink runs. She has to redo your whole street, and your neighbours hear why.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Pretend to be out",

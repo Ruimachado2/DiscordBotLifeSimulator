@@ -67,6 +67,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "failure_effects": {"stress": "+S"},
             "effects": {"happiness": "+L", "social": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Put Crumbles on the door",

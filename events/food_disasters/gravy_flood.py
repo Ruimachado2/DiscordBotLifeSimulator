@@ -37,6 +37,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-XL"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
             "deadly": "Surfed a wave of gravy out of the front door and into a bin lorry",
         },
         {
@@ -50,6 +51,7 @@ EVENT = {
             "critical_failure": "Everybody gets food poisoning. The family WhatsApp group has never been so active.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
             "text_variants": [
                 {
                     "conditions": {

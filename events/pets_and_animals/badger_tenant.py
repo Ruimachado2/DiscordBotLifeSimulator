@@ -85,6 +85,7 @@ EVENT = {
             "critical_failure": "The badger is elected to the council. Your application is personally rejected.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S", "money": "-S"},
+            "standing": {"critical_failure": {"council": "-1"}, "failure": {"council": "-1"}},
         },
     ],
 }

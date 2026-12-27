@@ -64,6 +64,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "text_variants": [

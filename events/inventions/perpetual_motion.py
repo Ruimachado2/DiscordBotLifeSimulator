@@ -44,6 +44,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"intelligence": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "standing": {"failure": {"neighbours": "-1"}},
             "critical_success_effects": {"money": 4000},
             "critical_failure_effects": {"money": "=0"},
         },

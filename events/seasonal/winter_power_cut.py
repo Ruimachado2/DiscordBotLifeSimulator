@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "You step into a hedge in the dark and are rescued by three people with torches. It is a lot of attention.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "standing": {"mild_success": {"neighbours": "+1"}},
         },
         {
             "label": "Play a board game by torchlight",
@@ -81,6 +82,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"neighbours": "+2"}},
         },
         {
             "label": "Be the lamp",
@@ -105,6 +107,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "standing": {"mild_success": {"neighbours": "+1"}},
         },
         {
             "label": "Comfort Crumbles",

@@ -51,6 +51,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "standing": {"success": {"neighbours": "+1"}, "critical_success": {"neighbours": "+2"}},
             "text_variants": [
                 {
                     "conditions": {"cast": {"neighbour": {"min": 2}}},

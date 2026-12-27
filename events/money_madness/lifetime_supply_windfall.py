@@ -83,6 +83,7 @@ EVENT = {
             ),
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+L", "money": "+XS", "social": "+S"},
+            "standing": {"failure": {"neighbours": "-2"}, "mild_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Become a spoon musician",
@@ -125,6 +126,7 @@ EVENT = {
             "checks": {"happiness": 1, "social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "money_gained": {"success": "+S", "critical_success": "+M"},
+            "standing": {"failure": {"neighbours": "-2"}},
         },
         {
             "label": "Demand they take them back",

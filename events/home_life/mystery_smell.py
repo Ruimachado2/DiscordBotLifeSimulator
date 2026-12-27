@@ -71,6 +71,7 @@ EVENT = {
             "critical_failure": "You blame the neighbour in the group chat. They are in the group chat. Several people are now looking at you.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
+            "standing": {"critical_failure": {"neighbours": "-2"}},
         },
         {
             "text_variants": [

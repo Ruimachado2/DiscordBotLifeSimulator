@@ -83,6 +83,7 @@ EVENT = {
             "failure_effects": {
                 "happiness": "-M",
             },
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
     ],
     "once": True,

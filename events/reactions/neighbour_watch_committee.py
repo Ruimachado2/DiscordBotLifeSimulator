@@ -24,6 +24,10 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
             "failure_effects": {"social": "-M", "stress": "+M"},
+            "standing": {
+                "critical_failure": {"neighbours": "-2"},
+                "critical_success": {"neighbours": "+2"},
+            },
             "sets": {"cast": {"neighbour": "+2"}},
             "failure_sets": {"cast": {"neighbour": "-1"}},
             "text_variants": [

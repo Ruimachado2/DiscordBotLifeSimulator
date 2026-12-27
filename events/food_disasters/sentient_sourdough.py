@@ -28,6 +28,7 @@ EVENT = {
             "checks": {"health": 1, "intelligence": 1},
             "effects": {"health": "+M", "happiness": "+M"},
             "money_lost": {"critical_failure": "-L", "failure": "-M"},
+            "standing": {"failure": {"neighbours": "-2"}},
         },
         {
             "label": "Adopt it as family",

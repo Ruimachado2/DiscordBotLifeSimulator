@@ -51,6 +51,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+XS"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Send a hamper",

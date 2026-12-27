@@ -25,6 +25,7 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+S", "money": "+S"},
             "failure_effects": {"money": "-S", "happiness": "-S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Web the neighbour's curtain shut",
@@ -38,6 +39,7 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"social": "-M", "stress": "+S"},
+            "standing": {"failure": {"neighbours": "-1"}, "mild_failure": {"neighbours": "-1"}},
             "sets": {"rep": {"neighbours": "-1"}},
         },
         {

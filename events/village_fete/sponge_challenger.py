@@ -28,6 +28,7 @@ EVENT = {
             "critical_failure": "You set the smoke alarm off, then the neighbours', then somehow hers.",
             "effects": {"happiness": "+M", "social": "+S"},
             "checks": {"intelligence": 1, "stress": -1},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
             "sets": {"flags": ["mood_smug"]},
         },
         {

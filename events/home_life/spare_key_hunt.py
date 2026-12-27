@@ -105,6 +105,7 @@ EVENT = {
             "conditions": {"flags": ["goose_lodger"]},
             "checks": {"social": 1},
             "failure_effects": {"stress": "+M"},
+            "standing": {"critical_success": {"geese": "+1"}},
         },
     ],
 }

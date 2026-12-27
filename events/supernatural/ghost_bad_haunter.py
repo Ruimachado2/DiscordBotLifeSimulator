@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "Gerald tries so hard he scares himself, faints through the floor and starts haunting the flat below. They complain about your ghost.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+M", "stress": "-S"},
+            "standing": {"success": {"neighbours": "-1"}},
         },
         {
             "label": "Pretend to be terrified",

@@ -55,7 +55,7 @@ EVENT = {
                         ],
                     },
                     "success": "You give the pipes the Secret Third Turn to tune it, then sing. {fixer} beats time with a wrench, proud as anything.",
-                    "failure": "You try to tune it with the wrong spanner. You know which one. She told you nine times.",
+                    "failure": "You try to tune it with the wrong spanner. You know which one. She told you nine times. A neighbour bangs on the wall.",
                 },
             ],
             "critical_success": "You and the boiler bring the whole street to tears. {fixer} sobs into her tool bag and calls it her finest work.",
@@ -68,6 +68,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"social": "-S"},
+            "standing": {"failure": {"neighbours": "-1"}},
             "sets": {"cast": {"fixer": "+2"}},
         },
         {

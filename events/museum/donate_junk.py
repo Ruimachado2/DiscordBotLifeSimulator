@@ -32,6 +32,7 @@ EVENT = {
                 "happiness": "+M",
                 "social": "+XS",
             },
+            "standing": {"critical_success": {"council": "+2"}},
         },
         {
             "label": "Donate the brown thing",

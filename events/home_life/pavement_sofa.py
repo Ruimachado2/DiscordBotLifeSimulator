@@ -96,6 +96,7 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"stress": "+S"},
             "money_gained": {"critical_success": "+S"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
     ],
 }

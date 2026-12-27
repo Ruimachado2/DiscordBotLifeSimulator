@@ -43,6 +43,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M", "social": "-S"},
+            "standing": {"critical_success": {"council": "+1"}},
         },
         {
             "label": "Make them a new one",

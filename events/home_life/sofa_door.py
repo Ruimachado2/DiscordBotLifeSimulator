@@ -74,6 +74,7 @@ EVENT = {
             "critical_failure": "The window breaks with a very loud sound. Somebody next door calls out 'Are you all right?' and then, 'Is that a sofa?'",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "stress": "+M", "money": "-S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Send it back",
@@ -99,6 +100,7 @@ EVENT = {
             "critical_failure": "The council labels it 'abandoned furniture' and sends someone to take it away. They are very polite about it.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "social": "+XS", "stress": "+S"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
     ],
 }

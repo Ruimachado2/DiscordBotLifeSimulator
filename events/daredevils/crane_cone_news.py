@@ -66,6 +66,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"money": "+M"},
             "failure_effects": {"stress": "+XS"},
+            "standing": {"failure": {"council": "-1"}},
         },
         {
             "label": "Say you've never seen a cone",

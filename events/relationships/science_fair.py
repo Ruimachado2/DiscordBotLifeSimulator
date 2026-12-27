@@ -62,6 +62,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+S", "social": "-S"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Buy a volcano kit online",

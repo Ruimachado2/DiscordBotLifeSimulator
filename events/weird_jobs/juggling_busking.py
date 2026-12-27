@@ -39,6 +39,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+L", "social": "+M"},
             "failure_effects": {"money": "-S"},
+            "standing": {"critical_failure": {"geese": "-1"}},
         },
         {
             "label": "Teach the local children",

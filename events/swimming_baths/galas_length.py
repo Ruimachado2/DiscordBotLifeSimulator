@@ -56,6 +56,7 @@ EVENT = {
             "effects": {
                 "social": "+S",
             },
+            "standing": {"critical_failure": {"council": "-1"}},
             "sets": {
                 "rep": {
                     "council": "+1",

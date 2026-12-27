@@ -29,6 +29,7 @@ EVENT = {
             "failure": "The neighbour's freezer is full of peas, and there's a dispute.",
             "critical_failure": "You trip. The hailstone skates under the sofa and they have to camp out.",
             "effects": {"fitness": "+S", "happiness": "+M", "money": "+S"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
         {
             "label": "Build them a new house from ice cubes",

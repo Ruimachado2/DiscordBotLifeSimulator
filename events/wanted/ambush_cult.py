@@ -48,6 +48,7 @@ EVENT = {
             "checks": {"health": 1, "happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "health": "-S"},
+            "standing": {"failure": {"neighbours": "-1"}},
             "sets": {"flags": ["-wanted_cult"]},
         },
         {
