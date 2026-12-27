@@ -23,6 +23,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [Lawn ornaments and paintings](#lawn-ornaments-and-paintings)
 - [Flumpania and Lintwold](#flumpania-and-lintwold)
 - [Galactic Services](#galactic-services)
+- [Six more places](#six-more-places)
 - [The crazy scientist](#the-crazy-scientist)
 - [Thimbledown](#thimbledown)
 - [Around town](#around-town)
@@ -181,6 +182,31 @@ their hair and the same afternoon still going.
 ## Galactic Services
 
 A motorway service station the size of a small moon, somewhere on the way to everywhere. It has a mall, a food court of four hundred cuisines and a mascot called Pump-Pump. Aliens stop there for a quick coffee. People who get left behind find the shuttle home only runs from the third day, and it's always polite, always delayed and never quite where the sign says. Anyone who can fly a saucer tends to find one with the keys in.
+
+## Six more places
+
+**1987** is behind the third door by the loos at the Dog and Duck. Val, the
+landlady, has seen people come out of that cupboard before and won't say how
+many. The town remembers whoever visits, though it may take a few decades to
+mention it.
+
+**Little Bracing Open Prison** has no bars, only a hedge and Governor Thrupp,
+who has never once raised her voice. Nobody can bear it when she's
+Disappointed.
+
+**The Goose King's Court** stands on an island in a lake that isn't on any
+map. The geese send a boat for the people they love and an escort for the
+people they don't.
+
+**Muddle Junction** is where trains stop. Some of the passengers have been
+there long enough to hold elections. Nobody says the word "delay".
+
+**The SS Second Helping** has nine buffets that people will admit to. It
+passes a port now and then. The band plays louder when it does.
+
+**Sub-Basement 9** is under the council offices, some way under. The clerk at
+the first counter has been at lunch since 1974. There's a Sub-Basement 10, and
+nobody has ever been there.
 
 ## The crazy scientist
 

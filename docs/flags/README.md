@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-228 flags in 50 files.
+242 flags in 55 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -35,11 +35,13 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Disasters](disasters.md) | 9 | Flags used by the cards in the disasters category |
 | [Diy](diy.md) | 1 | Flags used by the cards in the diy category |
 | [Election](election.md) | 5 | Flags used by the cards in the election category |
+| [Endless cruise](endless_cruise.md) | 1 | Flags used by the cards in the endless cruise category |
 | [Family chaos](family_chaos.md) | 1 | Flags used by the cards in the family chaos category |
 | [Fitness](fitness.md) | 1 | Flags used by the cards in the fitness category |
 | [Flumpania](flumpania.md) | 4 | Flags used by the cards in the flumpania category |
 | [Friends](friends.md) | 1 | Flags used by the cards in the friends category |
 | [Galactic services](galactic_services.md) | 1 | Flags used by the cards in the galactic services category |
+| [Goose court](goose_court.md) | 2 | Flags used by the cards in the goose court category |
 | [Goose lodger](goose_lodger.md) | 1 | Flags used by the cards in the goose lodger category |
 | [Hairdressers](hairdressers.md) | 1 | Flags used by the cards in the hairdressers category |
 | [Haunted manor](haunted_manor.md) | 7 | Flags used by the cards in the haunted manor category |
@@ -52,20 +54,23 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
 | [Llama cult](llama_cult.md) | 1 | Flags used by the cards in the llama cult category |
 | [Moods](moods.md) | 19 | Moods that wear off after a few days |
+| [Muddle junction](muddle_junction.md) | 2 | Flags used by the cards in the muddle junction category |
 | [Museum](museum.md) | 1 | Flags used by the cards in the museum category |
 | [Mushrooms](mushrooms.md) | 4 | Flags used by the cards in the mushrooms category |
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |
 | [Neighbours](neighbours.md) | 3 | Flags used by the cards in the neighbours category |
 | [Old forms](old_forms.md) | 2 | Remembers a form the character used to have |
+| [Open prison](open_prison.md) | 4 | Flags used by the cards in the open prison category |
 | [Pets and animals](pets_and_animals.md) | 1 | Flags used by the cards in the pets and animals category |
 | [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
 | [Set by the game](set_by_the_game.md) | 19 | Flags the game itself gives: no card does |
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |
 | [Street war](street_war.md) | 5 | Flags used by the cards in the street war category |
+| [Sub basement](sub_basement.md) | 4 | Flags used by the cards in the sub basement category |
 | [Thimbledown](thimbledown.md) | 2 | Flags used by the cards in the thimbledown category |
-| [Time travel](time_travel.md) | 2 | Flags used by the cards in the time travel category |
+| [Time travel](time_travel.md) | 3 | Flags used by the cards in the time travel category |
 | [Twilight](twilight.md) | 10 | Flags used by the cards in the twilight category |
 | [Wanted](wanted.md) | 5 | Flags used by the cards in the wanted category |
 | [Work](work.md) | 1 | Flags used by the cards in the work category |

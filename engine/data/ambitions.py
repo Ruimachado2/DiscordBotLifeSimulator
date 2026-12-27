@@ -104,7 +104,17 @@ AMBITIONS: dict[str, Ambition] = {
                 "any_of": [
                     {"mutations": {"min": 1}},
                     {"form": CREATURES},
-                    {"place": ["flumpania", "lintwold", "galactic_services", "toadstool_dream"]},
+                    {
+                        "place": [
+                            "flumpania",
+                            "lintwold",
+                            "galactic_services",
+                            "toadstool_dream",
+                            "year_1987",
+                            "goose_court",
+                            "sub_basement",
+                        ]
+                    },
                     *({"flags": [f"was_{form}"]} for form in CREATURES),
                 ],
             },
@@ -129,7 +139,17 @@ AMBITIONS: dict[str, Ambition] = {
                 "any_of": [
                     {"experiences": ["travelled"]},
                     {"experiences": ["saucer_pilot"]},
-                    {"place": ["flumpania", "lintwold", "galactic_services", "thimbledown"]},
+                    {
+                        "place": [
+                            "flumpania",
+                            "lintwold",
+                            "galactic_services",
+                            "thimbledown",
+                            "year_1987",
+                            "goose_court",
+                            "endless_cruise",
+                        ]
+                    },
                     *(
                         {"flags": [f"bucket_{dream}"]}
                         for dream in ("voyage", "summit", "skydive", "road_trip", "moon")

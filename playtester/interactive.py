@@ -71,7 +71,8 @@ Commands
                   depressed at the end of the day),
                   "set form vampire" (human, werewolf, vampire, frog, zombie,
                   miniature, ghost, robot, gnome, portrait),
-                  "set place lintwold" (home, flumpania, lintwold, thimbledown),
+                  "set place lintwold" (home or any id in
+                  engine/data/places.py),
                   "set name Brenda" (the life's name), "set tokens 2"
                   "set flags spider_powers,abducted" ("set flags -" clears)
                   "set experiences driving" ("-driving" takes it away)

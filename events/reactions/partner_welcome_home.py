@@ -4,7 +4,11 @@ EVENT = {
     "id": "reaction_partner_welcome_home",
     "reaction": "home",
     "followup_only": True,
-    "conditions": {"partner": ["dating", "married"]},
+    # Not from prison: they know perfectly well where you've been.
+    "conditions": {
+        "partner": ["dating", "married"],
+        "not_happened": [{"event": "prison_arrival", "within_days": 20}],
+    },
     "title": "Welcome Home",
     "description": (
         "You're back. {partner} meets you at the door, looks you up and down, and says: "

@@ -211,6 +211,17 @@ TRAITS: dict[str, Trait] = {
         "description": "Won an election against a swan. The swan disagrees",
         "checks": {"social": 1, "happiness": 1},
     },
+    # The Goose King's Court and Muddle Junction: a title each.
+    "goose_bread_keeper": {
+        "name": "Keeper of the Royal Bread",
+        "description": "Knighted by the Goose King with a very old baguette",
+        "checks": {"social": 1, "happiness": 1},
+    },
+    "junction_minister": {
+        "name": "Minister for Seating",
+        "description": "Holds office at Muddle Junction, and the cushion that goes with it",
+        "checks": {"social": 1},
+    },
     # Thimbledown (events/thimbledown/): the tiny village in the long grass.
     "pocket_buttons": {
         "name": "A pocketful of buttons",
@@ -430,6 +441,12 @@ TRAITS: dict[str, Trait] = {
         "name": "Wanted by the geese",
         "description": "Every pond, every park, every honk. They remember",
         "checks": {"health": -1},
+        "daily": {"stress": 1},
+    },
+    "wanted_governor": {
+        "name": "Wanted by Governor Thrupp",
+        "description": "Tunnelled out of Little Bracing. She isn't angry, just Disappointed",
+        "checks": {"happiness": -1},
         "daily": {"stress": 1},
     },
     # Won from a hunter (events/wanted/).
