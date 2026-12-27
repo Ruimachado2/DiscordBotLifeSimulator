@@ -185,6 +185,10 @@ def show_poll(event: Event, character: Character) -> list[Option]:
             + (red(f"   {EMOJI.DEADLY} deadly on a natural 1") if option.get("deadly") else "")
         )
         print(dim(f"     {option['description']}"))
+
+        for line in engine.option_stakes(option):
+            print(cyan(f"     {line.replace('**', '')}"))
+
         print(dim(f"     {modifier_breakdown(option, character, omen_mods, modifier)}"))
 
     if event.get("no_vote"):

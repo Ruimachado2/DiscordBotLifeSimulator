@@ -21,6 +21,7 @@ from .data.constants import (
     MAX_MODIFIER,
     MILD_SUCCESS,
     OUTCOME_NAMES,
+    REASONS_SHOWN,
     TOTAL_TO_GET_MILD_SUCCESS,
     WILD_MARK,
 )
@@ -185,6 +186,14 @@ def option_modifier(option: Option, character: Character, extra: Iterable[Modifi
     state = total_modifier(roll_modifiers(option, character) + list(extra))
 
     return state + difficulty_of(option)[1]
+
+
+def main_reasons(option: Option, character: Character) -> str:
+    """The one or two things that sway this roll most, for the poll ("" if nothing does)."""
+
+    reasons = sorted(roll_modifiers(option, character), key=lambda reason: -abs(reason[1]))
+
+    return ", ".join(f"{reason} {amount:+d}" for reason, amount in reasons[:REASONS_SHOWN])
 
 
 def success_chance(modifier: int) -> int:

@@ -128,6 +128,12 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
             + ")",
         ]
 
+        reasons = engine.main_reasons(option, character)
+
+        if reasons:
+            lines.append(f"{EMOJI.REASONS} {reasons}")
+
+        lines += engine.option_stakes(option)
         cost = engine.money_cost(option, character)
 
         if cost:
