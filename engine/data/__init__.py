@@ -21,6 +21,7 @@ with no rules in them.
     portraits.py     characters an admin can give a picture, and how a card
                      features them
     places.py        home, and the places cards send the character to
+    ambitions.py     life ambitions: their steps and rewards
     consequences.py  words and scores for showing which choices mattered
     crossovers.py    systems meeting: two states that change rolls and
                      draws together, and what people react to

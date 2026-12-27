@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-353 uses of 200 different emojis, 84 of them used in more than one place.
+361 uses of 204 different emojis, 88 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -46,6 +46,8 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🛒 | 3 | EMOJI › SHOP (engine/data/emojis.py)<br>HUNTERS › shopkeeper "The Shopkeeper" (engine/data/wanted.py)<br>HUNTERS › shopkeeper › closed_text "🛒 The shopkeeper is waiting behind the …" (engine/data/wanted.py) |
 | 🌟 | 3 | EMOJI › BEST_MOMENT (engine/data/emojis.py)<br>MOODLETS › mood_golden "Golden" (engine/data/moodlets.py)<br>WANTS › celebrity "Wants to meet a celebrity" (engine/data/wishes.py) |
 | 💘 | 3 | DATE_OMENS › valentines_day "Valentine's Day" (engine/data/omens.py)<br>SEASONS › valentines "Valentine's week" (engine/data/seasons.py)<br>WANTS › love "Wants to fall in love" (engine/data/wishes.py) |
+| 🏡 | 2 | AMBITIONS › family "Raise a family" (engine/data/ambitions.py)<br>FACTIONS › neighbours "The Neighbours" (engine/data/factions.py) |
+| 🧭 | 2 | AMBITIONS › adventure "Have a great adventure" (engine/data/ambitions.py)<br>EMOJI › TURNING_POINTS (engine/data/emojis.py) |
 | 🧪 | 2 | CAST › scientist "Doctor Sprocket" (engine/data/cast.py)<br>MOODLETS › mood_mad_genius "Mad genius" (engine/data/moodlets.py) |
 | 🧹 | 2 | CAST › witch "Old Agnes Nettle" (engine/data/cast.py)<br>PORTRAITS › witch "the witch" (engine/data/portraits.py) |
 | 👽 | 2 | CAST › alien "Znarf" (engine/data/cast.py)<br>FEARS › aliens "Convinced the aliens are coming" (engine/data/wishes.py) |
@@ -68,6 +70,8 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🎟️ | 2 | EMOJI › VETO (engine/data/emojis.py)<br>EMOJI › COMMUNITY_TOKEN (engine/data/emojis.py) |
 | ☠️ | 2 | EMOJI › DEADLY (engine/data/emojis.py)<br>EMOJI › BLAMED (engine/data/emojis.py) |
 | 🚨 | 2 | EMOJI › AMBUSH (engine/data/emojis.py)<br>EMOJI › WANTED (engine/data/emojis.py) |
+| 🌠 | 2 | EMOJI › AMBITION (engine/data/emojis.py)<br>OMENS › shooting_star "A shooting star granted a wish" (engine/data/omens.py) |
+| 🎆 | 2 | EMOJI › AMBITION_FULFILLED (engine/data/emojis.py)<br>DATE_OMENS › new_year "New Year's Day" (engine/data/omens.py) |
 | 📊 | 2 | EMOJI › EFFECTS (engine/data/emojis.py)<br>EMOJI › CHARACTER_STATUS (engine/data/emojis.py) |
 | 🤝 | 2 | EMOJI › STANDING (engine/data/emojis.py)<br>PORTRAITS › friend "your best friend" (engine/data/portraits.py) |
 | 🏛️ | 2 | EMOJI › STANDING_AFTER_MENU (engine/data/emojis.py)<br>EMOJI › HALL_OF_LIVES (engine/data/emojis.py) |
@@ -96,6 +100,16 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 😘 | 2 | EVENT › description "{partner} is holding your phone. On the…" (events/affairs/caught.py)<br>EVENT › options › critical_failure "Your phone buzzes mid-denial: 'Miss you…" (events/affairs/caught.py) |
 
 ## By file
+
+### engine/data/ambitions.py
+
+| Emoji | Where | Text | Alternatives | Repeats |
+|---|---|---|---|---|
+| 💎 | AMBITIONS › fortune | Make a fortune |  |  |
+| 🏡 | AMBITIONS › family | Raise a family |  | ×2 |
+| 🎗️ | AMBITIONS › town | Be the pride of the town |  |  |
+| 🗝️ | AMBITIONS › weird | Get to the bottom of this town |  |  |
+| 🧭 | AMBITIONS › adventure | Have a great adventure |  | ×2 |
 
 ### engine/data/cast.py
 
@@ -221,6 +235,9 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🚨 | EMOJI › AMBUSH |  |  | ×2 |
 | 💭 | EMOJI › WISHES |  |  |  |
 | 🧵 | EMOJI › BECAUSE |  |  |  |
+| 🌠 | EMOJI › AMBITION |  |  | ×2 |
+| 🎆 | EMOJI › AMBITION_FULFILLED |  |  | ×2 |
+| ✅ | EMOJI › STEP_DONE |  |  |  |
 | 🌕 | EMOJI › FULL_MOON |  |  |  |
 | 👻 | EMOJI › POSSESSION |  |  | ×3 |
 | 🔥 | EMOJI › HIGH_STAKES |  |  | ×3 |
@@ -293,7 +310,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🪦 | EMOJI › GRAVE |  |  | ×2 |
 | 🆕 | EMOJI › DEATH_NEW |  |  |  |
 | 💀 | EMOJI › DEATH_SEEN |  |  | ×3 |
-| 🧭 | EMOJI › TURNING_POINTS |  |  |  |
+| 🧭 | EMOJI › TURNING_POINTS |  |  | ×2 |
 | ➜ | EMOJI › LED_TO |  |  |  |
 | 🏆 | EMOJI › LIFE_SCORE |  |  | ×3 |
 | 🎁 | EMOJI › INHERITANCE |  |  | ×3 |
@@ -338,7 +355,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🧛 | FACTIONS › vampires | The Vampires |  | ×6 |
 | 🐸 | FACTIONS › frogs | The Frogs |  | ×7 |
 | 📋 | FACTIONS › council | The Council |  | ×2 |
-| 🏡 | FACTIONS › neighbours | The Neighbours |  |  |
+| 🏡 | FACTIONS › neighbours | The Neighbours |  | ×2 |
 | 🍞 | FACTIONS › appliances | The Appliances |  | ×2 |
 | 💪 | FACTIONS › gym_chads | The Gym Chads |  | ×4 |
 | 🦙 | FACTIONS › cult | The Cult of the Lesser Llama |  | ×2 |
@@ -420,11 +437,11 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💇 | OMENS › great_hair | A great hair day |  |  |
 | 🪆 | OMENS › cursed_doll | A cursed doll on the doorstep |  |  |
 | 💥 | OMENS › every_mirror | Every mirror in town broke at once |  | ×3 |
-| 🌠 | OMENS › shooting_star | A shooting star granted a wish |  |  |
+| 🌠 | OMENS › shooting_star | A shooting star granted a wish |  | ×2 |
 | 🕊️ | OMENS › pigeon_bow | The pigeons bowed |  |  |
 | 🐸 | FLAG_DATE_OMENS › witching_friday | A witch's Friday the 13th |  | ×7 |
 | 🔪 | DATE_OMENS › friday_13th | Friday the 13th |  | ×2 |
-| 🎆 | DATE_OMENS › new_year | New Year's Day |  |  |
+| 🎆 | DATE_OMENS › new_year | New Year's Day |  | ×2 |
 | 💘 | DATE_OMENS › valentines_day | Valentine's Day |  | ×3 |
 | 🐸 | DATE_OMENS › leap_day | Leap day |  | ×7 |
 | ☘️ | DATE_OMENS › st_patricks_day | St Patrick's Day |  |  |

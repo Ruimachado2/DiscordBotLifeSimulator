@@ -24,6 +24,50 @@ events/shopping/) are traits whose flag starts with "item_". Activities
 from ..types import Trait
 
 TRAITS: dict[str, Trait] = {
+    # Life ambitions (engine/ambitions.py): what the channel wants this life to be.
+    "ambition_fortune": {
+        "name": "Dreams of a fortune",
+        "description": "Money and work find them more often",
+        "categories": {"work": 1, "money_madness": 1, "weird_jobs": 1, "inventions": 1},
+    },
+    "ambition_family": {
+        "name": "Dreams of a family",
+        "description": "Love, home and family find them more often",
+        "categories": {"relationships": 1.5, "family_chaos": 1, "home_life": 1, "weddings": 1},
+    },
+    "ambition_town": {
+        "name": "Dreams of being the town's pride",
+        "description": "The town and its business find them more often",
+        "categories": {
+            "neighbours": 1.5,
+            "bureaucracy": 1.5,
+            "factions": 1,
+            "village_fete": 1,
+            "friends": 0.5,
+        },
+    },
+    "ambition_weird": {
+        "name": "Dreams of finding out",
+        "description": "The strange finds them more often",
+        "categories": {
+            "supernatural": 1.5,
+            "alien_abduction": 1,
+            "time_travel": 1,
+            "mutations": 1,
+            "cast": 1,
+        },
+    },
+    "ambition_adventure": {
+        "name": "Dreams of adventure",
+        "description": "The world outside finds them more often",
+        "categories": {
+            "travel_mishaps": 1.5,
+            "daredevils": 1,
+            "camping": 1,
+            "seaside": 1,
+            "sports_and_competitions": 0.5,
+        },
+    },
     # Injuries (engine/injuries.py): left by bad failures that hurt.
     # Each also lowers the most health the character can have. The
     # physio (/activity) or a lucky card heals them.

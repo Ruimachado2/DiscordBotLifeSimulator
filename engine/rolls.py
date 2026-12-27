@@ -296,8 +296,9 @@ def resolve_option(
         else None
     )
 
-    if extreme_sets:
-        extra_sets = resolve_sets(extreme_sets, character)
+    # What the choice does by itself (whatever the roll), then that outcome's extras.
+    for more_sets in filter(None, (option.get("choice_sets"), extreme_sets)):
+        extra_sets = resolve_sets(more_sets, character)
         extra_flags = extra_sets.pop("flags", [])
         extra_rep = extra_sets.pop("rep", {})
         sets.update(extra_sets)

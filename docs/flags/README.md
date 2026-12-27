@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-217 flags in 48 files.
+222 flags in 49 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -24,6 +24,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Alien abduction](alien_abduction.md) | 2 | Flags used by the cards in the alien abduction category |
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
 | [Amateur dramatics](amateur_dramatics.md) | 1 | Flags used by the cards in the amateur dramatics category |
+| [Ambitions](ambitions.md) | 5 | Flags used by the cards in the ambitions category |
 | [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
 | [Cast](cast.md) | 6 | Flags used by the cards in the cast category |
 | [Celebrity encounters](celebrity_encounters.md) | 1 | Flags used by the cards in the celebrity encounters category |

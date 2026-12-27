@@ -193,6 +193,17 @@ def initialize():
         """)
         db.execute("CREATE INDEX IF NOT EXISTS scheduled_game ON scheduled (game_id, day)")
 
+        # The steps of a life ambition already done (engine/ambitions.py).
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS ambition_steps (
+                game_id INTEGER NOT NULL,
+                ambition TEXT,
+                step INTEGER,
+                day INTEGER,
+                PRIMARY KEY (game_id, ambition, step)
+            )
+        """)
+
         # Which choice brought something about ("flag:famous", "event:some_id"),
         # and the days that followed from an earlier choice (engine/consequences.py).
         db.execute("""

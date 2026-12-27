@@ -185,6 +185,8 @@ class Option(TypedDict):
     """A tip, prize or sale: money paid on the results named ("success": "+S")."""
     performance_lost: NotRequired[dict[str, str]]
     """Trouble at work: job performance lost on the results named, if they have a job."""
+    choice_sets: NotRequired[Sets]
+    """Fields changed whatever the roll: what picking this says or does by itself."""
     sets: NotRequired[Sets]
     """Fields changed on a success."""
     failure_sets: NotRequired[Sets]
@@ -520,6 +522,8 @@ class DayReport(TypedDict):
     """Depression set in or lifted today."""
     place_news: list[str]
     """Arriving somewhere, coming home, a job lost while away (places.py)."""
+    ambition_news: list[str]
+    """Steps of the life ambition ticked off, or the ambition fulfilled (ambitions.py)."""
     demon_news: list[str]
     """The demon moving in or out, and money he doubled (demon.py)."""
     phoenix: str | None
@@ -621,6 +625,24 @@ class Form(TypedDict):
     own_events_only: NotRequired[bool]
     worn_out: NotRequired[str]
     no_mutations: NotRequired[bool]
+
+
+class AmbitionStep(TypedDict):
+    """One step of a life ambition (data/ambitions.py)."""
+
+    name: str
+    any_of: list[Conditions]
+    """It's done when any of these conditions holds."""
+
+
+class Ambition(TypedDict):
+    """A goal for the whole life (data/ambitions.py)."""
+
+    emoji: str
+    name: str
+    crossroads: str
+    """The id of the card booked halfway."""
+    steps: list[AmbitionStep]
 
 
 class Trait(TypedDict):

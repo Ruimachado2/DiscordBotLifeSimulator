@@ -5,6 +5,7 @@ and the weighted draw.
 
 import random
 from collections.abc import Container, Iterable, Mapping
+from typing import NamedTuple
 
 import database
 from events import EVENTS, get_event
@@ -63,27 +64,19 @@ def recent_draws(character: Character) -> dict[str, int]:
     }
 
 
-def repeat_factor(event: Event, recent: Mapping[str, int]) -> float:
+def repeat_factor(event: Event, state: "DrawState") -> float:
     """
     How much less likely a recent event is: REPEAT_MIN_FACTOR the day after,
     back to normal at the end of REPEAT_WINDOW_DAYS. Recent categories too.
     """
 
     factor = 1.0
-    days = recent.get(event["id"])
+    days = state.recent.get(event["id"])
 
     if days is not None:
         factor *= REPEAT_MIN_FACTOR + (1 - REPEAT_MIN_FACTOR) * min(1, days / REPEAT_WINDOW_DAYS)
 
-    categories = set()
-
-    for event_id, ago in recent.items():
-        seen = get_event(event_id)
-
-        if seen and ago <= CATEGORY_RECENT_DAYS:
-            categories.add(seen.get("category"))
-
-    if event.get("category") in categories:
+    if event.get("category") in state.recent_categories:
         factor *= CATEGORY_RECENT_FACTOR
 
     return factor
@@ -156,18 +149,46 @@ def fits_season(event: Event) -> bool:
     return season is not None and season["id"] == event["season"]
 
 
+# Cards that are never drawn at random are left out once, and most cards
+# always have two free options, so neither needs checking on every draw.
+_DRAWABLE = [
+    event
+    for event in EVENTS
+    if not menu_of(event)
+    and not event.get("followup_only")
+    and not event.get("meltdown")
+    and not event.get("ambush")
+]
+_MENU_CARDS = {event["id"] for event in EVENTS if menu_of(event)}
+_ALWAYS_HAS_OPTIONS = {
+    event["id"]
+    for event in EVENTS
+    if sum(
+        not option.get("conditions") and "money" not in option["effects"]
+        for option in event["options"]
+    )
+    >= 2
+}
+
+
+def has_enough_options(event: Event, character: Character) -> bool:
+    """Would the poll have at least two options of the event's own?"""
+
+    return event["id"] in _ALWAYS_HAS_OPTIONS or len(real_options(event, character)) >= 2
+
+
 def can_happen(event: Event, character: Character, happened: set[str]) -> bool:
     """Same rules as event_blockers, but stops at the first one that fails."""
 
     return (
-        not menu_of(event)
+        event["id"] not in _MENU_CARDS
         and fits_age(event, character["age"])
         and fits_form(event, character)
         and fits_place(event, character)
         and fits_season(event)
         and not (event.get("once") and event["id"] in happened)
         and meets_conditions(event.get("conditions"), character)
-        and len(real_options(event, character)) >= 2
+        and has_enough_options(event, character)
     )
 
 
@@ -205,14 +226,7 @@ def eligible_events(
     if followup:
         return [followup], "follow-up"
 
-    possible = [
-        event
-        for event in EVENTS
-        if not event.get("followup_only")
-        and not event.get("meltdown")
-        and not event.get("ambush")
-        and can_happen(event, character, happened)
-    ]
+    possible = [event for event in _DRAWABLE if can_happen(event, character, happened)]
 
     fresh = [e for e in possible if e["title"] not in recent_titles]
 
@@ -226,16 +240,12 @@ def eligible_events(
     # at least two options the character can pick.
     fallback = [
         event
-        for event in EVENTS
+        for event in _DRAWABLE
         if not event.get("conditions")
         and fits_form(event, character)
         and fits_place(event, character)
-        and not event.get("followup_only")
-        and not event.get("meltdown")
-        and not event.get("ambush")
-        and not menu_of(event)
         and not event.get("once")
-        and len(real_options(event, character)) >= 2
+        and has_enough_options(event, character)
     ]
 
     return fallback, "fallback"
@@ -247,19 +257,71 @@ def days_in_form(character: Character) -> int:
     return character["day"] - character.get("form_day", 1)
 
 
-def event_weight(
-    event: Event,
+class DrawState(NamedTuple):
+    """What decides today's chances, worked out once for all the events (draw_state())."""
+
+    recent: Mapping[str, int]
+    """recent_draws(): events and categories seen lately are less likely."""
+    recent_categories: Container[str | None]
+    category_weights: dict[str, float]
+    """How much likelier each category is for this character today."""
+
+
+def draw_state(character: Character) -> DrawState:
+    recent = recent_draws(character)
+    recent_events = [
+        get_event(event_id) for event_id, ago in recent.items() if ago <= CATEGORY_RECENT_DAYS
+    ]
+    wished = wish_categories()
+    boosts = crossover_weights(character)
+
+    return DrawState(
+        recent=recent,
+        recent_categories={event.get("category") for event in recent_events if event},
+        category_weights={
+            category: category_weight(category, character, wished, boosts)
+            for category in _CATEGORIES
+        },
+    )
+
+
+_CATEGORIES = {event["category"] for event in EVENTS}
+
+
+def category_weight(
+    category: str,
     character: Character,
-    wished: Container[str] = (),
-    boosts: Mapping[str, float] | None = None,
-    recent: Mapping[str, int] | None = None,
+    wished: Container[str],
+    boosts: Mapping[str, float],
 ) -> float:
     """
+    How much likelier events of this category are for this character: the
+    personality, traits, crossovers (boosts), wants and fears (wished) and
+    the season.
+    """
+
+    weight = personality_weight(category, character)
+
+    for _, trait in traits_of(character):
+        weight *= 1 + trait.get("categories", {}).get(category, 0)
+
+    weight *= boosts.get(category, 1)
+
+    if category in wished:
+        weight *= 1 + WISH_EXTRA_WEIGHT
+
+    season = current_season()
+
+    if season:
+        weight *= season["categories"].get(category, 1)
+
+    return weight
+
+
+def event_weight(event: Event, character: Character, state: DrawState) -> float:
+    """
     How likely an event is to be drawn. "weight_grows" adds weight for
-    every 10 days in the current form: vampire hunters close in. wished
-    is the categories that could make the want or fear happen
-    (wish_categories()): they're likelier. recent is recent_draws(): events
-    and categories seen lately are less likely (repeat_factor()).
+    every 10 days in the current form: vampire hunters close in.
     """
 
     weight: float = event.get("weight", 1)
@@ -267,29 +329,7 @@ def event_weight(
     if "weight_grows" in event:
         weight += event["weight_grows"] * days_in_form(character) / 10
 
-    weight *= personality_weight(event, character)
-
-    for _, trait in traits_of(character):
-        weight *= 1 + trait.get("categories", {}).get(event.get("category"), 0)
-
-    # Crossovers (crossovers.py); boosts is crossover_weights(), passed in
-    # when weighing many events at once.
-    if boosts is None:
-        boosts = crossover_weights(character)
-    weight *= boosts.get(event.get("category", ""), 1)
-
-    if event.get("category") in wished:
-        weight *= 1 + WISH_EXTRA_WEIGHT
-
-    season = current_season()
-
-    if season:
-        weight *= season["categories"].get(event.get("category"), 1)
-
-    if recent:
-        weight *= repeat_factor(event, recent)
-
-    return weight
+    return weight * state.category_weights[event["category"]] * repeat_factor(event, state)
 
 
 def choose_event(character: Character | None = None, exclude: Container[str] = ()) -> Event:
@@ -316,9 +356,7 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
     )
     eligible = [e for e in eligible if e["id"] not in exclude] or eligible
 
-    wished = wish_categories()
-    boosts = crossover_weights(character)
-    recent = recent_draws(character)
-    weights = [event_weight(event, character, wished, boosts, recent) for event in eligible]
+    state = draw_state(character)
+    weights = [event_weight(event, character, state) for event in eligible]
 
     return random.choices(eligible, weights=weights)[0]

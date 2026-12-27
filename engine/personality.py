@@ -14,7 +14,7 @@ from .data.personality import (
     SCORE_MAX,
     SCORE_MIN,
 )
-from .types import Character, Event, Modifier, Option, Scores, StatChecks
+from .types import Character, Modifier, Option, Scores, StatChecks
 
 # The special effects a scale can have, per point of score (data/personality.py).
 PersonalityEffect = Literal["wages", "lifestyle", "treat_joy", "lonely_below"]
@@ -142,10 +142,9 @@ def personality_normals(character: Character) -> dict[str, int]:
     return shifts
 
 
-def personality_weight(event: Event, character: Character) -> float:
-    """How much likelier (or rarer) an event is for this personality."""
+def personality_weight(category: str, character: Character) -> float:
+    """How much likelier (or rarer) events of a category are for this personality."""
 
-    category = event.get("category")
     multiplier: float = 1
 
     for scale, score in personality_of(character).items():
