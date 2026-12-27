@@ -193,6 +193,33 @@ def initialize():
         """)
         db.execute("CREATE INDEX IF NOT EXISTS scheduled_game ON scheduled (game_id, day)")
 
+        # Which choice brought something about ("flag:famous", "event:some_id"),
+        # and the days that followed from an earlier choice (engine/consequences.py).
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS causes (
+                game_id INTEGER NOT NULL,
+                cause TEXT,
+                day INTEGER,
+                event_id TEXT,
+                event_title TEXT,
+                option_label TEXT,
+                picked_by TEXT,
+                PRIMARY KEY (game_id, cause)
+            )
+        """)
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS links (
+                game_id INTEGER NOT NULL,
+                day INTEGER,
+                event_id TEXT,
+                event_title TEXT,
+                cause_day INTEGER,
+                cause_title TEXT,
+                cause_option TEXT
+            )
+        """)
+        db.execute("CREATE INDEX IF NOT EXISTS links_game ON links (game_id, day)")
+
         db.execute("""
             CREATE TABLE IF NOT EXISTS votes (
                 game_id INTEGER,

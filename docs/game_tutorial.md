@@ -338,6 +338,19 @@ again in three ways:
 So it's worth remembering what the character has been up to. A new life
 starts with a clean slate.
 
+The bot tells you when a choice matters:
+
+- **🧵 Because of an earlier choice**, on a poll: the day, the event and
+  the pick that led to today's event.
+- **🐘 To be continued**, on a result: this one will matter later. It
+  never says how.
+- **⚖️ Without … this would have failed** (or worked), on a result: the
+  one bonus or penalty that tipped the roll. When it isn't there, the
+  dice alone decided.
+- **🧭 The choices that shaped this life**: up to six turning points and
+  what came of each. They're in `/story` at any time, and on the
+  character's death notice.
+
 Big changes (a mutation, depression, a new form...) can also bring a
 [reaction](#reactions) the next day: someone close to the character
 turns up with something to say about it.
@@ -2241,7 +2254,7 @@ need finding.
 |---|---|
 | `/status` | The character's stats, age, home, job, family, personality, traits and streaks |
 | `/achievements` | This life's achievements, the closest ones still to earn (with how far along you are) and hints for the ones that need finding |
-| `/story` | The character's recent events |
+| `/story` | The choices that shaped this life so far, and the most recent events |
 | `/recap` | How the life has gone since the last weekly recap |
 | `/voters` | The voter leaderboard for this life |
 | `/hall` | The hall of past lives: the best scores so far |

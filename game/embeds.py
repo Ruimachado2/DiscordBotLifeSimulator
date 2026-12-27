@@ -17,6 +17,12 @@ from .text import (
     trait_changes_text,
 )
 
+# Discord's limit for the text of one field.
+FIELD_MAX_CHARACTERS = 1024
+
+# How many of the last events the death card lists.
+FINAL_MOMENTS_SHOWN = 3
+
 
 def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
     description = event["description"]
@@ -49,6 +55,13 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
             f"**{format_modifier(omen['modifier'])}**"
             + (" (ignores the usual limit)" if omen.get("wild") else ""),
             inline=False,
+        )
+
+    because = engine.because_text(engine.event_cause(event, character))
+
+    if because:
+        embed.add_field(
+            name=f"{EMOJI.BECAUSE} Because of an earlier choice", value=because, inline=False
         )
 
     risk = engine.meltdown_risk_text(character)
@@ -164,6 +177,13 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
     return embed
 
 
+def deciding_line(report):
+    """The modifier that made the difference, as a line of the results (may be empty)."""
+
+    decided = engine.deciding_text(report)
+    return f"{EMOJI.DECIDED_BY} {decided}\n" if decided else ""
+
+
 def results_embed(report, votes):
     option = report["option"]
     result = report["result"]
@@ -203,11 +223,17 @@ def results_embed(report, votes):
             f"**Community decision:** {decision}\n\n"
             f"{vote_line}"
             f"{roll_line}\n\n"
-            f"**Outcome:** {result['outcome']}\n\n"
+            f"**Outcome:** {result['outcome']}\n"
+            f"{deciding_line(report)}\n"
             f"**What happened:**\n{result['narrative']}"
         ),
         color=(discord.Color.green() if level >= engine.HIGH_SUCCESS else discord.Color.orange()),
     )
+
+    hint = engine.memory_hint(report)
+
+    if hint:
+        embed.add_field(name=f"{EMOJI.REMEMBERED} To be continued", value=hint, inline=False)
 
     # Explain where the modifier came from.
     if result["modifiers"]:
@@ -308,10 +334,12 @@ def death_embed(report):
 
     highlights = (
         "\n".join(
-            f"Day {row['day']}: {row['event_title']} ({row['outcome']})" for row in history[:5]
+            f"Day {row['day']}: {row['event_title']} ({row['outcome']})"
+            for row in history[:FINAL_MOMENTS_SHOWN]
         )
         or "Nothing much happened."
     )
+    story = engine.turning_points_text()
 
     embed = discord.Embed(
         title=f"{EMOJI.GRAVE} Rest in Peace",
@@ -324,6 +352,13 @@ def death_embed(report):
     )
 
     life = report["life"]
+
+    if story:
+        embed.add_field(
+            name=f"{EMOJI.TURNING_POINTS} The choices that shaped this life",
+            value=story[:FIELD_MAX_CHARACTERS],
+            inline=False,
+        )
 
     embed.add_field(name="Final moments", value=highlights, inline=False)
     embed.add_field(name="Final stats", value=status_text(character), inline=False)

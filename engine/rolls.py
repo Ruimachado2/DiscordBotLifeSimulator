@@ -13,6 +13,7 @@ from .data.constants import (
     CUPIDS_CHARM_CATEGORIES,
     CUPIDS_CHARM_FLAG,
     DEFAULT_FAILURE_MULTIPLIERS,
+    DIFFICULTY,
     FAILURE_EFFECT_MULTIPLIERS,
     HIGH_FAILURE,
     HIGH_SUCCESS,
@@ -122,6 +123,34 @@ def calculate_outcome(roll: int, total: int) -> tuple[str, int]:
         )
 
     return OUTCOME_NAMES[level], level
+
+
+def deciding_modifier(result: RollResult) -> Modifier | None:
+    """
+    The one modifier that made the difference: without it, a success would
+    have been a failure (or the other way round). The biggest one if several
+    would do. None on a natural 1 or 20, or when the dice alone decided.
+    """
+
+    if result["roll"] in (1, 20):
+        return None
+
+    bonus = DIFFICULTY[result["difficulty"]][1]
+    # The difficulty is listed last and belongs to the option, not the character.
+    state = result["modifiers"][:-1] if bonus else result["modifiers"]
+    succeeded = result["level"] >= MILD_SUCCESS
+    decided = []
+
+    for index, (reason, amount) in enumerate(state):
+        others = state[:index] + state[index + 1 :]
+        _, level = calculate_outcome(
+            result["roll"], result["roll"] + total_modifier(others) + bonus
+        )
+
+        if (level >= MILD_SUCCESS) != succeeded:
+            decided.append((reason, amount))
+
+    return max(decided, key=lambda modifier: abs(modifier[1])) if decided else None
 
 
 def second_thought(character: Character) -> tuple[int, list[str], str]:

@@ -122,6 +122,11 @@ def show_poll(event: Event, character: Character) -> list[Option]:
             )
         )
 
+    because = engine.because_text(engine.event_cause(event, character))
+
+    if because:
+        print(cyan(f"\n  {EMOJI.BECAUSE} {because.replace('*', '')}"))
+
     risk = engine.meltdown_risk_text(character)
 
     if event.get("meltdown"):
@@ -243,8 +248,17 @@ def show_results(report: DayReport, votes_text: str | None = None) -> None:
 
         colour = green if result["level"] >= engine.HIGH_SUCCESS else yellow
         print(f"  Outcome:  {colour(bold(result['outcome']))}")
+        decided = engine.deciding_text(report)
+
+        if decided:
+            print(f"  {EMOJI.DECIDED_BY} {decided.replace('*', '')}")
+
         print()
         wrap(result["narrative"])
+        hint = engine.memory_hint(report)
+
+        if hint:
+            print(cyan(f"\n  {EMOJI.REMEMBERED} {hint}"))
 
         if result["modifiers"]:
             print()
@@ -377,6 +391,13 @@ def show_death(report: DayReport) -> None:
     heading(f"{EMOJI.GRAVE} Rest in Peace")
     print(red(bold(f"  {report['cause']}.")))
     print(f"  They lived to {after['age']}, surviving {after['day']} days of decisions.")
+    story = engine.turning_points_text()
+
+    if story:
+        print(f"  {EMOJI.TURNING_POINTS} The choices that shaped this life")
+        for line in story.replace("*", "").splitlines():
+            print(f"    {line}")
+
     print(f"  {EMOJI.LIFE_SCORE} Life score: {bold(life['score'])}")
 
     note = engine.death_note(report["cause"], life["life"])
