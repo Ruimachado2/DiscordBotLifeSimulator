@@ -57,6 +57,13 @@ HUNTERS: dict[str, Hunter] = {
         "easier_to_find": {"mood_going_viral": 0.15},
         "emoji": "🪿",
     },
+    # The governor of Little Bracing Open Prison, after the tunnel
+    # (events/open_prison/tunnel_night.py).
+    "governor": {
+        "name": "Governor Thrupp",
+        "easier_to_find": {"mood_going_viral": 0.15},
+        "emoji": "🧺",
+    },
 }
 
 # "-wanted_any" in a card's sets calls every hunter off at once.

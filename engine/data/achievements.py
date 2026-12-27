@@ -480,6 +480,48 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: "escaped_galactic_services" in life["character"]["flags"],
     },
     {
+        "id": "back_from_the_eighties",
+        "name": "Back from the Eighties",
+        "description": "Find your way home from 1987",
+        "check": lambda life: "escaped_1987" in life["character"]["flags"],
+    },
+    {
+        "id": "time_served",
+        "name": "Time Served",
+        "description": "Leave Little Bracing Open Prison the honest way",
+        "check": lambda life: "served_time" in life["character"]["flags"],
+    },
+    {
+        "id": "handrail_and_all",
+        "name": "Handrail and All",
+        "description": "Tunnel out of Little Bracing Open Prison",
+        "check": lambda life: "tunnelled_out" in life["character"]["flags"],
+    },
+    {
+        "id": "keeper_of_the_bread",
+        "name": "Keeper of the Bread",
+        "description": "Be knighted by the Goose King",
+        "check": lambda life: "goose_bread_keeper" in life["character"]["flags"],
+    },
+    {
+        "id": "seat_of_power",
+        "name": "Seat of Power",
+        "description": "Become a minister at Muddle Junction",
+        "check": lambda life: "junction_minister" in life["character"]["flags"],
+    },
+    {
+        "id": "dry_land",
+        "name": "Dry Land",
+        "description": "Get off the SS Second Helping",
+        "check": lambda life: "left_the_cruise" in life["character"]["flags"],
+    },
+    {
+        "id": "in_triplicate",
+        "name": "In Triplicate",
+        "description": "Get out of Sub-Basement 9",
+        "check": lambda life: "left_sub_basement" in life["character"]["flags"],
+    },
+    {
         "id": "small_hero",
         "name": "Small Hero",
         "description": "Stand up for Thimbledown against the wasps",
@@ -548,6 +590,13 @@ PROGRESS: dict[str, Callable[[dict[str, Any]], tuple[int, int]]] = {
 # Hints for the achievements that need finding, shown in /achievements
 # until they're earned. Nudges for players, not spoilers.
 HINTS: dict[str, str] = {
+    "back_from_the_eighties": "Not every door by the loos at the Dog and Duck is a loo",
+    "time_served": "Return your deckchairs. Or don't, and be a model prisoner",
+    "handrail_and_all": "The gate's open, but where's the dignity in it?",
+    "keeper_of_the_bread": "Be very, very good to the geese, and wait for a boat",
+    "seat_of_power": "When they say 'all change', believe them. Then stand for something",
+    "dry_land": "Win the raffle. Then try to stop winning it",
+    "in_triplicate": "Some council lifts have more buttons than floors",
     "small_hero": "Get to know the scientist down the road, and mind the ray",
     "light_fantastic": "Four mushrooms in a ring. One of them hums",
     "master_thief": "Somebody's always got a ridiculous plan. Say yes to the next one",

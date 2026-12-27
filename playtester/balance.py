@@ -291,6 +291,8 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
                 if pid != engine.HOME
             ),
             ("Became a Flumpanian citizen", has_flag("flumpanian_citizen"), None),
+            ("Escaped from prison by tunnel", has_flag("tunnelled_out"), None),
+            ("Knighted by the Goose King", has_flag("goose_bread_keeper"), None),
             ("Had a strange mood", has_flag("had_strange_mood"), (3, 25)),
             ("Met the Grand Cap (the mushroom trip)", has_flag("met_the_grand_cap"), None),
             ("Made an artefact", has_flag("item_artefact_"), None),

@@ -97,4 +97,62 @@ PLACES: dict[str, Place] = {
         "time_stands_still": True,
         "in_their_head": True,
     },
+    # 1987 (events/year_1987/), through the third door at the Dog and Duck.
+    # Home waits, and what happens there comes back later as cards in
+    # events/time_travel/ (Mr Pemberton, the savings book, the time capsule).
+    "year_1987": {
+        "name": "Stuck in 1987",
+        "emoji": "🕺",
+        "description": "Big hair, bigger shoulders, and home remembers what you do here: +1 on social rolls",
+        "checks": {"social": 1},
+        "time_stands_still": True,
+    },
+    # Little Bracing Open Prison (events/open_prison/), after losing in court
+    # or giving up to the governor. Out by parole, or by tunnel, which makes
+    # the character wanted (data/wanted.py "governor").
+    "open_prison": {
+        "name": "Inside Little Bracing Open Prison",
+        "emoji": "🧺",
+        "description": "No bars, a low hedge and a great deal of jam: +1 on fitness rolls, a little stress every day",
+        "checks": {"fitness": 1},
+        "daily": {"stress": 1},
+        "abroad": True,
+    },
+    # The Goose King's Court (events/goose_court/), by invitation or by
+    # warrant. Standing with the geese helps or hurts every roll there
+    # (data/crossovers.py).
+    "goose_court": {
+        "name": "At the Goose King's Court",
+        "emoji": "👑",
+        "description": "Bread, banners and long memories: how the geese feel about you changes every roll",
+        "abroad": True,
+    },
+    # Muddle Junction (events/muddle_junction/), where trains stop and the
+    # passengers have formed a government.
+    "muddle_junction": {
+        "name": "Stranded at Muddle Junction",
+        "emoji": "🚉",
+        "description": "Four hundred passengers, one kiosk and a government: +1 on social rolls, a little stress every day",
+        "checks": {"social": 1},
+        "daily": {"stress": 1},
+        "abroad": True,
+    },
+    # The SS Second Helping (events/endless_cruise/): lovely, and bad for the
+    # character. Out of money, they're put ashore (cruise_account_suspended).
+    "endless_cruise": {
+        "name": "Aboard the SS Second Helping",
+        "emoji": "🛳️",
+        "description": "Happier every day, and a little poorer and less fit. Nobody mentions going home",
+        "daily": {"happiness": 2, "stress": -1, "money": -4, "fitness": -1},
+        "abroad": True,
+    },
+    # Sub-Basement 9 (events/sub_basement/), under the council offices. The
+    # way out needs three stamps (the "stamp_" flags), or a week's wait.
+    "sub_basement": {
+        "name": "Lost in Sub-Basement 9",
+        "emoji": "🗄️",
+        "description": "Three stamps to get out, and it's always lunchtime: a little stress every day",
+        "daily": {"stress": 1},
+        "time_stands_still": True,
+    },
 }

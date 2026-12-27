@@ -1,0 +1,85 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   y1987_cupboard_hums [year_1987/cupboard_hums.py]: any option except stay_for_last_orders on a loss (in 2 days); stay_for_last_orders (in 3 days)
+# May book:
+#   y1987_cupboard_hums [year_1987/cupboard_hums.py]: any option except stay_for_last_orders on a loss (in 2 days); stay_for_last_orders (in 3 days), if its conditions hold
+# --- End of story links ---
+
+# The way home from 1987: it only opens after a few days, then turns up often.
+
+EVENT = {
+    "id": "y1987_cupboard_hums",
+    "title": "The Cupboard Is Humming",
+    "place": "year_1987",
+    "weight": 8,
+    "conditions": {"days_away": {"min": 3}},
+    "description": "The cupboard by the loos has started to hum, and there's a light under the door the colour of a phone screen. The brass plate now says NOW.\n\n'That'll be yours,' says Val. 'Don't dawdle. And don't take the ashtray.'",
+    "options": [
+        {
+            "label": "Step in and shut the door",
+            "description": "Eyes closed. Elbows in.",
+            "critical_success": "You step out into your own year with perfect hair. Your drink is where you left it, and still cold.",
+            "success": "There's a smell of polish, then of chips. You're home, and it's the same evening.",
+            "mild_success": "You come home by way of what feels like 1994. Nothing's wrong with it. You just hadn't planned to.",
+            "mild_failure": "It's a cupboard. You stand among the mops until Val lets you out.",
+            "failure": "The hum stops as you shut the door. Apparently you dawdled.",
+            "critical_failure": "You step out into 1987 again, but Tuesday.",
+            "checks": {"health": 1},
+            "effects": {"happiness": "+L", "stress": "-M"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"place": "home", "flags": ["escaped_1987"]},
+            "failure_followup": {"event": "y1987_cupboard_hums", "in_days": 2},
+        },
+        {
+            "label": "Say a proper goodbye first",
+            "description": "It's only manners.",
+            "critical_success": "The whole pub sings you into the cupboard. Val pretends to have something in her eye. You land at home still humming.",
+            "success": "You shake every hand in the place and step through at the very last moment. Home.",
+            "mild_success": "You say goodbye twice, because the first time you walk into the gents. Then home.",
+            "mild_failure": "You say goodbye so well that they buy you another drink, and the light goes out.",
+            "failure": "Somebody starts a speech. It's your speech. The cupboard gives up waiting.",
+            "critical_failure": "You get to 'and finally' as the door locks itself.",
+            "conduct": "kind",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+M"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"place": "home", "flags": ["escaped_1987"]},
+            "failure_followup": {"event": "y1987_cupboard_hums", "in_days": 2},
+        },
+        {
+            "label": "Take the ashtray",
+            "description": "It's shaped like a duck. Be reasonable.",
+            "critical_success": "It fits in your sleeve as if it were made to. On your own shelf, it sells itself to a collector within the hour.",
+            "success": "You make it home with the duck under your coat. A dealer gives you good money for it.",
+            "mild_success": "You make it home with the duck's head. It's worth a little.",
+            "mild_failure": "Val is standing in front of the cupboard with her hand out.",
+            "failure": "The cupboard won't open for thieves. It's quite clear about it.",
+            "critical_failure": "You drop it. It was holding up the shelf. Val hands you a dustpan and a bill.",
+            "conduct": "shifty",
+            "checks": {"stress": -1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"place": "home", "flags": ["escaped_1987"]},
+            "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
+            "money_lost": {"critical_failure": "-S"},
+            "failure_followup": {"event": "y1987_cupboard_hums", "in_days": 2},
+        },
+        {
+            "label": "Stay for last orders",
+            "description": "Another day won't hurt. It's not even your day.",
+            "critical_success": "It's the best night anyone's had since 1986. The cupboard hums along in tune.",
+            "success": "You stay for one more, and the evening is as warm as toast.",
+            "mild_success": "It's a nice night, with a slightly long bit about golf.",
+            "mild_failure": "The song that comes on is one you can't stand, in any year.",
+            "failure": "Somebody asks if you've somewhere to be. You do, and it's decades off.",
+            "critical_failure": "You're put on washing-up. The cupboard goes dark, rather pointedly.",
+            "difficulty": "easy",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "followup": {"event": "y1987_cupboard_hums", "in_days": 3},
+            "failure_followup": {"event": "y1987_cupboard_hums", "in_days": 3},
+        },
+    ],
+}

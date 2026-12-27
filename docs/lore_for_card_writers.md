@@ -225,6 +225,49 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
 - Glorp's forever-warm pebble (`forever_warm_pebble`) is a gift, never a
   weapon: cold-weather cards give it one extra option each.
 
+## 1987
+
+- The Dog and Duck, through the cupboard by the loos. Val the landlady knows
+  more than she says: never explain the cupboard or who else has used it.
+- The fixed cast may appear younger (Mr Pemberton counting his first bins),
+  except Old Agnes Nettle, who is exactly the same age. Never the family.
+- Something done there should come back at home: a card in
+  `events/time_travel/` with `after` and the `escaped_1987` flag.
+
+## Little Bracing Open Prison
+
+- No bars, no violence, no cruelty: a hedge, a jam rota and trust. Governor
+  Thrupp is never angry, only Disappointed (capital D), and that's far worse.
+- Regulars: Nigel the Spoon (in for spoons) and Soft Pauline (jam). Crimes are
+  petty and seaside-shaped. Adults only.
+
+## The Goose King's Court
+
+- Solemn, ceremonial and about bread. No goose there has a name, only a rank
+  (the chamberlain, the colonel). Butter is never mentioned politely.
+- The way in depends on standing, so a card must work for a guest and for
+  somebody in disgrace. Cards set `"faction": "geese"`.
+
+## Muddle Junction
+
+- A small, proud nation on a platform. Never explain the delay, and nobody
+  there says the word. The speaker is sorry, and means it.
+- Platform two is eight metres away and entirely foreign.
+
+## The SS Second Helping
+
+- Never sinister outright: everyone is kind, everything is delicious and
+  nobody will discuss land. Florian the steward is on the character's side,
+  as far as he can be.
+
+## Sub-Basement 9
+
+- The council played straight, nine floors down. Clerks are tired and correct,
+  never cruel. The three stamps are the green, the moss (kept by a librarian:
+  never say what the moss is for) and the invisible (kept by the ghost with a
+  patch).
+- Nobody has been to Sub-Basement 10.
+
 ## The crazy scientist
 
 - Written "{scientist}", and always "they". Cheerful, scorched and careless,

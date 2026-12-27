@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-368 uses of 206 different emojis, 90 of them used in more than one place.
+378 uses of 212 different emojis, 91 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -16,9 +16,11 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🧛 | 6 | CAST › vampire "Mr Ashgrove" (engine/data/cast.py)<br>CROSSOVERS › vampire_photosynthesis › name "🧛🌿 A vampire who needs sunshine" (engine/data/crossovers.py)<br>CROSSOVERS › glowing_vampire › name "🧛✨ Hard to hunt a vampire who glows" (engine/data/crossovers.py)<br>CROSSOVERS › vampire_romance › name "🧛 Dark and mysterious, and up all night" (engine/data/crossovers.py)<br>FACTIONS › vampires "The Vampires" (engine/data/factions.py)<br>FORMS › vampire "Vampire" (engine/data/forms.py) |
 | 🔮 | 5 | CROSSOVERS › precog_rival › name "🔮 Saw {rival}'s next move coming" (engine/data/crossovers.py)<br>CROSSOVERS › precog_crisis › name "🔮 Had a feeling this would happen" (engine/data/crossovers.py)<br>EMOJI › PREDICTION (engine/data/emojis.py)<br>EMOJI › SPELLS (engine/data/emojis.py)<br>MUTATIONS › mut_precognition "Precognition" (engine/data/mutations.py) |
 | 🧠 | 5 | CROSSOVERS › telepathy_affair › name "🧠 Hears {partner} coming up the stairs" (engine/data/crossovers.py)<br>CROSSOVERS › telepathy_partner › name "🧠 Knows what {partner} is really thinki…" (engine/data/crossovers.py)<br>EMOJI › INTELLIGENCE (engine/data/emojis.py)<br>MUTATIONS › mut_telepathy "Telepathy" (engine/data/mutations.py)<br>BLESSINGS › bless_big_brain "Big Brain Week" (engine/data/tokens.py) |
+| 🪿 | 5 | CROSSOVERS › goose_court_guest › name "🪿 An honoured guest of the geese" (engine/data/crossovers.py)<br>CROSSOVERS › goose_court_defendant › name "🪿 The geese haven't forgotten" (engine/data/crossovers.py)<br>FACTIONS › geese "The Geese" (engine/data/factions.py)<br>HUNTERS › geese "The Geese" (engine/data/wanted.py)<br>FEARS › animals "Afraid of animals (especially geese)" (engine/data/wishes.py) |
 | 🤡 | 4 | CAST › clown "Bobo the Unforgiving" (engine/data/cast.py)<br>CRAZY_DATES › april_fools "April Fools' Day" (engine/data/crazy_days.py)<br>MOODLETS › mood_meme "Living meme" (engine/data/moodlets.py)<br>DATE_OMENS › april_fools "April Fools' Day" (engine/data/omens.py) |
 | 💪 | 4 | CAST › lifter "Bernadette" (engine/data/cast.py)<br>EMOJI › FITNESS (engine/data/emojis.py)<br>FACTIONS › gym_chads "The Gym Chads" (engine/data/factions.py)<br>MOODLETS › mood_pumped "Pumped" (engine/data/moodlets.py) |
 | 🍀 | 4 | VOTER_AWARDS "🍀 Lucky charm" (engine/data/constants.py)<br>EMOJI › LUCKY (engine/data/emojis.py)<br>EMOJI › VOTER_LUCKY (engine/data/emojis.py)<br>OMENS › four_leaf_clover "A four-leaf clover" (engine/data/omens.py) |
+| 💀 | 4 | VOTER_AWARDS "💀 Jinx" (engine/data/constants.py)<br>CROSSOVERS › deceased_downstairs › name "💀 Has been filed before" (engine/data/crossovers.py)<br>EMOJI › DEATH_SEEN (engine/data/emojis.py)<br>EMOJI › VOTER_JINXED (engine/data/emojis.py) |
 | 🎲 | 4 | VOTER_AWARDS "🎲 Fate's favourite" (engine/data/constants.py)<br>EMOJI › ROLL (engine/data/emojis.py)<br>EMOJI › RESULTS (engine/data/emojis.py)<br>EMOJI › FATE (engine/data/emojis.py) |
 | 💰 | 4 | VOTER_AWARDS "💰 Patron" (engine/data/constants.py)<br>EMOJI › MONEY (engine/data/emojis.py)<br>EMOJI › SPONSOR (engine/data/emojis.py)<br>WANTS › fortune "Wants to strike it rich" (engine/data/wishes.py) |
 | ✨ | 4 | CROSSOVERS › glowing_vampire › name "🧛✨ Hard to hunt a vampire who glows" (engine/data/crossovers.py)<br>EMOJI › TRAIT (engine/data/emojis.py)<br>EMOJI › MEET (engine/data/emojis.py)<br>BLESSINGS › bless_glowing_skin "Glowing Skin" (engine/data/tokens.py) |
@@ -29,7 +31,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💔 | 3 | CAST › ex "ex" (engine/data/cast.py)<br>MOODLETS › mood_heartbroken "Heartbroken" (engine/data/moodlets.py)<br>FEARS › heartbreak "Afraid of being dumped" (engine/data/wishes.py) |
 | 🎯 | 3 | VOTER_AWARDS "🎯 Most influential" (engine/data/constants.py)<br>VOTER_AWARDS "🎯 Punching bag" (engine/data/constants.py)<br>EMOJI › MODIFIERS (engine/data/emojis.py) |
 | 🗳️ | 3 | VOTER_AWARDS "🗳️ Most dedicated" (engine/data/constants.py)<br>EMOJI › VOTING_RESULTS (engine/data/emojis.py)<br>EMOJI › VOTERS (engine/data/emojis.py) |
-| 💀 | 3 | VOTER_AWARDS "💀 Jinx" (engine/data/constants.py)<br>EMOJI › DEATH_SEEN (engine/data/emojis.py)<br>EMOJI › VOTER_JINXED (engine/data/emojis.py) |
 | 🕯️ | 3 | VOTER_AWARDS "🕯️ Exorcist" (engine/data/constants.py)<br>EMOJI › CLOSE_SHAVE (engine/data/emojis.py)<br>EMOJI › EXORCISE (engine/data/emojis.py) |
 | 🎁 | 3 | VOTER_AWARDS "🎁 Philanthropist" (engine/data/constants.py)<br>EMOJI › DONATE (engine/data/emojis.py)<br>EMOJI › INHERITANCE (engine/data/emojis.py) |
 | 🎃 | 3 | CRAZY_DATES › halloween "Halloween" (engine/data/crazy_days.py)<br>DATE_OMENS › halloween "Halloween night" (engine/data/omens.py)<br>SEASONS › spooky "Spooky season" (engine/data/seasons.py) |
@@ -47,7 +48,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🌧️ | 3 | EMOJI › SLUMP (engine/data/emojis.py)<br>EMOJI › GLOOM (engine/data/emojis.py)<br>CURSES › curse_raincloud "Curse of the Personal Raincloud" (engine/data/tokens.py) |
 | 🛒 | 3 | EMOJI › SHOP (engine/data/emojis.py)<br>HUNTERS › shopkeeper "The Shopkeeper" (engine/data/wanted.py)<br>HUNTERS › shopkeeper › closed_text "🛒 The shopkeeper is waiting behind the …" (engine/data/wanted.py) |
 | 🌟 | 3 | EMOJI › BEST_MOMENT (engine/data/emojis.py)<br>MOODLETS › mood_golden "Golden" (engine/data/moodlets.py)<br>WANTS › celebrity "Wants to meet a celebrity" (engine/data/wishes.py) |
-| 🪿 | 3 | FACTIONS › geese "The Geese" (engine/data/factions.py)<br>HUNTERS › geese "The Geese" (engine/data/wanted.py)<br>FEARS › animals "Afraid of animals (especially geese)" (engine/data/wishes.py) |
 | 💘 | 3 | DATE_OMENS › valentines_day "Valentine's Day" (engine/data/omens.py)<br>SEASONS › valentines "Valentine's week" (engine/data/seasons.py)<br>WANTS › love "Wants to fall in love" (engine/data/wishes.py) |
 | 🏡 | 2 | AMBITIONS › family "Raise a family" (engine/data/ambitions.py)<br>FACTIONS › neighbours "The Neighbours" (engine/data/factions.py) |
 | 🧭 | 2 | AMBITIONS › adventure "Have a great adventure" (engine/data/ambitions.py)<br>EMOJI › TURNING_POINTS (engine/data/emojis.py) |
@@ -99,6 +99,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🐈‍⬛ | 2 | OMENS › black_cat "A black cat crossed the path" (engine/data/omens.py)<br>CURSES › curse_bad_luck "Curse of the Black Cat" (engine/data/tokens.py) |
 | 🧦 | 2 | OMENS › lucky_socks "Lucky socks day" (engine/data/omens.py)<br>BLESSINGS › bless_lucky_socks "Lucky Socks" (engine/data/tokens.py) |
 | 🎄 | 2 | DATE_OMENS › christmas "Christmas Day" (engine/data/omens.py)<br>SEASONS › festive "Festive season" (engine/data/seasons.py) |
+| 🧺 | 2 | PLACES › open_prison "Inside Little Bracing Open Prison" (engine/data/places.py)<br>HUNTERS › governor "Governor Thrupp" (engine/data/wanted.py) |
 | 😘 | 2 | EVENT › description "{partner} is holding your phone. On the…" (events/affairs/caught.py)<br>EVENT › options › critical_failure "Your phone buzzes mid-denial: 'Miss you…" (events/affairs/caught.py) |
 
 ## By file
@@ -152,7 +153,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🗳️ | VOTER_AWARDS | 🗳️ Most dedicated |  | ×3 |
 | 😈 | VOTER_AWARDS | 😈 Agent of chaos |  | ×7 |
 | 🍀 | VOTER_AWARDS | 🍀 Lucky charm |  | ×4 |
-| 💀 | VOTER_AWARDS | 💀 Jinx |  | ×3 |
+| 💀 | VOTER_AWARDS | 💀 Jinx |  | ×4 |
 | 🎲 | VOTER_AWARDS | 🎲 Fate's favourite |  | ×4 |
 | 😇 | VOTER_AWARDS | 😇 Guardian angel |  |  |
 | 🧿 | VOTER_AWARDS | 🧿 Menace |  |  |
@@ -205,6 +206,9 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 😈 | CROSSOVERS › mad_rival › name | 😈 {rival} smells weakness |  | ×7 |
 | 🎸 | CROSSOVERS › rockstar_flirting › name | 🎸 Signed rock star |  |  |
 | ✈️ | CROSSOVERS › abroad_affair › name | ✈️ What happens in Flumpania... |  |  |
+| 🪿 | CROSSOVERS › goose_court_guest › name | 🪿 An honoured guest of the geese |  | ×5 |
+| 🪿 | CROSSOVERS › goose_court_defendant › name | 🪿 The geese haven't forgotten |  | ×5 |
+| 💀 | CROSSOVERS › deceased_downstairs › name | 💀 Has been filed before |  | ×4 |
 
 ### engine/data/demon.py
 
@@ -317,7 +321,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | ⚠️ | EMOJI › ALWAYS_COSTS |  |  | ×4 |
 | 🪦 | EMOJI › GRAVE |  |  | ×2 |
 | 🆕 | EMOJI › DEATH_NEW |  |  |  |
-| 💀 | EMOJI › DEATH_SEEN |  |  | ×3 |
+| 💀 | EMOJI › DEATH_SEEN |  |  | ×4 |
 | 🧭 | EMOJI › TURNING_POINTS |  |  | ×2 |
 | ➜ | EMOJI › LED_TO |  |  |  |
 | 🏆 | EMOJI › LIFE_SCORE |  |  | ×3 |
@@ -328,7 +332,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📖 | EMOJI › LIFE_STORY |  |  | ×3 |
 | 🗳️ | EMOJI › VOTERS |  |  | ×3 |
 | 🍀 | EMOJI › VOTER_LUCKY |  |  | ×4 |
-| 💀 | EMOJI › VOTER_JINXED |  |  | ×3 |
+| 💀 | EMOJI › VOTER_JINXED |  |  | ×4 |
 | 📅 | EMOJI › RECAP |  |  |  |
 | 📈 | EMOJI › RECAP_STATS |  |  | ×3 |
 | 🌟 | EMOJI › BEST_MOMENT |  |  | ×3 |
@@ -364,7 +368,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🐸 | FACTIONS › frogs | The Frogs |  | ×7 |
 | 📋 | FACTIONS › council | The Council |  | ×2 |
 | 🏡 | FACTIONS › neighbours | The Neighbours |  | ×2 |
-| 🪿 | FACTIONS › geese | The Geese |  | ×3 |
+| 🪿 | FACTIONS › geese | The Geese |  | ×5 |
 | 🍞 | FACTIONS › appliances | The Appliances |  | ×2 |
 | 💪 | FACTIONS › gym_chads | The Gym Chads |  | ×4 |
 | 🦙 | FACTIONS › cult | The Cult of the Lesser Llama |  | ×2 |
@@ -483,6 +487,12 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | ⛽ | PLACES › galactic_services | Stranded at Galactic Services |  |  |
 | 🪡 | PLACES › thimbledown | Down in Thimbledown |  |  |
 | 🍄 | PLACES › toadstool_dream | Away with the mushrooms |  |  |
+| 🕺 | PLACES › year_1987 | Stuck in 1987 |  |  |
+| 🧺 | PLACES › open_prison | Inside Little Bracing Open Prison |  | ×2 |
+| 👑 | PLACES › goose_court | At the Goose King's Court |  |  |
+| 🚉 | PLACES › muddle_junction | Stranded at Muddle Junction |  |  |
+| 🛳️ | PLACES › endless_cruise | Aboard the SS Second Helping |  |  |
+| 🗄️ | PLACES › sub_basement | Lost in Sub-Basement 9 |  |  |
 
 ### engine/data/portraits.py
 
@@ -540,7 +550,8 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📋 | HUNTERS › bailiffs | The Bailiffs |  | ×2 |
 | 🦙 | HUNTERS › cult | The Llama Cultists |  | ×2 |
 | 📚 | HUNTERS › librarians | The Librarians |  | ×2 |
-| 🪿 | HUNTERS › geese | The Geese |  | ×3 |
+| 🪿 | HUNTERS › geese | The Geese |  | ×5 |
+| 🧺 | HUNTERS › governor | Governor Thrupp |  | ×2 |
 
 ### engine/data/wishes.py
 
@@ -560,7 +571,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🌟 | WANTS › celebrity | Wants to meet a celebrity | 🎬 | ×3 |
 | 🍷 | WANTS › good_night_out | Wants a brilliant night with friends | 🎉 |  |
 | 🛸 | WANTS › weird | Wants something truly strange to happen |  | ×2 |
-| 🪿 | FEARS › animals | Afraid of animals (especially geese) |  | ×3 |
+| 🪿 | FEARS › animals | Afraid of animals (especially geese) |  | ×5 |
 | 👻 | FEARS › ghosts | Afraid of ghosts |  | ×3 |
 | 😳 | FEARS › embarrassment | Terrified of being embarrassed online |  | ×2 |
 | 🛫 | FEARS › flying | Afraid of flying |  |  |

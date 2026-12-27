@@ -182,6 +182,26 @@ CROSSOVERS: dict[str, Crossover] = {
         "categories": ["affairs"],
         "bonus": 1,
     },
+    # At the Goose King's Court, how the geese feel is what counts.
+    "goose_court_guest": {
+        "name": "🪿 An honoured guest of the geese",
+        "when": {"place": "goose_court", "rep": {"geese": {"min": 4}}},
+        "categories": ["goose_court"],
+        "bonus": 2,
+    },
+    "goose_court_defendant": {
+        "name": "🪿 The geese haven't forgotten",
+        "when": {"place": "goose_court", "rep": {"geese": {"max": -4}}},
+        "categories": ["goose_court"],
+        "bonus": -2,
+    },
+    # Paper runs in the family: the officially deceased know their way around.
+    "deceased_downstairs": {
+        "name": "💀 Has been filed before",
+        "when": {"place": "sub_basement", "experiences": ["declared_dead"]},
+        "categories": ["sub_basement"],
+        "bonus": 1,
+    },
 }
 
 # The chance that a big change today brings a reaction card tomorrow.
@@ -197,5 +217,5 @@ REACTION_TRIGGERS = (
     "meltdown",  # today was a stress meltdown
     "lost_job",  # the wage stopped
     "lover",  # another partner on the side
-    "home",  # back home from Flumpania or Lintwold
+    "home",  # back home from another place (data/places.py)
 )

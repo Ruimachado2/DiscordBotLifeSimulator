@@ -35,7 +35,7 @@ choices.
 19. [Mutations](#19-mutations)
 20. [The shop and activities](#20-the-shop-and-activities)
 21. [Forms: werewolves, vampires, frogs, zombies and the miniature](#21-forms-werewolves-vampires-frogs-zombies-and-the-miniature)
-22. [Away from home: Flumpania, Lintwold, Galactic Services, Thimbledown and the mushrooms](#22-away-from-home-flumpania-lintwold-galactic-services-thimbledown-and-the-mushrooms)
+22. [Away from home](#22-away-from-home)
 23. [When things collide: crossovers and reactions](#23-when-things-collide-crossovers-and-reactions)
 24. [Which events turn up](#24-which-events-turn-up)
 25. [Omens, seasons and crazy days](#25-omens-seasons-and-crazy-days)
@@ -1256,7 +1256,7 @@ Pet Go?**.
 
 Some crimes don't stay quiet. Walk out with the shopping when the
 self-checkout breaks, paint a rude mural of the mayor, ride off on the
-cult's sacred llama, steal the geese's bread or run from the librarians, and if you get away
+cult's sacred llama, steal the geese's bread, tunnel out of prison or run from the librarians, and if you get away
 with it, you get the loot **and** become **wanted**. The hunter
 remembers for the rest of the life, unless an event calms them down: a peace loaf for the goose, or earning Margaret's respect as a goose herder lifts the geese's grudge.
 
@@ -1267,6 +1267,7 @@ remembers for the rest of the life, unless an event calms them down: a peace loa
 | 📚 The Librarians | Running from a library fine of 1994 (and winning) | −1 on intelligence rolls, +1 stress a day |
 | 🦙 The Llama Cultists | Borrowing the sacred llama | −1 on happiness rolls, +1 stress a day |
 | 🪿 The Geese | The bread, a lost goose duel on a date, a natural 1 throwing bread at the stampede, or a terrible day with the goose referee or the goose intern | −1 on health rolls, +1 stress a day |
+| 🧺 Governor Thrupp | Tunnelling out of Little Bracing Open Prison | −1 on happiness rolls, +1 stress a day |
 
 **Ambushes**: every day you're wanted, each hunter has a **15%** chance
 to catch up with you, and the day's event is their ambush instead. You
@@ -1278,7 +1279,9 @@ hunter is 15% likelier to (the 60% limit still applies).
 
 Every ambush has a way out. Paying up always works (it costs money, and
 can still go badly); talking, tricking or fighting your way out can
-end it too, if it succeeds. Running away only buys time. If you're
+end it too, if it succeeds. Running away only buys time. Giving
+yourself up to Governor Thrupp always ends the hunt, but a failure puts
+you back inside. If you're
 declared dead and choose to **Enjoy being dead** (Officially Deceased), any success
 calls off **every** hunter at once. Win a fight
 and you keep a trophy: **the shopkeeper's big stick** (+1 on social
@@ -1635,7 +1638,7 @@ Being two different creatures in one life earns **Shapeshifter**.
 
 ---
 
-## 22. Away from home: Flumpania, Lintwold, Galactic Services, Thimbledown and the mushrooms
+## 22. Away from home
 
 Most of a life happens at home, but a couple of rare events (a few lives in
 every ten) can whisk the character off somewhere else for a while. While they're away:
@@ -1643,7 +1646,8 @@ every ten) can whisk the character off somewhere else for a while. While they're
 - **Only that place's events happen.** Everything at home waits: no
   home events, no meltdowns, and `/shop` and `/activity` have nothing
   to offer. Follow-ups due at home may run out while you're gone
-  (except in Lintwold and the mushroom dream, where they wait for you).
+  (except where time stands still: Lintwold, 1987, Sub-Basement 9 and
+  the mushroom dream, where they wait for you).
 - **The place works like a trait**, shown in the status: it changes
   some rolls and does something every night.
 - The status and the day's results say where the character is, and
@@ -1748,6 +1752,101 @@ use **buttons** as money.
   succeed once.
 - After **3 days** the scientist comes looking. You can grow again and go
   home, go home still small, or hide and stay.
+
+### 1987 🕺
+
+There's a third door by the loos at the Dog and Duck (**The Other Door at
+the Dog and Duck**). Walking in always takes you to 1987; propping it open
+only does if it goes wrong. A natural 1 on "Own up and sing it again"
+(**The Legend of the Dog and Duck**) sends you there too.
+
+- **Time stands still at home**, as in Lintwold, and everybody is friendlier:
+  **+1 on social rolls**.
+- **What you do there comes back at home**, usually 3 to 12 days after you
+  return:
+  - A young **Mr Pemberton** is counting bins. Treat him well or badly and
+    his opinion changes at once, and he brings it up again decades later.
+  - **Open a savings account** and it has had a long time to grow.
+  - Whatever goes in the mayor's **time capsule** comes out of it again.
+- The cupboard home (**The Cupboard Is Humming**) opens after **3 days**.
+- Getting home earns **Back from the Eighties**.
+
+### Little Bracing Open Prison 🧺
+
+Lose in court over a deckchair (**The Crown v. You**) and you're sent to a
+prison with no bars, a low hedge and a lot of jam. Only adults (18 or over)
+are taken to court, and paying up always keeps you out.
+
+- **Life at home carries on without you**: the job at home is given away
+  after **5 days**, and a partner or children are missed.
+- Plenty of exercise: **+1 on fitness rolls**, but **+1 stress** every night.
+- **The honest way out** is the parole board, after **3 days**. Going through
+  the paperwork with your lawyer on visiting day can add an easy choice.
+  Getting parole earns **Time Served**.
+- **The other way out** is the tunnel. A success with the escape committee
+  starts it, and it can be used from the second day. It earns **Handrail and
+  All**, but Governor Thrupp will [hunt you](#wanted-) for it.
+
+### The Goose King's Court 👑
+
+The geese only send for people they feel strongly about. At a standing of
+**6 or better** you may be invited; at **−6 or worse** you may be fetched.
+
+- **Your standing with the geese decides how it goes**: **+2 on every roll**
+  there at 4 or better, **−2** at −4 or worse. Every good or bad day at court
+  moves your standing too.
+- **Life at home carries on without you**, as in Flumpania.
+- After **3 days** the king hears you, and you can ask to go home. A guest
+  (standing 5 or better) can be made **Keeper of the Royal Bread** (+1 on
+  social and happiness rolls, for life), which earns **Keeper of the Bread**.
+  Somebody out of favour can beg for mercy: it ends the geese's hunt if they
+  were after you, and mends your standing by 3.
+
+### Muddle Junction 🚉
+
+When the speaker says **All Change, Please**, your train may leave without
+you. Four hundred passengers live on the platform, with a school, a kiosk
+and a government.
+
+- **+1 on social rolls** and **+1 stress** every night. **Life at home
+  carries on without you**.
+- Win the election and you're **Minister for Seating** (+1 on social rolls,
+  for life), which gives you extra choices with platform two and with the
+  train, and earns **Seat of Power**.
+- **A train** does come, from the third day.
+
+### The SS Second Helping 🛳️
+
+First prize in the raffle is a cruise, and the ticket has no date for
+coming home. Only adults (18 or over) win it.
+
+- It's lovely: **+2 happiness** and **−1 stress** every night. It also costs
+  **4 money** and **1 fitness** every night, and the job and the family at
+  home are waiting, as in Flumpania. The danger is staying.
+- From the second day a **port** may appear. You can walk off, take a
+  lifeboat, talk the others round or stay another week.
+- If your **money runs out**, you're put ashore at once, whatever you roll.
+- Getting off earns **Dry Land**.
+
+### Sub-Basement 9 🗄️
+
+The lift at the council offices has more buttons than it should. If you
+can't stop it, it lets you out in Sub-Basement 9.
+
+- **Time stands still at home**, and it's **+1 stress** every night.
+- To leave you need three stamps: **the green, the moss and the invisible**.
+  Each has its own counter, and any success there gets you the stamp. With all
+  three, **the Last Counter** sends you home. Handing over your own form or
+  asking about your middle name always works; giving your stamps away only
+  works if the roll does.
+- If you're still short of a stamp after **6 days**, there may be a fire
+  drill, and the stairs are open to everyone.
+- Being Officially Deceased helps: **+1 on every roll** down there, and an
+  easy way to get the invisible stamp.
+- Getting out earns **In Triplicate**.
+
+In all six, if you try to leave and fail, you get another chance **2 days
+later**. If you choose to stay, it's **3 days later**.
 
 ### Away with the mushrooms 🍄
 
@@ -1948,7 +2047,7 @@ day, as a follow-up event:
 | A stress meltdown | Your partner or your rival |
 | Losing your job | Your parents, if you live with them |
 | Taking a lover on the side | Your partner (unless it's an open relationship) |
-| Coming home from Flumpania, Lintwold or Galactic Services | Your partner |
+| Coming home from another place (but not from prison) | Your partner |
 
 Only people the character actually has (and has met) can react. If
 several big things happen on one day, the first one in this list wins.
@@ -1957,7 +2056,7 @@ several big things happen on one day, the first one in this list wins.
 
 ## 24. Which events turn up
 
-There are about 1,900 event cards in over 80 categories: school,
+There are over 2,000 event cards in over 90 categories: school,
 college, work, weird jobs, money madness, relationships, dating
 disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
@@ -1984,7 +2083,7 @@ an event at random from the ones that **can** happen:
   home or a past event (you can't get divorced if you're single).
 - **Form**: creature events only happen to that creature.
 - **Place**: away from home, only that place's events happen (see
-  [Away from home](#22-away-from-home-flumpania-lintwold-galactic-services-thimbledown-and-the-mushrooms)).
+  [Away from home](#22-away-from-home)).
 - **Season**: a few events only happen at a certain time of year.
 - **Once-only** events never come back.
 - An option is only offered if the character can take it (enough money,
@@ -2352,6 +2451,13 @@ need finding.
 | Lord of the Manor | Settle the inherited manor and its ghost |
 | Galactic Diplomat | End the war between the street and the aliens in peace |
 | Last Exit | Find your way home from Galactic Services |
+| Back from the Eighties | Find your way home from 1987 |
+| Time Served | Leave Little Bracing Open Prison the honest way |
+| Handrail and All | Tunnel out of Little Bracing Open Prison |
+| Keeper of the Bread | Be knighted by the Goose King |
+| Seat of Power | Become a minister at Muddle Junction |
+| Dry Land | Get off the SS Second Helping |
+| In Triplicate | Get out of Sub-Basement 9 |
 | Small Hero | Stand up for Thimbledown against the wasps |
 | Tripped the Light Fantastic | Meet the Grand Cap and find the way back |
 
