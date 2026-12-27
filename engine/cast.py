@@ -14,6 +14,7 @@ from typing import Any
 import database
 from events import EVENTS
 
+from .conditional_stats import has_job
 from .data.cast import (
     CAST,
     EX_FLAGS,
@@ -85,6 +86,13 @@ def sync_cast(names_before: dict[str, Any] | None = None) -> None:
             database.save_person(role, name, 0, NOT_MET)
         elif fixed and person["name"] != fixed:
             database.save_person(role, fixed, person["opinion"], person["met"])
+
+    # The boss goes with the job: the next one is somebody new.
+    boss = database.get_cast()["boss"]
+
+    if boss["met"] != NOT_MET and not has_job(character):
+        others = [n for n in PEOPLE_NAMES if n not in taken]
+        database.save_person("boss", random.choice(others), 0, NOT_MET)
 
     partner = (names_before or {}).get("partner")
 

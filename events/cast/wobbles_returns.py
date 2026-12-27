@@ -1,0 +1,90 @@
+# Captain Wobbles, the imaginary friend, takes a chair in a grown-up life.
+
+EVENT = {
+    "id": "cast_wobbles_returns",
+    "title": "Somebody in the Other Chair",
+    "stages": ["adult", "senior"],
+    "conditions": {
+        "cast": {"wobbles": "unmet"},
+        # On a perfect result there, he faded away for good.
+        "not_happened": [
+            {
+                "event": "friend_imaginary_returns",
+                "option": "pretend_you_can_t_see_him_either",
+                "outcome": "critical_success",
+            }
+        ],
+    },
+    "description": "The cushion on the other chair has a dent in it, and in the dent sits {wobbles}, your imaginary friend from when you were small. He has reading glasses now. Nobody else can see him.\n\n'Don't get up,' he says. 'I was in the area. The area is your head.'",
+    "options": [
+        {
+            "label": "Put the kettle on",
+            "description": "Two cups. One stays full.",
+            "critical_success": "You talk until the birds start. He remembers the name of every teddy you ever had, and you go to bed feeling about six and entirely safe.",
+            "success": "You have a lovely chat about the old days. He lets his imaginary tea go cold, as he always did.",
+            "mild_success": "It's nice, if a bit stiff. You're both pretending not to notice how old the other one looks.",
+            "mild_failure": "You pour his tea on the cushion out of habit. He is sitting on it.",
+            "failure": "You can't remember his favourite biscuit. He says it's fine in a voice that means it isn't.",
+            "critical_failure": "Someone catches you asking the empty chair about its mortgage, and it's all round town by teatime.",
+            "checks": {"happiness": 1},
+            "difficulty": "easy",
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"cast": {"wobbles": "+2"}},
+            "failure_sets": {"cast": {"wobbles": "-1"}},
+        },
+        {
+            "label": "Ask what he's been up to",
+            "description": "It's been a while, one way or another.",
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "friend_imaginary_returns"}]},
+                    "success": "He skips politely past the business on the doorstep and tells you about his allotment. It grows imaginary leeks, very large ones.",
+                    "mild_success": "He tells you about his allotment, and only mentions the business on the doorstep twice.",
+                }
+            ],
+            "critical_success": "He has sailed every sea you ever drew. He gives you the map, and somehow you sleep better for having it.",
+            "success": "He's been doing freelance work for a shy boy in Leeds, who has now grown up too. You listen properly, and he notices.",
+            "mild_success": "He talks about his knees for a long while. They're imaginary, but they give him real trouble.",
+            "mild_failure": "He asks what YOU'VE been up to, and the answer sounds thin even to you.",
+            "failure": "He says he waited a long time at the bottom of the garden. There isn't a good reply to that.",
+            "critical_failure": "He shows you his slides. There are nine hundred of them, all of you not looking.",
+            "checks": {"social": 1},
+            "effects": {"social": "+S", "happiness": "+S"},
+            "failure_effects": {"happiness": "-S"},
+            "sets": {"cast": {"wobbles": "+1"}},
+            "failure_sets": {"cast": {"wobbles": "-1"}},
+        },
+        {
+            "label": "Play the old game",
+            "description": "The floor is the sea. You know the rules.",
+            "critical_success": "You cross the whole room on two cushions and a tea tray without a wet foot. He salutes you as Admiral, and you have never been prouder.",
+            "success": "The floor is lava, then sea, then lava. You laugh until you have to sit down.",
+            "mild_success": "You make it to the rug before your back reminds you of the date.",
+            "mild_failure": "You fall in. He insists you wait to be rescued, which takes until lunch.",
+            "failure": "The cushion shoots out from under you. You lie in the 'sea' reconsidering things.",
+            "critical_failure": "You leap for the chair and take the shelf with you. He says pirates never pay for breakages. You do.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+L", "fitness": "+XS"},
+            "failure_effects": {"health": "-S"},
+            "money_lost": {"critical_failure": "-S"},
+            "sets": {"cast": {"wobbles": "+2"}},
+            "failure_sets": {"cast": {"wobbles": "-1"}},
+        },
+        {
+            "label": "Tell him you're too old for this",
+            "description": "Gently. Or not.",
+            "critical_success": "He considers this, agrees, and says he's too old for it too. You both enjoy a very quiet, very grown-up afternoon of not playing anything.",
+            "success": "He takes it well enough and reads the paper. It's restful having someone there.",
+            "mild_success": "He says nobody's too old, and leaves a drawing on the fridge that only you can see.",
+            "mild_failure": "He goes very small for a moment. You feel rotten about it.",
+            "failure": "He says you said that last time, when you were seven. He has a very long face about it.",
+            "critical_failure": "He is deeply offended and hums the old theme tune in your ear all night.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-M"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"cast": {"wobbles": "-1"}},
+            "failure_sets": {"cast": {"wobbles": "-2"}},
+        },
+    ],
+}
