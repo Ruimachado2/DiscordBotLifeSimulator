@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "work_goose_is_the_boss",
+    "faction": "geese",
     "stages": ["young_adult", "adult"],
     "once": True,
     "conditions": {"flags": ["has_job"]},

@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "wx_hosepipe_ban",
+    "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Day Nine Without a Hosepipe",
     "description": "Day nine of the hosepipe ban. {neighbour} has been seen at the fence at midnight, looking at a very green lawn that is not theirs, and then at yours.\n\nThe council has put up posters.",

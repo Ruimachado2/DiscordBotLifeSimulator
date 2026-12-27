@@ -794,6 +794,10 @@ class Faction(TypedDict):
     name: str
     emoji: str
     categories: list[str]
+    draw_share: NotRequired[float]
+    """Core factions: the least share of the daily draw their cards get."""
+    involved_share: NotRequired[float]
+    involved_when: NotRequired[list[dict[str, Any]]]
 
 
 class CastRole(TypedDict):

@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "job_bin_whisperer",
+    "faction": "council",
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Bin Whisperer",
     "description": (

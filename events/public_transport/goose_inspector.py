@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "bus_goose_inspector",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Tickets, Said the Goose",
     "description": "The ticket inspector on the 5:40 is a goose in a peaked cap. It works down the carriage without hurry, and it has reached you.\n\nYou have a ticket. It is for yesterday.",

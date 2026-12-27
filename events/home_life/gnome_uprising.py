@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "home_gnome_uprising",
+    "faction": "neighbours",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Gnome Uprising",
     "description": (

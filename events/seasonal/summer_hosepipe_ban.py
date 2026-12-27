@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "season_summer_hosepipe_ban",
+    "faction": "neighbours",
     "season": "summer",
     "weight": 2,
     "stages": ["young_adult", "adult", "senior"],

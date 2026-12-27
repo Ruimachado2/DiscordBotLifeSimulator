@@ -9,6 +9,7 @@
 
 EVENT = {
     "id": "wx_frog_petition",
+    "faction": "council",
     "after": {
         "event": "wx_frog_shower",
         "option": "ask_what_they_want",

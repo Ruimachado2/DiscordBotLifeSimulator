@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "wed_neighbour_plus_one",
+    "faction": "neighbours",
     "stages": ["young_adult", "adult", "senior"],
     "title": "A Plus One for Next Door",
     "description": "{neighbour} has a wedding invitation that says 'plus one', and no intention of wasting a free meal. You're it.",

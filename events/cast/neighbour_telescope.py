@@ -9,6 +9,7 @@
 
 EVENT = {
     "id": "cast_neighbour_telescope",
+    "faction": "neighbours",
     "conditions": {
         "cast": {
             "neighbour": {"min": 0},

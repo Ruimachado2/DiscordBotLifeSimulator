@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "park_outdoor_gym",
+    "faction": "council",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Squeaky Outdoor Gym",
     "description": "The council has installed exercise machines beside the playground. The one that looks like a sideways bicycle squeaks the first few notes of the national anthem.",

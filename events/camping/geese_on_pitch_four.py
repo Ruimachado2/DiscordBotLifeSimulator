@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "camp_geese_on_pitch_four",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Geese on Pitch Four",
     "description": "You return from the tap to find five geese sitting in a circle on your pitch. They have a booking form. It looks genuine.",

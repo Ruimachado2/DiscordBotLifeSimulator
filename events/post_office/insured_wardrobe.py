@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "post_insured_to_yourself",
+    "faction": "geese",
     "after": {
         "event": "post_geese_in_the_queue",
         "option": "offer_to_translate",

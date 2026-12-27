@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "wx_pants_flag",
+    "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "after": {
         "event": "wx_runaway_washing",

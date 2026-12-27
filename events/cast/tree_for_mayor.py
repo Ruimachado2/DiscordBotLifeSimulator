@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "cast_tree_for_mayor",
+    "faction": "council",
     "title": "The Tree Is Running for Mayor",
     "description": (
         "There are posters on every lamp post. 'VOTE {tree}: ROOTED IN THE COMMUNITY.' "

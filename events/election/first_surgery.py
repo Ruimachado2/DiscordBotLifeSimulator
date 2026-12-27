@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "election_first_surgery",
+    "faction": "council",
     "title": "Councillor's Surgery",
     "description": "Your first surgery as a councillor, in the library, behind a folding table. There is a queue. At the front is a woman with a photograph of a pothole. Behind her, chewing the queue barrier, is former Councillor Bramble.",
     "stages": [

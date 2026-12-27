@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "dare_shed_roof_trampoline",
+    "faction": "neighbours",
     "title": "Shed Roof, Trampoline, Glory",
     "description": (
         "There's a trampoline in next door's garden and a shed in yours, and someone has "

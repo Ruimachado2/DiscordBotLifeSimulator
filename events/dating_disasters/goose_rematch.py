@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "date_goose_rematch",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult"],
     "once": True,
     "title": "The Goose King Requests",

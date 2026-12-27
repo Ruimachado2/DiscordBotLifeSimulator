@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "bus_goose_memory",
+    "faction": "geese",
     "after": {
         "event": "bus_goose_inspector",
         "option": "hide_in_the_toilet",

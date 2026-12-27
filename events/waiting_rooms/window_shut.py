@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "wait_window_shut",
+    "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Window Three Is Closing",
     "description": "You reach Window Three at the council just as the clerk lowers the blind. There's a gap of about four inches left.",

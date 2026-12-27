@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "swim_goose_in_the_pool",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Lane Four Is Taken",
     "description": "A goose is doing lengths in lane four. It has a swim cap, a proper stroke and a family ticket clipped to the lane rope.",

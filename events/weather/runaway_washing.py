@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "wx_runaway_washing",
+    "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Gale Warning on Washing Day",
     "description": "A wind has got up out of nowhere and taken your washing. Your largest pair of pants is last seen heading for the town hall at some height.",

@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "fair_noise_petition",
+    "faction": "neighbours",
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Petition Against the Fair",
     "description": (

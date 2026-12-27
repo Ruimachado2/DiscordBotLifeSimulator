@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "cast_neighbour_deputy",
+    "faction": "neighbours",
     "title": "Deputy Watcher",
     "description": "{neighbour} has read your log from the day with the telescope. Twice. They are on your doorstep holding a small badge made from a bottle top, and they look very solemn. 'There is an opening,' they say, 'for a deputy.'",
     "once": True,

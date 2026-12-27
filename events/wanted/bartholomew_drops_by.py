@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "wanted_bartholomew_drops_by",
+    "faction": "cult",
     "title": "Bartholomew at the Window",
     "description": "There's a llama looking through your kitchen window. Bartholomew has slipped his rope, walked across town and found you, and he's presenting the exact spot behind his ear. Somewhere, faintly, thirty people are calling his name.",
     "once": True,

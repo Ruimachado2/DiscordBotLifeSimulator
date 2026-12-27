@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "camp_goose_manners",
+    "faction": "geese",
     "conditions": {
         "flags": ["-wanted_geese"],
     },

@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "college_goose_graduate",
+    "faction": "geese",
     "title": "Dr Goose Will See You Now",
     "description": "There's a new consultancy in town. The brass plate says 'H. GOOSE, BA (HONS)'. Framed in the window is a slightly damp scroll with your name crossed out in mud.",
     "stages": [

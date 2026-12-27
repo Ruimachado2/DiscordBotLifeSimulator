@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "thrift_milk_every_morning",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Order Still Stands",
     "description": "You told a goose to fetch the milk. Nobody has told the geese to stop. There are now thirty-one bottles on your path and one more on the way.",

@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "job_sandcastle_surveyor",
+    "faction": "council",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Sandcastle Surveyor",
     "description": "The seaside council has hired you to inspect every sandcastle on the beach for 'structural concerns'. You carry a clipboard, a tiny hard hat and a bucket of rules.\n\nToday's biggest castle belongs to a seven-year-old called Wilf, who has built a moat, a drawbridge and a very detailed bank.",

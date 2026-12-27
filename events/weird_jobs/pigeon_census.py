@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "job_pigeon_census",
+    "faction": "council",
     "stages": ["teen", "young_adult"],
     "title": "The Pigeon Census",
     "description": (

@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "freak_goose_stampede",
+    "faction": "geese",
     "title": "Stampede at the Duck Pond",
     "description": (
         "You only opened the bag of bread. That's all. But somewhere across the park a horn "

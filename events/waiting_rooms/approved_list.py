@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "wait_approved_list",
+    "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "after": {
         "event": "wait_window_shut",

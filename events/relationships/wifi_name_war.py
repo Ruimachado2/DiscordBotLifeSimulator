@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "rel_wifi_name_war",
+    "faction": "neighbours",
     "conditions": {"partner": ["dating", "married"]},
     "title": "The Wi-Fi Name",
     "description": (

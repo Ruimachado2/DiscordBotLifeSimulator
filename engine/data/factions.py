@@ -20,7 +20,15 @@ visits (standing STANDING_TO_BE_FRIENDLY or more) and trouble (STANDING_TO_BE_HO
         "emoji": "🐸",
         "categories": ["frog"],      # folders whose cards move standing
         "words": {...},              # what each standing is called
+        "draw_share": 0.09,          # core factions only, see below
+        "involved_share": 0.07,      # the share while any of "involved_when"
+        "involved_when": [{...}],    # holds (card conditions)
     }
+
+The core factions (the neighbours, the council, the geese and the llama
+cult) have a "draw_share": the least share of the daily draw that goes to
+their cards, however many other cards there are (event_draw.py). Their
+cards are so frequent that a mild result doesn't move their standing.
 """
 
 from ..types import Faction
@@ -40,11 +48,19 @@ FACTIONS: dict[str, Faction] = {
         "name": "The Council",
         "emoji": "📋",
         "categories": ["bureaucracy"],
+        "draw_share": 0.09,
     },
     "neighbours": {
         "name": "The Neighbours",
         "emoji": "🏡",
         "categories": ["neighbours"],
+        "draw_share": 0.11,
+    },
+    "geese": {
+        "name": "The Geese",
+        "emoji": "🪿",
+        "categories": ["geese", "goose_lodger"],
+        "draw_share": 0.09,
     },
     "appliances": {
         "name": "The Appliances",
@@ -61,7 +77,15 @@ FACTIONS: dict[str, Faction] = {
     "cult": {
         "name": "The Cult of the Lesser Llama",
         "emoji": "🦙",
-        "categories": [],
+        "categories": ["llama_cult"],
+        "draw_share": 0.015,
+        # Choosing to take up with the cult, or to cross them, brings them round
+        # far more. Standing alone doesn't count: good rolls would earn it.
+        "involved_share": 0.07,
+        "involved_when": [
+            {"flags": ["llama_follower"]},
+            {"flags": ["wanted_cult"]},
+        ],
     },
     # A petty goddess with an altar in the woods (events/altar/). Standing
     # is her favour: offerings raise it, boons spend it, and smashing her

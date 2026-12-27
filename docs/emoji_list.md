@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-367 uses of 206 different emojis, 90 of them used in more than one place.
+368 uses of 206 different emojis, 90 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -47,6 +47,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🌧️ | 3 | EMOJI › SLUMP (engine/data/emojis.py)<br>EMOJI › GLOOM (engine/data/emojis.py)<br>CURSES › curse_raincloud "Curse of the Personal Raincloud" (engine/data/tokens.py) |
 | 🛒 | 3 | EMOJI › SHOP (engine/data/emojis.py)<br>HUNTERS › shopkeeper "The Shopkeeper" (engine/data/wanted.py)<br>HUNTERS › shopkeeper › closed_text "🛒 The shopkeeper is waiting behind the …" (engine/data/wanted.py) |
 | 🌟 | 3 | EMOJI › BEST_MOMENT (engine/data/emojis.py)<br>MOODLETS › mood_golden "Golden" (engine/data/moodlets.py)<br>WANTS › celebrity "Wants to meet a celebrity" (engine/data/wishes.py) |
+| 🪿 | 3 | FACTIONS › geese "The Geese" (engine/data/factions.py)<br>HUNTERS › geese "The Geese" (engine/data/wanted.py)<br>FEARS › animals "Afraid of animals (especially geese)" (engine/data/wishes.py) |
 | 💘 | 3 | DATE_OMENS › valentines_day "Valentine's Day" (engine/data/omens.py)<br>SEASONS › valentines "Valentine's week" (engine/data/seasons.py)<br>WANTS › love "Wants to fall in love" (engine/data/wishes.py) |
 | 🏡 | 2 | AMBITIONS › family "Raise a family" (engine/data/ambitions.py)<br>FACTIONS › neighbours "The Neighbours" (engine/data/factions.py) |
 | 🧭 | 2 | AMBITIONS › adventure "Have a great adventure" (engine/data/ambitions.py)<br>EMOJI › TURNING_POINTS (engine/data/emojis.py) |
@@ -98,7 +99,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🐈‍⬛ | 2 | OMENS › black_cat "A black cat crossed the path" (engine/data/omens.py)<br>CURSES › curse_bad_luck "Curse of the Black Cat" (engine/data/tokens.py) |
 | 🧦 | 2 | OMENS › lucky_socks "Lucky socks day" (engine/data/omens.py)<br>BLESSINGS › bless_lucky_socks "Lucky Socks" (engine/data/tokens.py) |
 | 🎄 | 2 | DATE_OMENS › christmas "Christmas Day" (engine/data/omens.py)<br>SEASONS › festive "Festive season" (engine/data/seasons.py) |
-| 🪿 | 2 | HUNTERS › geese "The Geese" (engine/data/wanted.py)<br>FEARS › animals "Afraid of animals (especially geese)" (engine/data/wishes.py) |
 | 😘 | 2 | EVENT › description "{partner} is holding your phone. On the…" (events/affairs/caught.py)<br>EVENT › options › critical_failure "Your phone buzzes mid-denial: 'Miss you…" (events/affairs/caught.py) |
 
 ## By file
@@ -364,6 +364,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🐸 | FACTIONS › frogs | The Frogs |  | ×7 |
 | 📋 | FACTIONS › council | The Council |  | ×2 |
 | 🏡 | FACTIONS › neighbours | The Neighbours |  | ×2 |
+| 🪿 | FACTIONS › geese | The Geese |  | ×3 |
 | 🍞 | FACTIONS › appliances | The Appliances |  | ×2 |
 | 💪 | FACTIONS › gym_chads | The Gym Chads |  | ×4 |
 | 🦙 | FACTIONS › cult | The Cult of the Lesser Llama |  | ×2 |
@@ -539,7 +540,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📋 | HUNTERS › bailiffs | The Bailiffs |  | ×2 |
 | 🦙 | HUNTERS › cult | The Llama Cultists |  | ×2 |
 | 📚 | HUNTERS › librarians | The Librarians |  | ×2 |
-| 🪿 | HUNTERS › geese | The Geese |  | ×2 |
+| 🪿 | HUNTERS › geese | The Geese |  | ×3 |
 
 ### engine/data/wishes.py
 
@@ -559,7 +560,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🌟 | WANTS › celebrity | Wants to meet a celebrity | 🎬 | ×3 |
 | 🍷 | WANTS › good_night_out | Wants a brilliant night with friends | 🎉 |  |
 | 🛸 | WANTS › weird | Wants something truly strange to happen |  | ×2 |
-| 🪿 | FEARS › animals | Afraid of animals (especially geese) |  | ×2 |
+| 🪿 | FEARS › animals | Afraid of animals (especially geese) |  | ×3 |
 | 👻 | FEARS › ghosts | Afraid of ghosts |  | ×3 |
 | 😳 | FEARS › embarrassment | Terrified of being embarrassed online |  | ×2 |
 | 🛫 | FEARS › flying | Afraid of flying |  |  |

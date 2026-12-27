@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "wed_beaks_at_the_reception",
+    "faction": "geese",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Uninvited, With Beaks",
     "description": "Nine geese have walked into the marquee and sat down at the top table. One is holding a place card. As a helpful guest, you've been sent to deal with it.",

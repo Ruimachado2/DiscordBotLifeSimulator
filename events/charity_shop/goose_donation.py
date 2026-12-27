@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "thrift_goose_donation",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "weight": 0.8,
     "title": "A Donation from the Geese",

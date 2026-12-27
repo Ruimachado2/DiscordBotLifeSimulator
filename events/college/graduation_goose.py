@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "college_graduation_goose",
+    "faction": "geese",
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"], "experiences": ["-degree"]},
     "sets": {"experiences": ["degree"], "flags": ["-student"]},

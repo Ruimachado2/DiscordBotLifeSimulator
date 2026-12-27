@@ -54,7 +54,7 @@ EVENT = {
         },
         {
             "label": "Join the singing inside",
-            "description": "You know at least one of the words.",
+            "description": "Join in, and they'll want you back next week.",
             "critical_success": "Your voice moves the whole room. They make you an honorary member and give you soup.",
             "success": "The singing is strangely lovely. You leave calmer than you've been in weeks.",
             "mild_success": "You hum along. Nobody notices you don't know the words.",
@@ -65,6 +65,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["llama_follower"]},
         },
         {
             "label": "Walk on by",

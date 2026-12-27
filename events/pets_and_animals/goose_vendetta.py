@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "pet_goose_vendetta",
+    "faction": "geese",
     "title": "The Goose Remembers",
     "description": (
         "Last week you accidentally stepped on a bread roll at the park. "

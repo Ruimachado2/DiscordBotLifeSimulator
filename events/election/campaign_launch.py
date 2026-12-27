@@ -11,6 +11,7 @@
 
 EVENT = {
     "id": "election_campaign_launch",
+    "faction": "council",
     "title": "The Campaign Launch",
     "description": (
         "Your campaign launches today in the village hall, in front of eleven people, "

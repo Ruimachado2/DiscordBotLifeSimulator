@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "cast_rival_neighbour_hedge",
+    "faction": "neighbours",
     "title": "The Hedge War",
     "description": (
         "Living next door to {rival} is going about as well as you'd think. This morning "

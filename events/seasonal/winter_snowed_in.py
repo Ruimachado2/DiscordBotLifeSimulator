@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "season_winter_snowed_in",
+    "faction": "neighbours",
     "season": "winter",
     "weight": 2,
     "title": "Snowed In",

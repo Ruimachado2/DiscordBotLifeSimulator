@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "post_geese_in_the_queue",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Geese at the Counter",
     "description": "Four geese are at the only open window with a parcel the size of a wardrobe. They've been discussing insurance for fifty minutes.",

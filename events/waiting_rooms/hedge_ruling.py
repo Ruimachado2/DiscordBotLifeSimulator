@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "wait_hedge_ruling",
+    "faction": "neighbours",
     "stages": ["senior"],
     "once": True,
     "title": "A Question of Hedge",

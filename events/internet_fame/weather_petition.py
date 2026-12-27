@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "net_weather_petition",
+    "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Petition for Better Weather",
     "description": (

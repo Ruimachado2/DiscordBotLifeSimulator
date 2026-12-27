@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "cast_rival_neighbour_noise",
+    "faction": "neighbours",
     "title": "Through the Wall",
     "description": (
         "It's one in the morning and {rival}, your next-door neighbour, has taken up the "

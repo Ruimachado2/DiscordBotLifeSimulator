@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "camp_bigger_awning",
+    "faction": "neighbours",
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {
         "cast": {

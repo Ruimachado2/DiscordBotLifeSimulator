@@ -28,9 +28,11 @@ from .data.constants import (
     STAGE_IDS,
     WISH_EXTRA_WEIGHT,
 )
+from .data.factions import FACTIONS
 from .dates import current_season
 from .echoes import echoed_day
 from .effects import traits_of
+from .factions import faction_of
 from .meltdowns import meltdown_event
 from .menus import menu_of
 from .mutations import can_mutate
@@ -368,6 +370,59 @@ def event_weight(event: Event, character: Character, state: DrawState) -> float:
     return weight * state.category_weights[event["category"]] * repeat_factor(event, state)
 
 
+def faction_shares(character: Character) -> dict[str, float]:
+    """The least share of today's draw each core faction should get."""
+
+    shares: dict[str, float] = {}
+
+    for key, faction in FACTIONS.items():
+        if "draw_share" not in faction:
+            continue
+
+        involved = any(
+            meets_conditions(rule, character) for rule in faction.get("involved_when", [])
+        )
+        shares[key] = faction["involved_share"] if involved else faction["draw_share"]
+
+    return shares
+
+
+def keep_factions_around(
+    events: list[Event], weights: list[float], shares: Mapping[str, float]
+) -> list[float]:
+    """
+    Raise the weights of a faction's cards, all by the same amount, until
+    together they have its share of the draw. A faction already above its
+    share (or with no card today) is left alone.
+    """
+
+    factions = [faction_of(event) for event in events]
+    totals = dict.fromkeys(shares, 0.0)
+
+    for faction, weight in zip(factions, weights, strict=True):
+        if faction in totals:
+            totals[faction] += weight
+
+    raised: set[str] = set()
+
+    # Raising one faction shrinks the others' share, so go round again
+    # until nobody new has dropped below theirs.
+    while True:
+        rest = sum(w for f, w in zip(factions, weights, strict=True) if f not in raised)
+        total = rest / (1 - sum(shares[f] for f in raised))
+        short = {f for f, t in totals.items() if f not in raised and t and t < shares[f] * total}
+
+        if not short:
+            break
+
+        raised |= short
+
+    return [
+        weight * shares[f] * total / totals[f] if f in raised else weight
+        for f, weight in zip(factions, weights, strict=True)
+    ]
+
+
 def choose_event(character: Character | None = None, exclude: Container[str] = ()) -> Event:
     """Draw today's event. exclude: ids not to draw (vetoed today)."""
 
@@ -394,5 +449,6 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
 
     state = draw_state(character)
     weights = [event_weight(event, character, state) for event in eligible]
+    weights = keep_factions_around(eligible, weights, faction_shares(character))
 
     return random.choices(eligible, weights=weights)[0]
