@@ -74,4 +74,53 @@ FORMS: dict[str, Form] = {
         "own_events_only": True,
         "worn_out": "Too small to carry on, and too small to be found",
     },
+    # Collected by mistake (events/ghost/): ordinary events still happen.
+    "ghost": {
+        "name": "Ghost",
+        "emoji": "👻",
+        "description": "Dead by mistake, pending paperwork. No wages, no rent and no reflection",
+        "daily": {"happiness": -1, "stress": -1},
+        "checks": {"social": 2},
+        "ageless": True,
+        "healing": 1,
+        "no_money": True,
+        "worn_out": "Faded away so gently that the curtains didn't move",
+        "no_mutations": True,
+    },
+    # Mended a bit too well (events/robot/). Repairs: events/activities/robot_service.py.
+    "robot": {
+        "name": "Robot",
+        "emoji": "🤖",
+        "description": "Clever, tireless and slightly rusty. Never heals: only repairs help",
+        "daily": {"health": -1},
+        "checks": {"intelligence": 2},
+        "ageless": True,
+        "no_healing": True,
+        "worn_out": "Ran out of battery and warranty on the same afternoon",
+        "no_mutations": True,
+    },
+    # Stuck on a lawn (events/gnome/).
+    "gnome": {
+        "name": "Garden gnome",
+        "emoji": "🍄",
+        "description": "Concrete, cheerful and unable to move. The lawn is your whole world",
+        "daily": {"stress": -1, "social": -1},
+        "ageless": True,
+        "no_money": True,
+        "own_events_only": True,
+        "worn_out": "Crumbled into a very nice bit of gravel",
+        "no_mutations": True,
+    },
+    # Stuck in a frame in the town museum (events/portrait/).
+    "portrait": {
+        "name": "Portrait",
+        "emoji": "🖼️",
+        "description": "Oil on canvas, hung in the town museum. Your eyes follow people round the room",
+        "daily": {"stress": -1, "fitness": -1},
+        "ageless": True,
+        "no_money": True,
+        "own_events_only": True,
+        "worn_out": "Flaked away, one brushstroke at a time",
+        "no_mutations": True,
+    },
 }

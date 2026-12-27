@@ -88,7 +88,8 @@ weight_grows (optional) Extra weight for every 10 days the character has
 once         (optional, default False) The event can only happen once.
 forms        (optional) The forms the event happens in, e.g. ["vampire"].
              Without it, the event happens for humans and every creature
-             except the frog (see engine/data/forms.py).
+             except those with only their own events: the frog, miniature,
+             gnome and portrait (own_events_only in engine/data/forms.py).
 no_vote      (optional, default False) Nobody votes: the option is picked
              at random (a werewolf's full moon). The poll has no buttons.
 sets         (optional) Changes made whenever the event happens, whatever
@@ -289,7 +290,8 @@ sets         (optional) Fields changed on a success:
                                   options, not the event's own sets: those
                                   are applied after the option's, so they
                                   would undo a trip home
-             {"form": "werewolf"} human, werewolf, vampire, frog, zombie
+             {"form": "werewolf"} human, werewolf, vampire, frog, zombie,
+                                  miniature, ghost, robot, gnome, portrait
                                   (engine/data/forms.py; the old form is
                                   remembered as a flag, e.g. was_werewolf)
              {"flags": ["famous", "-has_cat"]} gain famous, lose has_cat

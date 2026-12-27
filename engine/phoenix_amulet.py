@@ -59,7 +59,9 @@ def cheat_death(character: Character) -> str | None:
     if character["alive"] or PHOENIX_FLAG not in character["flags"]:
         return None
 
-    text, changes = random.choice([c for c in DEATH_COMEBACK if fits(c[1], character)])
+    comebacks = [c for c in DEATH_COMEBACK if fits(c[1], character)]
+    weights = [weight for _, _, weight in comebacks]
+    text, changes, _ = random.choices(comebacks, weights=weights)[0]
     amulet_flags = [f"-{PHOENIX_FLAG}", "cheated_death"]
     flags = amulet_flags + comeback_flags(changes, character)
 

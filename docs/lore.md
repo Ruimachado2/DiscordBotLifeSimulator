@@ -19,6 +19,8 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The witch](#the-witch)
 - [The ghost with a patch](#the-ghost-with-a-patch)
 - [Pib](#pib)
+- [Timothy](#timothy)
+- [Lawn ornaments and paintings](#lawn-ornaments-and-paintings)
 - [Flumpania and Lintwold](#flumpania-and-lintwold)
 - [Galactic Services](#galactic-services)
 - [The crazy scientist](#the-crazy-scientist)
@@ -143,6 +145,18 @@ where you live. An exorcism may change their mind.
 A small, mischievous demon who moves in when life has stood still for too
 long. He plays pranks every night, doubles your wins and losses, and leaves
 once something big changes.
+
+## Timothy
+
+Death's work experience boy. His cloak is too big and his scythe is plastic.
+Now and then he collects the wrong person, and he's always very sorry. Putting
+them back is possible, but there's a form.
+
+## Lawn ornaments and paintings
+
+They keep still while you're looking. After dark, the ornaments hold committee
+meetings and the paintings in the town museum let their stomachs out and
+gossip. Some of them used to be people. It isn't polite to ask which.
 
 ## Mr Smouldersby
 
