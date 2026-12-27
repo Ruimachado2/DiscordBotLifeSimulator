@@ -25,6 +25,11 @@ EVENT = {
             "money_lost": {"critical_failure": "-M", "failure": "-M"},
             "effects": {"happiness": "+L", "intelligence": "+S", "stress": "+S"},
             "failure_effects": {"health": "-XL", "happiness": "-S"},
+            "standing": {
+                "failure": {"council": "-1"},
+                "success": {"neighbours": "+1"},
+                "critical_success": {"neighbours": "+2", "council": "+2"},
+            },
             "deadly": "Taken out by the Automatic Everything Machine",
         },
         {
@@ -52,6 +57,7 @@ EVENT = {
             "critical_failure": "The machine knits Derek's whole house into a giant tea cosy. Derek sues, the fire brigade sues, and the local knitting circle sues for copyright.",
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "+S", "social": "+S"},
+            "standing": {"success": {"neighbours": "+1"}},
         },
         {
             "label": "Run away from the garage",

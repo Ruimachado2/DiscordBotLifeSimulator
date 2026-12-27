@@ -29,6 +29,7 @@ EVENT = {
             "critical_failure": "The cat sits through the whole meeting, then leaves with a sausage roll from the buffet and never returns.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "stress": "+S"},
+            "standing": {"success": {"neighbours": "+1"}},
         },
         {
             "label": "Ignore him",

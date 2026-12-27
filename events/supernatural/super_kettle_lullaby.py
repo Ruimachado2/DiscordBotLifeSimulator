@@ -64,6 +64,7 @@ EVENT = {
             "critical_failure": "You sing so badly the kettle switches off with a deafening click and a neighbour bangs on the wall. The lullaby does not return.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Unplug it. Properly, from the wall",

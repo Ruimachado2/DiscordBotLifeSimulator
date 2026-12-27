@@ -55,6 +55,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M", "fitness": "+S"},
             "money_gained": {"success": "+XS", "critical_success": "+M"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Lead them across the bypass",

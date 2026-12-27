@@ -47,6 +47,7 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
             "money_lost": {"failure": "-XS", "critical_failure": "-S"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Eat every last one",

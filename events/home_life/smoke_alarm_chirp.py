@@ -63,6 +63,7 @@ EVENT = {
             "effects": {"stress": "-M", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
             "money_gained": {"critical_success": 20},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Out-chirp it",
@@ -76,6 +77,7 @@ EVENT = {
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
         {
             "label": "Sleep in the car",

@@ -41,6 +41,7 @@ EVENT = {
             "critical_failure": "You win a goose. It isn't pleased about being a prize.",
             "money_gained": {"critical_success": "+L", "success": "+XS"},
             "effects": {"happiness": "+S"},
+            "standing": {"critical_failure": {"geese": "-1"}},
         },
         {
             "label": "Help hand out the squash",

@@ -58,6 +58,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
             "sets": {"flags": ["heist_safecracker"]},
             "failure_sets": {"flags": ["heist_suspected"]},
             "followup": {"event": "heist_casing_the_joint", "in_days": 1},

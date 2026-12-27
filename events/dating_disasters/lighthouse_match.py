@@ -57,6 +57,7 @@ EVENT = {
             "critical_failure": "Beryl tells every lighthouse in Britain about you. You are now banned from the entire coast.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
+            "standing": {"mild_failure": {"council": "-1"}},
         },
         {
             "label": "Delete the app and go outside",

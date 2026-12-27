@@ -51,6 +51,11 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "-M", "stress": "-M"},
             "failure_effects": {"health": "-S"},
+            "standing": {
+                "mild_success": {"geese": "+1"},
+                "success": {"geese": "+1"},
+                "critical_success": {"geese": "+2"},
+            },
             "sets": {"flags": ["-wanted_geese"]},
             "failure_sets": {"flags": ["-wanted_geese"]},
         },
@@ -76,6 +81,11 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+L"},
             "failure_effects": {"health": "-L"},
+            "standing": {
+                "mild_success": {"geese": "+1"},
+                "success": {"geese": "+1"},
+                "critical_success": {"geese": "+2"},
+            },
             "sets": {"flags": ["-wanted_geese", "item_goose_crown"]},
             "deadly": "Lost single combat with a goose",
         },
@@ -92,6 +102,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-M"},
+            "standing": {"critical_success": {"geese": "-1"}},
         },
         {
             "label": "Honk back",
@@ -105,6 +116,13 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-S", "social": "-S"},
+            "standing": {
+                "critical_failure": {"geese": "-1"},
+                "failure": {"geese": "-1"},
+                "mild_failure": {"geese": "-1"},
+                "success": {"geese": "+1"},
+                "critical_success": {"geese": "+2"},
+            },
             "sets": {"flags": ["-wanted_geese"]},
             "text_variants": [
                 {
@@ -135,6 +153,7 @@ EVENT = {
             "difficulty": "easy",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-L", "happiness": "+S"},
+            "standing": {"success": {"geese": "+1"}, "critical_success": {"geese": "+2"}},
             "sets": {"flags": ["-wanted_geese"]},
             "failure_sets": {"flags": ["-wanted_geese"]},
         },
@@ -160,6 +179,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "standing": {"critical_success": {"geese": "+1"}},
             "sets": {
                 "flags": ["-wanted_geese"],
             },
@@ -188,6 +208,7 @@ EVENT = {
                 "health": "-S",
                 "stress": "+M",
             },
+            "standing": {"critical_failure": {"geese": "-2"}},
         },
     ],
 }

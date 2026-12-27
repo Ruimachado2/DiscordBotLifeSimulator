@@ -54,6 +54,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "social": "-S"},
             "failure_effects": {"social": "-M"},
+            "standing": {"failure": {"neighbours": "-1"}, "mild_success": {"neighbours": "-1"}},
             "critical_failure_sets": {"form": "frog", "flags": ["-witch_powers"]},
         },
     ],

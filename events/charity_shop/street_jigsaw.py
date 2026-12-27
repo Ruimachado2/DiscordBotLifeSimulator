@@ -33,6 +33,7 @@ EVENT = {
             "critical_failure": "The council confiscates the box as unlicensed surveying.",
             "effects": {"social": "+M"},
             "checks": {"social": 1},
+            "standing": {"critical_failure": {"council": "-1"}},
             "sets": {"rep": {"neighbours": "+1"}},
             "failure_sets": {"rep": {"neighbours": "-1"}},
             "text_variants": [

@@ -64,6 +64,7 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "standing": {"success": {"neighbours": "+1"}},
         },
         {
             "label": "Put up a 'no more' notice",

@@ -28,6 +28,7 @@ EVENT = {
             "critical_failure": "You trip over {pet} and land on the cold hall floor. Your tea is on the ceiling.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+M", "happiness": "+M"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Protect the valuables",

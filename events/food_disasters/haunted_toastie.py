@@ -84,6 +84,7 @@ EVENT = {
             "critical_failure": "Health inspectors arrive. The toastie maker eats the inspector's clipboard. You are banned from every market in the county.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "social": "+S", "stress": "+S"},
+            "standing": {"failure": {"council": "-1"}},
             "sets": {"income": "+1"},
         },
     ],

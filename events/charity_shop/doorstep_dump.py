@@ -81,6 +81,7 @@ EVENT = {
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+S"},
             "failure_effects": {"stress": "+M"},
+            "standing": {"success": {"geese": "+1"}, "critical_success": {"geese": "+1"}},
         },
     ],
 }

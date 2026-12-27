@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "stress": "+XS", "social": "+S"},
             "money_lost": {"critical_success": "-XS"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
         {
             "label": "Offer him tea and directions",
@@ -49,6 +50,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-XS", "happiness": "-XS"},
             "money_gained": {"critical_success": "+S"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
         {
             "label": "Ask him about Rome",

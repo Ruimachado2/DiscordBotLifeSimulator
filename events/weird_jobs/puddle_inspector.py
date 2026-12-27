@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "You fall into the puddle in front of a school trip. They write you a three-splash review.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"money": "+S", "happiness": "+S"},
+            "standing": {"critical_success": {"council": "+2"}},
         },
         {
             "label": "Jump in it",
@@ -67,6 +68,7 @@ EVENT = {
             "critical_failure": "The puddle turns out to be a sinkhole. Your report is read out at a council meeting by someone who isn't smiling.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "money": "+XS"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Rate every puddle in town",

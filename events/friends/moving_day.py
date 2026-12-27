@@ -74,6 +74,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "money": "-XS"},
             "money_gained": {"mild_success": 3},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
         {
             "label": "Sneak off with the pizza",
@@ -101,6 +102,7 @@ EVENT = {
             "critical_failure": "The belt gives way mid-flight and the sofa rides you all the way down.",
             "checks": {"health": 1, "fitness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
     ],
 }

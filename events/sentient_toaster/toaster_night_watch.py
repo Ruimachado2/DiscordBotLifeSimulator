@@ -42,6 +42,7 @@ EVENT = {
             "critical_failure": "The burglar talks Crumbles into a heist. You find them both missing in the morning. Crumbles comes back at noon looking guilty and covered in jam.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "happiness": "+M"},
+            "standing": {"success": {"neighbours": "+1"}},
         },
         {
             "label": "Make the burglar breakfast",

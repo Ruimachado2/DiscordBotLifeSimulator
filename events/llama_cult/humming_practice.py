@@ -46,6 +46,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "standing": {"critical_success": {"neighbours": "+2"}},
         },
         {
             "label": "Put cotton wool in your ears",

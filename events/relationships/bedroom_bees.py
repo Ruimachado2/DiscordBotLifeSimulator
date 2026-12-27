@@ -62,6 +62,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-XL"},
+            "standing": {"success": {"neighbours": "-1"}},
             "deadly": "Crowned by bees, then stung by them",
         },
         {

@@ -47,6 +47,7 @@ EVENT = {
             "effects": {"social": "+S"},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
             "money_lost": {"failure": "-XS"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Teach him to walk",

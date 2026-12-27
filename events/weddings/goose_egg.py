@@ -48,6 +48,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"geese": "+2"}},
         },
         {
             "label": "Read it a story",
@@ -62,6 +63,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+M"},
             "failure_effects": {"social": "-S"},
+            "standing": {"failure": {"geese": "-1"}, "success": {"geese": "+1"}},
         },
         {
             "label": "Send your hat instead",
@@ -97,6 +99,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_failure": {"geese": "-1"}, "critical_success": {"geese": "+1"}},
         },
     ],
 }

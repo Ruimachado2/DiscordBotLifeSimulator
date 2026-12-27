@@ -31,6 +31,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-XS"},
             "money_gained": {"critical_success": "+S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Wait on the tables",

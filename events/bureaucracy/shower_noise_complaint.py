@@ -21,6 +21,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"happiness": "+L", "social": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Switch to humming",
@@ -46,6 +47,7 @@ EVENT = {
             "checks": {"social": 1},
             "money_lost": {"critical_success": "-XS"},
             "effects": {"social": "+M", "happiness": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Shower in silence",
@@ -58,6 +60,7 @@ EVENT = {
             "critical_failure": "You drop the shampoo and yell a word that is in no known dictionary. He records it for science.",
             "checks": {"fitness": 1},
             "effects": {"stress": "-S", "happiness": "-XS"},
+            "standing": {"success": {"neighbours": "+1"}},
         },
     ],
 }

@@ -32,6 +32,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "money_lost": {"mild_failure": "-XS", "mild_success": "-S", "success": "-XS"},
+            "standing": {"critical_failure": {"neighbours": "-2"}},
         },
         {
             "label": "Charge it rent",

@@ -35,6 +35,12 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {
+                "critical_failure": {"geese": "-1"},
+                "failure": {"geese": "-1"},
+                "mild_failure": {"geese": "-1"},
+                "critical_success": {"geese": "+1"},
+            },
         },
         {
             "label": "Say you never cared for marrows",

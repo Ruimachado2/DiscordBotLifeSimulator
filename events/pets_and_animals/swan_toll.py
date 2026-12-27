@@ -123,6 +123,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "intelligence": "+S"},
+            "standing": {"critical_failure": {"council": "-1"}},
             "sets": {"rep": {"council": "+1"}},
         },
         {

@@ -84,6 +84,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+L", "stress": "+XS"},
             "failure_effects": {"health": "-M", "happiness": "-S"},
+            "standing": {"success": {"council": "+1"}, "critical_success": {"council": "+1"}},
             "sets": {"living": "shared"},
             "failure_sets": {"living": "shared"},
         },

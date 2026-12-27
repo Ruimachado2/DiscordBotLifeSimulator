@@ -26,6 +26,7 @@ EVENT = {
             "difficulty": "hard",
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"failure": "-XS"},
+            "standing": {"critical_failure": {"council": "-1"}},
             "conditions": {"personality": {"daring": {"min": 1}}},
         },
         {

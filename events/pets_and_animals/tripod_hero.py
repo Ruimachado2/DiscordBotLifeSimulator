@@ -73,6 +73,7 @@ EVENT = {
                 "happiness": "+S",
                 "intelligence": "+S",
             },
+            "standing": {"failure": {"neighbours": "-1"}},
         },
     ],
 }

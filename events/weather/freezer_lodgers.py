@@ -34,6 +34,11 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {
+                "failure": {"neighbours": "-1"},
+                "success": {"neighbours": "+1"},
+                "critical_success": {"neighbours": "+2"},
+            },
         },
         {
             "label": "Take them home again",
@@ -50,6 +55,11 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"critical_failure": "-S"},
+            "standing": {
+                "critical_failure": {"neighbours": "-1"},
+                "success": {"neighbours": "+1"},
+                "critical_success": {"neighbours": "+2"},
+            },
         },
         {
             "label": "Say they're not yours",
@@ -64,6 +74,10 @@ EVENT = {
             "light bulb to a disco one.",
             "effects": {"stress": "-S"},
             "difficulty": "easy",
+            "standing": {
+                "mild_failure": {"neighbours": "-1"},
+                "critical_success": {"neighbours": "+1"},
+            },
         },
     ],
 }

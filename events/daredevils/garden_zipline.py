@@ -22,6 +22,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"health": "-S"},
+            "standing": {"success": {"neighbours": "+1"}},
         },
         {
             "label": "Test it with a sack of potatoes",
@@ -58,6 +59,7 @@ EVENT = {
             "critical_failure": "Dez asks you to catch the end of the rope and you catch it with your face. Everyone is very sorry and very amused.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
     ],
 }

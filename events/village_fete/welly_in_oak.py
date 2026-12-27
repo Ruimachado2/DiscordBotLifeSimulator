@@ -56,6 +56,11 @@ EVENT = {
             "critical_failure": "The goose takes offence at the tone. You leave the field with forty of them behind you.",
             "effects": {"happiness": "+S", "social": "+S"},
             "checks": {"social": 1},
+            "standing": {
+                "critical_failure": {"geese": "-2"},
+                "success": {"geese": "+1"},
+                "critical_success": {"geese": "+2"},
+            },
             "text_variants": [
                 {
                     "conditions": {

@@ -16,8 +16,17 @@ STARTS = {
 }
 
 
-def dream_option(dream: str, label: str, description: str, texts: list[str]) -> dict[str, object]:
-    """One dream as an option. texts are its six outcomes, best to worst."""
+def dream_option(
+    dream: str,
+    label: str,
+    description: str,
+    texts: list[str],
+    standing: dict[str, dict[str, str]] | None = None,
+) -> dict[str, object]:
+    """
+    One dream as an option. texts are its six outcomes, best to worst;
+    standing is the option's "standing" field, when a text needs one.
+    """
 
     checks, effects = STARTS[dream]
     names = (
@@ -37,6 +46,7 @@ def dream_option(dream: str, label: str, description: str, texts: list[str]) -> 
         "checks": dict(checks),
         "effects": dict(effects),
         "failure_effects": {"stress": "+XS"},
+        "standing": standing or {},
         "choice_sets": {
             "flags": [f"ambition_{dream}"]
             + [f"-ambition_{other}" for other in DREAMS if other != dream]

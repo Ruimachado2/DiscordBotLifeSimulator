@@ -96,6 +96,7 @@ EVENT = {
                 "happiness": "+M",
                 "social": "+S",
             },
+            "standing": {"critical_success": {"geese": "+1"}},
         },
     ],
 }

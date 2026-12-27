@@ -28,6 +28,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-M"},
+            "standing": {"critical_success": {"geese": "+1"}},
         },
         {
             "label": "Babysit the cygnets",

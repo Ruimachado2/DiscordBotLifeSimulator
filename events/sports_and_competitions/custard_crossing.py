@@ -112,6 +112,7 @@ EVENT = {
             "failure": "You slip on a puddle of custard by the snack van and land on a trestle table of scones.",
             "critical_failure": "The bank gives way and you slide into the lake anyway, holding a hot dog. You are disqualified from a race you didn't enter.",
             "effects": {"stress": "-S", "happiness": "+S"},
+            "standing": {"critical_success": {"council": "+1"}},
         },
     ],
 }

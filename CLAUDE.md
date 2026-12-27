@@ -155,6 +155,11 @@ new recurring oddity an entry there and in `docs/lore.md`.
    - an outcome text with a bill, a fine or something of the character's
      broken or taken needs `money_lost` for that result; one where they
      are paid, tipped or find money needs `money_gained` (or a money reward)
+   - an outcome text that leaves the neighbours, the council or mayor (a
+     fine, a plaque), the geese (not a goose just stealing something) or
+     another faction pleased or annoyed needs `standing`
+     (`{"failure": {"neighbours": "-1"}}`), 2 for the whole street or real
+     damage. Cards in the faction's own folder already move it by the outcome
    - keep at least two options with no conditions and no money cost
    - most cards have 4 options, but 2 to `MAX_OPTIONS` (7) is fine
    - a text about the character's boss or job needs a job condition

@@ -62,6 +62,7 @@ EVENT = {
             "checks": {"social": 1, "intelligence": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S", "happiness": "+XS"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Fly up and fix it yourself",

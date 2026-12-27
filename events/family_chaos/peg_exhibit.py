@@ -30,6 +30,7 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "checks": {"social": 1},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"council": "+1"}},
         },
         {
             "label": "Finders keepers",

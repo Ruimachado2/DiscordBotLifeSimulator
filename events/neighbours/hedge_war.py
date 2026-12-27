@@ -43,6 +43,7 @@ EVENT = {
             "critical_failure": "You get carried away with the electric shears and cut the whole hedge to the ground. Both topiaries are gone and Clive can now see into your kitchen.",
             "checks": {"intelligence": 1, "health": 1},
             "effects": {"happiness": "+L", "social": "+M", "stress": "+XS"},
+            "standing": {"success": {"council": "+1"}},
         },
         {
             "label": "Invite Clive round for tea",
@@ -80,6 +81,7 @@ EVENT = {
             "critical_failure": "A tour coach stops for photos and blocks the road for three hours. The council fines you for running an unlicensed attraction. Clive photographs you paying it.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"money": "+S", "happiness": "+M"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Send Margaret to have a word",

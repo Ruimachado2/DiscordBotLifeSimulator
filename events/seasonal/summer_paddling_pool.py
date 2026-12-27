@@ -22,6 +22,7 @@ EVENT = {
             "checks": {"health": 1, "fitness": 1},
             "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "+XS"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Borrow the neighbour's foot pump",
@@ -35,6 +36,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-XS"},
             "money_lost": {"critical_failure": "-XS"},
+            "standing": {"success": {"neighbours": "+1"}, "critical_success": {"neighbours": "+1"}},
             "text_variants": [
                 {
                     "conditions": {"cast": {"neighbour": "met"}},

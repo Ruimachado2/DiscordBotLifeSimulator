@@ -44,6 +44,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"stress": "+M"},
+            "standing": {"mild_failure": {"geese": "-1"}, "critical_success": {"geese": "+1"}},
         },
         {
             "label": "Object when the goose asks",
@@ -57,6 +58,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"social": "-M"},
+            "standing": {"critical_failure": {"geese": "-1"}},
         },
         {
             "label": "Arrange a surprise jousting display",

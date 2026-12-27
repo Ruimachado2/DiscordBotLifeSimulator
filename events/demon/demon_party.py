@@ -47,6 +47,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"health": "-M", "money": "-M"},
+            "standing": {"critical_failure": {"neighbours": "-2"}},
         },
         {
             "label": "Turn the music off and the lights on",

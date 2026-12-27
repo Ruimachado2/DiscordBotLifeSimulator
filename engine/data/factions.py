@@ -3,13 +3,15 @@ Factions: groups in town that remember how the character treated them.
 Standing goes from REP_MIN to REP_MAX and starts at 0 each life
 (engine/factions.py keeps it).
 
-Standing changes two ways:
+Standing changes three ways:
     - any card in one of a faction's folders ("categories") moves it by
       the outcome: up on a success, down on a failure, twice as much on
       a natural 1 or 20. A card can name its faction with "faction":
       "cult" instead (or "faction": None to stay out of it).
     - an option's "sets" / "failure_sets" can change it on purpose:
       "rep": {"frogs": "+2", "council": "-1"}.
+    - an option's "standing" changes it on one result alone, to match its
+      outcome text: {"failure": {"neighbours": "-1"}}.
 
 Cards can then ask for a standing: "conditions": {"rep": {"frogs":
 {"min": 4}}}. Faction cards in events/factions/ use that for friendly

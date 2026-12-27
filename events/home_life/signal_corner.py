@@ -48,6 +48,7 @@ EVENT = {
             "critical_failure": "The booster is a fake and does nothing but get warm. You return it, and the shop does not believe you.",
             "checks": {"intelligence": 1},
             "effects": {"money": "-S", "stress": "-S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Text them to ring the landline",

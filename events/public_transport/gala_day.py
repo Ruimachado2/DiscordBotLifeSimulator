@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "You flag off the train with the mayor still climbing aboard.",
             "effects": {"social": "+L", "money": "+S"},
             "difficulty": "hard",
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Give the rides to the children",

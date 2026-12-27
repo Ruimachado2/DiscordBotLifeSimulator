@@ -30,6 +30,7 @@ EVENT = {
             "money_lost": {"failure": "-S"},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "standing": {"critical_success": {"council": "+1"}},
             "sets": {"flags": ["mood_viral"]},
             "failure_sets": {"flags": ["mood_humiliated"]},
         },
@@ -73,6 +74,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
     ],
 }

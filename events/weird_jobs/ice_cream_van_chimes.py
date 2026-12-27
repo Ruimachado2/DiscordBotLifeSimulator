@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "The polka gets stuck on repeat and plays for six hours straight. The neighbours form a small committee.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"money": "+S", "happiness": "+S"},
+            "standing": {"critical_failure": {"neighbours": "-2"}},
         },
         {
             "label": "Compose a new tune",

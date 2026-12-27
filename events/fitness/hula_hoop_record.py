@@ -39,6 +39,7 @@ EVENT = {
             "critical_failure": "You spin so enthusiastically you hit the washing line and bring down a week of laundry onto the grass.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "stress": "+XS", "happiness": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Judge instead",

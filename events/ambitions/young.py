@@ -55,6 +55,7 @@ EVENT = {
                 "You put yourself forward to run the raffle. There is no raffle. There's now an inquiry.",
                 "You wave grandly at the mayor and knock his hat into the duck pond. He'll remember your name, at least.",
             ],
+            standing={"critical_failure": {"council": "-1"}},
         ),
         dream_option(
             "weird",

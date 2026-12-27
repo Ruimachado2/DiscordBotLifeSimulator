@@ -30,6 +30,7 @@ EVENT = {
             "effects": {"money": "+S", "happiness": "+M"},
             "checks": {"social": 1},
             "failure_effects": {"stress": "+S"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
         {
             "label": "Round up the doves",

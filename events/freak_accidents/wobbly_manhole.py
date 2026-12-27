@@ -50,6 +50,7 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
             "money_lost": {"critical_failure": "-S"},
+            "standing": {"critical_success": {"council": "+1"}},
         },
         {
             "label": "Report it to the council",
@@ -64,6 +65,7 @@ EVENT = {
             "money_lost": {"failure": "-S"},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_failure": {"council": "-1"}, "failure": {"council": "-1"}},
             "sets": {"rep": {"council": "+1"}},
         },
     ],

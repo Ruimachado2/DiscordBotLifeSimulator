@@ -25,6 +25,7 @@ EVENT = {
             "critical_failure": "Your appeal is rejected and the fine doubles. It also includes a fine for 'tone'.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+S", "stress": "-S"},
+            "standing": {"critical_success": {"council": "+1"}},
         },
         {
             "label": "Go to the council in person",
@@ -60,6 +61,7 @@ EVENT = {
             "effects": {"money": "-S", "stress": "-S"},
             "money_lost": {"critical_failure": "-XXL", "failure": "-S"},
             "money_gained": {"critical_success": "+S"},
+            "standing": {"critical_success": {"council": "+1"}},
         },
         {
             "label": "Find the other car",

@@ -22,6 +22,7 @@ EVENT = {
             "critical_failure": "The turkey pizza sets off the smoke alarm and the neighbours' alarm in solidarity. Everyone is at the door.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "health": "-S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Give it away",
@@ -34,6 +35,7 @@ EVENT = {
             "critical_failure": "You leave a parcel on a stranger's step with a note. The stranger is a vegetarian and writes back, at length.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
+            "standing": {"mild_success": {"neighbours": "+1"}},
         },
         {
             "label": "Face it down with a salad",

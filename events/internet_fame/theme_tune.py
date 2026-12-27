@@ -34,6 +34,7 @@ EVENT = {
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Find the composer",

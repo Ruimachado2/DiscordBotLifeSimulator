@@ -23,6 +23,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-L"},
+            "standing": {"mild_success": {"council": "+1"}},
             "failure_sets": {"flags": ["mood_soggy"]},
             "text_variants": [
                 {

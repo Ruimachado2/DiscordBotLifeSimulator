@@ -45,6 +45,11 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S", "intelligence": "+S"},
+            "standing": {
+                "failure": {"geese": "-1"},
+                "success": {"geese": "+1"},
+                "critical_success": {"geese": "+1"},
+            },
             "sets": {"rep": {"council": "+1"}},
         },
         {
@@ -60,6 +65,11 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
+            "standing": {
+                "critical_failure": {"geese": "-1"},
+                "failure": {"geese": "-1"},
+                "critical_success": {"geese": "+1"},
+            },
             "failure_sets": {"rep": {"council": "-2"}},
             "deadly": "Fought the census goose and lost",
         },
@@ -75,6 +85,7 @@ EVENT = {
             "checks": {"social": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M", "social": "+S"},
+            "standing": {"success": {"geese": "+1"}, "critical_success": {"geese": "+1"}},
             "sets": {"rep": {"council": "+1"}},
             "failure_sets": {"flags": ["goose_lodger"]},
         },
@@ -114,6 +125,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "sets": {"rep": {"council": "+1"}},
             "failure_effects": {"stress": "+M"},
+            "standing": {"critical_failure": {"geese": "-1"}},
         },
     ],
 }

@@ -22,6 +22,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"stress": "-S", "happiness": "+M"},
             "failure_effects": {"health": "-S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Call for help",
@@ -41,6 +42,7 @@ EVENT = {
             "critical_failure": "You shout so loudly a wasp takes offence. The wasp and the hammock are now your whole afternoon.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "+XS"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Turn it into a stretch",

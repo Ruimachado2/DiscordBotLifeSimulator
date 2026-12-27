@@ -33,6 +33,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+M", "happiness": "-M"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Plan a romantic evening, monster-style",

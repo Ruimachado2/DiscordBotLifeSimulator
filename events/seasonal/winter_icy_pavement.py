@@ -23,6 +23,7 @@ EVENT = {
             "critical_failure": "You slip so spectacularly that you slide the full length of the street and into a hedge. The hedge is fine.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"social": "+M", "happiness": "+S", "fitness": "+XS"},
+            "standing": {"success": {"neighbours": "+1"}},
         },
         {
             "label": "Pour the kettle",
@@ -75,6 +76,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"neighbours": "+2"}},
         },
     ],
 }

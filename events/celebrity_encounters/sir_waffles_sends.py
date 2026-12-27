@@ -68,6 +68,7 @@ EVENT = {
             "critical_failure": "He records a video of himself looking out of a rainy window, with your name on it.",
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S", "happiness": "-S"},
+            "standing": {"mild_failure": {"neighbours": "-1"}},
         },
     ],
 }

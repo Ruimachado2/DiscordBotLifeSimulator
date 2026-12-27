@@ -85,6 +85,7 @@ EVENT = {
             "critical_failure": "A very small thundercloud follows you home.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M"},
+            "standing": {"failure": {"neighbours": "-1"}},
             "sets": {"rep": {"cult": "+1"}},
         },
     ],

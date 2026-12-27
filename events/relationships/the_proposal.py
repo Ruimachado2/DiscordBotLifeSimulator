@@ -31,6 +31,7 @@ EVENT = {
             "checks": {"happiness": 1, "stress": -1},
             "difficulty": "hard",
             "effects": {"money": "-M", "happiness": "+L", "stress": "-S"},
+            "standing": {"critical_success": {"geese": "+1"}},
             "sets": {"partner": "married"},
             "followup": {"event": "rel_wedding_day", "in_days": 5},
         },

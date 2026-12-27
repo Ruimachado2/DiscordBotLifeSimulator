@@ -4,6 +4,7 @@ engine/tokens.py): outcome levels, what a roll gives or takes, and who
 wins a vote.
 """
 
+import copy
 import random
 from collections import Counter
 
@@ -140,6 +141,66 @@ def test_money_gained_is_paid_on_its_own_result_only(character: Character) -> No
 
     assert triumph["effects"]["money"] == engine.effect_amount("money", "+S", character)
     assert "money" not in engine.resolve_option(option, character, roll=1)["effects"]
+
+
+def test_standing_moves_on_its_own_result_only(character: Character) -> None:
+    option = make_option(standing={"failure": {"neighbours": "-2"}})
+
+    assert engine.resolve_option(option, character, roll=2)["rep_changes"] == {"neighbours": "-2"}
+    assert not engine.resolve_option(option, character, roll=1)["rep_changes"]
+    assert not engine.resolve_option(option, character, roll=20)["rep_changes"]
+
+
+def test_standing_adds_to_the_sets(character: Character) -> None:
+    option = make_option(
+        sets={"rep": {"neighbours": "+1"}}, standing={"critical_success": {"neighbours": "+2"}}
+    )
+
+    assert engine.resolve_option(option, character, roll=20)["rep_changes"]["neighbours"] == "+3"
+    assert option["sets"] == {"rep": {"neighbours": "+1"}}
+
+
+def test_frying_everyones_phones_upsets_the_neighbours(character: Character) -> None:
+    event = engine.get_event("freak_static_shock")
+    assert event
+    option = next(o for o in event["options"] if o["label"] == "Use your power for good")
+
+    result = engine.resolve_option(option, character, roll=2)
+
+    assert int(result["rep_changes"]["neighbours"]) < 0
+
+
+def test_one_result_can_move_two_factions(character: Character) -> None:
+    event = engine.get_event("invent_garage_disaster")
+    assert event
+    option = next(o for o in event["options"] if o["label"].startswith("Switch it on"))
+
+    changes = engine.resolve_option(option, character, roll=20)["rep_changes"]
+
+    assert int(changes["neighbours"]) > 0
+    assert int(changes["council"]) > 0
+
+
+def test_the_geese_remember_a_speech(character: Character) -> None:
+    event = engine.get_event("swim_goose_rematch")
+    assert event
+    option = next(o for o in event["options"] if o["label"].startswith("Concede"))
+
+    insult = engine.resolve_option(option, character, roll=1)
+    triumph = engine.resolve_option(option, character, roll=20)
+
+    assert int(insult["rep_changes"]["geese"]) < 0
+    assert int(triumph["rep_changes"]["geese"]) > 0
+
+
+def test_the_card_checker_refuses_a_bad_standing() -> None:
+    event = copy.deepcopy(engine.RAW_EVENTS["freak_static_shock"])
+    event["options"][0]["standing"] = {"disaster": {"neighbors": "lots"}}
+
+    problems = " ".join(engine.card_problems(event))
+
+    assert "unknown result 'disaster'" in problems
+    assert "unknown faction 'neighbors'" in problems
 
 
 def test_hard_options_are_harder_and_pay_more(character: Character) -> None:

@@ -81,6 +81,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M", "health": "-S"},
             "failure_effects": {"health": "-L", "social": "-S"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
         {
             "label": "Go home and have a quiet one",

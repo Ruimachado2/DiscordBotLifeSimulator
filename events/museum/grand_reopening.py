@@ -31,6 +31,7 @@ EVENT = {
                 "happiness": "+M",
                 "social": "+S",
             },
+            "standing": {"failure": {"council": "-1"}},
             "sets": {
                 "cast": {
                     "neighbour": "-1",

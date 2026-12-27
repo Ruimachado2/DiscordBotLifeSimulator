@@ -195,6 +195,8 @@ class Option(TypedDict):
     """A tip, prize or sale: money paid on the results named ("success": "+S")."""
     performance_lost: NotRequired[dict[str, str]]
     """Trouble at work: job performance lost on the results named, if they have a job."""
+    standing: NotRequired[dict[str, dict[str, str]]]
+    """Faction standing changed on the results named: {"failure": {"neighbours": "-1"}}."""
     conduct: NotRequired[Literal["honest", "shifty", "kind", "selfish"]]
     """What picking this says about the character (conduct.py), whatever the roll."""
     choice_sets: NotRequired[Sets]

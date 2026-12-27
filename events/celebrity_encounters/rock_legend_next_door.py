@@ -31,6 +31,7 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+M", "stress": "+S"},
             "failure_effects": {"health": "-S"},
             "money_gained": {"critical_success": "+L"},
+            "standing": {"critical_failure": {"neighbours": "-2"}},
         },
         {
             "label": "Complain to the council",

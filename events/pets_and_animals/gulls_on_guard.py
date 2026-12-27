@@ -31,6 +31,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Give the gulls a pay rise",

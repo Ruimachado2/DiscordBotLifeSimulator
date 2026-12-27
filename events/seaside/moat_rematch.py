@@ -45,6 +45,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M"},
             "failure_effects": {"health": "-XS"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Surrender by return of post",

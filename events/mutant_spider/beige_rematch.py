@@ -33,6 +33,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+XL", "social": "+L", "health": "-S"},
             "failure_effects": {"health": "-XL", "happiness": "-S"},
+            "standing": {"critical_success": {"council": "+2"}},
             "deadly": "Struck by the town clock's minute hand at quarter past heroics",
         },
         {
@@ -47,6 +48,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"health": "-M", "money": "-S"},
+            "standing": {"critical_failure": {"council": "-2"}},
         },
         {
             "label": "Rally the town to paint it back",

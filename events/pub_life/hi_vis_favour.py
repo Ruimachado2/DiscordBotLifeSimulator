@@ -44,6 +44,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "standing": {"critical_failure": {"council": "-2"}},
         },
         {
             "label": "Lend him your sofa",

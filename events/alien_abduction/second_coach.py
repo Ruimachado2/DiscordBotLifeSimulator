@@ -70,6 +70,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Hide behind the curtains",

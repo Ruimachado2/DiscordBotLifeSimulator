@@ -62,6 +62,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "standing": {"critical_failure": {"geese": "-1"}, "critical_success": {"geese": "+1"}},
         },
         {
             "label": "Refuse, and post both notes back",

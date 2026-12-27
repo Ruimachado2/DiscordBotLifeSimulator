@@ -70,6 +70,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Close the curtains",
@@ -86,6 +87,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "standing": {"mild_failure": {"neighbours": "-1"}},
         },
     ],
 }

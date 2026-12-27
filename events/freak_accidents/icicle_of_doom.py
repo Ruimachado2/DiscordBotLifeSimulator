@@ -22,6 +22,7 @@ EVENT = {
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-XL"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
             "deadly": "Skewered by an icicle on their own doorstep",
         },
         {

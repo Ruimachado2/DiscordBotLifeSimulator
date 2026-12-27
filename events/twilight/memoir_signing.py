@@ -37,6 +37,7 @@ EVENT = {
             "critical_failure": "You sign something that turns out to be a petition against yourself.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "money": "+S"},
+            "standing": {"failure": {"council": "-1"}},
         },
         {
             "label": "Read a chapter aloud",

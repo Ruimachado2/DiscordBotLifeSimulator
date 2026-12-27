@@ -20,10 +20,11 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-L"},
             "failure_effects": {"health": "-M", "social": "-S"},
+            "standing": {"mild_success": {"neighbours": "-1"}},
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "faction_vampire_invitation"}]},
-                    "mild_success": "The garlic works, mostly. The vampires, who remember inviting you round, are personally hurt.",
+                    "mild_success": "The garlic works, mostly. The vampires, who remember inviting you round, are personally hurt. Your neighbours complain about the smell.",
                 },
             ],
         },

@@ -57,6 +57,7 @@ EVENT = {
             "critical_failure": "You're arrested mid-chant and the raccoons refuse to pay your bail. The marching band plays a sad song outside the police station all night.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M"},
+            "standing": {"critical_success": {"council": "+2"}},
         },
         {
             "label": "Out-raccoon them",
@@ -82,6 +83,7 @@ EVENT = {
             "conditions": {"money": {"min": 30}},
             "checks": {"money": 1, "social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
+            "standing": {"critical_failure": {"council": "-2"}},
             "sets": {"income": "+1"},
         },
     ],

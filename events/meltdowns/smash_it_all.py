@@ -28,6 +28,7 @@ EVENT = {
             "sets": {"flags": ["-item_gaming_pc"]},
             "failure_sets": {"flags": ["-item_gaming_pc"]},
             "money_lost": {"mild_success": "-M", "success": "-M", "critical_success": "-M"},
+            "standing": {"critical_failure": {"neighbours": "-2"}, "failure": {"neighbours": "-2"}},
         },
         {
             "label": "Smash plates in the garden",
@@ -42,6 +43,7 @@ EVENT = {
             "effects": {"stress": "-L", "money": "-XS"},
             "failure_effects": {"health": "-S", "stress": "+S"},
             "money_lost": {"critical_failure": "-S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Clean the whole house, angrily",

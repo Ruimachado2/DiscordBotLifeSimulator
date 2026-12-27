@@ -19,6 +19,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "standing": {"critical_failure": {"geese": "-1"}},
         },
         {
             "label": "Ask for the wording to be changed",

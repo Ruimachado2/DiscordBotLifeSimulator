@@ -63,6 +63,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "effects": {"intelligence": "+S", "stress": "-S"},
+            "standing": {"critical_success": {"council": "+1"}},
         },
         {
             "label": "Ask the slugs to turn it",

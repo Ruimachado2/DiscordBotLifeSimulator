@@ -40,6 +40,7 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},
             "failure_effects": {"stress": "+M"},
+            "standing": {"critical_success": {"council": "+1"}},
         },
         {
             "label": "Fix the steering",

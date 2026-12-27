@@ -63,6 +63,7 @@ EVENT = {
             "critical_failure": "Biscuit leads you straight back to his owner's front door, two streets away, and scratches until she opens it. Your date is waiting at the gate.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
+            "standing": {"failure": {"geese": "-1"}},
         },
         {
             "label": "Cancel and have a quiet evening in",

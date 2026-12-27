@@ -49,6 +49,11 @@ EVENT = {
             "critical_failure": "A neighbour says Harold used to ask the same question, and will not be drawn any further.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+XS"},
+            "standing": {
+                "failure": {"neighbours": "-1"},
+                "mild_success": {"neighbours": "+1"},
+                "critical_success": {"neighbours": "+2"},
+            },
         },
         {
             "label": "Stay up and watch him",

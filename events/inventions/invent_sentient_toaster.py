@@ -76,6 +76,7 @@ EVENT = {
             "critical_failure": "Crumbles goes viral with a rant about human tyranny. A documentary crew moves into your kitchen, and your neighbours' kettles start following it.",
             "checks": {"social": 1},
             "effects": {"money": "+S", "social": "+M"},
+            "standing": {"failure": {"neighbours": "-2"}},
         },
         {
             "label": "Teach it philosophy",

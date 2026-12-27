@@ -67,6 +67,7 @@ EVENT = {
             "critical_failure": "Your stomp sets off the baby monitor, the smoke alarm and the neighbour's dog. It is 2.14am and nobody is speaking to you.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "-S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Give up and go back to bed",

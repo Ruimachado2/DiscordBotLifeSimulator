@@ -25,6 +25,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+L"},
             "failure_effects": {"health": "-XL"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
             "deadly": "Did the worm off a bungalow roof",
             "text_variants": [
                 {

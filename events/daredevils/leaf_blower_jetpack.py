@@ -24,6 +24,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
+            "standing": {"critical_success": {"council": "+2"}},
             "deadly": "Ran out of petrol at the top of a leaf blower jetpack flight",
             "sets": {"personality": {"daring": "+1"}},
             "critical_success_sets": {"flags": ["item_leaf_blower_jetpack"]},
@@ -68,6 +69,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"stress": "-S", "money": "+XS"},
             "failure_effects": {"social": "-S"},
+            "standing": {"critical_success": {"neighbours": "+2"}},
         },
     ],
 }

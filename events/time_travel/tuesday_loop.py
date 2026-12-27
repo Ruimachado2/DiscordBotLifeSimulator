@@ -34,6 +34,7 @@ EVENT = {
             "critical_failure": "You learn everything about the pie man, his whole life, and can't stop thinking about him.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+L", "happiness": "+S"},
+            "standing": {"failure": {"neighbours": "-1"}},
             "text_variants": [
                 {
                     "conditions": {"experiences": ["juggling"]},

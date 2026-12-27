@@ -67,6 +67,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"money": "-M"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
         {
             "label": "Patent it",

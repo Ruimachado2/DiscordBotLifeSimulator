@@ -51,6 +51,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"social": "+S", "stress": "-XS"},
             "failure_effects": {"stress": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Let it go and buy a cake",

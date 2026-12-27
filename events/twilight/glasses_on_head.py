@@ -41,6 +41,10 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+XS"},
+            "standing": {
+                "mild_success": {"neighbours": "+1"},
+                "critical_success": {"neighbours": "+1"},
+            },
         },
         {
             "label": "Give up and go without",

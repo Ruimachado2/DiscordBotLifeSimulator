@@ -65,6 +65,7 @@ EVENT = {
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+S", "social": "-S"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Offer him the Baffling Artefact instead",

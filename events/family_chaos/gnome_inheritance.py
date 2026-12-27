@@ -28,6 +28,7 @@ EVENT = {
             "critical_failure": "Colin is carried off by a very organised group of geese, and is never seen again. The geese leave a polite note.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Look for hidden treasure inside him",

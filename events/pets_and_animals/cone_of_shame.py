@@ -29,6 +29,7 @@ EVENT = {
             "checks": {"social": 1},
             "money_lost": {"critical_failure": "-M"},
             "effects": {"happiness": "+M", "social": "+S"},
+            "standing": {"critical_success": {"neighbours": "+1"}},
         },
         {
             "label": "Take it off for a bit",

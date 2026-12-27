@@ -26,6 +26,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"social": "-S"},
+            "standing": {"critical_failure": {"neighbours": "-2"}, "failure": {"neighbours": "-1"}},
             "sets": {"flags": ["fey_inspired"]},
             "failure_sets": {"flags": ["fey_wrong_material"]},
         },

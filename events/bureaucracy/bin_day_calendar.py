@@ -27,6 +27,7 @@ EVENT = {
             "critical_failure": "You finally decode the calendar and find it was a pie chart of a pie. You lose an hour and a good deal of faith in the council.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S", "social": "+S"},
+            "standing": {"critical_success": {"neighbours": "+2"}},
         },
         {
             "label": "Put out everything",
@@ -64,6 +65,12 @@ EVENT = {
             "critical_failure": "A fox tips the bins, the contents spread across the street, and your neighbour films it.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "+XS", "happiness": "+S"},
+            "standing": {
+                "critical_failure": {"neighbours": "-2"},
+                "failure": {"neighbours": "-1"},
+                "mild_failure": {"neighbours": "-1"},
+                "success": {"neighbours": "+1"},
+            },
         },
     ],
 }
