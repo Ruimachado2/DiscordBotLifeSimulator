@@ -1,0 +1,76 @@
+# The Forecast Gets Personal
+
+EVENT = {
+    "id": "wx_forecast_about_you",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "The Forecast Gets Personal",
+    "description": "The evening forecast finishes the south coast, pauses and says: 'And for {name}, outbreaks of bad luck by mid-morning, clearing later. Possibly.'",
+    "options": [
+        {
+            "label": "Prepare for the worst",
+            "description": "Helmet, flask, spare socks.",
+            "critical_success": "The bad luck arrives, finds you fully equipped and leaves you its wallet on the way out.",
+            "success": "Nothing gets through. You feel magnificently organised.",
+            "mild_success": "Only the minor disasters get in.",
+            "mild_failure": "Your flask leaks over your spare socks.",
+            "failure": "You're so laden that you get stuck in a doorway.",
+            "critical_failure": "The helmet attracts lightning. A small bolt, but still.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "intelligence": "+S",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+S",
+                "health": "-S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+        },
+        {
+            "label": "Write to the television people",
+            "description": "You want a correction.",
+            "critical_success": "They apologise on air, forecast you a week of marvels and send a hamper.",
+            "success": "You get a signed letter and an improved outlook.",
+            "mild_success": "They move you to 'sunny spells', grudgingly.",
+            "mild_failure": "They add a yellow warning with your name on.",
+            "failure": "Next night they show your house on the map with a skull.",
+            "critical_failure": "You're now a regular feature. Strangers cross the road in case it's catching.",
+            "checks": {
+                "social": 1,
+            },
+            "difficulty": "hard",
+            "effects": {
+                "happiness": "+L",
+            },
+            "failure_effects": {
+                "stress": "+M",
+                "social": "-S",
+            },
+        },
+        {
+            "label": "Stay in bed until lunch",
+            "description": "It can't get you there.",
+            "critical_success": "It passes overhead, gives up and you sleep the best sleep of your life.",
+            "success": "You emerge at noon, unscathed and smug.",
+            "mild_success": "A spider drops on you, but that's all.",
+            "mild_failure": "The bad luck waits until lunch.",
+            "failure": "The ceiling drips on your face all morning.",
+            "critical_failure": "The bed collapses. It's going to need a new one of those.",
+            "difficulty": "easy",
+            "effects": {
+                "stress": "-S",
+                "health": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "money_lost": {
+                "critical_failure": "-M",
+            },
+        },
+    ],
+}

@@ -18,19 +18,23 @@ and a player-facing one in `lore.md`.
   surprised by geese, frogs or a talking toaster.
 - **The cast are the same people every life.** Mr Pemberton (neighbour),
   Sensei Kevin (mentor), Sir Hopsalot, Bobo the Unforgiving, Gerald, Madam
-  Elvira, Gary, Doctor Sprocket and Old Agnes Nettle never change; only the
-  rival and the ex do. Their opinion of the character does start fresh.
+  Elvira, Gary, Doctor Sprocket, Old Agnes Nettle and everyone under "Around
+  town" never change; only the rival, the boss and the ex do. Their opinion of the character does start fresh.
 - **Never contradict a card already in play.** Search `events/` for the name
   before writing about it.
 
 ## The family
 
+- Family is never in the cast and never named: just mum, dad and your little
+  brother.
 - The character has **one younger brother**, and no other brothers or sisters.
   Write "your little brother". Never give them a sister, an older brother or a
   shared bedroom. (Other people's brothers and sisters are fine.)
 
 ## The geese
 
+- Geese turn up often, but never the same one: no goose is a cast member or
+  gets a name that comes back.
 - Never cute and never quite animals: a proud, organised people with long
   memories.
 - They take jobs, referee, take the census and hold grudges. A goose king
@@ -224,3 +228,41 @@ and a player-facing one in `lore.md`.
 - Miniature cards (`events/miniature/`, `events/thimbledown/`) need
   `"forms": ["miniature"]`, and no money effects. A card that makes the
   character big again in Thimbledown must also send them home.
+
+## Around town
+
+All are cast members (`events/cast/<role>_*.py`), written with their
+placeholder and a `"cast"` condition.
+
+- `{dragon}` Mr Smouldersby: see his own entry above.
+- `{alien}` Znarf: an alien of Cherry Close (see above). Their cards must fit
+  however the street war went, or say which ending they need.
+- `{lifter}` Bernadette, 71: a Gym Chad; cards need `item_gym`.
+- `{postie}` Mrs Dallow: brisk and kind. Some letters aren't written yet.
+  Never say how.
+- `{cook}` Mrs Crumb: a dinner lady at every stage of life. She remembers
+  orders. Never say how she gets there.
+- `{boss}`: new with each job, so no particular workplace. Cards need
+  `has_job`.
+- `{lawyer}` Biscuit: a dog in a tie. He never talks; he whimpers and wags.
+- `{librarian}` Mrs Quill: the librarians' rules above apply.
+- `{baker}` Doreen at number 14: milk, baking and opinions; Mr Pemberton's
+  opposite. She may be away with the aliens during the street war.
+- `{vampire}` Mr Ashgrove: courteous and lonely. He waits to be invited in.
+- `{vendor}` Mr Frost: odd weather, odd hours, flavours like memories.
+- `{wobbles}` Captain Wobbles: nobody else ever sees him.
+- `{fixer}` Big Sue: everything gets mended, and behaves differently after.
+- `{magician}` Maurice: hopeless at tricks, except the ones that go badly
+  wrong. A lodger and acquaintance, never family.
+
+Places and faces from the everyday cards:
+
+- **Little Bracing** is the seaside town (`events/seaside/`): bracing, gully
+  and proud of it.
+- **Muddle Junction** is where trains stop. Never explain the delay.
+- **Puddle FM** is the tiny radio station above the carpet shop
+  (`events/local_radio/`).
+- **Brenda**, seventy, runs aqua aerobics at the baths
+  (`events/swimming_baths/`).
+- These are places and local faces, not cast: they keep no opinion of the
+  character and need no `"cast"` condition.

@@ -1,0 +1,52 @@
+# A Donkey With Opinions
+
+EVENT = {
+    "id": "sea_donkey_opinions",
+    "title": "A Donkey With Opinions",
+    "description": (
+        "The donkeys plod up and down the sand, all but one. Marmalade has stopped in the middle of the beach "
+        "and the donkey lady says she does this when she is making up her mind about someone."
+    ),
+    "options": [
+        {
+            "label": "Ride her anyway",
+            "description": "Up you get.",
+            "critical_success": "Marmalade canters for the first time in years and carries you the length of the bay to cheers.",
+            "success": "A dignified ride, there and back.",
+            "mild_success": "There, but not back. You walk home beside her.",
+            "mild_failure": "She sits down with you on board.",
+            "failure": "She deposits you in a rock pool.",
+            "critical_failure": "She sets off for the next town with you aboard and no intention of stopping.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "fitness": "+S"},
+            "failure_effects": {"health": "-S"},
+            "failure_sets": {"flags": ["mood_soggy"]},
+        },
+        {
+            "label": "Have a heart to heart",
+            "description": "Ear to ear.",
+            "critical_success": "You leave with a clear head, a new friend and the best advice you never heard.",
+            "success": "She leans on you warmly. Something is understood.",
+            "mild_success": "She lets you scratch one ear.",
+            "mild_failure": "She looks past you at a man with a carrot.",
+            "failure": "She sighs heavily and you feel judged.",
+            "critical_failure": "She brays your shortcomings to the whole beach, or that is how it sounds.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "stress": "-M"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Help with the donkeys",
+            "description": "There's always a bucket.",
+            "critical_success": "The donkey lady says you are a natural and presses a generous day's money on you.",
+            "success": "An honest afternoon, a few coins and the smell of hay.",
+            "mild_success": "You muck out. You are thanked.",
+            "mild_failure": "Marmalade eats your sun hat while you work.",
+            "failure": "You leave a gate open and spend the day herding.",
+            "critical_failure": "All six donkeys get loose in the tea rooms.",
+            "effects": {"fitness": "+S", "social": "+S"},
+            "money_gained": {"critical_success": "+M", "success": "+XS"},
+            "money_lost": {"critical_failure": "-S"},
+        },
+    ],
+}

@@ -906,8 +906,8 @@ come true).
 ## 16. The recurring cast
 
 Some people keep coming back. It's the same world every time, so most of
-them are the same person with the same name in every life. Only the rival
-and the ex are new each time:
+them are the same person with the same name in every life. Only the rival,
+the boss and the ex change:
 
 | | Who |
 |---|---|
@@ -922,6 +922,20 @@ and the ex are new each time:
 | 📰 Gary the reporter | Gary. Only met when he won't leave your lawn (see below) |
 | 🧪 Crazy scientist | Doctor Sprocket. Lives down the road (see below) |
 | 🧹 Witch | Old Agnes Nettle. Met in her parking space or on the allotment (see below) |
+| 🐉 Tax inspector dragon | Mr Smouldersby |
+| 👽 Alien with a clipboard | Znarf |
+| 💪 Strongest gran in the gym | Bernadette. Only gym members meet her |
+| 📮 Postie | Mrs Dallow, whose letters are not always written yet |
+| 🍲 Dinner lady | Mrs Crumb, who remembers your order |
+| 👔 Boss | Somebody new with each job. Lose the job and they're forgotten |
+| 🐶 Dog lawyer | Biscuit, in a tie |
+| 📚 Head librarian | Mrs Quill |
+| 🧁 Neighbour at number 14 | Doreen |
+| 🧛 Lonely vampire | Mr Ashgrove |
+| 🍦 Ice cream man | Mr Frost, who keeps odd hours |
+| 🧸 Imaginary friend | Captain Wobbles, whom nobody else can see |
+| 🔧 Handywoman | Big Sue |
+| 🎩 Amateur magician | Maurice |
 
 The character only knows them once an event has introduced them, and what
 they think of the character starts fresh each life. After that they turn up
@@ -1838,7 +1852,7 @@ several big things happen on one day, the first one in this list wins.
 
 ## 24. Which events turn up
 
-There are about 600 event cards in over 40 categories: school,
+There are about 1,700 event cards in over 80 categories: school,
 college, work, weird jobs, money madness, relationships, dating
 disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
@@ -1850,7 +1864,11 @@ moods, the recurring cast, old age (the last act), the epic chains (the
 heist, the council election, the inherited manor), factions, mutations,
 meltdowns, everyday ailments (bugs, toothache, wobbly ladders: the
 quickest ways to lose health), seasonal events, and the places away from
-home: Flumpania and Lintwold.
+home: Flumpania and Lintwold. There is also everyday life about town:
+allotments, the seaside, buses and trains, the weather, the museum,
+amateur dramatics, the village fête, the charity shop, the swimming
+baths, local radio, hairdressers, waiting rooms, camping, the post
+office, weddings, the pub, the funfair, gadgets, the park and DIY.
 
 First, if stress is 80 or more, the day may be a
 [meltdown](#13-stress-meltdowns) instead. Otherwise the bot picks

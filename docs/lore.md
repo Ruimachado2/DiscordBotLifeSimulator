@@ -22,6 +22,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [Galactic Services](#galactic-services)
 - [The crazy scientist](#the-crazy-scientist)
 - [Thimbledown](#thimbledown)
+- [Around town](#around-town)
 
 ## The geese
 
@@ -170,3 +171,24 @@ A village in the long grass, where nobody mows. Its people are very small,
 very brave and pay for everything in buttons. They have been at war with the
 wasps for as long as anyone can remember, which for them is since Tuesday
 before last, or possibly for ever.
+
+## Around town
+
+Some faces turn up life after life. A postie called Mrs Dallow delivers the
+odd letter before anyone has written it. Mrs Crumb serves dinner wherever you
+happen to be, and already knows what you'll have. Mr Frost's ice cream van
+keeps to no weather or timetable anyone can follow.
+
+Mr Ashgrove is still waiting politely to be invited in. Mrs Quill runs the
+library. Doreen at number 14 has milk and opinions. Big Sue can fix anything,
+and it will probably work differently afterwards. Maurice practises magic,
+mostly to his own surprise. Biscuit the dog takes cases.
+
+Captain Wobbles can only be seen by one person. Bernadette can be seen by
+everyone, and is best not argued with. As for bosses, there's always another.
+
+Little Bracing is where people go for the sea, and the sea is not pleased to
+see them. Trains stop outside Muddle Junction for reasons nobody will say.
+Puddle FM broadcasts from above the carpet shop, on a good day as far as the
+bypass. Brenda has taught aqua aerobics at the baths for longer than the
+baths have had a roof.

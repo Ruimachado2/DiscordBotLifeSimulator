@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-334 uses of 187 different emojis, 80 of them used in more than one place.
+348 uses of 195 different emojis, 84 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -13,10 +13,11 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🧬 | 12 | EMOJI › PERSONALITY (engine/data/emojis.py)<br>EMOJI › MUTATION (engine/data/emojis.py)<br>MUTATIONS › mut_third_arm › option › label "🧬 Use your third arm" (engine/data/mutations.py)<br>MUTATIONS › mut_gills › option › label "🧬 Escape into the nearest water" (engine/data/mutations.py)<br>MUTATIONS › mut_photosynthesis › option › label "🧬 Stand in the sun and think about it" (engine/data/mutations.py)<br>MUTATIONS › mut_precognition › option › label "🧬 Trust your vision of the future" (engine/data/mutations.py)<br>MUTATIONS › mut_telepathy › option › label "🧬 Read everyone's mind" (engine/data/mutations.py)<br>MUTATIONS › mut_rubber_bones › option › label "🧬 Bounce your way through" (engine/data/mutations.py)<br>MUTATIONS › mut_back_eye › option › label "🧬 Look behind you" (engine/data/mutations.py)<br>MUTATIONS › mut_glowing › option › label "🧬 Glow menacingly" (engine/data/mutations.py)<br>MUTATIONS › mut_quills › option › label "🧬 Puff up your quills" (engine/data/mutations.py)<br>MUTATIONS › mut_second_head › option › label "🧬 Let Gary decide" (engine/data/mutations.py) |
 | 😈 | 7 | CAST › rival "rival" (engine/data/cast.py)<br>VOTER_AWARDS "😈 Agent of chaos" (engine/data/constants.py)<br>VOTER_AWARDS "😈 Troublemaker" (engine/data/constants.py)<br>CROSSOVERS › mad_rival › name "😈 {rival} smells weakness" (engine/data/crossovers.py)<br>DEMON_EMOJI (engine/data/demon.py)<br>DEMON_OPTION › label "😈 Let Pib handle it" (engine/data/demon.py)<br>EMOJI › REVENGE (engine/data/emojis.py) |
 | 🐸 | 7 | CROSSOVERS › feared_witch › name "🐸 {rival} has heard about the frogs" (engine/data/crossovers.py)<br>CROSSOVERS › frog_friends › name "🐸 The pond has your back" (engine/data/crossovers.py)<br>FACTIONS › frogs "The Frogs" (engine/data/factions.py)<br>FORMS › frog "Frog" (engine/data/forms.py)<br>FLAG_DATE_OMENS › witching_friday "A witch's Friday the 13th" (engine/data/omens.py)<br>DATE_OMENS › leap_day "Leap day" (engine/data/omens.py)<br>FROG_OPTION › label "🐸 Turn %WHO% into a frog" (engine/data/witch.py) |
+| 🧛 | 6 | CAST › vampire "Mr Ashgrove" (engine/data/cast.py)<br>CROSSOVERS › vampire_photosynthesis › name "🧛🌿 A vampire who needs sunshine" (engine/data/crossovers.py)<br>CROSSOVERS › glowing_vampire › name "🧛✨ Hard to hunt a vampire who glows" (engine/data/crossovers.py)<br>CROSSOVERS › vampire_romance › name "🧛 Dark and mysterious, and up all night" (engine/data/crossovers.py)<br>FACTIONS › vampires "The Vampires" (engine/data/factions.py)<br>FORMS › vampire "Vampire" (engine/data/forms.py) |
 | 🔮 | 5 | CROSSOVERS › precog_rival › name "🔮 Saw {rival}'s next move coming" (engine/data/crossovers.py)<br>CROSSOVERS › precog_crisis › name "🔮 Had a feeling this would happen" (engine/data/crossovers.py)<br>EMOJI › PREDICTION (engine/data/emojis.py)<br>EMOJI › SPELLS (engine/data/emojis.py)<br>MUTATIONS › mut_precognition "Precognition" (engine/data/mutations.py) |
 | 🧠 | 5 | CROSSOVERS › telepathy_affair › name "🧠 Hears {partner} coming up the stairs" (engine/data/crossovers.py)<br>CROSSOVERS › telepathy_partner › name "🧠 Knows what {partner} is really thinki…" (engine/data/crossovers.py)<br>EMOJI › INTELLIGENCE (engine/data/emojis.py)<br>MUTATIONS › mut_telepathy "Telepathy" (engine/data/mutations.py)<br>BLESSINGS › bless_big_brain "Big Brain Week" (engine/data/tokens.py) |
-| 🧛 | 5 | CROSSOVERS › vampire_photosynthesis › name "🧛🌿 A vampire who needs sunshine" (engine/data/crossovers.py)<br>CROSSOVERS › glowing_vampire › name "🧛✨ Hard to hunt a vampire who glows" (engine/data/crossovers.py)<br>CROSSOVERS › vampire_romance › name "🧛 Dark and mysterious, and up all night" (engine/data/crossovers.py)<br>FACTIONS › vampires "The Vampires" (engine/data/factions.py)<br>FORMS › vampire "Vampire" (engine/data/forms.py) |
 | 🤡 | 4 | CAST › clown "Bobo the Unforgiving" (engine/data/cast.py)<br>CRAZY_DATES › april_fools "April Fools' Day" (engine/data/crazy_days.py)<br>MOODLETS › mood_meme "Living meme" (engine/data/moodlets.py)<br>DATE_OMENS › april_fools "April Fools' Day" (engine/data/omens.py) |
+| 💪 | 4 | CAST › lifter "Bernadette" (engine/data/cast.py)<br>EMOJI › FITNESS (engine/data/emojis.py)<br>FACTIONS › gym_chads "The Gym Chads" (engine/data/factions.py)<br>MOODLETS › mood_pumped "Pumped" (engine/data/moodlets.py) |
 | 🍀 | 4 | VOTER_AWARDS "🍀 Lucky charm" (engine/data/constants.py)<br>EMOJI › LUCKY (engine/data/emojis.py)<br>EMOJI › VOTER_LUCKY (engine/data/emojis.py)<br>OMENS › four_leaf_clover "A four-leaf clover" (engine/data/omens.py) |
 | 🎲 | 4 | VOTER_AWARDS "🎲 Fate's favourite" (engine/data/constants.py)<br>EMOJI › ROLL (engine/data/emojis.py)<br>EMOJI › RESULTS (engine/data/emojis.py)<br>EMOJI › FATE (engine/data/emojis.py) |
 | 💰 | 4 | VOTER_AWARDS "💰 Patron" (engine/data/constants.py)<br>EMOJI › MONEY (engine/data/emojis.py)<br>EMOJI › SPONSOR (engine/data/emojis.py)<br>WANTS › fortune "Wants to strike it rich" (engine/data/wishes.py) |
@@ -40,7 +41,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📈 | 3 | EMOJI › STANDING_UP (engine/data/emojis.py)<br>EMOJI › STATUS_UPDATE (engine/data/emojis.py)<br>EMOJI › RECAP_STATS (engine/data/emojis.py) |
 | 💥 | 3 | EMOJI › MOOD_COMBO (engine/data/emojis.py)<br>EMOJI › WORST_MOMENT (engine/data/emojis.py)<br>OMENS › every_mirror "Every mirror in town broke at once" (engine/data/omens.py) |
 | 🏆 | 3 | EMOJI › ACHIEVEMENT (engine/data/emojis.py)<br>EMOJI › LIFE_SCORE (engine/data/emojis.py)<br>WANTS › trophy "Wants to win something" (engine/data/wishes.py) |
-| 💪 | 3 | EMOJI › FITNESS (engine/data/emojis.py)<br>FACTIONS › gym_chads "The Gym Chads" (engine/data/factions.py)<br>MOODLETS › mood_pumped "Pumped" (engine/data/moodlets.py) |
 | 🏠 | 3 | EMOJI › HOME (engine/data/emojis.py)<br>PLACES "Home" (engine/data/places.py)<br>WANTS › own_place "Wants a place of their own" (engine/data/wishes.py) |
 | 🌧️ | 3 | EMOJI › SLUMP (engine/data/emojis.py)<br>EMOJI › GLOOM (engine/data/emojis.py)<br>CURSES › curse_raincloud "Curse of the Personal Raincloud" (engine/data/tokens.py) |
 | 🛒 | 3 | EMOJI › SHOP (engine/data/emojis.py)<br>HUNTERS › shopkeeper "The Shopkeeper" (engine/data/wanted.py)<br>HUNTERS › shopkeeper › closed_text "🛒 The shopkeeper is waiting behind the …" (engine/data/wanted.py) |
@@ -48,6 +48,10 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💘 | 3 | DATE_OMENS › valentines_day "Valentine's Day" (engine/data/omens.py)<br>SEASONS › valentines "Valentine's week" (engine/data/seasons.py)<br>WANTS › love "Wants to fall in love" (engine/data/wishes.py) |
 | 🧪 | 2 | CAST › scientist "Doctor Sprocket" (engine/data/cast.py)<br>MOODLETS › mood_mad_genius "Mad genius" (engine/data/moodlets.py) |
 | 🧹 | 2 | CAST › witch "Old Agnes Nettle" (engine/data/cast.py)<br>PORTRAITS › witch "the witch" (engine/data/portraits.py) |
+| 👽 | 2 | CAST › alien "Znarf" (engine/data/cast.py)<br>FEARS › aliens "Convinced the aliens are coming" (engine/data/wishes.py) |
+| 👔 | 2 | CAST › boss "boss" (engine/data/cast.py)<br>FEARS › the_boss "Afraid of the boss" (engine/data/wishes.py) |
+| 🐶 | 2 | CAST › lawyer "Biscuit" (engine/data/cast.py)<br>WANTS › pet "Wants a pet" (engine/data/wishes.py) |
+| 📚 | 2 | CAST › librarian "Mrs Quill" (engine/data/cast.py)<br>HUNTERS › librarians "The Librarians" (engine/data/wanted.py) |
 | ⚡ | 2 | WILD_MARK (engine/data/constants.py)<br>MOODLETS › mood_electrified "Electrified" (engine/data/moodlets.py) |
 | 🔁 | 2 | VOTER_AWARDS "🔁 Hoist by their own petard" (engine/data/constants.py)<br>EMOJI › CURSE_BACKFIRE (engine/data/emojis.py) |
 | 📣 | 2 | VOTER_AWARDS "📣 Kingmaker" (engine/data/constants.py)<br>EMOJI › LOUD_VOICE (engine/data/emojis.py) |
@@ -108,6 +112,20 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📰 | CAST › reporter | Gary |  |  |
 | 🧪 | CAST › scientist | Doctor Sprocket |  | ×2 |
 | 🧹 | CAST › witch | Old Agnes Nettle |  | ×2 |
+| 🐉 | CAST › dragon | Mr Smouldersby |  |  |
+| 👽 | CAST › alien | Znarf |  | ×2 |
+| 💪 | CAST › lifter | Bernadette |  | ×4 |
+| 📮 | CAST › postie | Mrs Dallow |  |  |
+| 🍲 | CAST › cook | Mrs Crumb |  |  |
+| 👔 | CAST › boss | boss |  | ×2 |
+| 🐶 | CAST › lawyer | Biscuit |  | ×2 |
+| 📚 | CAST › librarian | Mrs Quill |  | ×2 |
+| 🧁 | CAST › baker | Doreen |  |  |
+| 🧛 | CAST › vampire | Mr Ashgrove |  | ×6 |
+| 🍦 | CAST › vendor | Mr Frost |  |  |
+| 🧸 | CAST › wobbles | Captain Wobbles |  |  |
+| 🔧 | CAST › fixer | Big Sue |  |  |
+| 🎩 | CAST › magician | Maurice |  |  |
 
 ### engine/data/constants.py
 
@@ -152,16 +170,16 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 👁️ | CROSSOVERS › back_eye_rival › name | 👁️ The eye in the back of your head is on {rival} |  | ×2 |
 | 👀 | CROSSOVERS › mutant_neighbour › name | 👀 {neighbour} keeps staring at your mutations |  | ×2 |
 | 📸 | CROSSOVERS › mutant_internet › name | 📸 Mutants go viral |  |  |
-| 🧛 | CROSSOVERS › vampire_photosynthesis › name | 🧛🌿 A vampire who needs sunshine |  | ×5 |
+| 🧛 | CROSSOVERS › vampire_photosynthesis › name | 🧛🌿 A vampire who needs sunshine |  | ×6 |
 | 🌿 | CROSSOVERS › vampire_photosynthesis › name | 🧛🌿 A vampire who needs sunshine |  | ×2 |
 | 🐺 | CROSSOVERS › werewolf_quills › name | 🐺🦔 A werewolf covered in quills |  | ×3 |
 | 🦔 | CROSSOVERS › werewolf_quills › name | 🐺🦔 A werewolf covered in quills |  | ×2 |
-| 🧛 | CROSSOVERS › glowing_vampire › name | 🧛✨ Hard to hunt a vampire who glows |  | ×5 |
+| 🧛 | CROSSOVERS › glowing_vampire › name | 🧛✨ Hard to hunt a vampire who glows |  | ×6 |
 | ✨ | CROSSOVERS › glowing_vampire › name | 🧛✨ Hard to hunt a vampire who glows |  | ×4 |
 | 🐟 | CROSSOVERS › gills_abroad › name | 🐟 Can always swim home |  | ×3 |
 | 🐺 | CROSSOVERS › werewolf_pets › name | 🐺 Animals can smell the wolf |  | ×3 |
 | 🧟 | CROSSOVERS › zombie_romance › name | 🧟 Bits keep falling off on dates |  | ×2 |
-| 🧛 | CROSSOVERS › vampire_romance › name | 🧛 Dark and mysterious, and up all night |  | ×5 |
+| 🧛 | CROSSOVERS › vampire_romance › name | 🧛 Dark and mysterious, and up all night |  | ×6 |
 | 🐸 | CROSSOVERS › feared_witch › name | 🐸 {rival} has heard about the frogs |  | ×7 |
 | 🐸 | CROSSOVERS › frog_friends › name | 🐸 The pond has your back |  | ×7 |
 | 🐾 | CROSSOVERS › depressed_pet › name | 🐾 {pet} won't leave your side |  | ×2 |
@@ -230,7 +248,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📊 | EMOJI › CHARACTER_STATUS |  |  | ×2 |
 | 😊 | EMOJI › HAPPINESS |  |  |  |
 | ❤️ | EMOJI › HEALTH |  |  | ×2 |
-| 💪 | EMOJI › FITNESS |  |  | ×3 |
+| 💪 | EMOJI › FITNESS |  |  | ×4 |
 | 🧠 | EMOJI › INTELLIGENCE |  |  | ×5 |
 | 🎓 | EMOJI › ACADEMICS |  |  | ×2 |
 | 💼 | EMOJI › JOB_PERFORMANCE |  |  | ×4 |
@@ -312,12 +330,12 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 
 | Emoji | Where | Text | Alternatives | Repeats |
 |---|---|---|---|---|
-| 🧛 | FACTIONS › vampires | The Vampires |  | ×5 |
+| 🧛 | FACTIONS › vampires | The Vampires |  | ×6 |
 | 🐸 | FACTIONS › frogs | The Frogs |  | ×7 |
 | 📋 | FACTIONS › council | The Council |  | ×2 |
 | 🏡 | FACTIONS › neighbours | The Neighbours |  |  |
 | 🍞 | FACTIONS › appliances | The Appliances |  | ×2 |
-| 💪 | FACTIONS › gym_chads | The Gym Chads |  | ×3 |
+| 💪 | FACTIONS › gym_chads | The Gym Chads |  | ×4 |
 | 🦙 | FACTIONS › cult | The Cult of the Lesser Llama |  | ×2 |
 | 🗿 | FACTIONS › goddess | Grizelda, Goddess of Small Grudges |  | ×2 |
 
@@ -327,7 +345,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 |---|---|---|---|---|
 | 🧑 | FORMS › human | Human |  |  |
 | 🐺 | FORMS › werewolf | Werewolf |  | ×3 |
-| 🧛 | FORMS › vampire | Vampire |  | ×5 |
+| 🧛 | FORMS › vampire | Vampire |  | ×6 |
 | 🐸 | FORMS › frog | Frog |  | ×7 |
 | 🧟 | FORMS › zombie | Zombie |  | ×2 |
 | 🐜 | FORMS › miniature | Miniature |  |  |
@@ -346,7 +364,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💡 | MOODLETS › mood_inspired | Inspired |  | ×2 |
 | 💔 | MOODLETS › mood_heartbroken | Heartbroken |  | ×3 |
 | 😍 | MOODLETS › mood_in_love | In love |  |  |
-| 💪 | MOODLETS › mood_pumped | Pumped |  | ×3 |
+| 💪 | MOODLETS › mood_pumped | Pumped |  | ×4 |
 | 👀 | MOODLETS › mood_paranoid | Paranoid |  | ×2 |
 | 📱 | MOODLETS › mood_viral | Going viral |  | ×2 |
 | 🌟 | MOODLETS › mood_golden | Golden |  | ×3 |
@@ -490,14 +508,14 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🛒 | HUNTERS › shopkeeper › closed_text | 🛒 The shopkeeper is waiting behind the till with a very large stick. No shopping until you're no longer wanted. |  | ×3 |
 | 📋 | HUNTERS › bailiffs | The Bailiffs |  | ×2 |
 | 🦙 | HUNTERS › cult | The Llama Cultists |  | ×2 |
-| 📚 | HUNTERS › librarians | The Librarians |  |  |
+| 📚 | HUNTERS › librarians | The Librarians |  | ×2 |
 | 🪿 | HUNTERS › geese | The Geese |  | ×2 |
 
 ### engine/data/wishes.py
 
 | Emoji | Where | Text | Alternatives | Repeats |
 |---|---|---|---|---|
-| 🐶 | WANTS › pet | Wants a pet |  |  |
+| 🐶 | WANTS › pet | Wants a pet |  | ×2 |
 | 💘 | WANTS › love | Wants to fall in love |  | ×3 |
 | 💍 | WANTS › marriage | Wants to get married |  |  |
 | 👶 | WANTS › baby | Wants a baby |  | ×2 |
@@ -515,8 +533,8 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 👻 | FEARS › ghosts | Afraid of ghosts |  | ×3 |
 | 😳 | FEARS › embarrassment | Terrified of being embarrassed online |  | ×2 |
 | 🛫 | FEARS › flying | Afraid of flying |  |  |
-| 👽 | FEARS › aliens | Convinced the aliens are coming | 🛸 |  |
-| 👔 | FEARS › the_boss | Afraid of the boss |  |  |
+| 👽 | FEARS › aliens | Convinced the aliens are coming | 🛸 | ×2 |
+| 👔 | FEARS › the_boss | Afraid of the boss |  | ×2 |
 | 🏘️ | FEARS › neighbours | Afraid of the neighbours |  |  |
 | 🌶️ | FEARS › food | Afraid of trying new food |  |  |
 | 💸 | FEARS › poverty | Afraid of going broke |  | ×4 |

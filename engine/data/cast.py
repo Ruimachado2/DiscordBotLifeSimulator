@@ -7,7 +7,8 @@ are someone new each time. The character only knows them once a card has
 introduced them.
 
 Cards use them with placeholders ({rival}, {neighbour}, {mentor}, {ex},
-{bunny}, {clown}, {hamster}, {tree}, {reporter}, {witch}, {scientist})
+{bunny}, {clown}, {hamster}, {tree}, {reporter}, {witch}, {scientist}, and
+the wider town listed in CAST below)
 and need a "cast" condition on that person:
     {"cast": {"rival": "unmet"}}          not met yet (an introduction)
     {"cast": {"rival": "met"}}            met (and not gone)
@@ -58,6 +59,9 @@ invention. Their cards are events/cast/scientist_*.py.
 The witch ("witch") is usually met in her parking space or on the
 allotment. Her cards are events/cast/witch_*.py, and one of them can
 steal her powers (data/witch.py).
+
+The boss goes with the job: losing it forgets them, and the next job brings
+someone new (engine/cast.py).
 
 The ex is special: whenever a partner leaves, they become the ex (and
 already met, with a grudge of EX_STARTING_OPINION).
@@ -132,6 +136,77 @@ CAST: dict[str, CastRole] = {
         "title": "witch",
         "emoji": "🧹",
         "name": "Old Agnes Nettle",
+    },
+    # The wider town (events/cast/<role>_*.py). Geese and family stay out on
+    # purpose: no single goose, and mum, dad and brother stay vague.
+    "dragon": {
+        "title": "tax inspector dragon",
+        "emoji": "🐉",
+        "name": "Mr Smouldersby",
+    },
+    "alien": {
+        "title": "alien with a clipboard",
+        "emoji": "👽",
+        "name": "Znarf",
+    },
+    "lifter": {
+        "title": "strongest gran in the gym",
+        "emoji": "💪",
+        "name": "Bernadette",
+    },
+    "postie": {
+        "title": "postie",
+        "emoji": "📮",
+        "name": "Mrs Dallow",
+    },
+    "cook": {
+        "title": "dinner lady",
+        "emoji": "🍲",
+        "name": "Mrs Crumb",
+    },
+    "boss": {
+        "title": "boss",
+        "emoji": "👔",
+    },
+    "lawyer": {
+        "title": "dog lawyer",
+        "emoji": "🐶",
+        "name": "Biscuit",
+    },
+    "librarian": {
+        "title": "head librarian",
+        "emoji": "📚",
+        "name": "Mrs Quill",
+    },
+    "baker": {
+        "title": "neighbour at number 14",
+        "emoji": "🧁",
+        "name": "Doreen",
+    },
+    "vampire": {
+        "title": "lonely vampire",
+        "emoji": "🧛",
+        "name": "Mr Ashgrove",
+    },
+    "vendor": {
+        "title": "ice cream man",
+        "emoji": "🍦",
+        "name": "Mr Frost",
+    },
+    "wobbles": {
+        "title": "imaginary friend",
+        "emoji": "🧸",
+        "name": "Captain Wobbles",
+    },
+    "fixer": {
+        "title": "handywoman",
+        "emoji": "🔧",
+        "name": "Big Sue",
+    },
+    "magician": {
+        "title": "amateur magician",
+        "emoji": "🎩",
+        "name": "Maurice",
     },
 }
 

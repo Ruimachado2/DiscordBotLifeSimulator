@@ -1,0 +1,51 @@
+# The Cabbage Inspection
+
+EVENT = {
+    "id": "allot_goose_inspection",
+    "title": "The Cabbage Inspection",
+    "description": (
+        "You are minding an allotment plot for the afternoon when six geese arrive in single file. They work their way along "
+        "the cabbages, pausing at each one, and they have now reached the ones in your care."
+    ),
+    "options": [
+        {
+            "label": "Present your best cabbage",
+            "description": "Stand up straight.",
+            "critical_success": "The lead goose bows. Your cabbage is passed with full honours and nothing on your row is touched again.",
+            "success": "A satisfied honk. You have passed.",
+            "mild_success": "Passed with reservations. They take one outer leaf as a sample.",
+            "mild_failure": "They ask to see a second cabbage. You only have the small one.",
+            "failure": "The cabbage fails. It is eaten on the spot as unfit for use.",
+            "critical_failure": "The whole row is condemned and the geese carry out the sentence together.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"happiness": "-M"},
+        },
+        {
+            "label": "Shoo them off",
+            "description": "Wave a rake with confidence.",
+            "critical_success": "The geese retreat, impressed despite themselves. The other growers cheer you to the gate.",
+            "success": "They leave, slowly, to make clear it was their idea.",
+            "mild_success": "Five leave. The sixth stays and watches you for the rest of the day.",
+            "mild_failure": "You wave the rake, they honk, you both pretend that settled something.",
+            "failure": "The geese chase you three times round the water butts.",
+            "critical_failure": "Forty more arrive. They remember your face now.",
+            "checks": {"fitness": 1},
+            "difficulty": "hard",
+            "effects": {"social": "+M", "happiness": "+M"},
+            "failure_effects": {"health": "-M", "stress": "+M"},
+        },
+        {
+            "label": "Hide in the shed",
+            "description": "Cabbages can look after themselves.",
+            "critical_success": "In the dark you find a flask of soup still hot and have the best afternoon in months.",
+            "success": "They move on. You emerge with every cabbage intact.",
+            "mild_success": "You lose one cabbage and no dignity that anyone saw.",
+            "mild_failure": "A goose watches you through the window the entire time.",
+            "failure": "They wait outside until it is dark, and then a bit longer.",
+            "critical_failure": "One of them was already in the shed.",
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+        },
+    ],
+}

@@ -1,0 +1,80 @@
+# A Coach Trip to Who Knows Where
+
+EVENT = {
+    "id": "bus_coach_mystery_tour",
+    "stages": ["adult", "senior"],
+    "title": "A Coach Trip to Who Knows Where",
+    "description": "You've booked a mystery coach tour. Two hours in, it emerges that the mystery is also a mystery to the driver.\n\nThere is a sing-song, a tartan blanket and a strong smell of egg.",
+    "options": [
+        {
+            "label": "Vote for the seaside",
+            "description": "You can smell it from here.",
+            "critical_success": "The coach finds a beach nobody has heard of, with free chips and a seal who claps.",
+            "success": "A bracing afternoon by the sea. Everyone comes home pink and happy.",
+            "mild_success": "You find the sea, but it's out. A long way out.",
+            "mild_failure": "You get a car park with a picture of the sea on a board.",
+            "failure": "You end up at a sewage works with good signage.",
+            "critical_failure": "A gull takes your lunch, your hat and your purse, in that order.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "health": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+                "stress": "+S",
+            },
+            "money_lost": {
+                "critical_failure": "-M",
+            },
+        },
+        {
+            "label": "Run the back seat card school",
+            "description": "Matchsticks only, officially.",
+            "critical_success": "You clean out the whole coach, the driver included.",
+            "success": "A tidy win. A woman in a plastic rain hat calls you a shark.",
+            "mild_success": "You break even and gain an enemy.",
+            "mild_failure": "You lose your matchsticks and then, somehow, real coins.",
+            "failure": "Mrs Plum from seat nine takes you for every penny you brought.",
+            "critical_failure": "Accused of cheating, you are made to ride up front next to the egg.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "intelligence": "+S",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "social": "-S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+                "success": "+S",
+            },
+            "money_lost": {
+                "mild_failure": "-XS",
+                "failure": "-S",
+            },
+        },
+        {
+            "label": "Sleep under the blanket",
+            "description": "Wake me at the mystery.",
+            "critical_success": "You wake at a stately home just as the free cream teas come out.",
+            "success": "A splendid doze. You've no idea where you went and you loved it.",
+            "mild_success": "You sleep well, apart from the accordion.",
+            "mild_failure": "The blanket was someone else's, and so was the dog on it.",
+            "failure": "They forget you're under there and leave you at a services.",
+            "critical_failure": "You wake up on the wrong coach, headed for a conference on grouting.",
+            "difficulty": "easy",
+            "effects": {
+                "stress": "-M",
+                "health": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+        },
+    ],
+}

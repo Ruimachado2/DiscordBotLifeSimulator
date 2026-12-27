@@ -1,0 +1,68 @@
+# Waves in Five Minutes
+
+EVENT = {
+    "id": "swim_wave_machine",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "Waves in Five Minutes",
+    "description": "A klaxon sounds. The wave machine is about to come on, and today someone has turned the dial past the little drawing of a duck.",
+    "options": [
+        {
+            "label": "Stand at the deep end",
+            "description": "Meet it like a sailor.",
+            "critical_success": "You ride the biggest wave the centre has ever made and are set down gently on a sunlounger.",
+            "success": "You bob magnificently. This is what you were built for.",
+            "mild_success": "You ride most of them. The last one takes your dignity and one armband, not yours.",
+            "mild_failure": "You're slapped in the face at regular intervals for ten minutes.",
+            "failure": "You're washed the length of the pool and deposited among the flip-flops.",
+            "critical_failure": "The wave takes you over the edge, through the double doors and into a yoga class.",
+            "checks": {
+                "fitness": 1,
+            },
+            "difficulty": "hard",
+            "effects": {
+                "fitness": "+M",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+            "critical_failure_sets": {
+                "flags": ["mood_soggy"],
+            },
+        },
+        {
+            "label": "Paddle in the shallows",
+            "description": "Ankles only.",
+            "critical_success": "The waves bring you a lost wedding ring. The owner sobs and insists you take a reward.",
+            "success": "Lovely. Like the seaside, but warm and with vending machines.",
+            "mild_success": "Nice enough, though a floating plaster keeps following you.",
+            "mild_failure": "A wave comes much further up than advertised and takes your towel.",
+            "failure": "You're knocked over in eight inches of water, in front of people.",
+            "critical_failure": "You sit down as the big one arrives and are filled with water from places unexpected.",
+            "difficulty": "easy",
+            "effects": {
+                "stress": "-S",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
+        },
+        {
+            "label": "Ask who turned the dial",
+            "description": "Someone did this.",
+            "critical_success": "You find the culprit, a pensioner with a grin, and she teaches you her secret surfing stance.",
+            "success": "You point it out in time and the staff thank you with a free swim voucher and a warm handshake.",
+            "mild_success": "They turn it down a bit. The duck drawing is restored to honour.",
+            "mild_failure": "Nobody will admit to anything and the waves carry on.",
+            "failure": "You lean over to look at the dial and accidentally turn it further.",
+            "critical_failure": "You're blamed. Your photo goes by the dial with the words Not This One.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "intelligence": "+S",
+                "social": "+XS",
+            },
+        },
+    ],
+}

@@ -1,0 +1,53 @@
+# Toffee Apple Versus Teeth
+
+EVENT = {
+    "id": "fair_toffee_apple",
+    "stages": ["teen", "adult", "senior"],
+    "title": "Toffee Apple Versus Teeth",
+    "description": (
+        "The toffee apple you've been given has a shell like a bowling ball. The woman on the "
+        "stall says nobody's beaten one since Easter."
+    ),
+    "options": [
+        {
+            "label": "Bite straight in",
+            "description": "Commit.",
+            "critical_success": "The shell shatters like a film window. She rings a hand bell and you eat free for the rest of the fair.",
+            "success": "A tremendous crack and a lovely apple inside. Victory.",
+            "mild_success": "You get a corner off and call that a win.",
+            "mild_failure": "Your jaw is stuck shut for most of an afternoon.",
+            "failure": "A filling comes out with the toffee, and the dentist charges to put it back.",
+            "critical_failure": "The apple wins. You wear it on your front teeth all the way to the dentist, who is very expensive about it.",
+            "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "checks": {"health": 1},
+            "difficulty": "hard",
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Smash it on a wall",
+            "description": "Work smarter.",
+            "critical_success": "It breaks into perfect bite-sized gems that people queue to admire.",
+            "success": "A crisp break. You eat it like a civilised person.",
+            "mild_success": "Most of it survives, with only a bit of grit.",
+            "mild_failure": "The apple rolls under the generator.",
+            "failure": "The wall chips. The apple doesn't.",
+            "critical_failure": "The wall belongs to a man who was leaning on the other side of it, and he has views.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+S", "intelligence": "+XS"},
+        },
+        {
+            "label": "Carry it about proudly",
+            "description": "Never eat it. Just have it.",
+            "critical_success": "It gleams so beautifully that a man offers good money for it as an ornament.",
+            "success": "It's a lovely thing to hold, and nothing bad happens to your teeth.",
+            "mild_success": "It's fine until the toffee starts to lean.",
+            "mild_failure": "It sticks to your coat and stays there.",
+            "failure": "A wasp takes it on as a project, with you attached.",
+            "critical_failure": "It drops off the stick onto a small dog, and the owner will not be calmed.",
+            "money_gained": {"critical_success": "+S"},
+            "difficulty": "easy",
+            "effects": {"stress": "-XS", "happiness": "+XS"},
+        },
+    ],
+}
