@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "fete_welly_goose_favour",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult"],
     "after": {
         "event": "fete_welly_in_oak",

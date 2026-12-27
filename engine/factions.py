@@ -8,7 +8,7 @@ from typing import cast
 
 import database
 
-from .data.constants import CRITICAL_FAILURE, CRITICAL_SUCCESS, MILD_SUCCESS
+from .data.constants import CRITICAL_FAILURE, CRITICAL_SUCCESS, MILD_FAILURE, MILD_SUCCESS
 from .data.emojis import EMOJI
 from .data.factions import FACTIONS, REP_MAX, REP_MIN, REP_WORDS
 from .types import Event, RollResult
@@ -31,8 +31,20 @@ def faction_of(event: Event) -> str | None:
     return next((key for key, f in FACTIONS.items() if category in f["categories"]), None)
 
 
-def outcome_rep(level: int) -> int:
-    """How much a card's outcome moves its faction's standing."""
+def is_core(faction: str) -> bool:
+    """One of the factions every life keeps running into."""
+
+    return "draw_share" in FACTIONS[faction]
+
+
+def outcome_rep(level: int, core: bool = False) -> int:
+    """
+    How much a card's outcome moves its faction's standing. Core factions
+    come up so often that a mild result leaves it alone.
+    """
+
+    if core and MILD_FAILURE <= level <= MILD_SUCCESS:
+        return 0
 
     if level >= CRITICAL_SUCCESS:
         return 2
@@ -55,7 +67,7 @@ def rep_changes(
     faction = faction_of(event)
 
     if faction:
-        changes[faction] = outcome_rep(result["level"])
+        changes[faction] = outcome_rep(result["level"], is_core(faction))
 
     for key, value in [*result["rep_changes"].items(), *(event_rep or {}).items()]:
         changes[key] = changes.get(key, 0) + int(value)

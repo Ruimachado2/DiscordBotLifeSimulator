@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "allot_rhubarb",
+    "faction": "neighbours",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Rhubarb Over the Line",
     "conditions": {"cast": {"neighbour": "met"}},

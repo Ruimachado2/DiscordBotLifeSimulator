@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "fete_neighbour_tannoy",
+    "faction": "neighbours",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "conditions": {"cast": {"neighbour": "met"}},
     "title": "{neighbour} Has the Microphone",

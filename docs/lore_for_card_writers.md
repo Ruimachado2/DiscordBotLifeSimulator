@@ -23,6 +23,22 @@ and a player-facing one in `lore.md`.
 - **Never contradict a card already in play.** Search `events/` for the name
   before writing about it.
 
+## The four core factions
+
+The neighbours, the council, the geese and the Cult of the Lesser Llama are
+the backbone of the world: every life meets them again and again (the draw
+guarantees them a share, `draw_share` in `engine/data/factions.py`).
+
+- A card that is really about one of them is in its folder
+  (`events/neighbours/`, `events/bureaucracy/`, `events/geese/`,
+  `events/llama_cult/`) or sets `"faction"`. Only then does it count.
+- When you want a background official, witness or bystander, use one of them
+  before inventing somebody new.
+- The cult stays on the edge of a life until the players take it up. An
+  option that does must say so plainly and set `llama_follower`; cards about
+  a follower's life need that flag, and several should offer a way out
+  (`-llama_follower`).
+
 ## The family
 
 - Family is never in the cast and never named: just mum, dad and your little

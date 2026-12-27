@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "mus_council_inspector",
+    "faction": "council",
     "stages": [
         "adult",
         "senior",

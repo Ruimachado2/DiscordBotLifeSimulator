@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "cast_ex_neighbour_party",
+    "faction": "neighbours",
     "title": "Your Song, Through the Wall",
     "description": (
         "{ex}, next door, is having a party. They are playing the song that used to be "

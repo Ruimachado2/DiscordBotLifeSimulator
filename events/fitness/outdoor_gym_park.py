@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "fitness_outdoor_gym_park",
+    "faction": "council",
     "title": "The Council's Outdoor Gym",
     "description": (
         "The council has installed a row of exercise machines in the park, painted bright green. "

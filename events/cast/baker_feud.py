@@ -6,6 +6,7 @@ NOT_IN_ORBIT = [{"event": "war_hostage", "within_days": 3}]
 
 EVENT = {
     "id": "cast_baker_feud",
+    "faction": "neighbours",
     "title": "Flour at Dawn",
     "stages": ["young_adult", "adult", "senior"],
     "weight": 2,

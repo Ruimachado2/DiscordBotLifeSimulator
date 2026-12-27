@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-227 flags in 49 files.
+228 flags in 50 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -50,6 +50,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
 | [Items](items.md) | 39 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
+| [Llama cult](llama_cult.md) | 1 | Flags used by the cards in the llama cult category |
 | [Moods](moods.md) | 19 | Moods that wear off after a few days |
 | [Museum](museum.md) | 1 | Flags used by the cards in the museum category |
 | [Mushrooms](mushrooms.md) | 4 | Flags used by the cards in the mushrooms category |

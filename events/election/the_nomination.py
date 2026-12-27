@@ -9,6 +9,7 @@
 
 EVENT = {
     "id": "election_the_nomination",
+    "faction": "council",
     "title": "The Council Seat Is Up for Grabs",
     "description": (
         "A notice on the library door: nominations are open for the local council seat. "

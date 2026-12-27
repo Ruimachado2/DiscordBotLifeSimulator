@@ -14,7 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Go to the potluck",
-            "description": "Free food is free food.",
+            "description": "Free food. They'll expect to see you again.",
             "critical_success": "The potluck is wonderful. Everyone is lovely, the llama-shaped quiche is amazing, and they make you an honorary Lesser Acolyte on the spot.",
             "success": "You eat well, chant a little, and leave with a beige robe and a lot of new friends. They hope you'll come back.",
             "mild_success": "The food is fine and the chanting is short. You leave with a flapjack and a vague feeling of belonging.",
@@ -24,6 +24,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "sets": {"flags": ["llama_follower"]},
         },
         {
             "label": "Ask a lot of questions",

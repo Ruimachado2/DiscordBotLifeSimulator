@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "cast_rival_bake_off",
+    "faction": "neighbours",
     "title": "The Street Bake-Off",
     "description": (
         "The street is holding a bake-off, and of course {rival} has entered. They "

@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "pub_goose_at_the_bar",
+    "faction": "geese",
     "stages": ["young_adult", "adult", "senior"],
     "title": "A Goose Orders a Half",
     "description": "A goose is standing at the bar, waiting to be served. The landlord is pretending to be busy and pushes the job your way.",

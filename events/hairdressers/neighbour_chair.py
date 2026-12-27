@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "hair_neighbour_chair",
+    "faction": "neighbours",
     "stages": ["young_adult", "adult", "senior"],
     "conditions": {
         "cast": {

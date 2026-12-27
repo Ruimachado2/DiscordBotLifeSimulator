@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "pet_goose_peace_dinner",
+    "faction": "geese",
     "title": "Dinner With the Enemy",
     "description": "An invitation arrives, written in mud on a paper plate. The goose from the bread roll business, the one you settled things with over a peace loaf, would like you to dine at the park. Dress code: smart. Bring bread. There will be speeches.",
     "once": True,

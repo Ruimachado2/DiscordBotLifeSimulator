@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "demon_lodger_alliance",
+    "faction": "geese",
     "title": "The Lodgers Have Had a Meeting",
     "description": "Pib and the goose are sitting side by side at your table with a list. Neither pays rent. They've agreed this gives them rights, and they'd like to discuss the bathroom.",
     "weight": 3,

@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "sport_goose_refereed_rugby",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Goose Is the Referee",
     "description": (

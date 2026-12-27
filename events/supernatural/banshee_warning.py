@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "super_banshee_warning",
+    "faction": "neighbours",
     "title": "She's Wailing Your Name",
     "stages": ["adult", "senior"],
     "once": True,

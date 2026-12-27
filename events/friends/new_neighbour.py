@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "friend_new_neighbour",
+    "faction": "neighbours",
     "conditions": {"flags": ["-best_friend"]},
     "title": "The New Neighbour",
     "description": (

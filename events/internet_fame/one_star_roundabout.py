@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "net_one_star_roundabout",
+    "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "title": "One Star for the Roundabout",
     "description": (

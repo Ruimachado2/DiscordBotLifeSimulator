@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "wait_suggestion_box",
+    "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "after": {
         "event": "wait_ticket_number",

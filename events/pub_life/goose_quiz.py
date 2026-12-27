@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "pub_goose_quiz",
+    "faction": "geese",
     "stages": [
         "young_adult",
         "adult",

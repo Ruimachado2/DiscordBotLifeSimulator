@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "season_winter_icy_pavement",
+    "faction": "council",
     "season": "winter",
     "weight": 2,
     "stages": ["young_adult", "adult", "senior"],

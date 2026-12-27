@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "disaster_fire_buckets",
+    "faction": "neighbours",
     "title": "Buckets From Every Door",
     "description": "You've barely shouted 'fire' and the neighbours are on the path in their slippers, each holding a bucket and an opinion.",
     "no_tokens": True,

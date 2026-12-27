@@ -5,6 +5,7 @@
 
 EVENT = {
     "id": "fitness_gavin_rematch",
+    "faction": "neighbours",
     "title": "Gavin Has Been Training",
     "description": "Gavin from next door has not got over the wager. He is on your path at seven in the morning in a headband, with two pedometers, one on each wrist. 'Double or nothing,' he says. 'I've been walking.'",
     "stages": ["young_adult", "adult", "senior"],

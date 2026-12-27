@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "job_goose_herder",
+    "faction": "geese",
     "stages": ["young_adult", "adult"],
     "title": "The Town Goose Herder",
     "description": (

@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "super_banshee_bin_day",
+    "faction": "neighbours",
     "stages": ["adult", "senior"],
     "title": "The Banshee Next Door",
     "description": "The new neighbour is a banshee. Traditionally, banshees wail to warn of doom. This one mostly wails about bin day, the recycling rules and the state of the hedge.\n\nIt's 6 a.m. She's wailing at your recycling box. Loudly. In a minor key.",

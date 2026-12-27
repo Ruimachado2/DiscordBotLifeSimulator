@@ -56,7 +56,8 @@ EVENT = {
         },
         {
             "label": "Politely say you're busy",
-            "description": "There's a film on.",
+            "description": "There's a film on. And perhaps every night from now on.",
+            "choice_sets": {"flags": ["-llama_follower"]},
             "critical_success": "They understand completely and leave you a flapjack. You watch your film in peace.",
             "success": "They're disappointed but kind. The llama, they say, is patient.",
             "mild_success": "They leave, but you hear chanting outside your window until midnight.",

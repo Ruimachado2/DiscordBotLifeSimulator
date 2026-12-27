@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "wanted_rude_mural",
+    "faction": "council",
     "title": "A Blank Council Wall",
     "description": (
         "The council has just painted the side of the town hall a fresh, bright grey. "

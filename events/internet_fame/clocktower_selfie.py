@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "net_clocktower_selfie",
+    "faction": "council",
     "stages": ["teen", "young_adult"],
     "title": "The Clock Tower Selfie",
     "description": (

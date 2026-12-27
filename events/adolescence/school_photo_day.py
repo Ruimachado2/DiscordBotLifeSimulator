@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "rebel_school_photo_day",
+    "faction": "geese",
     "stages": ["teen"],
     "title": "School Photo Day",
     "description": (

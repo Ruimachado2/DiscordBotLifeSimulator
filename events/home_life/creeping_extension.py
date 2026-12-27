@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "home_creeping_extension",
+    "faction": "neighbours",
     "stages": ["adult", "senior"],
     "conditions": {"living": "own_place"},
     "title": "The Creeping Extension",

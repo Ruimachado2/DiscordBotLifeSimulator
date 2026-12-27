@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "date_picnic_geese",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult"],
     "conditions": {"partner": "single"},
     "title": "The Goose Ambush",

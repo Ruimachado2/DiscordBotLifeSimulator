@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "cast_ex_neighbour_washing",
+    "faction": "neighbours",
     "title": "The Washing Line",
     "description": (
         "Your new next-door neighbour, {ex}, has hung out their washing. Right in the "

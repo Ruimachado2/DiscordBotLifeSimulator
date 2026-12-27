@@ -9,6 +9,7 @@
 
 EVENT = {
     "id": "work_goose_intern_reference",
+    "faction": "geese",
     "title": "The Intern Has Applied",
     "description": "That goose you mentored has applied for your boss's job. He has a very good CV, two printed spreadsheets and a lanyard he bought himself.\n\nHe needs a reference. He has left the form on your chair and is standing next to it.",
     "stages": [

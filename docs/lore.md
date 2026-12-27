@@ -5,6 +5,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 
 ## Contents
 
+- [The four powers](#the-four-powers)
 - [The geese](#the-geese)
 - [The Cult of the Lesser Llama](#the-cult-of-the-lesser-llama)
 - [Grizelda, Goddess of Small Grudges](#grizelda-goddess-of-small-grudges)
@@ -23,6 +24,14 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The crazy scientist](#the-crazy-scientist)
 - [Thimbledown](#thimbledown)
 - [Around town](#around-town)
+
+## The four powers
+
+Every life in this town is lived among four of them. **The neighbours** see
+it, **the council** files it and **the geese** remember it. Then there is
+**the Cult of the Lesser Llama**, which mostly keeps to itself until somebody
+accepts a flapjack. Frogs, vampires, appliances and the rest come and go, but
+nobody gets through a life without these.
 
 ## The geese
 

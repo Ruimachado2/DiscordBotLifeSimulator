@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "cast_neighbour_watching",
+    "faction": "neighbours",
     "title": "Someone Is Watching",
     "description": (
         "Every time you leave the house, a curtain twitches across the road. Every "

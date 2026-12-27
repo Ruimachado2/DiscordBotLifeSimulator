@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "alien_rude_crop_circle",
+    "faction": "council",
     "stages": ["adult", "senior"],
     "weight": 0.4,
     "title": "The Rude Crop Circle",

@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "wait_ticket_number",
+    "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Now Serving Number Four",
     "description": "You pull a ticket at the council office. It says 862. The board says 4, and it has the look of a board that's in no hurry.",

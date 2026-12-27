@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "cast_neighbour_report",
+    "faction": "neighbours",
     "title": "The Street Newsletter",
     "description": (
         "This month's street newsletter has arrived. It is written, edited and "

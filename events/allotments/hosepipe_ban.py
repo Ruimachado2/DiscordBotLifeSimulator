@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "allot_hosepipe_ban",
+    "faction": "council",
     "title": "The Great Hosepipe Ban",
     "description": (
         "You are minding someone's allotment tomatoes, they are wilting and there is a hosepipe ban. "

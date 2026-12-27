@@ -9,6 +9,7 @@
 
 EVENT = {
     "id": "wed_goose_invitation",
+    "faction": "geese",
     "stages": [
         "young_adult",
         "adult",

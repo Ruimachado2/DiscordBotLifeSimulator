@@ -9,6 +9,7 @@
 
 EVENT = {
     "id": "thrift_outranked_goose",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "after": {
         "event": "thrift_goose_donation",

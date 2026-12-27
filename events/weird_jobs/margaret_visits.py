@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "job_margaret_visits",
+    "faction": "geese",
     "title": "Margaret Is at the Door",
     "description": "Forty geese are standing on your lawn. At the front is Margaret, from the walk to market. She has brought the others.\n\nShe wants something, and she believes you are the sort of person who will understand.",
     "stages": [

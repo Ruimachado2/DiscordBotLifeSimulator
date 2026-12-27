@@ -1150,17 +1150,28 @@ each goes from −10 to 10 and starts at 0 every life.
 |---|---|
 | 🧛 The Vampires | vampire events |
 | 🐸 The Frogs | frog events |
-| 📋 The Council | bureaucracy events, and a few options such as fixing the village finances, paying a parking fine or resigning as accidental mayor |
+| 📋 The Council | bureaucracy events and other run-ins with the council, and a few options such as fixing the village finances, paying a parking fine or resigning as accidental mayor |
 | 🏡 The Neighbours | neighbour events, and how you treat your nosy neighbour |
+| 🪿 The Geese | any event that is mainly about geese, and how you treat them |
 | 💪 The Gym Chads | gym events (only once you have a gym membership), and training with your membership |
 | 🍞 The Appliances | sentient toaster and invention events |
 | 🦙 The Cult of the Lesser Llama | cult events |
 | 🗿 Grizelda, Goddess of Small Grudges | offerings at her altar (see below) |
 
+**The four core factions** are the Neighbours, the Council, the Geese and
+the Cult of the Lesser Llama. Every life keeps running into the first
+three: about one day in nine belongs to the neighbours, and one in eleven
+each to the council and the geese. The cult is much rarer (about one day
+in 65) unless you choose to take up with it, by going to its potluck or
+joining its singing, or to cross it by borrowing its llama. Then it is
+about one day in fourteen, until you leave or make your peace.
+
 **How standing changes**: every event that belongs to a faction moves
 it by the result: +1 on a success, +2 on a natural 20, −1 on a
-failure, −2 on a natural 1. Some options also raise or lower a
-standing on purpose.
+failure, −2 on a natural 1. The four core factions come up so often that
+only a high success or a high failure moves them: a mild result leaves
+your standing alone. Some options also raise or lower a standing on
+purpose.
 
 | Standing | Called |
 |---|---|

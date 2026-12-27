@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "wanted_lodger_notes",
+    "faction": "geese",
     "title": "The Lodger Has Been Passing Notes",
     "description": "You find a beakful of notes under the goose's cushion, ready for posting. 'Leaves for the shops at ten. Sleeps on the left. Has bread.' Your lodger has been informing for the flock.",
     "weight": 4,

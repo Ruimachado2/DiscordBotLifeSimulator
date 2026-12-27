@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "radio_goose_caller",
+    "faction": "geese",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "A Caller on Line Two",
     "description": "The host of the farming hour has put you on the spare headphones. Line two is a goose. It has been holding for some time and it has points to make.",

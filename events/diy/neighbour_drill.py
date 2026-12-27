@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "diy_neighbour_drill",
+    "faction": "neighbours",
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Borrowed Drill",
     "conditions": {"cast": {"neighbour": "met"}},

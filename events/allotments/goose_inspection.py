@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "allot_goose_inspection",
+    "faction": "geese",
     "title": "The Cabbage Inspection",
     "description": (
         "You are minding an allotment plot for the afternoon when six geese arrive in single file. They work their way along "

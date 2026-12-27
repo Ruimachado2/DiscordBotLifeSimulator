@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "goose_lodger_postcard",
+    "faction": "geese",
     "title": "The Goose Sends Word",
     "conditions": {
         "flags": [

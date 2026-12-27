@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "disaster_fire_deckchairs",
+    "faction": "neighbours",
     "title": "Front Row Seats",
     "description": "The neighbours have noticed the fire. They've brought deckchairs, a flask and, in one case, binoculars.",
     "no_tokens": True,

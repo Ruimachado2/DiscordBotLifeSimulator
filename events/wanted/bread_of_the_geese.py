@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "wanted_bread_of_the_geese",
+    "faction": "geese",
     "title": "The Bread of the Geese",
     "description": (
         "A child at the park pond has dropped a whole bag of bread and run off crying. "

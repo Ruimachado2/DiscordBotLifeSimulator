@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "fitness_step_count_wager",
+    "faction": "neighbours",
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Ten Thousand Steps",
     "description": (
