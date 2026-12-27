@@ -906,8 +906,8 @@ come true).
 ## 16. The recurring cast
 
 Some people keep coming back. It's the same world every time, so most of
-them are the same person with the same name in every life. Only the rival
-and the ex are new each time:
+them are the same person with the same name in every life. Only the rival,
+the boss and the ex change:
 
 | | Who |
 |---|---|
@@ -922,6 +922,20 @@ and the ex are new each time:
 | 📰 Gary the reporter | Gary. Only met when he won't leave your lawn (see below) |
 | 🧪 Crazy scientist | Doctor Sprocket. Lives down the road (see below) |
 | 🧹 Witch | Old Agnes Nettle. Met in her parking space or on the allotment (see below) |
+| 🐉 Tax inspector dragon | Mr Smouldersby |
+| 👽 Alien with a clipboard | Znarf |
+| 💪 Strongest gran in the gym | Bernadette. Only gym members meet her |
+| 📮 Postie | Mrs Dallow, whose letters are not always written yet |
+| 🍲 Dinner lady | Mrs Crumb, who remembers your order |
+| 👔 Boss | Somebody new with each job. Lose the job and they're forgotten |
+| 🐶 Dog lawyer | Biscuit, in a tie |
+| 📚 Head librarian | Mrs Quill |
+| 🧁 Neighbour at number 14 | Doreen |
+| 🧛 Lonely vampire | Mr Ashgrove |
+| 🍦 Ice cream man | Mr Frost, who keeps odd hours |
+| 🧸 Imaginary friend | Captain Wobbles, whom nobody else can see |
+| 🔧 Handywoman | Big Sue |
+| 🎩 Amateur magician | Maurice |
 
 The character only knows them once an event has introduced them, and what
 they think of the character starts fresh each life. After that they turn up

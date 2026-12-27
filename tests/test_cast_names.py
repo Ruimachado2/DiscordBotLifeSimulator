@@ -2,7 +2,7 @@
 
 import database
 import engine
-from engine.data.cast import CAST, MET
+from engine.data.cast import CAST, MET, NOT_MET
 
 
 def test_the_same_person_every_life(character):
@@ -14,8 +14,8 @@ def test_the_same_person_every_life(character):
             assert cast[role]["name"] == info["name"]
 
 
-def test_only_the_rival_and_ex_change():
-    assert {role for role, info in CAST.items() if "name" not in info} == {"rival", "ex"}
+def test_only_the_rival_ex_and_boss_change():
+    assert {role for role, info in CAST.items() if "name" not in info} == {"rival", "ex", "boss"}
 
 
 def test_a_life_already_underway_takes_the_new_name(character):
@@ -24,3 +24,18 @@ def test_a_life_already_underway_takes_the_new_name(character):
 
     person = database.get_cast()["neighbour"]
     assert person == {**person, "name": CAST["neighbour"]["name"], "opinion": 3, "met": MET}
+
+
+def test_losing_the_job_forgets_the_boss(character):
+    engine.sync_cast()
+    boss = database.get_cast()["boss"]
+    database.save_person("boss", boss["name"], 3, MET)
+
+    database.set_character(flags=[engine.JOB_FLAG])
+    engine.sync_cast()
+    assert database.get_cast()["boss"]["met"] == MET
+
+    database.set_character(flags=[])
+    engine.sync_cast()
+    after = database.get_cast()["boss"]
+    assert after["met"] == NOT_MET and after["opinion"] == 0

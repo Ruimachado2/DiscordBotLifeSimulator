@@ -24,7 +24,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Alien abduction](alien_abduction.md) | 2 | Flags used by the cards in the alien abduction category |
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
 | [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
-| [Cast](cast.md) | 4 | Flags used by the cards in the cast category |
+| [Cast](cast.md) | 5 | Flags used by the cards in the cast category |
 | [Chases](chases.md) | 1 | Flags used by the cards in the chases category |
 | [College](college.md) | 3 | Flags used by the cards in the college category |
 | [Crisis](crisis.md) | 1 | Flags used by the cards in the crisis category |
@@ -63,5 +63,5 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Thimbledown](thimbledown.md) | 2 | Flags used by the cards in the thimbledown category |
 | [Time travel](time_travel.md) | 2 | Flags used by the cards in the time travel category |
 | [Twilight](twilight.md) | 10 | Flags used by the cards in the twilight category |
-| [Wanted](wanted.md) | 5 | Flags used by the cards in the wanted category |
+| [Wanted](wanted.md) | 4 | Flags used by the cards in the wanted category |
 | [Work](work.md) | 1 | Flags used by the cards in the work category |
