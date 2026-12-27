@@ -18,7 +18,7 @@ EVENT = {
             "failure": "Nobody believes it's you. You're asked to prove it. You can't, not indoors.",
             "critical_failure": "Team Beige challenge you. There's a vote. You're officially not you, until the next quiz.",
             "checks": {"social": 1},
-            "effects": {"social": "+M", "happiness": "+M"},
+            "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"happiness": "-M"},
         },
         {
@@ -32,7 +32,7 @@ EVENT = {
             "failure": "The man with the microphone sees. The team loses a point, and they had only the one.",
             "critical_failure": "The whole pub hears. The team's banned until spring, and they'd been doing so well for them.",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": "+M", "social": "+S"},
+            "effects": {"happiness": "+S", "social": "+S"},
             "failure_effects": {"stress": "+M"},
         },
         {
@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "'Who?' says the whole room. The question's scrapped, and so's the hero. There's a new one about cheese.",
             "difficulty": "easy",
             "checks": {"happiness": 1},
-            "effects": {"stress": "-M", "happiness": "+S"},
+            "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
         },
     ],

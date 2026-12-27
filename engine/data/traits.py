@@ -272,25 +272,25 @@ TRAITS: dict[str, Trait] = {
     # the channel picks. Cards in events/conduct/.
     "known_honest": {
         "name": "Known to be honest",
-        "description": "People take their word for it: +1 on social rolls, +2 on honest options, −1 on shifty ones",
+        "description": "People take their word for it: +1 on social rolls, +1 on honest options, −1 on shifty ones",
         "checks": {"social": 1},
         "categories": {"conduct": 1},
     },
     "known_shifty": {
         "name": "Known to be shifty",
-        "description": "Quick on their feet: +1 on intelligence rolls, +2 on shifty options, −1 on honest ones",
+        "description": "Quick on their feet: +1 on intelligence rolls, +1 on shifty options, −1 on honest ones",
         "checks": {"intelligence": 1},
         "categories": {"conduct": 1},
     },
     "known_kind": {
         "name": "Known to be kind",
-        "description": "It comes back to them: +1 happiness a day, +2 on kind options, −1 on selfish ones",
-        "daily": {"happiness": 1},
+        "description": "It comes back to them: +1 social a day, +1 on kind options, −1 on selfish ones",
+        "daily": {"social": 1},
         "categories": {"conduct": 1},
     },
     "known_selfish": {
         "name": "Known to be selfish",
-        "description": "Comes out ahead: +1 money a day, +2 on selfish options, −1 on kind ones",
+        "description": "Comes out ahead: +1 money a day, +1 on selfish options, −1 on kind ones",
         "daily": {"money": 1},
         "categories": {"conduct": 1},
     },

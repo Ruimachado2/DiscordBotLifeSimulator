@@ -33,7 +33,7 @@ EVENT = {
             "failure": "The printers do some more. They add a page about you collecting them.",
             "critical_failure": "You're caught with your arm in a letterbox. It's stuck. It's stuck there until the photographer's been.",
             "checks": {"health": 1},
-            "effects": {"stress": "-M", "happiness": "+S"},
+            "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"happiness": "-M", "stress": "+S"},
             "failure_sets": {"rep": {"council": "-1"}},
         },

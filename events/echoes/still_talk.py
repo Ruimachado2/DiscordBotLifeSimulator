@@ -17,7 +17,7 @@ EVENT = {
             "failure": "They hadn't finished. There's a second half that you didn't know about.",
             "critical_failure": "They ask you to do it again. You do it again, by accident, exactly as it happened the first time, and just as the bus pulls in.",
             "checks": {"social": 1, "happiness": 1},
-            "effects": {"happiness": "+L", "stress": "-M"},
+            "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"happiness": "-M", "stress": "+S"},
         },
         {
@@ -31,7 +31,7 @@ EVENT = {
             "failure": "Someone's got a photo of it. It's a good photo.",
             "critical_failure": "Someone's got a photo of it on a mug. They've all got the mug.",
             "checks": {"intelligence": 1},
-            "effects": {"stress": "-M"},
+            "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-M", "stress": "+S"},
         },
         {
@@ -46,7 +46,7 @@ EVENT = {
             "critical_failure": "You put it right so thoroughly that there's a new one to talk about. The bus stop's thrilled.",
             "checks": {"health": 1},
             "difficulty": "hard",
-            "effects": {"happiness": "+M", "social": "+M"},
+            "effects": {"happiness": "+S", "social": "+M"},
             "failure_effects": {"stress": "+M", "health": "-S"},
             "sets": {"rep": {"neighbours": "+2"}},
         },

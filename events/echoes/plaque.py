@@ -17,7 +17,7 @@ EVENT = {
             "failure": "The rope catches you round the ankles. That's in the photograph too.",
             "critical_failure": "You lean on it. It comes off in your hand, and so does some of the wall. The goose writes something down.",
             "checks": {"social": 1},
-            "effects": {"happiness": "+L", "social": "+S"},
+            "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
         },
         {
@@ -31,7 +31,7 @@ EVENT = {
             "failure": "They change it. There's now a spelling mistake in your name.",
             "critical_failure": "They look into it, and decide it never happened at all. They take the plaque, the rope and the bus stop.",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": "+M", "stress": "-S"},
+            "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"rep": {"council": "+1"}},
         },

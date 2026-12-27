@@ -19,8 +19,8 @@ FULFILLED_PREFIX = "fulfilled_"
 
 STEPS_TO_REACH_CROSSROADS = 2
 
-AMBITION_STEP_REWARD: Changes = {"happiness": 8, "stress": -5}
-AMBITION_FULFILLED_REWARD: Changes = {"happiness": 25, "stress": -20}
+AMBITION_STEP_REWARD: Changes = {"happiness": 5}
+AMBITION_FULFILLED_REWARD: Changes = {"happiness": 15, "stress": -10}
 
 # The card that asks, by the birthday it's booked for.
 AMBITION_CARDS = {18: "ambition_young", 40: "ambition_midlife", 65: "ambition_late"}
@@ -35,9 +35,9 @@ AMBITIONS: dict[str, Ambition] = {
         "crossroads": "ambition_fortune_crossroads",
         "steps": [
             {"name": "Earn a wage", "any_of": [{"flags": ["has_job"]}]},
-            {"name": "Have 120 money saved", "any_of": [{"money": {"min": 120}}]},
-            {"name": "Have 250 money saved", "any_of": [{"money": {"min": 250}}]},
+            {"name": "Have 200 money saved", "any_of": [{"money": {"min": 200}}]},
             {"name": "Have 500 money saved", "any_of": [{"money": {"min": 500}}]},
+            {"name": "Have 1000 money saved", "any_of": [{"money": {"min": 1000}}]},
         ],
     },
     "family": {

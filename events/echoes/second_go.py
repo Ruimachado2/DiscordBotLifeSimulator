@@ -18,7 +18,7 @@ EVENT = {
             "critical_failure": "You do it again, twice as badly, and meet yourself coming the other way with a jar. They won't look at you.",
             "checks": {"intelligence": 1, "stress": -1},
             "difficulty": "hard",
-            "effects": {"happiness": "+XL", "stress": "-M"},
+            "effects": {"happiness": "+L", "stress": "-S"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
         },
         {
@@ -32,7 +32,7 @@ EVENT = {
             "critical_failure": "You put it down too near the edge. It breaks. It happens again, all over the pavement, in front of everyone, but smaller.",
             "difficulty": "easy",
             "checks": {"happiness": 1},
-            "effects": {"stress": "-L"},
+            "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S", "happiness": "-S"},
         },
         {
@@ -45,7 +45,7 @@ EVENT = {
             "failure": "You see one with next Tuesday's date on it. It's got a crack in it.",
             "critical_failure": "You ask one question too many. There's no stall. There's a corner, and it's later than you thought, and your hands smell of vinegar.",
             "checks": {"intelligence": 1},
-            "effects": {"happiness": "+M", "intelligence": "+S"},
+            "effects": {"happiness": "+S", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
         },
     ],
