@@ -1840,7 +1840,7 @@ several big things happen on one day, the first one in this list wins.
 
 ## 24. Which events turn up
 
-There are about 600 event cards in over 40 categories: school,
+There are about 1,700 event cards in over 80 categories: school,
 college, work, weird jobs, money madness, relationships, dating
 disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,
@@ -1852,7 +1852,11 @@ moods, the recurring cast, old age (the last act), the epic chains (the
 heist, the council election, the inherited manor), factions, mutations,
 meltdowns, everyday ailments (bugs, toothache, wobbly ladders: the
 quickest ways to lose health), seasonal events, and the places away from
-home: Flumpania and Lintwold.
+home: Flumpania and Lintwold. There is also everyday life about town:
+allotments, the seaside, buses and trains, the weather, the museum,
+amateur dramatics, the village fête, the charity shop, the swimming
+baths, local radio, hairdressers, waiting rooms, camping, the post
+office, weddings, the pub, the funfair, gadgets, the park and DIY.
 
 First, if stress is 80 or more, the day may be a
 [meltdown](#13-stress-meltdowns) instead. Otherwise the bot picks

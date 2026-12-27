@@ -1,0 +1,99 @@
+# The Ticket Machine Is Upset
+
+EVENT = {
+    "id": "bus_ticket_machine_sulk",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "The Ticket Machine Is Upset",
+    "description": "The ticket machine at the station displays: NOBODY EVER ASKS HOW I AM. There is a queue behind you, and your train is in four minutes.",
+    "options": [
+        {
+            "label": "Ask how it is",
+            "description": "Briefly.",
+            "critical_success": "It pours out its heart in under a minute, then prints you a lifetime of goodwill and a free return.",
+            "success": "It feels much better, and knocks something off your fare by way of thanks.",
+            "mild_success": "It says fine, in a tone, but sells you a ticket.",
+            "mild_failure": "It takes your money and the whole four minutes.",
+            "failure": "It tells you about the man with the sticky coins. The train leaves.",
+            "critical_failure": "It decides you're its only friend and will not give your card back.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+S",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "money_gained": {
+                "success": "+XS",
+                "critical_success": "+S",
+            },
+            "money_lost": {
+                "mild_failure": "-XS",
+                "critical_failure": "-S",
+            },
+            "sets": {
+                "rep": {
+                    "appliances": "+1",
+                },
+            },
+        },
+        {
+            "label": "Give it a firm thump",
+            "description": "Tried and tested.",
+            "critical_success": "Every coin it has ever swallowed comes pouring out. The queue divides it fairly.",
+            "success": "It gasps and spits out your ticket.",
+            "mild_success": "It gives you a ticket to somewhere slightly else.",
+            "mild_failure": "You hurt your hand. It prints HA.",
+            "failure": "It sounds an alarm. A man in a tabard issues you with a fine.",
+            "critical_failure": "The screen cracks, and the appliances of the district hear of it by teatime.",
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "money_lost": {
+                "failure": "-S",
+                "critical_failure": "-M",
+            },
+            "failure_sets": {
+                "rep": {
+                    "appliances": "-1",
+                },
+            },
+        },
+        {
+            "label": "Jump on without one",
+            "description": "Worry later.",
+            "critical_success": "No inspector, a clean seat and a stranger's unopened packet of shortbread.",
+            "success": "You get away with it, and feel thrillingly criminal.",
+            "mild_success": "You get away with it, but sweat through every stop.",
+            "mild_failure": "You're caught at the barrier and buy the ticket after all.",
+            "failure": "Penalty fare. The machine watches from the platform.",
+            "critical_failure": "You're marched off between two officials past everybody you've ever met.",
+            "checks": {
+                "stress": -1,
+            },
+            "difficulty": "hard",
+            "effects": {
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "money_lost": {
+                "mild_failure": "-XS",
+                "failure": "-S",
+                "critical_failure": "-M",
+            },
+        },
+    ],
+}

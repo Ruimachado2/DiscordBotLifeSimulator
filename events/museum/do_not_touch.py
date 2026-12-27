@@ -1,0 +1,76 @@
+# Do Not Touch the Button
+
+EVENT = {
+    "id": "mus_do_not_touch",
+    "stages": [
+        "teen",
+        "young_adult",
+        "adult",
+        "senior",
+    ],
+    "title": "Do Not Touch the Button",
+    "description": "In the industry room there's a big red button under a card reading DO NOT PRESS. There is no explanation and no guard.",
+    "options": [
+        {
+            "label": "Press it",
+            "description": "It's a button. It wants pressing.",
+            "critical_success": "A steam organ unseen since 1961 bursts into song. The town weeps and you're a local legend.",
+            "success": "A little model mill whirrs into life. Everyone is charmed.",
+            "mild_success": "Something clunks far below, then a small light comes on.",
+            "mild_failure": "A klaxon sounds until the curator finds the right shoe to hit it with.",
+            "failure": "You're sprayed with a century of boiler water.",
+            "critical_failure": "Something very large in the basement wakes up grumpy and takes the electricity with it. You're named in the newsletter.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+            },
+            "difficulty": "hard",
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "failure_sets": {
+                "flags": [
+                    "mood_soggy",
+                ],
+            },
+        },
+        {
+            "label": "Read the small print",
+            "description": "There's always small print.",
+            "critical_success": "The small print reveals a reward for the first person to read it in sixty years. It's in an envelope behind the card.",
+            "success": "You learn the history of the button and can bore people with it for life.",
+            "mild_success": "The small print is mostly smudged, but interesting.",
+            "mild_failure": "The small print says DO NOT READ.",
+            "failure": "You lean in too close and your nose presses the button.",
+            "critical_failure": "You read all of it aloud. It was a summoning of the Health and Safety man.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "intelligence": "+M",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
+        },
+        {
+            "label": "Walk away",
+            "description": "Heroically.",
+            "critical_success": "Your restraint is noticed by the curator, who has been hiding to watch. She gives you a badge.",
+            "success": "You walk away with your dignity and all your eyebrows.",
+            "mild_success": "You walk away, then think about it all day.",
+            "mild_failure": "A small child presses it behind you and points at you.",
+            "failure": "You walk away backwards, to be sure, into a butter churn.",
+            "critical_failure": "You can't stop yourself turning round. Your scarf catches the button.",
+            "checks": {
+                "stress": -1,
+            },
+            "effects": {
+                "stress": "+XS",
+                "happiness": "+S",
+            },
+        },
+    ],
+}

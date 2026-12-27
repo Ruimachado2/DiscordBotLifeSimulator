@@ -1,0 +1,65 @@
+# Under the Big Dryer
+
+EVENT = {
+    "id": "hair_hood_dryer",
+    "stages": ["adult", "senior"],
+    "title": "Under the Big Dryer",
+    "description": "You're under one of those great domed dryers. It hums, then begins to hum in a way that sounds like a radio station from somewhere else.",
+    "options": [
+        {
+            "label": "Listen closely",
+            "description": "Tune your head.",
+            "critical_success": "You catch next week's weather and an excellent soup recipe. You feel ever so clever.",
+            "success": "It's a calm voice reading out names of roundabouts. Oddly soothing.",
+            "mild_success": "Mostly static, with one very good tune you can't get out of your head.",
+            "mild_failure": "The voice says your name, then 'no, not that one'.",
+            "failure": "You come out answering questions nobody asked.",
+            "critical_failure": "Your hair stands straight up and hums the shipping forecast until bedtime.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+M"},
+            "failure_effects": {"stress": "+M"},
+            "failure_sets": {"flags": ["mood_electrified"]},
+        },
+        {
+            "label": "Have a chat with it",
+            "description": "It's an appliance. Be polite.",
+            "critical_success": "The dryer has been lonely for years. It gives you the softest, bounciest hair in history.",
+            "success": "It purrs and turns down to a lovely warm setting.",
+            "mild_success": "It's pleasant, but talks mainly about lint.",
+            "mild_failure": "You say 'blowing hot air' and it takes this personally.",
+            "failure": "It clamps down and won't let you up until you apologise.",
+            "critical_failure": "It tells every appliance it knows. Your kettle won't look at you.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M"},
+            "sets": {
+                "rep": {
+                    "appliances": "+1",
+                }
+            },
+            "failure_sets": {
+                "rep": {
+                    "appliances": "-1",
+                }
+            },
+            "critical_failure_sets": {
+                "rep": {
+                    "appliances": "-2",
+                }
+            },
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Duck out early",
+            "description": "Damp is fine.",
+            "critical_success": "Your half-dry hair settles into perfect waves. The stylist asks how you did it.",
+            "success": "You slide out unharmed and slightly moist.",
+            "mild_success": "You slide out, leaving one roller behind forever.",
+            "mild_failure": "You go home damp on a cold day.",
+            "failure": "You stand up too soon and wear the dryer like a diving helmet.",
+            "critical_failure": "You take the dryer's lid with you, and it's apparently an antique.",
+            "effects": {"stress": "-S"},
+            "failure_effects": {"health": "-S"},
+            "money_lost": {"critical_failure": "-S"},
+        },
+    ],
+}

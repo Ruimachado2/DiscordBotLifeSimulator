@@ -1,0 +1,52 @@
+# The Inflatable Flamingo
+
+EVENT = {
+    "id": "sea_flamingo",
+    "title": "The Inflatable Flamingo",
+    "description": (
+        "A gigantic inflatable flamingo is going cheap at the beach shop. "
+        "The shopkeeper says it has 'been back twice' and will not say from where."
+    ),
+    "options": [
+        {
+            "label": "Sail it out to sea",
+            "description": "Recline upon your steed.",
+            "critical_success": "You drift in majesty past the pier as crowds wave, and wash up beside an ice cream you did not order.",
+            "success": "A stately float and a gentle landing.",
+            "mild_success": "You stay aboard for most of it.",
+            "mild_failure": "It spins slowly all afternoon and so do you.",
+            "failure": "The flamingo throws you off and returns to shore alone.",
+            "critical_failure": "It heads for the horizon with real purpose.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+L", "stress": "-S"},
+            "failure_effects": {"health": "-S"},
+            "deadly": "Carried over the horizon by an inflatable flamingo.",
+        },
+        {
+            "label": "Wear it along the prom",
+            "description": "Around the middle.",
+            "critical_success": "You start a craze. By teatime there are flamingos everywhere and you are their queen or king.",
+            "success": "Children cheer. A man buys you a lolly.",
+            "mild_success": "Some laughter, mostly kind.",
+            "mild_failure": "You cannot get through the tea room door.",
+            "failure": "A gust takes you sideways into the crazy golf.",
+            "critical_failure": "A film of you wedged in a phone box is seen by simply everyone.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"social": "-S"},
+            "critical_failure_sets": {"flags": ["mood_viral"]},
+        },
+        {
+            "label": "Leave it in the shop",
+            "description": "It looked at you funny.",
+            "critical_success": "The shopkeeper, relieved, gives you a free bucket, spade and a knowing handshake.",
+            "success": "A wise choice. You feel it in your bones.",
+            "mild_success": "You leave it, with a small pang.",
+            "mild_failure": "It is in the window every time you pass.",
+            "failure": "Someone else has a marvellous day on it in front of you.",
+            "critical_failure": "It follows you to the coach park. Probably the wind.",
+            "difficulty": "easy",
+            "effects": {"stress": "-S"},
+        },
+    ],
+}

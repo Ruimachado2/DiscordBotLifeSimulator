@@ -1,0 +1,87 @@
+# Rain on Your Side of the Road
+
+EVENT = {
+    "id": "wx_one_sided_rain",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "Rain on Your Side of the Road",
+    "description": "It is pouring on your side of the street. The other side is in glorious sunshine, and the people over there are being quite unbearable about it.",
+    "options": [
+        {
+            "label": "Cross over",
+            "description": "Simple.",
+            "critical_success": "You step into the sun to find a fête in progress, with a prize for the thousandth visitor. That's you.",
+            "success": "Warm, dry and welcomed with a deckchair.",
+            "mild_success": "The line moves as you cross. You get half of you dry.",
+            "mild_failure": "The sun sees you coming and leaves.",
+            "failure": "Both sides are now wet and you're blamed.",
+            "critical_failure": "The people opposite check your address and send you back, with force and a water pistol.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+        },
+        {
+            "label": "Gloat about your water butt",
+            "description": "You've got free water.",
+            "critical_success": "By teatime you're selling it back to them at a tidy profit.",
+            "success": "Your smugness is so convincing that they come over to admire the butt.",
+            "mild_success": "They're slightly interested.",
+            "mild_failure": "They have a paddling pool and do not care.",
+            "failure": "Your water butt overflows into your own hallway.",
+            "critical_failure": "The butt bursts, takes the fence and washes your gloating clean away.",
+            "checks": {
+                "social": 1,
+                "intelligence": 1,
+            },
+            "difficulty": "hard",
+            "effects": {
+                "happiness": "+S",
+                "money": "+S",
+            },
+            "failure_effects": {
+                "social": "-S",
+            },
+            "money_lost": {
+                "failure": "-S",
+                "critical_failure": "-M",
+            },
+            "sets": {
+                "flags": ["mood_smug"],
+            },
+        },
+        {
+            "label": "Dance in it",
+            "description": "Own it.",
+            "critical_success": "Your dance is so joyous that the sunny side climbs over to join in. You're carried about.",
+            "success": "You have the time of your life and feel ten years younger.",
+            "mild_success": "A short, damp jig.",
+            "mild_failure": "You catch a chill mid-twirl.",
+            "failure": "You go over on a drain cover.",
+            "critical_failure": "Somebody on the sunny side films it, with their own soundtrack.",
+            "checks": {
+                "health": 1,
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+L",
+                "fitness": "+S",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "social": "-S",
+            },
+            "failure_sets": {
+                "flags": ["mood_soggy"],
+            },
+        },
+    ],
+}

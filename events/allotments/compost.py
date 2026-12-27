@@ -1,0 +1,53 @@
+# The Compost Is Warm
+
+EVENT = {
+    "id": "allot_compost",
+    "stages": ["teen", "adult", "senior"],
+    "title": "The Compost Is Very Warm",
+    "description": (
+        "The big compost heap at the allotments has started steaming, gurgling and, once, hiccuping. "
+        "Somebody has to turn it and everybody else has suddenly gone home."
+    ),
+    "options": [
+        {
+            "label": "Turn it with gusto",
+            "description": "Fork in, breathe through your mouth.",
+            "critical_success": "You uncover soil so rich that growers come from three towns to look, and buy a bag.",
+            "success": "The heap settles with a grateful burp. You have earned your tea.",
+            "mild_success": "Half turned. It seems content with that for now.",
+            "mild_failure": "You go in up to the knee and the knee stays fragrant all day.",
+            "failure": "The heap belches on you. The bus driver will not let you aboard.",
+            "critical_failure": "You fall in whole. People can smell you from the next street, lovingly.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+M", "happiness": "+S"},
+            "money_gained": {"critical_success": "+S"},
+            "failure_effects": {"social": "-S", "health": "-XS"},
+            "failure_sets": {"flags": ["mood_smells_of_fish"]},
+        },
+        {
+            "label": "Cook a potato in it",
+            "description": "It's free heat.",
+            "critical_success": "The most perfect jacket potato of your life. You tell no one and think of it for ever.",
+            "success": "Fluffy inside, only faintly of grass cuttings.",
+            "mild_success": "Cooked on one side. You eat that side.",
+            "mild_failure": "You cannot find the potato. It is part of the heap now.",
+            "failure": "You find the potato. You should not have eaten it.",
+            "critical_failure": "The potato comes out larger than it went in, and you leave in a hurry.",
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"health": "-M"},
+        },
+        {
+            "label": "Write it a strong letter",
+            "description": "Pinned to the lid. From a safe distance.",
+            "critical_success": "The heap calms at once. The council asks to borrow your wording for the drains.",
+            "success": "The gurgling stops. Nobody can say why that worked.",
+            "mild_success": "It gurgles more quietly.",
+            "mild_failure": "The letter rots before anyone reads it.",
+            "failure": "The heap hiccups the letter back at you.",
+            "critical_failure": "The heap appears to reply. It is not a polite reply, and it is on your shoes.",
+            "checks": {"intelligence": 1},
+            "difficulty": "easy",
+            "effects": {"intelligence": "+S", "stress": "-S"},
+        },
+    ],
+}

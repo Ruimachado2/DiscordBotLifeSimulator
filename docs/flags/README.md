@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-214 flags in 43 files.
+217 flags in 46 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -30,6 +30,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Crisis](crisis.md) | 1 | Flags used by the cards in the crisis category |
 | [Demon](demon.md) | 1 | Flags used by the cards in the demon category |
 | [Disasters](disasters.md) | 9 | Flags used by the cards in the disasters category |
+| [Diy](diy.md) | 1 | Flags used by the cards in the diy category |
 | [Election](election.md) | 5 | Flags used by the cards in the election category |
 | [Factions](factions.md) | 1 | Flags used by the cards in the factions category |
 | [Family chaos](family_chaos.md) | 1 | Flags used by the cards in the family chaos category |
@@ -38,6 +39,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Friends](friends.md) | 2 | Flags used by the cards in the friends category |
 | [Galactic services](galactic_services.md) | 1 | Flags used by the cards in the galactic services category |
 | [Goose lodger](goose_lodger.md) | 1 | Flags used by the cards in the goose lodger category |
+| [Hairdressers](hairdressers.md) | 1 | Flags used by the cards in the hairdressers category |
 | [Haunted manor](haunted_manor.md) | 7 | Flags used by the cards in the haunted manor category |
 | [Heist](heist.md) | 9 | Flags used by the cards in the heist category |
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
@@ -46,6 +48,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Items](items.md) | 39 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
 | [Moods](moods.md) | 19 | Moods that wear off after a few days |
+| [Museum](museum.md) | 1 | Flags used by the cards in the museum category |
 | [Mushrooms](mushrooms.md) | 4 | Flags used by the cards in the mushrooms category |
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |

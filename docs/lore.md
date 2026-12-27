@@ -186,3 +186,9 @@ mostly to his own surprise. Biscuit the dog takes cases.
 
 Captain Wobbles can only be seen by one person. Bernadette can be seen by
 everyone, and is best not argued with. As for bosses, there's always another.
+
+Little Bracing is where people go for the sea, and the sea is not pleased to
+see them. Trains stop outside Muddle Junction for reasons nobody will say.
+Puddle FM broadcasts from above the carpet shop, on a good day as far as the
+bypass. Brenda has taught aqua aerobics at the baths for longer than the
+baths have had a roof.

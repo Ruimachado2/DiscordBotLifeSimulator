@@ -1,0 +1,50 @@
+# The Slug Delegation
+
+EVENT = {
+    "id": "allot_slug_delegation",
+    "title": "The Slug Delegation",
+    "description": (
+        "You are minding an allotment plot for someone on holiday, and the lettuces are under siege. The slugs have formed up in a neat line, "
+        "and the one at the front appears to be waiting to discuss terms."
+    ),
+    "options": [
+        {
+            "label": "Negotiate a treaty",
+            "description": "One lettuce for them, the rest for you.",
+            "critical_success": "The slugs accept, honour every clause and mount a guard against snails.",
+            "success": "A deal is struck. They take the end lettuce and leave the rest.",
+            "mild_success": "They agree, but their idea of one lettuce is generous.",
+            "mild_failure": "Talks drag on all afternoon. They eat during the breaks.",
+            "failure": "You offend the lead slug. The lettuces are gone by nightfall.",
+            "critical_failure": "You somehow sign away all greens in perpetuity. It is written in slime and looks binding.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+        },
+        {
+            "label": "Patrol by torchlight",
+            "description": "Pick them off one at a time and rehome them far away.",
+            "critical_success": "You clear the plot and escort the slugs to a lovely ditch. Not a leaf is lost.",
+            "success": "Sixty slugs are relocated. The lettuces survive the night.",
+            "mild_success": "You get most of them. The clever ones hid in your boot.",
+            "mild_failure": "Your torch dies and you tread very carefully for two hours.",
+            "failure": "You catch a chill and the slugs catch a lettuce.",
+            "critical_failure": "They were home before you. They have somehow got into your sandwiches.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+S", "happiness": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Outwit them with science",
+            "description": "Copper tape, grit and a diagram.",
+            "conditions": {"intelligence": {"min": 55}},
+            "critical_success": "Your defences are so good that the allotment newsletter prints the diagram.",
+            "success": "The slugs reach the copper, think about it and go elsewhere.",
+            "mild_success": "It holds on three sides. You forgot the fourth.",
+            "mild_failure": "You build a flawless ring of copper with the biggest slug inside it.",
+            "failure": "The slugs form a bridge. You watch it happen with real respect.",
+            "critical_failure": "The slugs take the copper tape. You never see it again, but you hear rumours of a fort.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+M", "happiness": "+S"},
+        },
+    ],
+}

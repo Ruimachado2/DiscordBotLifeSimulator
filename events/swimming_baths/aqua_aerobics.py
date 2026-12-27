@@ -1,0 +1,81 @@
+# Aqua Aerobics with Brenda
+
+EVENT = {
+    "id": "swim_aqua_aerobics",
+    "stages": ["adult", "senior"],
+    "title": "Aqua Aerobics with Brenda",
+    "description": "You've wandered into Brenda's aqua aerobics class. Brenda is seventy, carries a foam noodle like a sceptre and allows no leavers.",
+    "options": [
+        {
+            "label": "Keep up with Brenda",
+            "description": "Kick for your life.",
+            "critical_success": "You out-noodle Brenda. She weeps, hands you the sceptre and retires for the afternoon.",
+            "success": "You keep pace and are invited to the coffee afterwards, which is the real honour.",
+            "mild_success": "You keep up for two songs, then float.",
+            "mild_failure": "Your knees file a formal complaint.",
+            "failure": "You're splashed, lapped and corrected by everyone's nan at once.",
+            "critical_failure": "You pull something deep and important doing the Jolly Frog.",
+            "checks": {
+                "fitness": 1,
+            },
+            "difficulty": "hard",
+            "effects": {
+                "fitness": "+M",
+                "health": "+S",
+            },
+            "failure_effects": {
+                "health": "-M",
+            },
+            "critical_success_sets": {
+                "flags": ["mood_pumped"],
+            },
+        },
+        {
+            "label": "Gossip at the back",
+            "description": "The real class happens here.",
+            "critical_success": "You learn everything about everyone and are never, ever suspected.",
+            "success": "Excellent gossip, gentle bobbing, a very good morning.",
+            "mild_success": "Good gossip, though you have to do star jumps as a penalty.",
+            "mild_failure": "Brenda hears you and makes you demonstrate.",
+            "failure": "The story you tell is about the woman beside you.",
+            "critical_failure": "Sound carries over water. The whole town knows what you said by teatime.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "social": "+M",
+            },
+            "failure_effects": {
+                "social": "-M",
+            },
+            "failure_sets": {
+                "rep": {
+                    "neighbours": "-1",
+                },
+            },
+        },
+        {
+            "label": "Do your own moves",
+            "description": "Interpretive noodle.",
+            "critical_success": "The class abandons Brenda and copies you. It's the most beautiful thing the pool has seen.",
+            "success": "Your moves catch on. Brenda pretends they were hers.",
+            "mild_success": "Two people copy you. Brenda notices and narrows her eyes.",
+            "mild_failure": "You whack a stranger with your noodle and have to apologise for a while.",
+            "failure": "You're demoted to a smaller noodle.",
+            "critical_failure": "You're escorted from the water by Brenda personally.",
+            "conditions": {
+                "personality": {
+                    "daring": {
+                        "min": 1,
+                    },
+                },
+            },
+            "effects": {
+                "happiness": "+L",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+        },
+    ],
+}

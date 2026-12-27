@@ -254,3 +254,15 @@ placeholder and a `"cast"` condition.
 - `{fixer}` Big Sue: everything gets mended, and behaves differently after.
 - `{magician}` Maurice: hopeless at tricks, except the ones that go badly
   wrong. A lodger and acquaintance, never family.
+
+Places and faces from the everyday cards:
+
+- **Little Bracing** is the seaside town (`events/seaside/`): bracing, gully
+  and proud of it.
+- **Muddle Junction** is where trains stop. Never explain the delay.
+- **Puddle FM** is the tiny radio station above the carpet shop
+  (`events/local_radio/`).
+- **Brenda**, seventy, runs aqua aerobics at the baths
+  (`events/swimming_baths/`).
+- These are places and local faces, not cast: they keep no opinion of the
+  character and need no `"cast"` condition.
