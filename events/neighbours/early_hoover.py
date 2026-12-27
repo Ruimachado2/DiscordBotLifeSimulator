@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   neighbour_something_bigger [neighbours/something_bigger.py]: bang_the_ceiling_with_a_broom on a loss (in 3 to 7 days)
+# --- End of story links ---
+
 # The Early Hoover
 
 EVENT = {

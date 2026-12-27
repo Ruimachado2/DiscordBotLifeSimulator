@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   ghost_critics_collection [supernatural/critics_collection.py]: let_the_ghost_pick_your_outfit (in 6 to 12 days)
+# --- End of story links ---
+
 # The Wardrobe With Opinions
 
 EVENT = {

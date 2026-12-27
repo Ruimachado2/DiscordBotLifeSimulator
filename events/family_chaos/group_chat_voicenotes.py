@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   family_maureens_remix [family_chaos/maureens_remix.py]: send_a_voice_note_back (in 4 to 9 days)
+# --- End of story links ---
+
 # Auntie's Voice Notes
 
 EVENT = {

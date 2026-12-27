@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sport_banana_hunt [sports_and_competitions/banana_hunt.py]: take_the_suit_off_and_go_home on a big loss (in 3 to 6 days)
+#   sport_strawberries_boss [sports_and_competitions/strawberries_boss.py]: walk_with_the_strawberries on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The Fun Run in a Banana Suit
 
 EVENT = {

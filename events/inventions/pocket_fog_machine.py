@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   invent_fogging_back [inventions/fogging_back.py]: spook_the_neighbours (in 3 to 8 days)
+# --- End of story links ---
+
 # The Pocket Fog Machine
 
 EVENT = {

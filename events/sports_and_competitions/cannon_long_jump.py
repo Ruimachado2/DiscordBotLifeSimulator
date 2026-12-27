@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sport_cannon_encore [sports_and_competitions/cannon_encore.py]: climb_into_the_cannon on extreme failure or high failure or mild success or high success or extreme success (in 6 to 12 days)
+# --- End of story links ---
+
 # The Long Jump (Assisted)
 
 EVENT = {

@@ -1,3 +1,9 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   neighbour_noted [neighbours/noted.py]: reply_with_your_own_notes on a loss (in 4 to 8 days)
+#   neighbour_six_down [neighbours/six_down.py]: confront_them_in_person on a win (in 5 to 9 days)
+# --- End of story links ---
+
 # The Notes
 
 EVENT = {

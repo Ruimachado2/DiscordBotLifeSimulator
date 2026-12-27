@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   food_cake_wedding [food_disasters/cake_wedding.py]: let_it_go (in 8 to 16 days)
+# --- End of story links ---
+
 # The Runaway Wedding Cake
 
 EVENT = {
