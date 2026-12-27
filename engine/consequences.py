@@ -2,6 +2,8 @@
 What came of what. The game remembers which choice gave the character
 each flag, opinion, standing and booked event ("causes"), so it can say:
 
+- when drawing the day's event, which ones follow from the past, so
+  they're likelier (follows_from_past(), event_draw.py);
 - on a poll, which earlier choice today's event follows from
   (event_cause());
 - on a result, that it will matter later (memory_hint(), without
@@ -14,7 +16,7 @@ data/consequences.py.
 """
 
 from collections import defaultdict
-from collections.abc import Iterable, Mapping
+from collections.abc import Container, Iterable, Mapping
 from typing import Any, cast
 
 import database
@@ -108,7 +110,7 @@ def _causes_needed(event: Event) -> list[str]:
 _CAUSES_NEEDED = {event["id"]: _causes_needed(event) for event in EVENTS}
 
 
-def follows_from_past(event: Event, causes: Mapping[str, Any]) -> bool:
+def follows_from_past(event: Event, causes: Container[str]) -> bool:
     """
     Would this event, which can happen today, follow from an earlier
     choice? The quick version of event_cause(), for weighing many events.
@@ -117,6 +119,12 @@ def follows_from_past(event: Event, causes: Mapping[str, Any]) -> bool:
     return bool((event.get("conditions") or {}).get("happened")) or any(
         cause in causes for cause in _CAUSES_NEEDED[event["id"]]
     )
+
+
+def quiet_days(character: Character) -> int:
+    """Days since the last event that followed from an earlier choice (or since the life began)."""
+
+    return character["day"] - (database.last_link_day() or 1)
 
 
 def event_cause(event: Event, character: Character) -> Cause | None:

@@ -1931,6 +1931,11 @@ an event at random from the ones that **can** happen:
 - Older repeats are rarer too: an event seen yesterday is only **a tenth
   as likely**, slowly back to normal over **40 days**. An event of the same
   kind as one in the last **3 days** is **half as likely**, so days vary.
+- An event that **follows from something the character did** is at least
+  **twice as likely** as it would be, and more so every day the past stays
+  quiet (up to six times), unless it has turned up lately. After **6
+  days** with nothing from the past, the next event is one that follows
+  from it, if there is one.
 - A **follow-up** that is due always comes first.
 
 **Epic chains** are big stories told over several polls in a row, each

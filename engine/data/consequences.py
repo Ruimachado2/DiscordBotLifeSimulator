@@ -9,6 +9,19 @@ from .constants import JOB_FLAG
 # of these isn't said to follow from the choice that gave it.
 ORDINARY_FLAGS = {JOB_FLAG, "student"}
 
+# Drawing the day's event: one that follows from an earlier choice is this
+# many times as likely, and more so for every day since the last one that
+# did, up to CONSEQUENCE_MAX_FACTOR.
+CONSEQUENCE_FACTOR = 2.0
+CONSEQUENCE_FACTOR_PER_QUIET_DAY = 0.5
+CONSEQUENCE_MAX_FACTOR = 6.0
+
+# After this many days with nothing from the past, the next event is one
+# that follows from it, if there's one not seen in the last
+# DAYS_TO_REPEAT_CONSEQUENCE days.
+QUIET_DAYS_TO_GUARANTEE_CONSEQUENCE = 6
+DAYS_TO_REPEAT_CONSEQUENCE = 30
+
 # How to say who picked an option, before its label.
 PICKED_BY = {
     "channel": "the channel chose",

@@ -10,7 +10,15 @@ from typing import NamedTuple
 import database
 from events import EVENTS, get_event
 
+from .consequences import follows_from_past, quiet_days
 from .crossovers import crossover_weights
+from .data.consequences import (
+    CONSEQUENCE_FACTOR,
+    CONSEQUENCE_FACTOR_PER_QUIET_DAY,
+    CONSEQUENCE_MAX_FACTOR,
+    DAYS_TO_REPEAT_CONSEQUENCE,
+    QUIET_DAYS_TO_GUARANTEE_CONSEQUENCE,
+)
 from .data.constants import (
     CATEGORY_RECENT_DAYS,
     CATEGORY_RECENT_FACTOR,
@@ -217,8 +225,10 @@ def eligible_events(
 ) -> tuple[list[Event], str]:
     """
     The events that could be picked today, and which rule produced the
-    list: "follow-up", "normal", "allowing repeats" or "fallback".
-    A follow-up that is due always comes first.
+    list: "follow-up", "the past", "normal", "allowing repeats" or
+    "fallback". A follow-up that is due always comes first; after a long
+    time with nothing from the past, an event that follows from an earlier
+    choice does.
     """
 
     followup = due_followup(character, happened, scheduled)
@@ -229,6 +239,14 @@ def eligible_events(
     possible = [event for event in _DRAWABLE if can_happen(event, character, happened)]
 
     fresh = [e for e in possible if e["title"] not in recent_titles]
+
+    if quiet_days(character) >= QUIET_DAYS_TO_GUARANTEE_CONSEQUENCE:
+        causes = database.get_causes()
+        lately = database.get_recent_days(character["day"] - DAYS_TO_REPEAT_CONSEQUENCE)
+        consequences = [e for e in fresh if e["id"] not in lately and follows_from_past(e, causes)]
+
+        if consequences:
+            return consequences, "the past"
 
     if fresh:
         return fresh, "normal"
@@ -265,6 +283,10 @@ class DrawState(NamedTuple):
     recent_categories: Container[str | None]
     category_weights: dict[str, float]
     """How much likelier each category is for this character today."""
+    causes: Container[str]
+    """What earlier choices brought about (consequences.py)."""
+    consequence_factor: float
+    """How much likelier events that follow from an earlier choice are."""
 
 
 def draw_state(character: Character) -> DrawState:
@@ -282,6 +304,11 @@ def draw_state(character: Character) -> DrawState:
             category: category_weight(category, character, wished, boosts)
             for category in _CATEGORIES
         },
+        causes=database.get_causes(),
+        consequence_factor=min(
+            CONSEQUENCE_MAX_FACTOR,
+            CONSEQUENCE_FACTOR + CONSEQUENCE_FACTOR_PER_QUIET_DAY * quiet_days(character),
+        ),
     )
 
 
@@ -321,13 +348,17 @@ def category_weight(
 def event_weight(event: Event, character: Character, state: DrawState) -> float:
     """
     How likely an event is to be drawn. "weight_grows" adds weight for
-    every 10 days in the current form: vampire hunters close in.
+    every 10 days in the current form: vampire hunters close in. Events
+    that follow from an earlier choice are likelier, unless seen lately.
     """
 
     weight: float = event.get("weight", 1)
 
     if "weight_grows" in event:
         weight += event["weight_grows"] * days_in_form(character) / 10
+
+    if event["id"] not in state.recent and follows_from_past(event, state.causes):
+        weight *= state.consequence_factor
 
     return weight * state.category_weights[event["category"]] * repeat_factor(event, state)
 
