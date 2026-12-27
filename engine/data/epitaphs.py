@@ -11,6 +11,15 @@ from collections.abc import Callable
 from ..types import Character, LifeRecord
 
 EPITAPHS: list[tuple[Callable[[Character, LifeRecord], bool], str]] = [
+    # The life's ambition.
+    (lambda c, life: "fulfilled_fortune" in c["flags"], "Couldn't take it with them. Did ask."),
+    (lambda c, life: "fulfilled_family" in c["flags"], "There was always room at the table."),
+    (
+        lambda c, life: "fulfilled_town" in c["flags"],
+        "The town is one smaller. It feels like more.",
+    ),
+    (lambda c, life: "fulfilled_weird" in c["flags"], "Found out. Wouldn't say."),
+    (lambda c, life: "fulfilled_adventure" in c["flags"], "Gone on ahead to look at the view."),
     # Creatures.
     (lambda c, life: "was_vampire" in c["flags"], "Bit off more than they could chew."),
     (lambda c, life: "was_vampire" in c["flags"], "Avoided garlic. Couldn't avoid everything."),

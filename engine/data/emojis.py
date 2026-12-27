@@ -45,6 +45,10 @@ class EMOJI:
     AMBUSH: Final = "🚨"
     WISHES: Final = "💭"  # wants and fears
     BECAUSE: Final = "🧵"  # the earlier choice this event follows from
+    AMBITION: Final = "🌠"  # the life's goal
+    AMBITION_FULFILLED: Final = "🎆"
+    STEP_DONE: Final = "✅"
+    STEP_LEFT: Final = "▫️"
     FULL_MOON: Final = "🌕"  # no vote: fate decides
     POSSESSION: Final = "👻"
     HIGH_STAKES: Final = "🔥"

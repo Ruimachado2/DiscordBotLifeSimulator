@@ -426,6 +426,7 @@ def card_problems(event: Event) -> list[str]:
             problems.append(f"{where}: difficulty must be one of {', '.join(DIFFICULTY)}")
 
         for key in (
+            "choice_sets",
             "sets",
             "failure_sets",
             "critical_success_sets",

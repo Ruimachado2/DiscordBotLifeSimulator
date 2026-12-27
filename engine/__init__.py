@@ -48,6 +48,7 @@ Where things are:
     moodlets.py    moods that wear off after a few days, and fuse
     experiences.py life experiences: a record of things that happened
                    (learning to drive...) that cards can check
+    ambitions.py   the life's goal: its steps, its crossroads and fulfilling it
     consequences.py  which earlier choice brought today's event about, what
                    will be remembered, and the turning points of a life
     chains.py      cards that say what they follow on from ("after"),
@@ -75,6 +76,7 @@ Where things are:
 """
 
 from . import dates
+from .ambitions import *
 from .cards import *
 from .cast import *
 from .chains import *
@@ -83,6 +85,7 @@ from .consequences import *
 from .crossovers import *
 from .daily import *
 from .data.achievements import ACHIEVEMENTS, ACHIEVEMENTS_BY_ID
+from .data.ambitions import AMBITIONS
 from .data.cast import BUNNY, BUNNY_RELIEF_CUT, BUNNY_TAUNT_PENALTY, CAST
 from .data.constants import *
 from .data.crossovers import CROSSOVERS, REACTION_TRIGGERS

@@ -90,6 +90,13 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
     if wishes:
         embed.add_field(name=f"{EMOJI.WISHES} On their mind", value=wishes, inline=False)
 
+    ambition = engine.ambition_text(character)
+
+    if ambition:
+        embed.add_field(
+            name=f"{EMOJI.AMBITION} What this life is for", value=ambition, inline=False
+        )
+
     for index, option in enumerate(available_options(event, character)):
         letter = chr(65 + index)
 
@@ -352,6 +359,11 @@ def death_embed(report):
     )
 
     life = report["life"]
+
+    ending = engine.ambition_ending(character)
+
+    if ending:
+        embed.add_field(name=f"{EMOJI.AMBITION} What this life was for", value=ending, inline=False)
 
     if story:
         embed.add_field(

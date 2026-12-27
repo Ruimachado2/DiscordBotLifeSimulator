@@ -90,6 +90,11 @@ def status_text(character):
     if disasters:
         lines.append(disasters)
 
+    ambition = engine.ambition_text(character)
+
+    if ambition:
+        lines.append(ambition)
+
     wishes = engine.wishes_text(character)
 
     if wishes:
@@ -146,6 +151,7 @@ def life_changes_text(report):
     lines = (
         ([report["phoenix"]] if report.get("phoenix") else [])
         + ([report["hench"]] if report.get("hench") else [])
+        + list(report.get("ambition_news", []))
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))
         + list(report.get("disaster_news", []))

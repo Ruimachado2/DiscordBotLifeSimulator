@@ -240,6 +240,12 @@ high_failure_sets (optional) Extra "sets" (same format as below) on a
 critical_failure_sets (optional) Extra "sets" (same format as below) on a
              natural 1 only, on top of "failure_sets": a lasting
              consequence, like {"rep": {"appliances": "-3"}}.
+choice_sets  (optional) Fields changed whatever the roll (same format as
+             "sets", and on top of it): what picking the option does by
+             itself. Siding with the council costs standing with the
+             neighbours even if the speech goes badly: {"rep": {"council":
+             "+3", "neighbours": "-2"}}. All six texts must agree with it.
+             Use it so a choice counts when the dice go wrong.
 sets         (optional) Fields changed on a success:
              {"income": 10}       a new daily wage (0 = unemployed)
              {"age": 30}          jump to an exact age (years skipped)

@@ -35,6 +35,7 @@ The summary has:
 from collections.abc import Callable
 from typing import Any
 
+from .ambitions import FULFILLED_PREFIX
 from .constants import BUCKET_DREAMS_TO_GET_ACHIEVEMENT, INJURY_PREFIX
 from .wanted import HUNTERS_TO_GET_MOST_WANTED
 
@@ -453,6 +454,14 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: "elected_councillor" in life["character"]["flags"],
     },
     {
+        "id": "a_lifes_work",
+        "name": "A Life's Work",
+        "description": "Fulfil the ambition the channel picked",
+        "check": lambda life: any(
+            flag.startswith(FULFILLED_PREFIX) for flag in life["character"]["flags"]
+        ),
+    },
+    {
         "id": "lord_of_the_manor",
         "name": "Lord of the Manor",
         "description": "Settle the inherited manor and its ghost",
@@ -544,6 +553,7 @@ HINTS: dict[str, str] = {
     "master_thief": "Somebody's always got a ridiculous plan. Say yes to the next one",
     "councillor": "The council seat has been held by the same candidate for a very long time",
     "lord_of_the_manor": "Watch the post for a letter from a solicitor",
+    "a_lifes_work": "Pick what the life is for at 18, then vote as if you meant it",
     "galactic_diplomat": "Be too enthusiastic about Earth to an alien with a clipboard, then keep the peace",
     "last_exit": "Never ask an alien where it's really from. Or accept a lift home. Then wait for the shuttle",
     "own_front_door": "Leave your parents' house, then keep an eye out for a flat of your own",

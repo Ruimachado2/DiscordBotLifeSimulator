@@ -149,6 +149,13 @@ def show_poll(event: Event, character: Character) -> list[Option]:
         for line in wishes.replace("*", "").splitlines():
             print(cyan(f"  {line}"))
 
+    ambition = engine.ambition_text(character)
+
+    if ambition:
+        print()
+        for line in ambition.replace("*", "").splitlines():
+            print(cyan(f"  {line}"))
+
     options = engine.available_options(event, character)
     print()
 
@@ -356,6 +363,7 @@ def life_lines(report: DayReport) -> list[str]:
 
     lines = (
         [text for text in (report.get("phoenix"), report.get("hench")) if text]
+        + list(report.get("ambition_news", []))
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))
         + list(report.get("disaster_news", []))
@@ -391,6 +399,11 @@ def show_death(report: DayReport) -> None:
     heading(f"{EMOJI.GRAVE} Rest in Peace")
     print(red(bold(f"  {report['cause']}.")))
     print(f"  They lived to {after['age']}, surviving {after['day']} days of decisions.")
+    ending = engine.ambition_ending(after)
+
+    if ending:
+        print(f"  {ending.replace('*', '')}")
+
     story = engine.turning_points_text()
 
     if story:

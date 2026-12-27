@@ -176,6 +176,7 @@ def flag_index(cards: list[Event]) -> dict[str, FlagUse]:
     for card in cards:
         for _, part in _each_part(card):
             for sets in (
+                "choice_sets",
                 "sets",
                 "failure_sets",
                 "critical_success_sets",
@@ -354,7 +355,7 @@ def path_findings(cards: list[Event], everything: list[Event]) -> list[Finding]:
                     or any(
                         flag in _flag_lists(o.get(key))
                         for o in other["options"]
-                        for key in ("sets", "failure_sets")
+                        for key in ("choice_sets", "sets", "failure_sets")
                     )
                     for other in everything
                     if other["id"] != source["id"]
@@ -367,7 +368,11 @@ def path_findings(cards: list[Event], everything: list[Event]) -> list[Finding]:
 
                     for branch in _trigger_branches(trigger):
                         key = "sets" if branch == "win" else "failure_sets"
-                        given = _flag_lists(source.get("sets")) + _flag_lists(option.get(key))
+                        given = (
+                            _flag_lists(source.get("sets"))
+                            + _flag_lists(option.get("choice_sets"))
+                            + _flag_lists(option.get(key))
+                        )
 
                         # A card that follows one outcome alone may get its
                         # flag from that outcome's own sets.

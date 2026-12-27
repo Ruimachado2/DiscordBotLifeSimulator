@@ -344,6 +344,9 @@ The bot tells you when a choice matters:
   the pick that led to today's event.
 - **🐘 To be continued**, on a result: this one will matter later. It
   never says how.
+- **Whatever you pick will stick**: some choices change something just by
+  being picked, usually where somebody stands with the character, even
+  when the roll goes badly.
 - **⚖️ Without … this would have failed** (or worked), on a result: the
   one bonus or penalty that tipped the roll. When it isn't there, the
   dice alone decided.
@@ -915,6 +918,33 @@ Achievements: **Dreams Come True** (30 wants granted in one life),
 come true).
 
 ---
+
+### Life ambitions 🌠
+
+A want lasts a few days. An **ambition** is for the whole life. The day
+after the 18th birthday's big decision, the channel votes on what the
+life is for:
+
+| Ambition | Its four steps, in any order |
+|---|---|
+| 💎 Make a fortune | Earn a wage • save 120 money • save 250 • save 500 |
+| 🏡 Raise a family | Find someone • leave the parents' house • get married • have a child |
+| 🎗️ Be the pride of the town | Standing 3+ with the neighbours • standing 3+ with the council • social 65+ • standing 6+ with either, or win the election |
+| 🗝️ Get to the bottom of this town | Meet somebody who can't be explained • standing 4+ with the frogs, the appliances, the cult or Grizelda • bring something odd home • be changed by it |
+| 🧭 Have a great adventure | Learn to drive • fitness 65+ • live somewhere of your own choosing • see somewhere else |
+
+- Whatever the dice say, the ambition you vote for is the one you get.
+  Events that fit it turn up more often from then on.
+- Every poll shows the steps, done and left. One step is ticked off a
+  night, for **+8 happiness** and **−5 stress**.
+- After the **second step** comes a crossroads: a choice about what the
+  ambition is worth. What you pick there sticks, however the dice fall.
+- All four steps fulfil it: **+25 happiness**, **−20 stress**, the
+  achievement **A Life's Work** and its own epitaphs.
+- At **40** and **65** the channel is asked again. Pick the same one to
+  carry on from where you'd got to, or change direction.
+
+The death notice says how far they got.
 
 ## 16. The recurring cast
 
@@ -2238,6 +2268,7 @@ need finding.
 | Snail Kingdom | Let the snails take over |
 | Master Thief | Pull off the heist |
 | Councillor | Win a seat on the council |
+| A Life's Work | Fulfil the ambition the channel picked |
 | Lord of the Manor | Settle the inherited manor and its ghost |
 | Galactic Diplomat | End the war between the street and the aliens in peace |
 | Last Exit | Find your way home from Galactic Services |

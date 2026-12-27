@@ -32,6 +32,7 @@ from typing import Literal
 
 import database
 
+from .ambitions import book_ambition_card, update_ambition
 from .cast import apply_cast_changes, sync_cast
 from .chains import book_chain_events
 from .conditional_stats import inactive_stats
@@ -238,6 +239,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
         "momentum": None,
         "depression": None,
         "place_news": [],
+        "ambition_news": [],
         "demon_news": [],
         "phoenix": None,
         "hench": None,
@@ -402,6 +404,9 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
         + resolve_random_mutations(new_mutations, character_before)
         + result["flag_changes"]
     )
+    # Taking away a flag the character never had is no news.
+    known = set(character_before["flags"]) | set(flag_changes)
+    flag_changes = [c for c in flag_changes if not c.startswith("-") or c[1:] in known]
     event_rep = event_sets.pop("rep", {})
     report["cast_changes"] = apply_cast_changes(
         {**event_sets.pop("cast", {}), **result["cast_changes"]}
@@ -592,6 +597,11 @@ def _new_day(report: DayReport) -> None:
         character_after = database.get_character()
         report["birthday"] = character_after["age"] != character_before["age"]
         _book_university(report, character_after)
+        # The life's goal: the question on some birthdays, and its steps (ambitions.py).
+        if ambition_card := book_ambition_card(character_before, character_after):
+            report["scheduled"].append((ambition_card, character_after["day"]))
+        report["ambition_news"] = update_ambition(character_after)
+        character_after = database.get_character()
         # Someone may react tomorrow to a big change today (crossovers.py).
         book_reaction(report, character_after)
         # A rut brings the demon; a big change sends him away (demon.py).

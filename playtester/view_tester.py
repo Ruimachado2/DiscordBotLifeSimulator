@@ -169,10 +169,8 @@ def show_event_draw(character: Character) -> None:
     happened = engine.past_event_ids()
     recent = engine.recent_event_titles()
     eligible, rule = engine.eligible_events(character, happened, recent, database.get_scheduled())
-    wished = engine.wish_categories()
-    boosts = engine.crossover_weights(character)
-    draws = engine.recent_draws(character)
-    weights = {e["id"]: engine.event_weight(e, character, wished, boosts, draws) for e in eligible}
+    state = engine.draw_state(character)
+    weights = {e["id"]: engine.event_weight(e, character, state) for e in eligible}
     total_weight = sum(weights.values())
 
     heading("Event draw")
