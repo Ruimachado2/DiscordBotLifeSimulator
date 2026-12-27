@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-368 uses of 206 different emojis, 90 of them used in more than one place.
+377 uses of 207 different emojis, 93 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -14,6 +14,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 😈 | 7 | CAST › rival "rival" (engine/data/cast.py)<br>VOTER_AWARDS "😈 Agent of chaos" (engine/data/constants.py)<br>VOTER_AWARDS "😈 Troublemaker" (engine/data/constants.py)<br>CROSSOVERS › mad_rival › name "😈 {rival} smells weakness" (engine/data/crossovers.py)<br>DEMON_EMOJI (engine/data/demon.py)<br>DEMON_OPTION › label "😈 Let Pib handle it" (engine/data/demon.py)<br>EMOJI › REVENGE (engine/data/emojis.py) |
 | 🐸 | 7 | CROSSOVERS › feared_witch › name "🐸 {rival} has heard about the frogs" (engine/data/crossovers.py)<br>CROSSOVERS › frog_friends › name "🐸 The pond has your back" (engine/data/crossovers.py)<br>FACTIONS › frogs "The Frogs" (engine/data/factions.py)<br>FORMS › frog "Frog" (engine/data/forms.py)<br>FLAG_DATE_OMENS › witching_friday "A witch's Friday the 13th" (engine/data/omens.py)<br>DATE_OMENS › leap_day "Leap day" (engine/data/omens.py)<br>FROG_OPTION › label "🐸 Turn %WHO% into a frog" (engine/data/witch.py) |
 | 🧛 | 6 | CAST › vampire "Mr Ashgrove" (engine/data/cast.py)<br>CROSSOVERS › vampire_photosynthesis › name "🧛🌿 A vampire who needs sunshine" (engine/data/crossovers.py)<br>CROSSOVERS › glowing_vampire › name "🧛✨ Hard to hunt a vampire who glows" (engine/data/crossovers.py)<br>CROSSOVERS › vampire_romance › name "🧛 Dark and mysterious, and up all night" (engine/data/crossovers.py)<br>FACTIONS › vampires "The Vampires" (engine/data/factions.py)<br>FORMS › vampire "Vampire" (engine/data/forms.py) |
+| 👻 | 6 | CROSSOVERS › ghost_haunts › name "👻 This is what you're for" (engine/data/crossovers.py)<br>CROSSOVERS › ghost_romance › name "👻 Keeps falling through the sofa" (engine/data/crossovers.py)<br>EMOJI › POSSESSION (engine/data/emojis.py)<br>FORMS › ghost "Ghost" (engine/data/forms.py)<br>HEXES › possess (engine/data/tokens.py)<br>FEARS › ghosts "Afraid of ghosts" (engine/data/wishes.py) |
 | 🔮 | 5 | CROSSOVERS › precog_rival › name "🔮 Saw {rival}'s next move coming" (engine/data/crossovers.py)<br>CROSSOVERS › precog_crisis › name "🔮 Had a feeling this would happen" (engine/data/crossovers.py)<br>EMOJI › PREDICTION (engine/data/emojis.py)<br>EMOJI › SPELLS (engine/data/emojis.py)<br>MUTATIONS › mut_precognition "Precognition" (engine/data/mutations.py) |
 | 🧠 | 5 | CROSSOVERS › telepathy_affair › name "🧠 Hears {partner} coming up the stairs" (engine/data/crossovers.py)<br>CROSSOVERS › telepathy_partner › name "🧠 Knows what {partner} is really thinki…" (engine/data/crossovers.py)<br>EMOJI › INTELLIGENCE (engine/data/emojis.py)<br>MUTATIONS › mut_telepathy "Telepathy" (engine/data/mutations.py)<br>BLESSINGS › bless_big_brain "Big Brain Week" (engine/data/tokens.py) |
 | 🤡 | 4 | CAST › clown "Bobo the Unforgiving" (engine/data/cast.py)<br>CRAZY_DATES › april_fools "April Fools' Day" (engine/data/crazy_days.py)<br>MOODLETS › mood_meme "Living meme" (engine/data/moodlets.py)<br>DATE_OMENS › april_fools "April Fools' Day" (engine/data/omens.py) |
@@ -36,10 +37,11 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 👀 | 3 | CROSSOVERS › mutant_neighbour › name "👀 {neighbour} keeps staring at your mut…" (engine/data/crossovers.py)<br>EMOJI › CONDUCT (engine/data/emojis.py)<br>MOODLETS › mood_paranoid "Paranoid" (engine/data/moodlets.py) |
 | 🐺 | 3 | CROSSOVERS › werewolf_quills › name "🐺🦔 A werewolf covered in quills" (engine/data/crossovers.py)<br>CROSSOVERS › werewolf_pets › name "🐺 Animals can smell the wolf" (engine/data/crossovers.py)<br>FORMS › werewolf "Werewolf" (engine/data/forms.py) |
 | 🐟 | 3 | CROSSOVERS › gills_abroad › name "🐟 Can always swim home" (engine/data/crossovers.py)<br>MOODLETS › mood_smells_of_fish "Smells of fish" (engine/data/moodlets.py)<br>MUTATIONS › mut_gills "Gills" (engine/data/mutations.py) |
+| 🤖 | 3 | CROSSOVERS › robot_appliances › name "🤖 Talking to family" (engine/data/crossovers.py)<br>CROSSOVERS › robot_water › name "🤖 Not waterproof" (engine/data/crossovers.py)<br>FORMS › robot "Robot" (engine/data/forms.py) |
+| 🍄 | 3 | CROSSOVERS › gnome_neighbour › name "🍄 {neighbour} approves of a tidy lawn" (engine/data/crossovers.py)<br>FORMS › gnome "Garden gnome" (engine/data/forms.py)<br>PLACES › toadstool_dream "Away with the mushrooms" (engine/data/places.py) |
 | 🔥 | 3 | DISASTERS › fire "The fire" (engine/data/disasters.py)<br>EMOJI › HIGH_STAKES (engine/data/emojis.py)<br>EMOJI › ON_A_ROLL (engine/data/emojis.py) |
 | 🗣️ | 3 | DISASTERS › rumour "The rumour" (engine/data/disasters.py)<br>MUTATIONS › mut_second_head "A second head" (engine/data/mutations.py)<br>PERSONALITY › outgoing (engine/data/personality.py) |
 | 📖 | 3 | EMOJI › EVENT (engine/data/emojis.py)<br>EMOJI › EXPERIENCE (engine/data/emojis.py)<br>EMOJI › LIFE_STORY (engine/data/emojis.py) |
-| 👻 | 3 | EMOJI › POSSESSION (engine/data/emojis.py)<br>HEXES › possess (engine/data/tokens.py)<br>FEARS › ghosts "Afraid of ghosts" (engine/data/wishes.py) |
 | 📈 | 3 | EMOJI › STANDING_UP (engine/data/emojis.py)<br>EMOJI › STATUS_UPDATE (engine/data/emojis.py)<br>EMOJI › RECAP_STATS (engine/data/emojis.py) |
 | 💥 | 3 | EMOJI › MOOD_COMBO (engine/data/emojis.py)<br>EMOJI › WORST_MOMENT (engine/data/emojis.py)<br>OMENS › every_mirror "Every mirror in town broke at once" (engine/data/omens.py) |
 | 🏆 | 3 | EMOJI › ACHIEVEMENT (engine/data/emojis.py)<br>EMOJI › LIFE_SCORE (engine/data/emojis.py)<br>WANTS › trophy "Wants to win something" (engine/data/wishes.py) |
@@ -87,6 +89,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🪦 | 2 | EMOJI › GRAVE (engine/data/emojis.py)<br>EXPERIENCES › declared_dead "Was officially dead" (engine/data/experiences.py) |
 | 🏅 | 2 | EMOJI › VOTER_AWARDS (engine/data/emojis.py)<br>EXPERIENCES › ran_a_10k "Has run a 10K" (engine/data/experiences.py) |
 | 👶 | 2 | EMOJI › NEW_LIFE (engine/data/emojis.py)<br>WANTS › baby "Wants a baby" (engine/data/wishes.py) |
+| 🖼️ | 2 | EMOJI › PORTRAIT (engine/data/emojis.py)<br>FORMS › portrait "Portrait" (engine/data/forms.py) |
 | 🛸 | 2 | EXPERIENCES › saucer_pilot "Can fly a saucer" (engine/data/experiences.py)<br>WANTS › weird "Wants something truly strange to happen" (engine/data/wishes.py) |
 | 📋 | 2 | FACTIONS › council "The Council" (engine/data/factions.py)<br>HUNTERS › bailiffs "The Bailiffs" (engine/data/wanted.py) |
 | 🍞 | 2 | FACTIONS › appliances "The Appliances" (engine/data/factions.py)<br>PORTRAITS › crumbles "Crumbles" (engine/data/portraits.py) |
@@ -195,6 +198,11 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🐟 | CROSSOVERS › gills_abroad › name | 🐟 Can always swim home |  | ×3 |
 | 🐺 | CROSSOVERS › werewolf_pets › name | 🐺 Animals can smell the wolf |  | ×3 |
 | 🧟 | CROSSOVERS › zombie_romance › name | 🧟 Bits keep falling off on dates |  | ×2 |
+| 👻 | CROSSOVERS › ghost_haunts › name | 👻 This is what you're for |  | ×6 |
+| 👻 | CROSSOVERS › ghost_romance › name | 👻 Keeps falling through the sofa |  | ×6 |
+| 🤖 | CROSSOVERS › robot_appliances › name | 🤖 Talking to family |  | ×3 |
+| 🤖 | CROSSOVERS › robot_water › name | 🤖 Not waterproof |  | ×3 |
+| 🍄 | CROSSOVERS › gnome_neighbour › name | 🍄 {neighbour} approves of a tidy lawn |  | ×3 |
 | 🧛 | CROSSOVERS › vampire_romance › name | 🧛 Dark and mysterious, and up all night |  | ×6 |
 | 🐸 | CROSSOVERS › feared_witch › name | 🐸 {rival} has heard about the frogs |  | ×7 |
 | 🐸 | CROSSOVERS › frog_friends › name | 🐸 The pond has your back |  | ×7 |
@@ -247,7 +255,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🎆 | EMOJI › AMBITION_FULFILLED |  |  | ×2 |
 | ✅ | EMOJI › STEP_DONE |  |  |  |
 | 🌕 | EMOJI › FULL_MOON |  |  |  |
-| 👻 | EMOJI › POSSESSION |  |  | ×3 |
+| 👻 | EMOJI › POSSESSION |  |  | ×6 |
 | 🔥 | EMOJI › HIGH_STAKES |  |  | ×3 |
 | 🎲 | EMOJI › RESULTS |  |  | ×4 |
 | 🎲 | EMOJI › FATE |  |  | ×4 |
@@ -338,7 +346,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🥉 | EMOJI › MEDALS |  |  |  |
 | ⚠️ | EMOJI › ERROR |  |  | ×4 |
 | ⏱️ | EMOJI › PACE |  |  |  |
-| 🖼️ | EMOJI › PORTRAIT |  |  |  |
+| 🖼️ | EMOJI › PORTRAIT |  |  | ×2 |
 | ✨ | EMOJI › MEET |  |  | ×4 |
 | 🛠️ | EMOJI › TESTER_COMMAND |  |  |  |
 | ⚠ | EMOJI › BALANCE_WARNING |  |  | ×4 |
@@ -380,6 +388,10 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🐸 | FORMS › frog | Frog |  | ×7 |
 | 🧟 | FORMS › zombie | Zombie |  | ×2 |
 | 🐜 | FORMS › miniature | Miniature |  |  |
+| 👻 | FORMS › ghost | Ghost |  | ×6 |
+| 🤖 | FORMS › robot | Robot |  | ×3 |
+| 🍄 | FORMS › gnome | Garden gnome |  | ×3 |
+| 🖼️ | FORMS › portrait | Portrait |  | ×2 |
 
 ### engine/data/moodlets.py
 
@@ -482,7 +494,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🧥 | PLACES › lintwold | Lost in Lintwold |  |  |
 | ⛽ | PLACES › galactic_services | Stranded at Galactic Services |  |  |
 | 🪡 | PLACES › thimbledown | Down in Thimbledown |  |  |
-| 🍄 | PLACES › toadstool_dream | Away with the mushrooms |  |  |
+| 🍄 | PLACES › toadstool_dream | Away with the mushrooms |  | ×3 |
 
 ### engine/data/portraits.py
 
@@ -514,7 +526,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 
 | Emoji | Where | Text | Alternatives | Repeats |
 |---|---|---|---|---|
-| 👻 | HEXES › possess |  |  | ×3 |
+| 👻 | HEXES › possess |  |  | ×6 |
 | 🤐 | HEXES › mute |  |  |  |
 | 🔀 | HEXES › swap |  |  |  |
 | 🦝 | HEXES › steal |  |  |  |
@@ -561,7 +573,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🍷 | WANTS › good_night_out | Wants a brilliant night with friends | 🎉 |  |
 | 🛸 | WANTS › weird | Wants something truly strange to happen |  | ×2 |
 | 🪿 | FEARS › animals | Afraid of animals (especially geese) |  | ×3 |
-| 👻 | FEARS › ghosts | Afraid of ghosts |  | ×3 |
+| 👻 | FEARS › ghosts | Afraid of ghosts |  | ×6 |
 | 😳 | FEARS › embarrassment | Terrified of being embarrassed online |  | ×2 |
 | 🛫 | FEARS › flying | Afraid of flying |  |  |
 | 👽 | FEARS › aliens | Convinced the aliens are coming | 🛸 | ×2 |

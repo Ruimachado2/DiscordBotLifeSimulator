@@ -34,7 +34,7 @@ choices.
 18. [Traits and items](#18-traits-and-items)
 19. [Mutations](#19-mutations)
 20. [The shop and activities](#20-the-shop-and-activities)
-21. [Forms: werewolves, vampires, frogs, zombies and the miniature](#21-forms-werewolves-vampires-frogs-zombies-and-the-miniature)
+21. [Forms: werewolves, vampires, ghosts, gnomes and more](#21-forms-werewolves-vampires-ghosts-gnomes-and-more)
 22. [Away from home: Flumpania, Lintwold, Galactic Services, Thimbledown and the mushrooms](#22-away-from-home-flumpania-lintwold-galactic-services-thimbledown-and-the-mushrooms)
 23. [When things collide: crossovers and reactions](#23-when-things-collide-crossovers-and-reactions)
 24. [Which events turn up](#24-which-events-turn-up)
@@ -1122,7 +1122,7 @@ mutation), accidentally making a second you, and offering old folk a
 youth machine. Once a life they may also turn on their **shrink ray**.
 Volunteer and you're shrunk for certain; pull the plug or run for it and
 a failed roll shrinks you anyway (see
-[Forms](#21-forms-werewolves-vampires-frogs-zombies-and-the-miniature)).
+[Forms](#21-forms-werewolves-vampires-ghosts-gnomes-and-more)).
 
 ### Pictures and the gallery 🖼️
 
@@ -1433,11 +1433,13 @@ a favour, or try to steal it).
 
 When a character who owns the amulet dies, from anything at all, it
 bursts into flame and they rise from the ashes with **40 health**. But
-nobody comes back quite the same. One of these happens at random:
+nobody comes back quite the same. One of these happens at random (each
+creature is a little rarer than the rest):
 
 - a new **mutation**
 - they come back as a **frog**
 - they come back as a **zombie**
+- they come back as a **ghost**
 - a **faint glow**, like embers, for ever (+1 on intelligence rolls, −1 on social)
 - **a voice from the other side** (+2 on intelligence rolls, −1 on
   happiness, +1 stress a day)
@@ -1524,7 +1526,7 @@ chance to make peace.
 
 ## 19. Mutations
 
-A few rare events mutate the character (most lives never meet one). Unlike [forms](#21-forms-werewolves-vampires-frogs-zombies-and-the-miniature),
+A few rare events mutate the character (most lives never meet one). Unlike [forms](#21-forms-werewolves-vampires-ghosts-gnomes-and-more),
 mutations **stack**: a character can have gills, a third arm and a
 second head all at once. Each works like a trait, with a good side and
 a bad side, and each brings its **own option**: on about half of polls,
@@ -1607,7 +1609,7 @@ Keep them sweet: give them a bonus through "Help Wanted" (+1 loyalty,
 up to 6), and handle their own events (a pay rise, a suspicious
 five-year plan) carefully. You can also let them go.
 
-## 21. Forms: werewolves, vampires, frogs, zombies and the miniature
+## 21. Forms: werewolves, vampires, ghosts, gnomes and more
 
 Everyone starts human, but some events change that. Each form has its
 own events, and can usually be undone by the right event.
@@ -1620,6 +1622,10 @@ own events, and can usually be undone by the right event.
 | 🐸 Frog | −1 social, −1 stress | | Lives in a pond: no wages, rent or spending, and only frog events happen. Can't get new mutations. Needs a kiss. The [witch](#16-the-recurring-cast) is one way to end up here |
 | 🧟 Zombie | −1 health, −1 intelligence, −3 stress | +1 on health rolls | Never heals by itself; slowly falls apart. Can't get new mutations |
 | 🐜 Miniature | +1 stress | −2 on social rolls | Thimble-sized: no wages, rent or spending, and only miniature events happen |
+| 👻 Ghost | −1 happiness, −1 stress | +2 on social rolls | No wages or rent. Never dies of old age; heals slowly (1 a day). Can't get new mutations |
+| 🤖 Robot | −1 health | +2 on intelligence rolls | Never heals by itself: only repairs help. Never dies of old age. Can't get new mutations |
+| 🍄 Garden gnome | −1 stress, −1 social | | Can't move: no wages, rent or spending, and only gnome events happen. Never dies of old age. Can't get new mutations |
+| 🖼️ Portrait | −1 stress, −1 fitness | | Hangs in the town museum: no wages, rent or spending, and only portrait events happen. Never dies of old age. Can't get new mutations |
 
 **Being miniature** comes from the crazy scientist's shrink ray. Life
 becomes a matter of climbing tablecloths for biscuits and fending off a
@@ -1630,6 +1636,35 @@ you've been small. If you have a partner, they may find you under a teacup
 the next day. If you're friends with Gerald the hamster, he offers to
 help with extra choices: dealing with the cat, getting to the biscuit,
 fetching the scientist and riding in the beetle joust.
+
+**Being a ghost** is usually a mistake by Death's work experience boy, or a
+Phoenix Amulet comeback. Life goes on around you, with some haunting,
+an estate agent and a territorial dispute. To come back you need to finish
+some unfinished business, however small; the letter about it gets likelier
+the longer you've been dead. So does the exorcist, and she can be deadly.
+
+**Being a robot** comes from letting Big Sue "do the lot" when she sees your
+injury (this clears it), from a natural 1 when you only wanted the sore bit
+done, or from a suspicious free trial. A robot at 90 health or less can use
+`/activity` for a service: the full one costs 15 money (more in later life),
+and the other two are free. The kitchen appliances treat you as family. Your
+original parts turn up sooner or later. Watch out for the scrap man, who can
+be deadly.
+
+**Being a garden gnome** happens if you stand in for a missing gnome at the
+village fete, or if Grizelda (at −3 or lower) decides that her lawn lacks
+something. You spend your days dealing with pigeons, moss, gnome-nappers and
+the lawnmower, which can be deadly. The ways out are winning Best Kept Lawn
+or being dropped.
+
+**Being a portrait** happens when a visiting painter puts too much of you
+into her work, or when Maurice tries out his new frame. The other paintings
+come alive after closing time, and a restorer with a shaky hand can be
+deadly. You can climb out, or find somebody who would rather be a painting.
+
+If you have a partner, they may come and find you the day after any of these
+changes. Some time after turning human again, the old life may catch up with
+you once more. Each of the four has its own achievement for getting back.
 
 Being two different creatures in one life earns **Shapeshifter**.
 
@@ -1809,6 +1844,9 @@ make a kind of event turn up more often.
 | 🐺 A werewolf | −2 on pet and animal events |
 | 🧟 A zombie | −2 on relationship, dating and affair events |
 | 🧛 A vampire with a partner | +1 on relationship and affair events, and affairs are 1.5× as likely |
+| 👻 A ghost | +2 on supernatural and haunted manor events, −1 on relationship, dating and affair events (you keep falling through the sofa). Supernatural events are 1.5× as likely, and ghost events 8× |
+| 🤖 A robot | +1 on gadget, sentient toaster and robot events, and −2 at the baths, by the sea and in the weather. Gadget events are 1.5× as likely, and robot events 8× |
+| 🍄 A garden gnome who has met the neighbour | +2 on events with the neighbour, who approves of a tidy lawn |
 | 🐸 A frog, with the Frogs at +4 or better | +2 on frog events |
 | 🐾 Depressed, with a pet | +2 on depression events |
 | ❤️ Depressed, with a partner | +1 on depression events, and relationship events are 1.5× as likely |
@@ -1819,8 +1857,8 @@ make a kind of event turn up more often.
 | 🎸 Signed to a record label (a perfect, loudest-ever garage gig) | +1 on relationship, dating and affair events, plus a daily wage |
 | 🐸 Stolen witch powers, and you've met your rival | +2 on events with the rival |
 
-Frogs and zombies **can't get new mutations** (too small, and too
-dead): mutation events don't turn up for them, and any mutation an
+Frogs, zombies, ghosts, robots, gnomes and portraits **can't get new
+mutations** (too small, too dead, or not made of the right stuff): mutation events don't turn up for them, and any mutation an
 event would give is lost. Mutations they already had stay.
 
 ### Extra choices and different words
@@ -2314,6 +2352,10 @@ need finding.
 | Friends Forever | Still have your best friend at 75 |
 | Creature of the Night | Reach 100 as a vampire |
 | Kiss and Make Up | Turn back into a human after being a frog |
+| Rest in Paperwork | Turn back into a human after being a ghost |
+| Warranty Void | Turn back into a human after being a robot |
+| Off the Lawn | Turn back into a human after being a garden gnome |
+| Out of the Frame | Turn back into a human after being a portrait |
 | Shapeshifter | Be two different creatures in one life |
 | Living Legend | Reach the age of 80 |
 | Bucket List | Tick off 3 bucket-list dreams in old age |

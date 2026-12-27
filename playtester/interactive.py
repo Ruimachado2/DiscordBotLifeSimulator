@@ -70,7 +70,7 @@ Commands
                   "set pets 1", "set gloom 8" (8+ makes the character
                   depressed at the end of the day),
                   "set form vampire" (human, werewolf, vampire, frog, zombie,
-                  miniature),
+                  miniature, ghost, robot, gnome, portrait),
                   "set place lintwold" (home, flumpania, lintwold, thimbledown),
                   "set name Brenda" (the life's name), "set tokens 2"
                   "set flags spider_powers,abducted" ("set flags -" clears)

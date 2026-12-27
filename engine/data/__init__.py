@@ -5,7 +5,8 @@ with no rules in them.
     constants.py     every tuning number (stats, rewards, costs, stages,
                      voting, tokens, scores)
     achievements.py  achievements and how they are earned
-    forms.py         human, werewolf, vampire, frog, zombie, miniature
+    forms.py         human, werewolf, vampire, frog, zombie, miniature,
+                    ghost, robot, gnome, portrait
     traits.py        flags that give a lasting bonus to some rolls
     tokens.py        personal tokens, favour, and the blessings and curses
     factions.py      the factions, and what their standings are called

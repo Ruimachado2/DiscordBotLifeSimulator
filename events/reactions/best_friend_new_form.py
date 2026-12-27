@@ -6,11 +6,11 @@ EVENT = {
     "description": "Your best friend has heard. They've arrived with a banner, a scrapbook and questions about merchandise.",
     "reaction": "form",
     "followup_only": True,
-    "forms": ["werewolf", "vampire", "zombie", "frog"],
+    "forms": ["werewolf", "vampire", "zombie", "frog", "ghost", "robot"],
     "weight": 3,
     "conditions": {
         "flags": ["best_friend"],
-        "form": ["werewolf", "vampire", "zombie", "frog"],
+        "form": ["werewolf", "vampire", "zombie", "frog", "ghost", "robot"],
     },
     "options": [
         {

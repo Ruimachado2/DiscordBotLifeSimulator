@@ -83,7 +83,8 @@ def describe_conditions(conditions: Conditions | None) -> str:
             if "max" in rule:
                 parts.append(f"{field}<={rule['max']}")
         elif isinstance(rule, (list, tuple)):
-            parts.append(f"{field} in {'/'.join(rule)}")
+            names = [r["event"] if isinstance(r, dict) else str(r) for r in rule]
+            parts.append(f"{field} in {'/'.join(names)}")
         else:
             parts.append(f"{field}={rule}")
     return ", ".join(parts)

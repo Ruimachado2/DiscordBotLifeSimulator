@@ -51,7 +51,7 @@ def test_a_frog_never_comes_back_promised_a_mutation(character: Character) -> No
 def test_the_mutation_comeback_really_mutates(character: Character) -> None:
     mutation_texts = [
         text
-        for text, changes in engine.DEATH_COMEBACK
+        for text, changes, _ in engine.DEATH_COMEBACK
         if engine.RANDOM_MUTATION in changes.get("flags", [])
     ]
 

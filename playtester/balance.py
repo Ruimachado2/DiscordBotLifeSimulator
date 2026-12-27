@@ -220,7 +220,14 @@ def has_flag(prefix: str) -> Callable[[Facts], bool]:
 
 # Places that should be seen more often than the usual 2-20% of lives
 PLACE_TARGETS = {"galactic_services": (4, 8), "thimbledown": (4, 8)}
-FORM_TARGETS = {"werewolf": (4, 8), "vampire": (4, 8)}
+FORM_TARGETS = {
+    "werewolf": (4, 8),
+    "vampire": (4, 8),
+    "ghost": (3, 15),  # also a Phoenix Amulet comeback
+    "robot": (3, 8),
+    "gnome": (3, 8),
+    "portrait": (3, 8),
+}
 
 # (heading, [(label, test on a life's facts, target % range or None)])
 HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
@@ -271,7 +278,7 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
             ("Stole the witch's powers", lambda f: f["witch_powers"], (0, 3)),
             ("Got a mutation", lambda f: f["mutations"] >= 1, (10, 30)),
             ("Had 3 or more mutations at once", lambda f: f["mutations"] >= 3, (0, 8)),
-            ("Stopped being human at some point", lambda f: len(f["forms"]) > 1, (15, 50)),
+            ("Stopped being human at some point", lambda f: len(f["forms"]) > 1, (15, 60)),
             *(
                 (
                     f"Became a {engine.FORMS[form]['name'].lower()}",

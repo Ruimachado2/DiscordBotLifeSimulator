@@ -1,0 +1,75 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   robot_old_habits [robot/old_habits.py]: any option except put_the_box_in_the_loft on a win (in 4 to 12 days), if its conditions hold
+# --- End of story links ---
+
+# The way out: a box of your original parts turns up.
+
+EVENT = {
+    "id": "robot_original_parts",
+    "title": "Original Parts",
+    "forms": ["robot"],
+    "weight": 1,
+    "weight_grows": 10,
+    "description": "There's a cardboard box on the step with your name on it. Inside, wrapped in newspaper, is everything that used to be you: elbows, ears, a perfectly good spleen.\n\nThe note says 'FOUND THESE. DIDN'T LIKE TO THROW THEM OUT.' There are no instructions.",
+    "options": [
+        {
+            "label": "Put yourself back together",
+            "description": "Start at the feet.",
+            "critical_success": "You're human again, and the bits have been cleaned. You haven't felt this good since you were nineteen.",
+            "success": "The last piece clicks in, and you take a breath. You'd forgotten how nice that is.",
+            "mild_success": "It takes all night and your ears are the wrong way round, but you're a person. You can swap the ears later.",
+            "mild_failure": "You get as far as the ankles. You're a robot with lovely ankles for an hour, then they fall off.",
+            "failure": "Nothing fits. Somebody has labelled the box in pencil, and the pencil has smudged.",
+            "critical_failure": "You end up with an elbow left over and a knee that bends both ways, and it all has to come out again. You're still a robot, and tired.",
+            "checks": {"intelligence": 1},
+            "effects": {"happiness": "+L", "health": "+L"},
+            "failure_effects": {"stress": "+M"},
+            "sets": {"form": "human"},
+        },
+        {
+            "label": "Get Big Sue to do it",
+            "description": "She'll have opinions about the spleen.",
+            "critical_success": "You're human again, only sturdier, and she has left in the bit that knows the time.",
+            "success": "Clank, clank, squelch, and you're human. 'Still under guarantee,' she says.",
+            "mild_success": "She does it, grumbling. You're human, with one very shiny knee.",
+            "mild_failure": "She'll do it, she says, as soon as she's finished the church roof.",
+            "failure": "'Shame to undo good work,' she says, and tightens you up.",
+            "critical_failure": "She improves you instead. You're still a robot, but now you have a drawer.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+L", "health": "+M"},
+            "failure_effects": {"stress": "+S"},
+            "difficulty": "easy",
+            "conditions": {"cast": {"fixer": "met"}},
+            "sets": {"form": "human", "cast": {"fixer": "+1"}},
+        },
+        {
+            "label": "Wish on the spleen",
+            "description": "You're not sure why. It feels right.",
+            "critical_success": "It's granted at once, warmly, as if it had been waiting for you to ask. You're human, and the spleen is very happy.",
+            "success": "Everything in the box sighs and gets up. You're human before you've opened your eyes.",
+            "mild_success": "There's a pop and a smell of pennies. You're human, sitting in a pile of bolts.",
+            "mild_failure": "It twitches. That's all, and it's enough to put you off lunch.",
+            "failure": "Nothing happens, except that somebody sees you do it.",
+            "critical_failure": "The spleen gets away.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+XL"},
+            "failure_effects": {"happiness": "-S"},
+            "difficulty": "hard",
+            "sets": {"form": "human"},
+        },
+        {
+            "label": "Put the box in the loft",
+            "description": "You're used to this now.",
+            "critical_success": "Knowing you could go back makes staying feel like a choice. You hum all evening, on purpose.",
+            "success": "It's nice to know they're there. You oil your knees and get on with things.",
+            "mild_success": "You write 'ME' on the lid, so nobody gives it to a jumble sale.",
+            "mild_failure": "You keep thinking about your elbows.",
+            "failure": "You hear it moving about up there.",
+            "critical_failure": "The loft is damp. You don't like to think about the ears.",
+            "checks": {"stress": -1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
+    ],
+}

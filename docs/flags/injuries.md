@@ -7,7 +7,7 @@ Injuries from failures that hurt. 7 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `inj_any` |  | the game | `activity_physio`, `fitness_gym_injury`, `chads_carry_you`, `wolf_full_moon` |  |  |
+| `inj_any` |  | the game | `activity_physio`, `cast_fixer_fix_you`, `fitness_gym_injury`, `chads_carry_you`, `wolf_full_moon` |  |  |
 | `inj_bad_back` | Bad back: Lifts with the knees now. Complains with the mouth | the game |  |  |  |
 | `inj_bad_knee` | Bad knee: Clicks on the stairs. Hates running | the game |  |  |  |
 | `inj_dodgy_shoulder` | Dodgy shoulder: Can't reach the top shelf without a noise | the game |  |  |  |
