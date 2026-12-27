@@ -13,6 +13,7 @@ one. Calling a function before choosing a game fails loudly.
     schema.py      the tables, created when the bot starts
     character.py   the character's stats and fields
     ambitions.py   the steps done of each life ambition
+    mishaps.py     the freak death that was narrowly missed
     cast.py        the recurring cast: rival, neighbour, mentor, ex, witch
     state.py       the open poll, pace, shop and activities; resetting
                    the game; opening and listing games
@@ -50,6 +51,7 @@ from .henchperson import *
 from .history import *
 from .lives import *
 from .menus import *
+from .mishaps import *
 from .moments import *
 from .moodlets import *
 from .players import *

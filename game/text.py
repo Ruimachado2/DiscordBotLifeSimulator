@@ -151,6 +151,7 @@ def life_changes_text(report):
     lines = (
         ([report["phoenix"]] if report.get("phoenix") else [])
         + ([report["hench"]] if report.get("hench") else [])
+        + list(report.get("close_shave", []))
         + list(report.get("ambition_news", []))
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))

@@ -73,7 +73,7 @@ from .growth import (
 from .helpers import merge
 from .henchperson import sync_henchperson, take_the_fall
 from .lives import check_achievements, epitaph_options, record_life
-from .mishaps import freak_mishap
+from .mishaps import close_shave, freak_mishap
 from .moments import raise_stakes
 from .moodlets import expire_moodlets, sync_moodlets
 from .mutations import resolve_random_mutations, split_new_mutations
@@ -240,6 +240,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
         "depression": None,
         "place_news": [],
         "ambition_news": [],
+        "close_shave": [],
         "demon_news": [],
         "phoenix": None,
         "hench": None,
@@ -538,6 +539,10 @@ def _end_of_day(report: DayReport) -> None:
         character["age"], character["form"]
     ) * old_age_factor(character):
         kill(DEATH_OLD_AGE)
+
+    # Something daft nearly ends the life: a warning (mishaps.py).
+    elif time_passes(character) and (near_miss := close_shave(character)):
+        report["close_shave"] = [near_miss]
 
     # Away from home: the job at home gives up, or home waits (places.py).
     if database.get_character()["alive"]:

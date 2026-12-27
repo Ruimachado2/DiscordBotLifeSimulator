@@ -268,6 +268,13 @@ TRAITS: dict[str, Trait] = {
         "daily": {"money": -2},
         "categories": {"goose_lodger": 1},
     },
+    # A close shave (engine/mishaps.py): the thing that nearly got them may
+    # come back any night, until a card in events/close_shaves/ clears it.
+    "on_borrowed_time": {
+        "name": "On borrowed time",
+        "description": "Something nearly got them, and it isn't finished. 1% a night until it's put right",
+        "categories": {"close_shaves": 2},
+    },
     # Depression (engine/depression.py): set and lifted by the engine as
     # gloom builds up and wears off. Its roll penalty and daily toll are
     # in constants.py; here it just brings on its own events.

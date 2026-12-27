@@ -193,6 +193,15 @@ def initialize():
         """)
         db.execute("CREATE INDEX IF NOT EXISTS scheduled_game ON scheduled (game_id, day)")
 
+        # The death the character narrowly missed (engine/mishaps.py).
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS close_shaves (
+                game_id INTEGER PRIMARY KEY,
+                cause TEXT,
+                day INTEGER
+            )
+        """)
+
         # The steps of a life ambition already done (engine/ambitions.py).
         db.execute("""
             CREATE TABLE IF NOT EXISTS ambition_steps (

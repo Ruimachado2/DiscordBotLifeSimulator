@@ -523,6 +523,7 @@ class DayReport(TypedDict):
     place_news: list[str]
     """Arriving somewhere, coming home, a job lost while away (places.py)."""
     ambition_news: list[str]
+    close_shave: list[str]
     """Steps of the life ambition ticked off, or the ambition fulfilled (ambitions.py)."""
     demon_news: list[str]
     """The demon moving in or out, and money he doubled (demon.py)."""

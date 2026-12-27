@@ -91,6 +91,19 @@ def has_happened(event_id, option_key=None, outcomes=None, since_day=None):
         return db.execute(query + " LIMIT 1", values).fetchone() is not None
 
 
+def last_outcome(event_id, option_key):
+    """How it went the last time this option of the event was picked, or None."""
+
+    with connect() as db:
+        row = db.execute(
+            "SELECT outcome FROM history WHERE game_id = ? AND event_id = ? AND option_key = ? "
+            "ORDER BY id DESC LIMIT 1",
+            (current_game(), event_id, option_key),
+        ).fetchone()
+
+    return row[0] if row else None
+
+
 def get_life_history():
     """Every decision of the current life, oldest first."""
 

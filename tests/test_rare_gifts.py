@@ -7,7 +7,7 @@ import engine
 def test_the_flask_stops_mishaps(character):
     database.set_character(flags=[engine.FLASK_FLAG])
 
-    assert engine.mishap_chance(database.get_character()) == 0
+    assert engine.mishap_chance(database.get_character(), 1) == 0
 
 
 def test_the_flask_stops_new_injuries_but_allows_healing(character):
