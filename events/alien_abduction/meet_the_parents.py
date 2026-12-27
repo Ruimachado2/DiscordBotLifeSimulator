@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Answer all their questions honestly",
+            "conduct": "honest",
             "description": "They have scanners. There's little point fibbing.",
             "critical_success": "You admit you don't know what you're doing with your life. All nine say neither do they. It's the warmest evening you can remember.",
             "success": "Your honesty goes down well. The smallest parent gives you a stone that means 'approved'.",

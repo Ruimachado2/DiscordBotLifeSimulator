@@ -67,6 +67,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be out",
+            "conduct": "shifty",
             "description": "Lie on the hall floor.",
             "critical_success": "They leave the oilskin on the step. It's very good quality.",
             "success": "They leave a card and go.",

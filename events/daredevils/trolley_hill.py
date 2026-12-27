@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Return the trolley to the supermarket",
+            "conduct": "honest",
             "description": "Get your pound back. Be the grown-up.",
             "critical_success": "The supermarket manager is so moved they give you a gift card and a job offer.",
             "success": "You wheel it back and get your pound. The crowd boos, but you're alive.",

@@ -46,6 +46,7 @@ EVENT = {
         },
         {
             "label": "Forge a note from your mum",
+            "conduct": "shifty",
             "description": "'Please excuse my child from ropes, owing to a fear of heights and ropes.'",
             "critical_success": "The note is so good the teacher frames it. You spend the lesson on the bench reading a comic.",
             "success": "Excused. You watch from the bench, warm and smug.",

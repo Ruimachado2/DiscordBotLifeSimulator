@@ -26,6 +26,7 @@ EVENT = {
     "options": [
         {
             "label": "Help him hold the sign",
+            "conduct": "kind",
             "description": "Stop. Go. Stop.",
             "critical_success": "Traffic has never flowed like it. His gaffer pays you a day's wage and says you can hold it any time you like.",
             "success": "A pleasant day outdoors and some cash in hand.",

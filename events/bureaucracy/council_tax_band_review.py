@@ -49,6 +49,7 @@ EVENT = {
         },
         {
             "label": "Pretend nobody is home",
+            "conduct": "shifty",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "admin_shower_noise_complaint"}]},

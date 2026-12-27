@@ -53,6 +53,7 @@ EVENT = {
         },
         {
             "label": "Buy one and lie",
+            "conduct": "shifty",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "food_salt_for_sugar"}]},

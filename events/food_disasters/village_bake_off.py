@@ -53,6 +53,7 @@ EVENT = {
         },
         {
             "label": "Sabotage Dorothy",
+            "conduct": "shifty",
             "description": "Swap her sugar for salt. She'd do the same.",
             "critical_success": "Dorothy's cake tastes of the sea. You win easily and nobody ever finds out. You feel only slightly guilty.",
             "success": "The swap works. Dorothy comes third. She narrows her eyes at you all afternoon.",

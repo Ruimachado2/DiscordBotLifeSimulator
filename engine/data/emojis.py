@@ -45,6 +45,7 @@ class EMOJI:
     AMBUSH: Final = "🚨"
     WISHES: Final = "💭"  # wants and fears
     BECAUSE: Final = "🧵"  # the earlier choice this event follows from
+    CONDUCT: Final = "👀"  # what people think of them
     CLOSE_SHAVE: Final = "🕯️"  # a near miss that will come back
     AMBITION: Final = "🌠"  # the life's goal
     AMBITION_FULFILLED: Final = "🎆"

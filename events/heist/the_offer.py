@@ -38,6 +38,7 @@ EVENT = {
         },
         {
             "label": "Demand a bigger cut",
+            "conduct": "selfish",
             "description": "If you're stealing a vegetable, you want most of the vegetable.",
             "critical_success": "Gary agrees to seventy-thirty in your favour, then thanks you for it. You're in, and you're the boss.",
             "success": "After a tense stare-off over the babyccino, Gary gives you the bigger cut. You're in.",

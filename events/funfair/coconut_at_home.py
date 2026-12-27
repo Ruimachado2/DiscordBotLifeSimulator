@@ -49,6 +49,7 @@ EVENT = {
         },
         {
             "label": "Return it to the stall",
+            "conduct": "honest",
             "description": "It may be needed.",
             "critical_success": "The stallholder is overcome. Nobody has ever brought one back. He gives you the run of the prize shelf and a few coins.",
             "success": "He glues it straight back on its post and shakes your hand warmly.",

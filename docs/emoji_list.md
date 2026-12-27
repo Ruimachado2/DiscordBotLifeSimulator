@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-362 uses of 204 different emojis, 88 of them used in more than one place.
+363 uses of 204 different emojis, 88 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -33,6 +33,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🕯️ | 3 | VOTER_AWARDS "🕯️ Exorcist" (engine/data/constants.py)<br>EMOJI › CLOSE_SHAVE (engine/data/emojis.py)<br>EMOJI › EXORCISE (engine/data/emojis.py) |
 | 🎁 | 3 | VOTER_AWARDS "🎁 Philanthropist" (engine/data/constants.py)<br>EMOJI › DONATE (engine/data/emojis.py)<br>EMOJI › INHERITANCE (engine/data/emojis.py) |
 | 🎃 | 3 | CRAZY_DATES › halloween "Halloween" (engine/data/crazy_days.py)<br>DATE_OMENS › halloween "Halloween night" (engine/data/omens.py)<br>SEASONS › spooky "Spooky season" (engine/data/seasons.py) |
+| 👀 | 3 | CROSSOVERS › mutant_neighbour › name "👀 {neighbour} keeps staring at your mut…" (engine/data/crossovers.py)<br>EMOJI › CONDUCT (engine/data/emojis.py)<br>MOODLETS › mood_paranoid "Paranoid" (engine/data/moodlets.py) |
 | 🐺 | 3 | CROSSOVERS › werewolf_quills › name "🐺🦔 A werewolf covered in quills" (engine/data/crossovers.py)<br>CROSSOVERS › werewolf_pets › name "🐺 Animals can smell the wolf" (engine/data/crossovers.py)<br>FORMS › werewolf "Werewolf" (engine/data/forms.py) |
 | 🐟 | 3 | CROSSOVERS › gills_abroad › name "🐟 Can always swim home" (engine/data/crossovers.py)<br>MOODLETS › mood_smells_of_fish "Smells of fish" (engine/data/moodlets.py)<br>MUTATIONS › mut_gills "Gills" (engine/data/mutations.py) |
 | 🔥 | 3 | DISASTERS › fire "The fire" (engine/data/disasters.py)<br>EMOJI › HIGH_STAKES (engine/data/emojis.py)<br>EMOJI › ON_A_ROLL (engine/data/emojis.py) |
@@ -61,7 +62,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🍼 | 2 | VOTER_AWARDS "🍼 Godparent" (engine/data/constants.py)<br>EMOJI › NAME_PICKED (engine/data/emojis.py) |
 | 🔪 | 2 | CRAZY_DATES › friday_13th "Friday the 13th" (engine/data/crazy_days.py)<br>DATE_OMENS › friday_13th "Friday the 13th" (engine/data/omens.py) |
 | 👁️ | 2 | CROSSOVERS › back_eye_rival › name "👁️ The eye in the back of your head is …" (engine/data/crossovers.py)<br>MUTATIONS › mut_back_eye "Eye in the back of your head" (engine/data/mutations.py) |
-| 👀 | 2 | CROSSOVERS › mutant_neighbour › name "👀 {neighbour} keeps staring at your mut…" (engine/data/crossovers.py)<br>MOODLETS › mood_paranoid "Paranoid" (engine/data/moodlets.py) |
 | 🌿 | 2 | CROSSOVERS › vampire_photosynthesis › name "🧛🌿 A vampire who needs sunshine" (engine/data/crossovers.py)<br>MUTATIONS › mut_photosynthesis "Photosynthesis" (engine/data/mutations.py) |
 | 🦔 | 2 | CROSSOVERS › werewolf_quills › name "🐺🦔 A werewolf covered in quills" (engine/data/crossovers.py)<br>MUTATIONS › mut_quills "Quills" (engine/data/mutations.py) |
 | 🧟 | 2 | CROSSOVERS › zombie_romance › name "🧟 Bits keep falling off on dates" (engine/data/crossovers.py)<br>FORMS › zombie "Zombie" (engine/data/forms.py) |
@@ -182,7 +182,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🧠 | CROSSOVERS › telepathy_affair › name | 🧠 Hears {partner} coming up the stairs |  | ×5 |
 | 🧠 | CROSSOVERS › telepathy_partner › name | 🧠 Knows what {partner} is really thinking |  | ×5 |
 | 👁️ | CROSSOVERS › back_eye_rival › name | 👁️ The eye in the back of your head is on {rival} |  | ×2 |
-| 👀 | CROSSOVERS › mutant_neighbour › name | 👀 {neighbour} keeps staring at your mutations |  | ×2 |
+| 👀 | CROSSOVERS › mutant_neighbour › name | 👀 {neighbour} keeps staring at your mutations |  | ×3 |
 | 📸 | CROSSOVERS › mutant_internet › name | 📸 Mutants go viral |  |  |
 | 🧛 | CROSSOVERS › vampire_photosynthesis › name | 🧛🌿 A vampire who needs sunshine |  | ×6 |
 | 🌿 | CROSSOVERS › vampire_photosynthesis › name | 🧛🌿 A vampire who needs sunshine |  | ×2 |
@@ -235,6 +235,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🚨 | EMOJI › AMBUSH |  |  | ×2 |
 | 💭 | EMOJI › WISHES |  |  |  |
 | 🧵 | EMOJI › BECAUSE |  |  |  |
+| 👀 | EMOJI › CONDUCT |  |  | ×3 |
 | 🕯️ | EMOJI › CLOSE_SHAVE |  |  | ×3 |
 | 🌠 | EMOJI › AMBITION |  |  | ×2 |
 | 🎆 | EMOJI › AMBITION_FULFILLED |  |  | ×2 |
@@ -388,7 +389,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💔 | MOODLETS › mood_heartbroken | Heartbroken |  | ×3 |
 | 😍 | MOODLETS › mood_in_love | In love |  |  |
 | 💪 | MOODLETS › mood_pumped | Pumped |  | ×4 |
-| 👀 | MOODLETS › mood_paranoid | Paranoid |  | ×2 |
+| 👀 | MOODLETS › mood_paranoid | Paranoid |  | ×3 |
 | 📱 | MOODLETS › mood_viral | Going viral |  | ×2 |
 | 🌟 | MOODLETS › mood_golden | Golden |  | ×3 |
 | ☕ | MOODLETS › mood_wired | Wired |  |  |

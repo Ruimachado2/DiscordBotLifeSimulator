@@ -11,6 +11,7 @@ EVENT = {
     "options": [
         {
             "label": "Stand up for blue",
+            "conduct": "kind",
             "description": "Freedom of the butt.",
             "critical_success": "Your speech wins over every last voter. There is talk of a statue, in green.",
             "success": "Blue carries by two votes. The young growers buy you a biscuit.",

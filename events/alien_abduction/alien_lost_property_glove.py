@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Hand it in at lost property",
+            "conduct": "honest",
             "description": "The sensible, grown-up thing.",
             "critical_success": "The clerk files it under 'Gloves, Unusual' and, a week later, a cheque arrives from a very grateful moon.",
             "success": "The clerk stamps a form and a reward envelope turns up in the post. Inside: a coupon for an intergalactic carwash.",

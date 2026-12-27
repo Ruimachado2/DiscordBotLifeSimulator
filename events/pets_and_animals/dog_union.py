@@ -30,6 +30,7 @@ EVENT = {
         },
         {
             "label": "Give in to every demand",
+            "conduct": "kind",
             "description": "Treats for all. You love them.",
             "critical_success": "{pet} is so happy they become the best pet in the world. They also learn to do the washing up.",
             "success": "Everything they asked for. {pet} is thrilled and the strike ends with lots of licking.",

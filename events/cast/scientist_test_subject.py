@@ -39,6 +39,7 @@ EVENT = {
         },
         {
             "label": "Charge them for your time",
+            "conduct": "selfish",
             "description": "Guinea pigs have overheads.",
             "critical_success": "{scientist} pays you from a biscuit tin without counting. There is a lot in the tin.",
             "success": "They pay up, then test the tonic on a cabbage instead.",

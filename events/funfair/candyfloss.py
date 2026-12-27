@@ -24,6 +24,7 @@ EVENT = {
         },
         {
             "label": "Share it about",
+            "conduct": "kind",
             "description": "Hand lumps to anyone passing.",
             "critical_success": "Your pink charity brings the whole fair together. Two families make up a twelve-year quarrel over it.",
             "success": "Strangers take a tuft each and you make several sticky friends.",

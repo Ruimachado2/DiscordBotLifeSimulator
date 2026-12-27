@@ -240,6 +240,11 @@ high_failure_sets (optional) Extra "sets" (same format as below) on a
 critical_failure_sets (optional) Extra "sets" (same format as below) on a
              natural 1 only, on top of "failure_sets": a lasting
              consequence, like {"rep": {"appliances": "-3"}}.
+conduct      (optional) "honest", "shifty", "kind" or "selfish": what
+             picking the option says about the character. Three more of
+             one than of its opposite earn a known_ trait
+             (engine/conduct.py). Only mark a choice that's plainly one
+             of them; never one made because of depression.
 choice_sets  (optional) Fields changed whatever the roll (same format as
              "sets", and on top of it): what picking the option does by
              itself. Siding with the council costs standing with the

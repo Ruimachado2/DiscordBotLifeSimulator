@@ -48,6 +48,7 @@ Where things are:
     moodlets.py    moods that wear off after a few days, and fuse
     experiences.py life experiences: a record of things that happened
                    (learning to drive...) that cards can check
+    conduct.py     what the character is known for (honest, shifty, kind, selfish)
     ambitions.py   the life's goal: its steps, its crossroads and fulfilling it
     consequences.py  which earlier choice brought today's event about, what
                    will be remembered, and the turning points of a life
@@ -81,6 +82,7 @@ from .cards import *
 from .cast import *
 from .chains import *
 from .conditional_stats import *
+from .conduct import *
 from .consequences import *
 from .crossovers import *
 from .daily import *

@@ -32,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Demand back pay for every lunch",
+            "conduct": "selfish",
             "description": "It adds up.",
             "critical_failure": "Your boss docks you for the carpet.",
             "failure": "They send you home for the first time ever.",

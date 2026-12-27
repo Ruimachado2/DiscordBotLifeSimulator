@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Pretend you've moved",
+            "conduct": "selfish",
             "description": "Lights off, curtains shut.",
             "critical_success": "It leaves a box of fudge on the step with 'No hard feelings' written very neatly.",
             "success": "It knocks, waits and scuttles back to the seaside. Peace.",

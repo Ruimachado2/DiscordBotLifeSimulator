@@ -22,6 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Tell the whole truth",
+            "conduct": "honest",
             "description": "Every disaster, every triumph.",
             "critical_success": "The book is honest, funny and heartbreaking. It sells out in the town bookshop and the library asks for a signed copy.",
             "success": "It's all there, the good and the ridiculous. Reading it back, you realise it's been quite a life.",

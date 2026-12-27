@@ -82,6 +82,7 @@ EVENT = {
         },
         {
             "label": "Fake a medical emergency",
+            "conduct": "shifty",
             "description": "It's the only way out.",
             "critical_success": "Your fainting is so convincing that the game is cancelled for the year. Desmond sends flowers.",
             "success": "You claim a sudden 'board game allergy'. You spend the evening on the sofa, free.",

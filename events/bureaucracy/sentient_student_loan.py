@@ -61,6 +61,7 @@ EVENT = {
         },
         {
             "label": "Ignore him completely",
+            "conduct": "selfish",
             "description": "Out of sight, out of mind.",
             "critical_success": "Clive gets bored and leaves to bother a millionaire instead. You hear he's very happy there.",
             "success": "Clive sulks in the corner. You get on with your life.",

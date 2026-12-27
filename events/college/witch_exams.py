@@ -35,6 +35,7 @@ EVENT = {
         },
         {
             "label": "Do it the honest way",
+            "conduct": "honest",
             "description": "Hands under your legs.",
             "critical_failure": "Your chair turns into a toad halfway through.",
             "failure": "You spend an hour not casting anything.",

@@ -41,6 +41,7 @@ EVENT = {
         },
         {
             "label": "Leave them on someone else's step",
+            "conduct": "selfish",
             "description": "Pass it on. That is how it works.",
             "critical_success": "You pass the whole lot on in the dark and nobody spots you. By morning the glut has moved three streets over and you feel like a legend.",
             "success": "You spread the courgettes across four doorsteps and get away clean. Three doors down someone leaves you a jar of chutney by way of thanks.",
@@ -79,6 +80,7 @@ EVENT = {
         },
         {
             "label": "Hide them and say nothing",
+            "conduct": "shifty",
             "description": "Bury the evidence in the bin.",
             "critical_success": "You bury them under the compost heap with a feeling of mild relief and wake up to a perfect, peaceful morning.",
             "success": "The courgettes go into the compost and the matter is closed. You feel strangely lighter.",

@@ -13,6 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Study honestly",
+            "conduct": "honest",
             "description": "Do it the right way.",
             "critical_success": "You get the top mark in the year and the teacher reads your answers out as an example. The cheaters stare at their shoes.",
             "success": "You earn your grade fair and square, and it feels great.",
@@ -38,6 +39,7 @@ EVENT = {
         },
         {
             "label": "Report it to a teacher",
+            "conduct": "honest",
             "description": "Cheating isn't fair on anyone.",
             "critical_success": "The exam is rewritten, the teacher thanks you in private, and you get a glowing reference that follows you for years.",
             "success": "The exam is rewritten and the teacher quietly thanks you.",

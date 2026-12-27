@@ -64,6 +64,7 @@ EVENT = {
         },
         {
             "label": "Swap it for a better one",
+            "conduct": "shifty",
             "description": "While she's putting the kettle on.",
             "critical_success": "The new one looks so good that your mum assumes it was always there.",
             "success": "A clean swap. The old photo is going somewhere dark and safe.",

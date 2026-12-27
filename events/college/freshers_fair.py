@@ -74,6 +74,7 @@ EVENT = {
         },
         {
             "label": "Take the free pizza and leave",
+            "conduct": "selfish",
             "description": "That's what you came for, honestly.",
             "critical_success": "Eleven slices from eleven stalls. You eat like a king and join nothing. Perfect day.",
             "success": "A few slices and a free pen. A successful mission.",

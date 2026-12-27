@@ -38,6 +38,7 @@ EVENT = {
         },
         {
             "label": "Sabotage the competition",
+            "conduct": "shifty",
             "description": "A little extra salt in the right places.",
             "critical_success": "Your sabotage is so subtle that Aunt Gwendolyn and Uncle Derek each blame the other. You win the trophy, and both thank you for being the sensible one.",
             "success": "Nobody suspects a thing. You win by default and carry the shame quietly, but also the trophy, quite loudly.",

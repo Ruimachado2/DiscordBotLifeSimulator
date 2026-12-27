@@ -40,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Say it was a fluke",
+            "conduct": "honest",
             "description": "Honesty.",
             "critical_success": "She adores modesty and gives you a lifetime pass just for popping in.",
             "success": "She understands, and buys you a tea while she sighs.",

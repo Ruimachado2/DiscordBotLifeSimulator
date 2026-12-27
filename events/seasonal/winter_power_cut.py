@@ -108,6 +108,7 @@ EVENT = {
         },
         {
             "label": "Comfort Crumbles",
+            "conduct": "kind",
             "description": "No electricity. It's taking it very badly.",
             "critical_failure": "Crumbles bites the candle and the curtains suffer.",
             "failure": "It sobs crumbs until the lights come back.",

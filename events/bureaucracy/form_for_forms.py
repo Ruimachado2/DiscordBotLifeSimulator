@@ -55,6 +55,7 @@ EVENT = {
         },
         {
             "label": "Forge Form 9 on a napkin",
+            "conduct": "shifty",
             "description": "It's basically the same shape.",
             "critical_success": "The napkin is accepted, framed, and used as the template for the new Form 9. You are credited in the footnotes.",
             "success": "They don't even look at it. Your library card is in your hand within a minute.",

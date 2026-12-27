@@ -15,6 +15,7 @@ EVENT = {
     "options": [
         {
             "label": "Give him the sofa",
+            "conduct": "kind",
             "description": "What's the worst a sofa can do?",
             "critical_success": "He saws the sofa in half by accident and inside is a roll of old banknotes. He insists they're yours.",
             "success": "He's a tidy guest, does the washing up and files all your old bills into a neat folder.",
@@ -32,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Charge him rent",
+            "conduct": "selfish",
             "description": "Real money, please. Not from behind your ear.",
             "critical_success": "He pays from his hat, and the hat won't stop. You have to ask it nicely.",
             "success": "He pays a fair rent for a week and leaves a thank-you card that is also a rabbit.",

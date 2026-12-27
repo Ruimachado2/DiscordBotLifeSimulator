@@ -49,6 +49,7 @@ EVENT = {
         },
         {
             "label": "Sell them souvenirs",
+            "conduct": "selfish",
             "description": "Anything with a clock on.",
             "critical_success": "They buy every postcard in town and your old egg timer, which they call a masterpiece.",
             "success": "A brisk trade in tea towels.",

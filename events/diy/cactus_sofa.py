@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Share the sofa",
+            "conduct": "kind",
             "description": "There's room, if you're careful.",
             "critical_success": "It turns out to be a lovely quiet companion with excellent taste in films.",
             "success": "A companionable evening, a cushion apart.",

@@ -47,6 +47,7 @@ EVENT = {
         },
         {
             "label": "Say you only nodded to be polite",
+            "conduct": "honest",
             "description": "Honesty is a risk.",
             "critical_success": "The frog king admits he does the same at most meetings. You part as close friends.",
             "success": "They grumble, take a biscuit as compensation and go.",

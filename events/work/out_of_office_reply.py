@@ -66,6 +66,7 @@ EVENT = {
         },
         {
             "label": "Blame the IT department",
+            "conduct": "shifty",
             "description": "It is always the system's fault.",
             "critical_success": "IT agrees, says 'known issue', and a small cheer goes up in the office.",
             "success": "IT shrugs and says it is plausible, and the heat moves along.",

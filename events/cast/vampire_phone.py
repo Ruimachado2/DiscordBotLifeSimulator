@@ -43,6 +43,7 @@ EVENT = {
         },
         {
             "label": "Help him find some friends online",
+            "conduct": "kind",
             "description": "He could do with more than one.",
             "critical_success": "He finds a group for night owls and is instantly adored for his grammar. The vampires think you're marvellous.",
             "success": "He gets two replies and reads them aloud, several times.",

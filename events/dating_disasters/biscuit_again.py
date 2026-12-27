@@ -35,6 +35,7 @@ EVENT = {
         },
         {
             "label": "Come clean about Biscuit",
+            "conduct": "honest",
             "description": "It was always going to end like this.",
             "critical_success": "Your date says they borrowed the coat, the confidence and the job they told you about. You start dating as yourselves.",
             "success": "Your date laughs and says they're allergic anyway. You start dating.",

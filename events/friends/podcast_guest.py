@@ -60,6 +60,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be out of town",
+            "conduct": "shifty",
             "description": "Strategic absence.",
             "critical_success": "Your friend invites someone else, who becomes a regular. You get all the credit for the introduction and none of the work.",
             "success": "Your friend finds another guest and you slip away unnoticed. You feel only a little guilty.",

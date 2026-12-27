@@ -63,6 +63,7 @@ EVENT = {
         },
         {
             "label": "Pretend your recorder is broken",
+            "conduct": "shifty",
             "description": "A sudden mysterious fault.",
             "critical_success": "The teacher gives you the triangle instead. You are the best triangle player the school has ever had.",
             "success": "You get excused and sit down. A friend looks at you with envy.",

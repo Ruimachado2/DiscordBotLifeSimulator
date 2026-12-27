@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Help her write back",
+            "conduct": "kind",
             "description": "Start with 'Dear'.",
             "critical_success": "The reply is so good that he's round by teatime, and they insist on you being witness to everything.",
             "success": "Two drafts and a pot of tea. She posts it humming.",

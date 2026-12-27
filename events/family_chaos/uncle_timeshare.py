@@ -56,6 +56,7 @@ EVENT = {
         },
         {
             "label": "Rescue Uncle Gordon at the door",
+            "conduct": "kind",
             "description": "Drag him out before the pen comes out.",
             "critical_success": "You take Gordon for a walk and a pie, and he tells you he only bought the timeshare because he was lonely. You spend a lovely afternoon on the seafront.",
             "success": "You lead Gordon out under the pretence of a phone call. He is grateful and tells you he'd lost his glasses and had no idea what he was agreeing to.",

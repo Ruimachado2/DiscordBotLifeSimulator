@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Swap it for a bag of sand",
+            "conduct": "shifty",
             "description": "Same weight. Probably. Quick hands.",
             "critical_success": "A perfect swap. The idol's in your bag. Then: a click, a rumble, and the boulder rolls out of the wall. You run. It follows you out of the museum and into the street.",
             "success": "You've got the idol! A click. A rumble. The boulder's loose and it's coming for you, out the doors and down the high street.",

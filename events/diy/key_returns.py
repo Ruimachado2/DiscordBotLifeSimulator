@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Hand it in at the hardware shop",
+            "conduct": "honest",
             "description": "It's their fault.",
             "critical_success": "The key cutter turns pale, pays you to say nothing and puts it in a jar.",
             "success": "He hangs it on a hook behind the till. It stays.",

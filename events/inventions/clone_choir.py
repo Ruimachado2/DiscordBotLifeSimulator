@@ -62,6 +62,7 @@ EVENT = {
         },
         {
             "label": "Pretend you're the clone and they've got the wrong house",
+            "conduct": "shifty",
             "description": "It has worked in the other direction.",
             "critical_success": "You do your firmest handshake. They apologise profusely and drive off. Even your clone isn't sure any more, and you sleep beautifully.",
             "success": "They believe you, and go to find the real you somewhere quieter.",

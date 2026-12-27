@@ -48,6 +48,7 @@ EVENT = {
         },
         {
             "label": "Make him a cup of tea and own up",
+            "conduct": "honest",
             "description": "The whole sorry tale.",
             "critical_success": "He laughs until he wheezes. It fell to bits on him twice. He insists on buying you lunch.",
             "success": "He takes it very well and keeps one knob as a memento.",

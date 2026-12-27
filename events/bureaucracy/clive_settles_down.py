@@ -49,6 +49,7 @@ EVENT = {
         },
         {
             "label": "Help with the seating plan",
+            "conduct": "kind",
             "description": "Keep the credit cards away from the overdraft.",
             "critical_success": "Your seating plan prevents at least one repossession. Both families adore you.",
             "success": "Everybody sits where they should. Clive hugs you, papery and warm.",

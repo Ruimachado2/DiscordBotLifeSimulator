@@ -24,6 +24,7 @@ EVENT = {
     "options": [
         {
             "label": "Deny everything",
+            "conduct": "shifty",
             "description": "'Thursday' is a work thing. The emoji is a work thing.",
             "critical_success": "Your story is so detailed and so dull that {partner} apologises for snooping and makes you a cup of tea after all.",
             "success": "{partner} believes you. Just. You change {lover}'s name in your phone to 'Dentist'.",
@@ -49,6 +50,7 @@ EVENT = {
         },
         {
             "label": "Confess and beg",
+            "conduct": "honest",
             "description": "End things with {lover}. Grovel. Grovel more.",
             "critical_success": "Your apology is so honest that {partner} forgives you completely. You end it with every lover that very night, and never look back.",
             "success": "{partner} forgives you, slowly, on the condition that it's over. You end things with every lover you had. 'That's the one and only time,' says {partner}, and means it.",

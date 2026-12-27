@@ -65,6 +65,7 @@ EVENT = {
         },
         {
             "label": "Pretend you've never heard of him",
+            "conduct": "selfish",
             "description": "A hard-hearted choice, but a bit funny.",
             "critical_success": "He is so charmed to be unrecognised that he takes you out to lunch afterwards and stays your friend for years.",
             "success": "He laughs out loud and says it's the nicest thing to happen all year. He teaches you the rules over a game of I-spy.",

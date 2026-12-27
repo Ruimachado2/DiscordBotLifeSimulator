@@ -9,6 +9,7 @@ import database
 
 from .cast import opinion_modifiers
 from .conditional_stats import stat_counts
+from .conduct import conduct_modifiers
 from .crossovers import crossover_modifiers
 from .data.constants import (
     CRITICAL_FAILURE,
@@ -118,6 +119,8 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     # Two systems meeting: a werewolf with the pets, precognition and the rival...
     modifiers += crossover_modifiers(option, character)
 
+    # Doing what they're known for, or the opposite.
+    modifiers += conduct_modifiers(option, character)
     # The same choice again: learnt from last time.
     modifiers += practice_modifiers(option)
 

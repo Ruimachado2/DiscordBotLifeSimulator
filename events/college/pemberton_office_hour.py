@@ -45,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Say he's actually quite good",
+            "conduct": "shifty",
             "description": "Lie beautifully.",
             "critical_success": "He's so touched that he offers to write you a reference of the kind usually reserved for saints.",
             "success": "He cheers up and unhooks the laminate.",

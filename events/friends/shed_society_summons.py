@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Pretend it's not your robe",
+            "conduct": "shifty",
             "description": "Somebody else's robe. Probably the postman's.",
             "critical_success": "The robe is returned to a very confused postman and the Society never raises it again.",
             "success": "The robe vanishes from your door in the night. So does the note.",

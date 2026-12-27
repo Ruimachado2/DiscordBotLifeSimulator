@@ -66,6 +66,7 @@ EVENT = {
         },
         {
             "label": "Invent a bad knee",
+            "conduct": "shifty",
             "description": "Limp convincingly.",
             "critical_success": "Your performance is so good that they bring you cake while others lift.",
             "success": "They believe you and find someone else.",

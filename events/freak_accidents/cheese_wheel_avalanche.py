@@ -54,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Help the cheese man",
+            "conduct": "kind",
             "description": "Run up the hill, against the cheese.",
             "critical_success": "You and the cheese man save the last three wheels. He names a cheese after you.",
             "success": "You help him chase down a few wheels. He's ever so grateful and slips you a voucher.",

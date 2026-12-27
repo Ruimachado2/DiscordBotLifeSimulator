@@ -42,6 +42,7 @@ EVENT = {
         },
         {
             "label": "Give him a fuss instead",
+            "conduct": "kind",
             "description": "He's a good boy whatever it was.",
             "critical_success": "He forgets the woods entirely and sleeps on your feet all afternoon. You haven't been this calm in months.",
             "success": "A long belly rub settles the matter. Excellent afternoon.",

@@ -51,6 +51,7 @@ EVENT = {
         },
         {
             "label": "Help the egg escape",
+            "conduct": "kind",
             "description": "It clearly has bigger dreams than this.",
             "critical_success": "You smuggle the egg out in your PE bag. Weeks later a postcard arrives from the coast: 'Living the dream. Hatched. Eternally grateful.'",
             "success": "You sneak the egg into the hedge and run with a potato instead. Nobody notices. The egg winks.",

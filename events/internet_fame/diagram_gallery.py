@@ -35,6 +35,7 @@ EVENT = {
         },
         {
             "label": "Explain what it means",
+            "conduct": "shifty",
             "description": "Make something up, with confidence.",
             "critical_success": "Your talk about the gnome as the self gets a standing ovation and a fee.",
             "success": "Nods all round. Somebody cries.",

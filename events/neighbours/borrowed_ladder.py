@@ -45,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Swap it for Kevin's rightful owner",
+            "conduct": "honest",
             "description": "Find out who Kevin belongs to.",
             "critical_failure": "Kevin's owner is a retired boxer who wants to know why you have his ladder. You spend an hour explaining with your hands up.",
             "failure": "You knock on four doors. Nobody knows Kevin. One person pretends to be Kevin's mum and then shuts the door.",

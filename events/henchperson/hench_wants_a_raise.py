@@ -13,6 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Give them the raise",
+            "conduct": "kind",
             "description": "They've earned it. Literally, in bruises.",
             "critical_success": "{hench} is so grateful they frame the payslip. They'd do anything for you now.",
             "success": "{hench} shakes your hand firmly and gets back to work, whistling. More loyal.",
@@ -28,6 +29,7 @@ EVENT = {
         },
         {
             "label": "Give them a fancy job title instead",
+            "conduct": "selfish",
             "description": "'Senior Vice-Henchperson.' Titles are free.",
             "critical_success": "{hench} gasps. 'Senior Vice-Henchperson?' They print it on a mug. They've never been more loyal.",
             "success": "{hench} is delighted with the new title and tells everyone. More loyal, at no cost.",

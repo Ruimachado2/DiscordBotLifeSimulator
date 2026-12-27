@@ -51,6 +51,7 @@ EVENT = {
         },
         {
             "label": "Sneak out and leave them to it",
+            "conduct": "selfish",
             "description": "It is clearly handling things.",
             "critical_success": "You slip out and find a sunny bench and a free coffee left by someone. It is the best lecture you ever skipped.",
             "success": "You get a good nap on the quad. Missing the lecture costs you very little.",

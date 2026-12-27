@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Apologise to the umbrella",
+            "conduct": "kind",
             "description": "It's probably just hurt.",
             "critical_success": "The umbrella opens gently, and stays dry and sturdy in a gale all the way to work. A passing stranger says it's the nicest brolly they've ever seen.",
             "success": "It lets you carry it out and opens at once in the rain. It's a bit smug about it all, though.",

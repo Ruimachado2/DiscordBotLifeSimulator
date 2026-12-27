@@ -65,6 +65,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be someone else",
+            "conduct": "shifty",
             "text_variants": [
                 {
                     "conditions": {

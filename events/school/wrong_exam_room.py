@@ -11,6 +11,7 @@ EVENT = {
     "options": [
         {
             "label": "Put up your hand and own up",
+            "conduct": "honest",
             "description": "Honesty. Awkward honesty.",
             "critical_success": "The invigilator rushes you to the right hall with a police-style escort and you finish with time to spare. You write the best coastal erosion essay of your life.",
             "success": "You are led to the right room with ten minutes to spare. You write fast and feel very alive.",
@@ -35,6 +36,7 @@ EVENT = {
         },
         {
             "label": "Draw a map and call it Geography",
+            "conduct": "shifty",
             "description": "Fake it. Colour it.",
             "critical_success": "Your hand-drawn map of the Iberian Peninsula is so lovely the invigilator takes a photo. It earns a certificate and a hello.",
             "success": "You draw Spain in beautiful detail and label it all. A teacher says 'That is a bold approach'.",

@@ -30,6 +30,7 @@ EVENT = {
         },
         {
             "label": "Share it with everyone you know",
+            "conduct": "kind",
             "description": "Free, and friendly.",
             "critical_success": "Your share goes round the world and by morning the page is at two hundred per cent. Trevor cries into a gherkin.",
             "success": "Thirty people chip in, thanks to you. Trevor says you're a legend.",
@@ -54,6 +55,7 @@ EVENT = {
         },
         {
             "label": "Pretend you didn't see it",
+            "conduct": "selfish",
             "description": "The messages are not that urgent.",
             "critical_success": "Trevor finds another backer and forgets all about you. A relief, and an excellent pickle.",
             "success": "The page reaches its target without you. Nobody ever asks.",

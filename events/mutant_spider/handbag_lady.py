@@ -81,6 +81,7 @@ EVENT = {
         },
         {
             "label": "Deny everything",
+            "conduct": "shifty",
             "description": "Secret identity.",
             "critical_success": "You're so convincing that she apologises and gives you the cake for your trouble.",
             "success": "She winks. 'Of course not, dear.' Your secret is safe.",

@@ -68,6 +68,7 @@ EVENT = {
         },
         {
             "label": "Blame someone else",
+            "conduct": "shifty",
             "description": "Point at the boy who is always near the photocopier.",
             "critical_success": "The head teacher believes you, the boy confesses to something completely different, and you get a commendation.",
             "success": "It works. Nobody suspects you, even though it's your face.",

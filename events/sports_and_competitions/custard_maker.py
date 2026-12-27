@@ -21,6 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Taste it and be honest",
+            "conduct": "honest",
             "text_variants": [
                 {
                     "conditions": {
@@ -49,6 +50,7 @@ EVENT = {
         },
         {
             "label": "Lie beautifully",
+            "conduct": "shifty",
             "description": "Lumps? What lumps?",
             "critical_success": "Your praise is so fine that it is printed on the tins.",
             "success": "The custard maker forgives everything and brings a second jug.",

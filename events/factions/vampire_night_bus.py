@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Help him find his stop",
+            "conduct": "kind",
             "description": "Everyone gets lost sometimes.",
             "critical_success": "You get him home just before sunrise. He's so grateful he gives you a ring that 'will open certain doors, at night'. Word spreads among his kind.",
             "success": "You walk him to his castle. He bows deeply and says the vampires will remember your kindness.",
@@ -46,6 +47,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be asleep",
+            "conduct": "selfish",
             "description": "Do not make eye contact with the cape man.",
             "critical_success": "You pretend so well you really fall asleep, and wake up at your stop, rested and unbitten.",
             "success": "He gives up and asks someone else. You get home safely, with a great story.",

@@ -12,6 +12,7 @@ from .cast import featured_cast
 from .chains import chain_problems
 from .data import names, omens, seasons
 from .data.cast import CAST
+from .data.conduct import CONDUCT
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
@@ -424,6 +425,9 @@ def card_problems(event: Event) -> list[str]:
 
         if option.get("difficulty", "normal") not in DIFFICULTY:
             problems.append(f"{where}: difficulty must be one of {', '.join(DIFFICULTY)}")
+
+        if "conduct" in option and option["conduct"] not in CONDUCT:
+            problems.append(f"{where}: conduct must be one of {', '.join(CONDUCT)}")
 
         for key in (
             "choice_sets",

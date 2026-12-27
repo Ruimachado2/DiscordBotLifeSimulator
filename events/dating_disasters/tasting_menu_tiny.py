@@ -35,6 +35,7 @@ EVENT = {
         },
         {
             "label": "Admit you are starving",
+            "conduct": "honest",
             "description": "Say it out loud. Somebody has to.",
             "critical_success": "Your date admits they are starving too. You sneak out together and share a bag of chips on the pavement, and it is the best meal either of you has had all year.",
             "success": "Your date bursts out laughing with relief. You split a burger from the van outside between courses.",

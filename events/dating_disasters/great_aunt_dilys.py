@@ -30,6 +30,7 @@ EVENT = {
     "options": [
         {
             "label": "Tell her the truth",
+            "conduct": "honest",
             "description": "Sit her down first.",
             "critical_success": "Dilys says she knew at the soup. She has been hiring fake family for years. You're booked for Christmas, paid.",
             "success": "She takes it very well and leaves you the cake, as you're the nicest liar they've had.",
@@ -56,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Pretend you're out",
+            "conduct": "shifty",
             "description": "Lie flat under the window.",
             "critical_success": "She leaves the cake on the step with a note: 'Good hiding. Keep it up.' It's superb cake.",
             "success": "She waits a while, leaves the cake and goes.",

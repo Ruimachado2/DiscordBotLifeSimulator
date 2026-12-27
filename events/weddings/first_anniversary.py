@@ -69,6 +69,7 @@ EVENT = {
         },
         {
             "label": "Pretend you've moved",
+            "conduct": "shifty",
             "description": "Hide behind the sofa.",
             "critical_success": "They leave a card saying keep it, it's yours. A whole tier, guilt free.",
             "success": "They go away happy enough to try again next year.",

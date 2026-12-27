@@ -64,6 +64,7 @@ EVENT = {
         },
         {
             "label": "Charge them entry",
+            "conduct": "selfish",
             "description": "It's your house. Five pounds a demon.",
             "critical_success": "Forty demons, five pounds each, plus a cloakroom fee. You've never been richer. They want to come back next week.",
             "success": "They pay up, grumbling. You make a tidy profit.",

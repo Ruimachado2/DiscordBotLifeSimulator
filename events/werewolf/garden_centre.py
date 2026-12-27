@@ -50,6 +50,7 @@ EVENT = {
         },
         {
             "label": "Help the pensioner with her begonias",
+            "conduct": "kind",
             "description": "A good wolf is a helpful wolf.",
             "critical_success": "The pensioner is so delighted you're invited to Sunday lunch, the bridge club and the reading of the will. You're mentioned twice.",
             "success": "She is delighted. She gives you a scratch behind the ears and invites you to her bridge club.",

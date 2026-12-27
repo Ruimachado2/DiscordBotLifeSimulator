@@ -40,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Help them unpack",
+            "conduct": "kind",
             "description": "Forty boxes won't unpack themselves.",
             "critical_success": "You unpack all forty boxes in an hour and hang the cardboard chef in a flattering spot. They declare you their best friend and hand you a spare key.",
             "success": "You unpack everything, including the cardboard chef. By the end, you're laughing like old friends.",

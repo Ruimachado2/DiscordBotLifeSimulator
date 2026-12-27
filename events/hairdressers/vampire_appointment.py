@@ -13,6 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Give an honest opinion",
+            "conduct": "honest",
             "text_variants": [
                 {
                     "conditions": {
@@ -52,6 +53,7 @@ EVENT = {
         },
         {
             "label": "Lie beautifully",
+            "conduct": "shifty",
             "description": "Say he looks sixty years younger.",
             "critical_success": "He's so charmed that he recommends you to every well-dressed stranger in town.",
             "success": "He preens. The barber mouths a silent thank you.",

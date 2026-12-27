@@ -50,6 +50,7 @@ EVENT = {
         },
         {
             "label": "Tell the truth",
+            "conduct": "honest",
             "description": "'I'm just here for milk.'",
             "critical_success": "The manager laughs so hard that you get VIP tickets, a backstage pass and a year's supply of milk signed by the real Kaz.",
             "success": "The manager panics, then laughs, then gives you VIP tickets and a lift home. The real Kaz signs your milk.",
@@ -62,6 +63,7 @@ EVENT = {
         },
         {
             "label": "Swap places with the real Kaz",
+            "conduct": "kind",
             "description": "She looks tired. She'd love a day off.",
             "critical_success": "Kaz loves your laundry, you love the stadium, and you agree to swap every summer. You even get matching jackets.",
             "success": "The real Kaz Moonbeam spends the day doing your laundry and loving it. You headline the stadium. Everyone wins.",

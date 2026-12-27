@@ -22,6 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Tell the truth: she fell out of the sky",
+            "conduct": "honest",
             "description": "Honesty is the best policy. Usually.",
             "critical_success": "The older officer goes quiet, then admits he saw a ring of lights over the farm in 1998. The case is closed, and you get a cup of tea and a very firm handshake.",
             "success": "They write 'cow fell from sky' in the notebook, look at it for a long time, then write 'no further action'.",

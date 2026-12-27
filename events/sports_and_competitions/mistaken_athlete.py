@@ -45,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Fake an injury immediately",
+            "conduct": "shifty",
             "description": "Roll around until they sub you off.",
             "critical_success": "Your collapse is so moving the stadium falls silent. A film studio signs you for a war epic and you never touch a ball again.",
             "success": "Your performance is so dramatic that a theatre director in the crowd casts you in their next play. You never have to touch a ball again.",

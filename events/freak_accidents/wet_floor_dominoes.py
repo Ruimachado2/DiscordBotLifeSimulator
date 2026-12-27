@@ -44,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Own up to the cleaner",
+            "conduct": "honest",
             "description": "Honesty, with a mop.",
             "critical_success": "The cleaner is so touched by the honesty that she gives you a free biscuit and the full gossip on the manager.",
             "success": "She forgives you, and you help line up the signs again. It is oddly satisfying.",
@@ -56,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Film it",
+            "conduct": "selfish",
             "description": "It is, honestly, beautiful.",
             "critical_success": "Your video goes round the town and a local newspaper calls it 'the shopping centre's finest moment'. You get a small fee.",
             "success": "The clip is soothing and surprisingly popular. Your friends send you eleven thumbs-up.",

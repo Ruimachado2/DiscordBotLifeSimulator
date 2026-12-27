@@ -44,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Make something up",
+            "conduct": "shifty",
             "description": "Who's going to check?",
             "critical_success": "Your invention turns out to be completely true. {baker} thinks you're some sort of genius.",
             "success": "She swallows it whole and pays you in gossip and flapjacks.",

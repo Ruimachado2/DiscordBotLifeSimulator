@@ -58,6 +58,7 @@ EVENT = {
         },
         {
             "label": "Pretend you forgot",
+            "conduct": "shifty",
             "description": "Cheap, quick, cowardly.",
             "critical_success": "{pet} does not notice or care. You treat yourself to a nice evening in.",
             "success": "{pet} gets its usual dinner and is perfectly fine. Your friend never asks.",

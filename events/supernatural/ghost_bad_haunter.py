@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Give him haunting lessons",
+            "conduct": "kind",
             "text_variants": [
                 {
                     "conditions": {

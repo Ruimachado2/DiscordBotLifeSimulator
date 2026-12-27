@@ -56,6 +56,7 @@ EVENT = {
         },
         {
             "label": "Return it to lost property",
+            "conduct": "honest",
             "description": "Do the honest thing.",
             "critical_success": "The owner, a retired magician, rewards you with cash, a wand, and your own lost suitcase, which they pull out of your ear.",
             "success": "The suitcase's owner, a retired magician, rewards you with a cash prize and a single unsettling card trick.",

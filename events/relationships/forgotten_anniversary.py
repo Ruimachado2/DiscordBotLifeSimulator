@@ -39,6 +39,7 @@ EVENT = {
         },
         {
             "label": "Pretend you've planned a surprise",
+            "conduct": "shifty",
             "description": "'Get your shoes on. Don't ask questions.'",
             "critical_success": "You hop on the first bus and end up at a gorgeous seaside hotel with one room left. {partner} thinks you planned it for months.",
             "success": "You wander aimlessly and stumble on a lovely pub with a view. {partner} is completely fooled and very happy.",
@@ -52,6 +53,7 @@ EVENT = {
         },
         {
             "label": "Confess and grovel",
+            "conduct": "honest",
             "description": "On your knees. Full honesty.",
             "critical_success": "{partner} confesses they forgot last year and bought the present this morning. You both laugh until you cry.",
             "success": "{partner} appreciates the honesty. You spend the day together doing whatever they like. It's lovely.",

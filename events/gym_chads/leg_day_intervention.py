@@ -13,6 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Admit everything",
+            "conduct": "honest",
             "description": "It's a safe space. With flapjacks.",
             "critical_success": "You confess and the whole ring weeps. They design you a leg programme on a napkin and cheer when you finish your first squat. Your legs shake, but your heart is huge.",
             "success": "You admit it. The chads lean in with kind faces, and for once squats don't feel like punishment.",

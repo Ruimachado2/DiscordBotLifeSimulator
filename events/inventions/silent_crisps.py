@@ -76,6 +76,7 @@ EVENT = {
         },
         {
             "label": "Give them to a library",
+            "conduct": "kind",
             "text_variants": [
                 {
                     "conditions": {

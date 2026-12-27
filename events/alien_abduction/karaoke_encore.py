@@ -66,6 +66,7 @@ EVENT = {
         },
         {
             "label": "Charge them for tickets",
+            "conduct": "selfish",
             "description": "Talent should be paid.",
             "critical_success": "The aliens pay in gemstones. You're the richest karaoke singer in the solar system.",
             "success": "They pay in strange silver coins that a jeweller buys for a decent sum.",

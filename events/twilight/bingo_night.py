@@ -66,6 +66,7 @@ EVENT = {
         },
         {
             "label": "Swap cards with your neighbour",
+            "conduct": "selfish",
             "description": "She has a good-looking card.",
             "critical_success": "Her card wins at once. She is delighted to share the prize and you have a new friend for life.",
             "success": "You swap, and her card turns up trumps. You split the hamper.",

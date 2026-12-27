@@ -29,6 +29,7 @@ EVENT = {
         },
         {
             "label": "Let them in for free",
+            "conduct": "kind",
             "description": "Share the peach.",
             "critical_success": "Shy people leave roaring. The street adores you for it.",
             "success": "Everyone leaves a bit taller and someone brings cake.",

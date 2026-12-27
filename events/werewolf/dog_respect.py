@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Share the toy",
+            "conduct": "kind",
             "description": "A pack of equals.",
             "critical_failure": "You bite through it. {pet} is heartbroken.",
             "failure": "You play too rough and knock over a lamp.",

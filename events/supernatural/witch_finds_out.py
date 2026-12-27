@@ -22,6 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Own up",
+            "conduct": "honest",
             "description": "It was you. You both know it.",
             "critical_success": "You tell her everything. She laughs until the bird falls off, and says honesty is the rarest thing on the allotments. She gives you a marrow seed that has never once failed.",
             "success": "You admit it. She sniffs, makes you weed plot 14 for an afternoon, and calls it quits.",
@@ -39,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Blame the slugs",
+            "conduct": "shifty",
             "description": "They can't answer back.",
             "critical_success": "A slug rears up and confesses. Nobody can explain it. You are completely in the clear.",
             "success": "She examines a slug very closely and decides it does look shifty. You're off the hook.",

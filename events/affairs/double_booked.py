@@ -51,6 +51,7 @@ EVENT = {
         },
         {
             "label": "Go to {lover}'s gig",
+            "conduct": "shifty",
             "description": "Fake a work emergency. On a birthday.",
             "critical_success": "The gig is brilliant and {partner} was happy to have the girls round for dinner instead. You get away with it completely.",
             "success": "The gig is great. {partner} is annoyed about the 'work thing', but believes it.",
@@ -66,6 +67,7 @@ EVENT = {
         },
         {
             "label": "Fake a cold and stay home",
+            "conduct": "shifty",
             "description": "Coward's way out. Very comfy.",
             "critical_success": "Both of them bring you soup. At different times. Thankfully.",
             "success": "Both of them send get-well texts. You watch telly in a blanket.",

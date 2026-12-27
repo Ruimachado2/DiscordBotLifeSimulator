@@ -9,6 +9,7 @@ EVENT = {
     "options": [
         {
             "label": "Bluff confidently",
+            "conduct": "shifty",
             "description": "Nobody knows what those are anyway.",
             "critical_success": "You bluff so well she offers you a job as Head of Quantum Filing. The pay is in the future, but she pays a bonus now.",
             "success": "She's impressed. You don't get the job, it won't exist for 900 years, but you get a very nice reference.",

@@ -43,6 +43,7 @@ EVENT = {
         },
         {
             "label": "Sell it to a stranger",
+            "conduct": "selfish",
             "description": "Keep the peace and make a profit.",
             "critical_success": "A very happy stranger pays double and also buys you a drink. Your friends thank you for staying out of it, and for the pizza.",
             "success": "You sell at a fair price. The money pays for a nice night in, and nobody is cross.",

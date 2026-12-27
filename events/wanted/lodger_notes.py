@@ -11,6 +11,7 @@ EVENT = {
     "options": [
         {
             "label": "Swap them for false ones",
+            "conduct": "shifty",
             "description": "According to these, you've moved to the coast.",
             "critical_failure": "Your forgery has a spelling mistake no goose would make. The lodger sends for reinforcements and eats your pillow.",
             "failure": "It spots the fake and adds a new note about your handwriting.",

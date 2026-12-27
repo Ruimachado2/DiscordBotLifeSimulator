@@ -91,6 +91,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be a ghost too",
+            "conduct": "shifty",
             "description": "Bedsheet from the coat rack. Moan a bit.",
             "critical_success": "You're so convincing that you're voted Most Eligible Spectre and given a lovely little trophy made of ectoplasm.",
             "success": "Nobody suspects a thing. You have five pleasant chats and leave before anyone checks if you're solid.",

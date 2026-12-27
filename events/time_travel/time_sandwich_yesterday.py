@@ -48,6 +48,7 @@ EVENT = {
                 }
             ],
             "label": "Share it with a colleague",
+            "conduct": "kind",
             "conditions": {"flags": ["has_job"]},
             "description": "Don't waste it.",
             "critical_success": "Your colleague loves it and returns the favour with a sandwich from tomorrow. You are now in sandwich credit.",

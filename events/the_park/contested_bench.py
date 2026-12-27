@@ -27,6 +27,7 @@ EVENT = {
         },
         {
             "label": "Offer to share",
+            "conduct": "kind",
             "text_variants": [
                 {
                     "conditions": {

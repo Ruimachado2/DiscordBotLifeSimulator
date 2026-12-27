@@ -66,6 +66,7 @@ EVENT = {
         },
         {
             "label": "Put a blanket over her",
+            "conduct": "kind",
             "description": "Let sleeping witches lie.",
             "critical_success": "She wakes, sees the blanket and goes very quiet. Nobody has done that for her in two hundred years.",
             "success": "She wakes up warm and in a lovely mood, which is rare enough to be newsworthy.",

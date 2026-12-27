@@ -79,6 +79,7 @@ EVENT = {
         },
         {
             "label": "Sell water to the street",
+            "conduct": "selfish",
             "description": "Supply and demand.",
             "critical_success": "You sell out of bottled water by noon, and a pensioner tips you a fiver. You are the street's water baron.",
             "success": "A tidy sum for a few jugs. Your neighbours call it 'cheeky' and buy another.",

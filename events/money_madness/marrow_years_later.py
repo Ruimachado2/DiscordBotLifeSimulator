@@ -24,6 +24,7 @@ EVENT = {
         },
         {
             "label": "Blame the geese",
+            "conduct": "shifty",
             "description": "They can take it.",
             "critical_success": "It is so convincing that the case is closed, and the geese, flattered, do not object.",
             "success": "She believes you entirely. It makes the front page.",

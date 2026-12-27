@@ -46,6 +46,7 @@ EVENT = {
         },
         {
             "label": "Tell Tracey the truth",
+            "conduct": "honest",
             "description": "You're a vampire. Sunbeds are a no.",
             "critical_success": "Tracey thinks it's the coolest thing she's ever heard and starts bringing you blood oranges. Best friends forever.",
             "success": "Tracey takes it surprisingly well. She swaps your sunbed for a nice massage.",

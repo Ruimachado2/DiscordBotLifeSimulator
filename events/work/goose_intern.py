@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Give him your sandwich",
+            "conduct": "kind",
             "description": "Appeasement. It works on most managers.",
             "critical_success": "The goose accepts the sandwich and becomes your loyal bodyguard. Nobody in Accounts will ever cross you again.",
             "success": "The goose eats the sandwich and nods. You are now under his protection. Colleagues treat you with new respect.",

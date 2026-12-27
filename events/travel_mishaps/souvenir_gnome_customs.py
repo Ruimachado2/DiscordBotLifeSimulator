@@ -16,6 +16,7 @@ EVENT = {
     "options": [
         {
             "label": "Declare the gnome",
+            "conduct": "honest",
             "description": "Honesty is the best policy.",
             "critical_success": "The officer is delighted, takes a photo with the gnome and waves you through with a free sticker.",
             "success": "She stamps a form, laughs once and lets you pass. The gnome gets a tiny passport stamp.",
@@ -28,6 +29,7 @@ EVENT = {
         },
         {
             "label": "Pretend it's a toddler",
+            "conduct": "shifty",
             "description": "Put a hat on it. Carry it carefully.",
             "critical_success": "The officer coos, offers the gnome a sweet and waves you through. You have never felt so trusted.",
             "success": "The disguise works long enough. You are through the gate before anyone looks twice.",

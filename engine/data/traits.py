@@ -268,6 +268,32 @@ TRAITS: dict[str, Trait] = {
         "daily": {"money": -2},
         "categories": {"goose_lodger": 1},
     },
+    # What the character is known for (engine/conduct.py), earned by what
+    # the channel picks. Cards in events/conduct/.
+    "known_honest": {
+        "name": "Known to be honest",
+        "description": "People take their word for it: +1 on social rolls, +2 on honest options, −1 on shifty ones",
+        "checks": {"social": 1},
+        "categories": {"conduct": 1},
+    },
+    "known_shifty": {
+        "name": "Known to be shifty",
+        "description": "Quick on their feet: +1 on intelligence rolls, +2 on shifty options, −1 on honest ones",
+        "checks": {"intelligence": 1},
+        "categories": {"conduct": 1},
+    },
+    "known_kind": {
+        "name": "Known to be kind",
+        "description": "It comes back to them: +1 happiness a day, +2 on kind options, −1 on selfish ones",
+        "daily": {"happiness": 1},
+        "categories": {"conduct": 1},
+    },
+    "known_selfish": {
+        "name": "Known to be selfish",
+        "description": "Comes out ahead: +1 money a day, +2 on selfish options, −1 on kind ones",
+        "daily": {"money": 1},
+        "categories": {"conduct": 1},
+    },
     # A close shave (engine/mishaps.py): the thing that nearly got them may
     # come back any night, until a card in events/close_shaves/ clears it.
     "on_borrowed_time": {

@@ -26,6 +26,7 @@ EVENT = {
         },
         {
             "label": "Pretend to have a dentist appointment",
+            "conduct": "shifty",
             "description": "A classic for a reason.",
             "critical_success": "Your excuse is so convincing that everyone wishes you luck and someone sends flowers. You go to the pub instead.",
             "success": "You slip out with a pained expression. Nobody questions it. Freedom smells like the car park.",

@@ -46,6 +46,7 @@ EVENT = {
         },
         {
             "label": "Bring biscuits next time",
+            "conduct": "kind",
             "description": "Pay your share of the bench.",
             "critical_success": "Your biscuits are so good that he declares the bench yours jointly and scratches both sets of initials into it.",
             "success": "He approves of the biscuits and dunks solemnly.",

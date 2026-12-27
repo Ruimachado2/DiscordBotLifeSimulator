@@ -13,6 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Deny it with a straight face",
+            "conduct": "shifty",
             "description": "Werewolves? In this day and age?",
             "critical_failure": "You end your denial with a long, heartfelt howl. It spreads like wildfire.",
             "failure": "You scratch behind your ear with your foot halfway through. It spreads.",
@@ -66,6 +67,7 @@ EVENT = {
         },
         {
             "label": "Own up and offer to walk dogs",
+            "conduct": "honest",
             "description": "Who understands them better?",
             "critical_failure": "You chase the first dog. The second one too. It spreads, with photos.",
             "failure": "The dogs won't come near you, and their owners ask why. It spreads.",

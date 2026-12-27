@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Give it back unopened",
+            "conduct": "honest",
             "description": "You don't want her losing her job.",
             "critical_success": "{postie} is so touched that she brings round a tin of homemade shortbread and stays for a natter.",
             "success": "{postie} looks relieved. 'You're a good sort,' she says.",

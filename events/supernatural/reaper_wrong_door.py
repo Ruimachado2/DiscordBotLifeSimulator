@@ -27,6 +27,7 @@ EVENT = {
         },
         {
             "label": "Give him directions",
+            "conduct": "kind",
             "description": "Forty-two is three doors down.",
             "critical_success": "Death is so grateful for the clear directions he leaves you a little silver token that seems to make you luckier.",
             "success": "Death thanks you politely and glides off. You don't watch where he goes.",
@@ -63,6 +64,7 @@ EVENT = {
         },
         {
             "label": "Pretend you're not in",
+            "conduct": "selfish",
             "description": "Duck behind the sofa.",
             "critical_success": 'He gives up and leaves a card: "Sorry I missed you. Not today then!". You frame it.',
             "success": "He knocks twice more and leaves. Your heart takes an hour to calm down.",

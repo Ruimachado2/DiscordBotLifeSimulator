@@ -66,6 +66,7 @@ EVENT = {
         },
         {
             "label": "Pretend you never got the envelope",
+            "conduct": "shifty",
             "description": "The post has been terrible lately.",
             "critical_success": "Mum assumes the post office lost it and sends a second copy, with a sticker of a smiling cloud. She forgets to chase it.",
             "success": "Nobody asks. Next month there's a birthday and the whole thing drifts away.",

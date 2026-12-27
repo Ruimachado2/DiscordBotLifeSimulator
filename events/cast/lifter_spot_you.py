@@ -38,6 +38,7 @@ EVENT = {
         },
         {
             "label": "Share her biscuits",
+            "conduct": "kind",
             "description": "It would be rude not to.",
             "critical_success": "You dunk so expertly that {lifter} declares you family of the tin and lets you have the last one.",
             "success": "A lovely sit down. You hear all about her knees and tell her about your week.",

@@ -29,6 +29,7 @@ EVENT = {
         },
         {
             "label": "Pay up and apologise",
+            "conduct": "honest",
             "description": "Libraries are important.",
             "critical_success": "She's touched by the apology and lets you off with a warning and a free bookmark that never gets lost.",
             "success": "She accepts the payment and the apology, and recommends you a book. It's excellent.",

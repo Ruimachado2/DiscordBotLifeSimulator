@@ -32,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Become their god",
+            "conduct": "kind",
             "description": "Give them light every time you open the door.",
             "critical_success": "The fridge people worship you. Your food is never stolen again, and they sing hymns when you want a snack.",
             "success": "The yoghurts bow when you open the door. It's very good for your confidence.",

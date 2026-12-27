@@ -64,6 +64,7 @@ EVENT = {
         },
         {
             "label": "Claim the fan did it",
+            "conduct": "shifty",
             "description": "Blame the ceiling fan. It had it coming.",
             "critical_success": "The fan becomes a global star with a perfume, a book deal and a Christmas special. You take 15%, and it sends you a gentle thank-you breeze.",
             "success": "The fan gets its own account and 2 million followers. You are its beloved manager and take 15%.",

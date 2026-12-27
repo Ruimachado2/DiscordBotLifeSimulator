@@ -48,6 +48,7 @@ EVENT = {
         },
         {
             "label": "Blame a fox",
+            "conduct": "shifty",
             "description": "Nobody here owns a fox.",
             "critical_success": "Both owners are so relieved they club together to buy you lunch.",
             "success": "Peace falls over the oak.",

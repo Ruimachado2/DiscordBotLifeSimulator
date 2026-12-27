@@ -13,6 +13,7 @@ EVENT = {
     "options": [
         {
             "label": "Apologise to the greengrocer",
+            "conduct": "honest",
             "description": "Buy a banana and say sorry.",
             "critical_success": "The greengrocer hugs you and offers a lifetime supply of bananas, which she writes down on the board with a perfect apostrophe.",
             "success": "She accepts, you buy a bunch and she fixes the sign herself. It becomes a minor local landmark.",

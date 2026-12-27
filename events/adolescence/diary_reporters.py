@@ -25,6 +25,7 @@ EVENT = {
     "options": [
         {
             "label": "Admit it was a lie",
+            "conduct": "honest",
             "description": "Honesty. Loudly, on the lawn.",
             "critical_success": "Your apology is so charming it runs on the evening news. The nation forgives you, and the Duke is quietly escorted home.",
             "success": "You come clean. The reporters sigh, pack up and file a story about 'a very honest teenager'.",

@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Help her take the wall down",
+            "conduct": "kind",
             "description": "Thirty years of bad disguises.",
             "critical_success": "She tells you the story of every one. The last is her own, from 1979. You are sworn to secrecy.",
             "success": "A lovely afternoon of peeling and boxing. She gives you a roll of old film posters for your trouble.",

@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Confess",
+            "conduct": "honest",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "net_one_star_roundabout"}]},
@@ -39,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be asleep",
+            "conduct": "shifty",
             "description": "Eyes closed. Slow breaths.",
             "critical_success": "You fall asleep for real and dream of a dog that is perfectly alive. You wake up two stations late, quite refreshed.",
             "success": "She leaves you alone and gets off at her stop. You decide to give the book a second chance.",

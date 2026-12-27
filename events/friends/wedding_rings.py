@@ -44,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Confess to {friend}",
+            "conduct": "honest",
             "description": "Honesty is the best policy. Supposedly.",
             "critical_success": "{friend} laughs so hard the vicar has to sit down. They marry with ring pulls from cans, and it's perfect.",
             "success": "{friend} forgives you on the spot and the couple swap jelly-sweet rings instead. Everyone loves it.",

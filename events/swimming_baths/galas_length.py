@@ -64,6 +64,7 @@ EVENT = {
         },
         {
             "label": "Donate instead",
+            "conduct": "kind",
             "description": "Buy your way out.",
             "critical_success": "Your coin turns out to be the one that reaches the target. They name a roof tile after you.",
             "success": "A generous gesture. The clipboard woman crosses you off, smiling.",

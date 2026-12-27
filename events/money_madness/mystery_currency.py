@@ -26,6 +26,7 @@ EVENT = {
         },
         {
             "label": "Hand it in to the police",
+            "conduct": "honest",
             "description": "It's clearly suspicious. And turnip-y.",
             "critical_success": "The suitcase was evidence in a big case. You're given a reward, a commendation and a framed Groat.",
             "success": "The police thank you and give you a small reward for your honesty.",

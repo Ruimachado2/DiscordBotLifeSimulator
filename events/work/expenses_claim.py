@@ -46,6 +46,7 @@ EVENT = {
         },
         {
             "label": "Invent a very boring receipt",
+            "conduct": "shifty",
             "description": "Stationery. Parking. Something no one reads.",
             "critical_success": "Derek is so bored by the receipt that he approves it, and a second one by mistake. You keep very quiet.",
             "success": "A dull receipt for 'assorted paperclips' slips through without a hitch. Nobody looks twice.",

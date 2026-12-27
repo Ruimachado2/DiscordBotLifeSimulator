@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Tell them the clerk made a mistake",
+            "conduct": "honest",
             "description": "Honesty, at this late stage.",
             "critical_success": "They're so charmed by the truth that they adopt you into the family anyway. You're the first Pennyfeather by typing error.",
             "success": "They laugh, give you a slice of cake and ask you to stay Gerald at Christmas.",

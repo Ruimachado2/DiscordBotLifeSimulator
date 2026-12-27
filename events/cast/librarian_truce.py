@@ -72,6 +72,7 @@ EVENT = {
         },
         {
             "label": "Say you're not much of a reader",
+            "conduct": "honest",
             "description": "Honesty is a policy.",
             "critical_success": "{librarian} takes it as a challenge, finds the one book you'd love and is right. You read it twice.",
             "success": "{librarian} nods kindly and leaves you a leaflet about audiobooks.",

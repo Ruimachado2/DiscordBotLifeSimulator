@@ -38,6 +38,7 @@ EVENT = {
         },
         {
             "label": "Offer to share",
+            "conduct": "kind",
             "description": "Civilised, if hungry.",
             "critical_success": "The man turns out to be a retired chef. He cooks you both a proper breakfast in the hotel kitchen and you both cry a little.",
             "success": "You halve the sausage and the man gives you his jam. You sit together and talk about the weather.",

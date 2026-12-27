@@ -45,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Deny ever being a wolf",
+            "conduct": "shifty",
             "description": "What ears?",
             "critical_success": "You're so convincing he apologises and leaves you a voucher for the meat counter.",
             "success": "He winks, taps his nose and goes. Your secret is safe.",

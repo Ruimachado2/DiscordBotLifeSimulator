@@ -42,6 +42,7 @@ EVENT = {
         },
         {
             "label": "Embellish wildly",
+            "conduct": "shifty",
             "description": "Give them a proper story.",
             "critical_success": "The local paper runs it for a week and visitors triple. The otter gets fan mail.",
             "success": "The committee is thrilled and starts a ghost evening with your name on the poster.",

@@ -63,6 +63,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be ill",
+            "conduct": "shifty",
             "description": "Go to the medical room.",
             "critical_success": "The nurse gives you biscuits and a blanket and says you can go home. You spend the afternoon reading.",
             "success": "You spend a pleasant hour on a cold bed and avoid the whole thing.",

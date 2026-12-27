@@ -14,6 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Help them, nicely",
+            "conduct": "kind",
             "description": "Be the bigger person.",
             "critical_success": "You fix the car, lend {rival} your umbrella and make them a cup of tea. They look at you like they're seeing you for the first time.",
             "success": "You get the car going. {rival} says thank you, and actually means it. Something has shifted.",
@@ -28,6 +29,7 @@ EVENT = {
         },
         {
             "label": "Help them, smugly",
+            "conduct": "selfish",
             "text_variants": [
                 {
                     "conditions": {

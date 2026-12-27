@@ -46,6 +46,7 @@ EVENT = {
         },
         {
             "label": "Stay indoors and leave him to it",
+            "conduct": "selfish",
             "description": "Magicians are grown-ups, mostly.",
             "critical_success": "He does it alone with a sock puppet for a dove and the cruise line has never seen anything braver.",
             "success": "He muddles through. Later he leaves a bag of chocolate coins on your step. Some are real.",

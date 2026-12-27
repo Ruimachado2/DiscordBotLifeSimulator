@@ -41,6 +41,7 @@ EVENT = {
         },
         {
             "label": "Sneak back in as someone else",
+            "conduct": "shifty",
             "description": "A fake account. Say you're somebody's cousin.",
             "critical_success": "Your fake cousin is so persuasive that the chat votes to forgive you and depose Gran. Gran admits it was a fair coup.",
             "success": "You steer the plot gently into a plan for a picnic. You are invited.",

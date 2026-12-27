@@ -20,6 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Give him the scratch and walk him home",
+            "conduct": "kind",
             "description": "Do it properly.",
             "critical_success": "The cult meets you halfway, sees him leaning blissfully against you and declares you Friend of the Fleece. There's a cake.",
             "success": "A pleasant stroll. The cult is weepingly grateful and gives you a hand-knitted thank-you.",

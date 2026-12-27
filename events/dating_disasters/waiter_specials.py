@@ -28,6 +28,7 @@ EVENT = {
         },
         {
             "label": "Comfort the waiter",
+            "conduct": "kind",
             "description": "He needs a hug, or at least a napkin.",
             "critical_success": "Your kindness is so moving that the waiter proposes a toast. The whole restaurant joins in, and your date holds your hand under the table.",
             "success": "You listen to the waiter's whole story. Your date is impressed and the dessert is on the house.",

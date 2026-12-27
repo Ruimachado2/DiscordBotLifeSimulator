@@ -12,6 +12,7 @@ EVENT = {
     "options": [
         {
             "label": "Give him his afternoon",
+            "conduct": "kind",
             "description": "He did ask nicely. Once.",
             "critical_failure": "You miss him and hit your mum's handbag. It's hopping.",
             "failure": "He comes back with everything but the tongue.",
@@ -32,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Fake it",
+            "conduct": "shifty",
             "description": "A green felt-tip and some confidence.",
             "critical_failure": "He tells everyone, with drawings.",
             "failure": "The felt-tip is permanent. Your mum notices.",

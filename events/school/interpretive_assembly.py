@@ -71,6 +71,7 @@ EVENT = {
         },
         {
             "label": "Fake a sudden cold",
+            "conduct": "shifty",
             "description": "Cough into the phone. Very convincingly.",
             "critical_success": "Your mum believes you, the head teacher believes you, and someone else does the dance. It's awful. You're delighted.",
             "success": "A day off, a box of tissues and a lot of daytime television.",

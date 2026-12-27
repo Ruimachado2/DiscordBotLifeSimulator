@@ -62,6 +62,7 @@ EVENT = {
         },
         {
             "label": "Apologise in person",
+            "conduct": "honest",
             "description": "Bring flowers. Maybe a tangerine.",
             "critical_success": "The CEO is so moved by your honesty they confess they've always hated the gilet. You become firm friends.",
             "success": "The CEO accepts your apology and admits the gilet is 'a lot'. You're forgiven, mostly.",
@@ -75,6 +76,7 @@ EVENT = {
         },
         {
             "label": "Fake your own death",
+            "conduct": "shifty",
             "description": "Not really. Just from work. For a week.",
             "critical_success": "By the time you 'come back from the dead', the company has merged and the CEO's gone. Nobody remembers the email.",
             "success": "You hide at home for a week. When you return, everyone is obsessed with a new scandal about the photocopier.",

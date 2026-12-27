@@ -21,6 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Give it back",
+            "conduct": "honest",
             "description": "Finders, not keepers.",
             "critical_success": "He is so astonished by honesty that he leaves you a far bigger pouch than the one you took from.",
             "success": "He takes it, counts, and tips you for your manners.",

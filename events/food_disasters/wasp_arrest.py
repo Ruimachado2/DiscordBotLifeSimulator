@@ -21,6 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Let him go with an apology",
+            "conduct": "kind",
             "description": "And perhaps a biscuit.",
             "critical_success": "He turns out to run a bakery and sends you a hamper and a cheque for the story.",
             "success": "He takes it very well, considering.",

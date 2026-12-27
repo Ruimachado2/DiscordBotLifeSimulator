@@ -140,6 +140,16 @@ new life starts clean. You can also put `when` on a single option, to offer it
 only to some characters. Keep at least two options with no condition and no
 money cost, so every poll has a choice everyone can make.
 
+## Choices that say who they are
+
+If an option is plainly honest, shifty, kind or selfish, say so with
+`conduct`. It counts whatever the roll, and after a few of the same kind the
+character is known for it (see the player guide).
+
+```yaml
+        conduct: honest
+```
+
 ## Flags: notes the game remembers
 
 A flag is a short name the game keeps for the life: `has_green_umbrella`.

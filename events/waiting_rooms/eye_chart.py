@@ -8,6 +8,7 @@ EVENT = {
     "options": [
         {
             "label": "Read what you see",
+            "conduct": "honest",
             "description": "Honesty is the best optometry.",
             "critical_success": "The optician goes pale, then thanks you. Nobody else has had eyes good enough. You're given free lens spray for life.",
             "success": "Your eyesight is excellent, and the chart is changed without comment.",
@@ -21,6 +22,7 @@ EVENT = {
         },
         {
             "label": "Memorise it from the door",
+            "conduct": "shifty",
             "description": "Cheat, but with dignity.",
             "critical_success": "You recite it backwards as well. She wants you in a medical journal.",
             "success": "A flawless recital. Glasses dodged.",

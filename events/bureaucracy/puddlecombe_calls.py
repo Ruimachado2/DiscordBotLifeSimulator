@@ -74,6 +74,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be someone else",
+            "conduct": "shifty",
             "description": "Glasses and a moustache. Foolproof.",
             "critical_success": "They elect your disguise as mayor instead, and it has no duties at all. A perfect crime.",
             "success": "The band apologises for troubling a stranger and marches off.",

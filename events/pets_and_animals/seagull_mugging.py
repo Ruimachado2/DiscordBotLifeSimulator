@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Share your chips",
+            "conduct": "kind",
             "description": "One chip each. Fair's fair.",
             "critical_success": "The seagulls accept your offering and declare you Friend of the Gulls. They escort you along the pier like royalty.",
             "success": "You share out the chips. The gulls nod, eat and leave you in peace. You still have a few left.",

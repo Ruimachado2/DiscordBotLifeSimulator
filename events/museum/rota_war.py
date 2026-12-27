@@ -80,6 +80,7 @@ EVENT = {
         },
         {
             "label": "Blame the last volunteer",
+            "conduct": "shifty",
             "description": "They aren't here to object.",
             "critical_success": "The last volunteer turns out to have been universally loathed. You're a hero for saying so.",
             "success": "Everyone agrees it was all Clive. Peace returns.",

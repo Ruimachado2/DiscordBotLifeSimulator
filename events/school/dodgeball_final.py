@@ -47,6 +47,7 @@ EVENT = {
         },
         {
             "label": "Fake an injury",
+            "conduct": "shifty",
             "description": "Limp dramatically to the bench.",
             "critical_success": "Your performance is so moving that the drama teacher casts you as the lead in the school play on the spot.",
             "success": "The nurse wraps your perfectly fine ankle in a bandage. You watch from the bench with a juice box.",

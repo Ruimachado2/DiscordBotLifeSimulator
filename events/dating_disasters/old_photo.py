@@ -53,6 +53,7 @@ EVENT = {
         },
         {
             "label": "Pretend you are the photographer",
+            "conduct": "shifty",
             "description": "It is a job. Now it's yours.",
             "critical_success": "You deliver a speech about lighting so confident that he books you for headshots. You do not know what an aperture is, but you are paid in tapas.",
             "success": "He buys it, and spends the evening asking about your portfolio. You make up a lot of cameras.",

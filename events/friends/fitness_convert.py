@@ -33,6 +33,7 @@ EVENT = {
         },
         {
             "label": "Pretend to be injured",
+            "conduct": "shifty",
             "description": "A very convincing limp.",
             "critical_success": "Your limp is so good that you get a free seat on the bus and a round of applause from the queue.",
             "success": "Your friend feels terrible and brings you soup. You are not at all injured, and the soup is excellent.",
@@ -58,6 +59,7 @@ EVENT = {
         },
         {
             "label": "Tell them you're not a runner",
+            "conduct": "honest",
             "description": "Honesty. Awkward, honest honesty.",
             "critical_success": "Your honesty is so refreshing that your friend admits they hate it too, and you both spend the morning in a cafe.",
             "success": "Your friend takes it well and swaps the 5K for a long lunch. A good result.",

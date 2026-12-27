@@ -45,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Give her the title back",
+            "conduct": "kind",
             "description": "With a small speech.",
             "critical_success": "Brenda is so moved she names a scotch egg after you. You're free, adored and not on any rota.",
             "success": "She takes it back with grace. You sleep through the next meeting, which is your right.",

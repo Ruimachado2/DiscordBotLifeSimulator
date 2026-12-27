@@ -49,6 +49,7 @@ EVENT = {
         },
         {
             "label": "Give him the record back",
+            "conduct": "kind",
             "description": "It means more to him.",
             "critical_success": "He is so moved he gives you the welly, the rosette and a family recipe.",
             "success": "You write his name back on the board. It's the nicest thing to happen to him since 1987.",

@@ -88,6 +88,7 @@ EVENT = {
         },
         {
             "label": "Pretend you're not in",
+            "conduct": "shifty",
             "description": "Lie down below the window.",
             "critical_success": "She leaves a note, 'Out of date, forget it', and a plate of scones. You are free and fed.",
             "success": "Her footsteps fade. You emerge from behind the sofa, victorious and slightly dusty.",

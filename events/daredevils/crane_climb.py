@@ -61,6 +61,7 @@ EVENT = {
         },
         {
             "label": "Return the cone to the roadworks",
+            "conduct": "honest",
             "description": "It belongs to a hole in the road somewhere.",
             "critical_success": "The roadworks foreman is so grateful he gives you a hi-vis jacket and twenty quid.",
             "success": "You put the cone back. A small hole in the road is safe again.",

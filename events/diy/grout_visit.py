@@ -35,6 +35,7 @@ EVENT = {
         },
         {
             "label": "Just give him tea",
+            "conduct": "kind",
             "description": "It's the visit he's after.",
             "critical_success": "It's the nicest afternoon either of you has had in months. He leaves you his second-best chisel and a standing invitation.",
             "success": "A good long natter. He leaves happy.",

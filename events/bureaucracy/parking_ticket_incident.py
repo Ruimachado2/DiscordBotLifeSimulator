@@ -15,6 +15,7 @@ EVENT = {
     "options": [
         {
             "label": "Pay the fine and apologise",
+            "conduct": "honest",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "money_parking_fine_appeal"}]},

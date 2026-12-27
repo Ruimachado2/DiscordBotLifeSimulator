@@ -43,6 +43,7 @@ EVENT = {
         },
         {
             "label": "Sell it to the army",
+            "conduct": "selfish",
             "description": "They'd pay a fortune.",
             "critical_success": "The army buys it for an eye-watering sum, then uses it only to make their tanks easier to park.",
             "success": "A general gives you a big cheque and a medal for services to whisks.",

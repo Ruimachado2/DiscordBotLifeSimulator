@@ -25,6 +25,7 @@ EVENT = {
     "options": [
         {
             "label": "Own up",
+            "conduct": "honest",
             "description": "It was you. It was the perfume.",
             "critical_success": "{neighbour} is so moved by your honesty that they close the case, frame the jar and tell the whole street you are a fine young chemist.",
             "success": "{neighbour} hears you out, stamps the file 'Solved' and admits they quite liked the smell.",
@@ -39,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Blame the council",
+            "conduct": "shifty",
             "description": "Something to do with the water, surely.",
             "critical_success": "{neighbour} marches to the town hall with the chart. The council, baffled, apologises and sends the whole street hampers.",
             "success": "{neighbour} has been waiting years for a reason to write to the council. You are forgotten at once.",
@@ -67,6 +69,7 @@ EVENT = {
         },
         {
             "label": "Deny everything through the letterbox",
+            "conduct": "shifty",
             "description": "No mint here. Never heard of it.",
             "critical_success": "Your denial is so calm and complete that {neighbour} apologises for troubling you and crosses your house off in red.",
             "success": "{neighbour} can prove nothing and goes to bother somebody else.",

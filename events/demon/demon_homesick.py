@@ -18,6 +18,7 @@ EVENT = {
     "options": [
         {
             "label": "Help him pack and wave him off",
+            "conduct": "kind",
             "description": "Sandwiches, a flask, and a big hug at the door.",
             "critical_success": "You pack him a lunch and walk him to the end of the road. He promises to write, and a postcard arrives a week later, slightly on fire. You miss him a bit.",
             "success": "He hugs your leg, picks up his little suitcase and sinks through the floor with a wave. The house is very quiet.",
@@ -65,6 +66,7 @@ EVENT = {
         },
         {
             "label": "Leave him to mope",
+            "conduct": "selfish",
             "description": "Everyone needs a sulk now and then.",
             "critical_success": "You leave him be, and he spends a peaceful day writing poetry. It's awful, but you have the quietest afternoon in weeks.",
             "success": "He mopes, you read. Nobody's keys end up in the freezer. Bliss.",

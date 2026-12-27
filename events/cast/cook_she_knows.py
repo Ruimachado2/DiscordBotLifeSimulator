@@ -22,6 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Own up",
+            "conduct": "honest",
             "description": "Hang your head.",
             "critical_success": "She's so pleased by your honesty that she gives you the other recipe, the one for the good days.",
             "success": "'Well,' she says, 'at least you've told me.' She makes a real one with you.",
@@ -36,6 +37,7 @@ EVENT = {
         },
         {
             "label": "Deny everything",
+            "conduct": "shifty",
             "description": "Margarine? What's margarine?",
             "critical_success": "You're so convincing that she apologises and leaves you a crumble.",
             "success": "She narrows her eyes and lets it go.",

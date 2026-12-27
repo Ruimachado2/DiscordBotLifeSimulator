@@ -44,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Swap desks with someone",
+            "conduct": "selfish",
             "description": "Pass the problem on.",
             "critical_success": "You swap with a quiet kid who loves a wobble. Both of you are delighted by the deal.",
             "success": "The swap goes well. The new desk is stable, and the old one is somebody else's problem.",

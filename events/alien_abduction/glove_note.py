@@ -20,6 +20,7 @@ EVENT = {
     "options": [
         {
             "label": "Give the glove back and say sorry",
+            "conduct": "honest",
             "description": "Seven fingers, one apology.",
             "critical_success": "The figure is so touched it knits you a pair to match, with the correct number of fingers. They're the warmest gloves in the galaxy.",
             "success": "It pulls on the glove, sighs happily and forgives you. The note vanishes from your drawer.",

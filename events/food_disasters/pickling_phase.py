@@ -25,6 +25,7 @@ EVENT = {
         },
         {
             "label": "Give them away as gifts",
+            "conduct": "kind",
             "description": "Handwritten labels. Ribbons. Mystery.",
             "critical_success": "Everyone adores the gifts. Your aunt demands a regular supply and tells the whole family you are very talented.",
             "success": "The jars go down well. People say 'ooh, homemade' in the voice reserved for homemade things.",

@@ -16,6 +16,7 @@ EVENT = {
     "options": [
         {
             "label": "Give a confident, honest answer",
+            "conduct": "honest",
             "description": "'Still here. Probably in more pieces.'",
             "critical_success": "The panel loves your honesty. You get the job, a company car and a desk away from the window, which suits you perfectly.",
             "success": "You get the job. They say you have 'real staying power'.",

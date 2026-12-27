@@ -21,6 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Give it back at last",
+            "conduct": "honest",
             "description": "Right now, off your own back.",
             "critical_success": "They are so touched by the long, faithful care of it that they share their chips with you the whole way home.",
             "success": "They put it on, smile and say it smells like a whole chapter of somebody's life.",
@@ -48,6 +49,7 @@ EVENT = {
         },
         {
             "label": "Deny everything",
+            "conduct": "shifty",
             "description": "'Lots of hoodies have that stain.'",
             "critical_success": "You are so convincing that they apologise and buy you a tea.",
             "success": "They let it go, narrowing their eyes.",

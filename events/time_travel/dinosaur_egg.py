@@ -55,6 +55,7 @@ EVENT = {
         },
         {
             "label": "Leave her to it",
+            "conduct": "selfish",
             "description": "She's managed this far.",
             "critical_success": "She raises it perfectly and, as thanks, clears every snail and one rude pigeon from your garden.",
             "success": "It all goes quietly. One morning there are two of them, asleep in the wheelbarrow.",

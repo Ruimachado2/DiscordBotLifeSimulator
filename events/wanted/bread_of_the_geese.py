@@ -53,6 +53,7 @@ EVENT = {
         },
         {
             "label": "Return the bread to the crying child",
+            "conduct": "kind",
             "description": "A hero's choice.",
             "critical_success": "The child's parents are so grateful they invite you to a barbecue. The geese, strangely, applaud.",
             "success": "The child stops crying and gives you a sticky thumbs-up. You feel like a good person.",

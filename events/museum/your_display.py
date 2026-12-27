@@ -45,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Invent a legend",
+            "conduct": "shifty",
             "description": "A spoon needs a curse.",
             "critical_success": "Your legend of the Screaming Spoon is now in the guidebook as fact.",
             "success": "The children are thrilled and slightly frightened. Perfect.",

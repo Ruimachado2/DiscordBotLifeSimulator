@@ -29,6 +29,7 @@ EVENT = {
         },
         {
             "label": "Pretend you don't know him",
+            "conduct": "shifty",
             "description": "Stare very hard at the chewing gum.",
             "critical_success": "You ignore him so well that by the till you honestly can't remember if he was there. Neither can anyone else.",
             "success": "You read the back of a magazine about yachts. When you turn round, he's gone. Good.",

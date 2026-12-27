@@ -21,6 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Own up at the desk",
+            "conduct": "honest",
             "description": "Before it gets worse.",
             "critical_success": "The real Pennywhistle is there, finds the whole thing hilarious and takes you to lunch.",
             "success": "The receptionist tuts, corrects the records and lets you off.",

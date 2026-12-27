@@ -16,6 +16,7 @@ EVENT = {
     "options": [
         {
             "label": "Apologise properly",
+            "conduct": "kind",
             "description": "With chips. Salt and vinegar.",
             "critical_success": "The feud ends. Now and then something shiny appears on your sill, including real money.",
             "success": "It accepts, eats and leaves. You feel forgiven.",

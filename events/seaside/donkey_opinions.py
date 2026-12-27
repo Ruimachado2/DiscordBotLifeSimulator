@@ -57,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Help with the donkeys",
+            "conduct": "kind",
             "description": "There's always a bucket.",
             "critical_success": "The donkey lady says you are a natural and presses a generous day's money on you.",
             "success": "An honest afternoon, a few coins and the smell of hay.",

@@ -32,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Help them with the contract",
+            "conduct": "kind",
             "description": "Read the small print.",
             "critical_success": "You spot a clause giving the company the starter's firstborn. Your friend weeps with gratitude and pays you properly.",
             "success": "A much better deal, and a thank-you loaf.",

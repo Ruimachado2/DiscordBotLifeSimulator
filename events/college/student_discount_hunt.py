@@ -58,6 +58,7 @@ EVENT = {
         },
         {
             "label": "Share the trick with your friends",
+            "conduct": "kind",
             "key": "share_the_trick_with_your_flatmates",
             "description": "Together, we save.",
             "critical_success": "Your friends start a discount club and a shared kitty. Everyone eats well for a month.",

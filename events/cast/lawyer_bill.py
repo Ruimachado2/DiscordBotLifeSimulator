@@ -85,6 +85,7 @@ EVENT = {
         },
         {
             "label": "Pretend you're not in",
+            "conduct": "shifty",
             "description": "Lie flat behind the sofa.",
             "critical_success": "{lawyer} decides a client who hides this well has suffered enough, and posts the bill back marked 'waived'.",
             "success": "After an hour he gives up and goes home to bill somebody else.",

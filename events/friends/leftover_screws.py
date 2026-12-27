@@ -31,6 +31,7 @@ EVENT = {
         },
         {
             "label": "Ring your friends and confess",
+            "conduct": "honest",
             "description": "A problem shared.",
             "critical_success": "They arrive with pizza, tools and a confession of their own: each of them hid some screws too. You've never been closer.",
             "success": "They come round, laugh, and fix it in an hour.",

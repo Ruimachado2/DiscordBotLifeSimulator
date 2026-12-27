@@ -44,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Hide in the shed",
+            "conduct": "selfish",
             "description": "Cabbages can look after themselves.",
             "critical_success": "In the dark you find a flask of soup still hot and have the best afternoon in months.",
             "success": "They move on. You emerge with every cabbage intact.",

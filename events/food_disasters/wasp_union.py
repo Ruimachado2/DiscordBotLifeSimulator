@@ -66,6 +66,7 @@ EVENT = {
         },
         {
             "label": "Give them all the jam",
+            "conduct": "kind",
             "description": "Life's too short to argue with wasps.",
             "critical_success": "The wasps are so grateful they pollinate your garden into a paradise. Your tomatoes win a prize.",
             "success": "The wasps take the jam and leave happily. You make another batch the next day in peace.",

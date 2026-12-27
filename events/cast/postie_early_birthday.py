@@ -54,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Help her finish the round",
+            "conduct": "kind",
             "description": "She's looking a bit weighed down.",
             "critical_success": "You do three streets together and she shows you her secret shortcut. {postie} says you can carry her bag any time.",
             "success": "You get round in half the time and {postie} buys you a bun.",
@@ -83,6 +84,7 @@ EVENT = {
         },
         {
             "label": "Give her a lift round",
+            "conduct": "kind",
             "description": "The car's right there.",
             "conditions": {
                 "flags": [
