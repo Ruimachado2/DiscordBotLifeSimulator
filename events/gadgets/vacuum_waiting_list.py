@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   tech_vacuum_next_door [gadgets/vacuum_next_door.py]: let_it_expand on a big win (in 3 to 9 days)
+# May book:
+#   tech_vacuum_terms [gadgets/vacuum_terms.py]: start_a_little_business on a win (in 5 to 14 days)
 # --- End of story links ---
 
 # Follows letting the robot vacuum do next door.
@@ -20,6 +22,21 @@ EVENT = {
     "options": [
         {
             "label": "Start a little business",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_milk_every_morning",
+                                "option": "run_a_milk_round",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your old milk customers sign up first. A steady round and a heavier purse.",
+                    "mild_failure": "Number four thought you were bringing milk, and you've double-booked them.",
+                }
+            ],
             "description": "You keep the diary.",
             "critical_success": "Nine houses pay up front and two add a tip.",
             "success": "A steady round and a heavier purse.",
@@ -59,6 +76,22 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S"},
             "failure_sets": {"rep": {"neighbours": "-1"}},
+        },
+        {
+            "label": "Let Crumbles take the bookings",
+            "description": "It has a good head for orders.",
+            "critical_success": "Crumbles books all nine with a deposit and a slice each.",
+            "success": "A tidy diary, smelling faintly of toast.",
+            "mild_success": "It only takes bookings at breakfast.",
+            "mild_failure": "It quizzes every caller about their bread.",
+            "failure": "Crumbles and the vacuum fall out over who's in charge.",
+            "critical_failure": "Crumbs everywhere, on purpose, and a refund for number seven.",
+            "conditions": {"flags": ["pet_toaster"], "pets": {"min": 1}},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+M", "success": "+S"},
+            "money_lost": {"critical_failure": "-S"},
         },
     ],
 }

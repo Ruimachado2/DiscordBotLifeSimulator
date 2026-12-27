@@ -29,6 +29,19 @@ EVENT = {
                     "success": "It remembers last time, and is back on its stick before you've finished asking.",
                     "failure": "It has not forgiven you for the committee. The birds take its side and you are pelted with peas.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_scarecrow_appraisal",
+                                "option": "hand_in_your_notice",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "As former staff, you know exactly which stick it came off. Order is restored.",
+                    "failure": "The birds remember your resignation and take its side. You are pelted with peas.",
+                },
             ],
             "description": "Back on its stick.",
             "critical_success": "It goes back without a fuss, and the birds, deeply impressed, now answer to you.",

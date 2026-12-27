@@ -45,6 +45,21 @@ EVENT = {
         },
         {
             "label": "Put it in the cutlery drawer",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_teaspoon_man",
+                                "option": "open_the_cutlery_drawer",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The drawer has had a small gentleman caller before and knows what to do. It makes the letter very welcome.",
+                    "mild_success": "You feel a bit mean. The drawer, used to visitors by now, budges up anyway.",
+                },
+            ],
             "description": "With its own kind.",
             "critical_success": "In the morning every spoon you own is polished to a mirror.",
             "success": "The drawer seems pleased.",

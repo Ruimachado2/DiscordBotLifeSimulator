@@ -21,6 +21,21 @@ EVENT = {
     "options": [
         {
             "label": "Sit very still beside it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_outranked_goose",
+                                "option": "give_it_a_sensible_order",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The father goose seems to know about your medal. He salutes, and you're thanked with a polished stone.",
+                    "failure": "You sneeze on the egg. Medal or no medal, it is taken personally.",
+                }
+            ],
             "description": "Do not, under any circumstances, sit on it.",
             "critical_success": "It hatches while you're there. The gosling looks at the hat, "
             "then at you, and every goose in town bows for a week.",
@@ -60,6 +75,28 @@ EVENT = {
             "critical_failure": "They keep the hat and come round for the matching one.",
             "effects": {"stress": "-S"},
             "difficulty": "easy",
+        },
+        {
+            "label": "Order up a guard",
+            "description": "You've given orders to geese before.",
+            "critical_success": "Forty geese ring the pond in perfect order. The parents are overcome and lay a polished stone at your feet.",
+            "success": "A smart sentry takes over and you're praised for your leadership.",
+            "mild_success": "A sentry arrives, eventually, and eats your biscuits.",
+            "mild_failure": "The sentry wants to see the medal again, and again.",
+            "failure": "The parents say they asked for you, not the army.",
+            "critical_failure": "Forty geese arrive and nobody can get near the egg, including its mother.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "thrift_outranked_goose",
+                        "option": "give_it_a_sensible_order",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

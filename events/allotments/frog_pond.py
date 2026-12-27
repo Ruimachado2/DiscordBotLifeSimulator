@@ -41,6 +41,19 @@ EVENT = {
                     "failure": "The pond goes anyway, and three frogs who've had a bath at yours won't look at you.",
                 },
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_ditch_opening",
+                                "option": "make_a_speech",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Frogs who heard your speech at the ditch shuffle up to make room. The committee backs down rather than move you.",
+                    "failure": "The pond goes anyway. A frog says your speech at the ditch had a much better middle.",
+                },
+                {
                     "conditions": {"rep": {"frogs": {"min": 4}}},
                     "success": "Word of your past kindness has spread. The frogs carry you to the front and the committee folds.",
                 },

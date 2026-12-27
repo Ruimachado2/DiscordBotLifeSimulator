@@ -1852,7 +1852,7 @@ several big things happen on one day, the first one in this list wins.
 
 ## 24. Which events turn up
 
-There are about 1,700 event cards in over 80 categories: school,
+There are about 1,900 event cards in over 80 categories: school,
 college, work, weird jobs, money madness, relationships, dating
 disasters, affairs, family chaos, friends, neighbours, home life, pets
 and animals, food disasters, travel mishaps, sports, internet fame,

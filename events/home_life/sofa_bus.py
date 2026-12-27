@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   home_pavement_sofa [home_life/pavement_sofa.py]: run_it_as_a_lounge, join_the_queue_for_a_sit on a win (in 2 to 8 days)
+# May book:
+#   home_sofa_terminus [home_life/home_sofa_terminus.py]: help_her_get_it_on_the_bus on a win (in 3 to 9 days)
 # --- End of story links ---
 
 # Follows the pavement sofa finding its public.

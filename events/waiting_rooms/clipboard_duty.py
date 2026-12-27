@@ -21,6 +21,21 @@ EVENT = {
     "options": [
         {
             "label": "Settle it with a ruling",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_bingo_regulars",
+                                "option": "give_them_the_full_patter",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You use your bingo voice. Both stools sit down at once.",
+                    "failure": "You slip into bingo calls, and someone snatches the clipboard at 'two fat ladies'.",
+                }
+            ],
             "description": "Be firm and fair.",
             "critical_success": "Your ruling is so wise that people bring you disputes about hedges.",
             "success": "Both stools accept it. Order is restored.",

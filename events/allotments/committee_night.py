@@ -33,7 +33,20 @@ EVENT = {
                         ]
                     },
                     "success": "The scarecrow gave you the nod once, and word has got round. Blue carries by two votes.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_scarecrow_appraisal",
+                                "option": "ask_for_a_rise",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "You got a rise out of a sack of straw. A committee is nothing. Blue carries by two votes.",
+                    "failure": "Blue is crushed. From someone who got a rise out of straw, the young growers had expected more.",
+                },
             ],
         },
         {
@@ -88,9 +101,16 @@ EVENT = {
             "failure": "The chairman asks whose side you're on.",
             "critical_failure": "The committee votes to unstuff your employer, and you're next on the agenda.",
             "conditions": {
+                "not_happened": [
+                    {
+                        "event": "allot_scarecrow_appraisal",
+                        "option": "hand_in_your_notice",
+                        "outcome": "win",
+                    }
+                ],
                 "happened": [
                     {"event": "allot_scarecrow_memo", "option": "accept_the_post", "outcome": "win"}
-                ]
+                ],
             },
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},

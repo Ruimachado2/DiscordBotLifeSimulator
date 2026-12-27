@@ -39,6 +39,21 @@ EVENT = {
         },
         {
             "label": "Eat something else",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_marmalade",
+                                "option": "make_marmalade",
+                                "outcome": ["mild_success", "success"],
+                            }
+                        ]
+                    },
+                    "success": "Cheese on toast with a spoonful of your orangery marmalade. It tastes of July. The tub hums along.",
+                    "mild_success": "Toast and the orangery marmalade. Simple, sticky and a quiet victory over the tub.",
+                },
+            ],
             "description": "Cheese on toast. Always safe.",
             "critical_failure": "You make cheese on toast and burn it so badly the smoke alarm sings. The tub hums in the dark, smug.",
             "failure": "The bread is stale, the cheese is a rind. You have dry toast and a feeling of defeat.",
@@ -60,6 +75,28 @@ EVENT = {
             "critical_success": "You close the freezer and, in the morning, find a small thank-you note stuck on the door in frost. 'Cheers.'",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+XS"},
+        },
+        {
+            "label": "Ask the little people in the freezer",
+            "description": "They've been living next to it.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wx_freezer_lodgers",
+                        "option": "take_them_home_again",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "It's their wedding cake, saved for a special occasion, and you are it. You get the whole top tier, which is one mouthful and magnificent.",
+            "success": "A very small spokesperson says it is soup, and safe, and theirs to give. It's lovely soup.",
+            "mild_success": "They think it's gravy. They're nearly right.",
+            "mild_failure": "They've been told not to say.",
+            "failure": "They hold a dance about it and you learn nothing.",
+            "critical_failure": "It's their winter store. They move the drawer's border to include your ice cream.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   swim_brendas_noodle [swimming_baths/brendas_noodle.py]: teach_it_exactly_her_way on a win (in 3 to 9 days)
+# May book:
+#   swim_brendas_pupil [swimming_baths/swim_brendas_pupil.py]: challenge_her_for_it on a win (in 4 to 10 days)
 # --- End of story links ---
 
 # Follows teaching Brenda's class exactly her way.

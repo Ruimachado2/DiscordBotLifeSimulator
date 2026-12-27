@@ -33,6 +33,21 @@ EVENT = {
         },
         {
             "label": "Give a talk on looking about",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_pond_patrol",
+                                "option": "guard_the_water_s_edge",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You add a section on guarding a pond. They listen, and only jog on the spot a little.",
+                    "mild_failure": "They've heard about you and the pond, and ask for your split times to the water.",
+                }
+            ],
             "description": "Stillness, part two.",
             "critical_success": "Six grown joggers weep at a conker.",
             "success": "They listen, and only jog on the spot a little.",
@@ -54,6 +69,29 @@ EVENT = {
             "critical_failure": "They carry you, bench and all.",
             "difficulty": "easy",
             "effects": {"stress": "-S"},
+        },
+        {
+            "label": "Put them on pond patrol",
+            "description": "Slow feet, sharp eyes.",
+            "critical_success": "Six very slow people form an unbreakable line. Not a crumb gets wet, and the keeper salutes.",
+            "success": "They amble round the pond and turn back two loaves.",
+            "mild_success": "They patrol nicely, apart from one who feeds a duck.",
+            "mild_failure": "They jog the patrol, and the ducks think it's a game.",
+            "failure": "They all brought sandwiches, and you can see where this is going.",
+            "critical_failure": "Six joggers, one bun, and you end up in the shallows.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "park_pond_patrol",
+                        "option": "guard_the_water_s_edge",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "sets": {"rep": {"council": "+1"}},
         },
     ],
 }

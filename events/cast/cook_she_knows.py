@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   cast_cook_the_napkin [cast/cook_the_napkin.py]: use_margarine on a win (in 6 to 18 days)
+# May book:
+#   cast_cook_dinner_line [cast/cook_dinner_line.py]: bake_one_with_butter_right_now on a big win (in 5 to 12 days), if its conditions hold
 # --- End of story links ---
 
 # She Knows

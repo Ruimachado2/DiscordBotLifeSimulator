@@ -28,6 +28,21 @@ EVENT = {
     "options": [
         {
             "label": "Go, in your best hat",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_outranked_goose",
+                                "option": "give_it_a_sensible_order",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Word of your medal has got round. A guard of honour sees you to the pond, and you're thanked with a polished stone.",
+                    "failure": "You clap. Not even your medal can save you. You leave at speed.",
+                }
+            ],
             "description": "It's only polite.",
             "critical_success": "You are seated beside the goose king, who passes you the bread himself. It is not done twice in a lifetime.",
             "success": "A dignified service on the pond. You are thanked with a polished stone, larger than usual.",

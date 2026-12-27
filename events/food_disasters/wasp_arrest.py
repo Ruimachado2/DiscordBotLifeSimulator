@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_wasp_delivery [food_disasters/wasp_return.py]: ask_for_guard_duty on a win (in 3 to 9 days)
+# May book:
+#   food_wasp_on_trial [food_disasters/food_wasp_on_trial.py]: hold_a_proper_trial on a win (in 3 to 9 days)
 # --- End of story links ---
 
 # The Guard Has Made an Arrest

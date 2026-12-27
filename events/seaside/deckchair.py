@@ -46,7 +46,20 @@ EVENT = {
                         ]
                     },
                     "success": "After wrestling a tent in a gale, a deckchair is a simple matter.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_shingle_dispute",
+                                "option": "take_round_a_peace_pie",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "Since the peace pie, Twelve have been friendly. They hold one end while you work. A sound chair.",
+                    "failure": "Twelve offer advice from over the old pebble line. You have built something, but not a chair.",
+                },
             ],
         },
         {

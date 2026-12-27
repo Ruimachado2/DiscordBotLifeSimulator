@@ -62,6 +62,19 @@ EVENT = {
                     "success": "You open with your karaoke ballad. Spirits lift and the pieces practically place themselves.",
                     "failure": "You open with your karaoke ballad at one in the morning. The landlord bans singing, and you with it.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_pirate_encore",
+                                "option": "make_it_a_monthly_thing",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You strike up the shanty from your pirate nights. The whole bar knows it and the pieces fly into place.",
+                    "failure": "You strike up the shanty from your pirate nights. The landlord says once a month is plenty.",
+                },
             ],
         },
         {

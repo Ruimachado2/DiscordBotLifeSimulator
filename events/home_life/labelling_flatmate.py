@@ -15,6 +15,21 @@ EVENT = {
     "options": [
         {
             "label": "Label them back",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_about_the_milk",
+                                "option": "write_back_with_terms",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You once agreed milk terms through a letterbox. A label war is nothing. Your flatmate surrenders and buys you a cake labelled 'SORRY'.",
+                    "failure": "You try the tone that worked through the letterbox. Your flatmate labels it 'TONE'. Then everything else.",
+                },
+            ],
             "description": "Get your own label maker. Go to war.",
             "critical_success": "You label everything so beautifully that your flatmate is moved to tears and declares you an artist. The flat is peaceful and very well organised.",
             "success": "Your labels are funnier than theirs. Your flatmate laughs, surrenders and buys you a cake labelled 'SORRY'.",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   radio_the_ham [local_radio/the_ham.py]: feed_the_whole_street on a win (in 2 to 8 days)
+# May book:
+#   radio_supper_tradition [local_radio/supper_tradition.py]: hold_a_second_street_supper on a win (in 20 to 35 days)
 # --- End of story links ---
 
 # The Dishes Come Back

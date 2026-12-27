@@ -34,6 +34,19 @@ EVENT = {
                     "success": "DING. Big Winston happens to be passing, cries openly and says he'll tell the whole gym.",
                     "mild_failure": "DAMP BISCUIT. Tiny Desmond pats your back and says it's a lovely biscuit.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fair_strongman_stall",
+                                "option": "make_a_guest_appearance",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "DING. Somebody compares you with the painting on the LEARN THE WRIST stall, and you come out ahead.",
+                    "failure": "You miss the pad entirely. A pupil from the LEARN THE WRIST stall looks away politely.",
+                },
             ],
         },
         {

@@ -85,5 +85,29 @@ EVENT = {
             "failure_effects": {"health": "-S"},
             "conditions": {"experiences": ["juggling"]},
         },
+        {
+            "label": "Use the wrist",
+            "description": "As painted on the stall.",
+            "critical_success": "Every coconut comes down, moss and all. The stallholder pays you to stop.",
+            "success": "One flick and a coconut drops. A queue forms to ask how.",
+            "mild_success": "The coconut wobbles, thinks and falls.",
+            "mild_failure": "The wrist works. The aim doesn't.",
+            "failure": "You miss, and somebody asks for their money back from the other stall.",
+            "critical_failure": "You flatten the stallholder's sign and pay for a new one.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "fair_strongman_stall",
+                        "option": "make_a_guest_appearance",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
+            "money_gained": {"critical_success": "+S"},
+            "money_lost": {"critical_failure": "-S"},
+        },
     ],
 }

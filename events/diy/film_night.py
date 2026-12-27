@@ -56,6 +56,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_the_ham",
+                                "option": "feed_the_whole_street",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The street still remembers your ham, and turns out in force. The cactus is very proud.",
+                    "failure": "They came expecting ham. There is no ham, and somebody sits in the cactus's spot.",
+                },
+            ],
         },
     ],
 }

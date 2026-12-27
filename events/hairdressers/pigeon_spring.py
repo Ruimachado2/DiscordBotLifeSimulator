@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   hair_pigeon_upstairs [hairdressers/pigeon_upstairs.py]: let_it_stay_until_spring on a win (in 10 to 20 days)
+# May book:
+#   hair_pigeon_rent [hairdressers/pigeon_rent.py]: offer_it_the_hat_stand_instead on a win (in 5 to 14 days)
 # --- End of story links ---
 
 # The Pigeon Gives Notice
@@ -20,6 +22,21 @@ EVENT = {
     "options": [
         {
             "label": "Give it a proper send-off",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_tuft_friend",
+                                "option": "let_the_grey_one_stay",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The two tufts turn out to see it off. A dignified farewell.",
+                    "mild_failure": "You cry, and even the tufts look embarrassed for you.",
+                }
+            ],
             "description": "Seed cake and a speech.",
             "critical_success": "It circles you twice and drops a gold-coloured ring pull at your feet. High honour indeed.",
             "success": "A dignified farewell. You take your hair down and feel strangely light.",

@@ -100,5 +100,27 @@ EVENT = {
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},
         },
+        {
+            "label": "Ask your cloud",
+            "description": "It does pots.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wx_jealous_cloud",
+                        "option": "give_it_a_job_instead",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Your cloud waters every plot on the row, gently. A ban on hosepipes says nothing about employees.",
+            "success": "It drizzles along your tomatoes and nowhere else. The man in the hedge takes notes and finds no offence.",
+            "mild_success": "It does the front row only, as is its habit.",
+            "mild_failure": "It waters the man in the hedge. He is not sure who to write to.",
+            "failure": "It says allotments were not in the job, and hangs there, dry.",
+            "critical_failure": "It gets carried away and washes the tomatoes into the next plot.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+        },
     ],
 }

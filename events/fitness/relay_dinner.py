@@ -20,6 +20,21 @@ EVENT = {
     "options": [
         {
             "label": "Give the toast",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_pennywhistle_tea",
+                                "option": "go_and_make_a_speech",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've had practice at Pennywhistle's birthday. Short, wet-eyed and well received.",
+                    "failure": "You slip into your birthday speech and wish the relay many happy returns. It goes very quiet.",
+                }
+            ],
             "description": "To the fourth leg.",
             "critical_success": "She laughs. Nobody has heard it before, and the waiter brings a free pudding.",
             "success": "Short, wet-eyed and well received.",

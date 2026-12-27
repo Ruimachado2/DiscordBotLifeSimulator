@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wx_rainbow_owner [weather/rainbow_owner.py]: offer_him_a_swap on a win (in 4 to 12 days)
+# May book:
+#   wx_teaspoon_bread [weather/wx_teaspoon_bread.py]: invite_him_for_soup on a win (in 4 to 12 days)
 # --- End of story links ---
 
 # He Wants the Matching Set

@@ -20,6 +20,21 @@ EVENT = {
     "options": [
         {
             "label": "Measure it properly",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_frog_return_visit",
+                                "option": "run_them_a_bath_to_sit_in",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A frog of your acquaintance holds the far end of the string. Six inches one way, and both accept it.",
+                    "failure": "The frog holding the far end of your string hops off, and so does the truce.",
+                }
+            ],
             "description": "Get down on your knees.",
             "critical_success": "The hedge turns out to be yours to name. Both sides shake hands and pay you a fee in biscuits and cash.",
             "success": "Six inches one way. Both accept it, because you used string.",

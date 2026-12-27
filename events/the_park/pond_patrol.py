@@ -34,6 +34,21 @@ EVENT = {
         },
         {
             "label": "Guard the water's edge",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_walking_club",
+                                "option": "lead_at_a_gentle_pace",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The Slow Club strolls up and forms a wall, very gradually. Nothing reaches the water.",
+                    "mild_failure": "The Slow Club comes to help, and hasn't arrived yet. The ducks go round you.",
+                }
+            ],
             "description": "Arms wide.",
             "critical_success": "You catch every crust in mid-air. The keeper has to sit down.",
             "success": "Nothing reaches the water. A proud day.",

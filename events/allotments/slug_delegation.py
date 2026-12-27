@@ -66,6 +66,21 @@ EVENT = {
         },
         {
             "label": "Outwit them with science",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "net_diagram_gallery",
+                                "option": "draw_a_sequel",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your diagrams have been in a gallery. The slugs study this one for a long while, and go elsewhere.",
+                    "failure": "The slugs have views on your recent work. They form a bridge over the copper, critically.",
+                },
+            ],
             "description": "Copper tape, grit and a diagram.",
             "conditions": {"intelligence": {"min": 55}},
             "critical_success": "Your defences are so good that the allotment newsletter prints the diagram.",
@@ -95,6 +110,25 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"happiness": "+S"},
             "sets": {"rep": {"frogs": "+1"}},
+        },
+        {
+            "label": "Offer them the compost terms",
+            "description": "It worked on your doorstep.",
+            "conditions": {
+                "happened": [
+                    {"event": "camp_slug_deputation", "option": "hear_them_out", "outcome": "win"}
+                ]
+            },
+            "critical_success": "Word of your fairness has crawled ahead of you. They move to the compost heap and post a guard on the lettuces.",
+            "success": "These slugs have heard of the arrangement. They file off to the compost heap, content.",
+            "mild_success": "They accept, apart from one who wants to see the doorstep.",
+            "mild_failure": "They are a different branch and want their own talks. Long ones.",
+            "failure": "They say the other slugs were robbed, and eat a lettuce to make the point.",
+            "critical_failure": "You bring up your doorstep. They ask for the address.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"social": "+S", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

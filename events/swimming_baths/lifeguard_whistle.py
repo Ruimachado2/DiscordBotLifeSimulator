@@ -65,6 +65,21 @@ EVENT = {
         },
         {
             "label": "Pretend to be someone else",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_brenda_returns",
+                                "option": "hand_it_back_with_a_bow",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Brenda, noodle restored, waves you into the middle of her class and dares the lifeguard to say anything.",
+                    "mild_success": "Brenda hides you in her class, at the price of doing every last bit of it.",
+                },
+            ],
             "description": "Put your goggles on and drift away.",
             "critical_success": "Flawless. She spends the afternoon looking for the other you.",
             "success": "You slip into the aqua aerobics class and blend in beautifully.",

@@ -69,6 +69,19 @@ EVENT = {
                     "success": "He tells the one about the job interview, where he sat on the panel. You laugh until the ship rocks.",
                     "failure": "He says you never thanked him properly for that job, and the evening turns heavy.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_wobbles_pay_rise",
+                                "option": "promote_him_instead",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "He tells you about his proudest day, the day you made him Senior Drawer Manager. It's the best company there is.",
+                    "failure": "He asks who is looking after the drawer now. You both go quiet, and the evening turns heavy.",
+                },
             ],
             "critical_success": "Between you, you remember a whole childhood, down to the smell of the hallway. Nothing you've lost feels quite so lost.",
             "success": "You trade stories until it's dark. It's the best company there is.",

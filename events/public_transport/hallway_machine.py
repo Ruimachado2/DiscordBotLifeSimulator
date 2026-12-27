@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   bus_machine_replaced [public_transport/machine_replaced.py]: offer_it_a_home_in_your_hallway on a win (in 5 to 14 days)
+# May book:
+#   bus_machine_accounts [public_transport/machine_accounts.py]: let_it_trade on a win (in 6 to 14 days)
 # --- End of story links ---
 
 # Tickets in the Hallway

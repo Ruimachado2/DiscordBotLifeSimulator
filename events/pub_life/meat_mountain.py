@@ -63,5 +63,29 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "critical_failure_sets": {"rep": {"council": "-1"}},
         },
+        {
+            "label": "Lay a street supper",
+            "description": "You've done this before.",
+            "critical_success": "The finest supper yet. A hat goes round and comes back heavy.",
+            "success": "Every plate is filled and every plate comes back clean.",
+            "mild_success": "It all gets eaten, eventually.",
+            "mild_failure": "Everybody brought meat as well.",
+            "failure": "The tables are up before the food is cooked.",
+            "critical_failure": "The street has a funny night and remembers whose supper it was.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "radio_empty_dishes",
+                        "option": "hold_a_second_street_supper",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
+            "sets": {"rep": {"neighbours": "+1"}},
+        },
     ],
 }

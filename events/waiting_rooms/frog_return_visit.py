@@ -53,6 +53,16 @@ EVENT = {
         },
         {
             "label": "Serve your best biscuits",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["pet_toaster"],
+                        "pets": {"min": 1},
+                    },
+                    "success": "Crumbles does toast soldiers as well. Both plates are cleared and compliments are paid.",
+                    "failure": "You only have the plain ones, and Crumbles refuses to be seen toasting for company.",
+                }
+            ],
             "description": "They liked your taste.",
             "critical_success": "The eldest relative eats one, weeps and leaves you something shiny from the bottom of the pond.",
             "success": "The plate is cleared and compliments are paid.",

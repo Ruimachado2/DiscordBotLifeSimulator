@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   pub_relief_manager [pub_life/relief_manager.py]: throw_a_themed_night on a big win (in 4 to 10 days)
+# May book:
+#   pub_pirate_second_night [pub_life/pirate_second_night.py]: make_it_a_monthly_thing on a win (in 20 to 35 days)
 # --- End of story links ---
 
 # Follows a roaring pirate night at the pub.

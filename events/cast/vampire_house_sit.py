@@ -71,6 +71,19 @@ EVENT = {
                     },
                     "success": "You remember how much that first game meant to him. He returns to a full table and asks, shyly, which colour is free.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_vampire_tuesday_club",
+                                "option": "chair_the_meeting",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You hold the Tuesday Club at his house. He returns to find his own snakes and ladders in full swing and asks, shyly, to join.",
+                    "failure": "The Tuesday Club meets at his house and an urn is broken. As president, you are held responsible.",
+                },
             ],
             "critical_success": "He comes home early to a full table and a chair saved for him. It's the happiest anyone has seen him in an age.",
             "success": "A grand night. He returns to find a game in progress and asks, shyly, to join.",

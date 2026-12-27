@@ -20,6 +20,21 @@ EVENT = {
     "options": [
         {
             "label": "Count honestly",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_bingo_regulars",
+                                "option": "give_them_the_full_patter",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You count in bingo calls. One out, and 'two little ducks' turn out to be under the swan's foot.",
+                    "mild_failure": "You reach 'two fat ladies', lose your place and count the same shelf again.",
+                }
+            ],
             "description": "Every tiny swan.",
             "critical_success": "Your total matches to the swan. It is so pleased it pays you a bonus from the till.",
             "success": "One out, and the swan finds it under its own foot. Good work.",

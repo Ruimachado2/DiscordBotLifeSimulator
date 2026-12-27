@@ -72,5 +72,24 @@ EVENT = {
             "sets": {"cast": {"neighbour": "+1"}},
             "failure_sets": {"cast": {"neighbour": "-1"}},
         },
+        {
+            "label": "Send Mr Grout round",
+            "description": "He'd love to.",
+            "critical_success": "Mr Grout does the job so beautifully that {neighbour} sends you round a thank-you in cash.",
+            "success": "A perfect hole, and {neighbour} and Mr Grout are now friends.",
+            "mild_success": "The hole is perfect. The talk about grain is long.",
+            "mild_failure": "Mr Grout sands the wall first.",
+            "failure": "He won't leave until the whole room is smooth, and {neighbour} blames you.",
+            "critical_failure": "He sands through into the next room.",
+            "conditions": {
+                "happened": [
+                    {"event": "diy_grout_visit", "option": "just_give_him_tea", "outcome": "win"}
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "money_gained": {"critical_success": "+S"},
+        },
     ],
 }

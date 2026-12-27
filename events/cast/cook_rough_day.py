@@ -23,6 +23,15 @@ EVENT = {
                     "success": "Pudding is crumble, the whole dish. 'You gave yours away once,' says {cook}. 'This is that one, with interest.'",
                     "failure": "You burn your mouth on the crumble you once gave away. It has stayed very hot.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "cast_cook_she_knows", "option": "own_up", "outcome": "win"}
+                        ]
+                    },
+                    "success": "It's exactly as you like it, made with butter. She watches to see that you notice.",
+                    "failure": "You burn your mouth and ask what's in it. 'Butter,' she says, with meaning.",
+                },
             ],
             "critical_success": "Every mouthful puts something right. By pudding you can't remember what was wrong.",
             "success": "It's exactly as you like it. You feel human again, or near enough.",
@@ -67,6 +76,19 @@ EVENT = {
                     },
                     "success": "You make her own crumble. She eats it in silence, then says, 'Somebody listened,' and gives you nine out of ten.",
                     "failure": "You attempt her own crumble. She can tell exactly which line of the napkin you skipped.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_cook_she_knows",
+                                "option": "bake_one_with_butter_right_now",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "She remembers your emergency crumble and expects great things. She gets them.",
+                    "failure": "'And you did so well with that crumble,' she says, poking the raw middle.",
                 },
             ],
             "critical_success": "{cook} takes one bite, goes very quiet and says nobody has cooked for her in years. She asks for the recipe.",

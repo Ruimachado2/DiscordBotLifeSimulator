@@ -65,6 +65,21 @@ EVENT = {
         },
         {
             "label": "Eat until you're sure",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_first_meeting",
+                                "option": "just_eat_the_biscuits",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Committee biscuits were excellent training. Thorough, sticky and very happy work, and your verdict is warmly received.",
+                    "mild_success": "Even with all that committee biscuit training, you only get a winner out from a lying-down position.",
+                },
+            ],
             "description": "This is a serious matter requiring seconds.",
             "critical_success": "You finish all twelve cakes and remain upright. The bakers have never felt so appreciated.",
             "success": "Thorough, sticky and very happy work. Your verdict is warmly received.",

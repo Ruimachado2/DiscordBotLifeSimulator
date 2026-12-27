@@ -41,6 +41,19 @@ EVENT = {
                     "success": "You point at your own name on the sign. The shelter finds in your favour and the trolley retreats.",
                     "failure": "'Just because you've got a bus route,' says the shelter, and rules against you.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_gutter_queue",
+                                "option": "run_a_gutter_clinic",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Half the shelter has had its gutters diagnosed by you. It finds in your favour at once.",
+                    "failure": "Somebody remembers your gutter clinic and disagreed with the verdict. The shelter rules against you.",
+                },
             ],
         },
         {

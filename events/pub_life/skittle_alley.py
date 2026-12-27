@@ -33,6 +33,19 @@ EVENT = {
                     "success": "You've stood these pins up and know how they lean. A clean strike.",
                     "failure": "You know these pins well, which makes it worse when you follow the ball down the alley on your stomach.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_badger_feud",
+                                "option": "suggest_they_settle_it_at_skittles",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've watched two landlords settle a feud on skittles and learnt from their mistakes. A clean strike.",
+                    "failure": "You try the throw you saw the landlord of the Ferret use in the great match, and follow the ball down the alley.",
+                },
             ],
         },
         {

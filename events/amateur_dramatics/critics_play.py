@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   play_third_letter [amateur_dramatics/third_letter.py]: invite_him_to_tea on a win (in 6 to 15 days)
+# May book:
+#   play_critics_premiere [amateur_dramatics/critics_premiere.py]: read_it_through_with_him on a big win (in 8 to 20 days)
 # --- End of story links ---
 
 # The Critic Has Written a Play

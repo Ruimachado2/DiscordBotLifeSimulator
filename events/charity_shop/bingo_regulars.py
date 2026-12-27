@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   thrift_day_centre [charity_shop/day_centre.py]: call_the_bingo on a win (in 3 to 9 days)
+# May book:
+#   thrift_quiet_winner [charity_shop/quiet_winner.py]: fix_it_for_the_quiet_one on a win (in 3 to 9 days)
 # --- End of story links ---
 
 # Follows calling the bingo at the day centre.

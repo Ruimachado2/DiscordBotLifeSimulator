@@ -47,6 +47,21 @@ EVENT = {
         },
         {
             "label": "Calm Crumbles down",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_critics_play",
+                                "option": "give_your_honest_opinion",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've handled a touchy author before. Crumbles puts the red pen away until lunch.",
+                    "failure": "You try what worked on the critic. Crumbles is not a critic, and fails the pupil for the napkins.",
+                }
+            ],
             "description": "It takes marking seriously.",
             "critical_success": "Crumbles admits it is proud, and glows a soft gold all day.",
             "success": "It puts the red pen away until lunch.",

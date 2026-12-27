@@ -25,6 +25,21 @@ EVENT = {
     "options": [
         {
             "label": "Settle up with a whole sack",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_marmalade",
+                                "option": "make_marmalade",
+                                "outcome": ["mild_success", "success"],
+                            }
+                        ]
+                    },
+                    "success": "She closes the book for good. You give her a jar of the orangery marmalade and she goes very quiet, then very nice.",
+                    "mild_success": "She ticks the page. A jar of your orangery marmalade settles the footnote.",
+                },
+            ],
             "description": "End it.",
             "critical_failure": "The sack splits on her doorstep. She charges you for every grain that got away.",
             "failure": "It's caster. The debt is in granulated. She adds a conversion fee.",

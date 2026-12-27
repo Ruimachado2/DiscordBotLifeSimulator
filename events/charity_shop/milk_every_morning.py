@@ -33,6 +33,21 @@ EVENT = {
         },
         {
             "label": "Run a milk round",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "tech_vacuum_waiting_list",
+                                "option": "start_a_little_business",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You already know how to run a round. Every bottle finds a home, and a few coins find you.",
+                    "mild_failure": "You muddle the milk diary with the vacuum diary, and the dairy would like a word.",
+                }
+            ],
             "description": "Waste not.",
             "critical_success": "The street can't get enough of goose-fetched milk. You take a tidy sum before lunch.",
             "success": "Every bottle finds a home, and a few coins find you.",
