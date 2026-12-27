@@ -26,6 +26,21 @@ EVENT = {
             "critical_failure": "You jump out, get caught on the track and are pushed round the whole ride on the front of a car, apologising.",
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+M", "money": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_stage_ghost",
+                                "option": "give_it_your_best_side",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your time with the stage ghost's light shows. Three good screams, and Ray asks where you trained.",
+                    "failure": "You wait for a spotlight that isn't coming, step out late and get a handbag for it.",
+                },
+            ],
         },
         {
             "label": "Fix the train",
@@ -54,6 +69,29 @@ EVENT = {
             "money_gained": {"critical_success": "+XS"},
             "effects": {"money": "-XS", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["haunted"]},
+                    "success": "A peaceful wait, apart from your ghost, who is appalled by the standard of the haunting round here.",
+                    "failure": "Something taps your shoulder. It's your own ghost, who says this isn't its patch and can you both go.",
+                },
+            ],
+        },
+        {
+            "label": "Send your ghost round",
+            "description": "It's been looking for something to do.",
+            "critical_success": "Your ghost gives such a performance that grown men weep. Ray pays it, through you, very handsomely.",
+            "success": "Screams all round. Ray counts out your agent's fee.",
+            "mild_success": "One good wail, and then it criticises the lighting.",
+            "mild_failure": "It refuses to work with plastic spiders.",
+            "failure": "It decides this is its patch now and won't let Ray back in his own ride.",
+            "critical_failure": "It takes against Ray's skeleton and throws it through the booth, and you're paying.",
+            "money_gained": {"critical_success": "+M", "success": "+S"},
+            "money_lost": {"critical_failure": "-S"},
+            "checks": {"social": 1},
+            "effects": {"stress": "-S", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "conditions": {"flags": ["haunted"]},
         },
     ],
 }

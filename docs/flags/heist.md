@@ -14,5 +14,5 @@ Flags used by the cards in the heist category. 9 flags.
 | `heist_has_marrow` |  | `heist_the_alarm`, `heist_the_night` | `heist_the_getaway` |  |  |
 | `heist_inside_man` |  | `heist_the_crew` | `heist_the_alarm`, `heist_the_getaway` | `heist_casing_the_joint`, `heist_the_night` |  |
 | `heist_pulled_off` |  | `heist_the_getaway` |  | `food_courgette_grower`, `heist_postcard_from_gary`, `senior_marrow_questions` |  |
-| `heist_safecracker` |  | `heist_the_crew` | `heist_the_alarm`, `heist_the_getaway` | `heist_the_getaway`, `heist_the_night` |  |
+| `heist_safecracker` |  | `heist_the_crew` | `heist_the_alarm`, `heist_the_getaway` | `tech_parcel_locker`, `heist_the_getaway`, `heist_the_night` |  |
 | `heist_suspected` |  | `heist_casing_the_joint`, `heist_the_crew`, `heist_the_offer` | `heist_the_alarm`, `heist_the_crew`, `heist_the_getaway` |  | `heist_the_alarm`, `heist_the_night` |

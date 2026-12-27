@@ -38,6 +38,21 @@ EVENT = {
             "critical_success_sets": {
                 "flags": ["mood_viral"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "net_apostrophe_crusade",
+                                "option": "double_down",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You bring the same fire you brought to the greengrocer's apostrophe. Listeners ring in to agree.",
+                    "failure": "A caller points out that you're the apostrophe person, and your neighbours with tall hedges are all listening.",
+                },
+            ],
         },
         {
             "label": "Defend the hedge",

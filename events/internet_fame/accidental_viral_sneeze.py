@@ -38,6 +38,17 @@ EVENT = {
             "conditions": {"social": {"min": 40}},
             "checks": {"intelligence": 1},
             "effects": {"money": "+M", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "radio_jingle", "option": "write_a_banger", "outcome": "win"}
+                        ]
+                    },
+                    "success": "They ask for a jingle too, having heard your Puddle FM one. You sneeze a perfect spoonful and hum over it. The cheque is enormous.",
+                    "mild_failure": "They cut your face out and keep a tune that sounds suspiciously like your Puddle FM jingle.",
+                },
+            ],
         },
         {
             "label": "Delete everything and hide",

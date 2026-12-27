@@ -56,6 +56,21 @@ EVENT = {
             "failure_effects": {
                 "happiness": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "net_lost_glove_saga",
+                                "option": "return_it_to_the_real_owner",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It turns out you are also the glove person. A charming little chat, and you go down well.",
+                    "failure": "The host only wants to hear about the glove. Then it turns out the trolley was someone's own.",
+                },
+            ],
         },
         {
             "label": "Praise {neighbour} instead",
@@ -79,6 +94,27 @@ EVENT = {
                     "neighbour": "-1",
                 },
             },
+        },
+        {
+            "label": "Plug your late-night show",
+            "description": "Every listener counts.",
+            "critical_success": "So many people tune in on Thursday that the station has to buy a second chair.",
+            "success": "The host is jealous but polite, and your audience doubles to eighteen.",
+            "mild_success": "Mentioned, briefly, between two adverts for carpet.",
+            "mild_failure": "You give the wrong day.",
+            "failure": "You talk about your show for so long that they play the travel news over you.",
+            "critical_failure": "You play a sample. It is the record that sticks.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "radio_guest_slot",
+                        "option": "play_your_own_records",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

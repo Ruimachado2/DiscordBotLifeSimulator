@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   celeb_flint_wants_the_trick [celebrity_encounters/flint_wants_the_trick.py]: do_a_better_trick_than_him on a big win (in 4 to 14 days)
+# --- End of story links ---
+
 # A Volunteer From the Audience
 
 EVENT = {
@@ -67,6 +72,21 @@ EVENT = {
             "critical_failure": "You're carried on stage asleep and woken up inside the box. The saw is already moving.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_competitive_napping",
+                                "option": "go_for_the_deep_sleep_title",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your napping is competition standard. Montgomery prods you, admires the technique and moves on.",
+                    "failure": "You pretend so well that you really drop off, and wake up in the box with the saw.",
+                },
+            ],
         },
         {
             "label": "Juggle his props from a unicycle",

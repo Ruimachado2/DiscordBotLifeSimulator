@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_fixer_the_walker [cast/fixer_the_walker.py]: rent_it_out on a win (in 8 to 20 days), if its conditions hold
+# --- End of story links ---
+
 # A favour for a friend: Big Sue mends a cupboard and it comes out bigger.
 
 EVENT = {
@@ -53,6 +58,21 @@ EVENT = {
         {
             "label": "Ask her to take it back",
             "description": "You only wanted the door to shut.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_fixer_singing_boiler",
+                                "outcome": "win",
+                                "option": "keep_the_singing",
+                            },
+                        ],
+                    },
+                    "success": "She bricks it up to a rousing chorus from the boiler, which is on her side. The door shuts beautifully.",
+                    "failure": "She's offended. The boiler takes her part and sings something pointed all night.",
+                },
+            ],
             "critical_success": "{fixer} folds the room up like a deckchair and, feeling bad, fixes everything else you own that rattles.",
             "success": "She bricks it up in ten minutes. The door shuts beautifully.",
             "mild_success": "The room is gone, but the cupboard still smells of hills.",

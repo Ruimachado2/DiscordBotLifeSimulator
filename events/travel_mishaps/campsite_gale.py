@@ -28,6 +28,20 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Went kite-surfing on a two-man tent in a force nine gale",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_deckchair",
+                                "option": "study_the_joints_first",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The deckchair taught you where the strain goes. The tent stays down.",
+                }
+            ],
         },
         {
             "label": "Run to the car",

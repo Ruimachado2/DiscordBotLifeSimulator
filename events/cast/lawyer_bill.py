@@ -11,6 +11,21 @@ EVENT = {
         {
             "label": "Pay in the good biscuits",
             "description": "The chocolate ones. No, the dog-safe ones.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_lawyer_postman",
+                                "outcome": "win",
+                                "option": "let_him_lead_anyway",
+                            },
+                        ],
+                    },
+                    "success": "{lawyer} counts them and knocks one off for the business with the postman, which he feels went especially well.",
+                    "failure": "{lawyer} eats the lot, then bills you for emotional damage caused by a postman.",
+                },
+            ],
             "critical_success": "{lawyer} is so moved that he tears up the bill, literally, and puts you on a list of favoured clients.",
             "success": "{lawyer} counts them carefully, wags and stamps the bill with a muddy paw.",
             "mild_success": "{lawyer} accepts, though he looks hard at the packet to see if you've kept any back.",
@@ -26,6 +41,21 @@ EVENT = {
         {
             "label": "Query the charges",
             "description": "Two hours of looking concerned seems a lot.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_lawyer_retainer",
+                                "outcome": "win",
+                                "option": "argue_your_own_case",
+                            },
+                        ],
+                    },
+                    "success": "He remembers you arguing your own gnome case, and drops the sniffing fee before you've finished the sentence.",
+                    "failure": "You argued your own case once and he has not forgotten it. 'Professional rivalry' is now a line on the bill.",
+                },
+            ],
             "critical_success": "You find three errors. {lawyer} is so impressed that he offers you a paw as a fellow professional.",
             "success": "{lawyer} knocks off the sniffing fee with a dignified little huff.",
             "mild_success": "{lawyer} takes a few biscuits off the total and a lot of warmth out of his greeting.",

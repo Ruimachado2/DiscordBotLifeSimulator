@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pub_sign_commission [pub_life/sign_commission.py]: a_heroic_ferret on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # A New Sign for the Ferret
 
 EVENT = {

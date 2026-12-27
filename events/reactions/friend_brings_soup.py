@@ -15,6 +15,20 @@ EVENT = {
         {
             "label": "Let them in",
             "description": "Soup and company. That's all.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_cook_rough_day",
+                                "outcome": "win",
+                                "option": "ask_her_to_stay",
+                            },
+                        ],
+                    },
+                    "success": "You've already learnt from a dinner lady that it's all right to ask someone to stay. You do, and feel looked after.",
+                },
+            ],
             "critical_success": "You eat soup, play a terrible board game and laugh until you cry, then just cry a bit. {friend} stays until midnight. It's the best evening in ages.",
             "success": "The soup is good and {friend} doesn't ask hard questions. You feel looked after.",
             "mild_success": "You don't say much, but {friend} doesn't mind. Having someone there helps.",

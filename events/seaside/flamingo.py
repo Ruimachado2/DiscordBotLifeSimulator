@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sea_flamingo_returns [seaside/flamingo_returns.py]: leave_it_in_the_shop on a loss (in 4 to 12 days); sail_it_out_to_sea on high failure (in 4 to 12 days)
+# --- End of story links ---
+
 # The Inflatable Flamingo
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sea_marmalade_calls [seaside/marmalade_calls.py]: have_a_heart_to_heart on a win (in 3 to 10 days)
+# --- End of story links ---
+
 # A Donkey With Opinions
 
 EVENT = {
@@ -47,6 +52,21 @@ EVENT = {
             "effects": {"fitness": "+S", "social": "+S"},
             "money_gained": {"critical_success": "+M", "success": "+XS"},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_gap_year_goat",
+                                "option": "hire_the_goat_as_a_guide",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After that goat, donkeys are a holiday. An honest afternoon and a few coins.",
+                    "failure": "You trusted them as you trusted the goat. A gate is left open and you spend the day herding.",
+                }
+            ],
         },
     ],
 }

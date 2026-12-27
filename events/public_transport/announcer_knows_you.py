@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   bus_announcer_favour [public_transport/announcer_favour.py]: thank_the_nearest_speaker on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The Announcer Has a Soft Spot
 
 EVENT = {

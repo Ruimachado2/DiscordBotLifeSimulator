@@ -34,6 +34,21 @@ EVENT = {
         {
             "label": "Wait up and catch them in the act",
             "description": "A torch, a flask of tea and a cricket bat. Just in case.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_neighbour_deputy",
+                                "outcome": "win",
+                                "option": "accept_the_badge",
+                            },
+                        ],
+                    },
+                    "success": "You're a sworn deputy watcher and you know it. The Raven sees the bottle-top badge in your torchlight, screams and runs.",
+                    "failure": "You trip over the ladder while wearing the badge. This will have to go in the log.",
+                },
+            ],
             "critical_success": "You catch The Raven halfway up the ladder. They're fifteen, very sorry, and leave with a firm talking-to and a biscuit. The amulet is safe, and you feel brilliant.",
             "success": "The Raven turns up at midnight, sees your torch, screams and runs off. The amulet is safe.",
             "mild_success": "You fall asleep, but your snoring scares The Raven off. The amulet is safe.",

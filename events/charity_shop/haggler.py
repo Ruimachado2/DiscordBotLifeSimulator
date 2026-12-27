@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   thrift_rain_hat_returns [charity_shop/rain_hat_returns.py]: out_haggle_her on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # The Woman Who Haggles
 
 EVENT = {
@@ -21,6 +26,20 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"critical_failure": "-S"},
             "critical_success_sets": {"flags": ["mood_smug"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_first_shift",
+                                "option": "master_the_till",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've beaten that sticking till, so a rain hat holds no fear. Fifteen pounds, in full.",
+                }
+            ],
         },
         {
             "label": "Out-haggle her",

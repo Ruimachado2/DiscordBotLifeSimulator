@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   camp_five_spare_poles [camping/spare_poles.py]: wing_it on high success (in 4 to 12 days)
+# --- End of story links ---
+
 # The Tent With Seventeen Poles
 
 EVENT = {
@@ -61,6 +66,35 @@ EVENT = {
             "effects": {
                 "social": "+M",
                 "stress": "-XS",
+            },
+        },
+        {
+            "label": "Rope it up Dez's way",
+            "description": "You've retied worse.",
+            "critical_success": "You sling the whole tent from a tree on a perfect set of knots. The campsite renames the tree after you.",
+            "success": "Seven knots, one branch, no poles. It's taut, dry and frankly better.",
+            "mild_success": "It holds, though it swings.",
+            "mild_failure": "You tighten the wrong end and sleep at a slant.",
+            "failure": "The branch dips until your sleeping bag is on the grass.",
+            "critical_failure": "Everything pings at once and the poles you didn't use go through a windscreen. You pay.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "dare_garden_zipline",
+                        "option": "retie_the_knots_properly",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "intelligence": "+S",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
             },
         },
     ],

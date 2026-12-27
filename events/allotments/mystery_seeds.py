@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   allot_purple_harvest [allotments/purple_harvest.py]: plant_them_anyway on a win (in 4 to 9 days)
+# --- End of story links ---
+
 # Seeds in a Plain Packet
 
 EVENT = {
@@ -44,6 +49,20 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
             "money_gained": {"critical_success": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_waiting_list",
+                                "option": "ask_the_old_hands_for_advice",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The old hands told you about packets like this. You learn a great deal, mostly to leave Tuesdays alone.",
+                }
+            ],
         },
     ],
 }

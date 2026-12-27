@@ -80,5 +80,28 @@ EVENT = {
                 "intelligence": "+S",
             },
         },
+        {
+            "label": "Stage it as interpretive dance",
+            "description": "You have form.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "school_interpretive_assembly",
+                        "option": "give_it_everything",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "The director hears the silence, peeps out, weeps and calls it what she meant all along.",
+            "success": "A murder mystery in leotards. It works, and nobody can say why.",
+            "mild_success": "Act one dances. Act two asks for its lines back.",
+            "mild_failure": "Nobody can tell who's dead.",
+            "failure": "Gerry pulls something during the accusation.",
+            "critical_failure": "The vicar walks out, in time to the music.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+L", "fitness": "+S"},
+            "difficulty": "hard",
+            "failure_effects": {"social": "-S"},
+        },
     ],
 }

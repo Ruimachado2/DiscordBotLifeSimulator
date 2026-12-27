@@ -28,6 +28,16 @@ EVENT = {
             "failure_sets": {
                 "flags": ["mood_soggy"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "mutations": {
+                            "min": 1,
+                        },
+                    },
+                    "success": "Whatever has changed about you lately, it's very good at hearing hisses. One patch and you're floating.",
+                },
+            ],
         },
         {
             "label": "Buy a new one",

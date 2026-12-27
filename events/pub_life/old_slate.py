@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pub_slate_photograph [pub_life/slate_photograph.py]: ask_who_you_were_with on a win (in 3 to 10 days)
+# --- End of story links ---
+
 # The Slate from 1994
 
 EVENT = {
@@ -19,6 +24,21 @@ EVENT = {
             "effects": {"intelligence": "+S"},
             "failure_effects": {"stress": "+M"},
             "money_lost": {"failure": "-S", "critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_old_slate",
+                                "option": "work_it_off",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You point out that you scrubbed this off once already. She squints, shrugs and wipes it again.",
+                    "failure": "You say you've already paid. She produces the photograph. You pay again.",
+                },
+            ],
         },
         {
             "label": "Work it off",
@@ -34,6 +54,20 @@ EVENT = {
             "failure_effects": {"health": "-S"},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_behind_the_bar",
+                                "option": "pull_pints",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "She's seen you behind her bar. One evening pulling pints and it's gone.",
+                },
+            ],
         },
         {
             "label": "Ask who you were with",

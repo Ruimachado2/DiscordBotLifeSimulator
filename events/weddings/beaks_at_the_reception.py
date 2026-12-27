@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wed_goose_invitation [weddings/goose_invitation.py]: lay_them_extra_places on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # Uninvited, With Beaks
 
 EVENT = {
@@ -19,6 +24,22 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L"},
             "failure_effects": {"stress": "+M", "health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_goose_at_the_bar",
+                                "option": "serve_it_politely",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Word of your service at the Ferret has reached them. They give you a nod, rise and move to a spare table.",
+                    "mild_success": "They've heard about your service at the Ferret, so four leave. Five stay for the soup.",
+                    "failure": "Your good name at the Ferret counts for nothing here. You are escorted out of the marquee by the elbows, which they do not have.",
+                },
+            ],
         },
         {
             "label": "Lay them extra places",
@@ -47,6 +68,49 @@ EVENT = {
             "effects": {"fitness": "+M"},
             "failure_effects": {"health": "-M"},
             "failure_sets": {"flags": ["mood_humiliated"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_goose_at_the_bar",
+                                "option": "challenge_it_at_darts",
+                            },
+                        ],
+                    },
+                    "failure": "They remember the darts match. You get pecked from one end of the marquee to the other.",
+                    "mild_failure": "They do not move. One mimes throwing a dart. You feel silly inside your tablecloth.",
+                },
+            ],
+        },
+        {
+            "label": "Mention your manners at the Drowned Ferret",
+            "description": "Geese talk. Surely they've heard.",
+            "critical_success": "They confer, agree you're the one who serves geese properly, and all nine leave with deep bows. Both families think you're a wizard.",
+            "success": "The name of the Drowned Ferret does it. They finish one drink and go.",
+            "mild_success": "They've heard of you, and leave as far as the car park.",
+            "mild_failure": "They've heard of you, and also of a slice of lemon.",
+            "failure": "They've heard all about you, and sit down again to discuss it.",
+            "critical_failure": "You've mistaken them for a different crowd entirely. Feathers are ruffled.",
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+            "checks": {
+                "social": 1,
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "pub_goose_at_the_bar",
+                        "option": "serve_it_politely",
+                        "outcome": "win",
+                    },
+                ],
+            },
         },
     ],
 }

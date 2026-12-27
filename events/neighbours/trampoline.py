@@ -28,6 +28,18 @@ EVENT = {
                     "success": "You've flown with fireworks on your shoes. This is gentle. You wave at the man on the plane.",
                     "failure": "You bounce over three gardens into a greenhouse. The rocket boots should have taught you something.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_bouncy_castle",
+                                "option": "have_a_go_anyway",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The fête castle was just practice. You bounce so high you wave to a man on a plane, and he waves back.",
+                },
             ],
             "description": "Aim for the clouds.",
             "critical_success": "You touch a cloud. It's damp. You land perfectly to a standing ovation from the whole street.",

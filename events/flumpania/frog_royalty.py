@@ -28,6 +28,20 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_frog_pond",
+                                "option": "join_the_frogs",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Word of Plot Nine has travelled. You are carried about on a cushion as a friend of the pond.",
+                }
+            ],
         },
         {
             "label": "Let a duchess kiss you",

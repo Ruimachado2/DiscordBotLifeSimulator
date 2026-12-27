@@ -10,6 +10,20 @@ EVENT = {
     "options": [
         {
             "label": "Charge with a darning needle",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thimbledown_ant_column",
+                                "option": "hold_the_line",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The hero of the ant column takes up the needle. The wasps have clearly heard, and flee.",
+                },
+            ],
             "description": "For Thimbledown!",
             "critical_success": "You see off all three wasps single-handed. The village carries you round the square and names you their champion.",
             "success": "You drive the wasps off with great swishes of the needle. Thimbledown has a new hero.",
@@ -74,6 +88,28 @@ EVENT = {
                 "stress": "+M",
                 "health": "-S",
             },
+        },
+        {
+            "label": "Call in the ant queen",
+            "description": "You're on terms.",
+            "critical_success": "Ten thousand ants arrive, the wasps leave the county and the queen calls it even, for ever.",
+            "success": "The ants build a living wall and the wasps give up.",
+            "mild_success": "A small squad turns up and sees off one wasp.",
+            "mild_failure": "The ants arrive after it's all over and want paying anyway.",
+            "failure": "The queen is at lunch.",
+            "critical_failure": "The ants and the wasps make a deal, about you.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "thimbledown_ant_column",
+                        "option": "talk_to_the_ant_queen",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "happiness": "+S"},
+            "sets": {"flags": ["thimbledown_hero"]},
         },
     ],
 }

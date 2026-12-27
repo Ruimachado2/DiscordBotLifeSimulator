@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   park_small_book_review [the_park/small_book_review.py]: smuggle_them_a_crust on a big loss (in 4 to 10 days)
+# --- End of story links ---
+
 # The Bread Ban
 
 EVENT = {
@@ -21,6 +26,20 @@ EVENT = {
         },
         {
             "label": "Smuggle them a crust",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_goose_vendetta",
+                                "option": "offer_a_peace_loaf",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "mild_failure": "A goose recognises you from the peace loaf business and takes the crust as this month's instalment.",
+                },
+            ],
             "description": "What the sign doesn't see.",
             "critical_success": "A flawless handover. The ducks will remember this, and so far they've repaid you with a gold ring from the bottom of the pond.",
             "success": "The crust vanishes without a trace. You walk off whistling.",
@@ -36,6 +55,20 @@ EVENT = {
         },
         {
             "label": "Point at the sign",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_duck_rota",
+                                "option": "smuggle_them_a_crust",
+                                "outcome": "failure",
+                            }
+                        ]
+                    },
+                    "failure": "The ducks tear down the sign, and the keeper finds you already in his very small book.",
+                },
+            ],
             "description": "Rules are rules.",
             "critical_success": "The ducks study the sign, nod gravely and disperse. You have never been so respected by anything.",
             "success": "The ducks grumble and go.",
@@ -44,6 +77,22 @@ EVENT = {
             "failure": "The ducks tear down the sign and look at you as if you did it.",
             "critical_failure": "The park keeper thinks you're the ringleader of the protest.",
             "effects": {"stress": "-S"},
+        },
+        {
+            "label": "Ask the ducks' old friend the keeper",
+            "description": "He owes you a hat.",
+            "critical_success": "He takes the sign down, puts up one saying BREAD BY ARRANGEMENT and puts you in charge of the arrangement.",
+            "success": "The keeper produces a bag of official peas. The queue is served.",
+            "mild_success": "He says he'll raise it with himself.",
+            "mild_failure": "He arrives in the hat and the ducks mob him instead of you.",
+            "failure": "He says one hat doesn't buy a byelaw.",
+            "critical_failure": "The hat blows back into the pond. Both of you look at you.",
+            "conditions": {
+                "happened": [{"event": "park_keeper_hat", "option": "wade", "outcome": "win"}]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+S", "happiness": "+S"},
+            "sets": {"rep": {"council": "+1"}},
         },
     ],
 }

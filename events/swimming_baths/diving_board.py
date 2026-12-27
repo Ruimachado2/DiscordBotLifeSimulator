@@ -53,6 +53,21 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_wave_machine",
+                                "option": "stand_at_the_deep_end",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You have met the biggest wave the centre ever made, so a plank is nothing. An enormous splash, very satisfying.",
+                    "mild_failure": "You shout too early and get the same mouthful you got off the wave machine.",
+                },
+            ],
         },
         {
             "label": "Climb back down",

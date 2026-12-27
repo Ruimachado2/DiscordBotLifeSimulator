@@ -20,6 +20,20 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "money_gained": {"critical_success": "+M", "success": "+S", "mild_success": "+XS"},
             "money_lost": {"mild_failure": "-XS", "failure": "-S", "critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_leftover_coins",
+                                "option": "keep_them_for_next_time",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "failure": "Your change and a few foreign coins from the jar go in. The heap does not care for either.",
+                }
+            ],
         },
         {
             "label": "Give the machine a nudge",

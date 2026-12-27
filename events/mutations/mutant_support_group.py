@@ -35,7 +35,12 @@ EVENT = {
                     "conditions": {"flags": ["spider_powers"]},
                     "success": "You tell them about the ceiling. The man with antlers says 'same' and means it. It helps more than you thought.",
                     "failure": "You web the biscuit tin without thinking while you talk. Even the man with antlers looks uncomfortable.",
-                }
+                },
+                {
+                    "conditions": {"flags": ["depressed"]},
+                    "success": "You say out loud how low you've been. Nobody hurries you, and somebody refills your cup.",
+                    "mild_failure": "It comes out sideways and mostly about biscuits, but the man with antlers checks on you after.",
+                },
             ],
         },
         {
@@ -55,7 +60,12 @@ EVENT = {
                     "conditions": {"flags": ["mut_gills"]},
                     "success": "You put your whole head in the urn's washing-up bowl and chat from the bottom. A shy lad with a tail says you've inspired him.",
                     "failure": "You demonstrate the gills, splash the urn and the urn lady takes it personally.",
-                }
+                },
+                {
+                    "conditions": {"mutations": {"min": 2}},
+                    "success": "You demonstrate more than one mutation. There's a gasp, and the man with antlers asks you to do Thursdays.",
+                    "failure": "Your mutations set each other off and the urn goes over. The urn lady takes this personally.",
+                },
             ],
         },
         {

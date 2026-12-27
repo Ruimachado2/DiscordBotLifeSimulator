@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_sea_area [alien_abduction/sea_area.py]: reply_in_the_shipping_forecast on high failure (in 2 to 8 days)
+# --- End of story links ---
+
 # The Translator Is Stuck on Weather
 
 EVENT = {

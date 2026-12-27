@@ -19,7 +19,20 @@ EVENT = {
                     "critical_success": "You wear the Goose King's crown with the armour. Reverend Honk bows, stays bowed and conducts the whole service from down there. It is the best of the four.",
                     "success": "Reverend Honk takes one look at your crown and behaves impeccably. Your parents are so happy, and slightly jealous of the hat.",
                     "failure": "Reverend Honk thinks your crown means you've come for his job. He bites you during the vows, from three angles.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_beaks_at_the_reception",
+                                "option": "lay_them_extra_places",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Reverend Honk has heard how you treat geese at weddings, and behaves beautifully.",
+                    "failure": "Reverend Honk expected a place at the top table. He bites you during the vows.",
+                },
             ],
             "description": "Suit of armour. Full commitment.",
             "critical_success": "You give them away with such dignity that Reverend Honk honks three times, which is very lucky. Everyone weeps into their mead.",

@@ -24,6 +24,18 @@ EVENT = {
                     "success": "Half the guests have read your contract and want your autograph. You dance till dawn.",
                     "failure": "The demons eat everything, including the fridge, and leave a contract where it was.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_uncle_dance",
+                                "option": "accept_the_challenge",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You do what you did to that uncle. You dance with demons until dawn, and they can't keep up.",
+                },
             ],
             "description": "If you can't beat them...",
             "critical_success": "Best party of your life. You win the limbo, the demons carry you round the garden, and they tidy up before they leave.",

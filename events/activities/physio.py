@@ -20,6 +20,18 @@ EVENT = {
                     "success": "The physio bends the sore bit the wrong way by accident. With bones like yours it's perfectly comfortable, and it pings back good as new.",
                     "failure": "The physio spends the session folding you into shapes, fascinated. It's comfortable, and it fixes nothing.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_lifter_passing_the_elbow",
+                                "outcome": "big_win",
+                                "option": "ask_for_her_recovery_tips",
+                            },
+                        ],
+                    },
+                    "success": "The physio reads your stretches, asks who taught you and says they're better than the textbook. Six sessions and it's fixed.",
+                },
             ],
             "description": "A stern person with strong thumbs. Heals an injury if it goes well.",
             "critical_success": "The physio finds the exact spot, presses it once and something clicks back where it belongs. You walk out feeling ten years younger.",

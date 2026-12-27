@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   thrift_outranked_goose [charity_shop/outranked_goose.py]: open_the_parcel on extreme success (in 2 to 7 days)
+# --- End of story links ---
+
 # A Donation from the Geese
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wx_ministry_cloud [weather/ministry_cloud.py]: give_them_grand_names on a win (in 6 to 16 days)
+# --- End of story links ---
+
 # The Ministry of Clouds
 
 EVENT = {
@@ -73,6 +78,20 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Fell off a weather mast trying to name a cumulus",
+        },
+        {
+            "label": "Bring your own cloud to work",
+            "description": "It already answers to its name.",
+            "critical_success": "Your cloud trains the others. The county has perfect weather and you have a bonus.",
+            "success": "It rounds up strays all morning. Mrs Pemberton-Fogg is delighted.",
+            "mild_success": "It helps, then rains in the ink.",
+            "mild_failure": "It gets jealous of every new name.",
+            "failure": "It runs off with a cumulus and takes the ledger's bookmark.",
+            "critical_failure": "It starts a fight. Three days of hail, and you're holding the lead.",
+            "conditions": {
+                "happened": [{"event": "wx_own_cloud", "option": "befriend", "outcome": "win"}]
+            },
+            "effects": {"happiness": "+M", "money": "+S"},
         },
     ],
 }

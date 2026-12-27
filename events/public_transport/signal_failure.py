@@ -58,6 +58,21 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_quiet_carriage",
+                                "option": "join_the_phone_call",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You're known on this line for gutter advice, so people hush to let you work. You arrive looking like a hero.",
+                    "failure": "A man wants to talk about downpipes. Your battery dies with everything unsaved.",
+                },
+            ],
         },
         {
             "label": "Give up and nap",
@@ -80,6 +95,41 @@ EVENT = {
                 "failure": "-S",
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_shoulder_sleeper",
+                                "option": "stay_until_he_wakes",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You doze off on the shoulder of a stranger, who does for you what you once did. You arrive late but radiant.",
+                    "critical_failure": "You snore on a stranger's cardigan so powerfully that he films it and sends it round your workplace.",
+                },
+            ],
+        },
+        {
+            "label": "Ask the stationmaster's voice for help",
+            "description": "You were once nice to an announcer.",
+            "critical_success": "The speakers find you a private railcar, a tea and a note for your boss signed 'the railway'.",
+            "success": "A voice says 'for you, anything' and your train starts to move.",
+            "mild_success": "It tells you the delay is very sorry.",
+            "mild_failure": "It reads your name out to the whole carriage, lovingly.",
+            "failure": "It has a day off. A recording tells you nothing.",
+            "critical_failure": "It announces to the whole line that you're late for work again.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "bus_announcer_knows_you",
+                        "option": "thank_the_nearest_speaker",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "effects": {"stress": "-L", "social": "+S"},
         },
     ],
 }

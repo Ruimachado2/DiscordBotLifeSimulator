@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wed_table_nine_marrow [weddings/table_nine_marrow.py]: put_them_side_by_side on a big win (in 6 to 14 days)
+# --- End of story links ---
+
 # Table Nine
 
 EVENT = {
@@ -19,6 +24,20 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"social": "+L"},
             "failure_effects": {"stress": "+M", "health": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "twilight_marrow_show",
+                                "option": "enter_your_marrow",
+                            },
+                        ],
+                    },
+                    "success": "You've grown a marrow yourself, and steer them onto compost. They talk, grudgingly, then warmly.",
+                    "failure": "One of them brings up your own marrow. A bread roll is thrown, then the basket.",
+                },
+            ],
         },
         {
             "label": "Build a flowchart",
@@ -45,6 +64,38 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Sit {hench} between them",
+            "description": "A buffer, on wages.",
+            "critical_success": "{hench} absorbs every insult with a smile and they run out by pudding. Much more loyal, oddly.",
+            "success": "A perfect human buffer. {hench} enjoys the responsibility. More loyal.",
+            "mild_success": "{hench} takes most of it, and gets two dinners. More loyal.",
+            "mild_failure": "{hench} is hit by a bread roll meant for someone else. Less loyal.",
+            "failure": "Both of them turn on {hench}, who looks at you across the marquee. Less loyal.",
+            "critical_failure": "{hench} leaves under the table and takes the tablecloth. Less loyal.",
+            "effects": {
+                "social": "+M",
+                "stress": "-S",
+            },
+            "sets": {
+                "flags": [
+                    "hench_loyalty_up",
+                ],
+            },
+            "failure_sets": {
+                "flags": [
+                    "hench_loyalty_down",
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "conditions": {
+                "flags": [
+                    "has_henchperson",
+                ],
+            },
         },
     ],
 }

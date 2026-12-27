@@ -61,6 +61,20 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"money": "-XS", "stress": "+S"},
             "money_gained": {"critical_success": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_sorry_we_missed_you",
+                                "option": "write_a_stiff_complaint",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You cancel with the crisp tone of one who has written to head office. They don't argue.",
+                },
+            ],
         },
         {
             "label": "Have a stern word with mum",

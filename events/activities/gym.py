@@ -58,6 +58,19 @@ EVENT = {
                     "mild_success": "Tiny Desmond gives you a hug mid-squat. It slows things down, pleasantly.",
                     "failure": "You pull something. The Chads aren't angry, only very, very sad.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_lifter_passing_the_elbow",
+                                "outcome": "big_win",
+                                "option": "ask_for_her_recovery_tips",
+                            },
+                        ],
+                    },
+                    "success": "You do her stretches first and her soup after. A full session, a long shower and nothing twinges.",
+                    "failure": "You skip her stretches this once. She spots it from across the room as you leave like a crab.",
+                },
             ],
         },
         {
@@ -84,6 +97,50 @@ EVENT = {
                     "failure": "You set off at your old 10K pace and are found on a bench, soaked, ten minutes later.",
                 },
             ],
+        },
+        {
+            "label": "Train with Bernadette",
+            "description": "Bring biscuits.",
+            "conditions": {
+                "flags": [
+                    "item_gym",
+                ],
+                "cast": {
+                    "lifter": {
+                        "min": 1,
+                    },
+                },
+            },
+            "critical_success": "You out-lift your best by a mile and she cries into her cardigan. You feel enormous.",
+            "success": "A hard, happy session with a cup of tea between sets.",
+            "mild_success": "You manage half her warm-up.",
+            "mild_failure": "She counts so kindly that you lose your place.",
+            "failure": "You copy her weights again. You never learn.",
+            "critical_failure": "You drop something near her tea. She is just so worried about you.",
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "fitness": "+M",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "sets": {
+                "flags": [
+                    "gym_regular",
+                    "mood_pumped",
+                ],
+                "cast": {
+                    "lifter": "+1",
+                },
+            },
+            "failure_sets": {
+                "flags": [
+                    "gym_regular",
+                ],
+            },
         },
     ],
 }

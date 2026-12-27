@@ -22,6 +22,21 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"money": "-XS", "happiness": "+M", "stress": "-S"},
             "sets": {"flags": ["mood_pumped"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "dare_roundabout_spin",
+                                "option": "lie_in_the_middle_and_take_it",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "After your stretch on the roundabout, this is a gentle rock. You scream anyway, out of politeness.",
+                    "failure": "You were unbeatable on the roundabout. Your shoe wasn't, and it leaves at speed. A new pair is needed.",
+                },
+            ],
         },
         {
             "label": "Sit very still",

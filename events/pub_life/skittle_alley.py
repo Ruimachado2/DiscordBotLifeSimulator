@@ -19,6 +19,21 @@ EVENT = {
             "effects": {"fitness": "+M", "social": "+S"},
             "failure_effects": {"health": "-M"},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_skittle_alley",
+                                "option": "set_up_the_pins",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You've stood these pins up and know how they lean. A clean strike.",
+                    "failure": "You know these pins well, which makes it worse when you follow the ball down the alley on your stomach.",
+                },
+            ],
         },
         {
             "label": "Roll it gently",

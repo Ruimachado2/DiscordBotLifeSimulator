@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   mus_night_watch [museum/night_watch.py]: sit_up_all_night on a win (in 2 days)
+# May book:
+#   mus_ghost_evening [museum/ghost_evening.py]: embellish_wildly on high success (in 3 to 8 days)
 # --- End of story links ---
 
 # About Your Night Report

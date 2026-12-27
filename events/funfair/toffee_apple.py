@@ -23,6 +23,15 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [{"event": "fair_candyfloss", "option": "eat_the_whole_thing"}]
+                    },
+                    "success": "A tremendous crack. Teeth that survived the candyfloss can survive anything.",
+                    "failure": "Your teeth had only just forgiven you for the candyfloss. Out comes a filling, and the dentist charges to put it back.",
+                },
+            ],
         },
         {
             "label": "Smash it on a wall",

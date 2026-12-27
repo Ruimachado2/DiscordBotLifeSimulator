@@ -20,6 +20,21 @@ EVENT = {
             "critical_failure": "You are lifted too high, let go and land with a splash that soaks the front row. The lifeguard needs a sit down.",
             "checks": {"fitness": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+M", "fitness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_aqua_aerobics",
+                                "option": "keep_up_with_brenda",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You kept up with Brenda, so this is a rest. You hit every beat and a child asks for your autograph.",
+                    "failure": "Halfway through you break into one of Brenda's kicks. You surface coughing and the music stops.",
+                },
+            ],
         },
         {
             "label": "Explain it's a mistake",
@@ -56,6 +71,23 @@ EVENT = {
             "critical_failure": "Your routine includes a human pyramid in a pool. The lifeguard blows the whistle for the first time in eleven years.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+M", "stress": "+S"},
+        },
+        {
+            "label": "Lead them in your own moves",
+            "description": "Interpretive noodle, for eight.",
+            "critical_success": "Eight swimmers copy your noodle work in perfect time. The bench stands, weeping, and the county wants you in June.",
+            "success": "The moves that emptied Brenda's class of obedience work again. The whale remix has never looked better.",
+            "mild_success": "Five of them follow you. Three do the old routine at you.",
+            "mild_failure": "There is no noodle, and you are lost without it.",
+            "failure": "Brenda is on the bench, and she shouts that those are her moves now.",
+            "critical_failure": "You whack the captain and the display continues without either of you.",
+            "conditions": {
+                "happened": [
+                    {"event": "swim_aqua_aerobics", "option": "do_your_own_moves", "outcome": "win"}
+                ]
+            },
+            "effects": {"happiness": "+L", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

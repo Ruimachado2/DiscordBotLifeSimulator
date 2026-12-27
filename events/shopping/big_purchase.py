@@ -42,6 +42,20 @@ EVENT = {
         {
             "label": "Buy a garden hot tub",
             "description": "Bubbles, but outdoors and expensive.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_fixer_singing_boiler",
+                                "outcome": "win",
+                                "option": "keep_the_singing",
+                            },
+                        ],
+                    },
+                    "success": "It fills perfectly, piped from a boiler that serenades it. You sit in the rain being sung at, feeling smug.",
+                },
+            ],
             "critical_success": "You catch the end-of-season sale and the installer stays to fit mood lighting for free. Your garden hot tub is a small, steaming paradise.",
             "success": "The hot tub arrives on time, fills perfectly and bubbles like a happy soup. You sit in it in the rain, feeling smug.",
             "mild_success": "The hot tub is lovely, but the bubbles only work on one side. You and your guests take turns on the good half.",

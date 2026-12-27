@@ -155,5 +155,24 @@ EVENT = {
                 },
             ],
         },
+        {
+            "label": "Recruit the gazebo team",
+            "description": "You know people who peg things.",
+            "conditions": {
+                "happened": [
+                    {"event": "fete_runaway_gazebo", "option": "grab_a_leg", "outcome": "win"}
+                ]
+            },
+            "critical_success": "The committee turns out with mallets and fixes three potholes and a bench before lunch.",
+            "success": "They fill the pothole and put a small gazebo over it while it sets.",
+            "mild_success": "They fill most of it.",
+            "mild_failure": "They only bring pegs.",
+            "failure": "The gazebo gets loose in the library.",
+            "critical_failure": "The gazebo leaves with the woman's photograph, the queue barrier and Bramble.",
+            "effects": {"social": "+M", "happiness": "+S"},
+            "checks": {"social": 1},
+            "sets": {"rep": {"council": "+1", "neighbours": "+1"}},
+            "failure_effects": {"stress": "+S"},
+        },
     ],
 }

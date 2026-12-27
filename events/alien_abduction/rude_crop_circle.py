@@ -32,6 +32,13 @@ EVENT = {
             "critical_failure": "You win the appeal. The council fines the aliens. The aliens come back to complain to you about it.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "-M", "intelligence": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "You appeal to yourself and, after careful thought, you agree. The fine is cancelled.",
+                    "failure": "You have to declare an interest, leave the room and watch them reject it.",
+                },
+            ],
         },
         {
             "label": "Charge people to see it",

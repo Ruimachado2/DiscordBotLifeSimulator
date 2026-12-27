@@ -47,6 +47,20 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L", "stress": "+S"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Fell four floors helping a mate with a sofa. The sofa was fine",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_seventeen_poles",
+                                "option": "follow_the_instructions",
+                                "outcome": "big_win",
+                            },
+                        ],
+                    },
+                    "success": "You rig it with the knack that once got the wrong tent up, and the sofa glides in at the window.",
+                },
+            ],
         },
         {
             "label": "Cut it in half",

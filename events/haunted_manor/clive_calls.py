@@ -53,6 +53,12 @@ EVENT = {
                 "stress": "-M",
                 "intelligence": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mus_volunteer"]},
+                    "success": "You say it with all the weight of a museum volunteer. Clive accepts this completely and hangs up happier.",
+                }
+            ],
         },
         {
             "label": "Teach him spoons over the phone",

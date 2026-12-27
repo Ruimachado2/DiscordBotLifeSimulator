@@ -24,6 +24,20 @@ EVENT = {
             "checks": {"stress": -1},
             "money_gained": {"critical_success": "+S"},
             "sets": {"rep": {"neighbours": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_jumper_returns",
+                                "option": "buy_it_back",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "In goes the bag, and the jumper with it, the one you bought back. The volunteer says 'oh, this one again'.",
+                }
+            ],
         },
         {
             "label": "Sort it one more time",
@@ -50,6 +64,21 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "checks": {"happiness": 1},
             "difficulty": "easy",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_jumper_returns",
+                                "option": "buy_it_back",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've given it away and bought it back once already. This time, you both know, it's for good.",
+                    "failure": "You can't finish. After what it cost to get it back, you and the jumper go indoors together.",
+                }
+            ],
         },
     ],
 }

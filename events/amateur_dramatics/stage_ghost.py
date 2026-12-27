@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   play_mints_run_out [amateur_dramatics/mints_run_out.py]: leave_mints_and_go on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # Something in the Lighting Box
 
 EVENT = {
@@ -53,6 +58,20 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_night_watch",
+                                "option": "sit_up_all_night",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Nobody there. You've sat up with an otter; you take a mint and wait it out quite calmly.",
+                }
+            ],
         },
         {
             "label": "Leave mints and go",

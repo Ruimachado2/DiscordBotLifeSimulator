@@ -53,6 +53,13 @@ EVENT = {
             "critical_failure": "The museum takes the dinosaur, the shed and you, for the 'Odd Britain' exhibition.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "social": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mus_volunteer"]},
+                    "success": "The museum is you and a rota. They give you a reward for finding it and a free annual pass you already had.",
+                    "failure": "The museum says volunteers of all people should know the laws of physics, and sends a fine.",
+                }
+            ],
         },
         {
             "label": "Shut the shed and walk away",

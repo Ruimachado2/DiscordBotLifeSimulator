@@ -29,6 +29,21 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_big_hailstone",
+                                "option": "shelter_and_wait",
+                                "outcome": "critical_success",
+                            }
+                        ]
+                    },
+                    "success": "You follow the retired weatherman's diagrams to the letter. Nothing gets through.",
+                    "failure": "You've packed for every diagram at once and get stuck in a doorway.",
+                },
+            ],
         },
         {
             "label": "Write to the television people",
@@ -50,6 +65,21 @@ EVENT = {
                 "stress": "+M",
                 "social": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_forecast_about_you",
+                                "option": "write_to_the_television_people",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "Your second letter does it. You get a signed reply and an improved outlook.",
+                    "failure": "They've kept your first letter. Next night they show your house on the map with a skull.",
+                },
+            ],
         },
         {
             "label": "Stay in bed until lunch",

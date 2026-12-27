@@ -41,6 +41,21 @@ EVENT = {
         {
             "label": "Just buy a plain 99",
             "description": "No memories, thank you.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_vendor_arrives",
+                                "outcome": "win",
+                                "option": "take_him_out_a_hot_drink",
+                            },
+                        ],
+                    },
+                    "success": "'You're the warm mug,' says {vendor}, and finds you the last flake in the van. It's a cracking 99.",
+                    "failure": "The cone is all fog inside. 'And after that nice mug,' says {vendor}, though it's you asking for your money back.",
+                },
+            ],
             "critical_success": "It's so perfectly plain and good that {vendor} admits he'd forgotten how nice they are. He puts your money back in your pocket with interest.",
             "success": "It's a cracking 99. {vendor} respects a classic.",
             "mild_success": "The flake's a bit soft, but it does the job.",

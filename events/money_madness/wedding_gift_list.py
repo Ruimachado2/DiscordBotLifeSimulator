@@ -61,5 +61,36 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"social": "-S", "stress": "-S", "money": "+XS"},
         },
+        {
+            "label": "Give them a speech as your present",
+            "description": "Your last one went well.",
+            "critical_success": "They declare it the best present on the list, goat included, and feed you all evening.",
+            "success": "A warm, funny speech. Nobody misses the goat.",
+            "mild_success": "It goes down well enough, though they did mention the goat.",
+            "mild_failure": "You run long and the food goes cold.",
+            "failure": "You reuse the old one, names and all.",
+            "critical_failure": "You announce the couple are getting a goat. They aren't. You now have to buy one, or at least pay the delivery.",
+            "effects": {
+                "social": "+L",
+            },
+            "checks": {
+                "social": 1,
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wed_borrowed_speech",
+                        "option": "read_it_anyway",
+                        "outcome": "win",
+                    },
+                ],
+            },
+        },
     ],
 }

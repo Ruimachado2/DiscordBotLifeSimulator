@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   bus_mrs_plum_rematch [public_transport/mrs_plum_rematch.py]: run_the_back_seat_card_school (in 7 to 18 days)
+# --- End of story links ---
+
 # A Coach Trip to Who Knows Where
 
 EVENT = {
@@ -57,6 +62,21 @@ EVENT = {
                 "mild_failure": "-XS",
                 "failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_mrs_plum_rematch",
+                                "option": "ask_her_to_teach_you_the_shuffle",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Mrs Plum's shuffle does the job. A tidy win, and from seat nine a proud little nod.",
+                    "failure": "Mrs Plum taught you the shuffle, not the counter to it. She takes you for every penny you brought.",
+                },
+            ],
         },
         {
             "label": "Sleep under the blanket",

@@ -107,5 +107,21 @@ EVENT = {
                 "critical_failure": "-S",
             },
         },
+        {
+            "label": "Ask your cloud to do the watering",
+            "description": "No hose, no law broken.",
+            "critical_success": "Your cloud waters every lawn in the close in turn. They're talking about a statue of you both.",
+            "success": "A gentle, exactly lawn-shaped shower. The council can find nothing to object to.",
+            "mild_success": "It waters the path very thoroughly.",
+            "mild_failure": "It won't work to order and drips on your head instead.",
+            "failure": "It waters {neighbour}'s lawn and not yours, with obvious affection.",
+            "critical_failure": "It brings friends. The close floods, and the posters now feature you.",
+            "conditions": {
+                "happened": [{"event": "wx_own_cloud", "option": "befriend", "outcome": "win"}]
+            },
+            "effects": {"happiness": "+L"},
+            "sets": {"cast": {"neighbour": "+1"}},
+            "failure_sets": {"rep": {"council": "-1"}},
+        },
     ],
 }

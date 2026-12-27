@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   hair_pigeon_upstairs [hairdressers/pigeon_upstairs.py]: go_taller on mild failure (next day)
+# --- End of story links ---
+
 # The Tall Hairdo
 
 EVENT = {
@@ -20,6 +25,21 @@ EVENT = {
             "difficulty": "hard",
             "money_lost": {"critical_failure": "-S"},
             "sets": {"flags": ["mood_smug"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_beard_of_bees",
+                                "option": "volunteer_your_head",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The last of the barber's balm holds it up like scaffolding. Doorways will simply have to manage.",
+                    "failure": "The balm attracts company, and the whole tower sags under the weight of bees.",
+                },
+            ],
         },
         {
             "label": "Ask for something modest",

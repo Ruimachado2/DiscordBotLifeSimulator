@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   hair_ginger_tuft [hairdressers/ginger_tuft.py]: sweep_like_a_champion on mild success (next day)
+# --- End of story links ---
+
 # Sweeping Up Saturdays
 
 EVENT = {

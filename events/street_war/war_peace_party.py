@@ -2,6 +2,7 @@
 # Follows:
 #   war_aftermath [street_war/war_aftermath.py]: propose_a_treaty, refer_it_all_to_council_mediation on a win (next day)
 # Always books:
+#   home_shared_hedge [home_life/shared_hedge.py]: any option (in 8 to 18 days), if its conditions hold
 #   neighbour_pip_sleepover [neighbours/pip_sleepover.py]: any option (in 6 to 16 days), if its conditions hold
 # --- End of story links ---
 

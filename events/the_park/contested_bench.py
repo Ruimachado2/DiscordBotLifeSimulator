@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   park_flask_man [the_park/flask_man.py]: offer_to_share on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # The Contested Bench
 
 EVENT = {

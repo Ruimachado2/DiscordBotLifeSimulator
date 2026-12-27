@@ -75,6 +75,16 @@ EVENT = {
             "critical_failure": "You eat so much cake you have to be wheeled home in a wheelbarrow. It makes the parish newsletter.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "allot_weigh_in", "option": "inspect_the_velvet_cushion"}
+                        ]
+                    },
+                    "success": "Since the velvet cushion at the marrow show, you check every entry underneath. All sound. You seem very wise.",
+                }
+            ],
         },
     ],
 }

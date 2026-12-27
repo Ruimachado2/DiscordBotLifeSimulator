@@ -23,6 +23,21 @@ EVENT = {
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"money": "+S", "happiness": "+M", "social": "+M"},
             "critical_success_sets": {"flags": ["item_florian_apron"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_pancake_race",
+                                "option": "bring_a_master_baker_s_batter",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You make the pancake that flipped like a dream on Shrove Tuesday. Florian weeps and offers you a restaurant.",
+                    "mild_failure": "You try your pancake race batter under a blowtorch. The judges are polite. Florian sighs into a tea towel.",
+                },
+            ],
         },
         {
             "label": "Free the lobster",

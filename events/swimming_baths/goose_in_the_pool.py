@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   swim_goose_rematch [swimming_baths/goose_lane_four.py]: race_it on mild success (in 2 to 8 days)
+# --- End of story links ---
+
 # Lane Four Is Taken
 
 EVENT = {
@@ -28,6 +33,21 @@ EVENT = {
             "critical_failure_sets": {
                 "flags": ["mood_paranoid"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_galas_length",
+                                "option": "swim_all_forty",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Your sponsored-swim legs carry you home first. It accepts the result like a gentleman and honks twice.",
+                    "mild_failure": "Not even your sponsored lengths prepared you for this. It does an extra one to make a point.",
+                },
+            ],
         },
         {
             "label": "Share the lane politely",
@@ -51,6 +71,21 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+XS",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_goose_caller",
+                                "option": "offer_it_a_song",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You hum the tune you once sang down the phone at Puddle FM. A goose who has heard about it nods at every turn.",
+                    "failure": "You hum your old phone-in song to be friendly. Word had reached this goose that it was mockery. It bites your toe.",
+                },
+            ],
         },
         {
             "label": "Complain at the desk",

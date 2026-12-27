@@ -52,6 +52,20 @@ EVENT = {
             "effects": {"social": "+L", "happiness": "+M", "health": "-XS"},
             "failure_effects": {"social": "-M", "stress": "+S"},
             "sets": {"flags": ["best_friend"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_sorry_we_missed_you",
+                                "option": "lie_in_wait",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Box nine turns out to be a parcel of yours that was never carded. You're laughing like old friends by teatime.",
+                },
+            ],
         },
         {
             "label": "Keep yourself to yourself",

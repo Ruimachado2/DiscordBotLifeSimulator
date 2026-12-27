@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   swim_brendas_noodle [swimming_baths/brendas_noodle.py]: keep_up_with_brenda on a big win (in 4 to 14 days)
+# --- End of story links ---
+
 # Aqua Aerobics with Brenda
 
 EVENT = {
@@ -29,6 +34,21 @@ EVENT = {
             "critical_success_sets": {
                 "flags": ["mood_pumped"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fitness_new_year_dip",
+                                "option": "swim_out_to_the_buoy_with_them",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "'You're the one who swam to the buoy with the Bobbles,' says Brenda, and you are invited to the coffee, which is the real honour.",
+                    "failure": "The sea was easier. You're splashed, lapped and corrected by everyone's nan at once.",
+                },
+            ],
         },
         {
             "label": "Gossip at the back",

@@ -32,6 +32,20 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"health": "+S", "stress": "-S"},
             "failure_effects": {"health": "-L", "stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_pension_queue",
+                                "option": "bring_a_flask_and_join",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You queue like a veteran, flask and all. Five hours later it's fixed.",
+                },
+            ],
         },
         {
             "label": "Tie it to a door",
@@ -45,6 +59,23 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-L", "happiness": "-S"},
+        },
+        {
+            "label": "Ask the tank fish to put in a word",
+            "description": "You're on good terms.",
+            "critical_success": "The fish splashes the appointment book open at today. You're seen at once, painlessly.",
+            "success": "The fish makes a fuss, the dentist looks up and you're squeezed in.",
+            "mild_success": "The fish gets you an appointment, though it's at an odd hour.",
+            "mild_failure": "The fish is asleep and the tooth is not.",
+            "failure": "The receptionist does not take bookings from fish.",
+            "critical_failure": "You're found arguing with the tank, clutching your jaw, and sent to another surgery.",
+            "conditions": {
+                "happened": [
+                    {"event": "wait_dentist_fish", "option": "confess_to_it", "outcome": "win"}
+                ]
+            },
+            "effects": {"health": "+S", "stress": "-S"},
+            "failure_effects": {"health": "-S"},
         },
     ],
 }

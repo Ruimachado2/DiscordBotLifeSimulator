@@ -41,6 +41,18 @@ EVENT = {
                     "mild_success": "Your ghost and the professor bicker over the chairs. You get a few useful notes in between.",
                     "failure": "Your ghost and the professor fall out over whose patch the office is. Everything on the desk ends up on you.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_night_watch",
+                                "option": "sit_up_all_night",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've sat up all night with an otter. A professor who talks back is a treat.",
+                },
             ],
         },
         {

@@ -22,6 +22,17 @@ EVENT = {
             "sets": {"rep": {"appliances": "+1"}},
             "failure_sets": {"rep": {"appliances": "-1"}},
             "money_gained": {"critical_success": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["toaster_grudge"]},
+                    "failure": "It has heard about you from a toaster you know. The crumb tray arrives before you've sat down.",
+                },
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "You know exactly how to talk to a toaster, having one at home. It feels much better and toasts you a crumpet.",
+                    "failure": "You mention your own toaster. It says 'oh, so you've got one already' and spits the crumb tray at you.",
+                },
+            ],
         },
         {
             "label": "Sell it as a talking novelty",
@@ -52,6 +63,23 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "failure_sets": {"rep": {"appliances": "-1"}},
+        },
+        {
+            "label": "Introduce it to your own toaster",
+            "description": "It might just need a friend.",
+            "conditions": {"flags": ["pet_toaster"]},
+            "critical_success": "The two click at once. Your toaster comes home with a love letter and a hidden banknote.",
+            "success": "A long chat about settings. Both of them feel much better.",
+            "mild_success": "They agree to differ about bagels.",
+            "mild_failure": "Your toaster gets jealous halfway through.",
+            "failure": "They compare grievances, and yours turns out to have a list.",
+            "critical_failure": "They join forces, and every slice for a mile comes out black.",
+            "effects": {"social": "+M", "happiness": "+S"},
+            "checks": {"social": 1},
+            "money_gained": {"critical_success": "+S"},
+            "sets": {"rep": {"appliances": "+2"}},
+            "failure_sets": {"rep": {"appliances": "-1"}},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

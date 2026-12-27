@@ -21,6 +21,20 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_scarecrow",
+                                "option": "join_the_queue",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "The scarecrow gave you the nod once, and word has got round. Blue carries by two votes.",
+                }
+            ],
         },
         {
             "label": "Stand for chairperson",
@@ -49,6 +63,20 @@ EVENT = {
             "critical_failure": "You take the last biscuit. It was the chairman's. It is now minuted.",
             "difficulty": "easy",
             "effects": {"stress": "-S", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_slug_delegation",
+                                "option": "negotiate_a_treaty",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You have negotiated with slugs; this committee holds no fears. Nine custard creams.",
+                }
+            ],
         },
     ],
 }

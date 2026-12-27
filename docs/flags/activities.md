@@ -7,4 +7,4 @@ Flags used by the cards in the activities category. 1 flag.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `haunted` | Haunted: A real ghost wants their patch back, and followed you home | `admin_legally_dead` | `activity_exorcism` | `activity_exorcism` |  |
+| `haunted` | Haunted: A real ghost wants their patch back, and followed you home | `admin_legally_dead` | `activity_exorcism` | `activity_exorcism`, `fair_ghost_train` |  |

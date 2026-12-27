@@ -26,7 +26,20 @@ EVENT = {
                     "conditions": {"flags": ["speaks_flumpanian"]},
                     "success": "You explain your goat carving in three words and two eyebrows. It takes second place, and the judges are moved.",
                     "failure": "You explain your carving with the wrong eyebrow. The judges believe you have carved their mother.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "season_spooky_pumpkin_contest",
+                                "option": "carve_a_masterpiece",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The pumpkin was good practice. Your goat takes second place and the real goat is furious.",
+                    "failure": "You won with a pumpkin once. A turnip is not a pumpkin, and the judges say 'derivative'.",
+                },
             ],
         },
         {

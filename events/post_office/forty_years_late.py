@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   post_number_nine_knocks [post_office/number_nine_knocks.py]: deliver_it_yourself on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # A Love Letter, Forty Years Late
 
 EVENT = {
@@ -69,6 +74,18 @@ EVENT = {
             "sets": {
                 "flags": ["mood_in_love"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_number_nine_knocks",
+                            },
+                        ],
+                    },
+                    "success": "After the last one, {partner} insists on a proper reading, with voices. You end up holding hands.",
+                },
+            ],
         },
         {
             "label": "Pop it back in the post",

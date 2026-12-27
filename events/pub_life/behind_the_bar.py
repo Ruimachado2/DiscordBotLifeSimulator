@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pub_relief_manager [pub_life/relief_manager.py]: pull_pints, offer_crisps_only on a win (in 6 to 16 days)
+# --- End of story links ---
+
 # An Hour Behind the Bar
 
 EVENT = {
@@ -21,6 +26,21 @@ EVENT = {
             "money_gained": {"critical_success": "+M", "success": "+S"},
             "money_lost": {"critical_failure": "-M"},
             "critical_failure_sets": {"flags": ["mood_soggy"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_behind_the_bar",
+                                "option": "invent_a_cocktail",
+                                "outcome": "critical_success",
+                            },
+                        ],
+                    },
+                    "success": "The bell ringers ask for a Bell Ringer's Ruin by name. A brisk hour and plenty of tips.",
+                    "mild_success": "They wanted the Ruin and get half foam, cheerfully served.",
+                },
+            ],
         },
         {
             "label": "Invent a cocktail",
@@ -49,6 +69,51 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_last_crisps",
+                            },
+                        ],
+                    },
+                    "success": "You know what people will do for a packet. You ration them firmly until the landlord returns.",
+                },
+            ],
+        },
+        {
+            "label": "Put {hench} on the pumps",
+            "description": "You'll supervise from a stool.",
+            "critical_success": "{hench} was born for it. The bell ringers tip them so well that you both do nicely. More loyal.",
+            "success": "{hench} manages beautifully and you have a lovely sit down. More loyal.",
+            "mild_success": "Some foam, no disasters. {hench} is pleased to be asked. More loyal.",
+            "mild_failure": "{hench} can't work the till and says you never showed them. Less loyal.",
+            "failure": "{hench} takes the blame for the flood, but not happily. Less loyal.",
+            "critical_failure": "The bell ringers put {hench} in the bell tower. Less loyal.",
+            "effects": {
+                "social": "+S",
+                "money": "+S",
+                "stress": "-S",
+            },
+            "sets": {
+                "flags": [
+                    "hench_loyalty_up",
+                ],
+            },
+            "failure_sets": {
+                "flags": [
+                    "hench_loyalty_down",
+                ],
+            },
+            "checks": {
+                "social": 1,
+            },
+            "conditions": {
+                "flags": [
+                    "has_henchperson",
+                ],
+            },
         },
     ],
 }

@@ -13,6 +13,20 @@ EVENT = {
     "options": [
         {
             "label": "Take it apart and start again",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_spare_part_wakes",
+                                "option": "fit_the_part_now",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Having once fitted a part in your pyjamas at three in the morning, you find this one easy.",
+                },
+            ],
             "description": "Do it properly.",
             "critical_success": "You rebuild it flawlessly, and there's now no spare part. The shop hears and offers you money to write better instructions.",
             "success": "The part goes in. The bookcase stops leaning.",

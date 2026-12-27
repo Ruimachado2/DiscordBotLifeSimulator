@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fitness_relay_team [fitness/crawl_womans_relay.py]: join_the_crawl_woman_and_race on a big win (in 2 to 9 days)
+# --- End of story links ---
+
 # The slow lane, the fast lane and a man doing breaststroke with his head up.
 
 EVENT = {

@@ -2,6 +2,7 @@
 # Follows:
 #   strange_mood_second_material [strange_moods/second_material.py]: any option (next day)
 # May book:
+#   strange_mood_baffling_button [strange_moods/baffling_button.py]: slide_a_sandwich_under_the_door_and_hope on a win (in 14 to 30 days), if its conditions hold
 #   strange_mood_pilgrim [strange_moods/pilgrim.py]: any option except break_down_the_door_and_stop_them on a win (in 5 to 12 days)
 # --- End of story links ---
 

@@ -31,6 +31,20 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_stove_comes_home",
+                                "option": "accept_the_tea_towel",
+                            },
+                        ],
+                    },
+                    "success": "It's him again, with the same cold beans and the same hopeful face. You hand it over, and hope for pie.",
+                    "failure": "It's him again. This time he boils it dry and blames your stove, having learnt nothing.",
+                },
+            ],
         },
         {
             "label": "Cook a feast",
@@ -58,6 +72,15 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "experiences": ["master_baker"],
+                    },
+                    "success": "Sausages, in rolls you made yourself on a camping stove. People walk over from the next county to look.",
+                    "failure": "You were so busy on the bread that the stove flared and took your left eyebrow.",
+                },
+            ],
         },
         {
             "label": "Walk to the chip van",

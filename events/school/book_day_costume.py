@@ -46,6 +46,20 @@ EVENT = {
             "critical_failure": "You come out wearing a stuffed owl. It isn't yours. You are asked about it.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_costume_cupboard",
+                                "option": "sew_your_own",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You don't need the library. A yard of old curtain and you're a wizard in ten minutes.",
+                }
+            ],
         },
         {
             "label": "Pretend to be ill",

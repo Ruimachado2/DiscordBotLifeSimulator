@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wed_uncle_rematch [weddings/uncle_rematch.py]: accept_the_challenge on a win (in 5 to 12 days)
+# --- End of story links ---
+
 # Someone's Uncle Wants a Dance-Off
 
 EVENT = {
@@ -20,6 +25,21 @@ EVENT = {
             "failure_effects": {"health": "-S", "happiness": "-S"},
             "critical_success_sets": {"flags": ["mood_viral"]},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_uncle_dance",
+                                "option": "accept_the_challenge",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "'I remember you,' says the uncle, and rolls up his sleeves. You out-dance him again.",
+                    "failure": "'I remember you,' says the uncle. He has been practising, and your trousers give way mid-spin.",
+                },
+            ],
         },
         {
             "label": "Invent a new move",
@@ -48,6 +68,21 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_uncle_dance",
+                                "option": "accept_the_challenge",
+                                "outcome": "loss",
+                            },
+                        ],
+                    },
+                    "success": "Having tried competing before, you sway. He tires himself out, and honour is satisfied.",
+                    "failure": "He remembers when you used to try. He calls your sway 'an insult to the family'.",
+                },
+            ],
         },
         {
             "label": "Hide in the toilets",
@@ -63,6 +98,35 @@ EVENT = {
             "failure_effects": {"happiness": "-S"},
             "money_gained": {"critical_success": "+S"},
             "critical_failure_sets": {"flags": ["mood_soggy"]},
+        },
+        {
+            "label": "Do the turnip move",
+            "description": "Your mum's followers would.",
+            "critical_success": "The whole marquee knows it. The uncle learns it on his knees and calls you his teacher.",
+            "success": "Eighty guests do the turnip move behind you. The uncle is swept away.",
+            "mild_success": "A few guests join in and the uncle looks puzzled enough to stop.",
+            "mild_failure": "You trip, and someone shouts about your turnip legs.",
+            "failure": "The uncle knows it better than you.",
+            "critical_failure": "You kick a table of turnip mash across the bridesmaids.",
+            "effects": {
+                "happiness": "+M",
+                "social": "+S",
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "failure_effects": {
+                "happiness": "-S",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "family_mum_viral",
+                        "option": "join_her_in_the_next_video",
+                        "outcome": "win",
+                    },
+                ],
+            },
         },
     ],
 }

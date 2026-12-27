@@ -49,5 +49,28 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_sets": {"cast": {"neighbour": "-1"}},
         },
+        {
+            "label": "Send them to the tool library",
+            "description": "You know the place.",
+            "critical_success": "{neighbour} has the time of their life there and tells the whole street you changed everything.",
+            "success": "{neighbour} comes home with a drill and a membership card, thrilled.",
+            "mild_success": "{neighbour} goes, and comes home with a ladder.",
+            "mild_failure": "The desk asks {neighbour} about your sander record, at length.",
+            "failure": "{neighbour} returns something late and names you as referee.",
+            "critical_failure": "{neighbour} is now 'being dealt with', and knows who sent them.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "diy_tool_library",
+                        "option": "volunteer_on_the_desk",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"social": "+S", "stress": "-S"},
+            "sets": {"cast": {"neighbour": "+1"}},
+            "failure_sets": {"cast": {"neighbour": "-1"}},
+        },
     ],
 }

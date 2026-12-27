@@ -57,6 +57,19 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_rules_review",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Having addressed a rules review, forty pensioners hold no fear. Doris says you've got a lovely voice.",
+                },
+            ],
         },
         {
             "label": "Go home before you're tempted",

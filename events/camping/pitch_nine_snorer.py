@@ -42,6 +42,21 @@ EVENT = {
             "failure_effects": {
                 "health": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "friend_karaoke_slot",
+                                "option": "give_it_everything",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The lungs that managed that power ballad find the snorer's key and cancel it out.",
+                    "failure": "Your snore changes key in the last chorus. Two more snorers join in. It's a choir now.",
+                },
+            ],
         },
         {
             "label": "Lie there and seethe",

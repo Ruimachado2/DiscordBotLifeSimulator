@@ -23,6 +23,33 @@ EVENT = {
         },
         {
             "label": "Negotiate",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_swan_toll",
+                                "option": "go_back_and_get_a_crust",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "This swan has heard you pay up promptly on the footbridge. It waves you through.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_swan_toll",
+                                "option": "jump_the_barrier",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "mild_failure": "The swan has heard about a toll jumper and asks to see your receipt.",
+                    "failure": "Word from the footbridge: you don't pay. The swan sees no reason to talk.",
+                },
+            ],
             "description": "Speak calmly. Make no sudden moves.",
             "critical_success": "The swan is so charmed that it escorts you round the lake like royalty.",
             "success": "You reach an understanding. The swan goes its way.",
@@ -45,6 +72,27 @@ EVENT = {
             "critical_failure": "You're asked to be a witness and the paperwork takes the whole day.",
             "difficulty": "easy",
             "effects": {"happiness": "+S", "stress": "-S"},
+        },
+        {
+            "label": "Offer the peace loaf again",
+            "description": "It worked on a goose.",
+            "critical_success": "The swan accepts the loaf, climbs into the back seat and lets you pedal it round in state.",
+            "success": "The swan takes the loaf to the far bank and leaves you be.",
+            "mild_success": "The swan takes half and watches the rest closely.",
+            "mild_failure": "A goose arrives to ask why the swan got your loaf.",
+            "failure": "The swan has heard about you and geese, and hisses.",
+            "critical_failure": "Swan and goose both turn up, and the pedalo goes down with all loaves.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "pet_goose_vendetta",
+                        "option": "offer_a_peace_loaf",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
         },
     ],
 }

@@ -11,6 +11,21 @@ EVENT = {
         {
             "label": "Do the job properly",
             "description": "Wind the clocks. Water the thistles.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_vampire_phone",
+                                "outcome": "big_win",
+                                "option": "sit_down_and_teach_him",
+                            },
+                        ],
+                    },
+                    "success": "He sends you a message at every clock, beginning 'Dear friend'. You follow the list to the letter and he pays in old coins.",
+                    "failure": "The thistles die. He has already heard, by text, with his full titles.",
+                },
+            ],
             "critical_success": "Every clock strikes together for the first time since 1902. {vampire} is so moved that he gives you an heirloom you can sell for a great deal.",
             "success": "You follow the list to the letter. He pays you in heavy old coins.",
             "mild_success": "You do most of the list. He pays you in slightly fewer coins.",
@@ -43,6 +58,20 @@ EVENT = {
         {
             "label": "Have people over for board games",
             "description": "The house could do with the noise.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_vampire_board_game",
+                                "outcome": "win",
+                                "option": "invite_him_in",
+                            },
+                        ],
+                    },
+                    "success": "You remember how much that first game meant to him. He returns to a full table and asks, shyly, which colour is free.",
+                },
+            ],
             "critical_success": "He comes home early to a full table and a chair saved for him. It's the happiest anyone has seen him in an age.",
             "success": "A grand night. He returns to find a game in progress and asks, shyly, to join.",
             "mild_success": "He returns to a mess, but someone deals him in.",

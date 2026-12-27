@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   net_the_other_glove [internet_fame/other_glove.py]: return_it_to_the_real_owner on a big win (in 6 to 18 days)
+# --- End of story links ---
+
 # The Lost Glove Saga
 
 EVENT = {

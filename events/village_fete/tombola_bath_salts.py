@@ -35,6 +35,21 @@ EVENT = {
             "effects": {"social": "+S"},
             "checks": {"fitness": 1},
             "money_gained": {"critical_success": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_bath_salts_return",
+                                "option": "take_it_back_to_the_tombola",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The woman remembers who brought a tub back. She hands you the handle like it's the family silver, and you're a natural.",
+                    "failure": "The handle comes off. 'And we trusted you,' says the woman, 'after the tub.'",
+                }
+            ],
         },
         {
             "label": "Ask where the bath salts came from",

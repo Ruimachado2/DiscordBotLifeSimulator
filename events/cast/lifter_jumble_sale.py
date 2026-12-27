@@ -10,6 +10,21 @@ EVENT = {
         {
             "label": "Carry furniture with her",
             "description": "Bend at the knees.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_lifter_spot_you",
+                                "outcome": "win",
+                                "option": "train_with_her",
+                            },
+                        ],
+                    },
+                    "success": "All that training on the napkin plan pays off. You fill the hall by ten and she squeezes you until something clicks.",
+                    "failure": "You wrench your shoulder on a footstool. 'That's not on the napkin, pet,' she says, and fusses all day.",
+                },
+            ],
             "critical_success": "You shift a whole wardrobe by yourself. {lifter} has to sit down with pride.",
             "success": "Between you, the hall is filled by ten. She squeezes you until something clicks, pleasantly.",
             "mild_success": "You manage the chairs. She manages the rest.",
@@ -25,6 +40,20 @@ EVENT = {
         {
             "label": "Run the cake stall",
             "description": "Guard the flapjacks.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_lifter_passing_the_elbow",
+                                "outcome": "win",
+                                "option": "cheer_her_on_instead",
+                            },
+                        ],
+                    },
+                    "success": "You cheer every sale the way you cheered her melon, and trade is roaring. She slips you something for your trouble.",
+                },
+            ],
             "critical_success": "You sell every crumb and the roof is paid for twice over. {lifter} gives you a tip and a hug.",
             "success": "A roaring trade. She slips you something for your trouble.",
             "mild_success": "You sell most of it and eat a little.",
@@ -66,6 +95,47 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "failure_sets": {"cast": {"lifter": "-2"}},
+        },
+        {
+            "label": "Buckle on the fridge-lifter's belt",
+            "description": "You've earned it. Now use it.",
+            "conditions": {
+                "flags": [
+                    "item_fridge_lifters_belt",
+                ],
+            },
+            "critical_success": "You walk in with the other piano. {lifter} has to be given a chair and a sweet tea, and the town buys tickets to look at you both.",
+            "success": "You and she clear the hall in four minutes flat.",
+            "mild_success": "The belt does most of it. You do the rest.",
+            "mild_failure": "You lift the table with the cakes still on it.",
+            "failure": "You lift a man by mistake. He wasn't for sale.",
+            "critical_failure": "You lift the roof, the one that needed mending. It doesn't go back quite right, and you chip in.",
+            "checks": {
+                "fitness": 1,
+            },
+            "effects": {
+                "fitness": "+M",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "sets": {
+                "cast": {
+                    "lifter": "+2",
+                },
+                "rep": {
+                    "gym_chads": "+1",
+                },
+            },
+            "failure_sets": {
+                "cast": {
+                    "lifter": "-1",
+                },
+            },
         },
     ],
 }

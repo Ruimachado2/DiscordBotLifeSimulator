@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   play_sword_collector [amateur_dramatics/sword_collector.py]: ask_about_the_hum on high success (in 5 to 14 days)
+# --- End of story links ---
+
 # The Sword from the Props Box
 
 EVENT = {

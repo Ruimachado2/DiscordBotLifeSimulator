@@ -41,7 +41,19 @@ EVENT = {
                     "conditions": {"flags": ["mood_soggy"]},
                     "success": "You were soaked already, so there is nothing to lose. A perfect five, delivered like a professional.",
                     "failure": "You are too waterlogged to jump properly. You flop. A pigeon watches, unmoved.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_one_sided_rain",
+                                "option": "dance_in_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "A rain dancer of your experience knows a good puddle. It's a magnificent splash.",
+                },
             ],
         },
         {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sea_hut_second_note [seaside/hut_second_note.py]: any option except rent_it_to_strangers on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # Beach Hut Thirteen
 
 EVENT = {

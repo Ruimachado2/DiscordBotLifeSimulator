@@ -24,6 +24,19 @@ EVENT = {
                     "success": "You are a master baker. The result is obscene. {rival} looks from your cake to their swan and quietly takes the swan home.",
                     "failure": "Even a master baker can be too ambitious. It topples, and {rival} dines out on it.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_baker_borrowing",
+                                "outcome": "win",
+                                "option": "offer_to_help_bake_it",
+                            },
+                        ],
+                    },
+                    "success": "You learnt from the woman with the nine-foot sponge. Yours wins, and {rival} congratulates you through gritted teeth.",
+                    "failure": "It collapses in judging, just like that sponge at number 14 nearly did. {rival} wins.",
+                },
             ],
             "description": "Go big or go home.",
             "critical_success": "Your five-tier castle cake has a working drawbridge. The judges weep. {rival} stares at it for a long time, then claps, slowly.",
@@ -57,6 +70,20 @@ EVENT = {
         {
             "label": "Offer to team up",
             "description": "Two bakers, one cake, no losers.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_cook_school_seconds",
+                                "outcome": "win",
+                                "option": "ask_for_the_recipe",
+                            },
+                        ],
+                    },
+                    "success": "You bring the recipe off the napkin and {rival} brings the swan. Together it wins, and it's almost nice.",
+                },
+            ],
             "critical_success": "You and {rival} bake together and win, and somewhere between the sponge and the icing, you become friends. Sort of.",
             "success": "{rival} agrees, surprised. Your joint cake wins. You both pose with the trophy and it's almost nice.",
             "mild_success": "{rival} agrees, but you argue about the icing all afternoon. You come third, together.",

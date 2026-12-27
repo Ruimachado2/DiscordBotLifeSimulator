@@ -15,6 +15,20 @@ EVENT = {
         {
             "label": "Sign up for an evening course",
             "description": "Pottery, Spanish, coding: there's an exam at the end.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_dragon_courtesy_call",
+                                "outcome": "win",
+                                "option": "ask_him_about_the_tax_rules",
+                            },
+                        ],
+                    },
+                    "success": "After a dragon on tax rules, an evening class feels like a holiday. You love it, and the exam is in a few days.",
+                },
+            ],
             "critical_success": "You turn out to be a natural. The tutor uses your work as the example, and the exam is in a few days.",
             "success": "You sign up, buy a very serious notebook and love the first class. The exam is in a few days.",
             "mild_success": "The course is great, but you sit next to someone who answers every question before it's asked. The exam is in a few days.",
@@ -30,6 +44,21 @@ EVENT = {
             "label": "Study at the library",
             "sets": {"flags": ["mood_inspired"]},
             "description": "Free books, quiet tables, a librarian who sees all.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_librarian_truce",
+                                "outcome": "win",
+                                "option": "offer_to_volunteer_instead",
+                            },
+                        ],
+                    },
+                    "success": "The staff remember your trolley work and give you the good chair. You leave with a head full of facts.",
+                    "failure": "You read the same paragraph for three hours. A librarian you once shelved beside brings you a bookmark.",
+                },
+            ],
             "critical_success": "You find a book that changes how you think about everything. The librarian gives you a nod of deep respect.",
             "success": "A long, quiet afternoon of reading. You leave with a head full of facts and a strong desire to share them.",
             "mild_success": "You learn quite a lot, mostly about the man at the next table who reads with his lips moving.",
@@ -38,6 +67,51 @@ EVENT = {
             "critical_failure": "You knock over an entire bookshelf, which knocks over the next one. The librarian's silence is the loudest thing you've ever heard.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "academics": "+S", "stress": "-XS"},
+        },
+        {
+            "label": "Ask Mrs Quill for a reading list",
+            "description": "Quietly. She'll have one ready.",
+            "conditions": {
+                "cast": {
+                    "librarian": {
+                        "min": 1,
+                    },
+                },
+                "flags": [
+                    "-wanted_librarians",
+                ],
+                "not_happened": [
+                    {
+                        "event": "ambush_librarians",
+                        "option": "turn_the_head_librarian_into_a_frog",
+                        "outcome": "win",
+                    },
+                ],
+            },
+            "critical_success": "The list is so exactly right that you read all night and wake up cleverer. She laminates your name.",
+            "success": "Six books, each better than the last. You've rarely learnt so much.",
+            "mild_success": "You get through two of them.",
+            "mild_failure": "The first one is about bookmarks.",
+            "failure": "The list is in her shorthand.",
+            "critical_failure": "The books are all about returning things on time. It feels pointed.",
+            "checks": {
+                "intelligence": 1,
+            },
+            "effects": {
+                "intelligence": "+M",
+                "academics": "+S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "sets": {
+                "cast": {
+                    "librarian": "+1",
+                },
+                "flags": [
+                    "mood_inspired",
+                ],
+            },
         },
     ],
 }

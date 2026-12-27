@@ -52,6 +52,18 @@ EVENT = {
                     },
                     "success": "You've faced a tribunal in this cul-de-sac. You give both sides the look Mr Pemberton gave you, and they lower their weapons.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_contested_bench",
+                                "option": "offer_to_share",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Anyone who can share a bench can share a street, you say. Both sides lower their weapons.",
+                },
             ],
             "description": "Arms out, voice calm. It's the bravest thing you can do, and the daftest.",
             "difficulty": "hard",

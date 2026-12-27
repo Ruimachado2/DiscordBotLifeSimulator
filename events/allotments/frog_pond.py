@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   allot_frog_thanks [allotments/frog_thanks.py]: join_the_frogs on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # The Pond on Plot Nine
 
 EVENT = {

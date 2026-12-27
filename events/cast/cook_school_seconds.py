@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_cook_the_napkin [cast/cook_the_napkin.py]: ask_for_the_recipe on a win (in 8 to 25 days), if its conditions hold
+# --- End of story links ---
+
 # Mrs Crumb has one portion of seconds left at school.
 
 EVENT = {
@@ -11,6 +16,21 @@ EVENT = {
         {
             "label": "Ask nicely",
             "description": "Manners. A bold tactic.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_cook_arrives",
+                                "outcome": "win",
+                                "option": "offer_to_help_wash_up",
+                            },
+                        ],
+                    },
+                    "success": "'You're my washer-up,' says {cook}, and the crumble is yours, with custard, before you've finished asking.",
+                    "failure": "'Washing up doesn't get you out of speaking clearly,' says {cook}, as the queue copies your wobbly 'please'.",
+                },
+            ],
             "critical_success": "{cook} produces a second tray from under the counter that was yours all along. You are briefly the most popular person in school.",
             "success": "The crumble is yours, with custard. {cook} says it's nice to be asked.",
             "mild_success": "You get half, and no custard. It's still a win.",

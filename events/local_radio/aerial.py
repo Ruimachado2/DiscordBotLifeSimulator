@@ -30,6 +30,21 @@ EVENT = {
                 "failure": "-S",
             },
             "deadly": "Gave their life so that Puddle FM could reach the bypass.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fitness_endless_rope",
+                                "option": "climb_to_the_very_top",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After the school rope, a carpet shop roof is nothing. Fixed. You get a fee and a warm feeling.",
+                    "failure": "You reach for the gutter like it's the school rope. It isn't, and it comes with you.",
+                },
+            ],
         },
         {
             "label": "Wrap it in kitchen foil",

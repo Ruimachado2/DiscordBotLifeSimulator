@@ -90,5 +90,30 @@ EVENT = {
             "followup": {"event": "heist_the_night", "in_days": 1},
             "failure_followup": {"event": "heist_the_night", "in_days": 1},
         },
+        {
+            "label": "Go in costume",
+            "description": "The society's cupboard is very deep.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "play_costume_cupboard",
+                        "option": "go_all_the_way_in",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Mr Throgmorton takes you for a visiting dignitary and walks you round the trophy cabinet himself. You have the blueprints.",
+            "success": "Nobody looks twice at a person in a frock coat at a vegetable show. You have the blueprints.",
+            "mild_success": "The coat itches, but you get the lay of the tent. You have the blueprints.",
+            "mild_failure": "Someone asks you to open the show, and you flee.",
+            "failure": "You're recognised by the whole amateur dramatic society, loudly.",
+            "critical_failure": "Your sleeve catches a guy rope and takes down the produce tent, with you in period dress.",
+            "checks": {"social": 1},
+            "sets": {"flags": ["heist_blueprints"]},
+            "failure_sets": {"flags": ["heist_suspected"]},
+            "followup": {"event": "heist_the_night", "in_days": 1},
+            "failure_followup": {"event": "heist_the_night", "in_days": 1},
+            "effects": {"happiness": "+S"},
+        },
     ],
 }

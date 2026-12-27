@@ -1,5 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
+#   mus_toffee_bag [museum/toffee_bag.py]: donate_the_brown_thing on mild failure (in 2 to 6 days)
 #   mus_your_display [museum/your_display.py]: donate_the_spoon on a win (in 3 days)
 # --- End of story links ---
 

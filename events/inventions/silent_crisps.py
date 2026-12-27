@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   invent_silent_supper [inventions/silent_supper.py]: give_them_to_a_library on a big win (in 4 to 10 days), if its conditions hold
+# --- End of story links ---
+
 # The Silent Crisp
 
 EVENT = {

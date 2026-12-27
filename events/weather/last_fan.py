@@ -83,6 +83,21 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_freezer_window",
+                                "option": "knock_politely",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You spend a blissful afternoon beside the fish fingers, checking each bag for tiny lit windows.",
+                    "failure": "You peer too far into a chest freezer looking for tiny windows, get shut in and come out blue.",
+                },
+            ],
         },
     ],
 }

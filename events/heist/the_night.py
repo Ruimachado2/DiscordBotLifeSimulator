@@ -56,6 +56,20 @@ EVENT = {
             "sets": {"flags": ["heist_has_marrow"]},
             "followup": {"event": "heist_the_getaway", "in_days": 1},
             "failure_followup": {"event": "heist_the_alarm", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_opening_night",
+                                "option": "play_it_as_rehearsed",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You walk on as if it's opening night, pick up the marrow and exit stage left.",
+                }
+            ],
         },
         {
             "label": "Dress as a giant prize marrow",
@@ -73,6 +87,21 @@ EVENT = {
             "sets": {"flags": ["heist_has_marrow"]},
             "followup": {"event": "heist_the_getaway", "in_days": 1},
             "failure_followup": {"event": "heist_the_alarm", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_panto_horse",
+                                "option": "be_the_back_legs",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After the back half of a horse, a whole marrow is luxury. You grab the real one and waddle off.",
+                    "failure": "The costume gets stuck in the doorway. You've had this trouble with a horse. No marrow.",
+                }
+            ],
         },
         {
             "label": "Use Dennis's key",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   mus_mermaid_petition [museum/mermaid_petition.py]: tell_the_truth on a big win (in 3 to 8 days)
+# --- End of story links ---
+
 # The Genuine Mermaid
 
 EVENT = {
@@ -62,6 +67,20 @@ EVENT = {
                 "stress": "-S",
             },
             "difficulty": "easy",
+        },
+        {
+            "label": "Give a short lecture on it",
+            "description": "You did not get a degree for nothing.",
+            "conditions": {"experiences": ["degree"]},
+            "critical_success": "Your lecture on the history of fake mermaids is so good the museum pays you to do it weekly.",
+            "success": "Kipper and doll are both explained, and both somehow more wonderful for it.",
+            "mild_success": "The visitor follows as far as the second footnote.",
+            "mild_failure": "Your degree wasn't in this, and it shows.",
+            "failure": "The visitor has a better degree, in fish.",
+            "critical_failure": "You talk until the lights go off. The mermaid is the only one left.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+M", "social": "+XS"},
+            "money_gained": {"critical_success": "+S"},
         },
     ],
 }

@@ -25,6 +25,13 @@ EVENT = {
             "effects": {"stress": "-M", "money": "-S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["-gone_mad"]},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "strange_mood_fell_creation"}]},
+                    "success": "They talk about the fell mood at last, scraping and all. Slowly, the world comes back into focus.",
+                    "failure": "The doctor asks about the night behind the door, and they introduce the armchair instead.",
+                },
+            ],
         },
         {
             "label": "Rest, routine and long walks",
@@ -69,6 +76,21 @@ EVENT = {
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-gone_mad"]},
+        },
+        {
+            "label": "Let Crumbles sit with them",
+            "description": "A warm friend who talks back properly.",
+            "critical_success": "Crumbles talks more sense than any armchair. By morning they're entirely themselves, and very well fed.",
+            "success": "Crumbles and hot toast win the argument. The armchair goes back to being furniture.",
+            "mild_success": "Crumbles helps a great deal. The armchair still gets the odd nod.",
+            "mild_failure": "Crumbles and the armchair get into a row, and they referee.",
+            "failure": "Crumbles takes the armchair's side.",
+            "critical_failure": "The three of them form a committee.",
+            "effects": {"happiness": "+M", "stress": "-M"},
+            "sets": {"flags": ["-gone_mad"]},
+            "failure_effects": {"stress": "+S"},
+            "checks": {"happiness": 1},
+            "conditions": {"flags": ["pet_toaster"]},
         },
     ],
 }

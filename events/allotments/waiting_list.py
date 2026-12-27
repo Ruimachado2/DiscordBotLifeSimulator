@@ -39,6 +39,21 @@ EVENT = {
             "critical_failure": "You sit in the wrong deckchair. It has been empty since a retirement nobody will discuss.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "intelligence": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_weeding_hours",
+                                "option": "ask_about_every_plant",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "One of them knows the gentleman you weeded for. You are in: two seedlings and a turn with the flask.",
+                    "failure": "You call a leek a spring onion. 'And after all he taught you,' says one.",
+                }
+            ],
         },
         {
             "label": "Put down a lot of old carpet",

@@ -65,5 +65,27 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
         },
+        {
+            "label": "Run it at Brenda pace",
+            "description": "Seventy, and never late.",
+            "critical_success": "Brenda shouts from the pavement the whole way and you finish ahead of the carrot, the pea and two club runners.",
+            "success": "Kicking for your life in a pool has done wonders on land. A strong, cheerful finish.",
+            "mild_success": "You miss the water badly, but you wade on to the line.",
+            "mild_failure": "Your knees remember their formal complaint and file it again.",
+            "failure": "You try a high kick at kilometre two and sit down in the road.",
+            "critical_failure": "Brenda appears at your side, unsatisfied, and makes you do the whole course again.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "swim_aqua_aerobics",
+                        "option": "keep_up_with_brenda",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "effects": {"fitness": "+M", "happiness": "+M"},
+            "failure_effects": {"health": "-S"},
+            "sets": {"experiences": ["ran_a_10k"]},
+        },
     ],
 }

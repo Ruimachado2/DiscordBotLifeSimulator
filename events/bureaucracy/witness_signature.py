@@ -68,5 +68,23 @@ EVENT = {
                 },
             ],
         },
+        {
+            "label": "Ask the charity shop manageress",
+            "description": "One afternoon felt like two years.",
+            "conditions": {
+                "happened": [
+                    {"event": "thrift_first_shift", "option": "master_the_till", "outcome": "win"}
+                ]
+            },
+            "critical_success": "'Anyone who can work that till,' she says, and signs with a flourish and a biscuit.",
+            "success": "She signs on the counter without reading it.",
+            "mild_success": "She signs, if you'll price a box of mugs.",
+            "mild_failure": "She signs in the wrong box.",
+            "failure": "She can't find her glasses and you can't find her again.",
+            "critical_failure": "She witnesses that the till has been sticking ever since you left.",
+            "effects": {"stress": "-M"},
+            "checks": {"social": 1},
+            "failure_effects": {"stress": "+S"},
+        },
     ],
 }

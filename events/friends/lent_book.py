@@ -62,6 +62,19 @@ EVENT = {
             "critical_failure": "A visitor picks it up and reads a note aloud at the dinner table.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_stamp_society",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The book sits on the shelf beside your stamp album, and sulks.",
+                },
+            ],
         },
     ],
 }

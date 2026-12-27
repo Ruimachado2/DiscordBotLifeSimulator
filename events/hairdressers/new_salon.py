@@ -43,6 +43,17 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"happiness": "-M"},
             "difficulty": "hard",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "hair_hat_weather", "option": "show_it_off", "outcome": "win"}
+                        ]
+                    },
+                    "success": "You've talked a stranger haircut than this into being a style. They accept it.",
+                    "failure": "'That's what you said about the last one,' they reply.",
+                },
+            ],
         },
         {
             "label": "Cross the road",

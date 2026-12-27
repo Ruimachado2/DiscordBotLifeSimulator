@@ -48,6 +48,14 @@ EVENT = {
                     },
                     "success": "You've stacked chairs in worse conditions, at 3 a.m., for a chirp. The bulb is in first go.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "diy_ladder_wobble", "option": "top_step", "outcome": "loss"}
+                        ]
+                    },
+                    "success": "After the business with the top step, you check every chair twice. The hall is bright again.",
+                },
             ],
         },
         {

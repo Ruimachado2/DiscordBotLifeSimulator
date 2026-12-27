@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   post_grand_reopening [post_office/grand_reopening.py]: collect_signatures on a win (in 6 to 15 days); march_on_the_council on a big win (in 6 to 15 days)
+# --- End of story links ---
+
 # Save Our Post Office
 
 EVENT = {
@@ -33,6 +38,27 @@ EVENT = {
                     "neighbours": "+2",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_forty_years_late",
+                                "option": "deliver_it_yourself",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Number 9 signs first and tells the whole street what you did with that letter. Four hundred signatures.",
+                    "failure": "You stop at number 9 for cake, leave the clipboard there and lose an afternoon.",
+                },
+                {
+                    "conditions": {
+                        "flags": ["elected_councillor"],
+                    },
+                    "success": "A councillor with a clipboard is hard to refuse. Four hundred signatures, and the council agrees with itself.",
+                },
+            ],
         },
         {
             "label": "March on the council",

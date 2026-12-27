@@ -77,6 +77,18 @@ EVENT = {
                     "success": "'Back again?' says the Tuesday support group. They've kept your lily-shaped chair. Someone brings flies.",
                     "failure": "The support group have voted: once is bad luck, twice is carelessness. They stare at you. Ribbit.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_frogs_in_wellies",
+                                "option": "negotiate_terms",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Word of the Treaty of the Left Boot has reached the pond. They make room and someone brings flies.",
+                },
             ],
             "description": "They might know how to turn back.",
             "critical_success": "The other frogs are former humans, and one used to be a chef. The support group now has catering, a newsletter and a Tuesday disco.",

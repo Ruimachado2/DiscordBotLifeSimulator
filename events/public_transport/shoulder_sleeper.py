@@ -53,6 +53,21 @@ EVENT = {
                 "stress": "+S",
                 "health": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_shoulder_sleeper",
+                                "option": "stay_until_he_wakes",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It's the man in the cardigan again. He wakes two stops later, says 'you!' and insists on buying you a tea.",
+                    "failure": "It's him again, and he's brought a pillow. You miss your evening entirely.",
+                },
+            ],
         },
         {
             "label": "Cough sharply",

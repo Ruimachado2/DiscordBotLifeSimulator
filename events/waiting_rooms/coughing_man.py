@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wait_lozenge_man [waiting_rooms/lozenge_man.py]: offer_him_a_lozenge on a win (in 4 to 12 days)
+# --- End of story links ---
+
 # The Seat by the Cougher
 
 EVENT = {
@@ -19,6 +24,21 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-M"},
             "money_gained": {"critical_success": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "ail_bug_going_round",
+                                "option": "soldier_on_as_normal",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "You've had the worst this town can sneeze at you, and nothing gets through.",
+                    "failure": "You soldiered through one bug already. This one has a second verse.",
+                },
+            ],
         },
         {
             "label": "Stand by the door",

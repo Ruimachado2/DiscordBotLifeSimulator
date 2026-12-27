@@ -64,5 +64,26 @@ EVENT = {
                 "social": "+XS",
             },
         },
+        {
+            "label": "Ride it out on the octopus",
+            "description": "You two have history.",
+            "critical_success": "You and the octopus take the big one together and sail the length of the pool to applause.",
+            "success": "The octopus remembers you. You rise and fall like royalty and never get your hair wet.",
+            "mild_success": "A fine ride until the octopus turns round and you're underneath.",
+            "mild_failure": "It is a different octopus and it wants nothing to do with you.",
+            "failure": "The octopus throws you at the first wave.",
+            "critical_failure": "You and the octopus go through the double doors into the yoga class.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "swim_inflatable_session",
+                        "option": "lie_on_the_octopus",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "effects": {"happiness": "+L", "stress": "-S"},
+            "failure_effects": {"health": "-S"},
+        },
     ],
 }

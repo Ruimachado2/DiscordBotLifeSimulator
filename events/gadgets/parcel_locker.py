@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   tech_locker_night_off [gadgets/locker_night_off.py]: sweet_talk_the_locker on a big win (in 2 to 7 days)
+# --- End of story links ---
+
 # Locker Fourteen Says No
 
 EVENT = {
@@ -21,6 +26,13 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"rep": {"appliances": {"min": 4}}},
+                    "success": "'Why didn't you say? You're a friend of the family.' It steps aside before the code's even up.",
+                    "mild_failure": "It says it'd love to, you being such a friend to appliances, but rules are rules.",
+                },
+            ],
         },
         {
             "label": "Sweet-talk the locker",
@@ -63,6 +75,21 @@ EVENT = {
             "money_gained": {"critical_success": "+S"},
             "difficulty": "easy",
             "effects": {"stress": "-XS"},
+        },
+        {
+            "label": "Listen to the lock",
+            "description": "You have certain skills now.",
+            "critical_success": "It clicks open so sweetly that the locker asks you to do it again, for the pleasure.",
+            "success": "Click, click, parcel. The locker pretends it opened the door itself.",
+            "mild_success": "It opens, eventually, with a lot of tutting.",
+            "mild_failure": "It hums loudly so you can't hear the tumblers.",
+            "failure": "Wrong locker. You have a stranger's slippers to put back.",
+            "critical_failure": "Security Phil recognises the technique and you're billed for a new lock.",
+            "money_lost": {"critical_failure": "-S"},
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "happiness": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "conditions": {"flags": ["heist_safecracker"]},
         },
     ],
 }

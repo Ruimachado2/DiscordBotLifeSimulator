@@ -40,6 +40,18 @@ EVENT = {
                     "mild_success": "Your reply is printed under an old photo of sixty gnomes on your lawn.",
                     "success": "You remind the editor who saw off sixty gnomes on this street. A very nice apology follows.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_sponge_entry",
+                                "option": "borrow_a_shop_one_and_rough_it_up",
+                                "outcome": "critical_failure",
+                            }
+                        ]
+                    },
+                    "failure": "The next issue has a whole column about 'honesty', illustrated with a barcode.",
+                },
             ],
             "description": "Politely, firmly and with a lot of adjectives.",
             "critical_success": "Your letter is printed in full on the front page, and the editor asks you to join the committee. It turns out the committee is delighted to have you.",

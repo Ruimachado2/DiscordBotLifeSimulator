@@ -23,6 +23,20 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"health": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_guard_the_icing",
+                                "option": "test_a_tiny_corner",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You're a practised taster of cakes that aren't yours. You declare it excellent, and survive.",
+                },
+            ],
         },
         {
             "label": "Be his assistant",

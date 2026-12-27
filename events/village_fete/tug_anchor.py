@@ -19,6 +19,13 @@ EVENT = {
             "failure_effects": {"health": "-M"},
             "checks": {"fitness": 1},
             "difficulty": "hard",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_gym"]},
+                    "success": "Bernadette taught you where to put your feet. A long, grunting victory, and somewhere a Chad is weeping with pride.",
+                    "failure": "Your back announces its retirement, and the Gym Chads rush over to be very sad about it with you.",
+                }
+            ],
         },
         {
             "label": "Shout the rhythm",
@@ -46,6 +53,20 @@ EVENT = {
             "conditions": {"flags": ["item_car"], "experiences": ["driving"]},
             "money_lost": {"mild_failure": "-S", "failure": "-S", "critical_failure": "-M"},
             "failure_sets": {"rep": {"council": "-1"}},
+        },
+        {
+            "label": "Loop your ball and chain round a post",
+            "description": "Grizelda need never know.",
+            "conditions": {"flags": ["ball_and_chain"]},
+            "critical_success": "The rope could pull down a church and you wouldn't move. They name the post after you.",
+            "success": "The iron holds. The other village pulls itself into a heap.",
+            "mild_success": "You stay put, though the ball drags a furrow to the cake tent.",
+            "mild_failure": "The chain snags the referee, who's cross about it.",
+            "failure": "The post comes up and you go with it, ball and all.",
+            "critical_failure": "Grizelda notices. The ball rolls off down the field, taking you and both teams.",
+            "effects": {"happiness": "+M", "social": "+S"},
+            "checks": {"fitness": 1},
+            "failure_effects": {"health": "-S"},
         },
     ],
 }

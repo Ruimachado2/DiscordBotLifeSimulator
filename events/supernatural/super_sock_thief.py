@@ -64,6 +64,21 @@ EVENT = {
             "critical_failure": "The charity shop's whole stock turns out to be odd socks the next day, and you are blamed. You pay a small fine for the confusion.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+S", "money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_black_ice",
+                                "option": "put_socks_over_your_shoes",
+                                "outcome": "critical_success",
+                            }
+                        ]
+                    },
+                    "success": "Since your craze for socks over shoes, odd ones are in demand. The shop says it's the best donation this month.",
+                    "mild_success": "The shop takes them for the next icy morning.",
+                },
+            ],
         },
         {
             "label": "Wear them all at once",

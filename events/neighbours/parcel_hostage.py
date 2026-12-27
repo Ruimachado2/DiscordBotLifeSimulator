@@ -38,6 +38,20 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"health": "-L"},
             "deadly": "Fell on a neighbour's prize cactus collection rescuing a parcel",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_welly_in_oak",
+                                "option": "climb_up_after_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After the oak at the fête, a back window is nothing. You rescue your parcel and leave a single custard cream.",
+                }
+            ],
         },
         {
             "label": "Call the delivery company",

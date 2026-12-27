@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   diy_late_sander [diy/late_sander.py]: volunteer_on_the_desk on a win (in 3 to 9 days)
+# --- End of story links ---
+
 # The Tool Library
 
 EVENT = {
@@ -8,6 +13,24 @@ EVENT = {
     "options": [
         {
             "label": "Borrow the sander",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "diy_late_sander", "option": "ask_nicely", "outcome": "win"}
+                        ]
+                    },
+                    "success": "You know what becomes of late borrowers, having fetched from one. A smooth job, back early.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "diy_neighbour_drill", "option": "lend_it", "outcome": "loss"}
+                        ]
+                    },
+                    "success": "After what happened to your drill, you treat the sander like a newborn. Returned on time.",
+                },
+            ],
             "description": "Live dangerously.",
             "critical_success": "You sand everything in sight to a silken finish, return it early and are made Member of the Month.",
             "success": "A smooth job, returned on time.",

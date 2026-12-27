@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   season_snow_war_truce [seasonal/snow_war_rematch.py]: start_a_street_snow_war (in 2 to 5 days)
+# --- End of story links ---
+
 # Snowed In
 
 EVENT = {
@@ -26,6 +31,19 @@ EVENT = {
                     "conditions": {"flags": ["item_car"]},
                     "success": "You dig a proud path, find the car and pat its frozen roof. It isn't going anywhere either.",
                     "failure": "You dig with great energy, find your own wing mirror with the shovel and then your back clicks.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_waiting_list",
+                                "option": "dig_the_whole_lot_over",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After Plot 14, snow is nothing. You dig a path as straight as a row of leeks.",
+                    "failure": "You dig as you dug Plot 14, straight into the neighbour's hedge. Your back remembers both.",
                 },
             ],
             "checks": {"health": 1},

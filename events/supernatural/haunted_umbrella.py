@@ -63,7 +63,20 @@ EVENT = {
                 {
                     "conditions": {"flags": ["-has_job"]},
                     "critical_success": "You get soaked but, halfway there, the rain turns into a short sparkle of sunshine and a rainbow. You feel alive, and the whole bus sees it.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_one_sided_rain",
+                                "option": "dance_in_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've danced in worse. You stride off singing while the umbrella sulks on the hook.",
+                    "failure": "You try a little dance and go over on a drain cover. The umbrella laughs.",
+                },
             ],
             "checks": {"health": 1, "fitness": 1},
             "effects": {"fitness": "+XS", "stress": "+XS"},

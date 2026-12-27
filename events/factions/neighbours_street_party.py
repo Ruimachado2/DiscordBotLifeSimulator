@@ -31,6 +31,18 @@ EVENT = {
                     "mild_success": "Your speech drifts into bin policy, but they're fond of you.",
                     "failure": "You slip into your campaign speech. Somebody heckles for the goat.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_runaway_gazebo",
+                                "option": "grab_a_leg",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You open with the day you brought the gazebo down, though they all saw it. Cheers, and cake the size of a brick.",
+                },
             ],
         },
         {

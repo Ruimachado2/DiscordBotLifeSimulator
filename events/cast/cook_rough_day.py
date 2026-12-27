@@ -9,6 +9,21 @@ EVENT = {
         {
             "label": "Tuck in",
             "description": "Before it goes cold.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_cook_school_seconds",
+                                "outcome": "win",
+                                "option": "let_someone_else_have_it",
+                            },
+                        ],
+                    },
+                    "success": "Pudding is crumble, the whole dish. 'You gave yours away once,' says {cook}. 'This is that one, with interest.'",
+                    "failure": "You burn your mouth on the crumble you once gave away. It has stayed very hot.",
+                },
+            ],
             "critical_success": "Every mouthful puts something right. By pudding you can't remember what was wrong.",
             "success": "It's exactly as you like it. You feel human again, or near enough.",
             "mild_success": "It helps. Not everything, but it helps.",
@@ -39,6 +54,21 @@ EVENT = {
         {
             "label": "Cook for her instead",
             "description": "When did anyone last feed her?",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_cook_school_seconds",
+                                "outcome": "win",
+                                "option": "ask_for_the_recipe",
+                            },
+                        ],
+                    },
+                    "success": "You make her own crumble. She eats it in silence, then says, 'Somebody listened,' and gives you nine out of ten.",
+                    "failure": "You attempt her own crumble. She can tell exactly which line of the napkin you skipped.",
+                },
+            ],
             "critical_success": "{cook} takes one bite, goes very quiet and says nobody has cooked for her in years. She asks for the recipe.",
             "success": "She clears the plate and gives you eight out of ten, which from her is a knighthood.",
             "mild_success": "She eats most of it, bravely.",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   thrift_tomorrows_complaint [charity_shop/tomorrows_complaint.py]: buy_the_warm_one on extreme failure (next day)
+# --- End of story links ---
+
 # The Fifty Pence Box
 
 EVENT = {
@@ -48,6 +53,13 @@ EVENT = {
             "checks": {"fitness": 1, "happiness": 1},
             "money_gained": {"critical_success": "+S"},
             "money_lost": {"failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["signed_rockstar"]},
+                    "success": "You tell two pensioners what's wrong with the bass line, then dance to it anyway. The best ten minutes of the week.",
+                    "failure": "A real recording artist, they say, ought to know where his hips are. The glassware agrees.",
+                }
+            ],
         },
     ],
 }

@@ -50,7 +50,20 @@ EVENT = {
                     "conditions": {"partner": ["dating", "married"]},
                     "success": "You shout everything into the wind. When you've done, {partner} is at the bottom with the car and a flask.",
                     "failure": "You roll back down, shouting. {partner}, who followed the bus, watches all of it.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "meltdown_off_grid",
+                                "option": "climb_the_hill_and_shout",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It's your hill now. You shout everything into the wind and walk down lighter.",
+                    "mild_failure": "A farmer shouts back to say that it's still his hill.",
+                },
             ],
         },
         {
@@ -91,6 +104,21 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M", "money": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_route_with_your_name",
+                                "option": "cut_the_ribbon",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It's the route with your name on. The driver takes you home personally, you have a bath and the meltdown passes.",
+                    "failure": "Even the bus with your name on it goes the wrong way. It takes two days to get home.",
+                },
+            ],
         },
         {
             "label": "Turn up on your old mentor's doorstep",

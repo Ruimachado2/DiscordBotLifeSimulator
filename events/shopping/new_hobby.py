@@ -47,6 +47,21 @@ EVENT = {
         {
             "label": "Fit a fancy kitchen",
             "description": "For your cooking phase.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_baker_borrowing",
+                                "outcome": "win",
+                                "option": "offer_to_help_bake_it",
+                            },
+                        ],
+                    },
+                    "success": "Number 14 comes to inspect the oven and approves. You can now hold your end of any sponge.",
+                    "failure": "The kitchen arrives bright mustard. Number 14 says nothing has ever risen in a mustard kitchen. It's yours.",
+                },
+            ],
             "critical_success": "The showroom model is on clearance, copper pans included. Your new fancy kitchen gleams, and your first soufflé rises like a hot-air balloon.",
             "success": "Your fancy kitchen has an island, a tap that does sparkling water and a drawer that closes itself. You cook a risotto and weep with pride.",
             "mild_success": "The kitchen is gorgeous, but the oven has 47 settings and you only understand 'off'. You make excellent toast.",

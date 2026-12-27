@@ -35,6 +35,16 @@ EVENT = {
             "checks": {"social": 1},
             "sets": {"rep": {"neighbours": "+1"}},
             "failure_sets": {"rep": {"neighbours": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["war_peace"]},
+                    "success": "The whole street crowds round, and somebody finds a tiny Znarf on the pavement, waving. There's a party.",
+                },
+                {
+                    "conditions": {"flags": ["war_street_won"]},
+                    "success": "Everyone's charmed, especially by the one tiny saucer, leaving. Mr Pemberton asks to keep that piece.",
+                },
+            ],
         },
         {
             "label": "Put it at the bottom of the pile",

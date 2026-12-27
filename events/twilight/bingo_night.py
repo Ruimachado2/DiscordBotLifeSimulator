@@ -26,6 +26,18 @@ EVENT = {
                     "failure": "Your card has the wrong number on it. 'And that,' says Maureen, 'is why some of us didn't vote for you.'",
                     "critical_success": "A perfect card. Maureen asks if you'd like to open the hall extension you never quite got built. You wave regally with a tin of biscuits.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_forty_two",
+                                "option": "buy_a_long_strip",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "critical_success": "You have the raffle luck. The hamper, the voucher and the tin are all yours.",
+                },
             ],
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "money": "+S"},

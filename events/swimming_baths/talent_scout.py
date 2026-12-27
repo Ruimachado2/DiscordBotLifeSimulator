@@ -73,5 +73,22 @@ EVENT = {
                 "flags": ["mood_soggy"],
             },
         },
+        {
+            "label": "Show her your flume landing",
+            "description": "She should see the whole range.",
+            "critical_success": "You act out the whole Kraken landing on dry tiles. She signs you up as captain and writes 'fearless' twice.",
+            "success": "She has heard about you and the flume. She offers you the good board before you've even asked.",
+            "mild_success": "She admires it, but says the team dives into water, mostly on purpose.",
+            "mild_failure": "You skid further than planned and finish among the floats.",
+            "failure": "She says there is no medal for going head first down a tube, and takes her tracksuit elsewhere.",
+            "critical_failure": "You demonstrate on the wet stairs and take her down with you.",
+            "conditions": {
+                "happened": [
+                    {"event": "swim_big_slide", "option": "go_down_head_first", "outcome": "win"}
+                ]
+            },
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
     ],
 }

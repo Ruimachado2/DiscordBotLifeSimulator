@@ -24,6 +24,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_new_salon",
+                                "option": "confess_everything",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You nod warmly. After last time you're not risking the salon over the road again.",
+                    "failure": "They ask you to say it again, louder, so it can be heard across the road.",
+                },
+            ],
         },
         {
             "label": "Ask for a change",

@@ -23,6 +23,32 @@ EVENT = {
         },
         {
             "label": "Build it alone",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_garage_boot_bench",
+                                "option": "carry_it_home",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It takes all day, but the shed goes up round your great oak workbench.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_garage_boot_bench",
+                                "option": "fetch_it_in_your_car",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It takes all day, but the workbench you drove home finally has a roof over it.",
+                },
+            ],
             "description": "Two hours, one hero.",
             "critical_success": "You finish it single-handed and it's so fine that someone offers to rent it.",
             "success": "It takes all day, but it's a proper shed.",

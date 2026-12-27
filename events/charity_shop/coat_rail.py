@@ -24,6 +24,21 @@ EVENT = {
             "checks": {"happiness": 1},
             "money_gained": {"critical_success": "+M"},
             "money_lost": {"critical_failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "thrift_coat_note",
+                                "option": "take_the_coat_back_to_the_shop",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It's the same coat. You buy it again, and it settles on your shoulders as if it had been waiting.",
+                    "failure": "It's the same coat, and it hasn't forgiven you for taking it back. It takes three tries to get on, and down comes the rail.",
+                }
+            ],
         },
         {
             "label": "Search the pockets first",

@@ -23,6 +23,20 @@ EVENT = {
             "critical_failure": "You answer 'Paris' to every question, including 'What's your team name?'. It's printed in the local paper.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M", "intelligence": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_stamp_society",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The final question is about perforations. Nobody else in the building stands a chance.",
+                    "failure": "The one stamp question of the night comes up and you blank. The Society will hear of this.",
+                },
+            ],
         },
         {
             "label": "Spy on the spies",

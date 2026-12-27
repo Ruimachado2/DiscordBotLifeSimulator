@@ -46,6 +46,13 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M"},
             "failure_sets": {"flags": ["mood_insufferable"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["signed_rockstar"]},
+                    "success": "You have a record deal and it has a volume knob. No contest.",
+                    "failure": "It plays your own single over the top of you, slightly faster.",
+                },
+            ],
         },
         {
             "label": "Pull the plug",

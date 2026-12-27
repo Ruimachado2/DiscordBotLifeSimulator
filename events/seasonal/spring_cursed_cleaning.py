@@ -57,6 +57,20 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"stress": "-M", "health": "+XS"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_rhubarb",
+                                "option": "move_the_boundary_string",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The doll goes in among the rhubarb you so cunningly won, and stays there.",
+                }
+            ],
         },
         {
             "label": "Adopt it as a house guest",

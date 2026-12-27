@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   park_jogger_lesson [the_park/jogger_lesson.py]: race_him on a big win (in 3 to 9 days)
+# --- End of story links ---
+
 # The Smug Jogger
 
 EVENT = {
@@ -8,6 +13,20 @@ EVENT = {
     "options": [
         {
             "label": "Race him",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_outdoor_gym",
+                                "option": "do_the_full_circuit",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "All those squeaky machines pay off. You pass him humming the first few notes of the anthem.",
+                },
+            ],
             "description": "One lap. Everything on the line.",
             "critical_success": "You pass him so fast his headband spins. He asks you to coach him. You say you'll think about it.",
             "success": "You beat him by a nose and pretend you aren't dying.",
@@ -36,6 +55,20 @@ EVENT = {
         },
         {
             "label": "Let him have it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_jogger_overtake",
+                                "option": "race_him",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "He sees it's you, remembers last time and suddenly has a shoelace to do.",
+                },
+            ],
             "description": "Some people need this.",
             "critical_success": "He trips over his own smugness and you help him up with enormous grace. It's the best moment of your month.",
             "success": "You stroll on in perfect peace.",

@@ -23,6 +23,19 @@ EVENT = {
             "effects": {"money": "-XS", "happiness": "+M"},
             "failure_effects": {"happiness": "-S"},
             "sets": {"flags": ["mood_smug"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_meat_mountain",
+                            },
+                        ],
+                    },
+                    "success": "Your number comes up again. You've still not forgotten the last tray.",
+                    "failure": "One number out, all strip long. After last time, your freezer is relieved.",
+                },
+            ],
         },
         {
             "label": "One lucky ticket",
@@ -51,6 +64,17 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"social": "-S", "stress": "+S"},
             "sets": {"rep": {"neighbours": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": [
+                            "elected_councillor",
+                        ],
+                    },
+                    "success": "A councillor doing the draw. Very proper, and everyone approves.",
+                    "failure": "A councillor doing the draw. You're accused of fixing it before the drum stops.",
+                },
+            ],
         },
     ],
 }

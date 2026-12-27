@@ -30,6 +30,12 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "play_opening_night", "outcome": "win"}]},
+                    "success": "You sing it with a proper actor's pause. The barman says you haven't aged a day, and the pints are on him.",
+                }
+            ],
         },
         {
             "label": "Sell the paper your story",

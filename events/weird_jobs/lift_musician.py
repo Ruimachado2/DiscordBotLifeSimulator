@@ -41,6 +41,13 @@ EVENT = {
             "critical_failure": "Someone requests a ballad so sad that a whole lift of strangers cry and you lose the room.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "bus_bandstand_tuba", "outcome": "win"}]},
+                    "success": "Somebody heard you at the bandstand and asks for an oom-pah. A small singalong breaks out between floors two and four.",
+                    "failure": "A man asks for the tuba. You have a small keyboard.",
+                },
+            ],
         },
         {
             "label": "Play only one note, loudly",

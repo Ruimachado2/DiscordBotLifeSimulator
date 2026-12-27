@@ -1,0 +1,60 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# Follows:
+#   travel_accidental_parade [travel_mishaps/accidental_parade.py]: wave_like_royalty on a big win (in 6 to 15 days)
+# --- End of story links ---
+
+# A Letter From Your Subjects
+
+EVENT = {
+    "id": "travel_marrow_subjects",
+    "title": "A Letter From Your Subjects",
+    "after": {
+        "event": "travel_accidental_parade",
+        "option": "wave_like_royalty",
+        "outcome": "big_win",
+        "in_days": [6, 15],
+    },
+    "once": True,
+    "description": "A letter with a marrow on the seal. The city that crowned you Marrow Monarch has a dispute: two growers both claim the largest vegetable, and only their sovereign can decide.",
+    "options": [
+        {
+            "label": "Rule by post",
+            "description": "Sight unseen, with great confidence.",
+            "critical_success": "Your ruling is carved over the market door and a tribute arrives in a fat envelope.",
+            "success": "Both growers accept and send seeds.",
+            "mild_success": "One accepts. One is thinking about it.",
+            "mild_failure": "You muddle their names.",
+            "failure": "There are riots, of a mild and leafy kind.",
+            "critical_failure": "You are deposed by airmail and billed for the stamp.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "happiness": "+S"},
+            "money_gained": {"critical_success": "+M"},
+            "money_lost": {"critical_failure": "-XS"},
+        },
+        {
+            "label": "Send a marrow in your place",
+            "description": "It will stand in for you.",
+            "critical_success": "Your stand-in marrow is received with such awe that both growers weep and make it up.",
+            "success": "It presides beautifully.",
+            "mild_success": "It arrives with a chip and is revered anyway.",
+            "mild_failure": "It is held up by customs.",
+            "failure": "It comes back with a note.",
+            "critical_failure": "It is entered in the contest and beats them both. Uproar.",
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Abdicate",
+            "description": "Heavy is the head.",
+            "critical_success": "Your farewell letter is so moving that they vote you a small pension, paid once.",
+            "success": "They accept with a parade, held without you.",
+            "mild_success": "They accept, and keep your sash.",
+            "mild_failure": "They refuse to accept.",
+            "failure": "Your abdication is read as a declaration of war on courgettes.",
+            "critical_failure": "You are crowned again, by post, more firmly.",
+            "difficulty": "easy",
+            "effects": {"stress": "-M"},
+            "money_gained": {"critical_success": "+S"},
+        },
+    ],
+}

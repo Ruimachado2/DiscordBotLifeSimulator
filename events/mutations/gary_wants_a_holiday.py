@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   mutation_gary_new_friends [mutations/gary_new_friends.py]: cancel_it_and_argue on high failure (in 1 to 4 days), if its conditions hold
+# --- End of story links ---
+
 # Only for a character with a second head.
 
 EVENT = {

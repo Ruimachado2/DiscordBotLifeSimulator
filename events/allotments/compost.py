@@ -23,6 +23,21 @@ EVENT = {
             "money_gained": {"critical_success": "+S"},
             "failure_effects": {"social": "-S", "health": "-XS"},
             "failure_sets": {"flags": ["mood_smells_of_fish"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "food_courgette_glut",
+                                "option": "hide_them_and_say_nothing",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Down in the heap are courgettes you have met before. They made superb soil.",
+                    "mild_success": "Half turned. Something courgette-shaped looks up at you, and you stop there.",
+                }
+            ],
         },
         {
             "label": "Cook a potato in it",

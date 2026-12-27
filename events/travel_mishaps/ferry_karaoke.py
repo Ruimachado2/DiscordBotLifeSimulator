@@ -56,7 +56,20 @@ EVENT = {
                     "conditions": {"happened": [{"event": "travel_pensioner_cruise"}]},
                     "success": "You learned this one during the pensioners' mutiny. Sailors weep. Somebody asks if you knew Big Margaret, and buys you a drink.",
                     "failure": "You sing Big Margaret's version. An old sailor says those words are not fit for a ferry, and challenges you to a shanty-off.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_coach_trip",
+                                "option": "lead_the_singalong",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The microphone work you did on the coach to Little Bracing pays off. Sailors weep.",
+                    "failure": "It went down well enough on the coach. An old sailor says you sang it wrong and wins the shanty-off.",
+                },
             ],
             "label": "Sing a sea shanty",
             "description": "Read the room. The room is a boat.",

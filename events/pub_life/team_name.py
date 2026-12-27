@@ -38,6 +38,20 @@ EVENT = {
             "effects": {"intelligence": "+M", "happiness": "+M"},
             "failure_effects": {"happiness": "-M"},
             "critical_success_sets": {"flags": ["mood_insufferable"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wed_beaks_at_the_reception",
+                                "option": "charge_with_a_tablecloth",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "The Tablecloth Chargers. Word of the wedding has got about, and you finish strong.",
+                },
+            ],
         },
         {
             "label": "Just your own names",
@@ -52,6 +66,35 @@ EVENT = {
             "effects": {"social": "+S"},
             "failure_effects": {"stress": "+S"},
             "money_gained": {"critical_success": "+S"},
+        },
+        {
+            "label": "The Top Table Nine",
+            "description": "In honour of certain wedding guests.",
+            "critical_success": "A goose at the window hears the name, comes in and answers the whole geography round for you.",
+            "success": "The name earns respect, and so does your score.",
+            "mild_success": "A decent score and a nod from the doorway.",
+            "mild_failure": "The quizmaster doesn't get it and won't let it go.",
+            "failure": "A goose at the window hears your answers and leaves in disgust.",
+            "critical_failure": "Nine geese arrive to ask who said you could.",
+            "effects": {
+                "social": "+M",
+                "happiness": "+S",
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wed_beaks_at_the_reception",
+                        "option": "lay_them_extra_places",
+                        "outcome": "win",
+                    },
+                ],
+            },
         },
     ],
 }

@@ -32,6 +32,21 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-XS",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_tuck_shop_bank",
+                                "option": "open_a_rival_bank",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Anyone who has run a playground bank can run a till. You don't even count on your fingers.",
+                    "failure": "You ring up a rubber as four thousand pounds. It was never this hard with fruit pastilles.",
+                }
+            ],
         },
         {
             "label": "Hard sell",

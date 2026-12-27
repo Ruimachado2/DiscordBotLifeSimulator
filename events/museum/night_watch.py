@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   mus_night_log [museum/night_log.py]: sit_up_all_night on a win (in 2 days)
+#   mus_season_ticket [museum/season_ticket.py]: set_a_trap on high success (in 4 to 10 days)
 # --- End of story links ---
 
 # A Night with the Otter
@@ -31,6 +32,13 @@ EVENT = {
                 "happiness": "+S",
                 "stress": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["manor_settled"]},
+                    "success": "After Mallowmere, one stuffed otter holds no fears. You stay awake and log one squeak.",
+                    "failure": "You've slept in a haunted manor, and it's still a car alarm that sends you into the Bronze Age.",
+                }
+            ],
         },
         {
             "label": "Set a trap",

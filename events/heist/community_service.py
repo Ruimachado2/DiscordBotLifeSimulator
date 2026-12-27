@@ -88,6 +88,20 @@ EVENT = {
             "checks": {"social": 1},
             "sets": {"rep": {"neighbours": "+1"}},
             "money_lost": {"mild_failure": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_quiz_night",
+                                "option": "run_the_tombola",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've run a museum tombola. Tickets fly, the float balances and the vicar shakes your hand.",
+                }
+            ],
         },
         {
             "label": "Befriend Mr Throgmorton",

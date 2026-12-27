@@ -28,6 +28,21 @@ EVENT = {
             "critical_failure_sets": {
                 "flags": ["mood_humiliated"],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_big_slide",
+                                "option": "walk_back_down_the_stairs",
+                                "outcome": "big_loss",
+                            }
+                        ]
+                    },
+                    "success": "It's the same lifeguard who sent you back down the Kraken. You say sorry for both, she nods, and you're friends now.",
+                    "failure": "It's the lifeguard from the flume stairs, and you apologise for that as well, at such length that she blows again to stop it.",
+                },
+            ],
         },
         {
             "label": "Ask what rule it was",
@@ -70,6 +85,27 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+        },
+        {
+            "label": "Offer to count lengths for her",
+            "description": "Peace, through arithmetic.",
+            "critical_success": "She has heard of your counting. She lowers the whistle, climbs down and gives you the chair for ten whole minutes.",
+            "success": "'The sponsored swim counter!' Whatever you did is forgotten and you count together until closing.",
+            "mild_success": "She accepts, though it was about running, and mentions it anyway.",
+            "mild_failure": "You lose count at seven and she remembers what she blew for.",
+            "failure": "The man from the sponsored swim is still insisting he did two more, and she takes his side.",
+            "critical_failure": "You count so loudly that the aqua aerobics class loses its place and turns on you.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "swim_galas_length",
+                        "option": "count_everyone_else_s_lengths",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "effects": {"social": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
         },
     ],
 }

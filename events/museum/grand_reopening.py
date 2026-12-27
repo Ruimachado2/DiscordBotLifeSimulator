@@ -41,6 +41,21 @@ EVENT = {
                     "neighbour": "-1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_donate_junk",
+                                "option": "donate_the_spoon",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You cut it to warm applause, as a known benefactor of spoons. {neighbour} claps, eventually.",
+                    "mild_failure": "{neighbour} cuts it half a second before you, saying you've already had a spoon.",
+                }
+            ],
         },
         {
             "label": "Let your neighbour do it",

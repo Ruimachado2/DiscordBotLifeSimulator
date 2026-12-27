@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pet_swan_bridge [pets_and_animals/swan_bridge.py]: report_it_to_the_council on high failure (in 5 to 12 days)
+# --- End of story links ---
+
 # The Swan Toll Bridge
 
 EVENT = {
@@ -82,6 +87,18 @@ EVENT = {
                     "success": "The swan sees the council letter, then your name, and goes pale, which for a swan is something. Reginald the lawyer is a cousin. The booth goes.",
                     "failure": "The swan is a cousin of Reginald, your old lawyer. The family gets the booth listed.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_boating_lake_swan",
+                                "option": "negotiate",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The council sends for the boating lake swan to have a word. The booth comes down.",
+                },
             ],
             "description": "This can't be legal.",
             "critical_success": "The council investigate and find the swan has a valid licence. But they give you a free bridge pass for reporting it. Everybody wins.",
@@ -94,6 +111,28 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-M", "intelligence": "+S"},
             "sets": {"rep": {"council": "+1"}},
+        },
+        {
+            "label": "Blow the duck pond whistle",
+            "description": "You are honorary something.",
+            "critical_success": "Ducks arrive in formation. The swan folds up its booth and hands you the takings.",
+            "success": "Forty ducks turn up. The swan lifts the barrier in silence.",
+            "mild_success": "Two ducks come. It's enough to get you through sideways.",
+            "mild_failure": "The ducks come and pay the toll.",
+            "failure": "The ducks side with the swan.",
+            "critical_failure": "The whistle summons the park keeper, who wants it back and fines you for blowing it.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "park_duck_rota",
+                        "option": "bring_proper_duck_food",
+                        "outcome": "critical_success",
+                    }
+                ]
+            },
+            "effects": {"happiness": "+M", "social": "+S"},
+            "money_gained": {"critical_success": "+S"},
+            "money_lost": {"critical_failure": "-S"},
         },
     ],
 }

@@ -13,6 +13,20 @@ EVENT = {
     "options": [
         {
             "label": "Sing something",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "neighbour_opera_wall",
+                                "option": "sing_back",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "All that practice through the bedroom wall pays off. A proper round of applause.",
+                },
+            ],
             "description": "Lungs, don't fail now.",
             "critical_success": "All nine deckchairs rise. Dog walkers weep. The park keeper declares it the finest thing heard here since the brass band got lost.",
             "success": "You sing well and get a proper round of applause.",

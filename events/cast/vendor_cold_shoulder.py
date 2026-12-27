@@ -10,6 +10,21 @@ EVENT = {
         {
             "label": "Apologise at the hatch",
             "description": "Swallow your pride, and some sleet.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_vendor_arrives",
+                                "outcome": "win",
+                                "option": "take_him_out_a_hot_drink",
+                            },
+                        ],
+                    },
+                    "success": "He looks at you for a long while. 'You brought me something warm once,' he says, and the sleet stops.",
+                    "failure": "You remind him about the warm mug. 'That was then,' he says, and the sleet turns to hail.",
+                },
+            ],
             "critical_success": "{vendor} thaws completely, hands you a flavour called 'All Forgiven' and the sun comes out on the spot.",
             "success": "He accepts with dignity and the sleet stops.",
             "mild_success": "The sleet eases to a drizzle. It's a start.",
@@ -67,6 +82,44 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "critical_success_sets": {"cast": {"vendor": "+3"}},
             "failure_sets": {"cast": {"vendor": "-1"}},
+        },
+        {
+            "label": "Hand him the forever-warm pebble to hold",
+            "description": "Just for a minute. You want it back.",
+            "conditions": {
+                "flags": [
+                    "forever_warm_pebble",
+                ],
+            },
+            "critical_success": "He holds it, shuts his eyes and remembers a summer. When he hands it back he's smiling, and there are coins frozen to it.",
+            "success": "He warms his hands properly for the first time in years. The sleet gives up.",
+            "mild_success": "He holds it at arm's length, but the sleet slows.",
+            "mild_failure": "He says it's melting his stock, and hands it straight back.",
+            "failure": "His whole freezer begins to drip. He is not grateful.",
+            "critical_failure": "The ice cream turns to soup and he drives off in a blizzard of his own making, straight over your shoes.",
+            "checks": {
+                "social": 1,
+            },
+            "effects": {
+                "stress": "-M",
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
+            "sets": {
+                "cast": {
+                    "vendor": "+3",
+                },
+            },
+            "failure_sets": {
+                "cast": {
+                    "vendor": "-1",
+                },
+            },
         },
     ],
 }

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   bus_machine_replaced [public_transport/machine_replaced.py]: ask_how_it_is on a win (in 8 to 20 days)
+# --- End of story links ---
+
 # The Ticket Machine Is Upset
 
 EVENT = {
@@ -69,6 +74,17 @@ EVENT = {
                     "appliances": "-1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "freak_vending_machine_grudge", "option": "rock_the_machine"}
+                        ]
+                    },
+                    "mild_failure": "It has been talking to a vending machine. You hurt your hand. It prints HA.",
+                    "failure": "'I've heard about you and the crisps,' flashes the screen, and it sounds an alarm. A man in a tabard issues you with a fine.",
+                },
+            ],
         },
         {
             "label": "Jump on without one",
@@ -94,6 +110,21 @@ EVENT = {
                 "failure": "-S",
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_goose_inspector",
+                                "option": "hide_in_the_toilet",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "failure": "The inspector is a goose, and geese remember faces. Penalty fare.",
+                    "success": "You spot a peaked cap with a beak under it, change carriages in time and feel thrillingly criminal.",
+                },
+            ],
         },
     ],
 }

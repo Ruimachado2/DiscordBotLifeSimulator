@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fitness_lighthouse_cat [fitness/lighthouse_cat.py]: sprint_up_for_the_record on a big win (in 2 to 10 days)
+# --- End of story links ---
+
 # The Lighthouse Stair Challenge
 
 EVENT = {

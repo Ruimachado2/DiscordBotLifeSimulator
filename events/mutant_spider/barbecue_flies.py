@@ -83,5 +83,23 @@ EVENT = {
                 }
             ],
         },
+        {
+            "label": "Call on your subjects",
+            "description": "Rank has its privileges.",
+            "critical_success": "An honour guard of spiders clears every fly and lays the table in silk. Auntie asks if they do weddings.",
+            "success": "Your subjects see off the flies with great discipline. Lovely afternoon.",
+            "mild_success": "Only the reserves turn up, but they try.",
+            "mild_failure": "They come for the flies and stay for the potato salad.",
+            "failure": "The whole kingdom turns out. Guests leave.",
+            "critical_failure": "They web Auntie to her tongs. Nobody has ever been so cross.",
+            "checks": {"social": 1},
+            "effects": {"social": "+S", "happiness": "+M"},
+            "failure_effects": {"stress": "+S"},
+            "conditions": {
+                "happened": [
+                    {"event": "spider_parliament", "option": "accept_the_crown", "outcome": "win"}
+                ]
+            },
+        },
     ],
 }

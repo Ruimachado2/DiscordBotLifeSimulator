@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fair_strongman_pupil [funfair/strongman_pupil.py]: hit_the_sweet_spot on a big win (in 1 to 3 days)
+# --- End of story links ---
+
 # Ring the Bell
 
 EVENT = {
@@ -23,6 +28,13 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "-XS", "happiness": "+M", "fitness": "+S"},
             "sets": {"flags": ["mood_insufferable"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_gym"]},
+                    "success": "DING. Big Winston happens to be passing, cries openly and says he'll tell the whole gym.",
+                    "mild_failure": "DAMP BISCUIT. Tiny Desmond pats your back and says it's a lovely biscuit.",
+                },
+            ],
         },
         {
             "label": "Hit the sweet spot",
@@ -50,6 +62,20 @@ EVENT = {
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"social": "+S"},
+        },
+        {
+            "label": "Lift like the gym taught you",
+            "description": "Knees first. Big Winston was very clear.",
+            "critical_success": "The bell rings so long that three Gym Chads arrive, sobbing, to carry you home.",
+            "success": "DING, with perfect form. Somewhere Big Winston feels it and is proud.",
+            "mild_success": "Lovely form, just short of the bell.",
+            "mild_failure": "You're so careful about your knees that you barely touch the pad.",
+            "failure": "You drop it with a clang and have to apologise to the mallet, as taught.",
+            "critical_failure": "You tweak your back showing off the technique.",
+            "checks": {"fitness": 1},
+            "effects": {"money": "-XS", "fitness": "+M", "happiness": "+S"},
+            "failure_effects": {"health": "-S"},
+            "conditions": {"flags": ["item_gym"]},
         },
     ],
 }

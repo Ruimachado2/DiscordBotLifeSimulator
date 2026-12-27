@@ -88,5 +88,27 @@ EVENT = {
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"stress": "+S", "happiness": "-XS"},
         },
+        {
+            "label": "Do what you did to the kitchen tap",
+            "description": "You've beaten one before.",
+            "critical_success": "One quarter turn, total silence, and you go round the whole house looking for another.",
+            "success": "Same trick, same result. You're practically a plumber.",
+            "mild_success": "It drips in a slower tempo, just like the other one started to.",
+            "mild_failure": "This one turns the other way. You find out wetly.",
+            "failure": "The handle comes off. It's a different sort of tap.",
+            "critical_failure": "Both taps start dripping, in harmony, at you.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "diy_dripping_tap",
+                        "option": "fix_it_with_a_spanner",
+                        "outcome": "big_win",
+                    }
+                ]
+            },
+            "difficulty": "easy",
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "money_lost": {"critical_failure": "-S"},
+        },
     ],
 }

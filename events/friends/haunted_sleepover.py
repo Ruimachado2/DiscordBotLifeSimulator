@@ -72,6 +72,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_torch_under_chin",
+                                "option": "tell_the_one_about_the_zip",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You add the zip noise you perfected round the campfire. The sleepover becomes legend.",
+                    "failure": "You do your campfire zip in the dark. Everyone has already left. Norman asks what it was.",
+                },
+            ],
         },
     ],
 }

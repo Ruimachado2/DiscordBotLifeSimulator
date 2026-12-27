@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pub_county_darts [pub_life/county_darts.py]: aim_properly on a win (in 5 to 12 days); throw_with_flair on a big win (in 5 to 12 days)
+# --- End of story links ---
+
 # Treble Twenty or Nothing
 
 EVENT = {
@@ -21,6 +26,20 @@ EVENT = {
             "failure_effects": {"social": "-S", "stress": "+S"},
             "money_lost": {"critical_failure": "-S"},
             "critical_success_sets": {"flags": ["mood_pumped"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_goose_at_the_bar",
+                                "option": "challenge_it_at_darts",
+                            },
+                        ],
+                    },
+                    "success": "You've faced a goose across a dartboard. Two find the treble and the third looks good doing it.",
+                    "failure": "It isn't a goose, so you relax far too much. A dart pins a man's flat cap to the wall.",
+                },
+            ],
         },
         {
             "label": "Aim properly",

@@ -34,6 +34,20 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
             "money_lost": {"critical_failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_campsite_gale",
+                                "option": "hold_the_tent_down",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After wrestling a tent in a gale, a deckchair is a simple matter.",
+                }
+            ],
         },
         {
             "label": "Sit on a towel",
@@ -47,6 +61,24 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-S", "health": "+S"},
             "money_lost": {"failure": "-XS"},
+        },
+        {
+            "label": "Fetch the chairs from Hut Thirteen",
+            "description": "Already assembled. Very smug.",
+            "conditions": {
+                "happened": [{"event": "sea_beach_hut", "outcome": "win"}],
+                "not_happened": [
+                    {"event": "sea_beach_hut", "option": "rent_it_to_strangers", "outcome": "loss"}
+                ],
+            },
+            "critical_success": "You stroll back with two striped chairs and a full kettle. The beach rises to its feet.",
+            "success": "Up, striped and solid. You watch other people struggle.",
+            "mild_success": "One chair and a slight wobble.",
+            "mild_failure": "You left the key at home.",
+            "failure": "Somebody has to mind the hut, and it is a long walk.",
+            "critical_failure": "The chairs from the hut fold too, both of them, on you.",
+            "difficulty": "easy",
+            "effects": {"happiness": "+M", "stress": "-S"},
         },
     ],
 }

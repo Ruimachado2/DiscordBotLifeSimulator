@@ -73,6 +73,18 @@ EVENT = {
                     "failure": "The front gnome removes his hat to show the scorch marks from your rocket boots. There will be no talks. War on next door.",
                     "critical_failure": "It's the gnome from the rocket boots. He's been planning this since. Your shed is annexed by noon.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "park_dog_walker_circle",
+                                "option": "join_the_gossip",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You trade them a bit of gossip from the big oak and a little pond. They accept and leave.",
+                },
             ],
             "description": "Every gnome has a price.",
             "critical_success": "You and the gnome leader agree on a treaty. Your garden becomes the gnomes' official meeting place, and they weed it every night. One small clause mentions a pond.",

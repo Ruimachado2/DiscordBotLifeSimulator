@@ -41,6 +41,20 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_window_shut",
+                                "option": "lie_on_the_floor_in_protest",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "failure": "Somebody recognises you as the one who got mopped over, and nobody will trade.",
+                },
+            ],
         },
         {
             "label": "Go home",
@@ -59,6 +73,29 @@ EVENT = {
                     "council": "-1",
                 }
             },
+        },
+        {
+            "label": "Sit in your own chair",
+            "description": "Your suggestion put it there.",
+            "critical_success": "You're so comfortable that a clerk assumes you're staff, stamps your form and sends you home.",
+            "success": "You wait in comfort, and other people thank you for the seating.",
+            "mild_success": "It's comfy, though a man keeps asking for a go.",
+            "mild_failure": "It wobbles. You did ask for more chairs, not good ones.",
+            "failure": "Someone's already in it and won't hear about your suggestion.",
+            "critical_failure": "You tell everyone it's your chair and are asked to produce the deeds.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "wait_suggestion_box",
+                        "option": "suggest_more_chairs",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "checks": {"social": 1},
+            "effects": {"stress": "-M", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "difficulty": "easy",
         },
     ],
 }

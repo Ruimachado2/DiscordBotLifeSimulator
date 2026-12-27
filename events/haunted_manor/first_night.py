@@ -62,6 +62,18 @@ EVENT = {
                     "success": "'It's only me,' says the butler, Spindle. 'And you're on the list too, I hear.' You compare notes on being dead. It's a start.",
                     "failure": "Spindle says you have no business screaming, having been dead yourself. You drive home anyway.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "play_stage_ghost",
+                                "option": "go_up_and_look",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've met an empty lighting box with mints in it. A butler, Spindle, is a relief, and he drops his tray at how calm you are.",
+                },
             ],
             "description": "Show this house who's in charge.",
             "critical_success": "'Spindle, the butler,' says the ghost, 'and there's no need to shout.' You chat until dawn. He's a dreadful snob, but good company.",
@@ -89,6 +101,20 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "followup": {"event": "manor_secret_room", "in_days": 1},
             "failure_followup": {"event": "manor_secret_room", "in_days": 1},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_night_watch",
+                                "option": "sit_up_all_night",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've had one night watch already and this time you're off duty. In the morning, a note: 'Breakfast is at eight. Spindle.'",
+                }
+            ],
         },
         {
             "label": "Ring a ghost-hunter from the parish magazine",

@@ -34,6 +34,19 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_mr_flitch_calls",
+                            },
+                        ],
+                    },
+                    "success": "Mr Flitch again. You know the drill: dry, warm, right way up.",
+                    "failure": "You've done this before and got careless. You sit on it and something inside says 'Well, really. Again.'",
+                },
+            ],
         },
         {
             "label": "Peek inside",

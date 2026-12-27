@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   camp_about_those_teabags [camping/teabags.py]: ask_who_s_there on high failure (in 4 to 12 days)
+# --- End of story links ---
+
 # Something Unzipping
 
 EVENT = {
@@ -28,6 +33,15 @@ EVENT = {
                 "stress": "+S",
             },
             "deadly": "Went out in their socks to investigate a zip and lost an argument with a badger.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["was_werewolf"],
+                        "form": ["human"],
+                    },
+                    "success": "You still have a bit of the growl. Whatever it was flees, leaving your own sausages.",
+                },
+            ],
         },
         {
             "label": "Ask who's there",

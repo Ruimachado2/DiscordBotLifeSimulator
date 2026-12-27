@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   hair_jar_stall [hairdressers/jar_stall.py]: offer_marketing_advice on a win (in 5 to 14 days)
+# --- End of story links ---
+
 # The Barber's Experimental Balm
 
 EVENT = {
@@ -49,6 +54,21 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "difficulty": "easy",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_beard_of_bees",
+                                "option": "volunteer_your_head",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "Once was enough. You're out of the door before he has the lid off.",
+                    "failure": "The bees remember you from last time and don't care that you said no.",
+                },
+            ],
         },
     ],
 }

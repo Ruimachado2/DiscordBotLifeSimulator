@@ -27,6 +27,17 @@ EVENT = {
             "checks": {"intelligence": 1, "health": 1},
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"health": "+S", "happiness": "+S", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "allot_first_harvest", "option": "eat_every_last_one"}
+                        ]
+                    },
+                    "success": "You have done this once before. Soup, fritters and green loaf go by like old friends.",
+                    "failure": "Not again. The first courgette cake collapses and something inside you goes with it.",
+                }
+            ],
         },
         {
             "label": "Leave them on someone else's step",
@@ -39,6 +50,20 @@ EVENT = {
             "critical_failure": "You are spotted mid-doorstep by the actual grower, who weeps and gives you twelve more. They think you have the gift.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "allot_first_harvest",
+                                "option": "leave_them_on_doorsteps",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "An old hand at the dawn doorstep drop, you shift the lot unseen. A jar of chutney turns up later.",
+                }
+            ],
         },
         {
             "label": "Set up a stall at the gate",

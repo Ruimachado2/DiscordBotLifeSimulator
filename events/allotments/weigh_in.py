@@ -42,6 +42,21 @@ EVENT = {
             "critical_failure": "You are banned from the tent, the field and the concept of marrows.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "travel_accidental_parade",
+                                "option": "wave_like_royalty",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "The chief judge went to the Festival of the Holy Marrow and curtseys to the Marrow Monarch. You take the cup.",
+                    "failure": "You mention that you are a Marrow Monarch. The judges suspect you of pulling rank.",
+                }
+            ],
         },
         {
             "label": "Inspect the velvet cushion",

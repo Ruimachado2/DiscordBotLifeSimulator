@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   mus_note_under_door [museum/note_under_door.py]: knock_first on high success (in 3 to 9 days)
+# --- End of story links ---
+
 # The Door Behind the Dresser
 
 EVENT = {
@@ -35,6 +40,13 @@ EVENT = {
                     "curious": "+1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["manor_settled"]},
+                    "success": "After Mallowmere you know a secret door when you see one. Behind it, a store of lovely old toys.",
+                    "failure": "You've opened a haunted bookcase without this much trouble. Moths pour into your jumper.",
+                }
+            ],
         },
         {
             "label": "Knock first",
@@ -78,6 +90,13 @@ EVENT = {
             "failure_effects": {
                 "health": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "mus_note_under_door"}]},
+                    "success": "The dresser goes back. Somebody behind it knocks goodnight.",
+                    "mild_success": "It goes back, slightly crooked, so notes can still get out.",
+                }
+            ],
         },
     ],
 }

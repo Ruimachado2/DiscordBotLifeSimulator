@@ -49,7 +49,19 @@ EVENT = {
                     "conditions": {"happened": [{"event": "neighbour_bin_tribunal"}]},
                     "success": "A long, smelly day in a wheelie bin, put out on the correct day. You've faced the tribunal; you know the calendar. You survive.",
                     "mild_failure": "It's bin day, and Mr Pemberton has noticed a bin put out early. You're wheeled off as evidence and nearly into the lorry.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_something_unzipping",
+                                "option": "pull_the_sleeping_bag_over_your_head",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You pull the lid down, as you once did a sleeping bag. If the sun can't see you, it's a bird.",
+                },
             ],
             "description": "Dark, close and slightly smelly.",
             "critical_success": "The bin is the cosiest, darkest place you've ever slept. Nobody bothers you all day. You wake up refreshed.",

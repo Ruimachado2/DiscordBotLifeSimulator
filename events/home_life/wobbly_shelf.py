@@ -15,6 +15,32 @@ EVENT = {
     "options": [
         {
             "label": "Drill one more hole",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_shelf_of_destiny",
+                                "option": "drill_with_confidence",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've done one of these before, for a cactus. The shelf goes up and stays up.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_shelf_of_destiny",
+                                "option": "drill_with_confidence",
+                                "outcome": "failure",
+                            }
+                        ]
+                    },
+                    "failure": "You find something behind the plaster. Again. All your hair stands on end and stays there.",
+                },
+            ],
             "description": "Twelfth time lucky.",
             "critical_success": "The twelfth hole is perfect. The shelf goes up dead straight. You put a single plant on it and stand back, glowing.",
             "success": "The shelf goes up and stays up. A tiny bit wonky, but it's yours.",

@@ -50,6 +50,19 @@ EVENT = {
                     "mild_success": "It gives you half your 40p, on the grounds of your reputation.",
                     "failure": "Word has got round the appliances. The machine takes your offering and displays the word 'NO'.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_ticket_machine_sulk",
+                                "option": "ask_how_it_is",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You ask how it is. Nobody ever has. It drops your crisps, a chocolate bar and your 40p back.",
+                    "failure": "You ask how it is. It tells you, then puts you on a weekly tribute for listening.",
+                },
             ],
         },
         {

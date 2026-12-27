@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fete_ferret_fan [village_fete/ferret_fan.py]: give_it_to_the_ferret on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # The Waggiest Tail
 
 EVENT = {
@@ -45,6 +50,49 @@ EVENT = {
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+S"},
             "failure_sets": {"rep": {"neighbours": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["elected_councillor"]},
+                    "success": "It's the most councillor thing you've ever done. Everybody goes home with a ribbon and a waggy dog.",
+                    "failure": "The owners demand to know whether this is council policy. It's in the local paper by teatime.",
+                }
+            ],
+        },
+        {
+            "label": "Enter {pet} at the last minute",
+            "description": "Tail or no tail.",
+            "conditions": {"pets": {"min": 1}},
+            "critical_success": "{pet} wins by popular acclaim, and nobody dares mention that you're the judge.",
+            "success": "{pet} gets a ribbon and looks unbearably pleased.",
+            "mild_success": "{pet} gets 'most promising'.",
+            "mild_failure": "{pet} sits down with its back to the crowd.",
+            "failure": "{pet} takes against the ferret.",
+            "critical_failure": "{pet} leads all nine dogs into the cake tent.",
+            "effects": {"happiness": "+M"},
+            "checks": {"social": 1},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Enter yourself, as a registered dog",
+            "description": "You still have the tag.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "admin_licensed_as_dog",
+                        "option": "ignore_the_letter",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Your paperwork is in order and your wag is superb. You take the rosette and the sausages.",
+            "success": "The committee checks the tag and has to allow it. Highly commended.",
+            "mild_success": "Allowed to compete, placed just behind the ferret.",
+            "mild_failure": "A spaniel objects, and so does its owner.",
+            "failure": "You've no tail, and this is raised at once.",
+            "critical_failure": "The dog warden is on the committee and remembers he's owed a walk.",
+            "effects": {"happiness": "+M", "social": "+S"},
+            "checks": {"social": 1},
+            "failure_effects": {"stress": "+M"},
         },
     ],
 }

@@ -87,6 +87,19 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "-S", "health": "+M"},
             "failure_effects": {"health": "-M", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_save_the_post_office",
+                                "outcome": "big_win",
+                            },
+                        ],
+                    },
+                    "success": "The postmistress, who owes you, puts a poster in the window. The hand is found by lunch.",
+                },
+            ],
         },
         {
             "label": "Send {hench} after it",

@@ -30,6 +30,17 @@ EVENT = {
                     "success": "{bunny} has brought carrot sticks, from his forty bags. He laughs at all your jokes. It's nice to have a fan, even a strange one.",
                     "failure": "{bunny} tells every guest about the day in the supermarket queue. Somehow they all laugh at you.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_cook_arrives",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "{bunny} takes a plate. Somewhere he has got hold of your usual, and he offers you the first bite. It's nice, and strange.",
+                },
             ],
             "description": "It's a party. Live a little.",
             "critical_success": "{bunny} turns out to be a brilliant dancer. Everyone has the best night, even if nobody can remember who the rabbit was.",

@@ -51,6 +51,21 @@ EVENT = {
             "critical_failure": "You are hit on the head by a stray hoop and rule the contest a draw by shouting.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "stress": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "swim_galas_length",
+                                "option": "count_everyone_else_s_lengths",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You come with a reputation from the sponsored swim. You score with great authority and three competitors thank you, tearfully.",
+                    "failure": "You count the way you counted lengths that day, only worse, and the winner is announced twice.",
+                },
+            ],
         },
         {
             "label": "Take the free hoop home as a keepsake",

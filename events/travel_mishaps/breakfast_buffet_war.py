@@ -21,6 +21,20 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "health": "+XS", "stress": "+XS"},
             "money_gained": {"critical_success": "+XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "food_cheese_board_standoff",
+                                "option": "take_it_with_confidence",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The hand that took the last brie does not hesitate. The dressing gown nods with respect.",
+                }
+            ],
         },
         {
             "label": "Offer to share",
@@ -68,6 +82,24 @@ EVENT = {
             "critical_failure": "The rolls are still hot and your pocket has a grease stain the size of a dinner plate.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+XS", "happiness": "+S", "stress": "+XS"},
+        },
+        {
+            "label": "Stare him down",
+            "description": "You have out-stared better: a gull.",
+            "conditions": {
+                "happened": [
+                    {"event": "sea_gull_remembers", "option": "stare_it_down", "outcome": "win"}
+                ]
+            },
+            "critical_success": "He sets down the tongs, bows and brings you his own toast as well.",
+            "success": "He blinks. The sausage is yours.",
+            "mild_success": "You both blink and halve it.",
+            "mild_failure": "You blink. Sausages are not windowsills.",
+            "failure": "He has clearly also met a gull.",
+            "critical_failure": "You stare until breakfast is cleared away, sausage and all.",
+            "checks": {"stress": -1},
+            "effects": {"happiness": "+M"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

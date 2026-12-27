@@ -52,6 +52,20 @@ EVENT = {
             "money_lost": {"critical_failure": "-XS", "failure": "-XS"},
             "effects": {"happiness": "+M", "health": "+XS"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_gull_grievance",
+                                "option": "chase_it_off",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "failure": "A gull steals your sandwich. You could swear you know that gull, and it knows you.",
+                }
+            ],
         },
         {
             "label": "Sleep in",

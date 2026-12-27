@@ -50,6 +50,20 @@ EVENT = {
             "critical_failure": "Older-you crosses everything off before you get to do any of it.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_donate_junk",
+                                "option": "donate_the_spoon",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Older-you insists on seeing the spoon. You both stand in front of it, very moved.",
+                }
+            ],
         },
         {
             "label": "Send them home",

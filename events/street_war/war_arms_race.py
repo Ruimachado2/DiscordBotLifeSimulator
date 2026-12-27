@@ -23,6 +23,20 @@ EVENT = {
     "options": [
         {
             "label": "Help the street fix the gnome cannon",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_hardware_aisle",
+                                "option": "ask_the_man_in_the_apron",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "One of the washers from aisle nine does the trick. The cannon is aimed at the saucer's third window.",
+                },
+            ],
             "description": "It's a bit rusty. It needs oil and a firm hand.",
             "conditions": {"flags": ["war_side_street"]},
             "critical_success": "The cannon works so well it fires a gnome a mile. It lands in a field. The field gives it a cheer. The street is thrilled.",

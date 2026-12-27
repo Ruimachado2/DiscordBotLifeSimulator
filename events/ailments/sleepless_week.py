@@ -46,5 +46,22 @@ EVENT = {
             "effects": {"stress": "-M"},
             "failure_effects": {"health": "-L", "stress": "+M"},
         },
+        {
+            "label": "Sleep in the surgery waiting room",
+            "description": "That chair never let you down.",
+            "critical_success": "You sleep the clock round in your old chair and wake brand new.",
+            "success": "The radiator, the slow clock, the chair. Bliss.",
+            "mild_success": "You get an hour before someone's cough starts up.",
+            "mild_failure": "Your chair is taken.",
+            "failure": "They recognise you and make you sit on the stool.",
+            "critical_failure": "You wake after closing with a car alarm going off outside this window too.",
+            "conditions": {
+                "happened": [
+                    {"event": "wait_long_wait_nap", "option": "have_a_proper_nap", "outcome": "win"}
+                ]
+            },
+            "effects": {"stress": "-M", "health": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
     ],
 }

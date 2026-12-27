@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   post_insured_to_yourself [post_office/insured_wardrobe.py]: offer_to_translate on mild failure (in 3 to 9 days)
+# --- End of story links ---
+
 # Geese at the Counter
 
 EVENT = {
@@ -30,6 +35,15 @@ EVENT = {
                 "stress": "+M",
                 "health": "-XS",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["wanted_geese"],
+                    },
+                    "success": "You sort out their insurance so well that, though they clearly know your face, today they give a solemn nod.",
+                    "failure": "One of them recognises you mid-honk. Every beak turns.",
+                },
+            ],
         },
         {
             "label": "Tut loudly",
@@ -49,6 +63,15 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "flags": ["item_goose_crown"],
+                    },
+                    "success": "They see who's tutting, remember the fight and hurry up, very abashed.",
+                    "failure": "A goose who wasn't impressed by your crown turns and writes something down about you.",
+                },
+            ],
         },
         {
             "label": "Come back another day",

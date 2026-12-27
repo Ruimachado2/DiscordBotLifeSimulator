@@ -25,6 +25,34 @@ EVENT = {
             "money_lost": {"failure": "-XS"},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_gull_grievance",
+                                "option": "chase_it_off",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "failure": "Six hours of traffic to the coast, and a gull with a long memory takes your chips, sandwich and sunglasses.",
+                },
+                {
+                    "conditions": {
+                        "happened": [{"event": "sea_beach_hut", "outcome": "win"}],
+                        "not_happened": [
+                            {
+                                "event": "sea_beach_hut",
+                                "option": "rent_it_to_strangers",
+                                "outcome": "loss",
+                            }
+                        ],
+                    },
+                    "success": "You have Beach Hut 13 to yourself, kettle and all. You come home salty and happy.",
+                    "mild_success": "The hut is yours, but so is the queue for the milk. A decent enough day.",
+                },
+            ],
         },
         {
             "label": "Fill a paddling pool and invite everyone",

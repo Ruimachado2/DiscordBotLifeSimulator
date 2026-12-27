@@ -34,6 +34,20 @@ EVENT = {
             "effects": {"intelligence": "+S", "happiness": "+M"},
             "failure_effects": {"happiness": "-M"},
             "failure_sets": {"flags": ["mood_paranoid"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_goose_at_the_bar",
+                                "option": "serve_it_politely",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "critical_failure": "A goose takes the sausage roll, and not even your good name at the Ferret makes it look sorry.",
+                },
+            ],
         },
         {
             "label": "Hold them in your fist",

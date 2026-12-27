@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_lawyer_second_diagram [cast/lawyer_second_diagram.py]: shut_the_door_on_the_lot_of_them on a big loss (in 3 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A dog in a tie takes on the character's first grown-up dispute.
 
 EVENT = {

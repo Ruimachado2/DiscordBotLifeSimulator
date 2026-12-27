@@ -30,6 +30,17 @@ EVENT = {
                     "failure": "You write the title of your dissertation on every answer sheet. You remembered it, though.",
                     "critical_success": "Your whole education comes back at once, then leaves through your loose ear. The team wins first.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "post_stamp_society",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "There is a stamp round. Your brain is porridge, but the porridge remembers perforations.",
+                },
             ],
             "checks": {"intelligence": 1},
             "difficulty": "hard",

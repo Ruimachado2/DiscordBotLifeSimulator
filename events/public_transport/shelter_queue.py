@@ -27,6 +27,21 @@ EVENT = {
                 "social": "-S",
                 "stress": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_route_with_your_name",
+                                "option": "cut_the_ribbon",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You point at your own name on the sign. The shelter finds in your favour and the trolley retreats.",
+                    "failure": "'Just because you've got a bus route,' says the shelter, and rules against you.",
+                },
+            ],
         },
         {
             "label": "Let her go ahead",

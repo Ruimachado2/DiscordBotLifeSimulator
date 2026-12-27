@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sport_welly_1987 [sports_and_competitions/welly_1987.py]: go_for_the_record on a big win (in 3 to 12 days)
+# --- End of story links ---
+
 # Welly Wanging
 
 EVENT = {
@@ -28,6 +33,19 @@ EVENT = {
                     "conditions": {"flags": ["item_gym"]},
                     "success": "The chads taught you to use your hips. The welly goes well past the old mark, and someone far off shouts 'great form, champ'.",
                     "failure": "You put your whole leg day into it and let go late. The welly goes backwards into the tombola queue.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_roadshow",
+                                "option": "join_the_welly_throwing",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You practised this at the Puddle FM Roadshow. A magnificent throw, well past the old mark.",
+                    "failure": "It is the Roadshow all over again, only backwards, into the tombola queue.",
                 },
             ],
         },

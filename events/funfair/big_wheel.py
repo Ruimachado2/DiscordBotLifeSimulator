@@ -22,6 +22,21 @@ EVENT = {
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "failure_sets": {"flags": ["mood_soggy"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_geese_on_pitch_four",
+                                "option": "shoo_them",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "A rare, quiet half hour above it all, with not one goose come to mention pitch four.",
+                    "failure": "A goose lands beside you. It has clearly heard about pitch four, and it wants the outside seat.",
+                },
+            ],
         },
         {
             "label": "Sing to keep spirits up",
@@ -50,6 +65,21 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"fitness": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-L"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "dare_crane_climb",
+                                "option": "climb_to_the_very_top",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "After that business with the cone and the crane, a big wheel is a stepladder. You're down in no time.",
+                    "failure": "You slip and hang by your coat. To think you've been up a crane.",
+                },
+            ],
         },
     ],
 }

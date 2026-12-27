@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wx_rainbow_owner [weather/rainbow_owner.py]: climb_into_the_skip on a win (in 3 to 10 days)
+# --- End of story links ---
+
 # The End of the Rainbow
 
 EVENT = {
@@ -34,6 +39,21 @@ EVENT = {
             "money_lost": {
                 "critical_failure": "-M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wx_rainbow_owner",
+                                "option": "give_it_back",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The small man is waiting and helps you in. He gives you a small, honest stash of coins and a very good lamp.",
+                    "critical_failure": "The small furious man in green is back, and takes your wallet and your shoes. So much for being friends.",
+                },
+            ],
         },
         {
             "label": "Bathe in the colours",

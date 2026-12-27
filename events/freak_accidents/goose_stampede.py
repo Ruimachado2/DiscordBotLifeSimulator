@@ -73,5 +73,27 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"health": "-S", "money": "-S"},
         },
+        {
+            "label": "Blow the tuba",
+            "description": "Yours, as far as anyone knows.",
+            "critical_success": "One vast note. Four hundred geese sit down and then applaud.",
+            "success": "The flock halts, confers and turns round, deeply impressed.",
+            "mild_success": "They stop, but they want another.",
+            "mild_failure": "It makes a noise like a challenge.",
+            "failure": "No sound comes out. The swan is not impressed.",
+            "critical_failure": "You have just sounded the goose for 'charge'.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "bus_tuba_owner",
+                        "option": "pretend_you_ve_never_seen_a_tuba",
+                        "outcome": "critical_success",
+                    }
+                ]
+            },
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "difficulty": "hard",
+            "failure_effects": {"health": "-S"},
+        },
     ],
 }

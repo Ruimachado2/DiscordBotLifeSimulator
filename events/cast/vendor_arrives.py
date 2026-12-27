@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_vendor_mug [cast/vendor_mug.py]: take_him_out_a_hot_drink on mild success or high success (in 5 to 15 days), if its conditions hold
+# --- End of story links ---
+
 # An ice cream van in the snow at three in the morning: Mr Frost.
 
 EVENT = {

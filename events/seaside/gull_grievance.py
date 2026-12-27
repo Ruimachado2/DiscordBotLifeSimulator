@@ -26,6 +26,21 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "fitness": "+XS"},
             "failure_effects": {"happiness": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_gull_remembers",
+                                "option": "stare_it_down",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "The gull recognises the person who out-stared one of its own, and leaves at once.",
+                    "failure": "It has heard you are good at staring. It takes the whole bag without looking at you once.",
+                }
+            ],
         },
         {
             "label": "Offer one chip",
@@ -38,6 +53,21 @@ EVENT = {
             "critical_failure": "It takes the chip, the bag and the end of your finger.",
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"health": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sea_gull_remembers",
+                                "option": "apologise_properly",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It is the gull you made your peace with. One chip, one nod, old friends.",
+                    "failure": "It is the gull you apologised to, and it has told eight others how generous you are.",
+                }
+            ],
         },
         {
             "label": "Eat them all at once",
@@ -51,6 +81,22 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Invoke your friendship with the crab",
+            "description": "You know someone in the rock pool.",
+            "conditions": {
+                "happened": [{"event": "sea_crab_in_charge", "option": "swear", "outcome": "win"}]
+            },
+            "critical_success": "A column of crabs marches up the promenade and the gull apologises.",
+            "success": "You say the crab's name. The gull thinks better of it.",
+            "mild_success": "One small crab arrives. The gull is mildly put off.",
+            "mild_failure": "Your friend is busy with the tide.",
+            "failure": "The gull has no respect for bottle-cap government.",
+            "critical_failure": "The gull has been at war with that pool for years.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

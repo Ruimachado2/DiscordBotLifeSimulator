@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wx_big_hailstone [weather/big_hailstone.py]: keep on a win (in 3 days)
+# May book:
+#   wx_freezer_thaw [weather/freezer_thaw.py]: knock_politely on a win (in 6 to 15 days)
 # --- End of story links ---
 
 # A Light On in the Freezer

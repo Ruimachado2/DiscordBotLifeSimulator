@@ -66,6 +66,21 @@ EVENT = {
             "critical_failure": "You leave the microphone on during your lunch. Everyone hears you eat a pasty for twelve minutes.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "radio_dead_air",
+                                "option": "talk_until_he_s_back",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You kept Puddle FM going for the length of a loo crisis, so a fridge lift is easy. You bring drama to every lift.",
+                    "failure": "You forget the tannoy is on, which is odd for someone with broadcasting experience, and share your private opinion of the milkman.",
+                },
+            ],
         },
         {
             "label": "Call on the chads",

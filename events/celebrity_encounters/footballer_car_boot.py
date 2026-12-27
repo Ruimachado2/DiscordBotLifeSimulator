@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   celeb_terrys_cup [celebrity_encounters/terrys_cup.py]: haggle_for_the_cup on a win (in 3 to 10 days)
+# --- End of story links ---
+
 # The Retired Footballer's Car Boot
 
 EVENT = {
@@ -71,6 +76,21 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "sport_mistaken_athlete",
+                                "option": "play_like_your_life_depends_on_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Terry squints. 'You're the Big Steve from the cup final.' You manage twelve and he is deeply honoured.",
+                    "failure": "'You scored in a cup final?' says Terry, watching the ball go into the bric-a-brac.",
+                },
+            ],
         },
     ],
 }

@@ -7,5 +7,5 @@ Remembers a form the character used to have. 2 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `was_frog` |  | the game |  | `super_whispering_drain` |  |
+| `was_frog` |  | the game |  | `camp_frogs_in_wellies`, `super_whispering_drain` |  |
 | `was_werewolf` |  | the game |  | `twilight_choir_solo` |  |

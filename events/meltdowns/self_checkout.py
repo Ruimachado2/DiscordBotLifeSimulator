@@ -26,6 +26,16 @@ EVENT = {
             "failure_effects": {"stress": "+M", "social": "-M"},
             "sets": {"rep": {"appliances": "-1"}},
             "money_gained": {"critical_success": 5},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "bus_ticket_machine_sulk", "option": "give_it_a_firm_thump"}
+                        ]
+                    },
+                    "failure": "It has heard about the ticket machine. You kick it, hurt your toe and leave without your shopping, limping and furious.",
+                },
+            ],
         },
         {
             "label": "Scream into the frozen peas",

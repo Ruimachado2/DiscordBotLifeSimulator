@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   allot_scarecrow_memo [allotments/scarecrow_memo.py]: dress_it_for_the_job on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Scarecrow Gets Promoted
 
 EVENT = {

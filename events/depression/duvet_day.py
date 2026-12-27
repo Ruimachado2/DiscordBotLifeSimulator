@@ -98,5 +98,26 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "sets": {"gloom": "-3"},
         },
+        {
+            "label": "Go and claim your free trim",
+            "description": "The barber did say.",
+            "critical_success": "An hour of warm towels and gentle chat. You walk home the long way, looking in windows.",
+            "success": "You get up, get washed and get trimmed. You feel like a person.",
+            "mild_success": "He does half before you want to go home. Half is something.",
+            "mild_failure": "You reach the door and turn back.",
+            "failure": "He's shut, and you stand there in your slippers.",
+            "critical_failure": "You doze in the chair and wake with a style you can't bear.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "hair_sign_writer",
+                        "option": "ask_for_payment_in_haircuts",
+                        "outcome": "big_win",
+                    }
+                ]
+            },
+            "effects": {"happiness": "+S"},
+            "sets": {"gloom": "-3"},
+        },
     ],
 }

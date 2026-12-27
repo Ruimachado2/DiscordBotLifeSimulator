@@ -44,6 +44,21 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "+M"},
             "sets": {"flags": ["mood_smug"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "celeb_newsreader_queue",
+                                "option": "play_the_live_reporter",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You tut, then report on your own tut in the voice you used with Hilary Voss. First place in Freestyle.",
+                    "failure": "You break into a live report halfway through. The judges confer and then tut at you in unison.",
+                },
+            ],
         },
         {
             "label": "Sell tea down the line",

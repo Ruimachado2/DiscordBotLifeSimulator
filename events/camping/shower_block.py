@@ -78,6 +78,21 @@ EVENT = {
                     "frogs": "-1",
                 },
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "dare_frozen_pond",
+                                "option": "walk_to_the_duck",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "After the duck and that ice, a stream is a warm bath. You feel you could wrestle a tractor.",
+                    "failure": "You tell the frogs you've been in colder. A frog takes offence and splashes you out.",
+                },
+            ],
         },
     ],
 }

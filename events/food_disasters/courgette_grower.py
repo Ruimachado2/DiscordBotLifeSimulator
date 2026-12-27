@@ -79,6 +79,13 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "conditions": {"flags": ["heist_pulled_off"]},
             "checks": {"social": 1},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "allot_weigh_in", "outcome": "big_win"}]},
+                    "success": "They were in the tent on show day. They ask you to tell it again, from the wheelbarrow onwards, until dark.",
+                    "failure": "They were in the tent on show day, and their marrow lost. They wheel the barrow home, fast.",
+                }
+            ],
         },
     ],
 }

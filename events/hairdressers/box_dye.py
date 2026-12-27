@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   hair_dye_roots [hairdressers/dye_roots.py]: guess_the_timing on a loss (in 4 to 8 days)
+# --- End of story links ---
+
 # A Shade Called Autumn Whisper
 
 EVENT = {
@@ -46,6 +51,21 @@ EVENT = {
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
             "difficulty": "easy",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_box_dye",
+                                "option": "guess_the_timing",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "You remember last time, shut the cupboard firmly and feel very wise.",
+                    "failure": "You've had one bad go and still can't stop thinking about having another.",
+                },
+            ],
         },
     ],
 }

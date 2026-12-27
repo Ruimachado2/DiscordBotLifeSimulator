@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   alien_nine_hundredth_reading [alien_abduction/nine_hundredth_reading.py]: pick_the_next_book_yourself on high success (in 6 to 14 days)
+# --- End of story links ---
+
 # The Book Club Takes a Turn
 
 EVENT = {

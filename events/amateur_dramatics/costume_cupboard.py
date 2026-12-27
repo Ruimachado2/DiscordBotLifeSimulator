@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   play_hall_curtains [amateur_dramatics/hall_curtains.py]: sew_your_own on high failure (in 3 to 9 days)
+# --- End of story links ---
+
 # The Costume Cupboard
 
 EVENT = {
@@ -31,6 +36,21 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_lost_property",
+                                "option": "go_in_deep",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've been in a deeper cupboard than this. You emerge with a magnificent coat and no trouble from the socks.",
+                    "failure": "You trusted your school lost property skills. You're lost among the pirate trousers.",
+                }
+            ],
         },
         {
             "label": "Take whatever's nearest",

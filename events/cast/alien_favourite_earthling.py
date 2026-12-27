@@ -14,6 +14,21 @@ EVENT = {
         {
             "label": "Make a gracious speech",
             "description": "To an audience of one.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_alien_doorstep_study",
+                                "outcome": "win",
+                                "option": "answer_the_questions",
+                            },
+                        ],
+                    },
+                    "success": "You thank them for all nine hundred questions. You get the sash, the envelope and a warm three-handed hug.",
+                    "failure": "You dry up, and {alien} fills the silence with question nine hundred and one.",
+                },
+            ],
             "critical_success": "{alien} weeps from every eye and hands you the prize envelope, which is far fatter than usual.",
             "success": "A fine speech. You get the sash, the envelope and a warm three-handed hug.",
             "mild_success": "A short speech. The envelope is thin but sincere.",

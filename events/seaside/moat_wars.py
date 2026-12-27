@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sea_moat_rematch [seaside/moat_rematch.py]: out_build_him on a win (in 5 to 14 days); sabotage_the_drawbridge on a loss (in 5 to 14 days)
+# --- End of story links ---
+
 # Moat Wars
 
 EVENT = {
@@ -48,6 +53,28 @@ EVENT = {
             "critical_failure": "He claims the whole thing and annexes your towel.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
+        },
+        {
+            "label": "Recruit Marmalade",
+            "description": "A donkey who is on your side.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "sea_donkey_opinions",
+                        "option": "have_a_heart_to_heart",
+                        "outcome": "win",
+                    }
+                ]
+            },
+            "critical_success": "Marmalade walks once round his castle and it surrenders without a hoof laid on it.",
+            "success": "She stands between your castle and the sea until the flag is planted.",
+            "mild_success": "She carries one bucket and considers her work done.",
+            "mild_failure": "She sits on your gatehouse.",
+            "failure": "She eats your flag and his.",
+            "critical_failure": "She walks through both castles to reach a man with a carrot.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
         },
     ],
 }

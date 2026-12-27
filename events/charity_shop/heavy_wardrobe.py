@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   thrift_wardrobe_friday [charity_shop/wardrobe_friday.py]: take_it_apart_first on extreme failure (in 1 to 4 days)
+# --- End of story links ---
+
 # The Very Heavy Wardrobe
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   invent_knob_in_the_coat [inventions/knob_in_the_coat.py]: switch_it_off_and_use_a_normal_one on high failure (in 1 to 4 days)
+# --- End of story links ---
+
 # The Polite Doorknob
 
 EVENT = {

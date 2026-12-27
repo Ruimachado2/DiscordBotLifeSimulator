@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   fair_admiral_requirements [funfair/admiral_requirements.py]: go_for_the_old_duck on extreme success (in 2 to 5 days), if its conditions hold
+# --- End of story links ---
+
 # Hooked on Ducks
 
 EVENT = {

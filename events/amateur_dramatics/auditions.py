@@ -68,5 +68,22 @@ EVENT = {
                 "happiness": "+M",
             },
         },
+        {
+            "label": "Do your school-play speech",
+            "description": "You still know every word.",
+            "conditions": {
+                "happened": [
+                    {"event": "school_play", "option": "audition_for_the_lead", "outcome": "win"}
+                ]
+            },
+            "critical_success": "The director asks which drama school. You say which actual school, and she gives you everything.",
+            "success": "It still works. A good part and a warm round of applause.",
+            "mild_success": "Most of it comes back. You get a decent part.",
+            "mild_failure": "It's a speech for a sixteen-year-old, and they notice.",
+            "failure": "You get to the middle and it's gone.",
+            "critical_failure": "You do all of it, both parts, while Gerry checks his watch.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+        },
     ],
 }

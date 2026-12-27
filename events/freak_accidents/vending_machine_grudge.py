@@ -54,6 +54,19 @@ EVENT = {
                     "success": "The machine recognises a friend of the appliances. Your crisps fall out, with a second packet.",
                     "failure": "It prints a reply saying it expected better from you, of all people.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_ticket_machine_sulk",
+                                "option": "ask_how_it_is",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You add 'and how are you?' at the bottom. Shortly after, your crisps fall out.",
+                    "mild_success": "The machine has heard you're a good listener and talks for an hour. You feel much better anyway.",
+                },
             ],
             "checks": {"intelligence": 1},
             "money_lost": {"mild_failure": "-XS"},
@@ -73,6 +86,21 @@ EVENT = {
             "critical_failure": "The machine plays a mocking little tune as you go. Everyone in the corridor hears it.",
             "effects": {"stress": "-S"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "bus_ticket_machine_sulk",
+                                "option": "give_it_a_firm_thump",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "success": "You've learnt your lesson from the ticket machine. You walk away, and feel strangely powerful.",
+                    "failure": "The ticket machine has sent word. You walk away and slip on someone else's dropped crisps.",
+                },
+            ],
         },
     ],
 }

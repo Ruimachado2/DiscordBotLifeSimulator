@@ -29,9 +29,21 @@ EVENT = {
             "critical_failure": "The queen bee takes a dislike to you. The whole hive follows you to work.",
             "text_variants": [
                 {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "hair_beard_of_bees",
+                                "option": "volunteer_your_head",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
+                    "failure": "The bees have heard about you from the duck pond. They take your side of the bed.",
+                },
+                {
                     "conditions": {"flags": ["-has_job"]},
                     "critical_failure": "The queen bee takes a dislike to you. The whole hive follows you everywhere.",
-                }
+                },
             ],
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+M", "health": "+S", "money": "+S"},

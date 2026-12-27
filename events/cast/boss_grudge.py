@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_boss_the_new_mug [cast/boss_the_new_mug.py]: have_it_out_with_them on a big win (in 2 to 7 days), if its conditions hold
+# --- End of story links ---
+
 # A boss with a grudge has found you a special job.
 
 EVENT = {
@@ -58,6 +63,21 @@ EVENT = {
         {
             "label": "Bring them a cake",
             "description": "Shameless, but it has worked on others.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "cast_boss_arrives",
+                                "outcome": "win",
+                                "option": "make_friendly_small_talk",
+                            },
+                        ],
+                    },
+                    "success": "You've won a boss round over biscuits before, so you put some on top. {boss} has two slices and the box can wait.",
+                    "failure": "Biscuits worked on a boss once. Cake, it turns out, is different. {boss} says 'bribe', loudly.",
+                },
+            ],
             "critical_success": "It's their absolute favourite. {boss} melts, apologises and helps you with the box.",
             "success": "{boss} has two slices and suddenly the box can wait.",
             "mild_success": "{boss} eats the cake and halves the job.",

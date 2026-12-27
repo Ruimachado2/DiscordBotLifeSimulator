@@ -34,6 +34,19 @@ EVENT = {
                     "mild_failure": "{neighbour} is there and tells the whole pack about your bins.",
                     "failure": "You sniff {neighbour} in the wrong place. The picnic goes quiet, and the street will hear of it.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_folding_chair_elders",
+                                "option": "set_down_your_chair",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You bring your folding chair. The older wolves shuffle up at once. You're in.",
+                    "failure": "You set your folding chair down in Old Somebody's spot. It's an elder thing and a wolf thing. The picnic goes quiet.",
+                },
             ],
             "checks": {"social": 1},
             "difficulty": "easy",

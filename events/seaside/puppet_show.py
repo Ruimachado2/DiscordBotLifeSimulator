@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   sea_crocodile_recalls [seaside/crocodile_recalls.py]: side_with_the_crocodile on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Puppet Show Goes Off Script
 
 EVENT = {

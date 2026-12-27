@@ -65,6 +65,20 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "social": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_frogs_in_wellies",
+                                "option": "tip_them_out",
+                            },
+                        ],
+                    },
+                    "mild_failure": "An alto who was once tipped out of a wellington hums very pointedly at you all night.",
+                    "failure": "A tenor remembers being tipped out of your boot and shoves you forward. You panic and burp.",
+                },
+            ],
         },
         {
             "label": "Ask Maestro how to become human",

@@ -24,6 +24,20 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "stress": "-S"},
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_field_becomes_lake",
+                                "option": "dig_a_trench",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You read the slope like a drainage ditch and arrive upright, red-cheeked and delighted.",
+                },
+            ],
         },
         {
             "label": "Wax the tray first",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   allot_slug_treaty [allotments/slug_treaty.py]: negotiate_a_treaty on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # The Slug Delegation
 
 EVENT = {
@@ -45,6 +50,25 @@ EVENT = {
             "critical_failure": "The slugs take the copper tape. You never see it again, but you hear rumours of a fort.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+S"},
+        },
+        {
+            "label": "Call on the frogs",
+            "description": "They owe you one, from Plot Nine.",
+            "conditions": {
+                "happened": [
+                    {"event": "allot_frog_pond", "option": "join_the_frogs", "outcome": "win"}
+                ]
+            },
+            "critical_success": "A damp army arrives and the slugs leave in perfect order, never to return.",
+            "success": "Two frogs sit by the lettuces. That settles it.",
+            "mild_success": "One frog turns up and does its best.",
+            "mild_failure": "The frogs hold a meeting about it first.",
+            "failure": "The frogs take the slugs' side.",
+            "critical_failure": "Two hundred frogs arrive and flatten the lettuces.",
+            "checks": {"social": 1},
+            "difficulty": "easy",
+            "effects": {"happiness": "+S"},
+            "sets": {"rep": {"frogs": "+1"}},
         },
     ],
 }

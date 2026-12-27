@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wait_fish_remembers [waiting_rooms/fish_remembers.py]: confess_to_it on a win (in 6 to 16 days)
+# --- End of story links ---
+
 # The Fish in the Tank
 
 EVENT = {
@@ -20,6 +25,13 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "critical_failure_sets": {"flags": ["mood_smells_of_fish"]},
             "money_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mood_smells_of_fish"]},
+                    "success": "It catches your smell, mistakes you for family and looks away first.",
+                    "failure": "It can smell that you've been among fish, and it does not approve.",
+                },
+            ],
         },
         {
             "label": "Confess to it",
@@ -47,6 +59,24 @@ EVENT = {
             "effects": {"health": "+S"},
             "failure_effects": {"happiness": "-S"},
             "failure_sets": {"flags": ["mood_soggy"]},
+        },
+        {
+            "label": "Greet it like an old friend",
+            "description": "It knows all your secrets anyway.",
+            "critical_success": "It does a full lap of joy. The dentist says you must be a very kind person and is extra gentle.",
+            "success": "It wiggles up to the glass. The wait flies by.",
+            "mild_success": "It's pleased, though it still checks your pockets.",
+            "mild_failure": "You've interrupted its nap.",
+            "failure": "You tap the glass and are told off in front of everyone.",
+            "critical_failure": "It has a new favourite now, and makes sure you see.",
+            "conditions": {
+                "happened": [
+                    {"event": "wait_dentist_fish", "option": "confess_to_it", "outcome": "win"}
+                ]
+            },
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "difficulty": "easy",
         },
     ],
 }

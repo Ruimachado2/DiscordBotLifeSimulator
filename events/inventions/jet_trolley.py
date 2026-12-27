@@ -28,6 +28,21 @@ EVENT = {
             "sets": {"flags": ["mood_viral"]},
             "deadly": "Lost a drag race in a jet-powered shopping trolley",
             "money_lost": {"critical_failure": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "dare_trolley_hill",
+                                "option": "ride_it_down",
+                                "outcome": "big_win",
+                            }
+                        ]
+                    },
+                    "success": "Nobody who took that hill the way you did was going to lose. Free chips, at least for the week.",
+                    "failure": "The hill had no thrust. This does. You leave the speed bump and join the canal.",
+                },
+            ],
         },
         {
             "label": "Use it to do the weekly shop",
@@ -68,6 +83,22 @@ EVENT = {
             "effects": {"intelligence": "+M", "stress": "-S"},
             "failure_effects": {"health": "-S"},
             "money_lost": {"failure": "-S"},
+        },
+        {
+            "label": "Add indicators and drive it",
+            "description": "Mirror, signal, ignite.",
+            "critical_success": "You drive it so beautifully that a man from a car firm offers to buy the idea.",
+            "success": "A smooth, legal-looking run to the shops and back.",
+            "mild_success": "You signal left and go straight on.",
+            "mild_failure": "It won't go slower than 'very fast', so you sit holding the brake.",
+            "failure": "You clip the postbox while checking your mirror.",
+            "critical_failure": "You reverse it into the chip shop and pay for the glass.",
+            "money_gained": {"critical_success": "+M"},
+            "money_lost": {"critical_failure": "-S"},
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "happiness": "+M"},
+            "failure_effects": {"health": "-S"},
+            "conditions": {"experiences": ["driving"]},
         },
     ],
 }

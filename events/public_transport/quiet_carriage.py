@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   bus_gutter_man [public_transport/gutter_man.py]: join_the_phone_call on a win (in 6 to 15 days)
+# --- End of story links ---
+
 # Uproar in the Quiet Carriage
 
 EVENT = {

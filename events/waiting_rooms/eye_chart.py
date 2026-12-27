@@ -33,6 +33,21 @@ EVENT = {
             "difficulty": "hard",
             "failure_effects": {"health": "-S"},
             "money_lost": {"failure": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_magazine_recipe",
+                                "option": "memorise_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You once learned a whole recipe in a waiting room. A few letters are nothing.",
+                    "failure": "You get the letters muddled with flour, butter and lemons.",
+                },
+            ],
         },
         {
             "label": "Order the fancy frames",

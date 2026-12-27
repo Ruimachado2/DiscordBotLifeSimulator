@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wed_honeymoon_postcard [weddings/honeymoon_postcard.py]: any option except organise_a_human_tunnel on a win (in 5 to 10 days)
+# --- End of story links ---
+
 # No Getaway Car
 
 EVENT = {
@@ -48,6 +53,18 @@ EVENT = {
             "effects": {"social": "+M"},
             "failure_effects": {"social": "-S"},
             "sets": {"rep": {"neighbours": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "rep": {
+                            "neighbours": {
+                                "min": 4,
+                            },
+                        },
+                    },
+                    "success": "Half the road turns out because it's you asking. The couple run through it beaming.",
+                },
+            ],
         },
     ],
 }

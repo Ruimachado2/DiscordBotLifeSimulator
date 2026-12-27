@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   tech_vacuum_next_door [gadgets/vacuum_next_door.py]: let_it_clean on a win (in 3 to 8 days)
+# --- End of story links ---
+
 # The Vacuum With a Map
 
 EVENT = {
@@ -23,6 +28,17 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"stress": "-M", "health": "+S"},
             "sets": {"rep": {"appliances": "+1"}},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["pet_toaster"]},
+                    "success": "It and Crumbles reach an understanding about crumbs. You've never seen your floor so clearly.",
+                    "mild_failure": "It hoovers up one sock of every pair and blames the toaster.",
+                },
+                {
+                    "conditions": {"flags": ["toaster_grudge"]},
+                    "failure": "It has been talking to Crumbles. It tells you exactly what it thinks of how you treat appliances.",
+                },
+            ],
         },
         {
             "label": "Tidy up before it starts",
@@ -49,6 +65,29 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-XS"},
             "failure_sets": {"rep": {"appliances": "-1"}},
+            "text_variants": [
+                {
+                    "conditions": {"rep": {"appliances": {"max": -3}}},
+                    "success": "It goes, sniffing, and says the others warned it about you.",
+                    "failure": "It tells the other appliances you keep a dirty house. They add it to your file.",
+                },
+            ],
+        },
+        {
+            "label": "Introduce it to Crumbles",
+            "description": "A cleaner and a crumb maker.",
+            "critical_success": "A match made in the kitchen. Crumbs are now an agreed currency and your floor gleams for ever.",
+            "success": "They get on famously. Toast above, tidying below.",
+            "mild_success": "They're civil. It's a start.",
+            "mild_failure": "Crumbles drops crumbs on purpose to see what happens.",
+            "failure": "They fall out over the bread bin and you get both sides.",
+            "critical_failure": "Crumbles fires a slice, it gets stuck in the brushes and the repair isn't cheap.",
+            "money_lost": {"critical_failure": "-S"},
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "sets": {"rep": {"appliances": "+1"}},
+            "failure_effects": {"stress": "+S"},
+            "conditions": {"flags": ["pet_toaster"]},
         },
     ],
 }

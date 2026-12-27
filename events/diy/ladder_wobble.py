@@ -25,6 +25,20 @@ EVENT = {
         },
         {
             "label": "Fetch something sturdier",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_garage_boot_bench",
+                                "option": "carry_it_home",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You stand on the great oak workbench you walked home. It could hold a cow. Lit.",
+                },
+            ],
             "description": "A table, and three cushions.",
             "critical_success": "Your scaffold of furniture is so sound that a passing builder asks to take notes.",
             "success": "Safe, sensible and lit.",

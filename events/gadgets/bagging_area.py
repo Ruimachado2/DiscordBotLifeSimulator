@@ -35,6 +35,13 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "alien_cow_police_interview"}]},
+                    "success": "You've explained a fallen cow to the police. A checkout holds no fears, and it lets you go.",
+                    "mild_failure": "It asks if there's anything else. You nearly start on the cow. You're there a while.",
+                },
+            ],
         },
         {
             "label": "Outwit it",

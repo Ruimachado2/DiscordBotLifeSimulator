@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wed_guard_the_icing [weddings/guard_the_icing.py]: stand_to_attention on a win (in 2 days)
+# May book:
+#   wed_first_anniversary [weddings/first_anniversary.py]: any option except give_it_straight_back on a win (in 12 to 25 days)
 # --- End of story links ---
 
 # The Top Tier

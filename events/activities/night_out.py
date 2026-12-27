@@ -52,7 +52,53 @@ EVENT = {
                     "mild_success": "Nice drinks. You spend half of them looking at the door handle and saying 'hmm'.",
                     "failure": "You ask a stranger if you can have their earrings, 'for the work'. The evening ends early.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "phoenix_raven_wedding",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "Someone asks about the darkest wedding of the year, and you tell it properly. A lovely, easy evening.",
+                },
             ],
+        },
+        {
+            "label": "A game of Ludo at Mr Ashgrove's",
+            "description": "It starts late. Very late.",
+            "conditions": {
+                "cast": {
+                    "vampire": {
+                        "min": 1,
+                    },
+                },
+                "form": [
+                    "human",
+                ],
+            },
+            "critical_success": "You're still playing when the milk arrives. He says it's the best night since 1896, and you believe him.",
+            "success": "A lovely, quiet, candlelit evening. You walk home feeling properly rested.",
+            "mild_success": "A nice game, if a slow one.",
+            "mild_failure": "One turn takes until three.",
+            "failure": "You move his counter by mistake and it goes very cold in there.",
+            "critical_failure": "You lose seven times and doze off at the table. He draws a moustache on you, tastefully.",
+            "checks": {
+                "happiness": 1,
+            },
+            "effects": {
+                "happiness": "+M",
+                "stress": "-M",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "sets": {
+                "cast": {
+                    "vampire": "+1",
+                },
+            },
         },
     ],
 }

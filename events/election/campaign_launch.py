@@ -42,6 +42,19 @@ EVENT = {
                     "success": "'Experienced. Human. Once Mayor of 38.' Two hundred badges, and the hall claps.",
                     "failure": "The reporter has rung Little Puddlecombe. The headline is about the goat you took the job from.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "fete_sponge_stocks",
+                                "option": "step_in_bravely",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Half the hall has thrown a wet sponge at you and liked how you took it. The slogan goes on two hundred badges.",
+                    "failure": "'Weren't you the one in the stocks?' asks the reporter, and that becomes the story, under your typo.",
+                },
             ],
         },
         {

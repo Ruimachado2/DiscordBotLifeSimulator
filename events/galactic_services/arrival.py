@@ -33,7 +33,12 @@ EVENT = {
                     "conditions": {"experiences": ["saucer_pilot"]},
                     "success": "You read saucer maps. In a minute you've found the food court, the toilets and a shuttle stop marked 'HOME (EVENTUALLY)'.",
                     "failure": "Your saucer lessons only covered this side of the Moon. You spend an hour in a corridor that's only there on Thursdays.",
-                }
+                },
+                {
+                    "conditions": {"experiences": ["travelled"]},
+                    "success": "You've read worse maps in worse stations. You find the food court, the toilets and the shuttle stop.",
+                    "failure": "A year of seeing the world did not cover four dimensions. You lose an hour in a part-time corridor.",
+                },
             ],
         },
         {

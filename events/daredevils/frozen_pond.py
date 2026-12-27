@@ -71,6 +71,17 @@ EVENT = {
                     "critical_success": "The café owner hears about your frog days and gives you extra marshmallows out of sympathy.",
                     "failure": "You slip on the icy path to the café and, out of old habit, try to hop.",
                 },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "camp_frogs_in_wellies",
+                                "outcome": "big_loss",
+                            },
+                        ],
+                    },
+                    "success": "A lovely hot chocolate. Somewhere under that ice are frogs who remember you, and you're not going near them.",
+                },
             ],
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},

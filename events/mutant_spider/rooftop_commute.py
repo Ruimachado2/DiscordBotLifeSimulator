@@ -33,7 +33,20 @@ EVENT = {
                     "conditions": {"flags": ["item_nans_costume"]},
                     "success": "Nan's knitted suit flaps heroically as you swing across town. You arrive early, windswept and very warm.",
                     "failure": "A stitch of nan's suit catches on an aerial. Your web lets go and you unravel onto a bus shelter.",
-                }
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "dare_high_street_parkour",
+                                "option": "leap_the_roof_gap",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You already know these roofs, now with silk. You arrive early and very pleased with yourself.",
+                    "failure": "You know the way, over the chippy bins. Your web lets go in much the same place.",
+                },
             ],
         },
         {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   diy_bird_tenants [diy/bird_tenants.py]: follow_the_plan on a win (in 6 to 14 days)
+# --- End of story links ---
+
 # The Bird Box
 
 EVENT = {
@@ -21,6 +26,20 @@ EVENT = {
         },
         {
             "label": "Build a bird mansion",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "diy_birdhouse",
+                                "option": "follow_the_plan",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Word from the old bird box is good. Several birds are queueing for the upgrade.",
+                },
+            ],
             "description": "Turrets.",
             "critical_success": "It has a balcony. A goose inspects it, approves and tells the others you're sound.",
             "success": "It's gaudy and several birds are queueing.",

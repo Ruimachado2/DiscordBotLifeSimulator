@@ -49,6 +49,20 @@ EVENT = {
         },
         {
             "label": "Make friends with it",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pet_cat_four_names",
+                                "option": "give_him_the_best_sausage_in_town",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "It's the ginger one with four names, and he remembers the sausage. He purrs like an engine.",
+                },
+            ],
             "description": "Tickle where you can reach.",
             "critical_success": "The cat adopts you as its kitten and lets you ride on its back all day.",
             "success": "A scratch behind the ear and it purrs like an engine.",

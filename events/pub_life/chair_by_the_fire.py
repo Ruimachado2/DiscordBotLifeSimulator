@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pub_chair_sitting [pub_life/chair_sitting.py]: any option on a win (in 4 to 10 days)
+# --- End of story links ---
+
 # The Chair by the Fire
 
 EVENT = {
@@ -21,6 +26,21 @@ EVENT = {
             "failure_effects": {"social": "-M"},
             "critical_success_sets": {"flags": ["mood_smug"]},
             "critical_failure_sets": {"flags": ["mood_soggy"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_chair_by_the_fire",
+                                "option": "give_it_up_with_a_bow",
+                                "outcome": "win",
+                            },
+                        ],
+                    },
+                    "success": "You bowed to him last time. He is so thrown by the change that he takes the stool.",
+                    "failure": "He thought you two had an understanding. The whole pub turns its back on you for the evening.",
+                },
+            ],
         },
         {
             "label": "Give it up with a bow",
@@ -48,6 +68,20 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "pub_chair_by_the_fire",
+                                "option": "challenge_him_at_dominoes",
+                            },
+                        ],
+                    },
+                    "success": "He has been waiting for the rematch with his own tiles. A tense game, and the chair is yours tonight.",
+                    "failure": "He has been practising since last time. He wins five games and you stand all night.",
+                },
+            ],
         },
     ],
 }

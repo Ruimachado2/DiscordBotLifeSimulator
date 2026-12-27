@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   cast_lifter_melon_show [cast/lifter_melon_show.py]: learn_the_melon_trick on a win (in 4 to 12 days), if its conditions hold
+# --- End of story links ---
+
 # A devoted Bernadette shows her favourite the melon trick.
 
 EVENT = {

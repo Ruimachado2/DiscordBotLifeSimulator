@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   wait_approved_list [waiting_rooms/approved_list.py]: post_your_form_under_it on mild failure (in 2 to 6 days)
+# --- End of story links ---
+
 # Window Three Is Closing
 
 EVENT = {
@@ -23,6 +28,13 @@ EVENT = {
                 }
             },
             "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"happened": [{"event": "wait_approved_list"}]},
+                    "success": "You check twice that it isn't a shopping list. A hand takes it. A thump of a stamp. Done.",
+                    "failure": "The hand pats about for eggs, finds none and brings the blind down on your fingers.",
+                },
+            ],
         },
         {
             "label": "Charm the clerk",
@@ -41,6 +53,20 @@ EVENT = {
                 }
             },
             "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "wait_ticket_number",
+                                "option": "wait_it_out",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The clerk remembers you waiting so nicely that time. Up goes the blind.",
+                },
+            ],
         },
         {
             "label": "Lie on the floor in protest",

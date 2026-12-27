@@ -24,6 +24,16 @@ EVENT = {
             "checks": {"health": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-XS", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {"event": "ail_dodgy_prawns", "option": "eat_the_lot", "outcome": "win"}
+                        ]
+                    },
+                    "success": "A stomach that saw off that prawn ring barely notices. A pleasant glow and a good conversation.",
+                },
+            ],
         },
         {
             "label": "Go for the hottest on the menu",
