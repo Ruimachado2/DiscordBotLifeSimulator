@@ -1,6 +1,6 @@
 """
 Commands anyone can use: /status, /achievements, /voters, /hall, /deaths,
-/story, /recap, /gallery.
+/story, /recap, /gallery, /casefile.
 """
 
 from datetime import datetime
@@ -314,6 +314,25 @@ async def recap(interaction: discord.Interaction):
 
 # A message holds 10 embeds: the list, and pictures of up to 9 characters.
 GALLERY_PICTURES = 9
+
+
+@bot.tree.command(name="casefile", description="The clues and suspects in the town mystery.")
+async def casefile(interaction: discord.Interaction):
+
+    character = database.get_character()
+    # Once it's over, how it turned out.
+    text = engine.mystery_text(character) or engine.mystery_ending(character)
+
+    if not text:
+        await interaction.response.send_message(
+            "Nothing is puzzling the police at the moment. Give it time.", ephemeral=True
+        )
+        return
+
+    embed = discord.Embed(
+        title=f"{EMOJI.CASE_FILE} The case file", description=text, color=discord.Color.teal()
+    )
+    await interaction.response.send_message(embed=embed)
 
 
 @bot.tree.command(name="gallery", description="Everyone who has appeared in this life so far.")

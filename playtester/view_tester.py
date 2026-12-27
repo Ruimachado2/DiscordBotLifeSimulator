@@ -7,6 +7,7 @@ import collections
 
 import database
 import engine
+from engine import EMOJI
 from engine.types import Character
 from events import EVENTS
 
@@ -299,6 +300,17 @@ def show_gallery() -> None:
             f"  {person['emoji']} {person['name']}, {person['title']}: "
             f"since day {person['first_day']}, seen x{person['times']}{picture}"
         )
+
+
+def show_case() -> None:
+    """Like /casefile: the town mystery so far."""
+
+    heading(f"{EMOJI.CASE_FILE} The case file")
+    character = database.get_character()
+    text = engine.mystery_text(character) or engine.mystery_ending(character)
+
+    for line in (text or "Nothing is puzzling the police at the moment.").splitlines():
+        print(f"  {line.replace('*', '')}")
 
 
 def show_recap() -> None:

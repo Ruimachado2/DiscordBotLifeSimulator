@@ -323,6 +323,22 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
   `"forms": ["miniature"]`, and no money effects. A card that makes the
   character big again in Thimbledown must also send them home.
 
+## Inspector Dimmock and the town mystery
+
+- The police are one man: Inspector Dimmock (he/him). Honest, hungry and
+  always puzzled. Never clever, never corrupt, never cross for long. He isn't
+  cast: he keeps no opinion of the character.
+- The case and the culprit change with every life, so no other card may say
+  who did it, or that a suspect has a criminal past.
+- The crimes are petty and treated as grave: a marrow, a minute, a statue.
+  Nobody is ever really hurt, the culprit is sorry (they leave a note) and
+  carries on in town as before.
+- The suspects' facts (shoes, hand, hours: `engine/data/mystery.py`) are true
+  everywhere. Don't write Doreen as a night owl or Big Sue as left-handed.
+- Clues are always true. A card in `events/mystery/` that finds one gives a
+  `clue_` flag and never says in its text what the clue is: the game does.
+- Only those cards may use `{case}`, `{case_story}` and `{case_scene}`.
+
 ## Around town
 
 All are cast members (`events/cast/<role>_*.py`), written with their

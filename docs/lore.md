@@ -26,6 +26,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [Six more places](#six-more-places)
 - [The crazy scientist](#the-crazy-scientist)
 - [Thimbledown](#thimbledown)
+- [Inspector Dimmock](#inspector-dimmock)
 - [Around town](#around-town)
 
 ## The four powers
@@ -220,6 +221,13 @@ A village in the long grass, where nobody mows. Its people are very small,
 very brave and pay for everything in buttons. They have been at war with the
 wasps for as long as anyone can remember, which for them is since Tuesday
 before last, or possibly for ever.
+
+## Inspector Dimmock
+
+The local police, as far as anyone can tell. He is honest, hungry and puzzled.
+Once in a while something happens in town that nobody can explain, he puts tape
+round it, and then he looks for somebody to ask. The culprit is always one of
+the neighbours, always sorry, and always back at work on Monday.
 
 ## Around town
 

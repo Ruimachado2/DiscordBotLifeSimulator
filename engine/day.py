@@ -78,6 +78,7 @@ from .mishaps import close_shave, freak_mishap
 from .moments import raise_stakes
 from .moodlets import expire_moodlets, sync_moodlets
 from .mutations import resolve_random_mutations, split_new_mutations
+from .mystery import update_mystery
 from .names import cast_names_of, name_best_friend, personalise_event, sync_names
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
@@ -244,6 +245,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
         "close_shave": [],
         "conduct_news": [],
         "demon_news": [],
+        "mystery_news": [],
         "phoenix": None,
         "hench": None,
         "disaster_news": [],
@@ -614,6 +616,9 @@ def _new_day(report: DayReport) -> None:
         if ambition_card := book_ambition_card(character_before, character_after):
             report["scheduled"].append((ambition_card, character_after["day"]))
         report["ambition_news"] = update_ambition(character_after)
+        character_after = database.get_character()
+        # The town mystery: new clues, and the next part of the case (mystery.py).
+        report["mystery_news"] = update_mystery(report, character_after)
         character_after = database.get_character()
         # Someone may react tomorrow to a big change today (crossovers.py).
         book_reaction(report, character_after)

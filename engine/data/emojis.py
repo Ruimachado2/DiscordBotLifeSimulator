@@ -51,6 +51,7 @@ class EMOJI:
     OPENED: Final = "🔓"  # an option only there because of the past
     STICKS: Final = "📌"  # an option that counts whatever the roll
     MATTERS_LATER: Final = "🐘"  # an option (or a result) that may come back
+    CASE_FILE: Final = "🔍"  # the town mystery: its clues and suspects
     AMBITION: Final = "🌠"  # the life's goal
     AMBITION_FULFILLED: Final = "🎆"
     STEP_DONE: Final = "✅"

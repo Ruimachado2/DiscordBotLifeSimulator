@@ -192,7 +192,7 @@ These need the Administrator permission (see the next section).
 | `/reset` | **Wipes the current character** and starts over from scratch, with nothing inherited from the old life. There's no undo and no "are you sure?", so be careful |
 
 Everyone else can use `/status`, `/achievements`, `/story`, `/voters`, `/hall`,
-`/deaths`, `/recap`, `/gallery`, `/predict`, `/shop`, `/activity` and `/token`.
+`/deaths`, `/recap`, `/gallery`, `/casefile`, `/predict`, `/shop`, `/activity` and `/token`.
 
 ---
 

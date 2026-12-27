@@ -622,6 +622,12 @@ TRAITS: dict[str, Trait] = {
         "daily": {"money": -2},
         "categories": {"henchperson": 1.0},
     },
+    # The town mystery (data/mystery.py), solved.
+    "mystery_solved": {
+        "name": "Cracked the case",
+        "description": "Solved what puzzled the police. Better at thinking things through",
+        "checks": {"intelligence": 1},
+    },
     # Spreading disasters (data/disasters.py): while one is happening its
     # own cards (events/disasters/) are much likelier; and how they end.
     "disaster_fire": {

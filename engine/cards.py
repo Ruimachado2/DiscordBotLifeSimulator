@@ -37,6 +37,7 @@ from .data.forms import FORMS
 from .data.items import TAKE_ANY_ITEM_FLAG
 from .data.moodlets import MOODLETS
 from .data.mutations import MUTATIONS, RANDOM_MUTATION
+from .data.mystery import CASES, FACTS, SUSPECTS
 from .data.personality import PERSONALITY
 from .data.places import HOME, PLACES
 from .data.wanted import CLEAR_ANY_WANTED_FLAG, HUNTERS
@@ -436,6 +437,9 @@ def card_problems(event: Event) -> list[str]:
         if option.get("difficulty", "normal") not in DIFFICULTY:
             problems.append(f"{where}: difficulty must be one of {', '.join(DIFFICULTY)}")
 
+        if "accuses" in option and option["accuses"] not in SUSPECTS:
+            problems.append(f"{where}: accuses must be one of {', '.join(SUSPECTS)}")
+
         if "conduct" in option and option["conduct"] not in CONDUCT:
             problems.append(f"{where}: conduct must be one of {', '.join(CONDUCT)}")
 
@@ -566,6 +570,29 @@ def mutation_problems() -> list[str]:
     return problems
 
 
+def mystery_problems() -> list[str]:
+    """
+    Mistakes in the town mystery (data/mystery.py): suspects two clues could
+    never tell apart, or a case nobody could confess to.
+    """
+
+    problems = []
+
+    for role, suspect in SUSPECTS.items():
+        if "name" not in CAST.get(role, {}):
+            problems.append(f"suspect '{role}': must be in the cast, with a fixed name")
+        if any(str(value) not in FACTS[fact] for fact, value in suspect.items()):
+            problems.append(f"suspect '{role}': has a fact no clue points to")
+        if any(suspect == other for name, other in SUSPECTS.items() if name != role):
+            problems.append(f"suspect '{role}': no clue could tell them from somebody else")
+
+    for case_id, case in CASES.items():
+        if case["confessions"].keys() != SUSPECTS.keys():
+            problems.append(f"case '{case_id}': needs one confession for each suspect")
+
+    return problems
+
+
 def demon_problems() -> list[str]:
     """The demon's poll option (data/demon.py), checked like a card's on a stand-in card."""
 
@@ -655,6 +682,7 @@ def _check_cards() -> None:
     ]
     problems += mutation_problems()
     problems += demon_problems()
+    problems += mystery_problems()
     problems += frog_option_problems()
     problems += crossover_problems()
     problems += omen_problems()

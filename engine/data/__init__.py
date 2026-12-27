@@ -27,6 +27,7 @@ with no rules in them.
     crossovers.py    systems meeting: two states that change rolls and
                      draws together, and what people react to
     wishes.py        the wants and fears a character can have
+    mystery.py       the town mystery: the cases, the suspects and the clues
     twilight.py      health scares in old age
     mishaps.py       freak mishaps: sudden silly deaths on any night
     disasters.py     spreading disasters: fire, flood, snails and rumours

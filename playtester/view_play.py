@@ -156,6 +156,13 @@ def show_poll(event: Event, character: Character) -> list[Option]:
         for line in ambition.replace("*", "").splitlines():
             print(cyan(f"  {line}"))
 
+    case_file = engine.mystery_text(character) if event["category"] == "mystery" else None
+
+    if case_file:
+        print()
+        for line in case_file.replace("*", "").splitlines():
+            print(cyan(f"  {line}"))
+
     options = engine.available_options(event, character)
     print()
 
@@ -166,6 +173,12 @@ def show_poll(event: Event, character: Character) -> list[Option]:
             emoji = EMOJI.VETO if option.get("veto") else EMOJI.ROLL
             print(bold(f"  {letter}. {emoji} {option['label']}"))
             print(dim(f"     {option['description']}"))
+            continue
+
+        if "accuses" in option:
+            print(bold(f"  {letter}. {option['label']}"))
+            print(dim(f"     {option['description']}"))
+            print(cyan(f"     {EMOJI.CASE_FILE} {engine.TRUTH_DECIDES}"))
             continue
 
         omen_mods = engine.omen_modifiers(omen)
@@ -369,6 +382,7 @@ def life_lines(report: DayReport) -> list[str]:
         [text for text in (report.get("phoenix"), report.get("hench")) if text]
         + list(report.get("conduct_news", []))
         + list(report.get("close_shave", []))
+        + list(report.get("mystery_news", []))
         + list(report.get("ambition_news", []))
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))
@@ -409,6 +423,11 @@ def show_death(report: DayReport) -> None:
 
     if ending:
         print(f"  {ending.replace('*', '')}")
+
+    mystery = engine.mystery_ending(after)
+
+    if mystery:
+        print(f"  {EMOJI.CASE_FILE} {mystery.replace('*', '')}")
 
     story = engine.turning_points_text()
 

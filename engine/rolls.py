@@ -42,6 +42,7 @@ from .injuries import resolve_injuries, split_injury_changes
 from .items import resolve_item_losses
 from .modifiers import roll_modifiers, total_modifier
 from .mutations import resolve_random_mutations, split_new_mutations
+from .mystery import truth_level
 from .options import available_options, meets_conditions
 from .types import Character, Event, Modifier, Option, RollResult, VoteCounts
 from .wanted import resolve_wanted
@@ -221,6 +222,11 @@ def resolve_option(
 
     total = roll + modifier
     outcome, level = calculate_outcome(roll, total)
+
+    # Naming a suspect in the town mystery works if they did it (mystery.py).
+    if "accuses" in option:
+        level = truth_level(option["accuses"], character, level)
+        outcome = OUTCOME_NAMES[level]
 
     effects = resolve_effects(option["effects"], character)
     rewards = {s: v for s, v in effects.items() if is_good(s, v)}
