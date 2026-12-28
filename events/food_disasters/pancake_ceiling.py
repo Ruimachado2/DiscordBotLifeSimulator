@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Pancake on the Ceiling",
     "description": (
-        "It's Pancake Day, and you have flipped the first pancake with great "
+        "You're making pancakes, and you have flipped the first one with great "
         "ceremony. It is now stuck to the kitchen ceiling, directly above "
         "the light, and showing no sign of coming down.\n\n"
         "It's a good pancake. Golden. Evenly cooked. Everyone is looking up "
@@ -43,7 +43,7 @@ EVENT = {
             "success": "Your second pancake lands perfectly. You eat it with a satisfied smile.",
             "mild_success": "The second one lands in the pan, though a bit folded. It tastes the same.",
             "mild_failure": "The second pancake joins the first on the ceiling. They look like a pair of eyes.",
-            "failure": "Number two goes up too. Number three lands on the cat. The cat leaves.",
+            "failure": "Number two goes up too. Number three lands on next door's cat, who was only visiting. The cat leaves.",
             "critical_failure": "You flip six more pancakes, all upwards. The ceiling looks like a golden spotted dog, and the batter is gone.",
             "checks": {"fitness": 1},
             "effects": {"money": "-XS", "happiness": "+M"},

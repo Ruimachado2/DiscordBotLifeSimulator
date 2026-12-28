@@ -7,7 +7,7 @@ EVENT = {
         "The Mid-Snoddington Pigeon Racing Cup is rocked by scandal: "
         "the reigning champion, a pigeon called Sir Flapsworth, has been "
         "spotted taking the bus.\n\n"
-        "As the only person in town without a pigeon, you have been "
+        "As the only person in town without a racing pigeon, you have been "
         "appointed Chief Investigator. You have a magnifying glass and "
         "a hat that says 'INSPECTOR'."
     ),
@@ -68,7 +68,7 @@ EVENT = {
             "label": "Accept the bribe",
             "description": "The pigeon owners offer you a bag of 'treats'.",
             "critical_success": "The bag is full of gold coins and a signed photo of Sir Flapsworth. You clear the pigeon and spend the money on a long, pigeon-free holiday.",
-            "success": "The treats are actually a bag of gold coins. You declare Sir Flapsworth innocent and retire to a nice flat with no pigeons.",
+            "success": "The treats are actually a bag of gold coins. You declare Sir Flapsworth innocent and buy yourself a very nice hat. It has no feathers in it. You checked.",
             "mild_success": "The bag holds a few coins and a lot of seeds. You declare Sir Flapsworth innocent and spend a week picking seeds out of your pockets.",
             "mild_failure": "The bag holds one coin and a note saying 'more to follow'. Nothing follows. Except, eventually, quite a lot of pigeons.",
             "failure": "The treats are actually a bag of birdseed. Every pigeon in the county now follows you everywhere, cooing accusingly.",

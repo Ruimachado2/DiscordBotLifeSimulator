@@ -8,6 +8,7 @@ from collections.abc import Iterable
 import database
 
 from .conditional_stats import stat_counts
+from .data.cast import OLD_HOME_FLAGS
 from .data.constants import (
     DIFFICULTY,
     EFFECT_SIZES,
@@ -150,6 +151,13 @@ def resolve_sets(sets: Sets | None, character: Character) -> Sets:
     # No wage, no job: whatever took the pay away took the job with it.
     if final.get("income") == 0:
         final["flags"] = [*final.get("flags", []), f"-{JOB_FLAG}"]
+
+    # A new home has new neighbours and a new landlord (unless this very
+    # result is what brings one of them along).
+    if final.get("living", character["living"]) != character["living"]:
+        flags = final.get("flags", [])
+        old = [f"-{flag}" for flag in OLD_HOME_FLAGS if flag not in flags]
+        final["flags"] = [*flags, *old]
 
     return final
 

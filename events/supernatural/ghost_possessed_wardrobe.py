@@ -7,6 +7,15 @@
 
 EVENT = {
     "id": "ghost_possessed_wardrobe",
+    "conditions": {
+        "not_happened": [
+            {
+                "event": "ghost_possessed_wardrobe",
+                "option": "buy_a_new_unhaunted_wardrobe",
+                "outcome": "win",
+            }
+        ]
+    },
     "title": "The Wardrobe With Opinions",
     "description": (
         "Your wardrobe is possessed by the spirit of a fashion critic who "

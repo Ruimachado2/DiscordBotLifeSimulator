@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "conditions": {"flags": ["has_job"]},
     "title": "The Longest Notice Period",
-    "description": "You handed in your notice. It has turned out to be three months, as per a clause on page 94 of your contract. Everyone has already planned your leaving drinks.\n\nThe cake has been bought twice.",
+    "description": "You pressed the wrong button on the holiday form and handed in your notice. HR can only undo it once the notice has run out, which takes three months, as per a clause on page 94 of your contract. Everyone has already planned your leaving drinks.\n\nThe cake has been bought twice.",
     "options": [
         {
             "label": "Coast gently to the end",

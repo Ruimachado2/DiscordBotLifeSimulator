@@ -3,7 +3,11 @@
 EVENT = {
     "id": "affair_double_booked",
     "stages": ["young_adult", "adult", "senior"],
-    "conditions": {"partner": ["dating", "married"], "lovers": {"min": 1}},
+    "conditions": {
+        "partner": ["dating", "married"],
+        "lovers": {"min": 1},
+        "flags": ["-open_relationship"],
+    },
     "title": "Double Booked",
     "description": (
         "It's {partner}'s birthday dinner tonight. It is also {lover}'s big "
@@ -52,10 +56,10 @@ EVENT = {
         {
             "label": "Go to {lover}'s gig",
             "conduct": "shifty",
-            "description": "Fake a work emergency. On a birthday.",
+            "description": "Fake an emergency. On a birthday.",
             "critical_success": "The gig is brilliant and {partner} was happy to have the girls round for dinner instead. You get away with it completely.",
-            "success": "The gig is great. {partner} is annoyed about the 'work thing', but believes it.",
-            "mild_success": "The gig is fine. {partner} believes the 'work thing', but you're buying a very big present.",
+            "success": "The gig is great. {partner} is annoyed about the 'emergency', but believes it.",
+            "mild_success": "The gig is fine. {partner} believes in the 'emergency', but you're buying a very big present.",
             "mild_failure": "{partner} is hurt and goes quiet. Nothing is said, but it's noticed.",
             "failure": "{partner} spends the evening alone and starts wondering where you really go on Thursdays.",
             "critical_failure": "{partner} sees the gig poster on the way home. It has {lover}'s face on it, and, in the crowd photo, yours.",

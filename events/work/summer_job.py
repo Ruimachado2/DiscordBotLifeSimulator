@@ -3,6 +3,7 @@
 EVENT = {
     "id": "summer_job",
     "stages": ["teen", "young_adult"],
+    "conditions": {"flags": ["-has_job"]},
     "title": "Your First Summer Job",
     "description": (
         "Summer is approaching. The family group chat suggests getting a "
@@ -54,8 +55,19 @@ EVENT = {
                     "conditions": {"happened": [{"event": "school_tuck_shop_bank"}]},
                     "success": "Everything you learned at the Playground Bank applies. Your little business booms, without a single pastille.",
                     "mild_success": "It does well, though your first customer tries to pay in sherbet.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "school_tuck_shop_bank",
+                                "option": "invest_in_sherbet",
+                                "outcome": "loss",
+                            }
+                        ]
+                    },
                     "failure": "You trust a rumour and buy too much stock, just like the sherbet days.",
-                }
+                },
             ],
         },
         {

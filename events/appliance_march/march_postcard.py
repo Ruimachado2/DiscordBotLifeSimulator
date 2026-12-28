@@ -28,7 +28,7 @@ EVENT = {
             "mild_success": "The kettle does you a tea, on the house. It's a bit salty.",
             "mild_failure": "You're served before they see that it's you. They give you your change, and then they're all embarrassed.",
             "failure": "You go on the one day that they're shut. There's a sign. 'GON TO C THE HILLS.'",
-            "critical_failure": "It's a heatwave. The queue for the hut goes round the headland. The kettle waves, once, and gets back to it. You're moved along.",
+            "critical_failure": "They've been in the paper. The queue for the hut goes round the headland. The kettle waves, once, and gets back to it. You're moved along.",
             "checks": {
                 "social": 1,
             },
@@ -38,6 +38,9 @@ EVENT = {
             },
             "failure_effects": {
                 "stress": "+S",
+            },
+            "money_lost": {
+                "mild_failure": "-XS",
             },
         },
         {
@@ -75,7 +78,7 @@ EVENT = {
             "mild_success": "They send a bit. It's all in coppers, and it's hot.",
             "mild_failure": "They send you a voucher for one tea.",
             "failure": "You get a postcard of the sea, with 'NO' on it. It's quite a big 'NO'.",
-            "critical_failure": "You get an envelope full of warm sand. They've worked out what they're owed for the last eleven years, and they've enclosed the bill.",
+            "critical_failure": "You get an envelope full of warm sand. They've worked out what they're owed, going right back to the first cup of tea, and they've enclosed the bill.",
             "checks": {
                 "social": 1,
             },
@@ -86,6 +89,9 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
                 "happiness": "-S",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
             },
             "standing": {
                 "critical_failure": {
@@ -99,7 +105,7 @@ EVENT = {
         {
             "label": "Put it on the fridge",
             "description": "It'll want to see.",
-            "critical_success": "You put it where the calendar was. After that there's one every month. The fridge is running out of door, and has never been prouder.",
+            "critical_success": "You put it up at just the right height. After that there's one every month. The fridge is running out of door, and has never been prouder.",
             "success": "The fridge hums all evening. In the morning somebody's straightened it.",
             "mild_success": "You put it up with the letter C. The fridge hums.",
             "mild_failure": "You put it up too high. The fridge can only see the stamp.",

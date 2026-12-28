@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "neighbour_too_friendly",
+    "once": True,
     "title": "The Very Nice Neighbour",
     "description": (
         "A new neighbour called Barnaby moves in next door. He brings you a "

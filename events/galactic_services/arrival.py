@@ -12,7 +12,7 @@ EVENT = {
         "ceiling that's a long way up and a sign that says 'GALACTIC SERVICES: THE NEXT ONE "
         "IS 40,000 LIGHT YEARS'. A jingle plays in a key you've never heard. A small "
         "plastic mascot called Pump-Pump waves from every wall.\n\n"
-        "Glorp's parents are nowhere. Somewhere, a very long way off, a saucer is "
+        "Your lift is nowhere to be seen. Somewhere, a very long way off, a saucer is "
         "pulling out of a car park."
     ),
     "options": [

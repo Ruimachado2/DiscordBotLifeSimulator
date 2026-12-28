@@ -44,7 +44,7 @@ EVENT = {
             "description": "You can sort the sugar out over tea.",
             "critical_success": "It stays three hours, explains why the saucer was parked there and cries a little about home. You've made a friend with a very quiet engine.",
             "success": "You have a lovely chat about neighbours, hums and the price of slippers. It leaves happy and sugarless.",
-            "mild_success": "It comes in, sits on the cat's chair and says very little, but seems to like it.",
+            "mild_success": "It comes in, sits in your favourite chair and says very little, but seems to like it.",
             "mild_failure": "It drinks the tea, the milk and the spoon. It is very sorry about the spoon.",
             "failure": "It hums while it drinks, at exactly the old pitch. Your fillings remember.",
             "critical_failure": "It invites the rest of the crew. Twelve of them. In slippers. Your sofa gives up.",

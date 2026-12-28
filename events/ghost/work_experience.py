@@ -11,7 +11,7 @@ EVENT = {
         {
             "label": "Dive back into your body",
             "description": "It's right there. It looks comfy.",
-            "critical_success": "You land perfectly, and somehow your bad knee has been put right in the process.",
+            "critical_success": "You land perfectly, and somehow a creak you'd never got round to mentioning has been put right in the process.",
             "success": "You slot back in like a hand into a glove. He's so relieved that he cries on the duvet.",
             "mild_success": "You wriggle back in backwards. It takes until lunch to face the right way.",
             "mild_failure": "You get one foot in, and it falls out again. You're a ghost, with a faint sense of sock.",

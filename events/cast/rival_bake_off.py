@@ -83,7 +83,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You bring the recipe off the napkin and {rival} brings the swan. Together it wins, and it's almost nice.",
+                    "success": "You bring Mrs Crumb's crumble and {rival} brings the swan. Together it wins, and it's almost nice.",
                 },
             ],
             "critical_success": "You and {rival} bake together and win, and somewhere between the sponge and the icing, you become friends. Sort of.",

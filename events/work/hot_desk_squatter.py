@@ -48,7 +48,17 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "work_goose_intern"}]},
+                    "conditions": {
+                        "happened": [{"event": "work_goose_intern"}],
+                        "not_happened": [
+                            {
+                                "event": "work_goose_intern",
+                                "option": "report_him_to_hr",
+                                "outcome": ["big_win", "critical_failure"],
+                            },
+                            {"event": "work_goose_intern_reference"},
+                        ],
+                    },
                     "success": "You've watched a goose furnish a desk and learned from the best. By Friday you have a following.",
                     "mild_success": "A very good nest. The goose inspects it and removes one cushion for himself.",
                     "failure": "Facilities remove the nest. The goose's, next to it, is left strictly alone.",

@@ -83,6 +83,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            "sets": {"flags": ["-manor_heir"]},
             "failure_sets": {"flags": ["manor_ghost_cross"]},
             "failure_followup": {"event": "manor_last_night", "in_days": 1},
         },

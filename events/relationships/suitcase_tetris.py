@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "The suitcase closes, but one sock is left sticking out like a flag. It is the flag of victory.",
             "mild_failure": "It closes, but the zip sounds worried. You both ignore it.",
             "failure": "The zip bursts and a shower of socks hits the ceiling fan. {partner} says it is your fault, which is fair.",
-            "critical_failure": "The suitcase explodes and a bottle of shampoo hits the ceiling. The bathroom gets a new look, and so do the cats.",
+            "critical_failure": "The suitcase explodes and a bottle of shampoo hits the ceiling. The bedroom gets a new look, and so do both of you.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_car"]},

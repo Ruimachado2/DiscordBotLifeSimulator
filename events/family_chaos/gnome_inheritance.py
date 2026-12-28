@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "family_gnome_inheritance",
+    "once": True,
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Gnome Will",
     "description": (

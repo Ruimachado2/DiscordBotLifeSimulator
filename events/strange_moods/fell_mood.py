@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
-# Always books:
-#   strange_mood_fell_creation [strange_moods/fell_creation.py]: any option (next day)
+# May book:
+#   strange_mood_fell_creation [strange_moods/fell_creation.py]: any option except hide_every_sharp_object_and_call_their_mum (next day); hide_every_sharp_object_and_call_their_mum on a loss (next day)
 # --- End of story links ---
 
 # A dark, fell mood for an unhappy character: the channel picks the material.
@@ -12,23 +12,25 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "conditions": {"flags": ["-had_strange_mood", "-gone_mad"], "happiness": {"max": 35}},
     "weight": 0.22,
-    "sets": {"flags": ["in_strange_mood", "had_strange_mood"]},
-    "followup": {"event": "strange_mood_fell_creation", "in_days": 1},
+    "sets": {"flags": ["had_strange_mood"]},
     "options": [
         {
             "label": "Save the bones from the Sunday roast",
             "description": "Clean them. Keep them. Don't ask.",
             "critical_success": "The bones come out clean, white and strangely beautiful. The character arranges them in a circle and nods.",
-            "success": "A good collection of bones. The dog is furious about it.",
-            "mild_success": "Some bones. The dog got the best ones.",
+            "success": "A good collection of bones. A neighbour's dog is furious about it.",
+            "mild_success": "Some bones. A neighbour's dog got the best ones.",
             "mild_failure": "It's a vegetarian roast. There are no bones. They use parsnips. The mood is not happy.",
-            "failure": "The dog wins the fight for the bones. They're left with a wishbone and a bitten hand.",
+            "failure": "A neighbour's dog wins the fight for the bones. They're left with a wishbone and a bitten hand.",
             "critical_failure": "They go through next door's bin for bones. Next door watches the whole thing from the window.",
             "checks": {"health": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["fell_bones"]},
             "failure_sets": {"flags": ["fell_bones", "fey_wrong_material"]},
+            "choice_sets": {"flags": ["in_strange_mood"]},
+            "followup": {"event": "strange_mood_fell_creation", "in_days": 1},
+            "failure_followup": {"event": "strange_mood_fell_creation", "in_days": 1},
         },
         {
             "label": "Clear out the shower drain",
@@ -36,7 +38,7 @@ EVENT = {
             "critical_success": "The drain gives up a magnificent, terrible rope of hair. The character holds it up like a prize fish. The mood is pleased.",
             "success": "A big, wet tangle of hair. Exactly what was wanted, apparently.",
             "mild_success": "Some hair, and a lot of something else. It'll do.",
-            "mild_failure": "There's only a little hair, mostly the cat's. The mood can tell.",
+            "mild_failure": "There's only a little hair, and most of it came off a neighbour's cat. The mood can tell.",
             "failure": "They pull too hard and flood the bathroom. They're left with a soggy sock.",
             "critical_failure": "The drain fights back. Something in it grabs the plunger and keeps it.",
             "checks": {"fitness": 1},
@@ -45,6 +47,9 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["fell_hair"]},
             "failure_sets": {"flags": ["fell_hair", "fey_wrong_material"]},
+            "choice_sets": {"flags": ["in_strange_mood"]},
+            "followup": {"event": "strange_mood_fell_creation", "in_days": 1},
+            "failure_followup": {"event": "strange_mood_fell_creation", "in_days": 1},
         },
         {
             "label": "Raid the dentist's bin for teeth",
@@ -60,13 +65,16 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["fell_teeth"]},
             "failure_sets": {"flags": ["fell_teeth", "fey_wrong_material"]},
+            "choice_sets": {"flags": ["in_strange_mood"]},
+            "followup": {"event": "strange_mood_fell_creation", "in_days": 1},
+            "failure_followup": {"event": "strange_mood_fell_creation", "in_days": 1},
         },
         {
             "label": "Hide every sharp object and call their mum",
             "description": "This doesn't feel safe.",
             "critical_success": "Their mum comes round, makes tea and sits with them all evening. The dark mood breaks like a fever. They cry, then sleep for fourteen hours.",
             "success": "Their mum comes over. The mood fades. It's a hard night, but they come out of it.",
-            "mild_success": "The mood weakens with their mum there, but they're still drawing that shape.",
+            "mild_success": "The mood slips away with their mum there. They still draw that shape now and then, but only on shopping lists.",
             "mild_failure": "Their mum can't come until tomorrow. The mood grows in the night.",
             "failure": "The mood doesn't like being stopped. It digs in, and they stop talking to anyone.",
             "critical_failure": "Their mum arrives, takes one look and says 'oh, you're doing your grandad's thing'. That's not reassuring at all.",
@@ -77,7 +85,8 @@ EVENT = {
                 "gloom": "-3",
                 "flags": ["-in_strange_mood", "-fey_inspired", "-fey_wrong_material"],
             },
-            "failure_sets": {"flags": ["fey_wrong_material"]},
+            "failure_sets": {"flags": ["in_strange_mood", "fey_wrong_material"]},
+            "failure_followup": {"event": "strange_mood_fell_creation", "in_days": 1},
         },
     ],
 }

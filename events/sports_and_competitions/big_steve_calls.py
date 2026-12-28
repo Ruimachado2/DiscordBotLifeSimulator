@@ -30,7 +30,7 @@ EVENT = {
         },
     ],
     "title": "The Real Big Steve",
-    "description": "The doorbell. It's Big Steve, the real one, filling the whole doorway.\n\nHe is holding the shirt with his name on it, the one you wore. 'They keep asking for the other me,' he says, in a very small voice.",
+    "description": "The doorbell. It's Big Steve, the real one, filling the whole doorway.\n\nHe is holding the shirt with his name on it, the one you wore. 'They keep asking about the other me,' he says, in a very small voice.",
     "options": [
         {
             "label": "Coach him",

@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   post_number_nine_knocks [post_office/number_nine_knocks.py]: deliver_it_yourself on a win (in 3 to 9 days)
+#   post_number_nine_knocks [post_office/number_nine_knocks.py]: deliver_it_yourself on mild success or high success (in 3 to 9 days)
 # --- End of story links ---
 
 # A Love Letter, Forty Years Late
@@ -8,6 +8,7 @@
 EVENT = {
     "id": "post_forty_years_late",
     "stages": ["young_adult", "adult", "senior"],
+    "once": True,
     "title": "A Love Letter, Forty Years Late",
     "description": "You've been sent a letter meant for someone at number 9, dated forty years ago. It begins, 'If you feel the same, meet me by the clock.'",
     "options": [
@@ -74,18 +75,6 @@ EVENT = {
             "sets": {
                 "flags": ["mood_in_love"],
             },
-            "text_variants": [
-                {
-                    "conditions": {
-                        "happened": [
-                            {
-                                "event": "post_number_nine_knocks",
-                            },
-                        ],
-                    },
-                    "success": "After the last one, {partner} insists on a proper reading, with voices. You end up holding hands.",
-                },
-            ],
         },
         {
             "label": "Pop it back in the post",

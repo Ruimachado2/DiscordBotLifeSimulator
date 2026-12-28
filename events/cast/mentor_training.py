@@ -34,7 +34,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "Anyone who has levitated a front row can manage three eggs. You do it, sort of, and {mentor} nods.",
+                    "success": "Anyone who has survived a magician's finale can manage three eggs. You do it, sort of, and {mentor} nods.",
                     "failure": "You reach for stagecraft, find none and crash into the compost heap. {mentor} writes 'not ready'.",
                 },
             ],

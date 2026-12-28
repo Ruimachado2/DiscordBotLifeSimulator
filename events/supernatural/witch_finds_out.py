@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   super_allotment_witch [supernatural/allotment_witch.py]: sabotage_her_marrow on a win (in 3 to 8 days)
+#   super_allotment_witch [supernatural/allotment_witch.py]: sabotage_her_marrow on high success (in 3 to 8 days)
 # May book:
 #   super_witch_marrow_show [supernatural/witch_marrow_show.py]: grow_her_a_new_one on a win (in 5 to 14 days)
 # --- End of story links ---
@@ -16,7 +16,7 @@ EVENT = {
     "after": {
         "event": "super_allotment_witch",
         "option": "sabotage_her_marrow",
-        "outcome": "win",
+        "outcome": "success",
         "in_days": [3, 8],
     },
     "options": [

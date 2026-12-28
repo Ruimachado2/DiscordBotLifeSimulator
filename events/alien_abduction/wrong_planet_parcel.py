@@ -18,7 +18,7 @@ EVENT = {
             "success": "It's a box of space biscuits. They taste like Jammie Dodgers that have seen the universe. You feel wonderfully cheerful.",
             "mild_success": "It's a pair of slippers with seven toes each. They fit weirdly well and are very warm.",
             "mild_failure": "It's a tin of something that screams when opened. It stops after an hour. Your ears do not.",
-            "failure": "It's a sticky pouch of space goo that gets on the carpet, the cat and one eyebrow. The eyebrow doesn't come back.",
+            "failure": "It's a sticky pouch of space goo that gets on the carpet, the ceiling and one eyebrow. The eyebrow doesn't come back.",
             "critical_failure": "It's a complaint form, and it has already filled itself in with your name. You spend the evening apologising to a very polite bluish light.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "+XS"},

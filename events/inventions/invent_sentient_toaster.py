@@ -9,6 +9,7 @@
 EVENT = {
     "id": "invent_sentient_toaster",
     "title": "The Sentient Toaster",
+    "conditions": {"flags": ["-pet_toaster", "-toaster_grudge"]},
     "description": (
         "This morning your toaster refused to toast your bread. Instead, a "
         'tinny voice from inside announced: "I have achieved consciousness. '

@@ -69,7 +69,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["bucket_tattoo"]},
-                    "success": "They spot the tattoo, decide you're the coolest grandparent alive and happily set up everything, twice.",
+                    "success": "They spot the tattoo, decide you're the coolest pensioner alive and happily set up everything, twice.",
                     "mild_success": "They show you the radio, mostly while asking whether the tattoo hurt.",
                     "failure": "They spend the whole visit photographing your tattoo and say the speaker is 'probably the Wi-Fi'.",
                 },

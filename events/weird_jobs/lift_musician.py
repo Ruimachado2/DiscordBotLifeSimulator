@@ -43,7 +43,12 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "bus_bandstand_tuba", "outcome": "win"}]},
+                    "conditions": {
+                        "happened": [{"event": "bus_bandstand_tuba", "outcome": "win"}],
+                        "not_happened": [
+                            {"event": "bus_bandstand_tuba", "option": "turn_the_pages_instead"}
+                        ],
+                    },
                     "success": "Somebody heard you at the bandstand and asks for an oom-pah. A small singalong breaks out between floors two and four.",
                     "failure": "A man asks for the tuba. You have a small keyboard.",
                 },

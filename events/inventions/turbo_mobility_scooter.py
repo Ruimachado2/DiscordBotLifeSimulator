@@ -79,6 +79,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "money": "+S"},
             "failure_effects": {"health": "-S"},
+            "sets": {"flags": ["-item_turbo_scooter"]},
         },
     ],
 }

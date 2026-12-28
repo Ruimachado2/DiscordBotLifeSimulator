@@ -36,6 +36,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"social": "-S", "stress": "+S"},
+            "critical_failure_sets": {"flags": ["tunnel_started"]},
         },
         {
             "label": "Volunteer to keep lookout",

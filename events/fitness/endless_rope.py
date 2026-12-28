@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Climb to the very top",
             "description": "Find out what's up there.",
-            "critical_success": "You reach the top and find a cosy room with the 1987 boy, now 53, who gives you a biscuit and a certificate. You slide down a legend.",
+            "critical_success": "You reach the top and find a cosy room with the 1987 boy, not a day older, who gives you a biscuit and a certificate. You slide down a legend.",
             "success": "You climb higher than anyone in school history and touch the ceiling. A gold star and eternal glory.",
             "mild_success": "You get two-thirds of the way up before your arms turn to string. Still a school record.",
             "mild_failure": "You get a few metres up and then slide down with a rope burn the shape of a snake.",
@@ -61,7 +61,7 @@ EVENT = {
         {
             "label": "Ask the 1987 boy to come down",
             "description": "Shout up into the dark.",
-            "critical_success": "A voice answers. A rope ladder comes down. A cheerful middle-aged man climbs out and thanks you; he'd forgotten how. You're in the local paper.",
+            "critical_success": "A voice answers. 'Is it home time?' it says. It thanks you for asking and promises to come down when it's finished its card. You're in the local paper.",
             "success": "A Christmas card floats down from the dark addressed to you. It says 'Thanks for asking'. Spooky and lovely.",
             "mild_success": "Something up there coughs. Everyone screams and PE is cancelled. Result.",
             "mild_failure": "Nothing answers. Everyone laughs at you. Then a sock falls down.",

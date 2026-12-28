@@ -3,6 +3,7 @@
 EVENT = {
     "id": "vamp_night_shift",
     "forms": ["vampire"],
+    "conditions": {"flags": ["-has_job"]},
     "weight": 1.5,
     "title": "The Night Shift",
     "description": (
@@ -44,7 +45,7 @@ EVENT = {
                 {
                     "conditions": {"experiences": ["degree"]},
                     "success": "Your degree turns out to be in exactly nothing useful, which is perfect for 3am radio. 'Midnight with the Count' is a cult hit.",
-                    "critical_success": "You discuss your dissertation, four hundred years out of date, and insomniacs across the country take notes.",
+                    "critical_success": "You discuss your dissertation, a Count rings in to correct the dates from memory, and insomniacs across the country take notes.",
                     "failure": "You discuss your dissertation. Your only caller is a vampire hunter, every night. He's quite nice, actually.",
                 },
             ],
@@ -69,14 +70,15 @@ EVENT = {
             "failure_sets": {"flags": ["has_job"], "income": 8},
         },
         {
-            "label": "Live off your centuries of savings",
-            "description": "You were very good with money in 1720.",
+            "label": "Live off the Count's old savings",
+            "key": "live_off_your_centuries_of_savings",
+            "description": "He said to help yourself. He was very good with money in 1720.",
             "critical_success": "You find accounts in four banks, a chest of gold coins and a share in a shipping company that someone is very keen to buy back.",
-            "success": "You find an old bank account with compound interest from 1720. You never need to work again.",
+            "success": "You find his old bank account, with compound interest from 1720. You needn't work for quite a while.",
             "mild_success": "The account still exists, but the bank has charged three centuries of admin fees. There's a little left, enough for a new cape.",
-            "mild_failure": "You find the account but not the password, which you set in 1720. The security question is 'favourite plague'.",
+            "mild_failure": "You find the account but not the password, which the Count set in 1720. The security question is 'favourite plague'.",
             "failure": "The bank account was in a currency that hasn't existed for 200 years. You get £3 and a commemorative mug.",
-            "critical_failure": "The bank does have records from 1720, and would like a word about your overdraft. With interest. You leave very quickly through a window.",
+            "critical_failure": "The bank does have records from 1720, and would like a word about the Count's overdraft. With interest. You leave very quickly through a window.",
             "checks": {"intelligence": 1},
             "effects": {"money": "+L", "stress": "-S"},
             "failure_effects": {"happiness": "-S"},

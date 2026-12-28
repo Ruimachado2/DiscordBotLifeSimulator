@@ -98,6 +98,7 @@ EVENT = {
         {
             "label": "Show it to {friend}",
             "description": "Every genius needs a witness.",
+            "conditions": {"flags": ["best_friend"]},
             "critical_success": (
                 "{friend} films it, posts it and it goes everywhere. "
                 "Scientists, celebrities and a confused king all want to "

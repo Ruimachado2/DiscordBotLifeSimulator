@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Wishing Well Returns Desk",
     "description": (
-        "You tossed a penny in the village wishing well and wished for a decent parking space. "
+        "You tossed a penny in the village wishing well and wished, to keep the peace on your street, for a decent parking space. "
         "It has been returned, with a small printed slip: 'Wish not fulfilled. Please retain "
         "receipt.'\n\n"
         "A hand has also come up out of the well, holding a tiny clipboard. It seems to want "
@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Fill in the form",
             "description": "Name, date, nature of wish, reason for dissatisfaction.",
-            "critical_success": "The form is accepted with a stamp. The next morning there's a space right outside your door, and somehow a free parking ticket.",
+            "critical_success": "The form is accepted with a stamp. The next morning there's a space right outside your door, and the neighbours stand round it in silence, admiring it.",
             "success": "The hand takes the form and nods. A fine parking space opens up outside the shop the next day.",
             "mild_success": "The hand accepts it. Your wish is 'under review' and you get a space, but it is a mile from where you wanted.",
             "mild_failure": "You tick the wrong box and the hand sighs. You get a space, but only on Sundays.",

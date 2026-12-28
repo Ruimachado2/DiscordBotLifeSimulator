@@ -81,7 +81,7 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "cast_postie_arrives",
-                                "outcome": "big_win",
+                                "outcome": "success",
                                 "option": "ask_how_that_works",
                             },
                         ],

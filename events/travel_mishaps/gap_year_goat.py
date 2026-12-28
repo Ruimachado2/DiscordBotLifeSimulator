@@ -46,7 +46,7 @@ EVENT = {
         {
             "label": "Stay and become a local",
             "description": "You didn't need to go home anyway.",
-            "critical_success": "You settle in, learn the language and open a little café on the mountain. The goat is your best customer.",
+            "critical_success": "You settle in for the season, learn the language and run a little café on the mountain. The goat is your best customer, and sees you off at the bus.",
             "success": "A wonderful few weeks working at the hostel. You learn to cook, make friends and find yourself.",
             "mild_success": "You stay, but mostly you just wash dishes. It's peaceful, though.",
             "mild_failure": "Everyone in town calls you 'the one the goat robbed'. It sticks.",

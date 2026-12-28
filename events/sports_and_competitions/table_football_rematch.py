@@ -11,7 +11,7 @@ EVENT = {
     "title": "The Table Football Rematch",
     "description": (
         "In the corner of the pub is a table football machine with one bent goalie and a ball that has seen things. "
-        "A man called Gaz beat you here last year, 10-9, and has brought it up at every event since.\n\n"
+        "A man called Gaz beat you here once, 10-9, and still brings it up at every event, whatever has happened since.\n\n"
         "He is at the bar now, rolling his wrists. 'Rematch?' he says. It is not really a question."
     ),
     "options": [

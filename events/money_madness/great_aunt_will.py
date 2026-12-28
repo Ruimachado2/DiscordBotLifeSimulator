@@ -3,6 +3,7 @@
 EVENT = {
     "id": "money_great_aunt_will",
     "stages": ["young_adult", "adult", "senior"],
+    "once": True,
     "title": "Great-Aunt Hortensia's Will",
     "description": (
         "A solicitor writes to say that a great-aunt you never met, Hortensia, has left "
@@ -32,7 +33,7 @@ EVENT = {
             "mild_success": "The Admiral likes you a bit. You get a small share and he lets you scratch his head, once. He moves in anyway.",
             "mild_failure": "The Admiral pecks your ear and says a word you didn't know parrots knew.",
             "failure": "The Admiral tells the solicitor all your secrets. You don't know how he knows them.",
-            "critical_failure": "The Admiral challenges you to a staring contest. You blink. He inherits your house.",
+            "critical_failure": "The Admiral challenges you to a staring contest. You blink. He inherits the lot, and asks you to see yourself out.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"money": "+M", "social": "+S"},
             "sets": {"pets": "+1"},

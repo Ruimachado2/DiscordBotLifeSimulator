@@ -78,7 +78,7 @@ EVENT = {
             "description": "Let's see boring do THIS.",
             "critical_success": "Unicycle, three eggs, a cabbage and, at the end, Pib. He lands, stunned, and declares he's seen it all. He goes.",
             "success": "Pib watches with his mouth open, then packs his bag. 'Fine,' he says. 'Not boring.'",
-            "mild_success": "He's impressed, but he wants an encore before he'll discuss leaving.",
+            "mild_success": "He's impressed enough to go, but only after an encore. You wobble until midnight, and he waves from the gate.",
             "mild_failure": "You drop an egg on him. He finds it hilarious and stays.",
             "failure": "He asks to learn. Now there's a demon on a unicycle indoors.",
             "critical_failure": "You go through the telly.",

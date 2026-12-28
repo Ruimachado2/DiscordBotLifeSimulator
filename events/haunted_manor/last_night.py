@@ -36,6 +36,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["manor_settled"], "living": "own_place"},
+            "failure_sets": {"flags": ["-manor_heir"]},
         },
         {
             "label": "Put the ruby gravy boat back on the sideboard",
@@ -52,6 +53,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-M"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["manor_settled"], "living": "own_place"},
+            "failure_sets": {"flags": ["-manor_heir"]},
         },
         {
             "label": "Offer Spindle a job for the afterlife",
@@ -67,6 +69,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["manor_settled"], "living": "own_place"},
+            "failure_sets": {"flags": ["-manor_heir"]},
         },
         {
             "label": "Sell it to Snoozewell Hotels",
@@ -80,6 +83,7 @@ EVENT = {
             "critical_failure": "Snoozewell's lawyers find a clause saying you owe them for the inconvenience. Spindle looks smug.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+XL"},
+            "sets": {"flags": ["-manor_heir"]},
         },
         {
             "label": "Sit up all night in the east wing",
@@ -95,6 +99,7 @@ EVENT = {
             "effects": {"happiness": "+XL"},
             "failure_effects": {"health": "-M", "stress": "+M"},
             "sets": {"flags": ["manor_settled"], "living": "own_place"},
+            "failure_sets": {"flags": ["-manor_heir"]},
             "deadly": "Out-stubborned by a haunted house",
         },
     ],

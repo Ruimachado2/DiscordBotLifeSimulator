@@ -54,7 +54,7 @@ EVENT = {
             "mild_success": "People nod politely and some even listen. You get your coffee, and it is slightly overfilled.",
             "mild_failure": "Your speech goes on a bit. The barista is polite, the queue is not, and the coffee is cold by the end.",
             "failure": "You lose your thread halfway through and finish by saying 'anyway, thanks'. It is not a rousing finish.",
-            "critical_failure": "The speech goes viral in the worst way: a bystander films it. You are now the Man Who Spoke About Tips.",
+            "critical_failure": "The speech goes viral in the worst way: a bystander films it. You are now the Person Who Spoke About Tips.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+S", "stress": "+S"},
             "critical_failure_sets": {"flags": ["mood_humiliated", "mood_viral"]},

@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Star in Nan's video",
             "description": "Family first. Leaf blower second.",
-            "critical_success": "The video breaks every record. You and Nan are booked for a Christmas TV special. She buys you a car out of her merch money.",
+            "critical_success": "The video breaks every record. You and Nan are booked for a Christmas TV special. She buys you a gold-plated leaf blower out of her merch money.",
             "success": "You and Nan are a hit. 'Well I never, did I?' is printed on mugs. You get a cut.",
             "mild_success": "Decent views, though the comments all say 'we want just Nan'.",
             "mild_failure": "You fluff your line six times. Nan replaces you with a cardboard cut-out mid-shoot.",

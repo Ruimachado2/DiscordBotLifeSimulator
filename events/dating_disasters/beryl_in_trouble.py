@@ -28,7 +28,7 @@ EVENT = {
     "options": [
         {
             "label": "Climb up and change the bulb",
-            "description": "Three hundred steps, again.",
+            "description": "Three hundred steps. She has counted them for you.",
             "critical_success": "You fit the bulb on the first go. The ferry toots, the passengers cheer and Beryl tells the whole coast what a good friend you are.",
             "success": "The new bulb takes and Beryl glows with relief.",
             "mild_success": "The bulb works, if you hold it. You hold it all night.",

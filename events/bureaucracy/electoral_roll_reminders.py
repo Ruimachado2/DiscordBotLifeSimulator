@@ -26,7 +26,7 @@ EVENT = {
             "mild_success": "You fill it in and get a confirmation. Then another confirmation of the confirmation.",
             "mild_failure": "You tick the wrong box and are now recorded as living with a Mr 'N/A'.",
             "failure": "You spell your own street wrong and the letters arrive for someone else's cat.",
-            "critical_failure": "You accidentally register the dog, and a polling card arrives addressed to him.",
+            "critical_failure": "You accidentally register next door's dog, and a polling card arrives addressed to him.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },

@@ -22,7 +22,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-S"},
             "text_variants": [
                 {
-                    "conditions": {"flags": ["item_gym"]},
+                    "conditions": {"flags": ["item_gym", "gym_regular"]},
                     "success": "Those gym mornings pay off. Crack! Down goes a coconut, glue or no glue.",
                     "failure": "'Warm up first,' Winston always says. Your shoulder goes twang and the coconuts are unmoved.",
                 }

@@ -8,7 +8,7 @@
 EVENT = {
     "id": "college_waddle_signing",
     "title": "Professor Waddle: The Book Signing",
-    "description": "Those duck chapters are in the shops. There's a queue round the block for the launch of Professor Waddle, and they want the author.\n\nSo does your laptop, which has sent a message: 'I'M COMING TOO.'",
+    "description": "Word of those duck chapters has got about, and now they're a proper book. There's a queue round the block for the launch of Professor Waddle, and they want the author.\n\nSo does your laptop, which has sent a message: 'I'M COMING TOO.'",
     "stages": [
         "young_adult",
         "adult",

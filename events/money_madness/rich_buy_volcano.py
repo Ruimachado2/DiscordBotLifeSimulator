@@ -97,13 +97,22 @@ EVENT = {
             "failure_sets": {"pets": "+1"},
             "money_lost": {"critical_failure": "-M", "failure": "-M"},
             "standing": {"failure": {"council": "-1"}},
-            "text_variants": [
-                {
-                    "conditions": {"cast": {"hamster": "met"}},
-                    "success": "It's for {hamster}, obviously. He runs on solid gold with tremendous dignity and looks at you as if to say 'about time'.",
-                    "failure": "The wheel weighs 400 kilos and rolls down the hill. {hamster} watches it go and returns to his plastic one. The council invoices you for the fountain.",
-                }
-            ],
+            "conditions": {"cast": {"hamster": "unmet"}},
+        },
+        {
+            "label": "A solid-gold wheel for Gerald",
+            "description": "He's earned it. He'd say so himself.",
+            "conditions": {"cast": {"hamster": "met"}},
+            "critical_success": "Gerald becomes the most famous hamster alive. The wheel is so big you both run on it every morning, and you've never felt better.",
+            "success": "Gerald runs on solid gold with tremendous dignity and looks at you as if to say 'about time'.",
+            "mild_success": "Gerald loves the wheel but only runs when you applaud. You applaud most evenings. It's oddly good exercise.",
+            "mild_failure": "Gerald takes one look at the golden wheel and moves into the cardboard box it came in. You own a very expensive ornament.",
+            "failure": "The wheel weighs 400 kilos and rolls down the hill. Gerald watches it go and returns to his plastic one. The council invoices you for the fountain.",
+            "critical_failure": "The wheel tears off its stand, rolls through three gardens and flattens a prize marrow. Gerald denies everything. Your lawyer is busy.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+L", "health": "+M", "money": -120},
+            "money_lost": {"critical_failure": "-M", "failure": "-M"},
+            "standing": {"failure": {"council": "-1"}},
         },
         {
             "label": "The face-shaped island",

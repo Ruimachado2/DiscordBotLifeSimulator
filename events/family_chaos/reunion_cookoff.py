@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Cook your signature dish",
             "description": "You've been perfecting this for years. Sort of.",
-            "critical_success": "The judges ask for the recipe, Grandad hands you the blowtorch as a mark of respect, and the potato salad feud is officially declared over.",
+            "critical_success": "The judges ask for the recipe, Grandad hands you the blowtorch as a mark of respect, and the potato salad feud is officially declared over until the next reunion.",
             "success": "Your dish is so good that Aunt Gwendolyn and Uncle Derek stop arguing and cry into the same tea towel. You lift the gravy boat trophy high.",
             "mild_success": "Your dish comes a respectable second, just behind Uncle Derek's potato salad, which is still a bit wet. Derek will mention it at every reunion forever.",
             "mild_failure": "Your dish is mostly cooked, apart from the middle, which is mostly frozen. The judges give you a polite 'participation' sticker.",
@@ -52,7 +52,7 @@ EVENT = {
         {
             "label": "Volunteer as judge",
             "description": "All the food, none of the cooking.",
-            "critical_success": "You judge with such wisdom that the family engraves your name on the gravy boat and appoints you judge for life. The feud ends in one enormous group hug.",
+            "critical_success": "You judge with such wisdom that the family engraves your name on the gravy boat. The feud ends, for this year, in one enormous group hug.",
             "success": "You eat 37 dishes, give everyone a diplomatic 'joint first place' and are hailed as the family's wisest member. Nobody remembers who won.",
             "mild_success": "You pick a fair winner, but you've eaten 37 dishes. You spend the rest of the reunion lying on a picnic blanket, being fanned by cousins.",
             "mild_failure": "You give first place to Uncle Derek's potato salad. Aunt Gwendolyn calls it 'a fix' and sits pointedly on the far side of the garden all afternoon.",
@@ -78,7 +78,7 @@ EVENT = {
             "description": "From the envelope behind the cow.",
             "conditions": {"flags": ["nans_gravy_heir"]},
             "critical_success": "One jug. Aunt Gwendolyn weeps, Uncle Derek puts it on his potato salad and declares it finally dry enough, and Nan hands you the trophy herself.",
-            "success": "The judges taste it and fall silent. The feud ends and the gravy boat is yours.",
+            "success": "The judges taste it and fall silent. The feud stops for the whole afternoon and the gravy boat is yours.",
             "mild_success": "It's very nearly Nan's. She tells you so, in front of everyone, fondly.",
             "mild_failure": "You've brought only gravy to a barbecue. People are confused.",
             "failure": "You boil it over the coals until it can be used to mend the fence.",

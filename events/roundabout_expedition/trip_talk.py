@@ -9,7 +9,7 @@
 EVENT = {
     "id": "trip_talk",
     "title": "An Evening With the Explorer",
-    "description": "The library is full. People are standing at the back, and some of them have brought their own chairs from home.\n\nThe mayor has introduced you as 'the only living person to have seen the middle'. There's a jug of water and a slide projector. Everybody leans forward.\n\n'So?' says somebody. 'What's in it?'",
+    "description": "The library is full. People are standing at the back, and some of them have brought their own chairs from home.\n\nThe mayor has introduced you as 'the only living person to admit to having seen the middle'. There's a jug of water and a slide projector. Everybody leans forward.\n\n'So?' says somebody. 'What's in it?'",
     "followup_only": True,
     "faction": None,
     "after": {
@@ -127,6 +127,9 @@ EVENT = {
             },
             "failure_effects": {
                 "stress": "+S",
+            },
+            "money_gained": {
+                "mild_failure": "+XS",
             },
             "money_lost": {
                 "critical_failure": "-M",

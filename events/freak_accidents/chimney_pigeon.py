@@ -23,7 +23,7 @@ EVENT = {
             "mild_success": "It takes an hour but the pigeon descends and leaves a small gift on the rug.",
             "mild_failure": "It comes halfway down, looks at you, then goes back up. You start again.",
             "failure": "It drops down in a cloud of soot and flies round the room in a panic.",
-            "critical_failure": "It lands on the sofa, then the lamp, then the cat, and your living room is black dust everywhere.",
+            "critical_failure": "It lands on the sofa, then the lamp, then your head, and your living room is black dust everywhere.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"money": "-S"},

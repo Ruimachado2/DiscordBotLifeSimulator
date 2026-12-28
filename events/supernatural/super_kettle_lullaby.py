@@ -7,7 +7,7 @@ EVENT = {
     "description": (
         "At 3 a.m. your kettle begins to boil all by itself, softly, and "
         "the whistle turns into a slow, gentle lullaby. It is almost "
-        "beautiful. It's also not plugged in.\n\n"
+        "beautiful. It's also switched off at the wall.\n\n"
         "The lullaby is aimed, quite clearly, at you."
     ),
     "options": [

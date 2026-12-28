@@ -8,6 +8,7 @@
 EVENT = {
     "id": "rebel_garage_band",
     "stages": ["teen", "young_adult"],
+    "once": True,
     "title": "The Loudest Band in the Garage",
     "description": (
         "Your band, Grievous Toast, has been practising in your mate's garage. "

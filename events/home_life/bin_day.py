@@ -44,7 +44,7 @@ EVENT = {
                 },
             ],
             "description": "Apologise. Make them feel heard.",
-            "critical_success": "The bins forgive you. From now on, they wheel themselves out every Tuesday. You never miss bin day again.",
+            "critical_success": "The bins forgive you. That Tuesday they wheel themselves out, bang on time, and one of them waves.",
             "success": "The bins accept your apology and go back to the side of the house, lids closed respectfully.",
             "mild_success": "One bin forgives you. The recycling bin is still angry and rattles its lid at you.",
             "mild_failure": "The bins listen, then roll over your foot on purpose.",
@@ -58,7 +58,7 @@ EVENT = {
         {
             "text_variants": [
                 {
-                    "conditions": {"experiences": ["driving"]},
+                    "conditions": {"experiences": ["driving"], "flags": ["item_car"]},
                     "success": "You drive the lot to the tip and reverse up to the big skips first go. Oddly satisfying.",
                     "failure": "You reverse up to the skip a bit firmly and a bag splits in the boot. You can never sell that car now.",
                 }

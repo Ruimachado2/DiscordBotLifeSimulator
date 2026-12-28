@@ -80,7 +80,7 @@ EVENT = {
             "success": "A lovely run. Your lungs burn, the park is beautiful and you get home feeling brand new.",
             "mild_success": "You run to the end of the road and walk back, but you did run. Technically.",
             "mild_failure": "You get a stitch after four minutes and spend the rest of the run pretending to look at birds.",
-            "failure": "It pours with rain the second you leave the house. You come home soaked, cold and somehow muddier than the dog.",
+            "failure": "It pours with rain the second you leave the house. You come home soaked, cold and somehow muddier than the park.",
             "critical_failure": "A goose chases you round the whole park. You run your fastest time ever, but you'll never feel safe by the pond again.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+S", "happiness": "+S"},

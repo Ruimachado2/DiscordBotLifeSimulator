@@ -9,6 +9,7 @@ EVENT = {
         {
             "label": "Take the spare lead",
             "description": "Holding it makes you one of them. Everyone knows that.",
+            "conditions": {"flags": ["-llama_follower"]},
             "critical_success": "Bartholomew sets off at a brisk trot for the first time in years, with you. You're a follower, and already a legend.",
             "success": "You walk the whole route with them and feel at home. You've joined the flock.",
             "mild_success": "Bartholomew tugs you into a hedge. They say that happens to all new members.",

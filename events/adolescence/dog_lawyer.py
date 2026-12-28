@@ -11,7 +11,7 @@ EVENT = {
     "conditions": {"living": "parents"},
     "title": "The Curfew Tribunal",
     "description": (
-        "You've had enough of your curfew. You've decided to fight it "
+        "There's a new curfew and you've had enough of it. You've decided to fight it "
         "properly, in a family tribunal at the kitchen table.\n\n"
         "Your dad is representing the household. You have hired the family "
         "dog, Biscuit, as your lawyer. He has a tie on. He seems very sure "

@@ -9,7 +9,7 @@ EVENT = {
     "id": "bus_ticket_machine_sulk",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Ticket Machine Is Upset",
-    "description": "The ticket machine at the station displays: NOBODY EVER ASKS HOW I AM. There is a queue behind you, and your train is in four minutes.",
+    "description": "A ticket machine at the station displays: NOBODY EVER ASKS HOW I AM. There is a queue behind you, and your train is in four minutes.",
     "options": [
         {
             "label": "Ask how it is",

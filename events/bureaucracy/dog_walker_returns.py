@@ -22,7 +22,7 @@ EVENT = {
     "options": [
         {
             "label": "Go for a walk, without the lead",
-            "description": "Two adults. Perfectly normal.",
+            "description": "Two people. Perfectly normal.",
             "critical_success": "You walk for miles, he tells you everything, and he finds a banknote in his old coat that he insists is yours.",
             "success": "A lovely long walk. You both feel better for it.",
             "mild_success": "A short walk and a lot of weather talk.",

@@ -51,18 +51,18 @@ EVENT = {
         },
         {
             "label": "Let Crumbles speak for you",
-            "description": "He's cleared his slots.",
+            "description": "It's come along with its suitcase, and it's cleared its slots.",
             "conditions": {
                 "flags": [
                     "pet_toaster",
                 ],
             },
             "critical_success": "Crumbles speaks for an hour, with slides, on toast. By the end the twin-tub's asked for your autograph.",
-            "success": "Crumbles tells them that you empty his tray on Sundays, and talk to him while you do it. There's a long, low hum.",
-            "mild_success": "Crumbles tells them about the time you came back for him. It's a short speech, and it does the job.",
+            "success": "Crumbles tells them that you empty its tray on Sundays, and talk to it while you do. There's a long, low hum.",
+            "mild_success": "Crumbles tells them what you're like before breakfast. It's a short speech, and it does the job.",
             "mild_failure": "Crumbles pops up, says 'they're all right really', and pops down again. They'd hoped for more.",
-            "failure": "Crumbles tells them you once called him 'the good one'. He meant well. He hadn't thought how the others would take it.",
-            "critical_failure": "Crumbles gets up to speak and is so nervous that he sets off a smoke alarm. The smoke alarm's one of theirs. Everyone's upset.",
+            "failure": "Crumbles tells them you once called it 'the good one'. It meant well. It hadn't thought how the others would take it.",
+            "critical_failure": "Crumbles gets up to speak and is so nervous that it sets off a smoke alarm. The smoke alarm's one of theirs. Everyone's upset.",
             "checks": {
                 "social": 1,
             },
@@ -129,12 +129,12 @@ EVENT = {
                     "march_joined",
                 ],
             },
-            "critical_success": "They've been talking about it all down the line. They don't want a promise from you. They want you on the committee.",
-            "success": "'You could have got the bus,' says the twin-tub. You say that you'd never thought of it. That settles it.",
+            "critical_success": "They've been talking about it all down the line. They'll take your word for all five, says the twin-tub, and they want you on the committee.",
+            "success": "'You could have got the bus,' says the twin-tub. You say that it hadn't seemed right. That settles it.",
             "mild_success": "They'd noticed. They budge up, and you go through the list together.",
             "mild_failure": "You tell them, but you fall asleep half-way, and it looks like rudeness.",
             "failure": "'We've got *castors*,' says a trolley. 'We've been at it longer.' It turns into a competition.",
-            "critical_failure": "You take off your shoes to prove it. The camp's cleared in under a minute.",
+            "critical_failure": "You hold up a bare foot to prove it. The camp's cleared in under a minute.",
             "checks": {
                 "social": 1,
             },
@@ -195,7 +195,7 @@ EVENT = {
             "success": "They believe every word. As you say it you start to think that you could, actually, do most of it.",
             "mild_success": "They believe you. You wish that they hadn't, a bit.",
             "mild_failure": "They want to know which moon, and when.",
-            "failure": "'He's humming,' says the iron, meaning you. Irons can always tell.",
+            "failure": "'That one's humming,' says the iron, meaning you. Irons can always tell.",
             "critical_failure": "There was a mirror on the wardrobe behind you. They all saw your fingers.",
             "checks": {
                 "intelligence": 1,

@@ -60,7 +60,7 @@ EVENT = {
             "success": "The champion tosses and turns and you win. You'll feel guilty about it in about ten years.",
             "mild_success": "The champion is rattled and comes third. You come second. Morally, it was close.",
             "mild_failure": "You put the powder on the wrong pillow. Yours.",
-            "failure": "You're caught red-handed by a judge in a dressing gown and disqualified for life.",
+            "failure": "You're caught red-handed by a judge in a dressing gown and disqualified. You're asked to hand back the blanket.",
             "critical_failure": "The champion's pillow's pillow wakes up. It was a cat. It was always a cat. You need a tetanus jab.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",

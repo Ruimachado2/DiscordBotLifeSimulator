@@ -9,7 +9,7 @@ EVENT = {
     "id": "election_goat_deputy",
     "faction": "council",
     "title": "Bramble Needs a Deputy",
-    "description": "The council clerk calls round, looking tired. Councillor Bramble won, as you may recall, and has since eaten the diary, the agenda and a planning application. 'Somebody has to interpret,' says the clerk. 'You were the runner-up.'",
+    "description": "The council clerk calls round, looking tired. Councillor Bramble won, as you may recall, and has since eaten the diary, the agenda and a planning application. 'Somebody has to interpret,' says the clerk. 'You ran against him. You know how he thinks.'",
     "stages": ["adult", "senior"],
     "conditions": {"flags": ["-elected_councillor"]},
     "once": True,

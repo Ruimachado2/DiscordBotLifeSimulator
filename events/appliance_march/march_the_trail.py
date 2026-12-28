@@ -105,7 +105,7 @@ EVENT = {
             "success": "You come over the last rise, and there they are below you, all the way down the road.",
             "mild_success": "You come out through a hedge, with a good part of the hedge.",
             "mild_failure": "It's shorter. It's also mostly uphill, both ways.",
-            "failure": "You lose a slipper to the mud and the other one to principle.",
+            "failure": "The mud takes whatever was on your left foot. You leave the other one behind on principle.",
             "critical_failure": "There's a bull. The bull's following something else, though, and it's a tractor, and it's leaving. You all go together.",
             "checks": {
                 "fitness": 1,

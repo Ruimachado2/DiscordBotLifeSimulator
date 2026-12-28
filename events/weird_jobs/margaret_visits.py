@@ -9,7 +9,7 @@ EVENT = {
     "id": "job_margaret_visits",
     "faction": "geese",
     "title": "Margaret Is at the Door",
-    "description": "Forty geese are standing on your lawn. At the front is Margaret, from the walk to market. She has brought the others.\n\nShe wants something, and she believes you are the sort of person who will understand.",
+    "description": "Forty geese are standing outside your front door. At the front is Margaret, from the walk to market. She has brought the others.\n\nShe wants something, and she believes you are the sort of person who will understand.",
     "stages": [
         "young_adult",
         "adult",
@@ -55,10 +55,10 @@ EVENT = {
             "label": "Put out all your lettuce",
             "description": "Hospitality is safest.",
             "critical_success": "She eats, considers you and honks once. Forty geese bow. The neighbours are deeply impressed.",
-            "success": "A polite lunch on the lawn. They leave it mostly clean.",
-            "mild_success": "They eat the lettuce and then the lawn.",
+            "success": "A polite lunch on the doorstep. They leave it mostly clean.",
+            "mild_success": "They eat the lettuce and then the doormat.",
             "mild_failure": "There isn't enough lettuce. There is never enough lettuce.",
-            "failure": "They move into the shed for two nights.",
+            "failure": "They move into the hallway for two nights.",
             "critical_failure": "Rocket. You gave them rocket. Margaret will remember.",
             "checks": {
                 "social": 1,
@@ -79,8 +79,8 @@ EVENT = {
             "success": "They honk for a bit and leave.",
             "mild_success": "They leave, apart from one who watches the window all day.",
             "mild_failure": "They honk until the neighbours come out to complain at you.",
-            "failure": "They know about the back door.",
-            "critical_failure": "They get in through the cat flap, one at a time, for an hour.",
+            "failure": "They know about the bathroom window.",
+            "critical_failure": "They get in through the letterbox, one at a time, for an hour.",
             "effects": {
                 "stress": "-S",
             },

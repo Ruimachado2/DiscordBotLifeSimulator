@@ -4,6 +4,7 @@ EVENT = {
     "id": "friend_wedding_rings",
     "conditions": {"flags": ["best_friend"]},
     "stages": ["young_adult", "adult"],
+    "once": True,
     "title": "Best Friend, Worst Ring-Bearer",
     "description": (
         "{friend} is getting married, and you're in charge of the rings. "

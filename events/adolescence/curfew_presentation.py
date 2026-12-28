@@ -6,7 +6,7 @@ EVENT = {
     "conditions": {"living": "parents"},
     "title": "The Curfew Presentation",
     "description": (
-        "Your curfew is 9pm and your friends' are all 11. You have made a "
+        "As of this week your curfew is 9pm. Your friends' are all 11. You have made a "
         "slideshow called 'Why I Should Stay Out Later: A Case Study', with "
         "pie charts.\n\n"
         "Your parents are sitting on the sofa with tea. Your dad has brought a "

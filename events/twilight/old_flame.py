@@ -18,12 +18,12 @@ EVENT = {
         "A letter arrives in handwriting you'd know anywhere. It's from {ex}. "
         '"We\'re both getting on," it says. "I\'d like to see you, once, '
         "before one of us can't.\" There's a café address and a date.\n\n"
-        "It's been a very long time."
+        "You read it twice, standing up."
     ),
     "options": [
         {
             "label": "Go and make peace",
-            "description": "Tea, cake and forty years of history.",
+            "description": "Tea, cake and all that history.",
             "critical_success": "You talk for five hours. You laugh about the bad times and cry about the good ones. You leave as friends.",
             "success": "It's awkward for ten minutes, then it isn't. You part with a hug and a promise to write.",
             "mild_success": "You don't solve everything, but you agree the other one was at least half right. That's something.",
@@ -46,7 +46,7 @@ EVENT = {
         },
         {
             "label": "Go and finally win the argument",
-            "description": "You've rehearsed this for decades.",
+            "description": "You've rehearsed this in the bath. Often.",
             "critical_success": "{ex} listens, nods and says: 'You were right. I'm sorry.' You float home.",
             "success": "You say everything you've wanted to say. {ex} even agrees with some of it.",
             "mild_success": "You make your case. {ex} makes theirs. It's a draw, but you feel lighter.",

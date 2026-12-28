@@ -19,7 +19,7 @@ EVENT = {
             "mild_success": "It's a decent song with a surprising key change. You feel oddly flattered on behalf of Penelope.",
             "mild_failure": "The song goes on for twenty minutes and ends with the words 'and she never knew'. You're left feeling terribly sorry for him.",
             "failure": "Halfway through he realises the mistake, apologises, then starts again from the top to 'make it count'.",
-            "critical_failure": "A neighbour films the whole thing and posts it as 'Local Man Gets Wrong Love Song'. It's you. You are the local man.",
+            "critical_failure": "A neighbour films the whole thing and posts it as 'Wrong Person Gets Love Song'. It's you. You are the wrong person.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},

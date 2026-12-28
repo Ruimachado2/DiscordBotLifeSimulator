@@ -57,7 +57,7 @@ EVENT = {
         {
             "label": "Return the bed",
             "description": "Customer service awaits.",
-            "critical_success": "The shop gives you a full refund and a free dog treat, and the manager apologises for 'the cardboard shortfall'.",
+            "critical_success": "The shop gives you a full refund and a free pet treat, and the manager apologises for 'the cardboard shortfall'.",
             "success": "You get your money back with only a short lecture on the return policy.",
             "mild_success": "You get a voucher. It is for a shop you never visit.",
             "mild_failure": "The shop will only offer store credit, and the receipt has faded.",

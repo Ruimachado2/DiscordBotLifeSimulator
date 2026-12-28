@@ -29,7 +29,7 @@ EVENT = {
             "mild_success": "It comes out in two bits, but they fit.",
             "mild_failure": "The fork's in there now too.",
             "failure": "The fork, the spoon and a bit of string are in there now too.",
-            "critical_failure": "Your finger's in there. You go to bed like that. You go to work like that.",
+            "critical_failure": "Your finger's in there. You go to bed like that. You go out like that.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S"},
             "sets": {"flags": ["map_piece_west", "treasure_hunter"]},

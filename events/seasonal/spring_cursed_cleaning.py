@@ -49,7 +49,7 @@ EVENT = {
             "label": "Bury it in the garden",
             "description": "Deep. Under the rhubarb.",
             "critical_success": "You bury the doll and, overnight, your garden explodes into bloom. The rhubarb is two metres tall. You win Best Garden at the spring fair, and the doll gets a mention in your speech.",
-            "success": "The doll goes under the rhubarb and stays there. The house feels peaceful, and the rhubarb looks unusually healthy.",
+            "success": "The doll goes under the rhubarb and is still there in the morning. The house feels peaceful, and the rhubarb looks unusually healthy.",
             "mild_success": "The doll stays buried, mostly, though you keep finding small holes in the lawn in the morning.",
             "mild_failure": "The next morning, the doll is back on your pillow. It has soil on its face. You do not sleep well.",
             "failure": "You dig the hole, put in the doll, turn to get the spade and the hole is empty. So is the spade.",
@@ -68,7 +68,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "The doll goes in among the rhubarb you so cunningly won, and stays there.",
+                    "success": "The doll goes in among the rhubarb you so cunningly won, and is still there in the morning.",
                 }
             ],
         },

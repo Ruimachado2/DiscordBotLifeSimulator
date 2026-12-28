@@ -2,8 +2,11 @@
 
 import ast
 from pathlib import Path
+from typing import Any
 
-from engine.cards import condition_field_problems
+import engine
+from engine.cards import check_variant, condition_field_problems
+from events import EVENTS
 
 EVENTS_FOLDER = Path(__file__).parent.parent / "events"
 
@@ -28,3 +31,48 @@ def test_a_misplaced_condition_is_refused():
 
     assert not condition_field_problems("here", {"happened": [entry]})
     assert condition_field_problems("here", {"happened": [entry], "within_days": 3})
+
+
+def test_a_variant_must_look_back_at_a_real_option():
+    """A misspelt option didn't crash anything: its text was just never shown."""
+
+    def problems(option: str) -> list[str]:
+        entry = {"event": "sea_gull_grievance", "option": option}
+        variant = {"conditions": {"happened": [entry]}, "success": "You know that gull."}
+        return check_variant("here", variant, {})
+
+    assert not problems("chase")
+    assert problems("chase_it_off")
+
+
+def test_a_best_friend_is_only_named_when_there_is_one():
+    """With nobody to name, {friend} reads "your best friend", who doesn't exist."""
+
+    def has_friend(conditions: dict[str, Any]) -> bool:
+        return "best_friend" in conditions.get("flags", [])
+
+    unguarded = []
+
+    for event in EVENTS:
+        if has_friend(event.get("conditions", {})) or "best_friend" in str(event.get("after")):
+            continue
+
+        if "{friend}" in event["title"] + event["description"]:
+            unguarded.append(event["id"])
+
+        for option in event["options"]:
+            if has_friend(option.get("conditions", {})):
+                continue
+
+            texts = [option["label"], option.get("description", "")]
+            texts += [option[field] for field in engine.OUTCOME_TEXTS.values()]
+            texts += [
+                str(variant)
+                for variant in option.get("text_variants", [])
+                if not has_friend(variant["conditions"])
+            ]
+
+            if any("{friend}" in text for text in texts):
+                unguarded.append(f"{event['id']}: {option['label']}")
+
+    assert not unguarded

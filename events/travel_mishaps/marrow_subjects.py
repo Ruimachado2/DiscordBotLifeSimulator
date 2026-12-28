@@ -61,9 +61,9 @@ EVENT = {
         {
             "label": "Abdicate",
             "description": "Heavy is the head.",
-            "critical_success": "Your farewell letter is so moving that they vote you a small pension, paid once.",
-            "success": "They accept with a parade, held without you.",
-            "mild_success": "They accept, and keep your sash.",
+            "critical_success": "Your farewell letter is so moving that they vow to stay your subjects anyway, and vote you a small pension, paid once.",
+            "success": "They accept with a parade, held without you, and name you Monarch Emeritus.",
+            "mild_success": "They accept, keep your sash and go on calling you Your Majesty.",
             "mild_failure": "They refuse to accept.",
             "failure": "Your abdication is read as a declaration of war on courgettes.",
             "critical_failure": "You are crowned again, by post, more firmly.",

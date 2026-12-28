@@ -30,6 +30,33 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "college_bathtub_regatta",
+                                "option": "paddle_for_glory",
+                            },
+                        ],
+                    },
+                    "success": "You learned all about floating from that pink bathtub with the duck on it. Your raft glides, and your team carries you about.",
+                    "mild_success": "Veteran of the bathtub regatta, you keep it afloat nearly to the finish.",
+                    "failure": "The bathtub regatta taught you nothing. Your laminated plan is the only thing that floats.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_bathtub_regatta",
+                                "option": "dress_up_and_wave",
+                            },
+                        ],
+                    },
+                    "success": "You learned all about floating from that pink bathtub with the duck on it. Your raft glides, and your team carries you about.",
+                    "mild_success": "Veteran of the bathtub regatta, you keep it afloat nearly to the finish.",
+                    "failure": "The bathtub regatta taught you nothing. Your laminated plan is the only thing that floats.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "college_bathtub_regatta",
+                                "option": "steer_it_like_you_passed_your_test",
                             },
                         ],
                     },

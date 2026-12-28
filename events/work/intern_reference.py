@@ -34,7 +34,7 @@ EVENT = {
             "label": "Write him a glowing reference",
             "description": "He has earned it. Probably.",
             "critical_success": "He gets the job, then promotes you with one honk. 'Forty geese answer one honk,' says Accounts, quietly. So does Payroll.",
-            "success": "He gets the job and remembers who taught him formulas. A raise appears.",
+            "success": "He gets the job and remembers who taught him formulas. A bonus appears.",
             "mild_success": "He gets a deputy post instead, and gives you a very small nod.",
             "mild_failure": "You spell 'punctual' wrong. He reads it, and looks at you for a long time.",
             "failure": "The reference is ignored and the goose blames your handwriting.",
@@ -48,6 +48,9 @@ EVENT = {
             },
             "failure_effects": {
                 "stress": "+S",
+            },
+            "critical_success_sets": {
+                "income": "+3",
             },
         },
         {
@@ -88,6 +91,9 @@ EVENT = {
             "effects": {
                 "happiness": "+M",
                 "money": "+S",
+            },
+            "sets": {
+                "income": "+3",
             },
             "failure_effects": {
                 "happiness": "-M",

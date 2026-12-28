@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "rel_bin_night_rota",
-    "conditions": {"partner": ["dating", "married"]},
+    "conditions": {"partner": ["dating", "married"], "living": ["shared", "own_place"]},
     "title": "The Bin Night Rota",
     "description": (
         "It is Tuesday, and the bins have not gone out. According to the rota "

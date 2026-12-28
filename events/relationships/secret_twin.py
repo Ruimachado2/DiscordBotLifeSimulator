@@ -4,11 +4,12 @@ EVENT = {
     "id": "rel_secret_twin",
     "stages": ["young_adult", "adult"],
     "conditions": {"partner": ["dating", "married"]},
+    "once": True,
     "title": "The Tuesday Twin",
     "description": (
         "{partner} sits you down and confesses: they have an identical "
-        "twin, Morgan, and for the last two years Morgan has been filling "
-        "in for them on Tuesdays.\n\n"
+        "twin, Morgan, and for as long as you've known them Morgan has been "
+        "filling in on Tuesdays.\n\n"
         "You think about it. Tuesdays have always been your favourite day. "
         "Morgan is sitting in the next room, waving nervously."
     ),
@@ -46,7 +47,7 @@ EVENT = {
             "mild_success": "You get most of the truth. Morgan admits to a few Fridays. You let it go.",
             "mild_failure": "The more you ask, the more confusing it gets. At one point you're not sure which one you're talking to.",
             "failure": "It turns out there's also a third one, Sam, who does bank holidays. You need a lie down.",
-            "critical_failure": "It turns out you've been married to Morgan all along and {partner} is the twin. Everybody's very sorry.",
+            "critical_failure": "It turns out you've been with Morgan all along and {partner} is the twin. Everybody's very sorry.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-M", "intelligence": "+S"},
             "failure_effects": {"stress": "+L"},
@@ -73,7 +74,7 @@ EVENT = {
         },
         {
             "label": "End it",
-            "description": "Two years of Tuesdays is too much.",
+            "description": "That's far too many Tuesdays.",
             "critical_success": "You end it with dignity. A week later, you meet someone who is only one person every day. It's refreshing.",
             "success": "You end it calmly. It's sad, but you feel strong and clear-headed.",
             "mild_success": "You end it. Morgan sends you a card on Tuesdays. It's sweet, in a strange way.",

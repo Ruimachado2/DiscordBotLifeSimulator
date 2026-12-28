@@ -91,7 +91,7 @@ EVENT = {
         {
             "label": "Run away",
             "description": "The kitchen is lost. Save yourself.",
-            "critical_success": "You escape, order a pizza and have a lovely evening in the garden. By morning the appliances have argued among themselves and given up.",
+            "critical_success": "You escape, order a pizza and have a lovely evening in the garden. By morning the appliances have argued among themselves and given up, Crumbles and its grudge included.",
             "success": "You get out safely and stay with a friend for a few nights. When you come back, things have calmed down. For now.",
             "mild_success": "You escape, but leave your shoes behind. The toaster has them. It doesn't give them back.",
             "mild_failure": "You trip over the mop bucket on the way out. The appliances get a good laugh and a picture of it.",
@@ -99,6 +99,7 @@ EVENT = {
             "critical_failure": "You lock yourself out without your keys or phone. You spend the night in the shed while the kitchen holds a party.",
             "checks": {"health": 1},
             "effects": {"stress": "-S", "health": "+S"},
+            "critical_success_sets": {"flags": ["-toaster_grudge"]},
             "money_lost": {"mild_success": "-XS", "critical_success": "-XS"},
         },
         {

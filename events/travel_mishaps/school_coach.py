@@ -97,7 +97,7 @@ EVENT = {
         },
         {
             "label": "Go back to sleep",
-            "description": "Not your problem. You're sixteen.",
+            "description": "Not your problem. You're a child, technically.",
             "critical_success": "You wake up at the museum. Somehow, everything sorted itself out. You had a lovely dream about a llama.",
             "success": "You sleep through the whole thing and wake up rested and happy.",
             "mild_success": "You sleep, but drool on the person next to you. They forgive you. Eventually.",

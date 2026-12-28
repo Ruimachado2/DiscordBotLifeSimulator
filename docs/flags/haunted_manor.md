@@ -11,6 +11,6 @@ Flags used by the cards in the haunted manor category. 7 flags.
 | `manor_ghost_cross` |  | `manor_first_night`, `manor_unfinished_business` |  |  | `manor_last_night` |
 | `manor_ghost_friend` |  | `manor_first_night` | `manor_unfinished_business` | `manor_secret_room` |  |
 | `manor_gravy_boat` |  | `manor_unfinished_business` |  | `manor_last_night` |  |
-| `manor_heir` |  | `manor_the_letter` |  |  |  |
+| `manor_heir` |  | `manor_the_letter` | `manor_last_night`, `manor_unfinished_business` |  |  |
 | `manor_knows_history` |  | `manor_the_letter` |  | `manor_secret_room` |  |
 | `manor_name_cleared` |  | `manor_unfinished_business` |  | `manor_last_night` |  |

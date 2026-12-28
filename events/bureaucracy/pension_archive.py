@@ -66,7 +66,7 @@ EVENT = {
         },
         {
             "label": "Live without it for a bit",
-            "description": "You've got savings. And a neighbour who makes soup.",
+            "description": "You've got bread. And a neighbour who makes soup.",
             "critical_success": "The office finds your file on its own and pays you double by mistake. You decide not to mention it.",
             "success": "You get by just fine, and the file turns up a month later with a little apology note.",
             "mild_success": "You manage, though you have to have toast for tea quite a lot.",

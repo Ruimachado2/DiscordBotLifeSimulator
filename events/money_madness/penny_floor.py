@@ -24,7 +24,15 @@ EVENT = {
             "failure_effects": {"health": "-XS"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "money_coin_jar_investor"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "money_coin_jar_investor",
+                                # Not a natural 1: the jar goes quiet, or is eaten.
+                                "outcome": ["win", "mild_failure", "failure"],
+                            }
+                        ]
+                    },
                     "success": "The coin jar coaches you from your bag. Three hours later you have a solid pile, and it takes a management fee.",
                     "failure": "The coin jar shouts advice from your bag. The crowbar slips and a penny pings off a window.",
                 }

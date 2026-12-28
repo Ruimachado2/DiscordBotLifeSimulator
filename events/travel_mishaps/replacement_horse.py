@@ -30,7 +30,7 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
-                                "event": "travel_night_bus_middle_ages",
+                                "event": "time_night_bus_middle_ages",
                                 "option": "enter_the_joust_for_a_horse_home",
                                 "outcome": "win",
                             }
@@ -49,7 +49,7 @@ EVENT = {
         {
             "label": "Complain to the station",
             "description": "This is not a bus. You know your rights.",
-            "critical_success": "The station apologise, refund your ticket and give you a year's free travel. Also, a pony.",
+            "critical_success": "The station apologise, refund your ticket and give you a year's free travel. Also, a pony, on a keyring.",
             "success": "You get a refund and a voucher for a coffee. Fair enough.",
             "mild_success": "They give you a form to fill in. It's in triplicate, but it works.",
             "mild_failure": "The man at the desk says the horse is 'a valid bus under section nine'.",

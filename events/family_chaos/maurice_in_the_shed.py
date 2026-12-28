@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   family_room_sold [family_chaos/room_sold.py]: negotiate_with_maurice on a win (in 5 to 14 days)
+#   family_room_sold [family_chaos/room_sold.py]: negotiate_with_maurice on high success (in 5 to 14 days)
 # --- End of story links ---
 
 # Follows the magician renting the shed (family_room_sold).
@@ -14,7 +14,7 @@ EVENT = {
     "after": {
         "event": "family_room_sold",
         "option": "negotiate_with_maurice",
-        "outcome": "win",
+        "outcome": "success",
         "in_days": [5, 14],
     },
     "options": [

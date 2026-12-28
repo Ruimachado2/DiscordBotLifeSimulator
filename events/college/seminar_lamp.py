@@ -25,7 +25,12 @@ EVENT = {
             "effects": {"social": "+S", "stress": "+XS"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "college_ghost_lecturer"}]},
+                    "conditions": {
+                        "happened": [{"event": "college_ghost_lecturer"}],
+                        "not_happened": [
+                            {"event": "college_ghost_lecturer", "option": "skip_his_lectures"}
+                        ],
+                    },
                     "success": "The tutor lowers their voice and says Professor Ashworth-Pye liked it left on. You nod. You've met. That explains plenty.",
                     "failure": "You mention the dead professor. The tutor goes white and asks you to leave 'so the lamp can concentrate'.",
                 },

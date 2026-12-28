@@ -23,8 +23,8 @@ EVENT = {
         {
             "label": "Ask him for a raise",
             "description": "He owes you one.",
-            "critical_success": "He signs it with one webbed foot before you've finished. 'You taught me formulas,' says his whole manner.",
-            "success": "A sensible raise, and half the sandwich.",
+            "critical_success": "He signs it with one webbed foot before you've finished. 'You taught me formulas,' says his whole manner. It starts today.",
+            "success": "There's no money for a raise, but he finds you a sensible bonus, and half the sandwich.",
             "mild_success": "He gives you a new chair instead. It is a very good chair.",
             "mild_failure": "He says there's no budget, using a chart you taught him to make.",
             "failure": "He hisses. Professionally, but he hisses.",
@@ -32,6 +32,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
+            "critical_success_sets": {"income": "+3"},
         },
         {
             "label": "Share the sandwich and catch up",

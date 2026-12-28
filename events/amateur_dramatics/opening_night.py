@@ -55,7 +55,7 @@ EVENT = {
                         ]
                     },
                     "success": "A clean performance. You've had an opening night before, and it shows.",
-                    "failure": "At school the man in the front row was your dad. This one minds being accused.",
+                    "failure": "You accuse a man in the front row. The school play didn't prepare you for him answering back.",
                 }
             ],
         },

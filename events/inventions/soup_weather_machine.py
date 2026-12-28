@@ -38,7 +38,7 @@ EVENT = {
             "mild_success": "It's sunny, but only in your back garden. The rest of the street has drizzle and resentment.",
             "mild_failure": "It's sunny, but at 3am. Nobody sleeps.",
             "failure": "Too much sun. Your shed melts. Your gnomes have a bad time.",
-            "critical_failure": "The machine overheats and you get the worst sunburn of your life, at night, in December.",
+            "critical_failure": "The machine overheats and you get the worst sunburn of your life, at night, through a duvet.",
             "checks": {"intelligence": 1, "happiness": 1},
             "money_lost": {"failure": "-M"},
             "effects": {"happiness": "+L", "stress": "-S"},

@@ -46,7 +46,7 @@ EVENT = {
             "critical_success": "Visitors admire the tin and it becomes the centrepiece of every dinner. A friend gives you a velvet cushion to put it on.",
             "success": "It looks lovely on the shelf. You feel like the owner of something precious.",
             "mild_success": "The tin sits there and gently watches you.",
-            "mild_failure": "The cat knocks it off the shelf and it dents. The dent is called 'character'.",
+            "mild_failure": "A neighbour's cat gets in, knocks it off the shelf and dents it. The dent is called 'character'.",
             "failure": "A visitor asks why there's a tin of beans on your mantelpiece, and you have no real answer.",
             "critical_failure": "The tin rolls off, down the stairs and out the front door. It is last seen heading for the canal.",
             "checks": {"happiness": 1},

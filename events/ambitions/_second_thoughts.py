@@ -60,7 +60,7 @@ OLDER_DREAMS = [
         "The road",
         "There's a great deal of world, and you've mostly seen the ring road.",
         [
-            "You swim in the sea before breakfast. A seal follows you to the car, and you both feel you've made a friend.",
+            "You swim in the sea before breakfast. A seal follows you up the beach, and you both feel you've made a friend.",
             "You get the old boots out, and they still fit. So does the feeling.",
             "You plan a trip with three maps and a highlighter. The highlighter runs out before the world does.",
             "You go for a big walk and end up at a garden centre. It's quite a good garden centre.",

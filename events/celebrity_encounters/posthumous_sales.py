@@ -8,6 +8,14 @@ EVENT = {
     "conditions": {
         "flags": ["signed_rockstar"],
         "experiences": ["declared_dead"],
+        # Not once the fans have seen them alive.
+        "not_happened": [
+            {
+                "event": "celeb_posthumous_sales",
+                "option": "make_a_miraculous_return",
+                "outcome": ["win", "mild_failure", "failure"],
+            }
+        ],
     },
     "options": [
         {

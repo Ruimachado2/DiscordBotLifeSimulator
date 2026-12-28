@@ -18,7 +18,7 @@ EVENT = {
             "mild_success": "It goes on eventually, with only one lumpy corner. You decide to call that 'cosy'.",
             "mild_failure": "The duvet ends up in a sad bundle at the bottom of the cover. You shake it a lot and the lump moves about.",
             "failure": "You get lost halfway and spend ten minutes inside the cover. When you emerge your hair has opinions.",
-            "critical_failure": "The duvet wins. You are stuck inside it for a full minute and shout for help, and the dog barks back.",
+            "critical_failure": "The duvet wins. You are stuck inside it for a full minute and shout for help, and next door's dog barks back.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },

@@ -80,7 +80,7 @@ EVENT = {
             "label": "Describe Galactic Services",
             "description": "You've been somewhere all right.",
             "critical_success": "She is so gripped by the meal deals that she cuts a ring of planets into the back, free of charge.",
-            "success": "She hangs on every word about the moth and gives you a superb cut.",
+            "success": "She hangs on every word about the queues and gives you a superb cut.",
             "mild_success": "She likes it, though she thinks you mean somewhere off the motorway.",
             "mild_failure": "She asks which junction, and you can't say.",
             "failure": "She thinks you've had a knock on the head and speaks very slowly.",

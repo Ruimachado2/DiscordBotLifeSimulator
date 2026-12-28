@@ -75,7 +75,7 @@ EVENT = {
             "mild_success": "It is quiet, though you miss a delivery man knocking and a bit of gossip.",
             "mild_failure": "You can't hear the doorbell and a visitor leaves a note and a cross face.",
             "failure": "You turn it up by mistake and the entire street hears your tea being poured.",
-            "critical_failure": "You can't find the on-off button for three days and spend them shouting to the cat.",
+            "critical_failure": "You can't find the on-off button for three days and spend them shouting at the kettle.",
             "checks": {"health": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

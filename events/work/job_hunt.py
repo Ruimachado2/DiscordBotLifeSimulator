@@ -95,9 +95,11 @@ EVENT = {
                 ],
             },
             "sets": {
+                "flags": ["has_job"],
                 "income": 11,
             },
             "failure_sets": {
+                "flags": ["has_job"],
                 "income": 5,
             },
         },

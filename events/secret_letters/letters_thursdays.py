@@ -10,7 +10,7 @@
 EVENT = {
     "id": "letters_thursdays",
     "title": "Thursdays",
-    "description": "It's Thursday. At seven o'clock {neighbour} comes out of his front door, checks his watch, crosses the road in eleven steps and knocks at number 14.\n\n{baker} says 'You again' and lets him in.\n\nIt's been like this for weeks. Nobody in the street has said a word about it, which has never happened before. Tonight there's a note on your mat. It's in two sorts of handwriting, and neither of them's yours.",
+    "description": "It's Thursday. At seven o'clock {neighbour} comes out of his front door, checks his watch, crosses the road in eleven steps and knocks at number 14.\n\n{baker} says 'You again' and lets him in.\n\nYou can tell that it's going to be every week. Nobody in the street has said a word about it, which has never happened before. Tonight there's a note on your mat. It's in two sorts of handwriting, and neither of them's yours.",
     "followup_only": True,
     "faction": "neighbours",
     "conditions": {
@@ -53,6 +53,19 @@ EVENT = {
         {
             "label": "Go over for supper",
             "description": "'Seven sharp,' says his half. 'Whenever,' says hers.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "letters_doreen_asks",
+                                "option": "make_her_sound_more_exciting",
+                            },
+                        ],
+                    },
+                    "critical_success": "They raise their glasses 'to the author'. {baker} has framed the first letter. She's hung it over the bread bin, yacht and all.",
+                },
+            ],
             "critical_success": "They raise their glasses 'to the author'. {baker} has framed the first letter. She's hung it over the bread bin, trellis and all.",
             "success": "He's brought his binoculars, and they take turns, and tell you who's up to what. You haven't laughed so much for years.",
             "mild_success": "There's pie. There's a rota for the pie. It's a nice evening.",
@@ -122,7 +135,7 @@ EVENT = {
             "description": "There's a light on at number 14. That's plenty.",
             "critical_success": "There's a letter on the mat in the morning, addressed to you. It's anonymous. It's got flour in the fold *and* the time in the corner.",
             "success": "You stand at the window for a bit. For once he isn't at his.",
-            "mild_success": "You draw the curtains. It's been a good week's work, and nobody will ever know.",
+            "mild_success": "You draw the curtains. It's been a good week's work, and nobody else will ever know.",
             "mild_failure": "You leave them to it, and go to bed wondering who *does* put the milk in first.",
             "failure": "You leave them to it. You'd quite like somebody to write to you.",
             "critical_failure": "You leave them to it, and walk into the postbox.",

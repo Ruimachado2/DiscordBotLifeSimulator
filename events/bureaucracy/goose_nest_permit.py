@@ -40,7 +40,7 @@ EVENT = {
             "critical_failure": "It appeals, in person, at three in the morning.",
             "failure": "It builds it anyway, on your bed.",
             "mild_failure": "It stares at you over breakfast.",
-            "mild_success": "It accepts the ruling.",
+            "mild_success": "It accepts the ruling, packs, and takes your good pillow with it.",
             "success": "It's so cross that it moves out.",
             "critical_success": "It moves out and leaves a thank you card for your fairness.",
             "difficulty": "hard",
@@ -51,8 +51,6 @@ EVENT = {
                 "rep": {
                     "council": "+1",
                 },
-            },
-            "critical_success_sets": {
                 "flags": ["-goose_lodger"],
             },
             "effects": {

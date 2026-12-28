@@ -9,7 +9,7 @@ EVENT = {
     "id": "thrift_coat_rail",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Coat with the Deep Pockets",
-    "description": "At the back of the charity shop hangs a long tweed coat. It has at least nine pockets, and one of them appears to be buttoned from the inside.",
+    "description": "There is always a long tweed coat at the back of the charity shop. This one has at least nine pockets, and one of them appears to be buttoned from the inside.",
     "options": [
         {
             "label": "Buy the coat",

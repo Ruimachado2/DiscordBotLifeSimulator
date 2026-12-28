@@ -5,7 +5,7 @@ EVENT = {
     "title": "A Characterful Property",
     "forms": ["ghost"],
     "conditions": {"living": ["shared", "own_place"]},
-    "description": "There's an estate agent in your hall. With nobody visibly living here, somebody has put the place up for viewings. A couple in matching coats are measuring your bedroom.\n\n'And it's very quiet,' says the agent.",
+    "description": "There's an estate agent in your hall. You're no longer visibly living here, so somebody has put the place up for viewings. A couple in matching coats are measuring your bedroom.\n\n'And it's very quiet,' says the agent.",
     "options": [
         {
             "label": "Make it less quiet",

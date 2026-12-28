@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Fix it yourself",
             "description": "A spanner and a video tutorial. How hard can it be?",
-            "critical_success": "You fix the boiler and exorcise it in one go. It thanks you, then runs perfectly and silently for twenty years.",
+            "critical_success": "You fix the boiler and exorcise it in one go. It thanks you, then runs so perfectly and so silently that you almost miss it.",
             "success": "You tighten a valve and the voice stops. The water's hot. You feel like a wizard. The other appliances watch you warily.",
             "mild_success": "The boiler works, but it hums a menacing tune whenever you run a bath.",
             "mild_failure": "You bleed a radiator and it bleeds back. The living room is soggy and smells of pennies.",

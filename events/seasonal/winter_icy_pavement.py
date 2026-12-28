@@ -28,7 +28,7 @@ EVENT = {
         {
             "label": "Pour the kettle",
             "description": "A bit of science.",
-            "critical_success": "The ice melts and doesn't re-freeze, and you pour a second kettle for the cat. You are a minor local genius.",
+            "critical_success": "The ice melts and doesn't re-freeze, and there's enough left in the kettle for a cup of tea. You are a minor local genius.",
             "success": "The ice melts in a satisfying puff of steam. You win this round with some pride.",
             "mild_success": "The ice melts, then refreezes slightly. Better than before, at least.",
             "mild_failure": "The water refreezes in a thick glaze. The pavement is now worse than before.",

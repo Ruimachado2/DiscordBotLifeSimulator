@@ -8,7 +8,14 @@
 
 EVENT = {
     "id": "pet_rescue_centre",
-    "conditions": {"pets": {"max": 1}},
+    # Tripod and the Professor can't still be here once they've been adopted.
+    "conditions": {
+        "pets": {"max": 1},
+        "not_happened": [
+            {"event": "pet_rescue_centre", "option": "adopt_the_wobbly_dog"},
+            {"event": "pet_rescue_centre", "option": "adopt_the_tortoise"},
+        ],
+    },
     "weight": 0.6,
     "title": "The Rescue Centre",
     "description": (

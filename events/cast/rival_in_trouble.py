@@ -21,7 +21,7 @@ EVENT = {
             "mild_success": "The car starts on the third try. {rival} thanks you, a bit stiffly, but they do thank you.",
             "mild_failure": "You try to help, but the jump leads spark and you both jump. The car won't start. {rival} calls a taxi.",
             "failure": "You connect the leads the wrong way round. Something pops. {rival} doesn't say anything. They don't have to.",
-            "critical_failure": "You connect the leads wrong, both cars die and a hubcap rolls away down the hill. {rival} watches it go in silence.",
+            "critical_failure": "You connect the leads wrong, the car gives up entirely and a hubcap rolls away down the hill. {rival} watches it go in silence.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

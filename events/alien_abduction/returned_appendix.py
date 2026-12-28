@@ -4,6 +4,7 @@ EVENT = {
     "id": "alien_returned_appendix",
     "stages": ["adult", "senior"],
     "weight": 0.3,
+    "once": True,
     "title": "Return to Sender",
     "description": "A parcel arrives covered in stamps from places that don't exist. Inside, packed in polystyrene, is a jar holding what the label says is your appendix.\n\nA note reads: \"Thank you for the loan. Please find enclosed. Fitting instructions overleaf.\" You don't remember lending anyone your appendix.",
     "options": [
@@ -54,7 +55,7 @@ EVENT = {
             "critical_success": "Guests love it. It's the talk of every dinner party and it glows softly at night like a lava lamp.",
             "success": "It looks rather nice up there, actually. Your friends are intrigued.",
             "mild_success": "It's fine, but it seems to turn and look at you sometimes.",
-            "mild_failure": "Your mum visits and asks what it is. You tell her. She doesn't visit again for a while.",
+            "mild_failure": "Your mum sees it and asks what it is. You tell her. She stops asking you things for a while.",
             "failure": "It starts growing. It's now two appendices.",
             "critical_failure": "It escapes. You hear it sometimes, in the walls, looking for you.",
             "checks": {"happiness": 1},

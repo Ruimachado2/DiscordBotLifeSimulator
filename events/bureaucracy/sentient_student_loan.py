@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "admin_sentient_student_loan",
+    "once": True,
     "title": "Your Student Loan Has Moved In",
     "description": (
         "Your student loan statement arrives, unfolds itself on the "

@@ -9,7 +9,7 @@ EVENT = {
     "id": "thrift_donation_bag",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Bag by the Door",
-    "description": "There's a bag of things for the charity shop that has been by the door so long it's practically furniture. Your favourite old jumper is eyeing it nervously.",
+    "description": "There's a bag of things for the charity shop that has been by the door so long it's practically furniture. Your favourite old jumper, the current one, is eyeing it nervously.",
     "options": [
         {
             "label": "Hand it all in",

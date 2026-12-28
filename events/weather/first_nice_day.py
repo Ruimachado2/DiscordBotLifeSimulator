@@ -1,10 +1,10 @@
-# The First Nice Day of the Year
+# The First Nice Day in Ages
 
 EVENT = {
     "id": "wx_first_nice_day",
     "stages": ["young_adult", "adult", "senior"],
-    "title": "The First Nice Day of the Year",
-    "description": "It is nearly warm. By law, someone must now light a barbecue, and the eyes of the whole gathering have settled on you.",
+    "title": "The First Nice Day in Ages",
+    "description": "For the first time in ages, it is nearly warm. By law, someone must now light a barbecue, and the eyes of the whole gathering have settled on you.",
     "options": [
         {
             "label": "Light it with confidence",
@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "Lovely, apart from one pink ear.",
             "mild_failure": "You burn in the shape of the deckchair.",
             "failure": "You turn the colour of a post box.",
-            "critical_failure": "You sleep with a doughnut ring on your stomach and wear the mark until autumn.",
+            "critical_failure": "You sleep with a doughnut ring on your stomach and wear the mark for weeks.",
             "difficulty": "easy",
             "effects": {
                 "stress": "-L",

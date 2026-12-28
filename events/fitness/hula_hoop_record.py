@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "fitness_hula_hoop_record",
+    "once": True,
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Hula Hoop Record",
     "description": (
@@ -74,7 +75,7 @@ EVENT = {
             "critical_success": "The hoop turns out to be signed by a world champion. You hang it in the hall and tell the story at every party.",
             "success": "A nice sturdy hoop for the shed. You use it twice and feel excellent about the second time.",
             "mild_success": "The hoop sits in the hall. You walk past it and think, one day.",
-            "mild_failure": "It is too big for the car and you carry it home on the bus like a halo.",
+            "mild_failure": "It is too big for the luggage rack, so you ride home on the bus wearing it like a halo.",
             "failure": "A woman at the desk says the hoop was for the Hoop-Off only and wants it back. You hand it over.",
             "critical_failure": "The hoop sets off the leisure centre security gate. You are accused, loudly, of hoop theft.",
             "checks": {"social": 1},

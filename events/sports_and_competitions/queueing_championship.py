@@ -80,7 +80,7 @@ EVENT = {
             "mild_success": "Calm enough, though nothing happened for six hours. That's the point, apparently.",
             "mild_failure": "You fall asleep and miss the only movement of the day: a cough in hour four.",
             "failure": "You accidentally join the queue on your way to the toilet and are made to stand for seven hours.",
-            "critical_failure": "You cheer at the wrong moment and are banned from all future queueing events, which also means the post office.",
+            "critical_failure": "You cheer at the wrong moment and are banned from queueing for a month, which also means the post office.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
         },

@@ -63,7 +63,7 @@ EVENT = {
             "mild_success": "You finish most of your tea, bar the last sip, which is now on the wall.",
             "mild_failure": "{pet} bumps your arm and you wear half your tea.",
             "failure": "{pet} crashes into your chair and you lose all of it. The tea does not survive.",
-            "critical_failure": "{pet} launches off the sofa onto your lap, and the tea goes everywhere, including the cat's dinner.",
+            "critical_failure": "{pet} launches off the sofa onto your lap, and the tea goes everywhere, including {pet}'s dinner.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },

@@ -64,7 +64,7 @@ EVENT = {
             "description": "Fix apostrophes, for a small fee.",
             "critical_success": "Your sticker 'Apostrophe Rescue Kit' becomes a surprise hit. Shops order them by the hundred.",
             "success": "A few shops buy a pack of your stickers and your side hustle is born.",
-            "mild_success": "You sell about twenty, mostly to your gran and her friends.",
+            "mild_success": "You sell about twenty, mostly to a retired teacher and her friends.",
             "mild_failure": "The stickers are the wrong way up and every apostrophe looks like a comma.",
             "failure": "The printer misses an apostrophe in the sticker's own slogan. Nigel is delighted.",
             "critical_failure": "The stickers arrive spelled 'Apostrophe Resuce' and you have to pay for five hundred.",

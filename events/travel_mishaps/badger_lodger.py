@@ -52,7 +52,7 @@ EVENT = {
             "success": "They agree on shared custody: weekends with the chicken.",
             "mild_success": "The badger hides in your bed until he gives up.",
             "mild_failure": "You find them still arguing at four in the morning, in your kitchen.",
-            "failure": "The badger leaves a resignation note and takes the good mop.",
+            "failure": "The badger leaves a resignation note and takes the good mop. It's back by supper. The mop isn't.",
             "critical_failure": "Both of them turn on you for not having an opinion.",
             "effects": {"stress": "-M"},
             "checks": {"stress": -1},

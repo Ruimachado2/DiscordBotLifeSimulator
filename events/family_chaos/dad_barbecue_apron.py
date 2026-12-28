@@ -32,7 +32,7 @@ EVENT = {
                             {
                                 "event": "family_reunion_cookoff",
                                 "option": "sabotage_the_competition",
-                                "outcome": "loss",
+                                "outcome": "big_loss",
                             }
                         ]
                     },

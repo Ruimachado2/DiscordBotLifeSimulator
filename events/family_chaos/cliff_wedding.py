@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "family_cliff_wedding",
+    "once": True,
     "stages": ["young_adult", "adult"],
     "title": "The Clifftop Wedding",
     "description": (
@@ -26,6 +27,13 @@ EVENT = {
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
             "deadly": "Caught the bouquet at a clifftop wedding, on the way down",
+            "text_variants": [
+                {
+                    "conditions": {"partner": "married"},
+                    "success": "You snatch the bouquet out of the air. Everyone cheers and three aunts start planning your next wedding, in front of {partner}.",
+                    "mild_success": "You catch half the bouquet. The other half goes out to sea. {partner} says one wedding was plenty.",
+                }
+            ],
         },
         {
             "label": "Hold on to the vicar",

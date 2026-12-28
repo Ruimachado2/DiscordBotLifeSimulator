@@ -65,7 +65,7 @@ EVENT = {
             "mild_success": "You sleep in, then feel faintly guilty for the rest of the morning. It is still a good morning.",
             "mild_failure": "You sleep too late and feel groggy. The rest of the day is a bit grey.",
             "failure": "A text from Keith says, 'Missed you!' with a very long list of every hill. You feel bad.",
-            "critical_failure": "You oversleep, miss a call from your mother and spend the afternoon explaining where you were.",
+            "critical_failure": "You oversleep, miss a family video call and spend the afternoon explaining where you were.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"stress": "-M", "happiness": "+S"},
         },

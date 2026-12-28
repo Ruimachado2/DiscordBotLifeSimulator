@@ -380,7 +380,8 @@ you get a big pile of money, and someone comes after you. Grab it and
   chase or use a lucky reroll.
 - **Run or hide**: success and you've got away. Failure hurts, and the
   chase goes on to a **last stand** the poll after.
-- **Give it back** at any point: it costs money (and some dignity),
+- **Give it back** at any point, or pay for the trouble if you never
+  got it: it costs money (and some dignity),
   but the chase ends there.
 - **The last stand** ends it either way. The boldest choices are
   deadly on a natural 1 and hurt badly on a failure; surviving one of
@@ -908,7 +909,8 @@ day. Finishing the work is a ☠️ **deadly** option (a natural 1 kills):
 | Teeth from the dentist's bin | The Throne of Lost Teeth: +3 health rolls, −1 happiness a day |
 
 Or the channel can stop it, at either step, and talk them round or get
-them out for a walk: this also eases depression.
+them out for a walk: this also eases depression. Calling their mum on
+the first day, if it works, ends the mood there and then.
 
 **If the work fails**, the character has **gone mad**: −2 on
 intelligence and social rolls, +2 stress a day, and more strange mood
@@ -1140,7 +1142,8 @@ moving house can go wrong. On a plain failure they move in next door,
 and on a natural 1 they turn out to be your new **landlord**. Either way
 a first spot of trouble arrives within three days (a hedge war, or a
 letter full of new charges), and more can follow until the channel
-settles it: by making peace, getting away or a perfect result.
+settles it: by making peace, getting away or a perfect result. Moving
+home, even back in with the parents, also leaves them behind.
 
 Putting up a bigger billboard instead has its own risk: a plain failure
 gets you fined, and costs you 2 standing with the Council.
@@ -1148,8 +1151,8 @@ gets you fined, and costs you 2 standing with the Council.
 **The ex next door**: saying goodbye to the ex for good can go badly
 wrong. On a natural 1 they have just moved in next door. A first spot of
 trouble (their washing line) arrives within three days, and more can
-follow until the channel settles it. If somebody new becomes the ex,
-the trouble ends.
+follow until the channel settles it. If somebody new becomes the ex, or
+the character moves home, the trouble ends.
 
 **The porcelain clown**: once a life, the character may buy a cursed
 clown at a car boot sale, and the channel's choice decides what it
@@ -1351,7 +1354,7 @@ she remembers, and it gets worse every time:
    blacksmith, a hairpin, or begging her forgiveness.
 3. **Third smash** (hard, and a natural 1 can kill): her favour drops
    to −10, and **Grizelda's darkness** follows you for the rest of the
-   life: −1 on almost every roll, +1 stress a day.
+   life: −1 on almost every roll, +1 stress a day. There's no fourth.
 
 At **−4 favour or less**, she plays petty tricks on you until you make
 peace. Becoming her favourite earns **Teacher's Pet**, smashing the
@@ -1412,7 +1415,7 @@ kinds of event more likely.
 | Spider powers | A mutant spider bite | +2 on health rolls |
 | A pocketful of buttons | Earning them in Thimbledown | Lets you buy the feast there |
 | Hero of Thimbledown | Standing up to the wasps | +1 on health rolls |
-| Alien implant | The aliens | +2 on intelligence rolls |
+| Alien implant | The aliens | +2 on intelligence rolls, until a doctor takes it out or you sell it |
 | Online cult following | Internet fame | +1 on social rolls |
 | Best friend | Friend events, or a natural 20 on many others | +1 on social and stress rolls |
 | Crumbles the pet toaster | Adopting the sentient toaster | +1 on intelligence rolls; toaster events twice as likely |
@@ -1457,7 +1460,7 @@ turn up: they only decide which options (and the odd event) you get.
 | 🤹 Can juggle on a unicycle | A natural 20 on the mentor's unicycle lesson | A busking card of its own (The Empty Pitch), and a juggling option at a job interview, the bunting row, the clown's birthday and your election launch |
 | 🪦 Was officially dead | The Department of Records declares you dead | Just a record |
 | 🥖 Master baker | A natural 20 hiding in the bakery during The Parking Ticket Incident | Baking your way out of trouble: a new cake when the wedding cake runs away, kneading the talking sourdough starter into line, or a peace loaf when the geese come for you |
-| 🚗 Can drive | Pass a driving lesson or test as a teen or young adult (Behind the Wheel, the hearse lesson, the badger examiner) | Options that need a driver: driving to a hotel in a gale, a senior road trip, driving the coach, buying a car, and more. The sat-nav that's fallen in love with you only turns up for drivers |
+| 🚗 Can drive | Pass a driving lesson or test as a teen or young adult (Behind the Wheel, the hearse lesson, the badger examiner) | Options that need a driver: driving to a hotel in a gale, a senior road trip, driving the coach, buying a car, and more. The sat-nav that's fallen in love with you only turns up for drivers with a car |
 
 Until the character can drive, those options simply aren't offered, and
 the driving-lesson events turn up often and keep coming back for another go (while they're
@@ -1621,7 +1624,7 @@ If the census goose comes in for tea and the roll fails, it **moves in**.
 It isn't a pet and it pays for nothing: **−2 money every day**. It hogs the
 bath, runs up bills, throws parties and eats your leftovers. It stays until
 you get it out: the **Notice to Quit** card gives you three ways to try, and
-a natural 20 on the right choice on some other goose cards also sees it off.
+the right choice on some other goose cards also sees it off, usually with a natural 20.
 
 ### The sentient toaster
 

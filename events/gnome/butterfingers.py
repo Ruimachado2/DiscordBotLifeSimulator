@@ -11,7 +11,7 @@ EVENT = {
     "forms": ["gnome"],
     "weight": 1,
     "weight_grows": 4,
-    "description": "Somebody is moving you to get at the hosepipe. Their hands are wet. They've got a phone wedged under their chin and they're saying, 'No, Janet, listen.'\n\nYou can feel yourself start to slip. The hedgehog always did say there were two ways out.",
+    "description": "Somebody is moving you to get at the hosepipe. Their hands are wet. They've got a phone wedged under their chin and they're saying, 'No, Janet, listen.'\n\nYou can feel yourself start to slip. Across the lawn, the hedgehog with the lantern has the look of somebody who knows a way out when they see one.",
     "options": [
         {
             "label": "Let yourself fall",
@@ -46,7 +46,7 @@ EVENT = {
             "label": "Cling on",
             "description": "You've grown fond of the hat.",
             "critical_success": "They hang up, sit down next to you and have a good long think. You like to feel that you helped.",
-            "success": "Safe. The committee says it was very well gripped.",
+            "success": "Safe. The other ornaments look quietly impressed by your grip.",
             "mild_success": "They get a better grip. You're back on the lawn in time for the evening.",
             "mild_failure": "They drop you on the grass and don't pick you up until Friday.",
             "failure": "They put you on top of the shed, 'out of the way'. There's a wind up there.",

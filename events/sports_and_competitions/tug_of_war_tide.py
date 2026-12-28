@@ -4,7 +4,7 @@ EVENT = {
     "id": "sport_tug_of_war_tide",
     "title": "Tug of War Against the Sea",
     "description": (
-        "Every summer the seaside town of Grimsmouth holds its strangest "
+        "Every year the seaside town of Grimsmouth holds its strangest "
         "tradition: a tug of war against the sea. One end of a rope is in "
         "the town's hands. The other end disappears into the waves.\n\n"
         "The sea has never lost. The sea has, in fact, kept the rope for most of the last century."

@@ -8,7 +8,7 @@ Mutations: lasting changes that add their own option to polls. 11 flags.
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
 | `mut_back_eye` | Eye in the back of your head: Nothing sneaks up on you. Hats are hard | the game |  |  |  |
-| `mut_gills` | Gills: Breathes underwater, needs a damp towel | `mutation_canal_dare` |  | `disaster_fight_the_flood`, `fitness_lane_swimming_rage`, `mutation_canal_dare`, `mutation_gills_swimming_gala` |  |
+| `mut_gills` | Gills: Breathes underwater, needs a damp towel | `mutation_canal_dare` |  | `disaster_fight_the_flood`, `fitness_lane_swimming_rage`, `mutation_canal_dare`, `mutation_gills_swimming_gala` | `mutation_canal_dare` |
 | `mut_glowing` | Radioactive glow: Never needs a torch. Shouldn't need a doctor | the game |  | `miniature_long_grass`, `season_winter_power_cut` |  |
 | `mut_photosynthesis` | Photosynthesis: Slightly green; lunch is sunshine | the game |  | `disaster_snails_lettuce`, `mut_july_sun` |  |
 | `mut_precognition` | Precognition: Sees the future, wrong half the time | the game |  |  |  |

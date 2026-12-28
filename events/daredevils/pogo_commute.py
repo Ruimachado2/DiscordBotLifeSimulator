@@ -48,7 +48,7 @@ EVENT = {
                 {
                     "conditions": {"experiences": ["driving"]},
                     "success": "You can drive, and you are still standing at a bus stop with a pogo stick. The bus turns up and you read a whole chapter.",
-                    "mild_failure": "You spend the wait thinking about how you could have driven. The bus is late out of spite.",
+                    "mild_failure": "You spend the wait thinking about the driving test you passed to avoid exactly this. The bus is late out of spite.",
                     "failure": "The next bus is cancelled too. You can drive, you think, for an hour, while the pogo stick watches.",
                 },
             ],

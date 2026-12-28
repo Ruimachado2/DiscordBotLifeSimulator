@@ -14,7 +14,7 @@ EVENT = {
     "options": [
         {
             "label": "Let them in",
-            "description": "The flat's a mess. Let them in anyway.",
+            "description": "The place is a mess. Let them in anyway.",
             "critical_success": "They don't mention the mess. They put the kettle on, make you laugh until you snort tea, and book in a weekly visit before they leave.",
             "success": "Doughnuts, tea and a long chat. You'd forgotten how good company feels.",
             "mild_success": "It's a bit awkward at first, but by the second doughnut you're both laughing about school.",
@@ -34,14 +34,14 @@ EVENT = {
             "mild_success": "They go. The doughnuts go with them, which feels like the real loss.",
             "mild_failure": "They wait twenty minutes. You hide behind the sofa for all of them.",
             "failure": "They text: 'I can see your shadow.' You don't reply. They stop texting.",
-            "critical_failure": "You hide so well you fall asleep behind the sofa. They called your mum, who is now also knocking.",
+            "critical_failure": "You hide so well you fall asleep behind the sofa. They called your mum. You wake up to find her looking over the top of it.",
             "difficulty": "easy",
             "checks": {"stress": -1},
             "effects": {"stress": "-XS", "social": "-S"},
         },
         {
             "label": "Go for a walk together",
-            "description": "Fresh air, and nobody has to look at the flat.",
+            "description": "Fresh air, and nobody has to look at the mess.",
             "critical_success": "The walk becomes a long ramble through the park, with ducks, sunshine and the best talk you've had in months.",
             "success": "Side by side it's easier to talk. You come home tired in a good way.",
             "mild_success": "A short walk round the block. You don't say much, but it helps.",

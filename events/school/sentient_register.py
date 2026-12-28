@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "school_sentient_register",
+    "once": True,
     "stages": ["teen"],
     "title": "The Register Has Opinions",
     "description": (

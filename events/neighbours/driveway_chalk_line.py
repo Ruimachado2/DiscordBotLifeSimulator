@@ -9,7 +9,7 @@ EVENT = {
         "perfectly straight white chalk line has appeared down the "
         "middle, drawn with a ruler and the quiet confidence of someone "
         "who has been thinking about it for years.\n\n"
-        "Your wing mirror is a hand's width over it."
+        "Your wheelie bin is a hand's width over it."
     ),
     "options": [
         {
@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "You rub out most of it. The rest stays as a faint ghost line.",
             "mild_failure": "The chalk smears into a wide white smudge, and now you both have a border and a cloud.",
             "failure": "You rub for twenty minutes, and the neighbour comes out to watch, silently, arms folded.",
-            "critical_failure": "It rains. The chalk runs across the drive and into your shoes, your car and the dog next door.",
+            "critical_failure": "It rains. The chalk runs across the drive and into your shoes, your socks and the dog next door.",
             "checks": {"fitness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+M", "social": "-S"},
@@ -39,14 +39,15 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
         },
         {
-            "label": "Fold the wing mirror in and say nothing",
-            "description": "Fold it. Win the moral high ground.",
-            "critical_success": "The neighbour sees the folded mirror, blushes, and leaves a box of eggs on your step.",
-            "success": "The mirror folds and the matter closes. You feel quietly noble.",
-            "mild_success": "The mirror folds, and you feel nobler than anyone has ever been about a mirror.",
-            "mild_failure": "You fold the mirror but forget and it snaps back out. The line wins.",
-            "failure": "You fold it so many times it stops folding and falls off in your hand.",
-            "critical_failure": "The folded mirror is clipped by their delivery van. They say it was in the way.",
+            "label": "Tuck the bin in and say nothing",
+            "key": "fold_the_wing_mirror_in_and_say_nothing",
+            "description": "Tuck it in. Win the moral high ground.",
+            "critical_success": "The neighbour sees the tucked-in bin, blushes, and leaves a box of eggs on your step.",
+            "success": "The bin moves over and the matter closes. You feel quietly noble.",
+            "mild_success": "The bin moves over, and you feel nobler than anyone has ever been about a bin.",
+            "mild_failure": "You tuck the bin in, but the drive slopes and it rolls back out. The line wins.",
+            "failure": "You tuck it in and out so many times that a wheel comes off in your hand.",
+            "critical_failure": "The tucked-in bin is flattened by their delivery van. They say it was in the way.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M", "social": "+XS"},
             "failure_effects": {"money": "-S"},
@@ -70,7 +71,7 @@ EVENT = {
             ],
             "description": "Just a chat. About a line.",
             "critical_success": "You have a lovely chat, share tea and agree a new rota. Your driveway is shared with a friend.",
-            "success": "You agree who parks where. The chalk line is rubbed out together.",
+            "success": "You agree what goes where. The chalk line is rubbed out together.",
             "mild_success": "You agree on a compromise that satisfies neither of you, which is the point of a compromise.",
             "mild_failure": "They agree, with a tight smile, to everything except the line.",
             "failure": "The conversation goes in circles, ending with 'well, I measured'.",

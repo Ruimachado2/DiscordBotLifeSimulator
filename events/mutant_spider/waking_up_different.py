@@ -48,8 +48,8 @@ EVENT = {
             "success": "Your friend is amazed and swears to keep your secret forever.",
             "mild_success": "Your friend believes you and promises to keep quiet, but now winks at you in public. Loudly. Every single time.",
             "mild_failure": "Your friend thinks it's a prank. You stick to the ceiling to prove it. They still think it's a prank, just a very good one.",
-            "failure": "Your friend thinks you're having a breakdown and calls your parents.",
-            "critical_failure": "Your friend faints, wakes up and tells the entire group chat you've joined a cult. Your parents ring to ask if you're eating properly.",
+            "failure": "Your friend thinks you're having a breakdown and tells your parents.",
+            "critical_failure": "Your friend faints, wakes up and tells the entire group chat you've joined a cult. Your parents want to know if you're eating properly.",
             "conditions": {"social": {"min": 30}},
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+M", "stress": "-S"},
@@ -57,7 +57,7 @@ EVENT = {
                 {
                     "conditions": {"flags": ["best_friend"]},
                     "success": "{friend} is amazed and swears to keep your secret forever, then asks if you can get things off high shelves.",
-                    "failure": "{friend} thinks you're having a breakdown and calls your parents.",
+                    "failure": "{friend} thinks you're having a breakdown and tells your parents.",
                 }
             ],
         },

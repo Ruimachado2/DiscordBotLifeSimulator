@@ -11,9 +11,9 @@ EVENT = {
     "weight": 2,
     "title": "The Dog Next Door",
     "description": (
-        "The man next door has hurt his knee, and his dog, a scruffy "
+        "The man next door's knee is playing up, and his dog, a scruffy "
         "terrier called Biscuit, hasn't had a proper walk in days. He "
-        "asks if you'd mind, just the once. Biscuit is already holding "
+        "asks if you'd mind. Biscuit is already holding "
         "the lead in his mouth.\n\n"
         "Biscuit's tail is going like a windscreen wiper."
     ),
@@ -33,7 +33,11 @@ EVENT = {
             "failure_effects": {"happiness": "-XS"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "rebel_dog_lawyer"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "rebel_dog_lawyer", "option": "let_biscuit_lead_the_case"}
+                        ]
+                    },
                     "success": "He's the spit of the Biscuit who once defended you at the kitchen table. An hour with him, and it's hard to stay grey.",
                     "mild_success": "You keep expecting him to produce a tiny tie. It's nearly enough to make you smile.",
                     "failure": "He has your old lawyer's eyes, and today even that is heavy. It feels like wading through treacle.",

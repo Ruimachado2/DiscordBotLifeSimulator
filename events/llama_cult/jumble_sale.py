@@ -9,6 +9,7 @@ EVENT = {
         {
             "label": "Join them behind the table",
             "description": "Put on the beige apron. From today you're one of the flock.",
+            "conditions": {"flags": ["-llama_follower"]},
             "critical_success": "You sell a single egg cup with such humility that they sing. You're in, and they give you the good apron.",
             "success": "You mind the stall all afternoon and like them enormously. By teatime you're a follower of the Lesser Llama.",
             "mild_success": "You sell nothing, very modestly. They say that's perfect and welcome you to the flock.",

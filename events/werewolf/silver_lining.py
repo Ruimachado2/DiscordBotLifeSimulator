@@ -51,7 +51,7 @@ EVENT = {
         {
             "label": "Find a scientific cure",
             "description": "Lab coats. Test tubes. Hope.",
-            "critical_success": "Your serum cures you and every werewolf in the country. You win a major science prize and a grateful fruit basket from the full moon community.",
+            "critical_success": "Your serum cures you and any werewolf who asks nicely. You win a major science prize and a grateful fruit basket from the full moon community.",
             "success": "You develop a serum that cures you, and publish it. You win a minor science prize and lose a lot of hair.",
             "mild_success": "The serum works and you're human again, but you're bald as an egg for six months and the paper comes out under your lab partner's name.",
             "mild_failure": "The serum makes you itch for a week and changes nothing else. Still a werewolf. Your lab partner now refuses to share a bench.",

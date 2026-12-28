@@ -91,7 +91,7 @@ EVENT = {
         {
             "label": "Negotiate a higher salary",
             "description": "Know your worth and ask for it.",
-            "critical_success": "They meet your number, add a company car and give you your birthday off. You have never felt so expensive.",
+            "critical_success": "They meet your number, add a parking space whether or not you have a car, and give you your birthday off. You have never felt so expensive.",
             "success": "They meet your number. You'll earn far more than you hoped!",
             "mild_success": "They meet your number, but your new office is the old stationery cupboard. It's a nice cupboard.",
             "mild_failure": "They pause, breathe in slowly and say they'll 'think about it'. The job goes to someone who asked for less.",

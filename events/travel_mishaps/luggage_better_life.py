@@ -33,7 +33,7 @@ EVENT = {
                             {
                                 "event": "travel_stranger_suitcase",
                                 "option": "return_it_to_lost_property",
-                                "outcome": "win",
+                                "outcome": "success",
                             }
                         ]
                     },

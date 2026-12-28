@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   celeb_magician_volunteer [celebrity_encounters/magician_volunteer.py]: do_a_better_trick_than_him on a big win (in 4 to 14 days)
+#   celeb_magician_volunteer [celebrity_encounters/magician_volunteer.py]: do_a_better_trick_than_him on high success (in 4 to 14 days)
 # --- End of story links ---
 
 # Professional Secrets
@@ -15,7 +15,7 @@ EVENT = {
     "after": {
         "event": "celeb_magician_volunteer",
         "option": "do_a_better_trick_than_him",
-        "outcome": "big_win",
+        "outcome": "success",
         "in_days": [4, 14],
     },
     "options": [
@@ -41,7 +41,7 @@ EVENT = {
             "mild_success": "You are billed as 'and friend'.",
             "mild_failure": "You appear once and drop the hat.",
             "failure": "He saws you in half and goes to lunch.",
-            "critical_failure": "The curtains catch fire again, and the extinguisher finds you.",
+            "critical_failure": "The curtains catch fire, and the extinguisher finds you.",
             "checks": {"social": 1},
             "difficulty": "hard",
             "effects": {"social": "+L", "happiness": "+M"},

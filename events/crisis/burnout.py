@@ -83,9 +83,16 @@ EVENT = {
                     "critical_success": "You finish everything early, the crunch is over, and a surprise refund lands, so you take the rest of the week off.",
                 },
                 {
-                    "conditions": {"happened": [{"event": "burnout", "option": "power_through"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "burnout", "option": "power_through", "outcome": "win"}
+                        ]
+                    },
                     "success": "Somehow, you make it through the crunch. Again. You know exactly which day your legs will go, and you dodge it.",
                     "mild_success": "You scrape through, the same way you scraped through last time. That isn't a plan.",
+                },
+                {
+                    "conditions": {"happened": [{"event": "burnout", "option": "power_through"}]},
                     "failure": "You have been here before, and you said never again. You collapse, and end up in front of a doctor who does not look surprised.",
                 },
             ],
@@ -93,7 +100,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+S", "intelligence": "+XS", "health": "-M", "stress": "+S"},
             "failure_effects": {"health": "-XL"},
-            "deadly": "Worked themselves to death. Their boss sent a fruit basket",
+            "deadly": "Worked themselves to death. Somebody sent a fruit basket",
             "failure_sets": {"gloom": "+2"},
         },
         {

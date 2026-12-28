@@ -7,7 +7,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Fourth Day of Turkey",
     "description": (
-        "It is the twenty-ninth of December. The fridge contains a turkey the size of a toddler, and you have been eating it since Christmas.\n\n"
+        "The shop only had the big one left. The fridge contains a turkey the size of a toddler, and this is the fourth day you have been eating it.\n\n"
         "It has been a sandwich, a curry, a pie and a soup. It looked at you this morning with something close to pity."
     ),
     "options": [
@@ -45,7 +45,7 @@ EVENT = {
             "mild_success": "Salad is eaten. You still check the fridge twice for a stray piece of stuffing.",
             "mild_failure": "The salad is a lettuce leaf and a tomato. You are hungry in an hour.",
             "failure": "You eat the salad, then the turkey, then what is left of the stuffing. It was a solid plan until it was not.",
-            "critical_failure": "The salad had been in the fridge since before Christmas. It has gone strange. You regret everything.",
+            "critical_failure": "The salad had been in the fridge since before the turkey. It has gone strange. You regret everything.",
             "checks": {"health": 1},
             "effects": {"health": "+M", "happiness": "-S"},
         },
@@ -56,7 +56,7 @@ EVENT = {
             "success": "Curry and a film. The turkey is gone and you do not feel guilty. Much.",
             "mild_success": "The takeaway is fine. The bin looks at you with huge reproachful eyes.",
             "mild_failure": "The takeaway is cold by the time it arrives and the turkey would have been better.",
-            "failure": "You pay far too much for a very small curry on a bank holiday. The turkey seems to laugh from the bin.",
+            "failure": "You pay far too much for a very small curry, plus a 'festive supplement'. The turkey seems to laugh from the bin.",
             "critical_failure": "The bin lid will not close on the turkey and the fox is already outside, waiting. You pay for the takeaway and the fox pays for nothing.",
             "checks": {"money": 1},
             "effects": {"money": "-S", "happiness": "+M"},
@@ -64,7 +64,7 @@ EVENT = {
         {
             "label": "Shrink the turkey",
             "description": "It worked on the bills.",
-            "critical_success": "One zap and it's a bite-sized canape, perfectly cooked. You eat it, and Christmas is complete. You've never felt so free.",
+            "critical_success": "One zap and it's a bite-sized canape, perfectly cooked. You eat it, and December is saved. You've never felt so free.",
             "success": "The turkey is now one modest dinner. You eat it and it's over.",
             "mild_success": "It shrinks to chicken size. Progress.",
             "mild_failure": "You miss and shrink the cranberry sauce.",

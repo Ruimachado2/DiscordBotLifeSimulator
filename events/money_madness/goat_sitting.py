@@ -26,7 +26,7 @@ EVENT = {
             "mild_success": "You both survive. He only eats page nine.",
             "mild_failure": "You mix up his breakfast and his bedtime. He is up all night, and so are you.",
             "failure": "He eats the care note first thing and you are on your own from there.",
-            "critical_failure": "He eats the care note, the sofa arm and the rent envelope, in that order.",
+            "critical_failure": "He eats the care note, the sofa arm and the morning post, in that order.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "money": "+S"},
             "money_lost": {"critical_failure": "-S"},

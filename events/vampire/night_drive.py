@@ -19,7 +19,7 @@ EVENT = {
             "mild_failure": "You get lost and hurry home.",
             "mild_success": "A pleasant loop of the ring road.",
             "success": "The sea at three in the morning, all yours.",
-            "critical_success": "The best night in two hundred years. You're home with a minute to spare.",
+            "critical_success": "The best night since you gave up mornings. You're home with a minute to spare.",
             "checks": {
                 "intelligence": 1,
             },

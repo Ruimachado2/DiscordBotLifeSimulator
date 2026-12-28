@@ -21,6 +21,7 @@ EVENT = {
                             {
                                 "event": "neighbour_borrowed_ladder",
                                 "option": "accept_the_new_ladder",
+                                "outcome": ["mild_failure", "win"],
                             }
                         ]
                     },

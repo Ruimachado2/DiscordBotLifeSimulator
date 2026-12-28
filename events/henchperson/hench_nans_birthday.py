@@ -15,6 +15,7 @@ EVENT = {
         "'I'd never ask normally,' says {hench}, who asked last week about a parcel."
     ),
     "conditions": {"flags": ["has_henchperson"]},
+    "once": True,
     "options": [
         {
             "label": "Give them the day, with a card",

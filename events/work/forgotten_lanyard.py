@@ -8,12 +8,12 @@ EVENT = {
     "description": (
         "You have left your security pass at home, and the turnstile at work has gone red. "
         "Behind the glass, a guard named Keith looks at you as though you have asked for a loan.\n\n"
-        "You have worked here for years. Keith has said hello to you every single day."
+        "You work here. Keith has said hello to you every single day."
     ),
     "options": [
         {
             "label": "Plead with Keith",
-            "description": "You have shared a good morning for years.",
+            "description": "You've never missed a good morning.",
             "critical_success": "Keith waves you in, gives you a visitor badge with a funny photo and calls you 'a good one'.",
             "success": "Keith sighs, signs you in and tells you to be careful. You are very grateful.",
             "mild_success": "Keith lets you in, but makes you wear a sticker that says VISITOR.",

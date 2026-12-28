@@ -12,7 +12,8 @@ EVENT = {
         "There are footprints in the flower bed, a ladder that isn't yours against the "
         "wall, and a note pushed through the letterbox in purple ink: 'I KNOW YOU "
         "HAVE IT. I NEED IT MORE. I AM VERY DARK INSIDE.'\n\n"
-        "It's signed 'The Raven'. The handwriting has little hearts over the i's."
+        "It's signed 'The Raven', on the back of a mortgage statement. The handwriting has "
+        "little hearts over the i's."
     ),
     "weight": 0.4,
     "conditions": {"flags": ["item_phoenix_amulet"]},
@@ -49,7 +50,7 @@ EVENT = {
                     "failure": "You trip over the ladder while wearing the badge. This will have to go in the log.",
                 },
             ],
-            "critical_success": "You catch The Raven halfway up the ladder. They're fifteen, very sorry, and leave with a firm talking-to and a biscuit. The amulet is safe, and you feel brilliant.",
+            "critical_success": "You catch The Raven halfway up the ladder. They're forty-three, very sorry, and leave with a firm talking-to and a biscuit. The amulet is safe, and you feel brilliant.",
             "success": "The Raven turns up at midnight, sees your torch, screams and runs off. The amulet is safe.",
             "mild_success": "You fall asleep, but your snoring scares The Raven off. The amulet is safe.",
             "mild_failure": "You doze off. The Raven tries every window, finds none open, and leaves a rude poem. You're exhausted.",
@@ -62,7 +63,7 @@ EVENT = {
         {
             "label": "Write The Raven a letter back",
             "description": "Purple ink. Hearts over your i's too. Talk it out.",
-            "critical_success": "You become pen pals. The Raven decides they don't need to live for ever, just until their exams. They send you a poem about it. The amulet is safe.",
+            "critical_success": "You become pen pals. The Raven decides they don't need to live for ever, just until the mortgage is paid off. They send you a poem about it. The amulet is safe.",
             "success": "The Raven writes back, apologises for the footprints, and asks for advice about a crush. The amulet is safe.",
             "mild_success": "The Raven writes back 'FINE' and nothing else. The ladder vanishes overnight. The amulet is safe.",
             "mild_failure": "The Raven corrects your spelling in red pen and sends it back.",

@@ -26,7 +26,7 @@ EVENT = {
             "mild_success": "There's enough. Some are egg, and those will have to go first.",
             "mild_failure": "You eat them while you wait for the rain to stop. It hadn't been raining for long.",
             "failure": "You sit on the bag. It's one sandwich now, and it's mostly bag.",
-            "critical_failure": "You make forty rounds, put them on the car roof and drive to the shop for crisps.",
+            "critical_failure": "You make forty rounds and take them with you on the bus to get crisps. You come home with the crisps.",
             "checks": {
                 "intelligence": 1,
             },

@@ -73,7 +73,17 @@ EVENT = {
                                 "event": "college_yoghurt_embassy",
                                 "option": "step_down_as_their_god",
                                 "outcome": "win",
-                            }
+                            },
+                            {
+                                "event": "college_fridge_civilisation",
+                                "option": "clean_the_fridge",
+                                "outcome": "big_win",
+                            },
+                            {
+                                "event": "college_fridge_civilisation",
+                                "option": "eat_the_king",
+                                "outcome": "big_win",
+                            },
                         ],
                     },
                     "success": "The yoghurts see you do it and say nothing. You have an understanding.",
@@ -110,7 +120,17 @@ EVENT = {
                         "event": "college_yoghurt_embassy",
                         "option": "step_down_as_their_god",
                         "outcome": "win",
-                    }
+                    },
+                    {
+                        "event": "college_fridge_civilisation",
+                        "option": "clean_the_fridge",
+                        "outcome": "big_win",
+                    },
+                    {
+                        "event": "college_fridge_civilisation",
+                        "option": "eat_the_king",
+                        "outcome": "big_win",
+                    },
                 ],
             },
             "critical_success": "The yoghurts name Dave, produce a diary of every theft and ask only for a blessing. The flat is at peace.",

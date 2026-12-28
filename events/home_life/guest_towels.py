@@ -67,7 +67,7 @@ EVENT = {
             "label": "Hand out hand towels and a smile",
             "conduct": "honest",
             "description": "Brave. Slightly damp. Honest.",
-            "critical_failure": "A guest drips all over the carpet and uses the dog as a backup. The dog is not thrilled either.",
+            "critical_failure": "A guest drips all over the carpet and uses next door's dog as a backup. The dog had only popped in to say hello.",
             "failure": "The hand towels are too small and everyone ends up damp, sulking and wrapped in a tablecloth.",
             "mild_failure": "The guests make do and complain only in whispers. The whispers, you can hear.",
             "mild_success": "The guests laugh, dry off with what they can and tell the story at dinner. It goes down well.",

@@ -11,9 +11,9 @@ EVENT = {
         {
             "label": "Follow the humming",
             "description": "Whoever it is might know the way out.",
-            "critical_success": "You find an old woman knitting in a clearing. She's been lost here for 'ages' and knows every path. She tells you the light comes to those who wait.",
+            "critical_success": "You find a hermit knitting in a clearing, with cocoa on. She's been lost here for 'ages', knows every path and remembers the world before the coats. The light, she says, comes to those who wait.",
             "success": "The humming comes from a friendly hermit who gives you hot cocoa and tells you stories about the world before the coats.",
-            "mild_success": "You find the hummer: a kettle, boiling on its own. It makes you a cup of tea. Lintwold is odd.",
+            "mild_success": "The hummer is a kettle. The hermit who owns it gives you cocoa and half a story about the world before the coats. Lintwold is odd.",
             "mild_failure": "The humming moves every time you get close. After hours, you give up, tired and spooked.",
             "failure": "The humming comes from a nest of giant moths. They are not friendly. You run.",
             "critical_failure": "You follow the humming into a tangle of hangers and get properly stuck. It takes a whole night to wriggle free.",
@@ -43,8 +43,8 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["lintwold_map"]},
-                    "success": "From the top you hold up the Duchess's sock map and it all matches: the drift, the hanger, the grey hills. You feel strangely calm.",
-                    "failure": "You let go with one hand to check the sock map and slide all the way down, burning your hands on the wire.",
+                    "success": "From the top you hold up the Duchess's map and it all matches: the drift, the hanger, the grey hills. You feel strangely calm.",
+                    "failure": "You let go with one hand to check the map and slide all the way down, burning your hands on the wire.",
                 }
             ],
             "label": "Climb the tallest hanger",

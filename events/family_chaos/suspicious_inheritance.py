@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "family_suspicious_inheritance",
+    "once": True,
     "title": "The Suspicious Inheritance",
     "description": (
         "A man in a cape knocks on your door claiming to be your "

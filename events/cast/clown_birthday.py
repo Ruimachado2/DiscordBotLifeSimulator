@@ -5,7 +5,7 @@ EVENT = {
     "title": "The Clown's Birthday",
     "description": (
         "There's an invitation on your pillow, written in glitter:\n\n"
-        "'{clown} is 213 today. Party at 4 o'clock. Your house. Bring a hat.' "
+        "'{clown} is 213 today, the same as every year. Party at 4 o'clock. Your house. Bring a hat.' "
         "{clown} is already on the mantelpiece in a party hat, staring at the clock."
     ),
     "conditions": {"cast": {"clown": "met"}},

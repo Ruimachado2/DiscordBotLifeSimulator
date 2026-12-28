@@ -9,7 +9,7 @@ EVENT = {
     "id": "alien_glorp_returns",
     "title": "Glorp Presses the Button",
     "description": (
-        "The little device Glorp gave you has been under your bed for years. "
+        "The little device Glorp left you has been under your bed ever since the exchange. "
         "Tonight it starts to hum. By the time you've found your slippers, it has "
         "projected a polite, shimmering message onto the ceiling:\n\n"
         "'Hello old friend. Visiting Earth. Please have tea ready. Bring a hat.'"
@@ -20,7 +20,7 @@ EVENT = {
             "label": "Put the kettle on",
             "description": "Glorp always liked tea. Mostly the cup.",
             "critical_success": "Glorp arrives with a cake the size of a moon, the tea is perfect, and you two talk until sunrise. You're still best friends across the stars.",
-            "success": "Glorp arrives, eats the cup and four biscuits, and you catch up on twelve years in an hour.",
+            "success": "Glorp arrives, eats the cup and four biscuits, and you catch up on everything you've both missed in an hour.",
             "mild_success": "It's nice to see Glorp, but they eat the teapot, then apologise in a deep, sad voice.",
             "mild_failure": "You forget the hat. Glorp is hurt for a whole minute, then forgives you and eats it.",
             "failure": "Glorp has forgotten your name, then remembered it as 'Specimen' and used that all evening.",
@@ -45,7 +45,7 @@ EVENT = {
         },
         {
             "label": "Ask Glorp for a favour",
-            "description": "It's been a long time. Glorp might know somebody.",
+            "description": "You did show them round the whole school. Glorp might know somebody.",
             "critical_success": "Glorp knows a ship-fixer, a tax-forgiver and someone who sells shoes in four dimensions. By the morning you've got a gift from each.",
             "success": "Glorp pulls some strings and a mysterious cheque appears the next day, signed with a little drawing of a squid.",
             "mild_success": "Glorp's idea of a favour is a promise of a favour. You get the second part later.",
@@ -87,7 +87,7 @@ EVENT = {
         {
             "label": "Pretend you're out",
             "conduct": "shifty",
-            "description": "It's late. You've got work in the morning.",
+            "description": "It's late. You've got an early start.",
             "critical_success": "Glorp sees the dark window, leaves a thank-you note and a tiny glowing plant, and goes home happy. You sleep wonderfully.",
             "success": "Glorp knocks politely and leaves. In the morning there's a small, warm, mildly guilty note on the mat.",
             "mild_success": "Glorp waits for an hour, then writes 'sorry we missed you' and leaves a tiny parcel with the neighbour.",

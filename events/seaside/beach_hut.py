@@ -63,7 +63,7 @@ EVENT = {
             "mild_success": "One customer, one coin.",
             "mild_failure": "Your only customer wants to move in.",
             "failure": "The note meant it about keeping it nice. The key vanishes, along with your deposit on a new kettle.",
-            "critical_failure": "A stag party. There is no hut any more, only a bill.",
+            "critical_failure": "A stag party. There is a good deal less hut than there was, and a bill.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+S"},
             "money_gained": {"critical_success": "+L", "success": "+M", "mild_success": "+XS"},

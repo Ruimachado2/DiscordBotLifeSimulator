@@ -8,7 +8,7 @@
 EVENT = {
     "id": "services_moth_promotion",
     "title": "The Moth Would Like to Promote You",
-    "description": "The gentle moth with the lanyard is waiting by the till where you did your shift. He has made you a name badge. It says 'ASSISTANT (PERMANENT?)' and the question mark is very small and very hopeful.",
+    "description": "The gentle moth with the lanyard is waiting for you by the staff door. He has made you a name badge. It says 'ASSISTANT (PERMANENT?)' and the question mark is very small and very hopeful.",
     "place": "galactic_services",
     "once": True,
     "after": [

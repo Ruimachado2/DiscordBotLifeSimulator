@@ -24,7 +24,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "failure": "It reminds you, with a long look, that you did not have it in for tea at first asking. It hands you a bill for 'hurt feelings'.",
+                    "failure": "It reminds you, with a long look, of the biscuits you served on census day. It hands you a bill for 'hurt feelings'.",
                     "mild_failure": "It says something about the census and manners, and pays for one seed.",
                 },
             ],

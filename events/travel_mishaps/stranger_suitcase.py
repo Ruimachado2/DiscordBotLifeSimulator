@@ -35,7 +35,7 @@ EVENT = {
             "success": "The plan leads to a bakery where you whisper 'the chicken flies at noon' and receive the world's finest croissant. Worth it.",
             "mild_success": "The plan leads to the bakery, but at 12:05. The croissants are gone. You get a slightly stale bun and a knowing wink.",
             "mild_failure": "The plan leads to a car park. There's nothing there but a pigeon who seems to have been expecting you.",
-            "failure": "The plan was a scavenger hunt for a hen party. You are now a bridesmaid for a woman named Doreen. The dress is tweed.",
+            "failure": "The plan was a scavenger hunt for a hen party. You are now a bridesmaid for a woman named Philippa. The dress is tweed.",
             "critical_failure": "The plan was for a bank heist. You're halfway through the vault door holding the rubber chicken before you realise. You run.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "happiness": "+L"},

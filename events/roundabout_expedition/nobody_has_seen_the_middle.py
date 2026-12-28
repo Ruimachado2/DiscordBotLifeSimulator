@@ -9,7 +9,7 @@
 EVENT = {
     "id": "trip_nobody_has_seen_the_middle",
     "title": "Nobody Has Seen the Middle",
-    "description": "There's a notice on the library door.\n\n'WANTED: one (1) person to walk to the middle of the old ring road roundabout. It hasn't been mown since 1983. The mowing team hasn't been seen since 1983 either. Sturdy shoes.'\n\nYou've driven round it a hundred times. You've never once thought about what's in it. Now you can't stop.",
+    "description": "There's a notice on the library door.\n\n'WANTED: one (1) person to walk to the middle of the old ring road roundabout. It hasn't been mown since 1983. The mowing team hasn't been seen since 1983 either. Sturdy shoes.'\n\nYou've been round it a hundred times. You've never once thought about what's in it. Now you can't stop.",
     "stages": [
         "young_adult",
         "adult",
@@ -64,6 +64,10 @@ EVENT = {
                 "success": "+M",
                 "mild_success": "+XS",
             },
+            "money_lost": {
+                "critical_failure": "-XS",
+                "mild_failure": "-XS",
+            },
         },
         {
             "label": "Look at it from a bridge first",
@@ -92,7 +96,7 @@ EVENT = {
             "mild_success": "You leave it alone. Somebody else can wonder.",
             "mild_failure": "You leave it alone, and take the long way round to the shops from now on.",
             "failure": "You leave it alone. It's in your dreams by Thursday, a little closer each night.",
-            "critical_failure": "You drive home, miss your exit and go round it for forty minutes. It feels personal.",
+            "critical_failure": "Your bus home misses its exit and goes round it for forty minutes. It feels personal.",
             "checks": {
                 "happiness": 1,
             },

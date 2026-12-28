@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Borrowed Lawnmower",
     "description": (
-        "A small grey visitor is standing at your shed, politely holding a "
+        "A small grey visitor is standing by the garden shed, politely holding a "
         "clipboard. It would like to borrow your lawnmower. It has "
         "travelled four light years and the grass on its ship is 'getting "
         "ideas'.\n\n"
@@ -20,8 +20,8 @@ EVENT = {
         {
             "label": "Lend it the mower",
             "description": "Neighbourly. Interstellar, but neighbourly.",
-            "critical_success": "The mower comes back spotless, sharpened and humming a tiny tune. The visitor has also stripes-mowed your lawn into a perfect, faintly glowing chessboard.",
-            "success": "The mower comes back clean with a thank-you note and a second tin of biscuits. Your lawn has never looked better.",
+            "critical_success": "The mower comes back spotless, sharpened and humming a tiny tune. The visitor has also stripes-mowed the lawn into a perfect, faintly glowing chessboard.",
+            "success": "The mower comes back clean with a thank-you note and a second tin of biscuits. The lawn has never looked better.",
             "mild_success": "The mower returns a bit shinier, with a faint smell of ozone. The biscuits are a bit odd but edible.",
             "mild_failure": "The mower comes back, but it now only turns left. Mowing the lawn takes all afternoon and goes round in a circle.",
             "failure": "The mower comes back running on something that is definitely not petrol. It leaves a trail of tiny stars across the lawn and you need a new fuel can.",

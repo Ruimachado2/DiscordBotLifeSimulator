@@ -31,7 +31,7 @@ EVENT = {
                     "conditions": {
                         "flags": ["goddess_darkness"],
                     },
-                    "success": "The coins vanish. She doesn't forgive the rubble, but the flickering eases for almost an hour.",
+                    "success": "The coins vanish. She's had the altar put back together out of spite, and she doesn't forgive the rubble, but the flickering eases for almost an hour.",
                     "failure": "The coins come straight back, one at a time, at your forehead. You did smash her altar. Three times.",
                 },
             ],
@@ -131,7 +131,7 @@ EVENT = {
             "mild_failure": "The altar won't break. It just laughs at you. That's worse.",
             "failure": "The altar fights back. You lose.",
             "critical_failure": "The altar falls on you.",
-            "conditions": {"flags": ["altar_smashed_2"]},
+            "conditions": {"flags": ["altar_smashed_2", "-goddess_darkness"]},
             "difficulty": "hard",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"money": "+XL"},

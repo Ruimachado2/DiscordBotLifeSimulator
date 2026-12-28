@@ -39,7 +39,7 @@ EVENT = {
             "success": "You watch the light go round. There's only one time of day it could have been done, and now you know it.",
             "mild_success": "You fall asleep twice, but you're awake for the bit that matters.",
             "mild_failure": "You're awake for all of it except the bit that matters.",
-            "failure": "You come home at dawn with a cold, a parking ticket and no idea.",
+            "failure": "You come home at dawn with a cold, a broken flask and no idea.",
             "critical_failure": "The inspector arrests you for loitering at the scene. He's thrilled, until he sees who it is.",
             "difficulty": "easy",
             "checks": {"health": 1},

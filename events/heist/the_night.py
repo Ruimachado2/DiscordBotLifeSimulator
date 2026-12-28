@@ -99,7 +99,7 @@ EVENT = {
                         ]
                     },
                     "success": "After the back half of a horse, a whole marrow is luxury. You grab the real one and waddle off.",
-                    "failure": "The costume gets stuck in the doorway. You've had this trouble with a horse. No marrow.",
+                    "failure": "The costume gets stuck in the doorway. A horse, you recall, at least bends in the middle. The alarm goes off. No marrow.",
                 }
             ],
         },

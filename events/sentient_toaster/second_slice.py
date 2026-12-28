@@ -8,7 +8,7 @@
 EVENT = {
     "id": "toaster_second_slice",
     "title": "The Trial Breakfast",
-    "description": "Crumbles' reformed pupil is ready for their first real test: breakfast for the whole street, in your kitchen. They have brought their own apron. Crumbles has brought a red pen.",
+    "description": "Crumbles' reformed pupil is ready for their biggest test yet: breakfast for the whole street, in your kitchen. They have brought their own apron. Crumbles has brought a red pen.",
     "after": {
         "event": "toaster_burglar_apprentice",
         "option": "let_crumbles_take_them_on",

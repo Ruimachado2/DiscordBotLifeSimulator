@@ -34,6 +34,11 @@ EVENT = {
                     "success": "The lost gentleman from the night bus is here and introduces you to everyone as 'my guide'. You waltz until dawn.",
                     "failure": "Your friend from the night bus tries to vouch for you, then asks loudly about buses all evening. People stare.",
                 },
+                {
+                    "conditions": {"form": ["vampire", "ghost"]},
+                    "success": "A gorgeous night of candlelight and waltzes. For once, nobody asks why you're so pale.",
+                    "failure": "You spend an hour queuing for the mirror to check your hair. There's nobody in it. There never is. People were too polite to say.",
+                },
             ],
         },
         {

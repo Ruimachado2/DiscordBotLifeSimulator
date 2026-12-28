@@ -30,7 +30,7 @@ EVENT = {
             "effects": {"happiness": "+L", "stress": "-L"},
             "failure_effects": {"health": "-XL"},
             "sets": {"flags": ["escaped_a_chase"]},
-            "deadly": "Flattened by a boulder after stealing a golden idol",
+            "deadly": "Flattened by a boulder over a golden idol",
         },
         {
             "label": "Talk to the boulder",
@@ -47,17 +47,67 @@ EVENT = {
             "sets": {"flags": ["escaped_a_chase"]},
             "deadly": "Tried to reason with a boulder",
             "critical_success_sets": {"flags": ["item_golden_idol"]},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "chase_idol_temptation",
+                                "option": "swap_it_for_a_bag_of_sand",
+                                "outcome": "loss",
+                                "within_days": 3,
+                            }
+                        ]
+                    },
+                    "critical_success": "You talk to the boulder for an hour. It stops. It listens. It rolls off to start a new life as a garden feature. Stuck in the leaves where it stood is the golden idol, which it had been carrying all along. You keep the idol, and your life.",
+                }
+            ],
             "money_lost": {"mild_failure": "-XS"},
         },
         {
             "label": "Throw the idol into the quarry",
             "description": "It wants the idol, not you. Probably.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "chase_idol_temptation",
+                        "option": "swap_it_for_a_bag_of_sand",
+                        "outcome": "win",
+                        "within_days": 3,
+                    }
+                ]
+            },
             "critical_success": "You throw the idol. The boulder swerves after it and over the edge. You're free, and you even find a few gold flakes on your hands.",
             "success": "The idol goes over. The boulder follows it like a dog after a ball. It's over.",
             "mild_success": "The idol bounces off a rock, but the boulder follows it anyway. It's over.",
             "mild_failure": "Your throw is weak. The boulder clips you going after the idol. It's over, painfully.",
             "failure": "You throw your phone by mistake. The boulder ignores it. You throw the idol, too late. It's over, but you're hurt.",
             "critical_failure": "You throw the idol straight up. It lands on your head, then the boulder catches up. Ow. It's over.",
+            "checks": {"fitness": 1},
+            "effects": {"stress": "-L"},
+            "failure_effects": {"health": "-M"},
+            "money_lost": {"failure": "-M"},
+            "money_gained": {"critical_success": "+XS"},
+        },
+        {
+            "label": "Throw a bag of sand into the quarry",
+            "description": "Same weight as the idol. Probably. It nearly worked last time.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "chase_idol_temptation",
+                        "option": "swap_it_for_a_bag_of_sand",
+                        "outcome": "loss",
+                        "within_days": 3,
+                    }
+                ]
+            },
+            "critical_success": "You throw the sand. The boulder swerves after it and over the edge. You're free, and there was a pound coin at the bottom of the bag.",
+            "success": "The sand goes over. The boulder follows it like a dog after a ball. It's over.",
+            "mild_success": "The bag splits on a rock, but the boulder follows it anyway. It's over.",
+            "mild_failure": "Your throw is weak. The boulder clips you going after the sand. It's over, painfully.",
+            "failure": "You throw your phone by mistake. The boulder ignores it. You throw the sand, too late. It's over, but you're hurt.",
+            "critical_failure": "You throw the sand straight up. It lands on your head, then the boulder catches up. Ow. It's over.",
             "checks": {"fitness": 1},
             "effects": {"stress": "-L"},
             "failure_effects": {"health": "-M"},

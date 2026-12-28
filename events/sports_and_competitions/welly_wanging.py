@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Welly Wanging Final",
     "description": (
-        "The village fete has a welly-wanging contest, and the record has stood since 1987. "
+        "The village fete has a welly-wanging contest, and people still talk about the throw of 1987. "
         "The field is soft, the wind is behind you, and the lady with the clipboard has a very long tape measure.\n\n"
         "You have one welly each. How do you throw it?"
     ),

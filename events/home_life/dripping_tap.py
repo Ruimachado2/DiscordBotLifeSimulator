@@ -60,7 +60,7 @@ EVENT = {
             "mild_success": "The drip is quieter but still audible. At least now it sounds like a tiny, sad drum.",
             "mild_failure": "The flannel gets soggy and slips off. You tie it again with a hair band and wonder what you are doing with your life.",
             "failure": "The flannel catches the drip and then drips on the floor in a different place. You can tell it is trying.",
-            "critical_failure": "The flannel is waterlogged by morning and the bathroom floor is wet. You slip on it, quite gently, in front of the cat.",
+            "critical_failure": "The flannel is waterlogged by morning and the bathroom floor is wet. You slip on it, quite gently, and the tap goes 'plink'.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-XS", "happiness": "+XS"},
         },

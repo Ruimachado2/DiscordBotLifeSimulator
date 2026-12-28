@@ -4,13 +4,14 @@ EVENT = {
     "id": "alien_saucer_driving_test",
     "stages": ["teen", "young_adult"],
     "weight": 0.4,
+    "conditions": {"experiences": ["-saucer_pilot"]},
     "title": "Driving Lessons, But It's a Spaceship",
-    "description": "Your driving instructor has a confession: he's an alien, and he's not allowed to teach on Earth any more. He can, however, teach you to fly a saucer.\n\nThe first lesson is today. The test is round the back of the Moon. There's a roundabout.",
+    "description": "A driving instructor in town has a confession for you: he's an alien, and he's not allowed to teach on Earth any more. He can, however, teach you to fly a saucer.\n\nThere's a lesson free today. The test is round the back of the Moon. There's a roundabout.",
     "options": [
         {
             "label": "Take the lesson seriously",
             "description": "Mirror, signal, hyperspace.",
-            "critical_success": "You're a natural. You pass the test first time and get a licence valid in nine galaxies.",
+            "critical_success": "You're a natural. You pass the test without a single minor and get a licence valid in nine galaxies.",
             "success": "You pass the saucer test. On Earth, the parallel parking is still a mystery.",
             "mild_success": "You pass, with three minors for parking on an asteroid.",
             "mild_failure": "You fail for reversing into a comet. The instructor says it happens to everyone.",

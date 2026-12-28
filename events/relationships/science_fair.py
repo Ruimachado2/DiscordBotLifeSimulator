@@ -4,7 +4,19 @@ EVENT = {
     "id": "rel_kid_science_fair",
     "stages": ["adult"],
     "max_age": 54,
-    "conditions": {"children": {"min": 1}},
+    # Not while the baby is still a baby (about 7 days a year at this age).
+    "conditions": {
+        "children": {"min": 1},
+        "not_happened": [
+            {
+                "event": "rel_baby_question",
+                "option": "let_s_have_a_baby",
+                "outcome": "win",
+                "within_days": 50,
+            },
+            {"event": "rel_surprise_twins", "within_days": 50},
+        ],
+    },
     "title": "The Science Fair",
     "description": (
         "{child}'s science fair project is due tomorrow. You find this "
@@ -20,15 +32,15 @@ EVENT = {
             "success": "The volcano erupts on cue to gasps from the judges. First prize. {child} thinks you're a genius.",
             "mild_success": "The volcano erupts beautifully, a bit early, onto the judges' shoes. Second prize. {child} is thrilled. The judges are damp.",
             "mild_failure": "The volcano is magnificent but won't erupt. {child} explains it's 'resting'. You get a participation ribbon and a fog machine you can't return.",
-            "failure": "The volcano erupts in the car. The car now smells of vinegar forever.",
-            "critical_failure": "The volcano erupts in the car, on the motorway, through the sunroof. You make the local news under 'Lava Chaos on the Ring Road'.",
+            "failure": "The volcano erupts on the bus. The number 12 now smells of vinegar forever.",
+            "critical_failure": "The volcano erupts on the bus, in the rush hour, through every window. You make the local news under 'Lava Chaos on the Ring Road'.",
             "text_variants": [
                 {
                     "conditions": {"experiences": ["degree"]},
                     "critical_success": "Your degree finally earns its keep. The volcano has a working magma chamber and a footnote. {child} wins the county round.",
                     "success": "You didn't get a degree for nothing. It takes a diagram and an all-nighter, and the volcano erupts on cue. {child} thinks you're a genius.",
                     "mild_failure": "You spend until 4am on the theory and twenty minutes on the volcano.",
-                    "failure": "You tell {child} you have a degree, then set up the reaction backwards. The car smells of vinegar forever, and they bring up the degree often.",
+                    "failure": "You tell {child} you have a degree, then set up the reaction backwards. The number 12 bus smells of vinegar forever, and they bring up the degree often.",
                 }
             ],
             "checks": {"intelligence": 1, "health": 1},

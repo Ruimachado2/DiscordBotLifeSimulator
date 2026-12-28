@@ -10,7 +10,7 @@ EVENT = {
         "This morning it refused to go anywhere else at all."
     ),
     "stages": ["young_adult", "adult", "senior"],
-    "conditions": {"experiences": ["driving"]},
+    "conditions": {"experiences": ["driving"], "flags": ["item_car"]},
     "options": [
         {
             "label": "Play matchmaker",

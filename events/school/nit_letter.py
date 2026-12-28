@@ -43,7 +43,7 @@ EVENT = {
                             {
                                 "event": "rebel_fringe_at_midnight",
                                 "option": "cut_it_straight",
-                                "outcome": "loss",
+                                "outcome": "failure",
                             }
                         ]
                     },

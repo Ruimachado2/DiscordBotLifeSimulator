@@ -21,6 +21,7 @@ EVENT = {
         {
             "label": "Ask to carry the basket with them",
             "description": "Sign up and do the rounds. This is joining.",
+            "conditions": {"flags": ["-llama_follower"]},
             "critical_success": "The whole street hands you worries as if you were born to it. You're a follower now, and a natural.",
             "success": "You do the rounds together and they're lovely company. You've joined the flock.",
             "mild_success": "You carry it badly but cheerfully. They say you're in.",

@@ -15,8 +15,8 @@ EVENT = {
     },
     "once": True,
     "title": "Gutters, By Appointment",
-    "description": "Word has got round about the tennis ball from 1987, or the job you did finding "
-    "it. There are four people at your door, each holding a photograph of their own "
+    "description": "Word has got round about what you can do with a gutter. "
+    "There are four people at your door, each holding a photograph of their own "
     "gutter.",
     "options": [
         {

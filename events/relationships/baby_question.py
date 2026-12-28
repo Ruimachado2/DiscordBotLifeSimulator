@@ -57,7 +57,7 @@ EVENT = {
         },
         {
             "label": "Get a dog first",
-            "description": "A practice baby. With fur.",
+            "description": "A practice baby. With fur. The papers say something else, but it only answers to Waffles.",
             "critical_success": "Waffles turns out to be house-trained, gentle and somehow able to fetch the post. The neighbours ask Waffles for advice.",
             "success": "You bring home a scruffy dog called Waffles. Waffles is a lot. You love Waffles.",
             "mild_success": "Waffles is perfect, except for howling at the microwave every evening. You've started howling back. It's a bonding thing.",

@@ -55,7 +55,7 @@ EVENT = {
         {
             "label": "Invite her in for tea",
             "description": "Maybe she's just lonely.",
-            "critical_success": "She cries happy tears into her tea. She becomes your dearest friend and wails only to warn you about parking wardens.",
+            "critical_success": "She cries happy tears into her tea. She becomes a firm friend and wails only to warn you about parking wardens.",
             "success": "She's lovely over a cuppa, and only wails once, at the custard creams.",
             "mild_success": "She drinks the tea, eats every biscuit and wails a bit on the way out, but more quietly.",
             "mild_failure": "She wails into your best teapot. It has never poured properly since.",

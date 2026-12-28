@@ -72,7 +72,7 @@ EVENT = {
             "critical_success": "Malcolm knows that honk. He awards you the match before it starts and lets you hold the whistle.",
             "success": "Malcolm honks back warmly. Every decision goes your way all afternoon.",
             "mild_success": "He accepts the greeting and gives you one free knock-on.",
-            "mild_failure": "Your accent has slipped since school. He books you.",
+            "mild_failure": "Your accent has slipped since photo day. He books you.",
             "failure": "He thinks you're being sarcastic and sends you off before kick-off.",
             "critical_failure": "It's a different, older insult than you meant. The match becomes a goose matter.",
             "checks": {"social": 1},

@@ -5,8 +5,8 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Garden Zipline",
     "description": (
-        "Your cousin Dez has strung forty metres of washing-up-bowl rope from the "
-        "top of the shed to the old apple tree. The handle is a rolling pin.\n\n"
+        "Dez from down the road, who does tattoos in his shed, has strung forty metres of washing-up-bowl rope from the "
+        "top of that shed to the old apple tree. The handle is a rolling pin.\n\n"
         "Dez says it has been tested. Dez will not say on what."
     ),
     "options": [

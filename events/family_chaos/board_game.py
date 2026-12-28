@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Play to win",
             "description": "Learn all 400 rules. Show no mercy.",
-            "critical_success": "You become the first person ever to finish the game. Uncle Desmond weeps, hands you his foil crown and retires the board for ever.",
+            "critical_success": "You become the first person ever to finish the game. Uncle Desmond weeps, hands you his foil crown and retires the board until next year.",
             "success": "You win the round and gain the title 'Lord of the Gravy Square'. It means nothing, and everything.",
             "mild_success": "You get to square 72 before teatime. A family record, apart from Desmond.",
             "mild_failure": "You land on 'THE PIT'. You must now speak only in rhymes until somebody rolls a six.",
@@ -23,6 +23,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_crown_of_uncle_desmond"]},
+                    "critical_success": "You finish the game again, in the crown. Uncle Desmond weeps, polishes it with his sleeve and goes home to write harder rules.",
                     "success": "You arrive wearing Desmond's own crown. The spinner recognises it and behaves. You win the round.",
                     "mild_failure": "Desmond wants his crown back and has written rule 401 to get it.",
                     "failure": "The spinner doesn't care whose crown you're wearing. It bites.",
@@ -98,7 +99,7 @@ EVENT = {
             "label": "Invoke the crown's privilege",
             "description": "Rule 388: the crown wearer may end the game.",
             "conditions": {"flags": ["item_crown_of_uncle_desmond"]},
-            "critical_success": "You end a game that has run since 1987. There is a stunned silence, then the family carries you round the room. Grandad is free for ever.",
+            "critical_success": "You end a game that has run since 1987. There is a stunned silence, then the family carries you round the room. Grandad is free until at least Easter.",
             "success": "The game is over before tea. Nobody knows what to do with the evening, so you all just chat.",
             "mild_success": "The game ends for one hour, then restarts.",
             "mild_failure": "Desmond finds rule 389, which cancels rule 388.",

@@ -34,7 +34,7 @@ EVENT = {
             "mild_success": "It's nice, though you check your phone from the top of a hill. Twice.",
             "mild_failure": "The cottage is damp and the walks are uphill both ways. At least you're together.",
             "failure": "You spend the weekend worrying about what's waiting at home. {partner} notices.",
-            "critical_failure": "The car breaks down halfway. You spend the weekend at a motorway service station eating crisps in silence.",
+            "critical_failure": "The coach breaks down halfway. You spend the weekend at a motorway service station eating crisps in silence.",
             "checks": {"money": 1},
             "effects": {"stress": "-L", "happiness": "+M", "money": "-M"},
             "failure_effects": {"stress": "+S"},
@@ -45,6 +45,7 @@ EVENT = {
                             {
                                 "event": "reaction_partner_after_meltdown",
                                 "option": "book_a_weekend_away",
+                                "outcome": "win",
                             }
                         ]
                     },

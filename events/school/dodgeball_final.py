@@ -63,7 +63,11 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {"event": "school_forgotten_pe_kit", "option": "pretend_to_be_injured"}
+                            {
+                                "event": "school_forgotten_pe_kit",
+                                "option": "pretend_to_be_injured",
+                                "outcome": ["success", "failure"],
+                            }
                         ]
                     },
                     "success": "The nurse remembers your ankle from last time and fetches the same bag of peas. You watch from the bench like a regular.",

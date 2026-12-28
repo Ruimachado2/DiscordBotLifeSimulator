@@ -8,7 +8,7 @@
 EVENT = {
     "id": "time_grandad_remembers",
     "title": "Grandad Has Been Waiting to Say This",
-    "description": "Sunday dinner. Your grandad, the old one, the normal one, puts down his fork and stares at you. 'There was a kid in 1971,' he says slowly, 'who kept going on at me to talk to a girl in history.' Gran passes the peas and pretends not to listen.",
+    "description": "Sunday dinner. Your grandad, the old one, the normal one, puts down his fork and stares at you. 'When I was sixteen I went somewhere odd,' he says slowly, 'and a kid there kept going on at me to talk to a girl in history.' Gran passes the peas and pretends not to listen.",
     "stages": ["teen"],
     "once": True,
     "after": {
@@ -53,7 +53,7 @@ EVENT = {
             "success": "He shrugs and goes back to his peas. The universe stays in one piece.",
             "mild_success": "He narrows his eyes and does your exact nose at you.",
             "mild_failure": "You deny it so hard you knock over the gravy.",
-            "failure": "He finds a 1971 school photo. You're in the back row, waving.",
+            "failure": "He finds a photo in the pocket of his old flares. It's him, aged sixteen, and you, waving. You've got this year's phone in your hand.",
             "critical_failure": "He decides you're a ghost and hasn't sat next to you since.",
             "effects": {"stress": "-M", "money": "+XS"},
             "checks": {"stress": -1},
