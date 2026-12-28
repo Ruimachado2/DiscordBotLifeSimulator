@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-271 flags in 62 files.
+305 flags in 66 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -25,6 +25,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
 | [Amateur dramatics](amateur_dramatics.md) | 1 | Flags used by the cards in the amateur dramatics category |
 | [Ambitions](ambitions.md) | 5 | Flags used by the cards in the ambitions category |
+| [Appliance march](appliance_march.md) | 9 | Flags used by the cards in the appliance march category |
 | [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
 | [Cast](cast.md) | 6 | Flags used by the cards in the cast category |
 | [Celebrity encounters](celebrity_encounters.md) | 1 | Flags used by the cards in the celebrity encounters category |
@@ -67,10 +68,13 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Open prison](open_prison.md) | 4 | Flags used by the cards in the open prison category |
 | [Pets and animals](pets_and_animals.md) | 1 | Flags used by the cards in the pets and animals category |
 | [Quiet town](quiet_town.md) | 1 | Flags used by the cards in the quiet town category |
+| [Roundabout expedition](roundabout_expedition.md) | 11 | Flags used by the cards in the roundabout expedition category |
 | [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |
+| [Secret letters](secret_letters.md) | 2 | Flags used by the cards in the secret letters category |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
 | [Set by the game](set_by_the_game.md) | 19 | Flags the game itself gives: no card does |
 | [Society](society.md) | 4 | Flags used by the cards in the society category |
+| [Song contest](song_contest.md) | 12 | Flags used by the cards in the song contest category |
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |
 | [Street war](street_war.md) | 5 | Flags used by the cards in the street war category |
 | [Sub basement](sub_basement.md) | 4 | Flags used by the cards in the sub basement category |

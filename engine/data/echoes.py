@@ -47,6 +47,7 @@ ECHO_CATEGORIES = {
     "school",
     "seaside",
     "seasonal",
+    "song_contest",
     "sports_and_competitions",
     "supernatural",
     "swimming_baths",

@@ -131,7 +131,7 @@ CROSSOVERS: dict[str, Crossover] = {
     "robot_appliances": {
         "name": "🤖 Talking to family",
         "when": {"form": "robot"},
-        "categories": ["sentient_toaster", "gadgets", "robot"],
+        "categories": ["sentient_toaster", "gadgets", "robot", "appliance_march"],
         "bonus": 1,
         "weights": {"gadgets": 1.5, "robot": 8},
     },

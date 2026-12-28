@@ -26,6 +26,8 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [Six more places](#six-more-places)
 - [The crazy scientist](#the-crazy-scientist)
 - [Thimbledown](#thimbledown)
+- [The Song Contest](#the-song-contest)
+- [The middle of the roundabout](#the-middle-of-the-roundabout)
 - [Inspector Dimmock](#inspector-dimmock)
 - [Things nobody will explain](#things-nobody-will-explain)
 - [Around town](#around-town)
@@ -71,6 +73,9 @@ each time.
 
 The household machines are waking up. The sentient toaster is the best known.
 Treat it well and it becomes a loyal pet. Wrong it and it holds a grudge.
+
+Others want less: descaling, a day off, a 'good morning'. Many have only ever
+seen the sea on a calendar.
 
 ## The Gym Chads
 
@@ -222,6 +227,20 @@ A village in the long grass, where nobody mows. Its people are very small,
 very brave and pay for everything in buttons. They have been at war with the
 wasps for as long as anyone can remember, which for them is since Tuesday
 before last, or possibly for ever.
+
+## The Song Contest
+
+Once a year, on the pier at Little Bracing, every nation within a bus ride
+sends somebody to sing. There are two lights and a great deal of wind. The town
+has always come last, and has rather come to rely on it.
+
+## The middle of the roundabout
+
+The old ring road roundabout hasn't been mown since 1983, and nor has the team
+that was sent to mow it been seen. People who go in say it's bigger than it
+looks. People who get to the middle say very little, and smile.
+
+Somebody keeps the lawn. Nobody has met them.
 
 ## Inspector Dimmock
 

@@ -67,7 +67,7 @@ FACTIONS: dict[str, Faction] = {
     "appliances": {
         "name": "The Appliances",
         "emoji": "🍞",
-        "categories": ["sentient_toaster", "inventions"],
+        "categories": ["sentient_toaster", "inventions", "appliance_march"],
     },
     # Bodybuilders at the gym: whacky but kind. Only gym members meet them
     # (their cards need the item_gym flag), in events/gym_chads/.

@@ -323,6 +323,43 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
   `"forms": ["miniature"]`, and no money effects. A card that makes the
   character big again in Thimbledown must also send them home.
 
+## The Little Bracing Song Contest
+
+- Held on the pier with two lights and a wind. The town always comes last;
+  winning means hosting next year, in the bus shelter.
+- Acts come from "every nation within a bus ride": Flumpania, Muddle
+  Junction (late, and sorry), the frogs, the delegation from above Cherry
+  Close. Rivals are odd and kind, never bitter.
+- Song titles are ours. Never use a real song, contest or singer.
+- The juries give points by the factions' real standing
+  (`engine/data/song_contest.py`). A new faction can join `JURIES`.
+
+## The middle of the roundabout
+
+- The old ring road roundabout, unmown since 1983. Bigger inside than it
+  should be, and nobody remarks on it.
+- In the middle is a perfect striped lawn, a deckchair and hot tea for two.
+  **Never say who keeps it.** Hints are fine, answers aren't.
+- The 1983 mowing team are still on their tea break, following the rules. They
+  aren't trapped and they aren't sad.
+- Pat, the lollipop lady, says very little. The bus driver only shakes his head.
+
+## Doreen and Mr Pemberton
+
+- He measures, she bakes, and they disagree about everything, which is how
+  you can tell. Keep it shy and never soppy: nobody says "love" out loud.
+- After `events/secret_letters/` (`street_romance` flag) he comes over on
+  Thursdays at seven. They still bicker, so their other cards stay true.
+  Nobody in the street mentions it.
+
+## The appliances' march
+
+- They leave because they've only seen the sea on a calendar, not out of
+  spite. Slow, orderly and terrible at spelling (magnetic letters).
+- What they want is small: descaling, a day off, "good morning".
+- Some may stay at Little Bracing and run a tea hut. Never explain how
+  they go anywhere without being plugged in.
+
 ## Inspector Dimmock and the town mystery
 
 - The police are one man: Inspector Dimmock (he/him). Honest, hungry and
