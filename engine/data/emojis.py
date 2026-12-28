@@ -52,6 +52,10 @@ class EMOJI:
     STICKS: Final = "📌"  # an option that counts whatever the roll
     MATTERS_LATER: Final = "🐘"  # an option (or a result) that may come back
     CASE_FILE: Final = "🔍"  # the town mystery: its clues and suspects
+    ODD_MOMENT: Final = "👁️"  # somebody in town isn't quite themselves
+    MAP: Final = "🗺️"
+    TUT: Final = "🥄"  # the Order of the Left Spoon disapproves
+    WAGER: Final = "🤞"
     AMBITION: Final = "🌠"  # the life's goal
     AMBITION_FULFILLED: Final = "🎆"
     STEP_DONE: Final = "✅"

@@ -85,7 +85,7 @@ Commands
   stats           show the character
   recap           the weekly recap, for the whole life so far
   gallery         everyone who has appeared in this life
-  case            the town mystery: clues and suspects
+  case            what there is to work out: clues, maps, bets
   hall            show the hall of past lives
   achievements    this life's achievements, and how close the next ones are
   history         show past events
@@ -109,7 +109,7 @@ Commands
   stats           show the character
   recap           the life so far
   gallery         everyone who has appeared in this life
-  case            the town mystery: clues and suspects
+  case            what there is to work out: clues, maps, bets
   hall            the hall of past lives
   achievements    how close the next achievements are
   history         past events

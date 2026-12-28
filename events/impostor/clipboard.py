@@ -1,0 +1,67 @@
+# The impostor, part one: somebody in town has been swapped for an alien.
+# engine/impostor.py shows people's odd moments in the daily results, then
+# books impostor_confrontation.
+
+EVENT = {
+    "id": "impostor_clipboard",
+    "title": "Swap Complete",
+    "description": "There's a clipboard on the bench by the pond. It's warm, and it hums. On it is a form in very neat handwriting.\n\n'SWAP COMPLETE. The human is on holiday with us. Our volunteer is in place and NOBODY WILL NOTICE. Known fault: may have TWO odd moments. (Humans have only one. We checked.)'\n\nThe name has been covered by a jam stain.",
+    "once": True,
+    "weight": 6,
+    "sets": {"flags": ["impostor_about"]},
+    "options": [
+        {
+            "label": "Take the clipboard home",
+            "description": "Study the form. Don't lick the jam.",
+            "critical_success": "You learn to read the small print. It's mostly about parking, but you feel sharper than you have in years.",
+            "success": "You read it so often that you could spot a volunteer from across the road. Probably.",
+            "mild_success": "You can't get past the jam, but at least you know what to look for.",
+            "mild_failure": "It stops humming at midnight. You find you can't sleep without it.",
+            "failure": "It corrects your spelling, out loud, in front of guests.",
+            "critical_failure": "It asks you to rate the form. You give it four. It wants to know what went wrong, all night.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S"},
+        },
+        {
+            "label": "Warn the street",
+            "description": "They ought to know that one of them isn't.",
+            "critical_success": "They listen, look at one another and agree to say nothing. It's the closest the street has ever been.",
+            "success": "They thank you and carry on. Everybody walks home a little more normally than usual.",
+            "mild_success": "Half of them believe you. The other half offer you a sit down.",
+            "mild_failure": "They want to know who. You say you don't know. They want to know why you brought it up.",
+            "failure": "By teatime everyone suspects you, and there's a rota for watching your bins.",
+            "critical_failure": "You warn them so loudly that three people confess to things that have nothing to do with it.",
+            "checks": {"social": 1},
+            "effects": {"social": "+S"},
+            "standing": {
+                "critical_success": {"neighbours": "+1"},
+                "failure": {"neighbours": "-1"},
+                "critical_failure": {"neighbours": "-2"},
+            },
+        },
+        {
+            "label": "Put it back for whoever lost it",
+            "description": "It's somebody's work, after all.",
+            "critical_success": "By morning it's gone, and there's a thank-you card on the bench with a small, warm, purple biscuit.",
+            "success": "It's gone within the hour. The bench has been wiped.",
+            "mild_success": "A pigeon takes it. It seemed to know what it was doing.",
+            "mild_failure": "Nobody comes. You sit next to it until it's dark and feel you've made a friend, on balance.",
+            "failure": "You're thanked by post, on a form that needs filling in and sending back, in three colours.",
+            "critical_failure": "It beeps at you for 'leaving property unattended' until the whole park is looking.",
+            "conduct": "honest",
+            "effects": {"happiness": "+S"},
+        },
+        {
+            "label": "Practise being normal",
+            "description": "If they're checking, you'd better pass.",
+            "critical_success": "You're so convincingly normal that a stranger asks you the way and then thanks you by name.",
+            "success": "You walk to the shop and back without incident. You've never been prouder of a walk.",
+            "mild_success": "You manage it until somebody says hello.",
+            "mild_failure": "You think about your arms once and can't get them to hang right for the rest of the day.",
+            "failure": "You say 'I am having a usual day' to the butcher. He puts down the knife.",
+            "critical_failure": "You're reported as the volunteer by four separate people, and so is the way you eat a pear.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-S", "happiness": "+XS"},
+        },
+    ],
+}

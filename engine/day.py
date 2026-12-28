@@ -73,6 +73,7 @@ from .growth import (
 )
 from .helpers import merge
 from .henchperson import sync_henchperson, take_the_fall
+from .impostor import update_impostor
 from .lives import check_achievements, epitaph_options, record_life
 from .mishaps import close_shave, freak_mishap
 from .moments import raise_stakes
@@ -86,8 +87,10 @@ from .phoenix_amulet import cheat_death
 from .places import moved, send_home_if_stranded, time_passes, update_place, wilting
 from .portraits import note_appearances
 from .rolls import resolve_option, vote_modifiers
+from .society import update_society
 from .stages import days_per_year, form_of
 from .tokens import settle_sponsors, sponsor_modifiers, update_spells
+from .treasure_map import update_treasure_map
 from .twilight import old_age_factor
 from .types import (
     Character,
@@ -100,7 +103,11 @@ from .types import (
     RollResult,
     VoteCounts,
 )
+from .wager import update_wager
 from .wishes import check_wishes, refresh_wishes
+
+# The town's longer stories, brought up to date on every new day (town_stories.py).
+TOWN_STORIES = (update_mystery, update_impostor, update_treasure_map, update_society, update_wager)
 
 
 def play_day(
@@ -245,7 +252,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
         "close_shave": [],
         "conduct_news": [],
         "demon_news": [],
-        "mystery_news": [],
+        "story_news": [],
         "phoenix": None,
         "hench": None,
         "disaster_news": [],
@@ -617,9 +624,10 @@ def _new_day(report: DayReport) -> None:
             report["scheduled"].append((ambition_card, character_after["day"]))
         report["ambition_news"] = update_ambition(character_after)
         character_after = database.get_character()
-        # The town mystery: new clues, and the next part of the case (mystery.py).
-        report["mystery_news"] = update_mystery(report, character_after)
-        character_after = database.get_character()
+        # The town's longer stories: clues, slips, the map, tuts and the wager.
+        for update_story in TOWN_STORIES:
+            report["story_news"] += update_story(report, character_after)
+            character_after = database.get_character()
         # Someone may react tomorrow to a big change today (crossovers.py).
         book_reaction(report, character_after)
         # A rut brings the demon; a big change sends him away (demon.py).

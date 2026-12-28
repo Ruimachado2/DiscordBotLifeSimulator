@@ -62,6 +62,7 @@ __all__ = [
     "Upkeep",
     "UserVotes",
     "VoteCounts",
+    "Wager",
     "Wish",
     "WishChange",
     "WishEnding",
@@ -223,8 +224,8 @@ class Option(TypedDict):
     """Epitaph text: on a natural 1 the character dies of this."""
     conditions: NotRequired[Conditions]
     """The option is only offered when the character meets these."""
-    accuses: NotRequired[str]
-    """The town mystery: naming this suspect (data/mystery.py). It works if they did it."""
+    answer: NotRequired[str]
+    """What this option claims about its story (data/town_stories.py). It works if it's true."""
 
     # Added when the card loads (events/__init__.py).
     category: NotRequired[str]
@@ -552,8 +553,8 @@ class DayReport(TypedDict):
     """How the Phoenix Amulet brought the character back from the dead today (phoenix_amulet.py)."""
     hench: str | None
     """The henchperson taking the fall today (henchperson.py)."""
-    mystery_news: list[str]
-    """Clues found in the town mystery, and the truth once it's over (mystery.py)."""
+    story_news: list[str]
+    """What happened in the town's longer stories: clues, slips, the wager (town_stories.py)."""
     disaster_news: list[str]
     """Disasters spreading, ending or putting each other out (disasters.py)."""
     personality_changes: list[tuple[str, int, int]]
@@ -803,6 +804,14 @@ class MysteryCase(TypedDict):
     scene: str
     confessions: dict[str, str]
     """What really happened, for each suspect who could have done it."""
+
+
+class Wager(TypedDict):
+    """Something the character bets they won't do (data/town_stories.py)."""
+
+    promise: str
+    caught: str
+    """Said when the promise is broken."""
 
 
 class Experience(TypedDict):

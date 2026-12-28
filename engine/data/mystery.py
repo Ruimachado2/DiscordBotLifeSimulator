@@ -131,4 +131,52 @@ CASES: dict[str, MysteryCase] = {
             "librarian": "The founder still has a library card, and a book out. They're discussing it.",
         },
     },
+    "shoes": {
+        "name": "The Left Shoe Affair",
+        "story": (
+            "Every left shoe on the street has gone in one night. Forty right shoes are left, "
+            "in a neat row, and everybody is walking in circles"
+        ),
+        "scene": "the row of shoes",
+        "confessions": {
+            "neighbour": "He'd noticed that everybody's left heel was worn down, and he wanted to know what they'd been leaning on.",
+            "baker": "She needed something to prop up forty very small shelves. She'll give them back with a bun in each.",
+            "vendor": "They were the right shape for a new sort of cone. Nobody has bought one.",
+            "magician": "It was the rabbit trick. He'd asked for a volunteer's shoe and it got out of hand.",
+            "fixer": "She was making them match the right ones. They were never quite the same, she says. Look closely.",
+            "librarian": "They squeaked. The right ones know better.",
+        },
+    },
+    "bell": {
+        "name": "The Case of the Mooing Bell",
+        "story": (
+            "Since yesterday the church bell doesn't ring. It moos. The vicar has been milked "
+            "by mistake, and nobody knows when it's ten o'clock"
+        ),
+        "scene": "the bell tower",
+        "confessions": {
+            "neighbour": "He'd swapped it so he'd always know which bell he was hearing. There's only one bell.",
+            "baker": "She'd left a cream cake up there to set. The bell must have picked it up from the cream.",
+            "vendor": "He traded the ring for a tub of vanilla. The ring's on his van now. Listen for it.",
+            "magician": "He'd borrowed the 'ding' for a trick and put back the wrong noise.",
+            "fixer": "It was cracked, and she mended it with what she had. What she had was off a cow.",
+            "librarian": "She'd asked it, twice, to keep its voice down. A moo is lower.",
+        },
+    },
+    "cheese": {
+        "name": "The Hollow Cheese",
+        "story": (
+            "The Great Cheese, made for the fête and as big as a car, has been eaten from the "
+            "inside. The rind's perfect. There's a small door in it, and a doormat"
+        ),
+        "scene": "the cheese tent",
+        "confessions": {
+            "neighbour": "It was the only place on the green with a view of everybody. He had to make room for the telescope.",
+            "baker": "She'd only wanted a crumb for a scone. Then she'd wanted another crumb, for another scone.",
+            "vendor": "He'll say only that there's a new flavour, and that you might not want to know the old one.",
+            "magician": "He'd meant to jump out of it at the opening. He got peckish waiting.",
+            "fixer": "It needed more air in it, she says. It's a much better cheese now. There's just less of it.",
+            "librarian": "It was quiet in there. She'd finished her sandwiches, and then she'd finished her chapter.",
+        },
+    },
 }
