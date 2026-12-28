@@ -1,6 +1,6 @@
 """
 Shared by the two cards where the channel names somebody (not a card: files
-starting with "_" are skipped). An option with "accuses" always works if
+starting with "_" are skipped). An option with "answer" always works if
 they did it and never does if they didn't (engine/mystery.py): the three
 success texts are for the culprit, the three failure texts for somebody
 innocent. The confession is told by the engine, as it depends on the case.
@@ -98,7 +98,7 @@ def accusations(last_chance: bool) -> list[dict[str, object]]:
         option: dict[str, object] = {
             "label": label,
             "description": description,
-            "accuses": role,
+            "answer": role,
             "critical_success": best,
             "success": good,
             "mild_success": fair,

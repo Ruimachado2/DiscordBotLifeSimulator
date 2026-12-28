@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-388 uses of 213 different emojis, 95 of them used in more than one place.
+392 uses of 215 different emojis, 96 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -35,6 +35,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🕯️ | 3 | VOTER_AWARDS "🕯️ Exorcist" (engine/data/constants.py)<br>EMOJI › CLOSE_SHAVE (engine/data/emojis.py)<br>EMOJI › EXORCISE (engine/data/emojis.py) |
 | 🎁 | 3 | VOTER_AWARDS "🎁 Philanthropist" (engine/data/constants.py)<br>EMOJI › DONATE (engine/data/emojis.py)<br>EMOJI › INHERITANCE (engine/data/emojis.py) |
 | 🎃 | 3 | CRAZY_DATES › halloween "Halloween" (engine/data/crazy_days.py)<br>DATE_OMENS › halloween "Halloween night" (engine/data/omens.py)<br>SEASONS › spooky "Spooky season" (engine/data/seasons.py) |
+| 👁️ | 3 | CROSSOVERS › back_eye_rival › name "👁️ The eye in the back of your head is …" (engine/data/crossovers.py)<br>EMOJI › ODD_MOMENT (engine/data/emojis.py)<br>MUTATIONS › mut_back_eye "Eye in the back of your head" (engine/data/mutations.py) |
 | 👀 | 3 | CROSSOVERS › mutant_neighbour › name "👀 {neighbour} keeps staring at your mut…" (engine/data/crossovers.py)<br>EMOJI › CONDUCT (engine/data/emojis.py)<br>MOODLETS › mood_paranoid "Paranoid" (engine/data/moodlets.py) |
 | 🐺 | 3 | CROSSOVERS › werewolf_quills › name "🐺🦔 A werewolf covered in quills" (engine/data/crossovers.py)<br>CROSSOVERS › werewolf_pets › name "🐺 Animals can smell the wolf" (engine/data/crossovers.py)<br>FORMS › werewolf "Werewolf" (engine/data/forms.py) |
 | 🐟 | 3 | CROSSOVERS › gills_abroad › name "🐟 Can always swim home" (engine/data/crossovers.py)<br>MOODLETS › mood_smells_of_fish "Smells of fish" (engine/data/moodlets.py)<br>MUTATIONS › mut_gills "Gills" (engine/data/mutations.py) |
@@ -64,7 +65,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📣 | 2 | VOTER_AWARDS "📣 Kingmaker" (engine/data/constants.py)<br>EMOJI › LOUD_VOICE (engine/data/emojis.py) |
 | 🍼 | 2 | VOTER_AWARDS "🍼 Godparent" (engine/data/constants.py)<br>EMOJI › NAME_PICKED (engine/data/emojis.py) |
 | 🔪 | 2 | CRAZY_DATES › friday_13th "Friday the 13th" (engine/data/crazy_days.py)<br>DATE_OMENS › friday_13th "Friday the 13th" (engine/data/omens.py) |
-| 👁️ | 2 | CROSSOVERS › back_eye_rival › name "👁️ The eye in the back of your head is …" (engine/data/crossovers.py)<br>MUTATIONS › mut_back_eye "Eye in the back of your head" (engine/data/mutations.py) |
 | 🌿 | 2 | CROSSOVERS › vampire_photosynthesis › name "🧛🌿 A vampire who needs sunshine" (engine/data/crossovers.py)<br>MUTATIONS › mut_photosynthesis "Photosynthesis" (engine/data/mutations.py) |
 | 🦔 | 2 | CROSSOVERS › werewolf_quills › name "🐺🦔 A werewolf covered in quills" (engine/data/crossovers.py)<br>MUTATIONS › mut_quills "Quills" (engine/data/mutations.py) |
 | 🧟 | 2 | CROSSOVERS › zombie_romance › name "🧟 Bits keep falling off on dates" (engine/data/crossovers.py)<br>FORMS › zombie "Zombie" (engine/data/forms.py) |
@@ -76,6 +76,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | ⚖️ | 2 | EMOJI › REASONS (engine/data/emojis.py)<br>EMOJI › DECIDED_BY (engine/data/emojis.py) |
 | 🐘 | 2 | EMOJI › MATTERS_LATER (engine/data/emojis.py)<br>EMOJI › REMEMBERED (engine/data/emojis.py) |
 | 🔍 | 2 | EMOJI › CASE_FILE (engine/data/emojis.py)<br>PERSONALITY › curious (engine/data/personality.py) |
+| 🗺️ | 2 | EMOJI › MAP (engine/data/emojis.py)<br>WANTS › adventure "Wants an adventure abroad" (engine/data/wishes.py) |
 | 🌠 | 2 | EMOJI › AMBITION (engine/data/emojis.py)<br>OMENS › shooting_star "A shooting star granted a wish" (engine/data/omens.py) |
 | 🎆 | 2 | EMOJI › AMBITION_FULFILLED (engine/data/emojis.py)<br>DATE_OMENS › new_year "New Year's Day" (engine/data/omens.py) |
 | 📊 | 2 | EMOJI › EFFECTS (engine/data/emojis.py)<br>EMOJI › CHARACTER_STATUS (engine/data/emojis.py) |
@@ -188,7 +189,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🔮 | CROSSOVERS › precog_crisis › name | 🔮 Had a feeling this would happen |  | ×5 |
 | 🧠 | CROSSOVERS › telepathy_affair › name | 🧠 Hears {partner} coming up the stairs |  | ×5 |
 | 🧠 | CROSSOVERS › telepathy_partner › name | 🧠 Knows what {partner} is really thinking |  | ×5 |
-| 👁️ | CROSSOVERS › back_eye_rival › name | 👁️ The eye in the back of your head is on {rival} |  | ×2 |
+| 👁️ | CROSSOVERS › back_eye_rival › name | 👁️ The eye in the back of your head is on {rival} |  | ×3 |
 | 👀 | CROSSOVERS › mutant_neighbour › name | 👀 {neighbour} keeps staring at your mutations |  | ×3 |
 | 📸 | CROSSOVERS › mutant_internet › name | 📸 Mutants go viral |  |  |
 | 🧛 | CROSSOVERS › vampire_photosynthesis › name | 🧛🌿 A vampire who needs sunshine |  | ×6 |
@@ -257,6 +258,10 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📌 | EMOJI › STICKS |  |  |  |
 | 🐘 | EMOJI › MATTERS_LATER |  |  | ×2 |
 | 🔍 | EMOJI › CASE_FILE |  |  | ×2 |
+| 👁️ | EMOJI › ODD_MOMENT |  |  | ×3 |
+| 🗺️ | EMOJI › MAP |  |  | ×2 |
+| 🥄 | EMOJI › TUT |  |  |  |
+| 🤞 | EMOJI › WAGER |  |  |  |
 | 🌠 | EMOJI › AMBITION |  |  | ×2 |
 | 🎆 | EMOJI › AMBITION_FULFILLED |  |  | ×2 |
 | ✅ | EMOJI › STEP_DONE |  |  |  |
@@ -439,7 +444,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🧬 | MUTATIONS › mut_telepathy › option › label | 🧬 Read everyone's mind |  | ×12 |
 | 🦴 | MUTATIONS › mut_rubber_bones | Rubber bones |  |  |
 | 🧬 | MUTATIONS › mut_rubber_bones › option › label | 🧬 Bounce your way through |  | ×12 |
-| 👁️ | MUTATIONS › mut_back_eye | Eye in the back of your head |  | ×2 |
+| 👁️ | MUTATIONS › mut_back_eye | Eye in the back of your head |  | ×3 |
 | 🧬 | MUTATIONS › mut_back_eye › option › label | 🧬 Look behind you |  | ×12 |
 | ☢️ | MUTATIONS › mut_glowing | Radioactive glow |  |  |
 | 🧬 | MUTATIONS › mut_glowing › option › label | 🧬 Glow menacingly |  | ×12 |
@@ -578,7 +583,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 📱 | WANTS › fame | Wants to be internet famous |  | ×2 |
 | 🏆 | WANTS › trophy | Wants to win something |  | ×3 |
 | 💰 | WANTS › fortune | Wants to strike it rich |  | ×4 |
-| 🗺️ | WANTS › adventure | Wants an adventure abroad |  |  |
+| 🗺️ | WANTS › adventure | Wants an adventure abroad |  | ×2 |
 | 💼 | WANTS › job | Wants a better job |  | ×4 |
 | 🏠 | WANTS › own_place | Wants a place of their own |  | ×3 |
 | 💡 | WANTS › genius | Wants to invent something brilliant |  | ×2 |

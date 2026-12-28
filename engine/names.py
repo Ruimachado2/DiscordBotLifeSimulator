@@ -18,6 +18,7 @@ from .data.tokens import FAVOUR_MAX, NAMED_FAVOUR
 from .echoes import echo_values
 from .mystery import case_values
 from .song_contest import jury_values
+from .town_stories import con_signs
 from .types import Character, Event, Option
 
 # The names in a life: {"self", "partner", "friend": name,
@@ -142,6 +143,8 @@ def name_values(character: Character) -> dict[str, str]:
 
     # The town mystery ({case}, {case_story}, {case_scene}).
     values.update(case_values(character))
+    # What gives the charming stranger away ({con_sign_1}...).
+    values.update(con_signs(character))
 
     # The henchperson (henchperson.py), once hired.
     hench = database.get_henchperson() if "has_henchperson" in character["flags"] else None

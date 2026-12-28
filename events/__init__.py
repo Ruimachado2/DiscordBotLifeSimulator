@@ -258,10 +258,11 @@ standing     (optional) Faction standing changed on particular results,
              needs none. The council counts the mayor, a fine and a plaque;
              the geese need to like or resent the character, not just steal
              a hat.
-accuses      (optional) Only on the town mystery's accusation cards: the
-             suspect the option names (a cast role in
-             engine/data/mystery.py). The truth decides whether it works:
-             always a success if they did it, always a failure if not.
+answer       (optional) Only in the town's longer stories: what the option
+             claims (a suspect, a place to dig...), one of the ids for its
+             folder in ANSWERS (engine/data/town_stories.py). The truth
+             decides whether it works: always a success if it's this
+             life's answer, always a failure if not.
 conduct      (optional) "honest", "shifty", "kind" or "selfish": what
              picking the option says about the character. Three more of
              one than of its opposite earn a known_ trait

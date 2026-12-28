@@ -5,6 +5,8 @@ and flags, traits, costs and the character's maximum health.
 
 from collections.abc import Iterable
 
+import database
+
 from .conditional_stats import stat_counts
 from .data.constants import (
     DIFFICULTY,
@@ -176,6 +178,13 @@ def traits_of(character: Character) -> list[tuple[str, Trait]]:
 
 def difficulty_of(option: Option) -> tuple[str, int, float]:
     return DIFFICULTY[option.get("difficulty", "normal")]
+
+
+def change_flags(*changes: str) -> None:
+    """Give the character these flags, and take away the ones with a minus in front."""
+
+    flags = database.get_character()["flags"]
+    database.set_character(flags=apply_flag_changes(flags, list(changes)))
 
 
 def money_cost(option: Option, character: Character) -> int:

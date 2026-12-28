@@ -316,16 +316,17 @@ async def recap(interaction: discord.Interaction):
 GALLERY_PICTURES = 9
 
 
-@bot.tree.command(name="casefile", description="The clues and suspects in the town mystery.")
+@bot.tree.command(
+    name="casefile", description="What the channel is working out: clues, maps, bets."
+)
 async def casefile(interaction: discord.Interaction):
 
     character = database.get_character()
-    # Once it's over, how it turned out.
-    text = engine.mystery_text(character) or engine.mystery_ending(character)
+    text = "\n\n".join(engine.case_files(character))
 
     if not text:
         await interaction.response.send_message(
-            "Nothing is puzzling the police at the moment. Give it time.", ephemeral=True
+            "There's nothing to work out at the moment. Give it time.", ephemeral=True
         )
         return
 

@@ -28,6 +28,8 @@ with no rules in them.
                      draws together, and what people react to
     song_contest.py  the song contest's juries, and what standing is worth
     wishes.py        the wants and fears a character can have
+    town_stories.py  the impostor, the treasure map, the Order, the charming
+                     stranger and the wager: answers, clues and numbers
     mystery.py       the town mystery: the cases, the suspects and the clues
     twilight.py      health scares in old age
     mishaps.py       freak mishaps: sudden silly deaths on any night

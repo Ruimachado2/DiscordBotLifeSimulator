@@ -303,13 +303,13 @@ def show_gallery() -> None:
 
 
 def show_case() -> None:
-    """Like /casefile: the town mystery so far."""
+    """Like /casefile: everything there is to work out."""
 
     heading(f"{EMOJI.CASE_FILE} The case file")
     character = database.get_character()
-    text = engine.mystery_text(character) or engine.mystery_ending(character)
+    text = "\n\n".join(engine.case_files(character))
 
-    for line in (text or "Nothing is puzzling the police at the moment.").splitlines():
+    for line in (text or "There's nothing to work out at the moment.").splitlines():
         print(f"  {line.replace('*', '')}")
 
 

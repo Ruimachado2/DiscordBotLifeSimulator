@@ -68,6 +68,12 @@ Where things are:
                    voted for a death
     hexes.py       tokens spent on other players: possess, mute, swap, steal
     tokens.py      players' personal tokens, favour, blessings and curses
+    town_stories.py  what the longer stories share: a hidden answer per life
+    impostor.py    who's been swapped for an alien: odd moments in the results
+    treasure_map.py  the map in four quarters, and where to dig
+    society.py     the Order of the Left Spoon: manners and tuts
+    wager.py       the neighbour's bet, lost by picking the wrong option
+    case_file.py   everything the channel is working out, for /casefile
     mystery.py     the town mystery: a case, its clues and who did it
     twilight.py    old age: health scares, frail or hale, the bucket list
     mishaps.py     freak mishaps: a tiny nightly chance of a sudden silly end
@@ -82,6 +88,7 @@ Where things are:
 from . import dates
 from .ambitions import *
 from .cards import *
+from .case_file import *
 from .cast import *
 from .chains import *
 from .conditional_stats import *
@@ -118,6 +125,7 @@ from .data.tokens import (
     SPELLS,
     SPONSOR_BONUS,
 )
+from .data.town_stories import *
 from .data.traits import TRAITS
 from .data.wanted import HUNTERS
 from .data.wishes import FEARS, WANTS
@@ -137,6 +145,7 @@ from .growth import *
 from .helpers import *
 from .henchperson import *
 from .hexes import *
+from .impostor import *
 from .injuries import *
 from .items import *
 from .lives import *
@@ -159,12 +168,16 @@ from .portraits import *
 from .possession import *
 from .recap import *
 from .rolls import *
+from .society import *
 from .song_contest import *
 from .stages import *
 from .tokens import *
+from .town_stories import *
+from .treasure_map import *
 from .twilight import *
 from .types import *
 from .voters import *
+from .wager import *
 from .wanted import *
 from .wishes import *
 from .witch import *

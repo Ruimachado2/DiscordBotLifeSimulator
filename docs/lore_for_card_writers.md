@@ -367,7 +367,7 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
   cast: he keeps no opinion of the character.
 - The case and the culprit change with every life, so no other card may say
   who did it, or that a suspect has a criminal past.
-- The crimes are petty and treated as grave: a marrow, a minute, a statue.
+- The crimes are petty and treated as grave: a marrow, a minute, a bell.
   Nobody is ever really hurt, the culprit is sorry (they leave a note) and
   carries on in town as before.
 - The suspects' facts (shoes, hand, hours: `engine/data/mystery.py`) are true
@@ -375,6 +375,23 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
 - Clues are always true. A card in `events/mystery/` that finds one gives a
   `clue_` flag and never says in its text what the clue is: the game does.
 - Only those cards may use `{case}`, `{case_story}` and `{case_scene}`.
+
+## The town's longer stories
+
+- **The impostor.** Whoever is swapped changes with every life, so no other
+  card may say who it was. The volunteer is polite and proud of the job, the
+  real person had a lovely holiday. Odd moments (`SLIPS`) are small. Never
+  write one that only an alien could do: innocent people have them too.
+- **The treasure map.** What's said of each place (`DIG_SITES`) is true
+  everywhere: the library garden is quiet, the Dog and Duck is noisy. Never
+  say who buried the treasure.
+- **The Order of the Left Spoon** meets beneath the launderette. They tut, and
+  never explain. No card says which manners are right, or what the Order is for.
+- **Mr Sterling** (he/him) sells warm chairs. He's honest in some lives and a
+  crook in others, so outside `events/long_con/` say neither. Same hat always.
+- **The quiet town.** Nobody explains it, hints at a cause or remembers it. The
+  geese stayed. Don't write a sequel that answers it.
+- **The wager** is Mr Pemberton's. He'd love to win, and loves it more to lose.
 
 ## Around town
 

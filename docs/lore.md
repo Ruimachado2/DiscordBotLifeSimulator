@@ -29,6 +29,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The Song Contest](#the-song-contest)
 - [The middle of the roundabout](#the-middle-of-the-roundabout)
 - [Inspector Dimmock](#inspector-dimmock)
+- [Things nobody will explain](#things-nobody-will-explain)
 - [Around town](#around-town)
 
 ## The four powers
@@ -247,6 +248,20 @@ The local police, as far as anyone can tell. He is honest, hungry and puzzled.
 Once in a while something happens in town that nobody can explain, he puts tape
 round it, and then he looks for somebody to ask. The culprit is always one of
 the neighbours, always sorry, and always back at work on Monday.
+
+## Things nobody will explain
+
+Now and then somebody in town isn't themselves for a week or two. They come
+back with a tan. There's a door under the launderette that is sometimes a
+wall, and people with very good manners who won't say where they learned them.
+There's a map, or most of one.
+
+A man called Mr Sterling comes through with a magnificent hat, buying warm
+chairs. Some people swear by him. Some people swear.
+
+And one morning everybody was gone, except the geese. It was only a day or so.
+Ask anyone where they were, and they'll say 'nowhere'. They all say it the same
+way.
 
 ## Around town
 

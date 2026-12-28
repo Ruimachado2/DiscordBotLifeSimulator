@@ -17,7 +17,7 @@ ALL_CLUES = [f"clue_{fact}" for fact in engine.FACTS]
 
 
 def accuse(suspect: str, card: str = FIRST) -> Option:
-    return next(o for o in engine.RAW_EVENTS[card]["options"] if o.get("accuses") == suspect)
+    return next(o for o in engine.RAW_EVENTS[card]["options"] if o.get("answer") == suspect)
 
 
 def an_innocent(character: Character) -> str:
@@ -79,7 +79,7 @@ def test_the_truth_decides_an_accusation_not_the_dice(character: Character, roll
 
 def test_both_accusation_cards_offer_every_suspect() -> None:
     for card in (FIRST, LAST_GO):
-        offered = {o["accuses"] for o in engine.RAW_EVENTS[card]["options"] if "accuses" in o}
+        offered = {o["answer"] for o in engine.RAW_EVENTS[card]["options"] if "answer" in o}
         assert offered == set(engine.SUSPECTS)
 
 
@@ -115,14 +115,14 @@ def test_a_case_runs_to_its_end_and_tells_the_truth_only_then(character: Charact
     for card, following in zip(engine.MYSTERY_CARDS[1:4], engine.MYSTERY_CARDS[2:5], strict=True):
         report = play(card, roll=15)
         assert booked() == [following]
-        assert not any("It was" in line and name in line for line in report["mystery_news"])
+        assert not any("It was" in line and name in line for line in report["story_news"])
 
     report = play(FIRST, accuse(culprit), roll=2)
     after = report["character_after"]
 
     assert "mystery_solved" in after["flags"] and "mystery_open" not in after["flags"]
     assert booked() == []
-    assert any(name in line for line in report["mystery_news"])
+    assert any(name in line for line in report["story_news"])
     assert engine.mystery_text(after) is None
 
 
@@ -139,7 +139,7 @@ def test_a_wrong_accusation_clears_them_costs_their_opinion_and_leaves_one_more_
     assert engine.cleared_suspects() == [accused]
     assert database.get_cast()[accused]["opinion"] < 0
     assert booked() == [LAST_GO]
-    assert not any("It was" in line for line in report["mystery_news"])
+    assert not any("It was" in line for line in report["story_news"])
 
 
 def test_a_suspect_never_met_stays_unmet_when_accused(character: Character) -> None:
@@ -162,7 +162,7 @@ def test_any_clue_becomes_one_not_found_yet(character: Character) -> None:
 
     assert set(ALL_CLUES) <= set(flags)
     assert "clue_any" not in flags
-    assert len(report["mystery_news"]) == 1
+    assert len(report["story_news"]) == 1
 
 
 def test_the_case_file_fits_in_a_discord_field(character: Character) -> None:

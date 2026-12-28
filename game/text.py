@@ -153,7 +153,7 @@ def life_changes_text(report):
         + ([report["hench"]] if report.get("hench") else [])
         + list(report.get("conduct_news", []))
         + list(report.get("close_shave", []))
-        + list(report.get("mystery_news", []))
+        + list(report.get("story_news", []))
         + list(report.get("ambition_news", []))
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))
