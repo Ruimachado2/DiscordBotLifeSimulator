@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-387 uses of 213 different emojis, 94 of them used in more than one place.
+388 uses of 213 different emojis, 95 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -75,6 +75,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🚨 | 2 | EMOJI › AMBUSH (engine/data/emojis.py)<br>EMOJI › WANTED (engine/data/emojis.py) |
 | ⚖️ | 2 | EMOJI › REASONS (engine/data/emojis.py)<br>EMOJI › DECIDED_BY (engine/data/emojis.py) |
 | 🐘 | 2 | EMOJI › MATTERS_LATER (engine/data/emojis.py)<br>EMOJI › REMEMBERED (engine/data/emojis.py) |
+| 🔍 | 2 | EMOJI › CASE_FILE (engine/data/emojis.py)<br>PERSONALITY › curious (engine/data/personality.py) |
 | 🌠 | 2 | EMOJI › AMBITION (engine/data/emojis.py)<br>OMENS › shooting_star "A shooting star granted a wish" (engine/data/omens.py) |
 | 🎆 | 2 | EMOJI › AMBITION_FULFILLED (engine/data/emojis.py)<br>DATE_OMENS › new_year "New Year's Day" (engine/data/omens.py) |
 | 📊 | 2 | EMOJI › EFFECTS (engine/data/emojis.py)<br>EMOJI › CHARACTER_STATUS (engine/data/emojis.py) |
@@ -255,6 +256,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🔓 | EMOJI › OPENED |  |  |  |
 | 📌 | EMOJI › STICKS |  |  |  |
 | 🐘 | EMOJI › MATTERS_LATER |  |  | ×2 |
+| 🔍 | EMOJI › CASE_FILE |  |  | ×2 |
 | 🌠 | EMOJI › AMBITION |  |  | ×2 |
 | 🎆 | EMOJI › AMBITION_FULFILLED |  |  | ×2 |
 | ✅ | EMOJI › STEP_DONE |  |  |  |
@@ -483,7 +485,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 |---|---|---|---|---|
 | 🗣️ | PERSONALITY › outgoing |  |  | ×3 |
 | 😄 | PERSONALITY › cheerful |  |  |  |
-| 🔍 | PERSONALITY › curious |  |  |  |
+| 🔍 | PERSONALITY › curious |  |  | ×2 |
 | 🏃 | PERSONALITY › active |  |  | ×2 |
 | 💼 | PERSONALITY › driven |  |  | ×4 |
 | 🎢 | PERSONALITY › daring |  |  |  |

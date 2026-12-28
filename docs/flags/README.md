@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-242 flags in 55 files.
+249 flags in 56 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -59,6 +59,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Mushrooms](mushrooms.md) | 4 | Flags used by the cards in the mushrooms category |
 | [Mutant spider](mutant_spider.md) | 2 | Flags used by the cards in the mutant spider category |
 | [Mutations](mutations.md) | 11 | Mutations: lasting changes that add their own option to polls |
+| [Mystery](mystery.md) | 7 | Flags used by the cards in the mystery category |
 | [Neighbours](neighbours.md) | 3 | Flags used by the cards in the neighbours category |
 | [Old forms](old_forms.md) | 2 | Remembers a form the character used to have |
 | [Open prison](open_prison.md) | 4 | Flags used by the cards in the open prison category |

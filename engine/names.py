@@ -16,6 +16,7 @@ from .data import names as name_lists
 from .data.constants import PLACEHOLDER_PATTERN, TEXT_FIELDS
 from .data.tokens import FAVOUR_MAX, NAMED_FAVOUR
 from .echoes import echo_values
+from .mystery import case_values
 from .types import Character, Event, Option
 
 # The names in a life: {"self", "partner", "friend": name,
@@ -137,6 +138,9 @@ def name_values(character: Character) -> dict[str, str]:
 
     # The recurring cast ({rival}, {mentor}...): named when a life starts.
     values.update(cast_names())
+
+    # The town mystery ({case}, {case_story}, {case_scene}).
+    values.update(case_values(character))
 
     # The henchperson (henchperson.py), once hired.
     hench = database.get_henchperson() if "has_henchperson" in character["flags"] else None

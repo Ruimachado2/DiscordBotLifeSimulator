@@ -97,6 +97,11 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
             name=f"{EMOJI.AMBITION} What this life is for", value=ambition, inline=False
         )
 
+    case_file = engine.mystery_text(character) if event["category"] == "mystery" else None
+
+    if case_file:
+        embed.add_field(name=f"{EMOJI.CASE_FILE} The case file", value=case_file, inline=False)
+
     for index, option in enumerate(available_options(event, character)):
         letter = chr(65 + index)
 
@@ -112,6 +117,15 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
             embed.add_field(
                 name=f"{letter}. {EMOJI.ROLL} {option['label']}",
                 value=option["description"],
+                inline=False,
+            )
+            continue
+
+        # Naming a suspect in the town mystery: showing odds would mislead.
+        if "accuses" in option:
+            embed.add_field(
+                name=f"{letter}. {option['label']}",
+                value=f"{option['description']}\n{EMOJI.CASE_FILE} {engine.TRUTH_DECIDES}",
                 inline=False,
             )
             continue
@@ -370,6 +384,13 @@ def death_embed(report):
 
     if ending:
         embed.add_field(name=f"{EMOJI.AMBITION} What this life was for", value=ending, inline=False)
+
+    mystery = engine.mystery_ending(character)
+
+    if mystery:
+        embed.add_field(
+            name=f"{EMOJI.CASE_FILE} The case that puzzled the police", value=mystery, inline=False
+        )
 
     if story:
         embed.add_field(

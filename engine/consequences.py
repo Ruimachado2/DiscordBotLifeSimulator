@@ -454,6 +454,11 @@ def deciding_text(report: DayReport) -> str | None:
     """What tipped the roll, for the results (None if the dice alone decided)."""
 
     result = report["result"]
+
+    # The truth decided, not a modifier (mystery.py).
+    if "accuses" in (report["option"] or {}):
+        return None
+
     decided = deciding_modifier(result) if result else None
 
     if decided is None:
