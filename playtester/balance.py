@@ -241,6 +241,8 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
             ("Had a child", lambda f: f["children"] > 0, (20, 70)),
             ("Had an ambition", has_flag("ambition_"), (50, 100)),
             ("Fulfilled their ambition", has_flag("fulfilled_"), (5, 40)),
+            ("Faced the town mystery", has_flag("mystery_open"), (70, 100)),
+            ("Solved the town mystery", has_flag("mystery_solved"), (25, 80)),
             ("Had a pet", lambda f: f["pets"] > 0, (20, 80)),
             ("Had an extra lover", lambda f: f["lovers"] > 0, (10, 35)),
             ("Learned to drive", lambda f: "driving" in f["experiences"], (45, 85)),

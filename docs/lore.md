@@ -28,6 +28,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [Thimbledown](#thimbledown)
 - [The Song Contest](#the-song-contest)
 - [The middle of the roundabout](#the-middle-of-the-roundabout)
+- [Inspector Dimmock](#inspector-dimmock)
 - [Around town](#around-town)
 
 ## The four powers
@@ -239,6 +240,13 @@ that was sent to mow it been seen. People who go in say it's bigger than it
 looks. People who get to the middle say very little, and smile.
 
 Somebody keeps the lawn. Nobody has met them.
+
+## Inspector Dimmock
+
+The local police, as far as anyone can tell. He is honest, hungry and puzzled.
+Once in a while something happens in town that nobody can explain, he puts tape
+round it, and then he looks for somebody to ask. The culprit is always one of
+the neighbours, always sorry, and always back at work on Monday.
 
 ## Around town
 

@@ -41,6 +41,7 @@ __all__ = [
     "Modifier",
     "Moodlet",
     "Mutation",
+    "MysteryCase",
     "Omen",
     "Option",
     "PersonalityScale",
@@ -54,6 +55,7 @@ __all__ = [
     "Spell",
     "Stage",
     "StatChecks",
+    "Suspect",
     "TokenAction",
     "Trait",
     "Trigger",
@@ -221,6 +223,8 @@ class Option(TypedDict):
     """Epitaph text: on a natural 1 the character dies of this."""
     conditions: NotRequired[Conditions]
     """The option is only offered when the character meets these."""
+    accuses: NotRequired[str]
+    """The town mystery: naming this suspect (data/mystery.py). It works if they did it."""
 
     # Added when the card loads (events/__init__.py).
     category: NotRequired[str]
@@ -548,6 +552,8 @@ class DayReport(TypedDict):
     """How the Phoenix Amulet brought the character back from the dead today (phoenix_amulet.py)."""
     hench: str | None
     """The henchperson taking the fall today (henchperson.py)."""
+    mystery_news: list[str]
+    """Clues found in the town mystery, and the truth once it's over (mystery.py)."""
     disaster_news: list[str]
     """Disasters spreading, ending or putting each other out (disasters.py)."""
     personality_changes: list[tuple[str, int, int]]
@@ -779,6 +785,24 @@ class Disaster(TypedDict):
     finale_changes: Changes
     finale_sets: NotRequired[dict[str, Any]]
     finale_flags: NotRequired[list[str]]
+
+
+class Suspect(TypedDict):
+    """A suspect in the town mystery (data/mystery.py), and the facts clues point to."""
+
+    shoes: Literal["big", "small"]
+    hand: Literal["left", "right"]
+    hours: Literal["early", "late"]
+
+
+class MysteryCase(TypedDict):
+    """A town mystery that has the police puzzled (data/mystery.py)."""
+
+    name: str
+    story: str
+    scene: str
+    confessions: dict[str, str]
+    """What really happened, for each suspect who could have done it."""
 
 
 class Experience(TypedDict):

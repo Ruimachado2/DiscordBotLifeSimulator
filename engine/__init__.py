@@ -68,6 +68,7 @@ Where things are:
                    voted for a death
     hexes.py       tokens spent on other players: possess, mute, swap, steal
     tokens.py      players' personal tokens, favour, blessings and curses
+    mystery.py     the town mystery: a case, its clues and who did it
     twilight.py    old age: health scares, frail or hale, the bucket list
     mishaps.py     freak mishaps: a tiny nightly chance of a sudden silly end
     lives.py       achievements, score, epitaphs, new lives
@@ -100,6 +101,7 @@ from .data.factions import FACTIONS
 from .data.forms import FORMS
 from .data.moodlets import COMBOS, MOODLETS
 from .data.mutations import MUTATIONS
+from .data.mystery import CASES, FACTS, MYSTERY_CARDS, SUSPECTS
 from .data.personality import PERSONALITY
 from .data.places import HOME, PLACES
 from .data.portraits import PORTRAITS
@@ -145,6 +147,7 @@ from .modifiers import *
 from .moments import *
 from .moodlets import *
 from .mutations import *
+from .mystery import *
 from .names import *
 from .options import *
 from .partner import *

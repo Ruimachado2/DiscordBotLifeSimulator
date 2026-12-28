@@ -977,6 +977,47 @@ life is for:
 
 The death notice says how far they got.
 
+### The town mystery 🔍
+
+Once in every life, somewhere between day 20 and day 60, something
+happens in town that has **the police puzzled**. It might be a murdered
+marrow, a stolen minute or a missing statue. Inspector Dimmock has no
+idea who did it, so it's up to the channel.
+
+There are six suspects, and **one of them did it**. Who it was is
+different in every life.
+
+| Suspect | Shoes | Hand | Hours |
+|---|---|---|---|
+| 🔭 Mr Pemberton | small | right | night owl |
+| 🧁 Doreen | small | left | early bird |
+| 🍦 Mr Frost | big | left | night owl |
+| 🎩 Maurice | small | left | night owl |
+| 🔧 Big Sue | big | right | early bird |
+| 📚 Mrs Quill | small | right | early bird |
+
+- The case takes five or six polls, a few days apart, with ordinary
+  events in between. It waits while the character is away from home, or
+  is something that can't help, like a frog or a garden gnome.
+- Investigating can turn up **three clues**: the size of the shoes, the
+  hand that wrote the note, and the time it was done. A success finds the
+  clue that option is after. **Clues are always true**, and all three
+  leave exactly one suspect.
+- `/casefile` shows the clues so far, the suspects and anyone already
+  cleared. It's on every poll about the case too.
+- Then the channel **names somebody**. Here **the truth decides, not the
+  dice**: name the culprit and it always works, name anybody else and it
+  never does. The roll only decides how gracefully.
+- Asking for more time may find a missing clue. After that, or after a
+  wrong name, there's **one last go**.
+- Somebody wrongly accused thinks less of the character (−2 opinion), if
+  they've met, and accusing badly can cost standing with the neighbours.
+
+Solving it brings happiness, money, **+2 standing** with the neighbours,
+**+1** with the council, the trait **Cracked the case** (+1 on rolls that
+check intelligence) and the achievement **Case Closed**. Solved or not,
+the truth comes out when the case is over.
+
 ## 16. The recurring cast
 
 Some people keep coming back. It's the same world every time, so most of
@@ -2516,6 +2557,7 @@ need finding.
 | Master Thief | Pull off the heist |
 | Councillor | Win a seat on the council |
 | A Life's Work | Fulfil the ambition the channel picked |
+| Case Closed | Solve the mystery that puzzled the police |
 | Lord of the Manor | Settle the inherited manor and its ghost |
 | Galactic Diplomat | End the war between the street and the aliens in peace |
 | Maximum Points | Win the Little Bracing Song Contest |
@@ -2549,6 +2591,7 @@ need finding.
 | `/voters` | The voter leaderboard for this life |
 | `/hall` | The hall of past lives: the best scores so far |
 | `/deaths` | The death collection: every way a life here has ended |
+| `/casefile` | The town mystery: the clues so far and the suspects |
 | `/gallery` | Everyone who has appeared in this life, with their pictures |
 | `/token status` | Your own tokens and how the character feels about you (only you see it) |
 | `/token bless` | Spend a token on a blessing |

@@ -494,6 +494,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         ),
     },
     {
+        "id": "case_closed",
+        "name": "Case Closed",
+        "description": "Solve the mystery that puzzled the police",
+        "check": lambda life: "mystery_solved" in life["character"]["flags"],
+    },
+    {
         "id": "lord_of_the_manor",
         "name": "Lord of the Manor",
         "description": "Settle the inherited manor and its ghost",
@@ -663,6 +669,7 @@ HINTS: dict[str, str] = {
     "light_fantastic": "Four mushrooms in a ring. One of them hums",
     "master_thief": "Somebody's always got a ridiculous plan. Say yes to the next one",
     "councillor": "The council seat has been held by the same candidate for a very long time",
+    "case_closed": "The clues never lie. Check them against every suspect before you point a finger",
     "lord_of_the_manor": "Watch the post for a letter from a solicitor",
     "a_lifes_work": "Pick what the life is for at 18, then vote as if you meant it",
     "galactic_diplomat": "Be too enthusiastic about Earth to an alien with a clipboard, then keep the peace",

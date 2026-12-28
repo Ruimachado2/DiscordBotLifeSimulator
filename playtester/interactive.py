@@ -22,6 +22,7 @@ from .view_event import show_event
 from .view_play import show_poll, show_status
 from .view_tester import (
     show_achievements,
+    show_case,
     show_event_draw,
     show_event_list,
     show_gallery,
@@ -84,6 +85,7 @@ Commands
   stats           show the character
   recap           the weekly recap, for the whole life so far
   gallery         everyone who has appeared in this life
+  case            the town mystery: clues and suspects
   hall            show the hall of past lives
   achievements    this life's achievements, and how close the next ones are
   history         show past events
@@ -107,6 +109,7 @@ Commands
   stats           show the character
   recap           the life so far
   gallery         everyone who has appeared in this life
+  case            the town mystery: clues and suspects
   hall            the hall of past lives
   achievements    how close the next achievements are
   history         past events
@@ -237,6 +240,9 @@ def interactive_loop() -> None:
 
                 elif command == "gallery":
                     show_gallery()
+
+                elif command == "case":
+                    show_case()
 
                 elif command == "achievements":
                     show_achievements(database.get_character())
