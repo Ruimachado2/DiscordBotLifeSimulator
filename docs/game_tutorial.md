@@ -981,7 +981,8 @@ The death notice says how far they got.
 
 Once in every life, somewhere between day 20 and day 60, something
 happens in town that has **the police puzzled**. It might be a murdered
-marrow, a stolen minute or a missing statue. Inspector Dimmock has no
+marrow, a stolen minute, a missing statue, a bell that moos or every left shoe
+on the street. Inspector Dimmock has no
 idea who did it, so it's up to the channel.
 
 There are six suspects, and **one of them did it**. Who it was is
@@ -1017,6 +1018,69 @@ Solving it brings happiness, money, **+2 standing** with the neighbours,
 **+1** with the council, the trait **Cracked the case** (+1 on rolls that
 check intelligence) and the achievement **Case Closed**. Solved or not,
 the truth comes out when the case is over.
+
+### The impostor 👁️
+
+One day there's a clipboard on a bench: somebody in town has been
+**swapped for an alien**, who is doing their best.
+
+- It's one of six people: Mr Pemberton, Doreen, Mrs Dallow, Mrs Crumb,
+  Big Sue or Maurice.
+- For the next couple of weeks the **daily results** sometimes mention
+  somebody's odd moment (marked 👁️). Everybody has **one**. Whoever was
+  swapped has **two**. Nobody writes them down for you.
+- After the last one, everybody is in one room and the channel says who
+  it is. The truth decides, not the dice, and there's only one go. You
+  can also let the visitor stay.
+
+### The treasure map 🗺️
+
+Four quarters of an old map turn up in four different events. Get one,
+and the others turn up much more often.
+
+- Each quarter says one true thing about the place. **Any three are
+  enough** to leave only one of six places. `/casefile` lists what's true
+  of each.
+- The channel gets **one dig**, and the truth decides. The right place is
+  worth a lot of money. You can also frame the map and never know.
+
+### The Order of the Left Spoon 🥄
+
+An invitation comes from a secret society with very particular manners,
+which nobody is allowed to explain.
+
+- There are three things to get right: **hat** on or off, **one knock or
+  two**, and which **hand** holds the spoon. Six ways of doing it are on
+  offer, and one is right.
+- The Order **tuts once for each thing you got wrong**, without saying
+  which. `/casefile` keeps count.
+- You have **three meetings**, three days apart. Get in, and the
+  character has a **+1 on social rolls** for life.
+
+### The charming stranger
+
+Mr Sterling has a very good hat and a business in warm chairs. In some
+lives he's honest. In others he isn't. Every time he turns up, the poll
+describes **something he does, and it's always a true sign**. The last
+time, the channel can trust him with real money, send for the inspector
+or walk away. If you're right about him, it pays. If you're wrong, it
+costs.
+
+### The wager over the hedge 🤞
+
+If the character knows Mr Pemberton, he may bet that they can't keep a
+promise for **10 days**: no spending, nothing hard or nothing easy.
+
+- Every poll marks the options that would **lose the wager**. Only what
+  the channel picks counts, not fate.
+- The stake grows by **10 money a day**. Break the promise and it costs
+  up to **30**, but never puts the character in debt.
+- Half-way through he offers **half the stake** to stop, or to **double**
+  both the stake and the loss.
+
+### The town goes quiet
+
+One morning, everybody has gone. That's all we know.
 
 ## 16. The recurring cast
 
@@ -2532,6 +2596,12 @@ need finding.
 | Councillor | Win a seat on the council |
 | A Life's Work | Fulfil the ambition the channel picked |
 | Case Closed | Solve the mystery that puzzled the police |
+| They Walk Among Us | Spot who has been swapped for an alien |
+| X Marks the Spot | Dig up the buried treasure |
+| Good Manners | Join the Order of the Left Spoon |
+| A Good Judge of Hats | Be right about the charming stranger |
+| As Good as Your Word | Win the wager over the hedge |
+| Nobody's Been Anywhere | Be there when the town goes quiet |
 | Lord of the Manor | Settle the inherited manor and its ghost |
 | Galactic Diplomat | End the war between the street and the aliens in peace |
 | Last Exit | Find your way home from Galactic Services |
@@ -2560,7 +2630,7 @@ need finding.
 | `/voters` | The voter leaderboard for this life |
 | `/hall` | The hall of past lives: the best scores so far |
 | `/deaths` | The death collection: every way a life here has ended |
-| `/casefile` | The town mystery: the clues so far and the suspects |
+| `/casefile` | What there is to work out: clues and suspects, the treasure map, the Order's tuts, the wager |
 | `/gallery` | Everyone who has appeared in this life, with their pictures |
 | `/token status` | Your own tokens and how the character feels about you (only you see it) |
 | `/token bless` | Spend a token on a blessing |

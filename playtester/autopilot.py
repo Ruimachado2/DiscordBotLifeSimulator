@@ -30,8 +30,8 @@ def pick_for_policy(options: list[Option], policy: str) -> int:
     """
     How the simulated community votes:
     random  - any option
-    careful - any option except ones marked deadly (if possible). In the
-              town mystery, only suspects who fit the clues found
+    careful - any option except ones marked deadly (if possible),
+              nothing the clues rule out and nothing that loses a wager
     """
 
     # Simulated voters never veto (they use tokens as lucky rerolls).
@@ -40,13 +40,9 @@ def pick_for_policy(options: list[Option], policy: str) -> int:
     if policy == "careful":
         # Careful voters avoid deadly options, and fate (it might pick one).
         safe = [i for i in choices if not options[i].get("deadly") and not options[i].get("fate")]
-        # They read the case file too: nobody the clues rule out is accused.
+        # They read the case file too: no answers the clues rule out.
         character = database.get_character()
-        safe = [
-            i
-            for i in safe
-            if "accuses" not in options[i] or engine.fits_clues(options[i]["accuses"], character)
-        ]
+        safe = [i for i in safe if engine.makes_sense(options[i], character)] or safe
         choices = safe or choices
 
     return random.choice(choices)

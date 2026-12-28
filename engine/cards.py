@@ -40,6 +40,7 @@ from .data.mutations import MUTATIONS, RANDOM_MUTATION
 from .data.mystery import CASES, FACTS, SUSPECTS
 from .data.personality import PERSONALITY
 from .data.places import HOME, PLACES
+from .data.town_stories import ANSWERS
 from .data.wanted import CLEAR_ANY_WANTED_FLAG, HUNTERS
 from .data.witch import FROG_OPTION
 from .experiences import experience_rule_problems
@@ -437,8 +438,9 @@ def card_problems(event: Event) -> list[str]:
         if option.get("difficulty", "normal") not in DIFFICULTY:
             problems.append(f"{where}: difficulty must be one of {', '.join(DIFFICULTY)}")
 
-        if "accuses" in option and option["accuses"] not in SUSPECTS:
-            problems.append(f"{where}: accuses must be one of {', '.join(SUSPECTS)}")
+        if "answer" in option and option["answer"] not in ANSWERS.get(event["category"], []):
+            answers = ", ".join(ANSWERS.get(event["category"], [])) or "left out in this folder"
+            problems.append(f"{where}: answer must be {answers}")
 
         if "conduct" in option and option["conduct"] not in CONDUCT:
             problems.append(f"{where}: conduct must be one of {', '.join(CONDUCT)}")

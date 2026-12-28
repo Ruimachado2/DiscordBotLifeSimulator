@@ -97,10 +97,15 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
             name=f"{EMOJI.AMBITION} What this life is for", value=ambition, inline=False
         )
 
-    case_file = engine.mystery_text(character) if event["category"] == "mystery" else None
+    case_file = engine.poll_case_file(event, character)
 
     if case_file:
         embed.add_field(name=f"{EMOJI.CASE_FILE} The case file", value=case_file, inline=False)
+
+    wager = engine.wager_text(character) if event["category"] != "wager" else None
+
+    if wager:
+        embed.add_field(name=f"{EMOJI.WAGER} The bet is on", value=wager, inline=False)
 
     for index, option in enumerate(available_options(event, character)):
         letter = chr(65 + index)
@@ -121,11 +126,17 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
             )
             continue
 
-        # Naming a suspect in the town mystery: showing odds would mislead.
-        if "accuses" in option:
+        # Right or wrong whatever the dice say: showing odds would mislead.
+        if "answer" in option:
             embed.add_field(
                 name=f"{letter}. {option['label']}",
-                value=f"{option['description']}\n{EMOJI.CASE_FILE} {engine.TRUTH_DECIDES}",
+                value="\n".join(
+                    [
+                        option["description"],
+                        f"{EMOJI.CASE_FILE} {engine.TRUTH_DECIDES}",
+                        *engine.option_stakes(option),
+                    ]
+                ),
                 inline=False,
             )
             continue

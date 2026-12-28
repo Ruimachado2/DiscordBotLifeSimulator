@@ -628,6 +628,17 @@ TRAITS: dict[str, Trait] = {
         "description": "Solved what puzzled the police. Better at thinking things through",
         "checks": {"intelligence": 1},
     },
+    # The town's longer stories (data/town_stories.py).
+    "treasure_hunter": {
+        "name": "Treasure hunter",
+        "description": "Has part of a map. The other parts turn up more often",
+        "categories": {"treasure_map": 25.0},
+    },
+    "society_member": {
+        "name": "Of the Left Spoon",
+        "description": "Has excellent manners, and won't say where they learned them",
+        "checks": {"social": 1},
+    },
     # Spreading disasters (data/disasters.py): while one is happening its
     # own cards (events/disasters/) are much likelier; and how they end.
     "disaster_fire": {

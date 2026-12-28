@@ -7,8 +7,7 @@ it come from the life's fate seed, so they never change half-way. day.py
 calls update_mystery() on every new day, which books the next card and
 says what was found out. A card finds a clue with a "clue_" flag.
 
-An option with "accuses" names a suspect. The truth decides whether it
-works (truth_level(), used by rolls.py): the dice only decide how well.
+Options with "answer" name a suspect (town_stories.py has the rule).
 """
 
 import random
@@ -18,7 +17,7 @@ from events import get_event
 
 from .cast import apply_cast_changes
 from .data.cast import CAST, MET
-from .data.constants import MILD_FAILURE, MILD_SUCCESS
+from .data.constants import MILD_FAILURE
 from .data.emojis import EMOJI
 from .data.mystery import (
     ANY_CLUE,
@@ -38,31 +37,26 @@ from .data.mystery import (
 from .effects import apply_flag_changes
 from .places import is_home
 from .stages import fits_form
+from .town_stories import hidden_answer, story_draw
 from .types import Character, DayReport, MysteryCase
-
-TRUTH_DECIDES = "The truth decides this one, not the dice"
-
-
-def _draw(character: Character, what: str) -> random.Random:
-    return random.Random(f"{character.get('fate_seed', 0)}:mystery:{what}")
 
 
 def case_of(character: Character) -> MysteryCase:
     """This life's case."""
 
-    return CASES[_draw(character, "case").choice(sorted(CASES))]
+    return CASES[story_draw(character, "mystery:case").choice(sorted(CASES))]
 
 
 def culprit_of(character: Character) -> str:
     """Who did it, as their role in the cast. Never show this before the case is over."""
 
-    return _draw(character, "culprit").choice(sorted(SUSPECTS))
+    return hidden_answer("mystery", character)
 
 
 def mystery_day(character: Character) -> int:
     """The day of the life the case opens."""
 
-    return _draw(character, "day").randint(MYSTERY_FIRST_DAY, MYSTERY_LAST_DAY)
+    return story_draw(character, "mystery:day").randint(MYSTERY_FIRST_DAY, MYSTERY_LAST_DAY)
 
 
 def case_values(character: Character) -> dict[str, str]:
@@ -70,18 +64,6 @@ def case_values(character: Character) -> dict[str, str]:
 
     case = case_of(character)
     return {"case": case["name"], "case_story": case["story"], "case_scene": case["scene"]}
-
-
-def truth_level(suspect: str, character: Character, level: int) -> int:
-    """
-    The outcome level of accusing somebody: always a success if they did
-    it and always a failure if they didn't, however the dice fell.
-    """
-
-    if suspect == culprit_of(character):
-        return max(level, MILD_SUCCESS)
-
-    return min(level, MILD_FAILURE)
 
 
 # -----------------------------------
@@ -118,11 +100,11 @@ def cleared_suspects() -> list[str]:
     """Suspects the channel has already accused without being right."""
 
     accused = [
-        (option["accuses"], card, option["key"])
+        (option["answer"], card, option["key"])
         for card in MYSTERY_CARDS
         if (event := get_event(card))
         for option in event["options"]
-        if "accuses" in option
+        if "answer" in option
     ]
     return [suspect for suspect, card, key in accused if database.has_happened(card, key)]
 
@@ -197,10 +179,15 @@ def _upset_the_accused(report: DayReport) -> None:
 
     option, result = report["option"], report["result"]
 
-    if option is None or result is None or "accuses" not in option:
+    if (
+        option is None
+        or result is None
+        or option.get("category") != "mystery"
+        or "answer" not in option
+    ):
         return
 
-    accused = option["accuses"]
+    accused = option["answer"]
     person = database.get_cast().get(accused)
     met = person is not None and person["met"] == MET
 

@@ -48,6 +48,7 @@ from .data.places import HOME, PLACES
 from .echoes import echoed_day
 from .rolls import deciding_modifier
 from .types import Cause, Character, DayReport, Event, MenuReport, Option, Row, TurningPoint
+from .wager import breaks_wager
 from .wanted import WANTED_PREFIX
 
 # Every option field that can leave a flag behind.
@@ -208,6 +209,9 @@ def option_stakes(option: Option) -> list[str]:
 
     lines = []
     conditions = option.get("conditions")
+
+    if breaks_wager(option, database.get_character()):
+        lines.append(f"{EMOJI.WAGER} **Picking this loses the wager**")
 
     if conditions:
         causes = database.get_causes()
@@ -455,8 +459,8 @@ def deciding_text(report: DayReport) -> str | None:
 
     result = report["result"]
 
-    # The truth decided, not a modifier (mystery.py).
-    if "accuses" in (report["option"] or {}):
+    # The truth decided, not a modifier (town_stories.py).
+    if "answer" in (report["option"] or {}):
         return None
 
     decided = deciding_modifier(result) if result else None

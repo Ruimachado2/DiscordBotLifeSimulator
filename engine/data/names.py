@@ -109,6 +109,10 @@ NAME_FALLBACKS: dict[str, str] = {
     "case": "the case",
     "case_story": "Something has happened",
     "case_scene": "the scene of the crime",
+    # The charming stranger (data/town_stories.py), only for his own cards.
+    "con_sign_1": "He smiles.",
+    "con_sign_2": "He smiles again.",
+    "con_sign_3": "He's still smiling.",
     # The henchperson (data/henchperson.py); cards need the has_henchperson flag.
     "hench": "your henchperson",
 }

@@ -97,7 +97,7 @@ def show_event(event: Event, character: Character) -> list[Option]:
             bold(f"  {letter}. {option['label']}")
             + (
                 f"   ({engine.TRUTH_DECIDES}) "
-                if "accuses" in option
+                if "answer" in option
                 else f"   {engine.success_chance(total)}% "
             )
             + f"(modifier {coloured_signed(total)}){extras}"
@@ -334,7 +334,7 @@ def life_change_lines(report: DayReport) -> list[str]:
         [text for text in (report.get("phoenix"), report.get("hench")) if text]
         + list(report.get("conduct_news", []))
         + list(report.get("close_shave", []))
-        + list(report.get("mystery_news", []))
+        + list(report.get("story_news", []))
         + list(report.get("ambition_news", []))
         + list(report.get("place_news", []))
         + list(report.get("demon_news", []))
