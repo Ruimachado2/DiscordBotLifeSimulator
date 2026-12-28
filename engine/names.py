@@ -16,6 +16,7 @@ from .data import names as name_lists
 from .data.constants import PLACEHOLDER_PATTERN, TEXT_FIELDS
 from .data.tokens import FAVOUR_MAX, NAMED_FAVOUR
 from .echoes import echo_values
+from .song_contest import jury_values
 from .types import Character, Event, Option
 
 # The names in a life: {"self", "partner", "friend": name,
@@ -155,7 +156,7 @@ def personalise_event(event: Event, character: Character) -> Event:
     character's names. Safe to call more than once.
     """
 
-    cast_names = {**name_values(character), **echo_values(event, character)}
+    cast_names = {**name_values(character), **echo_values(event, character), **jury_values(event)}
     event_copy = event.copy()
     event_copy["title"] = fill_text(event["title"], cast_names)
     event_copy["description"] = fill_text(event["description"], cast_names)

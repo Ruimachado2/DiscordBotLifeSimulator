@@ -78,6 +78,10 @@ NAME_FALLBACKS: dict[str, str] = {
     "past_event": "That Business",
     "past_choice": "whatever it was",
     "past_age": "some",
+    # The song contest's juries (data/song_contest.py), only on the final's card.
+    "jury_scores": "The juries are still adding up",
+    "jury_total": "some",
+    "jury_most": "plenty",
     "lover": "your lover",
     # The recurring cast (data/cast.py); cards need a "cast" condition.
     "rival": "your rival",

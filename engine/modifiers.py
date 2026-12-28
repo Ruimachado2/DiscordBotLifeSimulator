@@ -31,6 +31,7 @@ from .growth import momentum_modifiers
 from .helpers import stat_value
 from .partner import compatibility_modifiers, juggling_modifiers
 from .personality import personality_modifiers
+from .song_contest import jury_modifiers
 from .stages import form_of
 from .types import Character, Modifier, Option, StatChecks
 
@@ -119,6 +120,9 @@ def roll_modifiers(option: Option, character: Character) -> list[Modifier]:
     modifiers += juggling_modifiers(option, character)
     # Two systems meeting: a werewolf with the pets, precognition and the rival...
     modifiers += crossover_modifiers(option, character)
+
+    # The song contest's final: every faction's jury has had its say.
+    modifiers += jury_modifiers(option)
 
     # Doing what they're known for, or the opposite.
     modifiers += conduct_modifiers(option, character)

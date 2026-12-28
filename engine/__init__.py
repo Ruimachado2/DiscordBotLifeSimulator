@@ -37,6 +37,7 @@ Where things are:
     crossovers.py  systems meeting: two states together change rolls and
                    draws, and big changes bring reactions the next day
     factions.py    standing with the factions, changed by card outcomes
+    song_contest.py  the song contest's juries: points by faction standing
     places.py      home, and the places cards send the character to:
                    abroad (Flumpania) or where time stands still
     menus.py       the shop and activities: votes players start themselves
@@ -155,6 +156,7 @@ from .portraits import *
 from .possession import *
 from .recap import *
 from .rolls import *
+from .song_contest import *
 from .stages import *
 from .tokens import *
 from .twilight import *

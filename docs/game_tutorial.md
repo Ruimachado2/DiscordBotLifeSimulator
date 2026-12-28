@@ -2103,7 +2103,8 @@ accidents, daredevil stunts, the supernatural,
 aliens, time travel, mutant spiders, the sentient toaster, the frog,
 werewolves, vampires, zombies, fitness, depression, moods, strange
 moods, the recurring cast, old age (the last act), the epic chains (the
-heist, the council election, the inherited manor), factions, mutations,
+heist, the council election, the inherited manor, the song contest, the
+roundabout, the secret letters, the appliances' march), factions, mutations,
 meltdowns, close shaves, everyday ailments (bugs, toothache, wobbly ladders: the
 quickest ways to lose health), seasonal events, and the places away from
 home: Flumpania and Lintwold. There is also everyday life about town:
@@ -2157,6 +2158,31 @@ if you're blamed for it, the blame follows you to the ending. Both sides
 take hostages, there is a battle, and then the morning after decides how it
 ends: a street party (peace), the aliens leaving, the street becoming an alien
 embassy, or an uneasy standoff. Peace earns an achievement.
+
+Four more long stories can turn up once in an adult life. Each can be
+turned down on the first day, and each has an achievement:
+
+- **The Little Bracing Song Contest** (about 8 polls). Pick the song, the
+  backing singers, the outfit and how you treat the rivals: whatever you
+  get ready opens better options on stage. In the final, eight factions
+  each give points by their **real standing** with the character: 12 at
+  +8 or better, 10 at +4, 7 at +1, 5 for a stranger, 2 down to −3 and
+  nothing below that. Every 6 points above (or below) what eight strangers
+  would give is **+1 (or −1)** on the last roll, up to ±4. The winner hosts
+  the next one, and a natural 1 earns an achievement of its own.
+- **The middle of the roundabout** (about 9 polls). Take one companion
+  from the people the character has met, and food, a map or a rope. Bad rolls
+  lose supplies and send the companion home. Failing near the end
+  still leaves one more try.
+- **Dear Mr Pemberton** (about 5 polls). Once the character knows both Doreen
+  and Mr Pemberton, she may ask for help with an anonymous letter, and
+  then he asks for help with the reply. A lie in a letter has to be kept
+  straight, or owned up to, later on.
+- **The night the appliances left** (about 7 polls). The kitchen has gone
+  to see the sea. Join the march, lead it or talk them home: the choice
+  opens different ways through the talks. A pet toaster argues for you, and
+  a toaster with a grudge is in charge of the march, where the grudge
+  can be ended.
 
 What makes an event **more likely**: its own weight, the character's
 personality, traits, items, moods, spells and mutations, the season,
@@ -2492,6 +2518,11 @@ need finding.
 | A Life's Work | Fulfil the ambition the channel picked |
 | Lord of the Manor | Settle the inherited manor and its ghost |
 | Galactic Diplomat | End the war between the street and the aliens in peace |
+| Maximum Points | Win the Little Bracing Song Contest |
+| Nil Points | Get nothing at all from the public at the Song Contest |
+| The Middle of Nowhere | Reach the middle of the old ring road roundabout |
+| First-Class Post | Bring Doreen and Mr Pemberton together, one letter at a time |
+| White Goods, White Horses | See the sea with your kitchen |
 | Last Exit | Find your way home from Galactic Services |
 | Back from the Eighties | Find your way home from 1987 |
 | Time Served | Leave Little Bracing Open Prison the honest way |

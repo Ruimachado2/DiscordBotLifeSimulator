@@ -26,6 +26,7 @@ with no rules in them.
     consequences.py  words and scores for showing which choices mattered
     crossovers.py    systems meeting: two states that change rolls and
                      draws together, and what people react to
+    song_contest.py  the song contest's juries, and what standing is worth
     wishes.py        the wants and fears a character can have
     twilight.py      health scares in old age
     mishaps.py       freak mishaps: sudden silly deaths on any night
