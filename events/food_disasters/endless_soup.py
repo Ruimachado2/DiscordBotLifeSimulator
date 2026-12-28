@@ -18,7 +18,7 @@ EVENT = {
             "critical_success": "The whole street comes for soup. Then the whole town. You're named Citizen of the Year and the soup finally sighs and stops.",
             "success": "Everyone loves it. You meet neighbours you've never spoken to. The soup slows down a little, flattered.",
             "mild_success": "Some neighbours come round. The soup keeps going, but at least it's appreciated.",
-            "mild_failure": "Nobody wants soup in July. You end up giving it to the ducks, who now follow you around.",
+            "mild_failure": "It turns out nobody on the street likes leeks. You end up giving it to the ducks, who now follow you around.",
             "failure": "The soup spills into the street and the council fine you for 'unlicensed leeks'.",
             "critical_failure": "Neighbours come round, the soup engulfs their shoes, and you get a letter from the residents' association.",
             "text_variants": [
@@ -65,7 +65,7 @@ EVENT = {
         {
             "label": "Move out and let it have the house",
             "description": "It's a soup house now.",
-            "critical_success": "You rent the house to the soup. It pays in vouchers and comes with a garden. Best landlord deal ever.",
+            "critical_success": "You charge the soup rent. It pays on time, in vouchers, and gets the place smelling lovely. Best lodger anyone's ever had.",
             "success": "You stay with a friend for a week. When you come back, the soup has gone, leaving only a thank-you note.",
             "mild_success": "You stay at a B&B. When you come back, the soup is still there, but it's tidied up.",
             "mild_failure": "The B&B serves you leek and potato soup for breakfast. You scream.",

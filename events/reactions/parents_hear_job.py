@@ -18,7 +18,7 @@ EVENT = {
             "description": "All twelve tabs of it.",
             "critical_success": "The spreadsheet is actually brilliant. It has three job leads, a budget and a tab called 'Things You're Good At' that makes you a bit emotional.",
             "success": "Your dad's plan is sensible. Annoyingly sensible. You leave with a list of things to do.",
-            "mild_success": "Some of the spreadsheet is useful. Tab nine is just pictures of the dog.",
+            "mild_success": "Some of the spreadsheet is useful. Tab nine is just pictures of the shed.",
             "mild_failure": "The spreadsheet has a tab called 'Mistakes'. It's long.",
             "failure": "Your dad gets carried away and starts planning your pension. You're twenty minutes in and still on tab two.",
             "critical_failure": "The spreadsheet crashes the family laptop. Somehow this is your fault too.",

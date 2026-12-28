@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "rel_sleepwalking_partner",
-    "conditions": {"partner": ["dating", "married"]},
+    "conditions": {"partner": ["dating", "married"], "living": ["shared", "own_place"]},
     "title": "The Night Shift",
     "description": (
         "{partner} has started sleepwalking. Last night they sleep-baked a "
@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "{partner} goes back to bed, but brings the ladder. It sleeps between you. Nobody mentions it.",
             "mild_failure": "{partner} sleep-argues with you about where the ladder goes and wins. You sleep on the sofa.",
             "failure": "{partner} sleep-wallpapers you to the landing. You're found in the morning, beautifully papered.",
-            "critical_failure": "{partner} sleep-sells the house to a man at the door at 3 a.m. The paperwork is surprisingly solid.",
+            "critical_failure": "{partner} sleep-sells the house to a man at the door at 3 a.m. The paperwork is surprisingly solid, and buying it back by breakfast is not cheap.",
             "checks": {"social": 1, "stress": -1},
             "difficulty": "easy",
             "effects": {"happiness": "+M", "stress": "-S"},

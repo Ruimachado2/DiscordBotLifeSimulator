@@ -41,6 +41,11 @@ EVENT = {
                 "happiness": "-XS",
                 "stress": "+S",
             },
+            "standing": {
+                "critical_success": {
+                    "neighbours": "+1",
+                },
+            },
         },
         {
             "label": "Ask what they liked about it",
@@ -48,7 +53,7 @@ EVENT = {
             "critical_success": "They liked the exact line you nearly cut. You both stand there not quite crying.",
             "success": "They've brought a list. It goes on to the back. You ask whether you can keep it.",
             "mild_success": "'It sounded like you meant it,' they say, and then ask to use the loo.",
-            "mild_failure": "They liked the coat. It's something.",
+            "mild_failure": "They liked your shoes. It's something.",
             "failure": "'The other ones were all taken,' they say, kindly.",
             "critical_failure": "They think hard. 'You were on last,' they say, 'so then I could go home.'",
             "checks": {
@@ -85,9 +90,9 @@ EVENT = {
         },
         {
             "label": "Give them the outfit",
-            "description": "It won't fit. That's never the point.",
+            "description": "What's left of it. It won't fit, but that's never the point.",
             "conduct": "kind",
-            "critical_success": "Years from now somebody very tall will win that contest in a cape taken up at the hem. You'll know the cape.",
+            "critical_success": "Years from now somebody very tall will win that contest in an outfit that's been taken up at the hem, and let down again. You'll know the hem.",
             "success": "They wear it home on all four buses. You're told each driver let them off the fare.",
             "mild_success": "They wear it to the bus stop. It drags. They look wonderful.",
             "mild_failure": "They take it, and you spend the evening wishing you'd kept a sleeve.",

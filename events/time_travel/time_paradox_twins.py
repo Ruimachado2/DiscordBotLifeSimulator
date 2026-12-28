@@ -18,8 +18,8 @@ EVENT = {
     "options": [
         {
             "label": "Share your life 50/50",
-            "description": "One goes to work, one stays in bed.",
-            "critical_success": "One of you works, one of you naps, and you're both invited to everything. You've never been so rested or so popular.",
+            "description": "One gets up, one stays in bed.",
+            "critical_success": "One of you does things, one of you naps, and you're both invited to everything. You've never been so rested or so popular.",
             "success": "The system works brilliantly. You've never been so well rested, and somehow you're twice as popular, because everyone keeps seeing you everywhere.",
             "mild_success": "It works, except you both keep eating dinner. There is never enough food in the house. Otherwise, it's bliss.",
             "mild_failure": "You split the week, but you both take Friday off. You spend it arguing over the sofa, then watching telly together awkwardly.",

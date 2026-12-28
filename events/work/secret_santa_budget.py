@@ -21,7 +21,7 @@ EVENT = {
                             {
                                 "event": "work_casual_friday",
                                 "option": "full_medieval_armour",
-                                "outcome": "big_win",
+                                "outcome": "success",
                             }
                         ]
                     },

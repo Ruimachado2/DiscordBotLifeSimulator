@@ -8,7 +8,7 @@
 EVENT = {
     "id": "alien_meet_the_parents",
     "title": "Meet the Parents (All Nine)",
-    "description": "{partner} has been quiet since that dinner where the menu got eaten. Now it comes out: the family is in orbit and they want to meet you. All nine parents. There will be a meal. {partner} suggests you wear something you don't mind losing.",
+    "description": "{partner} has been quiet since that first dinner. Now it comes out: the family is in orbit and they want to meet you. All nine parents. There will be a meal. {partner} suggests you wear something you don't mind losing.",
     "stages": ["young_adult", "adult"],
     "conditions": {"partner": ["dating", "married"]},
     "once": True,

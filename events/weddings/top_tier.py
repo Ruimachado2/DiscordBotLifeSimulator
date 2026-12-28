@@ -22,7 +22,7 @@ EVENT = {
         {
             "label": "Freeze it properly",
             "description": "Three bags and a label.",
-            "critical_success": "It comes out a year's worth of perfect, and the couple give you a handsome thank-you in an envelope.",
+            "critical_success": "You wrap it so perfectly that it could outlast the marriage, and the couple give you a handsome thank-you in an envelope.",
             "success": "Wrapped, labelled and safe. The couple are delighted.",
             "mild_success": "Safe, but it now tastes faintly of peas.",
             "mild_failure": "The bag splits and it sticks to a fish finger.",
@@ -53,7 +53,7 @@ EVENT = {
         {
             "label": "Just one slice a week",
             "description": "They'll never count.",
-            "critical_success": "You somehow return it looking whole. Nobody understands, least of all you.",
+            "critical_success": "A month in, it somehow still looks whole. Nobody understands, least of all you.",
             "success": "A clever bit of icing hides the gap. So far, so good.",
             "mild_success": "They'll get a slightly smaller tier and a very good story.",
             "mild_failure": "You're down to half and it's only the first week.",

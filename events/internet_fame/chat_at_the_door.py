@@ -53,7 +53,7 @@ EVENT = {
             "success": "They go. One comes back to say that there's a sky.",
             "mild_success": "They go as far as the bus shelter. It's a start.",
             "mild_failure": "They ask what the rules are for outside. You're there an hour.",
-            "failure": "'He's changed,' says toastlord_88. They unfollow you, on foot, in silence, one after another.",
+            "failure": "'You've changed,' says toastlord_88. They unfollow you, on foot, in silence, one after another.",
             "critical_failure": "They go outside so hard that three of them need fetching down from the crane.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},

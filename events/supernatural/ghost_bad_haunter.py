@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "ghost_bad_haunter",
+    "once": True,
     "title": "The Worst Ghost in Britain",
     "description": (
         "Your home is haunted. You know this because a translucent man "

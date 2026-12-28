@@ -16,6 +16,16 @@ EVENT = {
         "One of them is already drafting a press release."
     ),
     "stages": ["teen", "young_adult", "adult"],
+    # Not once he has moved in.
+    "conditions": {
+        "not_happened": [
+            {
+                "event": "celeb_famous_dog",
+                "option": "try_to_steal_him",
+                "outcome": "critical_success",
+            }
+        ]
+    },
     "options": [
         {
             "label": "Pose for a photo with him",

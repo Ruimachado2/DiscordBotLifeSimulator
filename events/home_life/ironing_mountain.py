@@ -55,7 +55,7 @@ EVENT = {
         {
             "label": "Put it off for another week",
             "description": "The mountain isn't going anywhere.",
-            "critical_success": "You spend the evening doing something fun, and later find that the mountain has shrunk, because someone else in the house gave in and did some. A miracle.",
+            "critical_success": "You spend the evening doing something fun, and later find that the mountain has shrunk. Somebody gave in and did some, and nobody will admit to it. A miracle.",
             "success": "You have a lovely, guilt-free evening. The mountain gets a blanket thrown over it, like a sleeping beast.",
             "mild_success": "You relax, mostly. A small voice in the back of your head tuts every ten minutes.",
             "mild_failure": "You discover you have nothing to wear on Monday and your bedroom smells of regret.",

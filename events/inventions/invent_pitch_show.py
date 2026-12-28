@@ -80,7 +80,7 @@ EVENT = {
             "mild_success": "The audience claps, but only one person stands up. It's the lady from your corner shop, who is very proud of you.",
             "mild_failure": "You turn down every offer and the audience can't decide whether to clap. A small, confused applause follows you off the stage.",
             "failure": "You turn down every offer. Then the investors reveal they were only going to offer to pay for your bus fare home. You walk home in the rain. Your umbrella hat's fan is broken.",
-            "critical_failure": "You turn down every offer, then discover you've signed the wrong form and agreed to be the presenter's driver. For a year.",
+            "critical_failure": "You turn down every offer, then discover you've signed the wrong form and agreed to be the presenter's butler. For a year.",
             "checks": {"stress": -1, "happiness": 1},
             "effects": {"happiness": "+L", "stress": "-M"},
         },

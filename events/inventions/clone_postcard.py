@@ -68,7 +68,7 @@ EVENT = {
         },
         {
             "label": "Get it to do your tax by post",
-            "description": "It owes you a bed in a shed.",
+            "description": "It owes you for the hallway.",
             "critical_failure": "It does your tax honestly. That is the problem.",
             "failure": "It returns the forms with a loving note about your filing.",
             "mild_failure": "It does half and asks you to think about your life.",

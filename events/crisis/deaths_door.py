@@ -65,12 +65,22 @@ EVENT = {
             "failure_effects": {"health": "+S", "happiness": "-XS"},
             "text_variants": [
                 {
+                    # Older characters make it themselves, from the recipe.
+                    "conditions": {"age": {"min": 65}},
+                    "critical_success": "You follow her card to the letter, even the bit that just says 'more'. One spoonful and you could run a marathon. The crow leaves in disgust.",
+                    "success": "You make it from Grandma's card, gravy stains and all. One spoonful and colour floods back into your face. She always said she knew.",
+                    "mild_success": "The soup works, slowly. You feel better, but her recipe only comes in one size, and it's six litres.",
+                    "mild_failure": "Grandma's card says 'salt, plenty'. It helps a little, but you spend the next day drinking water by the bucket.",
+                    "failure": "Her handwriting could be 'one clove' or 'one hundred'. You feel slightly better, and nobody will come near you.",
+                    "critical_failure": "At the back of the freezer is a tub of the original 1952 batch. You feel a tiny bit better and can't taste anything for a month.",
+                },
+                {
                     "conditions": {
                         "happened": [{"event": "deaths_door", "option": "grandma_s_healing_soup"}]
                     },
                     "success": "One spoonful and colour floods back. Grandma made a double batch after your last scare. She's been waiting.",
                     "failure": "Grandma has strengthened the recipe since last time. It is now entirely garlic. You feel slightly better, alone.",
-                }
+                },
             ],
         },
         {

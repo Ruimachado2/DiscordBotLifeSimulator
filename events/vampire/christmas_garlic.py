@@ -37,7 +37,7 @@ EVENT = {
             "mild_failure": "You sweat smoke quietly.",
             "mild_success": "You manage one mouthful.",
             "success": "It stings, but everyone's delighted.",
-            "critical_success": "It turns out they used leek. Best dinner in centuries.",
+            "critical_success": "It turns out they used leek. Best dinner since you grew the fangs.",
             "difficulty": "hard",
             "checks": {
                 "health": 1,

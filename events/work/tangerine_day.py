@@ -8,13 +8,13 @@
 EVENT = {
     "id": "work_tangerine_day",
     "title": "Tangerine Day",
-    "description": "Remember 'a haunted tangerine in a gilet'? The whole company does. HR has made it an official annual Tangerine Day. There are bunting, orange squash and a banner with your name on it.\n\nThe CEO is coming. In the gilet.",
+    "description": "Remember 'a haunted tangerine in a gilet'? The whole company does. HR has made it an official annual Tangerine Day. There are bunting, orange squash and a banner with your name on it.\n\nThe CEO is coming. The gilet has been got out specially.",
     "stages": [
         "young_adult",
         "adult",
     ],
     "conditions": {
-        "income": {"min": 1},
+        "flags": ["has_job"],
     },
     "once": True,
     "after": {
@@ -47,6 +47,20 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "work_reply_all",
+                                "option": "double_down",
+                                "outcome": "critical_success",
+                            }
+                        ]
+                    },
+                    "critical_success": "The CEO weeps with laughter, announces he has been haunted for years and makes you Head of Morale for life. Nobody has ever been headed at morale so hard.",
+                },
+            ],
         },
         {
             "label": "Present him with a new gilet",

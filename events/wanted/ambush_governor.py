@@ -26,7 +26,7 @@ EVENT = {
         },
         {
             "label": "Offer her the damson recipe",
-            "description": "You wrote it on your arm. It's still there.",
+            "description": "You copied it on to your arm on the way out. It's still there.",
             "critical_success": "It's missing one ingredient, and you know which. She copies it down with shaking hands. The matter is closed for good.",
             "success": "She reads your elbow twice, nods and folds up the deckchair. You're no longer wanted.",
             "mild_success": "She says it needs more lemon, but it's a start. You're no longer wanted.",

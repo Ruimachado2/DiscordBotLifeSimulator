@@ -38,7 +38,7 @@ EVENT = {
             "mild_success": "You miss rule seven, but Kevin doesn't seem to notice.",
             "mild_failure": "You misread a rule and mist Kevin twice. He looks soggy but resigned.",
             "failure": "Rule nine says 'never touch'. You touched. Kevin has opinions.",
-            "critical_failure": "Rule eleven says 'do not name the stick insect'. You named him Brian, and everyone is very serious about it.",
+            "critical_failure": "Rule eleven says 'do not name the stick insect'. You renamed him Brian, and everyone is very serious about it.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S", "social": "-XS"},

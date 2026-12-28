@@ -18,7 +18,7 @@ EVENT = {
             "success": "You do nothing at all for a day, perfectly. The pollen throws itself at the glass in vain.",
             "mild_success": "A mostly quiet day, with some sneezes from the corner where the window does not quite close.",
             "mild_failure": "You discover the window you forgot. The pollen has been waiting for this moment.",
-            "failure": "You shut the windows but the cat comes in covered in it. You sneeze at the cat. The cat is offended.",
+            "failure": "You shut the windows but a neighbour's cat gets in, covered in it. You sneeze at the cat. The cat is offended.",
             "critical_failure": "You seal the room and run out of tissues at the same time. You have to use a tea towel, then a different tea towel.",
             "checks": {"health": 1},
             "effects": {"health": "+S", "stress": "-M"},

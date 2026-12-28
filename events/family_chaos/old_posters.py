@@ -10,6 +10,16 @@ EVENT = {
             "min": 1,
         },
         "flags": ["signed_rockstar"],
+        # Old enough for school (about 7 days a year at this age).
+        "not_happened": [
+            {
+                "event": "rel_baby_question",
+                "option": "let_s_have_a_baby",
+                "outcome": "win",
+                "within_days": 56,
+            },
+            {"event": "rel_surprise_twins", "within_days": 56},
+        ],
     },
     "options": [
         {

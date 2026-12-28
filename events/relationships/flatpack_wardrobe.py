@@ -22,7 +22,7 @@ EVENT = {
             "mild_success": "The wardrobe stands, though the doors open on their own at night. You both agree it's charming.",
             "mild_failure": "You build it inside out. The shelves are on the outside. {partner} hangs their coats on it anyway, sulking.",
             "failure": "The finished wardrobe is a bookcase. The instructions were for a bookcase. They have always been for a bookcase.",
-            "critical_failure": "The wardrobe collapses as you step back to admire it. Inside it is the cat, who is unharmed and furious.",
+            "critical_failure": "The wardrobe collapses as you step back to admire it. Inside it is {partner}, who is unharmed and furious.",
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "friend_flat_pack_wardrobe"}]},

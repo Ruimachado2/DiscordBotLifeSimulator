@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   post_forty_years_late [post_office/forty_years_late.py]: deliver_it_yourself on a win (in 3 to 9 days)
+#   post_forty_years_late [post_office/forty_years_late.py]: deliver_it_yourself on mild success or high success (in 3 to 9 days)
 # --- End of story links ---
 
 # Number Nine Knocks
@@ -10,7 +10,7 @@ EVENT = {
     "after": {
         "event": "post_forty_years_late",
         "option": "deliver_it_yourself",
-        "outcome": "win",
+        "outcome": ["mild_success", "success"],
         "in_days": [3, 9],
     },
     "once": True,

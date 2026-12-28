@@ -17,8 +17,8 @@ EVENT = {
         {
             "label": "Charm the landlord",
             "description": "Be memorable. Be lovely.",
-            "critical_success": "The landlord loves you so much he knocks fifty pounds off the rent and gives you his mother's casserole recipe. The house is yours.",
-            "success": "You make the landlord laugh, and he picks you over the lunchbox girl. You're in.",
+            "critical_success": "The landlord loves you so much he knocks fifty pounds off the rent and gives you his mother's casserole recipe. The house is yours, come September.",
+            "success": "You make the landlord laugh, and he picks you over the lunchbox girl. You're in, as soon as this year's lot move out.",
             "mild_success": "The landlord remembers you as 'the one with the nice scarf'. It's a start.",
             "mild_failure": "The landlord likes you, but he likes the girl with the laminated CV more.",
             "failure": "You say 'cheers, mate' to the landlord's mother by mistake, and she sits on you, verbally.",
@@ -31,7 +31,7 @@ EVENT = {
         {
             "label": "Sprint to the front",
             "description": "It's a race. You're fast.",
-            "critical_success": "You vault a wheelie bin and a pushchair and reach the front first. The crowd applauds. The landlord cries and hands you the keys.",
+            "critical_success": "You vault a wheelie bin and a pushchair and reach the front first. The crowd applauds. The landlord cries and promises you the keys for next year.",
             "success": "You outrun everyone to the door, and the landlord, impressed, signs you up on the spot.",
             "mild_success": "You get to second place. A rough second place, but still second.",
             "mild_failure": "You trip on a bin and finish fourteenth with a grazed knee.",
@@ -44,8 +44,8 @@ EVENT = {
         {
             "label": "Give up and look online",
             "description": "There must be somewhere else.",
-            "critical_success": "You find a lovely flat with a bay window and a cat, ten minutes away, for less rent. The cat likes you instantly.",
-            "success": "After an hour of scrolling, you find a nice room with decent housemates. It's a good one.",
+            "critical_success": "You find a lovely flat for next year with a bay window and a cat, for less rent. The cat likes you instantly.",
+            "success": "After an hour of scrolling, you find a nice room for next year, with decent housemates. It's a good one.",
             "mild_success": "You find a room that's fine. A bit damp, but fine.",
             "mild_failure": "Every listing is a cupboard, and one is described as a 'cosy storage solution'.",
             "failure": "You email six landlords. Four don't reply and two reply in capital letters.",
@@ -57,8 +57,8 @@ EVENT = {
         {
             "label": "Team up with the queue",
             "description": "Sixty people could rent a castle.",
-            "critical_success": "You rally the queue into one mega-household and rent a crumbling mansion with a turret. Sixty housemates. One bathroom. Pure joy.",
-            "success": "You gather nine people and rent a big house together. It becomes a lovely, noisy home.",
+            "critical_success": "You rally the queue into one mega-household and sign up for a crumbling mansion with a turret. Sixty housemates. One bathroom. You can't wait for next year.",
+            "success": "You gather nine people and sign for a big house together. Next year is going to be lovely, and noisy.",
             "mild_success": "You get four people interested. You'll be sharing a bathroom with strangers, but with friendly ones.",
             "mild_failure": "Everybody agrees in principle and nobody signs a thing. Two of them take your biscuits.",
             "failure": "The group argues about bedrooms for an hour and splits into three factions, none of whom speak to you.",

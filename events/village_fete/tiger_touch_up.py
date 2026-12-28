@@ -42,7 +42,8 @@ EVENT = {
                             {
                                 "event": "fete_chair_dries_out",
                                 "option": "offer_to_take_your_turn_in_the_stocks",
-                                "outcome": "any",
+                                # On a natural 20 every sponge misses.
+                                "outcome": ["loss", "mild_success", "success"],
                             }
                         ]
                     },

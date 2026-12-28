@@ -20,7 +20,7 @@ EVENT = {
             "label": "Microwave it back to normal",
             "description": "One last spin, on full power.",
             "critical_success": "Ding! Everything snaps back into place, your nan returns to normal with a bag of sweets for you, and the microwave plays a little victory tune.",
-            "success": "You put the whole timeline on full power for two minutes. Ding! The knight, the dinosaur and your young nan all pop back to where they belong. The microwave gives a satisfied sigh and becomes an ordinary microwave forever.",
+            "success": "You put the whole timeline on full power for two minutes. Ding! The knight, the dinosaur and your young nan all pop back to where they belong. The microwave gives a satisfied sigh and goes back to doing soup, for now.",
             "mild_success": "The timeline is mostly fixed. The dinosaur and the knight are gone, but your nan stays aged nine until the weekend.",
             "mild_failure": "Nearly fixed. Everything goes back except the knight, who now lives in your shed and calls you 'my liege'.",
             "failure": "Full power was too much. Everything is fixed, except your house is now located in the year 3000 and the neighbours are polite robots who keep trying to recycle you.",

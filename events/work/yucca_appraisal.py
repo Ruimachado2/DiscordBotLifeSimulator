@@ -8,13 +8,13 @@
 EVENT = {
     "id": "work_yucca_appraisal",
     "title": "Your Appraisal with the Yucca",
-    "description": "You've been the yucca's trusted deputy for a while now, and it's appraisal time. You sit across from the pot in Meeting Room Two. There is a form. There is a long silence.\n\nHR says the yucca 'likes to let people fill the space'.",
+    "description": "The yucca has been your boss for a while now, and it's appraisal time. You sit across from the pot in Meeting Room Two. There is a form. There is a long silence.\n\nHR says the yucca 'likes to let people fill the space'.",
     "stages": [
         "young_adult",
         "adult",
     ],
     "conditions": {
-        "income": {"min": 1},
+        "flags": ["has_job"],
     },
     "once": True,
     "after": {
@@ -62,6 +62,9 @@ EVENT = {
             "effects": {
                 "money": "+M",
                 "happiness": "+S",
+            },
+            "sets": {
+                "income": "+2",
             },
             "failure_effects": {
                 "happiness": "-S",

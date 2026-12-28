@@ -81,7 +81,7 @@ EVENT = {
             "mild_success": "You nap, wake up stiff, and get up with a groan. No harm done.",
             "mild_failure": "You wake up in the dark, stiff all over.",
             "failure": "A night on the hall floor does your back no favours at all.",
-            "critical_failure": "The cat sleeps on your chest all night. You can't breathe, but you don't want to disturb it.",
+            "critical_failure": "A neighbour's cat gets in and sleeps on your chest all night. You can't breathe, but you don't want to disturb it.",
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"stress": "-S"},

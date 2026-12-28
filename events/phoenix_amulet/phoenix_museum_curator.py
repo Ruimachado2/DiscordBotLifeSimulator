@@ -81,6 +81,7 @@ EVENT = {
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+M"},
             "sets": {"flags": ["-item_artefact_baffling"]},
+            "money_gained": {"critical_success": "+L"},
         },
     ],
 }

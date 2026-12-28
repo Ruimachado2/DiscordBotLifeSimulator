@@ -15,7 +15,7 @@ EVENT = {
             "success": "You say yes to the envelope. The envelope seems pleased.",
             "mild_success": "You say yes out loud, to nobody. Somebody says 'good'.",
             "mild_failure": "You polish the bowl off it. They'll send another.",
-            "failure": "You practise your manners on the cat. It tuts.",
+            "failure": "You practise your manners on a neighbour's cat. It tuts.",
             "critical_failure": "You sit on the spoon. It's in the envelope of your trousers now, for good.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},

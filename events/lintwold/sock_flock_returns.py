@@ -8,7 +8,7 @@
 EVENT = {
     "id": "lintwold_socks_come_back",
     "title": "Lost Things Come Back",
-    "description": "'Told you,' says the shepherd. The flock you set loose has come back over the lint hills, and it hasn't come alone. There are thousands more socks now, and behind them a single, enormous, furious tumble-dryer sheet.",
+    "description": "'Lost things come back,' says the shepherd. The flock you set loose has come back over the lint hills, and it hasn't come alone. There are thousands more socks now, and behind them a single, enormous, furious tumble-dryer sheet.",
     "place": "lintwold",
     "once": True,
     "after": {

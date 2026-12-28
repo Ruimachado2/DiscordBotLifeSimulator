@@ -21,10 +21,10 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["elected_councillor"]},
-                    "success": "Your timing is perfect and the prize is yours. Maureen checks your card twice, out of respect for a former councillor, then smiles.",
-                    "mild_failure": "You shout one number early. Jean mutters that this is exactly what you were like on the council.",
+                    "success": "Your timing is perfect and the prize is yours. Maureen checks your card twice, out of respect for the council, then smiles.",
+                    "mild_failure": "You shout one number early. Jean mutters that this is exactly what you're like on the council.",
                     "failure": "Your card has the wrong number on it. 'And that,' says Maureen, 'is why some of us didn't vote for you.'",
-                    "critical_success": "A perfect card. Maureen asks if you'd like to open the hall extension you never quite got built. You wave regally with a tin of biscuits.",
+                    "critical_success": "A perfect card. Maureen asks if you'd like to open the hall extension you still haven't quite got built. You wave regally with a tin of biscuits.",
                 },
                 {
                     "conditions": {

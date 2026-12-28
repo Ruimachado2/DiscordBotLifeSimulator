@@ -27,8 +27,8 @@ EVENT = {
                     "conditions": {
                         "happened": [{"event": "neighbour_hedge_war", "option": "lean_into_it"}]
                     },
-                    "mild_failure": "He keeps hold, and the whole field hears you both arguing about the hedge with your nose in it.",
-                    "failure": "You pull the wrong lead and silence the brass band, just in time for everyone to hear 'and that nose!'.",
+                    "mild_failure": "He keeps hold, and the whole field hears about the hedge Clive clipped into you, nose and all.",
+                    "failure": "You pull the wrong lead and silence the brass band, just in time for everyone to hear 'and Clive got the nose just right!'.",
                 }
             ],
         },

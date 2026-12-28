@@ -61,12 +61,6 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "school_cheese_trip"}]},
-                    "success": "Halfway through, Clive from the school trip walks in, weeps at your Stilton and stays all night. The society has never been so learned.",
-                    "mild_success": "You pass off a lot of Clive's curd facts as your own. It goes down well.",
-                    "failure": "The smell takes you straight back to the vat on the school trip, and you set off the fire alarm getting out.",
-                },
-                {
                     "conditions": {
                         "happened": [
                             {
@@ -77,6 +71,21 @@ EVENT = {
                         ]
                     },
                     "success": "Everything Clive told you at the factory comes flooding back. You're the toast of the society.",
+                },
+                {
+                    "conditions": {
+                        "happened": [{"event": "school_cheese_trip"}],
+                        # They never saw Clive or the vat from the coach.
+                        "not_happened": [
+                            {
+                                "event": "school_cheese_trip",
+                                "option": "sit_at_the_back_of_the_coach",
+                            }
+                        ],
+                    },
+                    "success": "Halfway through, Clive from the school trip walks in, weeps at your Stilton and stays all night. The society has never been so learned.",
+                    "mild_success": "You pass off a lot of Clive's curd facts as your own. It goes down well.",
+                    "failure": "The smell takes you straight back to the vat on the school trip, and you set off the fire alarm getting out.",
                 },
             ],
         },

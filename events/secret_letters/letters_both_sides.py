@@ -13,7 +13,7 @@
 EVENT = {
     "id": "letters_both_sides",
     "title": "Both Sides of the Correspondence",
-    "description": "It's been a week. You're writing to yourself twice a day.\n\nThis morning you were hurt by something you'd said. You've demanded an apology, and you aren't sure you'll give yourself one. They've fallen out about whether milk goes in first. You're on both sides. You've ink on your ear.\n\n{baker} wants hers by noon, and {neighbour} is at the gate with his watch out.",
+    "description": "It hasn't taken long. You're already writing to yourself twice a day.\n\nThis morning you were hurt by something you'd said. You've demanded an apology, and you aren't sure you'll give yourself one. They've fallen out about whether milk goes in first. You're on both sides. You've ink on your ear.\n\n{baker} wants hers by noon, and {neighbour} is at the gate with his watch out.",
     "followup_only": True,
     "faction": "neighbours",
     "conditions": {
@@ -45,18 +45,18 @@ EVENT = {
     "options": [
         {
             "label": "Keep the story straight",
-            "description": "Yacht. Madeira. Captain. Was there a squid?",
+            "description": "Who's been to Madeira? Was there a squid?",
             "conduct": "shifty",
             "conditions": {
                 "flags": [
                     "letters_lie",
                 ],
             },
-            "critical_success": "You bring the yacht, the squid and the count together in a single paragraph, and give them all up for love. They want to meet. You could have been a novelist.",
-            "success": "You've made a chart, with string. Not one slip. They want to meet, and you've got to break it to them about the yacht.",
+            "critical_success": "You bring every last fib together in a single paragraph, and have them all given up for love. They want to meet. You could have been a novelist.",
+            "success": "You've made a chart, with string. Not one slip. They want to meet, and sooner or later somebody's got to break it to them about the sea.",
             "mild_success": "You get all the facts in the right order, more or less. They're longing to meet each other, whoever they are.",
             "mild_failure": "You've crossed out Madeira and put Margate. While you're worrying about that you post them the wrong way round.",
-            "failure": "You've sent the yacht to the bottom and then invited him aboard. In the panic you put both letters through the wrong doors.",
+            "failure": "You've sunk the boat in one letter and gone sailing in the next. In the panic you put both letters through the wrong doors.",
             "critical_failure": "There was a squid, and you've married it. You've no idea who's writing to whom. Both letters go through the wrong doors.",
             "checks": {
                 "intelligence": 1,
@@ -72,19 +72,19 @@ EVENT = {
         },
         {
             "label": "Take the lies out, one at a time",
-            "description": "A leak in the yacht. A smaller sea.",
+            "description": "A leak in the boat. A smaller sea.",
             "conduct": "honest",
             "conditions": {
                 "flags": [
                     "letters_lie",
                 ],
             },
-            "critical_success": "You take away every lie, and what's left is better. They'd both been waiting to say that they'd made it up. They want to meet.",
-            "success": "You sink the yacht in one line. 'I'm glad,' she has you write back. 'I'm not good with boats.' They want to meet.",
+            "critical_success": "You take away every lie, and what's left is better. They'd both rather hoped that it would be. They want to meet.",
+            "success": "You sink the boat in one line. 'I'm glad,' you're asked to write back. 'I'm not good with boats.' They want to meet.",
             "mild_success": "By Thursday there's no yacht and no captain, just two people who like the same sort of rain. They want to meet.",
-            "mild_failure": "You get rid of the yacht, but he's bought the hat. In the fuss you mix up the envelopes.",
+            "mild_failure": "You get rid of the sea, but he's already bought the hat. In the fuss you mix up the envelopes.",
             "failure": "You confess to the wrong one. To put it right you write two more, and post them the wrong way round.",
-            "critical_failure": "You take out so many that there's only 'Dear' left. You post a lot of blank paper through the wrong doors.",
+            "critical_failure": "You take out so many that there's hardly anything left but 'Dear'. You post it through the wrong doors, twice.",
             "checks": {
                 "intelligence": 1,
                 "social": 1,
@@ -155,7 +155,7 @@ EVENT = {
             "success": "The two hands start finishing each other's sentences. They want to meet.",
             "mild_success": "Your left hand's a bit gruff, which suits him. They want to meet.",
             "mild_failure": "They're both fine. You just can't tell which hand was which. You guess, and it's wrong.",
-            "failure": "One's in mirror writing, and the other's a drawing of a horse. You put them through the wrong doors.",
+            "failure": "One's in mirror writing, and the other's signed with a drawing of a horse. You put them through the wrong doors.",
             "critical_failure": "Your left hand has opinions. It proposes. To the bin men. Both letters go through the wrong doors.",
             "checks": {
                 "fitness": 1,

@@ -62,7 +62,7 @@ EVENT = {
             "mild_success": "He's pleased to see you, and keeps your scarf.",
             "mild_failure": "He's in a meeting. He's in it for three hours.",
             "failure": "Reception won't let you in without a lanyard. The goat has yours.",
-            "critical_failure": "He headbutts you out of the building again, for old times' sake.",
+            "critical_failure": "He headbutts you out of the building. His assistant says it means he's busy.",
             "checks": {
                 "social": 1,
             },

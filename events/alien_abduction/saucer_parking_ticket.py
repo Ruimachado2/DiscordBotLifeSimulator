@@ -6,7 +6,7 @@ EVENT = {
     "title": "Double Yellow Lines, Triple Yellow Moons",
     "description": (
         "A saucer is hovering across the end of your drive, right over the dropped "
-        "kerb, so you're well and truly blocked in. It's very quiet and very shiny. "
+        "kerb, so nothing with wheels is getting in or out. It's very quiet and very shiny. "
         "Somebody has already tucked a parking ticket under one of its landing legs.\n\n"
         "You're running late, and the ticket is in your handwriting. You didn't write it."
     ),
@@ -94,7 +94,7 @@ EVENT = {
             "description": "You've had lessons. Round the back of the Moon.",
             "conditions": {"experiences": ["saucer_pilot"]},
             "critical_success": "You reverse it into a space the size of a bath, first go. The owner comes out applauding and pays you to teach their cousin.",
-            "success": "Mirror, signal, hover. You move it round the corner and get to work early.",
+            "success": "Mirror, signal, hover. You move it round the corner and are early for once.",
             "mild_success": "You move it, but now it's across someone else's drive.",
             "mild_failure": "The handbrake is in a place you don't have.",
             "failure": "You take out the gate post on lift-off.",

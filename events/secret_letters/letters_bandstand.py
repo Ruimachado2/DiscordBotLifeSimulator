@@ -48,7 +48,7 @@ EVENT = {
         {
             "label": "Say nothing at all",
             "description": "It isn't your turn any more.",
-            "critical_success": "You say nothing, and {baker} says 'I know who it was. I've known since the bins.' He says, 'I know. I've got it written down.' You go and feed the goose.",
+            "critical_success": "You say nothing, and {baker} says, 'I'd have known you anywhere.' 'Number 14,' he says. 'I've got it written down.' You go and feed the goose.",
             "success": "You take a step back, and another. By the time you're at the gate they're both talking at once.",
             "mild_success": "There's a very long pause. 'Your trellis,' he says at last, 'is within the permitted height.' She sits down next to him.",
             "mild_failure": "You say nothing, and sneeze. They each think that it was the other one laughing.",
@@ -89,20 +89,34 @@ EVENT = {
             },
         },
         {
-            "label": "Tell them about the yacht",
-            "description": "There isn't one. There's no captain either.",
+            "label": "Tell them what you made up",
+            "key": "tell_them_about_the_yacht",
+            "description": "There's no yacht. There's no captain, either.",
             "conduct": "honest",
             "conditions": {
                 "flags": [
                     "letters_lie",
                 ],
             },
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "letters_pemberton_asks",
+                                "option": "give_him_a_past",
+                            },
+                        ],
+                    },
+                    "mild_success": "'I did wonder about the sea,' says {baker}. 'You go green on the kerb.' He gives her the carnation.",
+                },
+            ],
             "critical_success": "They look at each other's shoes, and then at each other. 'I made up the bit about liking hedges,' says {baker}. 'I made up the bit about disliking you,' he says.",
             "success": "'I get sick on the pedalos,' he says. 'So do I,' says {baker}. You've never seen two people so relieved.",
-            "mild_success": "'I did wonder,' says {baker}, 'about the squid.' He gives her the carnation.",
+            "mild_success": "'I did wonder,' he says, 'where you'd moor it.' He gives her the carnation.",
             "mild_failure": "They take it politely, in the way that people do just before they leave.",
-            "failure": "'No yacht?' says {neighbour}. 'No captain?' says {baker}. You've broken two hearts with one boat.",
-            "critical_failure": "{neighbour} was so looking forward to the yacht. He's brought a rope. They both go home, not together.",
+            "failure": "'No sea at all?' says {neighbour}. 'Not even a small one?' says {baker}. You've broken two hearts with one boat.",
+            "critical_failure": "{neighbour} had come to believe in the boat. He's brought a rope. They both go home, not together.",
             "checks": {
                 "social": 1,
             },

@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "family_gravy_secret",
+    "once": True,
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Secret Gravy",
     "description": (
@@ -61,7 +62,7 @@ EVENT = {
             "critical_success": "Your gravy is stunning. Nan tastes it, goes very quiet and says only: 'It needs a bit of cow.' You get a standing ovation.",
             "success": "Your gravy is good, rich and from scratch. Dinner goes well, and nobody can tell it isn't from the cow.",
             "mild_success": "Your gravy is a bit thin, but people are kind. Nan eats three helpings and says it's 'interesting'.",
-            "mild_failure": "Your gravy has the colour of dishwater. Most people use it sparingly, and the cat won't touch it.",
+            "mild_failure": "Your gravy has the colour of dishwater. Most people use it sparingly, and Nan's cat won't touch it.",
             "failure": "The gravy goes lumpy and then burns. Nan quietly adds a spoon of the cow when no one is watching.",
             "critical_failure": "You set off the smoke alarm twice. The family eats a dry roast in a cloud of black smoke and Nan holds the tin behind her back.",
             "checks": {"intelligence": 1, "health": 1},

@@ -40,14 +40,14 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"children": {"max": 0}},
-                    "failure": "He stays up, you go down, and somebody else's child asks loudly who you even belong to.",
+                    "failure": "He stays up, you go down, and a child you have never seen before shouts 'that's not anybody's parent' at the top of their voice.",
                 }
             ],
             "critical_success": "He goes down in a graceful roll, you stride on to victory, and the parents agree he had it coming.",
             "success": "He stumbles, you win, and he mutters about 'sportsmanship' for the rest of the afternoon.",
             "mild_success": "He wobbles but stays upright. You still beat him, mostly out of nerves.",
             "mild_failure": "You mean to trip him but trip yourself. He steps over you with a polite nod.",
-            "failure": "He stays up, you go down, and a child you have never seen before shouts 'that's not anybody's parent' at the top of their voice.",
+            "failure": "He stays up, you go down, and somebody else's child asks loudly who you even belong to.",
             "critical_failure": "He falls, you fall, and the pair of you take out the finishing tape and the headteacher. You are both disqualified.",
             "checks": {"social": 1, "fitness": 1},
             "effects": {"happiness": "+M", "social": "-S"},

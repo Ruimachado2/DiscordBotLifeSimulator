@@ -72,7 +72,7 @@ EVENT = {
             "mild_success": "They leave you alone, mostly. One stays behind to watch you. It sits there every morning, judging.",
             "mild_failure": "Your washing line becomes their meeting place. You stop hanging out washing.",
             "failure": "Your front door is now a white door. It used to be blue.",
-            "critical_failure": "The pigeons build a nest in your chimney, your gutters and your hood while you're wearing it. You have to move house.",
+            "critical_failure": "The pigeons build a nest in your chimney, your gutters and your hood while you're wearing it. You let them keep the coat and buy another.",
             "checks": {"stress": -1},
             "effects": {"stress": "-XS"},
             "failure_effects": {"happiness": "-M", "money": "-S"},
@@ -84,7 +84,7 @@ EVENT = {
                         ]
                     },
                     "success": "Word is you've seen off a man in a beige cape. After a week of glaring, the pigeons find someone else.",
-                    "failure": "The pigeons were talking to a man in beige. Your car is now a white car.",
+                    "failure": "The pigeons were talking to a man in beige. Your gate is now a white gate.",
                 },
                 {
                     "conditions": {
@@ -97,7 +97,7 @@ EVENT = {
                         ]
                     },
                     "success": "Word is you've seen off a man in a beige cape. After a week of glaring, the pigeons find someone else.",
-                    "failure": "The pigeons were talking to a man in beige. Your car is now a white car.",
+                    "failure": "The pigeons were talking to a man in beige. Your gate is now a white gate.",
                 },
             ],
         },

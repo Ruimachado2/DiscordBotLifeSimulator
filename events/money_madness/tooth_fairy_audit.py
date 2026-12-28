@@ -38,7 +38,7 @@ EVENT = {
             "success": "Your argument is sound and the debt is wiped. Somebody scribbles 'sorry' on the back.",
             "mild_success": "The case is dropped, though they say they will 'keep an eye on you'.",
             "mild_failure": "The dispute goes to a tribunal of mice. They are inconclusive.",
-            "failure": "The fairy auditor has photographic evidence of a tooth under your pillow in 1998. It was a pea.",
+            "failure": "The fairy auditor has photographic evidence of a tooth under your pillow when you were six. It was a pea.",
             "critical_failure": "The tribunal finds you guilty of 'suspected pea fraud'. You are asked to submit a longer statement.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"stress": "+S", "happiness": "+XS"},

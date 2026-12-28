@@ -7,5 +7,5 @@ Flags used by the cards in the affairs category. 2 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `open_relationship` |  | `affair_caught`, `affair_playing_the_field`, `affair_wandering_eye`, `reaction_partner_smells_perfume` | `affair_open_invitation` | `affair_open_invitation` | `affair_caught`, `affair_secret_admirer`, `affair_ultimatum`, `affair_wandering_eye`, `reaction_partner_smells_perfume` |
+| `open_relationship` |  | `affair_caught`, `affair_playing_the_field`, `affair_wandering_eye`, `reaction_partner_smells_perfume` | `affair_open_invitation` | `affair_open_invitation` | `affair_caught`, `affair_double_booked`, `affair_secret_admirer`, `affair_ultimatum`, `affair_wandering_eye`, `reaction_partner_smells_perfume` |
 | `partner_forgave` |  | `affair_caught` |  |  | `affair_caught` |

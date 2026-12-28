@@ -6,7 +6,8 @@ EVENT = {
     "description": (
         "The power has gone off across the whole street. No telly, no "
         "internet, no light, just candles and the board games cupboard.\n\n"
-        "Within an hour, the house has gone feral. Someone is building a "
+        "Two neighbours come round to borrow a candle, and bring everyone "
+        "they know. Within an hour, the house has gone feral. Someone is building a "
         "fort out of sofa cushions. Someone has found a 1970s game called "
         "'Mortgage!' and is taking it very seriously."
     ),
@@ -35,7 +36,7 @@ EVENT = {
             ],
             "label": "Build the ultimate cushion fort",
             "description": "Every cushion. Every blanket. Every chair.",
-            "critical_success": "Your fort is so magnificent that the neighbours come round to see it by torchlight. They bring biscuits and stories.",
+            "critical_success": "Your fort is so magnificent that the rest of the street comes round to see it by torchlight. They bring biscuits and stories.",
             "success": "The fort is cosy and impressive. You all fall asleep in it, happy.",
             "mild_success": "The fort is solid until someone sneezes. Then it isn't.",
             "mild_failure": "The fort collapses the moment you get inside. You're trapped under the cushions until the morning.",

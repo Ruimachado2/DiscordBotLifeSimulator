@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   strange_mood_fell [strange_moods/fell_mood.py]: any option (next day)
+#   strange_mood_fell [strange_moods/fell_mood.py]: any option except hide_every_sharp_object_and_call_their_mum (next day); hide_every_sharp_object_and_call_their_mum on a loss (next day)
 # --- End of story links ---
 
 # The end of the fell mood: a cursed artefact, madness, or worse.
@@ -193,7 +193,7 @@ EVENT = {
         {
             "label": "Give them the run of the kitchen",
             "description": "A baker in a mood wants one material: all of the butter.",
-            "critical_failure": "They ice the cat, then the walls, and have gone quite mad.",
+            "critical_failure": "They ice a neighbour's cat, then the walls, and have gone quite mad.",
             "failure": "It collapses, and something in them collapses with it.",
             "mild_failure": "It sinks. They sit beside it for a long time.",
             "mild_success": "A very good, slightly lopsided nine-tier cake.",

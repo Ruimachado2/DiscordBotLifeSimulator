@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Call it a technicality",
             "description": "You're still here.",
-            "critical_failure": "{partner} agrees it's a technicality and takes the house.",
+            "critical_failure": "{partner} agrees, says the marriage was one too, and has moved out by teatime.",
             "failure": "A frosty week follows.",
             "mild_failure": "They want it in writing.",
             "mild_success": "Fair enough, they say.",

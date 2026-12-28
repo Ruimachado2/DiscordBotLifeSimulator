@@ -68,7 +68,7 @@ EVENT = {
         },
         {
             "label": "Declare victory for the street",
-            "description": "The saucer is bashed, the swan is back and the street hasn't surrendered.",
+            "description": "The saucer is bashed, the tea urn will live and the street hasn't surrendered.",
             "conditions": {"flags": ["war_side_street"]},
             "critical_success": "You stand on a bin and declare victory. The street roars, the saucer sulks, and Znarf, by the end, is packing his bags.",
             "success": "You declare victory, and the aliens, grudgingly, agree. They start to pack their things.",
@@ -88,7 +88,7 @@ EVENT = {
             "description": "The street has no more bunting and no more nerve. The saucer, slightly bashed, is still there.",
             "conditions": {"flags": ["war_side_aliens"]},
             "critical_success": "You declare victory on the saucer's own tannoy. The aliens cheer, the street sulks, and Znarf gives you a medal that plays a tune.",
-            "success": "You declare victory, and the street, grudgingly, concedes. They hand over the swan, and a spare key.",
+            "success": "You declare victory, and the street, grudgingly, concedes. They hand over the tea urn, and a spare key.",
             "mild_success": "You declare victory, and the street says 'if we must'. It's the best you'll get.",
             "mild_failure": "You declare victory, but the street says 'over our dead bodies'. Which is a bit much.",
             "failure": "You declare victory, but the street declares it back, in a rather louder voice. It's a standoff.",

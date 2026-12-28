@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Out-petty the goddess",
-            "description": "Velcro shoes. A flask. Walk to work.",
+            "description": "Velcro shoes. A flask. Go everywhere on foot.",
             "critical_success": "You win so thoroughly that Grizelda laughs despite herself. You're still enemies, but respected ones.",
             "success": "Velcro shoes, a thermos, a bike. She can't touch you. You feel smug all day.",
             "mild_success": "You beat her on the shoes and the tea, but not the traffic lights.",

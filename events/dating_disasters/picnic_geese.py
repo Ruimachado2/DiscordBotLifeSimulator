@@ -86,7 +86,7 @@ EVENT = {
             "critical_success": "The café owner gives you the window table and free cake. You watch the geese sulk outside and laugh until closing time.",
             "success": "You eat strawberries in the café while the geese glare through the window. It's honestly very romantic.",
             "mild_success": "You get inside, but one goose gets in with you and sits at the next table. It orders nothing.",
-            "mild_failure": "The café is closed. You eat the picnic in the car while the geese stand on the bonnet.",
+            "mild_failure": "The café is closed. You eat the picnic in its porch while the geese stand on the step and watch.",
             "failure": "The geese follow you into the café. The café is now a goose café. Prices go up.",
             "critical_failure": "The geese follow you home. They are still in your garden. They have started a family.",
             "checks": {"stress": -1},

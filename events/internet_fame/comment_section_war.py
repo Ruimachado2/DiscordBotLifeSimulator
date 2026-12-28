@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "net_spoon_war",
+    "once": True,
     "title": "The Great Spoon Debate",
     "description": (
         "A stranger called xX_SoupLord_Xx replied to your post on "

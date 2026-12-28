@@ -70,7 +70,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You've competed with a goat for your own job and you know their tricks. You never break eye contact, and the hall gives it to you.",
+                    "success": "You've had a goat after your job before and you know their tricks. You never break eye contact, and the hall gives it to you.",
                     "mild_success": "You remember Bartleby and keep your notes well out of reach.",
                     "failure": "You have a flashback to Bartleby in his tiny tie and shout 'not again'. The microphone is on.",
                 },

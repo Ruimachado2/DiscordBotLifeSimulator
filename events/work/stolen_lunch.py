@@ -20,7 +20,17 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S", "social": "-XS"},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "work_goose_intern"}]},
+                    "conditions": {
+                        "happened": [{"event": "work_goose_intern"}],
+                        "not_happened": [
+                            {
+                                "event": "work_goose_intern",
+                                "option": "report_him_to_hr",
+                                "outcome": ["big_win", "critical_failure"],
+                            },
+                            {"event": "work_goose_intern_reference"},
+                        ],
+                    },
                     "success": "The trap catches three small feathers and a full confession from Accounts, who were framing the goose.",
                     "mild_success": "You catch the intern. He is unrepentant, but he does leave the crusts.",
                     "failure": "You catch the goose, who has a lanyard and rights. HR sides with the lanyard.",

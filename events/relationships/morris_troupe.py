@@ -88,7 +88,7 @@ EVENT = {
             "label": "Juggle the flaming sticks",
             "description": "On the unicycle, obviously.",
             "conditions": {"experiences": ["juggling"]},
-            "critical_success": "You juggle five burning sticks on one wheel. The Bells of Doom kneel. {partner} proposes all over again, or for the first time.",
+            "critical_success": "You juggle five burning sticks on one wheel. The Bells of Doom kneel. {partner} tells the whole field they saw you first.",
             "success": "Not one stick falls. {partner} tells everyone 'that one's mine'.",
             "mild_success": "You keep them all up, at the cost of one eyebrow.",
             "mild_failure": "A stick lands in the cider tent.",

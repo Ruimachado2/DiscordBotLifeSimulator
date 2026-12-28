@@ -54,7 +54,7 @@ EVENT = {
             "critical_failure": "You use permanent marker by mistake. Your pigeon will be with you until spring.",
             "text_variants": [
                 {
-                    "conditions": {"flags": ["has_job"]},
+                    "conditions": {"age": {"min": 18}},
                     "failure": "Your old art teacher spots it at the bus stop, gives it a C and writes to everyone who ever gave you a certificate. Your qualifications take the hit.",
                 }
             ],

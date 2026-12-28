@@ -24,8 +24,8 @@ EVENT = {
             "critical_success": "You don't even break step. Behind you, four lanes of drivers clap with their horns.",
             "success": "You go between a caravan and a hearse, and both of them wave.",
             "mild_success": "You make it, hands on knees, on the right side of the kerb.",
-            "mild_failure": "You get over by lanes, one at a time, shouting 'sorry' in each. Your bag bursts in lane three.",
-            "failure": "You make it across on the bonnet of a milk float. Whatever you were carrying hasn't.",
+            "mild_failure": "You get over by lanes, one at a time, shouting 'sorry' in each. If you'd a bag, it bursts in lane three.",
+            "failure": "You make it across on the bonnet of a milk float. Any bag you had goes on with the milk.",
             "critical_failure": "You run for it. The number 9 is on time, for once.",
             "checks": {
                 "fitness": 1,
@@ -55,7 +55,7 @@ EVENT = {
             "mild_success": "Enough of them stop. You nod at each one, as if this were arranged.",
             "mild_failure": "They stop. Then they want to know why. You hand out whatever food you've got until they go.",
             "failure": "A cyclist high-fives the hand at speed. You go across backwards, and any lunch goes across in several directions.",
-            "critical_failure": "You hold up your hand, and four hundred people miss a meeting because of you. One of them gets out and takes your bag.",
+            "critical_failure": "You hold up your hand, and four hundred people miss a meeting because of you. One of them gets out and confiscates any sandwiches.",
             "checks": {
                 "social": 1,
             },
@@ -84,7 +84,7 @@ EVENT = {
             "critical_success": "Pat raises the pole. Lorries bow on their brakes. An old man winds his window down and says 'Miss?'",
             "success": "Pat raises the pole and the ring road falls silent. 'Come along,' she says.",
             "mild_success": "Pat steps out. That's all. She just steps out.",
-            "mild_failure": "Pat gets you over, but holds your hand, and somebody from work goes past.",
+            "mild_failure": "Pat gets you over, but holds your hand, and somebody you know goes past.",
             "failure": "Pat stops the traffic, and then tells it what she thinks of it. You're there until nine.",
             "critical_failure": "Pat walks out and holds up her pole. Everything stops: the traffic, a train and, briefly, you.",
             "checks": {
@@ -137,7 +137,7 @@ EVENT = {
             "mild_success": "'Go on eight,' says Mr Pemberton. You go on eight. It works, more or less.",
             "mild_failure": "You're so long checking the notes that rush hour ends by itself. You walk across, feeling silly.",
             "failure": "His notes are from a Tuesday. It's Wednesday. You get over in four instalments.",
-            "critical_failure": "'Now,' says Mr Pemberton, about something else entirely. You're across, but your shoes aren't.",
+            "critical_failure": "'Now,' says Mr Pemberton, about something else entirely. You're across, but your hat isn't.",
             "checks": {
                 "intelligence": 1,
             },

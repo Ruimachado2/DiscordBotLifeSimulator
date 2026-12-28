@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Let Winston spot you",
             "description": "He has big hands and an even bigger heart.",
-            "critical_success": "You lift more than you ever have, and Winston cries openly, which sets off the other three. A group hug lifts you off the floor. You are, officially, one of the lads.",
+            "critical_success": "You lift more than you ever have, and Winston cries openly, which sets off the other three. A group hug lifts you off the floor. You are, officially, one of the chads.",
             "success": "Winston hovers like a kind cloud and you lift a personal best. He whispers 'beautiful' every rep, and somehow it helps.",
             "mild_success": "You lift a bit more than usual. Winston narrates the whole thing in a hushed voice, like a nature documentary.",
             "mild_failure": "Winston spots you so closely that his chin rests on your head. It's sweet, but you can't focus.",

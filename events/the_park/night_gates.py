@@ -99,7 +99,15 @@ EVENT = {
                         "option": "ask_for_a_key_to_the_park",
                         "outcome": "win",
                     }
-                ]
+                ],
+                # Not once it has snapped or been taken back.
+                "not_happened": [
+                    {
+                        "event": "park_night_gates",
+                        "option": "use_the_keeper_s_key",
+                        "outcome": "big_loss",
+                    }
+                ],
             },
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S"},

@@ -75,7 +75,7 @@ EVENT = {
         },
         {
             "label": "Use it to apologise to your mum",
-            "description": "A sincere one. By hand. With the box in the car.",
+            "description": "A sincere one. By hand. With the box under your arm.",
             "critical_success": "She's so moved that she forgives everything since 2009 and sends you home with a lasagne.",
             "success": "She laughs, hugs you and says the box is 'a bit much', but takes the apology anyway.",
             "mild_success": "She accepts, but would like to know why you needed a machine for it. You make tea.",

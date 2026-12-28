@@ -50,7 +50,8 @@ EVENT = {
             "critical_success": "She names you her successor and hands you the felt mat.",
         },
         {
-            "label": "Offer her the title",
+            "label": "Offer her the win",
+            "key": "offer_her_the_title",
             "effects": {"social": "+M", "stress": "-M"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "She is so offended that she mentions you, not by name, on Sunday.",

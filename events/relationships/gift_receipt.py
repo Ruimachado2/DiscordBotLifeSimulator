@@ -8,7 +8,7 @@ EVENT = {
     "description": (
         "While looking for the Sellotape, you find a small envelope in the "
         "drawer. It's a gift receipt, for the jumper {partner} gave you last "
-        "birthday. The one with the reindeer on it, in June.\n\n"
+        "birthday. The one with the reindeer on it, whose nose lights up.\n\n"
         "It is dated. It is for an exchange. And it has a little pencil "
         "note on the back that says 'maybe too much?'"
     ),
@@ -18,10 +18,10 @@ EVENT = {
             "description": "Love is wearing the reindeer.",
             "critical_success": "{partner} sees you in it and gets teary, and says it's the nicest thing anyone has done in a jumper.",
             "success": "You wear it to dinner and {partner} glows with quiet pride.",
-            "mild_success": "You wear it, and {partner} smiles, and nobody mentions June.",
-            "mild_failure": "It is a very warm jumper, and it is a very warm day.",
+            "mild_success": "You wear it, and {partner} smiles, and nobody mentions the nose.",
+            "mild_failure": "It is a very warm jumper, and you are sat next to a very warm radiator. The nose will not switch off.",
             "failure": "{partner} notices a pencil mark on the receipt in your hand, and the room goes very quiet.",
-            "critical_failure": "You are spotted on the high street, in June, in a reindeer jumper, by everyone you know.",
+            "critical_failure": "You are spotted on the high street, in a reindeer jumper, nose flashing, by everyone you know.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S", "social": "-S"},

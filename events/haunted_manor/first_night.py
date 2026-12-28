@@ -60,7 +60,7 @@ EVENT = {
                         "experiences": ["declared_dead"],
                     },
                     "success": "'It's only me,' says the butler, Spindle. 'And you're on the list too, I hear.' You compare notes on being dead. It's a start.",
-                    "failure": "Spindle says you have no business screaming, having been dead yourself. You drive home anyway.",
+                    "failure": "Spindle says you have no business screaming, having been dead yourself. You go home anyway.",
                 },
                 {
                     "conditions": {

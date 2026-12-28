@@ -3,12 +3,13 @@
 EVENT = {
     "id": "crisis_everything_at_once",
     "stages": ["young_adult", "adult", "senior"],
+    "conditions": {"living": ["shared", "own_place"]},
     "weight": 0.5,
     "title": "Everything, All at Once",
     "description": (
         "You check the calendar and go pale. Today, at the same time: a "
-        "tax audit at 10 a.m., {friend}'s wedding at 10 a.m., and the "
-        "removal van arriving at 10 a.m. to move your entire house.\n\n"
+        "tax audit at 10 a.m., an old friend's wedding at 10 a.m., and the "
+        "removal van arriving at 10 a.m. to move everything you own.\n\n"
         "The auditor, the happy couple and the removal crew are all ringing your "
         "phone. Your phone is ringing your phone."
     ),
@@ -38,7 +39,7 @@ EVENT = {
             "failure": (
                 "The removal crew delivers your sofa to the church, the "
                 "auditor finds a receipt for 40 kilos of glitter and "
-                "{friend} isn't speaking to you."
+                "the happy couple aren't speaking to you."
             ),
             "critical_failure": (
                 "The van drives off with the auditor inside, the wedding "
@@ -55,9 +56,9 @@ EVENT = {
         },
         {
             "label": "Skip the wedding",
-            "description": "{friend} will understand. Eventually.",
+            "description": "They'll understand. Eventually.",
             "critical_success": (
-                "{friend} is so impressed you put the audit first that they "
+                "Your friend is so impressed you put the audit first that they "
                 "film a wedding video message just for you. The move and "
                 "the audit go smoothly. Everyone forgives everyone."
             ),
@@ -71,17 +72,17 @@ EVENT = {
                 "online make you feel guilty. Half a relief."
             ),
             "mild_failure": (
-                "{friend} sends you a single slice of cake with a note: "
+                "Your friend sends you a single slice of cake with a note: "
                 "'thinking of you'. It is clearly a threat."
             ),
             "failure": (
                 "Skipping the wedding saves no time at all. The audit runs "
-                "late, the van gets lost and {friend} changes the group "
+                "late, the van gets lost and the bride changes the group "
                 "chat name to 'People Who Showed Up'."
             ),
             "critical_failure": (
                 "You're spotted on the wedding livestream, in the background, "
-                "carrying a fridge past the church. {friend} pauses the vows "
+                "carrying a fridge past the church. The couple pause the vows "
                 "to point at you. The whole town sees."
             ),
             "checks": {"stress": -1},
@@ -115,7 +116,7 @@ EVENT = {
             "critical_failure": (
                 "The lookalike is so convincing the tax office takes your "
                 "entire savings in your name. The cousin moves into your new "
-                "house. You are now the lookalike, and you are broke and "
+                "home. You are now the lookalike, and you are broke and "
                 "completely, totally stressed."
             ),
             "checks": {"social": 1},

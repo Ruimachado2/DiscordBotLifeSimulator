@@ -80,8 +80,8 @@ EVENT = {
                             }
                         ],
                     },
-                    "success": "{partner} hears it from the hall and joins you, as on the night you switched Lovers' Hour off. A lovely three minutes.",
-                    "mild_failure": "{partner} tries the turn from last time and you catch your hip on the drawer.",
+                    "success": "{partner} hears it from the hall and joins you. You've got good at this since you gave up on Lovers' Hour. A lovely three minutes.",
+                    "mild_failure": "You try your Lovers' Hour turn on {partner} and catch your hip on the drawer.",
                 },
             ],
         },

@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Pancake Race",
     "description": (
-        "It is Shrove Tuesday and the high street has been closed off. Forty people in aprons stand on the start line with frying pans.\n\n"
+        "It is Pancake Race Day and the high street has been closed off. Forty people in aprons stand on the start line with frying pans.\n\n"
         "The rule is simple: flip at the start, flip at the finish, and do not drop it. The man next to you has been practising since January."
     ),
     "options": [

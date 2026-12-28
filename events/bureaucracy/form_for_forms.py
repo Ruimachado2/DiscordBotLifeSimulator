@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Fill in both at once",
             "description": "Two pens. One in each hand.",
-            "critical_success": "You complete both forms simultaneously and the paradox collapses. The office gives you a round of applause and a lifetime library card.",
+            "critical_success": "You complete both forms simultaneously and the paradox collapses. The office gives you a round of applause and your library card on a small cushion.",
             "success": "Forms 9 and 9a cancel each other out and you're handed your library card. The woman looks almost disappointed.",
             "mild_success": "It works, but your card is issued in the name of 'Form 9a'. Close enough.",
             "mild_failure": "Your left hand writes in a different language from your right. Both forms are rejected for 'tone'.",
@@ -28,7 +28,7 @@ EVENT = {
         {
             "label": "Charm the woman behind the glass",
             "description": "Everyone loves a compliment about their stamp.",
-            "critical_success": "She's so touched that she adopts you as her 'office favourite' and stamps everything you'll ever need, forever.",
+            "critical_success": "She's so touched that she adopts you as her 'office favourite' and stamps everything you've brought with you, including your bus ticket.",
             "success": "You praise her stamp collection and she quietly slides your library card under the glass. Nobody saw anything.",
             "mild_success": "She warms up, a bit. She gives you a form that's only slightly less impossible.",
             "mild_failure": "She takes your compliment as a bribe and puts a little sticker on your file that says 'WATCH'.",
@@ -84,7 +84,7 @@ EVENT = {
         {
             "label": "Point out that you were once dead",
             "description": "Surely the forms lapsed with you.",
-            "critical_success": "The woman behind the glass has waited her whole career for this. There is a Form 0, for the returned. It renews everything, for ever, free.",
+            "critical_success": "The woman behind the glass has waited her whole career for this. There is a Form 0, for the returned. It renews your library card, your passport and one houseplant, free.",
             "success": "Your library card, she agrees, expired with you and must be replaced without paperwork. It's in your hand.",
             "mild_success": "She lets you skip Form 9a on compassionate grounds, but not Form 9.",
             "mild_failure": "She asks for proof of death. You've thrown it away.",

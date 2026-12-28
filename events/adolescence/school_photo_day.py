@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   rebel_photo_on_the_mantelpiece [adolescence/photo_on_the_mantelpiece.py]: any option except hide_in_the_toilets (in 50 to 130 days)
+#   rebel_photo_on_the_mantelpiece [adolescence/photo_on_the_mantelpiece.py]: any option except do_a_normal_smile, hide_in_the_toilets (in 50 to 130 days); do_a_normal_smile on high failure or mild failure or mild success or high success or extreme success (in 50 to 130 days)
 # --- End of story links ---
 
 # School Photo Day

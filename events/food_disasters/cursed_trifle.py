@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "food_cursed_trifle",
+    "once": True,
     "title": "Great-Aunt Mildred's Trifle",
     "description": (
         "Clearing out the attic, you find Great-Aunt Mildred's trifle recipe, "

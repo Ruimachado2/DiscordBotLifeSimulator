@@ -62,6 +62,12 @@ EVENT = {
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M", "money": "-XS"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["has_job"]},
+                    "failure": "You realise it was a better offer than the job you've got. The frame is already on the wall.",
+                }
+            ],
             "sets": {"flags": ["graduate_offer_seen"]},
             "failure_sets": {"flags": ["graduate_offer_seen"]},
         },
@@ -78,6 +84,12 @@ EVENT = {
             "checks": {"money": 1, "social": 1},
             "effects": {"happiness": "+L", "money": "-M"},
             "failure_effects": {"stress": "+M"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["has_job"]},
+                    "success": "You take all your holiday at once, and some you made up. A glorious few weeks with a rucksack, and your desk is still there at the end.",
+                }
+            ],
             "sets": {"flags": ["graduate_offer_seen"], "experiences": ["travelled"]},
             "failure_sets": {"flags": ["graduate_offer_seen"]},
         },

@@ -14,7 +14,7 @@ EVENT = {
         "in_days": [3, 7],
     },
     "title": "It Was in the Confetti",
-    "description": "The wedding venue's on the phone, and it's whispering. The bride's **ring** is missing. They've looked in the cake, the font and the swan, and there's only one place left. 'You took the confetti home,' it says. 'All of it. In a bag.'\n\nYou look round. It's in everything you own.",
+    "description": "The wedding venue's on the phone, and it's whispering. The bride's **ring** is missing. They've looked in the cake, the font and the swan, and there's only one place left. 'You had the confetti,' it says. 'All of it. In a bag.'\n\nYou look round. It's in everything you own.",
     "options": [
         {
             "label": "Go through every last piece",

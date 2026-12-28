@@ -56,12 +56,24 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "mus_note_under_door",
-                                "option": "slide_some_sugar",
-                                "outcome": "win",
+                                "option": "slide_some_sugar_under",
+                                "outcome": "mild_success",
                             }
                         ]
                     },
                     "success": "Someone knocks back and slides out your sugar spoon, washed. You're on good terms.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "mus_note_under_door",
+                                "option": "slide_some_sugar_under",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "Someone knocks back and slides out one sugar lump, on a saucer. You're on good terms.",
                     "mild_failure": "Someone says 'no sugar, not today' and you take it personally.",
                 },
             ],

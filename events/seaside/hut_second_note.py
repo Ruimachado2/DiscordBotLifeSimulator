@@ -35,7 +35,7 @@ EVENT = {
             "mild_success": "A short word about where your chairs go.",
             "mild_failure": "It was several words.",
             "failure": "There is a dispute over a foot of shingle.",
-            "critical_failure": "You are voted off the row by a show of flip-flops.",
+            "critical_failure": "There is a vote about you, by show of flip-flops. You lose it unanimously.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "money_gained": {"critical_success": "+S"},

@@ -5,7 +5,7 @@ EVENT = {
     "title": "The Garage Door Is Closing",
     "description": (
         "{name} is halfway under the electric garage door, carrying a box of old paint tins, when "
-        "it starts to come down. Slowly. Humming to itself. The remote is in the car, the car is "
+        "it starts to come down. Slowly. Humming to itself. The remote is on a shelf, the shelf is "
         "inside, and the door has just remembered it's Thursday and it does not like Thursdays.\n\n"
         "The gap is getting smaller."
     ),

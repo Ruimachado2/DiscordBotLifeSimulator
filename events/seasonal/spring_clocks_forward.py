@@ -6,7 +6,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Lost Hour",
     "description": (
-        "The clocks went forward in the night. You have one clock that did it by itself, "
+        "The clocks go forward in spring, and yours have each picked their own night for it. You have one that did it by itself, "
         "one that did not, and one that now says a time it has clearly made up.\n\n"
         "Nobody agrees what time it is. Next door's cat is already demanding breakfast."
     ),
@@ -52,7 +52,7 @@ EVENT = {
             "success": "A long bright evening walk clears your head. Birds sing. You feel properly alive.",
             "mild_success": "It's a pleasant evening, though a bit chilly. You wear a coat and feel fine.",
             "mild_failure": "The light is lovely, but you've forgotten how dark the mornings are now and you walk into a bin.",
-            "failure": "You stay out too long, catch a cold and realise it's still March.",
+            "failure": "You stay out too long, catch a cold and realise spring hasn't read the clock either.",
             "critical_failure": "You walk into a puddle, then a hedge, then a very confident goose. The goose wins.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+S", "happiness": "+M"},

@@ -39,7 +39,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"partner": ["dating", "married"]},
-                    "success": "You mention {partner}, the mortgage and your star sign. The heron decides that anyone with that much going on would be stringy.",
+                    "success": "You mention {partner}, the dentist on Tuesday and your star sign. The heron decides that anyone with that much going on would be stringy.",
                     "mild_failure": "The heron half believes you. It takes one foot's worth of you to think about it, then puts you back.",
                 }
             ],

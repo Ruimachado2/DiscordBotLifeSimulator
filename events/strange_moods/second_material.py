@@ -1,8 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   strange_mood_fey [strange_moods/fey_mood.py]: any option (next day)
-# Always books:
-#   strange_mood_creation [strange_moods/creation.py]: any option (next day)
+# May book:
+#   strange_mood_creation [strange_moods/creation.py]: any option except give_them_the_run_of_the_kitchen (next day)
 # --- End of story links ---
 
 # The strange mood demands a second material, something that once grew.
@@ -29,6 +29,8 @@ EVENT = {
             "standing": {"critical_failure": {"neighbours": "-2"}, "failure": {"neighbours": "-1"}},
             "sets": {"flags": ["fey_inspired"]},
             "failure_sets": {"flags": ["fey_wrong_material"]},
+            "followup": {"event": "strange_mood_creation", "in_days": 1},
+            "failure_followup": {"event": "strange_mood_creation", "in_days": 1},
         },
         {
             "label": "Saw a bit off the park bench",
@@ -44,6 +46,8 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["fey_inspired"]},
             "failure_sets": {"flags": ["fey_wrong_material"]},
+            "followup": {"event": "strange_mood_creation", "in_days": 1},
+            "failure_followup": {"event": "strange_mood_creation", "in_days": 1},
         },
         {
             "label": "Give them the office plant",
@@ -60,6 +64,8 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["fey_inspired"]},
             "failure_sets": {"flags": ["fey_wrong_material"]},
+            "followup": {"event": "strange_mood_creation", "in_days": 1},
+            "failure_followup": {"event": "strange_mood_creation", "in_days": 1},
         },
         {
             "label": "Give them a bag of Lego instead",
@@ -76,11 +82,13 @@ EVENT = {
             "difficulty": "hard",
             "sets": {"flags": ["fey_inspired"]},
             "failure_sets": {"flags": ["fey_wrong_material"]},
+            "followup": {"event": "strange_mood_creation", "in_days": 1},
+            "failure_followup": {"event": "strange_mood_creation", "in_days": 1},
         },
         {
             "label": "Give them the run of the kitchen",
             "description": "A baker in a mood wants one material: all of the butter.",
-            "critical_failure": "They ice the cat, then the walls, and have gone quite mad.",
+            "critical_failure": "They ice a neighbour's cat, then the walls, and have gone quite mad.",
             "failure": "It collapses, and something in them collapses with it.",
             "mild_failure": "It sinks. They sit beside it for a long time.",
             "mild_success": "A very good, slightly lopsided nine-tier cake.",
@@ -125,5 +133,4 @@ EVENT = {
             },
         },
     ],
-    "followup": {"event": "strange_mood_creation", "in_days": 1},
 }

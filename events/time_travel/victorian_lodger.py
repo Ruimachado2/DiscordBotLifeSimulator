@@ -9,6 +9,7 @@ EVENT = {
     "id": "time_victorian_lodger",
     "stages": ["young_adult", "adult"],
     "weight": 0.6,
+    "once": True,
     "title": "The Gentleman From 1887",
     "description": "A gentleman in a top hat steps out of your airing cupboard, blinks at the lightbulb and declares it \"witchcraft of the most vulgar kind\".\n\nHis name is Sir Reginald Plumptre-Hastings, he's from 1887, and he'd like his breakfast. Kippers, he says. And a newspaper with no pictures.",
     "options": [
@@ -49,7 +50,7 @@ EVENT = {
         },
         {
             "label": "Rent him the spare room",
-            "description": "He did mention he had gold.",
+            "description": "Or the box room, or the landing. He did mention he had gold.",
             "critical_success": "He pays in gold sovereigns, which turn out to be worth a fortune today. Best lodger ever.",
             "success": "He's a decent lodger who pays in odd coins and is up at 5 a.m. polishing his boots. The rent is a nice little earner.",
             "mild_success": "He pays, but insists on having the fire lit all year round. Even in August.",

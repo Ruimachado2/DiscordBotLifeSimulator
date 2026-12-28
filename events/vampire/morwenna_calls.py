@@ -2,7 +2,7 @@
 # Follows:
 #   vamp_speed_dating [vampire/speed_dating.py]: flirt_with_the_hunters_anyway on a win (in 3 to 8 days)
 # May book:
-#   vamp_morwenna_toothbrush [vampire/morwenna_toothbrush.py]: cook_her_dinner_at_yours, take_her_on_a_night_flight on a win (in 4 to 10 days)
+#   vamp_morwenna_toothbrush [vampire/morwenna_toothbrush.py]: cook_her_dinner_at_yours, take_her_on_a_night_flight on a win (in 4 to 10 days), if its conditions hold
 # --- End of story links ---
 
 # Days after speed dating: Morwenna the hunter wants a second date.
@@ -10,6 +10,7 @@
 EVENT = {
     "id": "vamp_morwenna_calls",
     "forms": ["vampire"],
+    "conditions": {"partner": "single"},
     "once": True,
     "after": {
         "event": "vamp_speed_dating",
@@ -62,7 +63,7 @@ EVENT = {
         {
             "label": "Turn up as your own cousin",
             "description": "A moustache should do it.",
-            "critical_success": "She pretends to believe in the cousin for the whole evening, which is the kindest thing anyone's done for you since 1700.",
+            "critical_success": "She pretends to believe in the cousin for the whole evening, which is the kindest thing anyone's done for you since you grew fangs.",
             "success": "The cousin is a great success. She gives him her number.",
             "mild_success": "The moustache slips. She politely sticks it back on.",
             "mild_failure": "She asks the cousin to help stake you. You agree, awkwardly.",

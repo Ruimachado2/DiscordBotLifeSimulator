@@ -11,7 +11,15 @@ EVENT = {
     ),
     "ambush": "bailiffs",
     "no_tokens": True,
-    "conditions": {"happened": [{"event": "wanted_rude_mural"}]},
+    "conditions": {
+        "happened": [
+            {
+                "event": "wanted_rude_mural",
+                "option": "paint_a_rude_mural_of_the_mayor",
+                "outcome": "win",
+            }
+        ]
+    },
     "options": [
         {
             "label": "Pay the fine",
@@ -60,7 +68,7 @@ EVENT = {
         {
             "label": "Climb out of the bathroom window",
             "description": "In your dressing gown.",
-            "critical_success": "You drop out of the window, land perfectly on your bike and ride off into the sunrise. They'll be back, but what a morning.",
+            "critical_success": "You drop out of the window, land perfectly on a neighbour's bike and ride off into the sunrise. They'll be back, but what a morning.",
             "success": "You escape down the drainpipe. The bailiffs wave their clipboards at you from the door. They'll be back.",
             "mild_success": "You get out, but your dressing gown stays behind on a nail. They'll be back, and they've got your dressing gown.",
             "mild_failure": "You get stuck halfway through the window. The bailiffs take a photo for the file.",

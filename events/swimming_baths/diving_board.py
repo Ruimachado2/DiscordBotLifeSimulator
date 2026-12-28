@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   swim_talent_scout [swimming_baths/talent_scout.py]: dive on a win (in 2 days)
+#   swim_talent_scout [swimming_baths/talent_scout.py]: dive on a win (in 2 days), if its conditions hold
 # --- End of story links ---
 
 # The High Board

@@ -8,6 +8,7 @@
 EVENT = {
     "id": "home_gnome_uprising",
     "faction": "neighbours",
+    "once": True,
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Gnome Uprising",
     "description": (
@@ -56,7 +57,13 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {
-                        "happened": [{"event": "war_battle"}],
+                        "happened": [
+                            {
+                                "event": "war_battle",
+                                "option": "charge_in_with_a_bin_lid",
+                                "outcome": "win",
+                            },
+                        ],
                     },
                     "mild_success": "The leader recognises the hero of Cherry Close, and only takes half the lawn.",
                     "success": "The leader recognises you from the battle. Sixty gnomes remove their hats, accept a little pond and go.",
@@ -68,6 +75,7 @@ EVENT = {
                             {
                                 "event": "invent_rocket_boots",
                                 "option": "test_them_on_a_garden_gnome_first",
+                                "outcome": "win",
                             },
                         ],
                     },

@@ -62,7 +62,7 @@ EVENT = {
             "description": "It fires you at a sofa. The sofa is quite far away.",
             "critical_success": "You fly across the warehouse and land perfectly on the sofa. Plumpington double your pay and name the cannon after you.",
             "success": "You soar through the air and land on the sofa with a thump. Clive applauds. You get a raise.",
-            "mild_success": "You hit the sofa, bounce off and land on a second sofa. Two sofas pass. Clive is pleased.",
+            "mild_success": "You hit the sofa, bounce off and land on a second sofa. Two sofas pass. Clive is pleased, and you're put on the payroll.",
             "mild_failure": "You overshoot the sofa and land in the bathroom showroom, in a bath.",
             "failure": "The cannon fires early. You hit the warehouse wall, then a fridge-freezer, then the floor.",
             "critical_failure": "Clive forgot to put the sofa out. He realises at the same moment you do.",

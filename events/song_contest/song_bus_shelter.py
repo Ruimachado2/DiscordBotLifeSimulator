@@ -80,11 +80,14 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "money_lost": {
+                "mild_success": "-XS",
+            },
         },
         {
             "label": "Present it yourself",
-            "description": "In the outfit. Obviously.",
-            "critical_success": "By the end of the night you've ended two old feuds and started a craze for your jacket.",
+            "description": "They're all here. Why wait a year? In something that catches the light, obviously.",
+            "critical_success": "By the end of the night you've ended two old feuds and started a craze for whatever it is you're wearing.",
             "success": "You're warm, quick and only slightly sequinned. They ask you back.",
             "mild_success": "You get everybody's name nearly right and keep it under four hours.",
             "mild_failure": "You read the cue cards in the wrong order. It has a certain honesty.",

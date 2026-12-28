@@ -23,7 +23,7 @@ EVENT = {
         {
             "label": "Go as Minister for Seating",
             "description": "It's what the cushion of office is for.",
-            "critical_success": "You sign the Treaty of the Footbridge on a folding stool. There'll be one platform from now on, and they'd like you on the stamp.",
+            "critical_success": "You sign the Treaty of the Footbridge on a folding stool. There's only one platform for the whole afternoon, and they'd like you on the stamp.",
             "success": "You offer benches for cake, and they accept. It's in the history books by teatime, as there's only one book.",
             "mild_success": "They'll take a bench now and talk about cake later.",
             "mild_failure": "They have a Minister for Standing. You don't get on.",

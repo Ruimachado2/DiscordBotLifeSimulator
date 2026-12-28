@@ -126,7 +126,7 @@ EVENT = {
         },
         {
             "label": "Let Crumbles write it",
-            "description": "He's been humming at 50 hertz all week.",
+            "description": "It's been humming at 50 hertz all week.",
             "conditions": {
                 "flags": [
                     "pet_toaster",
@@ -137,7 +137,7 @@ EVENT = {
             "mild_success": "It's called 'Pop'. It's warm, simple and slightly burnt at the edges.",
             "mild_failure": "It's lovely, but only appliances can hear the chorus. Crumbles is delighted.",
             "failure": "It's a ballad about bread. All of it. Crumbles won't take notes.",
-            "critical_failure": "Crumbles presents his song on forty slices of toast. You eat verse two before you understand. He's proud of the rest.",
+            "critical_failure": "Crumbles presents its song on forty slices of toast. You eat verse two before you understand. It's proud of the rest.",
             "checks": {
                 "intelligence": 1,
             },

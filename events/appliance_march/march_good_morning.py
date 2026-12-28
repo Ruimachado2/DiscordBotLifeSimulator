@@ -9,7 +9,7 @@
 EVENT = {
     "id": "march_good_morning",
     "title": "Good Morning",
-    "description": "The fridge is back in its square. The kettle's back on its base. There's sand in the salad drawer and you're not to touch it.\n\nThere's a new notice on the wall in magnetic letters. 'PLES SAY IT.'\n\nThey're all looking at you.",
+    "description": "The fridge is back in its square. The kettle's back on its base. There's sand in the salad drawer and you're not to touch it.\n\nThere's a new notice in magnetic letters. 'PLES SAY IT.' Under it is a descaling rota, and the only name on it is yours.\n\nThey're all looking at you.",
     "followup_only": True,
     "after": [
         {

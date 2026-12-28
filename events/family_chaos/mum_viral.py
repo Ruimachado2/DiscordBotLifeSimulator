@@ -63,7 +63,7 @@ EVENT = {
         {
             "label": "Become Mum's manager",
             "description": "There's money in turnips.",
-            "critical_success": "You land Mum a deal with a turnip farm, a breakfast show and a calendar. Your cut buys you a car and a regular monthly income.",
+            "critical_success": "You land Mum a deal with a turnip farm, a breakfast show and a calendar. Your cut is a fat cheque, a regular monthly income and the whole of March.",
             "success": "You get Mum some sponsorships and take a fair cut, and it turns into a steady little income. She calls you 'my agent' at parties.",
             "mild_success": "You get Mum a deal with a local greengrocer. Payment is in vegetables. So many vegetables, though a cheque turns up each month too.",
             "mild_failure": "Mum fires you for 'not understanding her art'. She hires the dog.",

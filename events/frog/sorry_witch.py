@@ -19,7 +19,7 @@ EVENT = {
             "critical_failure": "In frog, that was something very rude, and she speaks frog.",
             "failure": "She mistakes it for complaining.",
             "mild_failure": "She says 'yes, dear' and walks on.",
-            "mild_success": "She's touched, and drops you a worm.",
+            "mild_success": "She's touched, drops you a worm and turns you back. You've already eaten the worm.",
             "success": "She hears you out, sighs and turns you back.",
             "critical_success": "It's the finest apology she has ever had. She turns you back and lends you her cardigan.",
             "difficulty": "hard",
@@ -27,6 +27,7 @@ EVENT = {
                 "social": 1,
             },
             "sets": {
+                "form": "human",
                 "cast": {
                     "witch": "+1",
                 },

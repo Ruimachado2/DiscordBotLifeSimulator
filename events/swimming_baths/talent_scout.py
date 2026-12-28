@@ -10,6 +10,17 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "Someone Saw Your Dive",
     "description": "A small woman in a very large tracksuit has been asking round about your dive. She coaches the town's diving team, which currently has one member.",
+    # Not once you're in the team already.
+    "conditions": {
+        "not_happened": [
+            {"event": "swim_talent_scout", "option": "join_the_team", "outcome": "win"},
+            {
+                "event": "swim_talent_scout",
+                "option": "show_her_your_flume_landing",
+                "outcome": "critical_success",
+            },
+        ]
+    },
     "after": {
         "event": "swim_diving_board",
         "option": "dive",

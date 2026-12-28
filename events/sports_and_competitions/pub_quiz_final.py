@@ -49,7 +49,7 @@ EVENT = {
             "mild_success": "You see a number, but it's only a seven. You write it down with a little more doubt than before.",
             "mild_failure": "Dennis covers his paper with both hands. You look at the ceiling for a long time.",
             "failure": "The landlord catches you looking and gives you a yellow card. A real one, from a football game.",
-            "critical_failure": "You are banned from the Tuesday Night Quiz League for life. Dennis puts it in the newsletter.",
+            "critical_failure": "You are banned from the Tuesday Night Quiz League for a month. Dennis puts it in the newsletter.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "-S"},
             "text_variants": [

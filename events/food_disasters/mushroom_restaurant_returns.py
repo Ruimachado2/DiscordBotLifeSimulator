@@ -20,7 +20,7 @@ EVENT = {
         {
             "label": "Take him to the woods",
             "description": "A guided tour, for a fee.",
-            "critical_success": "You find a whole ring of them, glowing like a fairground. He pays handsomely and names the soup after you a second time.",
+            "critical_success": "You find a whole ring of them, glowing like a fairground. He pays handsomely and names the new batch after you.",
             "success": "One more mushroom, one happy chef, one tidy envelope.",
             "mild_success": "You find a small one. He makes a very small soup.",
             "mild_failure": "You walk in circles until dark. He glows, so at least you can see.",

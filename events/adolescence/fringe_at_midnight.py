@@ -26,6 +26,7 @@ EVENT = {
         {
             "label": "Wake your mum",
             "description": "Ask for proper supervision.",
+            "conditions": {"living": "parents"},
             "critical_success": "Your mum is delighted to be asked and does a perfect trim, then makes toast. A rare midnight win.",
             "success": "Your mum sighs, takes the scissors and fixes it neatly.",
             "mild_success": "Your mum trims it with a lot of tutting. It's fine.",

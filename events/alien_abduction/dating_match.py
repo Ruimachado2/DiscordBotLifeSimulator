@@ -45,7 +45,7 @@ EVENT = {
         {
             "label": "Ask for a better photo",
             "description": "Just to be sure.",
-            "critical_success": "They send a gorgeous photo, all eyes sparkling. You realise they're out of your league. You go for it anyway and it goes brilliantly.",
+            "critical_success": "They send a gorgeous photo, all eyes sparkling. You realise they're out of your league. You ask for a date anyway and they say yes, with every single one of them.",
             "success": "The new photo is clear. They're actually rather beautiful. You arrange a coffee.",
             "mild_success": "The new photo is clearer, but there are even more eyes than you thought. You're still thinking about it.",
             "mild_failure": "They send a photo of the Andromeda galaxy. You don't know which bit they are.",

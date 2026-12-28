@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "food_sentient_sourdough",
+    "once": True,
     "title": "The Starter Has Started",
     "description": (
         "You've been feeding a sourdough starter in a jar for three weeks. "
@@ -43,6 +44,7 @@ EVENT = {
             "money_lost": {"critical_failure": "-XS", "failure": "-S"},
             "effects": {"happiness": "+L", "stress": "-M"},
             "sets": {"pets": "+1"},
+            "failure_sets": {"pets": "+1"},
         },
         {
             "label": "Enter it in a talent show",

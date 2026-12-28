@@ -14,6 +14,8 @@ EVENT = {
         {
             "label": "Swim across",
             "description": "It's only water. Mostly.",
+            # With gills already, they get the option at the bottom instead.
+            "conditions": {"flags": ["-mut_gills"]},
             "critical_success": "You glide across like an Olympic swimmer, and halfway you realise you're breathing underwater. Two little slits on your neck have opened up. You have gills.",
             "success": "You make it across, and on the far side you notice you never once came up for air. You have gills now. Your friends are speechless.",
             "mild_success": "You swim across slowly. By the evening, your neck itches. By morning, there are gills.",

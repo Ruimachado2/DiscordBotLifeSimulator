@@ -4,7 +4,7 @@ EVENT = {
     "id": "wx_ice_cream_shortage",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Last Ninety-Nine",
-    "description": "In the worst heat of the summer, the ice cream van has one flake left. The queue is long, sticky and not in a forgiving mood.",
+    "description": "In a heatwave nobody forecast, the ice cream van has one flake left. The queue is long, sticky and not in a forgiving mood.",
     "options": [
         {
             "label": "Buy it and eat it slowly",
@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Give it to the hottest person",
             "description": "Nobility in a heatwave.",
-            "critical_success": "The hottest person turns out to own the van. Free ice cream for you all summer and a bag of takings for helping out.",
+            "critical_success": "The hottest person turns out to own the van. Free ice cream for you until the weather breaks and a bag of takings for helping out.",
             "success": "The queue applauds. Someone presses a cold can into your hand.",
             "mild_success": "They take it and look as if they expected it.",
             "mild_failure": "They'd wanted a lolly.",

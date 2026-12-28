@@ -15,7 +15,7 @@ EVENT = {
         {
             "label": "Run between the tables",
             "description": "Toilet break. Toilet break. Toilet break.",
-            "critical_success": "You pull it off perfectly. Then both dates meet in the queue for the loo, fall for each other, and thank you at their wedding.",
+            "critical_success": "You pull it off perfectly. During your ninth toilet break one date falls for the waiter, and they thank you at their wedding. You start dating the other, who admires your stamina.",
             "success": "You juggle both dates all evening without anyone noticing. One of them asks you out again. You start dating.",
             "mild_success": "You get away with it, though one date thinks you have a serious medical problem. They ask you out anyway, out of concern.",
             "mild_failure": "You put the wrong coat on. It's the other date's coat. With the other date's mum's phone number in the pocket.",
@@ -77,7 +77,7 @@ EVENT = {
             "critical_success": "{friend} is so good that their table asks to meet again with the real you, and so does yours. You pick one and start dating.",
             "success": "{friend} keeps their table laughing while you give yours your full attention. You start dating.",
             "mild_success": "{friend} tells your least flattering stories, which somehow works. You start dating.",
-            "mild_failure": "{friend} forgets your job, age and name. Their table comes over to check.",
+            "mild_failure": "{friend} forgets your age, your hobbies and your name. Their table comes over to check.",
             "failure": "{friend} and their date leave together. So, after watching them go, does yours.",
             "critical_failure": "{friend} confesses the whole plan during the starters, as a toast. Both dates pour water on you.",
             "conditions": {"flags": ["best_friend"]},

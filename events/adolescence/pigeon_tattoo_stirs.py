@@ -50,7 +50,7 @@ EVENT = {
             "description": "It can't want what it can't see.",
             "critical_success": "It goes to sleep in the warm and wakes much calmer.",
             "success": "Out of sight, out of mind. Mostly.",
-            "mild_success": "Muffled cooing in meetings.",
+            "mild_success": "Muffled cooing whenever a room goes quiet.",
             "mild_failure": "It migrates to your neck, above the collar.",
             "failure": "It pecks you from the inside all week.",
             "critical_failure": "It walks to your forehead and stays there to make a point.",

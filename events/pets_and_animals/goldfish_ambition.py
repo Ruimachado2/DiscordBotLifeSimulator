@@ -21,7 +21,7 @@ EVENT = {
                     "failure": "The gull with the scar over one eye recognises you. It takes the goldfish. {pet} won't speak to you for days.",
                 }
             ],
-            "description": "Road trip. Bowl on the passenger seat.",
+            "description": "Road trip. Bowl on your lap.",
             "critical_success": "The goldfish sees the sea, cries one tiny tear and swims off to become the king of the ocean. Years later a dolphin delivers you a thank-you note.",
             "success": "A wonderful day at the beach. The goldfish stares at the waves for hours, happy. {pet} has an ice cream.",
             "mild_success": "You get there, but it rains the whole time. The goldfish is fine with it. Fish like wet.",

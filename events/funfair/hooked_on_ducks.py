@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "fair_hooked_on_ducks",
+    "once": True,
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Hooked on Ducks",
     "description": (

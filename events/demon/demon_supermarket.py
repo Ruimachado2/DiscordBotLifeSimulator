@@ -28,7 +28,7 @@ EVENT = {
             "conduct": "shifty",
             "description": "'Whose demon is this? Anyone? No?'",
             "critical_success": "It works so well that a lovely couple tries to adopt him. Pib, flattered, signs nothing but enjoys the attention. You shop in peace.",
-            "success": "You walk briskly away and finish the shopping alone. He catches up at the car, sulking.",
+            "success": "You walk briskly away and finish the shopping alone. He catches up at the doors, sulking.",
             "mild_success": "Nobody believes you, but they're too polite to say so.",
             "mild_failure": "Pib shouts 'MUM!' at you across the whole shop.",
             "failure": "Pib tells everyone in the queue your full name, your address and your PIN. You change your PIN.",

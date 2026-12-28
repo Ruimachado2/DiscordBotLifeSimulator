@@ -19,7 +19,7 @@ EVENT = {
             "critical_success": "One coffee becomes dinner, dinner becomes a secret phone, and you are now living a double life with the grace of a film spy. Nobody suspects a thing.",
             "success": "You swap numbers under the counter. By the weekend you have a secret lover and a new reason to 'pop out for milk'.",
             "mild_success": "It starts, awkwardly, in the stockroom. You now have a secret lover and a very guilty face that you'll need to work on.",
-            "mild_failure": "They laugh, kindly, and point at your ring finger. Your coffee comes with no heart from now on.",
+            "mild_failure": "They laugh, kindly, and point at the photo of {partner} on your phone. Your coffee comes with no heart from now on.",
             "failure": "They turn you down in front of the whole queue. You start buying your coffee from a petrol station.",
             "critical_failure": "They turn you down, then screenshot your message for the café's social media page. It gets 4,000 likes and one very confused comment from your cousin.",
             "text_variants": [

@@ -158,7 +158,7 @@ EVENT = {
                 "out. At least anyone hunting you has crossed you off."
             ),
             "mild_failure": (
-                "Being dead is fine until your gym membership refuses to "
+                "Being dead is fine until an old magazine subscription refuses to "
                 "cancel. Some contracts outlive everyone."
             ),
             "failure": (

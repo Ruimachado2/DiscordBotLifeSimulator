@@ -16,6 +16,12 @@ EVENT = {
         "rucksack."
     ),
     "stages": ["teen"],
+    # Once he's got away, there's no hamster in the cage to plot.
+    "conditions": {
+        "not_happened": [
+            {"event": "pet_hamster_escape", "option": "help_him_escape", "outcome": "win"}
+        ]
+    },
     "options": [
         {
             "label": "Help him escape",

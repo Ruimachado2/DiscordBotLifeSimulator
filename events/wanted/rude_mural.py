@@ -6,7 +6,7 @@ EVENT = {
     "title": "A Blank Council Wall",
     "description": (
         "The council has just painted the side of the town hall a fresh, bright grey. "
-        "It is enormous. It is perfect. You happen to have six tins of paint in the car "
+        "It is enormous. It is perfect. You happen to have six tins of paint in the shed "
         "from a project you never finished.\n\n"
         "The council has been quite rude to you lately."
     ),

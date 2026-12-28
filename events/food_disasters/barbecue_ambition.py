@@ -4,7 +4,7 @@ EVENT = {
     "id": "food_barbecue_ambition",
     "title": "The Barbecue With Ambitions",
     "description": (
-        "You've invited everyone round for a summer barbecue. The new "
+        "You've invited everyone round for a barbecue. The new "
         "barbecue, a huge chrome thing with eight knobs, seems to want "
         "more out of life. It keeps flaring up whenever someone mentions "
         "space travel.\n\n"

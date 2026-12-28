@@ -19,7 +19,7 @@ EVENT = {
             "success": "You work through them patiently. Four are lovely and two are a bit rough, and nobody minds at all.",
             "mild_success": "You get them done, though they look like they've been in a minor accident. Fine with salt.",
             "mild_failure": "You lose most of the egg to the shell. What's left would fit in a thimble.",
-            "failure": "You peel so hard that an egg shoots out of your hand and across the kitchen. The cat takes it.",
+            "failure": "You peel so hard that an egg shoots out of your hand and across the kitchen. Next door's cat, who has been waiting for this, takes it.",
             "critical_failure": "One of the eggs wasn't fully cooked and sprays the front of your shirt. The picnic is now at risk, as is the shirt.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"stress": "+XS", "happiness": "+S"},

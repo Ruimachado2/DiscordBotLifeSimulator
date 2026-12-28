@@ -15,6 +15,31 @@ EVENT = {
         "You don't have a crust. The swan does not accept cards."
     ),
     "stages": ["teen", "young_adult", "adult"],
+    # No toll once the booth has gone or the character has a free pass.
+    "conditions": {
+        "not_happened": [
+            {
+                "event": "pet_swan_toll",
+                "option": "go_back_and_get_a_crust",
+                "outcome": "critical_success",
+            },
+            {
+                "event": "pet_swan_toll",
+                "option": "report_it_to_the_council",
+                "outcome": "big_win",
+            },
+            {
+                "event": "pet_swan_toll",
+                "option": "blow_the_duck_pond_whistle",
+                "outcome": "critical_success",
+            },
+            {
+                "event": "pet_swan_bridge",
+                "option": "pay_the_buttered_crust",
+                "outcome": "critical_success",
+            },
+        ]
+    },
     "options": [
         {
             "label": "Go back and get a crust",
@@ -53,7 +78,7 @@ EVENT = {
             "mild_success": "You pay, but the swan says it's gone up to two crusts. You owe it one.",
             "mild_failure": "By the time you get back, there's a queue of ducks. You're very late.",
             "failure": "The crust is the wrong kind of bread. The swan rejects it with contempt.",
-            "critical_failure": "The swan takes the crust, then puts the price up to 'everything you own' and blocks the bridge forever.",
+            "critical_failure": "The swan takes the crust, then puts the price up to 'everything you own' and blocks the bridge until dark.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
         },
@@ -162,6 +187,13 @@ EVENT = {
                     {
                         "event": "pet_swan_bridge",
                         "option": "get_a_job_in_the_gift_shop",
+                        "outcome": "win",
+                    },
+                ],
+                "not_happened": [
+                    {
+                        "event": "pet_swan_stocktake",
+                        "option": "hand_in_your_notice",
                         "outcome": "win",
                     },
                 ],

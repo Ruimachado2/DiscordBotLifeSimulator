@@ -43,7 +43,7 @@ EVENT = {
         },
     ],
     "once": True,
-    "description": "You've bought a ticket like everybody else. The wall where you used to hang has a paler square on it, about your size.\n\nThe duchess is looking straight ahead, as she's meant to. But her fan is shaking.",
+    "description": "You've bought a ticket like everybody else. You could find the bit of wall where you used to hang with your eyes shut.\n\nThe duchess is looking straight ahead, as she's meant to. But her fan is shaking.",
     "options": [
         {
             "label": "Tell her the news from outside",
@@ -60,7 +60,8 @@ EVENT = {
             "conduct": "kind",
         },
         {
-            "label": "Stand in front of the pale square",
+            "label": "Stand where you used to hang",
+            "key": "stand_in_front_of_the_pale_square",
             "description": "It's a good wall.",
             "critical_success": "You stand so well that a crowd gathers. Then you walk off, and they *clap*.",
             "success": "It's odd how small it was, and how much there was in it.",
@@ -68,6 +69,21 @@ EVENT = {
             "mild_failure": "You catch yourself holding in your stomach.",
             "failure": "Two people walk round you to read the label, and are disappointed.",
             "critical_failure": "Someone asks how much you are.",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "portrait_swap_places",
+                                "option": "take_him_up_on_it",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "He's still up there in your place, with his shoulders down. It's odd how small it was, and how much there was in it.",
+                    "failure": "Two people walk round you to read his label, and are delighted with him.",
+                }
+            ],
             "checks": {"stress": -1},
             "effects": {"stress": "-L"},
             "failure_effects": {"happiness": "-S"},

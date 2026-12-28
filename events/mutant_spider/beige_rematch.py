@@ -35,6 +35,21 @@ EVENT = {
             "failure_effects": {"health": "-XL", "happiness": "-S"},
             "standing": {"critical_success": {"council": "+2"}},
             "deadly": "Struck by the town clock's minute hand at quarter past heroics",
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "spider_villain_pitch",
+                                "option": "join_him_just_for_the_dental_plan",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You stop the clock just in time. 'But I gave you a dental plan!' the Menace wails, and flees across the rooftops.",
+                    "failure": "The clock strikes and the bell knocks you flat. The Menace leans over you and says this will come up at your appraisal.",
+                }
+            ],
         },
         {
             "label": "Cut the power to the clock",
@@ -49,6 +64,21 @@ EVENT = {
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"health": "-M", "money": "-S"},
             "standing": {"critical_failure": {"council": "-2"}},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "spider_villain_pitch",
+                                "option": "join_him_just_for_the_dental_plan",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You still have your beige pass, so you walk in and pull the plug. The Menace stamps his foot and asks for the pass back.",
+                    "failure": "You get a nasty shock from the fuse box. The Menace shouts down that the dental plan doesn't cover it.",
+                }
+            ],
         },
         {
             "label": "Rally the town to paint it back",
@@ -63,6 +93,21 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"social": "+M", "happiness": "+S", "stress": "+S"},
             "failure_effects": {"happiness": "-M"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "spider_villain_pitch",
+                                "option": "join_him_just_for_the_dental_plan",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "You've painted for him, so you know exactly how he hates purple. By dawn there's a great deal more of it.",
+                    "failure": "Nobody comes. They've all seen you carrying his roller. You paint the town hall alone and fall asleep in a paint tray.",
+                }
+            ],
         },
         {
             "label": "Stay in bed",
@@ -76,6 +121,21 @@ EVENT = {
             "difficulty": "easy",
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-M", "social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "spider_villain_pitch",
+                                "option": "join_him_just_for_the_dental_plan",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
+                    "success": "The clock strikes fourteen and nothing happens. You knew it was a bluff: you were in the meeting. You had a lovely sleep.",
+                    "failure": "The whole street is beige by morning. Everyone knows who you've been working for, and assumes the worst.",
+                }
+            ],
         },
         {
             "label": "Call in the pigeons",

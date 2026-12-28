@@ -42,6 +42,7 @@ EVENT = {
         {
             "label": "Stick with the job",
             "description": "A wage is a wage.",
+            "conditions": {"flags": ["has_job"]},
             "critical_success": "You throw yourself into it and someone important notices. You were clearly right to stay.",
             "success": "You settle in properly and feel good about your choice.",
             "mild_success": "You stay. It's fine, and fine is underrated.",

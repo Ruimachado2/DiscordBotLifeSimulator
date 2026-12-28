@@ -79,7 +79,7 @@ EVENT = {
         {
             "label": "Fit one on the bathroom door",
             "description": "A bit of privacy, politely.",
-            "critical_success": "The bathroom door says 'occupied, take your time', and your whole household is far calmer. Even the cat respects it.",
+            "critical_success": "The bathroom door says 'occupied, take your time', and your whole household is far calmer. Even the spiders respect it.",
             "success": "It says 'one moment, please' to anyone who tries the handle. Queues go down and the household is calmer.",
             "mild_success": "It works most of the time, apart from the occasional 'after you', which is a bit unfortunate.",
             "mild_failure": "The knob says 'after you' to someone who really did not want to go first. You have a few explaining chats.",

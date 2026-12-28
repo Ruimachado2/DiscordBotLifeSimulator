@@ -3,7 +3,7 @@
 EVENT = {
     "id": "food_freezer_mystery_tub",
     "title": "The Unlabelled Tub",
-    "description": "At the back of the freezer is a tub with no label, no date and a thick fur of frost. It might be stew. It might be ice cream. It might be, as someone at home once claimed, 'something I'm saving'.\n\nIt is dinner time. You are hungry. The tub is humming, very quietly, which freezers don't usually do.",
+    "description": "At the back of the freezer is a tub with no label, no date and a thick fur of frost. It might be stew. It might be ice cream. It might be, as someone once claimed, 'something I'm saving'.\n\nIt is dinner time. You are hungry. The tub is humming, very quietly, which freezers don't usually do.",
     "options": [
         {
             "label": "Defrost it and find out",
@@ -18,12 +18,13 @@ EVENT = {
             "effects": {"happiness": "+M", "stress": "-S"},
         },
         {
-            "label": "Ask the household who owns it",
+            "label": "Ask around about who owns it",
+            "key": "ask_the_household_who_owns_it",
             "description": "Detective work. Frozen peas as evidence.",
-            "critical_failure": "Everyone denies owning the tub, then, as one, they all back away from it. The mood in the house gets very tense.",
-            "failure": "Nobody claims the tub, but you spend the night arguing about whose turn it is to clean the freezer.",
+            "critical_failure": "Everyone who has ever stood in your kitchen denies owning the tub, then, as one, they all back away from it. The mood gets very tense.",
+            "failure": "Nobody claims the tub, but everybody has views on how you keep a freezer. It takes all night.",
             "mild_failure": "One person claims it, then changes their mind, then changes it back. You decide to eat toast.",
-            "mild_success": "Someone at home admits it's theirs and gives it to you as a gift. A bit of a hot potato, or a cold one.",
+            "mild_success": "A friend admits it's theirs and gives it to you as a gift. A bit of a hot potato, or a cold one.",
             "success": "The owner is found: your auntie, who left it years ago, and is delighted you've asked. A pleasant call follows.",
             "critical_success": "The owner turns out to be a friend who left it as a surprise gift for you. It's a lasagne, and it's superb.",
             "checks": {"social": 1},

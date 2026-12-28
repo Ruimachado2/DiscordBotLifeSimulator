@@ -20,7 +20,7 @@ EVENT = {
             "mild_failure": "She takes it without a word.",
             "mild_success": "A short nod. From her, that's a parade.",
             "success": "She's so pleased that your luck turns at once.",
-            "critical_success": "She cries one stone tear. You're a favourite for life.",
+            "critical_success": "She cries one stone tear and blames the damp. She won't forget this, in the good way, for once.",
             "checks": {
                 "social": 1,
             },

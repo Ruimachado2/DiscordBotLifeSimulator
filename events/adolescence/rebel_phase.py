@@ -52,7 +52,11 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {"event": "rebel_fringe_at_midnight", "option": "cut_it_straight"}
+                            {
+                                "event": "rebel_fringe_at_midnight",
+                                "option": "cut_it_straight",
+                                "outcome": ["win", "mild_failure", "failure"],
+                            }
                         ]
                     },
                     "success": "A blue fringe, the one you cut at midnight, finally doing what it was born to do. Everyone at school wants to know who did it.",

@@ -3,6 +3,7 @@
 EVENT = {
     "id": "money_coin_jar_investor",
     "stages": ["young_adult", "adult"],
+    "once": True,
     "title": "The Coin Jar Wants to Invest",
     "description": (
         "The old jam jar of loose change on your kitchen windowsill has started talking. "

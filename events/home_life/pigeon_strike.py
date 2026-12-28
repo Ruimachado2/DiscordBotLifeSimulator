@@ -65,7 +65,7 @@ EVENT = {
             "label": "Say your union card has lapsed",
             "description": "Cowardly, but dry.",
             "critical_failure": "Derek holds a vote. You are unanimously declared a scab, and the whole flock commits to the bit on your washing.",
-            "failure": "Derek checks his clipboard. It has not lapsed. There are consequences, mainly on the car.",
+            "failure": "Derek checks his clipboard. It has not lapsed. There are consequences, mainly on your windows.",
             "mild_failure": "Derek looks at you for a very long time, with one eye, then the other.",
             "mild_success": "He accepts it, sadly, and stamps something. You keep your Saturday.",
             "success": "Derek says there are no hard feelings and leaves you a feather as a keepsake.",

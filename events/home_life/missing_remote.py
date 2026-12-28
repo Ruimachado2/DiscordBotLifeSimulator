@@ -36,7 +36,21 @@ EVENT = {
                     "conditions": {"pets": {"min": 1}},
                     "success": "{pet} is moved off the sofa and there it is, warm. Applause. Biscuits. {pet} is unrepentant.",
                     "failure": "The search party finds nothing. {pet} watches the whole thing without getting up, which is suspicious.",
-                }
+                },
+                {
+                    # The household is one person.
+                    "conditions": {
+                        "living": "own_place",
+                        "partner": "single",
+                        "children": {"max": 0},
+                    },
+                    "critical_failure": "The household is you. You blame yourself, dig up an old argument with yourself and the remote is still missing. The mop continues to sell.",
+                    "failure": "A search party of one finds nothing and ends in a debate about who last sat on the good cushion. It was you.",
+                    "mild_failure": "You find a remote, but it's the wrong remote, and there's nobody to blame.",
+                    "mild_success": "You ask the empty room, firmly, and the remote turns up in a plant pot. You don't ask yourself how.",
+                    "success": "You ask out loud, feel silly, look down and there it is under the telly. Applause, by you. Biscuits, also you.",
+                    "critical_success": "The remote is found, and so are the good scissors, missing for years. You have a takeaway to celebrate, and nobody wants a chip.",
+                },
             ],
             "label": "Ask the household to help",
             "description": "Many hands. Much blame.",
@@ -44,8 +58,8 @@ EVENT = {
             "failure": "The search party finds nothing and ends in a debate about who last sat on the good cushion.",
             "mild_failure": "The household finds the remote, but it's the wrong remote. A new debate begins, quietly and with snacks.",
             "mild_success": "Between you all, the remote turns up in a plant pot. Nobody asks how. Everyone is happy.",
-            "success": "A child spots it under the telly. Applause. Biscuits. A gentle sense of teamwork fills the room.",
-            "critical_success": "The remote is found and so is the long-lost cat, asleep in the laundry basket. The household celebrates with takeaway.",
+            "success": "Whoever is shortest spots it under the telly. Applause. Biscuits. A gentle sense of teamwork fills the room.",
+            "critical_success": "The remote is found, and so are the good scissors, missing since the last big argument. The household celebrates with takeaway.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S"},
         },

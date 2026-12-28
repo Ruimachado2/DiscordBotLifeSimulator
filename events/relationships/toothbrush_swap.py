@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "The sticker peels off in the shower. You swap to a nail-varnish dot that works well enough.",
             "mild_failure": "The sticker sticks, but to the wrong brush. {partner} is not apologetic.",
             "failure": "You both stick a sticker on the same brush and have a long argument about whose was first.",
-            "critical_failure": "The stickers fall off and are found on the bathroom floor, stuck to a very upset hamster. Nobody asks.",
+            "critical_failure": "The stickers fall off and spend the whole day on {partner}'s forehead, at a wedding. Nobody asks.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
         },
@@ -93,7 +93,19 @@ EVENT = {
             "mild_failure": "{child} says they're both theirs now.",
             "failure": "{child} reveals one of them has been used to clean a trainer.",
             "critical_failure": "{child} reveals which one went down the toilet, and when.",
-            "conditions": {"children": {"min": 1}},
+            "conditions": {
+                "children": {"min": 1},
+                # Old enough to talk.
+                "not_happened": [
+                    {
+                        "event": "rel_baby_question",
+                        "option": "let_s_have_a_baby",
+                        "outcome": "win",
+                        "within_days": 25,
+                    },
+                    {"event": "rel_surprise_twins", "within_days": 25},
+                ],
+            },
             "checks": {"social": 1},
             "effects": {"happiness": "+S"},
             "failure_effects": {"stress": "+S"},

@@ -19,7 +19,7 @@ EVENT = {
             "critical_success": "Your pose is so magnificent that the whole gym stops to applaud. Someone is crying and someone has fainted, gently.",
             "success": "A proud, powerful pose. The chads roar approval and Winston throws a towel at you in admiration. You feel ten feet tall.",
             "mild_success": "A decent pose. Bernadette says 'nice, but think of a lion', and you think of a mildly annoyed cat.",
-            "mild_failure": "Your pose is described as 'a man opening a stiff jar'. You are encouraged.",
+            "mild_failure": "Your pose is described as 'somebody opening a stiff jar'. You are encouraged.",
             "failure": "You hold the pose too long. A cramp joins in. The chads lower you gently into a seated position.",
             "critical_failure": "You strike a pose and your shorts give up completely. The chads form a protective wall around you and sing.",
             "checks": {"social": 1, "fitness": 1},

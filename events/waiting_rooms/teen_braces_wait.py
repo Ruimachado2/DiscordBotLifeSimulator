@@ -4,7 +4,7 @@ EVENT = {
     "id": "wait_teen_braces_wait",
     "stages": ["teen"],
     "title": "Alone at the Dentist",
-    "description": "It's the first time you've been sent to the dentist on your own. There's a toy corner, and you're far too old for it.",
+    "description": "You've been sent to the dentist on your own, like an adult. There's a toy corner, and you're far too old for it.",
     "options": [
         {
             "label": "Play in the toy corner",

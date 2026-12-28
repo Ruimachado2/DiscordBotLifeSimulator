@@ -55,7 +55,8 @@ EVENT = {
             "sets": {"flags": ["bucket_road_trip"]},
         },
         {
-            "label": "Get your first tattoo",
+            "label": "Get a tattoo",
+            "key": "get_your_first_tattoo",
             "description": "Something meaningful. Or an anchor.",
             "critical_success": "A tiny swallow on your wrist. The artist says it's the best she's done all year, and the neighbours think you're the coolest person alive.",
             "success": "An anchor on your arm. You don't sail, but that's not the point.",

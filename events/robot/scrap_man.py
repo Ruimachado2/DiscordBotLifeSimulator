@@ -15,7 +15,7 @@ EVENT = {
             "success": "He takes his hat off and apologises, first to you and then to the horse.",
             "mild_success": "He asks for a proof of address, and squints at it for a long time.",
             "mild_failure": "He has a feel of your arm, to be sure, and dents it.",
-            "failure": "He knocks to check with the owner. You're the owner. You're not in, because you're at the gate.",
+            "failure": "He knocks to check with whoever lives here. You live here. You're not in, because you're at the gate.",
             "critical_failure": "'They all say that,' he says, and gets the magnet.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"health": "+S", "happiness": "+M"},

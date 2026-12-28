@@ -67,6 +67,7 @@ EVENT = {
             "critical_failure": "You eat the Feeling of Having Left The Oven On, and it won't pass.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-L"},
+            "critical_success_sets": FAVOUR,
             "failure_effects": {"stress": "+M"},
             "followup": GRAND_CAP,
             "failure_followup": GRAND_CAP,

@@ -39,12 +39,24 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
+                            {
+                                "event": "rebel_fake_moustache",
+                                "option": "try_the_moustache",
+                                "outcome": "failure",
+                            }
+                        ]
+                    },
+                    "failure": "The marker is permanent. Like Maureen, your manager keeps the evidence on the wall, and sends you the bill.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
                             {"event": "rebel_fake_moustache", "option": "try_the_moustache"}
                         ]
                     },
                     "success": "You know moustaches. This one would have got past Maureen. Half the floor joins in.",
                     "mild_success": "It's a fine moustache, though the lighthouse still looks under eighteen.",
-                    "failure": "The marker is permanent. Like Maureen, your manager keeps the evidence on the wall.",
+                    "failure": "The marker is permanent. At least the last moustache came off. You are asked to pay for a new poster.",
                 },
                 {
                     "conditions": {
@@ -54,7 +66,7 @@ EVENT = {
                     },
                     "success": "You know moustaches. This one would have got past Maureen. Half the floor joins in.",
                     "mild_success": "It's a fine moustache, though the lighthouse still looks under eighteen.",
-                    "failure": "The marker is permanent. Like Maureen, your manager keeps the evidence on the wall.",
+                    "failure": "The marker is permanent. A trench coat won't get you out of paying for a new poster.",
                 },
             ],
         },

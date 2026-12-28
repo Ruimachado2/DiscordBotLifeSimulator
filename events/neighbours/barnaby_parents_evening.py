@@ -23,7 +23,7 @@ EVENT = {
             "in_days": [5, 14],
         },
     ],
-    "description": "Barnaby is on your step, coat buttoned wrong. The top third of him whispers that the school has asked to meet a grown-up, and the only grown-up any of them knows who knows about the coat is you. There is a casserole in it.",
+    "description": "Barnaby is on your step, coat buttoned wrong. The top third of him whispers that the school has asked to meet a grown-up, and the only grown-up any of them would trust with the coat is you. There is a casserole in it.",
     "options": [
         {
             "label": "Go along as their grown-up",

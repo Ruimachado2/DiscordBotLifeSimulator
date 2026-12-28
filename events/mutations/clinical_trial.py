@@ -25,6 +25,14 @@ EVENT = {
             "effects": {"money": "+M"},
             "failure_effects": {"health": "-M"},
             "sets": {"flags": ["mut_telepathy"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mut_telepathy"]},
+                    "critical_success": "You could already hear what the scientist was thinking. Now you can hear it in stereo. You answer three questions they hadn't asked yet and you're paid double.",
+                    "success": "You could hear everyone's thoughts already, so nothing changes. The scientist writes 'no side effects', thinks 'at last!' and pays well.",
+                    "mild_success": "You get paid. On the bus home the driver is still thinking about crisps, exactly as he was on the way there.",
+                }
+            ],
         },
         {
             "label": "Take the red pill",
@@ -39,6 +47,14 @@ EVENT = {
             "effects": {"money": "+M"},
             "failure_effects": {"health": "-M"},
             "sets": {"flags": ["mut_third_arm"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["mut_third_arm"]},
+                    "critical_success": "The third arm you already have starts taking notes for the scientist, in lovely handwriting. They cry with joy and double your pay.",
+                    "success": "You wait a week for a third arm, then remember you've got one. The money is very good all the same.",
+                    "mild_success": "You get paid, and your third arm comes up a bit freckly. You're not sure how to feel.",
+                }
+            ],
         },
         {
             "label": "Take the striped pill",

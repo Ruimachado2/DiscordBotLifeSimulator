@@ -23,7 +23,7 @@ EVENT = {
             "mild_success": "You pass him but kick his float. He accepts your apology with great dignity.",
             "mild_failure": "You try to pass and meet the aggressive crawl woman head-on. A tangle of arms.",
             "failure": "You swallow a mouthful of chlorine and have to hang on the wall for a minute.",
-            "critical_failure": "You lose your trunks on the turn. The lifeguard blows the whistle and the whole pool is told.",
+            "critical_failure": "You lose your swimming costume on the turn. The lifeguard blows the whistle and the whole pool is told.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"fitness": "+M", "happiness": "+S"},
             "failure_effects": {"happiness": "-M"},

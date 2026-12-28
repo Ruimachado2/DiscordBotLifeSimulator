@@ -8,7 +8,7 @@ EVENT = {
     "weight": 1.5,
     "title": "Stuck to the Ceiling",
     "description": (
-        "Forty minutes into a maths exam, you stretch, yawn and somehow end "
+        "Forty minutes into your maths resit, you stretch, yawn and somehow end "
         "up stuck to the ceiling of the sports hall. Your pencil is still "
         "in your hand.\n\n"
         "The invigilator has not looked up yet. He is very absorbed in a "
@@ -44,7 +44,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "spider_web_laundry"}]},
                     "success": "Weeks of dodging next door's net curtain have made you very quiet. You slip out and sit the exam later.",
-                    "failure": "You leave a strand of silk across the fire alarm. The whole school ends up on the playing field.",
+                    "failure": "You leave a strand of silk across the fire alarm. The whole hall ends up outside in the rain.",
                 }
             ],
         },

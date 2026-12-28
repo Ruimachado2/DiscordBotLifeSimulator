@@ -185,7 +185,7 @@ EVENT = {
         {
             "label": "Ask Trevor for a Gherkin & Tonic franchise",
             "description": "Family discount.",
-            "critical_failure": "The brine leaks into the flat below. Trevor bills you for the lost pickle.",
+            "critical_failure": "The brine leaks through the floor. Trevor bills you for the lost pickle.",
             "failure": "Nobody on your street wants a pickle at 8 a.m.",
             "mild_failure": "You sell four jars, two of them to Trevor.",
             "mild_success": "A folding table, a bow-tied gherkin and a steady little trade.",

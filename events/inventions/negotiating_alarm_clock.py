@@ -69,7 +69,7 @@ EVENT = {
         },
         {
             "label": "Offer it a better deal in writing",
-            "description": "A proper contract. Witnessed by a cat.",
+            "description": "A proper contract. Witnessed by a neighbour's cat.",
             "critical_success": "The contract is so well drafted that the clock asks you to represent it. Your mornings are never cold again.",
             "success": "A tidy compromise with a clause about weekends. You sleep well and sign in the morning.",
             "mild_success": "The clock accepts most of it and fights on a fiddly sub-clause about Sundays.",

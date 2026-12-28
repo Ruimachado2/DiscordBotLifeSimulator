@@ -86,7 +86,7 @@ EVENT = {
         {
             "label": "Go home and have a quiet one",
             "description": "There'll be other parties. You'll live forever.",
-            "critical_success": "You have a long bath, read a book and phone an old friend from the 1700s. Best evening in decades.",
+            "critical_success": "You have a long bath, read a book and phone a new friend from the 1700s. Best evening in ages.",
             "success": "A quiet, peaceful evening in. Your coffin has never felt cosier.",
             "mild_success": "It's nice, but you can hear the party all night through the wall.",
             "mild_failure": "The party gets louder and louder. You lie in your coffin, sulking.",

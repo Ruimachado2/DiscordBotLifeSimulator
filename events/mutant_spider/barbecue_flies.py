@@ -98,7 +98,10 @@ EVENT = {
             "conditions": {
                 "happened": [
                     {"event": "spider_parliament", "option": "accept_the_crown", "outcome": "win"}
-                ]
+                ],
+                "not_happened": [
+                    {"event": "spider_matters_of_state", "option": "abdicate", "outcome": "win"}
+                ],
             },
         },
     ],

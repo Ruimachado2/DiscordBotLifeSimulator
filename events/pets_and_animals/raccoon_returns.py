@@ -28,7 +28,7 @@ EVENT = {
                             {
                                 "event": "pet_raccoon_car",
                                 "option": "politely_evict_it",
-                                "outcome": "win",
+                                "outcome": "success",
                             }
                         ],
                     },

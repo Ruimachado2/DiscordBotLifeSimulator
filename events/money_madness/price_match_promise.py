@@ -18,7 +18,7 @@ EVENT = {
             "mild_success": "They match the price but take a pound off for 'processing'.",
             "mild_failure": "They agree, but only as store credit, which is six pounds of regret.",
             "failure": "The other shop's price is 'online only' and does not count, which is not on the sign.",
-            "critical_failure": "The other price was a misprint and you are now known to the staff as 'the toaster man'.",
+            "critical_failure": "The other price was a misprint and you are now known to the staff as 'Toaster'.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "stress": "-S"},
             "text_variants": [

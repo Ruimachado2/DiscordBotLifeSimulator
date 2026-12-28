@@ -25,7 +25,7 @@ EVENT = {
         {
             "label": "Offer her a cup of tea",
             "description": "She's come a long way.",
-            "critical_success": "She stays all afternoon, signs you off as 'harmless, good host' and promises that no one in the trade will bother you.",
+            "critical_success": "She stays all afternoon, signs you off as 'harmless, good host' and promises to put in a good word with the rest of the trade.",
             "success": "She says nobody ever offers. She gives you a tip about keeping your edges sharp in cold weather.",
             "mild_success": "She drinks it, tells you about her knees and says she'll come back another day.",
             "mild_failure": "She doesn't take milk from the dead. It's a policy.",

@@ -90,7 +90,7 @@ EVENT = {
         {
             "label": "Send up your courier pigeons",
             "description": "They've carried worse.",
-            "critical_failure": "The pigeons keep the lot and move abroad. One sends a postcard.",
+            "critical_failure": "The pigeons keep the lot and go abroad for a fortnight. One sends a postcard.",
             "failure": "The pigeons take one look at the tornado and call a meeting.",
             "mild_failure": "They bring back mostly leaflets.",
             "mild_success": "A respectable delivery of fivers, less bread.",

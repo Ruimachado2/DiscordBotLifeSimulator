@@ -21,10 +21,15 @@ EVENT = {
             "difficulty": "hard",
             "text_variants": [
                 {
-                    "conditions": {"flags": ["item_gym"]},
+                    "conditions": {"flags": ["item_gym"], "cast": {"lifter": {"min": 1}}},
                     "success": "Bernadette taught you where to put your feet. A long, grunting victory, and somewhere a Chad is weeping with pride.",
                     "failure": "Your back announces its retirement, and the Gym Chads rush over to be very sad about it with you.",
-                }
+                },
+                {
+                    "conditions": {"flags": ["item_gym"]},
+                    "success": "You put your feet where the poster at the gym says to. A long, grunting victory, and somewhere a Chad is weeping with pride.",
+                    "failure": "Your back announces its retirement, and the Gym Chads rush over to be very sad about it with you.",
+                },
             ],
         },
         {

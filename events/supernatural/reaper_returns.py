@@ -56,7 +56,8 @@ EVENT = {
             },
         },
         {
-            "label": "Play him at snap again, for biscuits",
+            "label": "Play him at snap, for biscuits",
+            "key": "play_him_at_snap_again_for_biscuits",
             "description": "Only biscuits, mind.",
             "critical_success": "You take the whole packet. He's delighted to lose to a friend.",
             "success": "You win six ginger nuts, fair and square.",

@@ -1,5 +1,5 @@
 # Four Hundred Years of Council Tax
-# The council has finally worked out how long you've lived here.
+# The council assumes a vampire must have lived here for centuries.
 
 EVENT = {
     "id": "vamp_council_tax",
@@ -7,8 +7,8 @@ EVENT = {
     "title": "Four Hundred Years of Council Tax",
     "description": (
         "A very thick letter arrives from the council. They've been "
-        "updating their records and noticed that the occupant of your "
-        "address has been the same person since the year 1612.\n\n"
+        "updating their records, found the word 'vampire' next to your name "
+        "and assumed you've been at this address since the year 1612.\n\n"
         "They would like four hundred years of council tax. With "
         "interest. By Friday."
     ),
@@ -22,7 +22,7 @@ EVENT = {
                     "failure": "'Councillor,' says the officer, 'your signature on last week's minutes matches the one from 1612. Exactly.'",
                 },
             ],
-            "description": "That was your great-great-great-great... grandad.",
+            "description": "That was somebody's great-great-great-great... grandad.",
             "critical_success": "You produce a wonderful fake family tree with portraits. The council apologises and sends you a commemorative mug.",
             "success": "They believe you. Your 'ancestor' owes the money, and he's long dead.",
             "mild_success": "They halve the bill, but they want a photo of your grandad. You don't show up in photos.",
@@ -36,7 +36,7 @@ EVENT = {
         },
         {
             "label": "Pay it in old coins from the cellar",
-            "description": "You've got chests of the stuff down there.",
+            "description": "Vampires get sent chests of the stuff. It's a welcome gift.",
             "critical_success": "The coins are so rare that the council's museum buys them. The council ends up owing you.",
             "success": "The council accepts a sack of gold sovereigns. Paid in full. Everyone's happy.",
             "mild_success": "They accept the coins, but only at face value. You overpay by quite a lot.",
@@ -52,7 +52,7 @@ EVENT = {
         {
             "label": "Hypnotise the council officer",
             "description": "Look into my eyes. You see no debt.",
-            "critical_success": "The officer clears your debt, makes you exempt forever and goes home humming. You get a refund for 1847.",
+            "critical_success": "The officer clears your debt, writes 'charming' on your file and goes home humming. You get a refund for 1847.",
             "success": "The officer agrees you owe nothing. He leaves in a daze, whistling.",
             "mild_success": "He clears half the bill before blinking. Then he asks for a biscuit.",
             "mild_failure": "He's wearing sunglasses. Indoors. In winter. It doesn't work.",
@@ -65,8 +65,8 @@ EVENT = {
         },
         {
             "label": "Ignore the letter",
-            "description": "It's only been four hundred years. What's another few?",
-            "critical_success": "The council's computer crashes and loses your file forever. You hear nothing ever again.",
+            "description": "They've waited four hundred years. What's another few?",
+            "critical_success": "The council's computer crashes and takes your file with it. The silence is lovely.",
             "success": "No more letters arrive. Maybe they forgot. Councils do.",
             "mild_success": "They send a reminder, then another, then they seem to lose interest.",
             "mild_failure": "The letters keep coming. They're red now. Then black. Then on fire.",
@@ -84,7 +84,7 @@ EVENT = {
             "success": "A dead person owes nothing. The officer stamps the file and wishes you a restful eternity.",
             "mild_success": "They cancel half. The other half was run up before you died.",
             "mild_failure": "The officer points out the certificate has been un-declared. She is very thorough.",
-            "failure": "Waving it about only reminds them how long you've been at the address.",
+            "failure": "Waving it about only convinces them you really are that old.",
             "critical_failure": "They declare you officially alive since 1612 and add the interest.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-M"},

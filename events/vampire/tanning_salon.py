@@ -38,7 +38,7 @@ EVENT = {
             "success": "You lie under twinkly fairy lights for twenty minutes. Tracey thinks you look amazing.",
             "mild_success": "The bulbs work, but they're green. You come out a pleasant shade of lime.",
             "mild_failure": "You blow the fuse for the whole street. Tracey has to finish her nails in the dark.",
-            "failure": "The manager catches you up a ladder holding a fistful of bulbs. You're banned from Glow For It forever.",
+            "failure": "The manager catches you up a ladder holding a fistful of bulbs. You're banned from Glow For It until Tracey talks them round.",
             "critical_failure": "You fit one real sun bulb by mistake. It finds you. It finds your hair. You run home bald and smoking.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},

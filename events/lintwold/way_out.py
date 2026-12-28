@@ -35,11 +35,11 @@ EVENT = {
         },
         {
             "label": "Follow the Moth Duchess's map",
-            "description": "She drew it on a sock. It's surprisingly clear.",
+            "description": "It's surprisingly clear, for something drawn on laundry.",
             "conditions": {"flags": ["lintwold_map"]},
             "difficulty": "easy",
             "critical_success": "The map leads you down a secret path of shining buttons straight to your wardrobe. A moth waves you off with a hankie.",
-            "success": "You follow the sock map left at the drift, right at the hanger, and step out of your wardrobe at home.",
+            "success": "You follow the map left at the drift, right at the hanger, and step out of your wardrobe at home.",
             "mild_success": "The map is upside down for a while, but you work it out and climb out of the wardrobe with a sigh of relief.",
             "mild_failure": "The map shrinks in the lint rain. You can only read half of it. Not today.",
             "failure": "The map leads you to the Duchess's sock drawer, which is not the way out. She's very cross.",

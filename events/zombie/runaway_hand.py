@@ -11,7 +11,7 @@ EVENT = {
     "forms": ["zombie"],
     "title": "The Runaway Hand",
     "description": (
-        "You wake up to find your right hand has come off in the night. "
+        "You wake up to find one of your hands has come off in the night. "
         "That's fine. It happens.\n\n"
         "What's less fine is that it's scuttling across the kitchen on "
         "its fingers, with your bus pass, towards the cat flap."
@@ -66,7 +66,7 @@ EVENT = {
             "label": "Let it go and live its life",
             "description": "If you love something, set it free.",
             "critical_success": "Weeks later, a postcard arrives from the hand. It's become a famous hand model abroad and sends you money.",
-            "success": "You learn to do everything left-handed. It's quite freeing.",
+            "success": "You learn to do everything one-handed. It's quite freeing.",
             "mild_success": "You manage, but buttering toast is now a two-hour job.",
             "mild_failure": "You keep seeing the hand around town, waving at you from bins. It's unsettling.",
             "failure": "The hand joins a gang of other runaway hands. They graffiti your front door.",

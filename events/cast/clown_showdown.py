@@ -36,7 +36,7 @@ EVENT = {
             "success": "After a long negotiation, {clown} agrees to give back the house in return for one hat a month. A fair deal. The war is over.",
             "mild_success": "{clown} signs, in crayon. It's not a friendship, but it's peace.",
             "mild_failure": "{clown} reads the treaty, laughs, and uses it to make a new hat.",
-            "failure": "{clown} adds a clause in the small print that gives it your bed. You signed it before you noticed.",
+            "failure": "{clown} adds a clause in the small print that gives it your bed, and another that has you paying for its hats. You signed before you noticed.",
             "critical_failure": "You signed the treaty. You did not read the treaty. You now legally have to wear a red nose on Tuesdays.",
             "text_variants": [
                 {
@@ -50,7 +50,7 @@ EVENT = {
                         ]
                     },
                     "success": "You remind {clown} about its birthday party. It goes quiet, takes off the crown, and settles for one hat a month.",
-                    "failure": "You mention the party. 'One party,' says {clown}, 'in two hundred years,' and adds your car to the small print.",
+                    "failure": "You mention the party. 'One party,' says {clown}, 'in two hundred years,' and adds your sofa and a very large hat allowance to the small print.",
                 }
             ],
             "checks": {"intelligence": 1, "social": 1},

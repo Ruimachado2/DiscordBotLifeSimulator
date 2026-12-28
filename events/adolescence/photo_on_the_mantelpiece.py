@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   rebel_school_photo_day [adolescence/school_photo_day.py]: any option except hide_in_the_toilets (in 50 to 130 days)
+#   rebel_school_photo_day [adolescence/school_photo_day.py]: any option except do_a_normal_smile, hide_in_the_toilets (in 50 to 130 days); do_a_normal_smile on high failure or mild failure or mild success or high success or extreme success (in 50 to 130 days)
 # --- End of story links ---
 
 # The Photo on the Mantelpiece
@@ -11,7 +11,13 @@ EVENT = {
     "stages": ["young_adult", "adult"],
     "once": True,
     "after": [
-        {"event": "rebel_school_photo_day", "option": "do_a_normal_smile", "in_days": [50, 130]},
+        # Not its natural 1: that photo is of somebody else.
+        {
+            "event": "rebel_school_photo_day",
+            "option": "do_a_normal_smile",
+            "outcome": ["win", "mild_failure", "failure"],
+            "in_days": [50, 130],
+        },
         {"event": "rebel_school_photo_day", "option": "pull_a_daring_pose", "in_days": [50, 130]},
         {
             "event": "rebel_school_photo_day",

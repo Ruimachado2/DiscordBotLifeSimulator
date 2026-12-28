@@ -27,7 +27,15 @@ EVENT = {
             "sets": {"rep": {"council": "+1"}},
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "admin_shadow_permit"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "admin_shadow_permit",
+                                "option": "apply_for_the_permit",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "Your shadow is already on file. The clerk adds the hat to it and grants both, with a little light on top.",
                     "failure": "The planning officer checks your shadow file. Hat and shadow together break a height limit. In comes the crane.",
                 },

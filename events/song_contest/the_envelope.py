@@ -113,6 +113,9 @@ EVENT = {
                 "critical_failure": {
                     "council": "-1",
                 },
+                "failure": {
+                    "council": "-1",
+                },
             },
         },
     ],

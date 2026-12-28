@@ -24,7 +24,11 @@ EVENT = {
             "critical_failure": "You admit to something nobody knew in front of a live microphone. Kieran, thrilled, says the episode is his best yet, and shares it with everyone.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "family_mum_viral"}]},
+                    "conditions": {
+                        "happened": [
+                            {"event": "family_mum_viral", "option": "join_her_in_the_next_video"}
+                        ]
+                    },
                     "success": "Kieran's listeners have been waiting to hear from 'the cereal kid' in Mum's turnip video. You tell your side and three of them send cereal.",
                     "mild_failure": "Every question is about the turnip video. Every single one.",
                     "failure": "You overshare about the pants. Kieran titles the episode after them.",

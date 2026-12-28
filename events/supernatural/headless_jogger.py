@@ -8,6 +8,15 @@
 EVENT = {
     "id": "super_headless_jogger",
     "stages": ["teen", "young_adult", "adult"],
+    "conditions": {
+        "not_happened": [
+            {
+                "event": "super_headless_jogger",
+                "option": "offer_to_find_his_head",
+                "outcome": "win",
+            }
+        ]
+    },
     "title": "The Headless Jogger",
     "description": "Every morning on your run, a jogger overtakes you. He's in very nice running gear, he has an excellent stride, and he has no head.\n\nToday he slows down beside you, jogging on the spot. Somewhere, you're not sure where, a voice says: \"Race you to the quarry.\"",
     "options": [

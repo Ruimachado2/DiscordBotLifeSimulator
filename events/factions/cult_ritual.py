@@ -22,7 +22,7 @@ EVENT = {
             "label": "Volunteer",
             "description": "For the llama.",
             "critical_success": "The ritual works. A small, warm light fills you, and for a week everything goes very slightly right. The cult makes you a High Acolyte.",
-            "success": "The chanting is lovely and you feel very calm. Everyone hugs you afterwards. You are one of them now, in a good way.",
+            "success": "The chanting is lovely and you feel very calm. Everyone hugs you afterwards and somebody hands you a hood. You're a High Acolyte now, which they mention very modestly.",
             "mild_success": "Nothing much happens, but they say you did very well. You get a robe with your name on it.",
             "mild_failure": "The incense sets off your smoke alarm. The ritual ends with the fire brigade and an awkward chat.",
             "failure": "You sneeze during the sacred moment and blow out every candle. The llama's displeasure is noted.",
@@ -36,7 +36,7 @@ EVENT = {
                     "conditions": {
                         "happened": [{"event": "ambush_cult", "option": "do_the_penance"}]
                     },
-                    "success": "After your night of penance and hay, the chanting feels easy. Everyone hugs you afterwards, Bartholomew very nearly included.",
+                    "success": "After your night of penance and hay, the chanting feels easy. They make you a High Acolyte and everyone hugs you, Bartholomew very nearly included.",
                     "failure": "You sneeze during the sacred moment and blow out every candle. 'Penance,' somebody whispers, and you both know where the hay is kept.",
                 },
             ],

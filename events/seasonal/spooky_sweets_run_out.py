@@ -6,7 +6,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Sweets Run Out",
     "description": (
-        "It's trick-or-treat night and the big bowl is empty. There are four more "
+        "Trick-or-treaters round here don't wait for the thirty-first, and the big bowl is empty. There are four more "
         "tiny ghouls on the path, one of them a very serious traffic cone, and the doorbell "
         "is ringing again.\n\n"
         "You have a lemon, three tea bags and a jar of capers."

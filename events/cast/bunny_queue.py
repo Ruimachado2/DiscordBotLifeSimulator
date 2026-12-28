@@ -66,7 +66,7 @@ EVENT = {
             "mild_success": "The guard can't find anyone, but walks you out anyway. {bunny} is sitting on top of the bus shelter.",
             "mild_failure": "The guard looks where you point, then looks at you for a long time, then writes something down.",
             "failure": "The guard sees nobody, and asks you to leave. {bunny} holds the door for you.",
-            "critical_failure": "The guard sees nobody and you're banned from the shop. Your photo goes up by the till. {bunny} has drawn ears on it.",
+            "critical_failure": "The guard sees nobody and you're banned from the shop until teatime. Your photo goes up by the till. {bunny} has drawn ears on it.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},

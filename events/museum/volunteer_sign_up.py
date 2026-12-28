@@ -67,6 +67,19 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "mus_your_display",
+                                "option": "give_a_stirring_talk",
+                                "outcome": "critical_failure",
+                            }
+                        ]
+                    },
+                    "success": "A pleasant hour. You visit your spoon's grate twice and tell a stranger it's yours.",
+                    "mild_success": "Half the rooms are shut, including the one with your grate.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "mus_donate_junk",
                                 "option": "donate_the_spoon",
                                 "outcome": "win",
@@ -75,14 +88,14 @@ EVENT = {
                     },
                     "success": "A pleasant hour. You visit your spoon twice and tell a stranger it's yours.",
                     "mild_success": "Half the rooms are shut, including the one with your spoon.",
-                }
+                },
             ],
         },
         {
             "label": "Keep walking",
             "description": "You've seen that sort of card before.",
             "critical_success": "You walk on and find a much nicer bench than you knew existed.",
-            "success": "You walk on, free of obligations.",
+            "success": "You walk on, no more obliged than you were this morning.",
             "mild_success": "You walk on, only slightly guilty.",
             "mild_failure": "The curator waves through the window. You wave back and feel awful.",
             "failure": "The curator comes out and follows you to the end of the road, holding the form.",

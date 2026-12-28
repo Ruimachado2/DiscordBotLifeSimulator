@@ -35,7 +35,7 @@ EVENT = {
                             {
                                 "event": "swim_big_slide",
                                 "option": "walk_back_down_the_stairs",
-                                "outcome": "big_loss",
+                                "outcome": "failure",
                             }
                         ]
                     },

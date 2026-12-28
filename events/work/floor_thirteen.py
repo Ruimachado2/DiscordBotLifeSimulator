@@ -40,7 +40,7 @@ EVENT = {
             "mild_success": "Reception takes the lanyard and says 'we've been waiting for you'. You choose not to ask.",
             "mild_failure": "Reception says there's no such floor and hands you the lanyard back. It's warm.",
             "failure": "The lanyard keeps turning up in your pocket, your desk drawer and your lunch. It wants you to use it.",
-            "critical_failure": "Reception has never heard of you. You've worked here three years. Your pass no longer works anywhere but floor 13.",
+            "critical_failure": "Reception has never heard of you. You said good morning to them an hour ago. Your pass no longer works anywhere but floor 13.",
             "checks": {"social": 1},
             "difficulty": "easy",
             "effects": {"social": "+S", "stress": "-S"},

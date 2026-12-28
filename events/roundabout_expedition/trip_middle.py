@@ -76,7 +76,7 @@ EVENT = {
                 ],
             },
             "critical_success": "You'll both be old one day, and one of you will only need to say 'the middle', and the other will put the kettle on.",
-            "success": "You sit back to back on the perfect grass, and finish the pot, and laugh about the pond.",
+            "success": "You sit back to back on the perfect grass, and finish the pot, and laugh about the bus driver.",
             "mild_success": "You clink cups. There isn't much to say, so you say nothing, for nearly an hour.",
             "mild_failure": "You take turns with the deckchair, and time each other.",
             "failure": "You bicker about the deckchair. The birds stop to listen. You go home not quite speaking.",
