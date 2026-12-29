@@ -482,8 +482,8 @@ happiness, social, intelligence, fitness and stress, and compares it with
 an ordinary day. Go well above or below ordinary for long enough and that
 stat's "normal" moves 5 that way for the rest of the life. Someone who
 keeps training might settle at fitness 65 instead of 50, and a gloomy run
-of choices leaves happiness settling lower. It can move up to 20 either
-way, the results announce it, and `/status` shows it. A new life starts
+of choices leaves happiness settling lower. It can move up to 20 for the
+better but only 5 for the worse, the results announce it, and `/status` shows it. A new life starts
 with no marks.
 
 **Depression** builds or eases (see [Depression](#12-depression)), and the
