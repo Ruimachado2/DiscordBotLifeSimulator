@@ -27,6 +27,7 @@ EVENT = {
     "options": [
         {
             "label": "Take the chair on stage",
+            "description": "It's only a chair. In front of eight hundred people.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"stress": "+S"},
@@ -39,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Clap silently from the stalls",
+            "description": "Jazz hands. The polite sort of applause.",
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"happiness": "-S"},
             "critical_failure": "Your stomach rumbles through the most delicate part of the evening.",
@@ -50,6 +52,7 @@ EVENT = {
         },
         {
             "label": "Go to the stage door with a real sausage",
+            "description": "Say it with pork.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},

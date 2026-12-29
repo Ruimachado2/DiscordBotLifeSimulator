@@ -79,6 +79,7 @@ EVENT = {
         },
         {
             "label": "Read the question master's mind",
+            "description": "The answer's in there somewhere. Behind the crisps.",
             "conditions": {"flags": ["mut_telepathy"]},
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},

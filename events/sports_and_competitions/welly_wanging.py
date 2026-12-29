@@ -103,6 +103,7 @@ EVENT = {
         },
         {
             "label": "Wang it with your third arm",
+            "description": "The rules only say 'hands'. They never say how many.",
             "conditions": {"flags": ["mut_third_arm"]},
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "social": "+M"},

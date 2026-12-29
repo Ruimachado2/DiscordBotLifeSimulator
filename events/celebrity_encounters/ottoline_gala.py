@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Sing at the Gala",
+            "description": "You've done it once. There were peas, but still.",
             "checks": {"health": 1, "social": 1},
             "effects": {"happiness": "+L", "social": "+L", "money": "+S", "stress": "+XS"},
             "failure_effects": {"social": "-M", "happiness": "-S"},
@@ -31,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Ask to do it in the supermarket instead",
+            "description": "Better acoustics. Cheaper parking.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+XS"},
@@ -43,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Turn pages for the pianist",
+            "description": "Near the music, but not to blame for it.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-M"},
             "failure_effects": {"stress": "+XS"},
@@ -55,6 +58,7 @@ EVENT = {
         },
         {
             "label": "Send your apologies and some onions",
+            "description": "Nothing says sorry like a net of onions.",
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
             "critical_failure": "The onions arrive during rehearsal and she explodes the orchestra's water glasses.",

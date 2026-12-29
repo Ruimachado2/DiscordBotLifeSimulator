@@ -70,6 +70,7 @@ EVENT = {
         },
         {
             "label": "Send {hench} to deal with it",
+            "description": "This is exactly what the wages are for.",
             "conditions": {"flags": ["has_henchperson"]},
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "+M"},

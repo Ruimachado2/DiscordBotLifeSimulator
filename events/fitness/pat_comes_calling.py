@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Train with her in the drive",
+            "description": "Learn from the best. In full view of the neighbours.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+M"},
             "failure_effects": {"health": "-S"},
@@ -31,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Challenge her to a private rematch",
+            "description": "No crowd, no clipboard. Just hips.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+L", "fitness": "+S", "social": "+S"},
             "failure_effects": {"happiness": "-S", "health": "-S"},
@@ -43,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Put the kettle on and hear about 1998",
+            "description": "She's brought a flask, but it's a long story.",
             "effects": {"social": "+M", "stress": "-M"},
             "failure_effects": {"stress": "+XS"},
             "critical_failure": "The story starts in 1971 to give it context. She stays the night.",
@@ -54,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Say you've retired from hooping",
+            "description": "Go out at the top.",
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "Pat tells the leisure centre you ran scared. There's a poster.",

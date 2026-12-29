@@ -78,6 +78,7 @@ EVENT = {
         },
         {
             "label": "Bring a master baker's batter",
+            "description": "You know someone who takes batter very seriously.",
             "conditions": {"experiences": ["master_baker"]},
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L", "social": "+M"},

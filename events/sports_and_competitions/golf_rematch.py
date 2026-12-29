@@ -27,6 +27,7 @@ EVENT = {
     "options": [
         {
             "label": "Play them properly",
+            "description": "No mercy. They wouldn't show you any.",
             "checks": {"intelligence": 1, "fitness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"happiness": "-M"},
@@ -39,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Let them win, convincingly",
+            "description": "It takes real skill to miss that well.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"social": "-S", "happiness": "-S"},
@@ -51,6 +53,7 @@ EVENT = {
         },
         {
             "label": "Challenge the nan instead",
+            "description": "She's holding that putter like she means it.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
@@ -63,6 +66,7 @@ EVENT = {
         },
         {
             "label": "Say your putting days are over",
+            "description": "Leave the game while you still have your knees.",
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "The child tells the entire seafront you were scared. There are posters.",

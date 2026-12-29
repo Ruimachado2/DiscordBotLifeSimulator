@@ -76,6 +76,7 @@ EVENT = {
         },
         {
             "label": "Ask Wilf to caddie",
+            "description": "He's seven, but he knows his way round a drawbridge.",
             "conditions": {
                 "happened": [
                     {

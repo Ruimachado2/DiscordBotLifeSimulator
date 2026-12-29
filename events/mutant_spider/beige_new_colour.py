@@ -39,6 +39,7 @@ EVENT = {
     "options": [
         {
             "label": "Help him pick a proper colour",
+            "description": "There's a whole rainbow. Start him off gently.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+XS"},
@@ -51,6 +52,7 @@ EVENT = {
         },
         {
             "label": "Web up a sign for the shop",
+            "description": "Free advertising, straight from the wrist.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
@@ -63,6 +65,7 @@ EVENT = {
         },
         {
             "label": "Keep an eye on him in case it's a trick",
+            "description": "Nobody goes from beige to yellow overnight.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "intelligence": "+S"},
             "failure_effects": {"stress": "+S"},

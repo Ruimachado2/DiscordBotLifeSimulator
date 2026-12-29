@@ -85,6 +85,7 @@ EVENT = {
         },
         {
             "label": "Swim underneath the lot of them",
+            "description": "There's a whole empty pool down there.",
             "conditions": {"flags": ["mut_gills"]},
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "happiness": "+M"},

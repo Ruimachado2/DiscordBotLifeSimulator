@@ -431,6 +431,8 @@ def card_problems(event: Event) -> list[str]:
         ]
         if missing:
             problems.append(f"{where}: needs a text for {', '.join(missing)}")
+        if not str(option.get("description") or "").strip():
+            problems.append(f"{where}: needs a description (the line under its label on the poll)")
 
         for variant in option.get("text_variants", []):
             problems += check_variant(f"{where} text_variants", variant, cast_rule)

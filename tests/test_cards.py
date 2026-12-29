@@ -1,11 +1,12 @@
 """The card files themselves."""
 
 import ast
+import copy
 from pathlib import Path
 from typing import Any
 
 import engine
-from engine.cards import check_variant, condition_field_problems
+from engine.cards import card_problems, check_variant, condition_field_problems
 from events import EVENTS
 
 EVENTS_FOLDER = Path(__file__).parent.parent / "events"
@@ -76,3 +77,16 @@ def test_a_best_friend_is_only_named_when_there_is_one():
                 unguarded.append(f"{event['id']}: {option['label']}")
 
     assert not unguarded
+
+
+def test_an_option_without_a_description_is_refused():
+    """The poll shows one under every option: a card without it couldn't be posted."""
+
+    card = copy.deepcopy(next(e for e in engine.EVENTS if not card_problems(e)))
+
+    for description in ("", None):
+        card["options"][0]["description"] = description
+        assert any("needs a description" in problem for problem in card_problems(card))
+
+    del card["options"][0]["description"]
+    assert any("needs a description" in problem for problem in card_problems(card))

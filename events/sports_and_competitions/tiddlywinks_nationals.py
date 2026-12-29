@@ -80,6 +80,7 @@ EVENT = {
         },
         {
             "label": "Flick with a juggler's fingers",
+            "description": "You've kept more than this in the air.",
             "conditions": {"experiences": ["juggling"]},
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "social": "+S"},

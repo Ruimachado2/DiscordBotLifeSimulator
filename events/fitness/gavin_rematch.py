@@ -28,6 +28,7 @@ EVENT = {
     "options": [
         {
             "label": "Accept, double or nothing",
+            "description": "He's been walking. You've been warned.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+M", "money": "+S", "happiness": "+M"},
             "failure_effects": {"health": "-S", "happiness": "-S"},
@@ -40,6 +41,7 @@ EVENT = {
         },
         {
             "label": "Check Gavin's second pedometer",
+            "description": "Nobody needs two. Nobody honest.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"social": "-M"},
@@ -52,6 +54,7 @@ EVENT = {
         },
         {
             "label": "Suggest you just go for a walk",
+            "description": "No numbers. Just two neighbours and some pavement.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-M", "fitness": "+S"},
             "failure_effects": {"stress": "+XS"},
@@ -64,6 +67,7 @@ EVENT = {
         },
         {
             "label": "Hide behind the curtains",
+            "description": "If you can't see him, he can't count you.",
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "He waits on your path all day, counting aloud.",

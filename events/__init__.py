@@ -166,7 +166,7 @@ season       (optional) Only drawn during this season of the real-world
 
 Option fields
 -------------
-label, description
+label, description  (both needed: the poll shows the description under the label)
 key          (optional) A short name for the option (lower case letters,
              digits, underscores) that "happened" conditions use to ask
              "did they pick this?". Left out, it's the label in lower
