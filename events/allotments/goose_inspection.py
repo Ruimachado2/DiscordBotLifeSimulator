@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_allot_goose_inspection [allotments/after_allot_goose_inspection.py]: hide_in_the_shed on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Cabbage Inspection
 
 EVENT = {

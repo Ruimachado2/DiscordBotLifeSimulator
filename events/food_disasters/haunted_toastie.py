@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_food_haunted_toastie [food_disasters/after_food_haunted_toastie.py]: put_it_back_in_the_car_boot on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Haunted Toastie Maker
 
 EVENT = {

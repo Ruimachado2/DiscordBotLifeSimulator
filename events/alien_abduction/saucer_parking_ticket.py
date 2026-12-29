@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_alien_saucer_parking_ticket [alien_abduction/after_alien_saucer_parking_ticket.py]: add_a_second_ticket on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # A saucer parked across the drive gets a parking ticket
 
 EVENT = {

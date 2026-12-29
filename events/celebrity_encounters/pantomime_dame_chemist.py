@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_celeb_pantomime_dame_chemist [celebrity_encounters/after_celeb_pantomime_dame_chemist.py]: let_her_go_ahead_of_you on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Pantomime Dame at the Chemist
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_neighbour_parking_cone [neighbours/after_neighbour_parking_cone.py]: put_out_your_own_cone on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Cone
 
 EVENT = {

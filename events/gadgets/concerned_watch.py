@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_tech_concerned_watch [gadgets/after_tech_concerned_watch.py]: take_it_off on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Your Watch Is Concerned
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fair_hall_of_mirrors [funfair/after_fair_hall_of_mirrors.py]: find_the_trick on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Mirror That Waves First
 
 EVENT = {

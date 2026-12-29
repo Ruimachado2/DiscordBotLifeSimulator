@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fitness_haunted_treadmill [fitness/after_fitness_haunted_treadmill.py]: hold_a_s_ance_on_it on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Treadmill That Won't Stop
 
 EVENT = {

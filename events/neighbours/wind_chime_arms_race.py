@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_neighbour_wind_chime_arms_race [neighbours/after_neighbour_wind_chime_arms_race.py]: stay_neutral_and_hang_a_spoon on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Wind Chime Arms Race
 
 EVENT = {

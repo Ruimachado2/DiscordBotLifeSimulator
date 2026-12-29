@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_time_door_marked_1987 [time_travel/after_time_door_marked_1987.py]: report_it_to_the_landlord on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The way into 1987 (events/year_1987/): time stands still at home, and
 # what the character does there is remembered when they get back.
 

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_school_wrong_exam_room [school/after_school_wrong_exam_room.py]: do_the_spanish_paper_anyway on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Wrong Exam Hall
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_home_ironing_mountain [home_life/after_home_ironing_mountain.py]: put_it_off_for_another_week on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Ironing Mountain
 
 EVENT = {

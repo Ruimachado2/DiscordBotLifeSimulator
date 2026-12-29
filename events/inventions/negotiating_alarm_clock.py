@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_invent_negotiating_alarm_clock [inventions/after_invent_negotiating_alarm_clock.py]: offer_it_a_better_deal_in_writing on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Alarm Clock That Haggles
 
 EVENT = {

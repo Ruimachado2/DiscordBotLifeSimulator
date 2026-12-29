@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_geese_petition [geese/after_geese_petition.py]: read_all_forty_pages_first on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Paperwork: the geese want your signature.
 
 EVENT = {

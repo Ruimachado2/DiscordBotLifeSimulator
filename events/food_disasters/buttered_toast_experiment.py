@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_food_buttered_toast_experiment [food_disasters/after_food_buttered_toast_experiment.py]: call_it_a_science_experiment on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Buttered Toast Problem
 
 EVENT = {

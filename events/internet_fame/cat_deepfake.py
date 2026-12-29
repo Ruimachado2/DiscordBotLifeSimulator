@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_net_cat_deepfake [internet_fame/after_net_cat_deepfake.py]: report_it_and_move_on on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Cat With Your Face
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fitness_lycra_club_ride [fitness/after_fitness_lycra_club_ride.py]: join_the_main_group on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Club Ride
 
 EVENT = {

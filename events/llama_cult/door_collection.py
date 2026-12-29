@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_llama_door_collection [llama_cult/after_llama_door_collection.py]: pretend_nobody_s_in on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Two polite cultists call, collecting humble things.
 
 EVENT = {

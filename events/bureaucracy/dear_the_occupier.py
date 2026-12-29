@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_admin_dear_the_occupier [bureaucracy/after_admin_dear_the_occupier.py]: write_back_sarcastically on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Dear The Occupier
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_net_ringtone_remix [internet_fame/after_net_ringtone_remix.py]: make_your_own_remix on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Ringtone Remix
 
 EVENT = {

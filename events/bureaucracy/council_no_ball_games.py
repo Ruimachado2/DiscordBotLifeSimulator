@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_council_no_ball_games [bureaucracy/after_council_no_ball_games.py]: start_a_quiet_game_of_catch on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # A new sign on the green
 
 EVENT = {

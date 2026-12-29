@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_council_mayor_bench [bureaucracy/after_council_mayor_bench.py]: raise_the_matter_of_the_drains on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # A visit from the mayor
 
 EVENT = {

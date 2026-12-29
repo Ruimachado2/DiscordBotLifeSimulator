@@ -1,5 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
+#   after_chase_glowing_egg [chases/after_chase_glowing_egg.py]: tell_the_farmer on a win (in 2 to 8 days)
 #   chase_egg_hen_1 [chases/egg_hen_1.py]: pocket_the_golden_egg (next day)
 # --- End of story links ---
 

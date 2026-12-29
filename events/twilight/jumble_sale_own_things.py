@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_twilight_jumble_sale [twilight/after_twilight_jumble_sale.py]: buy_it_all_back on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Jumble Sale
 
 EVENT = {

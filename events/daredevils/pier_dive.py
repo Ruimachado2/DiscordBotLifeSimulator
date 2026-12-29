@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_dare_pier_dive [daredevils/after_dare_pier_dive.py]: read_the_sign_out_loud on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Diving off the end of the pier. Is the tide in? Nobody checked.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_net_clocktower_selfie [internet_fame/after_net_clocktower_selfie.py]: post_a_nice_picture_of_a_duck_instead on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Clock Tower Selfie
 
 EVENT = {

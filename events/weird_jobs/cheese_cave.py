@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_job_cheese_cave [weird_jobs/after_job_cheese_cave.py]: sing_them_lullabies on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Cheese Cave Storyteller
 
 EVENT = {

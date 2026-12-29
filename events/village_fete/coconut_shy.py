@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fete_coconut_shy [village_fete/after_fete_coconut_shy.py]: inspect_the_posts on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Coconuts That Would Not Fall
 
 EVENT = {

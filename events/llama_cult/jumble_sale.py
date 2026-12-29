@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_llama_jumble_sale [llama_cult/after_llama_jumble_sale.py]: donate_something_humble on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The cult holds a very modest jumble sale.
 
 EVENT = {

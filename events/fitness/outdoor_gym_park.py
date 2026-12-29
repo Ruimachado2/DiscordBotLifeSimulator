@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fitness_outdoor_gym_park [fitness/after_fitness_outdoor_gym_park.py]: chat_to_the_pensioner on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The council has put exercise machines in the park, with instructions nobody can read.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_family_cousin_podcast [family_chaos/after_family_cousin_podcast.py]: take_over_the_podcast on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Cousin's Podcast
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_llama_humming_practice [llama_cult/after_llama_humming_practice.py]: drown_it_out on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The cult rehearses its hum, loudly for such a humble group.
 
 EVENT = {

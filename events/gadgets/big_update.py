@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_tech_big_update [gadgets/after_tech_big_update.py]: learn_the_new_layout on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Update That Moved Everything
 
 EVENT = {

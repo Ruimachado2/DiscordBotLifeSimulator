@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_dare_shed_roof_trampoline [daredevils/after_dare_shed_roof_trampoline.py]: tell_next_door on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Jumping from the shed roof onto the trampoline. Then the next garden.
 
 EVENT = {

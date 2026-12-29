@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_celeb_mistaken_pop_star [celebrity_encounters/after_celeb_mistaken_pop_star.py]: tell_the_truth on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # You Are Not Kaz Moonbeam
 
 EVENT = {

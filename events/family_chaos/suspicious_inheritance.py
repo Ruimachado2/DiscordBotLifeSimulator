@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_family_suspicious_inheritance [family_chaos/after_family_suspicious_inheritance.py]: just_make_him_a_cup_of_tea on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Suspicious Inheritance
 
 EVENT = {

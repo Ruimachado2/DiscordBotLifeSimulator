@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_dare_unicycle_roundabout [daredevils/after_dare_unicycle_roundabout.py]: practise_in_the_car_park_first on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Unicycle on the Roundabout
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_home_junk_drawer_depths [home_life/after_home_junk_drawer_depths.py]: shut_it_firmly_and_walk_away on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Junk Drawer
 
 EVENT = {

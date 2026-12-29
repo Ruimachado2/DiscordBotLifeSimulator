@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_time_future_interview [time_travel/after_time_future_interview.py]: bluff_confidently on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Job Interview From the Year 3000
 
 EVENT = {

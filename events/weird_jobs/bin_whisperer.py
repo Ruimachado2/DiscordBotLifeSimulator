@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_job_bin_whisperer [weird_jobs/after_job_bin_whisperer.py]: just_empty_them on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Bin Whisperer
 
 EVENT = {

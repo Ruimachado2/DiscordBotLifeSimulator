@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fitness_swan_bootcamp [fitness/after_fitness_swan_bootcamp.py]: bribe_it_with_bread on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Bootcamp With Sergeant Swan
 
 EVENT = {

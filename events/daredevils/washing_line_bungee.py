@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_dare_washing_line_bungee [daredevils/after_dare_washing_line_bungee.py]: take_the_socks_back_to_their_owners on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # A bungee jump off the old railway bridge, using knotted washing lines.
 
 EVENT = {

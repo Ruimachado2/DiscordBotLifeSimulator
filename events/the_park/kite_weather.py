@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_park_kite_weather [the_park/after_park_kite_weather.py]: find_its_owner on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Kite Weather
 
 EVENT = {

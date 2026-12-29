@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_freak_seagull_chip_heist [freak_accidents/after_freak_seagull_chip_heist.py]: offer_it_a_trade on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # A seagull grabs your chips and refuses to let go of the bag.
 
 EVENT = {

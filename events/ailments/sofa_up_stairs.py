@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_ail_sofa_up_stairs [ailments/after_ail_sofa_up_stairs.py]: direct_from_the_top on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The sofa and the stairs
 
 EVENT = {

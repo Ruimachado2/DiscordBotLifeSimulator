@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_super_ghost_loyalty_card [supernatural/after_super_ghost_loyalty_card.py]: buy_it_a_biscuit on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Ghost on the Loyalty Card
 
 EVENT = {

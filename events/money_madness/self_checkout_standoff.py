@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_money_self_checkout_standoff [money_madness/after_money_self_checkout_standoff.py]: walk_away_leaving_the_basket on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Self-Checkout Standoff
 
 EVENT = {

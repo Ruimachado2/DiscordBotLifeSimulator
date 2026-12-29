@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_freak_wet_floor_dominoes [freak_accidents/after_freak_wet_floor_dominoes.py]: film_it on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Wet floor signs falling like dominoes in a shopping centre.
 
 EVENT = {

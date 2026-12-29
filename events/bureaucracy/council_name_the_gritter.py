@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_council_name_the_gritter [bureaucracy/after_council_name_the_gritter.py]: campaign_for_gritty_mcgritface on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Name the gritter
 
 EVENT = {

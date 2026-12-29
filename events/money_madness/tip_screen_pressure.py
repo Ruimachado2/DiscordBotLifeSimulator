@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_money_tip_screen_pressure [money_madness/after_money_tip_screen_pressure.py]: make_the_barista_a_speech_about_service on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Tip Screen
 
 EVENT = {

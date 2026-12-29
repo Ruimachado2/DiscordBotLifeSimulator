@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_travel_sunburn_stripe [travel_mishaps/after_travel_sunburn_stripe.py]: embrace_the_look on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Sunburn Stripe
 
 EVENT = {

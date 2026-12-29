@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_llama_rain_shelter [llama_cult/after_llama_rain_shelter.py]: borrow_their_umbrella on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Caught in the rain outside the cult's hall.
 
 EVENT = {

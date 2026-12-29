@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_council_allotment_list [bureaucracy/after_council_allotment_list.py]: give_your_place_to_number_one on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The allotment waiting list
 
 EVENT = {

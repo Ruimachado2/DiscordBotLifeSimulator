@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_ail_gutter_ladder [ailments/after_ail_gutter_ladder.py]: go_up_the_ladder on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # A blocked gutter and a wobbly ladder
 
 EVENT = {
