@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-305 flags in 66 files.
+310 flags in 66 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -72,7 +72,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |
 | [Secret letters](secret_letters.md) | 2 | Flags used by the cards in the secret letters category |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
-| [Set by the game](set_by_the_game.md) | 19 | Flags the game itself gives: no card does |
+| [Set by the game](set_by_the_game.md) | 24 | Flags the game itself gives: no card does |
 | [Society](society.md) | 4 | Flags used by the cards in the society category |
 | [Song contest](song_contest.md) | 12 | Flags used by the cards in the song contest category |
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |

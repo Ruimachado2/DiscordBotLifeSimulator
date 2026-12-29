@@ -716,6 +716,10 @@ Pick four more of one kind than of its opposite, and word gets round:
 
 ---
 
+**It opens choices.** Once a name has stuck, some events offer an extra
+choice only that sort of person could make, such as leaving a cake under a
+rude note, or giving a goose your word.
+
 ## 11. Love, family and pets
 
 ### Partners
@@ -988,6 +992,11 @@ life is for:
   carry on from where you'd got to, or change direction.
 
 The death notice says how far they got.
+
+**Fulfilling it opens more.** Each fulfilled ambition brings an event of
+its own, once a life, and some ordinary events gain a choice: an accountant
+for the rich, a whole street on your side for the pride of the town, stories
+to tell for the adventurer.
 
 ### The town mystery 🔍
 

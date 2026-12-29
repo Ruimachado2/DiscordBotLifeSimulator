@@ -61,5 +61,18 @@ EVENT = {
             "effects": {"fitness": "+S"},
             "failure_effects": {"health": "-S"},
         },
+        {
+            "label": "Tell them where you've been",
+            "description": "You've got stories now.",
+            "conditions": {"flags": ["fulfilled_adventure"]},
+            "critical_success": "They make room, then more room, and one holds a wing over you until the story ends.",
+            "success": "They shuffle up to hear the rest. You stay bone dry.",
+            "mild_success": "One goose listens. It's enough for half a shelter.",
+            "mild_failure": "They've been there, and weren't impressed.",
+            "failure": "They honk over the good part.",
+            "critical_failure": "You mention a roast dinner you had abroad. Silence, then beaks.",
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"health": "-S"},
+        },
     ],
 }
