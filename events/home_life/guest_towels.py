@@ -1,7 +1,15 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   towel_gone [home_life/towel_gone.py]: break_out_the_good_towel on a win (in 2 to 6 days)
+#   towel_inspection [home_life/towel_inspection.py]: say_the_good_towel_is_being_washed on a loss (in 2 to 6 days)
+# --- End of story links ---
+
 # The Good Towels
 
 EVENT = {
     "id": "home_guest_towels",
+    # Drawn often: several stories branch from it.
+    "weight": 10,
     "title": "The Good Towels",
     "description": "Visitors are coming. There is a towel in the airing cupboard that has not been used since 1998. It is fluffy, fragrant and kept in a plastic bag with a bow. In the family it is known simply as the Good Towel.\n\nThe visitors are staying one night. They are also, by all signs, quite damp people.",
     "options": [

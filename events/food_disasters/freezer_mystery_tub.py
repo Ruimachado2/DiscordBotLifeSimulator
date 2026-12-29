@@ -1,7 +1,15 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   tub_hum [food_disasters/tub_hum.py]: put_it_back_and_say_nothing on a loss (in 2 to 6 days)
+#   tub_owner [food_disasters/tub_owner.py]: defrost_it_and_find_out on a win (in 2 to 6 days)
+# --- End of story links ---
+
 # The Unlabelled Tub
 
 EVENT = {
     "id": "food_freezer_mystery_tub",
+    # Drawn often: several stories branch from it.
+    "weight": 10,
     "title": "The Unlabelled Tub",
     "description": "At the back of the freezer is a tub with no label, no date and a thick fur of frost. It might be stew. It might be ice cream. It might be, as someone once claimed, 'something I'm saving'.\n\nIt is dinner time. You are hungry. The tub is humming, very quietly, which freezers don't usually do.",
     "options": [

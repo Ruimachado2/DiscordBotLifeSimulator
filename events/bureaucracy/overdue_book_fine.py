@@ -1,7 +1,15 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   hedge_librarian [bureaucracy/hedge_librarian.py]: ignore_the_letter on a loss (in 2 to 6 days)
+#   hedge_missing_page [bureaucracy/hedge_missing_page.py]: find_the_book on mild success (in 2 to 6 days)
+# --- End of story links ---
+
 # The Book from 1994
 
 EVENT = {
     "id": "admin_overdue_book_fine",
+    # Drawn often: several stories branch from it.
+    "weight": 10,
     "title": "The Book from 1994",
     "description": (
         "A letter from the library arrives, printed on paper so old it "
