@@ -4,12 +4,12 @@ EVENT = {
     "id": "council_open_day",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "Town Hall Open Day",
-    "description": "It's open day at the town hall. There's a tour, a tombola and a chance to sit in the mayor's chair for a photograph. The queue for the chair is very competitive.",
+    "description": "It's open day at the town hall. There's a tour, a tombola and a chance to sit in Mayor {mayor}'s chair for a photograph. The queue for the chair is very competitive.",
     "options": [
         {
             "label": "Queue for the mayor's chair",
             "description": "Hold your ground.",
-            "critical_success": "The chair fits you so well that the mayor offers to swap. You have a very fine ten minutes of being obeyed.",
+            "critical_success": "The chair fits you so well that Mayor {mayor} offers to swap. You have a very fine ten minutes of being obeyed.",
             "success": "A splendid photograph. You look born to it.",
             "mild_success": "You get the chair for four seconds. The photograph is mostly elbow.",
             "mild_failure": "You get to the front at closing time and are allowed to touch an arm of it.",
@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Try the tombola",
             "description": "Free tickets, by some oversight.",
-            "critical_success": "You win the star prize, an envelope of real money and a mug with the mayor on it.",
+            "critical_success": "You win the star prize, an envelope of real money and a mug with Mayor {mayor} on it.",
             "success": "You win a hamper, mostly jam, with a fiver tucked in the lid.",
             "mild_success": "You win a single bath cube.",
             "mild_failure": "You win the chance to help stack the chairs.",
@@ -46,7 +46,7 @@ EVENT = {
         {
             "label": "Help hand out the squash",
             "description": "Somebody's short.",
-            "critical_success": "You're so good at it that the whole council queues up twice. The mayor calls you a pillar of the town.",
+            "critical_success": "You're so good at it that the whole council queues up twice. Mayor {mayor} calls you a pillar of the town.",
             "success": "Everyone gets a cup and a smile. You're thanked warmly.",
             "mild_success": "You hand out most of it, some of it in cups.",
             "mild_failure": "You run out and have to stretch it with more water than is decent.",

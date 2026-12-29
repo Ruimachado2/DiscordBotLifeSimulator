@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Hold on and steer",
             "description": "It's basically a parachute. Lean into it.",
-            "critical_success": "You glide majestically across town and land on the town hall roof during a ribbon-cutting. The mayor gives you the scissors.",
+            "critical_success": "You glide majestically across town and land on the town hall roof during a ribbon-cutting. Mayor {mayor} gives you the scissors.",
             "success": "You steer down gently onto a bouncy village green. Exhilarating, and you're on the front page.",
             "mild_success": "You come down in a garden, in a paddling pool, but softly.",
             "mild_failure": "You come down in a thorn bush, which you'll be picking out of yourself for days.",

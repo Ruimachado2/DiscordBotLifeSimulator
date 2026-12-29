@@ -20,7 +20,7 @@ EVENT = {
             "mild_success": "A decent gala, apart from the afternoon.",
             "mild_failure": "You send both trains to the same platform. There is only one platform.",
             "failure": "The hat falls over your eyes all day.",
-            "critical_failure": "You flag off the train with the mayor still climbing aboard.",
+            "critical_failure": "You flag off the train with Mayor {mayor} still climbing aboard.",
             "effects": {"social": "+L", "money": "+S"},
             "difficulty": "hard",
             "standing": {"critical_failure": {"council": "-1"}},

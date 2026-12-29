@@ -7,7 +7,7 @@ EVENT = {
         "AMBUSH. 6:02 in the morning. Three bailiffs in hi-vis jackets are on your "
         "doorstep with clipboards. One of them is holding a photo of the mural. "
         "Another is measuring your sofa.\n\n"
-        "'We're here about the mayor's nose,' says the tallest one."
+        "'We're here about Mayor {mayor}'s nose,' says the tallest one."
     ),
     "ambush": "bailiffs",
     "no_tokens": True,
@@ -57,7 +57,7 @@ EVENT = {
             "success": "You quote three art critics and a philosopher. They give up and close the case.",
             "mild_success": "They don't agree it's art, but they agree it's not worth the paperwork. The case is closed.",
             "mild_failure": "They write down everything you say and add it to the file. The file is now thicker.",
-            "failure": "They fine you extra for 'calling the mayor a parsnip' during your speech.",
+            "failure": "They fine you extra for 'calling Mayor {mayor} a parsnip' during your speech.",
             "critical_failure": "You accidentally confess to two other murals you didn't do. They're very pleased.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"stress": "-M", "social": "+S"},

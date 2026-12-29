@@ -58,7 +58,7 @@ EVENT = {
             "success": "You buy a goat. People stop whispering because there's nothing left to whisper. It's over, and the goat stays.",
             "mild_success": "The goat eats your curtains, but the rumour has nowhere left to go. It's over.",
             "mild_failure": "Now people say you've got two goats. The rumour grows.",
-            "failure": "The goat escapes and eats the mayor's hat. The rumour becomes a legend.",
+            "failure": "The goat escapes and eats Mayor {mayor}'s hat. The rumour becomes a legend.",
             "critical_failure": "The goat gets onto the roof and won't come down. The news helicopter arrives.",
             "checks": {"happiness": 1},
             "effects": {"money": "-S", "happiness": "+M"},

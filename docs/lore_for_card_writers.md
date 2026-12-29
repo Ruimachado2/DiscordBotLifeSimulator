@@ -400,6 +400,17 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
 - A card can lock itself to a path (`"flags": ["path_stage"]`) or shut itself
   to one (`["-path_crime"]`). If it shuts, say so in the guide.
 
+## Townsfolk and town jobs
+
+- Write `{mayor}`, `{vicar}` and `{landlord}`, never a name, except on the
+  card that changes the job (`engine/data/posts.py`) and its sequels.
+  The mayor is "he"; write the vicar without pronouns unless the card knows
+  which one it is.
+- Townsfolk have no opinion and no cast entry: just use their names
+  (`events/townsfolk/`).
+- Auntie Dot and Cousin Wilf are **honorary**: never make them real family.
+- A change of job should be announced, seen again, and open a choice.
+
 ## Around town
 
 All are cast members (`events/cast/<role>_*.py`), written with their

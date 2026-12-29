@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Plant flowers in it",
             "description": "If it's staying, it may as well look nice.",
-            "critical_success": "The mayor comes to see it. It wins Best Small Garden and nobody dares fill it in.",
+            "critical_success": "Mayor {mayor} comes to see it. It wins Best Small Garden and nobody dares fill it in.",
             "success": "It bursts into colour. Drivers slow down and steer politely round.",
             "mild_success": "Three pansies survive. It's something.",
             "mild_failure": "A goose moves in and sits among the flowers, daring you.",

@@ -271,6 +271,11 @@ centre will discuss the decorating.
 
 ## Around town
 
+**Mayor Odell** likes a ribbon. **Reverend Tansley** likes a warm scarf.
+**Landlord Pugh** of the Dog and Duck has heard it all. None of the jobs is
+as safe as it looks. **Mrs Bellweather** is building something. **Auntie Dot**
+came to one christening, and **Cousin Wilf**, no relation, has made a list.
+
 Some faces turn up life after life. A postie called Mrs Dallow delivers the
 odd letter before anyone has written it. Mrs Crumb serves dinner wherever you
 happen to be, and already knows what you'll have. Mr Frost's ice cream van

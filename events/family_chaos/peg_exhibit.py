@@ -21,7 +21,7 @@ EVENT = {
         {
             "label": "Donate it to the Peg Room",
             "description": "History belongs to everyone.",
-            "critical_success": "They unveil a plaque with your name, and the mayor gives you free entry and a surprisingly generous reward.",
+            "critical_success": "They unveil a plaque with your name, and Mayor {mayor} gives you free entry and a surprisingly generous reward.",
             "success": "Your find gets its own little glass case. The family come to look and argue happily.",
             "mild_success": "It goes in a drawer 'for now'. You get a tote bag.",
             "mild_failure": "The form is eight pages long and asks for Peg's signature.",

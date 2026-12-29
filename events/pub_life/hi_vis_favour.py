@@ -33,7 +33,7 @@ EVENT = {
             "mild_success": "You get stop and go muddled only twice.",
             "mild_failure": "You show both sides at once.",
             "failure": "A queue forms back to the next county.",
-            "critical_failure": "You wave the mayor's car into the hole.",
+            "critical_failure": "You wave Mayor {mayor}'s car into the hole.",
             "effects": {
                 "fitness": "+S",
                 "money": "+S",

@@ -1284,6 +1284,24 @@ don't count, only the day's polls.
 
 ---
 
+### Townsfolk and town jobs 🏘️
+
+Some people around town have a name and a way about them, but no opinion
+of you to track: **Inspector Dimmock**, **Mrs Bellweather** and her machine,
+**Auntie Dot** (not your aunt) and **Cousin Wilf** (not your cousin).
+
+Three jobs can **change hands**, and what you pick at the poll can do it:
+
+| Job | Who has it | Who takes over |
+|---|---|---|
+| Mayor | Odell | Plumtree |
+| Vicar | Reverend Tansley | Reverend Okafor |
+| Landlord of the Dog and Duck | Pugh | Fernsby |
+
+From then on, events use the new name, the old holder can turn up again,
+and some events offer choices that depend on it. Each new life starts with
+the first holders.
+
 ## 17. Factions
 
 Groups in town remember how the character treated them. Standing with

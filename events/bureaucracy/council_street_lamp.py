@@ -46,7 +46,7 @@ EVENT = {
         {
             "label": "Throw a disco under it",
             "description": "Use what you're given.",
-            "critical_success": "The whole road comes out. The mayor is seen doing something with their elbows. It's a fixture now.",
+            "critical_success": "The whole road comes out. Mayor {mayor} is seen doing something with their elbows. It's a fixture now.",
             "success": "A handful of neighbours dance in slippers. Lovely.",
             "mild_success": "One person joins you, mostly to ask you to stop.",
             "mild_failure": "The lamp chooses that moment to work perfectly.",

@@ -24,7 +24,7 @@ EVENT = {
             "mild_success": "You get through it.",
             "mild_failure": "You do your own lines in the wrong play.",
             "failure": "You faint in act two.",
-            "critical_failure": "You bring the scenery down on the mayor.",
+            "critical_failure": "You bring the scenery down on Mayor {mayor}.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "failure_effects": {"stress": "+S"},

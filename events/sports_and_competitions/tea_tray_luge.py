@@ -35,7 +35,7 @@ EVENT = {
             "mild_success": "It's mostly fun, though every single step is felt through the tray. You'll sit carefully tomorrow.",
             "mild_failure": "The tray stops halfway and you have to bump the rest of the way down on your bottom.",
             "failure": "You lose the tray on step three and roll the rest of the way like a dropped suitcase.",
-            "critical_failure": "The caretaker arrives just as you crash into the mayor's portrait. Your mum is phoned.",
+            "critical_failure": "The caretaker arrives just as you crash into Mayor {mayor}'s portrait. Your mum is phoned.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-S"},

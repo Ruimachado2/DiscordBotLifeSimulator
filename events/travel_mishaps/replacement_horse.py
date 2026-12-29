@@ -24,7 +24,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},
-                    "critical_success": "You gallop into the city like a hero, overtaking every car. You arrive early. The mayor shakes your hand just for the entrance.",
+                    "critical_success": "You gallop into the city like a hero, overtaking every car. You arrive early. Mayor {mayor} shakes your hand just for the entrance.",
                 },
                 {
                     "conditions": {

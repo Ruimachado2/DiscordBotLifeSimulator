@@ -24,7 +24,7 @@ EVENT = {
         {
             "label": "Ask for a zebra crossing instead",
             "description": "Something useful.",
-            "critical_success": "The crossing is so good that traffic stops for it from streets away. The mayor weeps.",
+            "critical_success": "The crossing is so good that traffic stops for it from streets away. Mayor {mayor} weeps.",
             "success": "It's painted by Friday. Everyone who crosses says your name.",
             "mild_success": "It gets painted, in cream and brown.",
             "mild_failure": "It's painted on the wrong road, where nothing comes.",

@@ -14,6 +14,7 @@ import database
 from .cast import cast_names
 from .data import names as name_lists
 from .data.constants import PLACEHOLDER_PATTERN, TEXT_FIELDS
+from .data.posts import POSTS
 from .data.tokens import FAVOUR_MAX, NAMED_FAVOUR
 from .echoes import echo_values
 from .mystery import case_values
@@ -141,6 +142,9 @@ def name_values(character: Character) -> dict[str, str]:
     # The recurring cast ({rival}, {mentor}...): named when a life starts.
     values.update(cast_names())
 
+    # Jobs around town that can change hands ({mayor}, {vicar}, {landlord}).
+    for post, (flag, first, successor) in POSTS.items():
+        values[post] = successor if flag in character["flags"] else first
     # The town mystery ({case}, {case_story}, {case_scene}).
     values.update(case_values(character))
     # What gives the charming stranger away ({con_sign_1}...).
