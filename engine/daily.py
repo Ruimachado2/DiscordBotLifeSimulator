@@ -49,6 +49,7 @@ from .depression import depression_normals, depression_upkeep
 from .effects import living_cost, max_health, traits_of
 from .helpers import merge, stat_value
 from .injuries import injuries_of
+from .marks import mark_shifts
 from .names import cast_names_of
 from .partner import compatibility_upkeep, has_affair, lover_upkeep
 from .personality import personality_amount, personality_normals
@@ -371,7 +372,7 @@ def health_upkeep(character: Character) -> list[Upkeep]:
     lines += depression_upkeep(character)
 
     drift: dict[str, int] = {}
-    shifts = merge(personality_normals(character), depression_normals(character))
+    shifts = merge(personality_normals(character), depression_normals(character), mark_shifts())
 
     for stat, (normal, rate) in STAT_DRIFT.items():
         normal = max(0, min(100, normal + shifts.get(stat, 0)))

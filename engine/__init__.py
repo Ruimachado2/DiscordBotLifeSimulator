@@ -51,6 +51,7 @@ Where things are:
                    (learning to drive...) that cards can check
     echoes.py      cards that bring up a real past day by name
     conduct.py     what the character is known for (honest, shifty, kind, selfish)
+    marks.py       lasting marks: choices move where stats settle
     ambitions.py   the life's goal: its steps, its crossroads and fulfilling it
     consequences.py  which earlier choice brought today's event about, what
                    will be remembered, and the turning points of a life
@@ -149,6 +150,7 @@ from .impostor import *
 from .injuries import *
 from .items import *
 from .lives import *
+from .marks import *
 from .meltdowns import *
 from .menus import *
 from .mishaps import *

@@ -86,6 +86,7 @@ def reset_game():
         db.execute("DELETE FROM high_stakes WHERE game_id = ?", (game,))
         db.execute("DELETE FROM appearances WHERE game_id = ?", (game,))
         db.execute("DELETE FROM conduct WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM marks WHERE game_id = ?", (game,))
         db.execute("DELETE FROM close_shaves WHERE game_id = ?", (game,))
         db.execute("DELETE FROM ambition_steps WHERE game_id = ?", (game,))
         db.execute("DELETE FROM causes WHERE game_id = ?", (game,))

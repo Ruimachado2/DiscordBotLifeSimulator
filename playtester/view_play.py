@@ -93,6 +93,7 @@ def show_status(character: Character) -> None:
         ("partner", engine.partner_text(character)),
         ("momentum", engine.momentum_text(character)),
         ("mood", engine.depression_text(character)),
+        ("marks", engine.marks_text()),
         ("standing", engine.reputation_text()),
     ]
 
@@ -455,6 +456,7 @@ def life_lines(report: DayReport) -> list[str]:
     lines = (
         [text for text in (report.get("phoenix"), report.get("hench")) if text]
         + list(report.get("conduct_news", []))
+        + list(report.get("mark_news", []))
         + list(report.get("close_shave", []))
         + list(report.get("story_news", []))
         + list(report.get("ambition_news", []))

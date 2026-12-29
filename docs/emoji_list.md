@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-392 uses of 215 different emojis, 96 of them used in more than one place.
+393 uses of 216 different emojis, 96 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -303,6 +303,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💰 | EMOJI › MONEY |  |  | ×4 |
 | 😰 | EMOJI › STRESS |  |  |  |
 | 🧬 | EMOJI › PERSONALITY |  |  | ×12 |
+| ⚓ | EMOJI › MARK |  |  |  |
 | 🧬 | EMOJI › MUTATION |  |  | ×12 |
 | 🏠 | EMOJI › HOME |  |  | ×3 |
 | 💼 | EMOJI › JOB |  |  | ×4 |

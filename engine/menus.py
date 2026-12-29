@@ -26,6 +26,7 @@ from .effects import apply_flag_changes
 from .experiences import apply_experience_changes
 from .factions import apply_rep_changes, rep_changes
 from .henchperson import sync_henchperson
+from .marks import note_marks
 from .moodlets import sync_moodlets
 from .names import name_best_friend, personalise_event
 from .options import option_blockers, unmet_conditions
@@ -160,6 +161,7 @@ def take_choice(
         "flag_changes": [],
         "combos": [],
         "rep_changes": [],
+        "mark_news": [],
         "experience_changes": [],
         "scheduled": [],
         "votes": votes,
@@ -176,6 +178,7 @@ def take_choice(
     result = resolve_option(choice, character_before, roll=roll, extra_modifiers=extra)
 
     database.update_character(result["effects"])
+    report["mark_news"] = note_marks(character_before, database.get_character())
 
     if result["sets"]:
         database.set_character(**result["sets"])
