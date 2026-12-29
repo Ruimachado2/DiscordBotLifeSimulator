@@ -409,6 +409,11 @@ def result_embed(report):
             name=f"{EMOJI.STANDING_AFTER_MENU} Standing", value="\n".join(standing), inline=False
         )
 
+    if report["mark_news"]:
+        embed.add_field(
+            name=f"{EMOJI.MARK} Marks", value="\n".join(report["mark_news"]), inline=False
+        )
+
     if report["experience_changes"]:
         embed.add_field(
             name=f"{EMOJI.EXPERIENCE} Life experience",

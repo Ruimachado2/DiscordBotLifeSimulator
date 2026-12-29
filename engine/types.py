@@ -546,6 +546,8 @@ class DayReport(TypedDict):
     ambition_news: list[str]
     close_shave: list[str]
     conduct_news: list[str]
+    mark_news: list[str]
+    """Stats whose resting point moved (marks.py)."""
     """Steps of the life ambition ticked off, or the ambition fulfilled (ambitions.py)."""
     demon_news: list[str]
     """The demon moving in or out, and money he doubled (demon.py)."""
@@ -595,6 +597,8 @@ class MenuReport(TypedDict):
     """Standing changes with the factions, as (faction, before, after)."""
     experience_changes: list[str]
     """Life experiences gained or lost ("driving", "-driving")."""
+    mark_news: list[str]
+    """Stats whose resting point moved (marks.py)."""
     scheduled: list[tuple[str, int]]
     votes: VoteCounts | None
     voter_count: int | None

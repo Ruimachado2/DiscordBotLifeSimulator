@@ -75,6 +75,7 @@ from .helpers import merge
 from .henchperson import sync_henchperson, take_the_fall
 from .impostor import update_impostor
 from .lives import check_achievements, epitaph_options, record_life
+from .marks import fade_marks, note_marks
 from .mishaps import close_shave, freak_mishap
 from .moments import raise_stakes
 from .moodlets import expire_moodlets, sync_moodlets
@@ -251,6 +252,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
         "ambition_news": [],
         "close_shave": [],
         "conduct_news": [],
+        "mark_news": [],
         "demon_news": [],
         "story_news": [],
         "phoenix": None,
@@ -411,6 +413,7 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
         )
 
     database.update_character(effects)
+    report["mark_news"] = note_marks(character_before, database.get_character())
 
     if result["sets"]:
         database.set_character(**result["sets"])
@@ -568,6 +571,10 @@ def _end_of_day(report: DayReport) -> None:
     # Low days build up into depression; good days lift it.
     if database.get_character()["alive"]:
         report["depression"] = update_depression(report["character_before"])
+
+    # What the channel keeps choosing, past an ordinary day's worth (marks.py).
+    if database.get_character()["alive"]:
+        report["mark_news"] += fade_marks(database.get_character())
 
     # The personality slowly grows from choices and how life goes.
     character = database.get_character()

@@ -193,6 +193,17 @@ def initialize():
         """)
         db.execute("CREATE INDEX IF NOT EXISTS scheduled_game ON scheduled (game_id, day)")
 
+        # Lasting marks: resting points moved by choices (engine/marks.py).
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS marks (
+                game_id INTEGER NOT NULL,
+                stat TEXT,
+                progress REAL,
+                shift INTEGER,
+                PRIMARY KEY (game_id, stat)
+            )
+        """)
+
         # What the character's choices say about them (engine/conduct.py).
         db.execute("""
             CREATE TABLE IF NOT EXISTS conduct (

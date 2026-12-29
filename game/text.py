@@ -49,6 +49,11 @@ def status_text(character):
     if momentum:
         lines.append(momentum)
 
+    marks = engine.marks_text()
+
+    if marks:
+        lines.append(f"{EMOJI.MARK} {marks}")
+
     mood = engine.depression_text(character)
 
     if mood:
@@ -152,6 +157,7 @@ def life_changes_text(report):
         ([report["phoenix"]] if report.get("phoenix") else [])
         + ([report["hench"]] if report.get("hench") else [])
         + list(report.get("conduct_news", []))
+        + list(report.get("mark_news", []))
         + list(report.get("close_shave", []))
         + list(report.get("story_news", []))
         + list(report.get("ambition_news", []))

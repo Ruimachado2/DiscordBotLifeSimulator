@@ -104,6 +104,7 @@ class EMOJI:
     MONEY: Final = "💰"
     STRESS: Final = "😰"
     PERSONALITY: Final = "🧬"
+    MARK: Final = "⚓"  # a lasting mark on where a stat settles
     MUTATION: Final = "🧬"
     HOME: Final = "🏠"
     JOB: Final = "💼"

@@ -14,6 +14,7 @@ one. Calling a function before choosing a game fails loudly.
     character.py   the character's stats and fields
     ambitions.py   the steps done of each life ambition
     conduct.py     how honest and how kind the choices have been
+    marks.py       resting points of stats moved by choices
     mishaps.py     the freak death that was narrowly missed
     cast.py        the recurring cast: rival, neighbour, mentor, ex, witch
     state.py       the open poll, pace, shop and activities; resetting
@@ -52,6 +53,7 @@ from .followups import *
 from .henchperson import *
 from .history import *
 from .lives import *
+from .marks import *
 from .menus import *
 from .mishaps import *
 from .moments import *

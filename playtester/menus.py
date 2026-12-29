@@ -125,6 +125,9 @@ def show_choice(report: MenuReport, votes_text: str | None = None) -> None:
     for line in engine.rep_change_text(report["rep_changes"]):
         print(green(f"  {line}"))
 
+    for line in report["mark_news"]:
+        print(green(f"  {line.replace('**', '')}"))
+
     for change in report["experience_changes"]:
         print(green(f"  {engine.experience_change_text(change)}"))
 

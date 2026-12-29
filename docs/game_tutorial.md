@@ -476,6 +476,16 @@ close to normal (so good choices last) and stronger when it's far away
 where "normal" is. Fitness above normal also loses an extra point every
 third day: you have to keep training.
 
+**Lasting marks ⚓.** What you keep choosing changes who the character is.
+The game counts what your choices at polls, the shop and activities do to
+happiness, social, intelligence, fitness and stress, and compares it with
+an ordinary day. Go well above or below ordinary for long enough and that
+stat's "normal" moves 5 that way for the rest of the life. Someone who
+keeps training might settle at fitness 65 instead of 50, and a gloomy run
+of choices leaves happiness settling lower. It can move up to 20 either
+way, the results announce it, and `/status` shows it. A new life starts
+with no marks.
+
 **Depression** builds or eases (see [Depression](#12-depression)), and the
 **personality** grows a little (see [Personality](#10-personality)).
 
