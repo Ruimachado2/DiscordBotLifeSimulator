@@ -54,7 +54,7 @@ def show_stats(character: Character) -> None:
             note = green("  in great shape: +1 to health rolls, heals faster")
         elif stat == "fitness" and value <= engine.FITNESS_TO_BE_UNFIT:
             note = red("  out of shape: -1 to health rolls")
-        print(f"  {stat:<13}{value:>4}  {bar(value)}{note}")
+        print(f"  {stat:<13}{value:>4}  {bar(value, stat)}{note}")
 
     living, rent = engine.HOUSING.get(character["living"], ("?", 0))
     net = character["income"] - rent

@@ -19,6 +19,7 @@ from .balance import balance_report
 from .interactive import interactive
 from .lives import simulate_lives
 from .output import Colour
+from .screen import can_split
 from .story_run import play_story
 
 # In the packaged exe, saves and logs sit beside the exe, not in its temporary folder.
@@ -91,6 +92,11 @@ def main() -> None:
         "--play",
         action="store_true",
         help="play it like the Discord game: no event draw, ids or testing commands",
+    )
+    parser.add_argument(
+        "--no-split",
+        action="store_true",
+        help="with --play: let the text scroll, instead of keeping the character at the top",
     )
     parser.add_argument(
         "--story",
@@ -206,4 +212,8 @@ def main() -> None:
             None if args.no_log else log_dir / f"{stamp}_auto_seed{seed}.md",
         )
     else:
-        interactive(seed, None if args.no_log else log_dir / f"{stamp}_interactive_seed{seed}.md")
+        interactive(
+            seed,
+            None if args.no_log else log_dir / f"{stamp}_interactive_seed{seed}.md",
+            split=args.play and not args.no_split and can_split(),
+        )

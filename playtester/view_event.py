@@ -102,7 +102,8 @@ def show_event(event: Event, character: Character) -> list[Option]:
             )
             + f"(modifier {coloured_signed(total)}){extras}"
         )
-        print(dim(f"     {option['description']}"))
+        if option.get("description"):
+            print(dim(f"     {option['description']}"))
 
         effects = engine.resolve_effects(option["effects"], character)
         rewards = {s: v for s, v in effects.items() if engine.is_good(s, v)}

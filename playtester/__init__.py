@@ -12,9 +12,12 @@ The offline tester's code. Run it with: python playtest.py
     view_tester.py  normal mode: the character, the draw, the hall, the story
     view_event.py   normal mode: an event card with odds, and a day's report
     view_play.py    --play: the status, poll and results as players see them
+    screen.py       --play's split screen: pages, scrolling and the prompt
+    dashboard.py    the box at the top of it: the character at a glance
+    keys.py         reading one key at a time, for the split screen
     menus.py        the shop and activities: what's on offer, picks, votes
     sql.py          the "sql" command: run your own query on the database
-    output.py       colours and text helpers
+    output.py       colours, bars, and fitting text to a width
     runlog.py       the logs written to logs/
     life_stats.py   numbers counted across lives, for the log summaries
     log_text.py     text helpers for the logs

@@ -3,6 +3,7 @@ The interactive mode: you pick the options, the commands typed at
 the prompt (help lists them).
 """
 
+import contextlib
 import random
 from datetime import datetime
 from pathlib import Path
@@ -15,8 +16,10 @@ from events import get_event
 
 from . import runlog, session
 from .actions import log_note, parse_votes, play, possess_counts, set_field
+from .dashboard import Dashboard
 from .menus import menu_command
-from .output import bold, cyan, dim, green, red, yellow
+from .output import bold, cyan, dim, green, red, say, yellow
+from .screen import Screen
 from .sql import sql_command
 from .view_event import show_event
 from .view_play import show_poll, show_status
@@ -116,6 +119,11 @@ Commands
   new             start a new life (after a death)
   help            show this list
   quit            leave
+
+Keys on the split screen
+  up, down        scroll the page (or Page Up and Page Down)
+  left, right     look back at earlier pages, such as the last results
+  Enter           on an empty line: read on, or go back to today's event
 """
 
 # Testing commands that --play turns off: they show or change what
@@ -123,8 +131,11 @@ Commands
 TESTING_COMMANDS = {"reroll", "event", "events", "draw", "set", "sql", "stakes"}
 
 
-def interactive(seed: int, log_path: Path | None) -> None:
-    """Play by hand: the header, the log if asked for, then the prompt until quit."""
+def interactive(seed: int, log_path: Path | None, split: bool = False) -> None:
+    """
+    Play by hand: the header, the log if asked for, then the prompt until
+    quit. With split, on the split screen (screen.py).
+    """
 
     # Print the starting header
     if session.PLAY:
@@ -154,12 +165,40 @@ def interactive(seed: int, log_path: Path | None) -> None:
 
     # Start the interactive loop, and make sure to close the log at the end of the session.
     try:
-        interactive_loop()
+        if split:
+            split_screen_loop()
+        else:
+            interactive_loop()
     finally:
         if session.SESSION_LOG:
             session.SESSION_LOG.close()
             if not session.PLAY:
                 print(dim(f"  Log saved: {log_path}"))
+
+
+def split_screen_loop() -> None:
+    """The game on the split screen, then a goodbye once the terminal is back to normal."""
+
+    session.SCREEN = Screen(Dashboard().draw)
+
+    try:
+        # Ctrl+C while reading a page leaves the game, as it does at the prompt.
+        with session.SCREEN.opened(), contextlib.suppress(KeyboardInterrupt, EOFError):
+            interactive_loop()
+    finally:
+        session.SCREEN = None
+
+    character = database.get_character()
+    print(dim(f"  {engine.life_name(character)} is saved on day {character['day']}. See you soon!"))
+
+
+def read_command() -> str:
+    """Wait for the player to type a command."""
+
+    if session.SCREEN:
+        return session.SCREEN.ask()
+
+    return input(bold("\n> ")).strip()
 
 
 def interactive_loop() -> None:
@@ -172,16 +211,21 @@ def interactive_loop() -> None:
         character = database.get_character()
         dead = not character["alive"]
 
+        if session.SCREEN:
+            session.SCREEN.start_page()
+
         if dead:
             # The character is dead and this run ended. You can start a new life, or look at the history or hall of fame.
-            status_view(character)
+            if not session.SCREEN:
+                status_view(character)
             print(red(f"\n  {character['cause_of_death']}."))
             print(dim("  This character is dead. Type 'new' for a new life, or 'history'/'quit'."))
             options: list[Option] = []
         else:
             # Print the stats and draw the event only if we don't have an event already
             if event is None:
-                status_view(character)
+                if not session.SCREEN:
+                    status_view(character)
                 if not session.PLAY:
                     show_event_draw(character)
                 event = engine.choose_event(character, exclude=session.VETOED)
@@ -190,7 +234,7 @@ def interactive_loop() -> None:
         # The command prompt loop: only stop when the user picks an option, or types "quit" or Ctrl-D.
         while True:
             try:
-                line = input(bold("\n> ")).strip()
+                line = read_command()
             except (EOFError, KeyboardInterrupt):
                 print()
                 return
@@ -207,7 +251,7 @@ def interactive_loop() -> None:
                     return
 
                 if command == "help":
-                    print(PLAY_HELP if session.PLAY else HELP)
+                    print_help()
 
                 elif session.PLAY and command in TESTING_COMMANDS:
                     print(red(f"  '{command}' is a testing command: not in --play."))
@@ -234,6 +278,9 @@ def interactive_loop() -> None:
                         )
                         log_note(text)
                         print(green(f"  {text}."))
+                    session.VETOED.clear()
+                    event = None
+                    break
 
                 elif command == "recap":
                     show_recap()
@@ -249,8 +296,6 @@ def interactive_loop() -> None:
 
                 elif command == "hall":
                     show_hall()
-                    event = None
-                    break
 
                 elif dead:
                     print(red("  The character is dead. Type 'new'."))
@@ -363,7 +408,7 @@ def interactive_loop() -> None:
                     break
 
                 elif command == "token":
-                    print(engine.player_text(PLAYER, database.get_character()))
+                    print(engine.player_text(PLAYER, database.get_character()).replace("**", ""))
 
                 elif command == "lucky":
                     if not database.get_character()["tokens"]:
@@ -449,6 +494,17 @@ def todays_event(event: Event | None) -> Event:
     return event
 
 
+def print_help() -> None:
+    """The commands: only the players' ones in --play, and the split screen's keys if it's on."""
+
+    text = PLAY_HELP if session.PLAY else HELP
+
+    if not session.SCREEN:
+        text = text.partition("\nKeys on the split screen")[0]
+
+    print(text)
+
+
 def status_view(character: Character) -> None:
     """The character: as players see it in --play, every detail otherwise."""
 
@@ -468,7 +524,7 @@ def spell_command(command: str, args: list[str]) -> bool:
 
     if not args:
         for flag, spell in spells.items():
-            print(f"  {flag:<24} {spell['emoji']} {spell['name']}: {spell['description']}")
+            say(f"  {flag:<24} {spell['emoji']} {spell['name']}: {spell['description']}", 27)
         return False
 
     if args[0] not in spells:
@@ -482,5 +538,5 @@ def spell_command(command: str, args: list[str]) -> bool:
 
     log_note(f"Cast {spells[args[0]]['name']}")
     print(green(f"  Cast {spells[args[0]]['name']}."))
-    print(engine.player_text(PLAYER, database.get_character()))
+    print(engine.player_text(PLAYER, database.get_character()).replace("**", ""))
     return True
