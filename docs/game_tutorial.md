@@ -324,6 +324,11 @@ phone number). A follow-up that is due always comes before any other
 event. If it can't happen yet (wrong age, say), it waits up to a week
 and is then forgotten.
 
+**Branching stories.** Many sequels depend on both your pick and the roll.
+A library book, a tub in the freezer, a column of geese, the Good Towel or
+a racing pigeon can each come back in different ways, and some of those
+sequels lead to another.
+
 ### The past comes back
 
 The game remembers what the character did, for the whole of that life:

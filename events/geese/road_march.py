@@ -1,7 +1,15 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   road_remember [geese/road_remember.py]: honk_your_horn_of_a_voice_and_barge_through (in 5 to 12 days)
+#   road_sign [geese/road_sign.py]: wait_with_your_head_bowed on a win (in 2 to 6 days)
+# --- End of story links ---
+
 # Traffic: the geese are crossing, in column.
 
 EVENT = {
     "id": "geese_road_march",
+    # Drawn often: several stories branch from it.
+    "weight": 10,
     "title": "The Geese Are Crossing",
     "description": "A column of geese is crossing the main road, three abreast and in no hurry. Traffic has stopped in both directions. A goose with a lollipop sign stares at anyone who so much as shuffles.\n\nYou need to be on the other side.",
     "options": [

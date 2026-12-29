@@ -1,7 +1,15 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   pigeon_appeal [sports_and_competitions/pigeon_appeal.py]: accept_the_bribe on a win (in 2 to 6 days)
+#   pigeon_returns [sports_and_competitions/pigeon_returns.py]: interrogate_sir_flapsworth on a win (in 6 to 14 days)
+# --- End of story links ---
+
 # The Pigeon-Racing Scandal
 
 EVENT = {
     "id": "sport_pigeon_scandal",
+    # Drawn often: several stories branch from it.
+    "weight": 10,
     "title": "The Pigeon-Racing Scandal",
     "description": (
         "The Mid-Snoddington Pigeon Racing Cup is rocked by scandal: "
