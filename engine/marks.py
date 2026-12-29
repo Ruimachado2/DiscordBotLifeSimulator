@@ -11,8 +11,10 @@ from .conditional_stats import stat_is_active
 from .data.constants import STAT_DRIFT
 from .data.emojis import EMOJI
 from .data.marks import (
+    HARMFUL_WHEN_HIGH,
     MARK_SHIFT,
     MARK_SHIFT_MAX,
+    MARK_SHIFT_MAX_HARMFUL,
     MARKS,
     POINTS_TO_GET_MARK,
     TYPICAL_CHANGE_PER_DAY,
@@ -67,7 +69,10 @@ def _push(stat: str, change: float) -> list[str]:
         direction = 1 if progress > 0 else -1
 
         # As far as it goes: nothing more builds up that way.
-        if shift * direction >= MARK_SHIFT_MAX:
+        harmful = (direction > 0) == (stat in HARMFUL_WHEN_HIGH)
+        limit = MARK_SHIFT_MAX_HARMFUL if harmful else MARK_SHIFT_MAX
+
+        if shift * direction >= limit:
             progress = 0.0
             break
 

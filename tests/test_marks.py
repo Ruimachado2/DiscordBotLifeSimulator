@@ -5,6 +5,7 @@ import engine
 from engine.data.marks import (
     MARK_SHIFT,
     MARK_SHIFT_MAX,
+    MARK_SHIFT_MAX_HARMFUL,
 )
 from engine.data.marks import POINTS_TO_GET_MARK as NEEDED
 
@@ -63,3 +64,15 @@ def test_a_new_life_starts_unmarked(character):
     push("stress", NEEDED["stress"])
     database.reset_game()
     assert engine.mark_shifts() == {}
+
+
+def test_a_harmful_mark_stays_small(character):
+    for _ in range(20):
+        database.set_character(stress=0, happiness=100)
+        push("stress", NEEDED["stress"])
+        push("happiness", -NEEDED["happiness"])
+
+    assert engine.mark_shifts() == {
+        "stress": MARK_SHIFT_MAX_HARMFUL,
+        "happiness": -MARK_SHIFT_MAX_HARMFUL,
+    }

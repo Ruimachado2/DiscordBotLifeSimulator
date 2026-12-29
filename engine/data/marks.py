@@ -23,8 +23,14 @@ POINTS_TO_GET_MARK: dict[str, int] = {
 }
 # ...by this much each time...
 MARK_SHIFT = 5
-# ...and never further than this from normal, either way.
+# ...and never further than this from normal, the good way...
 MARK_SHIFT_MAX = 20
+# ...or the harmful way (more stress, less of anything else). Kept small:
+# a bad mark feeds itself (stress, meltdowns, more stress) and at 20 it
+# cut lives nearly in half.
+MARK_SHIFT_MAX_HARMFUL = 5
+# Stats where a higher resting point is the harmful direction.
+HARMFUL_WHEN_HIGH = ("stress",)
 
 # The stats that can be marked, and what to say when the resting point
 # goes up or down.
