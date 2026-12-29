@@ -105,7 +105,7 @@ EVENT = {
         {
             "label": "Stay well back",
             "description": "Custard is for eating, not for dying in.",
-            "critical_success": "From a safe distance, you catch a flying bell that would have hit the mayor. You're thanked with a cake.",
+            "critical_success": "From a safe distance, you catch a flying bell that would have hit Mayor {mayor}. You're thanked with a cake.",
             "success": "A relaxing afternoon watching neighbours splash around in pudding. Pure joy.",
             "mild_success": "Nice day out, though the wind blows custard on your shoes.",
             "mild_failure": "A swimmer climbs out, shakes like a dog, and coats you entirely. Close enough to swimming.",

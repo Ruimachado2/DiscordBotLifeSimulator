@@ -13,10 +13,10 @@ EVENT = {
     "options": [
         {
             "label": "Paint a rude mural of the mayor",
-            "description": "Art is protest. Protest is art. The mayor has a big nose.",
+            "description": "Art is protest. Protest is art. Mayor {mayor} has a big nose.",
             "critical_success": "Your mural is a masterpiece. The whole town loves it, it goes viral, and the bailiffs are now looking for you with a warrant and a grudging respect.",
-            "success": "By dawn the mayor is three storeys tall with a nose like a parsnip. The town laughs for a week. The bailiffs are looking for you.",
-            "mild_success": "It's rough, but everyone can tell it's the mayor. The council sends the bailiffs to find the artist.",
+            "success": "By dawn Mayor {mayor} is three storeys tall with a nose like a parsnip. The town laughs for a week. The bailiffs are looking for you.",
+            "mild_success": "It's rough, but everyone can tell it's Mayor {mayor}. The council sends the bailiffs to find the artist.",
             "mild_failure": "You run out of paint halfway. It looks like a sad potato. A night watchman takes your name and you pay a fine.",
             "failure": "A council van pulls up while you're on the ladder. You pay a big fine and have to scrub it off yourself.",
             "critical_failure": "You fall off the ladder into a tin of paint, are caught grey-handed, and pay the fine from a hospital bed.",

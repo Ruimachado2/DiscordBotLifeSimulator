@@ -24,7 +24,7 @@ EVENT = {
             "critical_success": "He gives such a speech on potholes that the council fills every one. He insists the biggest be named after you.",
             "success": "With a little translating he gets a pothole mended and a cup of tea. He calls it his finest hour since the Great Custard of 1884.",
             "mild_success": "The council listens politely to him and writes down 'man in hat'.",
-            "mild_failure": "He calls the mayor 'my good woman'. It's a man. It's a long afternoon.",
+            "mild_failure": "He calls Mayor {mayor} 'my good woman'. It's a man. It's a long afternoon.",
             "failure": "He challenges the parking officer to a duel. You drag him home by the coat tails.",
             "critical_failure": "He claims the town for Queen Victoria and plants an umbrella. You are listed as his accomplice.",
             "effects": {"social": "+L", "happiness": "+S"},

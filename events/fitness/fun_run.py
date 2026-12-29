@@ -36,7 +36,7 @@ EVENT = {
         {
             "label": "Walk it in fancy dress",
             "description": "A banana costume and no time pressure.",
-            "critical_success": "Your banana costume wins Best Outfit, raises the most money and gets a hug from the mayor. You are the town's favourite fruit.",
+            "critical_success": "Your banana costume wins Best Outfit, raises the most money and gets a hug from Mayor {mayor}. You are the town's favourite fruit.",
             "success": "You stroll round in a banana costume, waving at children and collecting coins. A lovely morning.",
             "mild_success": "Your costume is a hit, though walking ten kilometres in foam is harder than it looks. You finish very hot.",
             "mild_failure": "Your costume blocks your view and you walk into three lamp posts. The children love it. You do not.",

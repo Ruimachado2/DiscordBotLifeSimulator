@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-318 flags in 67 files.
+321 flags in 68 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -81,6 +81,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Sub basement](sub_basement.md) | 4 | Flags used by the cards in the sub basement category |
 | [Thimbledown](thimbledown.md) | 2 | Flags used by the cards in the thimbledown category |
 | [Time travel](time_travel.md) | 3 | Flags used by the cards in the time travel category |
+| [Townsfolk](townsfolk.md) | 3 | Flags used by the cards in the townsfolk category |
 | [Treasure map](treasure_map.md) | 7 | Flags used by the cards in the treasure map category |
 | [Twilight](twilight.md) | 10 | Flags used by the cards in the twilight category |
 | [Wager](wager.md) | 7 | Flags used by the cards in the wager category |

@@ -20,7 +20,7 @@ EVENT = {
                 }
             ],
             "description": "Speed beats technique.",
-            "critical_success": "You cross the line first with the pancake still in the pan. The mayor presents you with a lemon on a ribbon.",
+            "critical_success": "You cross the line first with the pancake still in the pan. Mayor {mayor} presents you with a lemon on a ribbon.",
             "success": "A fast run and a clean flip. You finish in the top three and your name goes on the chalkboard.",
             "mild_success": "You finish mid-pack with a slightly crumpled pancake. Respectable.",
             "mild_failure": "The pancake lands on the road. You pick it up and carry on, and nobody says a word.",

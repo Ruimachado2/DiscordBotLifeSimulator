@@ -29,7 +29,7 @@ EVENT = {
             "mild_success": "A voice reads you a poem about patience, and lets you out at reception.",
             "mild_failure": "It isn't an alarm. It's a doorbell. Sub-Basement 9 has answered.",
             "failure": "The button comes off in your hand. They'll want that back, in Sub-Basement 9.",
-            "critical_failure": "It rings in the mayor's office. He cuts off your lift himself. You drop the last bit, into Sub-Basement 9.",
+            "critical_failure": "It rings in Mayor {mayor}'s office. He cuts off your lift himself. You drop the last bit, into Sub-Basement 9.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"stress": "+M"},

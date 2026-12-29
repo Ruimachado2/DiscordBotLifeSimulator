@@ -45,7 +45,7 @@ EVENT = {
                 ],
             },
             "critical_success": "The board runs out of numbers. You've won by so much that Flumpania gives you a day of the week.",
-            "success": "The public vote pours in and the town, *your* town, has won. The mayor faints into the tuba.",
+            "success": "The public vote pours in and the town, *your* town, has won. Mayor {mayor} faints into the tuba.",
             "mild_success": "You win by a single point. It came from a lighthouse. You're having it anyway.",
             "mild_failure": "It's close until the last town calls in. You miss it by a handful, and by a man who dialled the wrong number.",
             "failure": "They loved it. They voted for the song before. You haven't won, and you're humming the winner.",

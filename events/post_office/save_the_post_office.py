@@ -68,7 +68,7 @@ EVENT = {
             "mild_success": "They promise a review of the review.",
             "mild_failure": "You march to the wrong building and picket a dentist.",
             "failure": "Your banner reads SAVE OUR POT OFFICE.",
-            "critical_failure": "You glue yourself to the mayor's door and pay to have it unstuck.",
+            "critical_failure": "You glue yourself to Mayor {mayor}'s door and pay to have it unstuck.",
             "difficulty": "hard",
             "checks": {
                 "social": 1,

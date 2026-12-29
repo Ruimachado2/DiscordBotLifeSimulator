@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "You arrive with most of them.",
             "mild_failure": "The bowl has a crack.",
             "failure": "They're sent home for not having an appointment.",
-            "critical_failure": "You take a corner too fast into the mayor.",
+            "critical_failure": "You take a corner too fast into Mayor {mayor}.",
             "effects": {"fitness": "+S", "happiness": "+S"},
             "sets": {"rep": {"frogs": "+1"}},
             "failure_sets": {"rep": {"frogs": "-1"}},

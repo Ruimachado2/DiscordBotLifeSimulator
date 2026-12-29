@@ -21,7 +21,7 @@ EVENT = {
         {
             "label": "Suggest something better",
             "description": "Why stop at three?",
-            "critical_success": "Your idea is taken up whole. The mayor unveils it and, for once, everybody likes it.",
+            "critical_success": "Your idea is taken up whole. Mayor {mayor} unveils it and, for once, everybody likes it.",
             "success": "The man reads it twice and says, 'Oh, that's good.' It goes forward.",
             "mild_success": "It's added to the list under 'other', in small letters.",
             "mild_failure": "They like half of it. The roundabout gets a giant leek in a teapot.",

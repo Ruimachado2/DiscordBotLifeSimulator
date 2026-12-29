@@ -53,7 +53,7 @@ EVENT = {
                 "You join a committee. You don't know what it's for, but neither does the committee.",
                 "You start saying good morning to everyone. Some of them cross the road, but it's early days.",
                 "You put yourself forward to run the raffle. There is no raffle. There's now an inquiry.",
-                "You wave grandly at the mayor and knock his hat into the duck pond. He'll remember your name, at least.",
+                "You wave grandly at Mayor {mayor} and knock his hat into the duck pond. He'll remember your name, at least.",
             ],
             standing={"critical_failure": {"council": "-1"}},
         ),

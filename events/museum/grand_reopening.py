@@ -8,7 +8,7 @@ EVENT = {
         "senior",
     ],
     "title": "Ribbon at the Museum",
-    "description": "The new Toilet Wing is opening, and the mayor has a cold. Somebody has to cut the ribbon, and {neighbour} has arrived early with scissors of their own.",
+    "description": "The new Toilet Wing is opening, and Mayor {mayor} has a cold. Somebody has to cut the ribbon, and {neighbour} has arrived early with scissors of their own.",
     "conditions": {
         "cast": {
             "neighbour": "met",
@@ -22,7 +22,7 @@ EVENT = {
             "success": "You cut it to warm applause. {neighbour} claps, eventually.",
             "mild_success": "It takes five goes with blunt scissors, but it's cut.",
             "mild_failure": "{neighbour} cuts it half a second before you.",
-            "failure": "You cut the ribbon and the mayor's scarf.",
+            "failure": "You cut the ribbon and Mayor {mayor}'s scarf.",
             "critical_failure": "You cut the ribbon holding up the curtain holding up the pole. Down they all come.",
             "checks": {
                 "social": 1,
@@ -88,7 +88,7 @@ EVENT = {
             "mild_success": "Fine, though the hand dryer has opinions.",
             "mild_failure": "The lock sticks during the speeches.",
             "failure": "The tap bursts over your front.",
-            "critical_failure": "The wall falls away mid-visit, revealing you to the mayor and the brass band.",
+            "critical_failure": "The wall falls away mid-visit, revealing you to Mayor {mayor} and the brass band.",
             "checks": {
                 "health": 1,
             },

@@ -74,6 +74,10 @@ NAME_FALLBACKS: dict[str, str] = {
     "child": "your kid",
     "pet": "your pet",
     "friend": "your best friend",
+    # Town jobs ({mayor}...): always filled in (data/posts.py).
+    "mayor": "Odell",
+    "vicar": "Tansley",
+    "landlord": "Pugh",
     # A day of the past that a card with "echo" brings up (echoes.py).
     "past_event": "That Business",
     "past_choice": "whatever it was",

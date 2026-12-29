@@ -24,7 +24,7 @@ EVENT = {
                 ]
             },
             "description": "It has a certain presence.",
-            "critical_success": "The curator goes pale: it's the Mayor's Spoon, missing since the flood. It goes straight on display with your name.",
+            "critical_success": "The curator goes pale: it's Mayor {mayor}'s Spoon, missing since the flood. It goes straight on display with your name.",
             "success": "They accept it for the Kitchen Life cabinet, with a little card bearing your name.",
             "mild_success": "They accept it, for the cabinet by the toilets.",
             "mild_failure": "They say they have forty spoons, and show you all of them.",

@@ -56,7 +56,7 @@ EVENT = {
             "mild_success": "A respectable throw, slightly sideways.",
             "mild_failure": "The welly goes straight up and comes straight down.",
             "failure": "You hit the van's only speaker.",
-            "critical_failure": "The welly lands on the mayor's hat during a live link.",
+            "critical_failure": "The welly lands on Mayor {mayor}'s hat during a live link.",
             "checks": {
                 "fitness": 1,
             },

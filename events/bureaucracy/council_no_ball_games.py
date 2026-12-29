@@ -9,7 +9,7 @@ EVENT = {
         {
             "label": "Stroll excessively",
             "description": "Right in front of it.",
-            "critical_success": "Half the town joins you. The sign is down by sunset and the mayor strolls the last lap with you.",
+            "critical_success": "Half the town joins you. The sign is down by sunset and Mayor {mayor} strolls the last lap with you.",
             "success": "A long, shameless, delightful stroll. Nobody stops you.",
             "mild_success": "You manage a moderate stroll with one excessive flourish.",
             "mild_failure": "A warden times you with a stopwatch and tuts.",

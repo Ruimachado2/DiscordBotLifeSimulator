@@ -33,7 +33,7 @@ EVENT = {
             "success": "You sign until your wrist creaks. Everybody leaves pleased, even the man from page forty.",
             "mild_success": "You sign a fair few, and one library book by mistake.",
             "mild_failure": "You spell a man's name wrong in his own copy. He appears in chapter two, spelt wrong there as well.",
-            "failure": "The pen explodes on the mayor's wife.",
+            "failure": "The pen explodes on Mayor {mayor}'s wife.",
             "critical_failure": "You sign something that turns out to be a petition against yourself.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "money": "+S"},

@@ -30,7 +30,7 @@ EVENT = {
         {
             "label": "Back the council",
             "description": "It is, technically, very good for parking.",
-            "critical_success": "You make parking sound like poetry. The mayor shakes your hand for the cameras. Behind him, forty frogs are packing.",
+            "critical_success": "You make parking sound like poetry. Mayor {mayor} shakes your hand for the cameras. Behind him, forty frogs are packing.",
             "success": "The plan goes through. The council gives you a lanyard. Nobody else gives you anything.",
             "mild_success": "The plan goes through on a second count. The council owes you one. The street has gone very quiet.",
             "mild_failure": "The vote's too close to call, but everybody saw your hand go up.",

@@ -53,7 +53,7 @@ EVENT = {
             "mild_success": "Someone at the bakery asks if they're yours.",
             "mild_failure": "They fade, but your name on the label does not.",
             "failure": "The local paper runs a close-up.",
-            "critical_failure": "The mayor unveils a plaque. It has your full name.",
+            "critical_failure": "Mayor {mayor} unveils a plaque. It has your full name.",
             "effects": {"stress": "-M"},
             "difficulty": "easy",
             "money_gained": {"critical_success": "+S"},

@@ -15,7 +15,7 @@ EVENT = {
             "description": "The back of the line. The big job.",
             "critical_success": "With one almighty heave you drag the rope out and a startled octopus with it. The town wins for the first time in 112 years.",
             "success": "You dig in and hold. It's declared a draw for the first time anyone remembers. Free chips for life.",
-            "mild_success": "You hold on for ages before the sea wins, but the mayor says you were 'very brave about it'.",
+            "mild_success": "You hold on for ages before the sea wins, but Mayor {mayor} says you were 'very brave about it'.",
             "mild_failure": "A big wave and you're pulled ankle-deep into the sea. The rope burns are impressive.",
             "failure": "The sea gives one tug and you go in up to your neck. You're fished out by a lifeboat crew who've seen it all.",
             "critical_failure": "The sea pulls you out past the pier. You're returned by a fishing boat with a crab attached to your nose.",

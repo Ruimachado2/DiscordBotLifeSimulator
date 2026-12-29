@@ -23,7 +23,7 @@ EVENT = {
         {
             "label": "Swing up and stop the clock",
             "description": "Grab the minute hand. Hold on tight.",
-            "critical_success": "You web the clock hands together, catch the Menace mid-air and hang him from the town sign. The mayor gives you the key to the town.",
+            "critical_success": "You web the clock hands together, catch the Menace mid-air and hang him from the town sign. Mayor {mayor} gives you the key to the town.",
             "success": "You stop the clock just in time. The Menace flees across the rooftops, cape flapping.",
             "mild_success": "You stop the clock, but it's now stuck at thirteen o'clock. The town gets used to it.",
             "mild_failure": "The minute hand sweeps you off the clock face into the bandstand. The Menace gets away.",

@@ -23,9 +23,9 @@ EVENT = {
             "critical_success": "A brass band, a mayor and a bus with your face on the side. Drivers salute you for life.",
             "success": "The ceremony is short and lovely, and you get a free pass for a month, which you put to use.",
             "mild_success": "Three people and a dog attend. It's still your name on the sign.",
-            "mild_failure": "The sign spells your name wrong. The mayor reads it out that way with confidence.",
+            "mild_failure": "The sign spells your name wrong. Mayor {mayor} reads it out that way with confidence.",
             "failure": "The ribbon is elastic and the scissors are safety ones. The crowd drifts off.",
-            "critical_failure": "The ribbon trips the mayor into the bus. Your name is now a local word for a mishap.",
+            "critical_failure": "The ribbon trips Mayor {mayor} into the bus. Your name is now a local word for a mishap.",
             "checks": {
                 "social": 1,
             },

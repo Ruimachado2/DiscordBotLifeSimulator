@@ -79,7 +79,7 @@ EVENT = {
             "mild_success": "The band is a hit at weddings but eats the buffet at every one. After paying for the damage, you make a small profit.",
             "mild_failure": "The band's first gig is a children's party. They play beautifully and leave with all the presents. You refund the parents.",
             "failure": "The band goes on strike before their first gig, demanding better snacks. You end up paying for a buffet nobody else eats.",
-            "critical_failure": "The band steals the mayor's chain at their first gig and goes on the run. The police would like a word with the manager. That's you.",
+            "critical_failure": "The band steals Mayor {mayor}'s chain at their first gig and goes on the run. The police would like a word with the manager. That's you.",
             "conditions": {"money": {"min": 30}},
             "checks": {"money": 1, "social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
