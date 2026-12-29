@@ -287,6 +287,12 @@ playtest, so it must stay green.
 
 ## Conventions
 
+- **Every life is independent.** Choices must be felt in the *current*
+  run. Never make, or suggest, a mechanic where one life affects a later
+  one (standing, endings, grudges, people or places carried over). The
+  one exception is what a new life already inherits from the last: the
+  heirloom (and the money share that comes with it). Records that don't
+  change play (the hall of past lives, the death collection) are fine.
 - Plain, friendly British English everywhere (colour, neighbour,
   flavour), in code comments, docstrings and card text alike. Docstrings
   explain *what it's for* in simple words.
