@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_twilight_the_fall [twilight/after_twilight_the_fall.py]: crawl_to_the_phone on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Fall
 # Old age: a tumble at home. Getting up alone is the risky choice.
 

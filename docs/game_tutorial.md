@@ -324,6 +324,10 @@ phone number). A follow-up that is due always comes before any other
 event. If it can't happen yet (wrong age, say), it waits up to a week
 and is then forgotten.
 
+**Everyday things come back.** Some 200 ordinary events have a sequel that
+only happens if a particular choice on them went well, or went badly. It
+turns up a few days later, and each happens at most once a life.
+
 **Branching stories.** Many sequels depend on both your pick and the roll.
 A library book, a tub in the freezer, a column of geese, the Good Towel or
 a racing pigeon can each come back in different ways, and some of those

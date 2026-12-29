@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_freak_deckchair_ambush [freak_accidents/after_freak_deckchair_ambush.py]: return_it_and_demand_a_refund on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # A seaside deckchair that will not let itself be put up.
 
 EVENT = {

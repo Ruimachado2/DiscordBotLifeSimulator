@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_swim_lost_property_bin [swimming_baths/after_swim_lost_property_bin.py]: dig_to_the_bottom on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Damp Lost Property Basket
 
 EVENT = {

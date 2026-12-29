@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_money_grandad_cheque [money_madness/after_money_grandad_cheque.py]: ring_grandad_and_ask_for_the_money_by_bank_transfer on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Grandad's Cheque
 
 EVENT = {

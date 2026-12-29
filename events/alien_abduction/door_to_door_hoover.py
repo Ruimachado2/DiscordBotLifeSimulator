@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_alien_door_to_door_hoover [alien_abduction/after_alien_door_to_door_hoover.py]: say_you_re_not_interested on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Hoover from Beyond
 
 EVENT = {

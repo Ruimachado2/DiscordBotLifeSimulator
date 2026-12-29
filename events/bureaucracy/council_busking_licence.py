@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_council_busking_licence [bureaucracy/after_council_busking_licence.py]: argue_for_the_freedom_of_humming on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Street performance licences
 
 EVENT = {

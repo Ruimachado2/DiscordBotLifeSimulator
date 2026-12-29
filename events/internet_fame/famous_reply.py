@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_net_famous_reply [internet_fame/after_net_famous_reply.py]: delete_the_app_for_a_week on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Replied To by a Celebrity
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_park_metal_detector [the_park/after_park_metal_detector.py]: fetch_the_keeper on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Beeping Under the Flowerbed
 
 EVENT = {

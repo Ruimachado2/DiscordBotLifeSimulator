@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_sport_cheese_chase [sports_and_competitions/after_sport_cheese_chase.py]: roll_down_like_a_log on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Great Cheese Chase
 
 EVENT = {

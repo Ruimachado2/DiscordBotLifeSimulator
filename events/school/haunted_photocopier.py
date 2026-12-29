@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_school_haunted_photocopier [school/after_school_haunted_photocopier.py]: sell_the_copies on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Photocopier Only Copies You
 
 EVENT = {

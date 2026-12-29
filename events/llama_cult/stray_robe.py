@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_llama_stray_robe [llama_cult/after_llama_stray_robe.py]: hang_it_on_the_lamp_post on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # A cult robe turns up where it shouldn't.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_food_barbecue_ambition [food_disasters/after_food_barbecue_ambition.py]: enrol_it_in_astronaut_school on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Barbecue With Ambitions
 
 EVENT = {

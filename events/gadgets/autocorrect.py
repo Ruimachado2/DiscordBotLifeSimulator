@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_tech_autocorrect [gadgets/after_tech_autocorrect.py]: let_it_send on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Autocorrect Has Views
 
 EVENT = {

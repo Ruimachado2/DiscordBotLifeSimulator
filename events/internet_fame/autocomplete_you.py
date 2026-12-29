@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_net_autocomplete_you [internet_fame/after_net_autocomplete_you.py]: never_search_your_name_again on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Autocomplete
 
 EVENT = {

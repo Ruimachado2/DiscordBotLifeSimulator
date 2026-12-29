@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fete_tug_anchor [village_fete/after_fete_tug_anchor.py]: dig_your_heels_in on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Anchor for the Tug of War
 
 EVENT = {

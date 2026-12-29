@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_super_whispering_drain [supernatural/after_super_whispering_drain.py]: ask_it_to_be_a_bit_quieter_at_night on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The drain gives unsolicited life advice
 
 EVENT = {

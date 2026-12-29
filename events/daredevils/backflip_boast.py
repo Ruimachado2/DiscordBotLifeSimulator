@@ -1,5 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
+#   after_dare_backflip_boast [daredevils/after_dare_backflip_boast.py]: do_a_forward_roll_and_call_it_a_backflip on a loss (in 2 to 8 days)
 #   dare_backflip_encore [daredevils/backflip_encore.py]: do_the_backflip on a win (in 3 days)
 # --- End of story links ---
 

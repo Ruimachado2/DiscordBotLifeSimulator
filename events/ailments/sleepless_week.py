@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_ail_sleepless_week [ailments/after_ail_sleepless_week.py]: sleep_in_the_shed on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # A car alarm with stamina
 
 EVENT = {

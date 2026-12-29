@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_super_cursed_school_trophy [supernatural/after_super_cursed_school_trophy.py]: tell_a_teacher on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Cursed Netball Cup
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_tech_bagging_area [gadgets/after_tech_bagging_area.py]: confess_to_everything on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Unexpected Item
 
 EVENT = {

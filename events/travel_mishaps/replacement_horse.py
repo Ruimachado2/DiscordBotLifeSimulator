@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_travel_replacement_horse [travel_mishaps/after_travel_replacement_horse.py]: organise_a_horse_queue on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Rail Replacement Horse
 
 EVENT = {

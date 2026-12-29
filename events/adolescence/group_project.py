@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_rebel_group_project [adolescence/after_rebel_group_project.py]: make_the_group_do_their_bits on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Group Project
 
 EVENT = {

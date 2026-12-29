@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_friend_rules_lawyer [friends/after_friend_rules_lawyer.py]: let_them_win on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Rules Lawyer
 
 EVENT = {

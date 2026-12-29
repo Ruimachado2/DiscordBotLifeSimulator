@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_time_tomorrows_weather [time_travel/after_time_tomorrows_weather.py]: plan_around_the_forecast on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Tomorrow's Weather
 
 EVENT = {

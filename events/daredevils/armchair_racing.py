@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_dare_armchair_racing [daredevils/after_dare_armchair_racing.py]: work_in_the_pit_crew on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Racing motorised armchairs on the ring road at midnight.
 
 EVENT = {

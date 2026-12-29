@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_freak_lawnmower_autopilot [freak_accidents/after_freak_lawnmower_autopilot.py]: stand_on_a_garden_chair on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The robot lawnmower has decided the whole street is lawn.
 
 EVENT = {

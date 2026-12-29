@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_neighbour_spare_bin_lids [neighbours/after_neighbour_spare_bin_lids.py]: run_a_street_lid_amnesty on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Spare Bin Lids
 
 EVENT = {

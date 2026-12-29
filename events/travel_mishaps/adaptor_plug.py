@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_travel_adaptor_plug [travel_mishaps/after_travel_adaptor_plug.py]: borrow_someone_else_s_charger on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Wrong Adaptor
 
 EVENT = {

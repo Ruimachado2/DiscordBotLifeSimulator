@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_mus_amulet_loan [museum/after_mus_amulet_loan.py]: wear_it_all_day on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Lucky Tooth
 
 EVENT = {

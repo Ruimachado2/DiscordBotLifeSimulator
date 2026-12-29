@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_geese_bus_shelter [geese/after_geese_bus_shelter.py]: ask_politely_if_you_may on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # A rainstorm, a small shelter and company.
 
 EVENT = {

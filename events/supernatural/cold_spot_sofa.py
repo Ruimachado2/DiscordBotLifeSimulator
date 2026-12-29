@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_super_cold_spot_sofa [supernatural/after_super_cold_spot_sofa.py]: offer_it_a_cushion on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # A cold spot appears on the sofa
 
 EVENT = {

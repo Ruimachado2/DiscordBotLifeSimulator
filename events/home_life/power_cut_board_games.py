@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_home_power_cut_board_games [home_life/after_home_power_cut_board_games.py]: tell_ghost_stories on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Power Cut
 
 EVENT = {

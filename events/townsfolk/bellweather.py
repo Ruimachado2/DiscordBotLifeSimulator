@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_town_bellweather_machine [townsfolk/after_town_bellweather_machine.py]: help_her_finish_it on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The crazy neighbour.
 
 EVENT = {

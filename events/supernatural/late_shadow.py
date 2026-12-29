@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_super_late_shadow [supernatural/after_super_late_shadow.py]: ask_it_politely_to_be_on_time on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Shadow That Arrives Late
 
 EVENT = {

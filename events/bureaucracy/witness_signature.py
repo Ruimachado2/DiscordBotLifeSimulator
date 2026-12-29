@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_admin_witness_signature [bureaucracy/after_admin_witness_signature.py]: ask_the_soup_van_woman on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Witness Signature
 
 EVENT = {

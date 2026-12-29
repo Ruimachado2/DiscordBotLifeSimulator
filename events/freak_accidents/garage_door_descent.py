@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_freak_garage_door_descent [freak_accidents/after_freak_garage_door_descent.py]: shout_at_it on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # An electric garage door with a mind of its own.
 
 EVENT = {

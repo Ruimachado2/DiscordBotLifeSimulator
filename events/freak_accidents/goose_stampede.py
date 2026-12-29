@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_freak_goose_stampede [freak_accidents/after_freak_goose_stampede.py]: become_the_goose on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # A bag of bread at the park pond triggers a full goose stampede.
 
 EVENT = {

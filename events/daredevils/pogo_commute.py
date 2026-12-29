@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_dare_pogo_commute [daredevils/after_dare_pogo_commute.py]: pogo_all_the_way_to_town on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Pogo Commute
 
 EVENT = {

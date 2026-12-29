@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_money_sofa_cushion_abyss [money_madness/after_money_sofa_cushion_abyss.py]: grab_a_handful_and_pull_out on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Down the Back of the Sofa
 
 EVENT = {

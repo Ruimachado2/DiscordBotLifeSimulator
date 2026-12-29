@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_super_polite_knocker [supernatural/after_super_polite_knocker.py]: say_come_in on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Polite Knocker
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_neighbour_awkward_wave [neighbours/after_neighbour_awkward_wave.py]: cross_the_road_and_chat on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Awkward Wave
 
 EVENT = {

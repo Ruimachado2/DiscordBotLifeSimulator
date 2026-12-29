@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_super_haunted_satnav [supernatural/after_super_haunted_satnav.py]: teach_him_modern_roads on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Haunted Sat Nav
 
 EVENT = {

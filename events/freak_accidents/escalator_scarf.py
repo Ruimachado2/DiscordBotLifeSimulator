@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_freak_escalator_scarf [freak_accidents/after_freak_escalator_scarf.py]: shout_for_help on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # An escalator catches the end of your scarf and won't let go.
 
 EVENT = {
