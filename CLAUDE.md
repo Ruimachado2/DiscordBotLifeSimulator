@@ -56,7 +56,7 @@ rename a file.
 | `events/` | Event cards: one file per event, one folder per category (plus YAML stories from `stories/`, loaded by `story_files.py`). **`events/__init__.py` is the full card format reference** |
 | `game/` | The Discord side: poll cycle, embeds, buttons, menu votes (shop, activities), epitaph vote, weekly recap; `game/commands/` holds the slash commands |
 | `database/` | SQLite, one file per table area. Used as one module (`database.get_character()`); `database.use()` switches the file. One file holds many games: every call is for the current game (see Systems). Each thread reuses one open connection: always query through `with database.connect() as db:`, never `sqlite3.connect()` or `.close()` it |
-| `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot |
+| `playtest.py` + `playtester/` | The offline terminal tester. It uses the same engine as the bot. `--play` in a real terminal of 60×20 or more is a split screen (`screen.py`; `--no-split` or piped output scrolls instead): the game still just prints, and `Screen` collects it into pages shown when it waits for the player, so new output needs no screen code. The character box is `dashboard.py`. Print player text with `say()`/`wrap()` (`output.py`) so it folds to the window |
 | `exe_launcher.py` + `build_exe/` | The Windows exe of the offline game for friends without Python: `powershell -File build_exe/build.ps1` writes `dist/LifeSimulator.exe` (plays `--play` by default; saves in `data/` beside the exe). New card folders load on their own; a new data file read from disk needs adding to `datas` in `build_exe/LifeSimulator.spec`. When frozen, `PROJECT_ROOT` in `playtester/` is the exe's folder |
 | `tests/` | Unit tests (pytest) of the engine's rules, one `test_<system>.py` each; fixtures in `conftest.py` |
 | `logs/` | Markdown logs written by the playtester (git-ignored for now; the few older logs already committed stay tracked) |
@@ -204,7 +204,7 @@ seeded playtester runs.
 .venv/Scripts/python.exe -c "import engine"                    # load + check all cards (<1s)
 .venv/Scripts/python.exe -m pytest                                # unit tests of the rules (<2s)
 .venv/Scripts/python.exe playtest.py --help
-.venv/Scripts/python.exe playtest.py --play                       # play by hand as on Discord: no draw, ids or testing commands
+.venv/Scripts/python.exe playtest.py --play                       # play by hand as on Discord: no draw, ids or testing commands (split screen)
 .venv/Scripts/python.exe playtest.py --lives 5 --seed 1 --no-log    # whole-life summary (~20s)
 .venv/Scripts/python.exe playtest.py --auto 60 --seed 1 --no-log    # 60 simulated days
 .venv/Scripts/python.exe playtest.py --balance 500 --seed 1         # balance report: % of lives where X happens (~25 min, 4 cores)

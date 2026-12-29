@@ -11,7 +11,7 @@ from engine.types import Character, MenuReport, Option, Trait
 
 from . import session
 from .actions import log_note, parse_votes
-from .output import bold, coloured_signed, cyan, describe_changes, dim, green, heading, yellow
+from .output import bold, coloured_signed, cyan, describe_changes, dim, green, heading, wrap, yellow
 from .view_play import trait_lines
 
 # The prompt command for each menu.
@@ -108,7 +108,7 @@ def show_choice(report: MenuReport, votes_text: str | None = None) -> None:
         f"  Roll {result['roll']} {coloured_signed(result['modifier'])} = "
         f"{result['total']}: {bold(result['outcome'])}"
     )
-    print(f"  {result['narrative']}")
+    wrap(result["narrative"])
     print(green(f"  Effects: {describe_changes(result['effects'])}"))
 
     if session.PLAY:

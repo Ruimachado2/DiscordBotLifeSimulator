@@ -22,7 +22,7 @@ Discord Bot that implements a group game of life simulator with group voting to 
 | `engine/data/` | The numbers and lists to tune: `constants.py`, achievements, forms, traits, omens, crazy days, seasons, names, epitaphs |
 | `events/` | The event cards, one file per event, one folder per category (`events/__init__.py` documents the card format) |
 | `database/` | Everything saved, in SQLite, split by table |
-| `playtest.py` | The offline tester (`python playtest.py --help`); its code is in `playtester/` |
+| `playtest.py` | The offline tester (`python playtest.py --help`); `--play` plays the game in the terminal, with the character always in view at the top; its code is in `playtester/` |
 | `logs/` | Logs written by the tester |
 
 `python playtest.py --balance 500` plays 500 whole lives and reports how
