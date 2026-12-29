@@ -85,6 +85,7 @@ EVENT = {
         },
         {
             "label": "Web yourself to the church steeple",
+            "description": "Finally, a use for the wrists.",
             "conditions": {"flags": ["spider_powers"]},
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},

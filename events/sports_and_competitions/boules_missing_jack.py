@@ -81,6 +81,7 @@ EVENT = {
         },
         {
             "label": "Send {pet} in after it",
+            "description": "Small, round and floating. Practically a toy.",
             "conditions": {"pets": {"min": 1}},
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+M"},

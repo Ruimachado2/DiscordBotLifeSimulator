@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Unveil it with a short speech",
+            "description": "Keep it brief. Keep it dignified. It's an onion.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"happiness": "-S", "stress": "+XS"},
@@ -31,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Suggest it has earned one last end",
+            "description": "It was born to roll, not to sit on velvet.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
             "failure_effects": {"social": "-S"},
@@ -43,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Eat it when nobody is looking",
+            "description": "It isn't getting any younger. Nor are you.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"health": "-S", "social": "-M"},
@@ -55,6 +58,7 @@ EVENT = {
         },
         {
             "label": "Stay at home",
+            "description": "You've said all you have to say to that onion.",
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "The local paper prints 'ONION FOUNDER SNUBS ONION'.",

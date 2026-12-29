@@ -69,6 +69,7 @@ EVENT = {
         },
         {
             "label": "Whistle for the chads",
+            "description": "Big lads. Soft hands. They'll know what to do.",
             "conditions": {"flags": ["item_gym"], "rep": {"gym_chads": {"min": 2}}},
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+L"},

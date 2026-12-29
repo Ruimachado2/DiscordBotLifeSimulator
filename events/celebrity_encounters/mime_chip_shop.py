@@ -70,6 +70,7 @@ EVENT = {
         },
         {
             "label": "Read his mind",
+            "description": "He isn't going to say it out loud.",
             "conditions": {"flags": ["mut_telepathy"]},
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M"},

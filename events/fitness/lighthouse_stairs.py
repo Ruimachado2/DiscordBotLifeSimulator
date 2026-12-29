@@ -76,6 +76,7 @@ EVENT = {
         },
         {
             "label": "Go up the outside wall",
+            "description": "Nobody said it had to be the stairs.",
             "conditions": {"flags": ["spider_powers"]},
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
