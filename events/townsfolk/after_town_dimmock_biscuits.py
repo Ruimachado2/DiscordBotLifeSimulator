@@ -37,7 +37,7 @@ EVENT = {
             "money_gained": {"critical_success": "+S"},
         },
         {
-            "label": "Give them tea, not promises",
+            "label": "Give him tea, not promises",
             "description": "Biscuits are safer.",
             "critical_success": "Dimmock finds it so restful that he does your form-filling while he sits.",
             "success": "A nice natter and the badge goes back in his pocket.",
