@@ -59,6 +59,9 @@ EVENT = {
                             }
                         ]
                     },
+                    "critical_success": "Somehow the thing that went wrong at the flash looks deliberate, even daring. Your nan orders twelve.",
+                    "success": "It's no portrait, but your mum says it's exactly like you. It goes on the sideboard.",
+                    "mild_success": "Your mum finds the least bad one and frames it with her thumb over the worst bit.",
                     "failure": "There it is, the thing that went wrong at the flash, preserved for ever on the fridge.",
                 },
                 {

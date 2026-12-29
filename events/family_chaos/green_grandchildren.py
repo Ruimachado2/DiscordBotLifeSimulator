@@ -8,6 +8,16 @@ EVENT = {
     "weight": 3,
     "conditions": {
         "flags": ["witch_powers"],
+        # Nobody born this recently can have grown up and had children.
+        "not_happened": [
+            {
+                "event": "rel_baby_question",
+                "option": "let_s_have_a_baby",
+                "outcome": "win",
+                "within_days": 250,
+            },
+            {"event": "rel_surprise_twins", "within_days": 250},
+        ],
         "children": {
             "min": 1,
         },

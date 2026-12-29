@@ -12,6 +12,14 @@ EVENT = {
         "The committee wants the old pond on Plot 9 filled in for more parking. "
         "About two hundred frogs have gathered round it with what can only be called placards."
     ),
+    # The committee can't fill in a pond that's already gone.
+    "conditions": {
+        "not_happened": [
+            {"event": "allot_frog_pond", "option": "help_fill_it_in", "outcome": "big_win"},
+            {"event": "allot_frog_pond", "option": "join_the_frogs", "outcome": "failure"},
+            {"event": "allot_frog_pond", "option": "propose_a_compromise", "outcome": "failure"},
+        ]
+    },
     "options": [
         {
             "label": "Join the frogs",

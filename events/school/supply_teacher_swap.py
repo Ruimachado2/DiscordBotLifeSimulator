@@ -43,7 +43,7 @@ EVENT = {
                             {
                                 "event": "answer_key",
                                 "option": "report_it_to_a_teacher",
-                                "outcome": "loss",
+                                "outcome": ["failure", "mild_failure"],
                             }
                         ]
                     },

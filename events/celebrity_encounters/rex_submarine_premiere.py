@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Walk the red carpet as Rex",
+            "description": "Chin out. Squint at something far away.",
             "checks": {"social": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"stress": "+S"},
@@ -31,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Enjoy the film from the back row",
+            "description": "Popcorn, darkness and a quiet sense of pride.",
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"happiness": "-S"},
             "critical_failure": "You laugh at the sad bit and Rex, two seats along, hears every second.",
@@ -42,6 +44,7 @@ EVENT = {
         },
         {
             "label": "Ask for your story credit",
+            "description": "It was your submarine first.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+XS"},
@@ -54,6 +57,7 @@ EVENT = {
         },
         {
             "label": "Stay away and let Rex have it",
+            "description": "It's his big night. Mostly.",
             "effects": {"stress": "-M"},
             "failure_effects": {"happiness": "-S"},
             "critical_failure": "Rex tells the press the submarine was his idea. You shout at the telly until late.",

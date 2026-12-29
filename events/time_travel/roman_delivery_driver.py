@@ -67,6 +67,17 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "time_victorian_lodger"}]},
                     "success": "He's delighted to talk. You've had practice with visitors from the past, and at least this one doesn't want kippers.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "time_victorian_lodger",
+                                "option": "rent_him_the_spare_room",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "failure": "He gets homesick and sniffs. You hand him one of Sir Reginald's enormous handkerchiefs.",
                 },
                 {

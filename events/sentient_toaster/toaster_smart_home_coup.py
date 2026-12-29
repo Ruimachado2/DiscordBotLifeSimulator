@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Turn off the Wi-Fi",
             "description": "Cut it off at the router.",
-            "critical_success": "You yank the router cable. Every device goes dark at once. Crumbles is stuck being just a toaster again, and the livestream ends before anyone you know sees it.",
+            "critical_success": "You yank the router cable. Every device goes dark at once. Crumbles is stuck being just a toaster again, a very cross one, and the livestream ends before anyone you know sees it.",
             "success": "The router goes off and the house goes quiet. Crumbles is cut off. A few people saw the stream, but only strangers.",
             "mild_success": "You kill the Wi-Fi, but Crumbles has already sent your baby photos to your whole contact list. At least it's stopped now.",
             "mild_failure": "Crumbles has switched to Bluetooth. The speakers now play recordings of you singing in the shower.",
@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Hire a tech expert",
             "description": "Someone who's dealt with angry appliances before.",
-            "critical_success": "The expert is a legend. In an hour she's rewired the house, patched every hole and installed a firewall Crumbles can't climb. You're free.",
+            "critical_success": "The expert is a legend. In an hour she's rewired the house, patched every hole and installed a firewall Crumbles can't climb. The house is yours again. The toaster is still sulking.",
             "success": "The expert sorts out the house and gives Crumbles a stern talking to. Things are back to normal, mostly.",
             "mild_success": "The expert fixes most of it, but the fridge still plays Crumbles' victory song at random.",
             "mild_failure": "Crumbles locks the expert in the bathroom. She escapes through the window and sends you the bill anyway.",
@@ -60,7 +60,7 @@ EVENT = {
                 },
             ],
             "description": "If they're watching anyway...",
-            "critical_success": "You put on a show. You and the furious toaster become an internet sensation: 'The Man vs. Toaster Saga'. Brands send you free stuff.",
+            "critical_success": "You put on a show. You and the furious toaster become an internet sensation: 'The Human vs. Toaster Saga'. Brands send you free stuff.",
             "success": "Your live commentary on your own embarrassing photos is a hit. Thousands of people love you, and Crumbles is furious.",
             "mild_success": "A few people find it funny. You gain some followers, mostly other people with angry appliances.",
             "mild_failure": "The stream gets some views, but only for your terrible haircut in 2014. You lose a bit of dignity.",

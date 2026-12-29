@@ -10,7 +10,7 @@ EVENT = {
     "id": "heist_the_offer",
     "title": "Gary Has a Plan",
     "description": (
-        "Gary Pocklington, who you last saw being sick on a school trip in 2009, slides into "
+        "Gary Pocklington, who you last saw being sick on a school trip years ago, slides into "
         "the seat opposite you in the café. He's wearing sunglasses indoors. He orders a "
         "babyccino.\n\n"
         "'The Golden Marrow,' he whispers. 'Village show trophy. Solid gold, or at least "

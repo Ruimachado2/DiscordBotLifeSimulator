@@ -71,6 +71,7 @@ EVENT = {
         },
         {
             "label": "Have a word, appliance to friend of appliances",
+            "description": "You know people. Well, toasters.",
             "conditions": {"rep": {"appliances": {"min": 3}}},
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "stress": "-S"},

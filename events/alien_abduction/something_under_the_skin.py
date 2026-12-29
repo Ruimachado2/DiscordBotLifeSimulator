@@ -3,7 +3,6 @@
 
 EVENT = {
     "id": "alien_implant",
-    "sets": {"flags": ["alien_implant"]},
     "conditions": {"flags": ["abducted"]},
     "weight": 2,
     "once": True,
@@ -27,6 +26,7 @@ EVENT = {
             "critical_failure": "The implant crashes the whole hospital's computers. You're sent home with the lump, a bill and somebody else's crutches.",
             "checks": {"money": 1},
             "effects": {"health": "+M", "stress": "-S", "money": "-XS"},
+            "failure_sets": {"flags": ["alien_implant"]},
         },
         {
             "label": "Leave it alone",
@@ -39,6 +39,7 @@ EVENT = {
             "critical_failure": "You start speaking backwards, glowing faintly at night and receiving all of your neighbour's post.",
             "checks": {"happiness": 1, "intelligence": 1},
             "effects": {"intelligence": "+L", "stress": "+S"},
+            "choice_sets": {"flags": ["alien_implant"]},
         },
         {
             "label": "Sell it online",
@@ -48,9 +49,11 @@ EVENT = {
             "mild_success": "It sells, but the buyer insists on collecting it in person, which involves a long, awkward afternoon with tweezers.",
             "mild_failure": "Your listing is removed for 'prohibited biological items'. Now every advert you see is for ear drops.",
             "failure": "Your buyer turns out to be a government agent with a lot of questions.",
-            "critical_failure": "Your buyer turns out to be the aliens. They leave one-star feedback and take the implant back. And your toaster.",
+            "critical_failure": "Your buyer turns out to be the aliens. They leave one-star feedback, take a deposit in the form of your kettle and say they'll be back for the implant.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"money": "+L", "stress": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
+            "failure_sets": {"flags": ["alien_implant"]},
             "text_variants": [
                 {
                     "conditions": {"happened": [{"event": "alien_returned_appendix"}]},
@@ -71,6 +74,7 @@ EVENT = {
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "social": "-XS"},
+            "choice_sets": {"flags": ["alien_implant"]},
         },
     ],
 }

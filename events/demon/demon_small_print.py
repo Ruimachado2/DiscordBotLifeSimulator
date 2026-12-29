@@ -13,8 +13,8 @@ EVENT = {
     "description": (
         "Pib is standing on the kitchen table in his tiny suit, holding the glittery "
         "contract and a very small pair of reading glasses.\n\n"
-        "'Clause fourteen,' he says. 'Subsection B. The bit you told me to ignore. "
-        "I did ignore it, for six whole days. Now it's due.'"
+        "'Clause fourteen,' he says. 'Subsection B. The bit I told you to ignore. "
+        "You did ignore it, for six whole days. Now it's due.'"
     ),
     "followup_only": True,
     "conditions": {"flags": ["demon_haunting"]},
@@ -41,7 +41,7 @@ EVENT = {
             "mild_success": "He lets you off clause fourteen but keeps clause fifteen, which turns out to be about biscuits.",
             "mild_failure": "Pib sighs and brings out a laminated flowchart. You lose the argument in four steps.",
             "failure": "You lose the argument and he invoices you for his time.",
-            "critical_failure": "You accidentally agree to two more clauses while arguing. One is about the lodger.",
+            "critical_failure": "You accidentally agree to two more clauses while arguing. One is about your knees.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
             "failure_effects": {"money": "-S", "stress": "+M"},

@@ -57,7 +57,7 @@ EVENT = {
             "mild_success": "You lose gracefully. People pat your back and say 'good effort'. It is quite a nice evening.",
             "mild_failure": "You throw badly on purpose, but Gary notices and is offended.",
             "failure": "Gary refuses the gift, insists on a rematch and you spend the night in a draw.",
-            "critical_failure": "You throw so badly on purpose that you hit the bar. You are banned from throwing darts and given a spoon.",
+            "critical_failure": "You throw so badly on purpose that you hit the bar. You are banned from throwing darts for the night and given a spoon.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "stress": "-S", "happiness": "+S"},
         },

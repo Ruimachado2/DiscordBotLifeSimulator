@@ -4,7 +4,7 @@ EVENT = {
     "id": "wx_last_fan",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Last Fan in the Shop",
-    "description": "It is thirty-four degrees and there is one electric fan left in the whole town. You have your hand on it. So does a man in a string vest.",
+    "description": "A freak heatwave has brought thirty-four degrees and there is one electric fan left in the whole town. You have your hand on it. So does a man in a string vest.",
     "options": [
         {
             "label": "Tug",

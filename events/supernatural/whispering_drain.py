@@ -7,7 +7,7 @@ EVENT = {
     "description": (
         "The kitchen sink gurgles every time you do the washing up, and lately the "
         "gurgle has had words in it. Nothing sinister. Mostly it says things like "
-        "'you could be firmer with your landlord' and 'that jumper is a bold choice'.\n\n"
+        "'you could be firmer with your neighbours' and 'that jumper is a bold choice'.\n\n"
         "You've started to wonder whether the drain is right about the jumper."
     ),
     "options": [
@@ -44,7 +44,7 @@ EVENT = {
         },
         {
             "label": "Ask it to be a bit quieter at night",
-            "description": "Compromise. It's a flat, after all.",
+            "description": "Compromise. You both live here, after all.",
             "critical_success": "The drain agrees, and even takes requests. It hums you a lullaby on warm nights, and you sleep better than you have in years.",
             "success": "The drain agrees to keep it down after ten. It still mutters a little, but it respects the rule.",
             "mild_success": "It's quieter, although you swear it whispers 'I heard that' from time to time.",

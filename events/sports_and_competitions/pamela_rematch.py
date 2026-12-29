@@ -27,6 +27,7 @@ EVENT = {
     "options": [
         {
             "label": "Play her on the kitchen table",
+            "description": "Move the fruit bowl. This is serious.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
             "failure_effects": {"happiness": "-S", "stress": "+XS"},
@@ -39,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Ask her to coach you",
+            "description": "Whatever she's got, it's mostly in the thumb.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "intelligence": "+S"},
             "failure_effects": {"social": "-S"},
@@ -50,7 +52,9 @@ EVENT = {
             "critical_success": "She names you her successor and hands you the felt mat.",
         },
         {
-            "label": "Offer her the title",
+            "label": "Offer her the win",
+            "description": "It's only tiddlywinks. Don't tell her that.",
+            "key": "offer_her_the_title",
             "effects": {"social": "+M", "stress": "-M"},
             "failure_effects": {"social": "-S"},
             "critical_failure": "She is so offended that she mentions you, not by name, on Sunday.",

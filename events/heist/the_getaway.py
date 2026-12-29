@@ -148,7 +148,7 @@ EVENT = {
             "mild_success": "You get the big cut, minus Gary's 'expenses' (a lot of babyccinos). Still: you pulled it off.",
             "mild_failure": "Gary feels short-changed and tips off the police out of spite. You're caught.",
             "failure": "You spend so long counting your share that the police arrive. You're caught.",
-            "critical_failure": "Gary, Dennis and the police all arrive at once to claim their cut. You're caught, by all of them.",
+            "critical_failure": "Gary, Gary's mum and the police all arrive at once to claim their cut. You're caught, by all of them.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "conditions": {"flags": ["heist_big_cut"]},

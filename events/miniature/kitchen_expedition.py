@@ -81,7 +81,7 @@ EVENT = {
             "mild_failure": "You keep bouncing just short of the edge.",
             "mild_success": "Twenty bounces and you snatch a few crumbs on the way past.",
             "success": "One great boing and you're on the biscuit. Getting down is the fun part.",
-            "critical_success": "You bounce off the dog bowl, the kettle and the ceiling, and land holding the whole packet.",
+            "critical_success": "You bounce off a saucer, the kettle and the ceiling, and land holding the whole packet.",
             "conditions": {
                 "flags": ["mut_rubber_bones"],
             },

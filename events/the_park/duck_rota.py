@@ -80,7 +80,8 @@ EVENT = {
                                 "option": "smuggle_them_a_crust",
                                 "outcome": "failure",
                             }
-                        ]
+                        ],
+                        "not_happened": [{"event": "park_small_book_review", "outcome": "win"}],
                     },
                     "failure": "The ducks tear down the sign, and the keeper finds you already in his very small book.",
                 },

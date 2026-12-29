@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   vamp_morwenna_calls [vampire/morwenna_calls.py]: flirt_with_the_hunters_anyway on a win (in 3 to 8 days)
+#   vamp_morwenna_calls [vampire/morwenna_calls.py]: flirt_with_the_hunters_anyway on a win (in 3 to 8 days), if its conditions hold
 # --- End of story links ---
 
 # Speed Dating
@@ -9,7 +9,10 @@
 EVENT = {
     "id": "vamp_speed_dating",
     "forms": ["vampire"],
-    "conditions": {"partner": "single"},
+    "conditions": {
+        "partner": "single",
+        "not_happened": [{"event": "vamp_morwenna_toothbrush"}],
+    },
     "weight_grows": 0.3,
     "no_tokens": True,
     "title": "Speed Dating",
@@ -67,7 +70,7 @@ EVENT = {
         {
             "label": "Find the one other vampire in the room",
             "description": "That pale man by the radiator looks familiar...",
-            "critical_success": "It's another vampire and it's love at first bite. You run off into the night together.",
+            "critical_success": "It's another vampire and it's love at first bite. You run off into the night together, and you're officially an item by dawn.",
             "success": "You and the other vampire sneak off to a lovely late-night cafe. Lots in common.",
             "mild_success": "It is a vampire. He's lovely, but he talks about the 1600s a lot. A real lot.",
             "mild_failure": "He's not a vampire. He's just from Swindon. He's very nice about it.",
@@ -75,6 +78,7 @@ EVENT = {
             "critical_failure": "He's the hunters' leader. He's been waiting for you. You leave through the wall.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"happiness": "+M", "social": "+M"},
+            "critical_success_sets": {"partner": "dating"},
             "failure_effects": {"health": "-L"},
         },
     ],

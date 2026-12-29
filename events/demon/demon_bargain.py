@@ -22,7 +22,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "demon_small_print"}]},
                     "success": "You sign again, even after clause fourteen. Pib is so touched he pays up first. It's a lot of money and he keeps only a small memory.",
-                    "failure": "You sign again, after clause fourteen and everything. You're back on the newsletter. There's a feature about you.",
+                    "failure": "You sign again, after clause fourteen and everything. This time it's the newsletter. There's a feature about you.",
                 }
             ],
             "label": "Sign without reading it",

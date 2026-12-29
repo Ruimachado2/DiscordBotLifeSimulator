@@ -70,7 +70,7 @@ EVENT = {
         },
         {
             "label": "Drive round and collect them",
-            "description": "No more 'nearly there'.",
+            "description": "The waiter offers you his car. He wants the table back.",
             "conditions": {"experiences": ["driving"]},
             "critical_success": "You find them, deliver them and get back before the starters warm. Dinner is on them, for ever.",
             "success": "Ten real minutes later you're both at the table. A miracle.",

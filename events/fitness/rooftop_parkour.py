@@ -88,7 +88,7 @@ EVENT = {
                     {
                         "event": "fitness_endless_rope",
                         "option": "climb_to_the_very_top",
-                        "outcome": "win",
+                        "outcome": "big_win",
                     }
                 ]
             },

@@ -94,6 +94,7 @@ EVENT = {
         },
         {
             "label": "Apologise to it, to be on the safe side",
+            "description": "You can't be too careful with birds.",
             "conditions": {
                 "happened": [
                     {

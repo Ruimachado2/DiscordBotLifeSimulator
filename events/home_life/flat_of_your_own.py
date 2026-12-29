@@ -9,12 +9,12 @@ EVENT = {
     "weight": 7,
     "title": "A Flat of Your Own",
     "description": (
-        "Your flatmate has started keeping a lizard in the bath. It's called "
-        "Derek, and it hisses when you brush your teeth. On the noticeboard at "
+        "Your flatmate keeps a lizard in the bath. It's called Derek, and it "
+        "watches you brush your teeth, every time. On the noticeboard at "
         "the corner shop, three cards catch your eye: a tiny flat to rent, a "
         "council housing draw, and a lady who needs someone to mind her house "
         '"for a while".\n\n'
-        "Derek hisses. It's time."
+        "Derek blinks, one eye at a time. It's time."
     ),
     "options": [
         {
@@ -64,9 +64,9 @@ EVENT = {
             "label": "Make peace with Derek",
             "description": "He's not a bad lizard, really.",
             "critical_success": "You and Derek become best friends. He sits on your shoulder while you cook. The flatshare has never been happier.",
-            "success": "You buy Derek a little hat. He stops hissing. Home is home.",
+            "success": "You buy Derek a little hat. He doesn't hiss once. Home is home.",
             "mild_success": "Derek tolerates you. You tolerate Derek. Nobody uses the bath.",
-            "mild_failure": "Derek still hisses. You shower at the gym now.",
+            "mild_failure": "Derek hisses at every offer. You shower at the gym now.",
             "failure": "Derek bites your toe. Your flatmate takes Derek's side.",
             "critical_failure": "Derek has babies. Derek is apparently Doris. There are now nine lizards in the bath.",
             "critical_success_sets": {"flags": ["best_friend"], "friend_name": "Derek"},

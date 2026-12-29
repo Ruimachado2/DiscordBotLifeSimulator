@@ -62,7 +62,7 @@ EVENT = {
         {
             "label": "Quietly look for another job",
             "description": "Somewhere with fewer plants in charge.",
-            "critical_success": "A rival company snaps you up with double the pay. Your new boss is a human. Mostly.",
+            "critical_success": "A rival company snaps you up with better pay and a proper job title. Your new boss is a human. Mostly.",
             "success": "You land a better job across town. On your last day the yucca drops a single leaf. You choose to see it as a goodbye.",
             "mild_success": "You get a new job with slightly better pay. The boss is a fern, but a fair one.",
             "mild_failure": "Every interview asks why you want to leave. 'A plant' is apparently not a good answer.",

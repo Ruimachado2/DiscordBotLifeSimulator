@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Let it out and start again",
+            "description": "Everybody deserves a second chance. Even straps.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "health": "+S"},
             "failure_effects": {"stress": "+S"},
@@ -31,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Talk to it through the drawer",
+            "description": "Some things are easier to say through wood.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "happiness": "+S"},
             "failure_effects": {"stress": "+XS"},
@@ -43,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Take the battery out",
+            "description": "Kinder than a hammer. Slightly.",
             "checks": {"fitness": 1},
             "effects": {"stress": "-L"},
             "failure_effects": {"stress": "+S", "happiness": "-S"},
@@ -55,6 +58,7 @@ EVENT = {
         },
         {
             "label": "Put a second drawer's worth of socks on it",
+            "description": "Out of sight, out of earshot.",
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+XS"},
             "critical_failure": "It counts the socks, finds an odd number and will not let it go.",

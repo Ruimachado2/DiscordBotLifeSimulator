@@ -13,7 +13,7 @@ EVENT = {
         "senior",
     ],
     "title": "The Review in the Gazette",
-    "description": "The local paper's theatre critic, who also does pet obituaries and tyre adverts, has reviewed your last performance. The headline is just your name and a question mark.",
+    "description": "The local paper's theatre critic, who also does pet obituaries and tyre adverts, had no plays to go to this week, so he has reviewed you. The headline is just your name and a question mark.",
     "options": [
         {
             "label": "Read it aloud",

@@ -19,7 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Ask Norman for exam answers",
-            "conditions": {"flags": ["-has_job"]},
+            "conditions": {"age": {"max": 17}},
             "description": "He's dead. He must know everything.",
             "critical_success": "Norman knows every answer and the marking scheme. You ace the lot, and he haunts the examiner for a bonus mark.",
             "success": "Norman turns out to be a maths genius. Your homework has never been so tidy, or so full of footnotes about capital gains.",

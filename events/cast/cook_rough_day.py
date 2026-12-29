@@ -75,7 +75,7 @@ EVENT = {
                         ],
                     },
                     "success": "You make her own crumble. She eats it in silence, then says, 'Somebody listened,' and gives you nine out of ten.",
-                    "failure": "You attempt her own crumble. She can tell exactly which line of the napkin you skipped.",
+                    "failure": "You attempt her own crumble. She can tell exactly which step you skipped.",
                 },
                 {
                     "conditions": {

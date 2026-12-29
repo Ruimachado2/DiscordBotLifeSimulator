@@ -11,8 +11,8 @@ EVENT = {
     "title": "The Lighthouse Stair Challenge",
     "description": (
         "The old lighthouse on the headland is holding a charity stair "
-        "climb: 412 spiral steps to the lamp room, timed. The record is held "
-        "by the lighthouse keeper's cat, who was being chased at the time.\n\n"
+        "climb: 412 spiral steps to the lamp room, timed. The one to beat "
+        "has always been the lighthouse keeper's cat, who was being chased at the time.\n\n"
         "At the top there's a balcony with a very low railing and a very long way down."
     ),
     "options": [
@@ -76,6 +76,7 @@ EVENT = {
         },
         {
             "label": "Go up the outside wall",
+            "description": "Nobody said it had to be the stairs.",
             "conditions": {"flags": ["spider_powers"]},
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "social": "+M"},

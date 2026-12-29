@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   neighbour_sugar_ledger [neighbours/sugar_ledger.py]: pretend_you_re_not_in (in 7 to 16 days)
+#   neighbour_sugar_ledger [neighbours/sugar_ledger.py]: pretend_you_re_not_in on extreme failure or high failure or mild failure or mild success or high success (in 7 to 16 days)
 # --- End of story links ---
 
 # Mrs Pettifer comes back about the sugar she was hidden from.
@@ -16,6 +16,7 @@ EVENT = {
     "after": {
         "event": "neighbour_sugar_ledger",
         "option": "pretend_you_re_not_in",
+        "outcome": ["loss", "mild_success", "success"],
         "in_days": [
             7,
             16,

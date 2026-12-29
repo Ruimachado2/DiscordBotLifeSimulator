@@ -52,7 +52,7 @@ EVENT = {
             "success": "A proud, soggy goodbye. The bakery promises you buns for life.",
             "mild_success": "She goes. The house is very quiet, and much cleaner.",
             "mild_failure": "She stays for one more night, to be sure. Then another.",
-            "failure": "The bakery says she's too big for the flat. Home she comes.",
+            "failure": "The bakery says she's too big for the flat above the ovens. Home she comes.",
             "critical_failure": "She thinks you're getting rid of her and fills the hallway in protest.",
             "effects": {"happiness": "+S", "stress": "-M"},
             "failure_effects": {"happiness": "-M"},

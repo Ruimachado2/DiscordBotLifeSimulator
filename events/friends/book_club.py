@@ -54,7 +54,7 @@ EVENT = {
             "mild_success": "The stone stays silent, so you choose a cookbook. The club cooks it instead of reading it. Lovely evening.",
             "mild_failure": "Two members disagree on what the stone wants. There's a small schism, over cheese.",
             "failure": "You're now 'the one the stone talks to'. Members leave tiny offerings on your doorstep. It's unsettling.",
-            "critical_failure": "The group begins worshipping the stone properly, with robes, and they want your garage for meetings.",
+            "critical_failure": "The group begins worshipping the stone properly, with robes, and they want your front room for meetings.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+M"},

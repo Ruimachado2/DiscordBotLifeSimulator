@@ -26,7 +26,7 @@ EVENT = {
             "mild_success": "You confess to the salt but not the trifle. It is accepted, for now.",
             "mild_failure": "They accept the trophy and not the apology. Gwendolyn counts your condiments on the way out.",
             "failure": "Your confession goes into the family newsletter, on the front page.",
-            "critical_failure": "Gran hears every word from the car. She has not spoken to you since, and she has never been so loud about it.",
+            "critical_failure": "Gran hears every word from the car. She doesn't speak to you for a week, and she has never been so loud about it.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "social": "+S"},
         },

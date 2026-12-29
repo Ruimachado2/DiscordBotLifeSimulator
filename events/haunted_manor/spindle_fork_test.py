@@ -8,7 +8,7 @@
 EVENT = {
     "id": "manor_fork_lesson",
     "title": "The Forks",
-    "description": "You did promise to learn the forks. Spindle has not forgotten. He has laid all eleven out on the long table at Mallowmere, put on his best see-through waistcoat and cleared his throat. 'We begin,' he says, 'with the one for regret.'",
+    "description": "Spindle can work with a microwave in the house. He can't work for someone who doesn't know the forks. He has laid all eleven out on the long table at Mallowmere, put on his best see-through waistcoat and cleared his throat. 'We begin,' he says, 'with the one for regret.'",
     "once": True,
     "after": {
         "event": "manor_last_night",

@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "admin_postal_redirect_mix_up",
+    "once": True,
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Postal Redirect",
     "description": (

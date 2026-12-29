@@ -99,7 +99,7 @@ EVENT = {
             "mild_failure": "A leaf of unusual size is also across the road. You're a bit late.",
             "failure": "You follow the replacement bus by mistake and tour every village on the route.",
             "critical_failure": "You park on the leaf. The leaf does not like it.",
-            "conditions": {"experiences": ["driving"]},
+            "conditions": {"flags": ["item_car"], "experiences": ["driving"]},
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},

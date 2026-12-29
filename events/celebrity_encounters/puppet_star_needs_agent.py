@@ -25,7 +25,7 @@ EVENT = {
             "mild_success": "The show is fine, though he keeps correcting your voice for him mid-performance.",
             "mild_failure": "He complains that your hand is 'too sweaty for a professional'. The audience hears all of it.",
             "failure": "He bites your fingers on stage, then claims it was improvised. The kids think it's hilarious. You don't.",
-            "critical_failure": "He refuses to let go of your hand. You go to school and to bed with a grumpy badger on your arm for a week.",
+            "critical_failure": "He refuses to let go of your hand. You eat, sleep and wash with a grumpy badger on your arm for a week.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+L", "happiness": "+M", "money": "+S"},
             "failure_effects": {"health": "-S"},

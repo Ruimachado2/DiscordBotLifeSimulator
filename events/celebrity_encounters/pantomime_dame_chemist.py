@@ -56,7 +56,7 @@ EVENT = {
         {
             "label": "Let her go ahead of you",
             "description": "The calm and polite choice.",
-            "critical_success": "Dolly is so touched by your manners that she writes you into the next panto as 'Polite Man'. You get a free ticket.",
+            "critical_success": "Dolly is so touched by your manners that she writes you into the next panto as 'Polite Person'. You get a free ticket.",
             "success": "She thanks you grandly and gives you a bow. Your day feels slightly more glamorous.",
             "mild_success": "She goes first and mutters thanks in a normal voice, which is oddly the nicest bit.",
             "mild_failure": "She goes first and takes ages. Your own prescription ends up very late.",

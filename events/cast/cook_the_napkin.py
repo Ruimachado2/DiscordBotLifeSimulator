@@ -25,7 +25,7 @@ EVENT = {
         ],
     },
     "once": True,
-    "description": "You've found {cook}'s crumble recipe in your pocket, a bit sticky. Tonight seems the night. There's a line at the bottom you hadn't noticed: DON'T YOU DARE USE MARGARINE.",
+    "description": "There's a napkin in your pocket, a bit sticky: {cook}'s crumble recipe in her own handwriting, amounts and all. Tonight seems the night. There's a line at the bottom you hadn't noticed: DON'T YOU DARE USE MARGARINE.",
     "options": [
         {
             "label": "Follow it to the letter",

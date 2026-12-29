@@ -6,7 +6,8 @@ EVENT = {
     "forms": ["vampire"],
     "title": "The Flatpack Coffin",
     "description": (
-        "Your coffin of three hundred years has a hole in the bottom. You "
+        "Your second-hand coffin (three hundred years old, two careful "
+        "owners) has a hole in the bottom. You "
         "order a new one from a catalogue. It arrives in a box marked "
         "'EASY ASSEMBLY: 15 MINUTES'.\n\n"
         "There are 412 pieces, a tiny hex key and instructions with no "
@@ -36,7 +37,7 @@ EVENT = {
         },
         {
             "label": "Ignore the instructions",
-            "description": "You've been around for centuries. How hard can it be?",
+            "description": "You're immortal. How hard can it be?",
             "critical_success": "You build something better than the picture: a coffin with a sunroof that only opens at night. Engineers are jealous.",
             "success": "It's not exactly what's in the picture, but it works. It's a coffin. Mostly.",
             "mild_success": "It works, but it rocks like a boat. You get a bit seasick each morning.",

@@ -41,7 +41,7 @@ EVENT = {
                             {
                                 "event": "invent_cat_translator",
                                 "option": "switch_it_off_and_pretend_it_never_happened",
-                                "outcome": "loss",
+                                "outcome": "failure",
                             }
                         ]
                     },

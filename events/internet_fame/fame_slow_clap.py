@@ -2,7 +2,8 @@
 
 EVENT = {
     "id": "fame_slow_clap",
-    "stages": ["teen", "young_adult", "adult"],
+    "stages": ["young_adult", "adult"],
+    "conditions": {"flags": ["item_car"], "experiences": ["driving"]},
     "title": "The Slow Clap",
     "description": (
         "A video of you finally parking in a tricky space after seven "

@@ -16,7 +16,7 @@ EVENT = {
         {
             "label": "Put yourself back together",
             "description": "Start at the feet.",
-            "critical_success": "You're human again, and the bits have been cleaned. You haven't felt this good since you were nineteen.",
+            "critical_success": "You're human again, and the bits have been cleaned. You haven't felt this good in years.",
             "success": "The last piece clicks in, and you take a breath. You'd forgotten how nice that is.",
             "mild_success": "It takes all night and your ears are the wrong way round, but you're a person. You can swap the ears later.",
             "mild_failure": "You get as far as the ankles. You're a robot with lovely ankles for an hour, then they fall off.",

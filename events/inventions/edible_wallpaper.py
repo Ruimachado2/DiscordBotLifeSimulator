@@ -31,7 +31,7 @@ EVENT = {
             "critical_success": "Guests rave about the hallway for years. You are asked to host four Christmases on the strength of it.",
             "success": "A comforting corridor. You nibble a bit every Sunday and it grows back, somehow, a little.",
             "mild_success": "It's lovely for about a week. Then it starts to peel.",
-            "mild_failure": "The dog finds it at 3am. The hallway is now a bit open-plan.",
+            "mild_failure": "Next door's dog finds it at 3am. The hallway is now a bit open-plan.",
             "failure": "The gravy starts to run in the heat. You mop the walls and sigh.",
             "critical_failure": "It goes off over the weekend. The smell is a full Sunday lunch, long gone.",
             "checks": {"stress": -1},

@@ -40,7 +40,7 @@ EVENT = {
                 "You start noticing prams. You also start noticing how much prams cost. You still want it.",
                 "You tell your little brother that you want a big, noisy family. He asks what's wrong with the one you've got.",
                 "You babysit for a neighbour as practice. Everyone survives. Nobody will discuss the curtains.",
-                "You announce it on a first date, before the menus come. You still want it. They have remembered an appointment.",
+                "You announce it to a stranger at the bus stop, who had only asked the time. You still want it. They have decided to walk.",
             ],
         ),
         dream_option(

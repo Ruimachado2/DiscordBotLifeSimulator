@@ -41,7 +41,7 @@ EVENT = {
             "mild_success": "They accept, and then ask about holidays.",
             "mild_failure": "They want vinegar. You did not budget for vinegar.",
             "failure": "Word gets to the pier. Sixty more gulls apply for jobs.",
-            "critical_failure": "The pay talks turn into a strike on your car.",
+            "critical_failure": "The pay talks turn into a strike. It lands on your best coat, forty times.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "money": "-S"},
             "failure_effects": {"money": "-M"},

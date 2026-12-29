@@ -33,7 +33,7 @@ EVENT = {
             "mild_success": "The portrait is lovely, apart from the legs, which look like those of a small table.",
             "mild_failure": "{pet} moves at the crucial moment. The portrait is a beautiful painting of a blur.",
             "failure": "The portrait looks like {pet}, but only if {pet} were three stone lighter and a bit Italian.",
-            "critical_failure": "The portrait looks nothing like {pet} and quite a lot like your landlord. {pet} is unbothered.",
+            "critical_failure": "The portrait looks nothing like {pet} and quite a lot like the man from the chip shop. {pet} is unbothered.",
             "checks": {"intelligence": 1, "happiness": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
         },

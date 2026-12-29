@@ -71,7 +71,7 @@ EVENT = {
             "success": "After an hour it's all gone. You step out carefully into the world.",
             "mild_success": "It fades mostly. You give the postman a tiny zap, but nothing serious.",
             "mild_failure": "It fades slowly. You miss the whole day.",
-            "failure": "The cat sits on you and you both get a nasty shock.",
+            "failure": "The one cat that didn't flee sits on you, and you both get a nasty shock.",
             "critical_failure": "It doesn't fade. It builds.",
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},

@@ -8,6 +8,7 @@
 EVENT = {
     "id": "home_loft_box_reg",
     "stages": ["adult", "senior"],
+    "once": True,
     "title": "The Box Marked Reg",
     "description": (
         "You go up into the loft for the Christmas decorations and find a "

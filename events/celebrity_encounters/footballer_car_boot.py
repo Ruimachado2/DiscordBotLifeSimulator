@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Retired Footballer's Car Boot",
     "description": (
-        "At the car boot sale, a table of old medals, boots and one enormous cup is "
+        "At the car boot sale, a table of old medals, boots and enormous cups is "
         "being run by Terry 'Tank' Ogilvie, a retired footballer who once scored in a "
         "cup final. With his knee.\n\n"
         "His wife has told him to clear the loft. He is deeply sad about every single "
@@ -19,7 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Haggle for the cup",
-            "description": "He is clearly emotional. Strike.",
+            "description": "The biggest one left. He is clearly emotional. Strike.",
             "critical_success": "Terry is so impressed by your haggling that he lets you have the cup, the boots and a signed knee-guard for a pound.",
             "success": "You get the cup for pennies, and he sends you off with a story about how it was once filled with soup.",
             "mild_success": "You get the cup for fifty pence, but have to promise it will 'go to a good shelf'.",
@@ -82,12 +82,12 @@ EVENT = {
         {
             "label": "Challenge him to keepie-uppies",
             "description": "With a rolled-up sock.",
-            "critical_success": "You hit forty in a row and Terry declares you 'a natural'. He crowns you with the cup and gives you the sock.",
+            "critical_success": "You hit forty in a row and Terry declares you 'a natural'. He crowns you with a cup and gives you the sock.",
             "success": "You manage a respectable twelve before Terry cheers. A little crowd gathers.",
             "mild_success": "You get four, which is fine, and he nods approvingly while pretending not to count.",
             "mild_failure": "You get two, and the sock lands in someone's casserole.",
             "failure": "You kick the sock into a stack of jam jars. Terry quickly gets the dustpan.",
-            "critical_failure": "You kick the cup off the table instead of the sock. It rolls under a van, and you spend the afternoon on your knees.",
+            "critical_failure": "You kick a cup off the table instead of the sock. It rolls under a van, and you spend the afternoon on your knees.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+M", "fitness": "+S"},
             "failure_effects": {"stress": "+S"},

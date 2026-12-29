@@ -31,7 +31,7 @@ EVENT = {
         {
             "label": "Narrate the whole thing",
             "description": "With sound effects.",
-            "critical_success": "You do the waves, the wind and the man with the sandwiches. By the end the stay-at-homes are signing up for next year.",
+            "critical_success": "You do the wind, the seagulls and the man with the sandwiches. By the end the stay-at-homes are signing up for next year.",
             "success": "A lovely evening. Someone says it's better than being there, which, for them, it is.",
             "mild_success": "You lose two slides and fill in with a long story about socks.",
             "mild_failure": "The projector eats slide nine. It was the good one.",
@@ -42,7 +42,7 @@ EVENT = {
         },
         {
             "label": "Exaggerate, a lot",
-            "description": "The hill was a mountain. The boat met a kraken.",
+            "description": "Every adventure is better with a kraken in it.",
             "critical_success": "The kraken gets a standing ovation. The local paper prints it as fact.",
             "success": "They believe most of it. Maureen wants to know the kraken's opening hours.",
             "mild_success": "They let you off, mainly because of the biscuits.",

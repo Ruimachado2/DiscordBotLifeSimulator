@@ -81,12 +81,19 @@ EVENT = {
         {
             "label": "Let the resolution go",
             "description": "It had a good run. Three weeks is a good run.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["item_gym"]},
+                    "success": "You keep the membership, let go of the guilt and feel a wonderful weight lift. Not literally. But wonderfully.",
+                    "mild_failure": "You try to cancel the membership and are passed between six departments. They charge you for the call, and you're still a member.",
+                },
+            ],
             "critical_success": "You hold a tiny, dignified funeral for the resolution, eat cake in its honour and feel completely free. The relief is better than abs.",
-            "success": "You cancel the membership and feel a wonderful weight lift. Not literally. But wonderfully.",
+            "success": "You recycle the gym leaflet and feel a wonderful weight lift. Not literally. But wonderfully.",
             "mild_success": "You give up, mostly, but keep the gym bag by the door to feel slightly better about yourself.",
-            "mild_failure": "You try to cancel the membership and are passed between six departments. You're now a member until 2031.",
+            "mild_failure": "You ring the gym to say you won't be joining and are passed between six departments. There's a fee for not joining, payable now.",
             "failure": "Every advert you see is now a gym advert. The resolution haunts you, doing sit-ups.",
-            "critical_failure": "The gym's cancellation office turns out to be inside the gym, up four flights of stairs. You arrive gasping, and they're closed.",
+            "critical_failure": "You go to tell the gym in person. The office for giving up is up four flights of stairs. You arrive gasping, and they're closed.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-S", "happiness": "+S"},
             "money_lost": {"mild_failure": "-S"},

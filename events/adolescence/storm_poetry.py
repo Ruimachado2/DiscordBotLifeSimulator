@@ -65,7 +65,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "After the extremely long sad one, a happy poem feels like opening a window. Your English teacher looks relieved.",
+                    "success": "After the extremely long sad one, a happy poem feels like opening a window. Even your nan looks relieved.",
                     "mild_success": "It's happy for eight verses, then the bat gets a mention and it clouds over a little.",
                     "failure": "Your friends find it next to the long sad one and read both aloud in a silly voice. It hails.",
                 }

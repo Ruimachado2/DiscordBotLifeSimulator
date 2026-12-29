@@ -82,7 +82,7 @@ EVENT = {
         },
         {
             "label": "Touch up their faces too",
-            "description": "You've painted a whole library.",
+            "description": "You've painted scenery. This is scenery with noses.",
             "conditions": {
                 "happened": [
                     {

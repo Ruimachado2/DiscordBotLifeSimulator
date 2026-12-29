@@ -81,18 +81,28 @@ EVENT = {
                     "conditions": {
                         "happened": [
                             {
+                                "event": "frog_witch_parking",
+                            }
+                        ],
+                    },
+                    "success": "She accepts the apology and turns you back, then reminds you about the parking. You'll never forget the parking.",
+                },
+                {
+                    "conditions": {
+                        "happened": [
+                            {
                                 "event": "super_allotment_witch",
                             }
                         ],
                     },
-                    "success": "It's the witch from plot 14. She turns you back, then mentions both the parking and the marrows. You'll never forget the lecture.",
+                    "success": "It's the witch from plot 14. She turns you back, then mentions the marrows, twice. You'll never forget the lecture.",
                     "failure": "Plot 14 is empty but for marrows. You leave an apology note under one. Writing with your tongue is hard.",
                 },
             ],
             "description": "Maybe she'll reverse it.",
             "conditions": {"flags": ["-witch_powers"]},
             "critical_success": "The witch is so touched that you're turned back on the spot, with a lifetime parking pass and a broomstick ride home.",
-            "success": "She accepts the apology and turns you back, then reminds you about the parking. You'll never forget the parking.",
+            "success": "She accepts the apology and turns you back, then gives you the full lecture on manners. You'll never forget the lecture.",
             "mild_success": "The witch accepts the apology and turns you back, but leaves one bit of frog. You'll croak every time you sneeze for the rest of your life.",
             "mild_failure": "The witch is in, but busy. You queue for six hours behind frogs, ducks and one very cross teapot, then the door shuts.",
             "failure": "She's out. You leave an apology note. Writing with your tongue is hard and the note is mostly slime.",

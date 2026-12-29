@@ -37,7 +37,7 @@ EVENT = {
         {
             "label": "Say it's a triumph",
             "description": "With a question mark, quietly.",
-            "critical_success": "He is so happy that he takes you both out for chips and pays.",
+            "critical_success": "He is so happy that he takes you out for chips and pays.",
             "success": "He glows. The column is kind for weeks.",
             "mild_success": "He asks which part.",
             "mild_failure": "He asks which part, and waits.",

@@ -65,7 +65,7 @@ EVENT = {
             "mild_success": "He comes back, but only for the lettuce, then leaves again for an hour.",
             "mild_failure": "He returns in autumn and acts as if you're the one who left.",
             "failure": "He sends nothing. You keep putting out salad, which the slugs enjoy.",
-            "critical_failure": "He's moved in next door and pretends not to know you.",
+            "critical_failure": "He's moved in next door and pretends not to know you until their strawberries run out.",
             "checks": {
                 "stress": -1,
             },

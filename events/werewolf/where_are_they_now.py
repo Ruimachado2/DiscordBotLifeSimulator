@@ -25,7 +25,7 @@ EVENT = {
         {"event": "wolf_cure", "option": "ask_your_vet", "outcome": "win", "in_days": [8, 20]},
     ],
     "title": "The Pack Sends a Card",
-    "description": "A muddy envelope arrives on the night of a full moon. Inside: 'MISSING YOU. Picnic as usual. You needn't be hairy.' It is signed with twelve paw prints and one Pomeranian.",
+    "description": "A muddy envelope arrives on the night of a full moon. Inside: 'WE HEARD. There's still a place for you at the picnic. You needn't be hairy.' It is signed with twelve paw prints and one Pomeranian.",
     "options": [
         {
             "label": "Go along as a human",
@@ -57,7 +57,7 @@ EVENT = {
             "label": "Send a hamper",
             "description": "Sausages, mostly.",
             "critical_success": "They name the clearing after you. A thank-you stick arrives, a very fine one.",
-            "success": "A thank-you card with more paw prints. You're still on the list.",
+            "success": "A thank-you card with more paw prints. You're on the list for life.",
             "mild_success": "They eat the hamper, basket and all, and say it was lovely.",
             "mild_failure": "The sausages were vegetarian. There is a meeting about it.",
             "failure": "It goes to the wrong woods. Different wolves. Now they know your address.",

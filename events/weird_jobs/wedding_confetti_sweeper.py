@@ -71,7 +71,16 @@ EVENT = {
                                 "event": "date_fake_plus_one",
                                 "outcome": "win",
                             }
-                        ]
+                        ],
+                        # Dilys only still believes it if she never heard the truth
+                        # (on a mild failure she thinks it's nerves).
+                        "not_happened": [
+                            {
+                                "event": "date_great_aunt_dilys",
+                                "option": "tell_her_the_truth",
+                                "outcome": ["win", "big_loss"],
+                            }
+                        ],
                     },
                     "success": "Great-Aunt Dilys is a guest. 'My favourite fiance!' she cries, and gets you the biggest slice and a glass of something fizzy.",
                     "mild_success": "Dilys spots you and asks where the ring went. You eat your cake quickly.",

@@ -19,6 +19,7 @@ EVENT = {
     "options": [
         {
             "label": "Do the workout with it",
+            "description": "It's up at three anyway. So are you.",
             "checks": {"fitness": 1},
             "effects": {"fitness": "+L", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
@@ -31,6 +32,7 @@ EVENT = {
         },
         {
             "label": "Call a plumber",
+            "description": "Somebody has to have a word with that U-bend.",
             "effects": {"stress": "-M"},
             "failure_effects": {"money": "-S", "stress": "+XS"},
             "money_lost": {"critical_failure": "-S", "failure": "-S"},
@@ -43,6 +45,7 @@ EVENT = {
         },
         {
             "label": "Feed it celery down the plughole",
+            "description": "Cut its protein. Try to starve it into shape.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M", "health": "+S"},
             "failure_effects": {"stress": "+S"},

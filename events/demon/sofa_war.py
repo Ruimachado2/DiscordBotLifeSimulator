@@ -3,7 +3,7 @@
 EVENT = {
     "id": "demon_sofa_war",
     "title": "That's My Spot",
-    "description": "{partner} and Pib are at opposite ends of the sofa, each holding a cushion. Pib says he's been here longer today. {partner} says they paid for it. Both look at you.",
+    "description": "{partner} and Pib are at opposite ends of the sofa, each holding a cushion. Pib says he's been here longer today. {partner} says that isn't how sofas work. Both look at you.",
     "weight": 3,
     "conditions": {
         "partner": ["dating", "married"],

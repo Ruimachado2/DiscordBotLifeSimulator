@@ -3,6 +3,7 @@
 EVENT = {
     "id": "money_lifetime_supply",
     "weight": 0.5,
+    "once": True,
     "title": "A Lifetime Supply of Spoons",
     "description": (
         "You entered a competition on the back of a cereal box years ago "

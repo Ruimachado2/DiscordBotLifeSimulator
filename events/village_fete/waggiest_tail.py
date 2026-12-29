@@ -80,7 +80,8 @@ EVENT = {
                     {
                         "event": "admin_licensed_as_dog",
                         "option": "ignore_the_letter",
-                        "outcome": "win",
+                        # On a natural 20 the council fixes the records.
+                        "outcome": ["mild_success", "success"],
                     }
                 ]
             },

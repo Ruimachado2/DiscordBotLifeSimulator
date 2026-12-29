@@ -2,6 +2,7 @@
 
 EVENT = {
     "id": "family_parents_remarry",
+    "once": True,
     "stages": ["adult"],
     "title": "Your Parents Are Getting Remarried",
     "description": (

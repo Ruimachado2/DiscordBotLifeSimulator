@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   friend_leftover_screws [friends/leftover_screws.py]: hide_the_screws_and_say_nothing (in 4 to 10 days)
+#   friend_leftover_screws [friends/leftover_screws.py]: hide_the_screws_and_say_nothing on high failure or mild failure or mild success or high success (in 4 to 10 days)
 # --- End of story links ---
 
 # The Flat-Pack Wardrobe

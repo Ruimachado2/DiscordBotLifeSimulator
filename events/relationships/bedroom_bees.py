@@ -34,7 +34,7 @@ EVENT = {
                             {
                                 "event": "hair_beard_of_bees",
                                 "option": "volunteer_your_head",
-                                "outcome": "loss",
+                                "outcome": "failure",
                             }
                         ]
                     },

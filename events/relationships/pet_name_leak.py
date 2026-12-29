@@ -9,7 +9,7 @@ EVENT = {
         "{partner} calls you 'Snugglebum Pie'. It is a private thing. "
         "Then, at the quarterly meeting at work, your phone lights up on "
         "the big screen: 'Missing you, Snugglebum Pie xx'.\n\n"
-        "The whole room has read it. Your boss, who is a serious woman, "
+        "The whole room has read it. Your boss, who has never been seen to smile, "
         "tilts her head slowly."
     ),
     "options": [
@@ -28,7 +28,7 @@ EVENT = {
         {
             "label": "Claim it's a work code word",
             "description": "It refers to the Henderson account.",
-            "critical_success": "The boss nods slowly and says that she, too, has a 'Snugglebum Pie' on her team. You never find out what she means, but you are given a raise.",
+            "critical_success": "Your boss nods slowly and says that every good team has a 'Snugglebum Pie'. You never find out what that means, but you are given a raise.",
             "success": "The room accepts the explanation, and you are a little more mysterious than you were. A colleague asks for the Henderson file.",
             "mild_success": "Mostly believed. One person asks how the Pie is doing, a week later, and winks.",
             "mild_failure": "You are asked to present on the Henderson account the following week. It does not exist.",

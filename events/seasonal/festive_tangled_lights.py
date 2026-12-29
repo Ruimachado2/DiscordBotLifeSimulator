@@ -57,7 +57,7 @@ EVENT = {
             "mild_success": "The tree looks a bit sad, but you spend the saved evening on the sofa with a mince pie, which is fair.",
             "mild_failure": "A relative asks if the tree has 'finished' yet. You say yes, and they take it very badly.",
             "failure": "The bare tree makes the room feel like a waiting room. You buy tinsel in a panic and it doesn't help.",
-            "critical_failure": "The cat takes the naked tree as a personal invitation. It reaches the top, the tree goes over and the mince pies are lost.",
+            "critical_failure": "A neighbour's cat gets in and takes the naked tree as a personal invitation. It reaches the top, the tree goes over and the mince pies are lost.",
             "checks": {"social": 1},
             "effects": {"stress": "-M", "happiness": "+XS"},
             "failure_effects": {"happiness": "-S"},

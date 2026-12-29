@@ -22,7 +22,7 @@ EVENT = {
             "critical_success": "You slip it into your pocket and sell it to a collector that very afternoon for a fortune. Then you hear it: a cluck like a thunderclap. She's coming.",
             "success": "The egg is warm in your pocket and the collector's cheque is warmer. Behind you, a fence breaks. The hen is coming.",
             "mild_success": "You get a decent price for the egg, though it bit the collector. The hen has broken out. She knows.",
-            "mild_failure": "The egg slips and rolls back into the tray. The hen saw everything. The fence splinters. Run.",
+            "mild_failure": "The egg slips, bounces into the nettles and hums off down the hill. The hen saw everything. The fence splinters. Run.",
             "failure": "The egg cracks in your hand. Out pours light and a smell of toast. The hen screams. Run.",
             "critical_failure": "You drop the egg, it bounces off your foot, and the hen comes over the fence like a feathered missile. Run.",
             "checks": {"intelligence": 1, "fitness": 1},

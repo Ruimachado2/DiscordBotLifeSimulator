@@ -8,6 +8,7 @@
 EVENT = {
     "id": "neighbour_early_hoover",
     "stages": ["young_adult", "adult", "senior"],
+    "conditions": {"living": ["shared", "own_place"]},
     "title": "The Early Hoover",
     "description": (
         "At 6.45 on a Sunday, the neighbour upstairs begins to hoover. "

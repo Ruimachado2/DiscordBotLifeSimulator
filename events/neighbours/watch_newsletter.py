@@ -7,7 +7,7 @@ EVENT = {
     "description": (
         "The Neighbourhood Watch newsletter has come through the letterbox. It is four pages long, typed, and stapled twice. "
         "Page one is about a suspicious van. Page two is about a different suspicious van. Page three is about you.\n\n"
-        "'Number 14 was seen putting their bin out at 7.52pm. We would encourage all residents to be more punctual.'"
+        "'Number 17 was seen putting their bin out at 7.52pm. We would encourage all residents to be more punctual.'"
     ),
     "options": [
         {
@@ -26,7 +26,7 @@ EVENT = {
                         ],
                     },
                     "mild_success": "Your reply is printed beside a small cartoon of a goat.",
-                    "failure": "You mention that you don't keep a goat. The next issue's headline is 'NUMBER 14 DENIES GOAT'.",
+                    "failure": "You mention that you don't keep a goat. The next issue's headline is 'NUMBER 17 DENIES GOAT'.",
                 },
                 {
                     "conditions": {

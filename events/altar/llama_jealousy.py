@@ -18,7 +18,7 @@ EVENT = {
             "label": "Say the llama means nothing to you",
             "description": "He can't hear you from here.",
             "critical_failure": "A llama walks past wearing your scarf. She has never been so offended.",
-            "failure": "She asks about the robe you're still wearing.",
+            "failure": "She asks why you whispered it.",
             "mild_failure": "She says 'hmm' and your tea is cold for a week.",
             "mild_success": "She accepts it, for now.",
             "success": "She's satisfied, and a little smug.",

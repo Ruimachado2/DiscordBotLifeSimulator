@@ -36,7 +36,7 @@ EVENT = {
             "description": "With a tent pole.",
             "critical_success": "You swing the tent pole like a legendary knight. The creature flees, dropping a tooth as a souvenir, and the campsite names a shower block after you.",
             "success": "You poke it on the nose. It yelps, looks deeply offended and leaves. You are the bravest camper alive.",
-            "mild_success": "You win, but your tent is shredded and you spend the night in the car. Still: no bite, no fur, no full moons.",
+            "mild_success": "You win, but your tent is shredded and you spend the night in a hedge. Still: no bite, no fur, no full moons.",
             "mild_failure": "You land one good blow before it nips your ankle, whimpers an apology and limps off. You're a werewolf now, with a bruise.",
             "failure": "The tent pole snaps. The creature bites you, apologises (somehow) and runs away. Your eyebrows are growing fast.",
             "critical_failure": "You trip over a guy rope and hit yourself with the tent pole. It bites you, mainly out of pity. You wake up hairy, sore and humiliated.",

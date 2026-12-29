@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Run the half",
             "description": "Twice as far, one banana.",
-            "critical_success": "You finish strong, pass a man dressed as a carrot who beat you once, and feel ten feet tall.",
+            "critical_success": "You finish strong, pass a man dressed as a carrot, who takes it badly, and feel ten feet tall.",
             "success": "A long, steady, glorious run. The medal is slightly less cheap than the last one.",
             "mild_success": "You walk the last two miles, medal and dignity mostly intact.",
             "mild_failure": "Your knees lodge a formal complaint at mile nine.",

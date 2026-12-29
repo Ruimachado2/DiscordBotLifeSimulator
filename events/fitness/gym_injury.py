@@ -11,8 +11,7 @@ EVENT = {
         "It's not a nice ping. It's the ping of a body filing a complaint.\n\n"
         "The gym goes quiet. Somebody offers you a foam roller, like a sword."
     ),
-    # However it goes, the gym habit is broken for now.
-    "sets": {"flags": ["-gym_regular"]},
+    # The gym habit is broken for now, unless training through it works.
     "options": [
         {
             "label": "Rest it properly",
@@ -26,7 +25,8 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"health": "-S", "fitness": "-S", "stress": "-S"},
             "failure_effects": {"health": "-S"},
-            "sets": {"flags": ["-inj_any"]},
+            "sets": {"flags": ["-inj_any", "-gym_regular"]},
+            "failure_sets": {"flags": ["-gym_regular"]},
         },
         {
             "label": "Train through the pain",
@@ -40,6 +40,7 @@ EVENT = {
             "checks": {"fitness": 1, "health": 1},
             "effects": {"health": "-S", "fitness": "+S", "happiness": "+S"},
             "failure_effects": {"health": "-L", "fitness": "-M"},
+            "failure_sets": {"flags": ["-gym_regular"]},
         },
         {
             "label": "See a physio",
@@ -53,7 +54,8 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"money": "-M", "health": "+S"},
             "failure_effects": {"health": "-S"},
-            "sets": {"flags": ["-inj_any"]},
+            "sets": {"flags": ["-inj_any", "-gym_regular"]},
+            "failure_sets": {"flags": ["-gym_regular"]},
         },
     ],
 }

@@ -96,7 +96,7 @@ EVENT = {
             "mild_success": "It runs, though only backwards. They're thrilled. They show you the path.",
             "mild_failure": "It starts, it coughs, it stops. The men hold a minute's silence, and it isn't the time to ask for directions.",
             "failure": "Big Sue says that it can't be mended without a part they stopped making in 1984. Everyone's too sad to point the way.",
-            "critical_failure": "Big Sue gets it going. It leaves, with the tree. The men run after it, and Big Sue runs after them, and you end up back at the road.",
+            "critical_failure": "Big Sue gets it going. It leaves, with the tree. The men run after it, Big Sue runs after them and you run after Big Sue, and the two of you end up back at the road.",
             "checks": {
                 "intelligence": 1,
             },
@@ -119,7 +119,7 @@ EVENT = {
             },
             "critical_success": "They haven't laughed since 1983. They give you a bucket of your own, with your name on, for next time, and walk you to the path.",
             "success": "You're all wiping your eyes by the second mug. 'Go on, then,' says the oldest. 'It's just through there.'",
-            "mild_success": "They like the bit with the pond. They show you the path.",
+            "mild_success": "They like the bit with the bus driver. They show you the path.",
             "mild_failure": "You laugh until you've forgotten what you came to ask. You wander off, waving, the wrong way.",
             "failure": "They tell theirs first. It's about grass. It gets dark, and you leave by the wrong gap in the hedge.",
             "critical_failure": "You tell the one about the vicar. One of them *is* the vicar. It's a long story. You're shown back to the road.",

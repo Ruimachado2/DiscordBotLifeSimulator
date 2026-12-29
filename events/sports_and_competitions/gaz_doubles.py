@@ -27,6 +27,7 @@ EVENT = {
     "options": [
         {
             "label": "Play it out, best of three",
+            "description": "No coughing. It's in marker, so it's the law.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+L", "social": "+M"},
             "failure_effects": {"happiness": "-S", "stress": "+XS"},
@@ -39,6 +40,7 @@ EVENT = {
         },
         {
             "label": "Pick Gaz as your partner",
+            "description": "Keep your enemies close, and on your side of the table.",
             "checks": {"social": 1},
             "effects": {"social": "+L", "happiness": "+M"},
             "failure_effects": {"social": "-S"},
@@ -51,6 +53,7 @@ EVENT = {
         },
         {
             "label": "Keep score and stay neutral",
+            "description": "A pencil, a stool and no opinions.",
             "effects": {"stress": "-M", "social": "+S"},
             "failure_effects": {"stress": "+XS"},
             "critical_failure": "You give a goal that wasn't and three people stop speaking to you.",

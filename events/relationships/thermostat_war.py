@@ -2,7 +2,11 @@
 
 EVENT = {
     "id": "rel_thermostat_war",
-    "conditions": {"partner": ["dating", "married"], "stress": {"min": 30}},
+    "conditions": {
+        "partner": ["dating", "married"],
+        "living": ["shared", "own_place"],
+        "stress": {"min": 30},
+    },
     "weight": 1.5,
     "title": "The Great Thermostat War",
     "description": (

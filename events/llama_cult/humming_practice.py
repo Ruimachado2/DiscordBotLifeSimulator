@@ -9,6 +9,7 @@ EVENT = {
         {
             "label": "Step into the gap and hum",
             "description": "This isn't just a singalong. You'd be joining.",
+            "conditions": {"flags": ["-llama_follower"]},
             "critical_success": "Your hum is so modest and true that the ring goes quiet to hear it. You're a follower of the Lesser Llama now.",
             "success": "You hum, they beam, and by the end you belong to the flock.",
             "mild_success": "You hum slightly flat. They like you for it, and you're in.",

@@ -28,7 +28,7 @@ EVENT = {
             ],
             "description": "One small step for your street.",
             "critical_success": "The rocket reaches the Moon. You plant a bin lid with your street's name on it, eat the snacks in zero gravity and are home in time for tea.",
-            "success": "The rocket actually works. You orbit the town twice, wave at your old school and land gently in the park. Dolores lets you keep the helmet.",
+            "success": "The rocket actually works. You orbit the town twice, wave at the school and land gently in the park. Dolores lets you keep the helmet.",
             "mild_success": "You make it into orbit, but the snacks float off and so does the steering wheel. You land in a farmer's field, bruised but thrilled.",
             "mild_failure": "The rocket rises a few metres, belches smoke and settles in the next garden. You climb out with a twisted ankle, singed eyebrows and a story.",
             "failure": "The rocket gets about two metres up, spins like a washing machine on full cycle and drops you both into Dolores's greenhouse. Everyone is fine. The tomatoes are not.",

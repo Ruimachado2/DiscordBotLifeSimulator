@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "family_dna_badger",
+    "once": True,
     "stages": ["young_adult", "adult"],
     "title": "Twelve Per Cent Badger",
     "description": (

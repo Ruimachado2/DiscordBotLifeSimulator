@@ -238,6 +238,10 @@ EX_STARTING_OPINION = -1
 # Flags about one particular ex: dropped when somebody new becomes the ex.
 EX_FLAGS = ("ex_neighbour",)
 
+# Flags about living next door to someone, or renting from them: dropped
+# when the character moves home.
+OLD_HOME_FLAGS = ("ex_neighbour", "rival_neighbour", "rival_landlord")
+
 # The bunny-suit man taunts a depressed character while he's in their
 # life (met and not gone): good days take this much less gloom away
 # (engine/depression.py), and the depression's own events (the way out)

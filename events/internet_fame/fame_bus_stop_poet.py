@@ -41,7 +41,7 @@ EVENT = {
             "description": "Dignified and brief.",
             "critical_success": "The paper puts you on page three, next to the weather, and a photo of you at the stop. People wave to you for a week.",
             "success": "The article is kind and short, and you get recognised in the baker's. A free bun appears.",
-            "mild_success": "They misspell your name but the article is nice enough. Your gran cuts it out.",
+            "mild_success": "They misspell your name but the article is nice enough. A neighbour cuts it out for you, and for the bus stop.",
             "mild_failure": "The reporter keeps asking about the buses and you have no strong feelings. It makes a dull article.",
             "failure": "They print a quote you did not say. It's a better quote than anything you did say, which is worse.",
             "critical_failure": "The paper prints the wrong photo, of someone with a very different face and a parrot, and attributes your poem to that person.",

@@ -34,6 +34,7 @@ EVENT = {
         },
         {
             "label": "Investigate with {friend}",
+            "conditions": {"flags": ["best_friend"]},
             "description": "Notebooks, binoculars and a hedge to hide in.",
             "critical_success": "You and {friend} crack the case: they're a famous author in disguise, researching a novel. You both appear in it as the brilliant young detectives.",
             "success": "You and {friend} discover they're a champion conker player hiding from their fans. You swear to keep the secret. It's very exciting.",

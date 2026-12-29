@@ -57,7 +57,7 @@ EVENT = {
         {
             "label": "Move into the shed with it",
             "description": "It looks cosier than the house, honestly.",
-            "critical_success": "You and the badger become best friends and housemates. You've never been so relaxed. The house is rented out for a fortune.",
+            "critical_success": "You and the badger become best friends and housemates. You've never been so relaxed. It digs up a box of old sovereigns under the floor and goes halves.",
             "success": "A cosy week in the shed. The badger makes excellent cocoa and tells great stories.",
             "mild_success": "It's lovely, though the badger snores and smells strongly of soil.",
             "mild_failure": "The badger keeps you up all night digging. You get no sleep and a lot of dirt.",
@@ -67,7 +67,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},
-                    "critical_success": "You and the badger become firm friends and housemates. You've never been so relaxed. The house is rented out for a fortune.",
+                    "critical_success": "You and the badger become firm friends and housemates. You've never been so relaxed. It digs up a box of old sovereigns under the floor and goes halves.",
                 }
             ],
             "checks": {"happiness": 1, "stress": -1},

@@ -28,7 +28,7 @@ EVENT = {
             "critical_success": "The seating plan is perfect. Nobody next to anybody they hate, and the biscuits are in reach of the shy ones. Both sides want to hire you.",
             "success": "The seating plan works. People sit where they're told. For two hours, there's talk and no shouting.",
             "mild_success": "The seating plan works, apart from one alien who sits in the fish tank.",
-            "mild_failure": "You put Mr Pemberton next to the alien who ate his swan. It's a short summit.",
+            "mild_failure": "You put Mr Pemberton next to the alien who took his swan. It's a short summit.",
             "failure": "The seating plan is the first thing anyone argues about. You are blamed for 'table four'.",
             "critical_failure": "Someone sits in the wrong chair, and nobody dares to say. The whole summit takes place around a misunderstanding.",
             "checks": {"intelligence": 1},

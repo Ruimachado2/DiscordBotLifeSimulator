@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   celeb_flint_wants_the_trick [celebrity_encounters/flint_wants_the_trick.py]: do_a_better_trick_than_him on a big win (in 4 to 14 days)
+#   celeb_flint_wants_the_trick [celebrity_encounters/flint_wants_the_trick.py]: do_a_better_trick_than_him on high success (in 4 to 14 days)
 # --- End of story links ---
 
 # A Volunteer From the Audience

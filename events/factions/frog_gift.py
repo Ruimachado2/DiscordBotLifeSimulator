@@ -11,9 +11,9 @@ EVENT = {
         {
             "label": "Accept the ring",
             "description": "It would be rude not to.",
-            "critical_success": "The ring is real gold and very old. You could sell it for a fortune, but you keep it, and the frogs think that's hilarious.",
-            "success": "It's a lovely ring. It fits perfectly. It smells a bit of pond, but you don't care, and you keep it on.",
-            "mild_success": "It's a curtain ring. But it's the thought that counts, and the frogs look so proud.",
+            "critical_success": "The ring is real gold and very old. You put it straight on, and the frogs are so moved that they tip a century of wishing-well coins onto your doormat.",
+            "success": "It's a lovely ring. It fits perfectly. It smells a bit of pond, but you don't care, and you keep it on. The other eleven frogs each leave a coin from the wishing well.",
+            "mild_success": "It's a curtain ring. But it's the thought that counts, the frogs look so proud, and they've had a whip-round at the wishing well.",
             "mild_failure": "The ring is cursed, mildly. Things are slightly damp for a week.",
             "failure": "The ring belongs to a man in the next street who's very cross about it.",
             "critical_failure": "The ring turns your finger green, then your hand, then your arm. It fades. Slowly.",

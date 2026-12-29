@@ -18,7 +18,7 @@ EVENT = {
             "label": "Drive perfectly",
             "sets": {"experiences": ["driving"]},
             "description": "Mirror, signal, manoeuvre. Don't mention the badgers.",
-            "critical_success": "You pass with zero faults. The badgers shake your hand, one paw at a time, and give you a lift home in your own car.",
+            "critical_success": "You pass with zero faults. The badgers shake your hand, one paw at a time, and give you a lift home, all three of them driving.",
             "success": "You pass. The top badger says 'very tidy'. The bottom badger was doing the brakes, but you still pass.",
             "mild_success": "You pass with six minors, all for 'nervous glancing at examiner'. Fair.",
             "mild_failure": "You fail the parallel parking, mostly because the bottom badger kept honking.",
@@ -48,6 +48,7 @@ EVENT = {
         },
         {
             "label": "Ask if they're really badgers",
+            "sets": {"experiences": ["driving"]},
             "description": "Someone has to say it.",
             "critical_success": "The badgers admit it and confide that the real examiner is on holiday in Spain. They pass you for your honesty and invite you to their sett.",
             "success": "There's a long silence. Then the middle badger says 'automatic pass'. Nobody mentions it again.",

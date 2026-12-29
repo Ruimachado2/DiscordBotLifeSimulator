@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Lights Next Door",
     "description": (
-        "Your neighbour's Christmas lights went up in October. They are bright enough to read by. "
+        "Your neighbour's Christmas lights went up in October. Nobody can now say which October. They are bright enough to read by. "
         "A plastic reindeer on the roof nods slowly in the wind, and its nose is a lighthouse.\n\n"
         "Your bedroom is now a pleasant shade of red at three in the morning."
     ),
@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Ask them to turn them off at night",
             "description": "A polite word over the fence.",
-            "critical_success": "They turn the lights off at ten each night, and on Christmas Eve they leave a card and a bottle of sherry on your step.",
+            "critical_success": "They turn the lights off at ten each night, and leave a Christmas card and a bottle of sherry on your step.",
             "success": "They agree at once and apologise. The lights go off at ten and your room goes back to being dark.",
             "mild_success": "They agree to turn off most of them. The reindeer remains, glowing quietly in the dark.",
             "mild_failure": "They agree to a timer, but set it for the wrong time. The lights go off at noon.",
@@ -66,7 +66,7 @@ EVENT = {
         {
             "label": "Enjoy the show",
             "description": "It's quite pretty, really.",
-            "critical_success": "You sit by the window with a cup of cocoa and watch the lights twinkle. It is the most peaceful hour of your winter.",
+            "critical_success": "You sit by the window with a cup of cocoa and watch the lights twinkle. It is the most peaceful hour of your year.",
             "success": "You watch the reindeer nod and it does you good. A small, odd, warm feeling settles on you.",
             "mild_success": "It is bright, but you get used to it. You wear an eye mask and call it festive.",
             "mild_failure": "The lights flash in time with some music you cannot hear. You find yourself tapping along against your will.",

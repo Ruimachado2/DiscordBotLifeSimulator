@@ -31,7 +31,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You give them the shanty that made sailors weep. The four hours fly by.",
+                    "success": "You give them the shanty from the ferry, with gestures. The four hours fly by.",
                     "failure": "The coach has no time for sea shanties and asks you to stop, by show of hands.",
                 }
             ],

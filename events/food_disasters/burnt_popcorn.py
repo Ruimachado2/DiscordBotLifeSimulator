@@ -19,7 +19,7 @@ EVENT = {
             "success": "People laugh, you apologise, and a colleague gives you a bag of fresh popcorn from the cupboard. It is a very kind gesture.",
             "mild_success": "You admit it and get a few sighs. The smell stays, but so does your good name.",
             "mild_failure": "You own up and get a long, stern look from the office manager. Then a laminated sign about microwave settings appears.",
-            "failure": "People thank you for your honesty and open every window. It is January.",
+            "failure": "People thank you for your honesty and open every window. It is four degrees outside.",
             "critical_failure": "You confess to the wrong smell. It turns out the building had a different one entirely and now you are blamed for both.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "+XS"},

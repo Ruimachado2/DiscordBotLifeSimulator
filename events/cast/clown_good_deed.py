@@ -16,7 +16,7 @@ EVENT = {
             "label": "Take {clown} to work as a lucky charm",
             "conditions": {"flags": ["has_job"]},
             "description": "In your bag. Nobody needs to know.",
-            "critical_success": "Your boss opens your bag by mistake, sees {clown} and says it reminds her of her nan. You get a pay rise and a hug. {clown} beams.",
+            "critical_success": "Your boss opens your bag by mistake, sees {clown} and says it reminds them of their nan. You get a pay rise and a hug. {clown} beams.",
             "success": "Everything goes your way all day. The printer works. The meeting is cancelled. You find £10 in the lift. {clown} winks at you on the bus home.",
             "mild_success": "A perfectly fine day. You're fairly sure {clown} sorted out the stapler, at least.",
             "mild_failure": "{clown} gets bored and rearranges your colleague's desk. Everyone blames the new intern, but {clown} looks a bit guilty.",

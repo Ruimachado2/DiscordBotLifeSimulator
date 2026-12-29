@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   dare_swan_egg [daredevils/swan_egg.py]: wade_out_and_touch_the_nest, distract_gerald_with_bread (in 4 to 12 days)
+#   dare_swan_egg [daredevils/swan_egg.py]: distract_gerald_with_bread on extreme failure or high failure or mild failure or mild success or high success (in 4 to 12 days); wade_out_and_touch_the_nest (in 4 to 12 days)
 # --- End of story links ---
 
 # Some days after the dare: Gerald the swan doesn't forget a face.
@@ -11,7 +11,12 @@ EVENT = {
     "once": True,
     "after": [
         {"event": "dare_swan_egg", "option": "wade_out_and_touch_the_nest", "in_days": [4, 12]},
-        {"event": "dare_swan_egg", "option": "distract_gerald_with_bread", "in_days": [4, 12]},
+        {
+            "event": "dare_swan_egg",
+            "option": "distract_gerald_with_bread",
+            "outcome": ["loss", "mild_success", "success"],
+            "in_days": [4, 12],
+        },
     ],
     "title": "Gerald Remembers",
     "description": "Gerald the swan is at the end of your road. He has walked. Behind him are five fluffy cygnets, and he is looking from them to you in a way that suggests you owe somebody something.",
@@ -19,7 +24,7 @@ EVENT = {
         {
             "label": "Apologise, formally",
             "description": "Bow. Lower than that.",
-            "critical_success": "Gerald bows back. From now on no goose, duck or swan on the river will bother you. The cygnets follow you to the shops.",
+            "critical_success": "Gerald bows back. For the rest of the day no goose, duck or swan on the river dares look at you. The cygnets follow you to the shops.",
             "success": "He considers it, hisses once for form's sake and leads his family home.",
             "mild_success": "He accepts half the apology and takes your shoelace for the rest.",
             "mild_failure": "You bow and he takes the opening.",

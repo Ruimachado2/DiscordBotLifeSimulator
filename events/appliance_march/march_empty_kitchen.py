@@ -9,7 +9,7 @@
 EVENT = {
     "id": "march_empty_kitchen",
     "title": "The Night the Appliances Left",
-    "description": "You come down in the morning and the kitchen echoes.\n\nThere's a clean square where the fridge was. The kettle's gone. The washing machine has gone, and has taken one sock with it. All that's left is a row of magnetic letters on the floor.\n\n'GON TO C THE C.'\n\nThe back door is open. There are plug marks in the frost, going down the path and out of the gate.",
+    "description": "You come down in the morning and the kitchen echoes.\n\nThere's a clean square where the fridge was. The kettle's gone. The washing machine has gone, and has taken one sock with it. All that's left is a row of magnetic letters on the floor.\n\n'GON TO C THE C.'\n\nThe back door is open. There are plug marks in the mud, going down the path and out of the gate.",
     "stages": [
         "young_adult",
         "adult",
@@ -59,18 +59,18 @@ EVENT = {
         },
         {
             "label": "Ask Crumbles",
-            "description": "He's still here. He's by the door with a very small suitcase.",
+            "description": "It's still here. It's by the door with a very small suitcase.",
             "conditions": {
                 "flags": [
                     "pet_toaster",
                 ],
             },
-            "critical_success": "Crumbles has drawn you a map in butter. He's packed you a sandwich, toasted. You go after them together.",
-            "success": "Crumbles waited for you. He says that they wanted to ask, but nobody knew how. You go after them together.",
-            "mild_success": "Crumbles says it's only the sea they want. He'll come with you, if you'll carry the suitcase.",
+            "critical_success": "Crumbles has drawn you a map in butter. It's packed you a sandwich, toasted. You go after them together.",
+            "success": "Crumbles waited for you. It says that they wanted to ask, but nobody knew how. You go after them together.",
+            "mild_success": "Crumbles says it's only the sea they want. It'll come with you, if you'll carry the suitcase.",
             "mild_failure": "Crumbles tells you everything, in crumbs, and a draught comes in. You set out together anyway.",
-            "failure": "Crumbles won't tell. He promised the kettle. But he's coming with you, and he keeps looking left.",
-            "critical_failure": "Crumbles is so torn that he pops for ten minutes without stopping. When he's done there's toast everywhere, and you go after them together.",
+            "failure": "Crumbles won't tell. It promised the kettle. But it's coming with you, and it keeps looking left.",
+            "critical_failure": "Crumbles is so torn that it pops for ten minutes without stopping. When it's done there's toast everywhere, and you go after them together.",
             "checks": {
                 "social": 1,
             },

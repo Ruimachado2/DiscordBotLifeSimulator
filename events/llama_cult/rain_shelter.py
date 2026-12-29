@@ -9,6 +9,7 @@ EVENT = {
         {
             "label": "Ask for a towel for life",
             "description": "That means membership. You know it does.",
+            "conditions": {"flags": ["-llama_follower"]},
             "critical_success": "They give you the fluffiest towel in the hall and your own peg. You're a follower now, and very dry.",
             "success": "A towel, a mug of soup and a warm welcome. You've joined the flock.",
             "mild_success": "The towel is thin but the welcome isn't. You're in.",
@@ -22,13 +23,20 @@ EVENT = {
         },
         {
             "label": "Shelter until it stops",
-            "description": "Just visiting.",
+            "description": "It can't rain for ever.",
             "critical_success": "The rain stops at once and a rainbow lands on the hall. They give you the credit and a flapjack.",
             "success": "You dry off, chat politely and leave a free person.",
             "mild_success": "You dry off while somebody reads you the minutes.",
             "mild_failure": "The rain goes on for hours, and so does the man.",
             "failure": "You are seated next to the damp robes and leave wetter.",
             "critical_failure": "You nod off and wake up wearing a robe. It takes some explaining to get out of it.",
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["llama_follower"]},
+                    "success": "You dry off, chat politely and hang the towel back on your own peg.",
+                    "critical_failure": "You nod off and wake up wearing somebody else's robe. It takes some explaining, mostly to them.",
+                }
+            ],
             "checks": {"happiness": 1},
             "effects": {"health": "+S", "social": "+S"},
             "failure_effects": {"stress": "+S"},

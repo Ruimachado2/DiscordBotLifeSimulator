@@ -45,7 +45,7 @@ EVENT = {
             "success": "You set the cat up as a freelance accountant. Clients love it. It insists on being paid in tuna, and frankly so do you.",
             "mild_success": "Clients love the cat, but the cat keeps 70 percent of the fees for 'expertise'. You get the rest and a few complimentary hairballs.",
             "mild_failure": "The cat does the books for one client, then naps for three weeks. That client is happy. The other nine are threatening to leave.",
-            "failure": "The cat starts its own firm, poaches all your clients and sends you an invoice for 'emotional labour'.",
+            "failure": "The cat starts its own firm, poaches every client in town and sends you an invoice for 'emotional labour'.",
             "critical_failure": "The cat audits YOU and reports you to the tax office. You spend a month explaining that your accountant is a cat. Only the cat believes you.",
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "+S", "social": "+S"},

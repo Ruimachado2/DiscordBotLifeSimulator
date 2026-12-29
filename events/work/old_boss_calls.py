@@ -30,7 +30,7 @@ EVENT = {
             "success": "You point at the left one and take the cash.",
             "mild_success": "You're paid half, because you hesitated over the left one.",
             "mild_failure": "You point at the wrong one. They believe you, briefly.",
-            "failure": "They remember the email and decide to guess instead.",
+            "failure": "They remember how you left and decide to guess instead.",
             "critical_failure": "You point and say a word you used on your way out. They leave.",
             "checks": {
                 "intelligence": 1,
@@ -51,7 +51,7 @@ EVENT = {
             "mild_success": "It's friendly, if you don't mention how you left. They mention how you left.",
             "mild_failure": "They came to talk about the blue and only the blue.",
             "failure": "The old argument starts up again halfway down the mug.",
-            "critical_failure": "You reply-all to them, out loud, for the second time.",
+            "critical_failure": "You mean to say sorry and resign again instead, from the top, with gestures.",
             "checks": {
                 "social": 1,
             },

@@ -10,7 +10,7 @@ EVENT = {
     "once": True,
     "after": {"event": "season_spring_cursed_cleaning", "in_days": [4, 10]},
     "title": "The Doll Again",
-    "description": "You open the cupboard for a tin of beans and there it is, the small wooden doll from the spring clean, sitting on the beans as if it has always lived there. It has brought a friend. The friend is slightly smaller and not yet smiling.",
+    "description": "You open the cupboard for a tin of beans and there it is, the small wooden doll from the spring clean. Whatever you did with it, it's sitting on the beans as if it has always lived there. It has brought a friend. The friend is slightly smaller and not yet smiling.",
     "options": [
         {
             "label": "Lay on a little tea party",

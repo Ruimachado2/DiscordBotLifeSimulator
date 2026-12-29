@@ -8,6 +8,7 @@
 EVENT = {
     "id": "job_snail_trainer",
     "stages": ["young_adult", "adult", "senior"],
+    "once": True,
     "title": "Racing Snail Trainer",
     "description": (
         "You've answered an advert to train a racing snail called Thunderbolt for the "

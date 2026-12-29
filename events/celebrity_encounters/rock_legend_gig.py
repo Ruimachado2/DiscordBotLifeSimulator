@@ -70,7 +70,7 @@ EVENT = {
             "critical_success": "You hear the whole thing from the sofa, with a cup of tea, and then a note comes through your door that says 'We missed you. Next one's for you.'",
             "success": "A lovely, quiet night. You can hear every song, and you can sing along without anyone hearing.",
             "mild_success": "You hear the gig, then the encore, then the second encore, then the third.",
-            "mild_failure": "The noise gets the cat wound up and you spend the evening getting it out of the curtains.",
+            "mild_failure": "The noise gets a neighbour's cat wound up and you spend the evening getting it out of your curtains.",
             "failure": "The whole street complains. It turns out you're the one on the rota for noise complaints.",
             "critical_failure": "Grizzle spots your lit window mid-song and dedicates 'Why Won't You Come Out' to you. All four hundred people wave.",
             "checks": {"stress": -1},

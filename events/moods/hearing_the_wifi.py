@@ -69,7 +69,7 @@ EVENT = {
             "critical_success": "In the dark you hear nothing at all. It's the best night's sleep of your life, and you wake up completely normal.",
             "success": "A quiet evening by candlelight. The humming fades and you feel calmer than you have in weeks.",
             "mild_success": "It's peaceful, apart from your watch, which you can now hear thinking.",
-            "mild_failure": "You trip over a lamp in the dark. And a chair. And the cat.",
+            "mild_failure": "You trip over a lamp in the dark. And a chair. And the router, which you hear tut.",
             "failure": "The fridge defrosts. The fish fingers are lost. The microwave sulks for a week.",
             "critical_failure": "You knock a candle into the recycling. Nobody is hurt, but the fire brigade want a word about the candles.",
             "checks": {"stress": -1},

@@ -31,7 +31,7 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "sea_gull_grievance",
-                                "option": "chase_it_off",
+                                "option": "chase",
                                 "outcome": "loss",
                             }
                         ]

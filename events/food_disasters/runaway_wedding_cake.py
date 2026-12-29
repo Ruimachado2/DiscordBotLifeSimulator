@@ -9,8 +9,8 @@ EVENT = {
     "id": "food_runaway_wedding_cake",
     "title": "The Runaway Wedding Cake",
     "description": (
-        "You offered to drive a friend's three-tier wedding cake to the "
-        "venue. Halfway there, at a red light, the cake opens the passenger "
+        "You offered to take a friend's three-tier wedding cake to the "
+        "venue in a taxi. Halfway there, at a red light, the cake opens the "
         "door, hops out and makes a run for it down the high street.\n\n"
         "The bride and groom on top are holding hands and looking back at "
         "you defiantly."
@@ -21,7 +21,7 @@ EVENT = {
             "label": "Chase it on foot",
             "description": "Cakes can't run that fast. Can they?",
             "critical_success": "You catch it with a flying rugby tackle that somehow leaves it perfect. The wedding guests applaud your arrival. The cake looks grudgingly impressed.",
-            "success": "You corner it in a bakery, where it was trying to blend in. Back in the car, no harm done.",
+            "success": "You corner it in a bakery, where it was trying to blend in. Back in the taxi, no harm done.",
             "mild_success": "You catch it, minus a tier. The couple call it 'minimalist'.",
             "mild_failure": "The cake outruns you to the bus stop and gets on the number 12. You stand there panting.",
             "failure": "You trip over a bollard chasing it. The cake doesn't even look back.",
@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Reason with it",
             "description": "It's probably just got cold icing.",
-            "critical_success": "You talk it down with a heartfelt speech about commitment. The cake weeps buttercream and gets back in the car. The groom later uses your speech.",
+            "critical_success": "You talk it down with a heartfelt speech about commitment. The cake weeps buttercream and gets back in the taxi. The groom later uses your speech.",
             "success": "The cake admits it was nervous. You give it a pep talk. It turns up at the venue on time.",
             "mild_success": "The cake agrees to come back, but only if it gets its own table and a name card.",
             "mild_failure": "The cake listens, nods and then runs off anyway. Classic cake.",

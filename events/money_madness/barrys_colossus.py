@@ -3,13 +3,13 @@
 #   money_barrys_sphinx [money_madness/barrys_sphinx.py]: stage_an_intervention on a loss (in 6 to 14 days)
 # --- End of story links ---
 
-# Part three of uncle Barry's monuments: the intervention became a planning meeting.
+# Part three of uncle Barry's monuments: the intervention didn't work.
 
 EVENT = {
     "id": "money_barrys_colossus",
     "stages": ["young_adult", "adult"],
     "title": "The Colossus of Barry",
-    "description": "Your intervention, as you will remember, turned into a planning meeting. Now there is a fifty-foot wire frame behind the garden centre, shaped like Uncle Barry holding a trowel. It has one leg.\n\nYou were minuted as doing the left one.",
+    "description": "Your intervention, as you will remember, did not work. Now there is a fifty-foot wire frame behind the garden centre, shaped like Uncle Barry holding a trowel. It has one leg.\n\nThere has been a planning meeting. You were minuted as doing the left one.",
     "after": {
         "event": "money_barrys_sphinx",
         "option": "stage_an_intervention",

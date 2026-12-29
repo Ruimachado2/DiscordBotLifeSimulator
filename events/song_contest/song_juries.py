@@ -38,7 +38,7 @@ EVENT = {
     "options": [
         {
             "label": "Let the song speak for itself",
-            "description": "They were on their feet out there.",
+            "description": "Some of them were on their feet out there.",
             "conditions": {
                 "flags": [
                     "song_triumph",

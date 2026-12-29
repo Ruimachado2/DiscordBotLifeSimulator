@@ -40,6 +40,7 @@ EVENT = {
                             {
                                 "event": "work_sentient_printer",
                                 "option": "kick_it",
+                                "outcome": ["loss", "mild_success", "success"],
                             },
                         ],
                     },

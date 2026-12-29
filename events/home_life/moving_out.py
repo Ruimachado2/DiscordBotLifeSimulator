@@ -65,9 +65,9 @@ EVENT = {
                             {"event": "invent_garage_disaster", "option": "sell_it_to_a_neighbour"}
                         ],
                     },
-                    "mild_success": "You move in with the spare parts from your Automatic Everything Machine. They hum at night.",
-                    "success": "You rig the spare parts from your Automatic Everything Machine to make your bed every morning. Your parents are jealous.",
-                    "failure": "The spare parts from your machine object to a lodger. So do the hedgehogs. They've formed an alliance.",
+                    "mild_success": "You move in with the parts left over from building your Automatic Everything Machine. They hum at night.",
+                    "success": "You rig up the parts left over from your Automatic Everything Machine to make your bed every morning. Your parents are jealous.",
+                    "failure": "The leftover parts from your machine object to a lodger. So do the hedgehogs. They've formed an alliance.",
                 },
             ],
             "description": "Technically you've moved out.",

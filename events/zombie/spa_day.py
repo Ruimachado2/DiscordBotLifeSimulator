@@ -37,7 +37,15 @@ EVENT = {
             "critical_failure": "They pull the wrong thread and your whole arm comes off in their hand. They give it back in a bag.",
             "text_variants": [
                 {
-                    "conditions": {"happened": [{"event": "zombie_spare_arm"}]},
+                    "conditions": {
+                        "happened": [
+                            {
+                                "event": "zombie_spare_arm",
+                                "option": "give_it_back_washed_and_ironed",
+                                "outcome": "win",
+                            }
+                        ]
+                    },
                     "success": "They check your stitches and ask whether anything else is still on loan from the Sunday ramble. Nothing is. A relief to all.",
                     "failure": "They find one stitch from a borrowed arm, pull it, and you unravel a bit on the table.",
                 }

@@ -26,7 +26,7 @@ EVENT = {
                     "trip_sandwiches",
                 ],
             },
-            "critical_success": "You find a slice of fruit cake at the bottom that you don't remember packing. It's still warm. You all feel wonderful, and don't discuss it.",
+            "critical_success": "You find a slice of fruit cake at the bottom that you don't remember packing. It's still warm. Everyone present feels wonderful, and nobody discusses it.",
             "success": "You eat them slowly, in the rain, and nobody says anything because nobody needs to.",
             "mild_success": "Damp cheese and pickle has never been so welcome.",
             "mild_failure": "You count them twice. Something's been at the cheese ones and left a note of apology in the crumbs.",

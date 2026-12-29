@@ -83,7 +83,7 @@ EVENT = {
             "mild_success": "You lie low for a few days. It mostly blows over, but your colleagues have sent you a sympathy card.",
             "mild_failure": "Your colleagues hold a small leaving do for you. You attend in sunglasses. They know.",
             "failure": "Your manager visits your house with a casserole and finds you playing video games in your pyjamas.",
-            "critical_failure": "HR processes your death properly. Your salary stops. Getting declared alive again takes three forms and a notary.",
+            "critical_failure": "HR processes your death properly. Your salary stops until you're declared alive again, which takes three forms and a notary.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"stress": "-L", "happiness": "+S"},
             "failure_effects": {"money": "-S"},

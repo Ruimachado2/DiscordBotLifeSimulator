@@ -39,7 +39,7 @@ EVENT = {
         {
             "label": "Send the sock",
             "description": "Part on good terms.",
-            "critical_failure": "It was not its sock. It arrives to discuss the insult, with luggage.",
+            "critical_failure": "It was not its sock. It arrives to discuss the insult, with luggage, takes one look at your bath and leaves by tea.",
             "failure": "You send the sock second class and it never forgives you.",
             "mild_failure": "You can't find it, so you send one of yours. It's noted.",
             "mild_success": "Sock sent. The matter rests.",

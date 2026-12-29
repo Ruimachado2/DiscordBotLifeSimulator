@@ -12,7 +12,15 @@ EVENT = {
     ),
     "ambush": "bailiffs",
     "no_tokens": True,
-    "conditions": {"not_happened": [{"event": "wanted_rude_mural"}]},
+    "conditions": {
+        "not_happened": [
+            {
+                "event": "wanted_rude_mural",
+                "option": "paint_a_rude_mural_of_the_mayor",
+                "outcome": "win",
+            }
+        ]
+    },
     "options": [
         {
             "label": "Pay what you can",

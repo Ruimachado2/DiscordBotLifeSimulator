@@ -112,9 +112,14 @@ EVENT = {
             "failure": "They point out that even a High Acolyte must answer to the llama.",
             "critical_failure": "The hood shrank in the wash. Nobody is impressed, least of all Bartholomew.",
             "conditions": {
-                "happened": [
-                    {"event": "faction_cult_ritual", "option": "volunteer", "outcome": "big_win"}
-                ]
+                "happened": [{"event": "faction_high_acolyte"}],
+                "not_happened": [
+                    {
+                        "event": "faction_high_acolyte",
+                        "option": "hand_back_the_hood",
+                        "outcome": "win",
+                    }
+                ],
             },
             "difficulty": "easy",
             "effects": {"stress": "-M"},

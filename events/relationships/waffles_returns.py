@@ -21,7 +21,7 @@ EVENT = {
         "in_days": [3, 8],
     },
     "title": "Waffles Has Been Practising",
-    "description": "You got a dog as a practice baby. {partner} would like to review the results. Waffles has arrived for the review wearing a nappy of unknown origin and carrying one of your socks, very gently, in a cradle made of your other socks.",
+    "description": "You got a dog as a practice baby. The vet has another name for it, but it still only answers to Waffles. {partner} would like to review the results. Waffles has arrived for the review wearing a nappy of unknown origin and carrying one of your socks, very gently, in a cradle made of your other socks.",
     "options": [
         {
             "label": "Declare the practice a success",
@@ -31,7 +31,7 @@ EVENT = {
             "mild_success": "It's a pass, with notes. Most of the notes are about the recycling.",
             "mild_failure": "Waffles is sick on the certificate before you can sign it.",
             "failure": "{partner} reads out a list of everything Waffles has eaten. It takes a while.",
-            "critical_failure": "Halfway through your speech, Waffles comes in with the car keys. The car is no longer where you left it.",
+            "critical_failure": "Halfway through your speech, Waffles comes in with the house keys, which should be in the front door. All three of you are locked in.",
             "checks": {"social": 1},
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+XS"},

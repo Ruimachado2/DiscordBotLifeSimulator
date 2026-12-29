@@ -56,7 +56,7 @@ EVENT = {
             "label": "Point out your old rival in the queue",
             "description": "Page ninety-three, with actions.",
             "conditions": {"cast": {"rival": "met"}},
-            "critical_success": "Your old rival was in the queue. They laugh until they need a chair and admit it's all true, especially the bit they won't discuss.",
+            "critical_success": "Your old rival was in the queue. They laugh until they need a chair and admit the worst bit is true, and that they won't be discussing it.",
             "success": "Your old rival heckles, you heckle back and the shop sells out on the spectacle.",
             "mild_success": "Your old rival buys a copy, to check for errors. There's a grudging nod.",
             "mild_failure": "Your old rival arrives with their own list of corrections, numbered.",

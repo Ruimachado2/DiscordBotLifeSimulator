@@ -4,7 +4,7 @@ EVENT = {
     "id": "cast_hamster_study_buddy",
     "title": "Gerald the Study Buddy",
     "description": (
-        "You are surrounded by books and revision notes when {hamster} appears on the desk "
+        "You are surrounded by books and notes, trying to learn something, when {hamster} appears on the desk "
         "wearing tiny glasses. He has, somehow, a highlighter.\n\n"
         "'Engineering,' he says. 'Trust me.' You are fairly sure he didn't say that."
     ),
@@ -15,12 +15,12 @@ EVENT = {
         {
             "label": "Let him quiz you",
             "description": "He has flashcards. He made them himself.",
-            "critical_success": "{hamster} quizzes you until midnight, never once wrong. The next test feels like a gift. Everyone asks what your secret is.",
+            "critical_success": "{hamster} quizzes you until midnight, never once wrong. It all stays in. Everyone asks what your secret is.",
             "success": "{hamster}'s flashcards are weirdly good. You remember all of it the next morning.",
             "mild_success": "You get through half the cards before {hamster} falls asleep on the pile.",
             "mild_failure": "Half the cards are about sunflower seeds. You learn a lot about sunflower seeds.",
             "failure": "{hamster} marks you wrong on everything out of spite. You can't remember why.",
-            "critical_failure": "{hamster} has swapped the cards for his escape plans. You revise the wrong things entirely.",
+            "critical_failure": "{hamster} has swapped the cards for his escape plans. You learn the wrong things entirely.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "academics": "+M"},
             "failure_effects": {"academics": "-S", "stress": "+S"},
@@ -34,7 +34,7 @@ EVENT = {
             "success": "The steady whirring helps you focus. You get a lot done.",
             "mild_success": "You find it soothing, and stop for a snack at some point.",
             "mild_failure": "The wheel squeaks. It really, really squeaks. You can't think.",
-            "failure": "{hamster} runs the wheel at three in the morning. You get no sleep, and no revision.",
+            "failure": "{hamster} runs the wheel at three in the morning. You get no sleep, and nothing learned.",
             "critical_failure": "The wheel falls off, and so does {hamster}, into your notes. They are unreadable.",
             "checks": {"health": 1},
             "effects": {"stress": "-M", "academics": "+S"},

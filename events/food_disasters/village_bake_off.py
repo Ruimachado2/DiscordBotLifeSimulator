@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "food_village_bake_off",
+    "once": True,
     "title": "Blood, Sweat and Victoria Sponge",
     "description": (
         "The village bake-off is tomorrow. For forty years the same woman, "

@@ -39,7 +39,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["-has_job"]},
-                    "critical_failure": "Your message goes to the wrong chat. Your old landlord replies with a thumbs up and 'bin it'.",
+                    "critical_failure": "Your message goes to the wrong chat. Your old PE teacher replies with a thumbs up and 'bin it'.",
                 },
                 {
                     "conditions": {"flags": ["best_friend"]},

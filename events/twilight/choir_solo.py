@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["senior"],
     "title": "The Choir Solo",
     "description": (
-        "The village choir's best tenor has lost his voice to a cold, and the conductor has turned slowly and looked at you. You have never sung a solo. You once sang a hymn very loudly at a funeral.\n\n"
+        "The village choir's best tenor has lost his voice to a cold, and the conductor has turned slowly and looked at you. You did not put your hand up. You once sang a hymn very loudly at a funeral, and people remember.\n\n"
         "The concert is on Saturday. There will be sausage rolls."
     ),
     "options": [

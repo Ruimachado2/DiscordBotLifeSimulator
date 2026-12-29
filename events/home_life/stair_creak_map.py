@@ -6,8 +6,8 @@ EVENT = {
     "title": "The Creaky Stairs",
     "description": (
         "It is 2am and you want a biscuit. The stairs have other ideas. "
-        "Every third step makes a noise like a goose being sat on, and the "
-        "house is very, very quiet.\n\n"
+        "Every third step makes a noise like a goose being sat on, there "
+        "are guests asleep upstairs, and the house is very, very quiet.\n\n"
         "You are halfway down, one foot hovering, and the whole house "
         "seems to be listening."
     ),
@@ -39,7 +39,7 @@ EVENT = {
             "success": "Not one creak. You have your biscuit and your dignity, and you go back to bed feeling like a master thief.",
             "mild_success": "Two small creaks, but nobody stirs. You get the biscuit, though you eat it standing very still in the dark.",
             "mild_failure": "The edge creaks worse than the middle. You freeze, count to a hundred and go back up biscuitless.",
-            "failure": "A creak so loud the cat shoots out of a cupboard. You abandon the mission and spend an hour listening for footsteps.",
+            "failure": "A creak so loud the hall clock stops to listen. You abandon the mission and spend an hour listening for footsteps.",
             "critical_failure": "The edge step gives a honk, you wobble, and you ride the last six steps down on your bottom. Everything hurts and the biscuit tin is still out of reach.",
             "checks": {"fitness": 1, "health": 1},
             "effects": {"happiness": "+S", "stress": "+XS"},
@@ -64,7 +64,7 @@ EVENT = {
             "mild_success": "Someone grumbles from upstairs, but you wave it off and eat your biscuit in peace.",
             "mild_failure": "A door opens upstairs and a tired voice asks what you are doing. You say 'nothing' with your mouth full.",
             "failure": "You wake the whole house. Everyone comes down for a snack, and you end up sharing the last of the biscuits with four grumpy people.",
-            "critical_failure": "Your stomp sets off the baby monitor, the smoke alarm and the neighbour's dog. It is 2.14am and nobody is speaking to you.",
+            "critical_failure": "Your stomp sets off the smoke alarm, the doorbell and the neighbour's dog. It is 2.14am and nobody is speaking to you.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "social": "-S"},
             "standing": {"critical_failure": {"neighbours": "-1"}},

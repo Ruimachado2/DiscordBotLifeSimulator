@@ -13,7 +13,7 @@
 EVENT = {
     "id": "letters_the_row",
     "title": "Six Doors of Silence",
-    "description": "The street's gone quiet. {baker} hasn't baked for three days. {neighbour} has closed his curtains, and nobody's sure he knew they did that.\n\nThere are two bundles of letters on your mat, tied up with string, with no note. They're all in your handwriting.",
+    "description": "The street's gone quiet. {baker} hasn't baked a thing all day. {neighbour} has closed his curtains, and nobody's sure he knew they did that.\n\nEverything you wrote for them is on your mat, tied up with string, with no note.",
     "followup_only": True,
     "faction": "neighbours",
     "conditions": {
@@ -48,7 +48,7 @@ EVENT = {
             "label": "Write one last letter, as yourself",
             "description": "'Dear both.'",
             "conduct": "honest",
-            "critical_success": "You put in the one line he had to go and stand in the garden for. She's across the road before the kettle's boiled.",
+            "critical_success": "You leave out all the clever bits, and just tell them what you've seen from your side of the road. She's across the road before the kettle's boiled.",
             "success": "You write that the best lines were always theirs, and mark which. By evening, two sets of curtains are open.",
             "mild_success": "You say you're sorry, and that you didn't make up the good bits. There's flour on the reply, and the time.",
             "mild_failure": "They read it, and are polite to you about it, separately, from then on.",
@@ -74,7 +74,14 @@ EVENT = {
         },
         {
             "label": "Swap the bundles over",
-            "description": "They only ever saw their own half.",
+            "description": "There's his and there's hers. They only ever saw their own half.",
+            "conditions": {
+                "happened": [
+                    {
+                        "event": "letters_both_sides",
+                    },
+                ],
+            },
             "critical_success": "In each bundle there's one you didn't write. They'd never posted them. They have now.",
             "success": "They read what the other one had been keeping, tied up with string. At nine they both come out to put out the same bin.",
             "mild_success": "It takes them a night to read. In the morning there's one scone on his step.",

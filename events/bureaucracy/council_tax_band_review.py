@@ -3,6 +3,7 @@
 EVENT = {
     "id": "admin_council_tax_band_review",
     "stages": ["young_adult", "adult", "senior"],
+    "conditions": {"living": ["shared", "own_place"]},
     "title": "The Council Tax Band Review",
     "description": (
         "A man from the council arrives with a clipboard, a laser measure and a very flat expression. "
@@ -17,7 +18,7 @@ EVENT = {
             "critical_success": "He is so charmed by the tour that he moves you down two bands and leaves a pamphlet about discounts.",
             "success": "He drops you a band and says it is the nicest damp patch he has seen all year.",
             "mild_success": "He nods, writes a number and leaves. The number turns out to be fine.",
-            "mild_failure": "He finds the loft conversion you forgot you did and sighs as if you had told him a lie.",
+            "mild_failure": "He finds a loft conversion nobody remembers doing and sighs as if you had told him a lie.",
             "failure": "Your tour finds a conservatory you did not know you had. It is going on the bill.",
             "critical_failure": "He opens a cupboard, the ironing board falls on him, and a note is made about 'hazards that may be a feature'.",
             "checks": {"social": 1, "intelligence": 1},
@@ -31,7 +32,7 @@ EVENT = {
             "mild_success": "You and he argue about the width of the landing for an hour and settle on a number nobody likes.",
             "mild_failure": "You measure in feet and he measures in metres. Neither of you will give way.",
             "failure": "Your tape measure snaps back and takes out a lamp. The council bills you for the 'lighting uplift'.",
-            "critical_failure": "You discover your house is two feet larger than the paperwork says, and say so out loud, in front of him.",
+            "critical_failure": "You discover your home is two feet larger than the paperwork says, and say so out loud, in front of him.",
             "checks": {"intelligence": 1, "stress": 1},
             "effects": {"stress": "+S", "money": "-S"},
         },

@@ -13,7 +13,7 @@
 EVENT = {
     "id": "letters_wrong_doors",
     "title": "Through the Wrong Doors",
-    "description": "You've made a mistake. You can see it from here.\n\nAcross the road {neighbour} is on his step, reading a letter that says how much somebody admires him. It's in *your* handwriting. So was his. Next door but one, {baker} has just got to the end of hers, and she's gone back to the beginning, slowly, with her glasses on.\n\nThey both look up. They look at each other. Then they look at you.",
+    "description": "You've made a mistake. You can see it from here.\n\nAcross the road {neighbour} is on his step, reading a letter that he seems to know by heart. He ought to. It's his. Next door but one, {baker} has just got to the end of one of her own, and she's gone back to the beginning, slowly, with her glasses on. They're in the same handwriting. It's *yours*.\n\nThey both look up. They look at each other. Then they look at you.",
     "followup_only": True,
     "faction": "neighbours",
     "conditions": {

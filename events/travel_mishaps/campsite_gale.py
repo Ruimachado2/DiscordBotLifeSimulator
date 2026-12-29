@@ -4,7 +4,7 @@ EVENT = {
     "id": "travel_campsite_gale",
     "title": "The Tent Wants to Fly",
     "description": (
-        "Your first camping trip with friends. It's 2am and a gale has "
+        "You're camping with friends. It's 2am and a gale has "
         "blown in off the hills. Your tent is straining at its pegs like "
         "a kite that wants to be free. Inside, you can hear it humming "
         "something triumphant.\n\n"
@@ -45,7 +45,7 @@ EVENT = {
         },
         {
             "label": "Run to the car",
-            "description": "Abandon the tent. Save yourselves.",
+            "description": "It's borrowed from somebody's dad. Abandon the tent.",
             "critical_success": "You all pile into the car and have a brilliant night of snacks and stories. The tent is found the next morning, folded neatly.",
             "success": "A cramped, giggly night in the car. Not glamorous, but warm.",
             "mild_success": "You get to the car, but it's very cramped. Someone's foot is in your face all night.",

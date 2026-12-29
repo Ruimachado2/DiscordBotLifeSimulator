@@ -5,7 +5,7 @@ EVENT = {
     "faction": "council",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Day Nine Without a Hosepipe",
-    "description": "Day nine of the hosepipe ban. {neighbour} has been seen at the fence at midnight, looking at a very green lawn that is not theirs, and then at yours.\n\nThe council has put up posters.",
+    "description": "Day nine of the hosepipe ban, which the council brings in when it feels like it, not when it's hot. {neighbour} has been seen at the fence at midnight, looking at a very green lawn that is not theirs, and then at yours.\n\nThe council has put up posters.",
     "conditions": {
         "cast": {
             "neighbour": "met",

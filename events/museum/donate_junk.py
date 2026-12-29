@@ -14,10 +14,15 @@ EVENT = {
         "senior",
     ],
     "title": "A Donation to the Nation",
-    "description": "The museum is appealing for items of local interest. You have a drawer. The drawer has a bent spoon, a bus ticket and something brown.",
+    "description": "The museum is appealing for items of local interest. You have a drawer. The drawer has a bus ticket, something brown and, most of the time, a bent spoon.",
     "options": [
         {
             "label": "Donate the spoon",
+            "conditions": {
+                "not_happened": [
+                    {"event": "mus_donate_junk", "option": "donate_the_spoon", "outcome": "win"}
+                ]
+            },
             "description": "It has a certain presence.",
             "critical_success": "The curator goes pale: it's the Mayor's Spoon, missing since the flood. It goes straight on display with your name.",
             "success": "They accept it for the Kitchen Life cabinet, with a little card bearing your name.",

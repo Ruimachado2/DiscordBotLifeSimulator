@@ -89,7 +89,7 @@ EVENT = {
             "mild_failure": "You take a wrong turn and meet Bertha head on.",
             "mild_success": "You get away with the handbrake on and the engine complaining.",
             "success": "You sail off. Bertha shrinks in the mirror. You're free.",
-            "critical_success": "Windows down, radio up, loot on the seat. The finest getaway ever made.",
+            "critical_success": "Windows down, radio up, feathers on the wipers. The finest getaway ever made.",
             "conditions": {
                 "flags": ["item_car"],
                 "experiences": ["driving"],

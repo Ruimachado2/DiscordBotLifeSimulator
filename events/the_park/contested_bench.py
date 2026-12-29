@@ -9,12 +9,12 @@ EVENT = {
     "id": "park_contested_bench",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Contested Bench",
-    "description": "There is one bench in the sun, and you and a man with a tartan flask have reached it at exactly the same moment. Neither of you has sat down. Yet.",
+    "description": "There is one bench in the sun, and you and a man with a tartan flask have reached it at exactly the same moment. Neither of you has sat down yet. There are no friends at a time like this.",
     "options": [
         {
             "label": "Sit down first",
             "description": "Possession is everything.",
-            "critical_success": "You land with such authority that he salutes, hands you the spare cup from his flask and retires to the shade for good. The bench is yours.",
+            "critical_success": "You land with such authority that he salutes, hands you the spare cup from his flask and retires to the shade for the afternoon. The bench is yours.",
             "success": "You get the sunny end. He gets the end with the splinter.",
             "mild_success": "You sit down together, hip to hip, and neither of you gives an inch. It's warm, at least.",
             "mild_failure": "You sit on his sandwiches. You keep the bench, but at what price?",

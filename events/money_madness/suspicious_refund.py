@@ -60,7 +60,7 @@ EVENT = {
             "mild_success": "You reply and the matter is closed, with a shrug.",
             "mild_failure": "You reply and get an automatic message that says 'we will get back to you'. They do not.",
             "failure": "You reply and are sent a very long form. You fill it in twice.",
-            "critical_failure": "The second email is a fake. You have sent it your name, address and pet's name. The pet is now getting letters.",
+            "critical_failure": "The second email is a fake. You have sent it your name, address and shoe size. Your shoes are now getting letters.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"money": "+XS", "stress": "+S"},

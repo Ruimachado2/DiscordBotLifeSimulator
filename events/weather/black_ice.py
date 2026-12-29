@@ -4,7 +4,7 @@ EVENT = {
     "id": "wx_black_ice",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Pavement Is a Rink",
-    "description": "Overnight the whole street has frozen into one sheet of ice. An old gentleman is already going past sideways, raising his hat as he goes.",
+    "description": "Overnight, whatever the calendar says, the whole street has frozen into one sheet of ice. An old gentleman is already going past sideways, raising his hat as he goes.",
     "options": [
         {
             "label": "Glide with style",

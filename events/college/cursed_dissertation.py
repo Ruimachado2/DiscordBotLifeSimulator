@@ -26,7 +26,7 @@ EVENT = {
             "mild_success": "A solid pass. The examiners ask who Professor Waddle is, but they don't take marks off.",
             "mild_failure": "The examiners can't decide if it's a dissertation or a children's book. You resit a module.",
             "failure": "The dissertation is flagged for having a co-author. The co-author is a duck.",
-            "critical_failure": "The university decides the duck should get the degree instead. It does. You don't.",
+            "critical_failure": "The university decides the duck deserves a degree for it. The duck gets a gown. You get a resit.",
             "checks": {"intelligence": 1},
             "difficulty": "hard",
             "effects": {"intelligence": "+L", "happiness": "+M", "academics": "+L"},

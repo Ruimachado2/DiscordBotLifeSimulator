@@ -32,13 +32,13 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You do the coin trick Maurice taught you in exchange for your bedroom. 'That's a cruise ship move,' breathes Marvello. You start a double act that tours the country.",
+                    "success": "You do the coin trick Maurice taught you in exchange for your bedroom. 'That's a cruise ship move,' breathes Marvello, already sketching posters for a double act. You start dating.",
                     "mild_success": "Maurice's coin trick comes out a bit rusty. Marvello recognises the style, is charmed anyway and asks to see you again.",
                     "failure": "You try the trick Maurice never got round to teaching you. It was the tablecloth one. Every plate in the restaurant goes with it.",
                 }
             ],
             "critical_success": "Your coin trick is so good that Marvello hands you the cape. You start dating, and vanishing from parties together.",
-            "success": "You pull a coin from behind Marvello's ear. They gasp, fall madly in love, and you start a double act that tours the country.",
+            "success": "You pull a coin from behind Marvello's ear. They gasp, fall madly in love and start sketching posters for a double act. You start dating.",
             "mild_success": "The coin comes out of Marvello's ear, then rolls under the table. Marvello is charmed anyway and asks to see you again.",
             "mild_failure": "You try to vanish a napkin and set it on fire instead. Marvello puts it out with a dove. The evening fizzles.",
             "failure": "You try the tablecloth trick. Every plate in the restaurant goes with it. Marvello applauds. The manager does not.",

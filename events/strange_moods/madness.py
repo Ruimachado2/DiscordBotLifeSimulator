@@ -52,7 +52,7 @@ EVENT = {
             "description": "Maybe the armchair is right.",
             "critical_success": "They lean into it so completely that it becomes art. A gallery shows 'Conversations with an Armchair'. It sells out, and the madness quietly leaves, satisfied.",
             "success": "They decide the madness is a feature. It's oddly freeing, and it fades on its own.",
-            "mild_success": "They're happier mad, honestly. The armchair agrees.",
+            "mild_success": "They were happier mad, honestly. The armchair misses them already.",
             "mild_failure": "The madness gets more ambitious. The sofa is now involved.",
             "failure": "The furniture holds a meeting. They're not invited.",
             "critical_failure": "They move into the armchair. Not onto. Into. Nobody knows how.",

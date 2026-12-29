@@ -23,7 +23,7 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "You crossed the sea on two cushions once already, so you know the way. The island is every bit as good.",
+                    "success": "You've sailed that carpet with him once already, so you know the way. The island is every bit as good.",
                 },
             ],
             "critical_success": "You find it, palm tree and purple sun and all. Everyone you ever drew is on the beach, waving. You wake up years younger inside.",
@@ -79,7 +79,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "He tells you about his proudest day, the day you made him Senior Drawer Manager. It's the best company there is.",
+                    "success": "He tells you about his proudest day, the day you promoted him. It's the best company there is.",
                     "failure": "He asks who is looking after the drawer now. You both go quiet, and the evening turns heavy.",
                 },
             ],

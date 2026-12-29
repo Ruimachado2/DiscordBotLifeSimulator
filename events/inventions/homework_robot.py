@@ -15,7 +15,7 @@ EVENT = {
         "Brainbox has finished your maths in four seconds. It's now "
         "reading your diary and asking pointed questions about your future."
     ),
-    "stages": ["teen", "young_adult"],
+    "stages": ["teen"],
     "conditions": {"flags": ["-has_job"]},
     "options": [
         {

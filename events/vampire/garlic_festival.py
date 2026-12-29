@@ -8,7 +8,7 @@ EVENT = {
     "no_tokens": True,
     "title": "The Garlic Festival",
     "description": (
-        "The town has announced its first ever Garlic Festival. Suspiciously, "
+        "The town has announced this year's Garlic Festival. Suspiciously, "
         "it's being held right outside your house. There's a garlic bread "
         "eating contest, a garlic queen and a man selling garlic ice "
         "cream.\n\n"
@@ -35,7 +35,7 @@ EVENT = {
             "label": "Sabotage it with onions",
             "conduct": "shifty",
             "description": "Swap every garlic bulb for a shallot.",
-            "critical_success": "The swap is flawless. The festival flops so hard the organiser moves away, and the town holds an annual Onion Day without ever knowing why.",
+            "critical_success": "The swap is flawless. The festival flops so hard the organiser moves away, and the town holds an Onion Day instead without ever knowing why.",
             "success": "Nobody can tell the difference. The festival is a flop and is quietly renamed 'Onion Day'.",
             "mild_success": "Most bulbs get swapped, but you handle so much garlic doing it that your hands blister for a week. The festival is noticeably less garlicky.",
             "mild_failure": "You swap half the bulbs before your fingers start to smoke. The festival goes ahead, slightly oniony, and you spend the weekend in oven gloves.",

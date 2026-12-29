@@ -25,7 +25,7 @@ EVENT = {
         {
             "label": "Pretend you meant to come",
             "description": "Act like a seasoned Flumpanian tourist. You're staying, then.",
-            "critical_success": "You order 'the usual' and receive a crown, a castle and a pet heron. You are now the Marquess of Cabbages. The locals adore you.",
+            "critical_success": "You order 'the usual' and receive a crown, a castle and the loan of a heron. You are now the Marquess of Cabbages. The locals adore you.",
             "success": "You confidently order 'the usual' at a café and receive a crown. Apparently that's the usual. You are now Minor Duke of a cabbage field.",
             "mild_success": "You order 'the usual' and receive a turnip. You are now a minor turnip official, which is less than you hoped but more than you had.",
             "mild_failure": "You order 'the usual' and receive a bowl of hot water. You drink it with confidence. Nobody is fooled, but nobody says anything.",

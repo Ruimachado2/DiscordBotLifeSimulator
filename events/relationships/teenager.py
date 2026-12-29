@@ -5,7 +5,19 @@ EVENT = {
     "stages": ["adult"],
     "min_age": 38,
     "max_age": 58,
-    "conditions": {"children": {"min": 1}},
+    # Not while the baby is still a baby (about 7 days a year at this age).
+    "conditions": {
+        "children": {"min": 1},
+        "not_happened": [
+            {
+                "event": "rel_baby_question",
+                "option": "let_s_have_a_baby",
+                "outcome": "win",
+                "within_days": 84,
+            },
+            {"event": "rel_surprise_twins", "within_days": 84},
+        ],
+    },
     "title": "Your Teenager Hates You",
     "description": (
         "{child} has turned into a teenager overnight. They communicate "
@@ -68,12 +80,12 @@ EVENT = {
         {
             "label": "Family camping trip",
             "description": "No phones. No signal. Just nature.",
-            "critical_success": "{child} catches a fish, lights the fire and laughs at your jokes. On the drive home they choose the music and let you sing along.",
+            "critical_success": "{child} catches a fish, lights the fire and laughs at your jokes. On the way home they share their headphones and let you sing along.",
             "success": "After two days of sulking they catch their first fish and can't stop grinning. Best holiday ever.",
             "mild_success": "{child} has a nice time, but only admits it to their friends, who tell you. You'll take it.",
             "mild_failure": "It drizzles all weekend and the tent leaks a little. {child} sulks, but you catch them toasting marshmallows with a grin.",
             "failure": "It rains for four days. The tent floats away. {child} says 'I told you so' 312 times.",
-            "critical_failure": "A goose steals the car keys. You're stranded two extra nights, and {child} spends them writing you a very detailed complaint.",
+            "critical_failure": "A goose steals the tickets home. You're stranded two extra nights, and {child} spends them writing you a very detailed complaint.",
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_uncle_rons_caravan"]},

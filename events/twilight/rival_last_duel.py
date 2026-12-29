@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Play bowls for glory",
             "description": "A gentle game, played with total hatred.",
-            "critical_success": "Your last bowl kisses the jack. The crowd goes wild. {rival} shakes your hand and, for the first time in sixty years, means it.",
+            "critical_success": "Your last bowl kisses the jack. The crowd goes wild. {rival} shakes your hand and, for the first time ever, means it.",
             "success": "You win by an inch. {rival} demands a measuring tape. You still win.",
             "mild_success": "You win, but only because {rival}'s glasses steam up. You'll take it.",
             "mild_failure": "You lose by an inch. You'll be measuring that inch in your sleep.",
@@ -50,8 +50,8 @@ EVENT = {
         },
         {
             "label": "Offer a handshake instead",
-            "description": "Sixty years is long enough.",
-            "critical_success": "{rival} stares at your hand, then pulls you into a hug. You go for a pint. You should have done this decades ago.",
+            "description": "It's gone on long enough.",
+            "critical_success": "{rival} stares at your hand, then pulls you into a hug. You go for a pint. You should have done this years ago.",
             "success": "{rival} shakes your hand. 'Fine,' they say. 'But I'd have won.'",
             "mild_success": "{rival} shakes your hand but won't let go first. It goes on for some time.",
             "mild_failure": "{rival} thinks it's a trick and refuses.",

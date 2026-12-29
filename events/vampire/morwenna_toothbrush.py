@@ -8,6 +8,7 @@
 EVENT = {
     "id": "vamp_morwenna_toothbrush",
     "forms": ["vampire"],
+    "conditions": {"partner": "single"},
     "once": True,
     "after": [
         {
@@ -46,8 +47,8 @@ EVENT = {
             "success": "She takes the drawer, and you keep the key to the dangerous half.",
             "mild_success": "She takes two drawers and the airing cupboard.",
             "mild_failure": "The drawer turns out to be where you kept your spare fangs. There's a conversation.",
-            "failure": "'A drawer,' she says. 'After three centuries, a drawer.'",
-            "critical_failure": "The drawer is full of letters from someone called Lucinda, 1784. It's a long night.",
+            "failure": "'A drawer,' she says. 'I put down a crossbow for you. A drawer.'",
+            "critical_failure": "The drawer is full of love letters from someone called Lucinda, 1784. You swear the chest was second-hand. It's a long night.",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+M", "stress": "-M"},
             "failure_effects": {"happiness": "-S"},

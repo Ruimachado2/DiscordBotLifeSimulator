@@ -59,7 +59,7 @@ EVENT = {
         {
             "label": "Build a very tall fence",
             "description": "Out of sight, out of mind. Not cheap.",
-            "critical_success": "The fence is magnificent. You don't see {rival} again, except once, on stilts, and then they give up.",
+            "critical_success": "The fence is magnificent. You don't see {rival} again, except once, on stilts, and then they give up and move.",
             "success": "The fence goes up and the waving stops. You can sit in your own garden again.",
             "mild_success": "The fence is up, though {rival} has already drilled a small hole in it.",
             "mild_failure": "The fence is a foot shorter than {rival}. They rest their chin on it.",
@@ -69,6 +69,7 @@ EVENT = {
             "checks": {"money": 1},
             "effects": {"stress": "-M", "money": "-M"},
             "failure_effects": {"stress": "+S"},
+            "critical_success_sets": {"flags": ["-rival_neighbour"]},
         },
         {
             "label": "Keep the curtains shut",

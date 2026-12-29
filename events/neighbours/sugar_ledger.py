@@ -1,12 +1,13 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   neighbour_sugar_interest [neighbours/sugar_interest.py]: pretend_you_re_not_in (in 7 to 16 days)
+#   neighbour_sugar_interest [neighbours/sugar_interest.py]: pretend_you_re_not_in on extreme failure or high failure or mild failure or mild success or high success (in 7 to 16 days)
 # --- End of story links ---
 
 # The Sugar Ledger
 
 EVENT = {
     "id": "neighbour_sugar_ledger",
+    "once": True,
     "stages": ["young_adult", "adult", "senior"],
     "title": "The Sugar Ledger",
     "description": (

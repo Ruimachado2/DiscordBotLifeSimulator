@@ -3,6 +3,7 @@
 EVENT = {
     "id": "money_hamster_hedge_fund",
     "stages": ["young_adult", "adult"],
+    "once": True,
     "title": "The Hamster Hedge Fund",
     "description": (
         "A man at the pub swears his hamster, Sir Nibbles, can pick winning shares by "

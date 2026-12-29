@@ -13,7 +13,7 @@ EVENT = {
     "description": (
         "The spider plant on the windowsill has seen better days. Its "
         "leaves are flopped over the edge of the pot like it's had a "
-        "long week too. It was a housewarming present, and you used to "
+        "long week too. It was a present, and you used to "
         "talk to it.\n\n"
         "It's still a bit green in the middle."
     ),
@@ -69,7 +69,7 @@ EVENT = {
             "mild_success": "It's still droopy, but it's still there. You know the feeling.",
             "mild_failure": "Every time you walk past it, it seems droopier. It's starting to feel like a metaphor.",
             "failure": "By the end of the week it's gone crispy, and you feel worse about it than makes sense.",
-            "critical_failure": "Your mum visits, sees the plant, and says 'Oh, love.' Just that. It's somehow the worst thing anyone has ever said.",
+            "critical_failure": "Your mum sees the plant and says 'Oh, love.' Just that. It's somehow the worst thing anyone has ever said.",
             "difficulty": "easy",
             "checks": {"stress": -1},
             "effects": {"stress": "-XS"},

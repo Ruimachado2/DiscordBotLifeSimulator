@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   super_witch_finds_out [supernatural/witch_finds_out.py]: sabotage_her_marrow on a win (in 3 to 8 days)
+#   super_witch_finds_out [supernatural/witch_finds_out.py]: sabotage_her_marrow on high success (in 3 to 8 days)
 #   super_witch_lesson_two [supernatural/witch_lesson_two.py]: become_her_apprentice on a win (in 3 to 8 days)
 # --- End of story links ---
 
@@ -15,27 +15,13 @@ EVENT = {
     "options": [
         {
             "label": "Accept the challenge",
-            "text_variants": [
-                {
-                    "conditions": {
-                        "happened": [
-                            {
-                                "event": "frog_witch_parking",
-                            }
-                        ],
-                    },
-                    "success": "You win by an inch. 'First the car park, now this,' says the witch, and leaves you a jar of chutney with a very pointed label.",
-                    "failure": "Her marrow wins. 'That's for the car park,' she says, and yours gets eaten by something with far too many legs.",
-                    "mild_failure": "Hers is bigger. She mentions the car park twice while collecting her rosette.",
-                },
-            ],
             "description": "Grow it the honest way.",
             "critical_success": "Your marrow is so huge it needs a forklift. The witch gasps, shakes your hand and teaches you a spell for slugs.",
             "success": "You win by an inch. The witch congratulates you through gritted teeth and leaves you a jar of very good chutney.",
             "mild_success": "It's a draw. The judges are too frightened to pick, so you share the rosette.",
             "mild_failure": "Your marrow is decent but hers is the size of a sofa. You keep your plot on a technicality.",
-            "failure": "Her marrow wins and yours gets eaten by something with far too many legs.",
-            "critical_failure": "Your marrow explodes on the judging table. The vicar is still finding bits of it at Christmas.",
+            "failure": "Her marrow wins and yours gets eaten by something with far too many legs. She lets you keep the plot, so there's somebody to beat next year.",
+            "critical_failure": "Your marrow explodes on the judging table. The contest is declared void, and the vicar is still finding bits of it at Christmas.",
             "checks": {"health": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+S"},
             "sets": {"cast": {"witch": "+1"}},
@@ -49,7 +35,7 @@ EVENT = {
             "mild_success": "Your marrow grows big, but so does every weed for a mile.",
             "mild_failure": "The fertiliser works on everything except the marrow. Your shed now has roots.",
             "failure": "The marrow grows legs and walks off in the night. You never see it again.",
-            "critical_failure": "The marrow becomes sentient, wins the show on its own, and takes your plot.",
+            "critical_failure": "The marrow becomes sentient, wins the show on its own, and moves into your shed.",
             "checks": {"money": 1},
             "effects": {"happiness": "+L", "stress": "-S", "money": "-S"},
             "sets": {"cast": {"witch": "+1"}},
@@ -69,6 +55,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "failure_effects": {"happiness": "-M", "stress": "+M"},
             "sets": {"cast": {"witch": "-1"}},
+            "critical_success_sets": {"cast": {"witch": "+2"}},
             "failure_sets": {"cast": {"witch": "-2"}},
         },
         {

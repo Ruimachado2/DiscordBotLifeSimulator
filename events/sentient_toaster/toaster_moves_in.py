@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "Crumbles helps, but it keeps steering every topic back to bread. You now know an awful lot about wheat.",
             "mild_failure": "Crumbles falls asleep halfway through your notes and dreams out loud about crumpets. You learn nothing, but it was quite sweet.",
             "failure": "Crumbles marks your work far too harshly. 'Underdone,' it says, about everything. You feel thoroughly toasted.",
-            "critical_failure": "Crumbles gets so excited about long division that it overheats and melts your homework into a crispy sheet. Nobody believes your excuse.",
+            "critical_failure": "Crumbles gets so excited about long division that it overheats and melts your notes into a crispy sheet. The remainder is crumbs.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"intelligence": "+M"},
         },

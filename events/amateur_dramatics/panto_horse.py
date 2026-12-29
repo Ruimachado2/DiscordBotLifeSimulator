@@ -41,7 +41,7 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "rebel_trolley_derby",
-                                "option": "be_the_pusher__not_the_rider",
+                                "option": "be_the_pusher_not_the_rider",
                                 "outcome": "win",
                             }
                         ]

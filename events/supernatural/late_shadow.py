@@ -63,7 +63,7 @@ EVENT = {
             "description": "No light, no shadow, no problem.",
             "critical_success": "In the gloom you are entirely at peace. Nobody, not even you, can say where you end.",
             "success": "A good, quiet evening. The shadow is quite relieved.",
-            "mild_success": "You trip over the cat but feel more relaxed afterwards.",
+            "mild_success": "You trip over a chair, apologise to it and feel more relaxed afterwards.",
             "mild_failure": "You stub your toe on a table you were sure had been moved.",
             "failure": "You sit in the dark so long that the neighbours think you've gone away.",
             "critical_failure": "You switch on the light and your shadow's chair is empty. It says it'll be back soon.",

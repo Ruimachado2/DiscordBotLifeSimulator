@@ -59,7 +59,13 @@ EVENT = {
                                 "event": "alien_exchange_student",
                                 "outcome": "win",
                             }
-                        ]
+                        ],
+                        "not_happened": [
+                            {
+                                "event": "alien_exchange_student",
+                                "option": "keep_out_of_glorp_s_way",
+                            }
+                        ],
                     },
                     "success": "He says 'Not far, but sideways. Glorp says you were a good host.' It is the nicest thing anyone has said at a quiz.",
                     "mild_success": "He says Glorp mentioned you, then goes very quiet about the rest.",

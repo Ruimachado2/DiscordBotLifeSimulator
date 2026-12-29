@@ -4,7 +4,7 @@ EVENT = {
     "id": "faction_cult_leaflet",
     "title": "The Lesser Llama Wants You",
     "description": (
-        "A smiling man in a beige robe hands you a leaflet. It shows a small, "
+        "A smiling man in a beige robe is handing a leaflet to everyone who passes, members included. It shows a small, "
         "unimpressive llama surrounded by golden light. 'The Lesser Llama sees "
         "you,' he says. 'It is not very impressed either. Come to our potluck.'\n\n"
         "There's a flapjack stapled to the leaflet."
@@ -25,6 +25,14 @@ EVENT = {
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["llama_follower"]},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["llama_follower"]},
+                    "critical_success": "The potluck is wonderful. Everyone is lovely, the llama-shaped quiche is yours this time, and it's gone in four minutes. There are requests for the recipe.",
+                    "success": "You eat well, chant from memory and save seats for the newcomers. They leave with beige robes. You leave with the leftovers.",
+                    "mild_success": "The food is fine and the chanting is short. You spend most of it showing people where the cushions are.",
+                },
+            ],
         },
         {
             "label": "Ask a lot of questions",
@@ -38,6 +46,12 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
             "failure_effects": {"social": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["llama_follower"]},
+                    "success": "The man is delighted anybody asked. He talks for an hour, gets two things wrong, and you put him right as humbly as you can.",
+                },
+            ],
         },
         {
             "label": "Eat the flapjack and walk off",
@@ -93,7 +107,14 @@ EVENT = {
             "conditions": {
                 "happened": [
                     {"event": "faction_cult_ritual", "option": "volunteer", "outcome": "big_win"}
-                ]
+                ],
+                "not_happened": [
+                    {
+                        "event": "faction_high_acolyte",
+                        "option": "hand_back_the_hood",
+                        "outcome": "win",
+                    }
+                ],
             },
             "effects": {"social": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},

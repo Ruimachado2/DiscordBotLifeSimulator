@@ -11,6 +11,8 @@ EVENT = {
         "your voice, 'Don't tell anyone, but...'"
     ),
     "stages": ["senior"],
+    "once": True,
+    "sets": {"pets": "+1"},
     "options": [
         {
             "label": "Cover the cage",

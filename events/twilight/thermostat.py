@@ -8,7 +8,7 @@ EVENT = {
     "weight": 3,
     "conditions": {
         "children": {
-            "min": 1,
+            "min": 2,
         },
         "age": {
             "min": 68,

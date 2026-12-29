@@ -67,7 +67,7 @@ EVENT = {
             "mild_success": "The appeal arrives slightly soggy. They knock the fine down.",
             "mild_failure": "You send it to last Tuesday by mistake and get the ticket again.",
             "failure": "Trevor-9 comes back through the microwave. He fits, just about.",
-            "critical_failure": "The microwave sends the car you don't own back to you, clamped.",
+            "critical_failure": "The microwave sends back a car you have never seen before, clamped, in your name.",
             "effects": {"money": "+M", "intelligence": "+S"},
             "checks": {"intelligence": 1},
             "failure_effects": {"stress": "+M"},
