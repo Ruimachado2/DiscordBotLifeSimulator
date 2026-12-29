@@ -83,6 +83,10 @@ AGE_TO_DECIDE_UNIVERSITY = 18
 
 UNIVERSITY_EVENT_ID = "university"
 
+# The birthday that brings the four doors (events/paths/), and the card.
+AGE_TO_CHOOSE_PATH = 22
+PATH_EVENT_ID = "path_fork"
+
 
 # How much of an option's rewards (its positive effects) you get.
 REWARD_MULTIPLIERS = {5: 1.5, 4: 1, 3: 0.5}

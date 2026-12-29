@@ -474,6 +474,30 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: "ruled_by_snails" in life["character"]["flags"],
     },
     {
+        "id": "path_committee_top",
+        "name": "Chain of Office",
+        "description": "Reach the top of the committee path",
+        "check": lambda life: "path_committee_top" in life["character"]["flags"],
+    },
+    {
+        "id": "path_crime_top",
+        "name": "The Guv'nor",
+        "description": "Reach the top of the van path",
+        "check": lambda life: "path_crime_top" in life["character"]["flags"],
+    },
+    {
+        "id": "path_llama_top",
+        "name": "Keeper of the Bell",
+        "description": "Reach the top of the llama path",
+        "check": lambda life: "path_llama_top" in life["character"]["flags"],
+    },
+    {
+        "id": "path_stage_top",
+        "name": "Top of the Bill",
+        "description": "Reach the top of the stage path",
+        "check": lambda life: "path_stage_top" in life["character"]["flags"],
+    },
+    {
         "id": "master_thief",
         "name": "Master Thief",
         "description": "Pull off the heist",

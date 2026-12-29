@@ -673,4 +673,29 @@ TRAITS: dict[str, Trait] = {
         "checks": {"social": -1},
         "categories": {"internet_fame": 0.5},
     },
+    # The four doors (events/paths/): one path a life at most.
+    "path_committee": {
+        "name": "On the committee",
+        "description": "Knows how things are done: +1 on intelligence rolls",
+        "checks": {"intelligence": 1},
+        "categories": {"bureaucracy": 1.5},
+    },
+    "path_crime": {
+        "name": "In with the van crowd",
+        "description": "Things fall their way: +2 money a day",
+        "daily": {"money": 2},
+        "categories": {"chases": 2},
+    },
+    "path_llama": {
+        "name": "A llama path",
+        "description": "Never short of company: +1 social a day",
+        "daily": {"social": 1},
+        "categories": {"llama_cult": 1.5},
+    },
+    "path_stage": {
+        "name": "On the stage",
+        "description": "Used to being looked at: +1 on social rolls",
+        "checks": {"social": 1},
+        "categories": {"amateur_dramatics": 2},
+    },
 }

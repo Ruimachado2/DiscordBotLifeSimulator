@@ -41,6 +41,7 @@ from .consequences import event_cause, note_link, record_day_causes
 from .crossovers import book_reaction, reaction_triggers
 from .daily import daily_upkeep, kill, old_age_death_chance
 from .data.constants import (
+    AGE_TO_CHOOSE_PATH,
     AGE_TO_DECIDE_UNIVERSITY,
     COMMUNITY_TOKENS_MAX,
     DEATH_HEALTH,
@@ -50,6 +51,7 @@ from .data.constants import (
     FATE_BONUS,
     FOLLOWUP_GRACE_DAYS,
     MILD_FAILURE,
+    PATH_EVENT_ID,
     STAR_FLAG,
     STAR_HAPPINESS_MIN,
     STREAK_DAYS_TO_GET_TOKEN,
@@ -626,6 +628,7 @@ def _new_day(report: DayReport) -> None:
         character_after = database.get_character()
         report["birthday"] = character_after["age"] != character_before["age"]
         _book_university(report, character_after)
+        _book_path(report, character_after)
         # The life's goal: the question on some birthdays, and its steps (ambitions.py).
         if ambition_card := book_ambition_card(character_before, character_after):
             report["scheduled"].append((ambition_card, character_after["day"]))
@@ -664,6 +667,14 @@ def _book_university(report: DayReport, character_after: Character) -> None:
     if report["birthday"] and character_after["age"] == AGE_TO_DECIDE_UNIVERSITY:
         database.schedule_event(UNIVERSITY_EVENT_ID, character_after["day"])
         report["scheduled"].append((UNIVERSITY_EVENT_ID, character_after["day"]))
+
+
+def _book_path(report: DayReport, character_after: Character) -> None:
+    """On the birthday of the four doors, book the choice for next."""
+
+    if report["birthday"] and character_after["age"] == AGE_TO_CHOOSE_PATH:
+        database.schedule_event(PATH_EVENT_ID, character_after["day"])
+        report["scheduled"].append((PATH_EVENT_ID, character_after["day"]))
 
 
 # 4. Achievements and the end of a life

@@ -20,7 +20,7 @@ EVENT = {
         "without eating the minutes."
     ),
     "stages": ["adult", "senior"],
-    "conditions": {"flags": ["-election_candidate", "-elected_councillor"]},
+    "conditions": {"flags": ["-election_candidate", "-elected_councillor", "-path_crime"]},
     "once": True,
     "weight": 1,
     "options": [
