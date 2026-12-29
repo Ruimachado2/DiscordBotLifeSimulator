@@ -18,6 +18,8 @@ EVENT = {
         "I need a crew. I need you.'"
     ),
     "stages": ["young_adult", "adult"],
+    # Committee members are above this sort of thing (events/paths/).
+    "conditions": {"flags": ["-path_committee"]},
     "once": True,
     "weight": 1,
     "options": [

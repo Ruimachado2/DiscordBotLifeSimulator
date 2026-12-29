@@ -393,6 +393,13 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
   geese stayed. Don't write a sequel that answers it.
 - **The wager** is Mr Pemberton's. He'd love to win, and loves it more to lose.
 
+## The four doors
+
+- One path a life, picked at `path_fork`; never offer a second choice or
+  explain the doors. Cards on a path are in `events/paths/` and need its flag.
+- A card can lock itself to a path (`"flags": ["path_stage"]`) or shut itself
+  to one (`["-path_crime"]`). If it shuts, say so in the guide.
+
 ## Around town
 
 All are cast members (`events/cast/<role>_*.py`), written with their

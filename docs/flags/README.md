@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-310 flags in 66 files.
+318 flags in 67 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -66,6 +66,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Neighbours](neighbours.md) | 3 | Flags used by the cards in the neighbours category |
 | [Old forms](old_forms.md) | 2 | Remembers a form the character used to have |
 | [Open prison](open_prison.md) | 4 | Flags used by the cards in the open prison category |
+| [Paths](paths.md) | 8 | Flags used by the cards in the paths category |
 | [Pets and animals](pets_and_animals.md) | 1 | Flags used by the cards in the pets and animals category |
 | [Quiet town](quiet_town.md) | 1 | Flags used by the cards in the quiet town category |
 | [Roundabout expedition](roundabout_expedition.md) | 11 | Flags used by the cards in the roundabout expedition category |

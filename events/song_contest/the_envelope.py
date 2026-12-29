@@ -16,6 +16,8 @@ EVENT = {
         "senior",
     ],
     "once": True,
+    # A llama path is too humble to sing for the town (events/paths/).
+    "conditions": {"flags": ["-path_llama"]},
     "weight": 1.5,
     "faction": None,
     "options": [

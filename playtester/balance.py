@@ -235,6 +235,7 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
         "Ordinary life",
         [
             ("Got a job at some point", lambda f: f["had_job"], (70, 100)),
+            ("Went through one of the four doors", has_flag("path_"), (50, 90)),
             ("Had their own place", lambda f: f["own_place"], (40, 100)),
             ("Dated someone", lambda f: f["partner"] >= 1, (60, 100)),
             ("Got married", lambda f: f["partner"] >= 2, (25, 75)),

@@ -263,6 +263,12 @@ And one morning everybody was gone, except the geese. It was only a day or so.
 Ask anyone where they were, and they'll say 'nowhere'. They all say it the same
 way.
 
+## The four doors
+
+Some time after your twenty-first birthday, the job centre corridor has four
+more doors than it used to. They're gone the next day. Nobody at the job
+centre will discuss the decorating.
+
 ## Around town
 
 Some faces turn up life after life. A postie called Mrs Dallow delivers the

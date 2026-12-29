@@ -654,6 +654,22 @@ dream**. Tick off three for the Bucket List achievement.
 
 ---
 
+### The four doors 🚪
+
+At 22 the channel is shown four doors, and picks **one, or none**. There's
+no second chance.
+
+| Door | What you get | What it shuts, besides the other doors |
+|---|---|---|
+| Committee | +1 on intelligence rolls | The heist |
+| Van (a life of petty crime) | +2 money a day | The council election |
+| Llama cult | +1 social a day | The song contest |
+| Stage | +1 on social rolls | |
+
+Each path is a three-part story over the following weeks, and reaching the
+end of it earns an achievement. Any part lets you walk away, but the other
+doors stay shut.
+
 ## 10. Personality
 
 Every new life rolls a random personality on seven scales. Each scale
