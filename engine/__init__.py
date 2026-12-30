@@ -72,6 +72,7 @@ Where things are:
     moments.py     the weekly high-stakes poll, /predict guesses, and who
                    voted for a death
     hexes.py       tokens spent on other players: possess, mute, swap, steal
+    voices.py      voices in their head, butting in under a poll
     tokens.py      players' personal tokens, favour, blessings and curses
     town_stories.py  what the longer stories share: a hidden answer per life
     impostor.py    who's been swapped for an alien: odd moments in the results
@@ -134,6 +135,7 @@ from .data.tokens import (
 )
 from .data.town_stories import *
 from .data.traits import TRAITS
+from .data.voices import VOICES
 from .data.wanted import HUNTERS
 from .data.wishes import FEARS, WANTS
 from .data.witch import WITCH_FLAG
@@ -187,6 +189,7 @@ from .town_stories import *
 from .treasure_map import *
 from .twilight import *
 from .types import *
+from .voices import *
 from .voters import *
 from .wager import *
 from .wanted import *

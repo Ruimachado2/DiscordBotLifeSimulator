@@ -148,6 +148,16 @@ stats still count the vote you really made.
   token. See [tokens](#26-community-tokens-vetoes-and-lucky-rerolls).
 - **🍀 Lucky token**: a separate button, also only there with a token.
 
+### Voices in their head 💭
+
+Now and then something in the character butts in under a poll: their
+Academics, their Stress, a cheerful mood, the side of them that loves to
+spend. A voice only speaks when it's strong (very fit, very stressed,
+skint, gloomy and so on). Some of them really do read the options well.
+Some are confidently wrong. Some just talk. Each voice is always the
+same sort, so you can learn who to listen to. Voices never change the
+dice.
+
 ### Shut doors 🔒
 
 Sometimes a poll shows one choice crossed out, with what it would take:
