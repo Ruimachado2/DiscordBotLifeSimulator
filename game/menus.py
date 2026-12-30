@@ -1,8 +1,9 @@
 """
-Menu votes players start themselves: /shop (buy an item) and /activity
+Menu votes players start themselves: /shop (buy an item or save up for
+one), /home (move house) and /activity
 (the gym, a job hunt, a course, a night out...). Anyone can start one, a
-few times a day each (admins set how many with /shoplimit and
-/activitylimit). Everyone votes, and the choice only happens if more
+few times a day each (admins set how many with /shoplimit,
+/homelimit and /activitylimit). Everyone votes, and the choice only happens if more
 than half of the votes agree. A menu vote runs alongside the day's poll
 and doesn't use up a day. The rules are in engine/menus.py.
 
@@ -30,6 +31,9 @@ MENU_VISITS = (0, 1, 2, 3)
 
 DEFAULT_MENU_VISITS = 1
 
+# With more options than this, each is shown in less detail.
+MENU_OPTIONS_TO_SHOW_BRIEFLY = 8
+
 # How long a menu vote stays open.
 MENU_MINUTES = 60
 
@@ -45,6 +49,17 @@ MENU_TEXT = {
         "nothing": "There's nothing in the shop you can buy: everything costs more than the money in the bank, or is already owned.",
         "done": EMOJI.BOUGHT + " Bought: {label}",
         "chose_leave": "The community decided to **buy nothing** and keep the money.",
+    },
+    "home": {
+        "emoji": EMOJI.HOME_MENU,
+        "name": "house hunting",
+        "command": "/home",
+        "open": f"{EMOJI.HOME_MENU} Where shall we live?",
+        "pick": "Vote for a move",
+        "always": "Whatever the dice say, the move happens; the roll decides how well it goes.",
+        "nothing": "There's nowhere to move to right now.",
+        "done": EMOJI.HOME_MENU + " {label}",
+        "chose_leave": "The community decided to **stay put**.",
     },
     "activity": {
         "emoji": EMOJI.ACTIVITY,
@@ -142,7 +157,7 @@ def menu_problem(state, kind, character):
     if closed:
         return closed
 
-    if not engine.menu_choices(kind, character):
+    if len(engine.menu_options(kind, character)) < 2:
         return text["nothing"]
 
     return None
@@ -255,6 +270,11 @@ async def close_menu(bot, kind):
         )
     elif options[winner].get("leave"):
         await channel.send(f"{closed} {votes_text(votes, options)}\n{text['chose_leave']}")
+    elif options[winner].get("save_for"):
+        news = engine.start_saving(options[winner])
+        await channel.send(
+            f"{closed} {votes_text(votes, options)}\n{news}\n{engine.savings_text(character)}"
+        )
     else:
         report = engine.take_choice(kind, options[winner], votes, winner)
 
@@ -314,6 +334,9 @@ def menu_embed(kind, options, character, ends_at, opener, state):
         color=discord.Color.gold() if kind == "shop" else discord.Color.green(),
     )
 
+    # A long shop gets two lines a thing, to fit Discord's limits.
+    compact = len(options) > MENU_OPTIONS_TO_SHOW_BRIEFLY
+
     for index, option in enumerate(options):
         letter = chr(65 + index)
 
@@ -322,6 +345,14 @@ def menu_embed(kind, options, character, ends_at, opener, state):
                 name=f"{letter}. {EMOJI.MENU_LEAVE} {option['label']}",
                 value=option["description"],
                 inline=False,
+            )
+            continue
+
+        if option.get("save_for"):
+            embed.add_field(
+                name=f"{letter}. {option['label']}"[:256],
+                value=f"{EMOJI.COST} **{option['save_for']}** money needed",
+                inline=compact,
             )
             continue
 
@@ -350,7 +381,21 @@ def menu_embed(kind, options, character, ends_at, opener, state):
             f"(roll {format_modifier(modifier)})"
         )
 
+        if compact:
+            lines = [line for line in lines[1:] if not line.startswith(EMOJI.ALWAYS_COSTS)]
+
         embed.add_field(name=f"{letter}. {option['label']}", value="\n".join(lines), inline=False)
+
+    locked = [
+        f"• {entry['label']}: {'; '.join(reasons)}"
+        for entry, reasons in engine.menu_locked(kind, character)
+    ]
+
+    if locked and kind != "activity" and len(embed.fields) < 25:
+        embed.add_field(name="Not yet", value="\n".join(locked)[:1024], inline=False)
+
+    if goal := engine.savings_text(character):
+        embed.description = f"{embed.description}\n\n{goal}"
 
     embed.set_footer(
         text=f"{EMOJI.MONEY} {character['money']} money • {text['command']} left today: "
@@ -407,6 +452,13 @@ def result_embed(report):
     if standing:
         embed.add_field(
             name=f"{EMOJI.STANDING_AFTER_MENU} Standing", value="\n".join(standing), inline=False
+        )
+
+    if report.get("goal_reached"):
+        embed.add_field(
+            name=f"{EMOJI.MONEY} Savings goal reached",
+            value=f"Saved up and bought: **{choice['label']}**. What a feeling!",
+            inline=False,
         )
 
     if report["mark_news"]:

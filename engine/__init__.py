@@ -40,7 +40,8 @@ Where things are:
     song_contest.py  the song contest's juries: points by faction standing
     places.py      home, and the places cards send the character to:
                    abroad (Flumpania) or where time stands still
-    menus.py       the shop and activities: votes players start themselves
+    menus.py       the shop, activities and homes: votes players start themselves
+    home.py        saving up, and the parents losing patience
     meltdowns.py   stress meltdowns and the spiral that follows
     wanted.py      hunters after a wronged character, and their ambushes
     conditional_stats.py  stats that only apply at school or with a job
@@ -107,6 +108,7 @@ from .data.emojis import EMOJI
 from .data.experiences import EXPERIENCES
 from .data.factions import FACTIONS
 from .data.forms import FORMS
+from .data.home import *
 from .data.moodlets import COMBOS, MOODLETS
 from .data.mutations import MUTATIONS
 from .data.mystery import CASES, FACTS, MYSTERY_CARDS, SUSPECTS
@@ -146,6 +148,7 @@ from .growth import *
 from .helpers import *
 from .henchperson import *
 from .hexes import *
+from .home import *
 from .impostor import *
 from .injuries import *
 from .items import *

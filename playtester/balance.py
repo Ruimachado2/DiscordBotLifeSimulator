@@ -236,6 +236,9 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
         [
             ("Got a job at some point", lambda f: f["had_job"], (70, 100)),
             ("Went through one of the four doors", has_flag("path_"), (50, 90)),
+            ("Bought a house", lambda f: "home_owner" in f["flags"], (5, 50)),
+            ("Parents changed the locks", lambda f: "home_parents_locks" in f["events"], (5, 60)),
+            ("Joined a club", lambda f: any(x.startswith("club_") for x in f["flags"]), (10, 80)),
             ("Had their own place", lambda f: f["own_place"], (40, 100)),
             ("Dated someone", lambda f: f["partner"] >= 1, (60, 100)),
             ("Got married", lambda f: f["partner"] >= 2, (25, 75)),
@@ -352,6 +355,7 @@ PER_LIFE = [
     ("Most extra lovers", lambda f: f["lovers"]),
     ("Different flags held", lambda f: len(f["flags"])),
     ("Shop visits", lambda f: f["menus"]["shop"]),
+    ("House moves by vote", lambda f: f["menus"]["home"]),
     ("Activities", lambda f: f["menus"]["activity"]),
 ]
 
@@ -516,7 +520,9 @@ def build_report(lives: list[Facts], settings: dict[str, object]) -> tuple[list[
     for event_id, count in events.most_common(20):
         out.append(f"- {event_id}: {pct(count, all_days)}")
     out.append("")
-    drawable = [e["id"] for e in EVENTS if not (e.get("shop") or e.get("activity"))]
+    drawable = [
+        e["id"] for e in EVENTS if not (e.get("shop") or e.get("activity") or e.get("home"))
+    ]
     never = sorted(event_id for event_id in drawable if not events[event_id])
     out.append(f"## Cards that never came up ({len(never)} of {len(drawable)})\n")
     out.append(", ".join(never) if never else "Every card came up at least once.")

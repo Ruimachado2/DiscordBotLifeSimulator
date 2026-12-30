@@ -165,8 +165,9 @@ Some ideas:
    01:00. You can change the pace at any time: the open poll still
    closes at its own time.
 
-4. Optionally set how often players can start a shop or activity vote,
-   with `/shoplimit` and `/activitylimit` (0 to 3 a day, default 1;
+4. Optionally set how often players can start a shop, house hunting or
+   activity vote, with `/shoplimit`, `/homelimit` and `/activitylimit`
+   (0 to 3 a day, default 1;
    0 turns it off). Each of those votes lasts an hour.
 5. Pin the player guide (or a link to it) in the game channel.
 
@@ -187,12 +188,13 @@ These need the Administrator permission (see the next section).
 | `/portrait` | Gives one of the game's characters a picture, the same way: pick who from the list (Pib, Grizelda, the rival, the partner, the pets...), then upload or link it. When a poll features them, their picture shows big on the poll, and in `/gallery`. Pictures stay for every life. Pick someone and give no picture to see the one they have, or set `remove` to take it away |
 | `/pace` | 1, 2 or 3 polls a day |
 | `/shoplimit` | How many `/shop` votes players can start a day (0 to 3) |
+| `/homelimit` | How many `/home` votes players can start a day (0 to 3) |
 | `/activitylimit` | How many `/activity` votes players can start a day (0 to 3) |
 | `/nextday` | Closes the open poll now and works out the result, instead of waiting for the change-over |
 | `/reset` | **Wipes the current character** and starts over from scratch, with nothing inherited from the old life. There's no undo and no "are you sure?", so be careful |
 
 Everyone else can use `/status`, `/achievements`, `/story`, `/voters`, `/hall`,
-`/deaths`, `/recap`, `/gallery`, `/casefile`, `/predict`, `/shop`, `/activity` and `/token`.
+`/deaths`, `/recap`, `/gallery`, `/casefile`, `/predict`, `/shop`, `/home`, `/activity` and `/token`.
 
 ---
 

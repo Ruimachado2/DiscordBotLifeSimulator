@@ -140,6 +140,7 @@ class EMOJI:
 
     # --- Shop and activities (/shop, /activity) ---
     SHOP: Final = "🛒"
+    HOME_MENU: Final = "🏡"
     BOUGHT: Final = "🛍️"
     ACTIVITY: Final = "🏃"
     MENU_LEAVE: Final = "🚪"  # the "do nothing" choice

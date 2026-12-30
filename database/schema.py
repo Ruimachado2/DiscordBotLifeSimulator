@@ -10,11 +10,21 @@ from .connection import connect
 # Raise this when the tables change. A file one step behind is brought
 # up to date by UPGRADES; anything older is refused instead of half
 # working.
-SCHEMA_VERSION = 11
+SCHEMA_VERSION = 12
 
 
 # How to bring a file from each old version to the next one.
 UPGRADES = {
+    # 11 -> 12: the /home menu (homes), beside the shop and activities.
+    11: [
+        "ALTER TABLE game_state ADD COLUMN home_limit INTEGER DEFAULT 1",
+        "ALTER TABLE game_state ADD COLUMN home_date TEXT",
+        "ALTER TABLE game_state ADD COLUMN home_uses INTEGER DEFAULT 0",
+        "ALTER TABLE game_state ADD COLUMN home_visit INTEGER DEFAULT 0",
+        "ALTER TABLE game_state ADD COLUMN home_items TEXT",
+        "ALTER TABLE game_state ADD COLUMN home_message INTEGER",
+        "ALTER TABLE game_state ADD COLUMN home_ends_at TEXT",
+    ],
     # 2 -> 3: extra partners (lovers) beside the main one.
     2: ["ALTER TABLE character ADD COLUMN lovers INTEGER DEFAULT 0"],
     # 3 -> 4: gloom, building up towards depression.
@@ -353,13 +363,29 @@ def initialize():
                 activity_visit INTEGER DEFAULT 0,
                 activity_items TEXT,
                 activity_message INTEGER,
-                activity_ends_at TEXT
+                activity_ends_at TEXT,
+                -- And for moving house (/home, /homelimit).
+                home_limit INTEGER DEFAULT 1,
+                home_date TEXT,
+                home_uses INTEGER DEFAULT 0,
+                home_visit INTEGER DEFAULT 0,
+                home_items TEXT,
+                home_message INTEGER,
+                home_ends_at TEXT
             )
         """)
 
+        # What the channel is saving up for in the shop, and how long the
+        # character has lived with their parents as a grown-up.
+        db.execute(
+            "CREATE TABLE IF NOT EXISTS savings (game_id INTEGER PRIMARY KEY,"
+            " choice_key TEXT, label TEXT, price INTEGER)"
+        )
+        db.execute("CREATE TABLE IF NOT EXISTS parents (game_id INTEGER PRIMARY KEY, days REAL)")
+
         # Votes in the shop and activity votes, by visit number
         # (game_state.shop_visit, activity_visit).
-        for table in ("shop_votes", "activity_votes"):
+        for table in ("shop_votes", "activity_votes", "home_votes"):
             db.execute(f"""
                 CREATE TABLE IF NOT EXISTS {table} (
                     game_id INTEGER,

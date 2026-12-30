@@ -109,7 +109,7 @@ def simulated_day(
 
 
 # The chance that the simulated community uses each menu after a day.
-MENU_CHANCES = {"shop": 0.1, "activity": 0.3}
+MENU_CHANCES = {"shop": 0.1, "home": 0.05, "activity": 0.3}
 
 
 def simulated_menu(kind: str, policy: str) -> MenuReport | None:
@@ -133,6 +133,12 @@ def simulated_menu(kind: str, policy: str) -> MenuReport | None:
         winner = pick_for_policy(options, policy)
 
     if winner is None or options[winner].get("leave"):
+        return None
+
+    if options[winner].get("save_for"):
+        # Careful voters only switch goals when there is none.
+        if not database.get_savings_goal():
+            engine.start_saving(options[winner])
         return None
 
     return engine.take_choice(kind, options[winner], votes, winner)

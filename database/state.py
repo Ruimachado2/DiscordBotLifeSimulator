@@ -48,6 +48,13 @@ def update_game_state(**kwargs):
         "activity_items",
         "activity_message",
         "activity_ends_at",
+        "home_limit",
+        "home_date",
+        "home_uses",
+        "home_visit",
+        "home_items",
+        "home_message",
+        "home_ends_at",
     }
 
     game = current_game()
@@ -74,6 +81,9 @@ def reset_game():
         db.execute("DELETE FROM daily_stats WHERE game_id = ?", (game,))
         db.execute("DELETE FROM shop_votes WHERE game_id = ?", (game,))
         db.execute("DELETE FROM activity_votes WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM home_votes WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM savings WHERE game_id = ?", (game,))
+        db.execute("DELETE FROM parents WHERE game_id = ?", (game,))
         db.execute("DELETE FROM reputation WHERE game_id = ?", (game,))
         db.execute("DELETE FROM cast_members WHERE game_id = ?", (game,))
         db.execute("DELETE FROM wishes WHERE game_id = ?", (game,))

@@ -688,6 +688,17 @@ MENUS: dict[str, MenuInfo] = {
             "effects": {},
         },
     },
+    "home": {
+        "title": "Homes",
+        "leave": {
+            "leave": True,
+            "label": "Stay put",
+            "description": "Home is where your things already are.",
+            "success": "",
+            "failure": "",
+            "effects": {},
+        },
+    },
     "activity": {
         "title": "Activities",
         "leave": {

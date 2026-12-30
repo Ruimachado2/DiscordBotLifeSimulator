@@ -48,6 +48,7 @@ from .data.forms import FORMS
 from .depression import depression_normals, depression_upkeep
 from .effects import living_cost, max_health, traits_of
 from .helpers import merge, stat_value
+from .home import parents_upkeep
 from .injuries import injuries_of
 from .marks import mark_shifts
 from .names import cast_names_of
@@ -272,6 +273,7 @@ def daily_upkeep(character: Character) -> list[Upkeep]:
     lines += item_upkeep(character)
     lines += feared_at_home(character)
     lines += twilight_upkeep(character)
+    lines += parents_upkeep(character)
     lines += health_upkeep(character)
     return lines
 
@@ -330,7 +332,11 @@ def item_upkeep(character: Character) -> list[Upkeep]:
         for flag, trait in traits_of(character)
         if trait.get("daily")
         and flag not in wilted
-        and not (unpaid and flag.startswith("item_") and trait["daily"].get("money", 0) < 0)
+        and not (
+            unpaid
+            and flag.startswith(("item_", "club_", "paying_board"))
+            and trait["daily"].get("money", 0) < 0
+        )
     ]
 
 

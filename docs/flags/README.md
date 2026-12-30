@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-321 flags in 68 files.
+335 flags in 70 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -49,10 +49,11 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Heist](heist.md) | 9 | Flags used by the cards in the heist category |
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
 | [Home life](home_life.md) | 1 | Flags used by the cards in the home life category |
+| [Homes](homes.md) | 2 | Flags used by the cards in the homes category |
 | [Impostor](impostor.md) | 2 | Flags used by the cards in the impostor category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
-| [Items](items.md) | 39 | Things the character owns, mostly bought in the shop |
+| [Items](items.md) | 46 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
 | [Llama cult](llama_cult.md) | 1 | Flags used by the cards in the llama cult category |
 | [Long con](long_con.md) | 1 | Flags used by the cards in the long con category |
@@ -74,6 +75,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Secret letters](secret_letters.md) | 2 | Flags used by the cards in the secret letters category |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
 | [Set by the game](set_by_the_game.md) | 24 | Flags the game itself gives: no card does |
+| [Shopping](shopping.md) | 5 | Flags used by the cards in the shopping category |
 | [Society](society.md) | 4 | Flags used by the cards in the society category |
 | [Song contest](song_contest.md) | 12 | Flags used by the cards in the song contest category |
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |

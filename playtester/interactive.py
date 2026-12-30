@@ -60,6 +60,7 @@ Commands
   shop            open the shop: what's on sale and the odds (any time)
   shop b          buy B (as if it won the shop vote); "shop b 17" forces the dice
   shop vote 3 1 0 shop vote counts per choice: bought only with a majority
+  home            moving house (flat share, renting, buying), like the shop
   do              activities (gym, job, course, night out), like the shop:
                   "do a", "do a 17", "do vote 2 0 1"
 
@@ -108,6 +109,7 @@ Commands
   bless, curse    list the blessings or curses; "bless <id>" casts one
   token           your personal tokens and how the character feels about you
   shop            the shop; "shop b" buys B
+  home            move house; "home b" moves
   do              activities (gym, job, course, night out); "do a" picks A
   stats           show the character
   recap           the life so far
@@ -300,8 +302,8 @@ def interactive_loop() -> None:
                 elif dead:
                     print(red("  The character is dead. Type 'new'."))
 
-                elif command in ("shop", "do"):
-                    if menu_command("shop" if command == "shop" else "activity", args):
+                elif command in ("shop", "do", "home"):
+                    if menu_command("activity" if command == "do" else command, args):
                         # The money and flags changed: show the day again.
                         break
 

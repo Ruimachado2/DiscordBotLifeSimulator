@@ -75,6 +75,7 @@ from .growth import (
 )
 from .helpers import merge
 from .henchperson import sync_henchperson, take_the_fall
+from .home import update_parents
 from .impostor import update_impostor
 from .lives import check_achievements, epitaph_options, record_life
 from .marks import fade_marks, note_marks
@@ -635,6 +636,8 @@ def _new_day(report: DayReport) -> None:
         report["ambition_news"] = update_ambition(character_after)
         character_after = database.get_character()
         # The town's longer stories: clues, slips, the map, tuts and the wager.
+        update_parents(report)
+
         for update_story in TOWN_STORIES:
             report["story_news"] += update_story(report, character_after)
             character_after = database.get_character()

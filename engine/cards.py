@@ -536,7 +536,11 @@ def check_menu_choice(menu: str, where: str, option: Option) -> list[str]:
     problems = []
     money = option.get("effects", {}).get("money")
 
-    if menu == "shop" and not (isinstance(money, str) and money.startswith("-")):
+    priced = (isinstance(money, str) and money.startswith("-")) or (
+        isinstance(money, int) and money < 0
+    )
+
+    if menu == "shop" and not priced:
         problems.append(f'{where}: a shop item needs a price ("money": "-M")')
 
     if option.get("deadly"):
