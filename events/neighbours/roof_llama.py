@@ -45,7 +45,7 @@ EVENT = {
         {
             "label": "Call the fire brigade",
             "description": "This is what they're for. Isn't it?",
-            "critical_success": "The firefighters rescue the llama and stay for tea. One of them is quite handsome, and he takes your number.",
+            "critical_success": "The firefighters rescue the llama and stay for tea. They make you an honorary member of the watch, helmet and all.",
             "success": "The fire brigade gets the llama down. The street claps. It's in the local paper and you're in the photo.",
             "mild_success": "They get it down, but tell you off for 'wasting their time with llamas'. Again.",
             "mild_failure": "The fire engine's ladder gets the llama down, then it climbs straight back up. Twice.",

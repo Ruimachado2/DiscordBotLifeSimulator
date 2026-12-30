@@ -56,7 +56,7 @@ EVENT = {
             "label": "Counter-offer: he does the chores",
             "description": "If he's staying, he's pulling his weight.",
             "critical_success": "Pib agrees, and turns out to be an amazing cleaner. The house sparkles. He's still a menace, but a tidy one.",
-            "success": "Pib grudgingly does the hoovering. He hoovers the cat, but he does it.",
+            "success": "Pib grudgingly does the hoovering. He hoovers the curtains clean off the rail, but he does it.",
             "mild_success": "He does the dishes. With fire. They're clean, technically.",
             "mild_failure": "He 'tidies' everything into one enormous pile.",
             "failure": "He does the laundry. Everything is now pink, including the toaster.",

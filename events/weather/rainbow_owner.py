@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "He takes it, your left shoe and the doormat.",
             "effects": {"stress": "-M", "money": "+XS"},
             "difficulty": "easy",
-            "money_lost": {"failure": "-S"},
+            "money_lost": {"failure": "-S", "critical_failure": "-S"},
         },
         {
             "label": "Offer him a swap",

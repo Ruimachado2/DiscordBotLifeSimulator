@@ -6,7 +6,7 @@ EVENT = {
     "stages": ["teen", "young_adult"],
     "title": "The Pigeon Census",
     "description": (
-        "The council has hired you for the summer as an Official Pigeon Enumerator. "
+        "The council has hired you as an Official Pigeon Enumerator. "
         "Your job is to count every pigeon in the town square, write down its name and "
         "ask it a short questionnaire about local services.\n\n"
         "You have a clipboard, a hi-vis tabard and a very small pencil. The pigeons are "

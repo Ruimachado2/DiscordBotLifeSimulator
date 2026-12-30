@@ -56,7 +56,7 @@ EVENT = {
             "label": "Nod to the geese",
             "description": "They stayed. You'll not forget it.",
             "critical_success": "All of them nod back, down the whole length of the road. Then they're only geese again, and rude.",
-            "success": "The one from the bench nods. It's the smallest nod there is.",
+            "success": "The one at the end nods. It's the smallest nod there is.",
             "mild_success": "One of them nods. One of them bites you, but gently.",
             "mild_failure": "They've stopped counting. They look at you, and count again.",
             "failure": "They look away. Whatever it was, it's over.",

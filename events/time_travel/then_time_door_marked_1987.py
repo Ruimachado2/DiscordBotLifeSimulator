@@ -31,7 +31,7 @@ EVENT = {
             "success": "You trade phrases until it seems content.",
             "mild_success": "You get the first answer right and squeak the second.",
             "mild_failure": "It waits politely while you find the holes.",
-            "failure": "The landlady confiscates the recorder.",
+            "failure": "{landlord} confiscates the recorder.",
             "critical_failure": "Your shrieking solo empties the pub and you're asked to pay for the spilt round.",
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+M"},

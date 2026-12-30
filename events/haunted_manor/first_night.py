@@ -85,6 +85,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+M"},
+            "failure_sets": {"flags": ["-manor_heir"]},
             "followup": {"event": "manor_secret_room", "in_days": 1},
         },
         {

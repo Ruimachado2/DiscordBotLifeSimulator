@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "family_old_posters",
+    "once": True,
     "title": "Is That You?",
     "description": "{child} has found the posters. The hair. The trousers. The pout. 'Please,' they say, very quietly, 'tell me nobody at school has seen these.'",
     "weight": 3,

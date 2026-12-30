@@ -19,7 +19,7 @@ EVENT = {
             "critical_success": "You scratch your ear at just the right moment and it's yours. The room gasps, mostly at the ship.",
             "success": "Going, going, gone, and it's yours. The ship is even worse up close.",
             "mild_success": "You bid against yourself twice, but you win.",
-            "mild_failure": "You lose it to somebody who really likes the ship.",
+            "mild_failure": "You're outbid by somebody who really likes the ship, and pay for a tea cosy by mistake.",
             "failure": "You win lot forty-three. It's a mangle.",
             "critical_failure": "You sneeze. You've bought the hall.",
             "checks": {"intelligence": 1},

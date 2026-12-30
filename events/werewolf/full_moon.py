@@ -97,7 +97,7 @@ EVENT = {
                     "conditions": {"pets": {"min": 1}},
                     "success": "You sleep in front of the fire like a giant hairy dog, with {pet} curled up on top. Best sleep in months.",
                     "critical_success": "{pet} accepts you as one of their own. You both wake at noon in a heap of blankets, deeply happy.",
-                    "failure": "{pet} takes exception to sharing the fire. You shed, they hiss, and the sofa now has its own beard.",
+                    "failure": "{pet} takes exception to sharing the fire. You shed, they grumble, and the sofa now has its own beard.",
                 },
             ],
             "checks": {"stress": -1},

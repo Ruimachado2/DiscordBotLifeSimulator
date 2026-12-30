@@ -1,7 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
-#   super_witch_finds_out [supernatural/witch_finds_out.py]: sabotage_her_marrow on high success (in 3 to 8 days)
-#   super_witch_lesson_two [supernatural/witch_lesson_two.py]: become_her_apprentice on a win (in 3 to 8 days)
+#   super_witch_finds_out [supernatural/witch_finds_out.py]: sabotage_her_marrow on high success (in 3 to 8 days), if its conditions hold
+#   super_witch_lesson_two [supernatural/witch_lesson_two.py]: become_her_apprentice on a win (in 3 to 8 days), if its conditions hold
 # --- End of story links ---
 
 # The Witch on Plot 14

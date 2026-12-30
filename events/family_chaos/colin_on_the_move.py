@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["young_adult", "adult", "senior"],
     "once": True,
     "title": "Colin Has Moved",
-    "description": "Colin the gnome is not where you left him. He is on the doorstep, facing the door, with his hat pulled low.\n\nUncle Harold's note said 'look after Colin'. It has occurred to you that it never said why.",
+    "description": "Colin the gnome is not where you left him. He is on the doorstep, facing the door, with his hat pulled low.\n\nGreat-Uncle Harold's note said 'look after Colin'. It has occurred to you that it never said why.",
     "after": [
         {
             "event": "family_gnome_inheritance",
@@ -36,6 +36,7 @@ EVENT = {
             "failure": "You trip over Colin on the landing at midnight. He is unharmed. You are not.",
             "critical_failure": "Colin lets something in behind him. You don't see what. It has eaten all the biscuits.",
             "checks": {"happiness": 1},
+            "money_gained": {"critical_success": 10},
             "effects": {"happiness": "+M", "stress": "-M"},
         },
         {

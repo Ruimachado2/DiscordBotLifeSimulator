@@ -55,6 +55,7 @@ EVENT = {
             "critical_failure": "They march back in through the letterbox with allies: the ants.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-M"},
+            "money_gained": {"critical_success": "+S"},
             "failure_effects": {"happiness": "-S", "stress": "+XS"},
         },
     ],

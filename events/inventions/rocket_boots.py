@@ -66,6 +66,7 @@ EVENT = {
             "critical_failure": "The boots go off in the ticket tin. Your takings are scattered all over the park, on fire.",
             "checks": {"social": 1},
             "effects": {"money": "+M", "social": "+S"},
+            "money_lost": {"failure": "-XS"},
         },
         {
             "label": "Take the fireworks off",

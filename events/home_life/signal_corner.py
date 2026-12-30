@@ -7,7 +7,7 @@ EVENT = {
     "description": (
         "There is exactly one place in the house where your phone gets a "
         "signal: the left corner of the landing, standing on the bottom stair "
-        "with your arm raised like a statue of liberty.\n\n"
+        "with your arm raised like a Statue of Liberty.\n\n"
         "Someone important is about to ring. You are in the kitchen."
     ),
     "options": [

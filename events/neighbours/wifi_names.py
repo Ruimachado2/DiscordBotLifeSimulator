@@ -47,7 +47,7 @@ EVENT = {
             "description": "'YOUR CAT HATES YOU' should do it.",
             "critical_success": "Your Wi-Fi names are so witty the whole street starts following the feud like a soap opera. The neighbours surrender with a fruitcake.",
             "success": "'YOUR CAT HATES YOU' lands perfectly. The next morning their Wi-Fi just says 'fair'.",
-            "mild_success": "They reply with 'OK BLENDER BOY'. A draw, but a stylish one.",
+            "mild_success": "They reply with 'OK BLENDER FAN'. A draw, but a stylish one.",
             "mild_failure": "You make a spelling mistake. Their next one is just 'SPELLING'. It stings.",
             "failure": "They hit back with something about your haircut so accurate that you have to lie down.",
             "critical_failure": "You accidentally name your Wi-Fi after your own password. Next door now streams films on your bill.",

@@ -84,7 +84,7 @@ EVENT = {
             "critical_success": "On the way home you find a scratchcard in the gutter. It wins. Not enough to fix anything, but you laugh for the first time in weeks.",
             "success": "You spend the afternoon in the park instead. The debt is still there, but so is the sun.",
             "mild_success": "You go home and watch telly. You feel a little better, and a little guilty about feeling better.",
-            "mild_failure": "You put the letters back, but they're all you can think about at dinner.",
+            "mild_failure": "You put the letters back, but they're all you can think about at dinner, especially the one from the bailiffs.",
             "failure": "Pretending they aren't there only works until the next envelope lands on the mat. This one is from the bailiffs.",
             "critical_failure": "The drawer is so full it won't shut. A letter marked FINAL NOTICE flutters out at your feet, mid-sentence: 'court'.",
             "effects": {"happiness": "+S"},

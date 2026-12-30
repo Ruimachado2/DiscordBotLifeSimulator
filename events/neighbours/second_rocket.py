@@ -48,6 +48,7 @@ EVENT = {
             "mild_success": "You tighten a few things. She grumbles, but it flies better for it.",
             "success": "You catch a loose washing drum that would have taken out the street. She's very grateful.",
             "critical_success": "Your report is so good that a real space agency sends you a mug and a cheque.",
+            "money_gained": {"critical_success": "+S"},
             "checks": {
                 "intelligence": 1,
             },
@@ -69,6 +70,7 @@ EVENT = {
             "mild_success": "A nice afternoon in the park with a large kite.",
             "success": "She loves it. You both lie on the grass and watch it until teatime.",
             "critical_success": "The kite catches a passing weather balloon full of lost post, and there's a reward.",
+            "money_gained": {"critical_success": "+S"},
             "checks": {
                 "social": 1,
             },

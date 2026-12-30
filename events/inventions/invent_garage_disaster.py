@@ -57,7 +57,13 @@ EVENT = {
             "critical_failure": "The machine knits Derek's whole house into a giant tea cosy. Derek sues, the fire brigade sues, and the local knitting circle sues for copyright.",
             "checks": {"social": 1, "money": 1},
             "effects": {"money": "+S", "social": "+S"},
-            "standing": {"success": {"neighbours": "+1"}},
+            "standing": {
+                "success": {"neighbours": "+1"},
+                "critical_success": {"neighbours": "+1"},
+                "failure": {"neighbours": "-1"},
+                "critical_failure": {"neighbours": "-2"},
+            },
+            "money_lost": {"mild_failure": "-XS", "failure": "-S", "critical_failure": "-S"},
         },
         {
             "label": "Run away from the garage",

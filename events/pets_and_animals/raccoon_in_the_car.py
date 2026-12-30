@@ -24,7 +24,7 @@ EVENT = {
             "label": "Politely evict it",
             "description": "Knock first. Be respectful.",
             "critical_success": "The raccoon leaves voluntarily, valets the car on the way out and leaves you a thank-you note and your phone, fully charged.",
-            "success": "You hand over a formal eviction notice. The raccoon reads it, nods solemnly, packs a tiny suitcase and leaves. It takes the curtains.",
+            "success": "You hand over a formal eviction notice. The raccoon reads it, nods solemnly, packs a tiny suitcase and leaves. It takes the curtains, which were yours.",
             "mild_success": "The raccoon leaves, but takes the curtains, the chip-packet sofa and your sunglasses. It waves them at you from a nearby bin.",
             "mild_failure": "The raccoon agrees to leave 'by the end of the month'. You take the bus for three weeks while it packs very, very slowly.",
             "failure": "The raccoon calls in a solicitor. Not a real one, just a bigger raccoon in a waistcoat. You lose the car for three weeks pending appeal.",

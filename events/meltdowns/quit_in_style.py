@@ -77,6 +77,7 @@ EVENT = {
             "mild_failure": "You can't sleep. You lie there writing furious emails in your head.",
             "failure": "You sleep through three alarms and a meeting you'd forgotten about. The boss is not pleased.",
             "critical_failure": "You sleep for two days. You wake up to forty missed calls and a letter that starts 'Further to'.",
+            "performance_lost": {"failure": "-S", "critical_failure": "-M"},
             "checks": {"health": 1},
             "effects": {"stress": "-L", "health": "+S"},
             "failure_effects": {"stress": "+M"},

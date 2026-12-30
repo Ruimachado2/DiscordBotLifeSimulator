@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "A short call, mostly about post.",
             "mild_failure": "You get your dad, who talks about traffic.",
             "failure": "You both cry and nothing is settled.",
-            "critical_failure": "You shout, she shouts, and the dog gets the last word.",
+            "critical_failure": "You shout, she shouts, and she gets the last word.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"happiness": "-M"},

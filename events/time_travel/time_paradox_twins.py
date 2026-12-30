@@ -60,7 +60,7 @@ EVENT = {
             "mild_success": "The act goes down well, but you're paid half in cash and half in sticks of rock. Split 50/50, obviously.",
             "mild_failure": "The trick works, but you both take the bow at the same time. The audience claps politely and asks for refunds on the way out.",
             "failure": "On opening night you both forget whose turn it is to disappear. You stand on stage staring at each other for ten minutes while a child in the front row explains the trick to everyone.",
-            "critical_failure": "On opening night you both appear at once, and neither of you can disappear. A real magician in the audience calls you frauds. The child agrees.",
+            "critical_failure": "On opening night you both appear at once, and neither of you can disappear. A real magician in the audience calls you frauds. A small child agrees.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"money": "+S", "social": "+M"},
         },

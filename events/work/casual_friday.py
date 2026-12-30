@@ -67,7 +67,7 @@ EVENT = {
             "mild_success": "Everyone loves it, but you can't sit down, use a keyboard or go to the loo. A long day.",
             "mild_failure": "You can't fit in the lift. You climb twelve floors in armour and arrive at lunchtime.",
             "failure": "Your visor jams shut. You spend the day walking into walls while colleagues guide you by shouting.",
-            "critical_failure": "You fall over in the car park and can't get up. A man with a crowbar charges you £60 to help.",
+            "critical_failure": "You fall over in the car park and can't get up. A man with a crowbar charges you to help.",
             "checks": {"health": 1, "fitness": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+L", "happiness": "+M"},

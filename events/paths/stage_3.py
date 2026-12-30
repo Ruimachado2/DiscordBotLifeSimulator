@@ -38,6 +38,7 @@ EVENT = {
             "failure": "The horse's back half falls off the pier.",
             "critical_failure": "They do the show without you.",
             "effects": {"social": "+L", "stress": "-S"},
+            "money_gained": {"critical_success": "+S"},
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["path_stage_top"]},
         },

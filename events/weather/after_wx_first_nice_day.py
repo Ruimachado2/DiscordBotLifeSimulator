@@ -63,7 +63,7 @@ EVENT = {
             "mild_success": "It's mostly lettuce.",
             "mild_failure": "They put your salad on the barbecue.",
             "failure": "There's a slug in it, and everyone meets it.",
-            "critical_failure": "Your dressing explodes in a relative heat and you're banned from that too.",
+            "critical_failure": "Your dressing explodes in the heat and you're banned from that too.",
             "effects": {"health": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
             "checks": {"intelligence": 1},

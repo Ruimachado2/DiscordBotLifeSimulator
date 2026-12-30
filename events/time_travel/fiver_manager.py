@@ -15,14 +15,14 @@ EVENT = {
         "outcome": "win",
         "in_days": [6, 15],
     },
-    "description": "The manager from the back of the bank, the one with the odd smile, is on your doorstep holding your fiver in a clear bag. 'You paid this in,' she says. 'It isn't due to be printed for a very long while, and your great-great-grandchild would like to know where their pocket money went.'",
+    "description": "A manager from your bank, one with an odd smile, is on your doorstep holding your fiver in a clear bag. 'You paid this in,' she says. 'It isn't due to be printed for a very long while, and your great-great-grandchild would like to know where their pocket money went.'",
     "options": [
         {
             "label": "Pay it back",
             "description": "A fiver is a fiver.",
             "critical_success": "She's so pleased that she opens you an account that has already earned interest. A lot of it.",
             "success": "You hand over a fiver. She thanks you and leaves a thank-you card from someone not yet born, with a tenner in it.",
-            "mild_success": "She takes it and gives you a receipt dated a long way off.",
+            "mild_success": "She takes it and gives you a receipt dated a long way off, with more change than you were owed.",
             "mild_failure": "She wants it with a hundred years of interest. It's less than you feared, but not by much.",
             "failure": "The interest is worked out in sandwiches. You're making them all afternoon and buying the bread.",
             "critical_failure": "She says it must be the same coins you were given. You spent those on crisps.",

@@ -72,9 +72,9 @@ EVENT = {
         {
             "label": "Make friends with them",
             "description": "Name them. Feed them. Love them.",
-            "critical_success": "The spiders adore you. They knit you a scarf. Grizelda is so confused she forgets to be cross.",
+            "critical_success": "You name them after your aunts. The spiders adore you and knit you a scarf. Grizelda is so confused she forgets to be cross.",
             "success": "You name them all after your aunts. They settle down and keep the flies away. It's fine. It's actually fine.",
-            "mild_success": "Four of them like you. Two of them are still deciding.",
+            "mild_success": "You name them after your aunts. Four of them like you, and two are still deciding.",
             "mild_failure": "They don't want friends. They want the bed.",
             "failure": "One of them bites you, gently, but firmly, as a warning.",
             "critical_failure": "They have a vote and decide you should leave. You lose.",

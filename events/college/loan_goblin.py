@@ -70,7 +70,7 @@ EVENT = {
         {
             "label": "Fight the goblin for it",
             "description": "It's small. How hard can it be?",
-            "critical_success": "You win and the goblin respects strength. You get your loan and its job.",
+            "critical_success": "You win and the goblin respects strength. You get your loan and its laptop.",
             "success": "You pin the goblin and it pays up. Grudgingly. With exact change.",
             "mild_success": "A draw. The goblin pays half, out of respect.",
             "mild_failure": "The goblin is surprisingly strong and bites your ankle.",

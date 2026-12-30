@@ -17,7 +17,6 @@ EVENT = {
         "in_days": [2, 8],
     },
     "stages": [
-        "teen",
         "young_adult",
         "adult",
         "senior",

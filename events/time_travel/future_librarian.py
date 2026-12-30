@@ -58,7 +58,7 @@ EVENT = {
             "description": "Nobody can prove anything.",
             "critical_success": "She sighs, leaves a sticky note saying 'See you in 2193' and vanishes. You'll be long gone by then.",
             "success": "She knocks once more, then leaves. The fine seems to have gone with her.",
-            "mild_success": "She leaves, but the note on the door says the fine doubles every century.",
+            "mild_success": "She leaves with the coins from your hall table, and a note on the door says the fine doubles every century.",
             "mild_failure": "She comes in through the letterbox, somehow, and stamps your hand on the way past.",
             "failure": "She stands outside shushing at your window all night. You don't sleep.",
             "critical_failure": "She closes your library card, and every library card in your family, retrospectively.",

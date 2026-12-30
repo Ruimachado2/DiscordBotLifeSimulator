@@ -28,7 +28,7 @@ EVENT = {
             "mild_success": "You wash up, mostly.",
             "mild_failure": "You wash one mug and announce it.",
             "failure": "You flood the kitchen floor.",
-            "critical_failure": "You shrink your dad's best jumper to fit the cat.",
+            "critical_failure": "You shrink your dad's best jumper to doll size.",
             "checks": {"happiness": 1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S", "happiness": "-S"},

@@ -29,6 +29,7 @@ EVENT = {
             "mild_failure": "He says there's no budget, using a chart you taught him to make.",
             "failure": "He hisses. Professionally, but he hisses.",
             "critical_failure": "He puts you on a performance plan, then looks deeply sorry about it, which is worse.",
+            "performance_lost": {"critical_failure": "-S"},
             "checks": {"social": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

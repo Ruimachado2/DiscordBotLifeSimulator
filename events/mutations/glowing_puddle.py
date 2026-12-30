@@ -50,6 +50,7 @@ EVENT = {
             "mild_failure": "The council puts you on hold for three hours. The hold music is the puddle's hum.",
             "failure": "The council says the puddle has a permit. It has a permit.",
             "critical_failure": "The council fines you for 'disturbing a protected puddle'. You didn't know puddles could be protected.",
+            "money_gained": {"critical_success": "+S"},
             "checks": {"intelligence": 1, "social": 1},
             "money_lost": {"critical_failure": "-S"},
             "effects": {"social": "+S", "stress": "-S"},

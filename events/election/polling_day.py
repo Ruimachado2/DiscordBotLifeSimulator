@@ -2,8 +2,8 @@
 # Follows:
 #   election_scandal [election/scandal.py]: any option (next day)
 # May book:
-#   election_first_surgery [election/first_surgery.py]: any option except concede_to_the_goat_early, call_in_the_dead_vote on a win (in 4 to 9 days), if its conditions hold
-#   election_goat_deputy [election/bramble_wants_a_deputy.py]: any option except concede_to_the_goat_early, call_in_the_dead_vote on a loss (in 4 to 10 days); concede_to_the_goat_early (in 4 to 10 days), if its conditions hold
+#   election_first_surgery [election/first_surgery.py]: any option except concede_to_the_goat_early on a win (in 4 to 9 days), if its conditions hold
+#   election_goat_deputy [election/bramble_wants_a_deputy.py]: any option except concede_to_the_goat_early on a loss (in 4 to 10 days); concede_to_the_goat_early on extreme failure or high failure or mild failure or mild success or high success (in 4 to 10 days), if its conditions hold
 # --- End of story links ---
 
 # Running for the Council, the end (after election_scandal): polling day

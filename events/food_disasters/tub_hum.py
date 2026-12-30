@@ -39,7 +39,7 @@ EVENT = {
             "success": "It seems pleased.",
             "mild_success": "It settles.",
             "mild_failure": "It wants you to do it nightly.",
-            "failure": "You can't stop humming at work, at the shops, anywhere.",
+            "failure": "You can't stop humming at home, at the shops, anywhere.",
             "critical_failure": "It changes key and takes your voice with it.",
             "checks": {"social": 1},
             "money_gained": {"critical_success": "+M"},

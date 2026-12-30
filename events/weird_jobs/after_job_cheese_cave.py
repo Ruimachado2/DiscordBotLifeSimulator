@@ -30,7 +30,7 @@ EVENT = {
             "label": "Sing it to sleep",
             "description": "Softly does it.",
             "critical_success": "It ripens before your eyes into the finest cheddar ever made, and Gwen pays you handsomely.",
-            "success": "It drifts off, and so do you, gloriously.",
+            "success": "It drifts off, and so do you, gloriously. Gwen leaves something for your trouble.",
             "mild_success": "It sleeps through two verses and wakes on the high note.",
             "mild_failure": "It wants the one about the cow, and you don't know it.",
             "failure": "It won't settle and you're hoarse by midnight.",

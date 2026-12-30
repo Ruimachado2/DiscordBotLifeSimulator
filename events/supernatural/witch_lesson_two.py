@@ -11,6 +11,7 @@ EVENT = {
     "description": "Your teacher from plot 14 hands you a watering can and a very old notebook. 'You did well with the soil,' says the witch. 'Now you talk to the beans. In Latin. Don't worry, they're not fussy about the verbs.'",
     "stages": ["adult", "senior"],
     "once": True,
+    "conditions": {"flags": ["-witch_powers"]},
     "after": {
         "event": "super_allotment_witch",
         "option": "become_her_apprentice",

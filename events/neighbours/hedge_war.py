@@ -91,7 +91,7 @@ EVENT = {
             "mild_failure": "Margaret gets him to take a bit off the nose.",
             "mild_success": "Clive trims it into a plain ball, muttering.",
             "success": "Margaret fixes Clive with a look and a trowel. The hedge is a lovely heart by teatime.",
-            "critical_success": "Margaret and Clive fall in love over the hedge, and you're guest of honour at the wedding.",
+            "critical_success": "Margaret and Clive take a shine to each other over the hedge, and you get all the credit.",
             "checks": {
                 "social": 1,
             },

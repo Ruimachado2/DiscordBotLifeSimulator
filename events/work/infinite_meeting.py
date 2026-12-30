@@ -91,6 +91,7 @@ EVENT = {
             "mild_failure": "You throw a stapler at the clock and hit Derek. He circles back, angrily.",
             "failure": "The clock is bolted on with industrial screws. You dangle from it for an hour while the meeting carries on beneath you.",
             "critical_failure": "Breaking the clock sends the meeting back to 9 a.m. Monday. Everyone has to start again. Derek is thrilled.",
+            "performance_lost": {"mild_success": "-S"},
             "checks": {"health": 1, "intelligence": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+M", "stress": "-L"},

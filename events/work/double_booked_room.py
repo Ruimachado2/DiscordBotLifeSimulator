@@ -49,6 +49,7 @@ EVENT = {
             "mild_failure": "It turns out their booking was one minute earlier. You apologise with great dignity and nobody believes it.",
             "failure": "Their manager outranks yours and you are shown out of the room, with your own laptop, by a person in a lanyard.",
             "critical_failure": "The fleeces file a formal complaint about 'meeting-room aggression'. You get an email with a stern tone and a smiley.",
+            "performance_lost": {"critical_failure": "-S"},
             "checks": {"social": 1},
             "effects": {"social": "-S", "stress": "+S"},
             "text_variants": [

@@ -27,7 +27,7 @@ EVENT = {
             "critical_success": "They're mortified. They've been saying it for months. They buy you a pastry, and by the weekend the whole town's looking for the other one.",
             "success": "They look again. 'Now you mention it,' says one. You're a free person.",
             "mild_success": "They're not sure. They're quieter about it, though.",
-            "mild_failure": "'He says it's not him,' says one of them to the others, kindly.",
+            "mild_failure": "'Says it wasn't them,' says one of them to the others, kindly.",
             "failure": "Someone's got a photo of it. It's a good photo.",
             "critical_failure": "Someone's got a photo of it on a mug. They've all got the mug.",
             "checks": {"intelligence": 1},

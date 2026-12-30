@@ -12,7 +12,7 @@ EVENT = {
             "critical_success": "It's the best tea on the network. The train slides off without you, and for a moment you don't mind at all.",
             "success": "You say thank you. While you're saying it, the train leaves. You live here now, for a bit.",
             "mild_success": "It's soup. The train leaves while you're working that out.",
-            "mild_failure": "You've taken Mayor {mayor}'s mug. The train leaves, and so does your good name.",
+            "mild_failure": "You've taken the Prime Minister's mug. The train leaves, and so does your good name.",
             "failure": "You drop it. In the fuss, the train goes, and they've put you down for washing-up.",
             "critical_failure": "You scald your tongue and can't shout 'wait'. The train goes, very slowly, right in front of you.",
             "checks": {"social": 1},

@@ -13,7 +13,7 @@ EVENT = {
             "mild_success": "It takes the spoon and leaves half a button.",
             "mild_failure": "It takes the spoon and that's that.",
             "failure": "It comes back for the rest of the set.",
-            "critical_failure": "It trades your spoon to someone else you're accused of starting it, and you pay to settle the matter.",
+            "critical_failure": "It trades your spoon to someone else, you're accused of starting it, and you pay to settle the matter.",
             "effects": {
                 "happiness": "+S",
             },

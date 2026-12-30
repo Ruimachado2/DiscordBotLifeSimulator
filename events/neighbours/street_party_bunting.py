@@ -76,7 +76,7 @@ EVENT = {
             "label": "Pretend to be busy",
             "conduct": "shifty",
             "description": "The oldest escape in the book.",
-            "critical_failure": "You pretend to be on the phone and the phone rings. It's your mum. She wants to know why you're ignoring the bunting.",
+            "critical_failure": "You pretend to be on the phone and the phone rings. It's one of them, ringing from six feet away, to ask why you're ignoring the bunting.",
             "failure": "You hide behind a pot plant and are found by the small child, who tells everyone loudly. 'They're in the plant!'",
             "mild_failure": "You get away, but you can hear the arguing from your living room. It is quite loud and rather petty.",
             "mild_success": "You avoid the argument. The bunting is somehow hung without you, which feels like both a loss and a win.",

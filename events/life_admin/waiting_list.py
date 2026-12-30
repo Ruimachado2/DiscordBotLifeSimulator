@@ -29,7 +29,7 @@ EVENT = {
             "mild_success": "It moves. Your knee copes.",
             "mild_failure": "You shuffle forward, wincing.",
             "failure": "The queue goes backwards somehow.",
-            "critical_failure": "Your letter is used to prop up a table. You drop to the back.",
+            "critical_failure": "Your letter is used to prop up a table. You only get your date when somebody moves the table.",
             "effects": {
                 "stress": "-S",
             },

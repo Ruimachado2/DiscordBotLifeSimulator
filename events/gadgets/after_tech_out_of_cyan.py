@@ -51,7 +51,7 @@ EVENT = {
             "effects": {"intelligence": "+S", "happiness": "+S", "money": "+S"},
             "failure_effects": {"stress": "+M"},
             "checks": {"intelligence": 1},
-            "money_lost": {"failure": "-S"},
+            "money_lost": {"failure": "-S", "critical_failure": "-S"},
         },
         {
             "label": "Unplug it",

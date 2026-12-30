@@ -39,7 +39,7 @@ EVENT = {
             "description": "It's your wrist.",
             "critical_success": "He hands over half without a murmur and weeps about loyalty.",
             "success": "He agrees that's fair and pays up in coins.",
-            "mild_success": "You're paid in goes on the stall.",
+            "mild_success": "You're paid in coppers and a few free goes.",
             "mild_failure": "He explains overheads.",
             "failure": "He renames it THE STRONGMAN'S OWN WRIST.",
             "critical_failure": "He challenges you for the rights and you lose your bus fare on the bet.",

@@ -24,7 +24,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+L"},
             "failure_effects": {"health": "-XL"},
-            "standing": {"critical_success": {"council": "+2"}},
+            "standing": {"critical_success": {"council": "+2"}, "failure": {"neighbours": "-2"}},
             "deadly": "Ran out of petrol at the top of a leaf blower jetpack flight",
             "sets": {"personality": {"daring": "+1"}},
             "critical_success_sets": {"flags": ["item_leaf_blower_jetpack"]},
@@ -55,6 +55,7 @@ EVENT = {
             "critical_failure": "The gnome was next door's. They want it back, all of it.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "standing": {"failure": {"neighbours": "-1"}, "critical_failure": {"neighbours": "-1"}},
             "failure_effects": {"social": "-S", "money": "-S"},
         },
         {
@@ -69,7 +70,11 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"stress": "-S", "money": "+XS"},
             "failure_effects": {"social": "-S"},
-            "standing": {"critical_success": {"neighbours": "+2"}},
+            "standing": {
+                "critical_success": {"neighbours": "+2"},
+                "mild_success": {"neighbours": "-1"},
+                "failure": {"neighbours": "-1"},
+            },
         },
     ],
 }

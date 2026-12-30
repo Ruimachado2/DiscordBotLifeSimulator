@@ -128,9 +128,9 @@ EVENT = {
         {
             "label": "Simply outrun them",
             "description": "You've been training for exactly this.",
-            "critical_failure": "You trip on your own lace and the pensioners catches up.",
+            "critical_failure": "You trip on your own lace and the pensioners catch up.",
             "failure": "You go off far too fast and have to sit down.",
-            "mild_failure": "You're quicker, but the pensioners knows a short cut.",
+            "mild_failure": "You're quicker, but the pensioners know a short cut.",
             "mild_success": "A hard run, and you're clear.",
             "success": "You leave the pensioners far behind, barely puffing.",
             "critical_success": "You're so fast that you lap the chase and cheer it on. Nobody can touch you.",

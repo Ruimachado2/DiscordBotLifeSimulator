@@ -31,7 +31,14 @@ EVENT = {
             "critical_failure": "You're charged for every coat you try on and puncture.",
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"stress": "+S"},
-            "money_lost": {"mild_failure": "-XS", "failure": "-S", "critical_failure": "-M"},
+            "money_lost": {
+                "mild_failure": "-XS",
+                "failure": "-S",
+                "critical_failure": "-M",
+                "mild_success": "-S",
+                "success": "-S",
+                "critical_success": "-XS",
+            },
         },
         {
             "label": "Take a knitting class",

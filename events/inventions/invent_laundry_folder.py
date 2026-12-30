@@ -34,6 +34,7 @@ EVENT = {
             "critical_failure": "The basket folds a customer's coat while they're still wearing it. There is an emergency, a fire brigade and a very awkward afternoon.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+S", "social": "+S"},
+            "money_lost": {"failure": "-XS"},
         },
         {
             "label": "Give it to your most chaotic friend",

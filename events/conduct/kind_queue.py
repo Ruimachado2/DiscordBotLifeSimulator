@@ -54,6 +54,7 @@ EVENT = {
             "critical_failure": "It's in the local paper by Friday: 'SOLD: OUR TREVOR'S SHED'. There's a photograph of Trevor. He's looking at the ground.",
             "checks": {"social": 1},
             "effects": {"money": "+L"},
+            "money_gained": {"mild_failure": "+S"},
             "failure_effects": {"happiness": "-M", "social": "-M"},
             "failure_sets": {"rep": {"neighbours": "-2"}},
         },

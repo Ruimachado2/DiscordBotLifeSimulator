@@ -14,7 +14,7 @@ EVENT = {
         {
             "label": "Cut it",
             "description": "At last.",
-            "critical_failure": "It screams. So do you. It's gone, and it wasn't even nice.",
+            "critical_failure": "It screams. So do you. Then it heals over, and it wasn't even a nice slice.",
             "failure": "The knife sticks and you wrestle it to the floor.",
             "mild_failure": "A thin slice and instant regret.",
             "mild_success": "You eat a slice in silence. It helps.",

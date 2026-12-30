@@ -40,6 +40,7 @@ EVENT = {
             "critical_failure": "They follow you back.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
+            "money_gained": {"critical_success": "+S"},
             "failure_effects": {"stress": "+S"},
         },
         {

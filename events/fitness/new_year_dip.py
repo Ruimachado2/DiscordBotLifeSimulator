@@ -50,7 +50,7 @@ EVENT = {
             "mild_success": "Your feet go purple, but you did it. The Bobbles award you a biscuit.",
             "mild_failure": "A wave goes up to your chest without warning. Your scream frightens a seal.",
             "failure": "You slip on seaweed and go fully under. You come up yelling words that make the Bobbles blush.",
-            "critical_failure": "A seagull steals your towel while you're in. You walk home wet in December.",
+            "critical_failure": "A seagull steals your towel while you're in. You walk home wet in midwinter.",
             "checks": {"health": 1},
             "money_lost": {"critical_failure": "-XS"},
             "effects": {"stress": "-M", "happiness": "+S"},
@@ -82,7 +82,7 @@ EVENT = {
         },
         {
             "label": "Carry the forever-warm pebble into the water",
-            "description": "Glorp's gift is always warm, even in a lake in January.",
+            "description": "Glorp's gift is always warm, even in the sea in January.",
             "conditions": {"flags": ["forever_warm_pebble"]},
             "difficulty": "easy",
             "critical_success": "The pebble makes a small, warm bubble all round you. You swim out to the buoy in perfect comfort, and wave at the others, who've turned blue. You're the hero of the dip.",

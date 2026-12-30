@@ -30,6 +30,8 @@ EVENT = {
             "failure": "Three people claim the same thing and argue at you.",
             "critical_failure": "The man you ask is the park keeper, who confiscates your trowel and your dignity.",
             "checks": {"social": 1},
+            "money_gained": {"critical_success": "+S"},
+            "money_lost": {"critical_failure": "-XS"},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},
         },

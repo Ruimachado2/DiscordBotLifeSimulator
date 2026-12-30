@@ -1,16 +1,12 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
-# Always books:
-#   life_replacing_cards [life_admin/replacing_cards.py]: any option (in 2 days)
+# May book:
+#   life_replacing_cards [life_admin/replacing_cards.py]: any option except cancel_everything_at_once on a loss (in 2 days); cancel_everything_at_once (in 2 days)
 # --- End of story links ---
 
 # Part one: the wallet is gone.
 
 EVENT = {
     "id": "life_lost_wallet",
-    "followup": {
-        "event": "life_replacing_cards",
-        "in_days": 2,
-    },
     "weight": 0.8,
     "stages": [
         "young_adult",
@@ -43,6 +39,7 @@ EVENT = {
             "money_gained": {
                 "critical_success": "+S",
             },
+            "failure_followup": {"event": "life_replacing_cards", "in_days": 2},
             "checks": {
                 "intelligence": 1,
             },
@@ -67,6 +64,8 @@ EVENT = {
                 "failure": "-S",
                 "mild_failure": "-XS",
             },
+            "followup": {"event": "life_replacing_cards", "in_days": 2},
+            "failure_followup": {"event": "life_replacing_cards", "in_days": 2},
             "money_gained": {
                 "critical_success": "+S",
             },
@@ -86,6 +85,7 @@ EVENT = {
             "failure_effects": {
                 "social": "-S",
             },
+            "failure_followup": {"event": "life_replacing_cards", "in_days": 2},
             "checks": {
                 "social": 1,
             },

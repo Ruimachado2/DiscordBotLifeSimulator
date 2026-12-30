@@ -23,7 +23,7 @@ EVENT = {
             "description": "Polish it first.",
             "critical_success": "A very old woman inspects the spoon, weeps with joy and makes you a Keeper. It comes with a badge and a generous envelope.",
             "success": "Your pen pal is delightful. You are made a Keeper of the Spoons, which mostly means lunch once a month.",
-            "mild_success": "You have a lovely chat. The part about the spoons is interrupted by an ice-cream van and never resumed.",
+            "mild_success": "You have a lovely chat and are made a sort of Keeper, though the explanation is drowned out by an ice-cream van.",
             "mild_failure": "There is a smear on your spoon. The meeting is polite but short.",
             "failure": "You bring a dessert spoon. There is a sharp intake of breath and the bench empties.",
             "critical_failure": "Every spoon in your pocket is confiscated, then your house keys, which jingled suspiciously.",

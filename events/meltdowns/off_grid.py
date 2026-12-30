@@ -48,7 +48,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"partner": ["dating", "married"]},
-                    "success": "You shout everything into the wind. When you've done, {partner} is at the bottom with the car and a flask.",
+                    "success": "You shout everything into the wind. When you've done, {partner} is at the bottom with a blanket and a flask.",
                     "failure": "You roll back down, shouting. {partner}, who followed the bus, watches all of it.",
                 },
                 {

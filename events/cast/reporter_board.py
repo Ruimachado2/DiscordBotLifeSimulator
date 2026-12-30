@@ -67,7 +67,7 @@ EVENT = {
                         },
                     },
                     "success": "You show him where you were officially dead. He sits down. It's the best day of his life.",
-                    "failure": "He finds your death certificate. 'FAKED HIS OWN PASSING,' says the headline, except it says it about you.",
+                    "failure": "He finds your death certificate. 'HEIR FAKES OWN PASSING,' says the headline.",
                 },
             ],
             "description": "In for a penny.",

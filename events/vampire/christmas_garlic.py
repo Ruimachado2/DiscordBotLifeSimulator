@@ -13,7 +13,7 @@ EVENT = {
             "label": "Hide it in your napkin",
             "description": "A classic.",
             "critical_failure": "The napkin catches fire.",
-            "failure": "The dog eats it and breathes on you.",
+            "failure": "A dog under the table eats it and breathes on you.",
             "mild_failure": "Some gets on your lip and it swells.",
             "mild_success": "Nobody notices.",
             "success": "A perfect sleight of hand.",

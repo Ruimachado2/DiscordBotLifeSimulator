@@ -31,7 +31,7 @@ EVENT = {
                 "You draw up a plan with actual columns. By the weekend you've sold everything in the loft that wasn't nailed down.",
                 "You start a coin jar. It's a big jar. You tell everyone about the jar.",
                 "You write 'BE RICH' on a sheet of paper and pin it to the wall. The wall is unmoved, but you mean it.",
-                "You read a book about money that cost more than you had. It was mainly about waking up early.",
+                "You borrow a thick book about money from the library. It is mainly about waking up early.",
                 "You practise signing cheques until your hand cramps. The dream survives. The pen does not.",
             ],
         ),

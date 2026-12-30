@@ -27,6 +27,7 @@ EVENT = {
             "mild_failure": "The visit is nice. The lawn is now a series of holes.",
             "failure": "They invite more cousins. The garden is a sett with a washing line.",
             "critical_failure": "They move indoors, under your bed, and object to the alarm clock.",
+            "money_gained": {"critical_success": "+S"},
             "effects": {"happiness": "+M", "social": "+S"},
             "checks": {"social": 1},
             "failure_effects": {"stress": "+S"},

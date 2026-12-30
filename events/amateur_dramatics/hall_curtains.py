@@ -75,7 +75,7 @@ EVENT = {
             "critical_failure": "You're banned from the hall kitchen, the hall and the hall's car park.",
             "checks": {"social": 1},
             "effects": {"social": "+S"},
-            "sets": {"rep": {"neighbours": "-1"}},
+            "failure_sets": {"rep": {"neighbours": "-1"}},
         },
     ],
 }

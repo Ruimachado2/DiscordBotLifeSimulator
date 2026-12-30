@@ -54,7 +54,7 @@ EVENT = {
                             {
                                 "event": "fitness_new_year_dip",
                                 "option": "swim_out_to_the_buoy_with_them",
-                                "outcome": "win",
+                                "outcome": "big_win",
                             }
                         ]
                     },

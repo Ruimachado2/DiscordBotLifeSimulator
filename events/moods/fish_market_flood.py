@@ -23,7 +23,7 @@ EVENT = {
             "mild_success": "You surf about two metres before the box sinks. Still, people saw. You smell strongly of mackerel.",
             "mild_failure": "The box shoots out from under you and you ride the wave on your back. You come to rest in a crate of haddock.",
             "failure": "You wipe out spectacularly and are carried out of the market under a pile of fish. A seagull lands on your head.",
-            "critical_failure": "You wipe out, swallow some of the wave and end up in the harbour. The lifeboat crew recognise you from last time.",
+            "critical_failure": "You wipe out, swallow some of the wave and end up in the harbour. The lifeboat crew fish you out and ask you not to make a habit of it.",
             "checks": {"health": 1, "happiness": 1},
             "difficulty": "hard",
             "effects": {"happiness": "+L", "social": "+M"},

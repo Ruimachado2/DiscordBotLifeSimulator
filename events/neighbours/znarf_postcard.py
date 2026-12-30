@@ -31,6 +31,7 @@ EVENT = {
             "mild_success": "You send a picture of the swan. It seems the right thing.",
             "success": "Znarf writes again, warmly. It's nice to have a pen friend with three hands.",
             "critical_success": "Znarf sends a parcel of purple sweets and a voucher that the bank, somehow, accepts.",
+            "money_gained": {"critical_success": "+S"},
             "checks": {
                 "social": 1,
             },

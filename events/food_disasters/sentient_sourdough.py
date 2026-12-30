@@ -57,6 +57,7 @@ EVENT = {
             "critical_failure": "The starter eats the microphone, the judges' table and one of the judges' shoes. You are banned from the venue and asked to pay for the shoe.",
             "checks": {"social": 1},
             "effects": {"money": "+S", "social": "+M"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Flee the kitchen",

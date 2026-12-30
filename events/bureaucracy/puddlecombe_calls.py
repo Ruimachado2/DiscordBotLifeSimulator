@@ -80,7 +80,7 @@ EVENT = {
             "success": "The band apologises for troubling a stranger and marches off.",
             "mild_success": "They're unconvinced but too polite to say, and leave slowly.",
             "mild_failure": "The moustache falls into the tuba. Awkward.",
-            "failure": "They see straight through it and are very hurt. Mrs Vote Number Thirty-Eight cries.",
+            "failure": "They see straight through it and are very hurt. Mrs Vote Number Thirty-Seven cries.",
             "critical_failure": "Bramble sees through it first, and takes the moustache with part of your lip.",
             "effects": {"stress": "-M"},
             "failure_effects": {"social": "-M"},

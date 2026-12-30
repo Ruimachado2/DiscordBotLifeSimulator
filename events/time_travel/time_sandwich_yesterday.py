@@ -62,6 +62,7 @@ EVENT = {
             "mild_failure": "Your colleague says they had one just like it yesterday. You both stare at the empty wrapper.",
             "failure": "Your colleague asks why the sandwich is warm. You have no good answer.",
             "critical_failure": "Your colleague gets a bad feeling and tells HR you're 'doing something with lunches'.",
+            "performance_lost": {"critical_failure": "-S"},
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+XS"},
         },

@@ -49,7 +49,7 @@ EVENT = {
             "critical_success": "A passing dog show judge thinks the smell is a 'rare rustic fragrance' and hands you her card. The wind then changes in your favour.",
             "success": "You make it home with surprisingly few comments. The windows stay open for the rest of the day.",
             "mild_success": "A few people hold their noses. One offers you a mint, as though it will help.",
-            "mild_failure": "You pass the bakery and the baker steps out to ask you to leave. You pass again later and he asks again.",
+            "mild_failure": "You pass the bakery and someone in a floury apron steps out to ask you to leave. You pass again later and they ask again.",
             "failure": "The bus driver refuses you both. You walk the long way, and {pet} makes six new friends on the way.",
             "critical_failure": "A local newsletter runs a story about 'the smell of Park Road'. It is, unfairly, linked to you.",
             "checks": {"social": 1},

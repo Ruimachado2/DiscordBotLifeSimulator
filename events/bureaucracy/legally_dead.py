@@ -65,7 +65,7 @@ EVENT = {
             ),
             "mild_failure": (
                 "Your cousin spots you at the buffet and screams. People are "
-                "polite after that, but nobody will pass you the vol-au- "
+                "polite after that, but nobody will pass you the vol-au-"
                 "vents."
             ),
             "failure": (

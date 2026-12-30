@@ -30,7 +30,7 @@ EVENT = {
             "success": "Promoted. Your new chair has arms.",
             "mild_success": "You get half a promotion: the title and some of the money.",
             "mild_failure": "Not that job. Yours, on less money.",
-            "failure": "Too bold. They offer you neither job.",
+            "failure": "Too bold. You don't get it, and your own job comes back with less money.",
             "critical_failure": "You get your boss's name wrong, to your boss. You're escorted out with your plant.",
             "effects": {
                 "happiness": "+L",
@@ -112,7 +112,7 @@ EVENT = {
             "success": "Your honesty is so refreshing they give you a rise.",
             "mild_success": "They're too startled to do anything but keep you.",
             "mild_failure": "You keep the job, but your pay is 'under review', downwards.",
-            "failure": "They listen, take notes and take your job.",
+            "failure": "They listen, take notes and take a slice of your pay.",
             "critical_failure": "You're removed by a man called Clive. Your job stays behind.",
             "effects": {
                 "happiness": "+M",

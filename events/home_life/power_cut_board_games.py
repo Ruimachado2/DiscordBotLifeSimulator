@@ -72,8 +72,10 @@ EVENT = {
                         "happened": [
                             {
                                 "event": "home_loft_box_reg",
+                                "option": "put_it_back_and_respect_its_wishes",
                             },
                         ],
+                        "not_happened": [{"event": "home_reg_now"}],
                     },
                     "mild_success": "You tell the one about the box marked REG. Everyone looks at the ceiling.",
                     "success": "You tell the one about the warm, ticking box in the loft. Then something ticks upstairs, and the screaming is superb.",
@@ -121,6 +123,7 @@ EVENT = {
                 "social": "+M",
                 "happiness": "+S",
             },
+            "money_gained": {"critical_success": "+S"},
             "failure_effects": {
                 "stress": "+M",
             },

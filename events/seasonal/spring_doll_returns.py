@@ -40,7 +40,7 @@ EVENT = {
         },
         {
             "label": "Take them to someone who knows dolls",
-            "description": "There's a shop with a bell.",
+            "description": "There's a doll lady with a shop and a bell.",
             "critical_success": "The doll lady says they're lucky ones, if thanked. You thank them. Your luck turns warm all over.",
             "success": "She glues the little one a smile and sends you home reassured.",
             "mild_success": "She looks, says 'mm' and charges you for the mm.",

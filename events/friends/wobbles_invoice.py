@@ -16,7 +16,7 @@ EVENT = {
         "outcome": "loss",
         "in_days": [3, 9],
     },
-    "description": "An envelope you can't see has landed on the mat with a very real thud. Captain Wobbles, still sore about the imaginary back pay, has sent a final demand: twenty-six years of tea parties, one sea battle and the night he sat up with you about the thing under the bed.",
+    "description": "An envelope you can't see has landed on the mat with a very real thud. Captain Wobbles, still sore about the imaginary back pay, has sent a final demand: years and years of tea parties, one sea battle and the night he sat up with you about the thing under the bed.",
     "options": [
         {
             "label": "Read the whole invoice",

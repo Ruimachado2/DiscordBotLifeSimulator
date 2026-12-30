@@ -55,7 +55,7 @@ EVENT = {
             "mild_success": "It takes the biscuit and comes back, but crumbs everywhere.",
             "mild_failure": "It takes the biscuit and runs off with it. Clever hand.",
             "failure": "It takes the whole packet and disappears under the floorboards.",
-            "critical_failure": "It steals the biscuits, your keys and your phone, and texts your ex at 3am.",
+            "critical_failure": "It steals the biscuits, your keys and your phone, and texts everyone you know at 3am.",
             "checks": {"intelligence": 1},
             "difficulty": "easy",
             "money_lost": {"critical_failure": "-S"},

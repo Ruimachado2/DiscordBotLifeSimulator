@@ -4,7 +4,7 @@ EVENT = {
     "id": "pub_poetry_night",
     "stages": ["young_adult", "adult"],
     "title": "An Evening of Verse",
-    "description": "It's poetry night at the pub. The only other act has written thirty-one poems about one kettle, and the landlord is begging you with his eyes.",
+    "description": "It's poetry night at the pub. The only other act has written thirty-one poems about one kettle, and the landlord is begging you with her eyes.",
     "options": [
         {
             "label": "Recite something",

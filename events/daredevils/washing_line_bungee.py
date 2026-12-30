@@ -85,6 +85,9 @@ EVENT = {
             "failure_effects": {"social": "-S"},
             "money_gained": {"critical_success": "+M"},
             "standing": {
+                "success": {"neighbours": "+1"},
+                "failure": {"neighbours": "-1"},
+                "critical_failure": {"neighbours": "-1"},
                 "mild_success": {"neighbours": "+1"},
                 "critical_success": {"neighbours": "+2"},
             },

@@ -35,7 +35,7 @@ EVENT = {
         {
             "label": "Ask all of them out",
             "description": "Go big. Your diary can cope. Can it?",
-            "critical_success": "All of them say yes. A whole group chat is made in your honour. You have two new lovers and a laminated rota.",
+            "critical_success": "They all say yes, though the third only wants to run the rota. A whole group chat is made in your honour. You have two new lovers and a laminated rota.",
             "success": "Somehow, two of them say yes. You buy a bigger calendar on the way home.",
             "mild_success": "Two say yes, though one of them insists on Wednesdays, which were {partner}'s. Delicate negotiations begin.",
             "mild_failure": "They confer in the kitchen and decide, as a group, no.",

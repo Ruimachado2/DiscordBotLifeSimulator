@@ -31,6 +31,7 @@ EVENT = {
             "effects": {"fitness": "+M", "happiness": "+S"},
             "difficulty": "hard",
             "money_lost": {"critical_failure": "-M"},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Claim them as a civic gift",

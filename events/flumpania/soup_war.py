@@ -53,7 +53,7 @@ EVENT = {
             "label": "Read out the original grievance in Flumpanian",
             "description": "You're the only one who can pronounce it.",
             "conditions": {"flags": ["speaks_flumpanian"]},
-            "critical_success": "It turns out the whole war began over a mispronounced 'soup'. You say it properly. Both villages weep, embrace and carry you home on a cauldron lid.",
+            "critical_success": "It turns out the whole war began over a mispronounced 'soup'. You say it properly. Both villages weep, embrace and carry you round the village on a cauldron lid.",
             "success": "You explain the misunderstanding with one well-placed eyebrow. The war is off till at least the weekend.",
             "mild_success": "Half the hill understands. That half goes home.",
             "mild_failure": "Your eyebrow slips and you invent a second grievance.",

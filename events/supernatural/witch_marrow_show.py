@@ -10,6 +10,7 @@ EVENT = {
     "title": "Best in Show",
     "stages": ["adult", "senior"],
     "once": True,
+    "conditions": {"flags": ["-witch_powers"]},
     "after": {
         "event": "super_witch_finds_out",
         "option": "grow_her_a_new_one",

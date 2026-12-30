@@ -3,6 +3,7 @@
 EVENT = {
     "id": "home_theory_test",
     "stages": ["teen", "young_adult"],
+    "min_age": 17,
     "conditions": {
         "experiences": ["-driving"],
     },

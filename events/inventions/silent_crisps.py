@@ -45,7 +45,7 @@ EVENT = {
         {
             "label": "Eat them yourself in secret",
             "description": "Strictly for research purposes.",
-            "critical_success": "You discover you can eat them during any meeting without detection. You are the calmest employee for miles.",
+            "critical_success": "You discover you can eat them anywhere without detection. You are the calmest person for miles.",
             "success": "A glorious weekend of silent snacking. Your stress melts away like cheese.",
             "mild_success": "A nice snack, though you lose track and eat the whole stash.",
             "mild_failure": "You eat so many you feel a bit queasy. The lack of noise doesn't help you stop.",
@@ -64,10 +64,6 @@ EVENT = {
                     },
                     "success": "You learnt proper technique at the librarians' supper. A glorious weekend "
                     "of silent snacking.",
-                },
-                {
-                    "conditions": {"flags": ["-has_job"]},
-                    "critical_success": "You discover you can eat them anywhere without detection. You are the calmest person for miles.",
                 },
             ],
             "checks": {"health": 1},

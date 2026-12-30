@@ -33,6 +33,7 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "performance_lost": {"critical_failure": "-S"},
             "sets": {"cast": {"wobbles": "+1"}},
+            "critical_success_sets": {"income": "+2"},
             "failure_sets": {"cast": {"wobbles": "-1"}},
         },
         {

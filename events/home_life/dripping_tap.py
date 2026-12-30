@@ -67,7 +67,7 @@ EVENT = {
         {
             "label": "Call a plumber in the morning",
             "description": "Let a professional take the drip.",
-            "critical_success": "The plumber turns up early, fixes it in two minutes and charges almost nothing. You offer him tea and he says it is the best he has had all week.",
+            "critical_success": "The plumber turns up early, fixes it in two minutes and knocks a bit off the bill. You offer him tea and he says it is the best he has had all week.",
             "success": "The plumber fixes the tap and gives a short talk on washers. The bill is fair and the silence is fine.",
             "mild_success": "The plumber fixes it, but the bill has an item on it called 'call-out and general sighing'.",
             "mild_failure": "The plumber is booked up for a week. You spend the meantime with a bowl under the tap and a loud, ticking mind.",

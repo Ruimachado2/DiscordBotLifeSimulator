@@ -42,7 +42,7 @@ EVENT = {
             "label": "Challenge him to a weigh-off",
             "description": "Bathroom scales on the front lawn, at dawn.",
             "critical_success": "Your courgettes, carried in a sack, outweigh everything he owns. The street declares you champion of the lawn.",
-            "success": "Your new marrow tips the scales by one ounce. Sweet, small, perfect revenge.",
+            "success": "Your spare marrow tips the scales by one ounce. Sweet, small, perfect revenge.",
             "mild_success": "A draw. You both claim it.",
             "mild_failure": "The scales are his. You have doubts about the scales.",
             "failure": "He wins, on your own lawn, in front of the postie.",

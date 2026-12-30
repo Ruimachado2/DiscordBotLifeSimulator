@@ -29,6 +29,7 @@ EVENT = {
             "failure": "The wardrobe collapses onto your foot, politely but firmly.",
             "critical_failure": "The whole thing folds flat with your best coat inside. It remains flat.",
             "checks": {"intelligence": 1},
+            "money_gained": {"critical_success": 20},
             "effects": {"stress": "-M", "intelligence": "+S"},
         },
         {

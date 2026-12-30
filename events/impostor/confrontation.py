@@ -33,7 +33,7 @@ EVENT = {
             "description": "Has the tea been right?",
             "critical_success": "You ask for a second biscuit. There's a pause, and a small panel opens. 'We were only issued one,' says the volunteer, and hands back the apron, folded.",
             "success": "'I practised that tea for weeks,' says the volunteer, and takes off the hairnet. There's an aerial under it.",
-            "mild_success": "You say it with your mouth full, but the volunteer is trained for that.",
+            "mild_success": "You say it with your mouth full. The volunteer is trained to follow that, and puts down the teapot.",
             "mild_failure": "It's really her. She gives you a look that takes the shine off the teapot.",
             "failure": "It's really her. She pulls your nose to check it's not you, and it isn't gentle.",
             "critical_failure": "It's really her. You've had your last sausage roll from number 14, and she tells you so through the letterbox.",

@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "It's lovely for ten minutes.",
             "mild_failure": "The wind-up mouse no longer winds.",
             "failure": "You cut your thumb on a tin car, then remember what happened to the toy elephant.",
-            "critical_failure": "You tread on a jack in your socks break your favourite thing on the way down and pay to have it glued.",
+            "critical_failure": "You tread on a jack in your socks, break your favourite thing on the way down and pay to have it glued.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+L", "stress": "-M"},
             "money_gained": {"critical_success": "+S"},

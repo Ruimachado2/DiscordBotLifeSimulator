@@ -57,7 +57,7 @@ EVENT = {
             "success": "A good week's running. You feel much better about everything.",
             "mild_success": "You manage two laps and a long sit down.",
             "mild_failure": "The children come to watch, with clipboards.",
-            "failure": "Your shoelaces betray you again, outside the school.",
+            "failure": "Your shoelaces betray you, outside the school.",
             "critical_failure": "You strain something doing lunges and there's a new painting by Friday.",
             "effects": {"fitness": "+M"},
             "failure_effects": {"health": "-S", "happiness": "-S"},

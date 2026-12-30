@@ -160,6 +160,7 @@ EVENT = {
             "mild_failure": "The ducks come and pay the toll.",
             "failure": "The ducks side with the swan.",
             "critical_failure": "The whistle summons the park keeper, who wants it back and fines you for blowing it.",
+            "standing": {"critical_failure": {"council": "-1"}},
             "conditions": {
                 "happened": [
                     {

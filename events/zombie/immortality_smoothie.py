@@ -87,7 +87,7 @@ EVENT = {
             "success": "He grunts and makes you a perfectly good flat white. It's the best coffee in town. You go back every week.",
             "mild_success": "The coffee is fine, but the heart drawn in the foam is, frankly, still beating.",
             "mild_failure": "The milk is not oat milk. You've gone grey by bedtime. You're a zombie now, but at least the coffee was hot.",
-            "failure": "The oat milk is not oat milk. Nobody will tell you what it is.",
+            "failure": "The oat milk is not oat milk. Nobody will tell you what it is, but by teatime you're a zombie.",
             "critical_failure": "The milk is not oat milk, the coffee isn't coffee and the cup isn't a cup. You're a zombie by sunset, and you still had to pay.",
             "checks": {"social": 1},
             "effects": {"happiness": "+S", "money": "-XS"},

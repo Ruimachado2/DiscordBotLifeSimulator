@@ -29,6 +29,7 @@ EVENT = {
             "mild_failure": "They see you hiding behind a very thin lamp post.",
             "failure": "They each come round later to tell you their side.",
             "critical_failure": "You cross straight into a bollard, and they pause their row to laugh together.",
+            "money_gained": {"critical_success": "+XS"},
             "checks": {},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+S"},

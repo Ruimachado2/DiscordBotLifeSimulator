@@ -30,7 +30,7 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
         },
         {
-            "label": "Do it small and True",
+            "label": "Do it small and true",
             "description": "Barely move.",
             "critical_success": "He puts his pencil down and cries. National papers ring.",
             "success": "He calls it restrained, and means it well.",

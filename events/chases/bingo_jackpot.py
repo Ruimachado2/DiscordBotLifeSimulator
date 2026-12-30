@@ -21,7 +21,7 @@ EVENT = {
     "options": [
         {
             "label": "Grab the jar and leg it",
-            "description": "They're old. You're young-ish. What could go wrong?",
+            "description": "They're old. You're quick-ish. What could go wrong?",
             "critical_success": "You're out of the fire exit with the whole jar before anyone looks up. Behind you, forty scooters start up at once. The hunt is on.",
             "success": "You've got the jar! The fire alarm goes off as you hit the door, and forty pensioners mount up. They're coming.",
             "mild_success": "You grab a fistful of notes and run. Doris sees you. Doris blows a whistle. Forty scooters rev.",

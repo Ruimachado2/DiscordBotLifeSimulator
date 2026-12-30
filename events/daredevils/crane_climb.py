@@ -19,7 +19,7 @@ EVENT = {
         {
             "label": "Climb to the very top",
             "description": "The cone goes on the tip of the arm. Tradition.",
-            "critical_success": "You place the cone on the very tip as the sun comes up. It's still there years later. They call it {name}'s Hat.",
+            "critical_success": "You place the cone on the very tip as the sun comes up. It's still there years later.",
             "success": "The cone goes on top. You climb down to a crowd of cheering mates. History made.",
             "mild_success": "You get the cone two-thirds of the way up and wedge it there. It still counts, just.",
             "mild_failure": "You get halfway up and freeze. The fire brigade gets you down by breakfast.",

@@ -29,6 +29,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"money": "+M"},
             "failure_effects": {"health": "-M"},
+            "money_gained": {"mild_failure": "+XS"},
             "sets": {"flags": ["mut_telepathy"]},
             "text_variants": [
                 {
@@ -74,6 +75,7 @@ EVENT = {
             "difficulty": "hard",
             "effects": {"money": "+L"},
             "failure_effects": {"health": "-L"},
+            "money_gained": {"mild_failure": "+S"},
             "sets": {"flags": ["mut_random"]},
         },
         {
