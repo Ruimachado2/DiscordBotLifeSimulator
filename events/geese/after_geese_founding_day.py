@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   geese_founding_day [geese/founding_day.py]: cheer_very_loudly_to_make_up_for_it on a win (in 2 to 8 days)
+# May book:
+#   then_geese_founding_day [geese/then_geese_founding_day.py]: bring_the_neighbours on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows geese_founding_day, when "cheer_very_loudly_to_make_up_for_it" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_geese_founding_day",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "geese_founding_day",
         "option": "cheer_very_loudly_to_make_up_for_it",

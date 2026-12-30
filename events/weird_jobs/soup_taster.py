@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_job_soup_taster [weird_jobs/after_job_soup_taster.py]: sneak_a_flask_in on a win (in 2 to 8 days)
+#   after_job_soup_taster_badly [weird_jobs/after_job_soup_taster_badly.py]: sneak_a_flask_in on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Professional Soup Taster

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_sport_goose_refereed_rugby [sports_and_competitions/after_sport_goose_refereed_rugby.py]: play_on_the_wing_and_stay_out_of_it on a loss (in 2 to 8 days)
+#   after_sport_goose_refereed_rugby_well [sports_and_competitions/after_sport_goose_refereed_rugby_well.py]: play_on_the_wing_and_stay_out_of_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Goose Is the Referee

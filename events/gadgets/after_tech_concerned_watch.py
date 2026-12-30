@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   tech_concerned_watch [gadgets/concerned_watch.py]: take_it_off on a loss (in 2 to 8 days)
+# May book:
+#   then_tech_concerned_watch [gadgets/then_tech_concerned_watch.py]: give_it_to_a_jogger on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows tech_concerned_watch, when "take_it_off" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_tech_concerned_watch",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "tech_concerned_watch",
         "option": "take_it_off",

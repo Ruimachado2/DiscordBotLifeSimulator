@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   friend_moving_day [friends/moving_day.py]: pivot on a loss (in 2 to 8 days)
+# May book:
+#   then_friend_moving_day [friends/then_friend_moving_day.py]: measure_it_first on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows friend_moving_day, when "pivot" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_friend_moving_day",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "friend_moving_day",
         "option": "pivot",

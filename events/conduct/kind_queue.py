@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_conduct_kind_doorstep [conduct/after_conduct_kind_doorstep.py]: find_trevor_and_thank_him on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # People know what they're like (known_kind, engine/conduct.py).
 
 EVENT = {

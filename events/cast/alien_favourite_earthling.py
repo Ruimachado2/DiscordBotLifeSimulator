@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_cast_alien_favourite_earthling [cast/after_cast_alien_favourite_earthling.py]: choose_the_health_voucher on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A fond Znarf nominates the character for an award. Only before the street war.
 
 EVENT = {

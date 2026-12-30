@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_conduct_selfish_club [conduct/after_conduct_selfish_club.py]: pass_the_salt on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # People know what they're like (known_selfish, engine/conduct.py).
 
 EVENT = {

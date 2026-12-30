@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_wed_incoming_bouquet [weddings/after_wed_incoming_bouquet.py]: stand_very_still on a loss (in 2 to 8 days)
+#   after_wed_incoming_bouquet_well [weddings/after_wed_incoming_bouquet_well.py]: stand_very_still on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Incoming Bouquet

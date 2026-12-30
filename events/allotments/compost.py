@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_allot_compost [allotments/after_allot_compost.py]: write_it_a_strong_letter on a win (in 2 to 8 days)
+#   after_allot_compost_badly [allotments/after_allot_compost_badly.py]: write_it_a_strong_letter on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Compost Is Warm

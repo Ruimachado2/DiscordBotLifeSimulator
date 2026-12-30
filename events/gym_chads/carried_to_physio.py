@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_chads_carry_you [gym_chads/after_chads_carry_you.py]: say_you_re_fine on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Gym Chads notice an injury.
 
 EVENT = {

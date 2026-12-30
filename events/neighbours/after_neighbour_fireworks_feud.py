@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   neighbour_fireworks_feud [neighbours/fireworks_feud.py]: join_the_party on a win (in 2 to 8 days)
+# May book:
+#   then_neighbour_fireworks_feud [neighbours/then_neighbour_fireworks_feud.py]: sit_with_the_tortoise on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows neighbour_fireworks_feud, when "join_the_party" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_neighbour_fireworks_feud",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "neighbour_fireworks_feud",
         "option": "join_the_party",

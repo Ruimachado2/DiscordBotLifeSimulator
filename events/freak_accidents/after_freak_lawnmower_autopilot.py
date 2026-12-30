@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_lawnmower_autopilot [freak_accidents/lawnmower_autopilot.py]: stand_on_a_garden_chair on a loss (in 2 to 8 days)
+# May book:
+#   then_freak_lawnmower_autopilot [freak_accidents/then_freak_lawnmower_autopilot.py]: reprogram_it on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_lawnmower_autopilot, when "stand_on_a_garden_chair" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_lawnmower_autopilot",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_lawnmower_autopilot",
         "option": "stand_on_a_garden_chair",

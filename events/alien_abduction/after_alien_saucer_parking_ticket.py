@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   alien_saucer_parking_ticket [alien_abduction/saucer_parking_ticket.py]: add_a_second_ticket on a win (in 2 to 8 days)
+# May book:
+#   then_alien_saucer_parking_ticket [alien_abduction/then_alien_saucer_parking_ticket.py]: send_them_to_the_council on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows alien_saucer_parking_ticket, when "add_a_second_ticket" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_alien_saucer_parking_ticket",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "alien_saucer_parking_ticket",
         "option": "add_a_second_ticket",

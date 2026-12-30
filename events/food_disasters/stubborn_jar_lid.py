@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_food_stubborn_jar_lid [food_disasters/after_food_stubborn_jar_lid.py]: ask_a_stronger_person_to_help on a win (in 2 to 8 days)
+#   after_food_stubborn_jar_lid_badly [food_disasters/after_food_stubborn_jar_lid_badly.py]: ask_a_stronger_person_to_help on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Jar That Will Not Open

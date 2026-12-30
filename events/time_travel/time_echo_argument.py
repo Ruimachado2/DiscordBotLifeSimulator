@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_time_echo_argument [time_travel/after_time_echo_argument.py]: listen_for_the_next_bit on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Echo Argument
 
 EVENT = {

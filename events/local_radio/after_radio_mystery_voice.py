@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   radio_mystery_voice [local_radio/mystery_voice.py]: study_the_recording on a loss (in 2 to 8 days)
+# May book:
+#   then_radio_mystery_voice [local_radio/then_radio_mystery_voice.py]: guess_wildly_and_with_confidence on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows radio_mystery_voice, when "study_the_recording" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_radio_mystery_voice",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "radio_mystery_voice",
         "option": "study_the_recording",

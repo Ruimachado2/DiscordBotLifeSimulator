@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   admin_passport_photo_smile [bureaucracy/passport_photo_smile.py]: argue_the_rules on a win (in 2 to 8 days)
+# May book:
+#   then_admin_passport_photo_smile [bureaucracy/then_admin_passport_photo_smile.py]: coach_them_in_neutrality on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows admin_passport_photo_smile, when "argue_the_rules" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_admin_passport_photo_smile",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "admin_passport_photo_smile",
         "option": "argue_the_rules",

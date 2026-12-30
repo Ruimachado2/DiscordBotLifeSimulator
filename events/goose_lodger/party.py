@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_goose_lodger_party [goose_lodger/after_goose_lodger_party.py]: go_out_until_it_s_over on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The goose lodger has friends round.
 
 EVENT = {

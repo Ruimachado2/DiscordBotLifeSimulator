@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_garage_door_descent [freak_accidents/garage_door_descent.py]: shout_at_it on a win (in 2 to 8 days)
+# May book:
+#   then_freak_garage_door_descent [freak_accidents/then_freak_garage_door_descent.py]: shout_for_the_whole_street on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_garage_door_descent, when "shout_at_it" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_garage_door_descent",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_garage_door_descent",
         "option": "shout_at_it",

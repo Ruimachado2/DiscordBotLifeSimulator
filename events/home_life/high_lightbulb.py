@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_home_high_lightbulb [home_life/after_home_high_lightbulb.py]: borrow_a_ladder_from_a_neighbour on a loss (in 2 to 8 days)
+#   after_home_high_lightbulb_well [home_life/after_home_high_lightbulb_well.py]: borrow_a_ladder_from_a_neighbour on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The High Lightbulb

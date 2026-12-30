@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_invent_queue_sensor [inventions/after_invent_queue_sensor.py]: sell_it_to_the_supermarket on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Queue Sensor
 
 EVENT = {

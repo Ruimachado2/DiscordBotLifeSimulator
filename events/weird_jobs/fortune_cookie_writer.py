@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_job_fortune_cookie_writer [weird_jobs/after_job_fortune_cookie_writer.py]: make_the_fortunes_oddly_specific on a win (in 2 to 8 days)
+#   after_job_fortune_cookie_writer_badly [weird_jobs/after_job_fortune_cookie_writer_badly.py]: make_the_fortunes_oddly_specific on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Your Future Is Now (Your Job)

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_celeb_weather_presenter_storm [celebrity_encounters/after_celeb_weather_presenter_storm.py]: hide_in_the_cupboard_under_the_stairs on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Weather Is Coming to You
 
 EVENT = {

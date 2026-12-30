@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_mutation_gills_swimming_gala [mutations/after_mutation_gills_swimming_gala.py]: run_a_breathe_like_a_fish_class_instead on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Only for a character with gills.
 
 EVENT = {

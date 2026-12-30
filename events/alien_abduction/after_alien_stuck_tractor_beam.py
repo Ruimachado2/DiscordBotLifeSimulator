@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   alien_stuck_tractor_beam [alien_abduction/stuck_tractor_beam.py]: shout_up_some_troubleshooting_tips on a loss (in 2 to 8 days)
+# May book:
+#   then_alien_stuck_tractor_beam [alien_abduction/then_alien_stuck_tractor_beam.py]: work_through_the_manual on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows alien_stuck_tractor_beam, when "shout_up_some_troubleshooting_tips" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_alien_stuck_tractor_beam",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "alien_stuck_tractor_beam",
         "option": "shout_up_some_troubleshooting_tips",

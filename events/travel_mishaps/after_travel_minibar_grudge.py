@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   travel_minibar_grudge [travel_mishaps/minibar_grudge.py]: argue_with_it on a loss (in 2 to 8 days)
+# May book:
+#   then_travel_minibar_grudge [travel_mishaps/then_travel_minibar_grudge.py]: gather_your_evidence on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows travel_minibar_grudge, when "argue_with_it" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_travel_minibar_grudge",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "travel_minibar_grudge",
         "option": "argue_with_it",

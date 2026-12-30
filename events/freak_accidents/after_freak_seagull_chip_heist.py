@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_seagull_chip_heist [freak_accidents/seagull_chip_heist.py]: offer_it_a_trade on a win (in 2 to 8 days)
+# May book:
+#   then_freak_seagull_chip_heist [freak_accidents/then_freak_seagull_chip_heist.py]: trade_for_the_lot on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_seagull_chip_heist, when "offer_it_a_trade" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_seagull_chip_heist",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_seagull_chip_heist",
         "option": "offer_it_a_trade",

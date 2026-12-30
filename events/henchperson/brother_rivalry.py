@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_hench_brother_rivalry [henchperson/after_hench_brother_rivalry.py]: settle_it_with_a_fetching_contest on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The little brother was there first.
 
 EVENT = {

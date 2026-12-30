@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_council_youth_club [bureaucracy/after_council_youth_club.py]: speak_up_for_it on a win (in 2 to 8 days)
+#   after_council_youth_club_badly [bureaucracy/after_council_youth_club_badly.py]: speak_up_for_it on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The youth club consultation

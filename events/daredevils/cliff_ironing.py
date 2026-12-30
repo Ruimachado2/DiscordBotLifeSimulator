@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_dare_cliff_ironing [daredevils/after_dare_cliff_ironing.py]: iron_the_club_s_shirts_on_the_picnic_blanket on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Extreme ironing: doing the laundry somewhere absolutely ridiculous.
 
 EVENT = {

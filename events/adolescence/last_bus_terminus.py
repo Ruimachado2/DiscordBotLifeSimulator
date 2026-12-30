@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_rebel_last_bus_terminus [adolescence/after_rebel_last_bus_terminus.py]: wait_with_the_sheep on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Last Bus to the Terminus
 
 EVENT = {

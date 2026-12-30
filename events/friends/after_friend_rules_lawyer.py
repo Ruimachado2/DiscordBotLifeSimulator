@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   friend_rules_lawyer [friends/rules_lawyer.py]: let_them_win on a win (in 2 to 8 days)
+# May book:
+#   then_friend_rules_lawyer [friends/then_friend_rules_lawyer.py]: deny_everything on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows friend_rules_lawyer, when "let_them_win" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_friend_rules_lawyer",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "friend_rules_lawyer",
         "option": "let_them_win",

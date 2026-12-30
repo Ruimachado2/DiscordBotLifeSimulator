@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   ail_sleepless_week [ailments/sleepless_week.py]: sleep_in_the_shed on a loss (in 2 to 8 days)
+# May book:
+#   then_ail_sleepless_week [ailments/then_ail_sleepless_week.py]: get_up_a_street_petition on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows ail_sleepless_week, when "sleep_in_the_shed" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_ail_sleepless_week",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "ail_sleepless_week",
         "option": "sleep_in_the_shed",

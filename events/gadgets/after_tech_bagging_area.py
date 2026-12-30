@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   tech_bagging_area [gadgets/bagging_area.py]: confess_to_everything on a win (in 2 to 8 days)
+# May book:
+#   then_tech_bagging_area [gadgets/then_tech_bagging_area.py]: hear_it_out on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows tech_bagging_area, when "confess_to_everything" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_tech_bagging_area",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "tech_bagging_area",
         "option": "confess_to_everything",

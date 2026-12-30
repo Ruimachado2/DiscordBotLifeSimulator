@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_llama_slow_procession [llama_cult/after_llama_slow_procession.py]: squeeze_past on a loss (in 2 to 8 days)
+#   after_llama_slow_procession_well [llama_cult/after_llama_slow_procession_well.py]: squeeze_past on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Bartholomew's walk holds up the pavement.

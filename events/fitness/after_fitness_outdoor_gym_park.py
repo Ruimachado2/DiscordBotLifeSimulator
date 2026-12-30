@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fitness_outdoor_gym_park [fitness/outdoor_gym_park.py]: chat_to_the_pensioner on a loss (in 2 to 8 days)
+# May book:
+#   then_fitness_outdoor_gym_park [fitness/then_fitness_outdoor_gym_park.py]: bring_her_a_cake on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows fitness_outdoor_gym_park, when "chat_to_the_pensioner" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_fitness_outdoor_gym_park",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "fitness_outdoor_gym_park",
         "option": "chat_to_the_pensioner",

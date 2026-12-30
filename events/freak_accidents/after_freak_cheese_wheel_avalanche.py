@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_cheese_wheel_avalanche [freak_accidents/cheese_wheel_avalanche.py]: help_the_cheese_man on a loss (in 2 to 8 days)
+# May book:
+#   then_freak_cheese_wheel_avalanche [freak_accidents/then_freak_cheese_wheel_avalanche.py]: bring_a_cheeseboard on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_cheese_wheel_avalanche, when "help_the_cheese_man" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_cheese_wheel_avalanche",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_cheese_wheel_avalanche",
         "option": "help_the_cheese_man",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_geese_royal_summons [geese/after_geese_royal_summons.py]: say_you_ve_a_prior_engagement on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The friendly way into the Goose King's Court (events/goose_court/).
 
 EVENT = {

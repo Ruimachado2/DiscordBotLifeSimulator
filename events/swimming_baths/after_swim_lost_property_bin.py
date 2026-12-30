@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   swim_lost_property_bin [swimming_baths/lost_property_bin.py]: dig_to_the_bottom on a win (in 2 to 8 days)
+# May book:
+#   then_swim_lost_property_bin [swimming_baths/then_swim_lost_property_bin.py]: sort_it_all_out on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows swim_lost_property_bin, when "dig_to_the_bottom" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_swim_lost_property_bin",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "swim_lost_property_bin",
         "option": "dig_to_the_bottom",

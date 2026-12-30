@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   time_tomorrows_weather [time_travel/tomorrows_weather.py]: plan_around_the_forecast on a loss (in 2 to 8 days)
+# May book:
+#   then_time_tomorrows_weather [time_travel/then_time_tomorrows_weather.py]: keep_your_own_weather_diary on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows time_tomorrows_weather, when "plan_around_the_forecast" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_time_tomorrows_weather",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "time_tomorrows_weather",
         "option": "plan_around_the_forecast",

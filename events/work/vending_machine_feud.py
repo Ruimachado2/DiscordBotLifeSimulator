@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_work_vending_machine_feud [work/after_work_vending_machine_feud.py]: organise_an_office_boycott on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Vending Machine Took Your Coin
 
 EVENT = {

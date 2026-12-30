@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_pothole [bureaucracy/council_pothole.py]: fill_it_in_yourself on a loss (in 2 to 8 days)
+# May book:
+#   then_council_pothole [bureaucracy/then_council_pothole.py]: get_the_street_to_back_you on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_pothole, when "fill_it_in_yourself" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_pothole",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_pothole",
         "option": "fill_it_in_yourself",

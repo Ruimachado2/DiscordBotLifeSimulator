@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_net_mystery_unboxing [internet_fame/after_net_mystery_unboxing.py]: post_it_back_unopened on a loss (in 2 to 8 days)
+#   after_net_mystery_unboxing_well [internet_fame/after_net_mystery_unboxing_well.py]: post_it_back_unopened on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Mystery Box Unboxing

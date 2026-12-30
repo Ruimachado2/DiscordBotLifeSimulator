@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   dare_pogo_commute [daredevils/pogo_commute.py]: pogo_all_the_way_to_town on a win (in 2 to 8 days)
+# May book:
+#   then_dare_pogo_commute [daredevils/then_dare_pogo_commute.py]: lead_the_bounce_to_town on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows dare_pogo_commute, when "pogo_all_the_way_to_town" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_dare_pogo_commute",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "dare_pogo_commute",
         "option": "pogo_all_the_way_to_town",

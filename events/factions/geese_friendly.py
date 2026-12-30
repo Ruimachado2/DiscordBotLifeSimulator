@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_faction_geese_friendly [factions/after_faction_geese_friendly.py]: kneel_and_accept_the_sash on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Friendly visit: the geese like the character.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_rel_caravan_gale [relationships/after_rel_caravan_gale.py]: cuddle_up_and_play_board_games on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Caravan in the Gale
 
 EVENT = {

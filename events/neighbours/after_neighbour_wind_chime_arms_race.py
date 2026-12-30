@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   neighbour_wind_chime_arms_race [neighbours/wind_chime_arms_race.py]: stay_neutral_and_hang_a_spoon on a win (in 2 to 8 days)
+# May book:
+#   then_neighbour_wind_chime_arms_race [neighbours/then_neighbour_wind_chime_arms_race.py]: go_and_mediate_in_person on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows neighbour_wind_chime_arms_race, when "stay_neutral_and_hang_a_spoon" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_neighbour_wind_chime_arms_race",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "neighbour_wind_chime_arms_race",
         "option": "stay_neutral_and_hang_a_spoon",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   family_cousin_podcast [family_chaos/cousin_podcast.py]: take_over_the_podcast on a loss (in 2 to 8 days)
+# May book:
+#   then_family_cousin_podcast [family_chaos/then_family_cousin_podcast.py]: start_a_rival_podcast on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows family_cousin_podcast, when "take_over_the_podcast" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_family_cousin_podcast",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "family_cousin_podcast",
         "option": "take_over_the_podcast",

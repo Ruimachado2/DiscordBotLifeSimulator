@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_wanted_lodger_notes [wanted/after_wanted_lodger_notes.py]: have_it_out_with_the_goose on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The lodger reports to the geese who are hunting the character.
 
 EVENT = {

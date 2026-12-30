@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_rel_couples_costume [relationships/after_rel_couples_costume.py]: swap_costumes_in_the_taxi on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Couples Costume
 
 EVENT = {

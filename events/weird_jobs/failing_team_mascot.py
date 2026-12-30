@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_job_failing_mascot [weird_jobs/after_job_failing_mascot.py]: secretly_coach_the_team on a win (in 2 to 8 days)
+#   after_job_failing_mascot_badly [weird_jobs/after_job_failing_mascot_badly.py]: secretly_coach_the_team on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Mascot of Defeat

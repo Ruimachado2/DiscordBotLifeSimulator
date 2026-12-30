@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_faction_neighbours_feud [factions/after_faction_neighbours_feud.py]: put_up_a_really_tall_fence on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Trouble: the neighbours hate the character.
 
 EVENT = {

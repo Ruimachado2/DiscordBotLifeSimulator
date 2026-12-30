@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   tech_big_update [gadgets/big_update.py]: learn_the_new_layout on a loss (in 2 to 8 days)
+# May book:
+#   then_tech_big_update [gadgets/then_tech_big_update.py]: ask_a_child_to_fix_it on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows tech_big_update, when "learn_the_new_layout" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_tech_big_update",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "tech_big_update",
         "option": "learn_the_new_layout",

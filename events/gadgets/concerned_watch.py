@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_tech_concerned_watch [gadgets/after_tech_concerned_watch.py]: take_it_off on a loss (in 2 to 8 days)
+#   after_tech_concerned_watch_well [gadgets/after_tech_concerned_watch_well.py]: take_it_off on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Your Watch Is Concerned

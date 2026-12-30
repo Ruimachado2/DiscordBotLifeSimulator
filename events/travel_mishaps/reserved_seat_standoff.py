@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_travel_reserved_seat_standoff [travel_mishaps/after_travel_reserved_seat_standoff.py]: politely_ask_him_to_move on a win (in 2 to 8 days)
+#   after_travel_reserved_seat_standoff_badly [travel_mishaps/after_travel_reserved_seat_standoff_badly.py]: politely_ask_him_to_move on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Reserved Seat

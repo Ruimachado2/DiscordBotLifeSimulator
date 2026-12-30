@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   travel_phrasebook_blunder [travel_mishaps/phrasebook_blunder.py]: mime_a_meal on a loss (in 2 to 8 days)
+# May book:
+#   then_travel_phrasebook_blunder [travel_mishaps/then_travel_phrasebook_blunder.py]: act_it_out_for_your_friends on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows travel_phrasebook_blunder, when "mime_a_meal" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_travel_phrasebook_blunder",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "travel_phrasebook_blunder",
         "option": "mime_a_meal",

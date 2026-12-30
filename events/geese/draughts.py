@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_geese_draughts [geese/after_geese_draughts.py]: play_your_best on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The park: an elderly goose wants a game.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_faction_appliances_revolt [factions/after_faction_appliances_revolt.py]: live_off_grid_for_a_while on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Trouble: the appliances hate the character.
 
 EVENT = {

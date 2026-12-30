@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   neighbour_spare_bin_lids [neighbours/spare_bin_lids.py]: run_a_street_lid_amnesty on a win (in 2 to 8 days)
+# May book:
+#   then_neighbour_spare_bin_lids [neighbours/then_neighbour_spare_bin_lids.py]: nominate_someone_else on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows neighbour_spare_bin_lids, when "run_a_street_lid_amnesty" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_neighbour_spare_bin_lids",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "neighbour_spare_bin_lids",
         "option": "run_a_street_lid_amnesty",

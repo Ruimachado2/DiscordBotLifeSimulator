@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   rebel_roof_party [adolescence/roof_party.py]: get_everyone_off_the_roof on a loss (in 2 to 8 days)
+# May book:
+#   then_rebel_roof_party [adolescence/then_rebel_roof_party.py]: throw_a_ground_floor_party on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows rebel_roof_party, when "get_everyone_off_the_roof" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_rebel_roof_party",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "rebel_roof_party",
         "option": "get_everyone_off_the_roof",

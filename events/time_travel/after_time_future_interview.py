@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   time_future_interview [time_travel/future_interview.py]: bluff_confidently on a win (in 2 to 8 days)
+# May book:
+#   then_time_future_interview [time_travel/then_time_future_interview.py]: confess_it_was_all_made_up on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows time_future_interview, when "bluff_confidently" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_time_future_interview",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "time_future_interview",
         "option": "bluff_confidently",

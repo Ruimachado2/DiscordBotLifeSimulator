@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_demon_grizelda_notes [demon/after_demon_grizelda_notes.py]: get_them_arguing_about_who_s_pettier on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Pib and Grizelda compare notes on the character.
 
 EVENT = {

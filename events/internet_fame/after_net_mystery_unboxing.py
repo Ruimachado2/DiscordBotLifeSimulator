@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   net_mystery_unboxing [internet_fame/mystery_unboxing.py]: post_it_back_unopened on a loss (in 2 to 8 days)
+# May book:
+#   then_net_mystery_unboxing [internet_fame/then_net_mystery_unboxing.py]: hum_back_at_it on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows net_mystery_unboxing, when "post_it_back_unopened" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_net_mystery_unboxing",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "net_mystery_unboxing",
         "option": "post_it_back_unopened",

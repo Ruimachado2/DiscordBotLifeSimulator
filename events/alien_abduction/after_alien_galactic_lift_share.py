@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   alien_galactic_lift_share [alien_abduction/galactic_lift_share.py]: offer_to_navigate on a loss (in 2 to 8 days)
+# May book:
+#   then_alien_galactic_lift_share [alien_abduction/then_alien_galactic_lift_share.py]: post_them_a_proper_map on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows alien_galactic_lift_share, when "offer_to_navigate" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_alien_galactic_lift_share",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "alien_galactic_lift_share",
         "option": "offer_to_navigate",

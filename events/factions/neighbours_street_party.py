@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_faction_neighbours_street_party [factions/after_faction_neighbours_street_party.py]: run_the_barbecue on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Friendly visit: the neighbours like the character.
 
 EVENT = {

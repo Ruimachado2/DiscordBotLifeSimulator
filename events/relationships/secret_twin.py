@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_rel_secret_twin [relationships/after_rel_secret_twin.py]: get_your_own_twin on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Tuesday Twin
 
 EVENT = {

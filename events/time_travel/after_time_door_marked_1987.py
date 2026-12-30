@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   time_door_marked_1987 [time_travel/door_marked_1987.py]: report_it_to_the_landlord on a loss (in 2 to 8 days)
+# May book:
+#   then_time_door_marked_1987 [time_travel/then_time_door_marked_1987.py]: go_back_and_listen_at_the_door on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows time_door_marked_1987, when "report_it_to_the_landlord" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_time_door_marked_1987",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "time_door_marked_1987",
         "option": "report_it_to_the_landlord",

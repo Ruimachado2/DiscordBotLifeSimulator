@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_faction_geese_trouble [factions/after_faction_geese_trouble.py]: go_about_in_a_false_moustache on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Trouble: the geese hate the character.
 
 EVENT = {

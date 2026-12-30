@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_crisis_day_in_court [crisis/after_crisis_day_in_court.py]: pay_for_the_deckchair on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The way into Little Bracing Open Prison (events/open_prison/).
 
 EVENT = {

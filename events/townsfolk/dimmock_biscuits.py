@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_town_dimmock_biscuits [townsfolk/after_town_dimmock_biscuits.py]: put_the_kettle_on on a win (in 2 to 8 days)
+#   after_town_dimmock_biscuits_badly [townsfolk/after_town_dimmock_biscuits_badly.py]: put_the_kettle_on on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The friendly cop.

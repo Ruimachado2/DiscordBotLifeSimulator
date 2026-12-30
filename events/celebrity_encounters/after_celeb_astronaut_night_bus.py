@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   celeb_astronaut_night_bus [celebrity_encounters/astronaut_night_bus.py]: ask_for_her_autograph on a win (in 2 to 8 days)
+# May book:
+#   then_celeb_astronaut_night_bus [celebrity_encounters/then_celeb_astronaut_night_bus.py]: keep_it_under_your_pillow on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows celeb_astronaut_night_bus, when "ask_for_her_autograph" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_celeb_astronaut_night_bus",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "celeb_astronaut_night_bus",
         "option": "ask_for_her_autograph",

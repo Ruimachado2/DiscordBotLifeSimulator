@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   tech_autocorrect [gadgets/autocorrect.py]: let_it_send on a loss (in 2 to 8 days)
+# May book:
+#   then_tech_autocorrect [gadgets/then_tech_autocorrect.py]: bake_an_apology on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows tech_autocorrect, when "let_it_send" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_tech_autocorrect",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "tech_autocorrect",
         "option": "let_it_send",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_faction_vampire_grudge [factions/after_faction_vampire_grudge.py]: garlic_everything on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Trouble: the vampires hate the character.
 
 EVENT = {

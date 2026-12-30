@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_mobile_library [bureaucracy/council_mobile_library.py]: borrow_as_much_as_you_can on a loss (in 2 to 8 days)
+# May book:
+#   then_council_mobile_library [bureaucracy/then_council_mobile_library.py]: volunteer_to_stamp_books on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_mobile_library, when "borrow_as_much_as_you_can" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_mobile_library",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_mobile_library",
         "option": "borrow_as_much_as_you_can",

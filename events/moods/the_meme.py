@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_moods_the_meme [moods/after_moods_the_meme.py]: sell_the_t_shirts on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # You Are the Meme: only while a living meme (humiliated + going viral).
 
 EVENT = {

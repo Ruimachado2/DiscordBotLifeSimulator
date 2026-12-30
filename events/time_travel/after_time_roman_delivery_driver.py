@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   time_roman_delivery_driver [time_travel/roman_delivery_driver.py]: offer_him_tea_and_directions on a win (in 2 to 8 days)
+# May book:
+#   then_time_roman_delivery_driver [time_travel/then_time_roman_delivery_driver.py]: draw_one_very_good_map on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows time_roman_delivery_driver, when "offer_him_tea_and_directions" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_time_roman_delivery_driver",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "time_roman_delivery_driver",
         "option": "offer_him_tea_and_directions",

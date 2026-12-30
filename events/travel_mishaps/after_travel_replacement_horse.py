@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   travel_replacement_horse [travel_mishaps/replacement_horse.py]: organise_a_horse_queue on a win (in 2 to 8 days)
+# May book:
+#   then_travel_replacement_horse [travel_mishaps/then_travel_replacement_horse.py]: hand_it_to_the_man_in_the_suit on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows travel_replacement_horse, when "organise_a_horse_queue" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_travel_replacement_horse",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "travel_replacement_horse",
         "option": "organise_a_horse_queue",

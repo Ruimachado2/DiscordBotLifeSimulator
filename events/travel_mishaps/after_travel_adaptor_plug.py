@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   travel_adaptor_plug [travel_mishaps/adaptor_plug.py]: borrow_someone_else_s_charger on a loss (in 2 to 8 days)
+# May book:
+#   then_travel_adaptor_plug [travel_mishaps/then_travel_adaptor_plug.py]: tell_them_the_whole_truth on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows travel_adaptor_plug, when "borrow_someone_else_s_charger" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_travel_adaptor_plug",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "travel_adaptor_plug",
         "option": "borrow_someone_else_s_charger",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_date_museum_audio_guide [dating_disasters/after_date_museum_audio_guide.py]: share_the_audio_guide on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Audio Guide
 
 EVENT = {

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_celeb_rock_legend_next_door [celebrity_encounters/after_celeb_rock_legend_next_door.py]: join_the_jam_session on a win (in 2 to 8 days)
+#   after_celeb_rock_legend_next_door_badly [celebrity_encounters/after_celeb_rock_legend_next_door_badly.py]: join_the_jam_session on a loss (in 2 to 8 days)
 #   celeb_rock_legend_gig [celebrity_encounters/rock_legend_gig.py]: become_his_best_mate on a win (in 5 days)
 # --- End of story links ---
 

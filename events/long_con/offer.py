@@ -1,5 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
+#   after_long_con_offer [long_con/after_long_con_offer.py]: say_no_thank_you on a win (in 2 to 8 days)
 #   long_con_second_offer [long_con/second_offer.py]: lend_him_a_tenner, ask_him_about_the_hat (in 4 days)
 # --- End of story links ---
 

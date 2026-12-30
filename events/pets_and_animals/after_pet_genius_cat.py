@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   pet_genius_cat [pets_and_animals/genius_cat.py]: put_it_to_work on a loss (in 2 to 8 days)
+# May book:
+#   then_pet_genius_cat [pets_and_animals/then_pet_genius_cat.py]: eat_its_tuna_and_leave on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows pet_genius_cat, when "put_it_to_work" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_pet_genius_cat",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "pet_genius_cat",
         "option": "put_it_to_work",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_cast_dragon_grudge_inspection [cast/after_cast_dragon_grudge_inspection.py]: sit_it_out on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A dragon with a grudge inspects far more closely than he needs to.
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_sport_two_seats [sports_and_competitions/after_sport_two_seats.py]: argue_you_share_a_bottom on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A second head needs a second season ticket.
 
 EVENT = {

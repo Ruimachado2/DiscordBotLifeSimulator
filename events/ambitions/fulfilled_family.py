@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_ambition_family_made [ambitions/after_ambition_family_made.py]: say_you_re_too_busy on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The family they wanted: what it's like (fulfilled_family).
 
 EVENT = {

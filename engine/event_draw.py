@@ -210,7 +210,13 @@ def can_happen(event: Event, character: Character, happened: set[str]) -> bool:
 def due_followup(
     character: Character, happened: set[str], scheduled: Iterable[tuple[str, int]]
 ) -> Event | None:
-    """The first scheduled follow-up that is due and can happen, if any."""
+    """
+    The first scheduled follow-up that is due and can happen, if any.
+    Cards that can wait only happen when no other one is due, so an
+    everyday sequel never holds up the next part of a story.
+    """
+
+    waiting_card: Event | None = None
 
     for event_id, day in scheduled:
         if day > character["day"]:
@@ -218,10 +224,15 @@ def due_followup(
 
         event = get_event(event_id)
 
-        if event and can_happen(event, character, happened):
+        if not event or not can_happen(event, character, happened):
+            continue
+
+        if not event.get("can_wait"):
             return event
 
-    return None
+        waiting_card = waiting_card or event
+
+    return waiting_card
 
 
 def eligible_events(

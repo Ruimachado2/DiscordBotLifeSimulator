@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   sport_darts_double_top [sports_and_competitions/darts_double_top.py]: let_gary_have_it on a win (in 2 to 8 days)
+# May book:
+#   then_sport_darts_double_top [sports_and_competitions/then_sport_darts_double_top.py]: ask_him_for_lessons on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows sport_darts_double_top, when "let_gary_have_it" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_sport_darts_double_top",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "sport_darts_double_top",
         "option": "let_gary_have_it",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   ail_sofa_up_stairs [ailments/sofa_up_stairs.py]: direct_from_the_top on a win (in 2 to 8 days)
+# May book:
+#   then_ail_sofa_up_stairs [ailments/then_ail_sofa_up_stairs.py]: direct_the_piano on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows ail_sofa_up_stairs, when "direct_from_the_top" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_ail_sofa_up_stairs",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "ail_sofa_up_stairs",
         "option": "direct_from_the_top",

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_net_influencer_nan [internet_fame/after_net_influencer_nan.py]: start_a_rival_account on a loss (in 2 to 8 days)
+#   after_net_influencer_nan_well [internet_fame/after_net_influencer_nan_well.py]: start_a_rival_account on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Nan Has Gone Viral

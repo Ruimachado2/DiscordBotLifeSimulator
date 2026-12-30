@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_twilight_bucket_list [twilight/after_twilight_bucket_list.py]: put_the_list_back_in_the_drawer on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Bucket List
 # Old age: one last wild thing. Successes tick off a bucket-list dream
 # ("bucket_" flags; three of them earn Bucket List).

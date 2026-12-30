@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_conduct_honest_label [conduct/after_conduct_honest_label.py]: taste_it_first on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # People know what they're like (known_honest, engine/conduct.py).
 
 EVENT = {

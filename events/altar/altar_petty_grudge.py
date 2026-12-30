@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_altar_petty_grudge [altar/after_altar_petty_grudge.py]: ignore_it_all on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Grizelda when her favour is low (faction "goddess", standing -4 or less).
 
 EVENT = {

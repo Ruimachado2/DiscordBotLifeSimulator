@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_sport_parents_race [sports_and_competitions/after_sport_parents_race.py]: run_it_properly on a win (in 2 to 8 days)
+#   after_sport_parents_race_badly [sports_and_competitions/after_sport_parents_race_badly.py]: run_it_properly on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Parents' Race

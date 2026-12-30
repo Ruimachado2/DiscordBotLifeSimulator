@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_mutation_clinical_trial [mutations/after_mutation_clinical_trial.py]: ask_what_the_side_effects_are on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # A clinical trial with very particular side effects.
 
 EVENT = {

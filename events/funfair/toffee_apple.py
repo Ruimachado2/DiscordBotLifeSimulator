@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fair_toffee_apple [funfair/after_fair_toffee_apple.py]: bite_straight_in on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Toffee Apple Versus Teeth
 
 EVENT = {

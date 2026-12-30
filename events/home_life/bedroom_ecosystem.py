@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_home_bedroom_ecosystem [home_life/after_home_bedroom_ecosystem.py]: make_it_a_nature_reserve on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Bedroom Ecosystem
 
 EVENT = {

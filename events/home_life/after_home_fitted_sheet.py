@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   home_fitted_sheet [home_life/fitted_sheet.py]: roll_it_up_and_shove_it_away on a loss (in 2 to 8 days)
+# May book:
+#   then_home_fitted_sheet [home_life/then_home_fitted_sheet.py]: open_it_and_face_the_sheet on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows home_fitted_sheet, when "roll_it_up_and_shove_it_away" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_home_fitted_sheet",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "home_fitted_sheet",
         "option": "roll_it_up_and_shove_it_away",

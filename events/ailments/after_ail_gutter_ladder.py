@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   ail_gutter_ladder [ailments/gutter_ladder.py]: go_up_the_ladder on a win (in 2 to 8 days)
+# May book:
+#   then_ail_gutter_ladder [ailments/then_ail_gutter_ladder.py]: up_you_go_again on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows ail_gutter_ladder, when "go_up_the_ladder" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_ail_gutter_ladder",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "ail_gutter_ladder",
         "option": "go_up_the_ladder",

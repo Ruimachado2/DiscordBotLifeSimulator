@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_admin_passport_photo_smile [bureaucracy/after_admin_passport_photo_smile.py]: argue_the_rules on a win (in 2 to 8 days)
+#   after_admin_passport_photo_smile_badly [bureaucracy/after_admin_passport_photo_smile_badly.py]: argue_the_rules on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Passport Photo

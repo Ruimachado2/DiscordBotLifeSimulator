@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   bus_replacement_tractor [public_transport/replacement_tractor.py]: lead_the_passengers_in_song on a win (in 2 to 8 days)
+# May book:
+#   then_bus_replacement_tractor [public_transport/then_bus_replacement_tractor.py]: make_phil_sing_the_solo on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows bus_replacement_tractor, when "lead_the_passengers_in_song" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_bus_replacement_tractor",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "bus_replacement_tractor",
         "option": "lead_the_passengers_in_song",

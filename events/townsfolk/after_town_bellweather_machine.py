@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   town_bellweather_machine [townsfolk/bellweather.py]: help_her_finish_it on a win (in 2 to 8 days)
+# May book:
+#   then_town_bellweather_machine [townsfolk/then_town_bellweather_machine.py]: build_phase_two on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows town_bellweather_machine, when "help_her_finish_it" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_town_bellweather_machine",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "town_bellweather_machine",
         "option": "help_her_finish_it",

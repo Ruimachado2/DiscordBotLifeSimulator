@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   dare_car_park_spiral [daredevils/car_park_spiral.py]: film_someone_else_doing_it on a win (in 2 to 8 days)
+# May book:
+#   then_dare_car_park_spiral [daredevils/then_dare_car_park_spiral.py]: make_a_proper_film on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows dare_car_park_spiral, when "film_someone_else_doing_it" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_dare_car_park_spiral",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "dare_car_park_spiral",
         "option": "film_someone_else_doing_it",

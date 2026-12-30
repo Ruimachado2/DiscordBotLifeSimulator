@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_senior_marrow_questions [money_madness/after_senior_marrow_questions.py]: blame_the_geese on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Old age, and the marrow that got away with you.
 
 EVENT = {

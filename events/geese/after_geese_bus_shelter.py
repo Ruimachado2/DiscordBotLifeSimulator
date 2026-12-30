@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   geese_bus_shelter [geese/bus_shelter.py]: ask_politely_if_you_may on a loss (in 2 to 8 days)
+# May book:
+#   then_geese_bus_shelter [geese/then_geese_bus_shelter.py]: make_room_for_them on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows geese_bus_shelter, when "ask_politely_if_you_may" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_geese_bus_shelter",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "geese_bus_shelter",
         "option": "ask_politely_if_you_may",

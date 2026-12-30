@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   super_polite_knocker [supernatural/super_polite_knocker.py]: say_come_in on a win (in 2 to 8 days)
+# May book:
+#   then_super_polite_knocker [supernatural/then_super_polite_knocker.py]: say_it_s_not_a_good_time on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows super_polite_knocker, when "say_come_in" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_super_polite_knocker",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "super_polite_knocker",
         "option": "say_come_in",

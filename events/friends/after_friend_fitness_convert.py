@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   friend_fitness_convert [friends/fitness_convert.py]: come_to_the_finish_line_with_snacks on a loss (in 2 to 8 days)
+# May book:
+#   then_friend_fitness_convert [friends/then_friend_fitness_convert.py]: run_it_with_them_instead on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows friend_fitness_convert, when "come_to_the_finish_line_with_snacks" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_friend_fitness_convert",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "friend_fitness_convert",
         "option": "come_to_the_finish_line_with_snacks",

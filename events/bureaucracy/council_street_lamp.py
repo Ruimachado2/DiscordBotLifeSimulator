@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_council_street_lamp [bureaucracy/after_council_street_lamp.py]: throw_a_disco_under_it on a loss (in 2 to 8 days)
+#   after_council_street_lamp_well [bureaucracy/after_council_street_lamp_well.py]: throw_a_disco_under_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The flickering lamp post

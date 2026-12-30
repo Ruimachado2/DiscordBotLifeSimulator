@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   super_whispering_drain [supernatural/whispering_drain.py]: ask_it_to_be_a_bit_quieter_at_night on a loss (in 2 to 8 days)
+# May book:
+#   then_super_whispering_drain [supernatural/then_super_whispering_drain.py]: call_a_plumber on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows super_whispering_drain, when "ask_it_to_be_a_bit_quieter_at_night" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_super_whispering_drain",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "super_whispering_drain",
         "option": "ask_it_to_be_a_bit_quieter_at_night",

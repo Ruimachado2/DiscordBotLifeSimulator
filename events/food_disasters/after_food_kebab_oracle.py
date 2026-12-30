@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_kebab_oracle [food_disasters/kebab_oracle.py]: ask_for_no_sauce on a loss (in 2 to 8 days)
+# May book:
+#   then_food_kebab_oracle [food_disasters/then_food_kebab_oracle.py]: ask_what_his_problem_is on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows food_kebab_oracle, when "ask_for_no_sauce" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_food_kebab_oracle",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "food_kebab_oracle",
         "option": "ask_for_no_sauce",

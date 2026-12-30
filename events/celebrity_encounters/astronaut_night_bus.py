@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_celeb_astronaut_night_bus [celebrity_encounters/after_celeb_astronaut_night_bus.py]: ask_for_her_autograph on a win (in 2 to 8 days)
+#   after_celeb_astronaut_night_bus_badly [celebrity_encounters/after_celeb_astronaut_night_bus_badly.py]: ask_for_her_autograph on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Astronaut on the Night Bus

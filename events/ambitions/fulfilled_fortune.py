@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_ambition_fortune_made [ambitions/after_ambition_fortune_made.py]: buy_the_scouts_a_minibus on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A fortune made: people notice (fulfilled_fortune).
 
 EVENT = {

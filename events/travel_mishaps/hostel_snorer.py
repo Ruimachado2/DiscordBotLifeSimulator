@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_travel_hostel_snorer [travel_mishaps/after_travel_hostel_snorer.py]: gently_roll_him_over on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Hostel Snorer
 
 EVENT = {

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_council_bus_shelter [bureaucracy/after_council_bus_shelter.py]: ring_the_town_hall on a win (in 2 to 8 days)
+#   after_council_bus_shelter_badly [bureaucracy/after_council_bus_shelter_badly.py]: ring_the_town_hall on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The missing bus shelter

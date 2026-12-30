@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   neighbour_lawn_contest [neighbours/lawn_contest.py]: recruit_the_snails on a win (in 2 to 8 days)
+# May book:
+#   then_neighbour_lawn_contest [neighbours/then_neighbour_lawn_contest.py]: pay_them_in_lettuce on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows neighbour_lawn_contest, when "recruit_the_snails" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_neighbour_lawn_contest",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "neighbour_lawn_contest",
         "option": "recruit_the_snails",

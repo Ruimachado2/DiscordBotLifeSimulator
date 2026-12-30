@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_pet_portrait [pets_and_animals/after_pet_portrait.py]: paint_from_life on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Pet Portrait
 
 EVENT = {

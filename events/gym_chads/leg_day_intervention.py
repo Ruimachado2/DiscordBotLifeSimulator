@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_gym_chads_leg_day_intervention [gym_chads/after_gym_chads_leg_day_intervention.py]: do_leg_day_right_now on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Gym membership event: the chads stage a kind intervention about skipping leg day.
 
 EVENT = {

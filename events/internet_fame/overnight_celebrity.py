@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_net_overnight_celebrity [internet_fame/after_net_overnight_celebrity.py]: delete_every_app on a win (in 2 to 8 days)
+#   after_net_overnight_celebrity_badly [internet_fame/after_net_overnight_celebrity_badly.py]: delete_every_app on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Famous Overnight

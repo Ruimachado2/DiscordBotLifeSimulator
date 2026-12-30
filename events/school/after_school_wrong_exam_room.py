@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   school_wrong_exam_room [school/wrong_exam_room.py]: do_the_spanish_paper_anyway on a loss (in 2 to 8 days)
+# May book:
+#   then_school_wrong_exam_room [school/then_school_wrong_exam_room.py]: go_and_actually_learn on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows school_wrong_exam_room, when "do_the_spanish_paper_anyway" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_school_wrong_exam_room",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "school_wrong_exam_room",
         "option": "do_the_spanish_paper_anyway",

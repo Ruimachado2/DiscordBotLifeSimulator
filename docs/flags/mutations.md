@@ -8,13 +8,13 @@ Mutations: lasting changes that add their own option to polls. 11 flags.
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
 | `mut_back_eye` | Eye in the back of your head: Nothing sneaks up on you. Hats are hard | the game |  |  |  |
-| `mut_gills` | Gills: Breathes underwater, needs a damp towel | `mutation_canal_dare` |  | `disaster_fight_the_flood`, `fitness_lane_swimming_rage`, `mutation_canal_dare`, `mutation_gills_swimming_gala` | `mutation_canal_dare` |
+| `mut_gills` | Gills: Breathes underwater, needs a damp towel | `mutation_canal_dare` |  | `disaster_fight_the_flood`, `fitness_lane_swimming_rage`, `after_mutation_gills_swimming_gala`, `mutation_canal_dare`, `mutation_gills_swimming_gala` | `mutation_canal_dare` |
 | `mut_glowing` | Radioactive glow: Never needs a torch. Shouldn't need a doctor | the game |  | `miniature_long_grass`, `season_winter_power_cut` |  |
 | `mut_photosynthesis` | Photosynthesis: Slightly green; lunch is sunshine | the game |  | `disaster_snails_lettuce`, `mut_july_sun` |  |
 | `mut_precognition` | Precognition: Sees the future, wrong half the time | the game |  |  |  |
-| `mut_quills` | Quills: Nobody messes with you. Nobody hugs you either | the game | `mutation_quills_wedding_hugs` | `family_quills_baby`, `miniature_the_cat`, `mutation_quills_wedding_hugs` |  |
+| `mut_quills` | Quills: Nobody messes with you. Nobody hugs you either | the game | `mutation_quills_wedding_hugs` | `after_family_quills_baby`, `family_quills_baby`, `miniature_the_cat`, `after_mutation_quills_wedding_hugs`, `mutation_quills_wedding_hugs` |  |
 | `mut_random` |  | `allot_mystery_seeds`, `altar_boons`, `ambition_weird_crossroads`, `cast_scientist_studies_you`, `cast_scientist_test_subject`, `food_mystery_mushroom`, `mutation_clinical_trial`, `mutation_glowing_puddle` |  |  |  |
 | `mut_rubber_bones` | Rubber bones: Bounces instead of breaking | the game |  | `heist_the_night`, `miniature_kitchen_expedition` |  |
-| `mut_second_head` | A second head: It's called Gary. Gary has opinions | the game |  | `shroom_ring`, `mutation_gary_new_friends`, `mutation_gary_wants_a_holiday`, `pub_county_darts`, `sport_two_seats` |  |
+| `mut_second_head` | A second head: It's called Gary. Gary has opinions | the game |  | `shroom_ring`, `mutation_gary_new_friends`, `mutation_gary_wants_a_holiday`, `pub_county_darts`, `after_sport_two_seats`, `sport_two_seats` |  |
 | `mut_telepathy` | Telepathy: Hears thoughts. Everyone's. All the time | `mutation_clinical_trial` |  | `admin_jury_duty_swan`, `celeb_mime_chip_shop`, `disaster_fight_the_rumour`, `election_hustings`, `flumpania_swan_summons`, `sport_pub_quiz_final` |  |
-| `mut_third_arm` | Third arm: Very handy. People stare | `mutation_clinical_trial` |  | `cast_clown_birthday`, `chase_bingo_scooters_1`, `chase_idol_boulder_1`, `disaster_fight_the_fire`, `services_odd_job`, `miniature_kitchen_expedition`, `mutation_third_arm_handshake`, `sport_welly_wanging` |  |
+| `mut_third_arm` | Third arm: Very handy. People stare | `mutation_clinical_trial` |  | `cast_clown_birthday`, `chase_bingo_scooters_1`, `chase_idol_boulder_1`, `disaster_fight_the_fire`, `services_odd_job`, `miniature_kitchen_expedition`, `after_mutation_third_arm_handshake`, `mutation_third_arm_handshake`, `sport_welly_wanging` |  |

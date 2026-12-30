@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   super_haunted_satnav [supernatural/haunted_satnav.py]: teach_him_modern_roads on a win (in 2 to 8 days)
+# May book:
+#   then_super_haunted_satnav [supernatural/then_super_haunted_satnav.py]: let_him_plan_the_route on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows super_haunted_satnav, when "teach_him_modern_roads" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_super_haunted_satnav",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "super_haunted_satnav",
         "option": "teach_him_modern_roads",

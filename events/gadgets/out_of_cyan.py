@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_tech_out_of_cyan [gadgets/after_tech_out_of_cyan.py]: copy_it_out_by_hand on a win (in 2 to 8 days)
+#   after_tech_out_of_cyan_badly [gadgets/after_tech_out_of_cyan_badly.py]: copy_it_out_by_hand on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Out of Cyan

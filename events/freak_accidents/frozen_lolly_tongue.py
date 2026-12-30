@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_freak_frozen_lolly_tongue [freak_accidents/after_freak_frozen_lolly_tongue.py]: phone_a_friend on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # A lolly straight from the freezer, a rash decision and a sticky situation.
 
 EVENT = {

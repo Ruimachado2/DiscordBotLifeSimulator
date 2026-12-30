@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_toxic_boss [work/after_toxic_boss.py]: stand_up_for_yourself on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Boss From Hell
 
 EVENT = {

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   net_influencer_nan [internet_fame/influencer_nan.py]: start_a_rival_account on a loss (in 2 to 8 days)
+# May book:
+#   then_net_influencer_nan [internet_fame/then_net_influencer_nan.py]: take_the_lesson on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows net_influencer_nan, when "start_a_rival_account" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_net_influencer_nan",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "net_influencer_nan",
         "option": "start_a_rival_account",

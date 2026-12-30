@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   net_famous_reply [internet_fame/famous_reply.py]: delete_the_app_for_a_week on a loss (in 2 to 8 days)
+# May book:
+#   then_net_famous_reply [internet_fame/then_net_famous_reply.py]: explain_it_properly on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows net_famous_reply, when "delete_the_app_for_a_week" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_net_famous_reply",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "net_famous_reply",
         "option": "delete_the_app_for_a_week",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_wet_floor_dominoes [freak_accidents/wet_floor_dominoes.py]: film_it on a loss (in 2 to 8 days)
+# May book:
+#   then_freak_wet_floor_dominoes [freak_accidents/then_freak_wet_floor_dominoes.py]: move_them_somewhere_safer on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_wet_floor_dominoes, when "film_it" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_wet_floor_dominoes",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_wet_floor_dominoes",
         "option": "film_it",

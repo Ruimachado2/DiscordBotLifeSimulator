@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_inflatable_gorilla [freak_accidents/inflatable_gorilla.py]: grab_the_nearest_railing_and_shout on a win (in 2 to 8 days)
+# May book:
+#   then_freak_inflatable_gorilla [freak_accidents/then_freak_inflatable_gorilla.py]: check_the_ropes_first on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_inflatable_gorilla, when "grab_the_nearest_railing_and_shout" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_inflatable_gorilla",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_inflatable_gorilla",
         "option": "grab_the_nearest_railing_and_shout",

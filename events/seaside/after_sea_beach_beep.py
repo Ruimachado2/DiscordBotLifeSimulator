@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   sea_beach_beep [seaside/beach_beep.py]: make_friends_with_the_rival on a loss (in 2 to 8 days)
+# May book:
+#   then_sea_beach_beep [seaside/then_sea_beach_beep.py]: bury_a_decoy on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows sea_beach_beep, when "make_friends_with_the_rival" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_sea_beach_beep",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "sea_beach_beep",
         "option": "make_friends_with_the_rival",

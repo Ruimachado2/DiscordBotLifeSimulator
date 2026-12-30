@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_use_by_roulette [food_disasters/use_by_roulette.py]: cook_with_it on a loss (in 2 to 8 days)
+# May book:
+#   then_food_use_by_roulette [food_disasters/then_food_use_by_roulette.py]: study_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows food_use_by_roulette, when "cook_with_it" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_food_use_by_roulette",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "food_use_by_roulette",
         "option": "cook_with_it",

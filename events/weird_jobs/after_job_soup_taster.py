@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   job_soup_taster [weird_jobs/soup_taster.py]: sneak_a_flask_in on a win (in 2 to 8 days)
+# May book:
+#   then_job_soup_taster [weird_jobs/then_job_soup_taster.py]: invent_your_own_recipe on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows job_soup_taster, when "sneak_a_flask_in" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_job_soup_taster",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "job_soup_taster",
         "option": "sneak_a_flask_in",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   geese_front_step [geese/front_step.py]: raise_a_point_of_order on a loss (in 2 to 8 days)
+# May book:
+#   then_geese_front_step [geese/then_geese_front_step.py]: study_the_standing_orders on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows geese_front_step, when "raise_a_point_of_order" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_geese_front_step",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "geese_front_step",
         "option": "raise_a_point_of_order",

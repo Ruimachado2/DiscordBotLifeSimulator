@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   dare_pier_dive [daredevils/pier_dive.py]: read_the_sign_out_loud on a win (in 2 to 8 days)
+# May book:
+#   then_dare_pier_dive [daredevils/then_dare_pier_dive.py]: take_on_every_sign_in_town on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows dare_pier_dive, when "read_the_sign_out_loud" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_dare_pier_dive",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "dare_pier_dive",
         "option": "read_the_sign_out_loud",

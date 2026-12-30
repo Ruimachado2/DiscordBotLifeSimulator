@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   time_parking_fine_2090 [time_travel/time_parking_fine_2090.py]: appeal_it on a loss (in 2 to 8 days)
+# May book:
+#   then_time_parking_fine_2090 [time_travel/then_time_parking_fine_2090.py]: make_friends_with_trevor_9 on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows time_parking_fine_2090, when "appeal_it" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_time_parking_fine_2090",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "time_parking_fine_2090",
         "option": "appeal_it",

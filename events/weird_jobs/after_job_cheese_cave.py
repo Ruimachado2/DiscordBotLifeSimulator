@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   job_cheese_cave [weird_jobs/cheese_cave.py]: sing_them_lullabies on a win (in 2 to 8 days)
+# May book:
+#   then_job_cheese_cave [weird_jobs/then_job_cheese_cave.py]: record_yourself_for_the_cave on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows job_cheese_cave, when "sing_them_lullabies" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_job_cheese_cave",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "job_cheese_cave",
         "option": "sing_them_lullabies",

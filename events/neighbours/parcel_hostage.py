@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_neighbour_parcel_hostage [neighbours/after_neighbour_parcel_hostage.py]: write_a_ransom_note_back on a win (in 2 to 8 days)
+#   after_neighbour_parcel_hostage_badly [neighbours/after_neighbour_parcel_hostage_badly.py]: write_a_ransom_note_back on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Parcel Hostage

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_gym_chads_spotter [gym_chads/after_gym_chads_spotter.py]: let_winston_spot_you on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Gym membership event: a very large, very kind bodybuilder offers to spot you.
 
 EVENT = {

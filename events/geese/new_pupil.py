@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_geese_new_pupil [geese/after_geese_new_pupil.py]: copy_its_homework on a loss (in 2 to 8 days)
+#   after_geese_new_pupil_well [geese/after_geese_new_pupil_well.py]: copy_its_homework on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # School: a goose joins the class.

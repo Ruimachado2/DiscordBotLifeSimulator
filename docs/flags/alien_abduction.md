@@ -7,5 +7,5 @@ Flags used by the cards in the alien abduction category. 2 flags.
 
 | Flag | What it is | Given by | Taken away by | Needed by | Refused by |
 |---|---|---|---|---|---|
-| `abducted` |  | `alien_abduction` |  | `alien_implant` |  |
+| `abducted` |  | `alien_abduction` |  | `after_alien_implant`, `alien_implant` |  |
 | `alien_implant` | Alien implant: Picks up radio and occasionally answers | `alien_implant` |  | `alien_return` |  |

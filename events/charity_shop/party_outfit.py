@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_thrift_party_outfit [charity_shop/after_thrift_party_outfit.py]: trust_the_blazer on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # Dressed for Under a Tenner
 
 EVENT = {

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   money_tip_screen_pressure [money_madness/tip_screen_pressure.py]: make_the_barista_a_speech_about_service on a loss (in 2 to 8 days)
+# May book:
+#   then_money_tip_screen_pressure [money_madness/then_money_tip_screen_pressure.py]: make_up_with_the_barista on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows money_tip_screen_pressure, when "make_the_barista_a_speech_about_service" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_money_tip_screen_pressure",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "money_tip_screen_pressure",
         "option": "make_the_barista_a_speech_about_service",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_pet_cone_of_shame [pets_and_animals/after_pet_cone_of_shame.py]: wear_a_cone_yourself_in_solidarity on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Cone of Shame
 
 EVENT = {

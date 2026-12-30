@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   geese_market_stall [geese/market_stall.py]: haggle_for_the_lucky_dip on a win (in 2 to 8 days)
+# May book:
+#   then_geese_market_stall [geese/then_geese_market_stall.py]: say_you_ve_never_seen_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows geese_market_stall, when "haggle_for_the_lucky_dip" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_geese_market_stall",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "geese_market_stall",
         "option": "haggle_for_the_lucky_dip",

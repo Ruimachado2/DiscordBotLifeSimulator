@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_home_mystery_smell [home_life/after_home_mystery_smell.py]: learn_to_live_with_it on a win (in 2 to 8 days)
+#   after_home_mystery_smell_badly [home_life/after_home_mystery_smell_badly.py]: learn_to_live_with_it on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Mystery Smell

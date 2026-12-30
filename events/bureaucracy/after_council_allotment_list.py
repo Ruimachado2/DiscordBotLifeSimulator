@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_allotment_list [bureaucracy/council_allotment_list.py]: give_your_place_to_number_one on a loss (in 2 to 8 days)
+# May book:
+#   then_council_allotment_list [bureaucracy/then_council_allotment_list.py]: make_it_right_with_cake on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_allotment_list, when "give_your_place_to_number_one" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_allotment_list",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_allotment_list",
         "option": "give_your_place_to_number_one",

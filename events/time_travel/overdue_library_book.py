@@ -1,5 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
+#   after_time_overdue_library_book [time_travel/after_time_overdue_library_book.py]: hide_it_at_the_back_of_the_wardrobe on a loss (in 2 to 8 days)
 #   time_future_librarian [time_travel/future_librarian.py]: return_it_to_the_future on a win (in 4 days)
 # --- End of story links ---
 

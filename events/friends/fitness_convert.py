@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_friend_fitness_convert [friends/after_friend_fitness_convert.py]: come_to_the_finish_line_with_snacks on a loss (in 2 to 8 days)
+#   after_friend_fitness_convert_well [friends/after_friend_fitness_convert_well.py]: come_to_the_finish_line_with_snacks on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Fitness Convert

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_radio_overnight_quiz [local_radio/after_radio_overnight_quiz.py]: keep_the_presenter_company on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Midnight Quiz
 
 EVENT = {

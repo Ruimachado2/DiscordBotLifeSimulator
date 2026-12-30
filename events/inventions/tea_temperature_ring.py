@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_invent_tea_temperature_ring [inventions/after_invent_tea_temperature_ring.py]: drink_it_now on a loss (in 2 to 8 days)
+# --- End of story links ---
+
 # The Tea Temperature Ring
 
 EVENT = {

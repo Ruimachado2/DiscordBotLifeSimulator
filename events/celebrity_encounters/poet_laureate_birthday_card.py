@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_celeb_poet_laureate_card [celebrity_encounters/after_celeb_poet_laureate_card.py]: buy_her_the_card_with_the_dog_on_it on a loss (in 2 to 8 days)
+#   after_celeb_poet_laureate_card_well [celebrity_encounters/after_celeb_poet_laureate_card_well.py]: buy_her_the_card_with_the_dog_on_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Poet Laureate and the Birthday Card

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_friend_pub_quiz_spies [friends/after_friend_pub_quiz_spies.py]: buy_them_a_round on a win (in 2 to 8 days)
+#   after_friend_pub_quiz_spies_badly [friends/after_friend_pub_quiz_spies_badly.py]: buy_them_a_round on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Pub Quiz Showdown

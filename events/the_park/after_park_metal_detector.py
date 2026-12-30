@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   park_metal_detector [the_park/metal_detector.py]: fetch_the_keeper on a win (in 2 to 8 days)
+# May book:
+#   then_park_metal_detector [the_park/then_park_metal_detector.py]: dig_alongside_him on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows park_metal_detector, when "fetch_the_keeper" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_park_metal_detector",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "park_metal_detector",
         "option": "fetch_the_keeper",

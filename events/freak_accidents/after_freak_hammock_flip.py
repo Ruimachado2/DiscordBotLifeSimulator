@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_hammock_flip [freak_accidents/hammock_flip.py]: turn_it_into_a_stretch on a loss (in 2 to 8 days)
+# May book:
+#   then_freak_hammock_flip [freak_accidents/then_freak_hammock_flip.py]: go_to_the_class on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_hammock_flip, when "turn_it_into_a_stretch" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_hammock_flip",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_hammock_flip",
         "option": "turn_it_into_a_stretch",

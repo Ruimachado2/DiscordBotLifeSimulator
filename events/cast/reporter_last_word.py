@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_cast_reporter_last_word [cast/after_cast_reporter_last_word.py]: shut_the_door on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The way to be rid of Gary, once he has started to lose heart.
 
 EVENT = {

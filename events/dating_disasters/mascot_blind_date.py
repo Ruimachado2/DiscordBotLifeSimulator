@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_date_mascot_blind_date [dating_disasters/after_date_mascot_blind_date.py]: demand_to_see_their_face on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Blind Date with a Badger
 
 EVENT = {

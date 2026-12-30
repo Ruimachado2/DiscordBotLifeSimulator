@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_travel_raffle_cruise [travel_mishaps/after_travel_raffle_cruise.py]: give_the_ticket_away on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The way on to the SS Second Helping (events/endless_cruise/).
 
 EVENT = {

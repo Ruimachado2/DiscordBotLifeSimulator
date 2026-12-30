@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_depression_washing_up [depression/after_depression_washing_up.py]: paper_plates_for_a_week on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Washing-Up Mountain
 
 EVENT = {

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_freak_cheese_wheel_avalanche [freak_accidents/after_freak_cheese_wheel_avalanche.py]: help_the_cheese_man on a loss (in 2 to 8 days)
+#   after_freak_cheese_wheel_avalanche_well [freak_accidents/after_freak_cheese_wheel_avalanche_well.py]: help_the_cheese_man on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # A farmers' market cheese stall collapses on a slope.

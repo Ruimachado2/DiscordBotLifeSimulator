@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_pancake_ceiling [food_disasters/pancake_ceiling.py]: leave_it_up_as_a_trophy on a win (in 2 to 8 days)
+# May book:
+#   then_food_pancake_ceiling [food_disasters/then_food_pancake_ceiling.py]: give_guided_tours on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows food_pancake_ceiling, when "leave_it_up_as_a_trophy" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_food_pancake_ceiling",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "food_pancake_ceiling",
         "option": "leave_it_up_as_a_trophy",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   net_ringtone_remix [internet_fame/ringtone_remix.py]: make_your_own_remix on a win (in 2 to 8 days)
+# May book:
+#   then_net_ringtone_remix [internet_fame/then_net_ringtone_remix.py]: make_a_track_together on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows net_ringtone_remix, when "make_your_own_remix" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_net_ringtone_remix",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "net_ringtone_remix",
         "option": "make_your_own_remix",

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_invent_dream_recorder [inventions/after_invent_dream_recorder.py]: watch_it_alone_first on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # The Dream Recorder
 
 EVENT = {

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_pet_genius_cat [pets_and_animals/after_pet_genius_cat.py]: put_it_to_work on a loss (in 2 to 8 days)
+#   after_pet_genius_cat_well [pets_and_animals/after_pet_genius_cat_well.py]: put_it_to_work on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Cat Has Opinions

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   travel_reserved_seat_standoff [travel_mishaps/reserved_seat_standoff.py]: politely_ask_him_to_move on a win (in 2 to 8 days)
+# May book:
+#   then_travel_reserved_seat_standoff [travel_mishaps/then_travel_reserved_seat_standoff.py]: help_him_gather_them on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows travel_reserved_seat_standoff, when "politely_ask_him_to_move" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_travel_reserved_seat_standoff",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "travel_reserved_seat_standoff",
         "option": "politely_ask_him_to_move",

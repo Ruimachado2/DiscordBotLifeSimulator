@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   food_gravy_flood [food_disasters/gravy_flood.py]: serve_it_as_soup on a win (in 2 to 8 days)
+# May book:
+#   then_food_gravy_flood [food_disasters/then_food_gravy_flood.py]: sell_the_recipe on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows food_gravy_flood, when "serve_it_as_soup" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_food_gravy_flood",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "food_gravy_flood",
         "option": "serve_it_as_soup",

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_society_invitation [society/after_society_invitation.py]: eat_your_cereal_with_it on a loss (in 2 to 8 days)
+#   after_society_invitation_well [society/after_society_invitation_well.py]: eat_your_cereal_with_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Order of the Left Spoon, part one: the invitation. The meetings are

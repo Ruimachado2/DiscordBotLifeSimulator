@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   mus_waxworks_dust [museum/waxworks_dust.py]: use_the_leaf_blower on a win (in 2 to 8 days)
+# May book:
+#   then_mus_waxworks_dust [museum/then_mus_waxworks_dust.py]: take_the_job on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows mus_waxworks_dust, when "use_the_leaf_blower" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_mus_waxworks_dust",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "mus_waxworks_dust",
         "option": "use_the_leaf_blower",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   swim_vending_machine [swimming_baths/vending_machine.py]: press_it on a loss (in 2 to 8 days)
+# May book:
+#   then_swim_vending_machine [swimming_baths/then_swim_vending_machine.py]: fix_the_machine_yourself on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows swim_vending_machine, when "press_it" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_swim_vending_machine",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "swim_vending_machine",
         "option": "press_it",

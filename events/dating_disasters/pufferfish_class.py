@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_date_pufferfish_class [dating_disasters/after_date_pufferfish_class.py]: make_a_sandwich_instead on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Couples Cookery, Extreme Edition
 
 EVENT = {

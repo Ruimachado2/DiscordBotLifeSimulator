@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   neighbour_christmas_lights [neighbours/christmas_lights.py]: join_in_with_your_own_display on a loss (in 2 to 8 days)
+# May book:
+#   then_neighbour_christmas_lights [neighbours/then_neighbour_christmas_lights.py]: hang_one_candle_lantern on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows neighbour_christmas_lights, when "join_in_with_your_own_display" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_neighbour_christmas_lights",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "neighbour_christmas_lights",
         "option": "join_in_with_your_own_display",

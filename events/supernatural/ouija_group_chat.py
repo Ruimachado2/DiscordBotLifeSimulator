@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_super_ouija_group_chat [supernatural/after_super_ouija_group_chat.py]: burn_the_ouija_board on a loss (in 2 to 8 days)
+#   after_super_ouija_group_chat_well [supernatural/after_super_ouija_group_chat_well.py]: burn_the_ouija_board on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Ouija Board Joined the Group Chat

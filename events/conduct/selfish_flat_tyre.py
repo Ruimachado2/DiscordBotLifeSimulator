@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_conduct_selfish_whip_round [conduct/after_conduct_selfish_whip_round.py]: offer_a_reward on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # People know what they're like (known_selfish, engine/conduct.py).
 
 EVENT = {

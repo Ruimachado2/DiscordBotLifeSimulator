@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_travel_phrasebook_blunder [travel_mishaps/after_travel_phrasebook_blunder.py]: mime_a_meal on a loss (in 2 to 8 days)
+#   after_travel_phrasebook_blunder_well [travel_mishaps/after_travel_phrasebook_blunder_well.py]: mime_a_meal on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Phrasebook Blunder

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_llama_follower_recruiting [llama_cult/after_llama_follower_recruiting.py]: post_them_all_in_the_recycling on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A follower's turn with the leaflets.
 
 EVENT = {

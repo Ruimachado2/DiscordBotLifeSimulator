@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_summer_job [work/after_summer_job.py]: enjoy_your_summer on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Your First Summer Job
 
 EVENT = {

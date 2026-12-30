@@ -120,6 +120,10 @@ echo         (optional) "triumph" or "disaster": the card brings up a
              what the day was about, so it must fit any of them.
 followup_only (optional, default False) The event is never drawn at
              random; it only happens as someone's follow-up.
+can_wait     (optional, default False) For an optional booked card (the
+             everyday sequels): if another booked card is due the same
+             day, that one happens first. It still expires after
+             FOLLOWUP_GRACE_DAYS like any follow-up.
 meltdown     (optional, default False) The event is never drawn at
              random; it only happens when high stress makes the
              character snap (engine/meltdowns.py). Meltdown cards live

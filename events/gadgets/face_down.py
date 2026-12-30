@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_tech_face_down [gadgets/after_tech_face_down.py]: leave_it_where_it_is on a win (in 2 to 8 days)
+#   after_tech_face_down_badly [gadgets/after_tech_face_down_badly.py]: leave_it_where_it_is on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Face Down on the Pavement

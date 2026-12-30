@@ -142,10 +142,19 @@ def follows_from_past(event: Event, causes: Container[str]) -> bool:
     )
 
 
-def quiet_days(character: Character) -> int:
-    """Days since the last event that followed from an earlier choice (or since the life began)."""
+_CAN_WAIT = frozenset(event["id"] for event in EVENTS if event.get("can_wait"))
 
-    return character["day"] - (database.last_link_day() or 1)
+
+def quiet_days(character: Character) -> int:
+    """
+    Days since the last event that followed from an earlier choice (or since
+    the life began). Cards that can wait (everyday sequels) don't count:
+    they're so common that bigger consequences, like a partner asking about
+    a baby, would hardly ever be due.
+    """
+
+    days = [row["day"] for row in database.get_links() if row["event_id"] not in _CAN_WAIT]
+    return character["day"] - max(days, default=1)
 
 
 def event_cause(event: Event, character: Character) -> Cause | None:

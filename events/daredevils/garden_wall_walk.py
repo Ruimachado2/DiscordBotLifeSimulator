@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_dare_garden_wall_walk [daredevils/after_dare_garden_wall_walk.py]: take_it_slowly_one_wall_at_a_time on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Walking the whole length of the street on the garden walls.
 
 EVENT = {

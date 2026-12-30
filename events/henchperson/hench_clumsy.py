@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_hench_clumsy [henchperson/after_hench_clumsy.py]: wrap_them_in_bubble_wrap on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The henchperson (engine/henchperson.py) isn't very good at falling.
 
 EVENT = {

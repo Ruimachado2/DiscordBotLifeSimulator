@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_fitness_strongest_in_town [fitness/after_fitness_strongest_in_town.py]: carry_the_grandmothers on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Strongest Person in Little Grumbling
 
 EVENT = {

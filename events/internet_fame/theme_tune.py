@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_net_theme_tune [internet_fame/after_net_theme_tune.py]: play_along on a loss (in 2 to 8 days)
+#   after_net_theme_tune_well [internet_fame/after_net_theme_tune_well.py]: play_along on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Fan-Made Theme Tune

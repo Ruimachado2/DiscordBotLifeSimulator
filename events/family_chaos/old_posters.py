@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_family_old_posters [family_chaos/after_family_old_posters.py]: do_the_pose on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The children find the rock star posters.
 
 EVENT = {

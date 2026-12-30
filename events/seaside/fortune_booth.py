@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_sea_fortune_booth [seaside/after_sea_fortune_booth.py]: put_a_coin_in_anyway on a loss (in 2 to 8 days)
+#   after_sea_fortune_booth_well [seaside/after_sea_fortune_booth_well.py]: put_a_coin_in_anyway on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Clockwork Clairvoyant

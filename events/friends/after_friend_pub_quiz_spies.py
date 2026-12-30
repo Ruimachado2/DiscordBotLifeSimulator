@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   friend_pub_quiz_spies [friends/pub_quiz_spies.py]: buy_them_a_round on a win (in 2 to 8 days)
+# May book:
+#   then_friend_pub_quiz_spies [friends/then_friend_pub_quiz_spies.py]: eat_the_beer_mat on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows friend_pub_quiz_spies, when "buy_them_a_round" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_friend_pub_quiz_spies",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "friend_pub_quiz_spies",
         "option": "buy_them_a_round",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fitness_haunted_treadmill [fitness/haunted_treadmill.py]: hold_a_s_ance_on_it on a win (in 2 to 8 days)
+# May book:
+#   then_fitness_haunted_treadmill [fitness/then_fitness_haunted_treadmill.py]: follow_the_ghost_s_plan on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows fitness_haunted_treadmill, when "hold_a_s_ance_on_it" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_fitness_haunted_treadmill",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "fitness_haunted_treadmill",
         "option": "hold_a_s_ance_on_it",

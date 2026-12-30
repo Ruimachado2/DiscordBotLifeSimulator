@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_llama_rain_shelter [llama_cult/after_llama_rain_shelter.py]: borrow_their_umbrella on a win (in 2 to 8 days)
+#   after_llama_rain_shelter_badly [llama_cult/after_llama_rain_shelter_badly.py]: borrow_their_umbrella on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Caught in the rain outside the cult's hall.

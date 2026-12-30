@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   neighbour_wifi_names [neighbours/wifi_names.py]: knock_and_say_hello on a loss (in 2 to 8 days)
+# May book:
+#   then_neighbour_wifi_names [neighbours/then_neighbour_wifi_names.py]: reply_by_network_name on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows neighbour_wifi_names, when "knock_and_say_hello" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_neighbour_wifi_names",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "neighbour_wifi_names",
         "option": "knock_and_say_hello",

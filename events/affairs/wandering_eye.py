@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_affair_wandering_eye [affairs/after_affair_wandering_eye.py]: tell_partner_about_the_flirting on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # A Wandering Eye: the first step towards an affair (or an open relationship)
 
 EVENT = {

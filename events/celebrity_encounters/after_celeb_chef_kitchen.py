@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   celeb_chef_kitchen [celebrity_encounters/celebrity_chef_kitchen.py]: free_the_lobster on a win (in 2 to 8 days)
+# May book:
+#   then_celeb_chef_kitchen [celebrity_encounters/then_celeb_chef_kitchen.py]: open_it_in_style on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows celeb_chef_kitchen, when "free_the_lobster" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_celeb_chef_kitchen",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "celeb_chef_kitchen",
         "option": "free_the_lobster",

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_money_lottery_ticket [money_madness/after_money_lottery_ticket.py]: hand_the_found_ticket_to_the_stranger on a win (in 2 to 8 days)
+#   after_money_lottery_ticket_badly [money_madness/after_money_lottery_ticket_badly.py]: hand_the_found_ticket_to_the_stranger on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Lottery Ticket

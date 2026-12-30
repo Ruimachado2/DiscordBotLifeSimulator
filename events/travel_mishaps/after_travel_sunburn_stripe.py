@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   travel_sunburn_stripe [travel_mishaps/sunburn_stripe.py]: embrace_the_look on a loss (in 2 to 8 days)
+# May book:
+#   then_travel_sunburn_stripe [travel_mishaps/then_travel_sunburn_stripe.py]: sell_owl_merchandise on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows travel_sunburn_stripe, when "embrace_the_look" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_travel_sunburn_stripe",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "travel_sunburn_stripe",
         "option": "embrace_the_look",

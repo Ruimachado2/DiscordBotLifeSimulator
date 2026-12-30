@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_swim_vending_machine [swimming_baths/after_swim_vending_machine.py]: press_it on a loss (in 2 to 8 days)
+#   after_swim_vending_machine_well [swimming_baths/after_swim_vending_machine_well.py]: press_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Soup Button

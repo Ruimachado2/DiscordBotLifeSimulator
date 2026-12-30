@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_time_parking_fine_2090 [time_travel/after_time_parking_fine_2090.py]: appeal_it on a loss (in 2 to 8 days)
+#   after_time_parking_fine_2090_well [time_travel/after_time_parking_fine_2090_well.py]: appeal_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # A Fine From 2090

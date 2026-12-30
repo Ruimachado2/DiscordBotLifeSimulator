@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   chase_glowing_egg [chases/glowing_egg.py]: tell_the_farmer on a win (in 2 to 8 days)
+# May book:
+#   then_chase_glowing_egg [chases/then_chase_glowing_egg.py]: sit_up_all_night_with_it on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows chase_glowing_egg, when "tell_the_farmer" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_chase_glowing_egg",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "chase_glowing_egg",
         "option": "tell_the_farmer",

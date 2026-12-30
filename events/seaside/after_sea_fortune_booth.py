@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   sea_fortune_booth [seaside/fortune_booth.py]: put_a_coin_in_anyway on a loss (in 2 to 8 days)
+# May book:
+#   then_sea_fortune_booth [seaside/then_sea_fortune_booth.py]: walk_past_humming_loudly on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows sea_fortune_booth, when "put_a_coin_in_anyway" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_sea_fortune_booth",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "sea_fortune_booth",
         "option": "put_a_coin_in_anyway",

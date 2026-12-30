@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_freak_inflatable_gorilla [freak_accidents/after_freak_inflatable_gorilla.py]: grab_the_nearest_railing_and_shout on a win (in 2 to 8 days)
+#   after_freak_inflatable_gorilla_badly [freak_accidents/after_freak_inflatable_gorilla_badly.py]: grab_the_nearest_railing_and_shout on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # A giant inflatable advertising gorilla breaks free from a car showroom.

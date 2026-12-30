@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_work_self_assessment_form [work/after_work_self_assessment_form.py]: give_yourself_all_fives on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Self-Assessment Form
 
 EVENT = {

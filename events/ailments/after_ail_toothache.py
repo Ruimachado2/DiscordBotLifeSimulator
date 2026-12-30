@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   ail_toothache [ailments/toothache.py]: tie_it_to_a_door on a loss (in 2 to 8 days)
+# May book:
+#   then_ail_toothache [ailments/then_ail_toothache.py]: try_old_agnes_s_clove_remedy on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows ail_toothache, when "tie_it_to_a_door" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_ail_toothache",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "ail_toothache",
         "option": "tie_it_to_a_door",

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   geese_new_pupil [geese/new_pupil.py]: copy_its_homework on a loss (in 2 to 8 days)
+# May book:
+#   then_geese_new_pupil [geese/then_geese_new_pupil.py]: win_it_round_with_snacks on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows geese_new_pupil, when "copy_its_homework" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_geese_new_pupil",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "geese_new_pupil",
         "option": "copy_its_homework",

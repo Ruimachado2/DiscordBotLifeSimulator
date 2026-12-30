@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_youth_club [bureaucracy/council_youth_club.py]: speak_up_for_it on a win (in 2 to 8 days)
+# May book:
+#   then_council_youth_club [bureaucracy/then_council_youth_club.py]: donate_a_biscuit_supply on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_youth_club, when "speak_up_for_it" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_youth_club",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_youth_club",
         "option": "speak_up_for_it",

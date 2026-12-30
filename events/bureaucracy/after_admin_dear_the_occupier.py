@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   admin_dear_the_occupier [bureaucracy/dear_the_occupier.py]: write_back_sarcastically on a loss (in 2 to 8 days)
+# May book:
+#   then_admin_dear_the_occupier [bureaucracy/then_admin_dear_the_occupier.py]: explain_that_was_irony on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows admin_dear_the_occupier, when "write_back_sarcastically" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_admin_dear_the_occupier",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "admin_dear_the_occupier",
         "option": "write_back_sarcastically",

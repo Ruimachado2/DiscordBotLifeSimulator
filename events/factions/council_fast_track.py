@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_faction_council_fast_track [factions/after_faction_council_fast_track.py]: ask_about_that_old_fine on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Friendly visit: the council likes the character.
 
 EVENT = {

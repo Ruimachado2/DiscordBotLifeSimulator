@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   park_kite_weather [the_park/kite_weather.py]: find_its_owner on a loss (in 2 to 8 days)
+# May book:
+#   then_park_kite_weather [the_park/then_park_kite_weather.py]: make_them_a_new_tail on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows park_kite_weather, when "find_its_owner" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_park_kite_weather",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "park_kite_weather",
         "option": "find_its_owner",

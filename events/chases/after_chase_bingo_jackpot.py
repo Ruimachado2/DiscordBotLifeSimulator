@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   chase_bingo_jackpot [chases/bingo_jackpot.py]: become_the_caller on a loss (in 2 to 8 days)
+# May book:
+#   then_chase_bingo_jackpot [chases/then_chase_bingo_jackpot.py]: buy_a_round_of_teas on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows chase_bingo_jackpot, when "become_the_caller" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_chase_bingo_jackpot",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "chase_bingo_jackpot",
         "option": "become_the_caller",

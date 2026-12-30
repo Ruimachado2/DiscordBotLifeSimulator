@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   wait_eye_chart [waiting_rooms/eye_chart.py]: read_what_you_see on a loss (in 2 to 8 days)
+# May book:
+#   then_wait_eye_chart [waiting_rooms/then_wait_eye_chart.py]: cheat_with_a_smuggled_note on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows wait_eye_chart, when "read_what_you_see" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_wait_eye_chart",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "wait_eye_chart",
         "option": "read_what_you_see",

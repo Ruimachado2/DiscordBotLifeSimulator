@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_time_sandwich_yesterday [time_travel/after_time_sandwich_yesterday.py]: send_it_back on a win (in 2 to 8 days)
+# --- End of story links ---
+
 # Yesterday's Sandwich
 
 EVENT = {

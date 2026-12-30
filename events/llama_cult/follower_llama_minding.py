@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_llama_follower_minding [llama_cult/after_llama_follower_minding.py]: read_him_the_list on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Minding Bartholomew for an afternoon.
 
 EVENT = {

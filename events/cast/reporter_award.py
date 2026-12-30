@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_cast_reporter_award [cast/after_cast_reporter_award.py]: pocket_the_chips_and_leave on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Gary's cleverest trap: an award for honesty.
 
 EVENT = {

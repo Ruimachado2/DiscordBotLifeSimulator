@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_date_cinema_recliner_stuck [dating_disasters/after_date_cinema_recliner_stuck.py]: ask_the_woman_behind_to_swap on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Recliner
 
 EVENT = {

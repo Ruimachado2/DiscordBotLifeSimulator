@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_admin_council_tax_band_review [bureaucracy/after_admin_council_tax_band_review.py]: pretend_nobody_is_home on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Council Tax Band Review
 
 EVENT = {

@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_food_cake_rota [food_disasters/after_food_cake_rota.py]: buy_one_and_decant_it on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Cake Rota
 
 EVENT = {

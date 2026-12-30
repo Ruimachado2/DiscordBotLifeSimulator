@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_super_haunted_biscuit_tin [supernatural/after_super_haunted_biscuit_tin.py]: do_what_the_tin_says on a win (in 2 to 8 days)
+#   after_super_haunted_biscuit_tin_badly [supernatural/after_super_haunted_biscuit_tin_badly.py]: do_what_the_tin_says on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Biscuit Tin That Whispers

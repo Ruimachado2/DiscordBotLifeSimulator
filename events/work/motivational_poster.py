@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_work_motivational_poster [work/after_work_motivational_poster.py]: draw_a_moustache_on_the_lighthouse on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Motivational Poster
 
 EVENT = {

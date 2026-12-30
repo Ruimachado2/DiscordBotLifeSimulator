@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_post_pen_on_a_chain [post_office/after_post_pen_on_a_chain.py]: make_it_work on a loss (in 2 to 8 days)
+#   after_post_pen_on_a_chain_well [post_office/after_post_pen_on_a_chain_well.py]: make_it_work on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Pen on a Chain

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_runaway_wheelie_bin [freak_accidents/runaway_wheelie_bin.py]: step_calmly_aside on a win (in 2 to 8 days)
+# May book:
+#   then_freak_runaway_wheelie_bin [freak_accidents/then_freak_runaway_wheelie_bin.py]: return_it_to_its_owner on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_runaway_wheelie_bin, when "step_calmly_aside" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_runaway_wheelie_bin",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_runaway_wheelie_bin",
         "option": "step_calmly_aside",

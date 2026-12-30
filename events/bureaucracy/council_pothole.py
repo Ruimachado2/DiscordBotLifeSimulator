@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_council_pothole [bureaucracy/after_council_pothole.py]: fill_it_in_yourself on a loss (in 2 to 8 days)
+#   after_council_pothole_well [bureaucracy/after_council_pothole_well.py]: fill_it_in_yourself on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # The Council Pothole

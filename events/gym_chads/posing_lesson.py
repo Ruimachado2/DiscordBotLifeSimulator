@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_gym_chads_posing_lesson [gym_chads/after_gym_chads_posing_lesson.py]: let_them_oil_you_up on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Gym membership event: the chads teach the character to pose.
 
 EVENT = {

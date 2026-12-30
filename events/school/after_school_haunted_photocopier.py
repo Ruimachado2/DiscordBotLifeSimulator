@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   school_haunted_photocopier [school/haunted_photocopier.py]: sell_the_copies on a win (in 2 to 8 days)
+# May book:
+#   then_school_haunted_photocopier [school/then_school_haunted_photocopier.py]: launch_a_new_range on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows school_haunted_photocopier, when "sell_the_copies" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_school_haunted_photocopier",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "school_haunted_photocopier",
         "option": "sell_the_copies",

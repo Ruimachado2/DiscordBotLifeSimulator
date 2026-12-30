@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_work_stolen_lunch [work/after_work_stolen_lunch.py]: buy_a_tiny_padlock_for_your_tub on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Lunch Thief
 
 EVENT = {

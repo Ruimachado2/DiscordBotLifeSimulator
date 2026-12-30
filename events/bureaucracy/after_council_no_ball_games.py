@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   council_no_ball_games [bureaucracy/council_no_ball_games.py]: start_a_quiet_game_of_catch on a win (in 2 to 8 days)
+# May book:
+#   then_council_no_ball_games [bureaucracy/then_council_no_ball_games.py]: captain_a_team on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows council_no_ball_games, when "start_a_quiet_game_of_catch" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_council_no_ball_games",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "council_no_ball_games",
         "option": "start_a_quiet_game_of_catch",

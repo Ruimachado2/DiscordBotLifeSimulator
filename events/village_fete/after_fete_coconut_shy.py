@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   fete_coconut_shy [village_fete/coconut_shy.py]: inspect_the_posts on a win (in 2 to 8 days)
+# May book:
+#   then_fete_coconut_shy [village_fete/then_fete_coconut_shy.py]: take_the_coconut_and_go on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows fete_coconut_shy, when "inspect_the_posts" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_fete_coconut_shy",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "fete_coconut_shy",
         "option": "inspect_the_posts",

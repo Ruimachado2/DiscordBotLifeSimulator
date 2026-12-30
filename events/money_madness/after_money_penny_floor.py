@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   money_penny_floor [money_madness/penny_floor.py]: persuade_the_manager on a win (in 2 to 8 days)
+# May book:
+#   then_money_penny_floor [money_madness/then_money_penny_floor.py]: negotiate_for_him on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows money_penny_floor, when "persuade_the_manager" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_money_penny_floor",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "money_penny_floor",
         "option": "persuade_the_manager",

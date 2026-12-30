@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   celeb_mistaken_pop_star [celebrity_encounters/mistaken_for_pop_star.py]: tell_the_truth on a loss (in 2 to 8 days)
+# May book:
+#   then_celeb_mistaken_pop_star [celebrity_encounters/then_celeb_mistaken_pop_star.py]: slip_out_the_back_in_a_plain_hat on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows celeb_mistaken_pop_star, when "tell_the_truth" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_celeb_mistaken_pop_star",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "celeb_mistaken_pop_star",
         "option": "tell_the_truth",

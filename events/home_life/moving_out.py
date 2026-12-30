@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_home_moving_out [home_life/after_home_moving_out.py]: move_into_the_shed on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Flying the Nest
 # Once you're an adult, your parents start hinting. Moving out means
 # paying rent every day from now on.

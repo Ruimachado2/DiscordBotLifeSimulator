@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_travel_luggage_better_life [travel_mishaps/after_travel_luggage_better_life.py]: send_it_a_heartfelt_message on a win (in 2 to 8 days)
+#   after_travel_luggage_better_life_badly [travel_mishaps/after_travel_luggage_better_life_badly.py]: send_it_a_heartfelt_message on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # The Luggage Living Its Best Life

@@ -1,6 +1,7 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # May book:
 #   after_freak_bouncy_castle_launch [freak_accidents/after_freak_bouncy_castle_launch.py]: throw_a_rope_to_the_vicar on a win (in 2 to 8 days)
+#   after_freak_bouncy_castle_launch_badly [freak_accidents/after_freak_bouncy_castle_launch_badly.py]: throw_a_rope_to_the_vicar on a loss (in 2 to 8 days)
 # --- End of story links ---
 
 # A bouncy castle at a summer fete comes loose with you inside.

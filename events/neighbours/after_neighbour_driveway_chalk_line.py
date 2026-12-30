@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   neighbour_driveway_chalk_line [neighbours/driveway_chalk_line.py]: draw_your_own_line_slightly_wider on a loss (in 2 to 8 days)
+# May book:
+#   then_neighbour_driveway_chalk_line [neighbours/then_neighbour_driveway_chalk_line.py]: draw_a_hopscotch_over_everything on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows neighbour_driveway_chalk_line, when "draw_your_own_line_slightly_wider" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_neighbour_driveway_chalk_line",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "neighbour_driveway_chalk_line",
         "option": "draw_your_own_line_slightly_wider",

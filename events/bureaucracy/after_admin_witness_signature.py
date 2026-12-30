@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   admin_witness_signature [bureaucracy/witness_signature.py]: ask_the_soup_van_woman on a win (in 2 to 8 days)
+# May book:
+#   then_admin_witness_signature [bureaucracy/then_admin_witness_signature.py]: mind_the_van_while_she_cooks on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows admin_witness_signature, when "ask_the_soup_van_woman" went well.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_admin_witness_signature",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "admin_witness_signature",
         "option": "ask_the_soup_van_woman",

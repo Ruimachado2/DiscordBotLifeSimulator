@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_goose_lodger_bills [goose_lodger/after_goose_lodger_bills.py]: send_everything_back on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The goose lodger has been spending.
 
 EVENT = {

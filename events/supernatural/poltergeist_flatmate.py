@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_super_poltergeist_flatmate [supernatural/after_super_poltergeist_flatmate.py]: buy_it_its_own_milk on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The Flatmate Nobody Can See
 
 EVENT = {

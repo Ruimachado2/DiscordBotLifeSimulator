@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_goose_lodger_fridge [goose_lodger/after_goose_lodger_fridge.py]: fit_a_lock_to_the_fridge on a win (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # The goose lodger eats the food.
 
 EVENT = {

@@ -1,6 +1,8 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
 #   freak_wobbly_manhole [freak_accidents/wobbly_manhole.py]: keep_spinning_and_make_it_a_dance on a loss (in 2 to 8 days)
+# May book:
+#   then_freak_wobbly_manhole [freak_accidents/then_freak_wobbly_manhole.py]: write_back on a win (in 2 to 8 days)
 # --- End of story links ---
 
 # Follows freak_wobbly_manhole, when "keep_spinning_and_make_it_a_dance" went badly.
@@ -9,6 +11,7 @@ EVENT = {
     "id": "after_freak_wobbly_manhole",
     "followup_only": True,
     "once": True,
+    "can_wait": True,
     "after": {
         "event": "freak_wobbly_manhole",
         "option": "keep_spinning_and_make_it_a_dance",

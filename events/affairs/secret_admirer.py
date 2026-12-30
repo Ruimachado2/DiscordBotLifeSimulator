@@ -1,3 +1,8 @@
+# --- Story links (written by writer_tools.story_links: don't edit) ---
+# May book:
+#   after_affair_secret_admirer [affairs/after_affair_secret_admirer.py]: bin_it on a loss (in 2 to 8 days), if its conditions hold
+# --- End of story links ---
+
 # Someone has been leaving notes
 
 EVENT = {
