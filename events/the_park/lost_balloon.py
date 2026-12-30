@@ -14,7 +14,7 @@ EVENT = {
             "mild_success": "You get it, though it's lost some air.",
             "mild_failure": "You get halfway and have a think.",
             "failure": "The crab pops as you touch it.",
-            "critical_failure": "You're stuck, and the crying child is now trying to cheer you up.",
+            "critical_failure": "The branch gives way, a very long way up. The crab is fine.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "fitness": "+S"},
             "failure_effects": {"health": "-S"},

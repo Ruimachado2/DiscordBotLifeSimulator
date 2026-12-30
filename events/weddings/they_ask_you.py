@@ -43,7 +43,7 @@ EVENT = {
             "label": "Ask them back",
             "description": "A double proposal.",
             "critical_success": "You both had rings. You both cry. The wedding has twice as much of everything.",
-            "success": "You kneel on the other half of the tea towel and you're married by spring, or near it.",
+            "success": "You kneel on the other half of the tea towel and you're married within weeks.",
             "mild_success": "It gets confusing about who's saying yes, but you end up married.",
             "mild_failure": "They think you're mocking them.",
             "failure": "The two of you bump heads kneeling down, and the evening ends with frozen peas.",

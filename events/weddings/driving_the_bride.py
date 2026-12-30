@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Ask an old hand to coach you",
             "description": "Free, for cake.",
-            "critical_success": "Your coach is an ex rally driver. You pass, and take the corners beautifully.",
+            "critical_success": "Your coach is an ex-rally driver. You pass, and take the corners beautifully.",
             "success": "You pass after many evenings in the supermarket car park.",
             "mild_success": "You pass, though your coach now has a twitch.",
             "mild_failure": "You never get out of second gear.",
@@ -56,7 +56,7 @@ EVENT = {
             },
         },
         {
-            "label": "Pull the car by tandem",
+            "label": "Tow them by tandem",
             "description": "Think sideways.",
             "critical_success": "The photographs go round the world. The couple have never been happier.",
             "success": "You pedal them there on a trailer in great style.",

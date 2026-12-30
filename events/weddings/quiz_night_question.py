@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Make it the big one",
             "description": "'Will you marry me?'",
-            "critical_success": "They write YES in letters that fill the sheet, the pub erupts and the wedding party is held on the same spot.",
+            "critical_success": "They write YES in letters that fill the sheet, the pub erupts and the wedding party is later held on the very same spot.",
             "success": "They write yes and underline it twice. You're married by the next quiz season.",
             "mild_success": "They write 'oh go on then', which the quizmaster accepts. You're married.",
             "mild_failure": "They're at the bar for question ten.",

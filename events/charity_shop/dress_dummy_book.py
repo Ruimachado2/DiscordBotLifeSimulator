@@ -3,7 +3,7 @@
 EVENT = {
     "id": "thrift_annotated_cookbook",
     "title": "The Scribbled Cookbook",
-    "description": "A cookbook on the shelf is crammed with pencil notes: 'NO', 'better with ginger', and on page sixty, 'never again, not after Gerald'.",
+    "description": "A cookbook on the shelf is crammed with pencil notes: 'NO', 'better with ginger', and on page sixty, 'never again, not after Norman'.",
     "options": [
         {
             "label": "Cook the page with all the ticks",
@@ -13,7 +13,7 @@ EVENT = {
             "mild_success": "Very nice with more ginger.",
             "mild_failure": "The pencil didn't allow for your oven.",
             "failure": "The pan is beyond saving.",
-            "critical_failure": "The smoke brings the neighbours out, and not for a taste.",
+            "critical_failure": "The pan catches fire, and the smoke brings the neighbours out, and not for a taste.",
             "effects": {
                 "happiness": "+M",
                 "intelligence": "+S",
@@ -41,7 +41,7 @@ EVENT = {
         },
         {
             "label": "Try page sixty",
-            "description": "What could Gerald have done?",
+            "description": "What could Norman have done?",
             "critical_success": "It's a triumph. Whatever went wrong before, it wasn't the recipe.",
             "success": "Rich, strange and worth it.",
             "mild_success": "Edible, with a feeling of being watched.",
@@ -77,7 +77,7 @@ EVENT = {
                 "stress": "+S",
             },
             "money_gained": {
-                "critical_success": "+M",
+                "critical_success": "+S",
             },
             "money_lost": {
                 "failure": "-XS",
@@ -89,10 +89,10 @@ EVENT = {
         {
             "label": "Put it back",
             "description": "Some things are private.",
-            "critical_success": "The volunteer is so pleased you left it that she gives you a teapot worth a surprising amount, which you sell.",
+            "critical_success": "The volunteer is so pleased you left it that she gives you an old teapot worth a bit, which you sell.",
             "success": "You leave the secrets where they are.",
-            "mild_success": "You wonder about Gerald on the way out.",
-            "mild_failure": "You can't stop wondering about Gerald.",
+            "mild_success": "You wonder about Norman on the way out.",
+            "mild_failure": "You can't stop wondering about Norman.",
             "failure": "You go back for it and it's gone.",
             "critical_failure": "You dream of nothing but ginger for a week.",
             "effects": {
@@ -102,7 +102,7 @@ EVENT = {
                 "stress": "+S",
             },
             "money_gained": {
-                "critical_success": "+M",
+                "critical_success": "+S",
             },
             "difficulty": "easy",
         },

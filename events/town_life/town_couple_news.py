@@ -11,7 +11,7 @@ EVENT = {
             "label": "Tell everyone",
             "description": "Every last chip.",
             "critical_success": "Your account is so lovely that the couple overhear and are thrilled.",
-            "success": "You're the most popular person in the queue.",
+            "success": "You're the most popular person in the chip shop queue.",
             "mild_success": "The queue is mildly interested.",
             "mild_failure": "You get the vinegar wrong and are corrected.",
             "failure": "It gets back to them, with extras.",
@@ -19,7 +19,11 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"social": "-M"},
-            "standing": {"success": {"neighbours": "+1"}, "critical_failure": {"neighbours": "-2"}},
+            "standing": {
+                "critical_success": {"neighbours": "+1"},
+                "success": {"neighbours": "+1"},
+                "critical_failure": {"neighbours": "-2"},
+            },
         },
         {
             "label": "Keep it to yourself",

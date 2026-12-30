@@ -8,7 +8,7 @@ EVENT = {
         {
             "label": "Live in the frozen aisle",
             "description": "Browse the peas. Slowly.",
-            "critical_success": "The shopkeeper enjoys the company, gives you a free lolly and a shift of pay for minding the till.",
+            "critical_success": "The shopkeeper enjoys the company, gives you a free lolly and pays you to mind the till.",
             "success": "A blissful, chilly afternoon among the fish fingers.",
             "mild_success": "You get twenty minutes before the looks start.",
             "mild_failure": "You're asked to buy something or go.",
@@ -47,8 +47,8 @@ EVENT = {
                 "health": "-XS",
             },
             "money_gained": {
-                "critical_success": "+L",
-                "success": "+M",
+                "critical_success": "+M",
+                "success": "+S",
                 "mild_success": "+XS",
             },
             "checks": {

@@ -28,20 +28,6 @@ EVENT = {
             },
             {
                 "event": "rel_little_blue_line",
-                "option": "start_a_list_of_names",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "tell_the_whole_barbecue",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "take_it_one_day_at_a_time",
-                "outcome": "win",
                 "within_days": 84,
             },
             {
@@ -80,7 +66,7 @@ EVENT = {
             "mild_success": "You flag first.",
             "mild_failure": "You fall asleep, and they draw on you.",
             "failure": "Everyone is dreadful in the morning.",
-            "critical_failure": "The teacher, the dog next door and the whole street all hear about it.",
+            "critical_failure": "Next door hear every word of it, and have views.",
             "standing": {
                 "critical_failure": {
                     "neighbours": "-1",

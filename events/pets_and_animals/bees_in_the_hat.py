@@ -13,7 +13,7 @@ EVENT = {
             "mild_success": "She takes most of them.",
             "mild_failure": "She can't come until Friday.",
             "failure": "The number is for a man who only keeps one bee.",
-            "critical_failure": "You ring the wrong card and are billed by a magician.",
+            "critical_failure": "You ring the wrong card and are billed by a chimney sweep.",
             "effects": {
                 "happiness": "+S",
                 "stress": "-S",
@@ -22,7 +22,7 @@ EVENT = {
                 "stress": "+M",
             },
             "money_gained": {
-                "critical_success": "+M",
+                "critical_success": "+S",
             },
             "money_lost": {
                 "critical_failure": "-S",

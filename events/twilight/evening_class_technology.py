@@ -55,7 +55,7 @@ EVENT = {
         },
         {
             "label": "Walk round to the chair's house",
-            "description": "Attend in person, from inside the frame.",
+            "description": "Appear on the screen beside them.",
             "critical_success": "You arrive with cake and the others are so jealous they cancel the software for good.",
             "success": "You join from the chair's sofa with a nice cup of tea.",
             "mild_success": "You arrive for the last five minutes.",

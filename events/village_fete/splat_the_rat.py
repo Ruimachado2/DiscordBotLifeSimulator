@@ -58,7 +58,7 @@ EVENT = {
             "mild_success": "You learn half the trick.",
             "mild_failure": "It's just a sock.",
             "failure": "The man says you've upset Reginald.",
-            "critical_failure": "Reginald comes apart in your hands and there's a short, awful silence.",
+            "critical_failure": "The rat, whose name turns out to be Reginald, comes apart in your hands and there's a short, awful silence.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M"},
             "failure_effects": {"social": "-S"},

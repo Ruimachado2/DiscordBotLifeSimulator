@@ -41,7 +41,7 @@ EVENT = {
             "mild_success": "A short chat follows.",
             "mild_failure": "'I wanted strawberry.'",
             "failure": "It gets stuck in their teeth and it's your fault.",
-            "critical_failure": "The old timer says they're the same age as you, and is deeply offended.",
+            "critical_failure": "The old timer says they're not old at all, and is deeply offended.",
             "checks": {"social": 1},
             "effects": {"social": "+S", "intelligence": "+S"},
             "failure_effects": {"social": "-S"},

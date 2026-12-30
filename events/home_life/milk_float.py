@@ -56,6 +56,9 @@ EVENT = {
                 "critical_success": {
                     "neighbours": "+1",
                 },
+                "critical_failure": {
+                    "neighbours": "-2",
+                },
             },
         },
         {
@@ -63,10 +66,10 @@ EVENT = {
             "description": "Many hands.",
             "critical_success": "He's brilliant at it and asks for nothing but a chocolate milk.",
             "success": "You get it done in half the time.",
-            "mild_success": "He drinks some of the profits.",
+            "mild_success": "He drinks some of the stock.",
             "mild_failure": "He goes home after one bottle.",
             "failure": "He hides the yoghurt.",
-            "critical_failure": "He tells Mum you made him carry everything.",
+            "critical_failure": "He tells the whole family you made him carry everything.",
             "effects": {
                 "social": "+S",
                 "happiness": "+S",
@@ -87,6 +90,11 @@ EVENT = {
             "critical_failure": "The whole street thinks you said yes and is waiting for their milk.",
             "effects": {
                 "stress": "-S",
+            },
+            "standing": {
+                "critical_failure": {
+                    "neighbours": "-1",
+                },
             },
             "difficulty": "easy",
         },

@@ -3,6 +3,7 @@
 EVENT = {
     "id": "neighbour_snow_shovel",
     "stages": ["teen", "young_adult", "adult", "senior"],
+    "season": "winter",
     "title": "First Frost",
     "description": "The pavement's gone glassy overnight and the whole street is edging along it like crabs. There's one bag of grit, outside your door, and no note.",
     "options": [
@@ -45,6 +46,7 @@ EVENT = {
             "checks": {"fitness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"health": "-M"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
     ],
 }

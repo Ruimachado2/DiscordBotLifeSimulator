@@ -55,7 +55,7 @@ EVENT = {
             "mild_success": "You get as far as the stairs.",
             "mild_failure": "The warden is on the stairs.",
             "failure": "You're fined for being inside during an alarm.",
-            "critical_failure": "There really was a fire, a tiny one, and you're carried out in your pants.",
+            "critical_failure": "There really was a tiny fire. You're carried out in your pants, and then fined.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-M"},
             "conduct": "shifty",

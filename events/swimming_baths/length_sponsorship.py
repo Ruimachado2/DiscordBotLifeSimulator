@@ -92,11 +92,11 @@ EVENT = {
         {
             "label": "Quietly pay your own pledge",
             "description": "Call it even.",
-            "critical_success": "The manager is so touched he gives you a month of free swims and most of the money back.",
+            "critical_success": "The manager is so touched he gives you a month of free swims and some of the money back.",
             "success": "Honour is satisfied and you stay dry.",
             "mild_success": "You feel only a little sheepish.",
             "mild_failure": "They put your name under 'did not swim'.",
-            "failure": "You overpay by a lot.",
+            "failure": "You overpay, and there's no asking for it back.",
             "critical_failure": "You're photographed handing over money in your coat and labelled 'Splash Cheat'.",
             "effects": {
                 "stress": "-S",
@@ -107,6 +107,9 @@ EVENT = {
             },
             "money_gained": {
                 "critical_success": "+XS",
+            },
+            "money_lost": {
+                "failure": "-S",
             },
             "difficulty": "easy",
         },

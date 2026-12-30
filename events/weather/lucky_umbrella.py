@@ -85,7 +85,7 @@ EVENT = {
             "mild_success": "It eases off eventually.",
             "mild_failure": "It rains until closing.",
             "failure": "They close and you're put out in the worst of it.",
-            "critical_failure": "You wait, drink five teas and then can't find your purse's contents.",
+            "critical_failure": "You wait, drink five teas and are charged a shocking price for every one.",
             "effects": {
                 "stress": "-S",
                 "money": "-XS",

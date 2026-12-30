@@ -15,7 +15,7 @@ EVENT = {
             "mild_success": "Most of a page.",
             "mild_failure": "You can't think of anything but what you had for tea.",
             "failure": "{friend} reads it over your shoulder.",
-            "critical_failure": "You bury your homework by mistake.",
+            "critical_failure": "You bury your door key by mistake.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "intelligence": "+S"},
             "failure_effects": {"happiness": "-S"},

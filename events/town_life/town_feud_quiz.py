@@ -15,7 +15,7 @@ EVENT = {
             "mild_success": "You pick one, and it's mostly accepted.",
             "mild_failure": "The loser wants a second round, and a third.",
             "failure": "The loser says you have no palate.",
-            "critical_failure": "You spit it out. It was the winner's.",
+            "critical_failure": "You spit out the first mouthful, in front of its maker and the whole crowd.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+S", "intelligence": "+XS"},
             "failure_effects": {"social": "-S"},

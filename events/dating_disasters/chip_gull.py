@@ -40,7 +40,7 @@ EVENT = {
             "mild_success": "The gull takes the lot, but they let you have the scraps and their company from then on.",
             "mild_failure": "The gull takes your chips, then theirs for afters.",
             "failure": "The gull ignores your offering on principle.",
-            "critical_failure": "You throw the chips and hit them.",
+            "critical_failure": "You fling the chips at the gull and hit your bench companion instead.",
             "sets": {
                 "partner": "dating",
                 "flags": ["mood_in_love"],
@@ -78,7 +78,7 @@ EVENT = {
             "success": "Finished before the gull could plan.",
             "mild_success": "You finish them, hiccuping.",
             "mild_failure": "You burn your mouth and drop half.",
-            "failure": "You inhale a scraper of a chip and cough all the way home.",
+            "failure": "You inhale a crispy bit and cough all the way home.",
             "critical_failure": "You get hiccups that last until Sunday.",
             "effects": {
                 "health": "-XS",

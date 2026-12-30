@@ -18,7 +18,7 @@ EVENT = {
             "mild_success": "You're married, though the witnesses were in a hurry and one signed as 'Parking'.",
             "mild_failure": "You get to the desk without any identification and the slot passes.",
             "failure": "{partner} rings their mum from the steps, and their mum says absolutely not without a hat. You go home.",
-            "critical_failure": "You marry the wrong appointment into the slot and spend all afternoon undoing somebody else's paperwork.",
+            "critical_failure": "You sit down in somebody else's appointment and spend all afternoon undoing their paperwork.",
             "sets": {
                 "partner": "married",
             },

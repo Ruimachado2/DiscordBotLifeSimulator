@@ -8,7 +8,7 @@ EVENT = {
         {
             "label": "Accept the glove",
             "description": "Politely.",
-            "critical_success": "Next morning there's a whole bag of coins beside its twin. You don't ask questions.",
+            "critical_success": "Next morning the other glove is on the step, stuffed with coins. You don't ask questions.",
             "success": "The fox bows slightly and trots off, pleased.",
             "mild_success": "It lets you have the glove for a minute.",
             "mild_failure": "It takes the glove back, offended by your tone.",
@@ -18,7 +18,7 @@ EVENT = {
                 "happiness": "+M",
             },
             "money_gained": {
-                "critical_success": "+M",
+                "critical_success": "+S",
             },
             "standing": {
                 "critical_failure": {
@@ -48,7 +48,7 @@ EVENT = {
         {
             "label": "Follow it",
             "description": "In your socks.",
-            "critical_success": "It leads you to a lost purse, a lovely view and a patch of wild strawberries.",
+            "critical_success": "It leads you to an ancient purse nobody is coming back for, a lovely view and a patch of wild strawberries.",
             "success": "You have a brisk, magical walk round the back of everything.",
             "mild_success": "You follow it as far as the recycling centre.",
             "mild_failure": "It loses you at the first hedge.",

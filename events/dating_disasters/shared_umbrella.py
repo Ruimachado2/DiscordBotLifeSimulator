@@ -42,6 +42,10 @@ EVENT = {
             "failure": "You catch a sniffle and lose a perfectly good umbrella.",
             "critical_failure": "They hand it straight to their friend, who has been waiting in a car.",
             "conduct": "kind",
+            "money_lost": {
+                "failure": "-XS",
+                "critical_failure": "-XS",
+            },
             "effects": {
                 "happiness": "+M",
             },

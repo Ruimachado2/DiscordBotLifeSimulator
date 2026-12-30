@@ -27,7 +27,7 @@ EVENT = {
             "success": "A sociable hour.",
             "mild_success": "A sociable, slow hour.",
             "mild_failure": "You give the wrong change and make it up.",
-            "failure": "You tell one about another.",
+            "failure": "You tell one customer another's business.",
             "critical_failure": "The queue turns on you as one.",
             "checks": {"social": 1},
             "effects": {"social": "+M"},

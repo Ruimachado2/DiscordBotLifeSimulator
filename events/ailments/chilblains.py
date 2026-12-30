@@ -30,7 +30,7 @@ EVENT = {
             "mild_success": "One sock and a sort of mitten.",
             "mild_failure": "You run out of wool at the heel.",
             "failure": "You sit on the needle.",
-            "critical_failure": "The wool was borrowed, and its owner has been knitting that jumper for a year.",
+            "critical_failure": "You unravel a jumper for the wool, and it turns out to be somebody's year of knitting. They want paying.",
             "effects": {
                 "happiness": "+M",
                 "intelligence": "+XS",
@@ -55,7 +55,7 @@ EVENT = {
             "critical_success": "Your stamping turns into a dance that lifts your whole week.",
             "success": "The blood flows and the itch goes.",
             "mild_success": "It helps while you're doing it.",
-            "mild_failure": "The person downstairs bangs on the ceiling.",
+            "mild_failure": "Somebody bangs on the wall and asks you to stop.",
             "failure": "You stamp on a plug.",
             "critical_failure": "You go through a floorboard up to the knee.",
             "effects": {
@@ -73,7 +73,7 @@ EVENT = {
             },
         },
         {
-            "label": "Sit with them near the fire",
+            "label": "Toast them by the fire",
             "description": "Very near.",
             "critical_success": "You doze in glorious warmth and wake cured, with a coin in your slipper.",
             "success": "Toasty and content.",

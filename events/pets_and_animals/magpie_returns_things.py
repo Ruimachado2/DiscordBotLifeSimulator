@@ -13,7 +13,7 @@ EVENT = {
             "mild_success": "It takes the spoon and leaves half a button.",
             "mild_failure": "It takes the spoon and that's that.",
             "failure": "It comes back for the rest of the set.",
-            "critical_failure": "It trades your spoon to someone else and you're accused of starting it.",
+            "critical_failure": "It trades your spoon to someone else you're accused of starting it, and you pay to settle the matter.",
             "effects": {
                 "happiness": "+S",
             },
@@ -46,7 +46,7 @@ EVENT = {
                 "stress": "+S",
             },
             "money_gained": {
-                "critical_success": "+M",
+                "critical_success": "+S",
             },
             "checks": {
                 "intelligence": 1,
@@ -70,7 +70,7 @@ EVENT = {
                 "health": "-L",
             },
             "money_gained": {
-                "critical_success": "+L",
+                "critical_success": "+M",
             },
             "money_lost": {
                 "critical_failure": "-M",

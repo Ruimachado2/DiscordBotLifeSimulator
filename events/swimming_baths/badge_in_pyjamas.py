@@ -57,7 +57,7 @@ EVENT = {
         {
             "label": "Sew the badge on anyway",
             "description": "Who's checking?",
-            "critical_success": "Nobody checks, and the badge is so convincing that you're offered free swims and pocket money for helping out.",
+            "critical_success": "Nobody checks, and the badge is so convincing that you're offered free swims and a bit of cash for helping out.",
             "success": "It looks very well on the towel.",
             "mild_success": "The stitching is crooked.",
             "mild_failure": "You sew it to your own trouser leg.",

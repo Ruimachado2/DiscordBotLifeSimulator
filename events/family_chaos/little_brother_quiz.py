@@ -8,7 +8,7 @@ EVENT = {
     },
     "weight": 4,
     "title": "Little Brother's Road Signs",
-    "description": "Your little brother has made flash cards of road signs, drawn from memory. He insists you learn to drive with him as your examiner of theory.",
+    "description": "Your little brother has made flash cards of road signs, drawn from memory. He insists you learn to drive, with him as your theory examiner.",
     "options": [
         {
             "label": "Study his cards",

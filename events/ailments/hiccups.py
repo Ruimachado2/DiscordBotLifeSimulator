@@ -69,7 +69,7 @@ EVENT = {
             "label": "Carry on as normal",
             "description": "Own it.",
             "critical_success": "Your hiccups fall into a rhythm that a passing busker pays you to keep up.",
-            "success": "People find it charming and they stop by teatime.",
+            "success": "People find it charming, and the hiccups stop by teatime.",
             "mild_success": "They're gone by bedtime.",
             "mild_failure": "You hiccup through a whole telephone call.",
             "failure": "You hiccup all night and get no sleep.",

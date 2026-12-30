@@ -19,6 +19,7 @@ EVENT = {
             "effects": {"happiness": "+L", "money": "-S"},
             "money_gained": {"critical_success": "+XL", "success": "+XS"},
             "money_lost": {"critical_failure": "-M"},
+            "standing": {"critical_success": {"council": "+1"}},
         },
         {
             "label": "Haggle him down",

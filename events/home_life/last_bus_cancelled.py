@@ -42,7 +42,7 @@ EVENT = {
         {
             "label": "Campaign for the bus",
             "description": "Placards at dawn.",
-            "critical_success": "The number nine returns with your name on the front.",
+            "critical_success": "The number nine returns with your name on the front, to the council's great annoyance.",
             "success": "The bus comes back on alternate days.",
             "mild_success": "A minibus appears on Fridays.",
             "mild_failure": "The council writes back with a leaflet.",

@@ -78,7 +78,7 @@ EVENT = {
         {
             "label": "Stay on the waiting list",
             "description": "There's dignity in it.",
-            "critical_success": "The list moves for a happy reason, for once: two members move in together and bring a double pudding to your door.",
+            "critical_success": "The list moves for a happy reason, for once: a member runs off to get married and leaves you her best pudding basin.",
             "success": "A member sends you the leftovers to keep you keen.",
             "mild_success": "You move from fourth to third.",
             "mild_failure": "Nothing moves.",

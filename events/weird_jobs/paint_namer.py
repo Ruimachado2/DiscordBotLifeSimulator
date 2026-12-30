@@ -50,7 +50,7 @@ EVENT = {
             "label": "Ask a passer-by",
             "description": "Outsource the genius.",
             "critical_success": "The passer-by is a retired poet who does all forty for a sausage roll and insists you keep the fee.",
-            "success": "A man at the bus stop gives you some crackers.",
+            "success": "A man at the bus stop gives you some real crackers, and the company buys them.",
             "mild_success": "You get three names and a long story about his hip.",
             "mild_failure": "He only suggests the names of racehorses.",
             "failure": "He takes the squares and walks off.",

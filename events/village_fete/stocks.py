@@ -4,7 +4,7 @@ EVENT = {
     "id": "fete_wet_sponge_volunteer",
     "stages": ["young_adult", "adult"],
     "title": "Target Wanted",
-    "description": "The sponge stocks are short of a face. The organiser looks at yours for a long time and says, 'That'll do nicely.'",
+    "description": "The sponge-throwing stocks are short of a face. The organiser looks at yours for a long time and says, 'That'll do nicely.'",
     "options": [
         {
             "label": "Climb in",
@@ -18,7 +18,7 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"health": "-S"},
-            "standing": {"success": {"neighbours": "+1"}},
+            "standing": {"critical_success": {"neighbours": "+1"}, "success": {"neighbours": "+1"}},
             "conduct": "kind",
         },
         {
@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "Somebody else gets damp.",
             "mild_failure": "Your nominee refuses.",
             "failure": "Your nominee nominates you back, with feeling.",
-            "critical_failure": "You're dunked, unpaid, in your good clothes.",
+            "critical_failure": "You end up in the stocks after all, in your good clothes.",
             "checks": {"social": 1},
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"social": "-S", "happiness": "-S"},

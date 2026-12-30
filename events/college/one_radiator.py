@@ -5,7 +5,7 @@ EVENT = {
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
     "title": "The One Working Radiator",
-    "description": "The flat has five radiators and one of them works. It is in the hall. It is January. Your flatmates have already begun to form camps around it.",
+    "description": "The flat has five radiators and one of them works. It is in the hall. It is freezing. Your flatmates have already begun to form camps around it.",
     "options": [
         {
             "label": "Draw up a rota",
@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "He says he'll send someone.",
             "mild_failure": "He says to put on a jumper.",
             "failure": "He charges you for the call-out.",
-            "critical_failure": "He decides to inspect the whole flat and finds the thing in the fridge.",
+            "critical_failure": "He decides to inspect the whole flat finds the thing in the fridge and bills you for it.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+M"},
             "money_gained": {"critical_success": "+M"},

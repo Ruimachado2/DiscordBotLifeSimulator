@@ -51,7 +51,7 @@ EVENT = {
             "critical_success": "They fall silent, then embrace. You should charge for this.",
             "success": "They think about it, and soften.",
             "mild_success": "They think about it.",
-            "mild_failure": "'It IS about the deckchair,' they say together.",
+            "mild_failure": "They both point at the deckchair. It IS about the deckchair.",
             "failure": "You're told to mind your own business.",
             "critical_failure": "You're proved wrong by a second, worse deckchair argument.",
             "checks": {"intelligence": 1, "social": 1},

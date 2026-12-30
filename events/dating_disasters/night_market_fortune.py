@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Show them yours",
             "description": "It's only polite.",
-            "critical_success": "Theirs says THIS ONE. You buy the whole stall out in celebration and never look back.",
+            "critical_success": "Theirs says THIS ONE. The stallholder throws in free noodles to celebrate, and you never look back.",
             "success": "Theirs says ABOUT TIME. You're an item before the lanterns are out.",
             "mild_success": "Theirs says GO ON THEN, so they do. You're seeing each other.",
             "mild_failure": "Theirs is about lucky numbers.",
@@ -86,7 +86,7 @@ EVENT = {
             "mild_success": "A quiet, curious night.",
             "mild_failure": "You wonder about it all evening.",
             "failure": "You wonder about it all week.",
-            "critical_failure": "The biscuit goes through the wash and takes your best trousers with it.",
+            "critical_failure": "The biscuit goes through the wash in your best trousers, and you find crumbs for ever.",
             "effects": {
                 "stress": "-S",
             },

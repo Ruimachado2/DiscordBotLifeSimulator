@@ -31,7 +31,7 @@ EVENT = {
             },
             "conduct": "kind",
             "effects": {
-                "happiness": "+XL",
+                "happiness": "+L",
                 "stress": "+M",
                 "money": "-S",
             },

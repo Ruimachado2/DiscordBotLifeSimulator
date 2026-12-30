@@ -3,7 +3,7 @@
 EVENT = {
     "id": "wait_self_check_in",
     "title": "The Check-In Screen",
-    "description": "A screen has replaced the receptionist. It wants your date of birth, and it offers years that end before you were born.",
+    "description": "A screen has replaced the receptionist. It wants your date of birth, and the list of years stops before you were born.",
     "options": [
         {
             "label": "Tap it firmly",

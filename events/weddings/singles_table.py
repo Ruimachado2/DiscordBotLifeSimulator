@@ -32,7 +32,7 @@ EVENT = {
             },
         },
         {
-            "label": "Ask your neighbour about themselves",
+            "label": "Ask the person next to you about themselves",
             "description": "And then listen.",
             "critical_success": "Nobody has listened to them properly in years. They can't stop smiling, and soon neither can you. You're together.",
             "success": "They have a marvellous story about a canal. The next instalment is over supper, and you're seeing each other.",

@@ -28,13 +28,13 @@ EVENT = {
             "mild_success": "One person joins, and wants milk.",
             "mild_failure": "The pin goes in your thumb.",
             "failure": "Your badge is read as a rude remark.",
-            "critical_failure": "The kettle you brought along blows the fuses for the whole street.",
+            "critical_failure": "You plug in a kettle to back up your badge and blow the fuses for the whole street.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "money": "-XS"},
             "failure_effects": {"happiness": "-S"},
             "standing": {
                 "critical_success": {"neighbours": "+1"},
-                "critical_failure": {"neighbours": "-1"},
+                "critical_failure": {"neighbours": "-2"},
             },
         },
         {

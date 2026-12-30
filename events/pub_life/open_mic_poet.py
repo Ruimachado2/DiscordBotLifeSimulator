@@ -59,7 +59,6 @@ EVENT = {
             "critical_failure": "You set the menu alight on the candle.",
             "effects": {"stress": "-S"},
             "failure_effects": {"social": "-S", "stress": "+S"},
-            "money_gained": {"critical_success": "+XS"},
         },
     ],
 }

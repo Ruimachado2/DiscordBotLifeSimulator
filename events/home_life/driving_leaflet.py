@@ -38,7 +38,7 @@ EVENT = {
             "label": "Ask if they've really seen worse",
             "description": "Test the claim.",
             "critical_success": "The instructor tells you every tale and teaches you for biscuits until you pass.",
-            "success": "You get on famously, and pass by summer.",
+            "success": "You get on famously, and pass in no time.",
             "mild_success": "You pass, and end up in one of the tales.",
             "mild_failure": "You haven't the nerve after hearing them.",
             "failure": "You're now the worst they've seen.",
@@ -59,10 +59,13 @@ EVENT = {
             },
         },
         {
-            "label": "Practise on a ride-on mower",
+            "label": "Practise on a borrowed mower",
             "description": "Start slow.",
             "critical_success": "Your lawn stripes win admiration up and down the road.",
             "standing": {
+                "critical_success": {
+                    "neighbours": "+1",
+                },
                 "critical_failure": {
                     "neighbours": "-2",
                 },

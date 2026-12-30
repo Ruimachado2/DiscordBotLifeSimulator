@@ -32,7 +32,7 @@ EVENT = {
             "success": "It's judged the most useful thing in the box.",
             "mild_success": "They accept a shortened version.",
             "mild_failure": "The pen runs out at the most important bit.",
-            "failure": "A goose takes the letter and, I'm afraid, your sandwich.",
+            "failure": "A goose takes the letter, and your sandwich with it.",
             "critical_failure": "The geese learn every word you wrote and they are not flattered.",
             "effects": {
                 "stress": "-S",
@@ -82,7 +82,7 @@ EVENT = {
         {
             "label": "Slip in a biscuit",
             "description": "For science.",
-            "critical_success": "The librarian finds it so funny that she lets you off every fine you've ever had and adds a fiver from the jar.",
+            "critical_success": "The librarian finds it so funny that she slips you a fiver from the biscuit jar.",
             "success": "Nobody notices, and you walk home grinning.",
             "mild_success": "It goes in, minus one bite.",
             "mild_failure": "You're caught and made to wrap it properly.",

@@ -13,7 +13,7 @@ EVENT = {
             "mild_success": "There's one piece left over, but it looks fine.",
             "mild_failure": "The lungs won't go in.",
             "failure": "The whole thing bursts apart.",
-            "critical_failure": "The doctor walks in as you're holding the heart and asks for your name in full.",
+            "critical_failure": "The doctor walks in as you're holding the heart and asks for your full name, to put on the bill for a lost clip.",
             "effects": {
                 "intelligence": "+M",
                 "happiness": "+S",
@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Do not touch it",
             "description": "Sit on your hands.",
-            "critical_success": "The doctor says you're the first patient in years to resist, and waives the form fee with a refund.",
+            "critical_success": "The doctor says you're the first patient in years to resist, and refunds your form fee.",
             "success": "A masterclass in self-control.",
             "mild_success": "You only nudge it with your knee.",
             "mild_failure": "It falls apart on its own and you look guilty.",

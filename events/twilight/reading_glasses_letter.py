@@ -30,7 +30,7 @@ EVENT = {
             "label": "Stay up past nine out of spite",
             "description": "With witnesses.",
             "critical_success": "You see the dawn, feel magnificent and send the editor a photograph of it.",
-            "success": "You last until midnight and announce it to the whole household.",
+            "success": "You last until midnight and announce it to anyone who'll listen.",
             "mild_success": "You make half past ten, which counts.",
             "mild_failure": "You nod off at five to nine with the pen in your hand.",
             "failure": "You stay up, feel dreadful for two days and prove nothing.",
@@ -53,7 +53,7 @@ EVENT = {
             "success": "The editor comes out, surrenders and gives everyone a biscuit.",
             "mild_success": "Six of you whistle, somewhat unevenly.",
             "mild_failure": "It rains, and wet whistling is very hard.",
-            "failure": "The neighbours' dogs all arrive and the point is lost.",
+            "failure": "Every dog in the street arrives, their owners are cross and the point is lost.",
             "critical_failure": "The whistling summons the council, who take names.",
             "effects": {
                 "social": "+L",

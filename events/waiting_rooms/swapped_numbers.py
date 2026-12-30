@@ -3,12 +3,12 @@
 EVENT = {
     "id": "wait_two_nineteens",
     "title": "Two Number Nineteens",
-    "description": "The board says nineteen. You hold nineteen. So does a large woman with a shopping trolley, and she is already rising.",
+    "description": "The board says nineteen. You hold nineteen. So does a determined woman with a shopping trolley, and she is already rising.",
     "options": [
         {
             "label": "Stand your ground",
             "description": "It's your nineteen.",
-            "critical_success": "Yours is proved genuine, the room cheers and you're seen at once with an apology and a free parking refund.",
+            "critical_success": "Yours is proved genuine, the room cheers and you're seen at once with an apology and your bus fare back.",
             "success": "You get there first and keep your place.",
             "mild_success": "You compromise and go in together.",
             "mild_failure": "She simply walks through you.",
@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Let her go first",
             "description": "Manners.",
-            "critical_success": "She comes out beaming, says she'll never forget it and presses a box of chocolates and a note on you.",
+            "critical_success": "She comes out beaming, says she'll never forget it and presses a box of chocolates and a banknote on you.",
             "success": "She thanks you warmly and you're next.",
             "mild_success": "You're next, after a tea break.",
             "mild_failure": "The board jumps to twenty-six.",

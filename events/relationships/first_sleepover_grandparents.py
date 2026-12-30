@@ -28,20 +28,6 @@ EVENT = {
             },
             {
                 "event": "rel_little_blue_line",
-                "option": "start_a_list_of_names",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "tell_the_whole_barbecue",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "take_it_one_day_at_a_time",
-                "outcome": "win",
                 "within_days": 84,
             },
             {
@@ -64,7 +50,7 @@ EVENT = {
             "mild_success": "A nice night, spent mostly talking about {child}.",
             "mild_failure": "You're both asleep before the starter.",
             "failure": "The restaurant has lost your booking.",
-            "critical_failure": "You're rung at nine because of an incident with a marble, and it's up your mum's nose.",
+            "critical_failure": "You're rung at nine: there's a marble up your mum's nose.",
             "effects": {
                 "happiness": "+L",
                 "social": "+M",
@@ -92,7 +78,7 @@ EVENT = {
         {
             "label": "Clean the whole house",
             "description": "While you can.",
-            "critical_success": "It's immaculate, and you find your wedding-day good mood under the sofa.",
+            "critical_success": "It's immaculate, and you find your long-lost good mood under the sofa.",
             "success": "Spotless.",
             "mild_success": "One room done.",
             "mild_failure": "You find things you can't unsee.",

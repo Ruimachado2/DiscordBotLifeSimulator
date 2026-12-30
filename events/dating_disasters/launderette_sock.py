@@ -13,12 +13,13 @@ EVENT = {
         {
             "label": "Say yes, whatever",
             "description": "It is not your sock.",
+            "conduct": "shifty",
             "critical_success": "You wear the sock to the first date and confess over pudding. They laugh until they cry, and you are very much an item.",
             "success": "They know it isn't yours, because it's theirs. They ask you out for your nerve, and you're seeing each other now.",
             "mild_success": "They see through it at once, but agree to a coffee. The coffee becomes a habit, and so do you.",
             "mild_failure": "The sock turns out to be an old man's. He would like it back, and the stranger leaves while you explain.",
             "failure": "The stranger checks the name tape. It says Gordon. You are not Gordon.",
-            "critical_failure": "The stranger thinks you take socks for a living and moves to a different launderette.",
+            "critical_failure": "The stranger thinks you steal socks for a living and moves to a different launderette.",
             "sets": {
                 "partner": "dating",
                 "flags": ["mood_in_love"],
@@ -69,7 +70,7 @@ EVENT = {
             "label": "Suggest a sock of your own",
             "description": "Swap. Very romantic.",
             "critical_success": "You swap one sock each. They keep yours in their coat pocket, and you're courting from that very minute.",
-            "success": "They accept the trade with great dignity. The next one is over chips, and you're an item.",
+            "success": "They accept the trade with great dignity. You meet again over chips, and you're an item.",
             "mild_success": "They swap, then ask for it back, then ask you to dinner to discuss it. That counts.",
             "mild_failure": "They say it's a bit much for a Tuesday.",
             "failure": "They say no, loudly, and the whole launderette looks round.",

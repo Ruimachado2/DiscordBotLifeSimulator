@@ -13,7 +13,7 @@ EVENT = {
         {
             "label": "Ladle with great care",
             "description": "One polite splash.",
-            "critical_success": "Perfect steam. The strangers applaud and one of them turns out to want to hire you for something well paid.",
+            "critical_success": "Perfect steam. The strangers applaud and one of them pays you to do the ladling at his garden party.",
             "success": "A lovely hiss, and everyone sighs happily.",
             "mild_success": "A small, timid puff.",
             "mild_failure": "You drip on the man next to you.",
@@ -92,7 +92,7 @@ EVENT = {
                 "stress": "+S",
             },
             "money_gained": {
-                "critical_success": "+M",
+                "critical_success": "+S",
             },
             "difficulty": "easy",
         },

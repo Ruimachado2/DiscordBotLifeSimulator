@@ -14,11 +14,15 @@ EVENT = {
             "mild_success": "Somebody claims it, a bit too quickly.",
             "mild_failure": "Five people claim it.",
             "failure": "You're accused of having had it all along.",
-            "critical_failure": "The owner turns up after you've been made to hold the ham for two hours and drop it.",
+            "critical_failure": "You're made to hold the ham for two hours, and drop it just as the owner turns up.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+XS"},
             "failure_effects": {"social": "-S"},
-            "standing": {"success": {"neighbours": "+1"}, "critical_failure": {"neighbours": "-1"}},
+            "standing": {
+                "critical_success": {"neighbours": "+1"},
+                "success": {"neighbours": "+1"},
+                "critical_failure": {"neighbours": "-1"},
+            },
             "conduct": "honest",
         },
         {
