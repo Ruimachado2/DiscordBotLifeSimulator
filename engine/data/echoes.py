@@ -37,6 +37,7 @@ ECHO_CATEGORIES = {
     "hairdressers",
     "home_life",
     "house",
+    "inconveniences",
     "life_admin",
     "internet_fame",
     "inventions",

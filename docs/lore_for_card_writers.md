@@ -416,6 +416,13 @@ maker), Sister Fennel (cult), Ms Hartigan (council, Room 4), Old Mabel
   `engine/data/romance.py`). A card calling one "your partner" needs the
   flag and a `partner` condition.
 
+## The small inconveniences
+
+- `events/inconveniences/`: everyday nuisances, tiny stakes, treated with
+  total seriousness. No disasters, deaths or lasting damage.
+- **The pineapple lady** has a tartan trolley and a walking stick. No name,
+  not cast: she only comes back after a fight over the last pineapple.
+
 ## Townsfolk and town jobs
 
 - Write `{mayor}`, `{vicar}` and `{landlord}`, never a name, except on the

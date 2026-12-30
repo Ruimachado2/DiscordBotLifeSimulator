@@ -257,6 +257,11 @@ Once in a while something happens in town that nobody can explain, he puts tape
 round it, and then he looks for somebody to ask. The culprit is always one of
 the neighbours, always sorry, and always back at work on Monday.
 
+## The pineapple lady
+
+Tartan trolley, walking stick, excellent memory. If you fought her for the
+last pineapple, assume it isn't over.
+
 ## Things nobody will explain
 
 Now and then somebody in town isn't themselves for a week or two. They come
