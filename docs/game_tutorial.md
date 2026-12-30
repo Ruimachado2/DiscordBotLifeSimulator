@@ -613,9 +613,9 @@ anything else to go wrong.
 - **Housing benefit**: a character in debt with no job who has moved
   out gets their rent covered (up to 5 a day in a shared flat, 9 in a
   place of their own), so rent alone never sinks them deeper.
-- **Items stop costing**: owing more than 20, shop items stop their
-  running costs (and their daily joys) until the debt is smaller. The
-  same goes for memberships and parental board.
+- **Items stop costing**: with money below 0, shop items, memberships
+  and parental board stop charging (and their daily joys stop too) until
+  the debt is paid off.
 - **Debt advice**: when money is −60 or lower, a debt advice event can
   turn up. A debt relief order only works once a life.
 - **The car boot sale**: when money is −25 or lower, a car boot sale can
@@ -1643,10 +1643,10 @@ you're a member, `/activity` "Your Clubs" lets you go along.
 Most of the new things have an event of their own that only their owner
 can meet.
 
-Owing more than 20, items stop their direct debits: no running costs,
-but none of their daily joys either (the hot tub goes cold, the season
-ticket lapses) until the debt is 20 or less again. Their roll bonuses
-stay.
+With money below 0, items and memberships stop their direct debits: no
+running costs, but none of their daily joys either (the hot tub goes
+cold, the season ticket lapses) until it's back to 0 or more. Their
+roll bonuses stay.
 
 **Losing items.** A few unlucky events (a natural 1 when you keep Daisy
 the cow, or bribing the tax dragon badly, say) take something from you. When they do, it's always the

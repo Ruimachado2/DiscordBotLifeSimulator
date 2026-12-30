@@ -250,7 +250,7 @@ PARENTS_HELP_PER_DAY = 3
 # Owing more than this, items stop their direct debits: no running
 # costs, and none of their daily joys either, until the debt is back
 # under it. Their roll bonuses stay.
-MONEY_TO_STOP_PAYING_ITEMS = -SMALL_DEBT_LIMIT
+MONEY_TO_STOP_PAYING_ITEMS = 0
 
 
 # Having a job is a little stressful every day.
