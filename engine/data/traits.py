@@ -382,6 +382,11 @@ TRAITS: dict[str, Trait] = {
         "description": "Knows every machine by name, and every injury by heart",
         "categories": {"fitness": 1.0, "sports_and_competitions": 0.25},
     },
+    "student": {
+        "name": "Student",
+        "description": "Halls, deadlines and one working radiator",
+        "categories": {"college": 14.0},
+    },
     "course_certificate": {
         "name": "Course certificate",
         "description": "A gold sticker, framed, on the wall",

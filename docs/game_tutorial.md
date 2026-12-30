@@ -719,8 +719,10 @@ adults, and so on).
 Decision**, job or no job (a meltdown or an ambush can push it back a few
 days). With a job, you choose between quitting to study and sticking with
 it. It can also turn up again by chance up to age 24.
-College cards only turn up if they get in, and
-graduating ends student life and gives them a degree.
+College cards only turn up if they get in, and they
+come up often while studying. **Every student graduates**: graduation
+comes 30 days after getting in (later if they're away or not themselves),
+ends student life and gives them a degree.
 
 **Cards fit the character.** Cards and choices that talk about a car,
 children, a pet, a partner or living with parents only turn up when that's
