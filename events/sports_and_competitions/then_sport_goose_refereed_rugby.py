@@ -22,7 +22,7 @@ EVENT = {
         "adult",
     ],
     "title": "An Offer From the Shed",
-    "description": "Your **resignation from rugby was accepted**, more or less. The goose referee, it turns out, thinks you have the look of somebody who'd make a fine touch judge, and has sent round a very small flag.",
+    "description": "Your **resignation from rugby was accepted**, more or less. The goose referee, it turns out, thinks you have the look of somebody who'd make a fine touch judge, and has sent round a very small flag, tied up with a bootlace.",
     "options": [
         {
             "label": "Take up the flag",

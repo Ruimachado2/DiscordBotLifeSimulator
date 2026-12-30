@@ -51,7 +51,8 @@ nobody gets through a life without these.
 
 ## The geese
 
-There are a lot of geese. Nobody in town finds this odd any more. They turn up
+There are a lot of geese. Nobody in town finds this odd any more. None of them
+has ever given a name, though some of them you may feel you've met before. They turn up
 at graduations, take the census, referee matches, get hired as interns and
 remember every slight. Somewhere there is a goose king, and forty geese will
 answer a single honk.

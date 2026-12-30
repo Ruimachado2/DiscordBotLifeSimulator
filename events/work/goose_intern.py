@@ -13,7 +13,7 @@ EVENT = {
     "title": "The New Intern Is a Goose",
     "description": (
         "The new intern started on Monday. He is a goose. Nobody knows who hired him. He "
-        "has a lanyard, a laptop and a desk in the corner, and he's already hissed at "
+        "has a blue lanyard, a laptop and a desk in the corner, and he's already hissed at "
         "Accounts twice.\n\n"
         "Your manager says you're 'his mentor now'. The goose is staring at your sandwich."
     ),

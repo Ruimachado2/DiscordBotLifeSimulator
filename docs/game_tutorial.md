@@ -1568,7 +1568,7 @@ Some crimes don't stay quiet. Walk out with the shopping when the
 self-checkout breaks, paint a rude mural of the mayor, ride off on the
 cult's sacred llama, steal the geese's bread, tunnel out of prison or run from the librarians, and if you get away
 with it, you get the loot **and** become **wanted**. The hunter
-remembers for the rest of the life, unless an event calms them down: a peace loaf for the goose, or earning Margaret's respect as a goose herder lifts the geese's grudge.
+remembers for the rest of the life, unless an event calms them down: a peace loaf for the goose, or earning the lead goose's respect as a goose herder lifts the geese's grudge.
 
 | Hunter | Wanted for | While you're wanted |
 |---|---|---|

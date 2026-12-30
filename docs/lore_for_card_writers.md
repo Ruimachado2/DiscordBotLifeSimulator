@@ -49,8 +49,16 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
 
 ## The geese
 
-- Geese turn up often, but never the same one: no goose is a cast member or
-  gets a name that comes back.
+- Geese are the most mysterious people in town. They turn up often, and some
+  of them are the same goose again, but **no goose is ever named** in anything
+  a player can read, and none is a cast member.
+- A goose that comes back is known by a clue (a feather, something it wears)
+  and has a character of its own, like the cast. Show the clue every time it
+  appears and let the player work it out. Never say "the same goose as
+  before" outright.
+- Who the recurring geese are is kept in `docs/goose_secrets.md`, which is on
+  the maintainer's computer only (git-ignored). Read it if you have it; never
+  copy what's in it into a card, a tracked file, a commit or a pull request.
 - Never cute and never quite animals: a proud, organised people with long
   memories.
 - They take jobs, referee, take the census and hold grudges. A goose king

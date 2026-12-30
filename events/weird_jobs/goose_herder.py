@@ -14,18 +14,19 @@ EVENT = {
         "A local farmer needs someone to walk her forty geese from the field to the "
         "market every morning, through the high street, past the bank and over the "
         "bypass. The last herder 'moved to Wales and changed his name'.\n\n"
-        "The lead goose is called Margaret. Margaret is in charge, not you."
+        "The lead goose has one bright yellow feather sticking up from the top of her head. She is in charge, not you."
     ),
     "options": [
         {
-            "label": "Earn Margaret's respect",
+            "label": "Earn the lead goose's respect",
+            "key": "earn_margaret_s_respect",
             "description": "Bow. Offer her a lettuce. Listen.",
-            "critical_success": "Margaret accepts you as an equal. The flock marches behind you like a band. People line the streets to watch.",
-            "success": "Margaret honks her approval and the geese follow you to market in a neat line. The farmer pays you double, and the wild geese hear of it and let old grudges lie.",
-            "mild_success": "Margaret tolerates you. The geese reach market, though three of them stop for a coffee on the way.",
-            "mild_failure": "Margaret eats your lettuce and leads the flock into the bank. They open a joint account.",
-            "failure": "Margaret takes your lettuce, your hat and your dignity. The geese go to market without you.",
-            "critical_failure": "Margaret stages a coup. The geese herd you to market and try to sell you. The bidding starts low.",
+            "critical_success": "The yellow feather dips. She accepts you as an equal. The flock marches behind you like a band. People line the streets to watch.",
+            "success": "She honks her approval and the geese follow you to market in a neat line. The farmer pays you double, and the wild geese hear of it and let old grudges lie.",
+            "mild_success": "She tolerates you. The geese reach market, though three of them stop for a coffee on the way.",
+            "mild_failure": "She eats your lettuce and leads the flock into the bank. They open a joint account.",
+            "failure": "She takes your lettuce, your hat and your dignity. The geese go to market without you.",
+            "critical_failure": "The yellow feather stages a coup. The geese herd you to market and try to sell you. The bidding starts low.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"money": "+M", "happiness": "+S"},
             "sets": {"flags": ["-wanted_geese"]},
@@ -51,7 +52,7 @@ EVENT = {
             "mild_success": "Pleasant, but the geese stop to bully every duck in the pond. You're late, but serene.",
             "mild_failure": "The geese discover the boating lake and refuse to leave. You hire a pedalo to chase them.",
             "failure": "The geese spot a wedding in the park and take part, uninvited. You're in all the photos.",
-            "critical_failure": "The geese claim the park as their kingdom. The council now sends Margaret its letters.",
+            "critical_failure": "The geese claim the park as their kingdom. The council now sends its letters to the goose with the yellow feather.",
             "checks": {"stress": -1},
             "effects": {"happiness": "+M", "stress": "-M", "fitness": "+S"},
             "money_gained": {"success": "+XS", "critical_success": "+M"},
@@ -63,9 +64,9 @@ EVENT = {
             "critical_success": "Traffic stops in awe as you march forty geese across four lanes. Lorry drivers salute. You become a local hero.",
             "success": "A lorry driver stops and waves you across. The geese reach the market in record time.",
             "mild_success": "You make it across with all forty geese, one sandal and a fresh appreciation of being alive.",
-            "mild_failure": "Margaret stops in the middle lane to argue with a van. You have to drag her across by her dignity.",
+            "mild_failure": "The lead goose stops in the middle lane to argue with a van. You have to drag her across by her dignity.",
             "failure": "A caravan clips your elbow and the geese scatter across three counties. You limp after them all day.",
-            "critical_failure": "Margaret makes it across. You don't. She doesn't look back.",
+            "critical_failure": "The yellow feather makes it across. You don't. She doesn't look back.",
             "checks": {"health": 1, "fitness": 1},
             "difficulty": "hard",
             "effects": {"money": "+L", "happiness": "+M"},
@@ -74,12 +75,12 @@ EVENT = {
         },
         {
             "label": "Put on the Crown of the Goose King",
-            "description": "Let's see Margaret argue with that.",
-            "critical_success": "Margaret bows. Forty geese march to market in step and the farmer pays you treble, speechless.",
+            "description": "Let's see her argue with that.",
+            "critical_success": "The yellow feather bows. Forty geese march to market in step and the farmer pays you treble, speechless.",
             "success": "They bow and follow you to market in perfect single file.",
-            "mild_success": "They follow, though Margaret walks very close and keeps looking up.",
+            "mild_success": "They follow, though the lead goose walks very close and keeps looking up.",
             "mild_failure": "The crown slips over your eyes on the high street.",
-            "failure": "Margaret says, with a look, that there are questions about where you got it.",
+            "failure": "The lead goose says, with a look, that there are questions about where you got it.",
             "critical_failure": "The whole flock sits down and refuses to move until you give it back. You do not.",
             "checks": {
                 "social": 1,

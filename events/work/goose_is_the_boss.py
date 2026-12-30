@@ -18,7 +18,7 @@ EVENT = {
         "in_days": [8, 25],
     },
     "title": "A One-to-One with the Goose",
-    "description": "That reference of yours has taken the goose a long way. He now has a door with his name on it, and he has booked you in for half an hour. On the desk is a framed photo of your first training session, and a sandwich, which he slides towards you.",
+    "description": "That reference of yours has taken the goose a long way. He still wears the blue lanyard, but now he has a door of his own, and he has booked you in for half an hour. On the desk is a framed photo of your first training session, and a sandwich, which he slides towards you.",
     "options": [
         {
             "label": "Ask him for a raise",
