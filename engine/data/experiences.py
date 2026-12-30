@@ -63,4 +63,52 @@ EXPERIENCES: dict[str, Experience] = {
         "gained": "Learned to juggle on a unicycle",
         "lost": "Dropped everything for good",
     },
+    "been_flumpania": {
+        "name": "Has been to Flumpania",
+        "emoji": "🦢",
+        "gained": "Now knows the way back to Flumpania (see /activity)",
+        "lost": "Forgot the way to Flumpania",
+    },
+    "been_lintwold": {
+        "name": "Has been to Lintwold",
+        "emoji": "🧥",
+        "gained": "Now knows the way back to Lintwold (see /activity)",
+        "lost": "Forgot the way to Lintwold",
+    },
+    "been_galactic_services": {
+        "name": "Has been to Galactic Services",
+        "emoji": "⛽",
+        "gained": "Now knows the way back to Galactic Services (see /activity)",
+        "lost": "Forgot the way to Galactic Services",
+    },
+    "been_year_1987": {
+        "name": "Has been to 1987",
+        "emoji": "🕺",
+        "gained": "Now knows the way back to 1987 (see /activity)",
+        "lost": "Forgot the way to 1987",
+    },
+    "been_thimbledown": {
+        "name": "Has been to Thimbledown",
+        "emoji": "🪡",
+        "gained": "Now knows the way back to Thimbledown (see /activity)",
+        "lost": "Forgot the way to Thimbledown",
+    },
+    "been_goose_court": {
+        "name": "Has been to the Goose King's Court",
+        "emoji": "👑",
+        "gained": "Now knows the way back to the Goose King's Court (see /activity)",
+        "lost": "Forgot the way to the Goose King's Court",
+    },
+    "been_endless_cruise": {
+        "name": "Has been to the SS Second Helping",
+        "emoji": "🛳️",
+        "gained": "Now knows the way back to the SS Second Helping (see /activity)",
+        "lost": "Forgot the way to the SS Second Helping",
+    },
+    "been_toadstool_dream": {
+        "name": "Has been to the toadstool dream",
+        "emoji": "🍄",
+        "gained": "Now knows the way back to the toadstool dream (see /activity)",
+        "lost": "Forgot the way to the toadstool dream",
+    },
 }

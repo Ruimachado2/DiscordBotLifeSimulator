@@ -1,0 +1,40 @@
+# Back to the Long Grass
+
+EVENT = {
+    "id": "activity_trips_small",
+    "activity": True,
+    "forms": ["miniature"],
+    "title": "Back to the Long Grass",
+    "description": "Being this size, you know a shortcut.",
+    "options": [
+        {
+            "label": "Hike back to Thimbledown",
+            "description": "Pack a crumb.",
+            "critical_success": "The whole village turns out with bunting.",
+            "success": "A fine march and old friends.",
+            "mild_success": "You get there, footsore.",
+            "mild_failure": "A snail holds you up for ages.",
+            "failure": "You're caught in the sprinkler.",
+            "critical_failure": "A sparrow carries you the wrong way first.",
+            "checks": {"fitness": 1},
+            "effects": {"happiness": "+M", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+            "conditions": {"experiences": ["been_thimbledown"]},
+            "sets": {"place": "thimbledown", "flags": ["return_visit"]},
+            "failure_sets": {"place": "thimbledown", "flags": ["return_visit"]},
+        },
+        {
+            "label": "Practise your march",
+            "description": "Knees up.",
+            "critical_success": "A passing ant salutes.",
+            "success": "A brisk drill.",
+            "mild_success": "Mostly in step.",
+            "mild_failure": "You march into a daisy.",
+            "failure": "You trip on a crumb.",
+            "critical_failure": "You march into a puddle the size of a lake.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+S"},
+            "failure_effects": {"stress": "+XS"},
+        },
+    ],
+}

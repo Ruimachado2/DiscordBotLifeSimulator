@@ -1,5 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
+#   activity_trips [activities/trips_abroad.py]: nap_in_the_mushroom_ring (next day)
 #   shroom_ring [mushrooms/mushroom_ring.py]: eat_the_purple_one, give_each_head_its_own_mushroom (next day)
 # May book:
 #   shroom_custard_ferry [mushrooms/custard_ferry.py]: any option on a win (next day)

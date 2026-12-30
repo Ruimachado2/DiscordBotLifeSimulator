@@ -33,6 +33,14 @@ from ..types import Place
 
 HOME = "home"
 
+# Set by a trip from /activity, dropped on the way home: the "you're
+# back" cards look for it.
+RETURN_VISIT_FLAG = "return_visit"
+
+# The way behind the coats is in this house: lost on moving (data/cast.py
+# OLD_HOME_FLAGS).
+WARDROBE_FLAG = "wardrobe_here"
+
 PLACES: dict[str, Place] = {
     HOME: {
         "name": "Home",

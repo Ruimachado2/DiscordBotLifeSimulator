@@ -25,8 +25,9 @@ from events import EVENTS, get_event
 from .conditional_stats import has_job
 from .data.constants import DAYS_AWAY_TO_LOSE_JOB, HOMESICK_PER_DAY, JOB_FLAG
 from .data.emojis import EMOJI
+from .data.experiences import EXPERIENCES
 from .data.forms import FORMS
-from .data.places import HOME, PLACES
+from .data.places import HOME, PLACES, RETURN_VISIT_FLAG, WARDROBE_FLAG
 from .effects import apply_flag_changes
 from .types import Character, Event, Place, Upkeep
 
@@ -114,6 +115,7 @@ def moved(character_before: Character, character_now: Character) -> list[str]:
 
     database.set_character(place_day=character_before["day"])
     news = []
+    _remember_place(character_before, character_now)
     old, new = PLACES[character_before.get("place", HOME)], PLACES[character_now["place"]]
 
     if old.get("abroad") and JOB_ABROAD in character_now["flags"]:
@@ -142,6 +144,30 @@ def moved(character_before: Character, character_now: Character) -> list[str]:
         news.append("Back home, time stands still: no ageing, no bills, nobody notices.")
 
     return news
+
+
+def _remember_place(character_before: Character, character_now: Character) -> None:
+    """
+    A first arrival records that they know the way back (offered by
+    /activity, events/activities/trips.py); going home ends the visit.
+    """
+
+    place = character_now["place"]
+    flags = character_now["flags"]
+
+    if place == HOME:
+        flags = apply_flag_changes(flags, [f"-{RETURN_VISIT_FLAG}"])
+    else:
+        known = f"been_{place}"
+
+        if known in EXPERIENCES and known not in database.get_experiences():
+            database.add_experience(known, character_before["day"])
+
+        if place == "lintwold":
+            flags = apply_flag_changes(flags, [WARDROBE_FLAG])
+
+    if flags != character_now["flags"]:
+        database.set_character(flags=flags)
 
 
 def update_place(character: Character) -> list[str]:
