@@ -162,6 +162,7 @@ class ConductRule(TypedDict):
 class Option(TypedDict):
     """One choice on an event card, or a special poll option (fate, veto, leave)."""
 
+    save_for: NotRequired[int]  # a "save for it" menu button: the price
     label: str
     description: str
     effects: Effects
@@ -304,6 +305,8 @@ class Event(TypedDict):
     """Community tokens can't be used: no veto option and no lucky reroll."""
     shop: NotRequired[bool]
     """A /shop card: its options are items to buy, never a day's event."""
+    home: NotRequired[bool]
+    """A /home card: its options are places to move to."""
     activity: NotRequired[bool]
     """An /activity card: its options are things to do, never a day's event."""
     place: NotRequired[str]
@@ -582,7 +585,9 @@ class MenuReport(TypedDict):
     """What a menu choice did (menus.take_choice)."""
 
     kind: str
-    """"shop" or "activity"."""
+    """"shop", "activity" or "home"."""
+
+    goal_reached: NotRequired[bool]
     choice: Option
     character_before: Character
     """The character before the choice."""

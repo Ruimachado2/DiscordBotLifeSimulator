@@ -21,6 +21,7 @@ from .data.constants import (
     STAT_GAP_TO_CHANGE_WAGES,
 )
 from .data.forms import FORMS
+from .data.home import HOME_OWNER_FLAG, MORTGAGE_PER_DAY
 from .data.moodlets import MOODLETS
 from .data.mutations import MUTATIONS
 from .data.places import HOME, PLACES
@@ -204,6 +205,9 @@ def money_cost(option: Option, character: Character) -> int:
 
 
 def living_cost(character: Character) -> int:
+    if HOME_OWNER_FLAG in character["flags"]:
+        return MORTGAGE_PER_DAY
+
     return HOUSING.get(character["living"], ("", 0))[1]
 
 

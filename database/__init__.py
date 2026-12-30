@@ -21,8 +21,9 @@ one. Calling a function before choosing a game fails loudly.
                    the game; opening and listing games
     votes.py       poll votes, lucky presses, voter credit
     players.py     players' personal tokens, favour and token actions
-    menus.py       votes in the shop and activity votes
+    menus.py       votes in the shop, activity and home votes
     history.py     what happened each day
+    home.py        the savings goal and the parents' patience
     consequences.py  which choice brought what about
     followups.py   follow-up events waiting for their day
     moments.py     /predict guesses and the last high-stakes poll
@@ -52,6 +53,7 @@ from .experiences import *
 from .followups import *
 from .henchperson import *
 from .history import *
+from .home import *
 from .lives import *
 from .marks import *
 from .menus import *

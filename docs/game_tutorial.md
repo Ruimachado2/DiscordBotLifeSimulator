@@ -555,13 +555,37 @@ a daily wage, and events can bring raises, promotions or the sack.
 |---|---|
 | With parents | 0 |
 | Shared flat | 5 |
-| Own place | 9 |
+| Own place (rented) | 9 |
+| Own house (bought) | 4 (the mortgage) |
 
-Events move the character out (and sometimes back in). Moving straight
-out of your parents' house into a place of your own costs a lot up
-front; living with flatmates first is cheaper, and a flat of your own
-often turns up from there (a tiny flat to rent, a council draw or some
-house-sitting).
+Events move the character out (and sometimes back in), and any player
+can start a house hunting vote with `/home`:
+
+| `/home` choice | Costs up front | Needs |
+|---|---|---|
+| Move into a shared flat | 25 | living with your parents |
+| Rent a place of your own | 50 | a job |
+| Buy a house | 200 | a job |
+| Offer your parents board | 10, then 3 a day | living with your parents |
+| Move back in with your parents | 5 | age 45 or under |
+
+(From age 25 these costs are half as much again, like other prices,
+except the house, which is always 200.) Homeowners can't be evicted.
+
+#### Parents losing patience
+
+From **19**, every day spent living at home uses up your parents'
+patience (not at university, or away). With a job, or paying board, it
+goes half as fast.
+
+| After about | What happens |
+|---|---|
+| 20 days | Flat listings start turning up on your pillow |
+| 45 days | They charge board: 2 a day (not if you already pay, or have no money) |
+| 75 days | House rules: −1 happiness and +1 stress every day |
+| 110 days | They change the locks, and you move into a shared flat |
+
+Moving out resets their patience.
 
 ### Savings
 
@@ -589,8 +613,9 @@ anything else to go wrong.
 - **Housing benefit**: a character in debt with no job who has moved
   out gets their rent covered (up to 5 a day in a shared flat, 9 in a
   place of their own), so rent alone never sinks them deeper.
-- **Items stop costing**: owing more than 20, shop items stop their
-  running costs (and their daily joys) until the debt is smaller.
+- **Items stop costing**: with money below 0, shop items, memberships
+  and parental board stop charging (and their daily joys stop too) until
+  the debt is paid off.
 - **Debt advice**: when money is −60 or lower, a debt advice event can
   turn up. A debt relief order only works once a life.
 - **The car boot sale**: when money is −25 or lower, a car boot sale can
@@ -1574,11 +1599,28 @@ what the last one was best at:
 
 ### Shop items
 
-The shop only offers what you can afford: each item needs at least the
-money shown below in the bank, so a character in debt can't buy more.
+The shop lists **everything**. What you can afford can be bought; for
+the rest there's a **"Save for"** choice, and anything that needs
+something else first (a licence, a place of your own) is listed under
+"Not yet" with the reason.
+
+**Saving up.** If "Save for" wins the vote, that becomes the savings
+goal. `/status`, the shop and `/home` show how close you are. Voting to
+save for something else replaces it. Buying the thing you saved for
+gives **+10 happiness**. A house can be saved for too.
+
+Money figures below are for under 25s: like other prices, they are half
+as much again from 25. The camper van always costs 150.
 
 | Item | Needs | Bonus | Every day | More of these events |
 |---|---|---|---|---|
+| Bicycle | 15 money | +1 health rolls | +1 fitness | the park |
+| Metal detector | 15 money | | | the park, money |
+| Fish tank | 15 money | | −1 money, −1 stress | home life |
+| Telescope | 25 money | +1 intelligence rolls | | aliens |
+| Piano | 50 money | +1 social rolls | | neighbours |
+| Greenhouse | 25 money, a place of your own | | +1 happiness | allotments |
+| Camper van | 150 money, a driving licence | | −2 money, +1 happiness | travel, camping |
 | Second-hand car | 50 money | +1 social rolls | −2 money | travel, dating |
 | Garden hot tub | 50 money | | −1 money, −1 stress | neighbours |
 | Gaming PC | 25 money | +1 intelligence rolls | −1 social | internet fame |
@@ -1587,10 +1629,24 @@ money shown below in the bank, so a character in debt can't buy more.
 | Fancy kitchen | 50 money | +1 happiness rolls | | food disasters, family chaos |
 | The Phoenix Amulet | 300 money | Cheats death once (see below) | | |
 
-Owing more than 20, items stop their direct debits: no running costs,
-but none of their daily joys either (the hot tub goes cold, the season
-ticket lapses) until the debt is 20 or less again. Their roll bonuses
-stay.
+**Memberships.** Each costs 10 to join, and works like an item. Once
+you're a member, `/activity` "Your Clubs" lets you go along.
+
+| Membership | Bonus | Every day | More of these events |
+|---|---|---|---|
+| Allotment plot | | −1 money | allotments |
+| Swimming pass | +1 health rolls | −1 money | the baths |
+| Drama society | +1 social rolls | −1 money | amateur dramatics |
+| Dance class | | −1 money, +1 happiness | |
+| Village choir | | −1 money, +1 social | |
+
+Most of the new things have an event of their own that only their owner
+can meet.
+
+With money below 0, items and memberships stop their direct debits: no
+running costs, but none of their daily joys either (the hot tub goes
+cold, the season ticket lapses) until it's back to 0 or more. Their
+roll bonuses stay.
 
 **Losing items.** A few unlucky events (a natural 1 when you keep Daisy
 the cow, or bribing the tax dragon badly, say) take something from you. When they do, it's always the
@@ -1734,8 +1790,9 @@ These are votes **any player can start**, without waiting for an event.
 They run for an hour alongside the day's poll and **don't use up a
 day**.
 
-- `/shop`: vote on one thing to buy (see [Shop items](#shop-items)), or
-  "Buy nothing".
+- `/shop`: vote on one thing to buy or save up for (see
+  [Shop items](#shop-items)), or "Buy nothing".
+- `/home`: vote on moving house (see [Home](#home)), or "Stay put".
 - `/activity`: vote on what to do: the gym (pay for a session, train
   with your membership, go for a run), look for a job (or ask for a
   raise, or hunt for a better one), a course (evening classes or the
@@ -1752,13 +1809,13 @@ Rules:
   Otherwise nothing happens.
 - It rolls the dice like any other option, with the same modifiers
   and voting bonuses.
-- Choices that cost money only show up when you can pay: a gym session
+- Activities that cost money only show up when you can pay: a gym session
   or a big night out needs 10 money, an evening course 15, the cheap
   henchperson 10, the terrifying one 25, and a bonus for them 15. The
   free choices (a run, quiet drinks, the library) are always there.
-- Only one shop vote and one activity vote can be open at a time.
+- Only one vote of each kind can be open at a time.
 - Each can be used once a day by default; an admin can set 0–3 with
-  `/shoplimit` and `/activitylimit`.
+  `/shoplimit`, `/homelimit` and `/activitylimit`.
 - Activities lead on to other things: training regularly makes you a
   gym regular (fitness events), a course leads to an exam a few days
   later.

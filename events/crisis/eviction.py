@@ -7,7 +7,11 @@
 
 EVENT = {
     "id": "eviction",
-    "conditions": {"money": {"max": 10}, "living": ["shared", "own_place"]},
+    "conditions": {
+        "money": {"max": 10},
+        "living": ["shared", "own_place"],
+        "flags": ["-home_owner"],
+    },
     "weight": 5,
     "title": "Eviction Notice",
     "description": (

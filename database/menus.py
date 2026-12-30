@@ -8,7 +8,7 @@ from .connection import connect, current_game
 from .votes import remember_voter
 
 # The kinds of menu (engine MENUS) and their vote tables.
-MENU_VOTE_TABLES = {"shop": "shop_votes", "activity": "activity_votes"}
+MENU_VOTE_TABLES = {"shop": "shop_votes", "activity": "activity_votes", "home": "home_votes"}
 
 
 def save_menu_vote(kind, visit, user_id, option, name=None):

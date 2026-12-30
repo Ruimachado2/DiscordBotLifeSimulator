@@ -1,5 +1,5 @@
 """
-Admin commands: /start, /name, /portrait, /pace, /shoplimit,
+Admin commands: /start, /name, /portrait, /pace, /shoplimit, /homelimit,
 /activitylimit, /nextday, /reset.
 """
 
@@ -143,6 +143,18 @@ async def shoplimit(interaction: discord.Interaction, visits_per_day: app_comman
 
     database.update_game_state(shop_limit=visits_per_day.value)
     await interaction.response.send_message(menu_limit_message("shop", visits_per_day.value))
+
+
+@bot.tree.command(
+    name="homelimit", description="How many times a day players can go house hunting with /home."
+)
+@app_commands.describe(visits_per_day="0 turns house hunting off")
+@app_commands.choices(visits_per_day=VISIT_CHOICES)
+@app_commands.checks.has_permissions(administrator=True)
+async def homelimit(interaction: discord.Interaction, visits_per_day: app_commands.Choice[int]):
+
+    database.update_game_state(home_limit=visits_per_day.value)
+    await interaction.response.send_message(menu_limit_message("home", visits_per_day.value))
 
 
 @bot.tree.command(
@@ -330,6 +342,7 @@ async def reset(interaction: discord.Interaction):
 @portrait.error
 @pace.error
 @shoplimit.error
+@homelimit.error
 @activitylimit.error
 async def admin_error(interaction, error):
 

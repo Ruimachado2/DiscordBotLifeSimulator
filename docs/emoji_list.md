@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-393 uses of 216 different emojis, 96 of them used in more than one place.
+394 uses of 216 different emojis, 96 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -28,6 +28,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 💸 | 4 | EMOJI › COST (engine/data/emojis.py)<br>PERSONALITY › spender (engine/data/personality.py)<br>CURSES › curse_broke "Curse of the Leaky Wallet" (engine/data/tokens.py)<br>FEARS › poverty "Afraid of going broke" (engine/data/wishes.py) |
 | ⚠️ | 4 | EMOJI › STRESS_WARNING (engine/data/emojis.py)<br>EMOJI › ALWAYS_COSTS (engine/data/emojis.py)<br>EMOJI › ERROR (engine/data/emojis.py)<br>EMOJI › BALANCE_WARNING (engine/data/emojis.py) |
 | 💼 | 4 | EMOJI › JOB_PERFORMANCE (engine/data/emojis.py)<br>EMOJI › JOB (engine/data/emojis.py)<br>PERSONALITY › driven (engine/data/personality.py)<br>WANTS › job "Wants a better job" (engine/data/wishes.py) |
+| 🏡 | 3 | AMBITIONS › family "Raise a family" (engine/data/ambitions.py)<br>EMOJI › HOME_MENU (engine/data/emojis.py)<br>FACTIONS › neighbours "The Neighbours" (engine/data/factions.py) |
 | 🧙 | 3 | CAST › mentor "Sensei Kevin" (engine/data/cast.py)<br>CROSSOVERS › depressed_mentor › name "🧙 {mentor} checks in on you" (engine/data/crossovers.py)<br>CROSSOVERS › mad_mentor › name "🧙 {mentor} talks you down" (engine/data/crossovers.py) |
 | 💔 | 3 | CAST › ex "ex" (engine/data/cast.py)<br>MOODLETS › mood_heartbroken "Heartbroken" (engine/data/moodlets.py)<br>FEARS › heartbreak "Afraid of being dumped" (engine/data/wishes.py) |
 | 🎯 | 3 | VOTER_AWARDS "🎯 Most influential" (engine/data/constants.py)<br>VOTER_AWARDS "🎯 Punching bag" (engine/data/constants.py)<br>EMOJI › MODIFIERS (engine/data/emojis.py) |
@@ -52,7 +53,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🛒 | 3 | EMOJI › SHOP (engine/data/emojis.py)<br>HUNTERS › shopkeeper "The Shopkeeper" (engine/data/wanted.py)<br>HUNTERS › shopkeeper › closed_text "🛒 The shopkeeper is waiting behind the …" (engine/data/wanted.py) |
 | 🌟 | 3 | EMOJI › BEST_MOMENT (engine/data/emojis.py)<br>MOODLETS › mood_golden "Golden" (engine/data/moodlets.py)<br>WANTS › celebrity "Wants to meet a celebrity" (engine/data/wishes.py) |
 | 💘 | 3 | DATE_OMENS › valentines_day "Valentine's Day" (engine/data/omens.py)<br>SEASONS › valentines "Valentine's week" (engine/data/seasons.py)<br>WANTS › love "Wants to fall in love" (engine/data/wishes.py) |
-| 🏡 | 2 | AMBITIONS › family "Raise a family" (engine/data/ambitions.py)<br>FACTIONS › neighbours "The Neighbours" (engine/data/factions.py) |
 | 🧭 | 2 | AMBITIONS › adventure "Have a great adventure" (engine/data/ambitions.py)<br>EMOJI › TURNING_POINTS (engine/data/emojis.py) |
 | 🧪 | 2 | CAST › scientist "Doctor Sprocket" (engine/data/cast.py)<br>MOODLETS › mood_mad_genius "Mad genius" (engine/data/moodlets.py) |
 | 🧹 | 2 | CAST › witch "Old Agnes Nettle" (engine/data/cast.py)<br>PORTRAITS › witch "the witch" (engine/data/portraits.py) |
@@ -114,7 +114,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | Emoji | Where | Text | Alternatives | Repeats |
 |---|---|---|---|---|
 | 💎 | AMBITIONS › fortune | Make a fortune |  |  |
-| 🏡 | AMBITIONS › family | Raise a family |  | ×2 |
+| 🏡 | AMBITIONS › family | Raise a family |  | ×3 |
 | 🎗️ | AMBITIONS › town | Be the pride of the town |  |  |
 | 🗝️ | AMBITIONS › weird | Get to the bottom of this town |  |  |
 | 🧭 | AMBITIONS › adventure | Have a great adventure |  | ×2 |
@@ -331,6 +331,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🐦‍🔥 | EMOJI › PHOENIX_AMULET |  |  |  |
 | 🌙 | EMOJI › SECOND_THOUGHT |  |  | ×2 |
 | 🛒 | EMOJI › SHOP |  |  | ×3 |
+| 🏡 | EMOJI › HOME_MENU |  |  | ×3 |
 | 🛍️ | EMOJI › BOUGHT |  |  |  |
 | 🏃 | EMOJI › ACTIVITY |  |  | ×2 |
 | 🚪 | EMOJI › MENU_LEAVE |  |  |  |
@@ -383,7 +384,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🧛 | FACTIONS › vampires | The Vampires |  | ×6 |
 | 🐸 | FACTIONS › frogs | The Frogs |  | ×7 |
 | 📋 | FACTIONS › council | The Council |  | ×2 |
-| 🏡 | FACTIONS › neighbours | The Neighbours |  | ×2 |
+| 🏡 | FACTIONS › neighbours | The Neighbours |  | ×3 |
 | 🪿 | FACTIONS › geese | The Geese |  | ×5 |
 | 🍞 | FACTIONS › appliances | The Appliances |  | ×2 |
 | 💪 | FACTIONS › gym_chads | The Gym Chads |  | ×4 |

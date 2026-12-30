@@ -393,6 +393,87 @@ TRAITS: dict[str, Trait] = {
         "checks": {"happiness": 1},
         "categories": {"food_disasters": 0.5, "family_chaos": 0.25},
     },
+    "item_bicycle": {
+        "name": "Bicycle",
+        "description": "Pedals everywhere, mostly uphill",
+        "checks": {"health": 1},
+        "daily": {"fitness": 1},
+        "categories": {"the_park": 0.5},
+    },
+    "item_metal_detector": {
+        "name": "Metal detector",
+        "description": "Beeps at treasure, ring pulls and trouble",
+        "categories": {"the_park": 0.5, "money_madness": 0.25},
+    },
+    "item_fish_tank": {
+        "name": "Fish tank",
+        "description": "Calming, apart from the one that stares",
+        "daily": {"money": -1, "stress": -1},
+        "categories": {"home_life": 0.25},
+    },
+    "item_telescope": {
+        "name": "Telescope",
+        "description": "Sees very far. Some things look back",
+        "checks": {"intelligence": 1},
+        "categories": {"alien_abduction": 0.5},
+    },
+    "item_piano": {
+        "name": "Piano",
+        "description": "Fills the room, and the neighbours' evenings",
+        "checks": {"social": 1},
+        "categories": {"neighbours": 0.5},
+    },
+    "item_greenhouse": {
+        "name": "Greenhouse",
+        "description": "Tomatoes beyond all reason",
+        "daily": {"happiness": 1},
+        "categories": {"allotments": 0.5},
+    },
+    "item_camper_van": {
+        "name": "Camper van",
+        "description": "A home that goes places",
+        "daily": {"money": -2, "happiness": 1},
+        "categories": {"travel_mishaps": 0.5, "camping": 0.5},
+    },
+    "club_allotment": {
+        "name": "Allotment plot",
+        "description": "A patch of mud to call your own",
+        "daily": {"money": -1},
+        "categories": {"allotments": 0.5},
+    },
+    "club_swimming": {
+        "name": "Swimming pass",
+        "description": "The baths, any time they're open",
+        "checks": {"health": 1},
+        "daily": {"money": -1},
+        "categories": {"swimming_baths": 0.5},
+    },
+    "club_drama": {
+        "name": "Drama society",
+        "description": "Rehearsals, costumes and grudges",
+        "checks": {"social": 1},
+        "daily": {"money": -1},
+        "categories": {"amateur_dramatics": 0.5},
+    },
+    "club_dance": {
+        "name": "Dance class",
+        "description": "Two left feet, weekly",
+        "daily": {"money": -1, "happiness": 1},
+    },
+    "club_choir": {
+        "name": "Village choir",
+        "description": "Sing loud, blame the altos",
+        "daily": {"money": -1, "social": 1},
+    },
+    "home_owner": {
+        "name": "Homeowner",
+        "description": "No rent, only a small mortgage and a suspicious damp patch",
+    },
+    "paying_board": {
+        "name": "Paying board",
+        "description": "Your parents smile at you again",
+        "daily": {"money": -3},
+    },
     # Grizelda's altar (events/altar/): her favourite, and her wrath.
     "goddess_favourite": {
         "name": "Grizelda's favourite",

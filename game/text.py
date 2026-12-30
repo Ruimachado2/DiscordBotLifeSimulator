@@ -30,6 +30,10 @@ def status_text(character):
     """The character sheet, shared by the results and /status."""
 
     living, rent = engine.HOUSING.get(character["living"], (character["living"], 0))
+    rent = engine.living_cost(character)
+
+    if "home_owner" in character["flags"]:
+        living = "Own house"
 
     lines = [
         f"{STAT_LABELS[stat]}: {character[stat]}/100"
@@ -61,6 +65,9 @@ def status_text(character):
     lines.append(
         f"{EMOJI.HOME} {living} • {EMOJI.JOB} Income {character['income']}/day • {EMOJI.RENT} Rent {rent}/day"
     )
+
+    if goal := engine.savings_text(character):
+        lines.append(goal)
 
     family = engine.family_text(character)
 

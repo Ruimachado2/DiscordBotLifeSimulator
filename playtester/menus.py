@@ -1,5 +1,5 @@
 """
-Menus in the tester: the shop ("shop") and activities ("do"). Shows
+Menus in the tester: the shop ("shop"), homes ("home") and activities ("do"). Shows
 what's on offer with the odds, then picks one ("shop b", "do a 17") or
 counts typed votes with the majority rule ("do vote 3 1 0"). Unlike on
 Discord, the tester can use them as often as it likes.
@@ -15,7 +15,7 @@ from .output import bold, coloured_signed, cyan, describe_changes, dim, green, h
 from .view_play import trait_lines
 
 # The prompt command for each menu.
-MENU_COMMANDS = {"shop": "shop", "activity": "do"}
+MENU_COMMANDS = {"shop": "shop", "activity": "do", "home": "home"}
 
 
 def choice_trait(choice: Option) -> Trait | None:
@@ -42,6 +42,13 @@ def show_menu(kind: str, character: Character) -> list[Option]:
 
         if option.get("leave"):
             print(bold(f"  {letter}. {option['label']}") + cyan("   nothing happens"))
+            continue
+
+        if option.get("save_for"):
+            print(
+                bold(f"  {letter}. {option['label']}")
+                + yellow(f"   {option['save_for']} money needed")
+            )
             continue
 
         modifier = engine.option_modifier(option, character)
@@ -75,14 +82,12 @@ def show_menu(kind: str, character: Character) -> list[Option]:
 
         print("     " + "  |  ".join(detail))
 
-    locked = [
-        entry["label"]
-        for entry in engine.menu_entries(kind, character)
-        if engine.option_blockers(entry, character)
-    ]
+    for entry, reasons in engine.menu_locked(kind, character):
+        if kind != "activity" or not session.PLAY:
+            print(dim(f"  Not yet: {entry['label']} ({'; '.join(reasons)})"))
 
-    if locked and not session.PLAY:
-        print(dim("  Not available now: " + ", ".join(locked)))
+    if goal := engine.savings_text(character):
+        print(f"  {goal}")
 
     return options
 
@@ -185,6 +190,12 @@ def menu_command(kind: str, args: list[str]) -> bool:
         print(green(f"  {options[index]['label']}."))
         log_note(f"{engine.MENUS[kind]['title']}: {options[index]['label']}")
         return False
+
+    if options[index].get("save_for"):
+        news = engine.start_saving(options[index]).replace("**", "")
+        print(green(f"  {news}"))
+        log_note(news)
+        return True
 
     report = engine.take_choice(kind, options[index], votes, index, roll=roll)
 

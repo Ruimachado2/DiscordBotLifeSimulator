@@ -1,5 +1,5 @@
 """
-/shop and /activity: anyone can start a menu vote, a few times a day
+/shop, /home and /activity: anyone can start a menu vote, a few times a day
 (see game.menus).
 """
 
@@ -31,6 +31,11 @@ async def start_menu(interaction, kind):
 @bot.tree.command(name="shop", description="Open the shop: everyone votes on one thing to buy.")
 async def shop(interaction: discord.Interaction):
     await start_menu(interaction, "shop")
+
+
+@bot.tree.command(name="home", description="House hunting: everyone votes on moving.")
+async def home(interaction: discord.Interaction):
+    await start_menu(interaction, "home")
 
 
 @bot.tree.command(

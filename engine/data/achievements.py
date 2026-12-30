@@ -115,6 +115,12 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
         "check": lambda life: life["character"]["living"] == "own_place",
     },
     {
+        "id": "homeowner",
+        "name": "Mortgage Material",
+        "description": "Buy a house of your own",
+        "check": lambda life: "home_owner" in life["character"]["flags"],
+    },
+    {
         "id": "corner_office",
         "name": "Corner Office",
         "description": "Earn 25 a day",
