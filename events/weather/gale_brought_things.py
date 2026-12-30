@@ -1,0 +1,124 @@
+# What the Gale Brought
+
+EVENT = {
+    "id": "wx_gale_delivery",
+    "title": "What the Gale Brought",
+    "description": "Last night's gale has left a full-sized garden shed on your front path. It isn't yours. It has a padlock, a window box and a light on.",
+    "options": [
+        {
+            "label": "Knock",
+            "description": "Politely.",
+            "critical_success": "An old man opens up, delighted with the view, and pays a month's ground rent in advance.",
+            "success": "He apologises, gives you a marrow and moves along by lunchtime.",
+            "mild_success": "He promises to go at the next good wind.",
+            "mild_failure": "Nobody answers, but the light goes off.",
+            "failure": "He invites you in and talks about creosote for six hours.",
+            "critical_failure": "He claims you've moved his shed and sends for the council.",
+            "effects": {
+                "social": "+S",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "stress": "+M",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "standing": {
+                "critical_failure": {
+                    "council": "-1",
+                },
+            },
+            "checks": {
+                "social": 1,
+            },
+        },
+        {
+            "label": "Push it back where it came from",
+            "description": "Shoulder to the wood.",
+            "critical_success": "You roll it home on broom handles to a hero's welcome and a fat reward.",
+            "success": "It slides off down the road, more or less the right way.",
+            "mild_success": "You move it as far as your neighbour's gate.",
+            "mild_failure": "It doesn't move at all.",
+            "failure": "You put your back out against the door.",
+            "critical_failure": "It goes, fast, downhill, through the allotments.",
+            "effects": {
+                "fitness": "+M",
+            },
+            "failure_effects": {
+                "health": "-L",
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "money_lost": {
+                "critical_failure": "-L",
+            },
+            "standing": {
+                "mild_success": {
+                    "neighbours": "-1",
+                },
+                "critical_failure": {
+                    "neighbours": "-2",
+                },
+            },
+            "difficulty": "hard",
+            "checks": {
+                "fitness": 1,
+            },
+        },
+        {
+            "label": "Claim it as salvage",
+            "description": "Finders keepers.",
+            "critical_success": "Nobody ever asks, and inside is a tin of savings marked 'whoever'.",
+            "success": "You now have a very good shed.",
+            "mild_success": "You get the shed, minus the window box.",
+            "mild_failure": "The next gale takes it, along with your dustbin.",
+            "failure": "The owner turns up with a receipt and a temper.",
+            "critical_failure": "The owner is a goose.",
+            "effects": {
+                "happiness": "+L",
+            },
+            "failure_effects": {
+                "happiness": "-S",
+                "stress": "+M",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "money_lost": {
+                "critical_failure": "-M",
+            },
+            "standing": {
+                "critical_failure": {
+                    "geese": "-2",
+                },
+            },
+            "conduct": "selfish",
+            "checks": {
+                "intelligence": 1,
+            },
+        },
+        {
+            "label": "Ignore it and use the back way",
+            "description": "It may leave.",
+            "critical_success": "The next gust lifts it away and drops a bundle of banknotes where it stood.",
+            "success": "It's gone by morning.",
+            "mild_success": "It's gone, leaving the padlock.",
+            "mild_failure": "It's still there on Friday.",
+            "failure": "Someone else moves into it.",
+            "critical_failure": "A second shed lands on the first.",
+            "effects": {
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+            },
+            "difficulty": "easy",
+        },
+    ],
+}

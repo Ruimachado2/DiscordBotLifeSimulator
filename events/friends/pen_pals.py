@@ -1,0 +1,66 @@
+# The Hobby of the Month
+
+EVENT = {
+    "id": "friend_new_hobby",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "The Hobby of the Month",
+    "description": "A friend has a new hobby again. Last month it was cheese. This month it's ferret yoga, and there's a spare mat with your name chalked on it.",
+    "options": [
+        {
+            "label": "Give it a go",
+            "description": "Mat down.",
+            "critical_success": "You turn out to be a natural, and a ferret sleeps on your stomach for an hour, which is the highest honour.",
+            "success": "It's relaxing and only a bit nippy.",
+            "mild_success": "You manage two poses.",
+            "mild_failure": "A ferret goes up your sleeve.",
+            "failure": "A ferret goes up your trouser leg.",
+            "critical_failure": "You pull something while fleeing a ferret.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+S", "stress": "-M", "social": "+S"},
+            "failure_effects": {"health": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["quirk_that_week"]},
+                    "success": "You breathe before moving, which the ferrets respect. It's relaxing and only a bit nippy.",
+                }
+            ],
+        },
+        {
+            "label": "Watch from the side",
+            "description": "With a flask.",
+            "critical_success": "Your commentary is so funny that it's the best part of the class.",
+            "success": "A very entertaining hour.",
+            "mild_success": "A fairly entertaining hour.",
+            "mild_failure": "You're told to hush.",
+            "failure": "A ferret gets the biscuits from your bag.",
+            "critical_failure": "You knock the flask over the instructor.",
+            "effects": {"happiness": "+S", "social": "+XS"},
+            "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Steer them to something else",
+            "description": "Suggest birdwatching.",
+            "critical_success": "They take up baking instead and you're the official taster.",
+            "success": "They're open to it.",
+            "mild_success": "They'll think about it next month.",
+            "mild_failure": "They do both, and want you at both.",
+            "failure": "Their feelings are hurt.",
+            "critical_failure": "They take up the bagpipes because of you.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Make an excuse",
+            "description": "You're washing your hair.",
+            "critical_success": "They're so understanding that they bring round cheese left over from last month.",
+            "success": "Excuse accepted.",
+            "mild_success": "Excuse mostly accepted.",
+            "mild_failure": "You're asked to name a day next week.",
+            "failure": "They turn up at your house with the ferrets.",
+            "critical_failure": "A ferret follows them home with your scent and moves into the airing cupboard for a night.",
+            "effects": {"stress": "-S"},
+            "failure_effects": {"social": "-S"},
+        },
+    ],
+}

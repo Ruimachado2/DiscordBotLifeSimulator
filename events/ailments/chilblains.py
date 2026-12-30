@@ -1,0 +1,97 @@
+# Chilblains
+
+EVENT = {
+    "id": "ail_chilblains",
+    "title": "Chilblains",
+    "description": "Your toes have turned red, fat and furious. Each one has its own opinion about slippers.",
+    "options": [
+        {
+            "label": "Soak them in mustard",
+            "description": "A foot bath with bite.",
+            "critical_success": "Your toes are restored so splendidly that you take up tiptoeing for pleasure.",
+            "success": "Warm, pink and calm by bedtime.",
+            "mild_success": "Most toes are satisfied.",
+            "mild_failure": "The water goes cold at once.",
+            "failure": "You use far too much mustard and your feet glow for days.",
+            "critical_failure": "You scald every toe and can't get a shoe on for a week.",
+            "effects": {
+                "health": "+S",
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "health": "-S",
+            },
+        },
+        {
+            "label": "Knit yourself bed socks",
+            "description": "Thick ones.",
+            "critical_success": "The socks are so fine that the wool shop orders a dozen pairs from you.",
+            "success": "Two snug socks of matching size.",
+            "mild_success": "One sock and a sort of mitten.",
+            "mild_failure": "You run out of wool at the heel.",
+            "failure": "You sit on the needle.",
+            "critical_failure": "The wool was borrowed, and its owner has been knitting that jumper for a year.",
+            "effects": {
+                "happiness": "+M",
+                "intelligence": "+XS",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+M",
+            },
+            "money_lost": {
+                "critical_failure": "-S",
+            },
+            "checks": {
+                "intelligence": 1,
+            },
+        },
+        {
+            "label": "Stamp it out",
+            "description": "Get the blood going.",
+            "critical_success": "Your stamping turns into a dance that lifts your whole week.",
+            "success": "The blood flows and the itch goes.",
+            "mild_success": "It helps while you're doing it.",
+            "mild_failure": "The person downstairs bangs on the ceiling.",
+            "failure": "You stamp on a plug.",
+            "critical_failure": "You go through a floorboard up to the knee.",
+            "effects": {
+                "fitness": "+M",
+            },
+            "failure_effects": {
+                "health": "-M",
+            },
+            "money_lost": {
+                "critical_failure": "-M",
+            },
+            "difficulty": "hard",
+            "checks": {
+                "fitness": 1,
+            },
+        },
+        {
+            "label": "Sit with them near the fire",
+            "description": "Very near.",
+            "critical_success": "You doze in glorious warmth and wake cured, with a coin in your slipper.",
+            "success": "Toasty and content.",
+            "mild_success": "They itch a bit more, then less.",
+            "mild_failure": "They itch a great deal more.",
+            "failure": "Your slipper starts to smoke.",
+            "critical_failure": "You nod off and singe both big toes.",
+            "effects": {
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+XS",
+            },
+            "difficulty": "easy",
+        },
+    ],
+}

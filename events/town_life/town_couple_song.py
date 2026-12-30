@@ -1,0 +1,53 @@
+# A Song for the Beloved
+
+EVENT = {
+    "id": "town_couple_song",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "A Song for the Beloved",
+    "description": "{couple_a} means to serenade {couple_b} tonight and needs an accompanist. You're holding a kazoo before you can object.",
+    "conditions": {"town": {"couple": {"min": 1}}},
+    "options": [
+        {
+            "label": "Play your heart out",
+            "description": "Full kazoo.",
+            "critical_success": "It's so beautiful that windows open all down the street and somebody weeps.",
+            "success": "A fine performance. The window opens and there's a blown kiss.",
+            "mild_success": "The window opens, to see what's wrong.",
+            "mild_failure": "You're a bar behind all night.",
+            "failure": "The window stays shut.",
+            "critical_failure": "A bucket of water arrives from above, aimed at you.",
+            "checks": {"social": 1},
+            "effects": {"happiness": "+M", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
+            "standing": {
+                "critical_success": {"neighbours": "+1"},
+                "critical_failure": {"neighbours": "-1"},
+            },
+        },
+        {
+            "label": "Hum quietly",
+            "description": "Stay in the shrubbery.",
+            "critical_success": "Your humming carries the whole thing, and nobody knows it was you.",
+            "success": "It works nicely.",
+            "mild_success": "It works, though a cat joins in.",
+            "mild_failure": "Nobody can hear you over the singing.",
+            "failure": "You're spotted in the bush and it spoils the mood.",
+            "critical_failure": "You disturb a wasps' nest mid-verse.",
+            "effects": {"stress": "-S", "social": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Suggest a letter instead",
+            "description": "Kinder to the street.",
+            "critical_success": "You help write it, and it's read aloud at every anniversary.",
+            "success": "A sweet letter does the trick.",
+            "mild_success": "The letter goes down reasonably well.",
+            "mild_failure": "The letter goes to the wrong number.",
+            "failure": "'A LETTER?' says {couple_a}, hurt.",
+            "critical_failure": "The letter is used to light the stove, unread.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "social": "+S"},
+            "failure_effects": {"social": "-S"},
+        },
+    ],
+}

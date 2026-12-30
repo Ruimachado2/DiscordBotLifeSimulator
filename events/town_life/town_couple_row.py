@@ -1,0 +1,68 @@
+# The Deckchair Question
+
+EVENT = {
+    "id": "town_couple_row",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "The Deckchair Question",
+    "description": "{couple_a} and {couple_b} are having their first real row, about how to put up a deckchair. They've turned to you, holding the deckchair.",
+    "conditions": {"town": {"couple": {"min": 1}}},
+    "options": [
+        {
+            "label": "Put it up yourself",
+            "description": "Show them how.",
+            "critical_success": "It goes up first time. They're so amazed that the row is forgotten.",
+            "success": "Up it goes, on the third try.",
+            "mild_success": "Up it goes, slightly sideways.",
+            "mild_failure": "You trap a finger.",
+            "failure": "It folds with you in it.",
+            "critical_failure": "It folds with all three of you in it, somehow.",
+            "checks": {"intelligence": 1},
+            "effects": {"social": "+S", "intelligence": "+S"},
+            "failure_effects": {"health": "-S"},
+        },
+        {
+            "label": "Agree with both",
+            "description": "Nod a great deal.",
+            "critical_success": "Each thinks you've taken their side and they're too happy to compare.",
+            "success": "The row fizzles out.",
+            "mild_success": "The row carries on more gently.",
+            "mild_failure": "They notice you nodding at everything.",
+            "failure": "They unite against you.",
+            "critical_failure": "You agree so hard that they ask you to put it in writing.",
+            "checks": {"social": 1},
+            "effects": {"stress": "-S"},
+            "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Fetch ice creams",
+            "description": "Cool them down.",
+            "critical_success": "The ice creams are so good that they share one, gazing.",
+            "success": "Peace is restored in three licks.",
+            "mild_success": "Peace, apart from a dispute about flakes.",
+            "mild_failure": "The ice creams melt on the way.",
+            "failure": "A gull gets all three.",
+            "critical_failure": "You drop them in the deckchair and it's the row of the century.",
+            "effects": {"social": "+S", "happiness": "+S", "money": "-XS"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Say it's not about the deckchair",
+            "description": "Very wise. Very risky.",
+            "critical_success": "They fall silent, then embrace. You should charge for this.",
+            "success": "They think about it, and soften.",
+            "mild_success": "They think about it.",
+            "mild_failure": "'It IS about the deckchair,' they say together.",
+            "failure": "You're told to mind your own business.",
+            "critical_failure": "You're proved wrong by a second, worse deckchair argument.",
+            "checks": {"intelligence": 1, "social": 1},
+            "effects": {"social": "+M", "intelligence": "+XS"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["quirk_who_was_that"]},
+                    "success": "You've been a few things in your time and can see it from most sides. They think about it, and soften.",
+                }
+            ],
+        },
+    ],
+}
