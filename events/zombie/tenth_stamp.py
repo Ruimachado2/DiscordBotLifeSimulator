@@ -42,6 +42,7 @@ EVENT = {
             "failure": "He sees you, and the silence lasts a very long time.",
             "critical_failure": "The plant follows you home, very slowly, over several days.",
             "checks": {"intelligence": 1},
+            "money_gained": {"critical_success": "+S"},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+S"},
         },

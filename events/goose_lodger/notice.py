@@ -121,6 +121,9 @@ EVENT = {
             "failure_effects": {
                 "stress": "+M",
             },
+            "standing": {
+                "critical_success": {"geese": "+1"},
+            },
         },
         {
             "label": "Show it your ADEQUATE HUMAN card",

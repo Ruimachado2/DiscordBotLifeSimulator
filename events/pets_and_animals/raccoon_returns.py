@@ -12,7 +12,7 @@ EVENT = {
     "once": True,
     "title": "The Raccoon Returns",
     "description": (
-        "Remember the raccoon from your car? It's back. It has brought its "
+        "Remember the raccoon from your car? It has brought its "
         "entire extended family, a small marching band and a hand-painted "
         'banner that reads "RACCOON RIGHTS NOW".\n\n'
         "They are camped on your lawn and the leader is waving a list of "

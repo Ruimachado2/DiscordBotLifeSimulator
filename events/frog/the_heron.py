@@ -96,8 +96,8 @@ EVENT = {
             "description": "They owe you a pair of wellies.",
             "critical_success": "Half a campsite's worth of frogs arrives by wellington. The heron leaves the county.",
             "success": "They turn up with tiny signs saying NO HERONS. It gives in.",
-            "mild_success": "One turns up. It's enough to distract him.",
-            "mild_failure": "They're still negotiating the fee when he pecks you.",
+            "mild_success": "One turns up. It's enough to distract it.",
+            "mild_failure": "They're still negotiating the fee when it pecks you.",
             "failure": "They send their apologies, in writing.",
             "critical_failure": "They remember that they never liked you much.",
             "conditions": {

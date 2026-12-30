@@ -8,7 +8,7 @@
 EVENT = {
     "id": "strange_mood_fell_creation",
     "title": "The Curtains Stay Drawn",
-    "description": "The character hasn't come out of their room all day. Through the door you can hear scraping, muttering and, once, a very long silence.\n\nThe fell mood is nearly done. What comes out of that room will be powerful, and it will be strange, and it may not be entirely nice.",
+    "description": "The character hasn't come out of the shed all day. Through the door you can hear scraping, muttering and, once, a very long silence.\n\nThe fell mood is nearly done. What comes out of that shed will be powerful, and it will be strange, and it may not be entirely nice.",
     "followup_only": True,
     "options": [
         {

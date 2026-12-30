@@ -41,7 +41,12 @@ EVENT = {
             "checks": {"money": 1},
             "effects": {"stress": "-S"},
             "failure_effects": {"stress": "+M"},
-            "money_lost": {"success": "-S", "mild_success": "-S", "failure": "-S"},
+            "money_lost": {
+                "success": "-S",
+                "mild_success": "-S",
+                "mild_failure": "-XS",
+                "failure": "-S",
+            },
         },
         {
             "label": "Leave the coat behind",
@@ -56,6 +61,7 @@ EVENT = {
             "checks": {"health": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "failure_effects": {"health": "-S", "happiness": "-M"},
+            "money_lost": {"failure": "-XS"},
         },
     ],
 }

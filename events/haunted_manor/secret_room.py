@@ -103,6 +103,7 @@ EVENT = {
             "checks": {"stress": -1},
             "effects": {"stress": "-M"},
             "failure_effects": {"stress": "+M"},
+            "failure_sets": {"flags": ["-manor_heir"]},
             "followup": {"event": "manor_unfinished_business", "in_days": 1},
         },
     ],

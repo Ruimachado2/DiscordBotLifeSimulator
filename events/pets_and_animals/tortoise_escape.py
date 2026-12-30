@@ -39,6 +39,8 @@ EVENT = {
                 "stress": "-M",
             },
             "standing": {"critical_failure": {"council": "-1"}},
+            "money_gained": {"critical_success": "+S"},
+            "money_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Think like a tortoise",

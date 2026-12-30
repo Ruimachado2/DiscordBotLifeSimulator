@@ -71,6 +71,7 @@ EVENT = {
             "failure": "It comes back marked 'no'.",
             "critical_failure": "A duck in a tiny hat delivers it by hand, and waits while you open it, looking hurt.",
             "effects": {"stress": "-M"},
+            "money_gained": {"critical_success": "+S"},
             "checks": {"stress": -1},
             "failure_effects": {"stress": "+XS", "happiness": "-S"},
         },

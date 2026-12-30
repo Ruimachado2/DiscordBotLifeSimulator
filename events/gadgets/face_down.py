@@ -38,7 +38,7 @@ EVENT = {
             "failure": "A man with a pram runs it over while you're still deciding.",
             "critical_failure": "A goose picks it up and walks off, and you have to buy another.",
             "money_gained": {"critical_success": "+S"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"failure": "-S", "critical_failure": "-M"},
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
         },

@@ -78,7 +78,7 @@ EVENT = {
             "description": "Why fight over one bowl?",
             "critical_success": "{cook} teaches you the whole thing at break, including the bit she's never told anyone. It's a triumph.",
             "success": "{cook} writes it on a napkin. Your food technology marks have never been so good.",
-            "mild_success": "You get the ingredients but not the amounts. It's a start.",
+            "mild_success": "{cook} scribbles it on a napkin in a tearing hurry. You can read most of it.",
             "mild_failure": "{cook} says it's in her head and it's staying there.",
             "failure": "You make it wrong and tell everyone it's her recipe. It gets back to her.",
             "critical_failure": "Your version sets off the fire alarm and the whole school stands in the rain, saying your name.",

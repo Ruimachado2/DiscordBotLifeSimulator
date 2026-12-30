@@ -42,6 +42,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M", "stress": "-S"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Put a cone next to it",

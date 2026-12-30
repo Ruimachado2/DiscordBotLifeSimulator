@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "He says he'll send someone.",
             "mild_failure": "He says to put on a jumper.",
             "failure": "He charges you for the call-out.",
-            "critical_failure": "He decides to inspect the whole flat finds the thing in the fridge and bills you for it.",
+            "critical_failure": "He decides to inspect the whole flat, finds the thing in the fridge and bills you for it.",
             "checks": {"social": 1, "stress": -1},
             "effects": {"stress": "-S", "happiness": "+M"},
             "money_gained": {"critical_success": "+M"},

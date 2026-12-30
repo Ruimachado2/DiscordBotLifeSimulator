@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   life_lost_wallet [life_admin/lost_wallet.py]: any option (in 2 days)
+#   life_lost_wallet [life_admin/lost_wallet.py]: any option except cancel_everything_at_once on a loss (in 2 days); cancel_everything_at_once (in 2 days)
 # --- End of story links ---
 
 # Part two: replacing what was in it.

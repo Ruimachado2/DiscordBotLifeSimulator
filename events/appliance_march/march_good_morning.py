@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   march_the_sea [appliance_march/march_the_sea.py]: any option except tell_them_that_they_needn_t_come_back, say_sorry_now_that_you_re_here (in 2 to 4 days); tell_them_that_they_needn_t_come_back on a loss (in 2 to 4 days)
+#   march_the_sea [appliance_march/march_the_sea.py]: any option except tell_them_that_they_needn_t_come_back (in 2 to 4 days); tell_them_that_they_needn_t_come_back on a loss (in 2 to 4 days)
 # --- End of story links ---
 
 # Appliances, epilogue after they come home: the kitchen's back, with
@@ -35,6 +35,11 @@ EVENT = {
                 2,
                 4,
             ],
+        },
+        {
+            "event": "march_the_sea",
+            "option": "say_sorry_now_that_you_re_here",
+            "in_days": [2, 4],
         },
         {
             "event": "march_the_sea",

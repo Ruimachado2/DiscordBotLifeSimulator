@@ -2,7 +2,7 @@
 # Follows:
 #   march_the_demands [appliance_march/march_the_demands.py]: any option (next day)
 # May book:
-#   march_good_morning [appliance_march/march_good_morning.py]: any option except tell_them_that_they_needn_t_come_back, say_sorry_now_that_you_re_here (in 2 to 4 days); tell_them_that_they_needn_t_come_back on a loss (in 2 to 4 days)
+#   march_good_morning [appliance_march/march_good_morning.py]: any option except tell_them_that_they_needn_t_come_back (in 2 to 4 days); tell_them_that_they_needn_t_come_back on a loss (in 2 to 4 days)
 #   march_postcard [appliance_march/march_postcard.py]: tell_them_that_they_needn_t_come_back on a win (in 4 to 9 days)
 # --- End of story links ---
 

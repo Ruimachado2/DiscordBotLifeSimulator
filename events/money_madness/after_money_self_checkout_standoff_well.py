@@ -38,6 +38,7 @@ EVENT = {
             "failure_effects": {"stress": "+M"},
             "conduct": "honest",
             "money_lost": {
+                "critical_success": "-XS",
                 "success": "-XS",
                 "mild_success": "-S",
                 "mild_failure": "-S",

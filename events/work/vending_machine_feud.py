@@ -87,9 +87,9 @@ EVENT = {
         {
             "label": "Shake it until it pays up",
             "description": "It's you or the machine.",
-            "critical_success": "One mighty shake and the machine coughs up every coin it has ever stolen. You leave with £340 in change.",
+            "critical_success": "One mighty shake and the machine coughs up every coin it has ever stolen. You leave with your pockets sagging with change.",
             "success": "The crisps drop, then the chocolate, then a cascade of 40p coins. The office cheers.",
-            "mild_success": "The crisps drop. Also a sandwich from before you started working here. You only take the crisps.",
+            "mild_success": "The crisps drop. Also a sandwich from before you started working here. You take the crisps, and a few loose coins.",
             "mild_failure": "You shake it for ten minutes. Nothing drops but your dignity and a button off your shirt.",
             "failure": "The machine tips forward. You catch it, barely, and stand there holding it up until Facilities arrive.",
             "critical_failure": "The machine falls on you with a satisfied clunk. The crisps finally drop, just out of reach.",

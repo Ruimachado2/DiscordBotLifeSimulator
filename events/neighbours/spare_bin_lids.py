@@ -60,7 +60,7 @@ EVENT = {
             "description": "Heroic. Probably unwise.",
             "critical_success": "You climb up, rescue the lid and are applauded by the whole street. It is the high point of your year.",
             "success": "You get the lid down, and the car's owner thanks you.",
-            "mild_success": "You get the lid, plus a faint scratch on the roof. You decide not to mention it.",
+            "mild_success": "You get the lid, plus a faint scratch on the roof. You leave a few coins under the wiper.",
             "mild_failure": "You balance on the bumper and fail, in public.",
             "failure": "The lid is stuck. You pull, it pops loose, and a lot of leaves land on your face.",
             "critical_failure": "You slip off the bumper, the car alarm goes off and the owner opens an upstairs window.",

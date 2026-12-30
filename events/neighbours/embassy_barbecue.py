@@ -72,6 +72,7 @@ EVENT = {
             "mild_success": "A quiet night. They leave a foil parcel on the step.",
             "success": "You have the best night's sleep since before the saucer.",
             "critical_success": "The foil parcel on the step turns out to be wrapped in actual platinum.",
+            "money_gained": {"critical_success": "+S"},
             "checks": {
                 "happiness": 1,
             },

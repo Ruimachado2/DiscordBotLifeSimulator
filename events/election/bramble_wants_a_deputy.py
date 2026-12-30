@@ -1,6 +1,6 @@
 # --- Story links (written by writer_tools.story_links: don't edit) ---
 # Follows:
-#   election_polling_day [election/polling_day.py]: any option except concede_to_the_goat_early, call_in_the_dead_vote on a loss (in 4 to 10 days); concede_to_the_goat_early (in 4 to 10 days)
+#   election_polling_day [election/polling_day.py]: any option except concede_to_the_goat_early on a loss (in 4 to 10 days); concede_to_the_goat_early on extreme failure or high failure or mild failure or mild success or high success (in 4 to 10 days)
 # --- End of story links ---
 
 # The goat won again, and it could use a hand.
@@ -40,7 +40,20 @@ EVENT = {
         },
         {
             "event": "election_polling_day",
+            "option": "call_in_the_dead_vote",
+            "outcome": "loss",
+            "in_days": [4, 10],
+        },
+        {
+            "event": "election_polling_day",
             "option": "concede_to_the_goat_early",
+            "outcome": [
+                "critical_failure",
+                "failure",
+                "mild_failure",
+                "mild_success",
+                "success",
+            ],
             "in_days": [4, 10],
         },
     ],

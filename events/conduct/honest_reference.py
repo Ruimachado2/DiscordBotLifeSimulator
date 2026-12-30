@@ -39,6 +39,7 @@ EVENT = {
             "critical_failure": "It's recalled. All of it, with your face on it, on a pallet, on the evening news.",
             "checks": {"social": 1},
             "effects": {"money": "+L"},
+            "money_gained": {"mild_failure": "+S"},
             "failure_effects": {"happiness": "-M", "social": "-M"},
             "failure_sets": {"rep": {"neighbours": "-1"}},
         },

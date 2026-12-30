@@ -51,7 +51,7 @@ EVENT = {
             "mild_failure": "You turn briefly pink.",
             "mild_success": "A tingle, and you're yourself again, on a cushion.",
             "success": "You stand up, fully human, to great applause.",
-            "critical_success": "You're human again, and so delighted is the duchess that she pays your fare.",
+            "critical_success": "You're human again, and so delighted is the duchess that she throws you a party.",
             "difficulty": "hard",
             "checks": {
                 "happiness": 1,

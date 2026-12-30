@@ -70,7 +70,7 @@ EVENT = {
         {
             "label": "Call a plumber",
             "description": "A professional. With a van.",
-            "critical_success": "The plumber has seen this before. He says some words in Latin, tightens one nut and charges you almost nothing.",
+            "critical_success": "The plumber has seen this before. He says some words in Latin, tightens one nut and knocks a bit off the bill.",
             "success": "The plumber fixes it, though he asks you never to mention what he saw in the airing cupboard.",
             "mild_success": "The plumber fixes it, but now the boiler only speaks to him. He's quite flattered.",
             "mild_failure": "The plumber runs out of the house screaming. He doesn't refund the call-out fee.",

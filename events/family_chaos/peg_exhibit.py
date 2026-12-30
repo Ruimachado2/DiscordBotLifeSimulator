@@ -27,6 +27,7 @@ EVENT = {
             "mild_failure": "The form is eight pages long and asks for Peg's signature.",
             "failure": "The curator drops it. You both stand in silence.",
             "critical_failure": "The case is burgled on opening night, and the family are first on the list.",
+            "money_gained": {"critical_success": "+M"},
             "effects": {"social": "+M", "happiness": "+S"},
             "checks": {"social": 1},
             "failure_effects": {"stress": "+S"},

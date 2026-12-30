@@ -57,7 +57,7 @@ EVENT = {
             "label": "Go to {lover}'s gig",
             "conduct": "shifty",
             "description": "Fake an emergency. On a birthday.",
-            "critical_success": "The gig is brilliant and {partner} was happy to have the girls round for dinner instead. You get away with it completely.",
+            "critical_success": "The gig is brilliant and {partner} was happy to have friends round for dinner instead. You get away with it completely.",
             "success": "The gig is great. {partner} is annoyed about the 'emergency', but believes it.",
             "mild_success": "The gig is fine. {partner} believes in the 'emergency', but you're buying a very big present.",
             "mild_failure": "{partner} is hurt and goes quiet. Nothing is said, but it's noticed.",

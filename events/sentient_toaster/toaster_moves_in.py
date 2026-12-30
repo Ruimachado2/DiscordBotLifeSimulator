@@ -30,7 +30,7 @@ EVENT = {
             "failure": "Crumbles gets ambitious and attempts a soufflé. The smoke alarm goes off for an hour. Crumbles is fine. The ceiling is not.",
             "critical_failure": "Crumbles tries to toast a whole loaf at once and fires it through the window. It lands on the neighbour's car. They are not amused.",
             "checks": {"intelligence": 1},
-            "money_lost": {"failure": "-S"},
+            "money_lost": {"failure": "-S", "critical_failure": "-S"},
             "effects": {"health": "+S", "happiness": "+M"},
             "standing": {"critical_failure": {"neighbours": "-2"}},
         },

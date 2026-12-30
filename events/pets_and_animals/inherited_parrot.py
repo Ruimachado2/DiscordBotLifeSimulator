@@ -42,7 +42,7 @@ EVENT = {
             "success": "The secrets come out, but they're mostly sweet. Everyone has a good laugh and a little cry.",
             "mild_success": "A few awkward secrets, but nothing too terrible. Mostly about biscuits.",
             "mild_failure": "Everyone finds out what you really think of their gravy. It's a quiet pudding.",
-            "failure": "Captain Nibbles reveals who broke Aunt Jean's vase in 1974. It was you. She still remembers.",
+            "failure": "Captain Nibbles reveals who broke the good vase in 1974. It was you. Somebody still remembers.",
             "critical_failure": "Every secret comes out at once. Three people storm off. One of them takes the trifle.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"social": "+M", "happiness": "+M"},

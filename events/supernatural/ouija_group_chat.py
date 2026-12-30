@@ -60,8 +60,8 @@ EVENT = {
                             }
                         ],
                     },
-                    "success": "The board burns and GH0ST_1781 leaves the chat. Gerald, your house ghost, says good riddance: 'No manners, the lot of them.'",
-                    "failure": "You set off the smoke alarm. Your house ghost Gerald pretends it was him, to impress the chat.",
+                    "success": "The board burns and GH0ST_1781 leaves the chat. Gerald the ghost drops by to say good riddance: 'No manners, the lot of them.'",
+                    "failure": "You set off the smoke alarm. Gerald the ghost pretends it was him, to impress the chat.",
                 },
             ],
             "description": "Very dramatic. Very final.",

@@ -32,7 +32,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"children": {"min": 1}},
-                    "success": "You name the finest one after {child}. It follows the school run all week, looking pleased, and you get a bonus.",
+                    "success": "You name the finest one after {child}. It follows {child} about all week, looking pleased, and you get a bonus.",
                     "mild_success": "The cloud named after {child} is mostly drizzle. {child} is thrilled regardless.",
                     "failure": "You name two clouds after {child} by mistake. They argue over which is the real one. It hails.",
                 }

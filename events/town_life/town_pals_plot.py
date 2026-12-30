@@ -18,7 +18,10 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S", "social": "+S"},
-            "standing": {"success": {"neighbours": "+1"}, "failure": {"neighbours": "-1"}},
+            "standing": {
+                "success": {"neighbours": "+1"},
+                "failure": {"neighbours": "-1", "council": "-1"},
+            },
         },
         {
             "label": "Make your excuses",

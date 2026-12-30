@@ -29,7 +29,7 @@ EVENT = {
             "mild_success": "It's not how you remember it, but you like the hat.",
             "mild_failure": "The tall boy playing you has a cold. You find yourself saying 'bless you' to yourself.",
             "failure": "You see for the first time what your face must have been doing. You can't unsee it.",
-            "critical_failure": "They've put in a part about your parents. Your parents are sitting behind you. It's got a song.",
+            "critical_failure": "They've put in a part about your neighbours. Your neighbours are sitting behind you. It's got a song.",
             "difficulty": "easy",
             "checks": {"happiness": 1},
             "effects": {"happiness": "+S", "stress": "-S"},

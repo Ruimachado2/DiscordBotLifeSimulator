@@ -12,7 +12,7 @@ EVENT = {
     "title": "The Caravan in the Gale",
     "description": (
         "You and {partner} have taken a romantic caravan holiday on a "
-        "cliff-top in October. The brochure said 'breezy'.\n\n"
+        "cliff-top, out of season. The brochure said 'breezy'.\n\n"
         "It is not breezy. It's a gale. The caravan is rocking like a boat. "
         "A sheep has just flown past the window, looking calm about it."
     ),
@@ -65,7 +65,7 @@ EVENT = {
             "label": "Drive to a hotel",
             "conditions": {"experiences": ["driving"]},
             "description": "Pack the car. Find a roof that doesn't move.",
-            "critical_success": "The only hotel left gives you the honeymoon suite for free. You're upgraded, warm and smug.",
+            "critical_success": "The only hotel left puts you in the honeymoon suite. You're upgraded, warm and smug.",
             "success": "You find a lovely little hotel with a log fire. The holiday is saved.",
             "mild_success": "The hotel is grim, but it doesn't move. That's all you ask.",
             "mild_failure": "Every hotel is full. You sleep in the car park of a garden centre.",

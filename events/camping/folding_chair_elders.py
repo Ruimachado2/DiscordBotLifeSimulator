@@ -18,7 +18,7 @@ EVENT = {
             "success": "They shuffle up and pass you a mint. You're in.",
             "mild_success": "You're allowed on the end, on probation.",
             "mild_failure": "Your chair is the wrong sort. They're too polite to say, but they look.",
-            "failure": "Your chair folds up with you in it. It's the best entertainment they've had since August.",
+            "failure": "Your chair folds up with you in it. It's the best entertainment they've had all year.",
             "critical_failure": "You've sat in the space kept for someone called Old Ted. The silence lasts the whole holiday.",
             "checks": {
                 "social": 1,

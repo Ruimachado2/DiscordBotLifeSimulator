@@ -73,7 +73,7 @@ EVENT = {
             "description": "There might be a reward. There might be a sticker.",
             "critical_success": "The police foil the plan, give you a reward and a sticker, and the village show names a cucumber after you.",
             "success": "The sergeant thanks you and slips you a small reward from the show committee. Gary is moved on.",
-            "mild_success": "The police say they'll 'keep an eye out'. You get a sticker.",
+            "mild_success": "The police say they'll 'keep an eye out'. You get a sticker and a few coins for your trouble.",
             "mild_failure": "The desk sergeant laughs for a solid minute. Gary hears you went to the police and glares at you in the street.",
             "failure": "The police don't believe a word, and Gary tells everyone you're a grass. The village is frosty.",
             "critical_failure": "The police think YOU are planning it and take your fingerprints. Gary sends a card saying 'unlucky'.",

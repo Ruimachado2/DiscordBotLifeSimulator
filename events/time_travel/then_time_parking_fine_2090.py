@@ -25,7 +25,7 @@ EVENT = {
     "description": "**You and Trevor-9 became friends**, and he has booked his first ever day off. The speaker on the bus stop crackles: 'What does one do with it?'",
     "options": [
         {
-            "label": "Show it a proper day out",
+            "label": "Show him a proper day out",
             "description": "Chips, ducks, a bench",
             "critical_success": "Trevor-9 has the finest day of his existence and, on the way home, quietly loses every bill with your name on it and refunds an old one.",
             "success": "Ducks are explained. He's delighted.",

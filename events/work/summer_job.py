@@ -3,13 +3,13 @@
 #   after_summer_job [work/after_summer_job.py]: enjoy_your_summer on a win (in 2 to 8 days), if its conditions hold
 # --- End of story links ---
 
-# Your First Summer Job
+# A Summer Job
 
 EVENT = {
     "id": "summer_job",
     "stages": ["teen", "young_adult"],
     "conditions": {"flags": ["-has_job"]},
-    "title": "Your First Summer Job",
+    "title": "A Summer Job",
     "description": (
         "Summer is approaching. The family group chat suggests getting a "
         "summer job to earn some money. You have several options."

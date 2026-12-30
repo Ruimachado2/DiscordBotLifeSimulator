@@ -17,7 +17,7 @@ EVENT = {
             ],
             "description": "Laws will be drawn up.",
             "critical_success": "The summit produces a rota, a constitution and a group snack fund. It is the best-run thing any of you has ever done.",
-            "success": "You agree one profile each and no deleting anyone's shows. Gary admits the boat was a lot.",
+            "success": "You agree one profile each and no deleting anyone's shows. Priya admits the boat was a lot.",
             "mild_success": "Most of the rules are accepted. Dev insists on keeping 'Admin (Real)' and nobody has the energy to fight him.",
             "mild_failure": "The summit lasts two hours and ends with a vote on the voting system.",
             "failure": "The summit splits into factions over who watched the canal documentary. Nobody will say.",

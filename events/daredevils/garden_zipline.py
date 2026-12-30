@@ -35,6 +35,7 @@ EVENT = {
             "critical_failure": "The potatoes launch into next door's pond. Next door's dog gets very excited and you owe an apology.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "happiness": "+M"},
+            "standing": {"critical_failure": {"neighbours": "-1"}},
         },
         {
             "label": "Retie the knots properly",

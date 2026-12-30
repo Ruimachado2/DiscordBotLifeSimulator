@@ -49,6 +49,7 @@ EVENT = {
             "failure": "He knocks you over in his joy.",
             "critical_failure": "The ball goes through the kitchen window.",
             "checks": {"fitness": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"happiness": "+S", "stress": "-M"},
             "difficulty": "easy",
             "sets": {"gloom": "-2"},

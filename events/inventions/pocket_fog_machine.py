@@ -50,7 +50,11 @@ EVENT = {
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "failure_effects": {"stress": "+S"},
-            "standing": {"failure": {"neighbours": "-1"}, "mild_failure": {"neighbours": "-1"}},
+            "standing": {
+                "critical_failure": {"neighbours": "-1"},
+                "failure": {"neighbours": "-1"},
+                "mild_failure": {"neighbours": "-1"},
+            },
             "text_variants": [
                 {
                     "conditions": {"flags": ["demon_haunting"]},

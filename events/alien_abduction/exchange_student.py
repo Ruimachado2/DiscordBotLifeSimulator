@@ -15,9 +15,9 @@ EVENT = {
         {
             "label": "Show Glorp around school",
             "description": "Be a good host.",
-            "critical_success": "Glorp is the most popular student in history. They win the talent show by levitating the headteacher, and you're their best friend.",
+            "critical_success": "Glorp is the most popular student in history. They win the talent show by levitating the headteacher, you're their best friend, and they give you a strange little device to press when you're older.",
             "success": "Glorp loves school. Everyone wants to sit with you two at lunch. At the end of term, Glorp gives you a strange little device and says, 'Press it when you're older.'",
-            "mild_success": "Glorp enjoys school but eats the class hamster. It's fine, it comes out again, a bit puzzled.",
+            "mild_success": "Glorp enjoys school but eats the class hamster. It's fine, it comes out again, a bit puzzled. At the end of term, Glorp gives you a strange little device and says, 'Press it when you're older.'",
             "mild_failure": "Glorp tries PE and accidentally throws the netball into orbit. You get blamed.",
             "failure": 'Glorp tells everyone you\'re its "specimen". It means it kindly. Nobody takes it kindly.',
             "critical_failure": "Glorp takes over the school assembly and announces the invasion is next Tuesday. They were joking. You think.",
@@ -25,7 +25,7 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["best_friend"]},
-                    "critical_success": "Glorp is the most popular student in history. They win the talent show by levitating the headteacher, and dedicate it to you, their tour guide.",
+                    "critical_success": "Glorp is the most popular student in history. They win the talent show by levitating the headteacher, and dedicate it to you, their tour guide. They also give you a strange little device to press when you're older.",
                 }
             ],
             "checks": {"social": 1},

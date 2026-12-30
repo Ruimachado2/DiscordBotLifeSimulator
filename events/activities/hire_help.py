@@ -23,6 +23,7 @@ EVENT = {
             "failure_effects": {"stress": "+S"},
             "sets": {"flags": ["has_henchperson"]},
             "failure_sets": {"flags": ["has_henchperson", "hench_loyalty_down"]},
+            "critical_success_sets": {"flags": ["hench_loyalty_up"]},
         },
         {
             "label": "Hire the expensive, terrifying one",

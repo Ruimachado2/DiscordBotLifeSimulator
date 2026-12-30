@@ -6,7 +6,7 @@
 EVENT = {
     "id": "sport_pamela_rematch",
     "title": "Pamela Has Not Blinked Since",
-    "description": "The vicar you knocked out of the tiddlywinks, Pamela, is at the door with a small felt mat rolled under her arm. 'I have been thinking about that match,' she says. 'Every night.'\n\nShe still hasn't blinked.",
+    "description": "The retired vicar you knocked out of the tiddlywinks, Pamela, is at the door with a small felt mat rolled under her arm. 'I have been thinking about that match,' she says. 'Every night.'\n\nShe still hasn't blinked.",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "once": True,
     "followup_only": True,

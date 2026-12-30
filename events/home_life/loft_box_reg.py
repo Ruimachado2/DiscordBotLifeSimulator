@@ -11,7 +11,7 @@ EVENT = {
     "once": True,
     "title": "The Box Marked Reg",
     "description": (
-        "You go up into the loft for the Christmas decorations and find a "
+        "You go up into the loft for an old suitcase and find a "
         "box you've never seen. It's taped shut and labelled, in thick "
         "marker, 'REG'. Underneath, smaller: 'NOT YET'.\n\n"
         "You have never known a Reg. The box is warm, and something inside "
@@ -65,6 +65,7 @@ EVENT = {
             "critical_failure": "It comes back, uninvited, along with a bill for postage. The box is now ticking in a very pointed way.",
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"money": "+M", "stress": "+XS"},
+            "money_lost": {"critical_failure": "-XS"},
         },
     ],
 }

@@ -67,7 +67,7 @@ EVENT = {
             "description": "When in Rome. Or 1887.",
             "critical_success": "The best kippers he's ever had. He weeps, knights you with a fish slice and goes home happy.",
             "success": "He enjoys the kippers and tells you a fascinating story about Queen Victoria's hat.",
-            "mild_success": "The kippers are fine. He says so, very stiffly. The flat smells of fish for a week.",
+            "mild_success": "The kippers are fine. He says so, very stiffly. The whole place smells of fish for a week.",
             "mild_failure": "You burn the kippers. He's appalled and tells you so for an hour.",
             "failure": "You set off the smoke alarm. He thinks it's the end of the world and hides under the table.",
             "critical_failure": "You set the kitchen on fire. He calls for the fire brigade by ringing a bell out of the window.",

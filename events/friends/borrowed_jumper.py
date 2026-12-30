@@ -10,7 +10,7 @@ EVENT = {
     "stages": ["teen", "young_adult", "adult"],
     "title": "The Borrowed Jumper",
     "description": (
-        "A mate lent you a jumper in March. It is now December. They have just walked in wearing a coat and a look.\n\n"
+        "A mate lent you a jumper in March. That was months ago. They have just walked in wearing a coat and a look.\n\n"
         "The jumper is in your wardrobe. It has been through the wash twice and, in a moment of weakness, a stew."
     ),
     "options": [
@@ -58,7 +58,7 @@ EVENT = {
         {
             "label": "Return it in a gift bag with a mince pie",
             "conduct": "honest",
-            "description": "Make it a festive moment.",
+            "description": "Make it a special moment.",
             "critical_success": "The gift bag melts your mate's heart. They give you a jumper of their own, a better one, and the pie is declared a triumph.",
             "success": "Your mate loves the pie and forgets the jumper entirely. A neat piece of diplomacy.",
             "mild_success": "The pie is a bit dry, but it's the thought that counts, and it counts quite a lot.",

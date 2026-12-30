@@ -36,7 +36,7 @@ EVENT = {
             "label": "Teach him the internet instead",
             "description": "Let him complain like everyone else.",
             "critical_success": "His letters of complaint go viral. A publisher pays for the collection and he gives you half for the lodging.",
-            "success": "He takes to it at once and is soon much loved on the local group for his long paragraphs.",
+            "success": "He takes to it at once and is soon much loved on the local group for his long paragraphs. He pays some board in thanks.",
             "mild_success": "He types one letter a day, with one finger, and prints it out.",
             "mild_failure": "He signs up to nineteen things. They all have your email.",
             "failure": "He gets into an argument with a man called Trevor and won't come down for meals.",

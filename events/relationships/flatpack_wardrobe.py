@@ -52,6 +52,7 @@ EVENT = {
             "failure_effects": {"health": "-L"},
             "deadly": "Lost an argument with a flat-pack wardrobe",
             "money_lost": {"mild_success": "-S"},
+            "standing": {"mild_success": {"neighbours": "-1"}},
         },
         {
             "label": "Let {partner} take charge",

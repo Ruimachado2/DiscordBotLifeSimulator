@@ -63,7 +63,7 @@ EVENT = {
         },
         {
             "label": "Hand it on to Flumpania",
-            "description": "They came second. They have a hall.",
+            "description": "They have a hall. They'd love it.",
             "critical_success": "They name the hall after you, spell it nearly right and pay for everything.",
             "success": "They're honoured. You're given a seat in the front row and no jobs at all.",
             "mild_success": "They agree to take it, and only send three invoices for the privilege.",

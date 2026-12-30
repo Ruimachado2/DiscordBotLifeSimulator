@@ -50,7 +50,7 @@ EVENT = {
                 }
             ],
             "description": "Peace costs money. Not much, hopefully.",
-            "critical_success": "You find a second armchair for free outside a charity shop. {pet} inspects it, approves it and takes it over too.",
+            "critical_success": "You find a splendid second armchair outside a charity shop. {pet} inspects it, approves it and takes it over too.",
             "success": "The new chair is a hit. You take the good one and {pet} takes the new one. Everyone claims they won.",
             "mild_success": "The second chair is fine, but {pet} sits in the box it came in. You keep the chair. The box is the real winner.",
             "mild_failure": "The second chair is the wrong colour, according to the look {pet} gives it. It is used as a coat rack.",

@@ -18,7 +18,7 @@ EVENT = {
             "description": "Somebody has to.",
             "critical_success": "The square eggs are a sensation. They stack. Your share arrives by the vanload.",
             "success": "The eggs sell to people with small fridges, and you do nicely.",
-            "mild_success": "One egg in three comes out square. You get most of your money back, and some eggs.",
+            "mild_success": "One egg in three comes out square. That is enough to turn a profit, and there are eggs.",
             "mild_failure": "The hens refuse. You're left with a very small press and no eggs.",
             "failure": "It's a man with a box and some sandpaper. Your money has gone on sandpaper.",
             "critical_failure": "The press explodes in your kitchen. You find shell behind things for a year.",

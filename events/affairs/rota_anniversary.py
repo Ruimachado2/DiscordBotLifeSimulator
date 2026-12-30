@@ -25,7 +25,7 @@ EVENT = {
             "critical_success": "Everyone cries, including a passing waiter. They vote to give you one whole day a week to yourself.",
             "success": "The speech goes down warmly and nobody counts the words.",
             "mild_success": "Nobody is upset, though somebody did count the words.",
-            "mild_failure": "You mix up two anecdotes and there's a long silence in one corner.",
+            "mild_failure": "You mix up two anecdotes and there's a long silence in one corner, which then gets up and goes home for good.",
             "failure": "You use the wrong name in the toast. {lover} leaves with the cake knife still in the cake.",
             "critical_failure": "You read the group chat's private nicknames aloud. {lover} leaves and the rest have questions.",
             "checks": {"social": 1},

@@ -84,6 +84,12 @@ EVENT = {
             "failure_effects": {"money": "-S"},
             "sets": {"flags": ["mood_inspired"]},
             "money_gained": {"critical_success": "+L"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["home_owner"]},
+                    "mild_failure": "A visitor sees the holes and doesn't think they're art.",
+                }
+            ],
         },
         {
             "label": "Call your dad",

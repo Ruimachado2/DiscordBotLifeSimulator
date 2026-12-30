@@ -27,6 +27,7 @@ EVENT = {
             "mild_failure": "The goose eats the training manual. Then your notes. Then your pen.",
             "failure": "The goose does not take feedback well. You spend the afternoon on top of a filing cabinet.",
             "critical_failure": "The goose files a complaint about your mentoring. Somehow, the complaint is very well written.",
+            "performance_lost": {"critical_failure": "-XS"},
             "checks": {"social": 1, "intelligence": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "sets": {"income": "+2"},

@@ -54,6 +54,7 @@ EVENT = {
             "mild_failure": "You fret about it at night, which rather spoils the point.",
             "failure": "You lose the envelope. Something sighs in the wardrobe.",
             "critical_failure": "A ghost goose eats the envelope and you spend days filling in forms.",
+            "money_gained": {"critical_success": "+S"},
             "effects": {"intelligence": "+M"},
             "checks": {"stress": -1},
             "failure_effects": {"happiness": "-S"},

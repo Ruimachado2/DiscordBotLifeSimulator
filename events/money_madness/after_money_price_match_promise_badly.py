@@ -63,7 +63,7 @@ EVENT = {
             "success": "A quick tighten of something small, a fair fee and it pops beautifully.",
             "mild_success": "She says it's only sulking and charges for saying so.",
             "mild_failure": "She finds nothing wrong, and it pops to prove it.",
-            "failure": "She mentions she could have sold you one cheaper.",
+            "failure": "The repairer mentions they could have sold you one cheaper.",
             "critical_failure": "It refuses to leave the shop with you, and you pay for its board.",
             "effects": {"happiness": "+S", "social": "+XS"},
             "failure_effects": {"stress": "+M", "happiness": "-S"},

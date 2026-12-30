@@ -81,7 +81,7 @@ EVENT = {
                 {
                     "conditions": {"happened": [{"event": "rebel_dog_lawyer"}]},
                     "success": "Your parents notice. After the business with Biscuit as your lawyer, a quiet night in is deeply reassuring to them.",
-                    "mild_success": "Your dad is so pleased he gets the tribunal tea set out again, just for old times.",
+                    "mild_success": "Your dad is so relieved not to be facing Biscuit again that you get to choose Thursday's dinner.",
                     "failure": "You spend the night scrolling through everyone's concert videos while Biscuit watches, still in the tie, offering no legal advice.",
                 }
             ],

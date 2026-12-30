@@ -50,7 +50,7 @@ EVENT = {
             "effects": {"happiness": "+M"},
             "failure_effects": {"stress": "+S"},
             "checks": {"social": 1},
-            "money_lost": {"critical_failure": "-S"},
+            "money_lost": {"failure": "-XS", "critical_failure": "-S"},
         },
         {
             "label": "Say it was somebody else",

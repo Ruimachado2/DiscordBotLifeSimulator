@@ -66,6 +66,7 @@ EVENT = {
             "mild_failure": "Gary finds you instantly and makes you do the drill again, alone, while he times you.",
             "failure": "The building is locked behind everyone. You spend the night in the office with the vending machine, which is no company.",
             "critical_failure": "You're named in the safety report as 'the reason we can't have nice things'. It's read out at every induction for years.",
+            "performance_lost": {"critical_failure": "-S"},
             "checks": {"stress": -1},
             "effects": {"money": "+S", "intelligence": "+S"},
             "failure_effects": {"stress": "+M"},

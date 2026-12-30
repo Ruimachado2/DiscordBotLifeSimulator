@@ -38,6 +38,7 @@ EVENT = {
                 "critical_failure": {"neighbours": "-2"},
                 "failure": {"neighbours": "-1"},
                 "success": {"neighbours": "+1"},
+                "critical_success": {"neighbours": "+1"},
             },
             "text_variants": [
                 {

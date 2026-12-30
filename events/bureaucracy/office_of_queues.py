@@ -34,7 +34,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "You queue with championship posture. Geoffrey with the tent recognises the technique and waves you ahead.",
+                    "success": "You queue with championship posture. The man with the tent recognises the technique and waves you ahead.",
                     "failure": "You've competed in this, and you still fall asleep. Somebody draws a moustache on a former championship competitor.",
                     "mild_success": "Your tutting gets you a polite nod and, eventually, a ticket.",
                 },
@@ -86,7 +86,7 @@ EVENT = {
         {
             "label": "Send your office ghost up the queue",
             "description": "You're on the books. Rattle something.",
-            "critical_success": "Your chains clear a path from here to the counter. Even Geoffrey steps aside. You're served before the clerk has finished screaming, and he thanks you for the visit.",
+            "critical_success": "Your chains clear a path from here to the counter. Even the man with the tent steps aside. You're served before the clerk has finished screaming, and he thanks you for the visit.",
             "success": "A few tasteful moans and the queue lets a colleague through. Professional courtesy: you're out in ten minutes.",
             "mild_success": "You rattle half-heartedly. Some people move.",
             "mild_failure": "The man with the tent has been haunted before. He is not impressed and nor is anyone behind him.",

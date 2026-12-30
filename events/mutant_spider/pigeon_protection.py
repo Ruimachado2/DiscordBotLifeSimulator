@@ -80,7 +80,11 @@ EVENT = {
                 {
                     "conditions": {
                         "happened": [
-                            {"event": "spider_villain_pitch", "option": "turn_him_down_flat"}
+                            {
+                                "event": "spider_villain_pitch",
+                                "option": "turn_him_down_flat",
+                                "outcome": "win",
+                            }
                         ]
                     },
                     "success": "Word is you've seen off a man in a beige cape. After a week of glaring, the pigeons find someone else.",

@@ -30,7 +30,7 @@ EVENT = {
             "description": "Lift nothing. Look hard.",
             "critical_success": "You're right to the gram. The ham is yours and the crowd carries it home behind you.",
             "success": "Close enough to win. A very large ham.",
-            "mild_success": "Second place: a smaller, sadder ham.",
+            "mild_success": "Second place: the reserve ham, which is still enormous.",
             "mild_failure": "You guess the weight of a horse.",
             "failure": "You pick up the ham, which is against the rules, and there's booing.",
             "critical_failure": "You drop the ham in the fountain and are asked to pay for it.",

@@ -8,8 +8,8 @@
 EVENT = {
     "id": "money_tiny_bailiff",
     "stages": ["young_adult", "adult"],
-    "title": "Still On the Windowsill",
-    "description": "The tiny bailiff from the Tooth Fairy Revenue Office has not moved in days. Arms folded. Very small boots. He has started bringing sandwiches, and this morning he has brought a colleague with a tiny clipboard.",
+    "title": "The Windowsill Bailiff",
+    "description": "There is a tiny bailiff from the Tooth Fairy Revenue Office on your windowsill, and he is not budging. Arms folded. Very small boots. He has started bringing sandwiches, and this morning he has brought a colleague with a tiny clipboard.",
     "after": {
         "event": "money_tooth_fairy_audit",
         "option": "ignore_the_letter",

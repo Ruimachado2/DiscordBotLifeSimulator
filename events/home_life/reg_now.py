@@ -20,7 +20,7 @@ EVENT = {
             20,
         ],
     },
-    "description": "You go up into the loft for a suitcase. The box marked 'REG' is exactly where you left it, except that 'NOT YET' has been crossed out. Underneath, in fresh thick marker, it now says 'NOW'.",
+    "description": "You go up into the loft for a suitcase. The box marked 'REG' is back in its old place, except that 'NOT YET' has been crossed out. Underneath, in fresh thick marker, it now says 'NOW'.",
     "options": [
         {
             "label": "Open it, as instructed",
@@ -38,6 +38,7 @@ EVENT = {
                 "money": "+M",
                 "happiness": "+S",
             },
+            "money_lost": {"critical_failure": "-S"},
             "failure_effects": {
                 "stress": "+XS",
             },

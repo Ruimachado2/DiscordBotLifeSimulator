@@ -38,11 +38,6 @@ EVENT = {
                     "success": "You unwrap bread you baked yourself. Three chefs from three galaxies stop to ask for the recipe.",
                     "failure": "A seagull from another galaxy takes your own good loaf, then comes back to ask if there's more.",
                 },
-                {
-                    "conditions": {"experiences": ["master_baker"]},
-                    "success": "It's your own bread. Four queues turn to sniff it, and the moment is so like home that a tear is shed.",
-                    "failure": "A seagull from another galaxy takes the lot, then comes back with friends to ask for the recipe.",
-                },
             ],
             "label": "Eat your packed lunch",
             "description": "It was in your coat when you got left behind. It's a bit squashed.",

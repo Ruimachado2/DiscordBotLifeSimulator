@@ -59,7 +59,7 @@ EVENT = {
             "failure_effects": {
                 "stress": "+S",
             },
-            "standing": {"critical_success": {"neighbours": "+2"}},
+            "standing": {"success": {"neighbours": "+1"}, "critical_success": {"neighbours": "+2"}},
         },
         {
             "label": "Take the collar back",

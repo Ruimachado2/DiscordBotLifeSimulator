@@ -29,6 +29,7 @@ EVENT = {
             "critical_failure": "You extend into the compost heap, which already had a tenant.",
             "checks": {"fitness": 1},
             "effects": {"happiness": "+L", "money": "-XS"},
+            "money_gained": {"critical_success": "+S"},
             "sets": {"flags": ["hedgehog_friends"]},
         },
         {

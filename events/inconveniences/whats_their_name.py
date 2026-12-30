@@ -39,7 +39,7 @@ EVENT = {
         {
             "label": "Make them introduce themselves",
             "description": "'Introduce yourself to my friend!'",
-            "critical_failure": "'But you named your goldfish after me,' they say. In front of everyone.",
+            "critical_failure": "'But you named a goldfish after me,' they say. In front of everyone.",
             "failure": "They say, 'No, you do it.' Silence.",
             "mild_failure": "They give a nickname, which helps nobody.",
             "mild_success": "They mumble a name. You catch most of it.",

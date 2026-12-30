@@ -38,6 +38,7 @@ EVENT = {
             "effects": {"happiness": "+M", "social": "+M"},
             "failure_effects": {"stress": "+XS"},
             "checks": {"social": 1},
+            "money_gained": {"critical_success": "+S"},
         },
         {
             "label": "Offer her a rematch",

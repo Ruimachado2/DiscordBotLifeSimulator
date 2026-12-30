@@ -8,6 +8,7 @@
 EVENT = {
     "id": "friend_imaginary_returns",
     "stages": ["young_adult", "adult"],
+    "once": True,
     "title": "The Imaginary Friend Returns",
     "description": (
         "Your childhood imaginary friend, Captain Wobbles, has turned up "
@@ -45,7 +46,7 @@ EVENT = {
             "mild_success": "Your friends think it's a bit, and laugh. Captain Wobbles thinks they're laughing at him and sulks.",
             "mild_failure": "Your friends exchange worried looks and start texting each other about you in front of you.",
             "failure": "Your friends stage a gentle intervention. Captain Wobbles sits in on it and takes notes.",
-            "critical_failure": "Your friends can't see him, but your nan can. She's very upset you never told her.",
+            "critical_failure": "Your friends can't see him. Your nan can't either, but she's very upset you never told her about him.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"social": "-S"},

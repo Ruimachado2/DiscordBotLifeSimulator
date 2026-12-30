@@ -16,6 +16,7 @@ EVENT = {
             "mild_failure": "You coast but keep getting asked for things.",
             "failure": "You coast so hard your chair gets a sign saying 'reserved'.",
             "critical_failure": "Coasting is spotted. A 'support plan' is drawn up, with a laminated chart.",
+            "performance_lost": {"critical_failure": "-S"},
             "checks": {"happiness": 1},
             "difficulty": "easy",
             "effects": {"stress": "-M", "happiness": "+S", "money": "-XS"},

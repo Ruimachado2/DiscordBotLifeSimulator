@@ -26,6 +26,7 @@ EVENT = {
             "mild_failure": "You overwater it. It drops a leaf on your desk. Everyone knows what that means.",
             "failure": "The yucca puts you on a performance plan. It's a single sheet of paper with a picture of the sun on it. You don't understand it at all.",
             "critical_failure": "You knock its pot over while congratulating it. The yucca says nothing, but your appraisal says 'violent'.",
+            "performance_lost": {"failure": "-S", "critical_failure": "-S"},
             "checks": {"social": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "sets": {"income": "+2"},

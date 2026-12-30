@@ -74,7 +74,7 @@ EVENT = {
             "success": "You check three messages and put it back unnoticed. A small victory.",
             "mild_success": "The battery dies at the best bit, but you got most of the film.",
             "mild_failure": "Your sock is on the wrong foot in the morning, and your mum looks at it a long time.",
-            "failure": "The phone rings. It's a nuisance call about your car's warranty. You are sixteen.",
+            "failure": "The phone rings. It's a nuisance call about your car's warranty. You haven't got a car.",
             "critical_failure": "Your parents find it, and give you a lecture about socks.",
             "checks": {"stress": -1, "intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-XS"},

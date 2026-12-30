@@ -2,7 +2,7 @@
 # Follows:
 #   super_allotment_witch [supernatural/allotment_witch.py]: sabotage_her_marrow on high success (in 3 to 8 days)
 # May book:
-#   super_witch_marrow_show [supernatural/witch_marrow_show.py]: grow_her_a_new_one on a win (in 5 to 14 days)
+#   super_witch_marrow_show [supernatural/witch_marrow_show.py]: grow_her_a_new_one on a win (in 5 to 14 days), if its conditions hold
 # --- End of story links ---
 
 # The witch from plot 14 finds out about the sabotaged marrow.
@@ -13,6 +13,7 @@ EVENT = {
     "description": "The witch from plot 14 is waiting at your allotment gate, holding the sad remains of her marrow in a shoebox. 'A little bird told me,' she says. The little bird is on her shoulder. It will not meet your eye.",
     "stages": ["adult", "senior"],
     "once": True,
+    "conditions": {"flags": ["-witch_powers"]},
     "after": {
         "event": "super_allotment_witch",
         "option": "sabotage_her_marrow",

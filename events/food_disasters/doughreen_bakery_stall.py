@@ -44,6 +44,7 @@ EVENT = {
             "effects": {"money": "+S", "stress": "-M"},
             "failure_effects": {"stress": "+S"},
             "money_lost": {"critical_failure": "-S"},
+            "standing": {"critical_failure": {"council": "-1"}},
         },
         {
             "label": "Wave her off to live at the bakery",

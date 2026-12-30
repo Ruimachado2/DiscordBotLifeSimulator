@@ -44,11 +44,11 @@ EVENT = {
         {
             "label": "Make friends with Trevor-9",
             "description": "A warden is a person too, more or less.",
-            "critical_success": "It turns out Trevor-9 has never been asked how its day was. The paperwork gets lost on purpose.",
+            "critical_success": "It turns out Trevor-9 has never been asked how his day was. The paperwork gets lost on purpose.",
             "success": "A warm chat, and your file slips to the bottom of the pile.",
             "mild_success": "You're friends, but rules are rules, mostly.",
             "mild_failure": "Trevor-9 says attempted friendship is noted.",
-            "failure": "You ask after its family and it has been unplugged since 2088.",
+            "failure": "You ask after his family and they have all been unplugged since 2088.",
             "critical_failure": "Your kindness is logged as bribery.",
             "effects": {"social": "+M", "happiness": "+S"},
             "failure_effects": {"stress": "+S"},

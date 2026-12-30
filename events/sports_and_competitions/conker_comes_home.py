@@ -25,7 +25,7 @@ EVENT = {
         },
     ],
     "title": "Something Small on the Doorstep",
-    "description": "There's a conker on the doorstep. Black, glossy, humming. It has threaded its own string.\n\nIt wants another match. It has been practising on the gnomes next door, and the gnomes have lost.",
+    "description": "There's a conker on the doorstep. Black, glossy, humming. It has threaded its own string.\n\nIt wants a match. It has been practising on the gnomes next door, and the gnomes have lost.",
     "options": [
         {
             "label": "One more match",

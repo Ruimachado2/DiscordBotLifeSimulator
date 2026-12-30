@@ -43,6 +43,7 @@ EVENT = {
             "failure": "It splits and the wasps move in.",
             "critical_failure": "It rolls off in the night and takes out two panes and your bean canes.",
             "checks": {"intelligence": 1},
+            "money_lost": {"critical_failure": "-S"},
             "effects": {"stress": "-S", "happiness": "+S"},
             "failure_effects": {"happiness": "-S"},
         },

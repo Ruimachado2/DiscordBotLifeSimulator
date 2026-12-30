@@ -8,7 +8,7 @@
 EVENT = {
     "id": "pet_cow_returns",
     "title": "Same Seat as Before",
-    "description": "The bus stops at the lonely farm. The cow gets on, taps her pass, looks down the aisle and brightens. It's you, from the chat about grass and rain. She has saved something to tell you, and she's brought a second sandwich. It was probably somebody's.",
+    "description": "The bus stops at the lonely farm. The cow gets on, taps her pass, looks down the aisle and brightens. It's you, the one who asked about the weather. She has saved something to tell you, and she's brought a second sandwich. It was probably somebody's.",
     "stages": ["teen", "young_adult"],
     "once": True,
     "after": {

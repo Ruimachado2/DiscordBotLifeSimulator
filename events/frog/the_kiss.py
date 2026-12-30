@@ -117,7 +117,7 @@ EVENT = {
             "description": "He still talks about your solo.",
             "critical_success": "Maestro croaks once across three counties. A duchess arrives in wellies, kisses you and asks for your autograph.",
             "success": "The old bullfrog knows somebody who knows a kisser. A puff of green smoke, and you're you.",
-            "mild_success": "A kisser is found, but only for Thursday. You're hopeful.",
+            "mild_success": "A kisser is found, but only for Thursday. It does the trick in the end.",
             "mild_failure": "Maestro wants another solo first.",
             "failure": "The kisser hears you were in the choir and only wants to record you.",
             "critical_failure": "Maestro refuses to lose his best voice and hides you under a leaf.",

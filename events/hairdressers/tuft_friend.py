@@ -46,6 +46,9 @@ EVENT = {
             "mild_failure": "He insists you have a trim while you're there, and it isn't good.",
             "failure": "It's back in your pocket by the time you get home.",
             "critical_failure": "The barber thinks it's a complaint and gets very defensive in front of a full shop.",
+            "money_gained": {
+                "critical_success": "+XS",
+            },
             "checks": {
                 "social": 1,
             },

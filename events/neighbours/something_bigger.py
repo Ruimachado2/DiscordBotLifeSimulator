@@ -7,6 +7,7 @@
 
 EVENT = {
     "id": "neighbour_something_bigger",
+    "conditions": {"living": ["shared", "own_place"]},
     "after": {
         "event": "neighbour_early_hoover",
         "option": "bang_the_ceiling_with_a_broom",

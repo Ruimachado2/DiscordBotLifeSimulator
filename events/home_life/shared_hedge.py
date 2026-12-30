@@ -68,6 +68,7 @@ EVENT = {
             "critical_failure": "It comes in through the letterbox.",
             "difficulty": "easy",
             "effects": {"stress": "-S"},
+            "standing": {"failure": {"neighbours": "-1"}},
         },
         {
             "label": "Send the robot vacuum round it",

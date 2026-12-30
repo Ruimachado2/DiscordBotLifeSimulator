@@ -44,7 +44,7 @@ EVENT = {
                             }
                         ]
                     },
-                    "success": "'Nowhere,' you say. 'No margarine this time?' she says, and you're friends again.",
+                    "success": "'Nowhere,' you say. 'Not inventing one this time?' she says, and you're friends again.",
                     "failure": "She says at least you've stopped making places up, and the whole salon turns round to hear about that.",
                 },
             ],
