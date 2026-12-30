@@ -40,6 +40,7 @@ from .options import meets_conditions, real_options, unmet_conditions
 from .personality import personality_weight
 from .places import fits_place, is_home
 from .stages import fits_age, fits_form, stage_of
+from .storyteller import STORYTELLER_CARD, needs_storyteller
 from .types import Character, Event
 from .wanted import ambush_event
 from .wishes import wish_categories
@@ -439,6 +440,13 @@ def choose_event(character: Character | None = None, exclude: Container[str] = (
 
     if character is None:
         character = database.get_character()
+
+    # The first day of a life: who is telling it (storyteller.py).
+    if needs_storyteller(character) and STORYTELLER_CARD not in exclude:
+        first = get_event(STORYTELLER_CARD)
+
+        if first:
+            return first
 
     # High stress can snap: a meltdown replaces the day's event (at home:
     # meltdown cards are about home life).

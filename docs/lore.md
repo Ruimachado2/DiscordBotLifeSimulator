@@ -308,3 +308,8 @@ see them. Trains stop outside Muddle Junction for reasons nobody will say.
 Puddle FM broadcasts from above the carpet shop, on a good day as far as the
 bypass. Brenda has taught aqua aerobics at the baths for longer than the
 baths have had a roof.
+
+## The storytellers
+
+Before a life starts, somebody has to agree to tell it. There are four
+volunteers. Nobody knows where they wait in between.

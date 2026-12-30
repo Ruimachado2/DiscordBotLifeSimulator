@@ -22,6 +22,7 @@ from .data.constants import (
 from .data.emojis import EMOJI
 from .options import meets_conditions, real_options
 from .stages import fits_age, fits_form
+from .storyteller import trouble_factor
 from .types import Character, Event
 
 
@@ -58,7 +59,7 @@ def meltdown_chance(character: Character) -> float:
         + recent_meltdowns(character) * SPIRAL_CHANCE_PER_MELTDOWN
     )
 
-    return min(MELTDOWN_MAX_CHANCE, chance)
+    return min(MELTDOWN_MAX_CHANCE, chance * trouble_factor(character))
 
 
 def meltdown_event(character: Character) -> Event | None:

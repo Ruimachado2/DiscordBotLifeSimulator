@@ -22,8 +22,32 @@ events/shopping/) are traits whose flag starts with "item_". Activities
 """
 
 from ..types import Trait
+from .storytellers import TROUBLE_CATEGORIES
 
 TRAITS: dict[str, Trait] = {
+    # Who is telling this life (engine/storyteller.py), voted on its first day.
+    "teller_gentle": {
+        "name": "Told by Aunt Marjorie",
+        "description": "A gentle life: trouble is rarer",
+        "categories": dict.fromkeys(TROUBLE_CATEGORIES, -0.5),
+    },
+    "teller_usual": {
+        "name": "Told by the Town Clerk",
+        "description": "An ordinary life: the usual amount of trouble",
+    },
+    "teller_chaos": {
+        "name": "Told by a Man With a Kazoo",
+        "description": "Utter chaos: trouble and strangeness all round",
+        "categories": {
+            **dict.fromkeys(TROUBLE_CATEGORIES, 0.8),
+            "supernatural": 0.5,
+            "alien_abduction": 0.5,
+        },
+    },
+    "teller_slow_burn": {
+        "name": "Told by the Lighthouse Keeper",
+        "description": "Quiet when young, wild when old",
+    },
     # Life ambitions (engine/ambitions.py): what the channel wants this life to be.
     "ambition_fortune": {
         "name": "Dreams of a fortune",
