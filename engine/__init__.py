@@ -76,6 +76,7 @@ Where things are:
     storyteller.py who tells the life: how often trouble turns up
     thoughts.py    something on their mind: dwelling on a big day leaves a quirk
     town_ties.py   the townsfolk making friends, feuding and courting
+    biography.py   the written life story told at death
     tokens.py      players' personal tokens, favour, blessings and curses
     town_stories.py  what the longer stories share: a hidden answer per life
     impostor.py    who's been swapped for an alien: odd moments in the results
@@ -96,6 +97,7 @@ Where things are:
 
 from . import dates
 from .ambitions import *
+from .biography import *
 from .cards import *
 from .case_file import *
 from .cast import *

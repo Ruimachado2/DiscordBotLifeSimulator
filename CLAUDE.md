@@ -69,6 +69,7 @@ rename a file.
 - Drawing the event: `event_draw.py` (weights, seasons, follow-ups, item traits, personality). Fewer repeats: `repeat_factor()` makes events seen in the last `REPEAT_WINDOW_DAYS` (and categories seen in the last `CATEGORY_RECENT_DAYS`) rarer, read from `database.get_recent_days()`. Everything that depends on the category or the character is worked out once per draw (`draw_state()`), because there are over 1,700 cards
 - Options and conditions: `options.py`; card validation: `cards.py`
 - Something on their mind: after a big day, maybe a `mind_` card next day (`events/thoughts/`). Dwelling sets `think_` (penalty trait), which becomes a `quirk_` trait after `THOUGHT_DAYS` (`engine/thoughts.py`, `engine/data/thoughts.py`, `thoughts` table)
+- Life story: at death `report["life_story"]` (`engine/biography.py`) is posted after the death card. Plain prose from the history, never a town story's answer
 - Storytellers: `choose_event()` draws `events/storyteller/` on day 1; the `teller_` flag (a trait) multiplies meltdown, ambush, mishap and disaster-spread chances (`engine/storyteller.py`, `engine/data/storytellers.py`)
 - Voices: about 40% of polls a strong stat or personality side butts in (`engine/voices.py`, lines in `engine/data/voices.py`). Each voice is always the same sort (reads truly, blusters or chatters) and never ranks a town story's `answer` options
 - Shut doors: a poll shows one option the character can't take and what it needs (`engine/doors.py`). Only plain needs are shown; a secret flag hides the whole option

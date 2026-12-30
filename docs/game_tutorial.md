@@ -2784,6 +2784,13 @@ The character can die from:
 ...unless they own **the Phoenix Amulet**, which undoes one death of any
 kind (see [The Phoenix Amulet](#the-phoenix-amulet-)).
 
+### The life story 📖
+
+When a character dies, the death card is followed by their **life story**:
+a few paragraphs about who told the life, what they were like, their
+finest and worst moments, the quirks they picked up, who they leave
+behind and how it ended. It's made for screenshotting.
+
 ### Close shaves 🕯️
 
 Any night there's a small chance (0.4%) that something daft **nearly**

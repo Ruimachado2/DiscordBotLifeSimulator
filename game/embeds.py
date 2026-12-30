@@ -383,6 +383,18 @@ def results_embed(report, votes):
     return embed
 
 
+def life_story_embed(report):
+    """The written life story, posted after the death card."""
+
+    name = engine.life_name(report["character_after"])
+
+    return discord.Embed(
+        title=f"{EMOJI.LIFE_STORY} The Life of {name}",
+        description="\n\n".join(report["life_story"]),
+        color=discord.Color.gold(),
+    )
+
+
 def death_embed(report):
     character = report["character_after"]
     history = database.get_history()

@@ -561,6 +561,8 @@ class DayReport(TypedDict):
     hench: str | None
     """The henchperson taking the fall today (henchperson.py)."""
     story_news: list[str]
+    life_story: list[str]
+    """The written life story, filled in when the character dies (biography.py)."""
     """What happened in the town's longer stories: clues, slips, the wager (town_stories.py)."""
     disaster_news: list[str]
     """Disasters spreading, ending or putting each other out (disasters.py)."""
