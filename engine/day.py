@@ -94,6 +94,7 @@ from .portraits import note_appearances
 from .rolls import resolve_option, vote_modifiers
 from .society import update_society
 from .stages import days_per_year, form_of
+from .thoughts import update_thoughts
 from .tokens import settle_sponsors, sponsor_modifiers, update_spells
 from .treasure_map import update_treasure_map
 from .twilight import old_age_factor
@@ -646,6 +647,9 @@ def _new_day(report: DayReport) -> None:
         for update_story in TOWN_STORIES:
             report["story_news"] += update_story(report, character_after)
             character_after = database.get_character()
+        # Something big may stay on their mind (thoughts.py).
+        report["story_news"] += update_thoughts(report, character_after)
+        character_after = database.get_character()
         # Someone may react tomorrow to a big change today (crossovers.py).
         book_reaction(report, character_after)
         # A rut brings the demon; a big change sends him away (demon.py).

@@ -74,6 +74,7 @@ Where things are:
     hexes.py       tokens spent on other players: possess, mute, swap, steal
     voices.py      voices in their head, butting in under a poll
     storyteller.py who tells the life: how often trouble turns up
+    thoughts.py    something on their mind: dwelling on a big day leaves a quirk
     tokens.py      players' personal tokens, favour, blessings and curses
     town_stories.py  what the longer stories share: a hidden answer per life
     impostor.py    who's been swapped for an alien: odd moments in the results
@@ -122,6 +123,7 @@ from .data.personality import PERSONALITY
 from .data.places import HOME, PLACES
 from .data.portraits import PORTRAITS
 from .data.storytellers import STORYTELLERS
+from .data.thoughts import THOUGHTS
 from .data.tokens import (
     BLESSINGS,
     CURSES,
@@ -187,6 +189,7 @@ from .society import *
 from .song_contest import *
 from .stages import *
 from .storyteller import *
+from .thoughts import *
 from .tokens import *
 from .town_stories import *
 from .treasure_map import *

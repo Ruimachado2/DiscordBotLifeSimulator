@@ -39,6 +39,7 @@ class EMOJI:
     ROLL: Final = "🎲"  # an option decided by a dice roll, and its chance
     VETO: Final = "🎟️"  # the option that spends a token to skip the event
     COST: Final = "💸"
+    THOUGHT: Final = "🤔"  # something on their mind
     VOICE: Final = "💭"  # a voice in their head
     SHUT_DOOR: Final = "🔒"  # an option the character can't pick yet
     DEADLY: Final = "☠️"

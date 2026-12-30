@@ -469,6 +469,17 @@ def initialize():
         # Life experiences (engine/experiences.py): things that happened
         # and stay true for the life, and the day each happened. A new
         # table needs no new schema version.
+        # Something on their mind (engine/thoughts.py): how long each
+        # thought is dwelt on. A new table needs no new schema version.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS thoughts (
+                game_id INTEGER,
+                thought TEXT,
+                until_day INTEGER,
+                PRIMARY KEY (game_id, thought)
+            )
+        """)
+
         db.execute("""
             CREATE TABLE IF NOT EXISTS experiences (
                 game_id INTEGER,

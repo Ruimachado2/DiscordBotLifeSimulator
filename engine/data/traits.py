@@ -23,8 +23,18 @@ events/shopping/) are traits whose flag starts with "item_". Activities
 
 from ..types import Trait
 from .storytellers import TROUBLE_CATEGORIES
+from .thoughts import THOUGHTS
 
 TRAITS: dict[str, Trait] = {
+    # Thoughts being dwelt on and the quirks they leave (engine/thoughts.py).
+    **{
+        f"think_{key}": {"name": t["thinking"], "description": "On their mind", "checks": t["cost"]}
+        for key, t in THOUGHTS.items()
+    },
+    **{
+        f"quirk_{key}": {"name": t["quirk"], "description": "A quirk", "checks": t["gain"]}
+        for key, t in THOUGHTS.items()
+    },
     # Who is telling this life (engine/storyteller.py), voted on its first day.
     "teller_gentle": {
         "name": "Told by Aunt Marjorie",
