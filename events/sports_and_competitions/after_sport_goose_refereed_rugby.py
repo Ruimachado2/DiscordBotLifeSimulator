@@ -24,7 +24,7 @@ EVENT = {
         "adult",
     ],
     "title": "Disciplinary Honk",
-    "description": "Your afternoon on the wing under a goose referee **ended very badly**. Now there is a disciplinary hearing, in a shed, and the goose is in the chair.",
+    "description": "Your afternoon on the wing under a goose referee **ended very badly**. Now there is a disciplinary hearing, in a shed, and the goose is in the chair, tin whistle and all.",
     "options": [
         {
             "label": "Plead your case with bread",

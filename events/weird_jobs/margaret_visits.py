@@ -3,13 +3,13 @@
 #   job_goose_herder [weird_jobs/goose_herder.py]: earn_margaret_s_respect on a win (in 6 to 16 days)
 # --- End of story links ---
 
-# Margaret the lead goose remembers you fondly (job_goose_herder).
+# The lead goose from the walk to market remembers you fondly (job_goose_herder).
 
 EVENT = {
     "id": "job_margaret_visits",
     "faction": "geese",
-    "title": "Margaret Is at the Door",
-    "description": "Forty geese are standing outside your front door. At the front is Margaret, from the walk to market. She has brought the others.\n\nShe wants something, and she believes you are the sort of person who will understand.",
+    "title": "A Yellow Feather at the Door",
+    "description": "Forty geese are standing outside your front door. At the front is a goose with one yellow feather sticking up from her head. You know that feather from the walk to market. She has brought the others.\n\nShe wants something, and she believes you are the sort of person who will understand.",
     "stages": [
         "young_adult",
         "adult",
@@ -59,7 +59,7 @@ EVENT = {
             "mild_success": "They eat the lettuce and then the doormat.",
             "mild_failure": "There isn't enough lettuce. There is never enough lettuce.",
             "failure": "They move into the hallway for two nights.",
-            "critical_failure": "Rocket. You gave them rocket. Margaret will remember.",
+            "critical_failure": "Rocket. You gave them rocket. The yellow feather will remember.",
             "checks": {
                 "social": 1,
             },
@@ -75,7 +75,7 @@ EVENT = {
         {
             "label": "Close the curtains",
             "description": "You no longer work for her.",
-            "critical_success": "Margaret respects a firm boundary and leads them away in perfect silence.",
+            "critical_success": "She respects a firm boundary and leads them away in perfect silence.",
             "success": "They honk for a bit and leave.",
             "mild_success": "They leave, apart from one who watches the window all day.",
             "mild_failure": "They honk until the neighbours come out to complain at you.",

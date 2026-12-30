@@ -33,7 +33,7 @@ def test_a_perfect_agility_round_wins_the_rosette_but_a_good_one_does_not() -> N
 
 
 def test_the_goose_herder_calms_the_geese() -> None:
-    respect = option("job_goose_herder", "Earn Margaret's respect")
+    respect = option("job_goose_herder", "Earn the lead goose's respect")
 
     assert "-wanted_geese" in respect["sets"]["flags"]
 

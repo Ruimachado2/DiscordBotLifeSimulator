@@ -6,3 +6,6 @@ logs/
 
 dist/
 build_exe/work/
+
+# Private lore: who the recurring geese are. Never commit it.
+docs/goose_secrets.md

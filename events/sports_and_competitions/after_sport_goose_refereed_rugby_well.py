@@ -22,7 +22,7 @@ EVENT = {
         "adult",
     ],
     "title": "Geese v. Humans",
-    "description": "The rugby club hasn't forgotten how well you managed on the wing with **a goose refereeing**. The geese have now challenged the club to a match of their own, and you've been asked to turn out again.\n\nThis time the referee is a person, and looks terrified.",
+    "description": "The rugby club hasn't forgotten how well you managed on the wing with **a goose refereeing**. The geese have now challenged the club to a match of their own, and you've been asked to turn out again.\n\nThis time the referee is a person, and looks terrified. A tin whistle on a bootlace watches from the other side's bench.",
     "options": [
         {
             "label": "Take the wing again",

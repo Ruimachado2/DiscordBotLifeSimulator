@@ -8,7 +8,7 @@ EVENT = {
     "description": (
         "Your parents are getting remarried. To each other. Again. It's "
         "their fourth wedding. This time the theme is 'medieval' and the "
-        "service will be led by their goose, Reverend Honk.\n\n"
+        "service will be led by their goose, who wears a small white collar and takes it very seriously.\n\n"
         "They'd like you to give them away. Both of them. To each other."
     ),
     "options": [
@@ -17,9 +17,9 @@ EVENT = {
             "text_variants": [
                 {
                     "conditions": {"flags": ["item_goose_crown"]},
-                    "critical_success": "You wear the Goose King's crown with the armour. Reverend Honk bows, stays bowed and conducts the whole service from down there. It is the best of the four.",
-                    "success": "Reverend Honk takes one look at your crown and behaves impeccably. Your parents are so happy, and slightly jealous of the hat.",
-                    "failure": "Reverend Honk thinks your crown means you've come for his job. He bites you during the vows, from three angles.",
+                    "critical_success": "You wear the Goose King's crown with the armour. The goose bows, stays bowed and conducts the whole service from down there. It is the best of the four.",
+                    "success": "The goose takes one look at your crown and behaves impeccably. Your parents are so happy, and slightly jealous of the hat.",
+                    "failure": "The goose thinks your crown means you've come for his job. He bites you during the vows, from three angles.",
                 },
                 {
                     "conditions": {
@@ -31,16 +31,16 @@ EVENT = {
                             },
                         ],
                     },
-                    "success": "Reverend Honk has heard how you treat geese at weddings, and behaves beautifully.",
-                    "failure": "Reverend Honk expected a place at the top table. He bites you during the vows.",
+                    "success": "The goose has heard how you treat geese at weddings, and behaves beautifully.",
+                    "failure": "The goose expected a place at the top table. He bites you during the vows.",
                 },
             ],
             "description": "Suit of armour. Full commitment.",
-            "critical_success": "You give them away with such dignity that Reverend Honk honks three times, which is very lucky. Everyone weeps into their mead.",
+            "critical_success": "You give them away with such dignity that the goose honks three times, which is very lucky. Everyone weeps into their mead.",
             "success": "A lovely, ridiculous ceremony. Your parents are so happy, and the goose behaves.",
             "mild_success": "It's lovely, apart from the armour, which you can't get out of for two days.",
             "mild_failure": "You trip over your sword walking up the aisle. The goose takes it as a challenge.",
-            "failure": "Reverend Honk bites you during the vows. It's in every photo, from three angles.",
+            "failure": "The goose bites you during the vows. It's in every photo, from three angles.",
             "critical_failure": "You give them away to the wrong people. The confusion lasts all through the reception.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+L", "social": "+M"},
@@ -52,7 +52,7 @@ EVENT = {
             "description": "'Does anyone know a reason...' Yes. Yes, you do.",
             "critical_success": "Your objection is so funny that the whole hall cheers. Your parents get married anyway and thank you for 'the best bit'.",
             "success": "You object on the grounds of 'too many weddings'. Everyone laughs, and the goose carries on.",
-            "mild_success": "You object, but Reverend Honk overrules you with a single honk. Fair enough.",
+            "mild_success": "You object, but the goose overrules you with a single honk. Fair enough.",
             "mild_failure": "Nobody laughs. Your mum looks at you the way she did when you were nine.",
             "failure": "Your parents take it seriously and postpone. Now there will be a fifth wedding, and it's your fault.",
             "critical_failure": "The goose takes your objection personally and chases you out of the hall, down the road and up a tree.",
@@ -92,7 +92,7 @@ EVENT = {
             "mild_success": "You stay home but have to watch the whole thing on a video call. It's four hours long.",
             "mild_failure": "Your card arrives late, and it's a sympathy card. Wrong pile.",
             "failure": "Your parents are hurt and seat a cardboard cut-out of you at the top table.",
-            "critical_failure": "They move the wedding to your house so you can't miss it. Reverend Honk takes your bed.",
+            "critical_failure": "They move the wedding to your house so you can't miss it. The goose takes your bed.",
             "checks": {"stress": -1},
             "difficulty": "easy",
             "effects": {"stress": "-M"},
