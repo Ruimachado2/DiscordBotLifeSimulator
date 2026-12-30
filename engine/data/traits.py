@@ -480,6 +480,36 @@ TRAITS: dict[str, Trait] = {
         "daily": {"money": -2},
         "categories": {"alien_abduction": 0.5},
     },
+    "child_alien": {
+        "name": "Half-alien child",
+        "description": "Homework in three dimensions",
+        "checks": {"intelligence": 1},
+    },
+    "child_frog": {
+        "name": "Half-frog child",
+        "description": "Bathtime lasts all day",
+        "checks": {"health": 1},
+    },
+    "child_vampire": {
+        "name": "Half-vampire child",
+        "description": "Sleeps all day, debates all night",
+        "checks": {"social": 1},
+    },
+    "child_thimbledown": {
+        "name": "Half-Thimbledown child",
+        "description": "Very small, very brave, easy to lose in the sofa",
+        "checks": {"happiness": 1},
+    },
+    "child_lintwold": {
+        "name": "Half-Lintwold child",
+        "description": "Born with a button for luck and a little fluff",
+        "checks": {"happiness": 1},
+    },
+    "child_flumpania": {
+        "name": "Half-Flumpanian child",
+        "description": "Three words and soup, from the first day",
+        "checks": {"social": 1},
+    },
     # Grizelda's altar (events/altar/): her favourite, and her wrath.
     "goddess_favourite": {
         "name": "Grizelda's favourite",

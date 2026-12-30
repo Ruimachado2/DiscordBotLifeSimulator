@@ -400,6 +400,22 @@ guarantees them a share, `draw_share` in `engine/data/factions.py`).
 - A card can lock itself to a path (`"flags": ["path_stage"]`) or shut itself
   to one (`["-path_crime"]`). If it shuts, say so in the guide.
 
+## Regulars of other peoples and places
+
+Fixed names, the same every life, with no opinion and no cast entry:
+just write them (`events/folk/`). Vimsy (alien, fond of forms and
+casseroles), Uncle Plorp (alien stallholder), Ribbeth (dignified frog),
+Lucien Vale (very polite vampire), Clover Stitch (Thimbledown
+needleworker), Tansy Moth (Lintwold), Bogdan Spoonwright (Flumpanian soup
+maker), Sister Fennel (cult), Ms Hartigan (council, Room 4), Old Mabel
+(washing machine) and Stationmaster Quince. No goose ever gets one.
+
+- Pronouns are left out for them: use the name.
+- The first six can become partners (`partner_<kind>`) or lovers, adults
+  only, and have half-and-half children (`child_<kind>`,
+  `engine/data/romance.py`). A card calling one "your partner" needs the
+  flag and a `partner` condition.
+
 ## Townsfolk and town jobs
 
 - Write `{mayor}`, `{vicar}` and `{landlord}`, never a name, except on the

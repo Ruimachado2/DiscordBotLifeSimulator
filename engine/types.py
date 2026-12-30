@@ -426,6 +426,7 @@ class RollResult(TypedDict):
     cast_changes: dict[str, Any]
     """Changes to how the cast feels ({"rival": "+1"}), from the option's sets."""
     friend_name: str | None
+    partner_name: str | None
     """The name for a best friend made just now, if the card gives them one."""
     experience_changes: list[str]
     """Life experiences gained or lost ("driving", "-driving"), from the option's sets."""

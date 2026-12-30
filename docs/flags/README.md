@@ -15,7 +15,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-338 flags in 70 files.
+356 flags in 71 files.
 
 | File | Flags | What's in it |
 |---|---|---|
@@ -39,7 +39,8 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Endless cruise](endless_cruise.md) | 1 | Flags used by the cards in the endless cruise category |
 | [Family chaos](family_chaos.md) | 1 | Flags used by the cards in the family chaos category |
 | [Fitness](fitness.md) | 1 | Flags used by the cards in the fitness category |
-| [Flumpania](flumpania.md) | 4 | Flags used by the cards in the flumpania category |
+| [Flumpania](flumpania.md) | 6 | Flags used by the cards in the flumpania category |
+| [Folk](folk.md) | 14 | Flags used by the cards in the folk category |
 | [Friends](friends.md) | 1 | Flags used by the cards in the friends category |
 | [Galactic services](galactic_services.md) | 1 | Flags used by the cards in the galactic services category |
 | [Goose court](goose_court.md) | 2 | Flags used by the cards in the goose court category |
@@ -54,7 +55,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
 | [Items](items.md) | 47 | Things the character owns, mostly bought in the shop |
-| [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
+| [Lintwold](lintwold.md) | 3 | Flags used by the cards in the lintwold category |
 | [Llama cult](llama_cult.md) | 1 | Flags used by the cards in the llama cult category |
 | [Long con](long_con.md) | 1 | Flags used by the cards in the long con category |
 | [Moods](moods.md) | 19 | Moods that wear off after a few days |
@@ -81,7 +82,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |
 | [Street war](street_war.md) | 5 | Flags used by the cards in the street war category |
 | [Sub basement](sub_basement.md) | 4 | Flags used by the cards in the sub basement category |
-| [Thimbledown](thimbledown.md) | 2 | Flags used by the cards in the thimbledown category |
+| [Thimbledown](thimbledown.md) | 3 | Flags used by the cards in the thimbledown category |
 | [Time travel](time_travel.md) | 3 | Flags used by the cards in the time travel category |
 | [Townsfolk](townsfolk.md) | 3 | Flags used by the cards in the townsfolk category |
 | [Treasure map](treasure_map.md) | 7 | Flags used by the cards in the treasure map category |

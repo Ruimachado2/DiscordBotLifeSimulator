@@ -248,6 +248,11 @@ def card_problems(event: Event) -> list[str]:
                     problems.append(f"{where}: friend_name must be a name")
                 elif "best_friend" not in sets.get("flags", []):
                     problems.append(f"{where}: friend_name needs the best_friend flag beside it")
+            elif field == "partner_name":
+                if not (isinstance(value, str) and value.strip()):
+                    problems.append(f"{where}: partner_name must be a name")
+                elif sets.get("partner") not in ("dating", "married"):
+                    problems.append(f"{where}: partner_name needs a new partner beside it")
             elif field not in (
                 "living",
                 "partner",

@@ -20,6 +20,7 @@ from .data.personality import (
     COMPATIBILITY_CATEGORIES,
     COMPATIBILITY_MAX,
 )
+from .data.romance import LOVER_KIND_FLAGS, PARTNER_KIND_FLAGS
 from .names import cast_names_of
 from .personality import personality_of, read_scores, roll_personality, trait_label
 from .types import Character, Modifier, Option, Scores, Upkeep
@@ -53,6 +54,13 @@ def sync_partner() -> None:
     elif stored == "{}":
         database.set_character(partner_personality=roll_personality())
 
+    character = database.get_character()
+
+    if not character["lovers"]:
+        flags = [f for f in character["flags"] if f not in LOVER_KIND_FLAGS]
+        if flags != character["flags"]:
+            database.set_character(flags=flags)
+
 
 # The flag saying the main partner knows about (and agreed to) lovers.
 OPEN_RELATIONSHIP = "open_relationship"
@@ -61,7 +69,7 @@ OPEN_RELATIONSHIP = "open_relationship"
 PARTNER_FORGAVE = "partner_forgave"
 
 # Flags that belong to one partner: dropped when they leave.
-PARTNER_FLAGS = (OPEN_RELATIONSHIP, PARTNER_FORGAVE)
+PARTNER_FLAGS = (OPEN_RELATIONSHIP, PARTNER_FORGAVE, *PARTNER_KIND_FLAGS)
 
 
 def partner_count(character: Character) -> int:

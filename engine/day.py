@@ -84,7 +84,7 @@ from .moments import raise_stakes
 from .moodlets import expire_moodlets, sync_moodlets
 from .mutations import resolve_random_mutations, split_new_mutations
 from .mystery import update_mystery
-from .names import cast_names_of, name_best_friend, personalise_event, sync_names
+from .names import cast_names_of, name_best_friend, name_partner, personalise_event, sync_names
 from .options import available_options, real_options
 from .partner import partner_text, sync_partner
 from .phoenix_amulet import cheat_death
@@ -438,6 +438,9 @@ def _apply_result(report: DayReport, result: RollResult) -> None:
 
     if result["friend_name"]:
         name_best_friend(result["friend_name"])
+
+    if result["partner_name"]:
+        name_partner(result["partner_name"])
 
     report["experience_changes"] = apply_experience_changes(
         result["experience_changes"] + event_sets.pop("experiences", []), character_before["day"]
