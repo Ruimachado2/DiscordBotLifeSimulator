@@ -13,7 +13,7 @@ from engine import EMOJI, available_options, choose_event
 from events import EVENTS
 
 from .channel import find_channel
-from .embeds import death_embed, make_embed, results_embed
+from .embeds import death_embed, life_story_embed, make_embed, results_embed
 from .epitaph import pending_epitaph, settle_epitaph, start_epitaph_vote
 from .identity import dress_embed, show_portrait
 from .schedule import crazy_hours_text, crazy_on, next_tick
@@ -272,6 +272,8 @@ async def finish_day(bot):
         await channel.send(
             **dress_embed(death_embed(report), report["character_after"], large=True)
         )
+
+        await channel.send(embed=life_story_embed(report))
 
         # A deadly option that killed: the channel sees who voted for it.
         blamed = engine.blamed_voters(user_votes, winning_option)

@@ -33,6 +33,7 @@ from typing import Literal
 import database
 
 from .ambitions import book_ambition_card, update_ambition
+from .biography import life_story
 from .cast import apply_cast_changes, sync_cast
 from .chains import book_chain_events
 from .conditional_stats import inactive_stats
@@ -78,7 +79,7 @@ from .henchperson import sync_henchperson, take_the_fall
 from .home import update_parents
 from .impostor import update_impostor
 from .investments import update_investments
-from .lives import check_achievements, epitaph_options, record_life
+from .lives import check_achievements, epitaph_options, life_name, record_life
 from .marks import fade_marks, note_marks
 from .mishaps import close_shave, freak_mishap
 from .moments import raise_stakes
@@ -268,6 +269,7 @@ def _start_report(event: Event, character: Character, omen: Omen | None) -> DayR
         "mark_news": [],
         "demon_news": [],
         "story_news": [],
+        "life_story": [],
         "phoenix": None,
         "hench": None,
         "disaster_news": [],
@@ -710,3 +712,6 @@ def _unlock_achievements(report: DayReport) -> None:
         life = record_life(character_after)
         report["life"] = life
         report["epitaphs"] = epitaph_options(character_after, life)
+        report["life_story"] = life_story(
+            character_after, life_name(character_after), report["cause"]
+        )

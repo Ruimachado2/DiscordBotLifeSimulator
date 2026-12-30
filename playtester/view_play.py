@@ -523,6 +523,12 @@ def show_death(report: DayReport) -> None:
         for line in story.replace("*", "").splitlines():
             say(f"    {line}")
 
+    heading(f"{EMOJI.LIFE_STORY} The Life of {engine.life_name(after)}")
+
+    for paragraph in report["life_story"]:
+        wrap(paragraph)
+        say()
+
     say(f"  {EMOJI.LIFE_SCORE} Life score: {bold(life['score'])}")
 
     note = engine.death_note(report["cause"], life["life"])
