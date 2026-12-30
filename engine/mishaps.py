@@ -26,6 +26,7 @@ from .data.mishaps import CLOSE_SHAVE_CARD, CLOSE_SHAVE_FLAG, MISHAPS
 from .data.places import HOME
 from .effects import apply_flag_changes
 from .names import name_values
+from .storyteller import trouble_factor
 from .types import Character
 
 
@@ -41,7 +42,7 @@ def mishap_chance(character: Character, chance: float) -> float:
     if character["fitness"] >= FITNESS_TO_BE_FIT:
         chance *= MISHAP_FIT_FACTOR
 
-    return chance
+    return chance * trouble_factor(character)
 
 
 def freak_mishap(character: Character) -> str | None:

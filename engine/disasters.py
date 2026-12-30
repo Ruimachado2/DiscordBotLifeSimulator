@@ -12,6 +12,7 @@ import database
 from .data.disasters import DISASTERS, DISASTERS_THAT_CANCEL_OUT, SPREAD_CHANCE
 from .data.places import HOME
 from .effects import apply_flag_changes
+from .storyteller import trouble_factor
 from .types import Character, Upkeep
 
 PREFIX = "disaster_"
@@ -108,7 +109,7 @@ def spread_disasters(character: Character) -> tuple[list[Upkeep], list[str]]:
             )
         )
 
-        if random.random() >= SPREAD_CHANCE:
+        if random.random() >= SPREAD_CHANCE * trouble_factor(character):
             continue
 
         if level >= len(places):

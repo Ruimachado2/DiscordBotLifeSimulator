@@ -237,6 +237,8 @@ HIGHLIGHTS: list[tuple[str, list[Highlight]]] = [
             ("Got a job at some point", lambda f: f["had_job"], (70, 100)),
             ("Went through one of the four doors", has_flag("path_"), (50, 90)),
             ("Bought a house", lambda f: "home_owner" in f["flags"], (5, 50)),
+            ("Told by a gentle storyteller", lambda f: "teller_gentle" in f["flags"], None),
+            ("Told by the chaos storyteller", lambda f: "teller_chaos" in f["flags"], None),
             ("Had car trouble", lambda f: "car_verdict" in f["events"], None),
             ("Had house trouble", lambda f: any(e.startswith("house_") for e in f["events"]), None),
             ("Invested money", has_flag("invest_"), None),

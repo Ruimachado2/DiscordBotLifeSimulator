@@ -102,6 +102,21 @@ On a [crazy day](#crazy-days) there's a new poll every two hours.
 
 ---
 
+### Who is telling this life? 📖
+
+On the first day of a new life the channel votes on a storyteller. They
+stay for the whole life and decide how much trouble turns up: meltdowns,
+ambushes, freak accidents, spreading disasters and everyday bad luck.
+
+| Storyteller | What they do |
+|---|---|
+| **The Town Clerk** (an ordinary life) | The usual amount of trouble |
+| **Aunt Marjorie** (a gentle life) | Half as much trouble |
+| **A Man With a Kazoo** (utter chaos) | Nearly twice as much, and stranger things |
+| **The Lighthouse Keeper** (a slow burn) | Half until 30, usual until 50, nearly twice after |
+
+---
+
 ## 3. Voting
 
 How you vote matters, not just what you vote for.

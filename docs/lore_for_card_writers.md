@@ -471,3 +471,9 @@ Places and faces from the everyday cards:
   (`events/swimming_baths/`).
 - These are places and local faces, not cast: they keep no opinion of the
   character and need no `"cast"` condition.
+
+## The storytellers
+
+Aunt Marjorie, the Town Clerk, a Man With a Kazoo and the Lighthouse Keeper
+turn up only on the first day of a life, to tell it. Never explain who they
+answer to, and don't bring them into other cards.

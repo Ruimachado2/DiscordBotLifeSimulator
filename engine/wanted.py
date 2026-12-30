@@ -22,6 +22,7 @@ from .data.wanted import (
 )
 from .options import meets_conditions, real_options
 from .stages import fits_age, fits_form
+from .storyteller import trouble_factor
 from .types import Character, Event
 
 WANTED_PREFIX = "wanted_"
@@ -68,7 +69,7 @@ def ambush_chance(hunter: str, character: Character) -> float:
         if flag in character.get("flags", [])
     )
     chance = AMBUSH_BASE_CHANCE + survived * AMBUSH_CHANCE_PER_ESCAPE + spotted
-    return min(AMBUSH_MAX_CHANCE, chance)
+    return min(AMBUSH_MAX_CHANCE, chance * trouble_factor(character))
 
 
 def ambush_event(character: Character) -> Event | None:
