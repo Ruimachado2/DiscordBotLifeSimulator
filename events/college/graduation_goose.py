@@ -8,7 +8,9 @@
 EVENT = {
     "id": "college_graduation_goose",
     "faction": "geese",
-    "stages": ["young_adult"],
+    "stages": ["young_adult", "adult", "senior"],
+    # Booked for every student (engine/university.py), never drawn.
+    "followup_only": True,
     "conditions": {"flags": ["student"], "experiences": ["-degree"]},
     "sets": {"experiences": ["degree"], "flags": ["-student"]},
     "title": "The Graduation Goose",

@@ -85,6 +85,7 @@ Where things are:
     wager.py       the neighbour's bet, lost by picking the wrong option
     case_file.py   everything the channel is working out, for /casefile
     mystery.py     the town mystery: a case, its clues and who did it
+    university.py  students: graduation is always booked
     twilight.py    old age: health scares, frail or hale, the bucket list
     mishaps.py     freak mishaps: a tiny nightly chance of a sudden silly end
     lives.py       achievements, score, epitaphs, new lives
@@ -200,6 +201,7 @@ from .town_ties import *
 from .treasure_map import *
 from .twilight import *
 from .types import *
+from .university import *
 from .voices import *
 from .voters import *
 from .wager import *
