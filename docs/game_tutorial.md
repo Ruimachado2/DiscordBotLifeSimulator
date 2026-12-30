@@ -148,6 +148,13 @@ stats still count the vote you really made.
   token. See [tokens](#26-community-tokens-vetoes-and-lucky-rerolls).
 - **🍀 Lucky token**: a separate button, also only there with a token.
 
+### Shut doors 🔒
+
+Sometimes a poll shows one choice crossed out, with what it would take:
+a higher stat, more money, a job, something from the shop, or a faction
+that likes the character more. You can't vote for it. It's there so you
+know what to work towards. Some choices stay completely hidden.
+
 ### No-vote nights
 
 Some events take the choice away from you. On a werewolf's full moon,

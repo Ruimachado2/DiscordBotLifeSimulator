@@ -169,6 +169,16 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
 
         embed.add_field(name=f"{letter}. {option['label']}", value="\n".join(lines), inline=False)
 
+    door = engine.shut_door(event, character)
+
+    if door:
+        option, needs = door
+        embed.add_field(
+            name=f"{EMOJI.SHUT_DOOR} ~~{option['label']}~~",
+            value=f"*{engine.shut_door_text(needs)}*",
+            inline=False,
+        )
+
     if event.get("no_vote"):
         embed.add_field(
             name=f"{EMOJI.FULL_MOON} No vote tonight",

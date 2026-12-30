@@ -13,6 +13,7 @@ Where things are:
     day.py         play_day(): one whole day, using everything below
     event_draw.py  choosing the day's event
     options.py     conditions, and the options a poll offers
+    doors.py       the shut door: one option the poll shows greyed out
     modifiers.py   roll modifiers and success chances
     rolls.py       votes, the dice, outcome levels and their texts
     effects.py     card effects, "sets", flags and traits
@@ -142,6 +143,7 @@ from .deaths import *
 from .demon import *
 from .depression import *
 from .disasters import *
+from .doors import *
 from .echoes import *
 from .effects import *
 from .event_draw import *

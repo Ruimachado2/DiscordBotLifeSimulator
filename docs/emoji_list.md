@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-410 uses of 218 different emojis, 107 of them used in more than one place.
+411 uses of 219 different emojis, 107 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -259,6 +259,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🎲 | EMOJI › ROLL |  |  | ×4 |
 | 🎟️ | EMOJI › VETO |  |  | ×2 |
 | 💸 | EMOJI › COST |  |  | ×4 |
+| 🔒 | EMOJI › SHUT_DOOR |  |  |  |
 | ☠️ | EMOJI › DEADLY |  |  | ×2 |
 | 🌋 | EMOJI › MELTDOWN |  |  |  |
 | ⚠️ | EMOJI › STRESS_WARNING |  |  | ×4 |
