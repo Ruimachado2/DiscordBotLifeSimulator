@@ -272,6 +272,11 @@ def show_poll(event: Event, character: Character) -> list[Option]:
         if breakdown:
             say(dim(f"     {breakdown}"))
 
+    voice = engine.voice_line(event, character, engine.omen_modifiers(omen))
+
+    if voice:
+        say(cyan(f"\n  {EMOJI.VOICE} {voice[0]}: {voice[1]}"))
+
     door = engine.shut_door(event, character)
 
     if door:

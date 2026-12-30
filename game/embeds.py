@@ -169,6 +169,13 @@ def make_embed(event, day, character, omen=None, ends_at=None, crazy=None):
 
         embed.add_field(name=f"{letter}. {option['label']}", value="\n".join(lines), inline=False)
 
+    voice = engine.voice_line(event, character, engine.omen_modifiers(omen))
+
+    if voice:
+        embed.add_field(
+            name=f"{EMOJI.VOICE} {voice[0]} butts in", value=f"*{voice[1]}*", inline=False
+        )
+
     door = engine.shut_door(event, character)
 
     if door:
