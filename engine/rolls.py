@@ -337,6 +337,7 @@ def resolve_option(
     if "best_friend" in character["flags"]:
         friend_name = None
     experience_changes = sets.pop("experiences", [])
+    partner_name = sets.pop("partner_name", None)
 
     # A card changes the personality only once per life, however often
     # the event comes back (a "shaped_by_<event>" flag remembers it).
@@ -370,6 +371,7 @@ def resolve_option(
         "rep_changes": rep_changes,
         "cast_changes": cast_changes,
         "friend_name": friend_name,
+        "partner_name": partner_name,
         "experience_changes": experience_changes,
         "followup": followup,
         "deadly": deadly,

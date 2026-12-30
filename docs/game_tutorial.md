@@ -818,6 +818,25 @@ The character can have lovers alongside (or instead of) a main partner.
   would add another partner. This ignores the ±5 cap, so a big harem
   really does need a natural 20.
 
+### Love from further afield 👽🐸🦇
+
+Some of the people met in other places, or visiting from them, can be
+asked out, or (if the character already has a partner) seen on the
+quiet. It takes a grown-up, and an event where they turn up.
+
+| Who | Where you meet them |
+|---|---|
+| Vimsy, an alien | at home |
+| Ribbeth, a frog | at home |
+| Lucien Vale, a vampire | at home |
+| Clover Stitch | in Thimbledown, while miniature |
+| Tansy Moth | in Lintwold |
+| Bogdan Spoonwright | in Flumpania |
+
+As main partner, they may one day suggest a child: a half-alien,
+half-frog and so on. That child is yours for life, gives a small bonus
+of its own and has its own events.
+
 ### Children
 
 Each child costs 1 money a day and adds stress (at most +2 a day), but

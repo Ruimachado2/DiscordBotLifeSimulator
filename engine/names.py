@@ -64,6 +64,14 @@ def name_best_friend(name: str) -> None:
     database.set_character(cast_names=json.dumps(names))
 
 
+def name_partner(name: str) -> None:
+    """Give the new partner the name their card asks for."""
+
+    names = cast_names_of(database.get_character())
+    names["partner"] = name
+    database.set_character(cast_names=json.dumps(names))
+
+
 def sync_names(character: Character | None = None) -> Names:
     """
     Give names to people and pets who just joined the character's life,

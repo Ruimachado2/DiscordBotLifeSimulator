@@ -1,5 +1,13 @@
 # The Lore
 
+## Faces you'll see again
+
+Vimsy and Uncle Plorp (who is nobody's uncle) from above Cherry Close,
+Ribbeth of the pond, Lucien Vale of the vampires, Clover Stitch of
+Thimbledown, Tansy Moth of Lintwold, Bogdan Spoonwright of Flumpania,
+Sister Fennel of the Lesser Llama, Ms Hartigan of Room 4, Old Mabel at
+the launderette and Stationmaster Quince of Muddle Junction.
+
 What is known (and what isn't) about the strange world your character lives in.
 Some things are left unexplained on purpose. Don't expect every answer.
 
