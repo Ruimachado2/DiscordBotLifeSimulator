@@ -31,7 +31,7 @@ def disasters_of(character: Character) -> dict[str, int]:
     levels: dict[str, int] = {}
     used: list[str] = []
 
-    for disaster in DISASTERS:
+    for disaster, data in DISASTERS.items():
         spread = f"{SPREAD_PREFIX}{disaster}"
 
         if spread in flags:
@@ -40,6 +40,14 @@ def disasters_of(character: Character) -> dict[str, int]:
         if f"{PREFIX}{disaster}" not in flags:
             if disaster in saved:
                 database.drop_disaster(disaster)
+            continue
+
+        needs = data.get("needs")
+
+        if needs and needs not in flags:
+            # The car or house has gone, and its trouble with it.
+            used.append(f"-{PREFIX}{disaster}")
+            database.drop_disaster(disaster)
             continue
 
         level = saved.get(disaster, 1) + (spread in flags)

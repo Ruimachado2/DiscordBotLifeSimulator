@@ -520,6 +520,17 @@ def initialize():
             )
         """)
 
+        # Investing (engine/investments.py): what each pot is worth.
+        # A new table needs no new schema version.
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS investments (
+                game_id INTEGER,
+                pot TEXT,
+                value REAL,
+                PRIMARY KEY (game_id, pot)
+            )
+        """)
+
         # Channel moments (engine/moments.py): players' guesses for the
         # open poll (/predict), and the last high-stakes poll (the day
         # and the local date it was posted). New tables need no new

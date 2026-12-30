@@ -32,6 +32,7 @@ one. Calling a function before choosing a game fails loudly.
     demon.py       when life last changed, for the mischievous demon
     henchperson.py the henchperson's name and loyalty
     disasters.py   how far each spreading disaster has spread
+    investments.py what the money put into each pot is worth
     lives.py       finished lives, achievements, epitaph votes
     recap.py       daily stats and what the weekly recap reads
     reputation.py  the character's standing with each faction
@@ -54,6 +55,7 @@ from .followups import *
 from .henchperson import *
 from .history import *
 from .home import *
+from .investments import *
 from .lives import *
 from .marks import *
 from .menus import *

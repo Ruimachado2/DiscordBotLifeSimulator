@@ -77,6 +77,7 @@ from .helpers import merge
 from .henchperson import sync_henchperson, take_the_fall
 from .home import update_parents
 from .impostor import update_impostor
+from .investments import update_investments
 from .lives import check_achievements, epitaph_options, record_life
 from .marks import fade_marks, note_marks
 from .mishaps import close_shave, freak_mishap
@@ -538,6 +539,7 @@ def _end_of_day(report: DayReport) -> None:
     # Fires, floods, snails and rumours spread overnight (disasters.py).
     disaster_upkeep, report["disaster_news"] = spread_disasters(report["character_after_event"])
     upkeep += disaster_upkeep
+    report["story_news"] += update_investments()
     report["upkeep"] = upkeep
     database.update_character(merge(*(changes for _, changes in upkeep)))
 
