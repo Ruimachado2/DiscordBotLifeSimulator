@@ -1069,6 +1069,28 @@ Took Them**.
 
 ---
 
+### Something on their mind 🤔
+
+After a big day (a natural 1 or 20, a meltdown, losing a job, a new
+mutation, a change of form or coming home from away) a card may turn up
+the next day asking whether to **dwell on it**.
+
+Dwelling costs a little on some rolls for 4 days, then leaves a
+**quirk** that helps for the rest of the life. Shaking it off costs
+nothing and leaves nothing. A character has at most 3 quirks.
+
+| After | The quirk |
+|---|---|
+| A natural 1 | Checks everything twice (+2 health rolls) |
+| A natural 20 | Believes in themselves (+1 happiness and social) |
+| Losing a job | Knows their own worth (+2 job performance) |
+| A meltdown | Breathes before answering (+1 stress and social) |
+| A new mutation | At home in their own skin (+2 happiness) |
+| A new form | Takes anything in their stride (+1 health and happiness) |
+| Coming home | Has seen a bit of the world (+1 intelligence and social) |
+
+---
+
 ## 15. Wants and fears
 
 The character always has **one thing they want** and **one thing they

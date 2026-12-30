@@ -38,6 +38,7 @@ one. Calling a function before choosing a game fails loudly.
     reputation.py  the character's standing with each faction
     portraits.py   characters' pictures, and who appeared in this life
     wishes.py      the character's wants and fears
+    thoughts.py    how long each thought is dwelt on
     witch.py       who the witch's stolen powers were aimed at
 """
 
@@ -68,6 +69,7 @@ from .recap import *
 from .reputation import *
 from .schema import *
 from .state import *
+from .thoughts import *
 from .votes import *
 from .wishes import *
 from .witch import *
