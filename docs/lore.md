@@ -37,6 +37,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The Song Contest](#the-song-contest)
 - [The middle of the roundabout](#the-middle-of-the-roundabout)
 - [Inspector Dimmock](#inspector-dimmock)
+- [The pineapple lady](#the-pineapple-lady)
 - [Things nobody will explain](#things-nobody-will-explain)
 - [Around town](#around-town)
 
@@ -256,6 +257,11 @@ The local police, as far as anyone can tell. He is honest, hungry and puzzled.
 Once in a while something happens in town that nobody can explain, he puts tape
 round it, and then he looks for somebody to ask. The culprit is always one of
 the neighbours, always sorry, and always back at work on Monday.
+
+## The pineapple lady
+
+Tartan trolley, walking stick, excellent memory. If you fought her for the
+last pineapple, assume it isn't over.
 
 ## Things nobody will explain
 

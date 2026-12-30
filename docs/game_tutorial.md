@@ -1812,6 +1812,15 @@ your cards), an insurance claim refused, the internet going down, a
 waiting list for an operation, a child who won't sleep, a teenager who
 borrows the car and a rough patch that can end a relationship.
 
+### Small inconveniences 🍍
+
+The little things happen too: the last pineapple in the shop, a trolley
+that only goes left, someone whose name has gone, a wave that wasn't for
+you, saying "you too" to a waiter, a delivery "between 7 and 9", tubs with
+no lids, scissors sealed in a packet, a wet sock, holding a door too
+early, a second goodbye and a roll of tape with no end. Little is at
+stake, though not everyone you cross forgets it.
+
 ### The goose lodger
 
 If the census goose comes in for tea and the roll fails, it **moves in**.
