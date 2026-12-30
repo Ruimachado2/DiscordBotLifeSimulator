@@ -37,6 +37,7 @@ Some things are left unexplained on purpose. Don't expect every answer.
 - [The Song Contest](#the-song-contest)
 - [The middle of the roundabout](#the-middle-of-the-roundabout)
 - [Inspector Dimmock](#inspector-dimmock)
+- [The pineapple lady](#the-pineapple-lady)
 - [Things nobody will explain](#things-nobody-will-explain)
 - [Around town](#around-town)
 
