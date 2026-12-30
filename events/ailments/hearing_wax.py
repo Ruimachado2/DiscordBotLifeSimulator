@@ -1,0 +1,90 @@
+# Underwater
+
+EVENT = {
+    "id": "ail_blocked_ear",
+    "title": "Underwater",
+    "description": "One ear has shut. You can hear your own chewing in tremendous detail and nothing whatsoever from the left.",
+    "options": [
+        {
+            "label": "Have it syringed",
+            "description": "At the surgery.",
+            "critical_success": "Out comes a plug the size of a broad bean, and you can suddenly hear money drop. You pick some up.",
+            "success": "Pop. The world comes back in full colour.",
+            "mild_success": "It's better, though a bit whistly.",
+            "mild_failure": "They say to use drops and come back in a fortnight.",
+            "failure": "It makes you so dizzy you hug the receptionist.",
+            "critical_failure": "The other ear closes in sympathy.",
+            "effects": {
+                "health": "+S",
+                "happiness": "+S",
+            },
+            "failure_effects": {
+                "health": "-S",
+                "stress": "+S",
+            },
+            "money_gained": {
+                "critical_success": "+XS",
+            },
+        },
+        {
+            "label": "Hop on one leg with your head on one side",
+            "description": "Gravity.",
+            "critical_success": "Something shifts, and you discover you're remarkably good at hopping.",
+            "success": "A warm trickle, then sound.",
+            "mild_success": "A faint crackle of hope.",
+            "mild_failure": "You hop into the sideboard.",
+            "failure": "You turn your ankle.",
+            "critical_failure": "You hop down three stairs, not on purpose.",
+            "effects": {
+                "health": "+S",
+                "fitness": "+S",
+            },
+            "failure_effects": {
+                "health": "-M",
+            },
+            "checks": {
+                "fitness": 1,
+            },
+            "difficulty": "hard",
+        },
+        {
+            "label": "Just turn the good side to people",
+            "description": "Manage it.",
+            "critical_success": "You hear only the kind things for a week and it does you the world of good.",
+            "success": "It's quite restful.",
+            "mild_success": "You miss the odd word.",
+            "mild_failure": "You agree to something without hearing it.",
+            "failure": "People think you're ignoring them.",
+            "critical_failure": "You nod cheerfully through some very bad news.",
+            "effects": {
+                "stress": "-S",
+            },
+            "failure_effects": {
+                "social": "-M",
+                "stress": "+S",
+            },
+            "difficulty": "easy",
+        },
+        {
+            "label": "Dig about with a hairgrip",
+            "description": "Against all advice.",
+            "critical_success": "By an outrageous fluke it works perfectly, and you find the hairgrip is a lucky one.",
+            "success": "You get away with it.",
+            "mild_success": "You scrape out a little and stop while you can.",
+            "mild_failure": "Ouch. No change.",
+            "failure": "You push it further in.",
+            "critical_failure": "You do real damage and have to be rushed round, hairgrip and all.",
+            "effects": {
+                "happiness": "+M",
+            },
+            "failure_effects": {
+                "health": "-L",
+                "stress": "+S",
+            },
+            "difficulty": "hard",
+            "checks": {
+                "intelligence": 1,
+            },
+        },
+    ],
+}

@@ -1,0 +1,72 @@
+# Sides Must Be Taken
+
+EVENT = {
+    "id": "town_feud_bench",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "Sides Must Be Taken",
+    "description": "The feud between {feud_a} and {feud_b} has reached the badge stage. Somebody is coming down the street with a tin of each.",
+    "conditions": {"town": {"feud": {"min": 1}}},
+    "options": [
+        {
+            "label": "Wear both badges",
+            "description": "One per lapel.",
+            "critical_success": "It's taken as a great statement of peace, and both take theirs off.",
+            "success": "Each only notices their own.",
+            "mild_success": "You manage it with careful standing sideways.",
+            "mild_failure": "You're asked to explain yourself twice.",
+            "failure": "Both badges are confiscated, with part of your cardigan.",
+            "critical_failure": "You're declared a double agent and tried in a garage.",
+            "checks": {"intelligence": 1},
+            "effects": {"social": "+S"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Make your own badge",
+            "description": "It says TEA.",
+            "critical_success": "Everyone wants one. The feud is forgotten in the queue.",
+            "success": "Three people join your side, which is tea.",
+            "mild_success": "One person joins, and wants milk.",
+            "mild_failure": "The pin goes in your thumb.",
+            "failure": "Your badge is read as a rude remark.",
+            "critical_failure": "The kettle you brought along blows the fuses for the whole street.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M", "money": "-XS"},
+            "failure_effects": {"happiness": "-S"},
+            "standing": {
+                "critical_success": {"neighbours": "+1"},
+                "critical_failure": {"neighbours": "-1"},
+            },
+        },
+        {
+            "label": "Count the badges and report",
+            "description": "Neutral, with a clipboard.",
+            "critical_success": "Your figures show they both lose, and they call it off in shame.",
+            "success": "A tidy report that nobody can argue with.",
+            "mild_success": "A report with one crossing out.",
+            "mild_failure": "You lose count at nine.",
+            "failure": "Your figures are disputed with some heat.",
+            "critical_failure": "Your clipboard is seized as a weapon.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+M"},
+            "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["quirk_what_if"]},
+                    "success": "You count, then count again. A tidy report that nobody can argue with.",
+                }
+            ],
+        },
+        {
+            "label": "Stay indoors",
+            "description": "Curtains closed.",
+            "critical_success": "By the time you come out it's all over and you've done a whole jigsaw.",
+            "success": "It blows past without you.",
+            "mild_success": "It mostly blows past.",
+            "mild_failure": "Both badges come through the letterbox.",
+            "failure": "They rally outside your window.",
+            "critical_failure": "They knock down your door to find out which side you're on.",
+            "effects": {"stress": "-S"},
+            "failure_effects": {"stress": "+M"},
+        },
+    ],
+}

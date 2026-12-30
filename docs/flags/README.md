@@ -15,11 +15,11 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-356 flags in 71 files.
+386 flags in 75 files.
 
 | File | Flags | What's in it |
 |---|---|---|
-| [Activities](activities.md) | 3 | Flags used by the cards in the activities category |
+| [Activities](activities.md) | 12 | Flags used by the cards in the activities category |
 | [Affairs](affairs.md) | 2 | Flags used by the cards in the affairs category |
 | [Alien abduction](alien_abduction.md) | 2 | Flags used by the cards in the alien abduction category |
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
@@ -27,6 +27,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Ambitions](ambitions.md) | 5 | Flags used by the cards in the ambitions category |
 | [Appliance march](appliance_march.md) | 9 | Flags used by the cards in the appliance march category |
 | [Bureaucracy](bureaucracy.md) | 2 | Flags used by the cards in the bureaucracy category |
+| [Car](car.md) | 1 | Flags used by the cards in the car category |
 | [Cast](cast.md) | 6 | Flags used by the cards in the cast category |
 | [Celebrity encounters](celebrity_encounters.md) | 1 | Flags used by the cards in the celebrity encounters category |
 | [Chases](chases.md) | 1 | Flags used by the cards in the chases category |
@@ -50,7 +51,8 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Heist](heist.md) | 9 | Flags used by the cards in the heist category |
 | [Henchperson](henchperson.md) | 3 | Flags used by the cards in the henchperson category |
 | [Home life](home_life.md) | 1 | Flags used by the cards in the home life category |
-| [Homes](homes.md) | 2 | Flags used by the cards in the homes category |
+| [Homes](homes.md) | 1 | Flags used by the cards in the homes category |
+| [House](house.md) | 3 | Flags used by the cards in the house category |
 | [Impostor](impostor.md) | 2 | Flags used by the cards in the impostor category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
@@ -75,14 +77,16 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |
 | [Secret letters](secret_letters.md) | 2 | Flags used by the cards in the secret letters category |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
-| [Set by the game](set_by_the_game.md) | 25 | Flags the game itself gives: no card does |
+| [Set by the game](set_by_the_game.md) | 32 | Flags the game itself gives: no card does |
 | [Shopping](shopping.md) | 5 | Flags used by the cards in the shopping category |
 | [Society](society.md) | 4 | Flags used by the cards in the society category |
 | [Song contest](song_contest.md) | 12 | Flags used by the cards in the song contest category |
+| [Storyteller](storyteller.md) | 4 | Flags used by the cards in the storyteller category |
 | [Strange moods](strange_moods.md) | 12 | Flags used by the cards in the strange moods category |
 | [Street war](street_war.md) | 5 | Flags used by the cards in the street war category |
 | [Sub basement](sub_basement.md) | 4 | Flags used by the cards in the sub basement category |
 | [Thimbledown](thimbledown.md) | 3 | Flags used by the cards in the thimbledown category |
+| [Thoughts](thoughts.md) | 7 | Flags used by the cards in the thoughts category |
 | [Time travel](time_travel.md) | 3 | Flags used by the cards in the time travel category |
 | [Townsfolk](townsfolk.md) | 3 | Flags used by the cards in the townsfolk category |
 | [Treasure map](treasure_map.md) | 7 | Flags used by the cards in the treasure map category |

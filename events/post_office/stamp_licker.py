@@ -1,0 +1,67 @@
+# String and Brown Paper
+
+EVENT = {
+    "id": "post_parcel_wrapping",
+    "stages": ["teen", "young_adult", "adult", "senior"],
+    "title": "String and Brown Paper",
+    "description": "You have a present to post that is the shape of nothing at all. The counter clock says nine minutes to the last collection.",
+    "options": [
+        {
+            "label": "Wrap it carefully",
+            "description": "Corners and all.",
+            "critical_success": "It's so beautifully done that the clerk puts it on display before sending it.",
+            "success": "Neat and in time.",
+            "mild_success": "Lumpy but in time.",
+            "mild_failure": "You wrap your own sleeve in.",
+            "failure": "It misses the van.",
+            "critical_failure": "You wrap the clerk's lunch in there too.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S", "happiness": "+S"},
+            "failure_effects": {"stress": "+S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["quirk_what_if"]},
+                    "success": "You check every corner twice and still make it. Neat and in time.",
+                }
+            ],
+        },
+        {
+            "label": "Use all the tape",
+            "description": "Strength over beauty.",
+            "critical_success": "It survives a journey that would have finished a lesser parcel, and the thanks are enormous.",
+            "success": "Very secure.",
+            "mild_success": "Secure, mostly to your fingers.",
+            "mild_failure": "You're stuck to the counter.",
+            "failure": "You can't find the address under the tape.",
+            "critical_failure": "You're posted, partly.",
+            "effects": {"stress": "-S", "social": "+XS", "money": "-XS"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Ask the clerk to help",
+            "description": "Big eyes.",
+            "critical_success": "The clerk wraps it like a swan and won't take a penny.",
+            "success": "A kind, quick job.",
+            "mild_success": "A quick job with a sigh.",
+            "mild_failure": "'We don't do that here.'",
+            "failure": "You're given a leaflet.",
+            "critical_failure": "You're given a long talk on wrapping that lasts past collection.",
+            "checks": {"social": 1},
+            "effects": {"social": "+S"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Deliver it yourself",
+            "description": "On foot.",
+            "critical_success": "A lovely walk, a surprised face and tea with everything.",
+            "success": "Delivered by hand.",
+            "mild_success": "Delivered, a bit crushed.",
+            "mild_failure": "It starts to rain.",
+            "failure": "Nobody's home.",
+            "critical_failure": "You leave it on the wrong step and it's eaten.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+S", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
+        },
+    ],
+}

@@ -1,0 +1,67 @@
+# The Very Slow Club
+
+EVENT = {
+    "id": "park_slow_club",
+    "stages": ["adult", "senior"],
+    "title": "The Very Slow Club",
+    "description": "A group on the grass is moving so slowly that a snail has overtaken one of them. A space has been left, pointedly, at the back.",
+    "options": [
+        {
+            "label": "Join in",
+            "description": "Slowly.",
+            "critical_success": "You reach a calm so deep that a robin lands on your head and stays.",
+            "success": "You feel long and loose.",
+            "mild_success": "You feel a bit loose.",
+            "mild_failure": "You fall over, slowly.",
+            "failure": "Your knee clicks like a stapler.",
+            "critical_failure": "You hold one pose so long you can't get out of it.",
+            "checks": {"fitness": 1},
+            "effects": {"stress": "-M", "fitness": "+S", "health": "+S"},
+            "failure_effects": {"health": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["quirk_that_week"]},
+                    "success": "You know all about breathing first. You feel long and loose.",
+                }
+            ],
+        },
+        {
+            "label": "Go faster than them",
+            "description": "Get it done.",
+            "critical_success": "Your brisk version catches on and you're leading a very lively class by Friday.",
+            "success": "You finish early and feel marvellous.",
+            "mild_success": "You finish early.",
+            "mild_failure": "The leader gives you a slow, long look.",
+            "failure": "You bowl over the man in front.",
+            "critical_failure": "The whole row goes down like dominoes, very slowly.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+M"},
+            "failure_effects": {"social": "-S"},
+        },
+        {
+            "label": "Watch from the bench",
+            "description": "With a pastry.",
+            "critical_success": "The leader joins you for half the pastry and says it's the best position of all.",
+            "success": "A very restful watch.",
+            "mild_success": "A restful enough watch.",
+            "mild_failure": "You're asked not to chew.",
+            "failure": "A gull takes the pastry.",
+            "critical_failure": "You nod off and roll under the bench.",
+            "effects": {"stress": "-S", "happiness": "+S", "money": "-XS"},
+            "failure_effects": {"happiness": "-S"},
+        },
+        {
+            "label": "Ask to lead",
+            "description": "You've seen films.",
+            "critical_success": "Your invented moves are declared ancient and beautiful.",
+            "success": "They follow you politely.",
+            "mild_success": "Some follow you.",
+            "mild_failure": "You forget what comes after 'heron'.",
+            "failure": "You do the wrong heron.",
+            "critical_failure": "You lead them all gently into the pond.",
+            "checks": {"social": 1},
+            "effects": {"social": "+M"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
+        },
+    ],
+}

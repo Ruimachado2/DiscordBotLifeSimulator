@@ -1,0 +1,68 @@
+# Which Bin Is It
+
+EVENT = {
+    "id": "neighbour_bin_day_guess",
+    "stages": ["young_adult", "adult", "senior"],
+    "title": "Which Bin Is It",
+    "description": "It's the week after a bank holiday and nobody knows which bin goes out. The whole street is peering through curtains, waiting for somebody brave to go first. It looks like being you.",
+    "options": [
+        {
+            "label": "Put out the green one",
+            "description": "Confidence is everything.",
+            "critical_success": "Green it is, and you're carried shoulder high by grateful neighbours.",
+            "success": "You're right, and the street follows.",
+            "mild_success": "You're half right: it was green and one other.",
+            "mild_failure": "It was blue. Everyone followed you anyway.",
+            "failure": "It was nothing. It's Tuesday's collection now.",
+            "critical_failure": "The lorry empties everyone's wrong bin into yours.",
+            "effects": {"social": "+M", "happiness": "+S"},
+            "failure_effects": {"social": "-S", "stress": "+S"},
+        },
+        {
+            "label": "Ring the council",
+            "description": "Ask properly.",
+            "critical_success": "A kind woman tells you, and also how to jump the queue for a new bin.",
+            "success": "You get the answer after some music.",
+            "mild_success": "You get an answer, though not firm.",
+            "mild_failure": "You're on hold when the lorry comes.",
+            "failure": "You're told to check the leaflet. There is no leaflet.",
+            "critical_failure": "You order forty bins by pressing the wrong number.",
+            "checks": {"intelligence": 1},
+            "effects": {"intelligence": "+S"},
+            "failure_effects": {"stress": "+M"},
+            "money_lost": {"critical_failure": "-S"},
+        },
+        {
+            "label": "Put out every bin",
+            "description": "Cover all bases.",
+            "critical_success": "The bin men are so amused they take the lot, including that old mattress.",
+            "success": "Something gets emptied.",
+            "mild_success": "Something gets emptied, noisily.",
+            "mild_failure": "You block the pavement.",
+            "failure": "A gust sends them down the hill.",
+            "critical_failure": "One rolls into the vicar's fete stall.",
+            "checks": {"fitness": 1},
+            "effects": {"fitness": "+S", "stress": "-S"},
+            "failure_effects": {"stress": "+S"},
+        },
+        {
+            "label": "Trust your gut",
+            "description": "You've a feel for these things.",
+            "critical_success": "You're right for the third time running, and are consulted like an oracle.",
+            "success": "Your gut was right.",
+            "mild_success": "Your gut was nearly right.",
+            "mild_failure": "Your gut was thinking of lunch.",
+            "failure": "You put out the recycling full of crockery.",
+            "critical_failure": "You go out in your dressing gown and lock yourself out.",
+            "checks": {"happiness": 1},
+            "effects": {"happiness": "+S", "social": "+S"},
+            "failure_effects": {"happiness": "-S"},
+            "text_variants": [
+                {
+                    "conditions": {"flags": ["quirk_golden"]},
+                    "success": "You know you're right, and you are.",
+                }
+            ],
+        },
+    ],
+}
