@@ -476,7 +476,7 @@ ACHIEVEMENTS: list[dict[str, Any]] = [
     {
         "id": "sold_at_the_top",
         "name": "Sold at the Top",
-        "description": "Take out an investment worth twice what you put in",
+        "description": "Take out a risky investment worth twice what you put in",
         "check": lambda life: "sold_at_the_top" in life["character"]["flags"],
     },
     {

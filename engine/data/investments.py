@@ -42,5 +42,6 @@ CRASH_LOSS = 0.5
 # No pot grows past this many times its stake, so money can't run away.
 MOST_TIMES_STAKE = 5
 
-# Taking out at least this many times the stake earns Sold at the Top.
+# Taking a risky pot out at this many times the stake or more earns
+# Sold at the Top.
 TIMES_STAKE_TO_SELL_HIGH = 2

@@ -46,7 +46,8 @@ def sync_investments() -> list[str]:
                     f"(you put in {data['stake']})."
                 )
 
-                if value >= data["stake"] * TIMES_STAKE_TO_SELL_HIGH:
+                # Not the savings account: waiting long enough would always do it.
+                if data["high"] > data["low"] and value >= data["stake"] * TIMES_STAKE_TO_SELL_HIGH:
                     used.append(SOLD_HIGH)
         elif invest not in flags:
             if pot in saved:

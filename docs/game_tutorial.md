@@ -2841,7 +2841,7 @@ need finding.
 | Not Today | Cheat death with the Phoenix Amulet |
 | Took a Bullet for You | Have your henchperson die in your place |
 | Everything Is Fine | Have two spreading disasters at once |
-| Sold at the Top | Take out an investment worth twice what you put in |
+| Sold at the Top | Take bakery shares or the hamster fund out at twice what you put in |
 | Snail Kingdom | Let the snails take over |
 | Master Thief | Pull off the heist |
 | Councillor | Win a seat on the council |
