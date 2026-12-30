@@ -474,6 +474,12 @@ TRAITS: dict[str, Trait] = {
         "description": "Your parents smile at you again",
         "daily": {"money": -3},
     },
+    "item_saucer": {
+        "name": "Second-hand saucer",
+        "description": "One careful owner, four careless ones. Gets you to Galactic Services and back",
+        "daily": {"money": -2},
+        "categories": {"alien_abduction": 0.5},
+    },
     # Grizelda's altar (events/altar/): her favourite, and her wrath.
     "goddess_favourite": {
         "name": "Grizelda's favourite",

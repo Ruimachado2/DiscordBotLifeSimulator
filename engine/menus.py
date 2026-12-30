@@ -37,7 +37,7 @@ from .marks import note_marks
 from .moodlets import sync_moodlets
 from .names import name_best_friend, personalise_event
 from .options import option_blockers, unmet_conditions
-from .places import fits_place
+from .places import fits_place, moved
 from .rolls import resolve_option, vote_modifiers
 from .stages import fits_age, fits_form
 from .types import Character, Event, MenuReport, Option, VoteCounts
@@ -123,10 +123,20 @@ def _owned(choice: Option, character: Character) -> bool:
     )
 
 
+def _secret(choice: Option) -> bool:
+    """Needs somewhere they've never been: not even shown as locked."""
+
+    have = database.get_experiences()
+    return any(
+        wanted.startswith("been_") and wanted not in have
+        for wanted in choice.get("conditions", {}).get("experiences", [])
+    )
+
+
 def _saveable(choice: Option, character: Character) -> bool:
     """Is money the only thing in the way?"""
 
-    if not option_blockers(choice, character):
+    if _secret(choice) or not option_blockers(choice, character):
         return False
 
     rich = cast(Character, {**character, "money": 100_000})
@@ -151,6 +161,7 @@ def menu_locked(kind: str, character: Character) -> list[tuple[Option, list[str]
         for entry in menu_entries(kind, character)
         if option_blockers(entry, character)
         and not _owned(entry, character)
+        and not _secret(entry)
         and not (kind in MENUS_TO_SAVE_FOR and _saveable(entry, character))
     ]
 
@@ -211,7 +222,10 @@ def menu_options(kind: str, character: Character, keys: list[str] | None = None)
                 if _saveable(entry, character) and not _owned(entry, character)
             ]
 
-        choices = choices[:MAX_MENU_CHOICES]
+        # Too many for the buttons: a different lot misses out each day.
+        if len(choices) > MAX_MENU_CHOICES:
+            start = character["day"] % len(choices)
+            choices = (choices[start:] + choices[:start])[:MAX_MENU_CHOICES]
     else:
         by_key = {entry["choice_key"]: entry for entry in menu_entries(kind, character)}
         by_key |= {
@@ -340,6 +354,11 @@ def take_choice(
         database.clear_savings_goal()
         database.update_character({"happiness": SAVINGS_GOAL_JOY})
         report["goal_reached"] = True
+
+    now = database.get_character()
+
+    if now["place"] != character_before["place"]:
+        report["place_news"] = moved(character_before, now)
 
     report["result"] = result
     report["flag_changes"] = result["flag_changes"]

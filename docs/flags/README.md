@@ -15,11 +15,11 @@ use a new flag, run `python -m writer_tools.flags_doc`.
   A flag with nothing there is just a note cards leave for each other.
 - **Given by** lists the cards that give the flag. "the game" means no card does.
 
-335 flags in 70 files.
+338 flags in 70 files.
 
 | File | Flags | What's in it |
 |---|---|---|
-| [Activities](activities.md) | 1 | Flags used by the cards in the activities category |
+| [Activities](activities.md) | 3 | Flags used by the cards in the activities category |
 | [Affairs](affairs.md) | 2 | Flags used by the cards in the affairs category |
 | [Alien abduction](alien_abduction.md) | 2 | Flags used by the cards in the alien abduction category |
 | [Altar](altar.md) | 6 | Flags used by the cards in the altar category |
@@ -53,7 +53,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Impostor](impostor.md) | 2 | Flags used by the cards in the impostor category |
 | [Injuries](injuries.md) | 7 | Injuries from failures that hurt |
 | [Internet fame](internet_fame.md) | 1 | Flags used by the cards in the internet fame category |
-| [Items](items.md) | 46 | Things the character owns, mostly bought in the shop |
+| [Items](items.md) | 47 | Things the character owns, mostly bought in the shop |
 | [Lintwold](lintwold.md) | 2 | Flags used by the cards in the lintwold category |
 | [Llama cult](llama_cult.md) | 1 | Flags used by the cards in the llama cult category |
 | [Long con](long_con.md) | 1 | Flags used by the cards in the long con category |
@@ -66,7 +66,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Mystery](mystery.md) | 7 | Flags used by the cards in the mystery category |
 | [Neighbours](neighbours.md) | 3 | Flags used by the cards in the neighbours category |
 | [Old forms](old_forms.md) | 2 | Remembers a form the character used to have |
-| [Open prison](open_prison.md) | 4 | Flags used by the cards in the open prison category |
+| [Open prison](open_prison.md) | 3 | Flags used by the cards in the open prison category |
 | [Paths](paths.md) | 8 | Flags used by the cards in the paths category |
 | [Pets and animals](pets_and_animals.md) | 1 | Flags used by the cards in the pets and animals category |
 | [Quiet town](quiet_town.md) | 1 | Flags used by the cards in the quiet town category |
@@ -74,7 +74,7 @@ use a new flag, run `python -m writer_tools.flags_doc`.
 | [Seasonal](seasonal.md) | 1 | Flags used by the cards in the seasonal category |
 | [Secret letters](secret_letters.md) | 2 | Flags used by the cards in the secret letters category |
 | [Sentient toaster](sentient_toaster.md) | 2 | Flags used by the cards in the sentient toaster category |
-| [Set by the game](set_by_the_game.md) | 24 | Flags the game itself gives: no card does |
+| [Set by the game](set_by_the_game.md) | 25 | Flags the game itself gives: no card does |
 | [Shopping](shopping.md) | 5 | Flags used by the cards in the shopping category |
 | [Society](society.md) | 4 | Flags used by the cards in the society category |
 | [Song contest](song_contest.md) | 12 | Flags used by the cards in the song contest category |

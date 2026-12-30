@@ -44,6 +44,7 @@ ITEMS_LEAST_VALUABLE_FIRST: list[str] = [
     "item_greenhouse",
     "item_piano",
     "item_camper_van",
+    "item_saucer",
     "item_turbo_scooter",
     "item_hot_tub",
     "item_ever_glowing_teapot",

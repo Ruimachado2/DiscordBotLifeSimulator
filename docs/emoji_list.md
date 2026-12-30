@@ -4,7 +4,7 @@ Written by `python -m playtester.emoji_list` from the code: don't edit it by han
 To change an emoji, edit it in the file named above its table, then run that command again.
 Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`.
 
-394 uses of 216 different emojis, 96 of them used in more than one place.
+403 uses of 216 different emojis, 104 of them used in more than one place.
 
 ## Used in more than one place
 
@@ -25,6 +25,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🎲 | 4 | VOTER_AWARDS "🎲 Fate's favourite" (engine/data/constants.py)<br>EMOJI › ROLL (engine/data/emojis.py)<br>EMOJI › RESULTS (engine/data/emojis.py)<br>EMOJI › FATE (engine/data/emojis.py) |
 | 💰 | 4 | VOTER_AWARDS "💰 Patron" (engine/data/constants.py)<br>EMOJI › MONEY (engine/data/emojis.py)<br>EMOJI › SPONSOR (engine/data/emojis.py)<br>WANTS › fortune "Wants to strike it rich" (engine/data/wishes.py) |
 | ✨ | 4 | CROSSOVERS › glowing_vampire › name "🧛✨ Hard to hunt a vampire who glows" (engine/data/crossovers.py)<br>EMOJI › TRAIT (engine/data/emojis.py)<br>EMOJI › MEET (engine/data/emojis.py)<br>BLESSINGS › bless_glowing_skin "Glowing Skin" (engine/data/tokens.py) |
+| 🍄 | 4 | CROSSOVERS › gnome_neighbour › name "🍄 {neighbour} approves of a tidy lawn" (engine/data/crossovers.py)<br>EXPERIENCES › been_toadstool_dream "Has been to the toadstool dream" (engine/data/experiences.py)<br>FORMS › gnome "Garden gnome" (engine/data/forms.py)<br>PLACES › toadstool_dream "Away with the mushrooms" (engine/data/places.py) |
 | 💸 | 4 | EMOJI › COST (engine/data/emojis.py)<br>PERSONALITY › spender (engine/data/personality.py)<br>CURSES › curse_broke "Curse of the Leaky Wallet" (engine/data/tokens.py)<br>FEARS › poverty "Afraid of going broke" (engine/data/wishes.py) |
 | ⚠️ | 4 | EMOJI › STRESS_WARNING (engine/data/emojis.py)<br>EMOJI › ALWAYS_COSTS (engine/data/emojis.py)<br>EMOJI › ERROR (engine/data/emojis.py)<br>EMOJI › BALANCE_WARNING (engine/data/emojis.py) |
 | 💼 | 4 | EMOJI › JOB_PERFORMANCE (engine/data/emojis.py)<br>EMOJI › JOB (engine/data/emojis.py)<br>PERSONALITY › driven (engine/data/personality.py)<br>WANTS › job "Wants a better job" (engine/data/wishes.py) |
@@ -41,7 +42,6 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🐺 | 3 | CROSSOVERS › werewolf_quills › name "🐺🦔 A werewolf covered in quills" (engine/data/crossovers.py)<br>CROSSOVERS › werewolf_pets › name "🐺 Animals can smell the wolf" (engine/data/crossovers.py)<br>FORMS › werewolf "Werewolf" (engine/data/forms.py) |
 | 🐟 | 3 | CROSSOVERS › gills_abroad › name "🐟 Can always swim home" (engine/data/crossovers.py)<br>MOODLETS › mood_smells_of_fish "Smells of fish" (engine/data/moodlets.py)<br>MUTATIONS › mut_gills "Gills" (engine/data/mutations.py) |
 | 🤖 | 3 | CROSSOVERS › robot_appliances › name "🤖 Talking to family" (engine/data/crossovers.py)<br>CROSSOVERS › robot_water › name "🤖 Not waterproof" (engine/data/crossovers.py)<br>FORMS › robot "Robot" (engine/data/forms.py) |
-| 🍄 | 3 | CROSSOVERS › gnome_neighbour › name "🍄 {neighbour} approves of a tidy lawn" (engine/data/crossovers.py)<br>FORMS › gnome "Garden gnome" (engine/data/forms.py)<br>PLACES › toadstool_dream "Away with the mushrooms" (engine/data/places.py) |
 | 🔥 | 3 | DISASTERS › fire "The fire" (engine/data/disasters.py)<br>EMOJI › HIGH_STAKES (engine/data/emojis.py)<br>EMOJI › ON_A_ROLL (engine/data/emojis.py) |
 | 🗣️ | 3 | DISASTERS › rumour "The rumour" (engine/data/disasters.py)<br>MUTATIONS › mut_second_head "A second head" (engine/data/mutations.py)<br>PERSONALITY › outgoing (engine/data/personality.py) |
 | 📖 | 3 | EMOJI › EVENT (engine/data/emojis.py)<br>EMOJI › EXPERIENCE (engine/data/emojis.py)<br>EMOJI › LIFE_STORY (engine/data/emojis.py) |
@@ -87,12 +87,20 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🎓 | 2 | EMOJI › ACADEMICS (engine/data/emojis.py)<br>EXPERIENCES › degree "Has a degree" (engine/data/experiences.py) |
 | 👪 | 2 | EMOJI › FAMILY (engine/data/emojis.py)<br>FEARS › family "Dreads family gatherings" (engine/data/wishes.py) |
 | 💞 | 2 | EMOJI › PARTNER (engine/data/emojis.py)<br>PORTRAITS › partner "your partner" (engine/data/portraits.py) |
+| 🧳 | 2 | EMOJI › PLACE_NEWS (engine/data/emojis.py)<br>EXPERIENCES › travelled "Has seen the world" (engine/data/experiences.py) |
 | 🏃 | 2 | EMOJI › ACTIVITY (engine/data/emojis.py)<br>PERSONALITY › active (engine/data/personality.py) |
 | 🪦 | 2 | EMOJI › GRAVE (engine/data/emojis.py)<br>EXPERIENCES › declared_dead "Was officially dead" (engine/data/experiences.py) |
 | 🏅 | 2 | EMOJI › VOTER_AWARDS (engine/data/emojis.py)<br>EXPERIENCES › ran_a_10k "Has run a 10K" (engine/data/experiences.py) |
 | 👶 | 2 | EMOJI › NEW_LIFE (engine/data/emojis.py)<br>WANTS › baby "Wants a baby" (engine/data/wishes.py) |
 | 🖼️ | 2 | EMOJI › PORTRAIT (engine/data/emojis.py)<br>FORMS › portrait "Portrait" (engine/data/forms.py) |
 | 🛸 | 2 | EXPERIENCES › saucer_pilot "Can fly a saucer" (engine/data/experiences.py)<br>WANTS › weird "Wants something truly strange to happen" (engine/data/wishes.py) |
+| 🦢 | 2 | EXPERIENCES › been_flumpania "Has been to Flumpania" (engine/data/experiences.py)<br>PLACES › flumpania "Abroad in Flumpania" (engine/data/places.py) |
+| 🧥 | 2 | EXPERIENCES › been_lintwold "Has been to Lintwold" (engine/data/experiences.py)<br>PLACES › lintwold "Lost in Lintwold" (engine/data/places.py) |
+| ⛽ | 2 | EXPERIENCES › been_galactic_services "Has been to Galactic Services" (engine/data/experiences.py)<br>PLACES › galactic_services "Stranded at Galactic Services" (engine/data/places.py) |
+| 🕺 | 2 | EXPERIENCES › been_year_1987 "Has been to 1987" (engine/data/experiences.py)<br>PLACES › year_1987 "Stuck in 1987" (engine/data/places.py) |
+| 🪡 | 2 | EXPERIENCES › been_thimbledown "Has been to Thimbledown" (engine/data/experiences.py)<br>PLACES › thimbledown "Down in Thimbledown" (engine/data/places.py) |
+| 👑 | 2 | EXPERIENCES › been_goose_court "Has been to the Goose King's Court" (engine/data/experiences.py)<br>PLACES › goose_court "At the Goose King's Court" (engine/data/places.py) |
+| 🛳️ | 2 | EXPERIENCES › been_endless_cruise "Has been to the SS Second Helping" (engine/data/experiences.py)<br>PLACES › endless_cruise "Aboard the SS Second Helping" (engine/data/places.py) |
 | 📋 | 2 | FACTIONS › council "The Council" (engine/data/factions.py)<br>HUNTERS › bailiffs "The Bailiffs" (engine/data/wanted.py) |
 | 🍞 | 2 | FACTIONS › appliances "The Appliances" (engine/data/factions.py)<br>PORTRAITS › crumbles "Crumbles" (engine/data/portraits.py) |
 | 🦙 | 2 | FACTIONS › cult "The Cult of the Lesser Llama" (engine/data/factions.py)<br>HUNTERS › cult "The Llama Cultists" (engine/data/wanted.py) |
@@ -205,7 +213,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 👻 | CROSSOVERS › ghost_romance › name | 👻 Keeps falling through the sofa |  | ×6 |
 | 🤖 | CROSSOVERS › robot_appliances › name | 🤖 Talking to family |  | ×3 |
 | 🤖 | CROSSOVERS › robot_water › name | 🤖 Not waterproof |  | ×3 |
-| 🍄 | CROSSOVERS › gnome_neighbour › name | 🍄 {neighbour} approves of a tidy lawn |  | ×3 |
+| 🍄 | CROSSOVERS › gnome_neighbour › name | 🍄 {neighbour} approves of a tidy lawn |  | ×4 |
 | 🧛 | CROSSOVERS › vampire_romance › name | 🧛 Dark and mysterious, and up all night |  | ×6 |
 | 🐸 | CROSSOVERS › feared_witch › name | 🐸 {rival} has heard about the frogs |  | ×7 |
 | 🐸 | CROSSOVERS › frog_friends › name | 🐸 The pond has your back |  | ×7 |
@@ -332,6 +340,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🌙 | EMOJI › SECOND_THOUGHT |  |  | ×2 |
 | 🛒 | EMOJI › SHOP |  |  | ×3 |
 | 🏡 | EMOJI › HOME_MENU |  |  | ×3 |
+| 🧳 | EMOJI › PLACE_NEWS |  |  | ×2 |
 | 🛍️ | EMOJI › BOUGHT |  |  |  |
 | 🏃 | EMOJI › ACTIVITY |  |  | ×2 |
 | 🚪 | EMOJI › MENU_LEAVE |  |  |  |
@@ -371,11 +380,19 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🚗 | EXPERIENCES › driving | Can drive |  |  |
 | 🏅 | EXPERIENCES › ran_a_10k | Has run a 10K |  | ×2 |
 | 🎓 | EXPERIENCES › degree | Has a degree |  | ×2 |
-| 🧳 | EXPERIENCES › travelled | Has seen the world |  |  |
+| 🧳 | EXPERIENCES › travelled | Has seen the world |  | ×2 |
 | 🪦 | EXPERIENCES › declared_dead | Was officially dead |  | ×2 |
 | 🛸 | EXPERIENCES › saucer_pilot | Can fly a saucer |  | ×2 |
 | 🥖 | EXPERIENCES › master_baker | Master baker |  |  |
 | 🤹 | EXPERIENCES › juggling | Can juggle on a unicycle |  |  |
+| 🦢 | EXPERIENCES › been_flumpania | Has been to Flumpania |  | ×2 |
+| 🧥 | EXPERIENCES › been_lintwold | Has been to Lintwold |  | ×2 |
+| ⛽ | EXPERIENCES › been_galactic_services | Has been to Galactic Services |  | ×2 |
+| 🕺 | EXPERIENCES › been_year_1987 | Has been to 1987 |  | ×2 |
+| 🪡 | EXPERIENCES › been_thimbledown | Has been to Thimbledown |  | ×2 |
+| 👑 | EXPERIENCES › been_goose_court | Has been to the Goose King's Court |  | ×2 |
+| 🛳️ | EXPERIENCES › been_endless_cruise | Has been to the SS Second Helping |  | ×2 |
+| 🍄 | EXPERIENCES › been_toadstool_dream | Has been to the toadstool dream |  | ×4 |
 
 ### engine/data/factions.py
 
@@ -403,7 +420,7 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | 🐜 | FORMS › miniature | Miniature |  |  |
 | 👻 | FORMS › ghost | Ghost |  | ×6 |
 | 🤖 | FORMS › robot | Robot |  | ×3 |
-| 🍄 | FORMS › gnome | Garden gnome |  | ×3 |
+| 🍄 | FORMS › gnome | Garden gnome |  | ×4 |
 | 🖼️ | FORMS › portrait | Portrait |  | ×2 |
 
 ### engine/data/moodlets.py
@@ -503,16 +520,16 @@ Emojis considered and not picked are kept in `engine/data/emoji_alternatives.py`
 | Emoji | Where | Text | Alternatives | Repeats |
 |---|---|---|---|---|
 | 🏠 | PLACES | Home |  | ×3 |
-| 🦢 | PLACES › flumpania | Abroad in Flumpania |  |  |
-| 🧥 | PLACES › lintwold | Lost in Lintwold |  |  |
-| ⛽ | PLACES › galactic_services | Stranded at Galactic Services |  |  |
-| 🪡 | PLACES › thimbledown | Down in Thimbledown |  |  |
-| 🍄 | PLACES › toadstool_dream | Away with the mushrooms |  | ×3 |
-| 🕺 | PLACES › year_1987 | Stuck in 1987 |  |  |
+| 🦢 | PLACES › flumpania | Abroad in Flumpania |  | ×2 |
+| 🧥 | PLACES › lintwold | Lost in Lintwold |  | ×2 |
+| ⛽ | PLACES › galactic_services | Stranded at Galactic Services |  | ×2 |
+| 🪡 | PLACES › thimbledown | Down in Thimbledown |  | ×2 |
+| 🍄 | PLACES › toadstool_dream | Away with the mushrooms |  | ×4 |
+| 🕺 | PLACES › year_1987 | Stuck in 1987 |  | ×2 |
 | 🧺 | PLACES › open_prison | Inside Little Bracing Open Prison |  | ×2 |
-| 👑 | PLACES › goose_court | At the Goose King's Court |  |  |
+| 👑 | PLACES › goose_court | At the Goose King's Court |  | ×2 |
 | 🚉 | PLACES › muddle_junction | Stranded at Muddle Junction |  |  |
-| 🛳️ | PLACES › endless_cruise | Aboard the SS Second Helping |  |  |
+| 🛳️ | PLACES › endless_cruise | Aboard the SS Second Helping |  | ×2 |
 | 🗄️ | PLACES › sub_basement | Lost in Sub-Basement 9 |  |  |
 
 ### engine/data/portraits.py

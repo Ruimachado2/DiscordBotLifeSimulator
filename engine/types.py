@@ -588,6 +588,7 @@ class MenuReport(TypedDict):
     """"shop", "activity" or "home"."""
 
     goal_reached: NotRequired[bool]
+    place_news: NotRequired[list[str]]
     choice: Option
     character_before: Character
     """The character before the choice."""

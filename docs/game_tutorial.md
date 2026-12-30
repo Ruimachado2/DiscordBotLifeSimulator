@@ -1628,6 +1628,7 @@ as much again from 25. The camper van always costs 150.
 | Season ticket | 15 money | | −1 money, +1 happiness | sport |
 | Fancy kitchen | 50 money | +1 happiness rolls | | food disasters, family chaos |
 | The Phoenix Amulet | 300 money | Cheats death once (see below) | | |
+| Second-hand saucer | see [Going back](#going-back-) | | −2 money | aliens |
 
 **Memberships.** Each costs 10 to join, and works like an item. Once
 you're a member, `/activity` "Your Clubs" lets you go along.
@@ -1917,6 +1918,31 @@ every ten) can whisk the character off somewhere else for a while. While they're
   some rolls and does something every night.
 - The status and the day's results say where the character is, and
   when they get back.
+
+### Going back 🧳
+
+Every place is first found by chance, so a life may never see it. Once
+there, the character knows the way back for the rest of that life, and
+`/activity` can offer a trip. You get home the same ways as before, and
+there's an extra "welcome back" event waiting.
+
+| Trip | Needs, besides having been there | Costs |
+|---|---|---|
+| Flumpania | 18+, not wanted by anyone | a big ticket (25) |
+| Lintwold | still living in the home with the wardrobe (moving loses it) | nothing |
+| Galactic Services | a saucer, and knowing how to fly it | fuel (10) |
+| 1987 | 18+ | a round (10) |
+| Thimbledown | being miniature | nothing |
+| The Goose King's Court | standing of +4 or better with the geese | a loaf (10) |
+| The SS Second Helping | 18+ | a huge ticket (50) |
+| The toadstool dream | 18+ | nothing |
+
+Prices are for under 25s, and half as much again from 25.
+
+**The saucer** appears in the shop only once you've been to Galactic
+Services *and* learned to fly one. It costs 200 (to buy, or save up
+for), and 2 a day to run. With it, you can also fly yourself home from
+Galactic Services.
 
 ### The Grand Duchy of Flumpania 🦢
 

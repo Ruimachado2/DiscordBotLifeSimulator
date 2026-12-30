@@ -246,6 +246,7 @@ OLD_HOME_FLAGS = (
     "rival_landlord",
     "home_owner",
     "paying_board",
+    "wardrobe_here",
 )
 
 # The bunny-suit man taunts a depressed character while he's in their
