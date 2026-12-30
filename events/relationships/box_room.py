@@ -27,7 +27,7 @@ EVENT = {
                 "children": "+1",
             },
             "effects": {
-                "happiness": "+XL",
+                "happiness": "+L",
                 "stress": "+M",
             },
             "checks": {

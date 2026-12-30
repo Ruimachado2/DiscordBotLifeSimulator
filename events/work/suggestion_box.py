@@ -36,7 +36,7 @@ EVENT = {
             "label": "Peer through the slot",
             "description": "Who is in there?",
             "critical_success": "You see a tiny lit desk and a tiny stapler. Something inside thanks you for taking an interest, and you feel oddly important.",
-            "success": "You catch the glint of a pencil and work out it's Brenda from the post room with a long arm.",
+            "success": "You catch the glint of a pencil and work out it's Colin from the post room with a long arm.",
             "mild_success": "You see paper and darkness, and rule out most theories.",
             "mild_failure": "You get your eyelashes stuck.",
             "failure": "The box tips off the wall and spills fifteen years of somebody's crisp packets.",

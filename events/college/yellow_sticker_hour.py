@@ -32,7 +32,6 @@ EVENT = {
             "critical_failure": "She reports you to security for loitering with compliments.",
             "checks": {"social": 1},
             "effects": {"social": "+M"},
-            "conduct": "kind",
             "money_gained": {"critical_success": "+M", "success": "+XS"},
         },
         {
@@ -46,7 +45,7 @@ EVENT = {
             "critical_failure": "You poison the flat politely and everyone takes turns in the loo.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+M", "health": "+S"},
-            "money_gained": {"critical_success": "+L"},
+            "money_gained": {"critical_success": "+M"},
             "failure_effects": {"health": "-M"},
         },
         {

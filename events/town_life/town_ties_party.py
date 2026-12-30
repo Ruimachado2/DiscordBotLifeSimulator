@@ -19,7 +19,11 @@ EVENT = {
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"stress": "+M"},
-            "standing": {"success": {"neighbours": "+1"}, "critical_failure": {"neighbours": "-1"}},
+            "standing": {
+                "critical_success": {"neighbours": "+1"},
+                "success": {"neighbours": "+1"},
+                "critical_failure": {"neighbours": "-1"},
+            },
         },
         {
             "label": "Put a large vegetable between them",
@@ -33,7 +37,11 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+S"},
             "failure_effects": {"social": "-S"},
-            "standing": {"success": {"neighbours": "+1"}, "critical_failure": {"neighbours": "-1"}},
+            "standing": {
+                "critical_success": {"neighbours": "+1"},
+                "success": {"neighbours": "+1"},
+                "critical_failure": {"neighbours": "-1"},
+            },
         },
         {
             "label": "Seat them back to back",
@@ -47,7 +55,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "social": "+S"},
             "failure_effects": {"social": "-S"},
-            "standing": {"success": {"neighbours": "+1"}},
+            "standing": {"critical_success": {"neighbours": "+1"}, "success": {"neighbours": "+1"}},
         },
     ],
 }

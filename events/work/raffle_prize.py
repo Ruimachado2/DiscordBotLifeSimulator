@@ -45,6 +45,7 @@ EVENT = {
             "critical_failure": "You bring back a hamper of dog treats without reading the label, and two people try them.",
             "checks": {"fitness": 1},
             "effects": {"social": "+M", "money": "-S"},
+            "performance_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Blame the crumb trail",

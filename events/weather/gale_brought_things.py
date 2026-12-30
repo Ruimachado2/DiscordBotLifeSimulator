@@ -41,7 +41,7 @@ EVENT = {
             "mild_success": "You move it as far as your neighbour's gate.",
             "mild_failure": "It doesn't move at all.",
             "failure": "You put your back out against the door.",
-            "critical_failure": "It goes, fast, downhill, through the allotments.",
+            "critical_failure": "It goes, fast, downhill, through the allotments, and the bill for the marrows is enormous.",
             "effects": {
                 "fitness": "+M",
             },
@@ -76,7 +76,7 @@ EVENT = {
             "mild_success": "You get the shed, minus the window box.",
             "mild_failure": "The next gale takes it, along with your dustbin.",
             "failure": "The owner turns up with a receipt and a temper.",
-            "critical_failure": "The owner is a goose.",
+            "critical_failure": "The owner is a goose, and the goose wants back rent.",
             "effects": {
                 "happiness": "+L",
             },
@@ -103,7 +103,7 @@ EVENT = {
         {
             "label": "Ignore it and use the back way",
             "description": "It may leave.",
-            "critical_success": "The next gust lifts it away and drops a bundle of banknotes where it stood.",
+            "critical_success": "The next gust lifts it away and drops a few banknotes where it stood.",
             "success": "It's gone by morning.",
             "mild_success": "It's gone, leaving the padlock.",
             "mild_failure": "It's still there on Friday.",

@@ -4,7 +4,7 @@ EVENT = {
     "id": "friend_tenner",
     "stages": ["teen", "young_adult"],
     "title": "About That Tenner",
-    "description": "A friend borrowed money from you so long ago that you've both been too polite to mention it. Today they've brought it up by saying how much they love not owing anyone anything.",
+    "description": "A friend borrowed money from you so long ago that you've both been too polite to mention it. Today they raised the subject of money, by saying how much they love never owing anyone a penny.",
     "options": [
         {
             "label": "Mention it lightly",

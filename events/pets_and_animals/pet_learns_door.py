@@ -33,7 +33,7 @@ EVENT = {
         {
             "label": "Teach {pet} to close them too",
             "description": "Manners.",
-            "critical_success": "{pet} closes doors, fetches the post and finds a note of money under the mat.",
+            "critical_success": "{pet} closes doors, fetches the post and finds a banknote under the mat.",
             "success": "A triumph of training. No more draughts.",
             "mild_success": "{pet} closes one door in three.",
             "mild_failure": "{pet} closes doors only on your fingers.",
@@ -83,7 +83,7 @@ EVENT = {
             "mild_success": "It's draughty but friendly.",
             "mild_failure": "Something from the fridge ends up in your bed.",
             "failure": "The heating bill goes through the roof.",
-            "critical_failure": "{pet} lets the neighbours' cat in, and it lets in another.",
+            "critical_failure": "{pet} lets the neighbours' cat in, it lets in another, and they eat your whole week's shopping.",
             "effects": {
                 "stress": "-S",
                 "happiness": "+S",

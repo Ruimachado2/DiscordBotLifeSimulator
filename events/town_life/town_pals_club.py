@@ -41,7 +41,7 @@ EVENT = {
             "mild_success": "The tin is safe, apart from two custard creams.",
             "mild_failure": "You nod off beside it.",
             "failure": "You eat one biscuit, then all of them, and own up.",
-            "critical_failure": "You lock the tin and post the key through a drain.",
+            "critical_failure": "You lock the tin and drop the key down a drain.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+S"},
             "failure_effects": {"social": "-S", "stress": "+S"},

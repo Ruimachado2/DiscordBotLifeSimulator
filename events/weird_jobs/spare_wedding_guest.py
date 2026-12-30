@@ -41,7 +41,7 @@ EVENT = {
             "mild_success": "You do a tidy little shuffle.",
             "mild_failure": "You tread on the hat.",
             "failure": "You take the tablecloth with you on the big spin.",
-            "critical_failure": "The cake and Robin meet at speed.",
+            "critical_failure": "The cake and Robin meet at speed, and the hat woman sends you the bill.",
             "checks": {"fitness": 1, "happiness": 1},
             "effects": {"happiness": "+L", "fitness": "+S"},
             "money_gained": {"critical_success": "+L", "success": "+S", "mild_success": "+XS"},

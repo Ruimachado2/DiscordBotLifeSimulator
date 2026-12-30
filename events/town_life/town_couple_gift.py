@@ -4,7 +4,7 @@ EVENT = {
     "id": "town_couple_gift",
     "stages": ["young_adult", "adult", "senior"],
     "title": "What Do They Like?",
-    "description": "{couple_a} is in the gift shop, rigid with indecision. 'You've met {couple_b}. A teapot, a trowel or a very small accordion?'",
+    "description": "{couple_a} is in the gift shop, rigid with indecision. You know {couple_b}, apparently. Is it to be a teapot, a trowel or a very small accordion?",
     "conditions": {"town": {"couple": {"min": 1}}},
     "options": [
         {
@@ -26,7 +26,7 @@ EVENT = {
             "success": "It's used that very afternoon.",
             "mild_success": "It's used, politely.",
             "mild_failure": "It's the wrong size of trowel, apparently.",
-            "failure": "'So I'm a gardener now?' it's received.",
+            "failure": "It's taken as a remark about the state of their borders.",
             "critical_failure": "The first dig with it hits a water pipe.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+S"},
@@ -54,7 +54,7 @@ EVENT = {
             "mild_success": "A choice follows, eventually.",
             "mild_failure": "You're there until closing.",
             "failure": "They buy all three in a panic.",
-            "critical_failure": "They buy nothing and blame you for the birthday.",
+            "critical_failure": "They buy nothing, and blame you when the birthday comes.",
             "checks": {"social": 1},
             "effects": {"intelligence": "+S"},
             "failure_effects": {"stress": "+S"},

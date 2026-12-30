@@ -71,6 +71,9 @@ EVENT = {
             "mild_failure": "{partner} had their heart set on rock.",
             "failure": "The shelf falls down that night.",
             "critical_failure": "The drill finds a pipe, and the honeymoon is spent mopping.",
+            "money_lost": {
+                "critical_failure": "-S",
+            },
             "effects": {
                 "intelligence": "+S",
                 "stress": "-S",

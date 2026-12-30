@@ -52,7 +52,7 @@ EVENT = {
                 "stress": "+S",
             },
             "money_gained": {
-                "critical_success": "+XL",
+                "critical_success": "+L",
                 "success": "+M",
                 "mild_success": "+XS",
             },
@@ -64,10 +64,10 @@ EVENT = {
         {
             "label": "Set it free",
             "description": "Out of the back door.",
-            "critical_success": "By morning your vegetables are untouched and every other garden has suffered. You're under its protection.",
+            "critical_success": "By morning every garden in the road has been nibbled except yours. You're under its protection.",
             "success": "It glides off into the night, content.",
             "mild_success": "It goes as far as the step.",
-            "mild_failure": "The landlord notices.",
+            "mild_failure": "{landlord} notices.",
             "failure": "You step on somebody else's champion on the way out.",
             "critical_failure": "It comes home with you, bringing several hundred friends.",
             "effects": {

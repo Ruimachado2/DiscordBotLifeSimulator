@@ -26,7 +26,7 @@ EVENT = {
             "critical_success": "Your reading is so accurate that {friend} sorts out a worry of years.",
             "success": "It sounds convincing.",
             "mild_success": "It sounds nearly convincing.",
-            "mild_failure": "You say the haddock is mother, and get an odd silence.",
+            "mild_failure": "You say the haddock is their mother, and get an odd silence.",
             "failure": "You predict doom.",
             "critical_failure": "{friend} believes you and gives all their fish fingers away.",
             "checks": {"intelligence": 1},

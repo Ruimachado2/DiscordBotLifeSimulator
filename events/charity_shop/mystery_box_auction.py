@@ -24,7 +24,7 @@ EVENT = {
                 "health": "-XS",
             },
             "money_gained": {
-                "critical_success": "+XL",
+                "critical_success": "+L",
                 "success": "+S",
             },
         },
@@ -36,7 +36,7 @@ EVENT = {
             "mild_success": "You narrow it down to 'something'.",
             "mild_failure": "Something inside breaks.",
             "failure": "You're made to pay for the thing you broke.",
-            "critical_failure": "It shakes back.",
+            "critical_failure": "It shakes back, you drop it, and you pay for whatever was in there.",
             "effects": {
                 "intelligence": "+S",
             },
@@ -48,7 +48,7 @@ EVENT = {
                 "critical_failure": "-S",
             },
             "money_gained": {
-                "critical_success": "+M",
+                "critical_success": "+S",
             },
             "checks": {
                 "intelligence": 1,

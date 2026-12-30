@@ -18,7 +18,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+M"},
             "conduct": "shifty",
-            "money_gained": {"critical_success": "+XL", "success": "+M", "mild_success": "+XS"},
+            "money_gained": {"critical_success": "+L", "success": "+M", "mild_success": "+XS"},
             "money_lost": {"failure": "-S", "critical_failure": "-L"},
         },
         {

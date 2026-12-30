@@ -28,20 +28,6 @@ EVENT = {
             },
             {
                 "event": "rel_little_blue_line",
-                "option": "start_a_list_of_names",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "tell_the_whole_barbecue",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "take_it_one_day_at_a_time",
-                "outcome": "win",
                 "within_days": 84,
             },
             {
@@ -60,8 +46,8 @@ EVENT = {
             "label": "Learn, once and for all",
             "description": "For {child}.",
             "critical_success": "You pass first time, and {child} makes a card with a car on it.",
-            "success": "You pass. The school run will never be the same.",
-            "mild_success": "You pass at last, and {child} sits in the back with a crash helmet on.",
+            "success": "You pass. {child} is already planning where you'll take them.",
+            "mild_success": "You pass at last, and {child} offers to wear a crash helmet in the back.",
             "mild_failure": "You fail, and {child} says it's fine in a small voice.",
             "failure": "You fail on the school road, in view of everyone.",
             "critical_failure": "You fail by nudging the lollipop sign.",
@@ -124,7 +110,7 @@ EVENT = {
             "mild_success": "Mostly soggy.",
             "mild_failure": "No singing.",
             "failure": "{child} does not speak to you until spring.",
-            "critical_failure": "The violin fills with water and plays itself all night.",
+            "critical_failure": "The violin fills with water and will only gurgle from now on.",
             "effects": {
                 "happiness": "+S",
                 "health": "+S",

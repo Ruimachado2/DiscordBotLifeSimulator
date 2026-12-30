@@ -38,10 +38,12 @@ EVENT = {
             "success": "You catch people looking genuinely cheerful, which nobody knew was possible.",
             "mild_success": "A couple of your shots are in focus.",
             "mild_failure": "You photograph your own thumb with great care.",
-            "failure": "You knock over her lamp while stepping back for a wide shot.",
+            "failure": "You knock over her lamp stepping back for a wide shot, and pay for the bulb.",
             "critical_failure": "You wipe her memory card, including a whole wedding.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "social": "+S"},
+            "money_lost": {"failure": "-XS"},
+            "performance_lost": {"critical_failure": "-S"},
         },
         {
             "label": "Hide in the loo",

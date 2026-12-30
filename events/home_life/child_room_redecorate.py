@@ -28,20 +28,6 @@ EVENT = {
             },
             {
                 "event": "rel_little_blue_line",
-                "option": "start_a_list_of_names",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "tell_the_whole_barbecue",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "take_it_one_day_at_a_time",
-                "outcome": "win",
                 "within_days": 84,
             },
             {
@@ -53,7 +39,7 @@ EVENT = {
     "max_age": 55,
     "weight": 2,
     "title": "A Room Fit for a Person",
-    "description": "{child} announces that their room is for a baby and must go. They have drawn the new one. It has a slide.",
+    "description": "{child} announces that their room is babyish and must go. They have drawn the new one. It has a slide.",
     "options": [
         {
             "label": "Build it as drawn",
@@ -105,7 +91,7 @@ EVENT = {
             "mild_success": "It nearly fools them.",
             "mild_failure": "'That's the same bed.'",
             "failure": "The wardrobe won't move back.",
-            "critical_failure": "You trap the door shut with yourself inside.",
+            "critical_failure": "You wedge the door shut with yourself inside.",
             "effects": {
                 "intelligence": "+S",
                 "stress": "-S",

@@ -40,7 +40,7 @@ EVENT = {
             "success": "You make it over the fence.",
             "mild_success": "You make it, but you feel rotten.",
             "mild_failure": "He's waiting at the gate.",
-            "failure": "You tear your jeans on the fence.",
+            "failure": "You get stuck on top of the fence in full view of him.",
             "critical_failure": "He goes looking for you, gets lost, and your whole evening is spent finding him.",
             "checks": {"fitness": 1, "intelligence": 1},
             "effects": {"happiness": "+S"},

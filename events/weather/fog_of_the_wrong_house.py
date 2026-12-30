@@ -106,7 +106,7 @@ EVENT = {
             "mild_success": "The window steams up.",
             "mild_failure": "You've run out of cocoa.",
             "failure": "A snowball hits the glass so hard you spill the lot.",
-            "critical_failure": "The boiler gives up and you watch the snow from inside your coat.",
+            "critical_failure": "The boiler gives up, costs a fortune to coax back and you watch the snow from inside your coat.",
             "effects": {
                 "stress": "-M",
             },

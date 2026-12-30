@@ -35,7 +35,7 @@ EVENT = {
             "success": "Every splash lands on the beat.",
             "mild_success": "The music skips once.",
             "mild_failure": "You play the shipping forecast.",
-            "failure": "The speaker goes in the pool, unplugged, thank goodness, but ruined.",
+            "failure": "You knock the speaker in the pool. It was unplugged, thank goodness, but you pay for it.",
             "critical_failure": "You play your own recorded singing to the full baths.",
             "effects": {
                 "intelligence": "+S",
@@ -62,8 +62,8 @@ EVENT = {
             "success": "The team looks magnificent.",
             "mild_success": "Most of the sequins stay on.",
             "mild_failure": "The sequins come off in the water.",
-            "failure": "The sequins block the filter.",
-            "critical_failure": "The caps shrink onto six heads and won't come off.",
+            "failure": "The sequins block the filter, and you pay to have it cleared.",
+            "critical_failure": "The caps shrink onto six heads, and you're billed for six haircuts.",
             "effects": {
                 "happiness": "+M",
                 "money": "-XS",

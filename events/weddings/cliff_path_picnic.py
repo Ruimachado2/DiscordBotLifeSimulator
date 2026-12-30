@@ -2,7 +2,7 @@
 
 EVENT = {
     "id": "wed_cliff_path_picnic",
-    "stages": ["teen", "young_adult", "adult", "senior"],
+    "stages": ["young_adult", "adult", "senior"],
     "conditions": {
         "partner": "dating",
         "age": {

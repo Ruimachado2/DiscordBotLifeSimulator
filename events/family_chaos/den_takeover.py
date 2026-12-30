@@ -28,20 +28,6 @@ EVENT = {
             },
             {
                 "event": "rel_little_blue_line",
-                "option": "start_a_list_of_names",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "tell_the_whole_barbecue",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "take_it_one_day_at_a_time",
-                "outcome": "win",
                 "within_days": 84,
             },
             {
@@ -114,7 +100,7 @@ EVENT = {
         },
         {
             "label": "Have a sit down elsewhere",
-            "description": "On the floor, apparently.",
+            "description": "On the bare floor, apparently.",
             "critical_success": "An entire hour of peace. You almost weep.",
             "success": "A quiet cup of tea.",
             "mild_success": "The floor isn't comfy.",

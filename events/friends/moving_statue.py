@@ -47,7 +47,7 @@ EVENT = {
             "mild_success": "A crowd of three.",
             "mild_failure": "You shout so much {friend} has to move.",
             "failure": "The crowd wants refunds for something that's free.",
-            "critical_failure": "A man with a kazoo steals the whole audience.",
+            "critical_failure": "A dog that can sit steals the whole audience.",
             "checks": {"social": 1},
             "effects": {"social": "+M"},
             "failure_effects": {"social": "-S"},
@@ -56,7 +56,7 @@ EVENT = {
         {
             "label": "Go and get hot drinks",
             "description": "Support from the café.",
-            "critical_success": "The café gives you both free cocoa for services to the arts.",
+            "critical_success": "The café sends out free biscuits with your cocoa, for services to the arts.",
             "success": "Very welcome cocoa.",
             "mild_success": "Lukewarm cocoa.",
             "mild_failure": "{friend} can't drink without breaking the pose.",

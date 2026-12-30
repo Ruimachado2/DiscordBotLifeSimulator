@@ -52,7 +52,7 @@ EVENT = {
             "success": "People queue to laugh with you.",
             "mild_success": "A decent prawn.",
             "mild_failure": "Your friends use it on everything.",
-            "failure": "It becomes your official picture somewhere you can't change it.",
+            "failure": "It ends up on your library card, and they won't let you change it.",
             "critical_failure": "A gull attacks the prawn, and the prawn is you.",
             "effects": {
                 "social": "+L",
@@ -77,7 +77,7 @@ EVENT = {
             "mild_success": "Your thumb is in most of it.",
             "mild_failure": "You cut off their head, which was the point of the board.",
             "failure": "You drop their camera.",
-            "critical_failure": "You step back for a wider shot, off the promenade.",
+            "critical_failure": "You step back for a wider shot, off the promenade, and have to pay for their camera.",
             "effects": {
                 "social": "+S",
                 "stress": "-S",

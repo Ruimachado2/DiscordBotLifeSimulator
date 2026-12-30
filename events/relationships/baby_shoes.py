@@ -88,7 +88,11 @@ EVENT = {
             "failure": "{partner} buys them straight back.",
             "critical_failure": "The volunteer on the till tells the whole town why you returned them.",
             "effects": {
-                "money": "+XS",
+                "stress": "-XS",
+            },
+            "money_gained": {
+                "critical_success": "+S",
+                "success": "+XS",
             },
             "checks": {
                 "social": 1,

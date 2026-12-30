@@ -9,7 +9,7 @@ EVENT = {
         {
             "label": "Take the serious face",
             "description": "Dignified.",
-            "critical_success": "It's so magnificent that the booth keeps a copy in its window and you're asked for autographs.",
+            "critical_success": "It's so magnificent that the booth's owner pays you to put it in the window.",
             "success": "You look like someone who reads.",
             "mild_success": "You look acceptable.",
             "mild_failure": "You look like a wanted poster.",
@@ -39,8 +39,8 @@ EVENT = {
             "success": "It goes straight through.",
             "mild_success": "The clerk squints and shrugs.",
             "mild_failure": "You're asked to do the face in the photo.",
-            "failure": "You're sent to the back of the queue.",
-            "critical_failure": "You're accused of using a child's pass and there is a form.",
+            "failure": "You're sent to the back of the queue and pay full fare while you wait.",
+            "critical_failure": "You're accused of using a child's pass and there is a form, and a fine.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S"},
             "conduct": "shifty",
@@ -54,7 +54,7 @@ EVENT = {
             "mild_success": "It's a few pence more.",
             "mild_failure": "You never have the right change.",
             "failure": "You pay double all week.",
-            "critical_failure": "You're thrown off in the middle of nowhere with a twenty pound note he can't change.",
+            "critical_failure": "The driver can't change your note, puts you off in the middle of nowhere and a taxi costs a fortune.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
             "money_lost": {

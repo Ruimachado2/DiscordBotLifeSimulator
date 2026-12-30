@@ -1,10 +1,10 @@
-# The Professor's Plant
+# Your Tutor's Plant
 
 EVENT = {
     "id": "college_tutor_office_plant",
     "stages": ["young_adult"],
     "conditions": {"flags": ["student"]},
-    "title": "The Professor's Plant",
+    "title": "Your Tutor's Plant",
     "description": "Your tutor has asked you to mind her office plant for the reading week. It is older than you, she calls it Geoffrey and it has already dropped two leaves on the walk home.",
     "options": [
         {
@@ -39,11 +39,11 @@ EVENT = {
             "success": "He enjoys the view.",
             "mild_success": "He gets a bit of light.",
             "mild_failure": "Somebody uses him as an ashtray for crumbs.",
-            "failure": "He falls out of the window.",
-            "critical_failure": "He lands on a parked car, unharmed. The car is your tutor's.",
+            "failure": "He falls out of the window and you pay for a new pot.",
+            "critical_failure": "He lands on your tutor's car. Geoffrey is fine. The windscreen is not, and you're paying.",
             "checks": {"intelligence": 1, "stress": -1},
             "effects": {"happiness": "+M"},
-            "money_lost": {"critical_failure": "-M"},
+            "money_lost": {"failure": "-XS", "critical_failure": "-M"},
             "failure_effects": {"stress": "+M"},
         },
         {

@@ -28,20 +28,6 @@ EVENT = {
             },
             {
                 "event": "rel_little_blue_line",
-                "option": "start_a_list_of_names",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "tell_the_whole_barbecue",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "take_it_one_day_at_a_time",
-                "outcome": "win",
                 "within_days": 84,
             },
             {
@@ -118,8 +104,8 @@ EVENT = {
             "success": "{partner} does a fine job.",
             "mild_success": "{partner} takes some liberties.",
             "mild_failure": "{partner} mentions your trousers.",
-            "failure": "{partner} mentions the sick.",
-            "critical_failure": "The project is titled 'My Family: How Somebody Got Lost'.",
+            "failure": "{partner} tells the one where you were sick on their shoes.",
+            "critical_failure": "The project is titled 'My Family: Nobody Is Quite Sure'.",
             "effects": {
                 "stress": "-M",
             },

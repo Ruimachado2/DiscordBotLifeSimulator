@@ -18,6 +18,7 @@ EVENT = {
             "critical_failure": "You burst in on the managing director's nap. It was for him. It said DO NOT.",
             "checks": {"social": 1, "happiness": 1},
             "effects": {"happiness": "+M", "social": "+S"},
+            "performance_lost": {"failure": "-XS", "critical_failure": "-M"},
         },
         {
             "label": "Ask whose it is",

@@ -28,20 +28,6 @@ EVENT = {
             },
             {
                 "event": "rel_little_blue_line",
-                "option": "start_a_list_of_names",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "tell_the_whole_barbecue",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "take_it_one_day_at_a_time",
-                "outcome": "win",
                 "within_days": 84,
             },
             {
@@ -110,7 +96,7 @@ EVENT = {
                     "neighbours": "+1",
                 },
             },
-            "critical_failure": "A gull answers your call and takes the biscuits.",
+            "critical_failure": "A gull answers your call and raids the stall.",
             "effects": {
                 "social": "+L",
                 "stress": "+XS",

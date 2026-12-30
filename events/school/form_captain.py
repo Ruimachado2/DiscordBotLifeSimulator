@@ -39,7 +39,7 @@ EVENT = {
             "mild_success": "It's close, and they are grateful.",
             "mild_failure": "Their squash speech goes on too long and you take the blame.",
             "failure": "You mix up their name on every poster.",
-            "critical_failure": "The candidate drops out on the morning, leaving your name on the ballot and a lot of angry voters.",
+            "critical_failure": "The candidate drops out on the morning, leaving you holding all the posters and facing a lot of angry voters.",
             "checks": {"intelligence": 1, "social": 1},
             "effects": {"social": "+S", "stress": "-S"},
             "conduct": "kind",

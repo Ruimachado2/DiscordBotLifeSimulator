@@ -32,7 +32,7 @@ EVENT = {
             "critical_success": "He laughs so much that he gives you a box for free and a commission on the copies.",
             "success": "The whole queue giggles.",
             "mild_success": "He does 'BOTHER' instead.",
-            "mild_failure": "He gives you a long look and 'MANNERS'.",
+            "mild_failure": "He gives you a long look and makes one that says 'MANNERS'.",
             "failure": "The vicar is behind you and reads it aloud.",
             "critical_failure": "You're barred from the shop and the story goes round the town.",
             "effects": {

@@ -13,7 +13,7 @@ EVENT = {
             "mild_success": "You get most of it back.",
             "mild_failure": "Your best pants are already on a rail.",
             "failure": "It's all been sold except one sock.",
-            "critical_failure": "It's in the window, on a mannequin, labelled with your name from the school tag.",
+            "critical_failure": "It's in the window on a mannequin, showing the name tag your mum sewed in, and you pay to get it back.",
             "effects": {
                 "happiness": "+S",
                 "fitness": "+XS",
@@ -34,7 +34,7 @@ EVENT = {
         {
             "label": "Buy it back quietly",
             "description": "Admit nothing.",
-            "critical_success": "The label says one pound for the lot, and there's a collectable among it that isn't even yours.",
+            "critical_success": "The label says one pound for the lot, and there's a collectable mixed in with it, which you sell on.",
             "success": "You pay up and nobody is any the wiser.",
             "mild_success": "You pay for half and leave the rest.",
             "mild_failure": "You're charged designer prices for your own shirt.",
@@ -48,7 +48,7 @@ EVENT = {
                 "stress": "+M",
             },
             "money_gained": {
-                "critical_success": "+M",
+                "critical_success": "+S",
             },
             "conduct": "shifty",
             "checks": {
@@ -72,13 +72,13 @@ EVENT = {
                 "social": "-S",
             },
             "money_gained": {
-                "critical_success": "+M",
+                "critical_success": "+S",
             },
         },
         {
             "label": "Write it off",
             "description": "They were only clothes.",
-            "critical_success": "A week later the shop posts you a cheque: your old coat had a fortune in the lining.",
+            "critical_success": "A week later the shop posts you a cheque: there was a tidy sum in the lining of your old coat.",
             "success": "You feel light and free.",
             "mild_success": "You miss one pair of socks.",
             "mild_failure": "You miss everything, gradually.",
@@ -91,7 +91,7 @@ EVENT = {
                 "happiness": "-S",
             },
             "money_gained": {
-                "critical_success": "+L",
+                "critical_success": "+M",
             },
             "money_lost": {
                 "failure": "-M",

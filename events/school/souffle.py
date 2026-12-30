@@ -4,7 +4,7 @@ EVENT = {
     "id": "school_souffle",
     "stages": ["teen"],
     "title": "Food Technology",
-    "description": "Today is soufflé. Mrs Gadd says the word quietly, as if it might hear. You have six eggs, an oven with opinions and a partner who has already gone to the toilet.",
+    "description": "Today is soufflé. Mrs Gadd says the word quietly, as if it might hear. You have six eggs, an oven with opinions and a cooking partner who has already gone to the toilet.",
     "options": [
         {
             "label": "Follow the recipe exactly",
@@ -50,7 +50,7 @@ EVENT = {
             "success": "They're delighted to get something hot.",
             "mild_success": "A few try it politely.",
             "mild_failure": "They ask what it is.",
-            "failure": "They feed it to the class hamster, who declines.",
+            "failure": "They offer it to the school rabbit, who declines.",
             "critical_failure": "Their teacher has an egg allergy and a great deal to say.",
             "checks": {"social": 1},
             "effects": {"social": "+M"},

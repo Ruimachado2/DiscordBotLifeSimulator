@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "A few people jump nicely.",
             "mild_failure": "You wave at someone who isn't looking, repeatedly.",
             "failure": "An old man swings his shopping bag at you in fright.",
-            "critical_failure": "You startle a waiter and wear forty quid of his crockery home.",
+            "critical_failure": "You startle a waiter and have to pay for a whole tray of crockery.",
             "checks": {"happiness": 1, "social": 1},
             "effects": {"happiness": "+M", "social": "+S"},
             "money_gained": {"critical_success": "+L", "success": "+S", "mild_success": "+XS"},

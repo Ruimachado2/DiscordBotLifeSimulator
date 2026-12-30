@@ -54,7 +54,7 @@ EVENT = {
         {
             "label": "Tell her it's your business",
             "description": "Kindly but firmly.",
-            "critical_success": "Mum apologises and returns the hat for something for your kitchen.",
+            "critical_success": "Mum apologises and swaps the hat for a casserole dish for you.",
             "success": "She takes it well. {partner} squeezes your hand.",
             "mild_success": "She takes it fairly well.",
             "mild_failure": "She sighs for the rest of the meal.",

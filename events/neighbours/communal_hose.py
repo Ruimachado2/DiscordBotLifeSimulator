@@ -52,7 +52,7 @@ EVENT = {
             "critical_success": "You discover you all have something in common: none of you own a hose. It's the start of a great friendship.",
             "success": "It's a jolly meeting, and somebody turns it off.",
             "mild_success": "A short meeting. The hose runs on.",
-            "mild_failure": "Only one person comes, and brings the hose's side of things.",
+            "mild_failure": "Only one person comes, and they're very much on the hose's side.",
             "failure": "The meeting turns into a row about parking.",
             "critical_failure": "The meeting is held on a flower bed you're then blamed for.",
             "checks": {"social": 1},

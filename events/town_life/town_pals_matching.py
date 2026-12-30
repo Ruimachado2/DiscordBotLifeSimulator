@@ -10,7 +10,7 @@ EVENT = {
         {
             "label": "Wear it proudly",
             "description": "Sleeves and all.",
-            "critical_success": "It's so splendid that a photo of the three of you goes up in the baker's window.",
+            "critical_success": "It's so splendid that a photo of the three of you goes up in the post office window.",
             "success": "It fits, more or less, and you look part of something.",
             "mild_success": "One sleeve is longer. You push it up.",
             "mild_failure": "It itches in places you didn't know about.",
@@ -25,7 +25,7 @@ EVENT = {
             "description": "A small business.",
             "critical_success": "Orders come in from three villages and you get a cut.",
             "success": "Somebody buys one on the spot and slips you a coin for your trouble.",
-            "mild_success": "One sale, to an aunt of somebody's.",
+            "mild_success": "One sale, to a passing cyclist, and a coin for you.",
             "mild_failure": "Nobody buys, but several point.",
             "failure": "You're mistaken for a tea cosy.",
             "critical_failure": "A dog takes a fancy to the jumper while you're in it.",

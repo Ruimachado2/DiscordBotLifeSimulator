@@ -32,7 +32,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S"},
             "conduct": "selfish",
-            "performance_lost": {"critical_failure": "-M"},
+            "performance_lost": {"mild_failure": "-XS", "failure": "-XS", "critical_failure": "-M"},
         },
         {
             "label": "Let him do your emails",

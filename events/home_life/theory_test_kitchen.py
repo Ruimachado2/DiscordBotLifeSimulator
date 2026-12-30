@@ -31,12 +31,12 @@ EVENT = {
             },
         },
         {
-            "label": "Get mum to test you",
+            "label": "Get Mum to test you",
             "description": "Over supper.",
             "critical_success": "Mum turns out to know every page and you sail through.",
-            "success": "You pass both, and mum takes the credit.",
+            "success": "You pass both, and Mum takes the credit.",
             "mild_success": "You pass, after many suppers.",
-            "mild_failure": "You and mum disagree about box junctions, and she was wrong.",
+            "mild_failure": "You and Mum disagree about box junctions, and she was wrong.",
             "failure": "Supper ends in tears.",
             "critical_failure": "Mum's rules are from another age and you fail on all of them.",
             "sets": {
@@ -59,7 +59,7 @@ EVENT = {
             "mild_success": "You pass, and frankly shouldn't have.",
             "mild_failure": "You fail quickly.",
             "failure": "You fail both.",
-            "critical_failure": "You drive round the roundabout the wrong way and the examiner gets out at the lights.",
+            "critical_failure": "You drive round the roundabout the wrong way and the examiner gets out at the next lights.",
             "sets": {
                 "experiences": ["driving"],
             },

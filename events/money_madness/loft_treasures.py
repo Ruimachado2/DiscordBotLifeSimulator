@@ -4,7 +4,7 @@ EVENT = {
     "id": "money_madness_loft_treasures",
     "stages": ["young_adult", "adult"],
     "title": "What's in the Old Box",
-    "description": "A man on the television has just paid a fortune for a toy exactly like one you had. You remember a box, a shoebox of little treasures, and you have found it under the bed.",
+    "description": "A man on the television has just paid a fortune for a toy exactly like one you had. You remember your shoebox of little treasures, and you've just found it under the bed.",
     "options": [
         {
             "label": "Take it to an expert",
@@ -17,7 +17,7 @@ EVENT = {
             "critical_failure": "The expert drops your best toy and says it was like that before.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "happiness": "+M"},
-            "money_gained": {"critical_success": "+XXL", "success": "+M", "mild_success": "+S"},
+            "money_gained": {"critical_success": "+XL", "success": "+M", "mild_success": "+S"},
             "money_lost": {"failure": "-XS", "critical_failure": "-S"},
         },
         {
@@ -31,7 +31,7 @@ EVENT = {
             "critical_failure": "You sell the one thing your dad wanted and have to buy it back at triple the price.",
             "checks": {"social": 1},
             "effects": {"social": "+M", "happiness": "+S"},
-            "money_gained": {"critical_success": "+XL", "success": "+S", "mild_success": "+XS"},
+            "money_gained": {"critical_success": "+L", "success": "+S", "mild_success": "+XS"},
             "money_lost": {"critical_failure": "-M"},
         },
         {
@@ -41,12 +41,13 @@ EVENT = {
             "success": "You lose a whole happy evening to it.",
             "mild_success": "It's lovely for ten minutes.",
             "mild_failure": "The wind-up mouse no longer winds.",
-            "failure": "You remember what happened to the toy elephant and feel awful.",
-            "critical_failure": "You tread on a jack in your socks and break your favourite thing on the way down.",
+            "failure": "You cut your thumb on a tin car, then remember what happened to the toy elephant.",
+            "critical_failure": "You tread on a jack in your socks break your favourite thing on the way down and pay to have it glued.",
             "checks": {"happiness": 1, "stress": -1},
             "effects": {"happiness": "+L", "stress": "-M"},
             "money_gained": {"critical_success": "+S"},
             "failure_effects": {"health": "-S"},
+            "money_lost": {"critical_failure": "-XS"},
         },
         {
             "label": "Give it to your little brother",

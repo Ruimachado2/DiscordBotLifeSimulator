@@ -4,7 +4,7 @@ EVENT = {
     "id": "town_feud_parcel",
     "stages": ["teen", "young_adult", "adult", "senior"],
     "title": "The Go-Between",
-    "description": "{feud_a} hands you a sealed envelope. 'Give this to {feud_b}. Don't say who it's from.' It smells strongly of {feud_a}.",
+    "description": "{feud_a} presses a sealed envelope on you. It's for {feud_b}, and you're not to say who it's from. It smells strongly of {feud_a}.",
     "conditions": {"town": {"feud": {"min": 1}}},
     "options": [
         {

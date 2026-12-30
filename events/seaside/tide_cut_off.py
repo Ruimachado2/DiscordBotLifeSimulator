@@ -12,7 +12,7 @@ EVENT = {
             "success": "Wet to the knees and none the worse.",
             "mild_success": "Wet to the middle and grumbling.",
             "mild_failure": "You lose a shoe to the sea.",
-            "failure": "You're knocked flat and come up with a mouthful of bay.",
+            "failure": "You're knocked flat and come up with a mouthful of bay and no loose change.",
             "critical_failure": "The current takes you, your shoes and your phone on a long tour.",
             "effects": {
                 "fitness": "+S",
@@ -90,7 +90,7 @@ EVENT = {
             "mild_success": "You get up, minus the seat of your trousers.",
             "mild_failure": "You reach a ledge and stay there a while.",
             "failure": "You slide back down on your front.",
-            "critical_failure": "You fall from halfway and land on the crab's side of things, very hard.",
+            "critical_failure": "You fall from halfway and land right back beside the crab, very hard.",
             "effects": {
                 "fitness": "+L",
                 "happiness": "+S",

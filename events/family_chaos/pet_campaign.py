@@ -28,20 +28,6 @@ EVENT = {
             },
             {
                 "event": "rel_little_blue_line",
-                "option": "start_a_list_of_names",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "tell_the_whole_barbecue",
-                "outcome": "win",
-                "within_days": 84,
-            },
-            {
-                "event": "rel_little_blue_line",
-                "option": "take_it_one_day_at_a_time",
-                "outcome": "win",
                 "within_days": 84,
             },
             {
@@ -115,7 +101,7 @@ EVENT = {
             "difficulty": "hard",
         },
         {
-            "label": "Say ask your other grown-up, then hide",
+            "label": "Say you'll think about it, then hide",
             "description": "Tactical retreat.",
             "critical_success": "You're not found until the matter is forgotten.",
             "success": "An effective hiding place.",

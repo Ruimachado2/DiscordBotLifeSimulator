@@ -4,7 +4,7 @@ EVENT = {
     "id": "post_dead_letter",
     "stages": ["young_adult", "adult", "senior"],
     "title": "Return to Nowhere",
-    "description": "The postmistress slides a yellowed envelope across the counter. 'No such address,' she says. 'But it's got your name on. Spelled almost right.'",
+    "description": "The postmistress slides a yellowed envelope across the counter. 'No such address,' she says. 'But it's got your name on. Spelt almost right.'",
     "options": [
         {
             "label": "Open it",
@@ -27,7 +27,7 @@ EVENT = {
             "mild_success": "Found somebody who knew them.",
             "mild_failure": "The trail ends at a car park.",
             "failure": "You give it to the wrong one.",
-            "critical_failure": "You give it to the wrong one and it ends a marriage that wasn't theirs to end.",
+            "critical_failure": "You give it to the wrong one and start a row in a marriage it had nothing to do with.",
             "checks": {"intelligence": 1},
             "effects": {"social": "+M", "intelligence": "+XS"},
             "failure_effects": {"stress": "+S"},
@@ -35,7 +35,7 @@ EVENT = {
         },
         {
             "label": "Say it isn't yours",
-            "description": "Spelled wrong, not mine.",
+            "description": "Spelt wrong, not mine.",
             "critical_success": "The postmistress is so pleased with your rigour that she lets you use the good pen.",
             "success": "Fair enough, she says.",
             "mild_success": "She gives you a look.",

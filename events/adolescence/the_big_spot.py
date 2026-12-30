@@ -51,7 +51,7 @@ EVENT = {
             "mild_success": "You watch a bit of telly.",
             "mild_failure": "You see the photos and wish you'd gone.",
             "failure": "You spend the night with your brother singing to your nose.",
-            "critical_failure": "The one person you wanted to dance with turns up at the door to see if you're all right.",
+            "critical_failure": "The one person you wanted to dance with turns up to check on you, just as your brother draws a face on your nose.",
             "checks": {"stress": -1},
             "effects": {"stress": "-S"},
         },

@@ -53,7 +53,7 @@ EVENT = {
             "mild_success": "He reads it and agrees you may have Tuesdays and Fridays.",
             "mild_failure": "He points out that you've spelt 'reserved' wrongly.",
             "failure": "A council warden confiscates the plaque and fines you for unauthorised brass.",
-            "critical_failure": "The plaque turns out to be for somebody's actual memorial, and the whole street hears about it.",
+            "critical_failure": "The plaque turns out to be for somebody's actual memorial. You pay to have it put back, and the whole street hears about it.",
             "effects": {
                 "money": "-S",
                 "happiness": "+L",

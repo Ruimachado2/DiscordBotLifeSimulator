@@ -52,9 +52,10 @@ EVENT = {
             "mild_success": "It smells nice.",
             "mild_failure": "It's last year's edition.",
             "failure": "The pages are stuck together.",
-            "critical_failure": "The next morning it too has purple writing in it, and it says rude.",
+            "critical_failure": "By morning it has purple writing in it too, and some of it is very rude.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S", "money": "-M"},
+            "money_gained": {"critical_success": "+M"},
         },
     ],
 }

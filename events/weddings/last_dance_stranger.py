@@ -16,7 +16,7 @@ EVENT = {
             "critical_success": "The DJ plays it three more times just for you two. You leave as a couple, to applause from the caterers.",
             "success": "You sway until the lights come up and swap numbers. Soon you're an item.",
             "mild_success": "You tread on each other equally, which they call fair, and you start seeing each other.",
-            "mild_failure": "The slow song turns out to be the birdie song.",
+            "mild_failure": "The slow song turns out to be about ducks.",
             "failure": "They were only waiting for a taxi.",
             "critical_failure": "You step on their bare toes and they're carried to the car.",
             "sets": {

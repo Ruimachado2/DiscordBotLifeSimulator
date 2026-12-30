@@ -8,7 +8,7 @@ EVENT = {
         {
             "label": "Wear the golden slippers",
             "description": "Flap home.",
-            "critical_success": "They're lucky slippers: you find a note on every corner and nobody wants them back.",
+            "critical_success": "They're lucky slippers: you find a banknote on every corner and nobody wants them back.",
             "success": "People bow slightly. You could get used to this.",
             "mild_success": "They're comfortable, if noisy.",
             "mild_failure": "You lose one in the car park.",
@@ -26,7 +26,7 @@ EVENT = {
             },
             "standing": {
                 "critical_failure": {
-                    "council": "-2",
+                    "council": "-1",
                 },
             },
             "conduct": "selfish",
@@ -59,7 +59,7 @@ EVENT = {
         {
             "label": "Track down your shoes",
             "description": "Follow the wet prints.",
-            "critical_success": "You solve the whole case, reunite six pairs and get a season's free swimming and a tenner.",
+            "critical_success": "You solve the whole case, reunite six pairs and get a season's free swimming and a fiver.",
             "success": "The prints lead to a very apologetic man at the bus stop.",
             "mild_success": "You find one shoe.",
             "mild_failure": "The prints lead back to you.",

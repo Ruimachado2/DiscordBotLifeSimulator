@@ -3,7 +3,7 @@ A town that moves without you (engine/town_ties.py): the recurring cast
 make friends, fall out and court each other.
 
 TOWN_FOLK are cast roles with a fixed name (never family, never a
-goose). Cards use {pal_a}/{pal_b}, {feud_a}/{feud_b} and
+goose, and not the dog lawyer or the imaginary friend). Cards use {pal_a}/{pal_b}, {feud_a}/{feud_b} and
 {couple_a}/{couple_b}, with {"town": {"feud": {"min": 1}}} conditions.
 """
 
@@ -16,12 +16,10 @@ TOWN_FOLK = (
     "lifter",
     "postie",
     "cook",
-    "lawyer",
     "librarian",
     "baker",
     "vampire",
     "vendor",
-    "wobbles",
     "fixer",
     "magician",
 )

@@ -42,7 +42,7 @@ EVENT = {
             "mild_success": "He gets through on the fifth go.",
             "mild_failure": "He reads your pattern and sails straight past.",
             "failure": "He pokes his putter through the door and into your ribs.",
-            "critical_failure": "He climbs in after you and the windmill comes off its base with both of you inside.",
+            "critical_failure": "He climbs in after you the windmill comes off its base and the repairs come out of your pocket.",
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+L"},
             "conduct": "selfish",

@@ -29,7 +29,7 @@ EVENT = {
             "description": "It's very good.",
             "critical_success": "The local paper pays for an exclusive before it fades.",
             "success": "You make a tidy sum at a pound a peek.",
-            "mild_success": "A few people pay in buttons and one pays properly.",
+            "mild_success": "A few people pay in toffees and one pays properly.",
             "mild_failure": "Everyone says it's more of a kettle.",
             "failure": "You scratch it into a blob in front of the queue and give refunds.",
             "critical_failure": "It gets infected and nobody wants to see that.",

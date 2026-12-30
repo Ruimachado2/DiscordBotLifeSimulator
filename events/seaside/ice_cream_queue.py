@@ -8,7 +8,7 @@ EVENT = {
         {
             "label": "Claim the flake",
             "description": "A queue is a queue.",
-            "critical_success": "It's the finest flake of your life, and the van man gives you the rest of the box for your honesty about wanting it.",
+            "critical_success": "It's the finest flake of your life, and the van man is so moved by your joy that your next cornet is on him.",
             "success": "Crumbly, glorious and yours.",
             "mild_success": "You get it, though half drops off.",
             "mild_failure": "The child stares at you until it tastes of nothing.",

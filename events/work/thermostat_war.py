@@ -32,7 +32,7 @@ EVENT = {
             "checks": {"intelligence": 1},
             "effects": {"happiness": "+S", "stress": "-S"},
             "conduct": "shifty",
-            "performance_lost": {"critical_failure": "-M"},
+            "performance_lost": {"failure": "-XS", "critical_failure": "-M"},
         },
         {
             "label": "Dress for both",
@@ -58,7 +58,7 @@ EVENT = {
             "critical_failure": "You are stuck in the stairwell through an important meeting and are heard shouting all the way through it.",
             "checks": {"intelligence": 1},
             "effects": {"intelligence": "+S", "stress": "-S"},
-            "performance_lost": {"critical_failure": "-M"},
+            "performance_lost": {"failure": "-XS", "critical_failure": "-M"},
         },
     ],
 }

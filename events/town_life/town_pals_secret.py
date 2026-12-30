@@ -9,7 +9,7 @@ EVENT = {
     "options": [
         {
             "label": "Take them for a walk",
-            "description": "Along way round.",
+            "description": "The long way round.",
             "critical_success": "You have such a lovely walk that you're both late to the surprise, which makes it even better.",
             "success": "You bring them back on the stroke of the hour.",
             "mild_success": "You're five minutes early, and they pretend not to see the bunting.",
@@ -40,7 +40,7 @@ EVENT = {
             "success": "They assume the door's stuck and do the crossword.",
             "mild_success": "They're a bit cross but the cake helps.",
             "mild_failure": "The shed has no roof, as it turns out.",
-            "failure": "They climb out of the window and fetch a constable, who has cake.",
+            "failure": "They climb out of the window and fetch Inspector Dimmock, who eats the cake as evidence.",
             "critical_failure": "You lock yourself in with them and miss the lot.",
             "checks": {"intelligence": 1},
             "effects": {"stress": "-S"},
@@ -55,7 +55,7 @@ EVENT = {
             "mild_success": "They act surprised, badly.",
             "mild_failure": "They turn up wearing a party hat.",
             "failure": "They ask for a different shape of cake, at once, loudly.",
-            "critical_failure": "The whole surprise is called off and you keep a slice of bin out of guilt.",
+            "critical_failure": "The whole surprise is called off and you take a slice of wheelie bin home out of guilt.",
             "effects": {"stress": "-S", "happiness": "+XS"},
             "failure_effects": {"social": "-M"},
         },

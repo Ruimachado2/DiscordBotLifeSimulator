@@ -37,7 +37,7 @@ EVENT = {
             "critical_success": "They bring a homemade one the next morning, and the morning after. Somewhere in there you became a couple.",
             "success": "They accept, and offer a flask in return. It's a very good arrangement, and soon it's official.",
             "mild_success": "They don't like oats but they like you. You're going out.",
-            "mild_failure": "They're allergic to hazelnuts, and you only discover the hazelnuts together.",
+            "mild_failure": "They're allergic to hazelnuts, which you both find out the hard way.",
             "failure": "They say they've just had breakfast, and move a step away.",
             "critical_failure": "A pigeon takes the flapjack straight out of your hand, mid-offer.",
             "sets": {
@@ -57,7 +57,7 @@ EVENT = {
             "description": "Impress them with civic fury.",
             "critical_success": "The council adds two buses by lunchtime and is furious about it.",
             "success": "The council promises to look into it, in a very cross letter.",
-            "mild_success": "The stop signs your petition. There are three of you.",
+            "mild_success": "The whole queue signs your petition. All three of them.",
             "mild_failure": "Nobody else at the stop joins in.",
             "failure": "The bus driver thinks you're complaining about him and drives past.",
             "critical_failure": "Your placard blows into the road and you spend the morning chasing it.",

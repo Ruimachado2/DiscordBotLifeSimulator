@@ -3,7 +3,7 @@
 EVENT = {
     "id": "sea_bottle_message",
     "title": "The Bottle",
-    "description": "A green bottle has washed up with a note inside. It reads: 'Whoever finds this, I'm owed a reply.' There is a return address on a rock.",
+    "description": "A green bottle has washed up with a note inside. It reads: 'Whoever finds this, I'm owed a reply.' The return address is a rock just offshore.",
     "options": [
         {
             "label": "Write back at length",

@@ -8,7 +8,7 @@ EVENT = {
         {
             "label": "Sort the lot",
             "description": "Roll up your sleeves.",
-            "critical_success": "In the last sack is a painting worth a fortune, and the shop insists you have the finder's share.",
+            "critical_success": "In the last sack is a painting worth a pretty penny, and the shop insists you have a finder's share.",
             "success": "Done by teatime, and she presses a little something on you.",
             "mild_success": "You get through half.",
             "mild_failure": "You sort one sack into the same sack.",
@@ -23,7 +23,7 @@ EVENT = {
                 "stress": "+S",
             },
             "money_gained": {
-                "critical_success": "+XL",
+                "critical_success": "+L",
                 "success": "+XS",
             },
             "money_lost": {
@@ -79,7 +79,7 @@ EVENT = {
                 "stress": "+S",
             },
             "money_gained": {
-                "critical_success": "+L",
+                "critical_success": "+M",
             },
             "standing": {
                 "critical_failure": {
